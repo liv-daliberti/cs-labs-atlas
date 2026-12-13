@@ -1,0 +1,77 @@
+# David Miller
+
+71 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [BABI: Blacklisted Accretion for Backdoor Inversion in Instruction Fine-Tuned LLMS](https://doi.org/10.1109/icassp55912.2026.11461476) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [CSO-LLM: Class Subspace Orthogonalization for Post-Training Backdoor Detection and Trigger Inversion in LLMs](https://arxiv.org/abs/2606.31309) — arXiv (Cornell University)
+- 2026: [Improving Maximum Margin Backdoor Detection by Class Subspace Decorrelation](https://doi.org/10.1109/icassp55912.2026.11462426) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Strong evasive backdoor attacks and an ensemble defense](https://doi.org/10.4218/etrij.2026-0167) — ETRI Journal
+- 2025: [Backdoor Inversion in Neural-Activation Space](https://doi.org/10.1109/mlsp62443.2025.11204213) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2025: [Improving the Sensitivity of Backdoor Detectors via Class Subspace Orthogonalization](http://arxiv.org/abs/2512.08129) — arXiv (Cornell University)
+- 2025: [Maximum Margin-Based Activation Clipping for Posttraining Overfitting Mitigation in DNN Classifiers](https://doi.org/10.1109/tai.2025.3552686) — IEEE Transactions on Artificial Intelligence
+- 2024: [A Study of Backdoors in Instruction Fine-tuned Language Models](http://arxiv.org/abs/2406.07778) — arXiv (Cornell University)
+- 2024: [BIC-Based Mixture Model Defense Against Data Poisoning Attacks on Classifiers: A Comprehensive Study](https://doi.org/10.1109/tkde.2024.3365548) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [CEPA: Consensus Embedded Perturbation for Agnostic Detection and Inversion of Backdoors](http://arxiv.org/abs/2402.02034) — arXiv (Cornell University)
+- 2024: [Correcting the distribution of batch normalization signals for Trojan mitigation](https://doi.org/10.1016/j.neucom.2024.128752) — Neurocomputing
+- 2024: [Improved Activation Clipping for Universal Backdoor Mitigation and Test-Time Detection](https://doi.org/10.1109/mlsp58920.2024.10734765) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2023: [A BIC-Based Mixture Model Defense Against Data Poisoning Attacks on Classifiers](http://dx.doi.org/10.1109/mlsp55844.2023.10286008) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2023: [Adversarial Learning and Secure AI](http://dx.doi.org/10.1017/9781009315647) — Cambridge University Press eBooks
+- 2023: [Anomaly-Detection Defense Against Test-Time Evasion Attacks on Robust DNNs](https://doi.org/10.1007/978-3-031-27986-7_30) — Springer eBooks
+- 2023: [Backdoor Mitigation by Correcting the Distribution of Neural Activations](http://arxiv.org/abs/2308.09850) — arXiv (Cornell University)
+- 2023: [Optimization of ReaxFF Reactive Force Field Parameters for Cu/Si/O Systems via Neural Network Inversion with Application to Copper Oxide Interaction with Silicon](https://doi.org/10.1021/acs.jpcc.3c03079) — The Journal of Physical Chemistry C
+- 2023: [Post-Training Overfitting Mitigation in DNN Classifiers](http://arxiv.org/abs/2309.16827) — arXiv (Cornell University)
+- 2023: [Training Set Cleansing of Backdoor Poisoning by Self-Supervised Representation Learning](http://dx.doi.org/10.1109/icassp49357.2023.10097244) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Anomaly detection of adversarial examples using class-conditional generative adversarial networks](https://doi.org/10.1016/j.cose.2022.102956) — Computers & Security
+- 2022: [Deep Learning in Biological Image and Signal Processing \[From the Guest Editors\]](https://doi.org/10.1109/msp.2021.3134525) — IEEE Signal Processing Magazine
+- 2022: [Detecting Backdoor Attacks against Point Cloud Classifiers](https://doi.org/10.1109/icassp43922.2022.9747194) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Post-Training Detection of Backdoor Attacks for Two-Class and Multi-Attack Scenarios](http://arxiv.org/abs/2201.08474) — arXiv (Cornell University)
+- 2022: [Test-Time Detection of Backdoor Triggers for Poisoned Deep Neural Networks](https://doi.org/10.1109/icassp43922.2022.9746573) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [A Backdoor Attack against 3D Point Cloud Classifiers](https://doi.org/10.1109/iccv48922.2021.00750) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Anomaly Detection of Test-Time Evasion Attacks using Class-conditional Generative Adversarial Networks.](https://arxiv.org/pdf/2105.10101) — arXiv (Cornell University)
+- 2021: [Detecting Scene-Plausible Perceptible Backdoors in Trained DNNs Without Access to the Training Set](https://doi.org/10.1162/neco_a_01376) — Neural Computation
+- 2021: [L-Red: Efficient Post-Training Detection of Imperceptible Backdoor Attacks Without Access to the Training Set](https://doi.org/10.1109/icassp39728.2021.9414562) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [Reverse engineering imperceptible backdoor attacks on deep neural networks for detection and training set cleansing](https://doi.org/10.1016/j.cose.2021.102280) — Computers & Security
+- 2020: [A Scalable Mixture Model Based Defense Against Data Poisoning Attacks on Classifiers](https://doi.org/10.1007/978-3-030-61725-7_31) — Lecture notes in computer science
+- 2020: [Adversarial Learning Targeting Deep Neural Network Classification: A Comprehensive Review of Defenses Against Attacks](https://doi.org/10.1109/jproc.2020.2970615) — Proceedings of the IEEE
+- 2020: [Backdoor Embedding in Convolutional Neural Network Models via Invisible Perturbation](https://doi.org/10.1145/3374664.3375751) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2020: [Detection of Backdoors in Trained Classifiers Without Access to the Training Set](https://doi.org/10.1109/tnnls.2020.3041202) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [HMM conditional-likelihood based change detection with strict delay tolerance](https://doi.org/10.1016/j.ymssp.2020.107109) — Mechanical Systems and Signal Processing
+- 2020: [Improved Parsimonious Topic Modeling Based on the Bayesian Information Criterion](https://doi.org/10.3390/e22030326) — Entropy
+- 2020: [Revealing Perceptible Backdoors in DNNs, Without the Training Set, via the Maximum Achievable Misclassification Fraction Statistic](https://doi.org/10.1109/mlsp49062.2020.9231861) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2019: [A Benchmark Study Of Backdoor Data Poisoning Defenses For Deep Neural Network Classifiers And A Novel Defense](https://doi.org/10.1109/mlsp.2019.8918908) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2019: [Asymmetric independence modeling identifies novel gene-environment interactions](https://doi.org/10.1038/s41598-019-38983-z) — Scientific Reports
+- 2019: [Flexible Inference for Cyberbully Incident Detection](https://doi.org/10.1007/978-3-030-10997-4_22) — Lecture notes in computer science
+- 2019: [Hidden Markov Modeling-Based Decision-Making Using Short-Length Sensor Time Series](https://doi.org/10.1115/1.4043428) — Journal of Dynamic Systems Measurement and Control
+- 2019: [Learned Neural Iterative Decoding for Lossy Image Compression Systems](https://doi.org/10.1109/dcc.2019.00008) — DCC
+- 2019: [Notes on Margin Training and Margin p-Values for Deep Neural Network Classifiers](http://arxiv.org/abs/1910.08032) — arXiv (Cornell University)
+- 2019: [Toward Image Privacy Classification and Spatial Attribution of Private Content](https://doi.org/10.1109/bigdata47090.2019.9006510) — IEEE International Conference on Big Data (BigData)
+- 2019: [When Not to Classify: Anomaly Detection of Attacks (ADA) on DNN Classifiers at Test Time](https://doi.org/10.1162/neco_a_01209) — Neural Computation
+- 2019: [When Not to Classify: Detection of Reverse Engineering Attacks on DNN Image Classifiers](https://doi.org/10.1109/icassp.2019.8682578) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [A Locally Optimal Algorithm for Estimating a Generating Partition from an Observed Time Series and Its Application to Anomaly Detection](https://doi.org/10.1162/neco_a_01101) — Neural Computation
+- 2018: [A Mixture Model Based Defense for Data Poisoning Attacks Against Naive Bayes Spam Filters](http://arxiv.org/abs/1811.00121) — arXiv (Cornell University)
+- 2018: [ANOMALY DETECTION OF ATTACKS (ADA) ON DNN CLASSIFIERS AT TEST TIME](https://doi.org/10.1109/mlsp.2018.8517069) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2018: [Constrained maximum entropy models to select genotype interactions associated with censored failure times](https://doi.org/10.1142/s0219720018400243) — Journal of Bioinformatics and Computational Biology
+- 2018: [Locally optimal, delay-tolerant predictive source coding](https://doi.org/10.1109/ciss.2018.8362243) — Conference on Information Sciences and Systems
+- 2018: [Toward Automated Multiparty Privacy Conflict Detection](https://doi.org/10.1145/3269206.3269329) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2017: [A Group-Based Personalized Model for Image Privacy Classification and Labeling](https://doi.org/10.24963/ijcai.2017/552) — International Joint Conference on Artificial Intelligence
+- 2017: [A locally optimal algorithm for estimating a generating partition from an observed time series](https://doi.org/10.1109/mlsp.2017.8168162) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2017: [A simulation framework for uneconomic virtual bidding in day-ahead electricity markets](https://doi.org/10.1145/3040230.3040238) — ACM SIGMETRICS Performance Evaluation Review
+- 2017: [Adversarial learning: A critical review and active learning study](https://doi.org/10.1109/mlsp.2017.8168163) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2017: [Automated Functional Analysis of Astrocytes from Chronic Time-Lapse Calcium Imaging Data](https://doi.org/10.3389/fninf.2017.00048) — Frontiers in Neuroinformatics
+- 2017: [Detection of Sources in Non-Negative Blind Source Separation by Minimum Description Length Criterion](https://doi.org/10.1109/tnnls.2017.2749279) — IEEE Transactions on Neural Networks and Learning Systems
+- 2017: [Exploiting the value of class labels on high-dimensional feature spaces: topic models for semi-supervised document classification](https://doi.org/10.1007/s10044-017-0629-4) — Pattern Analysis and Applications
+- 2017: [Flow based botnet detection through semi-supervised active learning](https://doi.org/10.1109/icassp.2017.7952584) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2017: [Semisupervised, Multilabel, Multi-Instance Learning for Structured Data](https://doi.org/10.1162/neco_a_00939) — Neural Computation
+- 2016: [1 Parsimonious Topic Models with Salient Word Discovery](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.753.2574) — venue unavailable
+- 2016: [A Maximum Entropy Framework for Semisupervised and Active Learning With Unknown and Label-Scarce Classes](https://doi.org/10.1109/tnnls.2016.2514401) — IEEE Transactions on Neural Networks and Learning Systems
+- 2016: [ATD: Anomalous Topic Discovery in High Dimensional Discrete Data](https://doi.org/10.1109/tkde.2016.2561288) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Content-driven detection of cyberbullying on the instagram social network](http://dblp.uni-trier.de/db/conf/ijcai/ijcai2016.html#ZhongLSRG0C16) — International Joint Conference on Artificial Intelligence
+- 2016: [Convex Analysis of Mixtures for Separating Non-negative Well-grounded Sources](https://doi.org/10.1038/srep38350) — Scientific Reports
+- 2016: [Exploiting the value of class labels in topic models for semi-supervised document classification](https://doi.org/10.1109/ijcnn.2016.7727723) — venue unavailable
+- 2016: [FASP: A machine learning approach to functional astrocyte phenotyping from time-lapse calcium imaging data](https://doi.org/10.1109/isbi.2016.7493281) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2016: [Graphical Time Warping for Joint Alignment of Multiple Curves](https://papers.nips.cc/paper/2016/file/f0bbac6fa079f1e00b2c14c1d3c6ccf0-Paper.pdf) — neural information processing systems
+- 2016: [HIV Distal Neuropathic Pain Is Associated with Smaller Ventral Posterior Cingulate Cortex](https://doi.org/10.1093/pm/pnw180) — Pain Medicine
+- 2016: [Semi-supervised Multi-Label Topic Models for Document Classification and Sentence Labeling](https://doi.org/10.1145/2983323.2983752) — venue unavailable
+- 2016: [T2 map signal variation predicts symptomatic osteoarthritis progression: data from the Osteoarthritis Initiative](https://doi.org/10.1007/s00256-016-2360-4) — Skeletal Radiology

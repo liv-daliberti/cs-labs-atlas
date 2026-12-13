@@ -1,0 +1,77 @@
+# Jing Yang
+
+71 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Advancing RAN Slicing with Offline Reinforcement Learning](https://doi.org/10.1109/dyspan60163.2024.10632750) — IEEE International Symposium on Dynamic Spectrum Access Networks
+- 2024: [Average Reward Reinforcement Learning for Wireless Radio Resource Management](https://doi.org/10.1109/ieeeconf60004.2024.10942648) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Federated Q-Learning: Linear Regret Speedup with Low Communication Cost](http://arxiv.org/abs/2312.15023) — arXiv (Cornell University)
+- 2024: [Federated Representation Learning in the Under-Parameterized Regime](http://arxiv.org/abs/2406.04596) — arXiv (Cornell University)
+- 2024: [Improving Sample Efficiency of Model-Free Algorithms for Zero-Sum Markov Games](http://arxiv.org/abs/2308.08858) — arXiv (Cornell University)
+- 2024: [Offline Reinforcement Learning for Wireless Network Optimization With Mixture Datasets](https://doi.org/10.1109/twc.2024.3395624) — IEEE Transactions on Wireless Communications
+- 2024: [Provable Benefits of Multi-task RL under Non-Markovian Decision Making Processes](http://arxiv.org/abs/2310.13550) — arXiv (Cornell University)
+- 2024: [Provably Efficient UCB-type Algorithms For Learning Predictive State Representations](http://arxiv.org/abs/2307.00405) — arXiv (Cornell University)
+- 2024: [Toward General Function Approximation in Nonstationary Reinforcement Learning](https://doi.org/10.1109/jsait.2024.3381818) — IEEE Journal on Selected Areas in Information Theory
+- 2023: [Exploiting Feature Heterogeneity for Improved Generalization in Federated Multi-task Learning](https://doi.org/10.1109/isit54713.2023.10206757) — IEEE International Symposium on Information Theory (ISIT)
+- 2023: [FLORAS: Differentially Private Wireless Federated Learning Using Orthogonal Sequences](http://dx.doi.org/10.1109/icc45041.2023.10278611) — International Conference on Communications
+- 2023: [Federated Linear Contextual Bandits with User-level Differential Privacy](http://arxiv.org/abs/2306.05275) — arXiv (Cornell University)
+- 2023: [Improved Sample Complexity for Reward-free Reinforcement Learning under Low-rank MDPs](http://arxiv.org/abs/2303.10859) — arXiv (Cornell University)
+- 2023: [Joint User Association and Wireless Scheduling with Smaller Time-Scale Rate Adaptation](http://dx.doi.org/10.23919/wiopt58741.2023.10349840) — International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt)
+- 2023: [Near-optimal Conservative Exploration in Reinforcement Learning under Episode-wise Constraints](http://arxiv.org/abs/2306.06265) — arXiv (Cornell University)
+- 2023: [Non-stationary Reinforcement Learning under General Function Approximation](http://arxiv.org/abs/2306.00861) — arXiv (Cornell University)
+- 2023: [Random Orthogonalization for Federated Learning in Massive MIMO Systems](https://doi.org/10.1109/twc.2023.3302335) — IEEE Transactions on Wireless Communications
+- 2023: [Reward Teaching for Federated Multi-armed Bandits](https://doi.org/10.1109/isit54713.2023.10206444) — IEEE International Symposium on Information Theory (ISIT)
+- 2023: [Safe Exploration Incurs Nearly No Additional Sample Complexity for Reward-free RL](http://arxiv.org/abs/2206.14057) — arXiv (Cornell University)
+- 2022: [A Scalable Mixed Reality Platform for Remote Collaborative LEGO Design](https://doi.org/10.1109/infocomwkshps54753.2022.9798010) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2022: [Cascading Bandits with Two-Level Feedback](https://doi.org/10.1109/isit50566.2022.9834892) — IEEE International Symposium on Information Theory (ISIT)
+- 2022: [Multi-Agent Reinforcement Learning for Wireless User Scheduling: Performance, Scalablility, and Generalization](https://doi.org/10.1109/ieeeconf56349.2022.10051992) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2022: [On Federated Learning with Energy Harvesting Clients](https://doi.org/10.1109/icassp43922.2022.9746608) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Precoding and Scheduling for AoI Minimization in MIMO Broadcast Channels](https://doi.org/10.1109/tit.2022.3167618) — IEEE Transactions on Information Theory
+- 2021: [Adaptive Surveillance Testing for Efficient Infection Rate Estimation](https://doi.org/10.1109/isit45174.2021.9518234) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [Age of Information Minimization for an Energy Harvesting Source With Updating Erasures: Without and With Feedback](https://doi.org/10.1109/tcomm.2021.3083803) — IEEE Transactions on Communications
+- 2021: [Federated Linear Contextual Bandits](http://arxiv.org/abs/2110.14177) — arXiv (Cornell University)
+- 2021: [Federated Multi-armed Bandits with Personalization](http://arxiv.org/abs/2102.13101) — arXiv (Cornell University)
+- 2021: [Heterogeneous Multi-player Multi-armed Bandits: Closing the Gap and Generalization](http://arxiv.org/abs/2110.14622) — arXiv (Cornell University)
+- 2021: [Pooled testing with compressive sensing](https://doi.org/10.1117/12.2587732) — venue unavailable
+- 2021: [Timely Status Updating Over Erasure Channels Using an Energy Harvesting Sensor: Single and Multiple Sources](https://doi.org/10.1109/tgcn.2021.3105881) — IEEE Transactions on Green Communications and Networking
+- 2020: [Age minimization in energy harvesting communications](https://doi.org/10.1049/pbte091e_ch8) — Institution of Engineering and Technology eBooks
+- 2020: [AoI Minimization in Broadcast Channels with Channel State Information](https://doi.org/10.1109/isit44484.2020.9174407) — IEEE International Symposium on Information Theory (ISIT)
+- 2020: [Cost-Aware Cascading Bandits](https://doi.org/10.1109/tsp.2020.3001388) — IEEE Transactions on Signal Processing
+- 2020: [Cost-Aware Learning and Optimization for Opportunistic Spectrum Access](https://doi.org/10.1109/ita50056.2020.9244934) — Information Theory and Applications Workshop (ITA)
+- 2020: [Information Freshness for Timely Detection of Status Changes](https://doi.org/10.1109/ciss48834.2020.1570627788) — Conference on Information Sciences and Systems
+- 2020: [LSTM-based Quick Event Detection in Power Systems](https://doi.org/10.1109/pesgm41954.2020.9281569) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2020: [MIMO Receive Antenna Selection via Deep Learning and Greedy Adaptation](https://doi.org/10.1109/ieeeconf51394.2020.9443510) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [Thresholded Wirtinger Flow for Fast Millimeter Wave Beam Alignment](https://doi.org/10.1109/ieeeconf51394.2020.9443380) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [Timely Synchronization with Sporadic Status Changes](https://doi.org/10.1109/icc40277.2020.9149033) — International Conference on Communications
+- 2019: [A Cascading Bandit Approach To Efficient Mobility Management In Ultra-Dense Networks](https://doi.org/10.1109/mlsp.2019.8918838) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2019: [Adaptive Coding for Information Freshness in a Two-User Broadcast Erasure Channel](https://doi.org/10.1109/globecom38437.2019.9013368) — Globecom
+- 2019: [Age-Minimal Transmission for Energy Harvesting Sensors With Finite Batteries: Online Policies](https://doi.org/10.1109/tit.2019.2938969) — IEEE Transactions on Information Theory
+- 2019: [Age-Optimal Transmission of Rateless Codes in an Erasure Channel](https://doi.org/10.1109/icc.2019.8761668) — International Conference on Communications
+- 2019: [Non-Asymptotic Achievable Rates for Gaussian Energy-Harvesting Channels: Save-and-Transmit and Best-Effort](https://doi.org/10.1109/tit.2019.2927006) — IEEE Transactions on Information Theory
+- 2019: [Online Learning with Diverse User Preferences](https://doi.org/10.1109/isit.2019.8849646) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Optimum Distributed Estimation of a Spatially Correlated Random Field](https://doi.org/10.1109/tsipn.2019.2942192) — IEEE Transactions on Signal and Information Processing over Networks
+- 2019: [Using Erasure Feedback for Online Timely Updating with an Energy Harvesting Sensor](https://doi.org/10.1109/isit.2019.8849636) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [When to preempt? Age of information minimization under link capacity constraint](https://doi.org/10.1109/jcn.2019.000036) — Journal of Communications and Networks
+- 2018: [Age of Information Minimization for an Energy Harvesting Source with Updating Erasures: With and Without Feedback](http://arxiv.org/abs/1808.05141) — arXiv (Cornell University)
+- 2018: [Age-Minimal Online Policies for Energy Harvesting Sensors with Incremental Battery Recharges](https://doi.org/10.1109/ita.2018.8503180) — Information Theory and Applications Workshop (ITA)
+- 2018: [Age-Minimal Online Policies for Energy Harvesting Sensors with Random Battery Recharges](https://doi.org/10.1109/icc.2018.8422086) — International Conference on Communications
+- 2018: [Delay and Energy Efficiency Tradeoff for Information Pushing System](https://doi.org/10.1109/tgcn.2018.2846524) — IEEE Transactions on Green Communications and Networking
+- 2018: [Minimizing Age of Information for an Energy Harvesting Source with Updating Failures](https://doi.org/10.1109/isit.2018.8437547) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Non-Asymptotic Achievable Rates for Gaussian Energy-Harvesting Channels: Best-Effort and Save-and-Transmit](https://doi.org/10.1109/isit.2018.8437918) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Online Timely Status Updates with Erasures for Energy Harvesting Sensors](https://doi.org/10.1109/allerton.2018.8636088) — Allerton Conference on Communication, Control, and Computing
+- 2018: [Optimal electric vehicle charging scheduling with time-varying profits](https://doi.org/10.1109/ciss.2018.8362285) — Conference on Information Sciences and Systems
+- 2018: [Optimal status updating for an energy harvesting sensor with a noisy channel](https://doi.org/10.1109/infcomw.2018.8406974) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2018: [Optimum Energy Efficiency and Age-of-Information Tradeoff in Multicast Scheduling](https://doi.org/10.1109/icc.2018.8422521) — International Conference on Communications
+- 2018: [To Skip or to Switch? Minimizing Age of Information Under Link Capacity Constraint](https://doi.org/10.1109/spawc.2018.8445919) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2017: [Distributed estimation of a spatially correlated random field in decentralized sensor networks](https://doi.org/10.1109/icc.2017.7996323) — International Conference on Communications
+- 2017: [Graph-based multiple-line outage identification in power transmission systems](https://doi.org/10.1109/pesgm.2017.8274462) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [Level Set Estimation of Spatial-Temporally Correlated Random Fields With Active Sparse Sensing](https://doi.org/10.1109/taes.2017.2665381) — IEEE Transactions on Aerospace and Electronic Systems
+- 2017: [Optimal Status Update for Age of Information Minimization With an Energy Harvesting Source](https://doi.org/10.1109/tgcn.2017.2778501) — IEEE Transactions on Green Communications and Networking
+- 2017: [Optimal status updating to minimize age of information with an energy harvesting source](https://doi.org/10.1109/icc.2017.7996423) — International Conference on Communications
+- 2017: [Optimal transmission for energy harvesting nodes under battery size and usage constraints](https://doi.org/10.1109/isit.2017.8006642) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Optimizing age-of-information and energy efficiency tradeoff for mobile pushing notifications](https://doi.org/10.1109/spawc.2017.8227712) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2017: [Optimum PMU placement for power system state estimation](https://doi.org/10.1109/pesgm.2017.8273808) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [Optimum Spectral and Energy Efficiency Tradeoff in Two-User Gaussian Interference Channel](https://doi.org/10.1109/lwc.2017.2785804) — IEEE Wireless Communications Letters
+- 2016: [Learning the Interference Graph of a Wireless Network](https://doi.org/10.1109/tsipn.2016.2632040) — IEEE Transactions on Signal and Information Processing over Networks
+- 2016: [Non-Asymptotic Achievable Rates for Energy-Harvesting Channels Using Save-and-Transmit](https://doi.org/10.1109/jsac.2016.2600138) — IEEE Journal on Selected Areas in Communications

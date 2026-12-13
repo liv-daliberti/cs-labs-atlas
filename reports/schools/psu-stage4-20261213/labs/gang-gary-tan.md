@@ -1,0 +1,118 @@
+# Gang (Gary) Tan
+
+112 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Attention Pruning: Automated Fairness Repair of Language Models via Surrogate Simulated Annealing](https://doi.org/10.1145/3744916.3773115) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [BinType: Type based Indirect Call Target Refinement on Binary Programs](https://doi.org/10.1145/3800506.3803514) — venue unavailable
+- 2026: [Chain-of-Thought Driven Adversarial Scenario Extrapolation for Robust Language Models](https://doi.org/10.1609/aaai.v40i44.41122) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Fairness Invariants: A Relational Approach to Explaining and Mitigating Fairness Bugs](https://doi.org/10.1145/3832110) — Proceedings of the ACM on software engineering.
+- 2026: [Heimdall: Formally Verified Automated Migration of Legacy eBPF Programs to Rust](https://arxiv.org/abs/2605.25411) — arXiv (Cornell University)
+- 2026: [Lag You Can Feel: Within-Person Links Between Latency, Performance, and Trust in Mixed Reality](https://doi.org/10.1145/3842203.3844589) — venue unavailable
+- 2026: [On the Robustness of Fairness Practices: A Causal Framework for Systematic Evaluation](https://doi.org/10.1145/3744916.3773175) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [PseudoSeer: a Search Engine for Pseudocode](https://doi.org/10.18653/v1/2026.findings-acl.1978) — venue unavailable
+- 2026: [Refusing the Impossible: A Taxonomy and Benchmark for Code Hallucination in Large Language Models](https://arxiv.org/abs/2609.03267) — arXiv (Cornell University)
+- 2026: [VUPER: Verified ASN.1 UPER Parser](https://arxiv.org/abs/2608.09094) — arXiv (Cornell University)
+- 2025: [Better Safe than Sorry: Preventing Policy Violations through Predictive Root-Cause-Analysis for IoT Systems](https://doi.org/10.1109/ase63991.2025.00238) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [Beyond Driver Isolation - Triaging Threats against Driver Isolation](https://doi.org/10.1109/acsac67867.2025.00033) — venue unavailable
+- 2025: [C2VPG: Translating Practical Context-Free Grammars into Visibly Pushdown Grammars by Order-Based Tagging](https://doi.org/10.1109/spw67851.2025.00006) — IEEE Security and Privacy Workshops (SPW)
+- 2025: [CrypTorch: PyTorch-based Auto-tuning Compiler for Machine Learning with Multi-party Computation](https://arxiv.org/abs/2511.19711) — arXiv (Cornell University)
+- 2025: [Demo: Perception Graph for Cognitive Attack Reasoning in Augmented Reality](https://doi.org/10.1145/3704413.3765312) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2025: [Disa : Accurate Learning-based Static Disassembly with Attentions](https://doi.org/10.1145/3719027.3744828) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [FairLay-ML: Intuitive Debugging of Fairness in Data-Driven Social-Critical Software](https://doi.org/10.1109/icse-companion66252.2025.00016) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2025: [Human task performance and associated internal states in extended reality: a systematic review of cognitive, psychophysiological, and physiological dimensions](https://doi.org/10.3389/frvir.2025.1589256) — Frontiers in Virtual Reality
+- 2025: [Personalized Bayesian Networks for Cybersickness Prediction in Virtual Reality](https://doi.org/10.1145/3704413.3765310) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2025: [Poster: Time-Aware LSTM for Gaze Prediction in Mixed Reality Under Latency Perturbations](https://doi.org/10.1145/3704413.3765313) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2025: [Probabilistic Verification of Cybersickness in Virtual Reality Through Bayesian Networks](https://doi.org/10.1109/ismar67309.2025.00087) — IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+- 2025: [ProvPredictor: Utilizing Provenance Information for Real-Time IoT Policy Enforcement](https://doi.org/10.1007/978-3-031-93354-7_6) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2025: [Shard-DAG: A scalable and secure block-DAG sharding scheme for AI-driven 6G networks](https://doi.org/10.1016/j.dcan.2025.04.005) — Digital Communications and Networks
+- 2025: [SoK: Challenges and Paths Toward Memory Safety for eBPF](https://doi.org/10.1109/sp61157.2025.00134) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [Uncovering Discrimination Clusters: Quantifying and Explaining Systematic Fairness Violations](https://doi.org/10.1109/ase63991.2025.00141) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [Validating Safety Guarantees of LSTM Models in MR Context](https://doi.org/10.1145/3704413.3765300) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2024: [Automatic Pseudocode Extraction at Scale](https://doi.org/10.1109/iri62200.2024.00061) — IEEE International Conference on Information Reuse and Integration for Data Science (IRI)
+- 2024: [Causal Graph Fuzzing for Fair ML Sofware Development](https://doi.org/10.1145/3639478.3643530) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2024: [Comprehensive Memory Safety Validation: An Alternative Approach to Memory Safety](https://doi.org/10.1109/msec.2024.3379947) — IEEE Security & Privacy
+- 2024: [NeuFair: Neural Network Fairness Repair with Dropout](https://doi.org/10.1145/3650212.3680380) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2024: [Probabilistic Guarantees for Practical LIA Loop Invariant Automation](http://arxiv.org/abs/2412.10657) — arXiv (Cornell University)
+- 2024: [Scaling Automatic Extraction of Pseudocode](http://arxiv.org/abs/2406.04635) — arXiv (Cornell University)
+- 2024: [Sliver: A Scalable Slicing-Based Verification for Information Flow Security](https://doi.org/10.1109/tdsc.2024.3403653) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [SoK: Understanding the Attack Surface in Device Driver Isolation Frameworks](http://arxiv.org/abs/2412.16754) — arXiv (Cornell University)
+- 2024: [Top of the Heap: Efficient Memory Error Protection of Safe Heap Objects](https://doi.org/10.1145/3658644.3690310) — venue unavailable
+- 2024: [V-Star: Learning Visibly Pushdown Grammars from Program Inputs](https://doi.org/10.1145/3656458) — Proceedings of the ACM on Programming Languages
+- 2024: [VIMU: Effective Physics-based Realtime Detection and Recovery against Stealthy Attacks on UAVs](https://doi.org/10.1109/acsac63791.2024.00084) — Annual Computer Security Applications Conference
+- 2024: [ValidCNN: A Large-Scale CNN Predictive Integrity Verification Scheme Based on zk-SNARK](https://doi.org/10.1109/tdsc.2024.3371643) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [Veiled Pathways: Investigating Covert and Side Channels Within GPU Uncore](https://doi.org/10.1109/micro61859.2024.00088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [psvCNN: A Zero-Knowledge CNN Prediction Integrity Verification Strategy](https://doi.org/10.1109/tcc.2024.3350233) — IEEE Transactions on Cloud Computing
+- 2023: [A Derivative-based Parser Generator for Visibly Pushdown Grammars](https://doi.org/10.1145/3591472) — ACM Transactions on Programming Languages and Systems
+- 2023: [ABSLearn: a GNN-based framework for aliasing and buffer-size information retrieval](https://doi.org/10.1007/s10044-023-01142-2) — Pattern Analysis and Applications
+- 2023: [CryptoEval: Evaluating the risk of cryptographic misuses in Android apps with data‐flow analysis](https://doi.org/10.1049/ise2.12117) — IET Information Security
+- 2023: [DISV: Domain Independent Semantic Validation of Data Files](https://doi.org/10.1109/spw59333.2023.00020) — IEEE Security and Privacy Workshops (SPW)
+- 2023: [Evolving Operating System Kernels Towards Secure Kernel-Driver Interfaces](https://doi.org/10.1145/3593856.3595914) — Workshop on Hot Topics in Operating Systems
+- 2023: [Hardware Support for Constant-Time Programming](https://doi.org/10.1145/3613424.3623796) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [Information-Theoretic Testing and Debugging of Fairness Defects in Deep Neural Networks](https://doi.org/10.1109/icse48619.2023.00136) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [Interval Parsing Grammars for File Format Parsing](https://doi.org/10.1145/3591264) — Proceedings of the ACM on Programming Languages
+- 2023: [Quantifying and Mitigating Cache Side Channel Leakage with Differential Set](https://doi.org/10.1145/3622850) — Proceedings of the ACM on Programming Languages
+- 2023: [podft: On Accelerating Dynamic Taint Analysis with Precise Path Optimization](https://doi.org/10.14722/bar.2023.23010) — venue unavailable
+- 2022: [BinPointer: towards precise, sound, and scalable binary-level pointer analysis](https://doi.org/10.1145/3497776.3517776) — ACM SIGPLAN International Conference on Compiler Construction (CC)
+- 2022: [Building a Privacy-Preserving Smart Camera System](https://doi.org/10.2478/popets-2022-0034) — Proceedings on Privacy Enhancing Technologies
+- 2022: [Certified Parsing of Dependent Regular Grammars](https://doi.org/10.1109/spw54247.2022.9833893) — IEEE Security and Privacy Workshops (SPW)
+- 2022: [Fairness-aware configuration of machine learning libraries](https://doi.org/10.1145/3510003.3510202) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2022: [IoTRepair: Flexible Fault Handling in Diverse IoT Deployments](https://doi.org/10.1145/3532194) — ACM Transactions on Internet of Things
+- 2022: [Mitigating Vulnerabilities in Closed Source Software](https://doi.org/10.4108/eetss.v8i30.253) — ICST Transactions on Security and Safety
+- 2022: [Performant Binary Fuzzing without Source Code using Static Instrumentation](https://doi.org/10.1109/cns56114.2022.9947273) — IEEE Conference on Communications and Network Security
+- 2022: [ROS-SF](https://doi.org/10.1145/3528535.3531518) — venue unavailable
+- 2022: [The Taming of the Stack: Isolating Stack Data from Memory Errors](https://doi.org/10.14722/ndss.2022.23060) — Network and Distributed System Security Symposium
+- 2022: [μDep: Mutation-Based Dependency Generation for Precise Taint Analysis on Android Native Code](https://doi.org/10.1109/tdsc.2022.3155693) — IEEE Transactions on Dependable and Secure Computing
+- 2021: [Bohemia – A Validator for Parser Frameworks](https://doi.org/10.1109/spw53761.2021.00030) — IEEE Security and Privacy Workshops (SPW)
+- 2021: [Fine-grained Program Partitioning for Security](https://doi.org/10.1145/3447852.3458717) — venue unavailable
+- 2021: [Ghost Thread](https://doi.org/10.1145/3422337.3447846) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2021: [MazeRunner: Evaluating the Attack Surface of Control-Flow Integrity Policies](https://doi.org/10.1109/trustcom53373.2021.00116) — IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+- 2021: [PPMCK: Privacy-preserving multi-party computing for K-means clustering](https://doi.org/10.1016/j.jpdc.2021.03.009) — Journal of Parallel and Distributed Computing
+- 2021: [ReCFA: Resilient Control-Flow Attestation](https://doi.org/10.1145/3485832.3485900) — Annual Computer Security Applications Conference
+- 2021: [Refining Indirect Call Targets at the Binary Level](https://doi.org/10.14722/ndss.2021.24386) — Network and Distributed System Security Symposium
+- 2021: [Sdft: A PDG-based Summarization for Efficient Dynamic Data Flow Tracking](https://doi.org/10.1109/qrs54544.2021.00080) — IEEE International Conference on Software Quality, Reliability and Security (QRS)
+- 2021: [SpecSafe: detecting cache side channels in a speculative world](https://doi.org/10.1145/3485506) — Proceedings of the ACM on Programming Languages
+- 2021: [iTOP: Automating Counterfeit Object-Oriented Programming Attacks](https://doi.org/10.1145/3471621.3471847) — International Symposium on Research in Attacks, Intrusions and Defenses (RAID)
+- 2020: [IoTRepair: Systematically Addressing Device Faults in Commodity IoT](https://doi.org/10.1109/iotdi49375.2020.00021) — IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI)
+- 2020: [IoTRepair: Systematically Addressing Device Faults in Commodity IoT (Extended Paper)](http://arxiv.org/abs/2002.07641) — arXiv (Cornell University)
+- 2020: [Lightweight kernel isolation with virtualization and VM functions](https://doi.org/10.1145/3381052.3381328) — ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)
+- 2020: [Methodologies for Quantifying (Re-)randomization Security and Timing under JIT-ROP](https://doi.org/10.1145/3372297.3417248) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2020: [Prioritizing data flows and sinks for app security transformation](https://doi.org/10.1016/j.cose.2020.101750) — Computers & Security
+- 2020: [Privacy preserving based logistic regression on big data](https://doi.org/10.1016/j.jnca.2020.102769) — Journal of Network and Computer Applications
+- 2020: [SNPL: One Scheme of Securing Nodes in IoT Perception Layer](https://doi.org/10.3390/s20041090) — Sensors
+- 2020: [SPX64](https://doi.org/10.1145/3436730) — ACM Transactions on Architecture and Code Optimization
+- 2020: [ρFEM: Efficient Backward-edge Protection Using Reversed Forward-edge Mappings](https://doi.org/10.1145/3427228.3427246) — Annual Computer Security Applications Conference
+- 2019: [A secure privacy preserving deduplication scheme for cloud computing](https://doi.org/10.1016/j.future.2019.04.046) — Future Generation Computer Systems
+- 2019: [Analyzing control flow integrity with LLVM-CFI](https://doi.org/10.1145/3359789.3359806) — Annual Computer Security Applications Conference
+- 2019: [CSCAC: one constant-size CPABE access control scheme in trusted execution environment](https://doi.org/10.1504/ijcse.2019.100235) — International Journal of Computational Science and Engineering
+- 2019: [CaSym: Cache Aware Symbolic Execution for Side Channel Detection and Mitigation](https://doi.org/10.1109/sp.2019.00022) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2019: [IVT: an efficient method for sharing subtype polymorphic objects](https://doi.org/10.1145/3360556) — Proceedings of the ACM on Programming Languages
+- 2019: [IoTGuard: Dynamic Enforcement of Security and Safety Policy in Commodity IoT](https://doi.org/10.14722/ndss.2019.23326) — Network and Distributed System Security Symposium
+- 2019: [One secure data integrity verification scheme for cloud storage](https://doi.org/10.1016/j.future.2019.01.054) — Future Generation Computer Systems
+- 2019: [Program Analysis of Commodity IoT Applications for Security and Privacy](https://doi.org/10.1145/3333501) — ACM Computing Surveys
+- 2019: [Program Analysis of Commodity IoT Applications for Security and Privacy: Challenges and Opportunities](http://arxiv.org/abs/1809.06962) — arXiv (Cornell University)
+- 2019: [Program-mandering](https://doi.org/10.1145/3319535.3354218) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [Rapid Vulnerability Mitigation with Security Workarounds](https://doi.org/10.14722/bar.2019.23052) — venue unavailable
+- 2019: [SmartShell: Automated Shell Scripts Synthesis from Natural Language](https://doi.org/10.1142/s0218194019500098) — International Journal of Software Engineering and Knowledge Engineering
+- 2019: [Towards Secure and Reliable IoT Applications](https://doi.org/10.1145/3338507.3358623) — venue unavailable
+- 2019: [TraceChain: A blockchain‐based scheme to protect data confidentiality and traceability](https://doi.org/10.1002/spe.2753) — Software Practice and Experience
+- 2019: [Using Safety Properties to Generate Vulnerability Patches](https://doi.org/10.1109/sp.2019.00071) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2019: [Verifying Internet of Things Safety and Security in Physical Spaces](https://doi.org/10.1109/msec.2019.2911511) — IEEE Security & Privacy
+- 2018: [$$\tau $$ CFI: Type-Assisted Control Flow Integrity for x86-64 Binaries](https://doi.org/10.1007/978-3-030-00470-5_20) — Lecture notes in computer science
+- 2018: [Debugopt: Debugging fully optimized natively compiled programs using multistage instrumentation](https://doi.org/10.1016/j.scico.2018.09.005) — Science of Computer Programming
+- 2018: [Fine-grained access control based on Trusted Execution Environment](https://doi.org/10.1016/j.future.2018.05.062) — Future Generation Computer Systems
+- 2018: [From Debugging-Information Based Binary-Level Type Inference to CFG Generation](https://doi.org/10.1145/3176258.3176309) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2018: [One Secure Access Scheme Based on Trusted Execution Environment](https://doi.org/10.1109/trustcom/bigdatase.2018.00013) — venue unavailable
+- 2018: [Protecting dynamic code](https://doi.org/10.1145/3129743.3129746) — ACM eBooks
+- 2018: [Sensitive Information Tracking in Commodity IoT](http://arxiv.org/abs/1802.08307) — arXiv (Cornell University)
+- 2018: [Soteria: Automated IoT Safety and Security Analysis](https://arxiv.org/abs/1805.08876) — arXiv (Cornell University)
+- 2017: [Bidirectional Grammars for Machine-Code Decoding and Encoding](https://doi.org/10.1007/s10817-017-9429-1) — Journal of Automated Reasoning
+- 2017: [CFG Construction Soundness in Control-Flow Integrity](https://doi.org/10.1145/3139337.3139339) — venue unavailable
+- 2017: [Detection of Repackaged Android Malware with Code-Heterogeneity Features](https://doi.org/10.1109/tdsc.2017.2745575) — IEEE Transactions on Dependable and Secure Computing
+- 2017: [Principles and Implementation Techniques of Software-Based Fault Isolation](https://doi.org/10.1561/3300000013) — Foundations and Trends® in Privacy and Security
+- 2017: [PtrSplit](https://doi.org/10.1145/3133956.3134066) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [ReDroid](https://doi.org/10.1145/3141235.3141239) — venue unavailable
+- 2016: [Analysis of Code Heterogeneity for High-Precision Classification of Repackaged Malware](https://doi.org/10.1109/spw.2016.33) — IEEE Security and Privacy Workshops (SPW)
+- 2016: [Languages Must Expose Memory Heterogeneity](https://doi.org/10.1145/2989081.2989122) — International Symposium on Memory Systems (MEMSYS)
+- 2016: [Maintaining Authorization Hook Placements Across Program Versions](https://doi.org/10.1109/secdev.2016.024) — IEEE Cybersecurity Development (SecDev)

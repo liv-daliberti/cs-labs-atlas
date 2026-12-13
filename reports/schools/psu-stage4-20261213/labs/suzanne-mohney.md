@@ -1,0 +1,71 @@
+# Suzanne Mohney
+
+65 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [GaN Digital IC Operating Up to 800 °C Temperature](https://doi.org/10.1109/ted.2026.3653728) — IEEE Transactions on Electron Devices
+- 2026: [Scalable Edge Contacts to Two-dimensional Semiconductors](https://doi.org/10.21203/rs.3.rs-8708358/v1) — Research Square
+- 2026: [Surface Preparation and Its Impact on Contacts to AlN-rich AlGaN](https://doi.org/10.2139/ssrn.6950941) — SSRN Electronic Journal
+- 2025: [ALD-grown semimetallic TiS x for hole injection into monolayer WSe 2](https://doi.org/10.1039/d5ra06569k) — RSC Advances
+- 2025: [Design and 800 °C operation of an ohmic contact to AlGaN/GaN heterostructures](https://doi.org/10.1016/j.mssp.2025.110263) — Materials Science in Semiconductor Processing
+- 2025: [GaN Bootstrapping Amplifier IC Operating at up to 800 °C Temperature](https://doi.org/10.1109/led.2025.3582714) — IEEE Electron Device Letters
+- 2025: [Influence of metal-induced doping on different 2D MoS2 epilayers for field effect transistors](https://doi.org/10.1116/6.0004919) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2025: [Molybdenum carbonitride Schottky contacts prepared by thermal atomic layer deposition on gallium nitride](https://doi.org/10.1116/6.0004241) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2025: [Zr/Al and Zr/Al/Mo/Au Ohmic Contacts to AlN-Rich AlGaN](https://doi.org/10.1007/s11664-025-12096-y) — Journal of Electronic Materials
+- 2025: [p-GaN Gated HEMT With 770 I ON/ I OFF Ratio Operating at 800 °C](https://doi.org/10.1109/led.2025.3585816) — IEEE Electron Device Letters
+- 2024: [Effect of physical vapor deposition on contacts to 2D MoS2](https://doi.org/10.1063/5.0231261) — Journal of Applied Physics
+- 2024: [Single-Crystal Intermetallic Catalysts Using MoS2 as a Growth Template](http://dx.doi.org/10.1021/acs.cgd.3c01167) — Crystal Growth & Design
+- 2024: [Ultrasmall and Highly Dispersed Pt Entities Deposited on Mesoporous N‐doped Carbon Nanospheres by Pulsed CVD for Improved HER](https://doi.org/10.1002/smll.202311260) — Small
+- 2023: [Exploring Topological Semi-Metals for Interconnects](https://doi.org/10.3390/jlpea13010016) — Journal of Low Power Electronics and Applications
+- 2023: [Nanostructured germanium synthesized by high-pressure chemical vapor deposition in mesoporous silica templates](https://doi.org/10.1007/s10854-023-10101-w) — Journal of Materials Science Materials in Electronics
+- 2023: [Ultrascaled Contacts to Monolayer MoS2 Field Effect Transistors](https://doi.org/10.1021/acs.nanolett.3c00466) — Nano Letters
+- 2022: [Effect of Nitrogen Doping and Oxidation of Graphene on the Deposition of Platinum from Trimethyl(methylcyclopentadienyl)platinum(IV)](https://doi.org/10.1021/acs.jpcc.2c04117) — The Journal of Physical Chemistry C
+- 2022: [Electroless deposition of palladium films on gallium nitride for Schottky diodes](https://doi.org/10.1007/s10854-022-07907-5) — Journal of Materials Science Materials in Electronics
+- 2022: [Improved rhenium Schottky diodes to n-type gallium nitride](https://doi.org/10.1016/j.mssp.2022.106799) — Materials Science in Semiconductor Processing
+- 2022: [Modeling of the Effect of Metal Islands in Hybrid Contacts to MoS2](https://doi.org/10.1007/s11664-022-09617-4) — Journal of Electronic Materials
+- 2021: [12.5 kV GaN Super-Heterojunction Schottky Barrier Diodes](https://doi.org/10.1109/ted.2021.3111543) — IEEE Transactions on Electron Devices
+- 2021: [High-temperature-capable ALD-based inorganic lift-off process](https://doi.org/10.1016/j.mssp.2021.105809) — Materials Science in Semiconductor Processing
+- 2021: [Low-frequency Raman signature of Ag-intercalated few-layer MoS 2](https://doi.org/10.1088/2053-1583/abdbcc) — 2D Materials
+- 2021: [Molybdenum carbonitride deposited by plasma atomic layer deposition as a Schottky contact to gallium nitride](https://doi.org/10.1063/5.0062140) — Applied Physics Letters
+- 2020: [Achieving Minimal Heat Conductivity by Ballistic Confinement in Phononic Metalattices](https://doi.org/10.1021/acsnano.9b09487) — ACS Nano
+- 2020: [Electron beam evaporated Au islands as a nanoscale etch mask on few-layer MoS 2 and fabrication of top-edge hybrid contacts for field-effect transistors](https://doi.org/10.1088/1361-6528/abbb4a) — Nanotechnology
+- 2020: [Enhanced thermoelectric efficiency in nanocrystalline bismuth telluride nanotubes](https://doi.org/10.1088/1361-6528/ab97d2) — Nanotechnology
+- 2020: [Errata: “Review of electrical contacts to phase change materials and an unexpected trend between metal work function and contact resistance to germanium telluride” \[J. Vac. Sci. Technol. A 38, 050805 (2020)\]”](https://doi.org/10.1116/6.0000712) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2020: [First-principles study and experimental characterization of metal incorporation in germanium telluride](https://doi.org/10.1063/5.0029205) — Journal of Applied Physics
+- 2020: [Precision Wet Etching of ZnO Using Buffer Solutions](https://doi.org/10.1109/jmems.2020.3025744) — Journal of Microelectromechanical Systems
+- 2020: [Quantum transport in three-dimensional metalattices of platinum featuring an unprecedentedly large surface area to volume ratio](https://doi.org/10.1103/physrevmaterials.4.035201) — Physical Review Materials
+- 2020: [Reactivity of contact metals on monolayer WS2](https://doi.org/10.1063/5.0014005) — Journal of Applied Physics
+- 2020: [Review of electrical contacts to phase change materials and an unexpected trend between metal work function and contact resistance to germanium telluride](https://doi.org/10.1116/6.0000321) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2020: [Scanning Transmission Electron Tomography and Electron Energy Loss Spectroscopy of Silicon Metalattices](http://arxiv.org/abs/2009.01111) — arXiv (Cornell University)
+- 2020: [Uncovering the Effects of Metal Contacts on Monolayer MoS2](https://doi.org/10.1021/acsnano.0c03515) — ACS Nano
+- 2020: [Vapor phase passivation of (100) germanium surfaces with HBr](https://doi.org/10.1116/1.5141941) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2019: [Atomic layer deposition of ZnO on MoS2 and WSe2](https://doi.org/10.1016/j.apsusc.2019.02.182) — Applied Surface Science
+- 2019: [Effect of diazotization and magnetic assembly on CNT dispersion observed with hardness and modulus measurement of their epoxy composite of low CNT volume fraction](https://doi.org/10.1007/s11051-019-4697-9) — Journal of Nanoparticle Research
+- 2019: [Effect of substrate on the growth and properties of MoS2 thin films grown by plasma-enhanced atomic layer deposition](https://doi.org/10.1116/1.5074201) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2019: [Nickel diffusion into MoS2 and the effect of annealing on contact resistance](https://doi.org/10.1016/j.mssp.2019.104850) — Materials Science in Semiconductor Processing
+- 2019: [Reactivity in metal-Ge-Te systems: Thermodynamic predictions and experimental observations](https://doi.org/10.1116/1.5126109) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2018: [Chalcogen Precursor Effect on Cold-Wall Gas-Source Chemical Vapor Deposition Growth of WS2](https://doi.org/10.1021/acs.cgd.8b00306) — Crystal Growth & Design
+- 2018: [Conformal coating of amorphous silicon and germanium by high pressure chemical vapor deposition for photovoltaic fabrics](https://doi.org/10.1063/1.5020814) — APL Materials
+- 2018: [Novel Sn-Based Contact Structure for GeTe Phase Change Materials](https://doi.org/10.1021/acsami.8b02933) — ACS Applied Materials & Interfaces
+- 2018: [Room Temperature van der Waals Epitaxy of Metal Thin Films on Molybdenum Disulfide](https://doi.org/10.1021/acs.cgd.8b00257) — Crystal Growth & Design
+- 2018: [Room-temperature epitaxy of metal thin films on tungsten diselenide](https://doi.org/10.1016/j.jcrysgro.2018.09.040) — Journal of Crystal Growth
+- 2018: [Thermally tunable VO2-SiO2 nanocomposite thin-film capacitors](https://doi.org/10.1063/1.5011641) — Journal of Applied Physics
+- 2017: [Annealed Ag contacts to MoS2 field-effect transistors](https://doi.org/10.1063/1.4991961) — Journal of Applied Physics
+- 2017: [Confined Chemical Fluid Deposition of Ferromagnetic Metalattices](https://doi.org/10.1021/acs.nanolett.7b04633) — Nano Letters
+- 2017: [Cosputtered Calcium Manganese Oxide Electrodes for Water Oxidation](https://doi.org/10.1021/acs.inorgchem.7b02717) — Inorganic Chemistry
+- 2017: [Evaporated manganese films as a starting point for the preparation of thin-layer MnO x water-oxidation anodes](https://doi.org/10.1039/c7se00172j) — Sustainable Energy & Fuels
+- 2017: [Optoelectronic Fibers: Single‐Crystal Germanium Core Optoelectronic Fibers (Advanced Optical Materials 1/2017)](https://doi.org/10.1002/adom.201770004) — Advanced Optical Materials
+- 2017: [Oxidation and oxidative vapor-phase etching of few-layer MoS2](https://doi.org/10.1116/1.4975144) — Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena
+- 2017: [Preliminary demonstration of energy-efficient fabrication of aligned CNT-polymer nanocomposites using magnetic fields](https://doi.org/10.1016/j.compscitech.2017.09.006) — Composites Science and Technology
+- 2017: [Single Crystal Small Core Semiconductor Optical Fibers for All-Fiber Optoelectronics](https://doi.org/10.1364/cleo_si.2017.sm2k.5) — Conference on Lasers and Electro-Optics
+- 2017: [Sulfidation of 2D transition metals (Mo, W, Re, Nb, Ta): thermodynamics, processing, and characterization](https://doi.org/10.1007/s10853-017-1228-x) — Journal of Materials Science
+- 2017: [Very low-resistance Mo-based Ohmic contacts to GeTe](https://doi.org/10.1063/1.4990407) — Journal of Applied Physics
+- 2016: [Condensed phase diagrams for the metal–W–S systems and their relevance for contacts to WS2](https://doi.org/10.1016/j.mseb.2016.07.005) — Materials Science and Engineering B
+- 2016: [Impact of Premetallization Surface Preparation on Nickel-based Ohmic Contacts to Germanium Telluride: An X-ray Photoelectron Spectroscopic Study](https://doi.org/10.1021/acsami.6b07412) — ACS Applied Materials & Interfaces
+- 2016: [Pd and Au Contacts to SnS: Thermodynamic Predictions and Annealing Study](https://doi.org/10.1007/s11664-016-5042-z) — Journal of Electronic Materials
+- 2016: [Robustness of topological surface states against strong disorder observed in Bi2Te3 nanotubes](https://doi.org/10.1103/physrevb.93.195402) — Physical review. B./Physical review. B
+- 2016: [Single-Crystal Silicon Optical Fiber by Direct Laser Crystallization](https://doi.org/10.1021/acsphotonics.6b00584) — ACS Photonics
+- 2016: [Single‐Crystal Germanium Core Optoelectronic Fibers](https://doi.org/10.1002/adom.201600592) — Advanced Optical Materials
+- 2016: [Thermal stability of low-resistance Au Ohmic contacts to GeTe](https://doi.org/10.1016/j.tsf.2016.11.038) — Thin Solid Films
+- 2016: [Ultrathin Titanium Dioxide Nanolayers by Atomic Layer Deposition for Surface Passivation of Crystalline Silicon](https://doi.org/10.1109/jphotov.2016.2545404) — IEEE Journal of Photovoltaics

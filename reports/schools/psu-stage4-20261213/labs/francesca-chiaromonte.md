@@ -1,0 +1,85 @@
+# Francesca Chiaromonte
+
+79 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Doubly Robust Machine Learning Approach for Disentangling Treatment Effect Heterogeneity with Functional Outcomes](http://arxiv.org/abs/2602.11118) — arXiv (Cornell University)
+- 2026: [Aligned explanations in neural networks](https://doi.org/10.48550/arxiv.2601.04378) — arXiv (Cornell University)
+- 2026: [Allele Frequency Selection and No Age-Related Increase in Human Oocyte Mitochondrial Mutations](https://doi.org/10.1097/ogx.0000000000001486) — Obstetrical & Gynecological Survey
+- 2026: [Doubly-robust functional average treatment effect estimation](https://doi.org/10.1515/jci-2025-0045) — Journal of Causal Inference
+- 2026: [Fast, robust, and accurate anomaly detection for multivariate time series](https://doi.org/10.1007/s11634-026-00667-8) — Advances in Data Analysis and Classification
+- 2026: [GravityGraphSAGE: Link Prediction in Directed Attributed Graphs](https://arxiv.org/abs/2605.09408) — arXiv (Cornell University)
+- 2026: [Mammalian mitochondrial DNA accumulates insertions and deletions with age in energetically demanding tissues](https://doi.org/10.1093/molbev/msag035) — Molecular Biology and Evolution
+- 2026: [Substitution Spectrum and Selection at G-quadruplexes in Great Ape Telomere-to-Telomere Genomes](https://doi.org/10.1093/gbe/evag040) — Genome Biology and Evolution
+- 2026: [Variation and selection at predicted G-quadruplexes across the human pangenome](https://doi.org/10.64898/2026.06.18.733261) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Amplitude-Invariant Functional Motif Discovery](https://doi.org/10.1007/978-3-031-92383-8_21) — Contributions to statistics
+- 2025: [Comparative analysis of single-stranded and non-canonical DNA formation in human and other ape cells with telomere-to-telomere genomes](https://doi.org/10.1101/2025.11.03.686349) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Contrasting pre-vaccine COVID-19 waves in Italy through functional data analysis](https://doi.org/10.1038/s41598-025-29316-4) — Scientific Reports
+- 2025: [Evolutionary dynamics of predicted G-quadruplexes in human and other great apes](https://doi.org/10.1186/s13059-025-03635-1) — Genome biology
+- 2025: [Non-canonical DNA and sequencing challenges in bird genomes](https://doi.org/10.1101/2025.10.17.683159) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Non-canonical DNA in human and other ape telomere-to-telomere genomes](https://doi.org/10.1093/nar/gkaf298) — Nucleic Acids Research
+- 2025: [Rescuing double robustness: safe estimation under complete misspecification](https://arxiv.org/abs/2509.22446) — arXiv (Cornell University)
+- 2025: [Weight Changes during Early Breast Cancer Treatment and Their Association with Survival: An Exploratory Functional Data Analysis of GIM-2 Trial](https://doi.org/10.54103/2282-0930/29358) — Epidemiology Biostatistics and Public Health
+- 2025: [smoothEM: A new approach for the simultaneous assessment of smooth patterns and spikes](https://doi.org/10.1214/25-ejs2428) — Electronic Journal of Statistics
+- 2024: [ARMAr-LASSO: Mitigating the Impact of Predictor Serial Correlation on the LASSO](http://arxiv.org/abs/2408.09288) — arXiv (Cornell University)
+- 2024: [Accurate and fast anomaly detection in industrial processes and IoT environments](http://arxiv.org/abs/2404.17925) — arXiv (Cornell University)
+- 2024: [Enhancing Threat Model Validation: A White-Box Approach based on Statistical Model Checking and Process Mining](https://orbit.dtu.dk/en/publications/1c4730a3-5af5-497b-aa64-d855aca054b5) — Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU)
+- 2024: [FAStEN: An Efficient Adaptive Method for Feature Selection and Estimation in High-Dimensional Functional Regressions](https://doi.org/10.1080/10618600.2024.2407464) — Journal of Computational and Graphical Statistics
+- 2024: [Investigating Functional Data Analysis for Wearable Physiological Sensor Data in Stress Evaluation](http://dx.doi.org/10.1109/iscc61673.2024.10733576) — Proceedings - IEEE Symposium on Computers and Communications/IEEE Symposium on Computers and Communications
+- 2024: [Methylation profiles at birth linked to early childhood obesity](https://doi.org/10.1017/s2040174424000060) — Journal of Developmental Origins of Health and Disease
+- 2024: [Raided by the storm: How three decades of thunderstorms shaped U.S. incomes and wages](https://doi.org/10.1016/j.jeem.2024.103074) — Journal of Environmental Economics and Management
+- 2024: [The public use of early-stage scientific advances in carbon dioxide removal: a science-technology-policy-media perspective](https://doi.org/10.5281/zenodo.18440942) — Environmental Research Letters
+- 2024: [White-box validation of quantitative product lines by statistical model checking and process mining](https://doi.org/10.1016/j.jss.2024.111983) — Journal of Systems and Software
+- 2024: [funBIalign: a hierachical algorithm for functional motif discovery based on mean squared residue scores](https://doi.org/10.1007/s11222-024-10537-y) — Statistics and Computing
+- 2023: [Accurate sequencing of DNA motifs able to form alternative (non-B) structures](https://doi.org/10.1101/gr.277490.122) — Genome Research
+- 2023: [An efficient approach to characterize spatio-temporal dependence in cortical surface fMRI data](http://arxiv.org/abs/2312.16346) — arXiv (Cornell University)
+- 2023: [Process Mining Meets Statistical Model Checking: Towards a Novel Approach to Model Validation and Enhancement](https://doi.org/10.1007/978-3-031-25383-6_18) — Lecture notes in business information processing
+- 2023: [Towards Novel Statistical Methods for Anomaly Detection in Industrial Processes](https://doi.org/10.1145/3578245.3585036) — ACM/SPEC International Conference on Performance Engineering (ICPE)
+- 2022: [Advanced age increases frequencies of de novo mitochondrial mutations in macaque oocytes and somatic tissues](https://doi.org/10.1073/pnas.2118740119) — Proceedings of the National Academy of Sciences
+- 2022: [An explainable model of host genetic interactions linked to COVID-19 severity](https://doi.org/10.1038/s42003-022-04073-6) — Communications Biology
+- 2022: [Automated and distributed statistical analysis of economic agent-based models](https://doi.org/10.1016/j.jedc.2022.104458) — Journal of Economic Dynamics and Control
+- 2022: [Can You Always Reap What You Sow? Network and Functional Data Analysis of Venture Capital Investments in Health-Tech Companies](https://doi.org/10.1007/978-3-030-93409-5_61) — Studies in computational intelligence
+- 2022: [Distinct sequencing success at non-B-DNA motifs](https://doi.org/10.1101/2022.06.13.495922) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Honey bee colony loss linked to parasites, pesticides and extreme weather across the United States](https://doi.org/10.1038/s41598-022-24946-4) — Scientific Reports
+- 2022: [MultiVeStA: Statistical Analysis of Economic Agent-Based Models by Statistical Model Checking](https://doi.org/10.1007/978-3-031-16011-0_1) — Lecture notes in computer science
+- 2022: [Probabilistic K -means with Local Alignment for Clustering and Motif Discovery in Functional Data](https://doi.org/10.1080/10618600.2022.2156522) — Journal of Computational and Graphical Statistics
+- 2022: [Venture capital investments through the lens of network and functional data analysis](https://doi.org/10.1007/s41109-022-00482-y) — Applied Network Science
+- 2021: [A Highly-Efficient Group Elastic Net Algorithm with an Application to Function-On-Scalar Regression](https://openreview.net/forum?id=U7M1yp1vJ8) — neural information processing systems
+- 2021: [A Robust Estimation Approach for Mean-Shift and Variance-Inflation Outliers](https://doi.org/10.1007/978-3-030-69009-0_2) — Springer eBooks
+- 2021: [Constructing a polygenic risk score for childhood obesity using functional data analysis](https://doi.org/10.1016/j.ecosta.2021.10.014) — Econometrics and Statistics
+- 2021: [Covariance‐based low‐dimensional registration for function‐on‐function regression](https://doi.org/10.1002/sta4.404) — Stat
+- 2021: [Epsilon Consistent Mixup: Structural regularization with an adaptive consistency‐interpolation trade‐off](https://doi.org/10.1002/sta4.425) — Stat
+- 2021: [Functional data analysis characterizes the shapes of the first COVID-19 epidemic wave in Italy](https://doi.org/10.1038/s41598-021-95866-y) — Scientific Reports
+- 2021: [Give more data, awareness and control to individual citizens, and they will help COVID-19 containment](https://doi.org/10.1007/s10676-020-09572-w) — Ethics and Information Technology
+- 2021: [Metabolomic profiling of stool of two‐year old children from the INSIGHT study reveals links between butyrate and child weight outcomes](https://doi.org/10.1111/ijpo.12833) — Pediatric Obesity
+- 2021: [Non-B DNA: a major contributor to small- and large-scale variation in nucleotide substitution frequencies across the genome](https://doi.org/10.1093/nar/gkaa1269) — Nucleic Acids Research
+- 2021: [Robust Variable Selection with Optimality Guarantees for High-Dimensional Logistic Regression](https://doi.org/10.3390/stats4030040) — Stats
+- 2021: [Selection and thermostability suggest G-quadruplexes are novel functional elements of the human genome](https://doi.org/10.1101/gr.269589.120) — Genome Research
+- 2021: [Simultaneous feature selection and outlier detection with optimality guarantees](https://doi.org/10.1111/biom.13553) — Biometrics
+- 2020: [Age-related accumulation of de novo mitochondrial mutations in mammalian oocytes and somatic tissues](https://doi.org/10.1371/journal.pbio.3000745) — PLoS Biology
+- 2020: [An Efficient Semi-smooth Newton Augmented Lagrangian Method for Elastic Net](http://arxiv.org/abs/2006.03970) — arXiv (Cornell University)
+- 2020: [Covariate Information Number for Feature Screening in Ultrahigh-Dimensional Supervised Problems](https://doi.org/10.1080/01621459.2020.1864380) — Journal of the American Statistical Association
+- 2020: [Human L1 Transposition Dynamics Unraveled with Functional Data Analysis](https://doi.org/10.1093/molbev/msaa194) — Molecular Biology and Evolution
+- 2020: [Knowledge and social relatedness shape research portfolio diversification](https://doi.org/10.1038/s41598-020-71009-7) — Scientific Reports
+- 2020: [Learning the properties of adaptive regions with functional data analysis](https://doi.org/10.1371/journal.pgen.1008896) — PLoS Genetics
+- 2020: [MIP-BOOST: Efficient and Effective L 0 Feature Selection for Linear Regression](https://doi.org/10.1080/10618600.2020.1845184) — Journal of Computational and Graphical Statistics
+- 2020: [On the bias of H-scores for comparing biclusters, and how to correct it](https://doi.org/10.1093/bioinformatics/btaa060) — Bioinformatics
+- 2020: [Reply to Geiger and Stomper: On capital intensity and observed increases in the economic damages of extreme natural disasters](https://doi.org/10.1073/pnas.1922722117) — Proceedings of the National Academy of Sciences
+- 2019: [Evidence for sharp increase in the economic damages of extreme natural disasters](https://doi.org/10.1073/pnas.1907826116) — Proceedings of the National Academy of Sciences
+- 2019: [Functional data analysis for computational biology](https://doi.org/10.1093/bioinformatics/btz045) — Bioinformatics
+- 2019: [High Satellite Repeat Turnover in Great Apes Studied with Short- and Long-Read Technologies](https://doi.org/10.1093/molbev/msz156) — Molecular Biology and Evolution
+- 2019: [Polygenic risk score based on weight gain trajectories is predictive of childhood obesity](https://doi.org/10.1101/606277) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2018: [Child Weight Gain Trajectories Linked To Oral Microbiota Composition](https://doi.org/10.1038/s41598-018-31866-9) — Scientific Reports
+- 2018: [Covariate Information Matrix for Sufficient Dimension Reduction](https://doi.org/10.1080/01621459.2018.1515080) — Journal of the American Statistical Association
+- 2018: [IWTomics: testing high-resolution sequence-based ‘Omics’ data at multiple locations and scales](https://doi.org/10.1093/bioinformatics/bty090) — Bioinformatics
+- 2018: [Long-read sequencing technology indicates genome-wide effects of non-B DNA on polymerization speed and error rate](https://doi.org/10.1101/gr.241257.118) — Genome Research
+- 2018: [Probabilistic $K$-mean with local alignment for clustering and motif discovery in functional data](https://arxiv.org/pdf/1808.04773.pdf) — arXiv (Cornell University)
+- 2017: [Functional data analysis of “Omics” data: how does the genomic landscape influence integration and fixation of endogenous retroviruses?](https://doi.org/10.1007/978-3-319-55846-2_12) — Contributions to statistics
+- 2017: [Infant Weight Gain Trajectories Linked to Oral Microbiome Composition](https://doi.org/10.1101/208090) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2016: [A GENERAL THEORY FOR NONLINEAR SUFFICIENT DIMENSION REDUCTION: FORMULATION AND ESTIMATION](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.772.183) — venue unavailable
+- 2016: [Composite Likelihood Inference in a Discrete Latent Variable Model for Two-Way “Clustering-by-Segmentation” Problems](https://doi.org/10.1080/10618600.2016.1172018) — Journal of Computational and Graphical Statistics
+- 2016: [Computational pan-genomics: status, promises and challenges](https://doi.org/10.1093/bib/bbw089) — Briefings in Bioinformatics
+- 2016: [Integration and Fixation Preferences of Human and Mouse Endogenous Retroviruses Uncovered with Functional Data Analysis](https://doi.org/10.1371/journal.pcbi.1004956) — PLoS Computational Biology
+- 2016: [Mixture-Based Path Clustering for Synthesis of ECMWF Ensemble Forecasts of Tropical Cyclone Evolution](https://doi.org/10.1175/mwr-d-15-0214.1) — Monthly Weather Review
+- 2016: [Structured Ordinary Least Squares: A Sufficient Dimension Reduction Approach for Regressions with Partitioned Predictors and Heterogeneous Units](https://doi.org/10.1111/biom.12579) — Biometrics

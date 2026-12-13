@@ -1,0 +1,65 @@
+# Lingzhou Xue
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A New Inexact Manifold Proximal Linear Algorithm with Adaptive Stopping Criteria](https://arxiv.org/abs/2508.19234) — arXiv (Cornell University)
+- 2025: [A unified combination framework for dependent tests with applications to microbiome association studies](https://doi.org/10.1093/biomtc/ujaf001) — Biometrics
+- 2025: [AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections](https://doi.org/10.52202/085713-1258) — neural information processing systems
+- 2025: [Clustering Time-Evolving Networks Using Temporal Exponential-Family Random Graph Models with Conditional Dyadic Independence and Dynamic Latent Blocks](https://doi.org/10.1080/10618600.2025.2484011) — Journal of Computational and Graphical Statistics
+- 2025: [Composition-on-composition regression analysis for multi-omics integration of metagenomic data](https://doi.org/10.1093/bioinformatics/btaf387) — Bioinformatics
+- 2025: [Federated Q-Learning with Reference-Advantage Decomposition: Almost Optimal Regret and Logarithmic Communication Cost](http://arxiv.org/abs/2405.18795) — arXiv (Cornell University)
+- 2025: [Gap-Dependent Bounds for Federated $Q$-learning](http://arxiv.org/abs/2502.02859) — arXiv (Cornell University)
+- 2025: [Gap-Dependent Bounds for Q-Learning using Reference-Advantage Decomposition](http://arxiv.org/abs/2410.07574) — arXiv (Cornell University)
+- 2025: [High-Dimensional Log Contrast Models with Measurement Errors](https://doi.org/10.5705/ss.202025.0223) — Statistica Sinica
+- 2025: [Hydrocarbon Extraction and Risk to Groundwater in Pennsylvania: Part 1. Using Geoscientific Analysis and Community Engagement to Analyze Exposures to Potential Groundwater Contamination Related to Hydrocarbon Extraction in Southwestern Pennsylvania](https://pmc.ncbi.nlm.nih.gov/articles/PMC13036856/) — PubMed Central
+- 2025: [Nonlinear global Fréchet regression for random objects via weak conditional expectation](https://doi.org/10.1214/24-aos2457) — The Annals of Statistics
+- 2025: [Power-enhanced two-sample mean tests for high-dimensional microbiome compositional data](https://doi.org/10.1093/biomtc/ujaf034) — Biometrics
+- 2025: [Q-Learning with Fine-Grained Gap-Dependent Regret](https://arxiv.org/abs/2510.06647) — arXiv (Cornell University)
+- 2025: [Regret-Optimal Q-Learning with Low Cost for Single-Agent and Federated Reinforcement Learning](https://doi.org/10.52202/085713-4288) — neural information processing systems
+- 2025: [Stability and Oracle Inequalities for Optimal Transport Maps between General Distributions](https://doi.org/10.52202/085713-2382) — neural information processing systems
+- 2025: [Structure-Preserving Nonlinear Sufficient Dimension Reduction for Tensors](http://arxiv.org/abs/2512.20057) — arXiv (Cornell University)
+- 2025: [Theoretical Guarantees for Sparse Principal Component Analysis Based on the Elastic Net](https://doi.org/10.1109/tit.2025.3582247) — IEEE Transactions on Information Theory
+- 2025: [Train Large, Deploy Compact: Structured Compression for Compact Low-Rank Adaptation](https://arxiv.org/abs/2510.00192) — arXiv (Cornell University)
+- 2025: [Understanding the Statistical Accuracy-Communication Trade-off in Personalized Federated Learning with Minimax Guarantees](http://arxiv.org/abs/2410.08934) — arXiv (Cornell University)
+- 2025: [Using Geoscientific Analysis and Community Engagement to Analyze Exposures to Potential Groundwater Contamination Related to Hydrocarbon Extraction in Southwestern Pennsylvania.](https://pubmed.ncbi.nlm.nih.gov/41914446) — PubMed
+- 2025: [spVelo: RNA velocity inference for multi-batch spatial transcriptomics data](https://doi.org/10.1186/s13059-025-03701-8) — Genome biology
+- 2024: [A Graphical Point Process Framework for Understanding Removal Effects in Multi-Touch Attribution](https://doi.org/10.1287/mnsc.2023.00457) — Management Science
+- 2024: [A New Inexact Proximal Linear Algorithm With Adaptive Stopping Criteria for Robust Phase Retrieval](https://doi.org/10.1109/tsp.2024.3365933) — IEEE Transactions on Signal Processing
+- 2024: [A latent variable mixture model for composition-on-composition regression with application to chemical recycling](https://doi.org/10.1214/24-aoas1935) — The Annals of Applied Statistics
+- 2024: [Adaptive Algorithms for Robust Phase Retrieval](https://arxiv.org/abs/2409.19162) — arXiv (Cornell University)
+- 2024: [Federated Q-Learning: Linear Regret Speedup with Low Communication Cost](http://arxiv.org/abs/2312.15023) — arXiv (Cornell University)
+- 2024: [Hypothesis Testing for High-Dimensional Matrix-Valued Data](http://arxiv.org/abs/2412.07987) — arXiv (Cornell University)
+- 2024: [Model-Based Co-Clustering in Customer Targeting Utilizing Large-Scale Online Product Rating Networks](https://doi.org/10.1080/07350015.2024.2395423) — Journal of Business and Economic Statistics
+- 2024: [Nonlinear sufficient dimension reduction for distribution-on-distribution regression](https://doi.org/10.1016/j.jmva.2024.105302) — Journal of Multivariate Analysis
+- 2024: [Power-Enhanced Two-Sample Mean Tests for High-Dimensional Compositional Data with Application to Microbiome Data Analysis](http://arxiv.org/abs/2405.02551) — arXiv (Cornell University)
+- 2024: [Sparse kernel sufficient dimension reduction](https://doi.org/10.1080/10485252.2024.2360551) — Journal of nonparametric statistics
+- 2024: [Statistical Convergence Rates of Optimal Transport Map Estimation between General Distributions](http://arxiv.org/abs/2412.08064) — arXiv (Cornell University)
+- 2024: [Wastewaters Coproduced with Shale Gas Drive Slight Regional Salinization of Groundwater](https://doi.org/10.1021/acs.est.4c03371) — Environmental Science & Technology
+- 2020: [An Alternating Manifold Proximal Gradient Method for Sparse Principal Component Analysis and Sparse Canonical Correlation Analysis](https://doi.org/10.1287/ijoo.2019.0032) — INFORMS Journal on Optimization
+- 2020: [Assessing Contamination of Stream Networks near Shale Gas Development Using a New Geospatial Tool](https://doi.org/10.1021/acs.est.9b06761) — Environmental Science & Technology
+- 2020: [Compositional knockoff filter for high‐dimensional regression analysis of microbiome data](https://doi.org/10.1111/biom.13336) — Biometrics
+- 2020: [Diagonally Dominant Principal Component Analysis](https://doi.org/10.1080/10618600.2020.1713798) — Journal of Computational and Graphical Statistics
+- 2020: [Fisher's combined probability test for high-dimensional covariance matrices](http://arxiv.org/abs/2006.00426) — arXiv (Cornell University)
+- 2020: [Hawkesian Graphical Event Models](http://proceedings.mlr.press/v138/yu20a/yu20a.pdf) — Probabilistic Graphical Models
+- 2020: [Improving Neural Network Robustness through Neighborhood Preserving Layers](http://arxiv.org/abs/2101.11766) — arXiv (Cornell University)
+- 2020: [Nonparametric Estimation and Conformal Inference of the Sufficient Forecasting With a Diverging Number of Factors](https://doi.org/10.1080/07350015.2020.1813589) — Journal of Business and Economic Statistics
+- 2019: [An Adaptive Multivariate Two-Sample Test With Application to Microbiome Differential Abundance Analysis](https://doi.org/10.3389/fgene.2019.00350) — Frontiers in Genetics
+- 2019: [An Alternating Manifold Proximal Gradient Method for Sparse PCA and Sparse CCA](http://arxiv.org/abs/1903.11576) — arXiv (Cornell University)
+- 2019: [Assessing changes in groundwater chemistry in landscapes with more than 100 years of oil and gas development](https://doi.org/10.1039/c8em00385h) — Environmental Science Processes & Impacts
+- 2019: [Model-Based Clustering of Nonparametric Weighted Networks With Application to Water Pollution Analysis](https://doi.org/10.1080/00401706.2019.1623076) — Technometrics
+- 2019: [Model-based clustering of time-evolving networks through temporal exponential-family random graph models](https://doi.org/10.1016/j.jmva.2019.104540) — Journal of Multivariate Analysis
+- 2019: [Using a hidden Markov model to measure earnings quality](https://doi.org/10.1016/j.jacceco.2019.101281) — Journal of Accounting and Economics
+- 2018: [A Selective Overview of Sparse Principal Component Analysis](https://doi.org/10.1109/jproc.2018.2846588) — Proceedings of the IEEE
+- 2018: [A review of dynamic network models with latent variables](https://doi.org/10.1214/18-ss121) — Statistics Surveys
+- 2018: [A small‐sample kernel association test for correlated data with application to microbiome association studies](https://doi.org/10.1002/gepi.22160) — Genetic Epidemiology
+- 2018: [Condition-adaptive fused graphical lasso (CFGL): An adaptive procedure for inferring condition-specific gene co-expression network](https://doi.org/10.1371/journal.pcbi.1006436) — PLoS Computational Biology
+- 2018: [Using a Hidden Markov Model to Measure Reporting Systems](https://doi.org/10.2139/ssrn.3166423) — SSRN Electronic Journal
+- 2017: [A Statistical Investigation of the Dependence of Tropical Cyclone Intensity Change on the Surrounding Environment](https://doi.org/10.1175/mwr-d-16-0368.1) — Monthly Weather Review
+- 2017: [Applications of Peter Hall's martingale limit theory to estimating and testing high dimensional covariance matrices](https://doi.org/10.5705/ss.202017.0060) — Statistica Sinica
+- 2017: [Detecting the effects of coal mining, acid rain, and natural gas extraction in Appalachian basin streams in Pennsylvania (USA) through analysis of barium and sulfate concentrations](https://doi.org/10.1007/s10653-017-0031-6) — Environmental Geochemistry and Health
+- 2017: [Discovery of Causal Time Intervals](https://doi.org/10.1137/1.9781611974973.90) — Society for Industrial and Applied Mathematics eBooks
+- 2017: [Nonparametric Finite Mixture of Gaussian Graphical Models](https://doi.org/10.1080/00401706.2017.1408497) — Technometrics
+- 2017: [Sufficient forecasting using factor models](https://doi.org/10.1016/j.jeconom.2017.08.009) — Journal of Econometrics
+- 2016: [Inverse Moment Methods for Sufficient Forecasting Using High-Dimensional Predictors](https://doi.org/10.2139/ssrn.2961010) — SSRN Electronic Journal

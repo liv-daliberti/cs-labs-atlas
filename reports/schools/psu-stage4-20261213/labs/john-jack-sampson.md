@@ -1,0 +1,89 @@
+# John (Jack) Sampson
+
+83 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise](https://doi.org/10.18653/v1/2026.alvr-main.14) — venue unavailable
+- 2025: [Disharmony: Forensics Using Reverse Lighting Harmonization](https://doi.org/10.1109/wacvw65960.2025.00085) — IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+- 2025: [GRASP: Dynamic and Priority-Aware Gradient Sparsification for Efficient Online Learning](https://doi.org/10.1109/icons69015.2025.00020) — International Conference on Neuromorphic Systems (ICONS)
+- 2025: [SoK: Challenges and Paths Toward Memory Safety for eBPF](https://doi.org/10.1109/sp61157.2025.00134) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [To Spike or Not to Spike, that is the Question](https://doi.org/10.1109/aicas64808.2025.11173153) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2025: [Towards High-Resolution Alignment and Super-Resolution of Multi-Sensor Satellite Imagery](https://doi.org/10.1109/iccvw69036.2025.00292) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [VIBE: Enhancing Unsupervised Continual Learning with Autonomous Novelty Detection](https://doi.org/10.1109/nice65350.2025.11065777) — venue unavailable
+- 2024: [A Generative Exploration of Cuisine Transfer](http://dx.doi.org/10.1109/cvprw63382.2024.00377) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2024: [Comprehensive Memory Safety Validation: An Alternative Approach to Memory Safety](https://doi.org/10.1109/msec.2024.3379947) — IEEE Security & Privacy
+- 2024: [Salient Store: Enabling Smart Storage for Continuous Learning Edge Servers](http://arxiv.org/abs/2410.05435) — arXiv (Cornell University)
+- 2024: [Synergistic and Efficient Edge-Host Communication for Energy Harvesting Wireless Sensor Networks](http://arxiv.org/abs/2408.14379) — arXiv (Cornell University)
+- 2024: [Top of the Heap: Efficient Memory Error Protection of Safe Heap Objects](https://doi.org/10.1145/3658644.3690310) — venue unavailable
+- 2024: [Usas: A Sustainable Continuous-Learning´ Framework for Edge Servers](https://doi.org/10.1109/hpca57654.2024.00073) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2023: [A Graphical Representation of Sensor Mapping for Machine Tool Fault Monitoring and Prognostics for Smart Manufacturing](https://doi.org/10.1520/ssms20220031) — Smart and Sustainable Manufacturing Systems
+- 2023: [Assessing the Impact of Efficiently Protecting Ten Million Stack Objects from Memory Errors Comprehensively](https://doi.org/10.1109/secdev56634.2023.00021) — IEEE Secure Development Conference (SecDev)
+- 2023: [License Forecasting and Scheduling for HPC](http://dx.doi.org/10.1109/mascots59514.2023.10387539) — Proceedings - International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
+- 2023: [Unsafe at Any Copy: Name Collisions from Mixing Case Sensitivities](http://arxiv.org/abs/2211.16735) — arXiv (Cornell University)
+- 2022: [A Scheduling Framework for Decomposable Kernels on Energy Harvesting IoT Edge Nodes](https://doi.org/10.1145/3526241.3530350) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [An Efficient Edge–Cloud Partitioning of Random Forests for Distributed Sensor Networks](https://doi.org/10.1109/les.2022.3207968) — IEEE Embedded Systems Letters
+- 2022: [An architecture interface and offload model for low-overhead, near-data, distributed accelerators](https://doi.org/10.1109/micro56248.2022.00083) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Seeker: Synergizing Mobile and Energy Harvesting Wearable Sensors for Human Activity Recognition](http://arxiv.org/abs/2204.13106) — arXiv (Cornell University)
+- 2022: [The Taming of the Stack: Isolating Stack Data from Memory Errors](https://doi.org/10.14722/ndss.2022.23060) — Network and Distributed System Security Symposium
+- 2021: [CiM3D: Comparator-in-Memory Designs Using Monolithic 3-D Technology for Accelerating Data-Intensive Applications](https://doi.org/10.1109/jxcdc.2021.3087745) — IEEE Journal on Exploratory Solid-State Computational Devices and Circuits
+- 2021: [Evaluation of Tradeoffs in the Design of FPGA Fabrics Using Electrostrictive 2-D FETs](https://doi.org/10.1109/tvlsi.2021.3059979) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2021: [Fluid: a framework for approximate concurrency via controlled dependency relaxation](https://doi.org/10.1145/3453483.3454042) — venue unavailable
+- 2021: [MaxTracker: Continuously Tracking the Maximum Computation Progress for Energy Harvesting ReRAM-based CNN Accelerators](https://doi.org/10.1145/3477009) — ACM Transactions on Embedded Computing Systems
+- 2021: [Origin: Enabling On-Device Intelligence for Human Activity Recognition Using Energy Harvesting Wireless Sensor Networks](https://doi.org/10.23919/date51398.2021.9474017) — Design, Automation, and Test in Europe
+- 2021: [PowerPrep: A power management proposal for user-facing datacenter workloads](https://doi.org/10.1109/nas51552.2021.9605364) — IEEE International Conference on Networking, Architecture and Storage (NAS)
+- 2021: [Sparse Vector-Matrix Multiplication Acceleration in Diode-Selected Crossbars](https://doi.org/10.1109/tvlsi.2021.3114186) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2020: [D-SOAP: Dynamic Spatial Orientation Affinity Prediction for Caching in Multi-Orientation Memory Systems](https://doi.org/10.1109/micro50266.2020.00055) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2020: [Decentralized Offload-based Execution on Memory-centric Compute Cores](https://doi.org/10.1145/3422575.3422778) — venue unavailable
+- 2020: [DoubtNet: Using Semantic Context to Enable Adaptive Inference for the IoT](https://doi.org/10.1109/isvlsi49217.2020.00090) — IEEE Computer Society Annual Symposium on VLSI
+- 2020: [Emerging memories as enablers for in-memory layout transformation acceleration and virtualization](https://doi.org/10.1109/asp-dac47756.2020.9045410) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2020: [FARM: A Flexible Accelerator for Recurrent and Memory Augmented Neural Networks](https://doi.org/10.1007/s11265-020-01555-w) — Journal of Signal Processing Systems
+- 2020: [GaaS-X: Graph Analytics Accelerator Supporting Sparse Data Representation using Crossbar Architectures](https://doi.org/10.1109/isca45697.2020.00044) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [Integrated CAM-RAM Functionality using Ferroelectric FETs](https://doi.org/10.1109/isqed48828.2020.9136998) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Monolithic 3D+-IC Based Massively Parallel Compute-in-Memory Macro for Accelerating Database and Machine Learning Primitives](https://doi.org/10.1109/iedm13553.2020.9372111) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2020: [Optimization of Intercache Traffic Entanglement in Tagless Caches With Tiling Opportunities](https://doi.org/10.1109/tcad.2020.3012789) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [PSB-RNN: A Processing-in-Memory Systolic Array Architecture using Block Circulant Matrices for Recurrent Neural Networks](https://doi.org/10.23919/date48585.2020.9116469) — Design, Automation, and Test in Europe
+- 2020: [ResiRCA: A Resilient Energy Harvesting ReRAM Crossbar-Based Accelerator for Intelligent Embedded Processors](https://doi.org/10.1109/hpca47549.2020.00034) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2019: [Adaptive Neural Network Architectures for Power Aware Inference](https://doi.org/10.1109/mdat.2019.2947258) — IEEE Design and Test
+- 2019: [Byzantine-Tolerant Inference in Distributed Deep Intelligent System: Challenges and Opportunities](https://doi.org/10.1109/jetcas.2019.2933807) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2019: [Context-Aware Collaborative Object Recognition For Distributed Multi Camera Time Series Data](https://doi.org/10.1145/3368926.3369666) — venue unavailable
+- 2019: [Context-Aware Convolutional Neural Network over Distributed System in Collaborative Computing](https://doi.org/10.1145/3316781.3317792) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Design of 2T/Cell and 3T/Cell Nonvolatile Memories with Emerging Ferroelectric FETs](https://doi.org/10.1109/mdat.2019.2902094) — IEEE Design and Test
+- 2019: [Monolithic 3D+ -IC based Reconfigurable Compute-in-Memory SRAM Macro](https://doi.org/10.23919/vlsit.2019.8776506) — Symposium on VLSI Technology
+- 2019: [Monolithic-3D Integration Augmented Design Techniques for Computing in SRAMs](https://doi.org/10.1109/iscas.2019.8702536) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [Programmable Non-Volatile Memory Design Featuring Reconfigurable In-Memory Operations](https://doi.org/10.1109/iscas.2019.8702534) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [ROBIN: Monolithic-3D SRAM for Enhanced Robustness with In-Memory Computation Support](https://doi.org/10.1109/tcsi.2019.2897497) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2019: [Technology-Assisted Computing-In-Memory Design for Matrix Multiplication Workloads](https://doi.org/10.1109/nanoarch47378.2019.181303) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2018: [A Monolithic-3D SRAM Design with Enhanced Robustness and In-Memory Computation Support](https://doi.org/10.1145/3218603.3218645) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [A Power-Efficient Hybrid Architecture Design for Image Recognition Using CNNs](https://doi.org/10.1109/isvlsi.2018.00015) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [Compact 3-D-SRAM Memory With Concurrent Row and Column Data Access Capability Using Sequential Monolithic 3-D Integration](https://doi.org/10.1109/tvlsi.2017.2787562) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Drones as collaborative sensors for image recognition](https://doi.org/10.1109/icce.2018.8326187) — International Conference on Consumer Electronics
+- 2018: [Harnessing Emerging Technology for Compute-in-Memory Support](https://doi.org/10.1109/isvlsi.2018.00087) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [Heuristic Approximation of Early-Stage CNN Data Representation for Vision Intelligence Systems](https://doi.org/10.1109/iccd.2018.00041) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2018: [IAA: Incidental Approximate Architectures for Extremely Energy-Constrained Energy Harvesting Scenarios using IoT Nonvolatile Processors](https://doi.org/10.1109/mm.2018.043191121) — IEEE Micro
+- 2018: [MDACache: Caching for Multi-Dimensional-Access Memories](https://doi.org/10.1109/micro.2018.00073) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [NEOFog](https://doi.org/10.1145/3173162.3177154) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2018: [Noise Aware Power Adaptive Partitioned Deep Networks for Mobile Visual Assist Platforms](https://doi.org/10.1109/socc.2018.8618580) — IEEE International System-on-Chip Conference (SOCC)
+- 2018: [Symmetric 2-D-Memory Access to Multidimensional Data](https://doi.org/10.1109/tvlsi.2018.2801302) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2017: [Advancing Nonvolatile Computing With Nonvolatile NCFET Latches and Flip-Flops](https://doi.org/10.1109/tcsi.2017.2702741) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Co-training of Feature Extraction and Classification using Partitioned Convolutional Neural Networks](https://doi.org/10.1145/3061639.3062218) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [Dynamic Power and Energy Management for Energy Harvesting Nonvolatile Processor Systems](https://doi.org/10.1145/3077575) — ACM Transactions on Embedded Computing Systems
+- 2017: [Enabling Internet-of-Things with Opportunities Brought by Emerging Devices, Circuits and Architectures](https://doi.org/10.1007/978-3-319-67104-8_1) — IFIP advances in information and communication technology
+- 2017: [Evaluating tradeoffs in granularity and overheads in supporting nonvolatile execution semantics](https://doi.org/10.1109/isqed.2017.7918290) — International Symposium on Quality Electronic Design (ISQED)
+- 2017: [Improving FPGA Design with Monolithic 3D Integration Using High Dense Inter-Stack Via](https://doi.org/10.1109/isvlsi.2017.31) — IEEE Computer Society Annual Symposium on VLSI
+- 2017: [Incidental computing on IoT nonvolatile processors](https://doi.org/10.1145/3123939.3124533) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [Path planning on the TrueNorth neurosynaptic system](https://doi.org/10.1109/iscas.2017.8050932) — IEEE International Symposium on Circuits and Systems proceedings
+- 2017: [Spendthrift: Machine learning based resource and frequency scaling for ambient energy harvesting nonvolatile processors](https://doi.org/10.1109/aspdac.2017.7858402) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2016: [A Multitask Grocery Assist System for the Visually Impaired: Smart glasses, gloves, and shopping carts provide auditory and tactile feedback](https://doi.org/10.1109/mce.2016.2614422) — IEEE Consumer Electronics Magazine
+- 2016: [A Saliency-Driven LCD Power Management System](https://doi.org/10.1109/tvlsi.2016.2520392) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2016: [Always-On Speech Recognition Using TrueNorth, a Reconfigurable, Neurosynaptic Processor](https://doi.org/10.1109/tc.2016.2630683) — IEEE Transactions on Computers
+- 2016: [Comparative Area and Parasitics Analysis in FinFET and Heterojunction Vertical TFET Standard Cells](https://doi.org/10.1145/2914790) — ACM Journal on Emerging Technologies in Computing Systems
+- 2016: [Designs of emerging memory based non-volatile TCAM for Internet-of-Things (IoT) and big-data processing: A 5T2R universal cell](https://doi.org/10.1109/iscas.2016.7527447) — IEEE International Symposium on Circuits and Systems proceedings
+- 2016: [Device Circuit Co Design of FEFET Based Logic for Low Voltage Processors](https://doi.org/10.1109/isvlsi.2016.116) — IEEE Computer Society Annual Symposium on VLSI
+- 2016: [Enabling Internet-of-Things: Opportunities brought by emerging devices, circuits, and architectures](https://doi.org/10.1109/vlsi-soc.2016.7753542) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2016: [Enabling New Computation Paradigms with HyperFET - An Emerging Device](https://doi.org/10.1109/tmscs.2016.2519022) — IEEE Transactions on Multi-Scale Computing Systems
+- 2016: [LAP](https://doi.org/10.1145/3007787.3001148) — ACM SIGARCH Computer Architecture News
+- 2016: [LAP: Loop-Block Aware Inclusion Properties for Energy-Efficient Asymmetric Last Level Caches](https://doi.org/10.1109/isca.2016.19) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2016: [LATTE: Low-power Audio Transform with TrueNorth Ecosystem](https://doi.org/10.1109/ijcnn.2016.7727757) — venue unavailable
+- 2016: [Nonvolatile Processor Architectures: Efficient, Reliable Progress with Unstable Power](https://doi.org/10.1109/mm.2016.35) — IEEE Micro
+- 2016: [Nonvolatile memory design based on ferroelectric FETs](https://doi.org/10.1145/2897937.2898050) — Proceedings - ACM IEEE Design Automation Conference

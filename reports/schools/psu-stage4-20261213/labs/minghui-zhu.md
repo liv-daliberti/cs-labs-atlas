@@ -1,0 +1,69 @@
+# Minghui Zhu
+
+63 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Bayesian Network-based Reasoning for Assisting the Differentiation between Cyberattacks and Undetected Faults in DER Systems](https://doi.org/10.1109/pesgm58988.2026.11693258) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2026: [Differentiation Between Faults and Cyberattacks through Combined Analysis of Cyberspace Logs and Physical Measurements](https://doi.org/10.1109/tsg.2026.3728276) — IEEE Transactions on Smart Grid
+- 2026: [Interactive Inverse Reinforcement Learning of Interaction Scenarios via Bi-level Optimization](https://arxiv.org/abs/2605.08131) — arXiv (Cornell University)
+- 2026: [On Privacy-Preserving Cloud Outsourcing of Large-Scale Multi-Agent Quadratic Programs](https://doi.org/10.1109/tase.2026.3735752) — IEEE Transactions on Automation Science and Engineering
+- 2026: [Physics-Embedded Data-Driven Modeling for Model Predictive Control of Battery Charging Converter](https://doi.org/10.1109/tia.2026.3676959) — IEEE Transactions on Industry Applications
+- 2025: [All-time safety and sample-efficient meta update for online safe meta reinforcement learning under Markov task transition](https://doi.org/10.1007/s10994-025-06810-4) — Machine Learning
+- 2025: [Attack Estimation of Switched Nonlinear Control Systems Using Invertibility](https://doi.org/10.1109/tcns.2025.3591869) — IEEE Transactions on Control of Network Systems
+- 2025: [Distributed Safe Learning and Planning for Multirobot Systems](https://doi.org/10.1109/tac.2025.3576037) — IEEE Transactions on Automatic Control
+- 2025: [Efficient Safe Meta-Reinforcement Learning: Provable Near-Optimality and Anytime Safety](https://doi.org/10.52202/085713-1053) — neural information processing systems
+- 2025: [Explainable Reinforcement Learning from Human Feedback to Improve Alignment](https://doi.org/10.52202/085713-4616) — neural information processing systems
+- 2025: [Physics-Embedded Dictionary-Based Model Predictive Control for Electrical Vehicle Charging Systems](https://doi.org/10.1109/itec63604.2025.11098051) — venue unavailable
+- 2024: [Federated reinforcement learning for robot motion planning with zero-shot generalization](https://doi.org/10.1016/j.automatica.2024.111709) — Automatica
+- 2024: [Lightweight Distributed Gaussian Process Regression for Online Machine Learning](https://doi.org/10.1109/tac.2024.3351555) — IEEE Transactions on Automatic Control
+- 2024: [Multirobot-Guided Crowd Evacuation: Two-Scale Modeling and Control](https://doi.org/10.1109/tcst.2024.3410138) — IEEE Transactions on Control Systems Technology
+- 2024: [Precision heating strategy based dynamic heater path planning for frost protection in apple orchards](https://doi.org/10.1016/j.biosystemseng.2024.12.002) — Biosystems Engineering
+- 2024: [UGV‐Based Precision Spraying System for Chemical Apple Blossom Thinning on Trellis Trained Canopies](https://doi.org/10.1002/rob.22435) — Journal of Field Robotics
+- 2023: [Characterizing Evacuee Behavior During a Robot-Guided Evacuation](http://dx.doi.org/10.1109/ssrr59696.2023.10499953) — IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)
+- 2023: [Efficient Gradient Approximation Method for Constrained Bilevel Optimization](https://doi.org/10.1609/aaai.v37i10.26473) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Federated reinforcement learning for generalizable motion planning](https://doi.org/10.23919/acc55779.2023.10156236) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2023: [Multi-robot-assisted human crowd control for emergency evacuation: A stabilization approach](https://doi.org/10.23919/acc55779.2023.10155799) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2023: [Optimal Bilevel Lottery Design for Multiagent Systems](http://dx.doi.org/10.1109/tsmc.2023.3296643) — IEEE Transactions on Systems Man and Cybernetics Systems
+- 2023: [Secure Perception-Driven Control of Mobile Robots Using Chaotic Encryption](https://doi.org/10.1109/tac.2023.3312581) — IEEE Transactions on Automatic Control
+- 2023: [Transactive Energy System Deployment Over Insecure Communication Links](https://doi.org/10.1109/tase.2023.3267034) — IEEE Transactions on Automation Science and Engineering
+- 2022: [A multivariate adaptive gradient algorithm with reduced tuning efforts](https://doi.org/10.1016/j.neunet.2022.05.016) — Neural Networks
+- 2022: [An adaptive polyak heavy-ball method](https://doi.org/10.1007/s10994-022-06215-7) — Machine Learning
+- 2022: [Learning Neural Processes on the Fly](https://doi.org/10.1109/icce-asia57006.2022.9954707) — IEEE International Conference on Consumer Electronics-Asia (ICCE-Asia)
+- 2022: [Meta Value Learning for Fast Policy-Centric Optimal Motion Planning](https://doi.org/10.15607/rss.2022.xviii.061) — venue unavailable
+- 2022: [Multi-Robot-Assisted Human Crowd Evacuation using Navigation Velocity Fields](https://doi.org/10.1109/cdc51059.2022.9993368) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2022: [dSLAP: Distributed Safe Learning and Planning for Multi-robot Systems](https://doi.org/10.1109/cdc51059.2022.9992938) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [A Co-Design Adaptive Defense Scheme With Bounded Security Damages Against Heartbleed-Like Attacks](https://doi.org/10.1109/tifs.2021.3113512) — IEEE Transactions on Information Forensics and Security
+- 2021: [Distributed safe reinforcement learning for multi-robot motion planning](https://doi.org/10.1109/med51440.2021.9480176) — 2006 14th Mediterranean Conference on Control and Automation
+- 2020: [Adaptive Cyber Defense Against Multi-Stage Attacks Using Learning-Based POMDP](https://doi.org/10.1145/3418897) — ACM Transactions on Privacy and Security
+- 2020: [Attack detection of nonlinear distributed control systems](https://doi.org/10.23919/acc45564.2020.9147765) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [Communication-aware Distributed Gaussian Process Regression Algorithms for Real-time Machine Learning](https://doi.org/10.23919/acc45564.2020.9147886) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [Data-driven Distributed State Estimation and Behavior Modeling in Sensor Networks](https://doi.org/10.1109/iros45743.2020.9340838) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [DeepReturn: A deep neural network can learn how to detect previously-unseen ROP payloads without using any heuristics](https://doi.org/10.3233/jcs-191368) — Journal of Computer Security
+- 2020: [Distributed Economic Control of Dynamically Coupled Networks](https://doi.org/10.1109/tcyb.2020.2984516) — IEEE Transactions on Cybernetics
+- 2020: [On Data-driven Attack-resilient Gaussian Process Regression for Dynamic Systems](https://doi.org/10.23919/acc45564.2020.9147328) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [On privacy preserving data release of linear dynamic networks](https://doi.org/10.1016/j.automatica.2020.108839) — Automatica
+- 2020: [Pareto Optimal Multirobot Motion Planning](https://doi.org/10.1109/tac.2020.3025870) — IEEE Transactions on Automatic Control
+- 2020: [Privacy-Preserving Transactive Energy System](https://doi.org/10.23919/acc45564.2020.9147486) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [Simultaneous mode, input and state estimation for switched linear stochastic systems](https://doi.org/10.1002/rnc.5306) — International Journal of Robust and Nonlinear Control
+- 2019: [A control-theoretic perspective on cyber-physical privacy: Where data privacy meets dynamic systems](https://doi.org/10.1016/j.arcontrol.2019.04.010) — Annual Reviews in Control
+- 2019: [Distributed Robust Adaptive Frequency Control of Power Systems With Dynamic Loads](https://doi.org/10.1109/tac.2019.2962356) — IEEE Transactions on Automatic Control
+- 2019: [MTD Techniques for Memory Protection Against Zero-Day Attacks](https://doi.org/10.1007/978-3-030-30719-6_7) — Lecture notes in computer science
+- 2019: [On convergence rates of game theoretic reinforcement learning algorithms](https://doi.org/10.1016/j.automatica.2019.02.032) — Automatica
+- 2019: [Overview of Control and Game Theory in Adaptive Cyber Defenses](https://doi.org/10.1007/978-3-030-30719-6_1) — Lecture notes in computer science
+- 2019: [Reinforcement Learning for Adaptive Cyber Defense Against Zero-Day Attacks](https://doi.org/10.1007/978-3-030-30719-6_4) — Lecture notes in computer science
+- 2019: [Scalable distributed algorithms for multi-robot near-optimal motion planning](https://doi.org/10.1109/cdc40024.2019.9029416) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2019: [Simultaneous input and state estimation for stochastic nonlinear systems with additive unknown inputs](https://doi.org/10.1016/j.automatica.2019.108588) — Automatica
+- 2018: [Feedback control can make data structure layout randomization more cost-effective under zero-day attacks](https://doi.org/10.1186/s42400-018-0003-x) — Cybersecurity
+- 2018: [Nonlinear Unknown Input and State Estimation Algorithm in Mobile Robots](https://arxiv.org/abs/1804.02814) — arXiv (Cornell University)
+- 2018: [Privacy preserving distributed optimization using homomorphic encryption](https://doi.org/10.1016/j.automatica.2018.07.005) — Automatica
+- 2018: [Switching and Data Injection Attacks on Stochastic Cyber-Physical Systems](https://doi.org/10.1145/3204439) — ACM Transactions on Cyber-Physical Systems
+- 2018: [Switching and Data Injection Attacks on Stochastic Cyber-Physical Systems: Modeling, Resilient Estimation and Attack Mitigation](https://arxiv.org/abs/1707.07112) — arXiv (Cornell University)
+- 2018: [VCIDS: Collaborative Intrusion Detection of Sensor and Actuator Attacks on Connected Vehicles](https://doi.org/10.1007/978-3-319-78813-5_19) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2017: [An integrated design of optimization and physical dynamics for energy efficient buildings: A passivity approach](https://doi.org/10.1109/ccta.2017.8062598) — IEEE Conference on Control Technology and Applications (CCTA)
+- 2017: [Attack-resilient estimation of switched nonlinear cyber-physical systems](https://doi.org/10.23919/acc.2017.7963621) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2017: [Online Algorithms for Adaptive Cyber Defense on Bayesian Attack Graphs](https://doi.org/10.1145/3140549.3140556) — venue unavailable
+- 2017: [Physics-integrated hierarchical/distributed HVAC optimization for multiple buildings with robustness against time delays](https://doi.org/10.1109/cdc.2017.8264650) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2016: [Data-driven anytime algorithms for motion planning with safety guarantees](https://doi.org/10.1109/acc.2016.7526565) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [Simultaneous Input and State Estimation for Linear Time-Varying Continuous-Time Stochastic Systems](https://doi.org/10.1109/tac.2016.2601688) — IEEE Transactions on Automatic Control
+- 2016: [Towards a Science for Adaptive Defense: Revisit Server Protection](https://doi.org/10.1109/cic.2016.027) — IEEE International Conference on Collaboration and Internet Computing (CIC)

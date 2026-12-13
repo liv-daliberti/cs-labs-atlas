@@ -1,0 +1,86 @@
+# Sencun Zhu
+
+80 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Antitoxin: A Framework for Controlling Persistent Backdoors in Federated Learning](https://doi.org/10.1007/978-3-032-23447-6_17) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2026: [LLM-Based Penetration Testing in the Presence of Honeypots](https://arxiv.org/abs/2609.08093) — arXiv (Cornell University)
+- 2026: [Text-to-Unlearn: Robust Concept Removal in GANs via Text Prompts](https://doi.org/10.3390/jcp6040121) — Journal of Cybersecurity and Privacy
+- 2026: [Threat-Preserving Representation Sensitivity in Agent-Security Benchmarks](https://arxiv.org/abs/2610.03585) — arXiv (Cornell University)
+- 2026: [Your Agent's Memories Are Not Its Own: Forged Reasoning Attacks on LLM Agent Memory and Defenses](https://arxiv.org/abs/2607.05029) — arXiv (Cornell University)
+- 2026: [Your Agent’s Memories Are Not Its Own: Forged Reasoning Attack on LLM Agent Memory and Its Defense](https://doi.org/10.1109/cns69863.2026.11720906) — IEEE Conference on Communications and Network Security
+- 2025: [How to Backdoor Image Knowledge Distillation](https://arxiv.org/abs/2504.21323) — arXiv (Cornell University)
+- 2025: [Prompting Forgetting: Unlearning in GANs via Textual Guidance](http://arxiv.org/abs/2504.01218) — arXiv (Cornell University)
+- 2024: [HoneyLLM: Enabling Shell Honeypots with Large Language Models](https://doi.org/10.1109/cns62487.2024.10735663) — IEEE Conference on Communications and Network Security
+- 2024: [PPTFI: Patch Presence Test for Function-Irrelevant Patches](https://doi.org/10.1109/msn63567.2024.00070) — International Conference on Mobility, Sensing and Networking (MSN)
+- 2024: [Password Cracking by Exploiting User Group Information](https://doi.org/10.1007/978-3-031-64948-6_26) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2024: [Privacy-Preserving Live Video Analytics for Drones via Edge Computing](https://doi.org/10.3390/app142210254) — Applied Sciences
+- 2024: [The Illusion of Anonymity: Uncovering the Impact of User Actions on Privacy in Web3 Social Ecosystems](http://arxiv.org/abs/2405.13380) — arXiv (Cornell University)
+- 2024: [Unlearning Backdoor Attacks in Federated Learning](https://doi.org/10.1109/cns62487.2024.10735680) — IEEE Conference on Communications and Network Security
+- 2023: [Automatically Identifying CVE Affected Versions With Patches and Developer Logs](https://doi.org/10.1109/tdsc.2023.3264567) — IEEE Transactions on Dependable and Secure Computing
+- 2023: [HoneyIoT: Adaptive High-Interaction Honeypot for IoT Devices Through Reinforcement Learning](https://doi.org/10.1145/3558482.3590195) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2023: [Learning to Backdoor Federated Learning](http://arxiv.org/abs/2303.03320) — arXiv (Cornell University)
+- 2022: [A User-Friendly Two-Factor Authentication Method against Real-Time Phishing Attacks](https://doi.org/10.1109/cns56114.2022.9947253) — IEEE Conference on Communications and Network Security
+- 2022: [Alexa Skills: Security Vulnerabilities and Countermeasures](http://dx.doi.org/10.1109/cns56114.2022.10066153) — IEEE Conference on Communications and Network Security
+- 2022: [Federated Unlearning with Knowledge Distillation](http://arxiv.org/abs/2201.09441) — arXiv (Cornell University)
+- 2022: [Generating Practical Adversarial Network Traffic Flows Using NIDSGAN](http://arxiv.org/abs/2203.06694) — arXiv (Cornell University)
+- 2022: [HoneyCam: Scalable High-Interaction Honeypot for IoT Cameras Based on 360-Degree Video](https://doi.org/10.1109/cns56114.2022.9947265) — IEEE Conference on Communications and Network Security
+- 2022: [Toward Cleansing Backdoored Neural Networks in Federated Learning](https://doi.org/10.1109/icdcs54860.2022.00084) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [ZoomP3: Privacy-Preserving Publishing of Online Video Conference Recordings](https://doi.org/10.56553/popets-2022-0089) — Proceedings on Privacy Enhancing Technologies
+- 2021: [Enforcing Privacy Preservation on Edge Cameras using Lightweight Video Frame Scrambling](https://doi.org/10.1109/tsc.2021.3135352) — IEEE Transactions on Services Computing
+- 2021: [Let Your Camera See for You: A Novel Two-Factor Authentication Method against Real-Time Phishing Attacks](http://arxiv.org/abs/2109.00132) — arXiv (Cornell University)
+- 2021: [Lightweight frame scrambling mechanisms for end‐to‐end privacy in edge smart surveillance](https://doi.org/10.1049/smc2.12019) — IET Smart Cities
+- 2021: [Privacy-Preserving Surveillance as an Edge Service Based on Lightweight Video Protection Schemes Using Face De-Identification and Window Masking](https://doi.org/10.3390/electronics10030236) — Electronics
+- 2021: [Recompose Event Sequences vs. Predict Next Events: A Novel Anomaly Detection Approach for Discrete Event Logs](https://doi.org/10.1145/3433210.3453098) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Time-Window Based Group-Behavior Supported Method for Accurate Detection of Anomalous Users](https://doi.org/10.1109/dsn48987.2021.00038) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2020: [A Lightweight and Intelligent Intrusion Detection System for Integrated Electronic Systems](https://doi.org/10.1109/mnet.001.1900480) — IEEE Network
+- 2020: [Android-based Cryptocurrency Wallets: Attacks and Countermeasures](https://doi.org/10.1109/blockchain50366.2020.00010) — IEEE International Conference on Blockchain (Blockchain)
+- 2020: [Backdoor Embedding in Convolutional Neural Network Models via Invisible Perturbation](https://doi.org/10.1145/3374664.3375751) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2020: [Hybrid Intrusion Detection Mechanisms for Integrated Electronic Systems](https://doi.org/10.1109/secon48991.2020.9158421) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2020: [Mitigating Backdoor Attacks in Federated Learning](http://arxiv.org/abs/2011.01767) — arXiv (Cornell University)
+- 2020: [Preserving personalized location privacy in ride-hailing service](https://doi.org/10.26599/tst.2020.9010010) — Tsinghua Science & Technology
+- 2020: [PriSE: Slenderized Privacy-Preserving Surveillance as an Edge Service](https://doi.org/10.1109/cic50333.2020.00024) — IEEE International Conference on Collaboration and Internet Computing (CIC)
+- 2020: [Security Analysis of Cryptocurrency Wallets in Android-Based Applications](https://doi.org/10.1109/mnet.011.2000025) — IEEE Network
+- 2020: [TLP-IDS: A Two-layer Intrusion Detection System for Integrated Electronic Systems](https://doi.org/10.1109/srds51746.2020.00028) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2020: [Time-Window Group-Correlation Support vs. Individual Features: A Detection of Abnormal Users](http://arxiv.org/abs/2012.13971) — arXiv (Cornell University)
+- 2020: [Toward Hybrid Static-Dynamic Detection of Vulnerabilities in IoT Firmware](https://doi.org/10.1109/mnet.011.2000450) — IEEE Network
+- 2020: [Towards Automatic Detection of Nonfunctional Sensitive Transmissions in Mobile Applications](https://doi.org/10.1109/tmc.2020.2992253) — IEEE Transactions on Mobile Computing
+- 2020: [iRyP](https://doi.org/10.1145/3395351.3399341) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2019: [A Lightweight Blockchain-Based Privacy Protection for Smart Surveillance at the Edge](https://doi.org/10.1109/blockchain.2019.00080) — IEEE International Conference on Blockchain (Blockchain)
+- 2019: [A Machine Learning Based Approach for Mobile App Rating Manipulation Detection](https://doi.org/10.4108/eai.8-4-2019.157415) — ICST Transactions on Security and Safety
+- 2019: [A study on smart online frame forging attacks against Video Surveillance System](https://doi.org/10.1117/12.2519005) — venue unavailable
+- 2019: [Detecting Malicious False Frame Injection Attacks on Surveillance Systems at the Edge Using Electrical Network Frequency Signals](https://doi.org/10.3390/s19112424) — Sensors
+- 2019: [Dynamic Control of Fraud Information Spreading in Mobile Social Networks](https://doi.org/10.1109/tsmc.2019.2930908) — IEEE Transactions on Systems Man and Cybernetics Systems
+- 2019: [Errors, Misunderstandings, and Attacks](https://doi.org/10.1145/3355369.3355588) — Internet Measurement Conference
+- 2019: [Keeping Context In Mind: Automating Mobile App Access Control with User Interface Inspection](https://doi.org/10.1109/infocom.2019.8737510) — venue unavailable
+- 2019: [LeakDoctor](https://doi.org/10.1145/3314415) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2019: [No Peeking through My Windows: Conserving Privacy in Personal Drones](https://doi.org/10.1109/isc246665.2019.9071765) — IEEE International Smart Cities Conference (ISC2)
+- 2019: [Privacy Risk Analysis and Mitigation of Analytics Libraries in the Android Ecosystem](https://doi.org/10.1109/tmc.2019.2903186) — IEEE Transactions on Mobile Computing
+- 2019: [Protecting mobile devices from physical memory attacks with targeted encryption](https://doi.org/10.1145/3317549.3319721) — venue unavailable
+- 2019: [Towards large-scale hunting for Android negative-day malware](https://www.usenix.org/system/files/raid2019-yuan.pdf) — Recent Advances in Intrusion Detection
+- 2019: [Understanding the Manipulation on Recommender Systems through Web Injection](https://doi.org/10.1109/tifs.2019.2954737) — IEEE Transactions on Information Forensics and Security
+- 2018: [A Friendly and Low-Cost Technique for Capturing Non-Cooperative Civilian Unmanned Aerial Vehicles](https://doi.org/10.1109/mnet.2018.1800065) — IEEE Network
+- 2018: [A Large-Scale Study of Android Malware Development Phenomenon on Public Malware Submission and Scanning Platform](https://doi.org/10.1109/tbdata.2018.2790439) — IEEE Transactions on Big Data
+- 2018: [An Evaluation Framework for Moving Target Defense Based on Analytic Hierarchy Process](https://doi.org/10.4108/eai.4-1-2018.153527) — ICST Transactions on Security and Safety
+- 2018: [Android STAR](https://doi.org/10.1145/3212480.3212503) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2018: [Android single sign-on security: Issues, taxonomy and directions](https://doi.org/10.1016/j.future.2018.06.049) — Future Generation Computer Systems
+- 2018: [Assessing Attack Impact on Business Processes by Interconnecting Attack Graphs and Entity Dependency Graphs](https://doi.org/10.1007/978-3-319-95729-6_21) — Lecture notes in computer science
+- 2018: [Automated Hybrid Analysis of Android Malware through Augmenting Fuzzing with Forced Execution](https://doi.org/10.1109/tmc.2018.2886881) — IEEE Transactions on Mobile Computing
+- 2018: [Defence Mechanisms for Public Systems](https://doi.org/10.4108/eai.4-1-2018.153524) — ICST Transactions on Security and Safety
+- 2018: [Preserving Location Privacy in Ride-Hailing Service](https://doi.org/10.1109/cns.2018.8433221) — IEEE Conference on Communications and Network Security
+- 2018: [Server-Based Manipulation Attacks Against Machine Learning Models](https://doi.org/10.1145/3176258.3176321) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2018: [Toward A Network-Assisted Approach for Effective Ransomware Detection](https://doi.org/10.4108/eai.28-1-2021.168506) — ICST Transactions on Security and Safety
+- 2017: [A software assignment algorithm for minimizing worm damage in networked systems](https://doi.org/10.1016/j.jisa.2017.05.004) — Journal of Information Security and Applications
+- 2017: [Alde: Privacy Risk Analysis of Analytics Libraries in the Android Ecosystem](https://doi.org/10.1007/978-3-319-59608-2_36) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2017: [Droid-AntiRM](https://doi.org/10.1145/3134600.3134601) — Annual Computer Security Applications Conference
+- 2017: [Semantics-Based Obfuscation-Resilient Binary Code Similarity Comparison with Applications to Software and Algorithm Plagiarism Detection](https://doi.org/10.1109/tse.2017.2655046) — IEEE Transactions on Software Engineering
+- 2017: [SweetDroid](https://doi.org/10.1145/3139550.3139552) — venue unavailable
+- 2017: [Toward Detecting Collusive Ranking Manipulation Attackers in Mobile App Markets](https://doi.org/10.1145/3052973.3053022) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2017: [Vulnerability Analysis, Intrusion Detection and Privacy Preservation of Modern Communication Systems](https://doi.org/10.4108/eai.28-12-2017.153514) — ICST Transactions on Security and Safety
+- 2016: [Android malware development on public malware scanning platforms: A large-scale data-driven study](https://doi.org/10.1109/bigdata.2016.7840712) — IEEE International Conference on Big Data (BigData)
+- 2016: [Deviation-Based Obfuscation-Resilient Program Equivalence Checking With Application to Software Plagiarism Detection](https://doi.org/10.1109/tr.2016.2570554) — IEEE Transactions on Reliability
+- 2016: [Improving sensor network immunity under worm attacks: A software diversity approach](https://doi.org/10.1016/j.adhoc.2016.04.011) — Ad Hoc Networks
+- 2016: [Repackage-Proofing Android Apps](https://doi.org/10.1109/dsn.2016.56) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2016: [Semantics-Based Repackaging Detection for Mobile Apps](https://doi.org/10.1007/978-3-319-30806-7_6) — Lecture notes in computer science
+- 2016: [You can promote, but you can't hide](https://doi.org/10.1145/2991079.2991099) — venue unavailable

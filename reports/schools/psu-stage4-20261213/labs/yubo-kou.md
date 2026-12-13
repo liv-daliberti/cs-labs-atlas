@@ -1,0 +1,62 @@
+# Yubo Kou
+
+56 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Children's Online Safety Risks and Ethical Considerations in XR Games](https://arxiv.org/abs/2604.24601) — arXiv (Cornell University)
+- 2026: [Coding as cultural expression: Understanding how children draw on and transform cultural resources](https://doi.org/10.22318/icls2026.750592) — Proceedings.
+- 2026: [Gaming Together on Discord: Teen Gamer's Cross-Platform Practices](https://arxiv.org/abs/2608.25942) — arXiv (Cornell University)
+- 2026: [Growing Up (and Old) with AI: Co-Constructing the Future for Family-Centered AI](https://doi.org/10.1145/3785651.3816096) — venue unavailable
+- 2026: [Improving Family Co-Play Experiences through Family-Centered Design](https://arxiv.org/abs/2602.23596) — arXiv (Cornell University)
+- 2026: [Making the Gig Economy Infrastructure Work: Gig Drivers’ Adaptive, Algorithmic, and Social Knowledge Practices](https://doi.org/10.1007/s10606-026-09536-6) — Computer Supported Cooperative Work (CSCW)
+- 2026: [Player Safety by Design: Co-Designing Child-Centered Safety Mechanisms with Children](https://doi.org/10.1145/3772318.3791090) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Surfacing Risky Game Design: A Multistakeholder Taxonomy for Understanding Safety Risks on Roblox](https://doi.org/10.1145/3785651.3831509) — venue unavailable
+- 2026: [Surveillance as Care: Configuring Baby Monitors in the Home](https://doi.org/10.1145/3772318.3791462) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Teen Vigilance: Navigating Risky Social Interactions on Discord](https://doi.org/10.1145/3772318.3790781) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Usable Anonymity in Reproductive Health Privacy](https://doi.org/10.1109/sp63933.2026.00023) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Why Creators Break Rules: Quantitative Evidence on Moral Disengagement and Self-Control](https://doi.org/10.1145/3772318.3791692) — CHI Conference on Human Factors in Computing Systems
+- 2026: [“I usually profit because I know when to stop”: Understanding Teenagers' Risk Perception and Mitigation Strategies of Gambling from Reddit CSCW023](https://doi.org/10.1145/3788059) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Dangerous Playgrounds: Child Players’ Encounters with Design-Mediated Risks on User Generated Game Platforms and Their Safety Practices](https://doi.org/10.1145/3713043.3728858) — Interaction Design and Children
+- 2025: [Ethical Challenges in Video Game Research: Experiences and Reflections](https://doi.org/10.1145/3723137) — interactions
+- 2025: [Fake Game but Real Play: Exploring Player Motivations and Coping Strategies with Fake Games](https://doi.org/10.1145/3748616) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Gendered Toxicity in Competitive Gaming: Women’s Perceptions and Responses](https://doi.org/10.1145/3748610) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [More Than Just Microtransactions: Predatory Monetization in User-Generated Games](https://doi.org/10.1145/3748626) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [The State of Video Game Research in Computer-Supported Cooperative Work – A Systematic Literature Review](https://doi.org/10.1007/s10606-025-09519-z) — Computer Supported Cooperative Work (CSCW)
+- 2025: [Understanding Users' Perception of Personally Identifiable Information](https://doi.org/10.1145/3706598.3713783) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Weighing Benefits and Harms: Parental Mediation on Social Video Platforms](https://doi.org/10.1145/3706598.3713422) — CHI Conference on Human Factors in Computing Systems
+- 2025: [“The System is Made to Inherently Push Child Gambling in my Opinion”: Child Safety, Monetization, and Moderation on Roblox](https://doi.org/10.1145/3706598.3713170) — CHI Conference on Human Factors in Computing Systems
+- 2024: ["At the end of the day, I am accountable": Gig Workers' Self-Tracking for Multi-Dimensional Accountability Management](https://doi.org/10.1145/3613904.3642151) — CHI Conference on Human Factors in Computing Systems
+- 2024: ["Wow another fake game from YouTube ad": Unpacking Fake Games Through a Mixed-Methods Investigation](https://doi.org/10.1145/3677115) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Casual Competition by Design: A Study of the All Random All Mid (ARAM) Mode in League of Legends](https://doi.org/10.1145/3686992) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Collective Privacy Sensemaking on Social Media about Period and Fertility Tracking post Roe v. Wade](https://doi.org/10.1145/3641000) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Community Begins Where Moderation Ends: Peer Support and Its Implications for Community-Based Rehabilitation](https://doi.org/10.1145/3613904.3642675) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Harmful Design in User-Generated Games and its Ethical and Governance Challenges: An Investigation of Design Co-Ideation of Game Creators on Roblox](https://doi.org/10.1145/3677076) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Labeling in the Dark: Exploring Content Creators’ and Consumers’ Experiences with Content Classification for Child Safety on YouTube](https://doi.org/10.1145/3643834.3661565) — Designing Interactive Systems Conference
+- 2024: [The Ecology of Harmful Design: Risk and Safety of Game Making on a Metaverse Platform](https://doi.org/10.1145/3643834.3660678) — Designing Interactive Systems Conference
+- 2024: [Toxicity by Game Design: How Players Perceive the Influence of Game Design on Toxicity](https://doi.org/10.1145/3677110) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Trading as Gambling: Social Investing and Financial Risks on the r/WallStreetBets Subreddit](https://doi.org/10.1145/3613904.3642768) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Understanding and Mitigating Harmful Design in User-Generated Virtual Worlds](http://arxiv.org/abs/2405.05922) — arXiv (Cornell University)
+- 2024: [“Our Users' Privacy is Paramount to Us”: A Discourse Analysis of How Period and Fertility Tracking App Companies Address the Roe v Wade Overturn](https://doi.org/10.1145/3613904.3642384) — CHI Conference on Human Factors in Computing Systems
+- 2023: ["Defaulting to boilerplate answers, they didn't engage in a genuine conversation": Dimensions of Transparency Design in Creator Moderation](https://doi.org/10.1145/3579477) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Harmful Design in the Metaverse and How to Mitigate it: A Case Study of User-Generated Virtual Worlds on Roblox](https://doi.org/10.1145/3563657.3595960) — ACM Designing Interactive Systems Conference (DIS)
+- 2023: [How Do Users Experience Moderation?: A Systematic Literature Review](https://doi.org/10.1145/3610069) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Investigating the emotional experiences in eSports spectatorship: The case of League of Legends](https://doi.org/10.1016/j.ipm.2023.103516) — Information Processing & Management
+- 2023: [Methodological Challenges, Risks, and Ethical Implications in Game Research](https://doi.org/10.1145/3573382.3616026) — ACM Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)
+- 2023: [Multi-Platform Content Creation: The Configuration of Creator Ecology through Platform Prioritization, Content Synchronization, and Audience Management](https://doi.org/10.1145/3544548.3581106) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Multi-Stakeholder Privacy and Safety on Content Creation Platforms](https://doi.org/10.1145/3563703.3591461) — Designing Interactive Systems Conference
+- 2023: [Transparency, Fairness, and Coping: How Players Experience Moderation in Multiplayer Online Games](https://doi.org/10.1145/3544548.3581097) — CHI Conference on Human Factors in Computing Systems
+- 2022: ["I'm not sure what difference is between their content and mine, other than the person itself"](https://doi.org/10.1145/3555150) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Esports Governance: An Analysis of Rule Enforcement in League of Legends](https://doi.org/10.1145/3555541) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [“As Uploaders, We Have the Responsibility”: Individualized Professionalization of Bilibili Uploaders](https://doi.org/10.1145/3491102.3517509) — CHI Conference on Human Factors in Computing Systems
+- 2022: [“I am not a YouTuber who can make whatever video I want. I have to keep appeasing algorithms”: Bureaucracy of Creator Moderation on YouTube](https://doi.org/10.1145/3500868.3559445) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2021: ["How advertiser-friendly is my video?": YouTuber's Socioeconomic Interactions with Algorithmic Content Moderation](https://doi.org/10.1145/3479573) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Exploring and Promoting Diagnostic Transparency and Explainability in Online Symptom Checkers](https://doi.org/10.1145/3411764.3445101) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Flag and Flaggability in Automated Moderation](https://doi.org/10.1145/3411764.3445279) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Punishment and Its Discontents: An Analysis of Permanent Ban in an Online Game Community](https://doi.org/10.1145/3476075) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [The Medical Authority of AI: A Study of AI-enabled Consumer-Facing Health Technology](https://doi.org/10.1145/3411764.3445657) — CHI Conference on Human Factors in Computing Systems
+- 2021: [With Help from Afar: Cross-Local Communication in an Online COVID-19 Pandemic Community](https://doi.org/10.1145/3476062) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Emotion Regulation in eSports Gaming](https://doi.org/10.1145/3415229) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Mediating Community-AI Interaction through Situated Explanation](https://doi.org/10.1145/3415173) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Mobile Collocated Gaming](https://doi.org/10.1145/3415213) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Toxic Behaviors in Team-Based Competitive Gaming: The Case of League of Legends](https://doi.org/10.1145/3410404.3414243) — Annual Symposium on Computer-Human Interaction in Play

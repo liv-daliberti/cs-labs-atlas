@@ -1,0 +1,138 @@
+# C. Lee Giles
+
+132 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Automated Detection and Analysis of Data Practices Using A Real-World Corpus](https://doi.org/10.18653/v1/2024.findings-acl.271) — venue unavailable
+- 2024: [Cognitive LLMs: Towards Integrating Cognitive Architectures and Large Language Models for Manufacturing Decision-making](http://arxiv.org/abs/2408.09176) — arXiv (Cornell University)
+- 2024: [Investigating Symbolic Capabilities of Large Language Models](http://arxiv.org/abs/2405.13209) — arXiv (Cornell University)
+- 2024: [SciCapenter: Supporting Caption Composition for Scientific Figures with Machine-Generated Captions and Ratings](https://doi.org/10.1145/3613905.3650738) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Stability Analysis of Various Symbolic Rule Extraction Methods from Recurrent Neural Network](http://arxiv.org/abs/2402.02627) — arXiv (Cornell University)
+- 2023: [A Prototype Hybrid Prediction Market for Estimating Replicability of Published Work](http://dx.doi.org/10.3233/faia230093) — Frontiers in artificial intelligence and applications
+- 2023: [A provably stable neural network Turing Machine with finite precision and time](https://doi.org/10.1016/j.ins.2023.120034) — Information Sciences
+- 2023: [ACL-Fig: A Dataset for Scientific Figure Classification](http://arxiv.org/abs/2301.12293) — arXiv (Cornell University)
+- 2023: [Artificial Prediction Markets Present a Novel Opportunity for Human-AI Collaboration](https://doi.org/10.65109/fmrq2041) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Backpropagation-Free Deep Learning with Recursive Local Representation Alignment](https://doi.org/10.1609/aaai.v37i8.26118) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [GPT-4 as an Effective Zero-Shot Evaluator for Scientific Figure Captions](https://doi.org/10.18653/v1/2023.findings-emnlp.363) — venue unavailable
+- 2023: [On the Computational Complexity and Formal Hierarchy of Second Order Recurrent Neural Networks](http://arxiv.org/abs/2309.14691) — arXiv (Cornell University)
+- 2023: [On the Tensor Representation and Algebraic Homomorphism of the Neural State Turing Machine](http://arxiv.org/abs/2309.14690) — arXiv (Cornell University)
+- 2023: [Privacy Lost and Found](https://doi.org/10.1145/3573128.3604902) — ACM Symposium on Document Engineering (DocEng)
+- 2023: [Privacy Now or Never](https://doi.org/10.1145/3573128.3609342) — ACM Symposium on Document Engineering (DocEng)
+- 2023: [Summaries as Captions: Generating Figure Captions for Scientific Documents with Automated Text Summarization](https://doi.org/10.18653/v1/2023.inlg-main.6) — International Natural Language Generation Conference (INLG)
+- 2022: [A Study of Computational Reproducibility using URLs Linking to Open Access Datasets and Software](https://doi.org/10.1145/3487553.3524658) — The Web Conference (WWW)
+- 2022: [A Synthetic Prediction Market for Estimating Confidence in Published Work](https://doi.org/10.1609/aaai.v36i11.21733) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Automating document classification with distant supervision to increase the efficiency of systematic reviews: A case study on identifying studies with HIV impacts on female sex workers](https://doi.org/10.1371/journal.pone.0270034) — PLoS ONE
+- 2022: [Design Considerations for a Sustainable Scholarly Big Data Service](https://doi.org/10.1145/3574318.3574340) — Annual Meeting of the Forum for Information Retrieval Evaluation (FIRE)
+- 2022: [Neural JPEG: End-to-End Image Compression Leveraging a Standard JPEG Encoder-Decoder](https://doi.org/10.1109/dcc52660.2022.00082) — DCC
+- 2022: [Scholarly big data quality assessment](https://doi.org/10.1145/3558100.3563850) — ACM Symposium on Document Engineering (DocEng)
+- 2022: [SciBERTSUM: Extractive Summarization for Scientific Documents](https://doi.org/10.1007/978-3-031-06555-2_46) — Lecture notes in computer science
+- 2021: [A large-scale exploration of terms of service documents on the web](https://doi.org/10.1145/3469096.3474940) — ACM Symposium on Document Engineering (DocEng)
+- 2021: [An Empirical Analysis of Recurrent Learning Algorithms in Neural Lossy Image Compression Systems](https://doi.org/10.1109/dcc50243.2021.00073) — DCC
+- 2021: [An Entropy Metric for Regular Grammar Classification and Learning with Recurrent Neural Networks](https://doi.org/10.3390/e23010127) — Entropy
+- 2021: [Author Homepage Discovery in CiteSeerX](https://doi.org/10.1609/aaai.v35i17.17778) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Building an Accessible, Usable, Scalable, and Sustainable Service for Scholarly Big Data](https://doi.org/10.1109/bigdata52589.2021.9671612) — IEEE International Conference on Big Data (BigData)
+- 2021: [ChartReader: Automatic Parsing of Bar-Plots](https://doi.org/10.1109/iri51335.2021.00050) — IEEE International Conference on Information Reuse and Integration for Data Science (IRI)
+- 2021: [Deep Learning Can Predict Laboratory Quakes From Active Source Seismic Data](https://doi.org/10.1029/2021gl093187) — Geophysical Research Letters
+- 2021: [Deep Learning, Grammar Transfer, and Transportation Theory](https://doi.org/10.1007/978-3-030-67661-2_36) — Lecture notes in computer science
+- 2021: [Design and analysis of a synthetic prediction market using dynamic convex sets](https://doi.org/10.1016/j.rico.2021.100052) — Results in Control and Optimization
+- 2021: [Document Domain Randomization for Deep Learning Document Layout Extraction](https://doi.org/10.1007/978-3-030-86549-8_32) — Lecture notes in computer science
+- 2021: [Extraction and Evaluation of Statistical Information from Social and Behavioral Science Papers](https://doi.org/10.1145/3442442.3451363) — The Web Conference (WWW)
+- 2021: [Extractive Research Slide Generation Using Windowed Labeling Ranking](https://doi.org/10.18653/v1/2021.sdp-1.11) — Workshop on Scholarly Document Processing (SDP)
+- 2021: [Large Scale Subject Category Classification of Scholarly Papers With Deep Attentive Neural Networks](https://doi.org/10.3389/frma.2020.600382) — Frontiers in Research Metrics and Analytics
+- 2021: [Name-Ethnicity Classification and Ethnicity-Sensitive Name Matching](https://doi.org/10.1609/aaai.v26i1.8324) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [OmniLayout: Room Layout Reconstruction from Indoor Spherical Panoramas](https://doi.org/10.1109/cvprw53098.2021.00411) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Physics-informed deep learning for prediction of CO2 storage site response](https://doi.org/10.1016/j.jconhyd.2021.103835) — Journal of Contaminant Hydrology
+- 2021: [Predicting the Reproducibility of Social and Behavioral Science Papers Using Supervised Learning Models](http://arxiv.org/abs/2104.04580) — arXiv (Cornell University)
+- 2021: [PrivaSeer: A Privacy Policy Search Engine](https://doi.org/10.1007/978-3-030-74296-6_22) — Lecture notes in computer science
+- 2021: [Privacy at Scale: Introducing the PrivaSeer Corpus of Web Privacy Policies](https://doi.org/10.18653/v1/2021.acl-long.532) — venue unavailable
+- 2021: [Ranked list fusion and re-ranking with pre-trained transformers for ARQMath lab](https://digitalcommons.odu.edu/computerscience_fac_pubs/194) — ODU Digital Commons (Old Dominion University)
+- 2021: [Recognizing Long Grammatical Sequences Using Recurrent Networks Augmented With An External Differentiable Stack](http://arxiv.org/abs/2004.07623) — arXiv (Cornell University)
+- 2021: [Recognizing and Verifying Mathematical Equations using Multiplicative Differential Neural Units](https://doi.org/10.1609/aaai.v35i6.16634) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [SciCap: Generating Captions for Scientific Figures](https://doi.org/10.18653/v1/2021.findings-emnlp.277) — venue unavailable
+- 2021: [SlideGen](https://doi.org/10.1145/3469096.3474939) — ACM Symposium on Document Engineering (DocEng)
+- 2021: [Table Header Detection and Classification](https://doi.org/10.1609/aaai.v26i1.8206) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Understanding and predicting retractions of published work](https://digitalcommons.odu.edu/computerscience_fac_pubs/274) — ODU Digital Commons (Old Dominion University)
+- 2021: [Understanding the onset of hot streaks across artistic, cultural, and scientific careers](https://doi.org/10.1038/s41467-021-25477-8) — Nature Communications
+- 2021: [What Were People Searching For? A Query Log Analysis of An Academic Search Engine](https://doi.org/10.1109/jcdl52503.2021.00062) — ACM/IEEE Joint Conference on Digital Libraries
+- 2020: [A Neural State Pushdown Automata](https://doi.org/10.1109/tai.2021.3055167) — IEEE Transactions on Artificial Intelligence
+- 2020: [Accelerating Substructure Similarity Search for Formula Retrieval](https://doi.org/10.1007/978-3-030-45439-5_47) — Lecture notes in computer science
+- 2020: [Adversarial Models for Deterministic Finite Automata](https://doi.org/10.1007/978-3-030-47358-7_55) — Lecture notes in computer science
+- 2020: [Automatic Generation of Headlines for Online Math Questions](https://doi.org/10.1609/aaai.v34i05.6493) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [CODA-19: Using a Non-Expert Crowd to Annotate Research Aspects on 10,000+ Abstracts in the COVID-19 Open Research Dataset](http://arxiv.org/abs/2005.02367) — arXiv (Cornell University)
+- 2020: [COVIDSeer](https://doi.org/10.1145/3395027.3419597) — ACM Symposium on Document Engineering (DocEng)
+- 2020: [Continual Learning of Recurrent Neural Networks by Locally Aligning Distributed Representations](https://doi.org/10.1109/tnnls.2019.2953622) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Extractive Summarizer for Scholarly Articles](http://arxiv.org/abs/2008.11290) — arXiv (Cornell University)
+- 2020: [Follow The Curve: Arbitrarily Oriented Scene Text Detection Using Key Points Spotting And Curve Prediction](https://doi.org/10.1109/icme46284.2020.9102770) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2020: [Keyphrase Extraction in Scholarly Digital Library Search Engines](https://doi.org/10.1007/978-3-030-59618-7_12) — Lecture notes in computer science
+- 2020: [Large-Scale Gradient-Free Deep Learning with Recursive Local Representation Alignment](http://arxiv.org/abs/2002.03911) — arXiv (Cornell University)
+- 2020: [Learning CNF Blocking for Large-scale Author Name Disambiguation](https://doi.org/10.18653/v1/2020.sdp-1.8) — Workshop on Scholarly Document Processing (SDP)
+- 2020: [Modeling Updates of Scholarly Webpages Using Archived Data](https://doi.org/10.1109/bigdata50022.2020.9377796) — IEEE International Conference on Big Data (BigData)
+- 2020: [Provably Stable Interpretable Encodings of Context Free Grammars in RNNs with a Differentiable Stack.](https://arxiv.org/pdf/2006.03651.pdf) — arXiv (Cornell University)
+- 2020: [Shapley Homology: Topological Analysis of Sample Influence for Neural Networks](https://doi.org/10.1162/neco_a_01289) — Neural Computation
+- 2020: [The Sibling Neural Estimator: Improving Iterative Image Decoding with Gradient Communication](https://doi.org/10.1109/dcc47342.2020.00010) — DCC
+- 2019: [A Neural Temporal Model for Human Motion Prediction](https://doi.org/10.1109/cvpr.2019.01239) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [A learning-based text synthesis engine for scene text detection](https://dblp.uni-trier.de/db/conf/bmvc/bmvc2019.html#YangHKG19) — venue unavailable
+- 2019: [Active Learning of Strict Partial Orders: A Case Study on Concept Prerequisite Relations](http://arxiv.org/abs/1801.06481) — arXiv (Cornell University)
+- 2019: [Adversarial Training for Community Question Answer Selection Based on Multi-Scale Matching](https://doi.org/10.1609/aaai.v33i01.3301395) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Automatic Slide Generation for Scientific Papers](https://digitalcommons.odu.edu/computerscience_fac_pubs/285) — ODU Digital Commons (Old Dominion University)
+- 2019: [BBookX: Creating semi-automated textbooks to support student learning and decrease student costs](http://ceur-ws.org/Vol-2384/paper08.pdf) — venue unavailable
+- 2019: [Bi-LSTM-CRF Sequence Labeling for Keyphrase Extraction from Scholarly Documents](https://doi.org/10.1145/3308558.3313642) — venue unavailable
+- 2019: [CiteSeerX](https://doi.org/10.1145/3359115.3359119) — venue unavailable
+- 2019: [Cleaning Noisy and Heterogeneous Metadata for Record Linking across Scholarly Big Datasets](https://doi.org/10.1609/aaai.v33i01.33019601) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Hybrid Deep Pairwise Classification for Author Name Disambiguation](https://doi.org/10.1145/3357384.3358153) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [Large Scale Scene Text Verification with Guided Attention](https://doi.org/10.1007/978-3-030-20873-8_17) — Lecture notes in computer science
+- 2019: [Learned Neural Iterative Decoding for Lossy Image Compression Systems](https://doi.org/10.1109/dcc.2019.00008) — DCC
+- 2019: [Query Auto Completion for Math Formula Search](http://arxiv.org/abs/1912.04115) — arXiv (Cornell University)
+- 2019: [Screenomics : A Framework to Capture and Analyze Personal Life Experiences and the Ways that Technology Shapes Them](https://doi.org/10.1080/07370024.2019.1578652) — Human-Computer Interaction
+- 2019: [Sec-Lib: Protecting Scholarly Digital Libraries From Infected Papers Using Active Machine Learning Framework](https://doi.org/10.1109/access.2019.2933197) — IEEE Access
+- 2019: [Tangent-CFT](https://doi.org/10.1145/3341981.3344235) — ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)
+- 2019: [TextContourNet: A Flexible and Effective Framework for Improving Scene Text Detection Architecture With a Multi-Task Cascade](https://doi.org/10.1109/wacv.2019.00077) — IEEE Winter Conference on Applications of Computer Vision
+- 2018: [A Comparative Study of Rule Extraction for Recurrent Neural Networks](http://arxiv.org/abs/1801.05420) — arXiv (Cornell University)
+- 2018: [An Empirical Evaluation of Rule Extraction from Recurrent Neural Networks](https://doi.org/10.1162/neco_a_01111) — Neural Computation
+- 2018: [CiteSeerX-2018: A Cleansed Multidisciplinary Scholarly Big Dataset](https://doi.org/10.1109/bigdata.2018.8622114) — IEEE International Conference on Big Data (BigData)
+- 2018: [Defending Against Adversarial Samples Without Security through Obscurity](https://doi.org/10.1109/icdm.2018.00029) — Proceedings
+- 2018: [Distractor Generation for Multiple Choice Questions Using Learning to Rank](https://doi.org/10.18653/v1/w18-0533) — venue unavailable
+- 2018: [Extracting Semantic Relations for Scholarly Knowledge Base Construction](https://doi.org/10.1109/icsc.2018.00017) — IEEE International Conference on Semantic Computing (ICSC)
+- 2018: [Hot streaks in artistic, cultural, and scientific careers](https://doi.org/10.1038/s41586-018-0315-8) — Nature
+- 2018: [Investigating Active Learning for Concept Prerequisite Learning](https://doi.org/10.1609/aaai.v32i1.11396) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Learning a Hierarchical Latent-Variable Model of 3D Shapes](https://doi.org/10.1109/3dv.2018.00068) — International Conference on 3D Vision (3DV)
+- 2018: [Text Extraction and Retrieval from Smartphone Screenshots: Building a Repository for Life in Media](http://arxiv.org/abs/1801.01316) — arXiv (Cornell University)
+- 2018: [Text extraction and retrieval from smartphone screenshots](https://doi.org/10.1145/3167132.3167236) — ACM Symposium on Applied Computing
+- 2017: [A Machine Learning Approach for Semantic Structuring of Scientific Charts in Scholarly Documents](https://doi.org/10.1609/aaai.v31i2.19088) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [A Supervised Learning Approach To Entity Matching Between Scholarly Big Datasets](https://doi.org/10.1145/3148011.3154470) — ACM International Conference on Knowledge Capture (K-CAP)
+- 2017: [Adversary Resistant Deep Neural Networks with an Application to Malware Detection](https://doi.org/10.1145/3097983.3098158) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
+- 2017: [Aggregating Local Context for Accurate Scene Text Detection](https://doi.org/10.1007/978-3-319-54193-8_18) — Lecture notes in computer science
+- 2017: [Automatic Knowledge Base Construction from Scholarly Documents](https://doi.org/10.1145/3103010.3121043) — ACM Symposium on Document Engineering (DocEng)
+- 2017: [Distractor Generation with Generative Adversarial Nets for Automatically Creating Fill-in-the-blank Questions](https://doi.org/10.1145/3148011.3154463) — ACM International Conference on Knowledge Capture (K-CAP)
+- 2017: [HESDK: A Hybrid Approach to Extracting Scientific Domain Knowledge Entities](https://doi.org/10.1109/jcdl.2017.7991580) — ACM/IEEE Joint Conference on Digital Libraries
+- 2017: [How are you feeling?: A personalized methodology for predicting mental states from temporally observable physical and behavioral information](https://doi.org/10.1016/j.jbi.2017.02.010) — Journal of Biomedical Informatics
+- 2017: [Improving Offline Handwritten Chinese Character Recognition by Iterative Refinement](https://doi.org/10.1109/icdar.2017.11) — venue unavailable
+- 2017: [Learning to Adapt by Minimizing Discrepancy](http://arxiv.org/abs/1711.11542) — arXiv (Cornell University)
+- 2017: [Learning to Extract Semantic Structure from Documents Using Multimodal Fully Convolutional Neural Networks](https://doi.org/10.1109/cvpr.2017.462) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Learning to Read Irregular Text with Attention Mechanisms](https://doi.org/10.24963/ijcai.2017/458) — International Joint Conference on Artificial Intelligence
+- 2017: [Multi-Scale Multi-Task FCN for Semantic Page Segmentation and Table Detection](https://doi.org/10.1109/icdar.2017.50) — venue unavailable
+- 2017: [Multi-scale FCN with Cascaded Instance Aware Segmentation for Arbitrary Oriented Word Spotting in the Wild](https://doi.org/10.1109/cvpr.2017.58) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Recovering Concept Prerequisite Relations from University Course Dependencies](https://doi.org/10.1609/aaai.v31i1.10550) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Scenarios for Advanced Services in an ETD Digital Library](https://www.ocs.usetda.org/index.php/NDLTD/ETD2017/paper/download/103/41) — venue unavailable
+- 2017: [Scholarly Digital Libraries as a Platform for Malware Distribution](https://doi.org/10.3233/978-1-61499-744-3-107) — IOS Press eBooks
+- 2017: [Smart Library: Identifying Books on Library Shelves Using Supervised Deep Learning for Scene Text Reading](https://doi.org/10.1109/jcdl.2017.7991581) — ACM/IEEE Joint Conference on Digital Libraries
+- 2017: [Text Extraction from Smartphone Screenshots to Archive in situ Media Behavior](https://doi.org/10.1145/3148011.3154468) — ACM International Conference on Knowledge Capture (K-CAP)
+- 2017: [Unifying Adversarial Training Algorithms with Data Gradient Regularization](https://doi.org/10.1162/neco_a_00928) — Neural Computation
+- 2016: [AlgorithmSeer: A System for Extracting and Searching for Algorithms in Scholarly Big Data](https://doi.org/10.1109/tbdata.2016.2546302) — IEEE Transactions on Big Data
+- 2016: [Automatic summary generation for scientific data charts](https://dblp.uni-trier.de/db/conf/aaai/data2016.html#Al-ZaidyCG16) — National Conference on Artificial Intelligence
+- 2016: [BBookX](https://doi.org/10.1145/2872518.2891077) — venue unavailable
+- 2016: [BBookX: Building Online Open Books for Personalized Learning](https://doi.org/10.1609/aaai.v30i1.9840) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [CiteSeerX data](https://doi.org/10.1145/2928294.2928306) — venue unavailable
+- 2016: [Curve Separation for Line Graphs in Scholarly Documents](https://doi.org/10.1145/2910896.2925469) — venue unavailable
+- 2016: [Detecting Arbitrary Oriented Text in the Wild with a Visual Attention Model](https://doi.org/10.1145/2964284.2967282) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Document Type Classification in Online Digital Libraries](https://doi.org/10.1609/aaai.v30i2.19075) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [Exploring Multiple Feature Spaces for Novel Entity Discovery](https://doi.org/10.1609/aaai.v30i1.10390) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [Financial Entity Record Linkage with Random Forests](https://doi.org/10.1145/2951894.2951908) — venue unavailable
+- 2016: [Improving Similar Document Retrieval Using a Recursive Pseudo Relevance Feedback Strategy](https://doi.org/10.1145/2910896.2925468) — venue unavailable
+- 2016: [Information Extraction for Scholarly Digital Libraries](https://doi.org/10.1145/2910896.2925430) — venue unavailable
+- 2016: [Inventor Name Disambiguation for a Patent Database Using a Random Forest and DBSCAN](https://doi.org/10.1145/2910896.2925465) — venue unavailable
+- 2016: [Reports of the 2016 AAAI Workshop Program](https://doi.org/10.1609/aimag.v37i3.2680) — AI Magazine
+- 2016: [Scalable algorithms for scholarly figure mining and semantics](https://doi.org/10.1145/2928294.2928305) — venue unavailable
+- 2016: [Towards Better Understanding of Academic Search](https://doi.org/10.1145/2910896.2910922) — venue unavailable
+- 2016: [Using Prerequisites to Extract Concept Maps fromTextbooks](https://doi.org/10.1145/2983323.2983725) — venue unavailable

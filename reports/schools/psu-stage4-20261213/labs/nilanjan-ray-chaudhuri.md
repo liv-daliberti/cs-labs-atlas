@@ -1,0 +1,107 @@
+# Nilanjan Ray Chaudhuri
+
+101 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Dynamic Phasor Framework for Analysis of IBR-Induced SSOs in Multi-Machine Systems](https://doi.org/10.1109/pesgm58988.2026.11693215) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2026: [A Dynamic Phasor Framework for Analysis of Subsynchronous Oscillations in Multi-Machine Systems with IBRs and Large Loads](https://arxiv.org/abs/2607.01688) — arXiv (Cornell University)
+- 2026: [Limiting the Impact of AI Data Centers on Fatigue Life of Thermal Turbine Generators in the Grid: A Frequency-Domain Approach](https://arxiv.org/abs/2605.01173) — arXiv (Cornell University)
+- 2025: [A Dynamic Phasor Framework for Analysis of Grid-Forming Converter Connected to Series-Compensated Line](https://doi.org/10.1109/pesgm52009.2025.11225603) — venue unavailable
+- 2025: [Analysis of Oscillation Energy Flow in IBRs Causing Poorly-Damped Natural SSO Modes](https://doi.org/10.1109/pesgm52009.2025.11225343) — venue unavailable
+- 2025: [Analysis of a Disturbance Event With Inverter-Based Resources Using EMT Simulations](https://doi.org/10.1109/tste.2025.3560218) — IEEE Transactions on Sustainable Energy
+- 2025: [Discovery and Characterization of Cross-Area and Intra-Area SSOs Sensitive to Delay in Droop Control of Grid-Forming Converters](https://doi.org/10.1109/naps66256.2025.11272289) — North American Power Symposium (NAPS)
+- 2025: [Distributed, Sustainable, and Secure Energy Future Through IT Modernization](https://doi.org/10.1109/mc.2025.3534375) — Computer
+- 2025: [Privacy-Aware Short-Term Electrical Load Forecasting Using Reinforcement Learning Optimized Transformer](https://doi.org/10.1115/imece2025-167135) — venue unavailable
+- 2025: [RE-INTEGRATE EMT Simulation Software: DAE Solvers and Automation](https://doi.org/10.1109/pesgm52009.2025.11225390) — venue unavailable
+- 2025: [Real-Time CHIL Simulation and Hierarchical Control of Type-IV WTG in Typhoon](https://doi.org/10.1109/naps66256.2025.11272261) — North American Power Symposium (NAPS)
+- 2025: [Robust Adaptive Supplementary Control for Damping Weak-Grid SSOs Involving IBRs](https://doi.org/10.1109/tpwrs.2025.3544541) — IEEE Transactions on Power Systems
+- 2024: [A Case Study on Modeling Adequacy of a Grid with Subsynchronous Oscillations Involving IBRs](https://doi.org/10.1109/pesgm51994.2024.10688511) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2024: [A Corrective Controller for Improved Ratio-Based Frequency Support through Multiterminal High-Voltage Direct Current Grids](https://doi.org/10.3390/electronics13193927) — Electronics
+- 2024: [A High-Fidelity Electromagnetic Transient Model of Inverter-based Resources Integrated to an IEEE-9 Bus System for Benchmarking Studies](http://dx.doi.org/10.1109/isgt59692.2024.10454155) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2024: [A Passivity-Based Small-Signal DEF Analysis for Low-Frequency Oscillation Source Characterization of VSC-HVdc](https://doi.org/10.1109/pesgm51994.2024.10688392) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2024: [A novel contingency screening and ranking index for grid-forming converter-based sources following generator outage](https://doi.org/10.1016/j.ijepes.2024.110141) — International Journal of Electrical Power & Energy Systems
+- 2024: [An Approach to Evaluate Modeling Adequacy for Small-Signal Stability Analysis of IBR-related SSOs in Multimachine Systems](http://arxiv.org/abs/2403.07835) — arXiv (Cornell University)
+- 2024: [An Improved High-Frequency Single-Stage AC LED Driver with Soft Switching Operation and No Input Electrolytic Capacitor](https://doi.org/10.1109/apec48139.2024.10509083) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2024: [Analysis of Backward Euler Method in Presence of Saturation Nonlinearity and Applications in Power Systems Simulation](https://doi.org/10.1109/cdc56724.2024.10886805) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [Behavior of Multiple PV Plants in Future Power Grids During Events](https://doi.org/10.1109/iecon55916.2024.10905125) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2024: [Need for Enhanced Contingency-Dependent DER Aggregation Scheme for Transient Analysis in Modern Power Grid: A Case Study](https://doi.org/10.1109/pesgm51994.2024.10688790) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2024: [Nonlinear Backstepping Control of Grid-Forming Converters in Presence of Grid-Following Converters and Synchronous Generators](https://doi.org/10.1109/pesgm51994.2024.10688703) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2024: [Stability Criterion for Inertial and Primary Frequency Droop Control in MTDC Grids With Implications on Ratio-Based Frequency Support](http://dx.doi.org/10.1109/td47997.2024.10556191) — IEEE PES Transmission and Distribution Conference and Exhibition
+- 2023: [A Method for Parallelized Fast Dynamic Cascading Failure Simulation of Power System](http://dx.doi.org/10.1109/pesgm52003.2023.10252227) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2023: [Development and Stability Analysis of Representative Future High Renewable Penetration Power Grid Models for California](https://doi.org/10.1109/isgt51731.2023.10066404) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2023: [Dynamic Modeling and Mitigation of Cascading Failures in Power Grids With Interdependent Cyber and Physical Layers](https://doi.org/10.1109/tsg.2023.3338181) — IEEE Transactions on Smart Grid
+- 2023: [EMT Simulation of Large PV Plant & Power Grid for Disturbance Analysis](https://doi.org/10.1109/isgt-la56058.2023.10328215) — IEEE PES Innovative Smart Grid Technologies Latin America
+- 2023: [Insights into Dissipating Energy-based Source/Sink Characterization of TCSC and STATCOM for Low-frequency Oscillations](http://dx.doi.org/10.1109/pesgm52003.2023.10252196) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2023: [Library of Advanced Models of large-scale PV (LAMP) (Final Technical Report)](https://doi.org/10.2172/2345308) — venue unavailable
+- 2023: [Modeling Adequacy of Droop-Controlled Grid-Forming Converters for Transient Studies: Singular Perturbation Analysis](https://doi.org/10.1109/isgt51731.2023.10066392) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2023: [Nonlinear Model Predictive Control for Droop-Based Grid Forming Converters Providing Fast Frequency Support](https://doi.org/10.1109/tpwrd.2023.3336868) — IEEE Transactions on Power Delivery
+- 2022: [An Interleaved Soft Switched High Step-Up Boost Converter With High Power Density for Renewable Energy Applications](https://doi.org/10.1109/tpel.2022.3181946) — IEEE Transactions on Power Electronics
+- 2022: [An approach for fast cascading failure simulation in dynamic models of power systems](https://doi.org/10.1016/j.apenergy.2022.120534) — Applied Energy
+- 2022: [Analysis and Investigation of a Simple and Extendable DC-DC Converter to Obtain High Voltage-Gain for Renewable Energy Applications](https://doi.org/10.1109/ias54023.2022.9939964) — Conference record
+- 2022: [Fast Frequency Support from Grid-forming Converters Under dc- and ac-side Current Limits](https://doi.org/10.1109/tpwrs.2022.3196638) — IEEE Transactions on Power Systems
+- 2022: [Grid of Near Future: Impact on (N-1) Contingency Analysis in Presence of Droop-Controlled Grid-Forming Converter-Interfaced Generations](https://doi.org/10.1109/pesgm48719.2022.9916887) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2022: [Improvement of SCADA-Based Preventive Control Under Budget Constraints](https://doi.org/10.1109/tnse.2022.3166926) — IEEE Transactions on Network Science and Engineering
+- 2022: [Link State Estimation Under Cyber-Physical Attacks: Theory and Algorithms](https://doi.org/10.1109/tsg.2022.3171169) — IEEE Transactions on Smart Grid
+- 2022: [Preventing Outages Under Coordinated Cyber–Physical Attack With Secured PMUs](https://doi.org/10.1109/tsg.2022.3165768) — IEEE Transactions on Smart Grid
+- 2022: [Resilience Analysis of Islanded Microgrids with Droop Control through Reachable Set Computation](https://doi.org/10.1109/pesgm48719.2022.9916861) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2022: [Resource allocation in 5G multi-tenancy network slicing for balancing distribution power systems](https://doi.org/10.1109/mass56207.2022.00029) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2022: [Simulation and Postmortem Analysis of Angeles Forest Disturbance Event](https://doi.org/10.1109/isgt50606.2022.9900243) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2022: [Small-Signal Stability Criterion for Inertial and Primary Frequency Droop Control of MTDC Grids Connected to Asynchronous AC Systems](https://doi.org/10.23919/acc53348.2022.9867792) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2022: [ZVT High Step-Up Boost Converter With Wide Input Voltage and Wide Output Power for Renewable Energy Applications](https://doi.org/10.1109/jestpe.2022.3171774) — IEEE Journal of Emerging and Selected Topics in Power Electronics
+- 2021: [A More Realistic AC-QSS Cascading Failure Model with Decentralized UVLS and Centralized RAS](https://doi.org/10.1109/pesgm46819.2021.9637881) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2021: [Budget-Constrained Reinforcement of SCADA for Cascade Mitigation](https://doi.org/10.1109/icccn52240.2021.9522250) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2021: [Dissipation of Oscillation Energy and Distribution of Damping Power in a Multimachine Power System: A Small-signal Analysis](http://arxiv.org/abs/2105.07618) — arXiv (Cornell University)
+- 2021: [Extending the Dissipating Energy Flow Method to Flexible AC Transmission Systems](http://arxiv.org/abs/2111.10960) — arXiv (Cornell University)
+- 2021: [Inclusion of Pre-Existing Undervoltage Load Shedding Schemes in AC-QSS Cascading Failure Models](https://doi.org/10.1109/tpwrs.2021.3075210) — IEEE Transactions on Power Systems
+- 2021: [On Stability Analysis of Power Grids with Synchronous Generators and Grid-Forming Converters under DC-side Current Limitation](https://doi.org/10.23919/acc50511.2021.9483299) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2021: [On the Equality of Modal Damping Power and the Average Rate of Transient Energy Dissipation in a Multimachine Power System](https://doi.org/10.1109/lcsys.2021.3121008) — IEEE Control Systems Letters
+- 2021: [Quantifiable Frequency Support from Grid-Forming Converters with DC-side Current Limits in Grids with Synchronous Generators](https://doi.org/10.1109/cdc45484.2021.9683077) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [Robust Recovery of PMU Signals with Outlier Characterization and Stochastic Subspace Selection](https://doi.org/10.1109/pesgm46819.2021.9637856) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2021: [Signal Selection for Oscillation Monitoring with Guarantees on Data Recovery Under Corruption](https://doi.org/10.1109/pesgm46819.2021.9638259) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2021: [Stability Analysis of Grid-Forming Converters Under DC-Side Current Limitation in Primary Frequency Response Regime](https://doi.org/10.1109/tpwrs.2021.3130226) — IEEE Transactions on Power Systems
+- 2020: [Distributed Anomaly Detection and PMU Data Recovery in a Fog-computing-WAMS Paradigm](https://doi.org/10.1109/smartgridcomm47815.2020.9302971) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Grouping PMU Signals for Guaranteed Recovery under Corruption: Insights and Recommendations](https://doi.org/10.1109/pesgm41954.2020.9281956) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2020: [Impact of Primary Frequency Droop Coefficients on Lyapunov Stability of Linearized Asynchronous AC-MTDC System](https://doi.org/10.1109/pesgm41954.2020.9281582) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2020: [On Passivity of Bulk Power Grids: Challenges and New Findings](https://doi.org/10.1109/pesgm41954.2020.9281857) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2020: [Power Grid State Estimation under General Cyber-Physical Attacks](https://doi.org/10.1109/smartgridcomm47815.2020.9303007) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Power System Disturbance Classification With Online Event-Driven Neuromorphic Computing](https://doi.org/10.1109/tsg.2020.3043782) — IEEE Transactions on Smart Grid
+- 2020: [Solving the Divergence Problem in AC-QSS Cascading Failure Model by Introducing the Effect of a Realistic UVLS Scheme](https://doi.org/10.1109/isgt-europe47291.2020.9248846) — IEEE PES Innovative Smart Grid Technologies Europe
+- 2019: [A Coordinated Control Strategy for Hybrid Multiterminal DC System for Effective Energy Sharing Between AC Grids](https://doi.org/10.1109/icieam.2019.8743021) — International Conference on Industrial Engineering, Applications and Manufacturing (ICIEAM)
+- 2019: [A Coordinating Control for Hybrid HVdc Systems in Weak Grid](https://doi.org/10.1109/tie.2018.2890496) — IEEE Transactions on Industrial Electronics
+- 2019: [A New MIMO ORC Architecture for Power Oscillation Damping Using Remote Feedback Signals Under Intermittent Observations](https://doi.org/10.1109/jsyst.2019.2899811) — IEEE Systems Journal
+- 2019: [A Novel Explicit Disturbance Model-Based Robust Damping of Interarea Oscillations Through MTDC Grids Embedded in AC Systems](https://doi.org/10.1109/pesgm40551.2019.8974040) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2019: [Adaptive Packet Dropout Compensator for Wide-Area Damping Control: A MIMO Observer-Driven Reduced Copy ApproachBehaviors](https://doi.org/10.23919/acc.2019.8815087) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2019: [Corruption-Resilient Detection of Event-Induced Outliers in PMU Data: A Kernel PCA Approach](https://doi.org/10.1109/pesgm40551.2019.8973424) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2019: [Hybrid Model of Cascading Failure in Power Systems using Trajectory Sensitivity-based Classification](https://doi.org/10.1109/pesgm40551.2019.8973813) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2019: [Integrating Wind Energy to Weak Power Grids using High Voltage Direct Current Technology](https://doi.org/10.1007/978-3-030-03409-2) — Springer eBooks
+- 2019: [Malicious Corruption Resilience in PMU Data and Wide-Area Damping Control](https://doi.org/10.1109/tsg.2019.2928340) — IEEE Transactions on Smart Grid
+- 2019: [Online Robust PCA for Malicious Attack-Resilience in Wide-Area Mode Metering Application](https://doi.org/10.1109/tpwrs.2019.2895301) — IEEE Transactions on Power Systems
+- 2019: [Secondary Frequency Support to Weak Grids Through Coordinating Control of Hybrid HVDC System](https://doi.org/10.1109/tpwrd.2019.2949988) — IEEE Transactions on Power Delivery
+- 2019: [Stability-Constrained Adaptive Droop for Power Sharing in AC-MTDC Grids](https://doi.org/10.1109/tpwrs.2018.2890296) — IEEE Transactions on Power Systems
+- 2019: [Wide-Area Damping Control Using Multiple DFIG-Based Wind Farms Under Stochastic Data Packet Dropouts](https://doi.org/10.1109/pesgm40551.2019.8973683) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [A New MIMO ORC Approach for Wide-Area Damping Control under Data Dropouts](https://doi.org/10.1109/pesgm.2018.8586349) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Analytical modelling of point‐to‐point CCC‐HVDC revisited](https://doi.org/10.1049/iet-gtd.2018.5257) — IET Generation Transmission & Distribution
+- 2018: [Controlled Primary Frequency Support for Asynchronous AC Areas through an MTDC Grid](https://doi.org/10.1109/pesgm.2018.8586652) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Conversion of Retired Coal-fired Plant to Synchronous Condenser to Support Weak AC Grid](https://doi.org/10.1109/pesgm.2018.8585745) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Coordinated Control of Offshore Wind Farm and Onshore HVDC Converter for Effective Power Oscillation Damping](https://doi.org/10.1109/pesgm.2018.8586330) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Inertial Support from Offshore Wind Farms Interfaced through MTDC Grids](https://doi.org/10.1109/icrera.2018.8567006) — International Conference on Renewable Energy Research and Applications (ICRERA)
+- 2018: [Malicious Corruption-Resilient Wide-Area Oscillation Monitoring using Online Robust PCA](https://doi.org/10.1109/pesgm.2018.8586404) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Mitigation and Recovery From Cascading Failures in Interdependent Networks Under Uncertainty](https://doi.org/10.1109/tcns.2018.2843168) — IEEE Transactions on Control of Network Systems
+- 2018: [Ratio-Based Selective Inertial and Primary Frequency Support Through MTDC Grids With Offshore Wind Farms](https://doi.org/10.1109/tpwrs.2018.2850145) — IEEE Transactions on Power Systems
+- 2018: [Selective Power Routing in MTDC Grids for Inertial and Primary Frequency Support](https://doi.org/10.1109/tpwrs.2018.2854647) — IEEE Transactions on Power Systems
+- 2018: [Towards an Economic Mechanism for Providing Inertial Support Through DFIG-based Wind Farms](https://doi.org/10.1109/pesgm.2018.8585975) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2018: [Trends in Electric Power Engineering Education: An Analysis of Future Challenges](https://doi.org/10.1109/mpe.2018.2833264) — IEEE Power and Energy Magazine
+- 2017: [A New H-IRKA Approach for Model Reduction with Explicit Modal Preservation: Application on Grids with Renewable Penetration](https://doi.org/10.1109/tcst.2017.2779104) — IEEE Transactions on Control Systems Technology
+- 2017: [A comparative study on wide-area damping controllers using multiple DFIG-based wind farms under intermittent observations](https://doi.org/10.1109/pesgm.2017.8274377) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [Impact of inertia and effective short circuit ratio on control of frequency in weak grids interfacing LCC-HVDC and DFIG-based wind farms](https://doi.org/10.1109/pesgm.2017.8274387) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [MIMO model reduction of modern power grids with wind generation: Some new findings](https://doi.org/10.1109/pesgm.2017.8274210) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [Malicious Corruption-Resilient Wide-Area Oscillation Monitoring Using Principal Component Pursuit](https://doi.org/10.1109/tsg.2017.2778054) — IEEE Transactions on Smart Grid
+- 2017: [New Insights Into Coupled Frequency Dynamics of AC Grids in Rectifier and Inverter Sides of LCC-HVDC Interfacing DFIG-Based Wind Farms](https://doi.org/10.1109/tpwrd.2017.2757399) — IEEE Transactions on Power Delivery
+- 2017: [Online Analytical Characterization of Outliers in Synchrophasor Measurements: A Singular Value Perturbation Viewpoint](https://doi.org/10.1109/tpwrs.2017.2771782) — IEEE Transactions on Power Systems
+- 2017: [Online bad data outlier detection in PMU measurements using PCA feature-driven ANN classifier](https://doi.org/10.1109/pesgm.2017.8273997) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2017: [Synchrophasor‐enabled power grid restoration with DFIG‐based wind farms and VSC‐HVDC transmission system](https://doi.org/10.1049/iet-gtd.2017.1099) — IET Generation Transmission & Distribution
+- 2017: [Wide-Area Damping Control using Reduced Copy under Intermittent Observation: A Novel Performance Measure](https://doi.org/10.1109/tcst.2017.2766044) — IEEE Transactions on Control Systems Technology
+- 2016: [Bad data detection in PMU measurements using principal component analysis](https://doi.org/10.1109/naps.2016.7747928) — North American Power Symposium (NAPS)
+- 2016: [Challenges of model reduction in modern power grid with wind generation](https://doi.org/10.1109/naps.2016.7747981) — North American Power Symposium (NAPS)
+- 2016: [Data packet-drop-resilient wide-area damping control using DFIG-based wind farm](https://doi.org/10.1109/naps.2016.7747880) — North American Power Symposium (NAPS)

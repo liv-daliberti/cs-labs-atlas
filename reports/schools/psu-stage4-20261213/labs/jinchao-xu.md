@@ -1,0 +1,65 @@
+# Jinchao Xu
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [A unified-field monolithic fictitious domain-finite element method for fluid-structure-contact interactions and applications to deterministic lateral displacement problems](https://doi.org/10.1016/j.jcp.2024.113083) — Journal of Computational Physics
+- 2024: [Phase-field model of strain effect on superconducting transitions and mesoscale pattern formation](https://doi.org/10.1016/j.commatsci.2024.112814) — Computational Materials Science
+- 2023: [An interpretive constrained linear model for ResNet and MgNet](https://doi.org/10.1016/j.neunet.2023.03.011) — Neural Networks
+- 2023: [Characterization of the Variation Spaces Corresponding to Shallow Neural Networks](https://doi.org/10.1007/s00365-023-09626-4) — Constructive Approximation
+- 2023: [DualFL: A Duality-based Federated Learning Algorithm with Communication Acceleration in the General Convex Regime](http://arxiv.org/abs/2305.10294) — arXiv (Cornell University)
+- 2023: [Expressivity and Approximation Properties of Deep Neural Networks with ReLU$^k$ Activation](http://arxiv.org/abs/2312.16483) — arXiv (Cornell University)
+- 2023: [Extended Regularized Dual Averaging Methods for Stochastic Optimization](https://doi.org/10.4208/jcm.2210-m2021-0106) — Journal of Computational Mathematics
+- 2023: [FV-MgNet: Fully connected V-cycle MgNet for interpretable time series forecasting](https://doi.org/10.1016/j.jocs.2023.102005) — Journal of Computational Science
+- 2023: [Greedy training algorithms for neural networks and applications to PDEs](https://doi.org/10.1016/j.jcp.2023.112084) — Journal of Computational Physics
+- 2023: [Integral boundary conditions in phase field models](https://doi.org/10.1016/j.camwa.2022.11.025) — Computers & Mathematics with Applications
+- 2023: [Lack of robustness and accuracy of many numerical schemes for phase-field simulations](https://doi.org/10.1142/s0218202523500409) — Mathematical Models and Methods in Applied Sciences
+- 2023: [Robust BPX preconditioner for fractional Laplacians on bounded Lipschitz domains](https://doi.org/10.1090/mcom/3857) — Mathematics of Computation
+- 2022: [An Adaptive Time-Stepping Scheme for Phase-Field Equations](https://doi.org/10.2139/ssrn.4221593) — SSRN Electronic Journal
+- 2022: [An Efficient Iterative Method for Dynamical Ginzburg-Landau Equations](https://doi.org/10.1016/j.jcp.2022.111794) — Journal of Computational Physics
+- 2022: [Approximation properties of deep ReLU CNNs](https://doi.org/10.1007/s40687-022-00336-0) — Research in the Mathematical Sciences
+- 2022: [Block triangular preconditioning for stochastic Galerkin method](https://doi.org/10.1016/j.cam.2022.114298) — Journal of Computational and Applied Mathematics
+- 2022: [CNNs with Compact Activation Function](https://doi.org/10.1007/978-3-031-08754-7_40) — Lecture notes in computer science
+- 2022: [Domain Decomposition Methods in Science and Engineering XXVI](https://doi.org/10.1007/978-3-030-95025-5) — Lecture notes in computational science and engineering
+- 2022: [Extensible Structure-Informed Prediction of Formation Energy with improved accuracy and usability employing neural networks](https://doi.org/10.1016/j.commatsci.2022.111254) — Computational Materials Science
+- 2022: [Meta-MgNet: Meta multigrid networks for solving parameterized partial differential equations](https://doi.org/10.1016/j.jcp.2022.110996) — Journal of Computational Physics
+- 2022: [On the Activation Function Dependence of the Spectral Bias of Neural Networks](http://arxiv.org/abs/2208.04924) — arXiv (Cornell University)
+- 2022: [Optimal Convergence Rates for the Orthogonal Greedy Algorithm](https://doi.org/10.1109/tit.2022.3147984) — IEEE Transactions on Information Theory
+- 2022: [ReLU deep neural networks from the hierarchical basis perspectiveImage 1](https://doi.org/10.1016/j.camwa.2022.06.006) — Computers & Mathematics with Applications
+- 2022: [Sharp Bounds on the Approximation Rates, Metric Entropy, and n-Widths of Shallow Neural Networks](https://doi.org/10.1007/s10208-022-09595-3) — Foundations of Computational Mathematics
+- 2022: [Uniform approximation rates and metric entropy of shallow neural networks](https://doi.org/10.1007/s40687-022-00346-y) — Research in the Mathematical Sciences
+- 2021: [A Priori Analysis of Stable Neural Network Solutions to Numerical PDEs](http://arxiv.org/abs/2104.02903) — arXiv (Cornell University)
+- 2021: [An extended Galerkin analysis in finite element exterior calculus](https://doi.org/10.1090/mcom/3707) — Mathematics of Computation
+- 2021: [Helicity-conservative finite element discretization for incompressible MHD systems](https://doi.org/10.1016/j.jcp.2021.110284) — Journal of Computational Physics
+- 2021: [High-order approximation rates for shallow neural networks with cosine and ReLU activation functions](https://doi.org/10.1016/j.acha.2021.12.005) — Applied and Computational Harmonic Analysis
+- 2021: [Improved Convergence Rates for the Orthogonal Greedy Algorithm.](http://export.arxiv.org/pdf/2106.15000) — arXiv (Cornell University)
+- 2021: [Multiscale and monolithic arbitrary Lagrangian–Eulerian finite element method for a hemodynamic fluid-structure interaction problem involving aneurysms](https://doi.org/10.1016/j.jcp.2021.110181) — Journal of Computational Physics
+- 2021: [New discontinuous Galerkin algorithms and analysis for linear elasticity with symmetric stress tensor](https://doi.org/10.1007/s00211-021-01234-3) — Numerische Mathematik
+- 2020: [A Mixed Discontinuous Galerkin Method for Linear Elasticity with Strongly Imposed Symmetry](https://doi.org/10.1007/s10915-020-01191-3) — Journal of Scientific Computing
+- 2020: [An Abstract Stabilization Method with Applications to Nonlinear Incompressible Elasticity](http://arxiv.org/abs/2005.00189) — arXiv (Cornell University)
+- 2020: [An extended Galerkin analysis for elliptic problems](https://doi.org/10.1007/s11425-019-1809-7) — Science China Mathematics
+- 2020: [Approximation rates for neural networks with general activation functions](https://doi.org/10.1016/j.neunet.2020.05.019) — Neural Networks
+- 2020: [Finite Neuron Method and Convergence Analysis](https://doi.org/10.4208/cicp.oa-2020-0191) — Communications in Computational Physics
+- 2020: [High-Order Approximation Rates for Neural Networks with ReLU k Activation Functions.](https://arxiv.org/pdf/2012.07205.pdf) — arXiv (Cornell University)
+- 2020: [High-Order Approximation Rates for Shallow Neural Networks with Cosine and ReLU$^k$ Activation Functions](http://arxiv.org/abs/2012.07205) — arXiv (Cornell University)
+- 2020: [High-order extended finite element methods for solving interface problems](https://doi.org/10.1016/j.cma.2020.112964) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [Make $$\ell _1$$ regularization effective in training sparse CNN](https://doi.org/10.1007/s10589-020-00202-1) — Computational Optimization and Applications
+- 2020: [Robust block preconditioners for poroelasticity](https://doi.org/10.1016/j.cma.2020.113229) — Computer Methods in Applied Mechanics and Engineering
+- 2020: [Uniform Stability and Error Analysis for Some Discontinuous Galerkin Methods](https://doi.org/10.4208/jcm.2003-m2018-0223) — Journal of Computational Mathematics
+- 2019: [A machine learning method correlating pulse pressure wave data with pregnancy](https://doi.org/10.1002/cnm.3272) — International Journal for Numerical Methods in Biomedical Engineering
+- 2019: [Generalized Gaffney inequality and discrete compactness for discrete differential forms](https://doi.org/10.1007/s00211-019-01076-0) — Numerische Mathematik
+- 2019: [MgNet: A unified framework of multigrid and convolutional neural network](https://doi.org/10.1007/s11425-019-9547-2) — Science China Mathematics
+- 2019: [Modeling Mesoscale Processes of Scalable Synthesis. Final report](https://doi.org/10.2172/1709100) — venue unavailable
+- 2019: [Qualitative Analysis, Structure-Preserving Discretizations and Scalable Solvers for Multiphysics Problems. Final Technical Report](https://doi.org/10.2172/1505107) — venue unavailable
+- 2019: [Randomized and fault-tolerant method of subspace corrections](https://doi.org/10.1007/s40687-019-0187-z) — Research in the Mathematical Sciences
+- 2019: [The Extended Regularized Dual Averaging Method for Composite Optimization](https://arxiv.org/pdf/1904.02316) — arXiv (Cornell University)
+- 2018: [A unified study of continuous and discontinuous Galerkin methods](https://doi.org/10.1007/s11425-017-9341-1) — Science China Mathematics
+- 2018: [ALE Method for a Rotating Structure Immersed in the Fluid and Its Application to the Artificial Heart Pump in Hemodynamics](https://doi.org/10.1007/978-3-319-93713-7_1) — Lecture notes in computer science
+- 2018: [Error Estimates of the Classical and Improved Two-Grid Methods](https://doi.org/10.4208/aamm.oa-2017-0212) — Advances in Applied Mathematics and Mechanics
+- 2018: [New hybridized mixed methods for linear elasticity and optimal multilevel solvers](https://doi.org/10.1007/s00211-018-1001-3) — Numerische Mathematik
+- 2018: [Nonconforming finite element spaces for 2𝑚th order partial differential equations on ℝⁿ simplicial grids when 𝕞=𝕟+1](https://doi.org/10.1090/mcom/3361) — Mathematics of Computation
+- 2018: [Numerical simulation of an immersed rotating structure in fluid for hemodynamic applications](https://doi.org/10.1016/j.jocs.2018.11.010) — Journal of Computational Science
+- 2018: [On the stability and accuracy of partially and fully implicit schemes for phase field modeling](https://doi.org/10.1016/j.cma.2018.09.017) — Computer Methods in Applied Mechanics and Engineering
+- 2018: [Simplex-averaged finite element methods for $H({\rm grad})$, $H({\rm curl})$ and $H({\rm div})$ convection-diffusion problems](http://arxiv.org/abs/1810.04857) — arXiv (Cornell University)
+- 2018: [Structure-preserving finite element methods for stationary MHD models](https://doi.org/10.1090/mcom/3341) — Mathematics of Computation

@@ -1,0 +1,126 @@
+# George Kesidis
+
+120 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Novel Latent-Class Attack and its Detection by Class Subspace Orthogonalization](https://arxiv.org/abs/2606.29112) — arXiv (Cornell University)
+- 2026: [BABI: Blacklisted Accretion for Backdoor Inversion in Instruction Fine-Tuned LLMS](https://doi.org/10.1109/icassp55912.2026.11461476) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [CSO-LLM: Class Subspace Orthogonalization for Post-Training Backdoor Detection and Trigger Inversion in LLMs](https://arxiv.org/abs/2606.31309) — arXiv (Cornell University)
+- 2026: [Improving Maximum Margin Backdoor Detection by Class Subspace Decorrelation](https://doi.org/10.1109/icassp55912.2026.11462426) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Performance and Cost-Aware Cache Provisioning](https://arxiv.org/abs/2608.09820) — arXiv (Cornell University)
+- 2026: [Strong evasive backdoor attacks and an ensemble defense](https://doi.org/10.4218/etrij.2026-0167) — ETRI Journal
+- 2025: [Backdoor Inversion in Neural-Activation Space](https://doi.org/10.1109/mlsp62443.2025.11204213) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2025: [Benchmarking Extended Reality Systems](https://doi.org/10.1109/mic.2025.3626597) — IEEE Internet Computing
+- 2025: [Dally: A Network-Placement Sensitive Cluster Scheduler for Deep Learning](https://doi.org/10.1109/bigdata66926.2025.11402074) — IEEE International Conference on Big Data (BigData)
+- 2025: [Fundamentals of Caching Layered Data objects](https://doi.org/10.1109/icdcsw63273.2025.00009) — IEEE International Conference on Distributed Computing Systems Workshops (ICDCSW)
+- 2025: [Improving the Sensitivity of Backdoor Detectors via Class Subspace Orthogonalization](http://arxiv.org/abs/2512.08129) — arXiv (Cornell University)
+- 2025: [Maximum Margin-Based Activation Clipping for Posttraining Overfitting Mitigation in DNN Classifiers](https://doi.org/10.1109/tai.2025.3552686) — IEEE Transactions on Artificial Intelligence
+- 2025: [Stationary Models of Adversarial Coupon Collection with an Application to Moving-Target Defense](https://doi.org/10.1007/978-3-032-09315-8_1) — Lecture notes in computer science
+- 2025: [Understanding and Rectifying Safety Perception Distortion in VLMs](https://doi.org/10.52202/085713-3810) — neural information processing systems
+- 2025: [Virtual Reality Benchmark for Edge Caching Systems](https://doi.org/10.1109/vrw66409.2025.00274) — IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)
+- 2025: [Virtual caching with apportioned objects for mobile virtual reality](https://doi.org/10.1016/j.peva.2025.102500) — Performance Evaluation
+- 2024: [A Study of Backdoors in Instruction Fine-tuned Language Models](http://arxiv.org/abs/2406.07778) — arXiv (Cornell University)
+- 2024: [BIC-Based Mixture Model Defense Against Data Poisoning Attacks on Classifiers: A Comprehensive Study](https://doi.org/10.1109/tkde.2024.3365548) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [CEPA: Consensus Embedded Perturbation for Agnostic Detection and Inversion of Backdoors](http://arxiv.org/abs/2402.02034) — arXiv (Cornell University)
+- 2024: [Correcting the distribution of batch normalization signals for Trojan mitigation](https://doi.org/10.1016/j.neucom.2024.128752) — Neurocomputing
+- 2024: [GPU Cluster Scheduling for Network-Sensitive Deep Learning](http://arxiv.org/abs/2401.16492) — arXiv (Cornell University)
+- 2024: [Improved Activation Clipping for Universal Backdoor Mitigation and Test-Time Detection](https://doi.org/10.1109/mlsp58920.2024.10734765) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2024: [Online VM Service Selection with Spot Cores for Dynamic Workloads](http://dx.doi.org/10.1109/cloud-summit61220.2024.00016) — IEEE Cloud Summit
+- 2024: [Temporal-Distributed Backdoor Attack against Video Based Action Recognition](https://doi.org/10.1609/aaai.v38i4.28104) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Ten Ways in which Virtual Reality Differs from Video Streaming](http://arxiv.org/abs/2411.19730) — arXiv (Cornell University)
+- 2024: [XRFlux: Virtual Reality Benchmark for Edge Caching Systems](http://arxiv.org/abs/2412.18960) — arXiv (Cornell University)
+- 2023: [A BIC-Based Mixture Model Defense Against Data Poisoning Attacks on Classifiers](http://dx.doi.org/10.1109/mlsp55844.2023.10286008) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2023: [Adversarial Learning and Secure AI](http://dx.doi.org/10.1017/9781009315647) — Cambridge University Press eBooks
+- 2023: [Anomaly-Detection Defense Against Test-Time Evasion Attacks on Robust DNNs](https://doi.org/10.1007/978-3-031-27986-7_30) — Springer eBooks
+- 2023: [Backdoor Mitigation by Correcting the Distribution of Neural Activations](http://arxiv.org/abs/2308.09850) — arXiv (Cornell University)
+- 2023: [Container Sizing for Microservices with Dynamic Workload by Online Optimization](https://doi.org/10.1145/3631311.3632399) — venue unavailable
+- 2023: [Post-Training Overfitting Mitigation in DNN Classifiers](http://arxiv.org/abs/2309.16827) — arXiv (Cornell University)
+- 2023: [Stash: A Comprehensive Stall-Centric Characterization of Public Cloud VMs for Distributed Deep Learning](http://dx.doi.org/10.1109/icdcs57875.2023.00023) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2023: [Training Set Cleansing of Backdoor Poisoning by Self-Supervised Representation Learning](http://dx.doi.org/10.1109/icassp49357.2023.10097244) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Age of information using Markov-renewal methods](https://doi.org/10.1007/s11134-022-09852-w) — Queueing Systems
+- 2022: [Anomaly detection of adversarial examples using class-conditional generative adversarial networks](https://doi.org/10.1016/j.cose.2022.102956) — Computers & Security
+- 2022: [Cluster Resource Management for Dynamic Workloads by Online Optimization](http://arxiv.org/abs/2207.04594) — arXiv (Cornell University)
+- 2022: [Detecting Backdoor Attacks against Point Cloud Classifiers](https://doi.org/10.1109/icassp43922.2022.9747194) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [In search of the least age of information](https://doi.org/10.1007/s11134-022-09833-z) — Queueing Systems
+- 2022: [Multi-resource fair allocation for consolidated flash-based caching systems](https://doi.org/10.1145/3528535.3565245) — venue unavailable
+- 2022: [Post-Training Detection of Backdoor Attacks for Two-Class and Multi-Attack Scenarios](http://arxiv.org/abs/2201.08474) — arXiv (Cornell University)
+- 2022: [Splice: An Automated Framework for Cost-and Performance-Aware Blending of Cloud Services](https://doi.org/10.1109/ccgrid54584.2022.00021) — IEEE International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2022: [Test-Time Detection of Backdoor Triggers for Poisoned Deep Neural Networks](https://doi.org/10.1109/icassp43922.2022.9746573) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [A Backdoor Attack against 3D Point Cloud Classifiers](https://doi.org/10.1109/iccv48922.2021.00750) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Age of information distribution under dynamic service preemption](http://arxiv.org/abs/2104.11393) — arXiv (Cornell University)
+- 2021: [Anomaly Detection of Test-Time Evasion Attacks using Class-conditional Generative Adversarial Networks.](https://arxiv.org/pdf/2105.10101) — arXiv (Cornell University)
+- 2021: [CASH: A Credit Aware Scheduling for Public Cloud Platforms](https://doi.org/10.1109/ccgrid51090.2021.00032) — IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2021: [Detecting Scene-Plausible Perceptible Backdoors in Trained DNNs Without Access to the Training Set](https://doi.org/10.1162/neco_a_01376) — Neural Computation
+- 2021: [L-Red: Efficient Post-Training Detection of Imperceptible Backdoor Attacks Without Access to the Training Set](https://doi.org/10.1109/icassp39728.2021.9414562) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [On Merits and Viability of Multi-Cloud Serverless](https://doi.org/10.1145/3472883.3487002) — ACM Symposium on Cloud Computing (SoCC)
+- 2021: [Reverse engineering imperceptible backdoor attacks on deep neural networks for detection and training set cleansing](https://doi.org/10.1016/j.cose.2021.102280) — Computers & Security
+- 2021: [SHOWAR](https://doi.org/10.1145/3472883.3486999) — ACM Symposium on Cloud Computing (SoCC)
+- 2020: [A Scalable Mixture Model Based Defense Against Data Poisoning Attacks on Classifiers](https://doi.org/10.1007/978-3-030-61725-7_31) — Lecture notes in computer science
+- 2020: [Adversarial Learning Targeting Deep Neural Network Classification: A Comprehensive Review of Defenses Against Attacks](https://doi.org/10.1109/jproc.2020.2970615) — Proceedings of the IEEE
+- 2020: [Detection of Backdoors in Trained Classifiers Without Access to the Training Set](https://doi.org/10.1109/tnnls.2020.3041202) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Heterogeneous MacroTasking (HeMT) for Parallel Processing in the Cloud](https://doi.org/10.1145/3429885.3429962) — venue unavailable
+- 2020: [Is Non-Neutrality Profitable for the Stakeholders of the Internet Market?](https://doi.org/10.1109/tnet.2020.2981259) — IEEE/ACM Transactions on Networking
+- 2020: [Media delivery competition with edge cloud, remote cloud and networking](https://doi.org/10.1007/s11066-020-09139-3) — NETNOMICS Economic Research and Electronic Networking
+- 2020: [Microservices made attack-resilient using unsupervised service fissioning](https://doi.org/10.1145/3380786.3391395) — venue unavailable
+- 2020: [On a Caching System with Object Sharing](https://doi.org/10.1145/3429881.3430107) — venue unavailable
+- 2020: [Revealing Perceptible Backdoors in DNNs, Without the Training Set, via the Maximum Achievable Misclassification Fraction Statistic](https://doi.org/10.1109/mlsp49062.2020.9231861) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2020: [SplitServe](https://doi.org/10.1145/3423211.3425695) — International Middleware Conference
+- 2020: [TB/GI/1 queues with arrival traffic envelopes](https://doi.org/10.1145/3439602.3439613) — ACM SIGMETRICS Performance Evaluation Review
+- 2020: [The distribution of age-of-information performance measures for message processing systems](https://doi.org/10.1007/s11134-020-09655-x) — Queueing Systems
+- 2019: [A Benchmark Study Of Backdoor Data Poisoning Defenses For Deep Neural Network Classifiers And A Novel Defense](https://doi.org/10.1109/mlsp.2019.8918908) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2019: [A Cost-Aware Fair Allocation Mechanism for Multi-Resource Servers](https://doi.org/10.1109/lnet.2019.2893532) — IEEE Networking Letters
+- 2019: [Notes on Margin Training and Margin p-Values for Deep Neural Network Classifiers](http://arxiv.org/abs/1910.08032) — arXiv (Cornell University)
+- 2019: [Overbooking Lambda Functions in the Cloud](https://doi.org/10.1145/3366615.3368351) — venue unavailable
+- 2019: [Overbooking Microservices in the Cloud](http://arxiv.org/abs/1901.09842) — arXiv (Cornell University)
+- 2019: [SpIitServe](https://doi.org/10.1145/3357223.3366027) — ACM Symposium on Cloud Computing (SoCC)
+- 2019: [Spock: Exploiting Serverless Functions for SLO and Cost Aware Resource Procurement in Public Cloud](https://doi.org/10.1109/cloud.2019.00043) — IEEE ... International Conference on Cloud Computing
+- 2019: [VNF Placement Optimization at the Edge and Cloud †](https://doi.org/10.3390/fi11030069) — Future Internet
+- 2019: [When Not to Classify: Anomaly Detection of Attacks (ADA) on DNN Classifiers at Test Time](https://doi.org/10.1162/neco_a_01209) — Neural Computation
+- 2019: [When Not to Classify: Detection of Reverse Engineering Attacks on DNN Image Classifiers](https://doi.org/10.1109/icassp.2019.8682578) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [A Cost-Efficient and Fair Multi-Resource Allocation Mechanism for Self-Organizing Servers](https://doi.org/10.1109/glocom.2018.8647675) — Globecom
+- 2018: [A Mixture Model Based Defense for Data Poisoning Attacks Against Naive Bayes Spam Filters](http://arxiv.org/abs/1811.00121) — arXiv (Cornell University)
+- 2018: [ANOMALY DETECTION OF ATTACKS (ADA) ON DNN CLASSIFIERS AT TEST TIME](https://doi.org/10.1109/mlsp.2018.8517069) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2018: [An Efficient and Fair Multi-Resource Allocation Mechanism for Heterogeneous Servers](https://doi.org/10.1109/tpds.2018.2841915) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [An adversarial coupon-collector model of asynchronous moving-target defense against botnet reconnaissance](https://doi.org/10.1109/malware.2018.8659359) — International Conference on Malicious and Unwanted Software
+- 2018: [Balancing Delay and Cost in Virtual Network Function Placement and Chaining](https://doi.org/10.1109/netsoft.2018.8459956) — venue unavailable
+- 2018: [Considerations for a Successful Network Service Chain Deployment](https://doi.org/10.1109/netsoft.2018.8459934) — venue unavailable
+- 2018: [DSC#5](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8625130) — IEEE Conference Dependable and Secure Computing
+- 2018: [Effective Capacity Modulation as an Explicit Control Knob for Public Cloud Profitability](https://doi.org/10.1145/3139291) — ACM Transactions on Autonomous and Adaptive Systems
+- 2018: [Moving-Target Defense Against Botnet Reconnaissance and an Adversarial Coupon-Collection Model](https://doi.org/10.1109/desec.2018.8625162) — IEEE Conference on Dependable and Secure Computing (DSC)
+- 2018: [Optimal Peak Shaving Using Batteries at Datacenters: Charging Risk and Degradation Model](https://doi.org/10.1109/iccnc.2018.8390416) — 2012 International Conference on Computing, Networking and Communications (ICNC)
+- 2018: [Public Cloud Differential Pricing Design Under Provider and Tenants Joint Demand Response](https://doi.org/10.1145/3208903.3208938) — International Conference on Future Energy Systems
+- 2018: [Relative Age of Information: Maintaining Freshness while Considering the Most Recently Generated Information](http://arxiv.org/abs/1808.00443) — arXiv (Cornell University)
+- 2018: [Scheduling Distributed Resources in Heterogeneous Private Clouds](https://doi.org/10.1109/mascots.2018.00018) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2018: [Stationary Distribution of a Generalized LRU-MRU Content Cache](https://doi.org/10.1109/iccnc.2018.8390281) — 2012 International Conference on Computing, Networking and Communications (ICNC)
+- 2017: [A Graph Partitioning Game Theoretical Approach for the VNF Service Chaining Problem](https://doi.org/10.1109/tnsm.2017.2732699) — IEEE Transactions on Network and Service Management
+- 2017: [A Pheromone-Aided Multipath QoS Routing Protocol and its Applications in MANETs](https://doi.org/10.24138/jcomss.v2i2.294) — Journal of Communications Software and Systems
+- 2017: [A simulation framework for uneconomic virtual bidding in day-ahead electricity markets](https://doi.org/10.1145/3040230.3040238) — ACM SIGMETRICS Performance Evaluation Review
+- 2017: [Adversarial learning: A critical review and active learning study](https://doi.org/10.1109/mlsp.2017.8168163) — IEEE International Workshop on Machine Learning for Signal Processing (MLSP)
+- 2017: [Cloud-Side Shuffling Defenses against DDoS Attacks on Proxied Multiserver Systems](https://doi.org/10.1145/3140649.3140650) — venue unavailable
+- 2017: [Competition and Peak-Demand Pricing in Clouds Under Tenants’ Demand Response](https://doi.org/10.1109/mascots.2017.24) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2017: [Constrained max-min fair scheduling of variable-length packet-flows to multiple servers](https://doi.org/10.1007/s12243-017-0599-y) — Annals of Telecommunications
+- 2017: [Efficient and fair scheduling of placement constrained threads on heterogeneous multi-processors](https://doi.org/10.1109/infcomw.2017.8116351) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2017: [Exploiting Spot and Burstable Instances for Improving the Cost-efficacy of In-Memory Caches on the Public Cloud](https://doi.org/10.1145/3064176.3064220) — European Conference on Computer Systems
+- 2017: [Flow based botnet detection through semi-supervised active learning](https://doi.org/10.1109/icassp.2017.7952584) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2017: [Multicommodity games in public-cloud markets considering subadditive resource demands](https://doi.org/10.1109/infcomw.2017.8116454) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2017: [Optimal Peak Shaving Using Batteries at Datacenters: Characterizing the Risks and Benefits](https://doi.org/10.1109/mascots.2017.27) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2017: [Optimal virtualized network function allocation for an SDN enabled cloud](https://doi.org/10.1016/j.csi.2017.01.001) — Computer Standards & Interfaces
+- 2017: [Per-Server Dominant-Share Fairness (PS-DSF): A multi-resource fair allocation mechanism for heterogeneous servers](https://doi.org/10.1109/icc.2017.7996727) — International Conference on Communications
+- 2017: [Regulating wireless access costs for not vertically integrated content providers](https://doi.org/10.23919/cnsm.2017.8255995) — International Conference on Network and Service Management (CNSM)
+- 2017: [Uncertainty in Modeling and Simulation](https://doi.org/10.1007/978-3-319-58544-4_5) — Simulation foundations, methods and applications
+- 2017: [Using Burstable Instances in the Public Cloud](https://doi.org/10.1145/3078505.3078591) — ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS)
+- 2016: [A Maximum Entropy Framework for Semisupervised and Active Learning With Unknown and Label-Scarce Classes](https://doi.org/10.1109/tnnls.2016.2514401) — IEEE Transactions on Neural Networks and Learning Systems
+- 2016: [A Stable Approach for Routing Queries in Unstructured P2P Networks](https://doi.org/10.1109/tnet.2015.2509967) — IEEE/ACM Transactions on Networking
+- 2016: [Dynamic traffic steering of multi-tenant virtualized network functions in SDN enabled data centers](https://doi.org/10.1109/camad.2016.7790332) — venue unavailable
+- 2016: [Dynamic virtualized network function allocation in a multi-cloud environment](https://doi.org/10.1109/ict.2016.7500394) — venue unavailable
+- 2016: [HIV Distal Neuropathic Pain Is Associated with Smaller Ventral Posterior Cingulate Cortex](https://doi.org/10.1093/pm/pnw180) — Pain Medicine
+- 2016: [Multiperiod subscription pricing for cellular wireless entrants](https://doi.org/10.1109/ciss.2016.7460523) — venue unavailable
+- 2016: [Neutrality in future public clouds: implications and challenges](https://www.usenix.org/system/files/conference/hotcloud16/hotcloud16_kesidis.pdf) — IEEE International Conference on Cloud Computing Technology and Science
+- 2016: [On Fair Attribution of Costs Under Peak-Based Pricing to Cloud Tenants](https://doi.org/10.1145/2970815) — ACM Transactions on Modeling and Performance Evaluation of Computing Systems
+- 2016: [Optimal Power Flow with Random Wind Resources](https://doi.org/10.1109/hicss.2016.303) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2016: [PUPPIES: Transformation-Supported Personalized Privacy Preserving Partial Image Sharing](https://doi.org/10.1109/dsn.2016.40) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2016: [Performance analysis of virtualized network functions on virtualized systems architectures](https://doi.org/10.1109/camad.2016.7790333) — venue unavailable
+- 2016: [Profiling Memory Vulnerability of Big-Data Applications](https://doi.org/10.1109/dsn-w.2016.58) — venue unavailable
+- 2016: [Resource Management and Orchestration for a Dynamic Service Chain Steering Model](https://doi.org/10.1109/glocom.2016.7842225) — Globecom
+- 2016: [Security and Privacy for Emerging Smart Community Infrastructures](https://doi.org/10.5220/0005929901480155) — venue unavailable

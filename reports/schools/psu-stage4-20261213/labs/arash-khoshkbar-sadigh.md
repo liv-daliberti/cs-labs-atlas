@@ -1,0 +1,52 @@
+# Arash Khoshkbar-Sadigh
+
+46 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2022: [A New Single Source Five-Level Common Ground Switched Capacitor based Inverter](https://doi.org/10.1109/energycon53164.2022.9830422) — IEEE International Energy Conference (ENERGYCON)
+- 2022: [A new boost type single source seven-level switched-capacitor based inverter with reduced current stress over the components](https://doi.org/10.1016/j.compeleceng.2022.108160) — Computers & Electrical Engineering
+- 2022: [A simple soft-switched buck converter without implementing auxiliary switch](https://doi.org/10.1007/s00202-022-01507-6) — Electrical Engineering
+- 2022: [An Interleaved Soft Switched High Step-Up Boost Converter With High Power Density for Renewable Energy Applications](https://doi.org/10.1109/tpel.2022.3181946) — IEEE Transactions on Power Electronics
+- 2022: [ZVT High Step-Up Boost Converter With Wide Input Voltage and Wide Output Power for Renewable Energy Applications](https://doi.org/10.1109/jestpe.2022.3171774) — IEEE Journal of Emerging and Selected Topics in Power Electronics
+- 2021: [A Fault-Tolerant Approach for Hybrid Modular Multilevel Converter Using Negative Voltage Levels](https://doi.org/10.1109/apec42165.2021.9487238) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2021: [A Modified Triple-Switch Triple-Mode High Step-Up DC–DC Converter](https://doi.org/10.1109/tie.2021.3090706) — IEEE Transactions on Industrial Electronics
+- 2021: [A new Switched Capacitor Nine-Level Inverter Based on Flyback DC-DC converter](https://doi.org/10.1109/icit46573.2021.9453520) — IEEE International Conference on Industrial Technology (ICIT)
+- 2021: [Active Voltage Balancing Control of a Seven-Level Hybrid Multilevel Converter Topology](https://doi.org/10.1109/tie.2020.3048288) — IEEE Transactions on Industrial Electronics
+- 2021: [Analysis and Investigation of a Soft-Switched Synchronous Buck Converter](https://doi.org/10.1109/pedstc52094.2021.9405843) — Power Electronics, Drive Systems, and Technologies Conference (PEDSTC)
+- 2021: [Analysis of a High-efficient Step-Up Converter With ZVS Operation](https://doi.org/10.1109/pedstc52094.2021.9405864) — Power Electronics, Drive Systems, and Technologies Conference (PEDSTC)
+- 2021: [Analysis, Design, and Investigation of a Soft-Switched Buck Converter With High Efficiency](https://doi.org/10.1109/tpel.2021.3132463) — IEEE Transactions on Power Electronics
+- 2021: [Direct Active-Balancing Control of Flying-Capacitor Voltages in an ANPC-Based Multilevel Inverter](https://doi.org/10.1109/ecce47101.2021.9596001) — IEEE Energy Conversion Congress and Exposition (ECCE)
+- 2021: [Performance Analysis and Reliability Investigation of a High Step-up DC-DC Converter](https://doi.org/10.1109/sdemped51010.2021.9605493) — IEEE International Symposium on Diagnostics for Electrical Machines, Power Electronics and Drives (SDEMPED)
+- 2021: [Power Loss Modeling and Thermal Comparison of SiC-MOSFET-Based 2-level Inverter and 3-level Flying Capacitor Multicell Inverter](https://doi.org/10.1109/apec42165.2021.9487152) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2021: [Simple Active Capacitor Voltage Balancing Method Without Cost Function Optimization for Seven-Level Full-Bridge Flying-Capacitor-Multicell Inverters](https://doi.org/10.1109/tia.2021.3052155) — IEEE Transactions on Industry Applications
+- 2021: [Topology Review of Grid-Connected Multilevel Inverters Supplied by Photovoltaic Panels using Switched-Capacitor Based Circuits](https://doi.org/10.1109/icit46573.2021.9453484) — IEEE International Conference on Industrial Technology (ICIT)
+- 2020: [A Comparative Study Between Different PV Array Structures under Non-Uniform Irradiance Conditions](https://doi.org/10.1109/iecon43393.2020.9255159) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2020: [A Flexible Step-up Modular Multilevel Converter for High-Power Drive Application](https://doi.org/10.1109/itec48692.2020.9161514) — IEEE Transportation Electrification Conference & Expo (ITEC)
+- 2020: [A New Structure of Bidirectional DC-DC Converter for Electric Vehicle Applications](https://doi.org/10.1109/pedstc49159.2020.9088414) — Power Electronics, Drive Systems, and Technologies Conference (PEDSTC)
+- 2020: [A Software-Based Fault-Tolerant Strategy for Modular Multilevel Converter Using DC Bus Voltage Control](https://doi.org/10.1109/jestpe.2020.3022984) — IEEE Journal of Emerging and Selected Topics in Power Electronics
+- 2020: [Active Voltage Balancing and Thermal Performance Analysis of Dual Flying-Capacitor Active Neutral-Point-Clamped (DFC-ANPC) Inverters](https://doi.org/10.1109/tia.2020.3036570) — IEEE Transactions on Industry Applications
+- 2020: [An $LC$ Filter Design Based on the Maximum Ripple Current for Two-Level Inverters Controlled with a Bipolar Switching Scheme](https://doi.org/10.1109/psc50246.2020.9131263) — Clemson University Power Systems Conference
+- 2020: [An Interleaved High Step-Up DC-DC Converter with Low Voltage-Stress on Semiconductors](https://doi.org/10.1109/iecon43393.2020.9254468) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2020: [Analytical Approach to Calculate Inductor Current Ripple Cancellation in Two-Phase Interleaved Single-phase Inverter](https://doi.org/10.1109/apec39645.2020.9124528) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2020: [Comparative and Quantitative analyze on Reliability of MMC-Based and CHB-Based Drive Systems Considering Various Redundancy Strategies](https://doi.org/10.1109/pedstc49159.2020.9088408) — Power Electronics, Drive Systems, and Technologies Conference (PEDSTC)
+- 2020: [Dynamic Voltage Restorer Controlled with Energy Minimized Compensation Method Based on Double Flying Capacitor Multicell Inverter](https://doi.org/10.1109/psc50246.2020.9131255) — Clemson University Power Systems Conference
+- 2020: [Fault-Tolerant Method to Reduce Voltage Stress of Submodules in Postfault Condition for Regenerative MMC-Based Drive](https://doi.org/10.1109/tie.2020.2991998) — IEEE Transactions on Industrial Electronics
+- 2020: [Flying-Capacitor Voltage-Balancing Control in Five-Level Active Neutral-Point-Clamped (A-NPC) Converters Using Phase-Disposition PWM](https://doi.org/10.1109/itec48692.2020.9161754) — IEEE Transportation Electrification Conference & Expo (ITEC)
+- 2020: [Multi-Input High Step-Up DC–DC Converter With Independent Control of Voltage and Power for Hybrid Renewable Energy Systems](https://doi.org/10.1109/tie.2020.3047038) — IEEE Transactions on Industrial Electronics
+- 2020: [Multiple Zero-Sequence Harmonic Injection Method using Optimized Coefficients](https://doi.org/10.1109/psc50246.2020.9131212) — Clemson University Power Systems Conference
+- 2020: [New auxiliary circuit for boost converter to achieve soft‐switching operation and zero input current ripple](https://doi.org/10.1049/iet-pel.2020.0815) — IET Power Electronics
+- 2020: [Peer-to-Peer Operation Strategy of PV Equipped Office Buildings and Charging Stations Considering Electric Vehicle Energy Pricing](https://doi.org/10.1109/tia.2020.2990585) — IEEE Transactions on Industry Applications
+- 2020: [Phase-Disposition PWM Based Active Voltage Control of Seven-Level Nested Neutral-Point-Piloted (NNPP) Inverters](https://doi.org/10.1109/itec48692.2020.9161536) — IEEE Transportation Electrification Conference & Expo (ITEC)
+- 2020: [Space Vector Modulation Scheme for Dual-Output Four-Leg Inverter](https://doi.org/10.1109/apec39645.2020.9124542) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2019: [A New Control Technique for Improved Active-Neutral-Point-Clamped (I-ANPC) Multilevel Converters Using Logic-Equations Approach](https://doi.org/10.1109/tia.2019.2952316) — IEEE Transactions on Industry Applications
+- 2019: [A New Three-Level Active Neutral-Point-Clamped (A-NPC) Multilevel Converter Topology](https://doi.org/10.1109/iecon.2019.8927513) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2019: [A Unique Five-Level Converter Topology Comprising High-Frequency, Low-Frequency, and Line-Frequency Switching Semiconductor Power Devices Without Flying-Capacitors and Clamping-Diodes](https://doi.org/10.1109/iecon.2019.8927374) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2019: [Analytical Design of LC Filter Inductance for Two-Level Inverters Based on Maximum Ripple Current](https://doi.org/10.1109/iecon.2019.8926919) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2019: [New Active Capacitor Voltage Balancing Method for Seven-Level Full-Bridge Flying-Capacitor-Multicell (FCM) Inverters](https://doi.org/10.1109/ecce.2019.8912585) — IEEE Energy Conversion Congress and Exposition (ECCE)
+- 2019: [Reduction of Switches and Flying Capacitors in a Hybrid Topology of the Stacked Multicell Converters](https://doi.org/10.1109/iecon.2019.8927395) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2019: [Thermal and Performance Comparison of Active Neutral-Point-Clamped (ANPC) and Dual FlyingCapacitor ANPC (DFC-ANPC) Inverters](https://doi.org/10.1109/ecce.2019.8912911) — IEEE Energy Conversion Congress and Exposition (ECCE)
+- 2018: [Control of a Modular-Concatenated-Cell (MCC) Multilevel Converter Topology Exploiting Logic-Equations Method](https://doi.org/10.1109/iecon.2018.8592866) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2018: [Fundamental Circuit Topology of Duo-Active-Neutral-Point-Clamped, Duo-Neutral-Point-Clamped, and Duo-Neutral-Point-Piloted Multilevel Converters](https://doi.org/10.1109/jestpe.2018.2859313) — IEEE Journal of Emerging and Selected Topics in Power Electronics
+- 2018: [Logic-Equations-Based Modulation Technique for Natural Balance Control of an Improved Active-Neutral-Point-Clamped (I-ANPC) Multilevel Converter](https://doi.org/10.1109/ecce.2018.8558349) — IEEE Energy Conversion Congress and Exposition (ECCE)
+- 2018: [Modular-Concatenated-Cell (MCC) Multilevel Converter: A Novel Circuit Topology and Innovative Logic-Equations-Based Control Technique](https://doi.org/10.1109/ecce.2018.8558367) — IEEE Energy Conversion Congress and Exposition (ECCE)

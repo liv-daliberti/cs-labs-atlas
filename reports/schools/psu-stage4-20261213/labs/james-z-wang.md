@@ -1,0 +1,85 @@
+# James Z. Wang
+
+79 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [AI-SAM: Automatic and Interactive Segment Anything Model](https://doi.org/10.1007/978-3-032-11999-5_5) — Studies in computational intelligence
+- 2025: [Can we apply AI models to digital placental photographs to automate and improve morphological assessments?](https://doi.org/10.1016/j.placenta.2025.08.055) — Placenta
+- 2025: [Dissecting and Mitigating Semantic Discrepancy in Stable Diffusion for Image-to-Image Translation](https://doi.org/10.1109/jas.2024.124800) — IEEE/CAA Journal of Automatica Sinica
+- 2025: [Enhancing AI-Assisted Stroke Emergency Triage with Adaptive Uncertainty Estimation](https://doi.org/10.1007/978-3-032-05185-1_15) — Lecture notes in computer science
+- 2025: [Evaluating Vision-Language Models for Emotion Recognition](https://doi.org/10.18653/v1/2025.findings-naacl.97) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [Refining pseudo-labels through iterative mix-up for weakly supervised semantic segmentation](https://doi.org/10.1016/j.patcog.2025.111975) — Pattern Recognition
+- 2025: [S2S2: Semantic Stacking for Robust Semantic Segmentation in Medical Imaging](https://doi.org/10.1609/aaai.v39i6.32678) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [SafeTriage: Facial Video De-identification for Privacy-Preserving Stroke Triage](https://doi.org/10.1007/978-3-031-96625-5_26) — Lecture notes in computer science
+- 2025: [Sequentially Self-Supervised Meta-Learning for Adapting to Distribution-Shifting Online Streams](https://doi.org/10.2139/ssrn.5313360) — SSRN Electronic Journal
+- 2025: [The Body in Affective Robotics: A Survey and Conceptual Positioning Using the Performing Arts as a Scaffold for Understanding Bodily Expressed Emotion](https://doi.org/10.1109/taffc.2025.3598454) — IEEE Transactions on Affective Computing
+- 2025: [Too Categorical to be Human: Emotion Concepts in LLMs and Humans](https://arxiv.org/abs/2508.05880) — arXiv (Cornell University)
+- 2025: [VLCD: Vision-Language Contrastive Distillation for Accurate and Efficient Automatic Placenta Analysis](https://doi.org/10.1007/978-3-032-11999-5_8) — Studies in computational intelligence
+- 2024: [A Heterogeneous Multimodal Graph Learning Framework for Recognizing User Emotions in Social Networks](https://doi.org/10.1109/acii63134.2024.00042) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2024: [Assessment of an AI-based tool for population-wide collection of placental morphological data](https://doi.org/10.1016/j.ejogrb.2024.05.043) — European Journal of Obstetrics & Gynecology and Reproductive Biology
+- 2024: [Assessment of placental morphology in Uganda and the US using PlacentaVision computer vision segmentation models](https://doi.org/10.1016/j.placenta.2024.07.250) — Placenta
+- 2024: [Cross-modal contrastive learning for unified placenta analysis using photographs](https://doi.org/10.1016/j.patter.2024.101097) — Patterns
+- 2024: [Exploring the Relationships between Maternal Iron Status, HIV, and Placental Size in Uganda](https://doi.org/10.1016/j.placenta.2024.07.253) — Placenta
+- 2024: [Hopfield and Hinton’s neural network revolution and the future of AI](https://doi.org/10.1016/j.patter.2024.101094) — Patterns
+- 2024: [How our authors are using AI tools in manuscript writing](https://doi.org/10.1016/j.patter.2024.101075) — Patterns
+- 2024: [Incorporating simulated spatial context information improves the effectiveness of contrastive learning models](https://doi.org/10.1016/j.patter.2024.100964) — Patterns
+- 2024: [M3 Stroke: Multi-Modal Mobile AI for Emergency Triage of Mild to Moderate Acute Strokes](https://doi.org/10.1109/bhi62660.2024.10913652) — IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)
+- 2024: [Modeling Visual Aesthetics, Emotion, and Artistic Style](https://doi.org/10.1007/978-3-031-50269-9) — Springer eBooks
+- 2024: [Unleashing the Problem-Solving Potential of Next-Generation Data Scientists](https://doi.org/10.1007/978-3-031-61290-9_8) — Springer eBooks
+- 2023: [A Machine Learning Paradigm for Studying Pictorial Realism: How Accurate are Constable's Clouds?](https://doi.org/10.1109/tpami.2023.3324743) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [A deep learning model for natural language querying in Cyber–Physical Systems](https://doi.org/10.1016/j.iot.2023.100922) — Internet of Things
+- 2023: [BBox-Guided Segmentor: Leveraging expert knowledge for accurate stroke lesion segmentation using weakly supervised bounding box prior](https://doi.org/10.1016/j.compmedimag.2023.102236) — Computerized Medical Imaging and Graphics
+- 2023: [Bodily expressed emotion understanding through integrating Laban movement analysis](https://doi.org/10.1016/j.patter.2023.100816) — Patterns
+- 2023: [Deep Rank-Consistent Pyramid Model for Enhanced Crowd Counting](https://doi.org/10.1109/tnnls.2023.3336774) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [Demographic Differences and Biases in Affect Evoked by Visual Features](https://doi.org/10.1007/978-3-031-50269-9_19) — Springer eBooks
+- 2023: [Enhancing Automatic Placenta Analysis Through Distributional Feature Recomposition in Vision-Language Contrastive Learning](https://doi.org/10.1007/978-3-031-43987-2_12) — Lecture notes in computer science
+- 2023: [ExpressionFlow: A Microexpression Descriptor for Efficient Recognition](https://doi.org/10.1007/978-3-031-50269-9_8) — Springer eBooks
+- 2023: [Forget less, count better: a domain-incremental self-distillation learning benchmark for lifelong crowd counting](https://doi.org/10.1631/fitee.2200380) — Frontiers of Information Technology & Electronic Engineering
+- 2023: [HICEM: A High-Coverage Emotion Model for Artificial Emotional Intelligence](https://doi.org/10.1109/taffc.2023.3324902) — IEEE Transactions on Affective Computing
+- 2023: [High-Speed Joint Learning of Action Units and Facial Expressions](https://doi.org/10.1007/978-3-031-50269-9_7) — Springer eBooks
+- 2023: [Learning Emotion Representations from Verbal and Nonverbal Communication](https://doi.org/10.1109/cvpr52729.2023.01821) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Protocol for development of software to rapidly assess placenta images at birth](https://doi.org/10.1016/j.placenta.2023.07.111) — Placenta
+- 2023: [Role of cell wall anisotropy on guard cell mechanics in Arabidopsis thaliana](https://doi.org/10.1016/j.bpj.2022.11.356) — Biophysical Journal
+- 2023: [Unlocking the Emotional World of Visual Media: An Overview of the Science, Research, and Impact of Understanding Emotion](https://doi.org/10.1109/jproc.2023.3273517) — Proceedings of the IEEE
+- 2022: [Asymmetry Disentanglement Network for Interpretable Acute Ischemic Stroke Infarct Segmentation in Non-contrast CT Scans](https://doi.org/10.1007/978-3-031-16452-1_40) — Lecture notes in computer science
+- 2022: [Automated 3D segmentation of guard cells enables volumetric analysis of stomatal biomechanics](https://doi.org/10.1016/j.patter.2022.100627) — Patterns
+- 2022: [CAPTAIN: Comprehensive Composition Assistance for Photo Taking](https://doi.org/10.1145/3462762) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2022: [DeepStroke: An efficient stroke screening framework for emergency rooms with multimodal adversarial deep learning](https://doi.org/10.1016/j.media.2022.102522) — Medical Image Analysis
+- 2022: [Patcher: Patch Transformers with Mixture of Experts for Precise Medical Image Segmentation](https://doi.org/10.1007/978-3-031-16443-9_46) — Lecture notes in computer science
+- 2022: [Reducing Bias in AI-based Analysis of Visual Artworks](https://doi.org/10.1109/mbits.2022.3197102) — IEEE BITS the Information Theory Magazine
+- 2022: [Using Navigational Information to Learn Visual Representations](http://arxiv.org/abs/2202.08114) — arXiv (Cornell University)
+- 2022: [Vision-Language Contrastive Learning Approach to Robust Automatic Placenta Analysis Using Photographic Images](https://doi.org/10.1007/978-3-031-16437-8_68) — Lecture notes in computer science
+- 2020: [AI-PLAX: AI-based placental assessment and examination using photos](https://doi.org/10.1016/j.compmedimag.2020.101744) — Computerized Medical Imaging and Graphics
+- 2020: [MEBOW: Monocular Estimation of Body Orientation in the Wild](https://doi.org/10.1109/cvpr42600.2020.00351) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Modeling Aesthetics and Emotions in Visual Content](https://doi.org/10.1145/3423268.3423586) — venue unavailable
+- 2020: [Multi-region saliency-aware learning for cross-domain placenta image segmentation](https://doi.org/10.1016/j.patrec.2020.10.004) — Pattern Recognition Letters
+- 2020: [Panel: Bodily Expressed Emotion Understanding Research: A Multidisciplinary Perspective](https://doi.org/10.1007/978-3-030-66415-2_51) — Lecture notes in computer science
+- 2020: [Targeted Data-driven Regularization for Out-of-Distribution Generalization](https://doi.org/10.1145/3394486.3403131) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Toward Rapid Stroke Diagnosis with Multimodal Deep Learning](https://doi.org/10.1007/978-3-030-59716-0_59) — Lecture notes in computer science
+- 2019: [AI-based rapid placental assessment tool](https://doi.org/10.1016/j.placenta.2019.06.269) — Placenta
+- 2019: [ARBEE: Towards Automated Recognition of Bodily Expression of Emotion in the Wild](https://doi.org/10.1007/s11263-019-01215-y) — International Journal of Computer Vision
+- 2019: [Detecting Comma-Shaped Clouds for Severe Weather Forecasting Using Shape and Motion](https://doi.org/10.1109/tgrs.2018.2887206) — IEEE Transactions on Geoscience and Remote Sensing
+- 2019: [PaDNet: Pan-Density Crowd Counting](https://doi.org/10.1109/tip.2019.2952083) — IEEE Transactions on Image Processing
+- 2019: [PlacentaNet: Automatic Morphological Characterization of Placenta Photos with Deep Learning](https://doi.org/10.1007/978-3-030-32239-7_54) — Lecture notes in computer science
+- 2019: [The stomatal flexoskeleton: how the biomechanics of guard cell walls animate an elastic pressure vessel](https://doi.org/10.1093/jxb/erz178) — Journal of Experimental Botany
+- 2017: [A Simulated Annealing based Inexact Oracle for Wasserstein Loss Minimization](http://arxiv.org/abs/1608.03859) — arXiv (Cornell University)
+- 2017: [A microservice-based architecture for enhancing the user experience in cross-device distributed mashup UIs with multiple forms of interaction](https://doi.org/10.1007/s10209-017-0606-0) — Universal Access in the Information Society
+- 2017: [An investigation into three visual characteristics of complex scenes that evoke human emotion](https://doi.org/10.1109/acii.2017.8273637) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2017: [Beyond Saliency](https://doi.org/10.1145/3126686.3126712) — venue unavailable
+- 2017: [Detecting Dominant Vanishing Points in Natural Scenes with Application to Composition-Sensitive Image Retrieval](https://doi.org/10.1109/tmm.2017.2703954) — IEEE Transactions on Multimedia
+- 2017: [Determining Gains Acquired from Word Embedding Quantitatively Using Discrete Distribution Clustering](https://doi.org/10.18653/v1/p17-1169) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2017: [Discovering Triangles in Portraits for Supporting Photographic Creation](https://doi.org/10.1109/tmm.2017.2740026) — IEEE Transactions on Multimedia
+- 2017: [Fast Discrete Distribution Clustering Using Wasserstein Barycenter With Sparse Support](https://doi.org/10.1109/tsp.2017.2659647) — IEEE Transactions on Signal Processing
+- 2017: [Intelligent Portrait Composition Assistance](https://doi.org/10.1145/3126686.3126710) — venue unavailable
+- 2017: [POLYGALACTURONASE INVOLVED IN EXPANSION3 Functions in Seedling Development, Rosette Growth, and Stomatal Dynamics in Arabidopsis thaliana](https://doi.org/10.1105/tpc.17.00568) — The Plant Cell
+- 2017: [Probabilistic Multigraph Modeling for Improving the Quality of Crowdsourced Affective Data](https://doi.org/10.1109/taffc.2017.2678472) — IEEE Transactions on Affective Computing
+- 2017: [Skeleton matching with applications in severe weather detection](https://doi.org/10.1016/j.asoc.2017.05.037) — Applied Soft Computing
+- 2016: [Identifying Emotions Aroused from Paintings](https://doi.org/10.1007/978-3-319-46604-0_4) — Lecture notes in computer science
+- 2016: [Integrating cell biology, image analysis, and computational mechanical modeling to analyze the contributions of cellulose and xyloglucan to stomatal function](https://doi.org/10.1080/15592324.2016.1183086) — Plant Signaling & Behavior
+- 2016: [Joint Image and Text Representation for Aesthetics Analysis](https://doi.org/10.1145/2964284.2967223) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Microexpression Identification and Categorization Using a Facial Dynamics Map](https://doi.org/10.1109/taffc.2016.2518162) — IEEE Transactions on Affective Computing
+- 2016: [Optimally Storing the User Interaction in Mashup Interfaces Within a Relational Database](https://doi.org/10.1007/978-3-319-46963-8_18) — Lecture notes in computer science
+- 2016: [Severe Thunderstorm Detection by Visual Learning Using Satellite Images](https://doi.org/10.1109/tgrs.2016.2618929) — IEEE Transactions on Geoscience and Remote Sensing
+- 2016: [Shape matching using skeleton context for automated bow echo detection](https://doi.org/10.1109/bigdata.2016.7840685) — IEEE International Conference on Big Data (BigData)
+- 2016: [Simulating rainfall, water evaporation and groundwater flow in three-dimensional satellite images with cellular automata](https://doi.org/10.1016/j.simpat.2016.07.003) — Simulation Modelling Practice and Theory

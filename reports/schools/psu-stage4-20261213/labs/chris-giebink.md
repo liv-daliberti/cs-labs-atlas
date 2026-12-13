@@ -1,0 +1,90 @@
+# Chris Giebink
+
+84 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2023: [Dispersive Charge Transfer State Electroluminescence in Organic Solar Cells](https://doi.org/10.1002/aenm.202300394) — Advanced Energy Materials
+- 2023: [Electrochemical Doping of Halide Perovskites by Noble Metal Interstitial Cations](https://doi.org/10.1002/adma.202302206) — Advanced Materials
+- 2023: [Improved Light Extraction in Organic Light‐Emitting Diodes via Semiconductor Dilution](https://doi.org/10.1002/adom.202302588) — Advanced Optical Materials
+- 2023: [Microcell concentrating photovoltaics for space](https://doi.org/10.1016/j.joule.2023.04.004) — Joule
+- 2023: [Probing Polaron Environment in a Doped Polymer via the Photoinduced Stark Effect](https://doi.org/10.1021/acs.jpcc.3c01364) — The Journal of Physical Chemistry C
+- 2023: [Thermodynamic Limit for Excitonic Light-Emitting Diodes](https://doi.org/10.1103/physrevlett.130.267002) — Physical Review Letters
+- 2023: [Toward Nonepitaxial Laser Diodes](https://doi.org/10.1021/acs.chemrev.2c00721) — Chemical Reviews
+- 2022: [Consensus statement: Standardized reporting of power-producing luminescent solar concentrator performance](https://doi.org/10.1016/j.joule.2021.12.004) — Joule
+- 2022: [Low refractive index OLEDs for practical high-efficiency outcoupling. Final report](https://doi.org/10.2172/1877182) — venue unavailable
+- 2022: [Molecular polariton electroabsorption](https://doi.org/10.1038/s41467-022-35589-4) — Nature Communications
+- 2022: [Nonradiative Recombination via Charge‐Transfer‐Exciton to Polaron Energy Transfer Limits Photocurrent in Organic Solar Cells](https://doi.org/10.1002/aenm.202200551) — Advanced Energy Materials
+- 2022: [Reducing Spontaneous Orientational Polarization via Semiconductor Dilution Improves OLED Efficiency and Lifetime](https://doi.org/10.1103/physrevapplied.17.l051002) — Physical Review Applied
+- 2022: [Sine-limiting microcell solar concentrators for space](https://doi.org/10.1364/oe.470621) — Optics Express
+- 2022: [Structural and Elastic Properties of Empty-Pore Metalattices Extracted via Nondestructive Coherent Extreme UV Scatterometry and Electron Tomography](https://doi.org/10.1021/acsami.2c09360) — ACS Applied Materials & Interfaces
+- 2022: [Ultralow Index SiO 2 Antireflection Coatings Produced via Magnetron Sputtering](https://doi.org/10.1021/acs.nanolett.2c01945) — Nano Letters
+- 2021: [Enhanced optical nonlinearities under collective strong light-matter coupling](https://doi.org/10.1103/physreva.103.063111) — Physical Review A
+- 2021: [Exceptional point magneto-optic isolators](https://doi.org/10.1364/oe.423426) — Optics Express
+- 2021: [Ferroelectricity in boron-substituted aluminum nitride thin films](https://doi.org/10.1103/physrevmaterials.5.044412) — Physical Review Materials
+- 2021: [Ferroelectrics everywhere: Ferroelectricity in magnesium substituted zinc oxide thin films](https://doi.org/10.1063/5.0053755) — Journal of Applied Physics
+- 2021: [Invisible Plastic Optics: High Performance Fluoropolymer Anti-Reflection Coatings](https://doi.org/10.1117/12.2588552) — venue unavailable
+- 2021: [Lasing in the space charge limited current regime](https://doi.org/10.1103/physrevb.103.l121301) — Physical review. B./Physical review. B
+- 2021: [Mid-wave to near-IR optoelectronic properties and epsilon-near-zero behavior in indium-doped cadmium oxide](https://doi.org/10.1103/physrevmaterials.5.035202) — Physical Review Materials
+- 2021: [Reproducibility of cavity-enhanced chemical reaction rates in the vibrational strong coupling regime](https://doi.org/10.1063/5.0046307) — The Journal of Chemical Physics
+- 2021: [Surface Cleaning Challenges for Organic Light Emitting Diodes](https://doi.org/10.4028/www.scientific.net/ssp.314.3) — Diffusion and defect data, solid state data. Part B, Solid state phenomena/Solid state phenomena
+- 2021: [Ultra-compact high flux tailored edge-ray space microconcentrators](https://doi.org/10.1109/pvsc43889.2021.9518633) — Conference record of the IEEE Photovoltaic Specialists Conference
+- 2021: [Ultrafast Charge Transfer Dynamics at the Origin of Photoconductivity in Doped Organic Solids](https://doi.org/10.1021/acs.jpcc.1c01990) — The Journal of Physical Chemistry C
+- 2020: [Characterization of the Interdependence Between the Light Output and Self-Heating of Gallium Nitride Light-Emitting Diodes](https://doi.org/10.1115/1.4047015) — Journal of Electronic Packaging
+- 2020: [Charged polaritons in organic semiconductors](https://doi.org/10.1117/12.2567312) — venue unavailable
+- 2020: [Economic analysis of a novel design of microtracked concentrating photovoltaic modules](https://doi.org/10.1002/pip.3379) — Progress in Photovoltaics Research and Applications
+- 2020: [Electrical injection and transport in Teflon-diluted hole transport materials](https://doi.org/10.1016/j.orgel.2020.105754) — Organic Electronics
+- 2020: [Hybrid perovskite semiconductor lasers](https://doi.org/10.1117/12.2568311) — venue unavailable
+- 2020: [Image-enhanced bipolaron formation at organic semiconductor/electrode interfaces](https://doi.org/10.1103/physrevb.102.165311) — Physical review. B./Physical review. B
+- 2020: [Modification of photoinduced electron transfer in the strong light-matter coupling regime](https://doi.org/10.1364/cleo_at.2020.jw2f.4) — Conference on Lasers and Electro-Optics
+- 2020: [Nondestructive Measurements of the Mechanical and Structural Properties of Nanostructured Metalattices](https://doi.org/10.1021/acs.nanolett.0c00167) — Nano Letters
+- 2020: [Oxide-Free Three-Dimensional Germanium/Silicon Core–Shell Metalattice Made by High-Pressure Confined Chemical Vapor Deposition](https://doi.org/10.1021/acsnano.0c03559) — ACS Nano
+- 2020: [Polaron Photoconductivity in the Weak and Strong Light-Matter Coupling Regime](https://doi.org/10.1103/physrevlett.124.177401) — Physical Review Letters
+- 2019: [40‐2: Invited Paper: Polymer‐Diluted Small Molecule Organic Semiconductors with Extreme Thermal Stability](https://doi.org/10.1002/sdtp.12979) — SID Symposium Digest of Technical Papers
+- 2019: [Charged Polariton Luminescence from an Organic Semiconductor Microcavity](https://doi.org/10.1021/acsphotonics.8b01502) — ACS Photonics
+- 2019: [Design and demonstration of ultra-compact microcell concentrating photovoltaics for space](https://doi.org/10.1364/oe.27.0a1467) — Optics Express
+- 2019: [Design of a High-Concentration Microtracking Photovoltaic System](https://doi.org/10.1115/1.4044412) — Journal of Mechanisms and Robotics
+- 2019: [Factors that Limit Continuous‐Wave Lasing in Hybrid Perovskite Semiconductors](https://doi.org/10.1002/adom.201901514) — Advanced Optical Materials
+- 2019: [Graded-Index Fluoropolymer Antireflection Coatings for Invisible Plastic Optics](https://doi.org/10.1021/acs.nanolett.8b03886) — Nano Letters
+- 2019: [Higher order effects in organic LEDs with sub-bandgap turn-on](https://doi.org/10.1038/s41467-018-08075-z) — Nature Communications
+- 2019: [Multiple Charge Transfer States in Donor–Acceptor Heterojunctions with Large Frontier Orbital Energy Offsets](https://doi.org/10.1021/acs.chemmater.9b01279) — Chemistry of Materials
+- 2019: [Optically Pumped Lasing from Hybrid Perovskite Light‐Emitting Diodes](https://doi.org/10.1002/adom.201901297) — Advanced Optical Materials
+- 2019: [Probing thermal and acoustic dynamics of inverse silicon metallatices](https://doi.org/10.1017/s1431927619011607) — Microscopy and Microanalysis
+- 2019: [Recent Advances in Microcell Concentrating Photovoltaics for Space](https://doi.org/10.1109/pvsc40753.2019.9198985) — Conference record of the IEEE Photovoltaic Specialists Conference
+- 2019: [Technologies for rooftop and building-integrated CPV](https://doi.org/10.1364/pvled.2019.pm2c.3) — OSA Advanced Photonics Congress
+- 2019: [The nature of catastrophic OLED lighting panel failure](https://doi.org/10.1063/1.5066312) — Journal of Applied Physics
+- 2019: [Towards Wireless Addressable Optoelectronic Implants for Large-Scale Optogenetics](https://doi.org/10.1109/iscas.2019.8702343) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [Ultra-low thermal conductivity and acoustic dynamics of Si nanostructured metalattices probed using ultrafast high harmonic beams](https://doi.org/10.1051/epjconf/201920504006) — EPJ Web of Conferences
+- 2019: [Understanding, Predicting, and Mitigating Catastrophic Shorts for Improved OLED Lighting Panel Reliability (Final Report)](https://doi.org/10.2172/1777181) — venue unavailable
+- 2019: [Widely Tunable, Room Temperature, Single-Mode Lasing Operation from Mixed-Halide Perovskite Thin Films](https://doi.org/10.1021/acsphotonics.9b01501) — ACS Photonics
+- 2018: [Charged Polaron Polaritons in an Organic Semiconductor Microcavity](https://doi.org/10.1103/physrevlett.120.017402) — Physical Review Letters
+- 2018: [Conformal coating of amorphous silicon and germanium by high pressure chemical vapor deposition for photovoltaic fabrics](https://doi.org/10.1063/1.5020814) — APL Materials
+- 2018: [Direct Observation of Correlated Triplet Pair Dynamics during Singlet Fission Using Ultrafast Mid-IR Spectroscopy](https://doi.org/10.1021/acs.jpcc.7b11228) — The Journal of Physical Chemistry C
+- 2018: [Donor/Acceptor Charge-Transfer States at Two-Dimensional Metal Halide Perovskite and Organic Semiconductor Interfaces](https://doi.org/10.1021/acsenergylett.8b01722) — ACS Energy Letters
+- 2018: [Efficient Upper-Excited State Fluorescence in an Organic Hyperbolic Metamaterial](https://doi.org/10.1021/acs.nanolett.7b04738) — Nano Letters
+- 2018: [Fluoropolymer-diluted small molecule organic semiconductors with extreme thermal stability](https://doi.org/10.1063/1.5053923) — Applied Physics Letters
+- 2018: [Hybrid perovskite light emitting diodes under intense electrical excitation](https://doi.org/10.1038/s41467-018-07383-8) — Nature Communications
+- 2018: [Kirigami‐Inspired 3D Organic Light‐Emitting Diode (OLED) Lighting Concepts](https://doi.org/10.1002/admt.201800067) — Advanced Materials Technologies
+- 2018: [Lightweight Monolithic Microcell CPV for Space](https://doi.org/10.1109/pvsc.2018.8548170) — venue unavailable
+- 2018: [Microscale optoelectronic infrared-to-visible upconversion devices and their use as injectable light sources](https://doi.org/10.1073/pnas.1802064115) — Proceedings of the National Academy of Sciences
+- 2018: [Motorless Microtracking for Rooftop CPV](https://doi.org/10.1109/pvsc.2018.8547714) — venue unavailable
+- 2018: [Nanoscale surface phononic crystals for characterization of complex and periodic materials using extreme ultraviolet light](https://doi.org/10.1117/12.2296704) — venue unavailable
+- 2018: [Nonthermal Site Occupation at the Donor-Acceptor Interface of Organic Solar Cells](https://doi.org/10.1103/physrevapplied.10.034034) — Physical Review Applied
+- 2018: [Revealing the Importance of Energetic and Entropic Contributions to the Driving Force for Charge Photogeneration](https://doi.org/10.1021/acsami.8b12077) — ACS Applied Materials & Interfaces
+- 2018: [Toward Hybrid Organic-Inorganic Perovskite Diode Lasers](https://doi.org/10.1364/cleo_si.2018.sf1i.1) — Conference on Lasers and Electro-Optics
+- 2017: [40‐1: Invited Paper : High Thermal Stability OLEDs](https://doi.org/10.1002/sdtp.11709) — SID Symposium Digest of Technical Papers
+- 2017: [Band‐like Charge Photogeneration at a Crystalline Organic Donor/Acceptor Interface](https://doi.org/10.1002/aenm.201701494) — Advanced Energy Materials
+- 2017: [Co-evaporation of fluoropolymer additives for improved thermal stability of organic semiconductors](https://doi.org/10.1117/12.2274152) — venue unavailable
+- 2017: [Continuous-wave lasing in an organic–inorganic lead halide perovskite semiconductor](https://doi.org/10.1038/s41566-017-0047-6) — Nature Photonics
+- 2017: [Durable broadband ultralow index fluoropolymer antireflection coatings for plastic optics](https://doi.org/10.1364/optica.4.000239) — Optica
+- 2017: [Enhanced sub-bandgap efficiency of a solid-state organic intermediate band solar cell using triplet–triplet annihilation](https://doi.org/10.1039/c6ee03702j) — Energy & Environmental Science
+- 2017: [High-concentration planar microtracking photovoltaic system exceeding 30% efficiency](https://doi.org/10.1038/nenergy.2017.113) — Nature Energy
+- 2017: [Kirigami-based three-dimensional OLED concepts for architectural lighting](https://doi.org/10.1117/12.2274154) — venue unavailable
+- 2017: [Large bipolaron density at organic semiconductor/electrode interfaces](https://doi.org/10.1038/s41467-017-02459-3) — Nature Communications
+- 2017: [Sub-wavelength modulation of χ(2) optical nonlinearity in organic thin films](https://doi.org/10.1038/ncomms14269) — Nature Communications
+- 2017: [Using molecular vibrations to probe exciton delocalization in films of perylene diimides with ultrafast mid-IR spectroscopy](https://doi.org/10.1039/c7cp04819j) — Physical Chemistry Chemical Physics
+- 2016: [Diode-Pumped Organo-Lead Halide Perovskite Lasing in a Metal-Clad Distributed Feedback Resonator](https://doi.org/10.1021/acs.nanolett.6b01946) — Nano Letters
+- 2016: [Fundamental and practical limits of planar tracking solar concentrators](https://doi.org/10.1364/oe.24.0a1635) — Optics Express
+- 2016: [Large Spatially Resolved Rectification in a Donor–Acceptor Molecular Heterojunction](https://doi.org/10.1021/acs.nanolett.6b00171) — Nano Letters
+- 2016: [Nanotextured solar cells using aluminum as a catalyst and dopant](https://doi.org/10.1109/pvsc.2016.7750186) — Conference record of the IEEE Photovoltaic Specialists Conference
+- 2016: [Revealing the Full Charge Transfer State Absorption Spectrum of Organic Solar Cells](https://doi.org/10.1002/aenm.201601001) — Advanced Energy Materials

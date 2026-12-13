@@ -1,0 +1,206 @@
+# Vijaykrishnan Narayanan
+
+200 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A review of event-based vision sensor fusion: architectures, evaluation and robustness challenges](https://doi.org/10.1088/2634-4386/ae7f47) — Neuromorphic Computing and Engineering
+- 2026: [Conditional Optimal Bridge for Riemannian Activation Steering](https://arxiv.org/abs/2607.10517) — arXiv (Cornell University)
+- 2026: [Correlation-Aware Contextual Bandits with Surrogate Rewards for LLM Routing](https://arxiv.org/abs/2607.09015) — arXiv (Cornell University)
+- 2026: [Investigation into Temperature Dependent 2T-nC FeRAM Readout Operation](https://doi.org/10.1109/irps61424.2026.11499230) — IEEE International Reliability Physics Symposium proceedings
+- 2026: [PRISM: Center for PRocessing with Intelligent Storage and Memory](https://doi.org/10.1109/mm.2026.3730821) — IEEE Micro
+- 2026: [Parts-Mamba: Augmenting Joint Context with Part-Level Scanning for Occluded Human Skeleton](https://doi.org/10.1109/icip61757.2026.11630168) — Proceedings - International Conference on Image Processing
+- 2026: [Sigma-Delta Neural Network Conversion on Loihi 2](https://doi.org/10.1145/3822454.3822490) — International Conference on Neuromorphic Systems (ICONS)
+- 2026: [TIAR: Trajectory-Informed Advantage Reweighting for LLM Abstention Learning](https://arxiv.org/abs/2605.25850) — arXiv (Cornell University)
+- 2026: [ThermLeT: Transformer-Based Temperature Prediction for 2.5D Chiplet Architecture](https://doi.org/10.1109/vlsid68508.2026.00101) — venue unavailable
+- 2026: [Unraveling Intricate Switching Dynamics of FeFETs with Gate Side Injection Toward Reliable Disturb-Immune 3D NAND Storage](https://doi.org/10.1109/irps61424.2026.11499253) — IEEE International Reliability Physics Symposium proceedings
+- 2026: [When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise](https://doi.org/10.18653/v1/2026.alvr-main.14) — venue unavailable
+- 2025: [3D-Domino: Ultra-Dense High-Accuracy 3D eDRAM-ROM Compute-In-Memory Based on CAA-IGZO TFT for Edge Large-Scale Model Inference](https://doi.org/10.1109/iscas56072.2025.11043628) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [A Study on the Impact of Temperature-Dependent Ferroelectric Switching Behavior in 3D Memory Architecture](https://doi.org/10.1109/vlsid64188.2025.00080) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2025: [An NVM Non-Idealities Mitigation Solution Using Cell-Clustered Calibration for Analog High-Density Edge Multi-Level Cell Compute-in-Memory](https://doi.org/10.1109/tcsi.2025.3610874) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2025: [Comprehensive Evaluation of Challenges in Realizing Disturb-Free Ferroelectric Vertical NAND via String-Compatible Independent Pass Gates](https://doi.org/10.1109/iedm50572.2025.11353563) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2025: [DESTformer: Energy-Efficient Monocular Depth Estimation with Spiking Transformer for Edge Devices](https://doi.org/10.1109/icons69015.2025.00015) — International Conference on Neuromorphic Systems (ICONS)
+- 2025: [Demonstration of Vertical 2T-nC FeRAM Hybrid Cell and Its Scalability for High-Density 3-D Ferroelectric Capacitor Memory](https://doi.org/10.1109/ted.2025.3564273) — IEEE Transactions on Electron Devices
+- 2025: [Demonstration of high-reconfigurability and low-power strong physical unclonable function empowered by FeFET cycle-to-cycle variation and charge-domain computing](https://doi.org/10.1038/s41467-024-55380-x) — Nature Communications
+- 2025: [Disharmony: Forensics Using Reverse Lighting Harmonization](https://doi.org/10.1109/wacvw65960.2025.00085) — IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+- 2025: [Elucidating the Role of Ferroelectric in Memory Window Expansion of Ferroelectric FETs With Gate-Side Injection](https://doi.org/10.1109/ted.2025.3552013) — IEEE Transactions on Electron Devices
+- 2025: [Enhancing Parallelism in Commercial PIM DRAM with LUT-Based Design](https://doi.org/10.1145/3716368.3735260) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Erase-Verify Operation in Ferroelectric 3D Vertical NAND Storage](https://doi.org/10.1109/led.2025.3640707) — IEEE Electron Device Letters
+- 2025: [FIMA: A Scalable Ferroelectric Compute-in-Memory Annealer for Accelerating Boolean Satisfiability](https://doi.org/10.1109/jxcdc.2025.3603942) — IEEE Journal on Exploratory Solid-State Computational Devices and Circuits
+- 2025: [FPGA-based accelerator for adaptive banded event alignment in nanopore sequencing data analysis](https://doi.org/10.1186/s12859-024-06011-1) — BMC Bioinformatics
+- 2025: [Ferroelectric Memory Technology for Big Data Applications](https://doi.org/10.1145/3764868) — ACM Transactions on Embedded Computing Systems
+- 2025: [Forming Process in BEOL Oxide Channel Ferroelectric FET](https://doi.org/10.1109/ted.2025.3617924) — IEEE Transactions on Electron Devices
+- 2025: [From Secure Storage to Compute-in-Memory: A Versatile Memory System using 1T-nC FeRAM](https://doi.org/10.1109/vlsi-soc64688.2025.11421740) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2025: [InsectAgent: Improving Insect Recognition through Dynamic Information Augmentation with Multimodal Large Language Models](https://doi.org/10.1109/isvlsi65124.2025.11130343) — IEEE Computer Society Annual Symposium on VLSI
+- 2025: [Investigating Read-After-Write Delay in Ferroelectric FET with Gate-Side Injection](https://doi.org/10.1109/irps48204.2025.10983406) — IEEE International Reliability Physics Symposium proceedings
+- 2025: [KALAHash: Knowledge-Anchored Low-Resource Adaptation for Deep Hashing](https://doi.org/10.1609/aaai.v39i10.33136) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [MIND-MAC: Multi-Level In-memory Quasi Non-Destructive MAC Operation in Compact 2T-nC FeRAM for Efficient DNN Accelerator](https://doi.org/10.1109/nvmts67274.2025.11349415) — Non-Volatile Memory Technology Symposium
+- 2025: [MLAM: A Machine Learning-Aided Architectural BottleneckAnalysis Model for x86 Architectures](https://doi.org/10.1145/3764944.3764985) — ACM SIGMETRICS Performance Evaluation Review
+- 2025: [Multi-Dimensional ML-Pipeline Optimization in Cost-Effective Disaggregated Datacenter](https://doi.org/10.1145/3725843.3756088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2025: [NaviSense: A Multimodal Assistive Mobile application for Object Retrieval by Persons with Visual Impairment](https://doi.org/10.1145/3663547.3759726) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2025: [PUFiM: A Robust and Efficient FeFET-Based Security Solution Merging Physical Unclonable Function with Compute-in-Memory for Edge AI](https://doi.org/10.1109/dac63849.2025.11132800) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [Retention Analysis of Ferroelectric FETs with Gate-Side Injection for Vertical NAND Storage](https://doi.org/10.1109/irps48204.2025.10983219) — IEEE International Reliability Physics Symposium proceedings
+- 2025: [Revisiting Pebble Games for Modeling and Efficient Use of Disaggregated Memory Systems](https://doi.org/10.1145/3767110.3767118) — International Symposium on Memory Systems (MEMSYS)
+- 2025: [STAMP-2.5D: Structural and Thermal Aware Methodology for Placement in 2.5D Integration](https://doi.org/10.1109/iccd65941.2025.00029) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2025: [SVDE: Serverless Framework for Low-Latency Video Analytic Queries With Hardware Disaggregation](https://doi.org/10.1109/tc.2025.3569173) — IEEE Transactions on Computers
+- 2025: [Securing 3D NAND Without Density Loss via In-Situ Encryption Using a Single Transistor XOR Cell](https://doi.org/10.1109/iedm50572.2025.11353898) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2025: [Single-Cell Universal Logic-in-Memory Using 2T-nC FeRAM: An Area and Energy-Efficient Approach for Bulk Bitwise Computation](https://doi.org/10.1109/socc66126.2025.11235435) — IEEE International System-on-Chip Conference (SOCC)
+- 2025: [Synaptic Weight Cell Enabled by Ferroelectric FETs With Gate Side Charge Injection](https://doi.org/10.1109/led.2025.3566673) — IEEE Electron Device Letters
+- 2025: [TPNM: A CXL Based General Purpose Tiered Process Near Memory Framework](https://doi.org/10.1109/ispass64960.2025.00048) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2025: [Towards High-Resolution Alignment and Super-Resolution of Multi-Sensor Satellite Imagery](https://doi.org/10.1109/iccvw69036.2025.00292) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [Towards Scalable 3D Integration of 2T-nC FeRAM with Hundreds of Layer Stacking](https://doi.org/10.1109/iedm50572.2025.11353513) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2025: [Understanding Reliability Trade-Offs in 1T-nC and 2T-nC FeRAM Designs](https://doi.org/10.1109/jxcdc.2025.3619908) — IEEE Journal on Exploratory Solid-State Computational Devices and Circuits
+- 2025: [Vertical 2T-nC FeRAM Demonstration: BEOL Read Transistor for 4F 2 Memory Strings and Two-Terminal Selector Design for Polarization Disturb Mitigation](https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074964) — venue unavailable
+- 2024: [A Generative Exploration of Cuisine Transfer](http://dx.doi.org/10.1109/cvprw63382.2024.00377) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2024: [A Large Window Nonvolatile Transistor Memory for High-Density and Low-Power Vertical NAND Storage Enabled by Ferroelectric Charge Pumping](https://doi.org/10.1109/led.2024.3477510) — IEEE Electron Device Letters
+- 2024: [A Module-Level Configuration Methodology for Programmable Camouflaged Logic](https://doi.org/10.1145/3640462) — ACM Transactions on Design Automation of Electronic Systems
+- 2024: [An FPGA-based Max-K-Cut Accelerator Exploiting Oscillator Synchronization Model](https://doi.org/10.1109/isqed60706.2024.10528742) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [CafeHD: A Charge-Domain FeFET-Based Compute-in-Memory Hyperdimensional Encoder with Hypervector Merging](https://doi.org/10.23919/date58400.2024.10546635) — venue unavailable
+- 2024: [Clarifying the Role of Ferroelectric in Expanding the Memory Window of Ferroelectric FETs with Gate-Side Injection: Isolating Contributions from Polarization and Charge Trapping](https://doi.org/10.1109/iedm50854.2024.10873569) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [DRackSim: Simulating CXL-enabled Large-Scale Disaggregated Memory Systems](https://doi.org/10.1145/3615979.3656059) — ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (SIGSIM-PADS)
+- 2024: [Enhancing Lifetime and Performance of MLC NVM Caches Using Embedded Trace Buffers](https://doi.org/10.1145/3659102) — ACM Transactions on Design Automation of Electronic Systems
+- 2024: [Ferroelectric FET-based context-switching FPGA enabling dynamic reconfiguration for adaptive deep learning machines](https://doi.org/10.1126/sciadv.adk1525) — Science Advances
+- 2024: [First Demonstration of AFeFET-Based Capacitor-Less eDRAM Computing-in-Memory Featuring 4.84 Mb/mm 2 High Memory Density, 10 5 s Long Retention Time, and >10 10 High Endurance](https://doi.org/10.1109/iedm50854.2024.10873490) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [First Demonstration of Vertical 2T-nC FeRAM Hybrid Cell and its Scalability for High-Density 3D Ferroelectric Capacitor Memory](https://doi.org/10.1109/iedm50854.2024.10873477) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [Multi-Modal Fusion of Event and RGB for Monocular Depth Estimation Using a Unified Transformer-based Architecture](https://doi.org/10.1109/cvprw63382.2024.00213) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2024: [On the Origin of Holes During Polarization Reset in Floating Body Ferroelectric FETs Towards Improving Switching Efficiency](https://doi.org/10.1109/iedm50854.2024.10873452) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [PIFS-Rec: Process-In-Fabric-Switch for Large-Scale Recommendation System Inferences](https://doi.org/10.1109/micro61859.2024.00052) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [PRIMATE: Processing in Memory Acceleration for Dynamic Token-pruning Transformers](https://doi.org/10.1109/asp-dac58780.2024.10473968) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2024: [Paving the Way for Pass Disturb-Free Vertical NAND Storage via a Dedicated and String-Compatible Pass Gate](https://doi.org/10.1021/acsami.4c08190) — ACS Applied Materials & Interfaces
+- 2024: [QoS-Diff: Adaptive Auto-tuning Framework for Low-latency Diffusion Model Inference](https://doi.org/10.1145/3696409.3700277) — ACM International Conference on Multimedia in Asia (MMAsia)
+- 2024: [REMNA: Variation-Resilient and Energy-Efficient MLC FeFET Computing-in-Memory Using NAND Flash-Like Read and Adaptive Control](https://doi.org/10.1145/3676536.3676715) — venue unavailable
+- 2024: [Reimagining Sense Amplifiers: Harnessing Phase Transition Materials for Current and Voltage Sensing](https://doi.org/10.1109/tnano.2024.3438542) — IEEE Transactions on Nanotechnology
+- 2024: [SNN-ANN Hybrid Networks for Embedded Multimodal Monocular Depth Estimation](http://dx.doi.org/10.1109/isvlsi61997.2024.00045) — IEEE Computer Society Annual Symposium on VLSI
+- 2024: [Synergistic and Efficient Edge-Host Communication for Energy Harvesting Wireless Sensor Networks](http://arxiv.org/abs/2408.14379) — arXiv (Cornell University)
+- 2024: [TroScan: Enhancing On-Chip Delivery Resilience to Physical Attack Through Frequency-Triggered Key Generation](https://doi.org/10.23919/date58400.2024.10546580) — venue unavailable
+- 2024: [Understanding the Memory Window of Ferroelectric FET and Demonstration of 4.8-V Memory Window With 20-nm HfO 2](https://doi.org/10.1109/ted.2024.3418942) — IEEE Transactions on Electron Devices
+- 2024: [Usas: A Sustainable Continuous-Learning´ Framework for Edge Servers](https://doi.org/10.1109/hpca57654.2024.00073) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2024: [Using Isoefficiency as a Metric to Assess Disaggregated Memory Systems for High Performance Computing](https://doi.org/10.1145/3695794.3695812) — International Symposium on Memory Systems (MEMSYS)
+- 2024: [Variation Tolerant and Energy-Efficient Charge Domain Compute-in-Memory Array with Binary and Multi-Level Cell Ferroelectric FET](https://doi.org/10.1109/iedm50854.2024.10873305) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [Voltage-controlled cryogenic Boolean logic gates based on ferroelectric SQUID and heater cryotron](https://doi.org/10.1063/5.0172531) — Journal of Applied Physics
+- 2024: [ZEBRA: A Zero-Bit Robust-Accumulation Compute-In-Memory Approach for Neural Network Acceleration Utilizing Different Bitwise Patterns](http://dx.doi.org/10.1109/asp-dac58780.2024.10473851) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2023: [A 2-Transistor-2-Capacitor Ferroelectric Edge Compute-in-Memory Scheme With Disturb-Free Inference and High Endurance](https://doi.org/10.1109/led.2023.3274362) — IEEE Electron Device Letters
+- 2023: [A Compact Ferroelectric 2T-(n+1)C Cell to Implement AND-OR Logic in Memory](https://doi.org/10.1109/isvlsi59464.2023.10238503) — IEEE Computer Society Annual Symposium on VLSI
+- 2023: [A Graphical Representation of Sensor Mapping for Machine Tool Fault Monitoring and Prognostics for Smart Manufacturing](https://doi.org/10.1520/ssms20220031) — Smart and Sustainable Manufacturing Systems
+- 2023: [ASMCap: An Approximate String Matching Accelerator for Genome Sequence Analysis Based on Capacitive Content Addressable Memory](https://doi.org/10.1109/dac56929.2023.10247937) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [CMOS-compatible ising machines built using bistable latches coupled through ferroelectric transistor arrays](https://doi.org/10.1038/s41598-023-28217-8) — Scientific Reports
+- 2023: [Comparative Advantages of 2T-nC FeRAM in Empowering High Density 3D Ferroelectric Capacitor Memory](https://doi.org/10.1109/iedm45741.2023.10413855) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2023: [Computational Associative Memory Powered by Ferroelectric Memory](https://doi.org/10.1109/drc58590.2023.10187048) — Conference digest
+- 2023: [Cramming More Weight Data Onto Compute-in-Memory Macros for High Task-Level Energy Efficiency Using Custom ROM With 3984-kb/mm2 Density in 65-nm CMOS](https://doi.org/10.1109/jssc.2023.3326955) — IEEE Journal of Solid-State Circuits
+- 2023: [Cryogenic In-Memory Matrix-Vector Multiplication using Ferroelectric Superconducting Quantum Interference Device (FE-SQUID)](https://doi.org/10.1109/dac56929.2023.10247669) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [DRackSim: Simulator for Rack-scale Memory Disaggregation](http://arxiv.org/abs/2305.09977) — arXiv (Cornell University)
+- 2023: [Design Exploration of Dynamic Multi-Level Ternary Content-Addressable Memory Using Nanoelectromechanical Relays](https://doi.org/10.1109/isvlsi59464.2023.10238633) — IEEE Computer Society Annual Symposium on VLSI
+- 2023: [Eliminating Leakage in Volatile Memory with Anti-Ferroelectric Transistors](https://doi.org/10.21203/rs.3.rs-2744794/v1) — Research Square
+- 2023: [Embedding security into ferroelectric FET array via in situ memory operation](https://doi.org/10.1038/s41467-023-43941-5) — Nature Communications
+- 2023: [Evaluating the Robustness of Complementary Channel Ferroelectric FETs Against Total Ionizing Dose Toward Radiation-Tolerant Embedded Nonvolatile Memory](https://doi.org/10.1109/led.2023.3332071) — IEEE Electron Device Letters
+- 2023: [Extending Action Recognition in the Compressed Domain](https://doi.org/10.1109/vlsid57277.2023.00058) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2023: [Fe-GCN: A 3D FeFET Memory Based PIM Accelerator for Graph Convolutional Networks](https://doi.org/10.1109/isvlsi59464.2023.10238622) — IEEE Computer Society Annual Symposium on VLSI
+- 2023: [FeFET-Based Logic-in-Memory Supporting SA-Free Write-Back and Fully Dynamic Access With Reduced Bitline Charging Activity and Recycled Bitline Charge](https://doi.org/10.1109/tcsi.2023.3251961) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2023: [Federated Learning with Spiking Neural Networks in Heterogeneous Systems](https://doi.org/10.1109/isvlsi59464.2023.10238618) — IEEE Computer Society Annual Symposium on VLSI
+- 2023: [Fine-to-Coarse Object Classification of Very Large Images](http://dx.doi.org/10.1109/icip49359.2023.10222340) — Proceedings - International Conference on Image Processing
+- 2023: [Fusing In-storage and Near-storage Acceleration of Convolutional Neural Networks](https://doi.org/10.1145/3597496) — ACM Journal on Emerging Technologies in Computing Systems
+- 2023: [GRAPHIC: Gather and Process Harmoniously in the Cache With High Parallelism and Flexibility](https://doi.org/10.1109/tetc.2023.3290683) — IEEE Transactions on Emerging Topics in Computing
+- 2023: [ISVABI: In-Storage Video Analytics Engine with Block Interface](https://doi.org/10.1145/3589610.3596275) — ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)
+- 2023: [In-Situ Encrypted NAND FeFET Array for Secure Storage and Compute-in-Memory](https://doi.org/10.1109/iedm45741.2023.10413774) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2023: [Lightning Talk: Can memory technologies meet demands of data abundant applications?](http://dx.doi.org/10.1109/dac56929.2023.10247853) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Lowering Latency of Embedded Memory by Exploiting In-Cell Victim Cache Hierarchy Based on Emerging Multi-Level Memory Devices](https://doi.org/10.1109/iccad57390.2023.10323756) — venue unavailable
+- 2023: [Multi-Exit Vision Transformer with Custom Fine-Tuning for Fine-Grained Image Recognition](http://dx.doi.org/10.1109/icip49359.2023.10222298) — Proceedings - International Conference on Image Processing
+- 2023: [Powering Disturb-Free Reconfigurable Computing and Tunable Analog Electronics with Dual-Port Ferroelectric FET](https://doi.org/10.1021/acsami.3c07827) — ACS Applied Materials & Interfaces
+- 2023: [ProtFe: Low-Cost Secure Power Side-Channel Protection for General and Custom FeFET-Based Memories](https://doi.org/10.1145/3604589) — ACM Transactions on Design Automation of Electronic Systems
+- 2023: [Quasi-Nondestructive Read Out of Ferroelectric Capacitor Polarization by Exploiting a 2TnC Cell to Relax the Endurance Requirement](https://doi.org/10.1109/led.2023.3290940) — IEEE Electron Device Letters
+- 2023: [Token Adaptive Vision Transformer with Efficient Deployment for Fine-Grained Image Recognition](http://dx.doi.org/10.23919/date56975.2023.10137239) — Design, Automation, and Test in Europe
+- 2023: [Victor: A Variation-resilient Approach Using Cell-Clustered Charge-domain computing for High-density High-throughput MLC CiM](https://doi.org/10.1109/dac56929.2023.10247934) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [WeightLock: A Mixed-Grained Weight Encryption Approach Using Local Decrypting Units for Ciphertext Computing in DNN Accelerators](https://doi.org/10.1109/aicas57966.2023.10168612) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2020: [AIGuide: An Augmented Reality Hand Guidance Application for People with Visual Impairments](https://doi.org/10.1145/3373625.3417028) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2020: [Communication-efficient k-Means for Edge-based Machine Learning](https://doi.org/10.1109/icdcs47774.2020.00062) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2020: [Design Insights of Non-volatile Processors and Accelerators in Energy Harvesting Systems](https://doi.org/10.1145/3386263.3407596) — venue unavailable
+- 2020: [DoubtNet: Using Semantic Context to Enable Adaptive Inference for the IoT](https://doi.org/10.1109/isvlsi49217.2020.00090) — IEEE Computer Society Annual Symposium on VLSI
+- 2020: [FARM: A Flexible Accelerator for Recurrent and Memory Augmented Neural Networks](https://doi.org/10.1007/s11265-020-01555-w) — Journal of Signal Processing Systems
+- 2020: [FeFET-based low-power bitwise logic-in-memory with direct write-back and data-adaptive dynamic sensing interface](https://doi.org/10.1145/3370748.3406572) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2020: [GaaS-X: Graph Analytics Accelerator Supporting Sparse Data Representation using Crossbar Architectures](https://doi.org/10.1109/isca45697.2020.00044) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [IMC-Sort: In-Memory Parallel Sorting Architecture using Hybrid Memory Cube](https://doi.org/10.1145/3386263.3407581) — venue unavailable
+- 2020: [Integrated CAM-RAM Functionality using Ferroelectric FETs](https://doi.org/10.1109/isqed48828.2020.9136998) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Learning to Quantize Deep Neural Networks: A Competitive-Collaborative Approach](https://doi.org/10.1109/dac18072.2020.9218576) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [Look-Up Table based Energy Efficient Processing in Cache Support for Neural Network Acceleration](https://doi.org/10.1109/micro50266.2020.00020) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2020: [Mismatch of Ferroelectric Film on Negative Capacitance FETs Performance](https://doi.org/10.1109/ted.2020.2968050) — IEEE Transactions on Electron Devices
+- 2020: [Mixed Precision Quantization Scheme for Re-configurable ReRAM Crossbars Targeting Different Energy Harvesting Scenarios](https://doi.org/10.1007/978-3-030-43605-6_12) — IFIP advances in information and communication technology
+- 2020: [Monolithic 3D Enabled Processing-in- SRAM Memory](https://doi.org/10.1109/cstic49141.2020.9282479) — China Semiconductor Technology International Conference (CSTIC)
+- 2020: [Monolithic 3D+-IC Based Massively Parallel Compute-in-Memory Macro for Accelerating Database and Machine Learning Primitives](https://doi.org/10.1109/iedm13553.2020.9372111) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2020: [NEBULA: A Neuromorphic Spin-Based Ultra-Low Power Architecture for SNNs and ANNs](https://doi.org/10.1109/isca45697.2020.00039) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [One-Shot Refresh: A Low-Power Low-Congestion Approach for Dynamic Memories](https://doi.org/10.1109/tcsii.2020.2988301) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2020: [Optimization of Intercache Traffic Entanglement in Tagless Caches With Tiling Opportunities](https://doi.org/10.1109/tcad.2020.3012789) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [PSB-RNN: A Processing-in-Memory Systolic Array Architecture using Block Circulant Matrices for Recurrent Neural Networks](https://doi.org/10.23919/date48585.2020.9116469) — Design, Automation, and Test in Europe
+- 2020: [ResiRCA: A Resilient Energy Harvesting ReRAM Crossbar-Based Accelerator for Intelligent Embedded Processors](https://doi.org/10.1109/hpca47549.2020.00034) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2020: [Robust Coreset Construction for Distributed Machine Learning](https://doi.org/10.1109/jsac.2020.3000373) — IEEE Journal on Selected Areas in Communications
+- 2020: [X-VS: Crossbar-Based Processing-in-Memory Architecture for Video Summarization](https://doi.org/10.1109/isvlsi49217.2020.00091) — IEEE Computer Society Annual Symposium on VLSI
+- 2019: [A FerroFET-Based In-Memory Processor for Solving Distributed and Iterative Optimizations via Least-Squares Method](https://doi.org/10.1109/jxcdc.2019.2930222) — IEEE Journal on Exploratory Solid-State Computational Devices and Circuits
+- 2019: [Adaptive Neural Network Architectures for Power Aware Inference](https://doi.org/10.1109/mdat.2019.2947258) — IEEE Design and Test
+- 2019: [Byzantine-Tolerant Inference in Distributed Deep Intelligent System: Challenges and Opportunities](https://doi.org/10.1109/jetcas.2019.2933807) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2019: [Context-Aware Collaborative Object Recognition For Distributed Multi Camera Time Series Data](https://doi.org/10.1145/3368926.3369666) — venue unavailable
+- 2019: [Context-Aware Convolutional Neural Network over Distributed System in Collaborative Computing](https://doi.org/10.1145/3316781.3317792) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Design of 2T/Cell and 3T/Cell Nonvolatile Memories with Emerging Ferroelectric FETs](https://doi.org/10.1109/mdat.2019.2902094) — IEEE Design and Test
+- 2019: [Going Vertical: The Future of Electronics](https://doi.org/10.1109/mm.2019.2944053) — IEEE Micro
+- 2019: [Monolithic-3D Integration Augmented Design Techniques for Computing in SRAMs](https://doi.org/10.1109/iscas.2019.8702536) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [Non-volatile Logic and Memory based on Reconfigurable Ferroelectric Transistors](https://doi.org/10.1109/nanoarch47378.2019.181302) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2019: [Nonvolatile Processor Architecture Exploration for Energy-Harvesting Application Scenarios](https://doi.org/10.1007/978-3-030-16949-7_8) — Springer eBooks
+- 2019: [Programmable Non-Volatile Memory Design Featuring Reconfigurable In-Memory Operations](https://doi.org/10.1109/iscas.2019.8702534) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [ROBIN: Monolithic-3D SRAM for Enhanced Robustness with In-Memory Computation Support](https://doi.org/10.1109/tcsi.2019.2897497) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2019: [SRAMs and DRAMs With Separate Read–Write Ports Augmented by Phase Transition Materials](https://doi.org/10.1109/ted.2018.2888913) — IEEE Transactions on Electron Devices
+- 2019: [Technology-Assisted Computing-In-Memory Design for Matrix Multiplication Workloads](https://doi.org/10.1109/nanoarch47378.2019.181303) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2019: [Training UUV Navigation and Contact Avoidance with Reinforcement Learning](https://doi.org/10.23919/oceans40490.2019.8962611) — OCEANS MTS/IEEE Conference (OCEANS)
+- 2019: [Utilization of Negative-Capacitance FETs to Boost Analog Circuit Performances](https://doi.org/10.1109/tvlsi.2019.2932268) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [A Monolithic-3D SRAM Design with Enhanced Robustness and In-Memory Computation Support](https://doi.org/10.1145/3218603.3218645) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [A Power-Efficient Hybrid Architecture Design for Image Recognition Using CNNs](https://doi.org/10.1109/isvlsi.2018.00015) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [Analysis of DIBL Effect and Negative Resistance Performance for NCFET Based on a Compact SPICE Model](https://doi.org/10.1109/ted.2018.2875661) — IEEE Transactions on Electron Devices
+- 2018: [Compact 3-D-SRAM Memory With Concurrent Row and Column Data Access Capability Using Sequential Monolithic 3-D Integration](https://doi.org/10.1109/tvlsi.2017.2787562) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Computing With Networks of Oscillatory Dynamical Systems](https://doi.org/10.1109/jproc.2018.2878854) — Proceedings of the IEEE
+- 2018: [Drones as collaborative sensors for image recognition](https://doi.org/10.1109/icce.2018.8326187) — International Conference on Consumer Electronics
+- 2018: [Dual Mode Ferroelectric Transistor based Non-Volatile Flip-Flops for Intermittently-Powered Systems](https://doi.org/10.1145/3218603.3218653) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [Emerging Steep-Slope Devices and Circuits: Opportunities and Challenges](https://doi.org/10.1007/978-3-319-90385-9_6) — Springer eBooks
+- 2018: [Emerging reconfigurable nanotechnologies](https://doi.org/10.1145/3240765.3243472) — venue unavailable
+- 2018: [Harnessing Emerging Technology for Compute-in-Memory Support](https://doi.org/10.1109/isvlsi.2018.00087) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [Heuristic Approximation of Early-Stage CNN Data Representation for Vision Intelligence Systems](https://doi.org/10.1109/iccd.2018.00041) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2018: [IAA: Incidental Approximate Architectures for Extremely Energy-Constrained Energy Harvesting Scenarios using IoT Nonvolatile Processors](https://doi.org/10.1109/mm.2018.043191121) — IEEE Micro
+- 2018: [Indoor Navigation using Text Extraction](https://doi.org/10.1109/sips.2018.8598409) — IEEE International Workshop on Signal Processing Systems (SiPS)
+- 2018: [Influence of Body Effect on Sample-and-Hold Circuit Design Using Negative Capacitance FET](https://doi.org/10.1109/ted.2018.2852679) — IEEE Transactions on Electron Devices
+- 2018: [Lowering Area Overheads for FeFET-Based Energy-Efficient Nonvolatile Flip-Flops](https://doi.org/10.1109/ted.2018.2829348) — IEEE Transactions on Electron Devices
+- 2018: [MDACache: Caching for Multi-Dimensional-Access Memories](https://doi.org/10.1109/micro.2018.00073) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [NEOFog](https://doi.org/10.1145/3173162.3177154) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2018: [Noise Aware Power Adaptive Partitioned Deep Networks for Mobile Visual Assist Platforms](https://doi.org/10.1109/socc.2018.8618580) — IEEE International System-on-Chip Conference (SOCC)
+- 2018: [Sensing in Ferroelectric Memories and Flip-Flops](https://doi.org/10.1007/978-3-319-97347-0_3) — Springer eBooks
+- 2018: [Symmetric 2-D-Memory Access to Multidimensional Data](https://doi.org/10.1109/tvlsi.2018.2801302) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Tutorial T1B: Emerging Computational Devices, Architectures and Computational Models](https://doi.org/10.1109/vlsid.2018.18) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2018: [Ultra-Low Power 3D NC-FinFET-based Monolithic 3D+ -IC with Computing-in-Memory for Intelligent IoT Devices](https://doi.org/10.1109/iedm.2018.8614697) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2018: [Wednesday Plenary](https://doi.org/10.1109/socc.2018.8618558) — IEEE International System-on-Chip Conference (SOCC)
+- 2017: [Advancing Nonvolatile Computing With Nonvolatile NCFET Latches and Flip-Flops](https://doi.org/10.1109/tcsi.2017.2702741) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [An Accuracy Tunable Non-Boolean Co-Processor Using Coupled Nano-Oscillators](https://doi.org/10.1145/3094263) — ACM Journal on Emerging Technologies in Computing Systems
+- 2017: [Co-training of Feature Extraction and Classification using Partitioned Convolutional Neural Networks](https://doi.org/10.1145/3061639.3062218) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [Design of Nonvolatile SRAM with Ferroelectric FETs for Energy-Efficient Backup and Restore](https://doi.org/10.1109/ted.2017.2707664) — IEEE Transactions on Electron Devices
+- 2017: [Device-Circuit Analysis of Ferroelectric FETs for Low-Power Logic](https://doi.org/10.1109/ted.2017.2717929) — IEEE Transactions on Electron Devices
+- 2017: [Dynamic Diagnosis for Defective Reconfigurable Single-Electron Transistor Arrays](https://doi.org/10.1109/tvlsi.2016.2639533) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2017: [Dynamic Power and Energy Management for Energy Harvesting Nonvolatile Processor Systems](https://doi.org/10.1145/3077575) — ACM Transactions on Embedded Computing Systems
+- 2017: [Enabling Energy-Efficient Nonvolatile Computing With Negative Capacitance FET](https://doi.org/10.1109/ted.2017.2716338) — IEEE Transactions on Electron Devices
+- 2017: [Enabling Internet-of-Things with Opportunities Brought by Emerging Devices, Circuits and Architectures](https://doi.org/10.1007/978-3-319-67104-8_1) — IFIP advances in information and communication technology
+- 2017: [Improving FPGA Design with Monolithic 3D Integration Using High Dense Inter-Stack Via](https://doi.org/10.1109/isvlsi.2017.31) — IEEE Computer Society Annual Symposium on VLSI
+- 2017: [Incidental computing on IoT nonvolatile processors](https://doi.org/10.1145/3123939.3124533) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [Low power current sense amplifier based on phase transition material](https://doi.org/10.1109/drc.2017.7999425) — Conference digest
+- 2017: [Nonvolatile processors: Why is it trending?](https://doi.org/10.23919/date.2017.7927131) — Design, Automation, and Test in Europe
+- 2017: [Spendthrift: Machine learning based resource and frequency scaling for ambient energy harvesting nonvolatile processors](https://doi.org/10.1109/aspdac.2017.7858402) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2017: [TSV-free FinFET-based Monolithic 3D+-IC with computing-in-memory SRAM cell for intelligent IoT devices](https://doi.org/10.1109/iedm.2017.8268380) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2017: [The Third Eye](https://doi.org/10.1145/3027063.3049786) — venue unavailable
+- 2017: [Third Eye: A Shopping Assistant for the Visually Impaired](https://doi.org/10.1109/mc.2017.36) — Computer
+- 2016: [A Multitask Grocery Assist System for the Visually Impaired: Smart glasses, gloves, and shopping carts provide auditory and tactile feedback](https://doi.org/10.1109/mce.2016.2614422) — IEEE Consumer Electronics Magazine
+- 2016: [A Saliency-Driven LCD Power Management System](https://doi.org/10.1109/tvlsi.2016.2520392) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2016: [Always-On Speech Recognition Using TrueNorth, a Reconfigurable, Neurosynaptic Processor](https://doi.org/10.1109/tc.2016.2630683) — IEEE Transactions on Computers
+- 2016: [Area-Aware Decomposition for Single-Electron Transistor Arrays](https://doi.org/10.1145/2898998) — ACM Transactions on Design Automation of Electronic Systems
+- 2016: [Comparative Area and Parasitics Analysis in FinFET and Heterojunction Vertical TFET Standard Cells](https://doi.org/10.1145/2914790) — ACM Journal on Emerging Technologies in Computing Systems
+- 2016: [Correlated Material Enhanced SRAMs With Robust Low Power Operation](https://doi.org/10.1109/ted.2016.2621125) — IEEE Transactions on Electron Devices
+- 2016: [Device Circuit Co Design of FEFET Based Logic for Low Voltage Processors](https://doi.org/10.1109/isvlsi.2016.116) — IEEE Computer Society Annual Symposium on VLSI
+- 2016: [Diagnosis and Synthesis for Defective Reconfigurable Single-Electron Transistor Arrays](https://doi.org/10.1109/tvlsi.2015.2506780) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2016: [Enabling Internet-of-Things: Opportunities brought by emerging devices, circuits, and architectures](https://doi.org/10.1109/vlsi-soc.2016.7753542) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2016: [Enabling New Computation Paradigms with HyperFET - An Emerging Device](https://doi.org/10.1109/tmscs.2016.2519022) — IEEE Transactions on Multi-Scale Computing Systems
+- 2016: [Ferroelectric Transistor based Non-Volatile Flip-Flop](https://doi.org/10.1145/2934583.2934603) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2016: [LATTE: Low-power Audio Transform with TrueNorth Ecosystem](https://doi.org/10.1109/ijcnn.2016.7727757) — venue unavailable
+- 2016: [Maximum Energy Efficiency Tracking Circuits for Converter-Less Energy Harvesting Sensor Nodes](https://doi.org/10.1109/tcsii.2016.2623354) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2016: [Nonvolatile Processor Architectures: Efficient, Reliable Progress with Unstable Power](https://doi.org/10.1109/mm.2016.35) — IEEE Micro
+- 2016: [Nonvolatile memory design based on ferroelectric FETs](https://doi.org/10.1145/2897937.2898050) — Proceedings - ACM IEEE Design Automation Conference

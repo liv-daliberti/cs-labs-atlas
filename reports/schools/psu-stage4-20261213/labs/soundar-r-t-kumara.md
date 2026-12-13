@@ -1,0 +1,63 @@
+# Soundar R. T. Kumara
+
+57 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Assessing climate change impacts for small-scale fisheries in the Gulf of California using deep learning](https://doi.org/10.1016/j.fishres.2026.107683) — Fisheries Research
+- 2026: [Digital twin technology for engineering education: An experiential learning case study](https://doi.org/10.1177/09504222261443589) — Industry and Higher Education
+- 2026: [Predicting Metabolic Dysfunction-Associated Steatotic Liver Disease using Machine Learning Methods: A Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/41479444) — PubMed
+- 2025: [Clustering electricity consumption patterns using functional data analysis](https://doi.org/10.1016/j.segan.2025.101742) — Sustainable Energy Grids and Networks
+- 2025: [Grand challenges in industrial and systems engineering](https://doi.org/10.1080/00207543.2024.2432463) — International Journal of Production Research
+- 2025: [Performance evaluation of a machine learning-based methodology using dynamical features to detect nonwear intervals in actigraphy data in a free-living setting](https://doi.org/10.1016/j.sleh.2024.10.003) — Sleep Health
+- 2024: [A MIL-based approach for welding defect classification](https://doi.org/10.1016/j.mfglet.2024.09.163) — Manufacturing Letters
+- 2024: [Current State and Benchmarking of Generative Artificial Intelligence for Additive Manufacturing](https://doi.org/10.1115/detc2024-144076) — venue unavailable
+- 2024: [Exploiting the Digital Economy for Product Realization in Manufacturing](https://doi.org/10.1145/3649397) — Ubiquity
+- 2024: [Hierarchical energy signatures using machine learning for operational visibility and diagnostics in automotive manufacturing](https://doi.org/10.1016/j.mfglet.2024.03.004) — Manufacturing Letters
+- 2024: [Machine learning-assisted collection of reduced sensor data for improved analytics pipeline](https://doi.org/10.1016/j.procir.2023.09.242) — Procedia CIRP
+- 2024: [Selective learning for sensing using shift-invariant spectrally stable undersampled networks](https://doi.org/10.1038/s41598-024-83706-8) — Scientific Reports
+- 2023: [A Decision Support System for Including Equity in the Siting of Emergency Services](https://doi.org/10.21203/rs.3.rs-2097472/v1) — Research Square
+- 2023: [A Graphical Representation of Sensor Mapping for Machine Tool Fault Monitoring and Prognostics for Smart Manufacturing](https://doi.org/10.1520/ssms20220031) — Smart and Sustainable Manufacturing Systems
+- 2023: [Ensuring Quality in Metal Additive Manufacturing Through a V-Model Framework](https://doi.org/10.1109/access.2023.3327054) — IEEE Access
+- 2023: [Explainable AI (XAI)-driven vibration sensing scheme for surface quality monitoring in a smart surface grinding process](https://doi.org/10.1016/j.jmapro.2023.05.016) — Journal of Manufacturing Processes
+- 2023: [Regulating the size and assembled structure of graphene building blocks for high-performance silicon nanocomposite anodes](https://doi.org/10.1039/d3ya00203a) — Energy Advances
+- 2023: [Reprint of: Explainable AI (XAI)-driven vibration sensing scheme for surface quality monitoring in a smart surface grinding process](https://doi.org/10.1016/j.jmapro.2023.06.003) — Journal of Manufacturing Processes
+- 2022: [A Generalized Model for Including Equity in the Siting of Emergency Services](https://doi.org/10.21203/rs.3.rs-1321825/v1) — Research Square
+- 2022: [Conveyer-Less Matrix Assembly Layout Design to Maximize Labor Productivity and Footprint Usage](https://doi.org/10.1115/imece2022-94628) — Volume 2B: Advanced Manufacturing
+- 2022: [Machine learning based suicide prediction and development of suicide vulnerability index for US counties](https://doi.org/10.1038/s44184-022-00002-x) — npj Mental Health Research
+- 2022: [Online Maintenance Prioritization Via Monte Carlo Tree Search and Case-Based Reasoning](https://doi.org/10.1115/1.4053408) — Journal of Computing and Information Science in Engineering
+- 2022: [Ontology Network-Based In-Situ Sensor Selection for Quality Management in Metal Additive Manufacturing](https://doi.org/10.1115/1.4055853) — Journal of Computing and Information Science in Engineering
+- 2022: [Preference based scheduling in a healthcare provider network](https://doi.org/10.1016/j.ejor.2022.09.027) — European Journal of Operational Research
+- 2022: [Process Monitoring: Distinguishing Defect Shapes by Strain Field Signatures](https://doi.org/10.1016/j.mfglet.2022.07.100) — Manufacturing Letters
+- 2022: [Site suitability analysis for implementing solar PV power plants using GIS and fuzzy MCDM based approach](https://doi.org/10.1016/j.solener.2022.11.046) — Solar Energy
+- 2022: [Spatiotemporal Monitoring of Melt-Pool Variations in Metal-Based Additive Manufacturing](https://doi.org/10.1109/lra.2022.3187540) — IEEE Robotics and Automation Letters
+- 2022: [Stochastic parallel machine scheduling using reinforcement learning](https://doi.org/10.1002/amp2.10119) — Journal of Advanced Manufacturing and Processing
+- 2021: [AIDCOV: An Interpretable Artificial Intelligence Model for Detection of COVID-19 from Chest Radiography Images](https://doi.org/10.1145/3466690) — ACM Transactions on Management Information Systems
+- 2021: [Emergency Equity: Access and Emergency Medical Services in San Francisco](https://doi.org/10.2139/ssrn.3954270) — SSRN Electronic Journal
+- 2021: [In-Situ Observation Selection for Quality Management in Metal Additive Manufacturing](https://doi.org/10.1115/detc2021-70035) — venue unavailable
+- 2021: [Online Improvement of Condition-Based Maintenance Policy via Monte Carlo Tree Search](https://doi.org/10.1109/tase.2021.3088603) — IEEE Transactions on Automation Science and Engineering
+- 2021: [Ontology-Driven Learning of Bayesian Network for Causal Inference and Quality Assurance in Additive Manufacturing](https://doi.org/10.1109/lra.2021.3090020) — IEEE Robotics and Automation Letters
+- 2021: [Smart Vaccine Manufacturing Using Novel Biotechnology Platforms: A Study During COVID-19](https://doi.org/10.1115/1.4053273) — Journal of Computing and Information Science in Engineering
+- 2021: [Stable matching of customers and manufacturers for sharing economy of additive manufacturing](https://doi.org/10.1016/j.jmsy.2021.09.013) — Journal of Manufacturing Systems
+- 2021: [Towards Smart Vaccine Manufacturing: A Preliminary Study During COVID-19](https://doi.org/10.1115/imece2021-70516) — Volume 2B: Advanced Manufacturing
+- 2020: [A decision support methodology for integrated machining process and operation plans for sustainability and productivity assessment](https://doi.org/10.1007/s00170-019-04268-y) — The International Journal of Advanced Manufacturing Technology
+- 2020: [An Inter University Collaborative Undergraduate Research Learning Experience For Product Platform Planning](https://doi.org/10.18260/1-2--14668) — venue unavailable
+- 2020: [An Inter University Collaborative Undergraduate Research/Learning Experience For Product Platform Planning: Year 2](https://doi.org/10.18260/1-2--928) — ASEE Annual Conference & Exposition
+- 2020: [Early Stage Machine Learning–Based Prediction of US County Vulnerability to the COVID-19 Pandemic: Machine Learning Approach](https://doi.org/10.2196/19446) — JMIR Public Health and Surveillance
+- 2020: [Edge-cloud computing performance benchmarking for IoT based machinery vibration monitoring](https://doi.org/10.1016/j.mfglet.2020.12.004) — Manufacturing Letters
+- 2020: [Gaining Insights Into Patient Satisfaction Through Interpretable Machine Learning](https://doi.org/10.1109/jbhi.2020.3038194) — IEEE Journal of Biomedical and Health Informatics
+- 2020: [Heterogeneous recurrence analysis of spatial data](https://doi.org/10.1063/1.5129959) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2020: [Managing Illicit Online Pharmacies: Web Analytics and Predictive Models Study](https://doi.org/10.2196/17239) — Journal of Medical Internet Research
+- 2020: [Privacy-Preserving Data Mining for Smart Manufacturing](https://doi.org/10.1520/ssms20190043) — Smart and Sustainable Manufacturing Systems
+- 2020: [Self-organizing network modelling of 3D objects](https://doi.org/10.1016/j.cirp.2020.04.099) — CIRP Annals
+- 2020: [Six-Sigma Quality Management of Additive Manufacturing](https://doi.org/10.1109/jproc.2020.3034519) — Proceedings of the IEEE
+- 2019: [Machine learning and AI for long-term fault prognosis in complex manufacturing systems](https://doi.org/10.1016/j.cirp.2019.04.104) — CIRP Annals
+- 2019: [Quantifying Manufacturability of Component Geometries Using Shape Descriptors](https://doi.org/10.1016/j.procir.2019.04.308) — Procedia CIRP
+- 2019: [Semi-Supervised Learning Algorithm for Identifying High-Priority Drug–Drug Interactions Through Adverse Event Reports](https://doi.org/10.1109/jbhi.2019.2932740) — IEEE Journal of Biomedical and Health Informatics
+- 2019: [SuperOrder: Provider order recommendation system for outpatient clinics](https://doi.org/10.1177/1460458219857383) — Health Informatics Journal
+- 2019: [The internet of things for smart manufacturing: A review](https://doi.org/10.1080/24725854.2018.1555383) — IISE Transactions
+- 2018: [A Novel Pattern-Frequency Tree for Multisensor Signal Fusion and Transition Analysis of Nonlinear Dynamics](https://doi.org/10.1109/lsens.2018.2884241) — IEEE Sensors Letters
+- 2018: [Condition-based Maintenance Policy Optimization Using Genetic Algorithms and Gaussian Markov Improvement Algorithm](https://doi.org/10.36001/phmconf.2018.v10i1.537) — Annual Conference of the PHM Society
+- 2018: [Parallel computing and network analytics for fast Industrial Internet-of-Things (IIoT) machine information processing and condition monitoring](https://doi.org/10.1016/j.jmsy.2018.01.010) — Journal of Manufacturing Systems
+- 2018: [Planar random graph representations of spatiotemporal surface morphology: Application to finishing of 3-D printed components](https://doi.org/10.1016/j.cirp.2018.04.042) — CIRP Annals
+- 2018: [Recurrence network modeling and analysis of spatial data](https://doi.org/10.1063/1.5024917) — Chaos An Interdisciplinary Journal of Nonlinear Science

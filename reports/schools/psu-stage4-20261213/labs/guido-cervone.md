@@ -1,0 +1,65 @@
+# Guido Cervone
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [DM-CPS: A Dual-Head Mass-Consistent Surrogate for Accelerating HYSPLIT PM2.5 Dispersion Modeling](https://doi.org/10.3390/make8090262) — Machine Learning and Knowledge Extraction
+- 2026: [Do standardized residential energy models represent the variables that matter? Evidence from explainable machine learning](https://doi.org/10.1016/j.egyai.2026.100904) — Energy and AI
+- 2026: [Explorable 3D Hyperspectral Models from Multi-Angle Gimballed LWIR Pushbroom Imagery](https://doi.org/10.3390/rs18050781) — Remote Sensing
+- 2026: [From questions to queries: an AI-powered multi-agent framework for spatial text-to-Sql](https://doi.org/10.1080/17538947.2026.2687193) — International Journal of Digital Earth
+- 2025: [GIScience in the era of Artificial Intelligence: a research agenda towards Autonomous GIS](https://doi.org/10.1080/19475683.2025.2552161) — Annals of GIS
+- 2025: [Multimodal atmospheric super-resolution with deep generative models](https://doi.org/10.1088/3049-4753/ae286e) — Machine Learning Earth
+- 2025: [Quantifying Emissivity Uncertainty in Multi-Angle Long-Wave Infrared Hyperspectral Data](https://doi.org/10.3390/rs17162823) — Remote Sensing
+- 2024: [Arctic accessibility: recent trend in observed ship tracks and validation of arctic transport accessibility model](http://dx.doi.org/10.1080/19475683.2024.2380678) — Annals of GIS
+- 2024: [Comparative Analysis between Multi-Scale Observation Product (MOP) with Flood2D-GPU Model and FEMA Products: A 2017 Hurricane Harvey Case Study](http://dx.doi.org/10.1109/igarss53475.2024.10641685) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [Enhancing flood water level prediction through transfer learning with warmup learning rate scheduling in LSTM models: a comparative case study in Kentucky and Tennessee watersheds](https://doi.org/10.1007/s40808-024-02211-z) — Modeling Earth Systems and Environment
+- 2024: [Geospatial big data: theory, methods, and applications](https://doi.org/10.1080/19475683.2024.2419749) — Annals of GIS
+- 2024: [Integrating Thermal Infrared Imaging and Weather Data for Short-Term Prediction of Building Envelope Thermal Appearance](https://doi.org/10.3390/rs16213981) — Remote Sensing
+- 2024: [Using human mobility data to detect evacuation patterns in hurricane Ian](https://doi.org/10.1080/19475683.2024.2341703) — Annals of GIS
+- 2023: [A computationally efficient statistically downscaled 100 m resolution Greenland product from the regional climate model MAR](https://doi.org/10.5194/tc-17-5061-2023) — The cryosphere
+- 2023: [Efficient Probabilistic Tuning of Ensemble Forecasting Method](https://doi.org/10.1145/3624062.3624104) — venue unavailable
+- 2023: [Ethical and Responsible Use of AI/ML in the Earth, Space, and Environmental Sciences](https://doi.org/10.22541/essoar.168132856.66485758/v1) — venue unavailable
+- 2023: [Growing season convective systems in the US Corn Belt in relation to land use-land cover and synoptic patterns](https://doi.org/10.1007/s00704-023-04794-6) — Theoretical and Applied Climatology
+- 2023: [Machine Learning Weather Analogs for Near-Surface Variables](http://dx.doi.org/10.1007/s10546-022-00779-6) — Boundary-Layer Meteorology
+- 2023: [Multiscale Observation Product (MOP) for Temporal Flood Inundation Mapping of the 2015 Dallas Texas Flood](https://doi.org/10.3390/rs15061615) — Remote Sensing
+- 2020: [Automatic Detection of Volcanic Surface Deformation Using Deep Learning](https://doi.org/10.1029/2020jb019840) — Journal of Geophysical Research Solid Earth
+- 2020: [Automatic atmospheric correction for shortwave hyperspectral remote sensing data using a time-dependent deep neural network](https://doi.org/10.31223/osf.io/jhqvz) — venue unavailable
+- 2020: [Changes in air quality and human mobility in the USA during the COVID-19 pandemic](https://doi.org/10.1007/s42865-020-00019-0) — Bulletin of Atmospheric Science and Technology
+- 2020: [Empirical Inverse Transform Function for Ensemble Forecast Member Selection](https://doi.org/10.1002/essoar.10502109.1) — venue unavailable
+- 2020: [Integration of Crowdsourced Images, USGS Networks, Remote Sensing, and a Model to Assess Flood Depth during Hurricane Florence](https://doi.org/10.3390/rs12050834) — Remote Sensing
+- 2020: [Multiple geometry atmospheric correction for image spectroscopy using deep learning](https://doi.org/10.1117/1.jrs.14.024518) — Journal of Applied Remote Sensing
+- 2020: [Probabilistic forecasting using deep generative models](https://doi.org/10.1007/s10707-020-00425-8) — GeoInformatica
+- 2020: [Spatiotemporal event detection: a review](https://doi.org/10.1080/17538947.2020.1738569) — International Journal of Digital Earth
+- 2019: [A High-Performance Computing System for Probabilistic Weather Forecasts](https://doi.org/10.1002/essoar.10500383.1) — venue unavailable
+- 2019: [Analysis of remote sensing imagery for disaster assessment using deep learning: a case study of flooding event](https://doi.org/10.1007/s00500-019-03878-8) — Soft Computing
+- 2019: [Dynamically Optimized Unstructured Grid (DOUG) for Analog Ensemble of numerical weather predictions using evolutionary algorithms](https://doi.org/10.1016/j.cageo.2019.07.003) — Computers & Geosciences
+- 2019: [Expanded Dimensionality for Image Spectroscopy via Machine Learning](https://pennstate.pure.elsevier.com/en/publications/expanded-dimensionality-for-image-spectroscopy-via-machine-learni) — venue unavailable
+- 2019: [People and Pixels 20 years later: the current data landscape and research trends blending population and environmental data](https://doi.org/10.1007/s11111-019-00326-5) — Population and Environment
+- 2019: [Using the analog ensemble method as a proxy measurement for wind power predictability](https://doi.org/10.1016/j.renene.2019.06.132) — Renewable Energy
+- 2018: [Calibration of Safecast dose rate measurements](https://doi.org/10.1016/j.jenvrad.2018.04.018) — Journal of Environmental Radioactivity
+- 2018: [Comparison of simulated radioactive atmospheric releases to citizen science observations for the Fukushima nuclear accident](https://doi.org/10.1016/j.atmosenv.2018.10.018) — Atmospheric Environment
+- 2018: [Coupling Traffic and Gas Dispersion Simulation for Atmospheric Pollution Estimation](https://doi.org/10.1007/978-94-024-1531-5_2) — The Geojournal library
+- 2018: [Detection of Asphalt Pavement Potholes and Cracks Based on the Unmanned Aerial Vehicle Multispectral Imagery](https://doi.org/10.1109/jstars.2018.2865528) — IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- 2018: [Fusing Heterogeneous Data: A Case for Remote Sensing and Social Media](https://doi.org/10.1109/tgrs.2018.2846199) — IEEE Transactions on Geoscience and Remote Sensing
+- 2018: [Grid Adaptation Using Genetic Algorithm with High-Performance Computing for Numeric Weather Predictions](https://confit.atlas.jp/guide/event/jpgu2018/subject/AAS01-02/detail) — Japan Geoscience Union
+- 2018: [Harnessing the Power of Many: Extensible Toolkit for Scalable Ensemble Applications](https://doi.org/10.1109/ipdps.2018.00063) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2018: [Response to critique of article "Calibration of Safecast dose rate measurements"](https://doi.org/10.1016/j.jenvrad.2018.11.002) — Journal of Environmental Radioactivity
+- 2018: [Social Cyber-Security](https://doi.org/10.1007/978-3-319-93372-6_42) — Lecture notes in computer science
+- 2017: [A cloud-enabled automatic disaster analysis system of multi-sourced data streams: An example synthesizing social media, remote sensing and Wikipedia data](https://doi.org/10.1016/j.compenvurbsys.2017.06.004) — Computers Environment and Urban Systems
+- 2017: [Analysing the influence of African dust storms on the prevalence of coral disease in the Caribbean Sea using remote sensing and association rule data mining](https://doi.org/10.1080/01431161.2016.1277279) — International Journal of Remote Sensing
+- 2017: [Analysis of errors introduced by geographic coordinate systems on weather numeric prediction modeling](https://doi.org/10.5194/gmd-10-3425-2017) — Geoscientific model development
+- 2017: [Citizen monitoring during hazards: validation of Fukushima radiation measurements](https://doi.org/10.1007/s10708-017-9767-x) — GeoJournal
+- 2017: [Enhancing the temporal resolution of satellite-based flood extent generation using crowdsourced data for disaster monitoring](https://doi.org/10.1080/01431161.2017.1400193) — International Journal of Remote Sensing
+- 2017: [Quantifying methane emissions from natural gas production in north-eastern Pennsylvania](https://doi.org/10.5194/acp-17-13941-2017) — Atmospheric chemistry and physics
+- 2017: [Short-term photovoltaic power forecasting using Artificial Neural Networks and an Analog Ensemble](https://doi.org/10.1016/j.renene.2017.02.052) — Renewable Energy
+- 2017: [Source Reconstruction of Atmospheric Releases with Limited Meteorological Observations Using Genetic Algorithms](https://doi.org/10.1080/08839514.2017.1300005) — Applied Artificial Intelligence
+- 2017: [The 2017 Hurricane Season: Remote Sensing, Informatics, Society and Engineering, and Hydrology Perspectives Lightning Session](https://agu.confex.com/agu/fm17/meetingapp.cgi/Session/38999) — 2017 AGU Fall Meeting
+- 2017: [Validating Safecast data by comparisons to a U. S. Department of Energy Fukushima Prefecture aerial survey](https://doi.org/10.1016/j.jenvrad.2017.01.005) — Journal of Environmental Radioactivity
+- 2016: [A Bayesian-Based Neural Network Model for Solar Photovoltaic Power Forecasting](https://doi.org/10.1007/978-3-319-33747-0_17) — Smart innovation, systems and technologies
+- 2016: [Characterizing and Predicting Traffic Accidents in Extreme Weather Environments](https://doi.org/10.1080/00330124.2016.1184987) — The Professional Geographer
+- 2016: [Impact assessment of PM10 cement plants emissions on urban air quality using the SCIPUFF dispersion model](https://doi.org/10.1007/s10661-016-5519-5) — Environmental Monitoring and Assessment
+- 2016: [Optimal bidding in a Day-Ahead energy market for Micro Grid under uncertainty in renewable energy production](https://doi.org/10.1016/j.energy.2016.02.166) — Energy
+- 2016: [Supervised classification of civil air patrol (CAP)](https://doi.org/10.1007/s11069-016-2704-3) — Natural Hazards
+- 2016: [Usage of Social Media and Cloud Computing During Natural Hazards](https://doi.org/10.1016/b978-0-12-803192-6.00015-3) — Elsevier eBooks
+- 2016: [Using Social Media and Satellite Data for Damage Assessment in Urban Areas During Emergencies](https://doi.org/10.1007/978-3-319-40902-3_24) — Springer geography

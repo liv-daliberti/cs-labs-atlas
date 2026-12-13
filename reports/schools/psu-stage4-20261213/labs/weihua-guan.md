@@ -1,0 +1,73 @@
+# Weihua Guan
+
+67 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [A Portable Centrifuge for Universal Nucleic Acid Extraction at the Point-of-Care](https://doi.org/10.2139/ssrn.4781228) — SSRN Electronic Journal
+- 2024: [Battery-Powered Portable Multiplexed RT - PCR for HIV-1 and HIV-2 Viral Load Testing at LIMIC](https://doi.org/10.1109/sensors60989.2024.10785218) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2024: [CRISPR-assisted solid-state nanopore sensor for rapid and sensitive point-of-care amendable of monkeypox virus detection via RPA amplification](https://doi.org/10.1016/j.bpj.2023.11.1001) — Biophysical Journal
+- 2024: [CRISPR-based strategies for sample-to-answer monkeypox detection: current status and emerging opportunities](https://doi.org/10.1088/1361-6528/ad892b) — Nanotechnology
+- 2024: [Compact multiplex PCR device for HIV-1 and HIV-2 viral load determination from finger-prick whole blood in resource-limited settings](https://doi.org/10.1016/j.bios.2024.116997) — Biosensors and Bioelectronics
+- 2024: [Deep Learning Enabled Universal Multiplexed Fluorescence Detection for Point-of-Care Applications](https://doi.org/10.1021/acssensors.4c00860) — ACS Sensors
+- 2024: [Detection of Triple Respiratory Viruses in Saliva Using Multiplexed RT-LAMP on a Machine Learning-Empowered Portable Device](https://doi.org/10.1109/hi-poct64255.2024.10876209) — IEEE Healthcare Innovations and Point of Care Technologies Conference (HI-POCT)
+- 2024: [Development and validation of a portable device for lab-free versatile nucleic acid extraction](https://doi.org/10.1080/07366205.2024.2427544) — BioTechniques
+- 2024: [Differentiating Single Multiple Nanopore Through Conductance Distribution Analysis](http://dx.doi.org/10.1002/adsr.202300196) — Advanced Sensor Research
+- 2024: [High Fidelity Machine-Learning-Assisted False Positive Discrimination in Loop-Mediated Isothermal Amplification Using Nanopore-Based Sizing and Counting](https://doi.org/10.1021/acsnano.3c12053) — ACS Nano
+- 2024: [Hydrogel interfaced glass nanopore for high-resolution sizing of short DNA fragments](https://doi.org/10.1016/j.bios.2024.116895) — Biosensors and Bioelectronics
+- 2024: [Sample‐to‐answer salivary miRNA testing: New frontiers in point‐of‐care diagnostic technologies](https://doi.org/10.1002/wnan.1969) — Wiley Interdisciplinary Reviews Nanomedicine and Nanobiotechnology
+- 2024: [Size counting analysis of short nucleic acid molecules using high-resolution hydrogel-interfaced glass nanopore](https://doi.org/10.1016/j.bpj.2023.11.1826) — Biophysical Journal
+- 2024: [Solid-state nanopore-sized counting for lamp false positive differentiation](https://doi.org/10.1016/j.bpj.2023.11.999) — Biophysical Journal
+- 2023: [Compact Point-of-Care Device for Self-Administered HIV Viral Load Tests from Whole Blood](https://doi.org/10.1021/acssensors.3c01819) — ACS Sensors
+- 2023: [Digital CRISPR systems for the next generation of nucleic acid quantification](https://doi.org/10.1016/j.trac.2023.116917) — TrAC Trends in Analytical Chemistry
+- 2023: [Ensuring fair assessment of solid-state nanopore sensors with reporting baseline current](https://doi.org/10.1063/5.0167402) — Applied Physics Letters
+- 2023: [Handheld Purification-Free Nucleic Acid Testing Device for Point-of-Need Detection of Malaria from Whole Blood](https://doi.org/10.1021/acssensors.2c02169) — ACS Sensors
+- 2023: [Morphology around Nanopores Fabricated by Laser-Assisted Dielectric Breakdown and Its Impact on Ion and DNA Transport and Sensing](https://doi.org/10.1021/acsami.3c03123) — ACS Applied Materials & Interfaces
+- 2023: [Probing when dCas9 tolerates DNA mismatches](https://doi.org/10.1038/s41551-023-01172-5) — Nature Biomedical Engineering
+- 2023: [Programmable magnetic robot (ProMagBot) for automated nucleic acid extraction at the point of need](https://doi.org/10.1039/d3lc00545c) — Lab on a Chip
+- 2023: [STAMP-Based Digital CRISPR-Cas13a for Amplification-Free Quantification of HIV-1 Plasma Viral Loads](https://doi.org/10.1021/acsnano.3c01917) — ACS Nano
+- 2023: [Sensitive and specific CRISPR-Cas12a assisted nanopore with RPA for Monkeypox detection](https://doi.org/10.1016/j.bios.2023.115866) — Biosensors and Bioelectronics
+- 2022: [Digital CRISPR-based quantification of HIV-1](https://doi.org/10.1109/sensors52175.2022.9967104) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2022: [Figure of Merit for CRISPR-Based Nucleic Acid-Sensing Systems: Improvement Strategies and Performance Comparison](https://doi.org/10.1021/acssensors.2c00024) — ACS Sensors
+- 2022: [Fingerpick Blood-Based Nucleic Acid Testing on A USB Interfaced Device towards HIV self-testing](https://doi.org/10.1016/j.bios.2022.114255) — Biosensors and Bioelectronics
+- 2022: [Fully Integrated Point-of-Care Complete Blood Count Using Multi-Frame Morphology Analysis](https://doi.org/10.2139/ssrn.4247843) — SSRN Electronic Journal
+- 2022: [Fully integrated point-of-care blood cell count using multi-frame morphology analysis](https://doi.org/10.1016/j.bios.2022.115012) — Biosensors and Bioelectronics
+- 2022: [Modeling pyramidal silicon nanopores with effective ion transport](https://doi.org/10.1088/1361-6528/ac8c9c) — Nanotechnology
+- 2022: [Rolling Circle Amplification-Coupled Glass Nanopore Counting of Mild Traumatic Brain Injury-Related Salivary miRNAs](https://doi.org/10.1021/acs.analchem.1c04781) — Analytical Chemistry
+- 2022: [SLIDE: Saliva-Based SARS-CoV‑2 Self-Testing with RT-LAMP in a Mobile Device](https://doi.org/10.1021/acssensors.2c01023) — ACS Sensors
+- 2022: [STAMP-Based Digital CRISPR-Cas13a (STAMP-dCRISPR) for Amplification-Free Quantification of HIV-1 Plasma Viral Load](https://doi.org/10.1101/2022.10.13.512138) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [An Ultracompact Real-Time Fluorescence Loop-Mediated Isothermal Amplification (LAMP) Analyzer](https://doi.org/10.1007/978-1-0716-1803-5_14) — Methods in molecular biology
+- 2021: [CRISPR-based detection of SARS-CoV-2: A review from sample to result](https://doi.org/10.1016/j.bios.2021.113012) — Biosensors and Bioelectronics
+- 2021: [Detection of SARS-CoV-2 with Solid-State CRISPR-Cas12a-Assisted Nanopores](https://doi.org/10.1021/acs.nanolett.1c02974) — Nano Letters
+- 2021: [Microfluidic high-throughput single-cell mechanotyping: Devices and applications](https://doi.org/10.1063/10.0006042) — Nanotechnology and Precision Engineering
+- 2021: [Nanofluidic charged-coupled devices for controlled DNA transport and separation](https://doi.org/10.1088/1361-6528/ac027f) — Nanotechnology
+- 2021: [On Stochastic Reduction in Laser-Assisted Dielectric Breakdown for Programmable Nanopore Fabrication](https://doi.org/10.1021/acsami.0c23106) — ACS Applied Materials & Interfaces
+- 2021: [Rapid detection of novel coronavirus SARS-CoV-2 by RT-LAMP coupled solid-state nanopores](https://doi.org/10.1016/j.bios.2021.113759) — Biosensors and Bioelectronics
+- 2021: [Sample-to-Answer Microfluidic Nucleic Acid Testing (NAT) on Lab-on-a-Disc for Malaria Detection at Point of Need](https://doi.org/10.1007/978-1-0716-1803-5_16) — Methods in molecular biology
+- 2020: [Confocal scanning photoluminescence for mapping electron and photon beam-induced microscopic changes in SiN x during nanopore fabrication](https://doi.org/10.1088/1361-6528/ab9bd4) — Nanotechnology
+- 2020: [Direct Observation of Redox-Induced Bubble Generation and Nanopore Formation Dynamics in Controlled Dielectric Breakdown](https://doi.org/10.1021/acsaelm.0c00576) — ACS Applied Electronic Materials
+- 2020: [Dynamics of Laser-Assisted Silicon Nitride Dielectric Breakdown for Deterministic Fabrication of Solid-State Nanopore](https://doi.org/10.1016/j.bpj.2019.11.986) — Biophysical Journal
+- 2020: [Microfluidic deformability-activated sorting of single particles](https://doi.org/10.1038/s41378-019-0107-9) — Microsystems & Nanoengineering
+- 2020: [Portable sample-to-answer multiplexed molecular diagnosis for malaria in remote areas](https://pennstate.pure.elsevier.com/en/publications/portable-sample-to-answer-multiplexed-molecular-diagnosis-for-mal) — venue unavailable
+- 2020: [Sequence-Specific Recognition of HIV-1 DNA with Solid-State CRISPR-Cas12a-Assisted Nanopores (SCAN)](https://doi.org/10.1021/acssensors.0c00497) — ACS Sensors
+- 2019: [Calibration-Free Electrical Quantification of Single Molecules Using Nanopore Digital Counting](https://doi.org/10.1109/sensors43011.2019.8956734) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2019: [Calibration-Free Nanopore Digital Counting of Single Molecules](https://doi.org/10.1021/acs.analchem.9b01924) — Analytical Chemistry
+- 2019: [False Negative And False Positive Free Nanopore Fabrication Via Adaptive Learning Of The Controlled Dielectric Breakdown](https://doi.org/10.1109/transducers.2019.8808631) — venue unavailable
+- 2019: [Loop-Mediated Isothermal Amplification-Coupled Glass Nanopore Counting Toward Sensitive and Specific Nucleic Acid Testing](https://doi.org/10.1021/acs.nanolett.9b03040) — Nano Letters
+- 2019: [Microfluidic Time-Division Multiplexing Accessing Resistive Pulse Sensor for Particle Analysis](https://doi.org/10.1021/acssensors.9b01067) — ACS Sensors
+- 2019: [Microfluidic multiple cross-correlated Coulter counter for improved particle size analysis](https://doi.org/10.1016/j.snb.2019.05.092) — Sensors and Actuators B Chemical
+- 2019: [Nanopore Digital Counting of Amplicons for Ultrasensitive Electronic DNA Detection](https://doi.org/10.1109/iedm19573.2019.8993671) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2019: [Noise in nanopore sensors: Sources, models, reduction, and benchmarking](https://doi.org/10.1016/j.npe.2019.12.008) — Nanotechnology and Precision Engineering
+- 2019: [Non-Centrifugal Microfluidic Nucleic Acid Testing on Lab-on-a-Disc](https://doi.org/10.1109/transducers.2019.8808740) — venue unavailable
+- 2019: [Optically Assisted Localization of Solid-State Nanopore during Controlled Breakdown Fabrication](https://doi.org/10.1016/j.bpj.2018.11.1582) — Biophysical Journal
+- 2019: [Quantitative Analysis of Factors Affecting the Event Rate in Glass Nanopore Sensors](https://doi.org/10.1021/acssensors.9b01540) — ACS Sensors
+- 2019: [Real-Time Nanopore Couting of Amplicons for Ultrasensitive and Lable- Free Sequence-Specific DNA Detection](https://doi.org/10.1016/j.bpj.2018.11.825) — Biophysical Journal
+- 2019: [Time-division multiplexed resistive pulse sensor on a microfluidic chip](https://doi.org/10.1109/sensors43011.2019.8956766) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2018: [High fidelity moving Z-score based controlled breakdown fabrication of solid-state nanopore](https://doi.org/10.1088/1361-6528/aaf48e) — Nanotechnology
+- 2018: [Kirigami‐Inspired 3D Organic Light‐Emitting Diode (OLED) Lighting Concepts](https://doi.org/10.1002/admt.201800067) — Advanced Materials Technologies
+- 2018: [Sample-to-answer palm-sized nucleic acid testing device towards low-cost malaria mass screening](https://doi.org/10.1016/j.bios.2018.05.019) — Biosensors and Bioelectronics
+- 2017: [Extended Gate Field-Effect Transistor Biosensors for Point-Of-Care Testing of Uric Acid](https://doi.org/10.1007/978-1-4939-6911-1_13) — Methods in molecular biology
+- 2017: [High-throughput and label-free parasitemia quantification and stage determination for plasmodium falciparum-infected red blood cells](https://doi.org/10.1109/memsys.2017.7863579) — Proceedings, IEEE micro electro mechanical systems
+- 2017: [High-throughput and label-free parasitemia quantification and stage differentiation for malaria-infected red blood cells](https://doi.org/10.1016/j.bios.2017.07.019) — Biosensors and Bioelectronics
+- 2016: [A field-deployable mobile molecular diagnostic system for malaria at the point of need](https://doi.org/10.1039/c6lc01078d) — Lab on a Chip
+- 2016: [Arbitrarily Accessible 3D Microfluidic Device for Combinatorial High-Throughput Drug Screening](https://doi.org/10.3390/s16101616) — Sensors

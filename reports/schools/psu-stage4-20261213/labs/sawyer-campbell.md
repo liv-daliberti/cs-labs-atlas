@@ -1,0 +1,155 @@
+# Sawyer Campbell
+
+149 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adjoint Optimization of Dielectric Lens Antennas](https://doi.org/10.23919/eucap68105.2026.11612240) — European Conference on Antennas and Propagation
+- 2026: [Circuit-Loaded Microwave Metadevices: Current State of the Art and Future Directions](https://doi.org/10.1109/mmm.2026.3661381) — IEEE Microwave Magazine
+- 2026: [Comprehensive review of large language models for nanophotonics: from surrogate modeling to autonomous design](https://doi.org/10.1117/1.ap.8.5.054003) — Advanced Photonics
+- 2026: [Deep Learning for Real Time Antenna Array Failure Recovery](https://doi.org/10.1109/tap.2026.3676799) — IEEE Transactions on Antennas and Propagation
+- 2026: [Enabling High-Dimensional Aperiodic Planar Antenna Array Optimization](https://doi.org/10.1109/ap-s/usnc-ursi60190.2026.11674896) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2026: [Enhancement of aperture antenna systems using meta-radome devices](https://doi.org/10.1364/oe.601430) — Optics Express
+- 2026: [Multiphysics Topology Optimization Framework for Next Generation Electromagnetic Devices](https://doi.org/10.1109/ap-s/usnc-ursi60190.2026.11675241) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2026: [Pulsed high voltage breakdown of epoxy-based insulators that are dielectrically altered](https://doi.org/10.1117/12.3093422) — venue unavailable
+- 2025: [Adjoint Optimization of High-Performance Reflectarrays and Lens Antennas](https://doi.org/10.1109/iceaa65662.2025.11305962) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2025: [Chat to chip: large language model based design of arbitrarily shaped metasurfaces](https://doi.org/10.1515/nanoph-2025-0343) — Nanophotonics
+- 2025: [Data driven approaches in nanophotonics: a review of AI-enabled metadevices](https://doi.org/10.1039/d5nr02043c) — Nanoscale
+- 2025: [Fixed-attention mechanism for deep-learning-assisted design of high-degree-of-freedom 3D metamaterials](https://doi.org/10.1364/oe.557837) — Optics Express
+- 2025: [Harmonic engineering of antennas with time-periodic substrate permittivity](https://doi.org/10.1103/physrevapplied.23.024008) — Physical Review Applied
+- 2025: [Microstrip Patch Antenna with Time-Periodic Modulation of Substrate Permittivity $\varepsilon_{r}(t)$](https://doi.org/10.1109/ap-s/cnc-usnc-ursi55537.2025.11266802) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2025: [Multi-Band Freeform RF GRIN Lens Optimization](https://doi.org/10.23919/aces66556.2025.11052481) — venue unavailable
+- 2025: [Multi-Band Wide Field-of-View Directivity Enhancing Dielectric Rod Medium](https://doi.org/10.1109/ap-s/cnc-usnc-ursi55537.2025.11266092) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2025: [Multiphysics Inverse‐Design of Multifunctional Freeform Meta‐Radomes](https://doi.org/10.1002/sstr.202500397) — Small Structures
+- 2025: [New Algorithms for Enabling High-Dimensional Aperiodic Planar Antenna Array Optimization](https://doi.org/10.1109/ojap.2025.3637531) — IEEE Open Journal of Antennas and Propagation
+- 2025: [Parametric Amplification in a 1D Lossy Cavity with Time-Varying Permittivity: FDTD Analysis](https://doi.org/10.23919/aces66556.2025.11052545) — venue unavailable
+- 2025: [Reconfigurable Metamirrors Based on Compliant Mechanisms](https://doi.org/10.1002/adfm.202516276) — Advanced Functional Materials
+- 2025: [Reflectarray and GRIN Lens Performance Enhancement via Adjoint Optimization](https://doi.org/10.23919/aces66556.2025.11052463) — venue unavailable
+- 2025: [Robust Reflectarray Healing Enabled by Adjoint Optimization](https://doi.org/10.23919/usnc-ursinrsm66067.2025.10906884) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [Role of thermal history in the formation of commercial‐scale, infrared glass‐ceramics](https://doi.org/10.1111/ijag.70014) — International Journal of Applied Glass Science
+- 2025: [Ultra-Short Horn Antennas via Digital Choke and Groove Aperture Topologies](https://doi.org/10.1109/lawp.2025.3530859) — IEEE Antennas and Wireless Propagation Letters
+- 2024: [A High Efficiency Ka-Band Dual-Offset Reflectarray Antenna Using Two Element Types](https://doi.org/10.1109/array58370.2024.10880441) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2024: [Accelerated Optimization of Robust Nanophotonic Devices via Deep Learning](http://dx.doi.org/10.1109/pn62551.2024.10621788) — Photonics North (PN)
+- 2024: [An Augmented Network Parameter Method for Rapid Electromagnetic-Circuit Co-Simulation in the Presence of Impinging Electromagnetic Waves](https://doi.org/10.1109/tmtt.2024.3442615) — IEEE Transactions on Microwave Theory and Techniques
+- 2024: [Application of a Universal Element Radiation Model for Array Synthesis](https://doi.org/10.1109/array58370.2024.10880361) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2024: [Dielectric Media for Enhancing Multi-Band Antennas](https://doi.org/10.1109/array58370.2024.10880335) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2024: [Enhancing Reflectarray Robustness Through Adjoint Optimization Enabled Recovery](https://doi.org/10.1109/tap.2024.3365276) — IEEE Transactions on Antennas and Propagation
+- 2024: [Gradient-Index Lens Augmented Reflectarray Feeds](https://doi.org/10.1109/array58370.2024.10880350) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2024: [Low Profile Orthomode Full-Duplex Antenna for Wearable Biomedical Communication](https://doi.org/10.1109/access.2024.3370621) — IEEE Access
+- 2024: [Multi-Objective Optimization of Directivity Enhancing Multi-Band Gradient Index Lenses](http://dx.doi.org/10.1109/ap-s/inc-usnc-ursi52054.2024.10685923) — venue unavailable
+- 2024: [Optimization and Machine Learning for Antenna Array Healing](https://doi.org/10.1109/ap-s/inc-usnc-ursi52054.2024.10686017) — venue unavailable
+- 2024: [Physically Realizable Antenna Equivalent Circuit Generation](https://doi.org/10.1109/access.2024.3370030) — IEEE Access
+- 2024: [Reconfigurable Antennas Enabled by Compliant Mechanisms](https://doi.org/10.1109/iceaa61917.2024.10701618) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2024: [Reconfigurable Compliant-Mechanism-Based Flexure Metasurface for Ruggedized Reflectarray Antennas](https://doi.org/10.1109/lawp.2024.3442081) — IEEE Antennas and Wireless Propagation Letters
+- 2024: [Roadmap on electromagnetic metamaterials and metasurfaces](https://doi.org/10.1088/2515-7647/ad1a3b) — Journal of Physics Photonics
+- 2024: [Superscattering of electromagnetic waves from subwavelength dielectric structures](https://doi.org/10.1364/oe.519478) — Optics Express
+- 2024: [Task-oriented reconfigurable metasurfaces based on inverse design and temporal meta-systems](https://doi.org/10.1016/b978-0-32-399985-4.00014-3) — Elsevier eBooks
+- 2023: [A Shaped Reflector Antenna Design Approach for Contoured Beam Synthesis With Surface Curvature Constraints](https://doi.org/10.1109/tap.2023.3342633) — IEEE Transactions on Antennas and Propagation
+- 2023: [A Surface Integral Equation Based T-Matrix Formulation for Penetrable Obstacles and Scatterers](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238191) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Active Quasi-BIC Enabled Optical Vortex Generation](http://dx.doi.org/10.23919/aces57841.2023.10114756) — venue unavailable
+- 2023: [Adjoint Optimization of Reflectarray Antennas in the Presence of Failures](https://doi.org/10.1109/usnc-ursi52151.2023.10237693) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [An EFIE-TD Solver for Thin-wire Structures with Time-varying Loads](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10237825) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Broadband plasmonic chiral meta-mirrors](https://doi.org/10.1364/oe.494714) — Optics Express
+- 2023: [Compact Multifunctional Gain Enhancing GRIN Lens for Widely Separated Frequency Band Shared Aperture Antennas](https://doi.org/10.1002/adom.202201377) — Advanced Optical Materials
+- 2023: [Compliant Mechanisms and Mechanically Tuned Electromagnetic Metamaterials](http://dx.doi.org/10.1109/metamaterials58257.2023.10289449) — venue unavailable
+- 2023: [Deep Learning and Evolutionary Optimization Methods for Electromagnetic Devices](https://doi.org/10.1109/emts57498.2023.10925327) — URSI International Symposium on Electromagnetic Theory
+- 2023: [Doubling the Convergence Speed of Planar Topology Optimization Using the Multigradient](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10237904) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Full Minimum Feature Size Enforcement Toward Freeform Optical Metasurfaces at Wafer-Scale](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238121) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Global Optimization and Deep Learning Techniques For Freeform Nanophotonic Metadevices](http://dx.doi.org/10.23919/aces57841.2023.10114750) — venue unavailable
+- 2023: [Improved Reflectarray Feeds Using Gradient Index Lenses](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238072) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Metamaterial Phase-Shifter Utilizing a Compliant Mechanism Approach](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10237865) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Mid-Infrared Surface-Enhanced Spectroscopy Enabled by 3D Printed Metamaterial Absorbers](https://doi.org/10.1109/usnc-ursi52151.2023.10237629) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Optimizing Meta-Optics: Advancing Efficiency and Fabricability](https://doi.org/10.1364/flatoptics.2023.ftu3g.4) — Optica Imaging Congress
+- 2023: [Performance Tradeoffs Between 2D and 3D Coding Metasurface Unit Cells for Broadband and Wide Field of View RCS Reduction](http://dx.doi.org/10.1109/metamaterials58257.2023.10289374) — venue unavailable
+- 2023: [Reflectarray Feeds Augmented With Size-Reducing GRIN Lenses for Improved Power Handling and Aperture Efficiency](https://doi.org/10.1109/ojap.2023.3278169) — IEEE Open Journal of Antennas and Propagation
+- 2023: [Refractive Index Sensing with Plasmons in 2D Metals](https://doi.org/10.1109/usnc-ursi52151.2023.10237872) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Ruggedized Reconfigurable Antennas through the Implementation of Innovative Mechanical Techniques](http://dx.doi.org/10.23919/aces57841.2023.10114782) — venue unavailable
+- 2023: [Sequential differential ray tracing formulation for homogeneous and gradient-index lenses using automatic differentiation](https://doi.org/10.1117/1.oe.62.2.021009) — Optical Engineering
+- 2023: [Simultaneous Optimization of 1-bit 3-D Coding Meta-Volumes for Both Broadband and Wide Field-of-View Radar Cross-Section Reduction](https://doi.org/10.1109/tap.2023.3243949) — IEEE Transactions on Antennas and Propagation
+- 2023: [Strategies for Gain Enhancement of Shared Aperture Antennas](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238156) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Tailored compliant mechanisms for reconfigurable electromagnetic devices](https://doi.org/10.1038/s41467-023-36143-6) — Nature Communications
+- 2022: [A Shape Generation Method for 3D Printed Antennas With Unintuitive Geometries](https://doi.org/10.1109/access.2022.3202536) — IEEE Access
+- 2022: [A Versatile Shape Generation Method for 3D Meander-line Antennas](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886724) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Accelerating Electromagnetic Inverse-Design using Deep Learning](https://doi.org/10.23919/eucap53622.2022.9769171) — European Conference on Antennas and Propagation
+- 2022: [Adjoint Optimization of 3D Printed RF GRIN Lenses](https://doi.org/10.23919/eucap53622.2022.9769620) — European Conference on Antennas and Propagation
+- 2022: [Adjoint Sensitivity Optimization of Three-Dimensional Directivity-Enhancing, Size-Reducing GRIN Lenses](https://doi.org/10.1109/lawp.2022.3182900) — IEEE Antennas and Wireless Propagation Letters
+- 2022: [An Augmented Y-parameter Method for Macromodeling Electromagnetic Structures in the Presence of Plane-Waves](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887307) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Analysis and Recovery Optimization of Sporadic Reflectarray Phase Failures Based on Array Factors](https://doi.org/10.1109/past49659.2022.9974978) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2022: [Broadband Asymmetric Transmission of Linearly Polarized Mid‐Infrared Light Based on Quasi‐3D Metamaterials](https://doi.org/10.1002/adfm.202109659) — Advanced Functional Materials
+- 2022: [Compliant Mechanisms for Support of Reconfigurable Metamaterial Antenna Applications](https://doi.org/10.1109/metamaterials54993.2022.9920901) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2022: [Design and Optimization of 3D Meta-Volumes for Complementary Phases Enabling Wide Field of View RCS Reduction](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886476) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Dual-band Gain Enhancing Compact Gradient Index Lenses](https://doi.org/10.1109/past49659.2022.9974970) — IEEE International Symposium on Phased Array Systems and Technology (PAST)
+- 2022: [Gain Enhancing Compact GRIN Lens](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887174) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [General-Purpose Algorithm for Two-Material Minimum Feature Size Enforcement of Freeform Nanophotonic Devices](https://doi.org/10.1021/acsphotonics.2c01166) — ACS Photonics
+- 2022: [Generating High-Harmonic Optical Vortex Beams from Photonic Bound States in the Continuum](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886983) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Improved convergence in planar nanophotonic topology optimization via the multigradient](https://doi.org/10.1016/j.photonics.2022.101067) — Photonics and Nanostructures - Fundamentals and Applications
+- 2022: [Light-switchable quasi-BIC optical vortex generators](https://doi.org/10.1117/12.2632656) — Active Photonic Platforms (APP)
+- 2022: [Multiobjective Optimization of Bespoke Gradient-Index Lenses: A Powerful Tool for Overcoming the Limitations of Transformation Optics](https://doi.org/10.1103/physrevapplied.18.024021) — Physical Review Applied
+- 2022: [Optimization and Deep Learning Techniques for Nanophotonic Inverse-Design](https://doi.org/10.1109/metamaterials54993.2022.9920895) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2022: [Robustness Optimization of Nanophotonic Devices Using Deep Learning](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887138) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Second-harmonic Generation from Asymmetric Lithium Niobate Metasurfaces](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886486) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2021: [A Heuristic UTD Solution for Scattering by a Multilayer Anisotropic Slab](https://doi.org/10.1109/metamaterials52332.2021.9577085) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2021: [A High-Frequency Solution for Scattering by a Multilayer Anisotropic Slab](https://doi.org/10.1109/lawp.2021.3067198) — IEEE Antennas and Wireless Propagation Letters
+- 2021: [A Low-Power Tunable Frequency Selective Surface for Multiplexed Remote Sensing](https://doi.org/10.1109/access.2021.3070715) — IEEE Access
+- 2021: [Application of heuristic UTD formulation for describing scattering by a thin and multilayer anisotropic slab](https://pennstate.pure.elsevier.com/en/publications/application-of-heuristic-utd-formulation-for-describing-scatterin) — 2021 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2021: [Can Knots Exhibit Both Chirality and Rotational Symmetry?](https://doi.org/10.1109/metamaterials52332.2021.9577092) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2021: [Conductive mixed-order generalized dispersion model for noble metals in the optical regime](https://doi.org/10.1364/oe.435297) — Optics Express
+- 2021: [Discovering metasurface robustness through deep learning](https://doi.org/10.1117/12.2593465) — Metamaterials, Metadevices, and Metasystems
+- 2021: [Establishing exhaustive metasurface robustness against fabrication uncertainties through deep learning](https://doi.org/10.1515/nanoph-2021-0428) — Nanophotonics
+- 2021: [Experimental Realization of Bespoke Multi-Band GRIN Lens Using Multi-Objective Optimization](https://doi.org/10.1109/aps/ursi47566.2021.9704347) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2021: [Exploiting Topological Properties of Mie-Resonance-Based Hybrid Metasurfaces for Ultrafast Switching of Light Polarization](https://doi.org/10.23919/ursigass51995.2021.9560318) — venue unavailable
+- 2021: [Inverse design of broadband and reconfigurable meta-optics](https://doi.org/10.1117/12.2589333) — venue unavailable
+- 2021: [Multi-Objective Optimization of 2.5D and 3D Meta-Atoms](https://doi.org/10.1109/metamaterials52332.2021.9577117) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2021: [Three-Dimensional Meta-Atoms for Mid-Wave Infrared Flat Optics](https://doi.org/10.1364/flatoptics.2021.ftu4a.6) — OSA Optical Design and Fabrication 2021 (Flat Optics, Freeform, IODC, OFT)
+- 2020: [A Discontinuous Galerkin Time Domain Solver with Generalized Dispersion Model and its Application to the Analysis of Thin Pixelized Optical Metasurfaces](https://doi.org/10.1109/metamaterials49557.2020.9285073) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2020: [A Heuristic UTD Solution for Scattering by a Thin Lossless Anisotropic Slab](https://doi.org/10.1109/tap.2020.3001425) — IEEE Transactions on Antennas and Propagation
+- 2020: [A MWIR 3D Plasmonic Asymmetric Transmission Metasurface](https://doi.org/10.1109/ieeeconf35879.2020.9329777) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [A Slotted Waveguide Antenna Array for High-power Microwave Applications](https://doi.org/10.1109/ieeeconf35879.2020.9330128) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Anisotropic Slab Scattering: Oblique Incidence Case](https://doi.org/10.1109/ieeeconf35879.2020.9329858) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Deep Learning for Generalized Multiobjective Optimization of Metamaterials](https://doi.org/10.1109/metamaterials49557.2020.9285137) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2020: [Deep Learning for Nanoscale Arbitrary Meta-element Robustness](https://doi.org/10.1109/ieeeconf35879.2020.9329496) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Design Methods for 3D Membrane Projection Lithography Metasurface Unit Cells](https://doi.org/10.1109/metamaterials49557.2020.9285106) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2020: [Design of 3D Metamaterial Unit Cells for Broadband and Wide Field of View RCS Reduction](https://doi.org/10.1109/ieeeconf35879.2020.9330272) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Dielectric Resonator Antenna Geometry-Dependent Performance Tradeoffs](https://doi.org/10.1109/ojap.2020.3037826) — IEEE Open Journal of Antennas and Propagation
+- 2020: [Geometrical Optics Ray Tracing in a Thick Anisotropic Slab](https://doi.org/10.1109/ieeeconf35879.2020.9330432) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Geometrical Optics Solution for Periodic Multilayer Anisotropic Slab Scattering](https://doi.org/10.1109/metamaterials49557.2020.9285023) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2020: [Highly-efficient GRIN Lens Optimization Through Differential Ray Tracing](https://doi.org/10.1109/ieeeconf35879.2020.9330342) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Interference-Enhanced Optical Magnetism in High-Index Resonators](https://doi.org/10.1109/ieeeconf35879.2020.9329984) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Inverse-design of plasmonic and dielectric optical nanoantennas](https://doi.org/10.1049/sbew540e_ch5) — Institution of Engineering and Technology eBooks
+- 2020: [Metamaterial Lens Design for Electronically Steered Arrays](https://doi.org/10.1109/ieeeconf35879.2020.9330162) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Metamaterial-enabled Reflectarray Antennas for High-power Microwave Applications](https://doi.org/10.1109/ieeeconf35879.2020.9329645) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Multi-objective Optimization of Directivity-Enhancing GRIN Lenses](https://doi.org/10.1109/ieeeconf35879.2020.9329890) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Optimization and Inverse-design Techniques for Metalens Synthesis](https://doi.org/10.23919/aces49320.2020.9196115) — 2020 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2020: [Predicting Scattering From Complex Nano-Structures via Deep Learning](https://doi.org/10.1109/access.2020.3012132) — IEEE Access
+- 2020: [Prism-based Discontinuous Galerkin Time Domain Analysis of Frequency Selective Surfaces in Lossy Water](https://doi.org/10.1109/ieeeconf35879.2020.9330257) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Prismatic discontinuous Galerkin time domain method with an integrated generalized dispersion model for efficient optical metasurface analysis](https://doi.org/10.1364/ome.399414) — Optical Materials Express
+- 2020: [Synthesizing High-performance Reconfigurable Meta-devices through Multi-objective Optimization](https://doi.org/10.23919/aces49320.2020.9196054) — 2020 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2020: [The Explosion of Artificial Intelligence in Antennas and Propagation: How Deep Learning Is Advancing Our State of the Art](https://doi.org/10.1109/map.2020.3021433) — IEEE Antennas and Propagation Magazine
+- 2020: [Topology Optimization of RF GRIN Lenses](https://doi.org/10.1109/ieeeconf35879.2020.9329804) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Tunable Broadband Terahertz Metamaterial Absorbers Based on VO2](https://doi.org/10.1109/ieeeconf35879.2020.9329647) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2019: [Arbitrary High Order Discontinuous Galerkin Transient Analysis of Periodic Structures](https://doi.org/10.1109/apusncursinrsm.2019.8889346) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Discontinuous Galerkin Time Domain Method for Periodic Dispersive Structure Analysis at Oblique Incidence](https://pennstate.pure.elsevier.com/en/publications/discontinuous-galerkin-time-domain-method-for-periodic-dispersive) — 2019 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2019: [Electrically Reconfigurable Nonvolatile Metasurface Using Optical Phase Change Materials](https://doi.org/10.1364/cleo_at.2019.jth5b.3) — Conference on Lasers and Electro-Optics
+- 2019: [High-Performance Metasurfaces Synthesized via Multi-Objective Optimization](https://pennstate.pure.elsevier.com/en/publications/high-performance-metasurfaces-synthesized-via-multi-objective-opt) — 2019 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2019: [Inverse Design of Three-Dimensional Nanoantennas for Metasurface Applications](https://digitalcommons.usmalibrary.org/cgi/viewcontent.cgi?article=1139&context=usma_research_papers) — 2019 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2019: [Metasurface synthesis through multi-objective optimization aided inverse-design](https://doi.org/10.1117/12.2529823) — Metamaterials, Metadevices, and Metasystems
+- 2019: [Multi-objective Optimization of Meta-atoms](https://doi.org/10.1109/apusncursinrsm.2019.8889373) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Optimal High Efficiency 3D Plasmonic Metasurface Elements Revealed by Lazy Ants](https://doi.org/10.1021/acsphotonics.9b00717) — ACS Photonics
+- 2019: [PML Implementation in a Nonconforming Mixed-Element DGTD Method for Periodic Structure Analysis](https://doi.org/10.1109/tap.2019.2927663) — IEEE Transactions on Antennas and Propagation
+- 2019: [Performance Tradeoffs Revealed by Multi-Objective Optimization of Multi-Layered Core-Shell Nanoparticles](https://doi.org/10.23919/ursi-emts.2019.8931518) — URSI International Symposium on Electromagnetic Theory
+- 2019: [Reconfigurable Metamaterials Formed Through a Combination of Nanowire Assemblies with Top-Down Fabricated Nanoantennas](https://doi.org/10.1109/apusncursinrsm.2019.8888531) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Review of numerical optimization techniques for meta-device design \[Invited\]](https://doi.org/10.1364/ome.9.001842) — Optical Materials Express
+- 2019: [Three-dimensional Nanoantenna Inverse-design](https://doi.org/10.1109/apusncursinrsm.2019.8889257) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Transformation Optics and Related Techniques for GRIN Lens Design](https://pennstate.pure.elsevier.com/en/publications/transformation-optics-and-related-techniques-for-grin-lens-design) — European Conference on Antennas and Propagation
+- 2019: [Tunable Hybrid Terahertz Metamaterials Based on VO2 Phase Transition](https://doi.org/10.1109/apusncursinrsm.2019.8888855) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [VO2-based Active Terahertz Chiral Metamaterials](https://doi.org/10.1109/apusncursinrsm.2019.8888595) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [A Chiral Meta-Mirror Enabled Linear and Nonlinear Chiroptical Responses](https://doi.org/10.1109/apusncursinrsm.2018.8609120) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [Apochromatic singlets enabled by metasurface-augmented GRIN lenses](https://doi.org/10.1364/optica.5.000099) — Optica
+- 2018: [Comparison of Near-Field Transforming Metasurfaces and Inhomogenous and Anisotropic Lenses for Low-Profile Transmitarray Illumination](https://doi.org/10.1049/cp.2018.0691) — European Conference on Antennas and Propagation
+- 2018: [Continuous-discontinuous Galerkin time domain (CDGTD) method with generalized dispersive material (GDM) model for computational photonics](https://doi.org/10.1364/oe.26.029005) — Optics Express
+- 2018: [Design for quality: reconfigurable flat optics based on active metasurfaces](https://doi.org/10.1515/nanoph-2020-0033) — Nanophotonics
+- 2018: [Inverse design of engineered materials for extreme optical devices](https://doi.org/10.23919/ropaces.2018.8364257) — 2018 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2018: [Manipulating Optical Chirality in the Near-Field of Plasmonic Metamaterials with Superchiral Light](https://doi.org/10.1109/apusncursinrsm.2018.8608831) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [Realizable design of field taper via coordinate transformation](https://doi.org/10.1364/oe.26.000505) — Optics Express
+- 2018: [The adaptive wind driven optimization and its application in electromagnetics](https://doi.org/10.23919/ropaces.2018.8364096) — 2018 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2018: [Three Color Correction with Metasurface-backed Gradient-Index Lenses](https://doi.org/10.1109/apusncursinrsm.2018.8608993) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)

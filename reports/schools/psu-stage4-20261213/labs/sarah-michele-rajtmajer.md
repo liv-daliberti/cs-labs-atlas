@@ -1,0 +1,91 @@
+# Sarah Michele Rajtmajer
+
+85 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Tale of Two Identities: An Ethical Audit of AI-Crafted Synthetic Personas](https://doi.org/10.1609/aaai.v40i44.41112) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [AI for research assessment: opportunities and challenges from India](https://doi.org/10.47989/ir31iconf64130) — Information Research
+- 2026: [Affective Context Amplifies Sycophancy in LLM Responses](https://arxiv.org/abs/2608.21242) — arXiv (Cornell University)
+- 2026: [Aggregation-Aware Synthetic Text Generation Against Authorship Re-Identification](https://arxiv.org/abs/2608.22161) — arXiv (Cornell University)
+- 2026: [Beyond Detection: Governing GenAI in Academic Peer Review as a Sociotechnical Challenge](https://doi.org/10.1609/aies.v9i1.43170) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2026: [Context Selection for Hypothesis and Statistical Evidence Extraction from Full-Text Scientific Articles](https://doi.org/10.1145/3805696.3846042) — ACM/IEEE Joint Conference on Digital Libraries
+- 2026: [Defending Consent in Privacy Law](https://doi.org/10.2139/ssrn.6204478) — SSRN Electronic Journal
+- 2026: [Demonstrably Informed Consent in Privacy Policy Flows: Evidence from a Randomized Experiment](https://arxiv.org/abs/2604.09518) — arXiv (Cornell University)
+- 2026: [Elected officials’ online anti-vaccination statements respond to online engagement](https://doi.org/10.1016/j.vaccine.2026.128901) — Vaccine
+- 2026: [Evaluating Evidence Grounding Under User Pressure in Instruction-Tuned Language Models](http://arxiv.org/abs/2603.20162) — arXiv (Cornell University)
+- 2026: [Human-AI Collaboration for Estimating Scientific Replicability](https://doi.org/10.3233/faia260502) — Frontiers in artificial intelligence and applications
+- 2026: [Learning Password Best Practices Through In-Task Instruction](https://arxiv.org/abs/2601.06650) — arXiv (Cornell University)
+- 2026: [Many Ways to Be Fake: Benchmarking Fake News Detection Under Strategy-Driven AI Generation](https://arxiv.org/abs/2604.09514) — arXiv (Cornell University)
+- 2026: [Private Seeds, Public LLMs: Realistic and Privacy-Preserving Synthetic Data Generation](https://doi.org/10.18653/v1/2026.findings-acl.10) — venue unavailable
+- 2026: [ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences](https://doi.org/10.1145/3770855.3819003) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Silence and Noise: Self-censorship and Opinion Expression on Social Media](https://doi.org/10.1145/3817000) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [The Failed Migration of Academic Twitter: A Case Study of Precocious Adopters](https://doi.org/10.1609/icwsm.v20i1.42757) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2026: [Toward Explainable Replicability Assessment of Findings in the Social and Behavioral Sciences](https://doi.org/10.1145/3805696.3846059) — ACM/IEEE Joint Conference on Digital Libraries
+- 2026: [Toward a Centralized Cross Domain Database for Reproducibility and Replicability Studies](https://digitalcommons.odu.edu/computerscience_fac_pubs/479) — ODU Digital Commons (Old Dominion University)
+- 2025: [CC30k: A Citation Contexts Dataset for Reproducibility-Oriented Sentiment Analysis](https://doi.org/10.1109/jcdl67857.2025.00013) — ACM/IEEE Joint Conference on Digital Libraries
+- 2025: [Effect of AI Performance, Risk Perception, and Trust on Human Dependence in Deepfake Detection AI System](https://doi.org/10.1145/3757588) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Have LLMs Reopened the Pandora’s Box of AI-Generated Fake News?](https://doi.org/10.18653/v1/2025.naacl-long.142) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Open science practices among early-career human-computer interaction researchers in the US](https://doi.org/10.1371/journal.pone.0334692) — PLoS ONE
+- 2025: [Reproducibility and replicability in research: What 452 professors think in Universities across the USA and India](https://doi.org/10.1371/journal.pone.0319334) — PLoS ONE
+- 2025: [Social Scientists on the Role of AI in Research](https://doi.org/10.1609/aies.v8i1.36568) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2025: [The Digitally Accountable Public Representation Database:Measuring Online Communication by Federal, State, and Local Officials](https://doi.org/10.31219/osf.io/2h9xg_v3) — venue unavailable
+- 2025: [The digitally accountable public representation database: online communication by U.S. officials](https://doi.org/10.1038/s41597-025-05857-1) — Scientific Data
+- 2025: [The unappreciated role of intent in algorithmic moderation of abusive content on social media](https://doi.org/10.37016/mr-2020-180) — Harvard Kennedy School Misinformation Review
+- 2024: [An Audit on the Perspectives and Challenges of Hallucinations in NLP](https://doi.org/10.18653/v1/2024.emnlp-main.375) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Can Large Language Models Discern Evidence for Scientific Hypotheses? Case Studies in the Social Sciences](http://arxiv.org/abs/2309.06578) — arXiv (Cornell University)
+- 2024: [Embracing Transparency: A Study of Open Science Practices Among Early Career HCI Researchers](http://arxiv.org/abs/2410.04286) — arXiv (Cornell University)
+- 2024: [Inside the echo chamber: Linguistic underpinnings of misinformation on Twitter](https://doi.org/10.1145/3614419.3644009) — ACM Web Science Conference (WebSci)
+- 2024: [Integrating measures of replicability into scholarly search: Challenges and opportunities](https://doi.org/10.1145/3613904.3643043) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Monolingual and Multilingual Misinformation Detection for Low-Resource Languages: A Comprehensive Survey](http://arxiv.org/abs/2410.18390) — arXiv (Cornell University)
+- 2024: [Reacting to Generative AI: Insights from Student and Faculty Discussions on Reddit](https://doi.org/10.1145/3614419.3644014) — ACM Web Science Conference (WebSci)
+- 2024: [Reproducibility, Replicability, and Transparency in Research: What 430 Professors Think in Universities across the USA and India](http://arxiv.org/abs/2402.08796) — arXiv (Cornell University)
+- 2024: [SHORT: Can citations tell us about a paper's reproducibility? A case study of machine learning papers](https://doi.org/10.1145/3641525.3663628) — venue unavailable
+- 2024: [The False Promises of Application-Driven Learning: Mathematical Thinking in Today’s Rapidly Evolving Technology Landscape](https://doi.org/10.1007/978-3-031-61290-9_2) — Springer eBooks
+- 2024: [The Unappreciated Role of Intent in Algorithmic Moderation of Social Media Content](http://arxiv.org/abs/2405.11030) — arXiv (Cornell University)
+- 2024: [Toward Context-Aware Privacy Enhancing Technologies for Online Self-Disclosure](https://doi.org/10.1609/hcomp.v12i1.31599) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2024: [\[Re\] Network Deconvolution](http://arxiv.org/abs/2410.01189) — arXiv (Cornell University)
+- 2023: [A Prototype Hybrid Prediction Market for Estimating Replicability of Published Work](http://dx.doi.org/10.3233/faia230093) — Frontiers in artificial intelligence and applications
+- 2023: [A Study on Reproducibility and Replicability of Table Structure Recognition Methods](https://doi.org/10.1007/978-3-031-41679-8_1) — Lecture notes in computer science
+- 2023: [A Testbed for Cognitively Plausibly Bartering Agents](http://dx.doi.org/10.3233/faia230109) — Frontiers in artificial intelligence and applications
+- 2023: [Active Class Selection for Few-Shot Class-Incremental Learning](http://arxiv.org/abs/2307.02641) — arXiv (Cornell University)
+- 2023: [Artificial Prediction Markets Present a Novel Opportunity for Human-AI Collaboration](https://doi.org/10.65109/fmrq2041) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Can machine learning algorithms predict publication outcomes? A case study of COVID-19 preprints](http://dx.doi.org/10.1109/icdmw60847.2023.00138) — IEEE ... International Conference on Data Mining workshops
+- 2023: [Evidence of inter-state coordination amongst state-backed information operations](http://dx.doi.org/10.1038/s41598-023-34245-1) — Scientific Reports
+- 2023: [From Yellow Peril to Model Minority: Asian stereotypes in social media during the COVID-19 pandemic](https://doi.org/10.1145/3578503.3583614) — ACM Web Science Conference (WebSci)
+- 2023: [Information Operations in Turkey: Manufacturing Resilience with Free Twitter Accounts](https://doi.org/10.1609/icwsm.v17i1.22175) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2023: [Online Self-Disclosure, Social Support, and User Engagement During the COVID-19 Pandemic](https://doi.org/10.1145/3617654) — ACM Transactions on Social Computing
+- 2023: [Perspectives from India: Opportunities and Challenges for AI Replication Prediction to Improve Confidence in Published Research](http://arxiv.org/abs/2310.19158) — arXiv (Cornell University)
+- 2023: [The evolution of scientific literature as metastable knowledge states](http://dx.doi.org/10.1371/journal.pone.0287226) — PLoS ONE
+- 2022: [A Study of Computational Reproducibility using URLs Linking to Open Access Datasets and Software](https://doi.org/10.1145/3487553.3524658) — The Web Conference (WWW)
+- 2022: [A Synthetic Prediction Market for Estimating Confidence in Published Work](https://doi.org/10.1609/aaai.v36i11.21733) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [An Extended Ultimatum Game for Multi-Party Access Control in Social Networks](https://doi.org/10.1145/3555351) — ACM Transactions on the Web
+- 2022: [Establishing ground truth in the clinical neurosciences: if replication is the answer, then what are the questions?](https://doi.org/10.31234/osf.io/rb32d) — venue unavailable
+- 2022: [Establishing ground truth in the traumatic brain injury literature: if replication is the answer, then what are the questions?](https://doi.org/10.1093/braincomms/fcac322) — Brain Communications
+- 2022: [How failure to falsify in high-volume science contributes to the replication crisis](https://doi.org/10.7554/elife.78830) — eLife
+- 2022: [Locality of Technical Objects and the Role of Structural Interventions for Systemic Change](https://doi.org/10.1145/3531146.3534646) — ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+- 2022: [The Contribution of Verified Accounts to Self-Disclosure in COVID-Related Twitter Conversations](https://doi.org/10.1609/icwsm.v16i1.19394) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [A Social Vulnerability Analysis of Risk Due to Cyber–Physical Threats to Pennsylvania Dams](https://doi.org/10.1109/tts.2021.3078450) — IEEE Transactions on Technology and Society
+- 2021: [A study of self-disclosure during the Coronavirus pandemic](https://doi.org/10.5210/fm.v26i7.11555) — First Monday
+- 2021: [Comparative assessment of cyber-physical threats to megacities](https://doi.org/10.1109/istas52410.2021.9629170) — IEEE International Symposium on Technology and Society (ISTAS)
+- 2021: [Design and analysis of a synthetic prediction market using dynamic convex sets](https://doi.org/10.1016/j.rico.2021.100052) — Results in Control and Optimization
+- 2021: [Digital Inequality Through the Lens of Self-Disclosure](https://doi.org/10.2478/popets-2021-0052) — Proceedings on Privacy Enhancing Technologies
+- 2021: [Extraction and Evaluation of Statistical Information from Social and Behavioral Science Papers](https://doi.org/10.1145/3442442.3451363) — The Web Conference (WWW)
+- 2021: [Feeding the machine: Challenges to reproducible predictive modeling in resting-state connectomics](https://doi.org/10.1162/netn_a_00212) — Network Neuroscience
+- 2021: [Predicting the Reproducibility of Social and Behavioral Science Papers Using Supervised Learning Models](http://arxiv.org/abs/2104.04580) — arXiv (Cornell University)
+- 2021: [Self-disclosure on Twitter During the COVID-19 Pandemic: A Network Perspective](https://doi.org/10.1007/978-3-030-86514-6_17) — Lecture notes in computer science
+- 2021: [Understanding and predicting retractions of published work](https://digitalcommons.odu.edu/computerscience_fac_pubs/274) — ODU Digital Commons (Old Dominion University)
+- 2021: [When Smart Systems Fail: The Ethics of Cyber–Physical Critical Infrastructure Risk](https://doi.org/10.1109/tts.2021.3058605) — IEEE Transactions on Technology and Society
+- 2020: [A Dynamical Systems Perspective Reveals Coordination in Russian Twitter Operations](http://arxiv.org/abs/2001.08816) — arXiv (Cornell University)
+- 2020: [A Semantics-based Approach to Disclosure Classification in User-Generated Online Content](https://doi.org/10.18653/v1/2020.findings-emnlp.312) — venue unavailable
+- 2020: [A Study of Self-Privacy Violations in Online Public Discourse](https://doi.org/10.1109/bigdata50022.2020.9378163) — IEEE International Conference on Big Data (BigData)
+- 2020: [Analyzing cyber-physical threats to Pennsylvania dams through a lens of vulnerability](https://doi.org/10.1109/istas50296.2020.9756013) — IEEE International Symposium on Technology and Society (ISTAS)
+- 2020: [Automated influence and the challenge of cognitive security](https://doi.org/10.1145/3384217.3385615) — venue unavailable
+- 2020: [Contextual representation of self-disclosure and supportiveness in short text](http://ceur-ws.org/Vol-2614/AffCon20_session4_contextual.pdf) — National Conference on Artificial Intelligence
+- 2020: [Fragility of a multilayer network of intranational supply chains](https://doi.org/10.1007/s41109-020-00310-1) — Applied Network Science
+- 2020: [Privacy in Crisis: A study of self-disclosure during the Coronavirus pandemic](http://arxiv.org/abs/2004.09717) — arXiv (Cornell University)
+- 2019: [Detection and Analysis of Self-Disclosure in Online News Commentaries](https://doi.org/10.1145/3308558.3313669) — venue unavailable
+- 2019: [Performance of a Multi-layer Commodity Flow Network in the United States Under Disturbance](https://doi.org/10.1007/978-3-030-36683-4_52) — Studies in computational intelligence
+- 2019: [Power Law Public Goods Game for Personal Information Sharing in News Commentaries](https://doi.org/10.1007/978-3-030-32430-8_12) — Lecture notes in computer science
+- 2019: [Rating Mechanisms for Sustainability of Crowdsourcing Platforms](https://doi.org/10.1145/3357384.3357933) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [Toward Image Privacy Classification and Spatial Attribution of Private Content](https://doi.org/10.1109/bigdata47090.2019.9006510) — IEEE International Conference on Big Data (BigData)

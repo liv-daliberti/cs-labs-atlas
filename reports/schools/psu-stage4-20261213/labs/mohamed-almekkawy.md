@@ -1,0 +1,89 @@
+# Mohamed Almekkawy
+
+83 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [CUCT-Net: End-to-End Signal-to-Image Learning for Quantized Speed-of-Sound Estimation and Tissue Segmentation in Ultrasound Computed Tomography](https://doi.org/10.3390/s26092801) — Sensors
+- 2026: [RWKVFUSE: Parallel Encoders Network for Medical Image Segmentation](https://doi.org/10.1109/isbi61048.2026.11515577) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2026: [Region-Aware Loss Modulation for Accurate and Efficient 3D ULM](https://doi.org/10.1109/isbi61048.2026.11515315) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2026: [Reinforcement Learning of Adaptive Speed-of-Sound Fields for Self-Supervised Single Plane-Wave Ultrasound Beamforming](https://doi.org/10.1109/tci.2026.3716387) — IEEE Transactions on Computational Imaging
+- 2025: [Adaptively learning Speed of Sound for improving Single Plane Wave Ultrasound Imaging](https://doi.org/10.1109/ius62464.2025.11201690) — IEEE International Ultrasonics Symposium
+- 2025: [Comparative Analysis of PINN Architectures for Solving the Non-Dimensionalized Pennes’ Bioheat Equation in Non-Homogeneous Domain](https://doi.org/10.1109/embc58623.2025.11251556) — venue unavailable
+- 2025: [Enhanced Deep Neural Network for Prostate Segmentation in Micro-Ultrasound Images](https://doi.org/10.3390/s25226815) — Sensors
+- 2025: [Enhancing Medical Image Segmentation with Mamba and UNet++](https://doi.org/10.1109/isbi60581.2025.10980948) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2025: [Fast and Resource-Efficient Ultrasound Segmentation Using FPGAs](https://doi.org/10.1109/ius62464.2025.11201783) — IEEE International Ultrasonics Symposium
+- 2025: [Hybrid MultiResUNet with transformers for medical image segmentation](https://doi.org/10.1016/j.bspc.2025.108056) — Biomedical Signal Processing and Control
+- 2025: [Improved UNet++ Based on Kolmogorov-Arnold Convolutions](https://doi.org/10.1109/icip55913.2025.11084580) — Proceedings - International Conference on Image Processing
+- 2025: [KAN-ULM: Advancing Super Resolution Imaging in Ultrasound Localization Microscopy Through Compact Deep Learning Model](https://doi.org/10.1109/embc58623.2025.11253040) — venue unavailable
+- 2025: [Physics-based Speed of Sound Estimation in Ultrasound Tomography guided by Differentiable Physics](https://doi.org/10.1109/ius62464.2025.11201384) — IEEE International Ultrasonics Symposium
+- 2025: [Trifuse: Triplet Encoders Network for Medical Image Segmentation](https://doi.org/10.1109/isbi60581.2025.10981130) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2025: [Ultrasound localization microscopy using ensemble learning](https://doi.org/10.1117/12.3047460) — SPIE Medical Imaging: Ultrasonic Imaging and Tomography
+- 2024: [3D Ultrasound Microbubbles Localization Using Object Detection Model](https://doi.org/10.1109/uffc-js60046.2024.10793617) — venue unavailable
+- 2024: [A Differentiable Physics Approach for Unsupervised Ultrasound Computed Tomography](https://doi.org/10.1109/uffc-js60046.2024.10793750) — venue unavailable
+- 2024: [Multifrequency Encoding in PINNs for Precision Wave Equation Modeling in Inhomogeneous Media](https://doi.org/10.1109/uffc-js60046.2024.10793950) — venue unavailable
+- 2024: [Neurological applications of focused ultrasound: an introduction and update on clinical and research trends](http://dx.doi.org/10.1186/s43055-024-01338-4) — The Egyptian Journal of Radiology and Nuclear Medicine
+- 2024: [Ultrasound Image Segmentation using a Model of Transformer and DFT](https://doi.org/10.1109/laus60931.2024.10552976) — IEEE UFFC Latin America Ultrasonics Symposium (LAUS)
+- 2023: [A robust cascaded deep neural network for image reconstruction of single plane wave ultrasound RF data](https://doi.org/10.1016/j.ultras.2023.106981) — Ultrasonics
+- 2023: [Deep Learning based Ultrasound Computed Tomography for Real-Time Construction](https://doi.org/10.1109/ius51837.2023.10307013) — IEEE International Ultrasonics Symposium
+- 2023: [Full Wave Inversion For Ultrasound Tomography Using Physics Based Deep Neural Network](https://doi.org/10.1109/isbi53787.2023.10230537) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2023: [Imposing Object’s Trajectory and Dynamic Template Updates to Track ROIs in Ultrasound Image Sequences](https://doi.org/10.1109/ius51837.2023.10307431) — IEEE International Ultrasonics Symposium
+- 2023: [Improved UNet with Attention for Medical Image Segmentation](https://doi.org/10.3390/s23208589) — Sensors
+- 2023: [Modeling a Multi-Element Ultrasound Transducer via Component-Focused Physics-informed Neural Networks](http://dx.doi.org/10.1109/ius51837.2023.10306639) — IEEE International Ultrasonics Symposium
+- 2023: [Modeling the Wave Equation Using Physics-Informed Neural Networks Enhanced With Attention to Loss Weights](https://doi.org/10.1109/icassp49357.2023.10096980) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Ultrasound Localization Microscopy Using Deep Neural Network](https://doi.org/10.1109/tuffc.2023.3276634) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2023: [Ultrasound Microbubbles Localization Using Object Detection Model](https://doi.org/10.1109/ius51837.2023.10307614) — IEEE International Ultrasonics Symposium
+- 2023: [Ultrasound Super Resolution Using Deep Learning Based on Attention Mechanism](https://doi.org/10.1109/isbi53787.2023.10230812) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2023: [Wave Equation Modeling via Physics-Informed Neural Networks: Models of Soft and Hard Constraints for Initial and Boundary Conditions](https://doi.org/10.3390/s23052792) — Sensors
+- 2022: [A Robust Cascaded Deep Neural Network for Image Enhancement of Single Plane Wave Ultrasound RF Data](https://doi.org/10.2139/ssrn.4241716) — SSRN Electronic Journal
+- 2022: [A Robust Deep Neural Network Approach for Ultrafast Ultrasound Imaging using Single Angle Plane Wave](https://doi.org/10.1109/ius54386.2022.9958466) — IEEE International Ultrasonics Symposium
+- 2022: [Analysis of Advanced Siamese Neural Networks for Motion Tracking of Sonography of Carotid Arteries](https://doi.org/10.1109/embc48229.2022.9871782) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Automating Regularization Parameter Selection of the Inverse Problem in Ultrasound Tomography](https://doi.org/10.1109/ius54386.2022.9957277) — IEEE International Ultrasonics Symposium
+- 2022: [DL-UCT: A Deep Learning Framework for Ultrasound Computed Tomography](https://doi.org/10.1109/isbi52829.2022.9761660) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2022: [DeepUCT: Complex cascaded deep learning network for improved ultrasound tomography](https://doi.org/10.1088/1361-6560/ac5296) — Physics in Medicine and Biology
+- 2022: [Physics-Informed Neural Networks with Resampling Technique to Model Ultrasound Wave Propagation of a Multi-Element Transducer](https://doi.org/10.1109/ius54386.2022.9957203) — IEEE International Ultrasonics Symposium
+- 2022: [Solving Ultrasound Tomography’s Inverse Problem: Automating Regularization Parameter Selection](https://doi.org/10.1109/tuffc.2022.3182147) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2022: [Ultrasound Super Resolution using Vision Transformer with Convolution Projection Operation](https://doi.org/10.1109/ius54386.2022.9958771) — IEEE International Ultrasonics Symposium
+- 2021: [A Combination of Deep Neural Networks and Physics to Solve the Inverse Problem of Burger’s Equation](https://doi.org/10.1109/embc46164.2021.9630259) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [A Novel Deep Learning Approach for Tracking Regions of Interest in Ultrasound Images](https://doi.org/10.1109/embc46164.2021.9631026) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [A Substitution of Convolutional Layers by FFT Layers - A Low Computational Cost Version](https://doi.org/10.1109/ius52206.2021.9593687) — IEEE International Ultrasonics Symposium
+- 2021: [ASU-Net++: A nested U-Net with adaptive feature extractions for liver tumor segmentation](https://doi.org/10.1016/j.compbiomed.2021.104688) — Computers in Biology and Medicine
+- 2021: [Advanced Deep Learning Network with Harris Corner based Background Motion Modeling for Motion Tracking of Targets in Ultrasound Images](https://doi.org/10.1109/ius52206.2021.9593660) — IEEE International Ultrasonics Symposium
+- 2021: [Arterial Wall Motion Estimation in Carotid Artery Using Deep Learning with Extended Kalman Filter](https://doi.org/10.1109/spmb52430.2021.9672264) — IEEE Signal Processing in Medicine and Biology Symposium
+- 2021: [Automated detection of liver steatosis in ultrasound images using convolutional neural networks](https://doi.org/10.1121/10.0004692) — The Journal of the Acoustical Society of America
+- 2021: [Measuring Tissue Elastic Properties Using Physics Based Neural Networks](https://doi.org/10.1109/laus53676.2021.9639231) — IEEE UFFC Latin America Ultrasonics Symposium (LAUS)
+- 2021: [Modeling of the Forward Wave Propagation Using Physics-Informed Neural Networks](https://doi.org/10.1109/ius52206.2021.9593574) — IEEE International Ultrasonics Symposium
+- 2021: [Modeling of the Wave Propagation of a Multi-Element Ultrasound Transducer Using Neural Networks](https://doi.org/10.1109/ius52206.2021.9593324) — IEEE International Ultrasonics Symposium
+- 2021: [Motion Tracking of Carotid Artery in Ultrasound Images Using Lucas Kanade Method with Advanced Siamese Neural Networks](https://doi.org/10.1109/ius52206.2021.9593377) — IEEE International Ultrasonics Symposium
+- 2021: [PINN Simulation of the Temperature Rise Due to Ultrasound Wave Propagation](https://doi.org/10.1109/ius52206.2021.9593871) — IEEE International Ultrasonics Symposium
+- 2021: [Segmentation of Breast Ultrasound Images using Densely Connected Deep Convolutional Neural Network and Attention Gates](https://doi.org/10.1109/laus53676.2021.9639178) — IEEE UFFC Latin America Ultrasonics Symposium (LAUS)
+- 2021: [Simulation of Temperature Distribution During HIFU Therapy Using Physics Based Deep Learning Method](https://doi.org/10.1109/laus53676.2021.9639152) — IEEE UFFC Latin America Ultrasonics Symposium (LAUS)
+- 2021: [Temperature Control of the Focal Point of Focused Ultrasound Excitation Using Neural Network Approach](https://doi.org/10.1109/laus53676.2021.9639179) — IEEE UFFC Latin America Ultrasonics Symposium (LAUS)
+- 2021: [Ultrasound Computed Tomography using physical-informed Neural Network](https://doi.org/10.1109/ius52206.2021.9593314) — IEEE International Ultrasonics Symposium
+- 2020: [An Optimized Control Approach for HIFU Tissue Ablation Using PDE Constrained Optimization Method](https://doi.org/10.1109/tuffc.2020.3040362) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2020: [Analysis of Speckle Tracking Methods: Correlation and RF Interpolation](https://doi.org/10.1109/ipas50080.2020.9334963) — IEEE International Conference on Image Processing, Applications and Systems (IPAS)
+- 2020: [Constrained RF Level Interpolation for Normalized Cross Correlation Based Speckle Tracking](https://doi.org/10.1109/ius46767.2020.9251315) — IEEE International Ultrasonics Symposium
+- 2020: [Deep Learning Based Motion Tracking of Ultrasound Image Sequences](https://doi.org/10.1109/ius46767.2020.9251739) — IEEE International Ultrasonics Symposium
+- 2020: [Efficacy Of Kriging Interpolation In Ultrasound Imaging; Subsample Displacement Estimation](https://doi.org/10.1109/embc44109.2020.9175457) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Elements Selection for Transcostal HIFU Refocusing Method: Simulation Study](https://doi.org/10.1109/tuffc.2020.2973678) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2020: [Faster Search Algorithm for Speckle Tracking in Ultrasound Images](https://doi.org/10.1109/embc44109.2020.9176269) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Segmentation of induced substantia nigra from transcranial ultrasound images using deep convolutional neural network](https://doi.org/10.1121/1.5147329) — The Journal of the Acoustical Society of America
+- 2020: [The Characterization and Assembly of an Efficient, Cost Effective Focused Ultrasound Transducer](https://doi.org/10.1109/dcas51144.2020.9330669) — IEEE Dallas Circuits and Systems Conference (DCAS)
+- 2020: [Two-dimensional iterative projection method for subsample speckle tracking of ultrasound images](https://doi.org/10.1007/s11517-020-02264-z) — Medical & Biological Engineering & Computing
+- 2019: [Adaptive truncated total least square on distorted born iterative method in ultrasound inverse scattering problem](https://doi.org/10.1117/12.2512416) — SPIE Medical Imaging: Ultrasonic Imaging and Tomography
+- 2019: [Employing methods with generalized singular value decomposition for regularization in ultrasound tomography](https://doi.org/10.1117/12.2511630) — SPIE Medical Imaging: Ultrasonic Imaging and Tomography
+- 2019: [Regularization in ultrasound tomography using projection-based regularized total least squares](https://doi.org/10.1080/17415977.2019.1628227) — Inverse Problems in Science and Engineering
+- 2019: [The Optimization of Transcostal Phased Array Refocusing Using the Semidefinite Relaxation Method](https://doi.org/10.1109/tuffc.2019.2944434) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2019: [Therapeutic Systems and Technologies: State-of-the-Art Applications, Opportunities, and Challenges](https://doi.org/10.1109/rbme.2019.2908940) — IEEE Reviews in Biomedical Engineering
+- 2018: [An FPGA Implementation of Resource-Optimized Dynamic Digital Beamformer for a Portable Ultrasound Imaging System](https://doi.org/10.25046/aj030408) — Advances in Science Technology and Engineering Systems Journal
+- 2018: [High intensity focused ultrasound: The fundamentals, clinical applications and research trends](https://doi.org/10.1016/j.diii.2018.03.001) — Diagnostic and Interventional Imaging
+- 2018: [Improved Real-Time Capability for Nonlinear Seperable Harmonic Filtering of Ultrasound Images Using a Damped Regularization Method With In-Vivo Results](https://doi.org/10.1109/embc.2018.8512308) — venue unavailable
+- 2018: [Reconstruction of ultrasound tomography for cancer detection using total least squares and conjugate gradient method](https://doi.org/10.1117/12.2293906) — SPIE Medical Imaging: Ultrasonic Imaging and Tomography
+- 2018: [Solving the ultrasound inverse scattering problem of inhomogeneous media using different approaches of total least squares algorithms](https://doi.org/10.1117/12.2293627) — SPIE Medical Imaging: Ultrasonic Imaging and Tomography
+- 2018: [Using Filter Factors for Regularization in Ultrasound Tomography](https://doi.org/10.1109/embc.2018.8512447) — venue unavailable
+- 2017: [In-vivo transcranial ultrasound imaging of induced Substantia Nigra hyperechogenicity using adaptive sparse Third Order Volterra Filter](https://doi.org/10.1109/ner.2017.8008366) — International IEEE/EMBS Conference on Neural Engineering
+- 2017: [Optimization of transcostal phased-array refocusing using sparse semidefinite relaxation method](https://doi.org/10.1109/embc.2017.8037107) — venue unavailable
+- 2017: [Prediction of multifocal epileptogenic zones using normalized transfer entropy](https://doi.org/10.1109/spmb.2017.8257051) — IEEE Signal Processing in Medicine and Biology Symposium
+- 2017: [Transcranial enhanced Ultrasound Imaging of induced substantia nigra in brain using adaptive Third Order Volterra Filter: In-vivo results](https://doi.org/10.1109/isbi.2017.7950612) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2017: [Two-dimensional speckle tracking using parabolic polynomial expansion with Riesz transform](https://doi.org/10.1109/isbi.2017.7950501) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2016: [Body temperature control circuit](https://doi.org/10.1109/uemcon.2016.7777815) — IEEE Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)

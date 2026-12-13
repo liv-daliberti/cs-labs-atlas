@@ -1,0 +1,93 @@
+# Ting He
+
+87 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Fisher-Informed Parameterwise Aggregation for Federated Learning with Heterogeneous Data](http://arxiv.org/abs/2601.13608) — arXiv (Cornell University)
+- 2026: [Mixing Matrix Design for Energy-efficient Decentralized Federated Learning](https://doi.org/10.1109/infocom59046.2026.11571245) — venue unavailable
+- 2026: [Optimizing Resource Allocation for Geographically-Distributed Inference by Large Language Models](https://doi.org/10.1145/3797823.3797828) — ACM SIGMETRICS Performance Evaluation Review
+- 2026: [Optimizing Stochastic Gradient Push under Broadcast Communications](https://arxiv.org/abs/2604.15549) — arXiv (Cornell University)
+- 2025: [Communication Optimization for Decentralized Learning atop Bandwidth-limited Edge Networks](https://doi.org/10.1109/icccn65249.2025.11133919) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2025: [Distributed, Sustainable, and Secure Energy Future Through IT Modernization](https://doi.org/10.1109/mc.2025.3534375) — Computer
+- 2025: [Online Experimental Design for Network Tomography](https://doi.org/10.1145/3764944.3764980) — ACM SIGMETRICS Performance Evaluation Review
+- 2025: [Optimal Online Probe Allocation for Classical and Quantum Network Tomography](http://arxiv.org/abs/2504.21549) — arXiv (Cornell University)
+- 2025: [Overlay Routing Over an Uncooperative Underlay](https://doi.org/10.1109/ton.2025.3561308) — IEEE Transactions on Networking
+- 2025: [Queueing Network Topology Inference Using Passive and Active Measurements](https://doi.org/10.1109/ton.2025.3582205) — IEEE Transactions on Networking
+- 2025: [S2M3: Split-and-Share Multi-Modal Models for Distributed Multi-Task Inference on the Edge](https://doi.org/10.1109/icdcs63083.2025.00089) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2025: [Time-varying Mixing Matrix Design for Energy-efficient Decentralized Federated Learning](https://arxiv.org/abs/2512.24069) — arXiv (Cornell University)
+- 2024: [Active Learning for WBAN-based Health Monitoring](https://doi.org/10.1145/3641512.3686365) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2024: [Energy-Efficient Decentralized Learning Via Graph Sparsification](http://dx.doi.org/10.1109/icassp48485.2024.10445868) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [Optimized Cross-Path Attacks via Adversarial Reconnaissance](https://doi.org/10.1145/3652963.3655075) — venue unavailable
+- 2024: [Overlay-based Decentralized Federated Learning in Bandwidth-limited Networks](https://doi.org/10.1145/3641512.3686364) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2024: [Securing Cloud File Systems With Trusted Execution](https://doi.org/10.1109/tdsc.2024.3474423) — IEEE Transactions on Dependable and Secure Computing
+- 2023: [5G multi-numerology applications in power distribution systems](https://doi.org/10.1109/mass58611.2023.00009) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2023: [A Method for Parallelized Fast Dynamic Cascading Failure Simulation of Power System](http://dx.doi.org/10.1109/pesgm52003.2023.10252227) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2023: [Artificial Intelligence for Edge Computing](https://doi.org/10.1007/978-3-031-40787-1) — Springer eBooks
+- 2023: [Coreset-Based Data Reduction for Machine Learning at the Edge](https://doi.org/10.1007/978-3-031-40787-1_7) — Springer eBooks
+- 2023: [Dynamic Modeling and Mitigation of Cascading Failures in Power Grids With Interdependent Cyber and Physical Layers](https://doi.org/10.1109/tsg.2023.3338181) — IEEE Transactions on Smart Grid
+- 2023: [Dynamic Placement of Services at the Edge](https://doi.org/10.1007/978-3-031-40787-1_9) — Springer eBooks
+- 2023: [Enabling Grant-Free URLLC for AoI Minimization in RAN-Coordinated 5G Health Monitoring System](https://doi.org/10.1109/jiot.2023.3273521) — IEEE Internet of Things Journal
+- 2023: [Host-Based Flow Table Size Inference in Multi-Hop SDN](http://dx.doi.org/10.1109/globecom54140.2023.10436907) — Globecom
+- 2023: [Joint Caching and Routing in Cache Networks With Arbitrary Topology](https://doi.org/10.1109/tpds.2023.3276724) — IEEE Transactions on Parallel and Distributed Systems
+- 2023: [Joint Service Placement and Request Scheduling at the Edge](https://doi.org/10.1007/978-3-031-40787-1_10) — Springer eBooks
+- 2023: [Laplacian Matrix Sampling for Communication- Efficient Decentralized Learning](https://doi.org/10.1109/jsac.2023.3242735) — IEEE Journal on Selected Areas in Communications
+- 2023: [Misreporting Attacks Against Load Balancers in Software-Defined Networking](https://doi.org/10.1007/s11036-023-02156-0) — Mobile Networks and Applications
+- 2022: [A Scalable Mixed Reality Platform for Remote Collaborative LEGO Design](https://doi.org/10.1109/infocomwkshps54753.2022.9798010) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2022: [A survey on analytical models for dynamic resource management in wireless body area networks](https://doi.org/10.1016/j.adhoc.2022.102936) — Ad Hoc Networks
+- 2022: [An approach for fast cascading failure simulation in dynamic models of power systems](https://doi.org/10.1016/j.apenergy.2022.120534) — Applied Energy
+- 2022: [Attack Resilience of Cache Replacement Policies: A Study Based on TTL Approximation](https://doi.org/10.1109/tnet.2022.3171720) — IEEE/ACM Transactions on Networking
+- 2022: [Communication-efficient k-Means for Edge-based Machine Learning](https://doi.org/10.1109/tpds.2022.3144595) — IEEE Transactions on Parallel and Distributed Systems
+- 2022: [Conference Information: Message from the Program Co-Chairs](https://doi.org/10.1109/icccn54977.2022.9868851) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2022: [Improvement of SCADA-Based Preventive Control Under Budget Constraints](https://doi.org/10.1109/tnse.2022.3166926) — IEEE Transactions on Network Science and Engineering
+- 2022: [Link State Estimation Under Cyber-Physical Attacks: Theory and Algorithms](https://doi.org/10.1109/tsg.2022.3171169) — IEEE Transactions on Smart Grid
+- 2022: [Preventing Outages Under Coordinated Cyber–Physical Attack With Secured PMUs](https://doi.org/10.1109/tsg.2022.3165768) — IEEE Transactions on Smart Grid
+- 2022: [Resource allocation in 5G multi-tenancy network slicing for balancing distribution power systems](https://doi.org/10.1109/mass56207.2022.00029) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2021: [A More Realistic AC-QSS Cascading Failure Model with Decentralized UVLS and Centralized RAS](https://doi.org/10.1109/pesgm46819.2021.9637881) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2021: [Attack Resilience of Cache Replacement Policies](https://doi.org/10.1109/infocom42981.2021.9488697) — venue unavailable
+- 2021: [Budget-Constrained Reinforcement of SCADA for Cascade Mitigation](https://doi.org/10.1109/icccn52240.2021.9522250) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2021: [Flow Table Security in SDN: Adversarial Reconnaissance and Intelligent Attacks](https://doi.org/10.1109/tnet.2021.3099717) — IEEE/ACM Transactions on Networking
+- 2021: [Inclusion of Pre-Existing Undervoltage Load Shedding Schemes in AC-QSS Cascading Failure Models](https://doi.org/10.1109/tpwrs.2021.3075210) — IEEE Transactions on Power Systems
+- 2021: [Monitor Placement for Additive Network Tomography](https://doi.org/10.1017/9781108377119.004) — Cambridge University Press eBooks
+- 2021: [Network Tomography: Identifiability, Measurement Design, and Network State Inference](https://www.amazon.com/Network-Tomography-Identifiability-Measurement-Inference/dp/1108421482) — venue unavailable
+- 2021: [Online Learning of Facility Locations](http://arxiv.org/abs/2007.02801) — arXiv (Cornell University)
+- 2021: [Queuing Network Topology Inference Using Passive Measurements](https://doi.org/10.23919/ifipnetworking52078.2021.9472774) — IFIP Networking Conference (IFIP Networking)
+- 2021: [Service Placement and Request Scheduling for Data-Intensive Applications in Edge Clouds](https://doi.org/10.1109/tnet.2020.3048613) — IEEE/ACM Transactions on Networking
+- 2021: [Stealthy DGoS Attack Against Network Tomography: The Role of Active Measurements](https://doi.org/10.1109/tnse.2021.3070990) — IEEE Transactions on Network Science and Engineering
+- 2021: [Stealthy DGoS Attack: DeGrading of Service Under the Watch of Network Tomography](https://doi.org/10.1109/tnet.2021.3058230) — IEEE/ACM Transactions on Networking
+- 2021: [Stochastic Network Tomography Using Unicast Measurements](https://doi.org/10.1017/9781108377119.008) — Cambridge University Press eBooks
+- 2020: [Looking Glass of NFV: Inferring the Structure and State of NFV Network From External Observations](https://doi.org/10.1109/tnet.2020.2985908) — IEEE/ACM Transactions on Networking
+- 2020: [Misreporting Attacks in Software-Defined Networking](https://doi.org/10.1007/978-3-030-63086-7_16) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2020: [Network Scheduling and Compute Resource Aware Task Placement in Datacenters](https://doi.org/10.1109/tnet.2020.3013548) — IEEE/ACM Transactions on Networking
+- 2020: [On Fundamental Bounds on Failure Identifiability by Boolean Network Tomography](https://doi.org/10.1109/tnet.2020.2969523) — IEEE/ACM Transactions on Networking
+- 2020: [Power Grid State Estimation under General Cyber-Physical Attacks](https://doi.org/10.1109/smartgridcomm47815.2020.9303007) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Robust Coreset Construction for Distributed Machine Learning](https://doi.org/10.1109/jsac.2020.3000373) — IEEE Journal on Selected Areas in Communications
+- 2020: [Service Placement for Collaborative Edge Applications](https://doi.org/10.1109/tnet.2020.3025985) — IEEE/ACM Transactions on Networking
+- 2020: [Sharing Models or Coresets: A Study based on Membership Inference Attack](http://arxiv.org/abs/2007.02977) — arXiv (Cornell University)
+- 2020: [Solving the Divergence Problem in AC-QSS Cascading Failure Model by Introducing the Effect of a Realistic UVLS Scheme](https://doi.org/10.1109/isgt-europe47291.2020.9248846) — IEEE PES Innovative Smart Grid Technologies Europe
+- 2020: [Stealthy DGoS Attack under Passive and Active Measurements](https://doi.org/10.1109/globecom42002.2020.9322176) — Globecom
+- 2020: [Strategyproof Reinforcement Learning for Online Resource Allocation](https://doi.org/10.65109/bogr5272) — Adaptive Agents and Multi-Agents Systems
+- 2020: [Waypoint-based Topology Inference](https://doi.org/10.1109/icc40277.2020.9149348) — International Conference on Communications
+- 2019: [Adaptive Federated Learning in Resource Constrained Edge Computing Systems](https://doi.org/10.1109/jsac.2019.2904348) — IEEE Journal on Selected Areas in Communications
+- 2019: [Dynamic Service Migration in Mobile Edge Computing Based on Markov Decision Process](https://doi.org/10.1109/tnet.2019.2916577) — IEEE/ACM Transactions on Networking
+- 2019: [Modeling, Monitoring and Scheduling Techniques for Network Recovery from Massive Failures](https://dblp.uni-trier.de/db/conf/im/im2019.html#TootaghajP019) — Immunotechnology
+- 2019: [Multicast-Based Weight Inference in General Network Topologies](https://doi.org/10.1109/icc.2019.8761099) — International Conference on Communications
+- 2019: [On Data Summarization for Machine Learning in Multi-organization Federations](https://doi.org/10.1109/smartcomp.2019.00030) — IEEE International Conference on Smart Computing
+- 2019: [Poster: a minimally disruptive network reconfiguration approach in SDN](https://doi.org/10.23919/ifipnetworking46909.2019.8999448) — IFIP Networking Conference (IFIP Networking)
+- 2019: [Service Placement with Provable Guarantees in Heterogeneous Edge Computing Systems](https://doi.org/10.1109/infocom.2019.8737449) — venue unavailable
+- 2018: [Distributed Link Anomaly Detection via Partial Network Tomography](https://doi.org/10.1145/3199524.3199532) — ACM SIGMETRICS Performance Evaluation Review
+- 2018: [Fast Network Configuration in Software Defined Networking](https://doi.org/10.1109/tnsm.2018.2874051) — IEEE Transactions on Network and Service Management
+- 2018: [It's Hard to Share: Joint Service Placement and Request Scheduling in Edge Clouds with Sharable and Non-Sharable Resources](https://doi.org/10.1109/icdcs.2018.00044) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2018: [Mitigation and Recovery From Cascading Failures in Interdependent Networks Under Uncertainty](https://doi.org/10.1109/tcns.2018.2843168) — IEEE Transactions on Control of Network Systems
+- 2018: [Parsimonious Tomography](https://doi.org/10.1145/3199524.3199533) — ACM SIGMETRICS Performance Evaluation Review
+- 2018: [Proactive Retention-Aware Caching With Multi-Path Routing for Wireless Edge Networks](https://doi.org/10.1109/jsac.2018.2844999) — IEEE Journal on Selected Areas in Communications
+- 2018: [Service Entity Placement for Social Virtual Reality Applications in Edge Computing](https://doi.org/10.1109/infocom.2018.8486411) — venue unavailable
+- 2018: [When Edge Meets Learning: Adaptive Control for Resource-Constrained Distributed Machine Learning](https://doi.org/10.1109/infocom.2018.8486403) — venue unavailable
+- 2017: [Fundamental limits of failure identifiability by boolean network tomography](https://doi.org/10.1109/infocom.2017.8057091) — venue unavailable
+- 2017: [Hold'em Caching](https://doi.org/10.1145/3084041.3084053) — ACM International Symposium on Mobile Ad Hoc Networking and Computing (MobiHoc)
+- 2017: [Location Privacy in Mobile Edge Clouds](https://doi.org/10.1109/icdcs.2017.39) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Location Privacy in Mobile Edge Clouds: A Chaff-Based Approach](https://doi.org/10.1109/jsac.2017.2760179) — IEEE Journal on Selected Areas in Communications
+- 2017: [Robust and Efficient Monitor Placement for Network Tomography in Dynamic Networks](https://doi.org/10.1109/tnet.2016.2642185) — IEEE/ACM Transactions on Networking
+- 2016: [Dynamic Service Placement for Mobile Micro-Clouds with Predicted Future Costs](https://doi.org/10.1109/tpds.2016.2604814) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [On the Complexity of Optimal Request Routing and Content Caching in Heterogeneous Cache Networks](https://doi.org/10.1109/tnet.2016.2636843) — IEEE/ACM Transactions on Networking
+- 2016: [Service Placement for Detecting and Localizing Failures Using End-to-End Observations](https://doi.org/10.1109/icdcs.2016.21) — IEEE International Conference on Distributed Computing Systems (ICDCS)

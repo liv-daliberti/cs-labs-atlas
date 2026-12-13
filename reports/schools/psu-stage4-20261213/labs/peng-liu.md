@@ -1,0 +1,190 @@
+# Peng Liu
+
+184 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Structured Workflow for Transforming Cyber Threat Intelligence into Computable Detection Patterns](https://doi.org/10.3791/71144) — Journal of Visualized Experiments
+- 2026: [Bayesian Network-based Reasoning for Assisting the Differentiation between Cyberattacks and Undetected Faults in DER Systems](https://doi.org/10.1109/pesgm58988.2026.11693258) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2026: [Design Principles for the Construction of a Benchmark Evaluating Security Operation Capabilities of Multi-agent AI Systems](http://arxiv.org/abs/2603.28998) — arXiv (Cornell University)
+- 2026: [Detecting Avalanche Effect in Adversarial Settings: Spotting the Encryption Loops in Ransomware](https://arxiv.org/abs/2604.24131) — arXiv (Cornell University)
+- 2026: [Differentiation Between Faults and Cyberattacks through Combined Analysis of Cyberspace Logs and Physical Measurements](https://doi.org/10.1109/tsg.2026.3728276) — IEEE Transactions on Smart Grid
+- 2026: [Efficiently Detecting DBMS Bugs through Bottom-up Syntax-based SQL Generation](https://doi.org/10.14722/ndss.2026.240198) — Network and Distributed System Security Symposium
+- 2026: [FlexClave: An Extensible and Secure Trusted Execution Environment Framework](https://doi.org/10.1109/tc.2026.3654947) — IEEE Transactions on Computers
+- 2026: [From IOCs to Regex: Automating CTI Operationalization for SOC with LLMs](https://arxiv.org/abs/2604.12228) — arXiv (Cornell University)
+- 2026: [Hide Your Malicious Goal Into Benign Narratives: Jailbreak Large Language Models Through Carrier Articles](https://doi.org/10.1007/978-3-032-32767-3_13) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2026: [Not What You Asked For: Typographic Attacks in Household Robot Manipulation](https://arxiv.org/abs/2605.18593) — arXiv (Cornell University)
+- 2026: [SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead](https://doi.org/10.1109/sp63933.2026.00073) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Stop Starving or Stuffing Me: Boosting Firmware Fuzzing Efficiency with On-Demand Input Delivery](https://doi.org/10.1109/sp63933.2026.00155) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Strengthening Polymorphic Prompt Assembling: Dynamic Separator Generation Against Emerging Prompt Injection Attacks](https://arxiv.org/abs/2605.30534) — arXiv (Cornell University)
+- 2026: [Why Credentials Are Not Hard to Hunt: A Critical Review of Credential Gathering Attacks](https://doi.org/10.4236/jsea.2026.197012) — Journal of Software Engineering and Applications
+- 2026: [Why Machines Misread Pedagogical Quality: Human–Machine Alignment in LLM-Based Pretest Question Evaluation](https://doi.org/10.1007/978-3-032-29788-4_39) — Communications in computer and information science
+- 2025: [Adversarial Evasion through Semantics-Preserving Reinforcement Learning in Graph-Based Malware Detection](https://doi.org/10.5772/intechopen.1013234) — IntechOpen eBooks
+- 2025: [Can AI Fix Buggy Code? Exploring the Use of Large Language Models in Automated Program Repair](https://doi.org/10.1109/mc.2025.3527407) — Computer
+- 2025: [Comparing Different Membership Inference Attacks With a Comprehensive Benchmark](https://doi.org/10.1109/tifs.2025.3550070) — IEEE Transactions on Information Forensics and Security
+- 2025: [DESCG: data encoding scheme classification with GNN in binary analysis](https://doi.org/10.1007/s10515-025-00538-0) — Automated Software Engineering
+- 2025: [Deep Learning Assisted Reverse Engineering: Recognizing Encryption Loops in Ransomware](https://doi.org/10.1109/trustcom66490.2025.00126) — IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+- 2025: [DeepSanitizer: Combining Heuristic Rules and Deep Learning Models to Spot Silent Buffer Overflows in Binary](https://doi.org/10.1109/tdsc.2025.3626483) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [Eclipse Attacks on Monero's Peer-to-Peer Network](https://doi.org/10.14722/ndss.2025.240095) — Network and Distributed System Security Symposium
+- 2025: [Exploring Prompt Patterns for Effective Vulnerability Repair in Real-World Code by Large Language Models](https://doi.org/10.1145/3716815.3729010) — venue unavailable
+- 2025: [FDLLM: A Dedicated Detector for Black-Box LLMs Fingerprinting](https://doi.org/10.1109/trustcom66490.2025.00159) — IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+- 2025: [High-Layer Attention Pruning with Rescaling](https://arxiv.org/abs/2507.01900) — arXiv (Cornell University)
+- 2025: [Identifying Non-Control Security-Critical Data Through Program Dependence Learning](https://doi.org/10.1109/tdsc.2025.3637812) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [IoT Firmware Emulation and Its Security Application in Fuzzing: A Critical Revisit](https://doi.org/10.3390/fi17010019) — Future Internet
+- 2025: [LogDLR: Unsupervised Cross-System Log Anomaly Detection Through Domain-Invariant Latent Representation](https://doi.org/10.1109/tdsc.2025.3548050) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [MSTest: A Property-Oriented, Comprehensive, and Cross-Platform Test Suite of Memory Safety](https://doi.org/10.1109/tdsc.2025.3626811) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [Patronus : Plug-and-Play and Near-Lossless Facial Privacy Enhancement Against Reconstruction Attacks](https://doi.org/10.1109/tifs.2025.3618405) — IEEE Transactions on Information Forensics and Security
+- 2025: [RContainer: A Secure Container Architecture through Extending ARM CCA Hardware Primitives](https://doi.org/10.14722/ndss.2025.240328) — Network and Distributed System Security Symposium
+- 2025: [To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt](https://doi.org/10.1109/dsn-s65789.2025.00037) — IEEE/IFIP International Conference on Dependable Systems and Networks - Supplemental Volume (DSN-S)
+- 2024: [A Parallel Tag Cache for Hardware Managed Tagged Memory in Multicore Processors](https://doi.org/10.1109/tc.2024.3441835) — IEEE Transactions on Computers
+- 2024: [A hybrid LLM workflow can help identify user privilege related variables in programs of any size](http://arxiv.org/abs/2403.15723) — arXiv (Cornell University)
+- 2024: [A survey on membership inference attacks and defenses in machine learning](https://doi.org/10.1016/j.jiixd.2024.02.001) — Journal of Information and Intelligence
+- 2024: [Dual defense: Combining preemptive exclusion of members and knowledge distillation to mitigate membership inference attacks](https://doi.org/10.1016/j.jiixd.2024.06.002) — Journal of Information and Intelligence
+- 2024: [Evaluating Large Language Models for Real-World Vulnerability Repair in C/C++ Code](https://doi.org/10.1145/3643651.3659892) — venue unavailable
+- 2024: [Game Theory in Distributed Systems Security: Foundations, Challenges, and Future Directions](https://doi.org/10.1109/msec.2024.3407593) — IEEE Security & Privacy
+- 2024: [Hidden You Malicious Goal Into Benign Narratives: Jailbreak Large Language Models through Logic Chain Injection](http://arxiv.org/abs/2404.04849) — arXiv (Cornell University)
+- 2024: [How Does Naming Affect Language Models on Code Analysis Tasks?](https://doi.org/10.4236/jsea.2024.1711044) — Journal of Software Engineering and Applications
+- 2024: [Maginot Line: Assessing a New Cross-app Threat to PII-as-Factor Authentication in Chinese Mobile Apps](https://doi.org/10.14722/ndss.2024.24241) — Network and Distributed System Security Symposium
+- 2024: [Protecting the 'Stop Using My Data' Right through Blockchain-assisted Evidence Generation](http://arxiv.org/abs/2406.17694) — arXiv (Cornell University)
+- 2024: [Providing Iterative Cybersecurity Hands-On Learning Experience: Reflections on Teaching Cyber Defense to Second Year IT Students](https://doi.org/10.1007/978-3-031-61290-9_9) — Springer eBooks
+- 2024: [Randomizing Set-Associative Caches Against Conflict-Based Cache Side-Channel Attacks](https://doi.org/10.1109/tc.2024.3349659) — IEEE Transactions on Computers
+- 2024: [Sharing Can be Threatening: Uncovering Security Flaws of RBAC Model on Smart Home Platforms](https://doi.org/10.1109/tdsc.2024.3421969) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [Theorem-Carrying Transactions: Runtime Verification to Ensure Interface Specifications for Smart Contract Safety](http://arxiv.org/abs/2408.06478) — arXiv (Cornell University)
+- 2024: [Toward Understanding and Harnessing the Effect of Image Transformation in Adversarial Detection](https://doi.org/10.2139/ssrn.4750610) — SSRN Electronic Journal
+- 2024: [Uncovering Access Token Security Flaws in Multiuser Scenario of Smart Home Platforms](https://doi.org/10.1109/jiot.2024.3429417) — IEEE Internet of Things Journal
+- 2024: [Unmasking the Shadows: Pinpoint the Implementations of Anti-Dynamic Analysis Techniques in Malware Using LLM](http://arxiv.org/abs/2411.05982) — arXiv (Cornell University)
+- 2024: [Using Explainable AI for Neural Network-Based Network Attack Detection](https://doi.org/10.1109/mc.2023.3342602) — Computer
+- 2023: [A Lightweight Unsupervised Detector Based on Autoencoder and Isolation Forest Against Adversarial Examples](https://doi.org/10.2139/ssrn.4578825) — SSRN Electronic Journal
+- 2023: [A lightweight unsupervised adversarial detector based on autoencoder and isolation forest](https://doi.org/10.1016/j.patcog.2023.110127) — Pattern Recognition
+- 2023: [An Ethereum-compatible blockchain that explicates and ensures design-level safety properties for smart contracts](http://arxiv.org/abs/2304.08655) — arXiv (Cornell University)
+- 2023: [Analysis of neural network detectors for network attacks](https://doi.org/10.3233/jcs-230031) — Journal of Computer Security
+- 2023: [Detecting Vulnerabilities in Linux-Based Embedded Firmware with SSE-Based On-Demand Alias Analysis](https://doi.org/10.1145/3597926.3598062) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2023: [Enhanced Cyber-Attack Detection in Intelligent Motor Drives: A Transfer Learning Approach With Convolutional Neural Networks](https://doi.org/10.1109/jestie.2023.3346802) — IEEE Journal of Emerging and Selected Topics in Industrial Electronics
+- 2023: [Physical Devices-Agnostic Hybrid Fuzzing of IoT Firmware](https://doi.org/10.1109/jiot.2023.3303780) — IEEE Internet of Things Journal
+- 2023: [SoK: Comparing Different Membership Inference Attacks with a Comprehensive Benchmark](http://arxiv.org/abs/2307.06123) — arXiv (Cornell University)
+- 2023: [Tackling imbalanced data in cybersecurity with transfer learning: a case with ROP payload detection](https://doi.org/10.1186/s42400-022-00135-8) — Cybersecurity
+- 2023: [The Effectiveness of Large Language Models (Chatgpt and Codebert) for Security-Oriented Code Analysis](https://doi.org/10.2139/ssrn.4567887) — SSRN Electronic Journal
+- 2023: [Which Features are Learned by CodeBert: An Empirical Study of the BERT-based Source Code Representation Learning](http://arxiv.org/abs/2301.08427) — arXiv (Cornell University)
+- 2022: [ARGAN: Adversarially Robust Generative Adversarial Networks for Deep Neural Networks Against Adversarial Examples](https://doi.org/10.1109/access.2022.3160283) — IEEE Access
+- 2022: [Attacks on ML Systems: From Security Analysis to Attack Mitigation](https://doi.org/10.1007/978-3-031-23690-7_7) — Lecture notes in computer science
+- 2022: [Collect Responsibly But Deliver Arbitrarily?](https://doi.org/10.1145/3548606.3559371) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [DeepSyslog: Deep Anomaly Detection on Syslog Using Sentence Embedding and Metadata](https://doi.org/10.1109/tifs.2022.3201379) — IEEE Transactions on Information Forensics and Security
+- 2022: [Exploit the Last Straw That Breaks Android Systems](https://doi.org/10.1109/sp46214.2022.9833563) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2022: [Exploring the Applications of Frequency Modulation to Secure CubeSats from Eavesdropping, Jamming, and Interference](https://doi.org/10.2514/6.2022-4381) — ASCEND 2022
+- 2022: [Feature-filter: Detecting adversarial examples by filtering out recessive features](https://doi.org/10.1016/j.asoc.2022.109027) — Applied Soft Computing
+- 2022: [GreedyFool: Multi-factor imperceptibility and its application to designing a black-box adversarial attack](https://doi.org/10.1016/j.ins.2022.08.026) — Information Sciences
+- 2022: [Hierarchical Attention Network for Interpretable and Fine-Grained Vulnerability Detection](https://doi.org/10.1109/infocomwkshps54753.2022.9798297) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2022: [Identifying Channel Related Vulnerabilities in Zephyr Firmware](https://doi.org/10.1109/ithings-greencom-cpscom-smartdata-cybermatics55523.2022.00055) — IEEE International Conferences on Internet of Things (iThings) and IEEE Green Computing & Communications (GreenCom) and IEEE Cyber, Physical & Social Computing (CPSCom) and IEEE Smart Data (SmartData) and IEEE Congress on Cybermatics (Cybermatics)
+- 2022: [RSSD: defend against ransomware with hardware-isolated network-storage codesign and post-attack analysis](https://doi.org/10.1145/3503222.3507773) — venue unavailable
+- 2022: [Remapped Cache Layout: Thwarting Cache-Based Side-Channel Attacks with a Hardware Defense](http://arxiv.org/abs/2211.06056) — arXiv (Cornell University)
+- 2022: [Securing Smart Home IoT Systems with Attribute-Based Access Control](https://doi.org/10.1145/3510547.3517920) — venue unavailable
+- 2022: [Semantics-Preserving Reinforcement Learning Attack Against Graph Neural Networks for Malware Detection](https://doi.org/10.1109/tdsc.2022.3153844) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [Using honeypots to model botnet attacks on the internet of medical things](https://doi.org/10.1016/j.compeleceng.2022.108212) — Computers & Electrical Engineering
+- 2022: [What Your Firmware Tells You Is Not How You Should Emulate It](https://doi.org/10.1145/3548606.3559386) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [A Co-Design Adaptive Defense Scheme With Bounded Security Damages Against Heartbleed-Like Attacks](https://doi.org/10.1109/tifs.2021.3113512) — IEEE Transactions on Information Forensics and Security
+- 2021: [A Comprehensive and Cross-Platform Test Suite for Memory Safety -- Towards an Open Framework for Testing Processor Hardware Supported Security Extensions](http://arxiv.org/abs/2111.14072) — arXiv (Cornell University)
+- 2021: [An Evolutionary Study of IoT Malware](https://doi.org/10.1109/jiot.2021.3063840) — IEEE Internet of Things Journal
+- 2021: [Analyzing the Overhead of File Protection by Linux Security Modules](https://doi.org/10.1145/3433210.3453078) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Analyzing the Overhead of Filesystem Protection Using Linux Security Modules](http://arxiv.org/abs/2101.11611) — arXiv (Cornell University)
+- 2021: [Commercial hypervisor-based task sandboxing mechanisms are unsecured? But we can fix it!](https://doi.org/10.1016/j.sysarc.2021.102114) — Journal of Systems Architecture
+- 2021: [Deep Learning for Detecting Network Attacks: An End-to-End Approach](https://doi.org/10.1007/978-3-030-81242-3_13) — Lecture notes in computer science
+- 2021: [Deep learning for detecting logic-flaw-exploiting network attacks: An end-to-end approach](https://doi.org/10.3233/jcs-210101) — Journal of Computer Security
+- 2021: [Face Anti-Spoofing Based on Dynamic Color Texture Analysis Using Local Directional Number Pattern](https://doi.org/10.1109/icpr48806.2021.9412323) — Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition
+- 2021: [Fingerprinting Mainstream IoT Platforms Using Traffic Analysis](https://doi.org/10.1109/jiot.2021.3093073) — IEEE Internet of Things Journal
+- 2021: [ICS3Fuzzer: A Framework for Discovering Protocol Implementation Bugs in ICS Supervisory Software by Fuzzing](https://doi.org/10.1145/3485832.3488028) — Annual Computer Security Applications Conference
+- 2021: [MDEFTL: Incorporating Multi-Snapshot Plausible Deniability into Flash Translation Layer](https://doi.org/10.1109/tdsc.2021.3100897) — IEEE Transactions on Dependable and Secure Computing
+- 2021: [Position paper: GPT conjecture: understanding the trade-offs between granularity, performance and timeliness in control-flow integrity](https://doi.org/10.1186/s42400-021-00098-2) — Cybersecurity
+- 2021: [Randomized Last-Level Caches Are Still Vulnerable to Cache Side-Channel Attacks! But We Can Fix It](https://doi.org/10.1109/sp40001.2021.00050) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2021: [Recompose Event Sequences vs. Predict Next Events: A Novel Anomaly Detection Approach for Discrete Event Logs](https://doi.org/10.1145/3433210.3453098) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Reviewing IoT Security via Logic Bugs in IoT Platforms and Systems](https://doi.org/10.1109/jiot.2021.3059457) — IEEE Internet of Things Journal
+- 2021: [Spotting Silent Buffer Overflows in Execution Trace through Graph Neural Network Assisted Data Flow Analysis](http://arxiv.org/abs/2102.10452) — arXiv (Cornell University)
+- 2021: [Understanding and Conquering the Difficulties in Identifying Third-party Librariesfrom Millions of Android Apps](https://doi.org/10.1109/tbdata.2021.3093244) — IEEE Transactions on Big Data
+- 2021: [Vulnerable Region-Aware Greybox Fuzzing](https://doi.org/10.1007/s11390-021-1196-0) — Journal of Computer Science and Technology
+- 2020: [A Machine Learning-Assisted Compartmentalization Scheme for Bare-Metal Systems](https://doi.org/10.1007/978-3-030-61078-4_2) — Lecture notes in computer science
+- 2020: [Adaptive Cyber Defense Against Multi-Stage Attacks Using Learning-Based POMDP](https://doi.org/10.1145/3418897) — ACM Transactions on Privacy and Security
+- 2020: [An Approach for Detection of Advanced Persistent Threat Attacks](https://doi.org/10.1109/mc.2020.3021548) — Computer
+- 2020: [Automatic Recognition of Advanced Persistent Threat Tactics for Enterprise Security](https://doi.org/10.1145/3375708.3380314) — venue unavailable
+- 2020: [Can Cyber Operations Be Made Autonomous? An Answer from the Situational Awareness Viewpoint](https://doi.org/10.1007/978-3-030-33432-1_4) — Springer eBooks
+- 2020: [DAMBA: Detecting Android Malware by ORGB Analysis](https://doi.org/10.1109/tr.2019.2924677) — IEEE Transactions on Reliability
+- 2020: [DeepReturn: A deep neural network can learn how to detect previously-unseen ROP payloads without using any heuristics](https://doi.org/10.3233/jcs-191368) — Journal of Computer Security
+- 2020: [Device-agnostic Firmware Execution is Possible: A Concolic Execution Approach for Peripheral Emulation](https://doi.org/10.1145/3427228.3427280) — Annual Computer Security Applications Conference
+- 2020: [EEJE: Two-Step Input Transformation for Robust DNN Against Adversarial Examples](https://doi.org/10.1109/tnse.2020.3008394) — IEEE Transactions on Network Science and Engineering
+- 2020: [Exploiting Security Dependence for Conditional Speculation Against Spectre Attacks](https://doi.org/10.1109/tc.2020.2997555) — IEEE Transactions on Computers
+- 2020: [Generating Comprehensive Data with Protocol Fuzzing for Applying Deep Learning to Detect Network Attacks](http://arxiv.org/abs/2012.12743) — arXiv (Cornell University)
+- 2020: [Improving Topic-Based Data Exchanges among IoT Devices](https://doi.org/10.1155/2020/8884924) — Security and Communication Networks
+- 2020: [On Data-driven Attack-resilient Gaussian Process Regression for Dynamic Systems](https://doi.org/10.23919/acc45564.2020.9147328) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [Prihook: Differentiated Context-Aware Hook Placement for Different Owners' Smartphones](https://doi.org/10.1109/trustcom50675.2020.00087) — IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+- 2020: [S-Blocks: Lightweight and Trusted Virtual Security Function With SGX](https://doi.org/10.1109/tcc.2020.2985045) — IEEE Transactions on Cloud Computing
+- 2020: [Semantic-preserving Reinforcement Learning Attack Against Graph Neural Networks for Malware Detection](http://arxiv.org/abs/2009.05602) — arXiv (Cornell University)
+- 2020: [Semi-Synchronized Non-Blocking Concurrent Kernel Cruising](https://doi.org/10.1109/tcc.2020.2970183) — IEEE Transactions on Cloud Computing
+- 2020: [Structural Image De-Identification for Privacy-Preserving Deep Learning](https://doi.org/10.1109/access.2020.3005911) — IEEE Access
+- 2020: [Unexpected Data Dependency Creation and Chaining: A New Attack to SDN](https://doi.org/10.1109/sp40000.2020.00017) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2020: [Using deep learning to solve computer security challenges: a survey](https://doi.org/10.1186/s42400-020-00055-5) — Cybersecurity
+- 2019: [Armor PLC: A Platform for Cyber Security Threats Assessments for PLCs](https://doi.org/10.1016/j.promfg.2020.01.334) — Procedia Manufacturing
+- 2019: [Discovering and Understanding the Security Hazards in the Interactions between IoT Devices, Mobile Apps, and Clouds on Smart Home Platforms](http://arxiv.org/abs/1811.03241) — arXiv (Cornell University)
+- 2019: [Dynamically Finding Minimal Eviction Sets Can Be Quicker Than You Think for Side-Channel Attacks against the {LLC}](https://www.usenix.org/system/files/raid2019-song.pdf) — Recent Advances in Intrusion Detection
+- 2019: [Energy Distribution Matters in Greybox Fuzzing](https://doi.org/10.1109/icse-companion.2019.00109) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2019: [GPT Conjecture: Understanding the Trade-offs between Granularity, Performance and Timeliness in Control-Flow Integrity](http://arxiv.org/abs/1911.07828) — arXiv (Cornell University)
+- 2019: [Good Motive but Bad Design: Why ARM MPU Has Become an Outcast in Embedded Systems](http://arxiv.org/abs/1908.03638) — arXiv (Cornell University)
+- 2019: [Identifying Privilege Separation Vulnerabilities in IoT Firmware with Symbolic Execution](https://doi.org/10.1007/978-3-030-29959-0_31) — Lecture notes in computer science
+- 2019: [IoT S&P 2019](https://doi.org/10.1145/3319535.3353560) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [MTD Techniques for Memory Protection Against Zero-Day Attacks](https://doi.org/10.1007/978-3-030-30719-6_7) — Lecture notes in computer science
+- 2019: [MimosaFTL](https://doi.org/10.1145/3292006.3300041) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2019: [On convergence rates of game theoretic reinforcement learning algorithms](https://doi.org/10.1016/j.automatica.2019.02.032) — Automatica
+- 2019: [Online and Scalable Adaptive Cyber Defense](https://doi.org/10.1007/978-3-030-30719-6_10) — Lecture notes in computer science
+- 2019: [Overview of Control and Game Theory in Adaptive Cyber Defenses](https://doi.org/10.1007/978-3-030-30719-6_1) — Lecture notes in computer science
+- 2019: [POMP++: Facilitating Postmortem Program Diagnosis with Value-set Analysis](https://doi.org/10.1109/tse.2019.2939528) — IEEE Transactions on Software Engineering
+- 2019: [Protecting mobile devices from physical memory attacks with targeted encryption](https://doi.org/10.1145/3317549.3319721) — venue unavailable
+- 2019: [Reinforcement Learning for Adaptive Cyber Defense Against Zero-Day Attacks](https://doi.org/10.1007/978-3-030-30719-6_4) — Lecture notes in computer science
+- 2019: [Robustness Analysis of CNN-based Malware Family Classification Methods Against Various Adversarial Attacks](https://doi.org/10.1109/cns.2019.8802809) — IEEE Conference on Communications and Network Security
+- 2019: [Simultaneous input and state estimation for stochastic nonlinear systems with additive unknown inputs](https://doi.org/10.1016/j.automatica.2019.108588) — Automatica
+- 2019: [SvTPM: A Secure and Efficient vTPM in the Cloud](http://arxiv.org/abs/1905.08493) — arXiv (Cornell University)
+- 2019: [Tainting-Assisted and Context-Migrated Symbolic Execution of Android Framework for Vulnerability Discovery and Exploit Generation](https://doi.org/10.1109/tmc.2019.2936561) — IEEE Transactions on Mobile Computing
+- 2019: [Towards large-scale hunting for Android negative-day malware](https://www.usenix.org/system/files/raid2019-yuan.pdf) — Recent Advances in Intrusion Detection
+- 2019: [Unsupervised multi-stage attack detection framework without details on single-stage attacks](https://doi.org/10.1016/j.future.2019.05.032) — Future Generation Computer Systems
+- 2017: [Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)](https://doi.org/10.1145/3098954.3104052) — International Conference on Availability, Reliability and Security (ARES)
+- 2017: [Attack-resilient estimation of switched nonlinear cyber-physical systems](https://doi.org/10.23919/acc.2017.7963621) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2017: [Computer-Aided Human Centric Cyber Situation Awareness](https://doi.org/10.1007/978-3-319-61152-5_1) — Lecture notes in computer science
+- 2017: [DEFTL](https://doi.org/10.1145/3133956.3134011) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [Dancing with Wolves](https://doi.org/10.1145/3050748.3050750) — ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)
+- 2017: [Enterprise-Level Cyber Situation Awareness](https://doi.org/10.1007/978-3-319-61152-5_4) — Lecture notes in computer science
+- 2017: [FlashGuard](https://doi.org/10.1145/3133956.3134035) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [IM-Visor: A Pre-IME Guard to Prevent IME Apps from Stealing Sensitive Keystrokes Using TrustZone](https://doi.org/10.1109/dsn.2017.12) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2017: [IoT S&P 2017](https://doi.org/10.1145/3133956.3137053) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [Leveraging Information Asymmetry to Transform Android Apps into Self-Defending Code Against Repackaging Attacks](https://doi.org/10.1109/tmc.2017.2782249) — IEEE Transactions on Mobile Computing
+- 2017: [Online Algorithms for Adaptive Cyber Defense on Bayesian Attack Graphs](https://doi.org/10.1145/3140549.3140556) — venue unavailable
+- 2017: [PhiRSA: Exploiting the Computing Power of Vector Instructions on Intel Xeon Phi for RSA](https://doi.org/10.1007/978-3-319-69453-5_26) — Lecture notes in computer science
+- 2017: [Postmortem Program Analysis with Hardware-Enhanced Post-Crash Artifacts.](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-xu.pdf) — USENIX Security Symposium
+- 2017: [Semantics-Based Obfuscation-Resilient Binary Code Similarity Comparison with Applications to Software and Algorithm Plagiarism Detection](https://doi.org/10.1109/tse.2017.2655046) — IEEE Transactions on Software Engineering
+- 2017: [Studying Analysts’ Data Triage Operations in Cyber Defense Situational Analysis](https://doi.org/10.1007/978-3-319-61152-5_6) — Lecture notes in computer science
+- 2017: [Supporting Transparent Snapshot for Bare-metal Malware Analysis on Mobile Devices](https://doi.org/10.1145/3134600.3134647) — Annual Computer Security Applications Conference
+- 2017: [System Service Call-oriented Symbolic Execution of Android Framework with Applications to Vulnerability Discovery and Exploit Generation](https://doi.org/10.1145/3081333.3081361) — International Conference on Mobile Systems, Applications, and Services
+- 2017: [Towards Actionable Mission Impact Assessment in the Context of Cloud Computing](https://doi.org/10.1007/978-3-319-61176-1_14) — Lecture notes in computer science
+- 2017: [TrustShadow: Secure Execution of Unmodified Applications with ARM TrustZone](https://doi.org/10.1145/3081333.3081349) — International Conference on Mobile Systems, Applications, and Services
+- 2017: [Using Bayesian Networks to Fuse Intrusion Evidences and Detect Zero-Day Attack Paths](https://doi.org/10.1007/978-3-319-66505-4_5) — Springer eBooks
+- 2016: [A Comprehensive Study of Co-residence Threat in Multi-tenant Public PaaS Clouds](https://doi.org/10.1007/978-3-319-50011-9_28) — Lecture notes in computer science
+- 2016: [A Machine Learning Approach for Detecting Third-Party Trackers on the Web](https://doi.org/10.1007/978-3-319-45744-4_12) — Lecture notes in computer science
+- 2016: [Android malware development on public malware scanning platforms: A large-scale data-driven study](https://doi.org/10.1109/bigdata.2016.7840712) — IEEE International Conference on Big Data (BigData)
+- 2016: [Automate Cybersecurity Data Triage by Leveraging Human Analysts' Cognitive Process](https://doi.org/10.1109/bigdatasecurity-hpsc-ids.2016.41) — IEEE International Conference on Big Data Security on Cloud, IEEE International Conference on High Performance and Smart Computing, and IEEE International Conference on Intelligent Data and Security (BigDataSecurity/HPSC/IDS)
+- 2016: [CREDAL](https://doi.org/10.1145/2976749.2978340) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [Call Me Back!](https://doi.org/10.1145/2976749.2978342) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [Demo](https://doi.org/10.1145/2995272.2995284) — ACM Workshop on Moving Target Defense (MTD)
+- 2016: [Deviation-Based Obfuscation-Resilient Program Equivalence Checking With Application to Software Plagiarism Detection](https://doi.org/10.1109/tr.2016.2570554) — IEEE Transactions on Reliability
+- 2016: [Dynamically Discovering Likely Memory Layout to Perform Accurate Fuzzing](https://doi.org/10.1109/tr.2015.2512220) — IEEE Transactions on Reliability
+- 2016: [Empirical Analysis and Modeling of Black-Box Mutational Fuzzing](https://doi.org/10.1007/978-3-319-30806-7_11) — Lecture notes in computer science
+- 2016: [Feature-Based Software Customization: Preliminary Analysis, Formalization, and Methods](https://doi.org/10.1109/hase.2016.27) — Proceedings - IEEE International Symposium on High-Assurance Systems Engineering/Proceedings
+- 2016: [From Physical to Cyber](https://doi.org/10.1145/2994551.2994573) — venue unavailable
+- 2016: [From Physical to Cyber: Escalating Protection for Personalized Auto Insurance](http://www.scopus.com/record/display.url?eid=2-s2.0-85007039883&origin=inward) — Rare & Special e-Zone (The Hong Kong University of Science and Technology)
+- 2016: [Impeding behavior-based malware analysis via replacement attacks to malware specifications](https://doi.org/10.1007/s11416-016-0281-3) — Journal of Computer Virology and Hacking Techniques
+- 2016: [JRed: Program Customization and Bloatware Mitigation Based on Static Analysis](https://doi.org/10.1109/compsac.2016.146) — IEEE Annual Computer Software and Applications Conference (COMPSAC)
+- 2016: [MTD 2016](https://doi.org/10.1145/2976749.2990483) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [NFPS](https://doi.org/10.1145/2897845.2897882) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2016: [Program-object Level Data Flow Analysis with Applications to Data Leakage and Contamination Forensics](https://doi.org/10.1145/2857705.2857747) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2016: [Repackage-Proofing Android Apps](https://doi.org/10.1109/dsn.2016.56) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2016: [Sanitizing data is not enough!](https://doi.org/10.1145/2991079.2991101) — venue unavailable
+- 2016: [Stay in Your Cage! A Sound Sandbox for Third-Party Libraries on Android](https://doi.org/10.1007/978-3-319-45744-4_23) — Lecture notes in computer science
+- 2016: [StraightTaint: decoupled offline symbolic taint analysis](https://doi.org/10.1145/2970276.2970299) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2016: [Towards a Science for Adaptive Defense: Revisit Server Protection](https://doi.org/10.1109/cic.2016.027) — IEEE International Conference on Collaboration and Internet Computing (CIC)
+- 2016: [Towards probabilistic identification of zero-day attack paths](https://doi.org/10.1109/cns.2016.7860471) — IEEE Conference on Communications and Network Security
+- 2016: [Towards service continuity for transactional applications via diverse device drivers](https://doi.org/10.1504/ijics.2016.080428) — International Journal of Information and Computer Security
+- 2016: [iCruiser: Protecting Kernel Link-Based Data Structures with Secure Canary](https://doi.org/10.1109/qrs-c.2016.9) — IEEE International Conference on Software Quality, Reliability and Security Companion (QRS-C)

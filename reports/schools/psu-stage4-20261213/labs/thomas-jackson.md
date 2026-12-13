@@ -1,0 +1,66 @@
+# Thomas Jackson
+
+60 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AlGaN/GaN Sidewall Gated HEMTs](https://doi.org/10.1109/led.2026.3678286) — IEEE Electron Device Letters
+- 2026: [GaN Digital IC Operating Up to 800 °C Temperature](https://doi.org/10.1109/ted.2026.3653728) — IEEE Transactions on Electron Devices
+- 2026: [Indirect tunneling enabled spontaneous time-reversal symmetry breaking and Josephson diode effect in TiN / Al 2 O 3 / Hf 0.8 Zr 0.2 O 2 / Nb tunnel junctions](https://doi.org/10.1103/b5pl-fcby) — Physical review. B./Physical review. B
+- 2026: [PiezoMEMS Fabrication on Flexible Stainless-Steel Substrates](https://doi.org/10.3390/s26072246) — Sensors
+- 2026: [Towards realizing adjustable x-ray optics for astronomy using TFT-addressed thin-film PZT actuators](https://doi.org/10.1117/12.3105222) — Space Telescopes and Instrumentation: Ultraviolet to Gamma Ray
+- 2025: [Aluminum Boron Nitride Ferroelectric Field-Effect Transistors With ZnO Semiconductor Channel](https://doi.org/10.1109/ted.2025.3570279) — IEEE Transactions on Electron Devices
+- 2025: [GaN Bootstrapping Amplifier IC Operating at up to 800 °C Temperature](https://doi.org/10.1109/led.2025.3582714) — IEEE Electron Device Letters
+- 2025: [Memory Window Improvement by Contact Depinning in Al1-xBxN FeFETs with ZnO Semiconductor Channel](https://doi.org/10.1109/drc66027.2025.11105762) — Conference digest
+- 2025: [Thinking MOSFETs](https://doi.org/10.1109/ted.2025.3526127) — IEEE Transactions on Electron Devices
+- 2024: [Adjustable X-ray optics: thin-film actuator measurement and figure correction performance](https://doi.org/10.1117/1.jatis.10.3.039003) — Journal of Astronomical Telescopes Instruments and Systems
+- 2024: [Figure correction of adjustable x-ray optic segments with thin-film PZT actuators](http://dx.doi.org/10.1117/12.3015945) — Space Telescopes and Instrumentation: Ultraviolet to Gamma Ray
+- 2024: [Frequency dependence of wake-up and fatigue characteristics in ferroelectric Al0.93B0.07N thin films](https://doi.org/10.1016/j.actamat.2024.119678) — Acta Materialia
+- 2024: [Perspectives and progress on wurtzite ferroelectrics: Synthesis, characterization, theory, and device applications](https://doi.org/10.1063/5.0185066) — Applied Physics Letters
+- 2024: [Quantitative piezoelectric measurements of partially released Pb(Zr, Ti)O3 structures](https://doi.org/10.1063/5.0215677) — Journal of Applied Physics
+- 2023: [Blends of Conjugated and Adhesive Polymers for Sticky Organic Thin‐Film Transistors](https://doi.org/10.1002/aelm.202300422) — Advanced Electronic Materials
+- 2023: [Thin-film PZT actuator performance in adjustable x-ray optic segments](http://dx.doi.org/10.1117/12.2675949) — venue unavailable
+- 2022: [A Transparent Ultrasound Array for Real-Time Optical, Ultrasound, and Photoacoustic Imaging](https://doi.org/10.34133/2022/9871098) — BME Frontiers
+- 2022: [Challenges in double-beam laser interferometry measurements of fully released piezoelectric films](https://doi.org/10.1063/5.0090278) — Journal of Applied Physics
+- 2022: [Low-temperature processed beta-phase In 2 Se 3 ferroelectric semiconductor thin film transistors](https://doi.org/10.1088/2053-1583/ac5b17) — 2D Materials
+- 2022: [Stress-balancing in piezoelectric adjustable x-ray optics](https://doi.org/10.1117/1.jatis.8.2.029004) — Journal of Astronomical Telescopes Instruments and Systems
+- 2022: [Unique Ferroelectric Fatigue Behavior and Exceptional High Temperature Retention in Al0.93B0.07N Films](http://arxiv.org/abs/2208.06486) — arXiv (Cornell University)
+- 2021: [Adjustable X-ray Optics](https://doi.org/10.1142/9789811203800_0004) — WORLD SCIENTIFIC eBooks
+- 2021: [Flexible Thin-Film PZT Ultrasonic Transducers on Polyimide Substrates](https://doi.org/10.3390/s21031014) — Sensors
+- 2021: [High-temperature-capable ALD-based inorganic lift-off process](https://doi.org/10.1016/j.mssp.2021.105809) — Materials Science in Semiconductor Processing
+- 2021: [Optical metrology of an adjustable x-ray mirror prototype](https://doi.org/10.1117/12.2594726) — venue unavailable
+- 2021: [Process development for adjustable x-ray mirrors](https://doi.org/10.1117/12.2595316) — venue unavailable
+- 2021: [Strain gauging for on-orbit figure monitoring of adjustable X-ray optics: systems analyses](https://doi.org/10.1117/12.2595160) — venue unavailable
+- 2020: [10 MHz Thin-Film PZT-Based Flexible PMUT Array: Finite Element Design and Characterization](https://doi.org/10.3390/s20154335) — Sensors
+- 2020: [Body Conformal Linear Ultrasound Array for Combined Ultrasound and Photoacoustic Imaging](https://doi.org/10.1109/ius46767.2020.9251458) — IEEE International Ultrasonics Symposium
+- 2020: [Design and Ultrasonic Characterization of a Thin-Film, Flexible, PMUT Array](https://doi.org/10.31399/asm.amp.2020-08.p015) — AM&P Technical Articles
+- 2020: [Electric field induced metallic behavior in thin crystals of ferroelectric α -In2Se3](https://doi.org/10.1063/5.0014945) — Applied Physics Letters
+- 2020: [Experimental Demonstration of Charge- Balanced GaN Super-Heterojunction Schottky Barrier Diode Capable of 2.8 kV Switching](https://doi.org/10.1109/led.2020.3029619) — IEEE Electron Device Letters
+- 2020: [Precision Wet Etching of ZnO Using Buffer Solutions](https://doi.org/10.1109/jmems.2020.3025744) — Journal of Microelectromechanical Systems
+- 2019: [Atomic layer deposition of ZnO on MoS2 and WSe2](https://doi.org/10.1016/j.apsusc.2019.02.182) — Applied Surface Science
+- 2019: [Epitaxial growth of few-layer β-In2Se3 thin films by metalorganic chemical vapor deposition](https://doi.org/10.1016/j.jcrysgro.2019.125471) — Journal of Crystal Growth
+- 2019: [Thickness distribution of sputtered films on curved substrates for adjustable x-ray optics](https://doi.org/10.1117/1.jatis.5.2.021005) — Journal of Astronomical Telescopes Instruments and Systems
+- 2018: [Aluminum oxide free-standing thin films to enable nitrogen edge soft x-ray scattering](https://doi.org/10.1557/mrc.2018.195) — MRS Communications
+- 2018: [Design and fabrication of prototype piezoelectric adjustable X-ray mirrors](https://doi.org/10.1364/oe.26.027757) — Optics Express
+- 2018: [Deterministic figure correction of piezoelectrically adjustable slumped glass optics](https://doi.org/10.1117/1.jatis.4.1.019004) — Journal of Astronomical Telescopes Instruments and Systems
+- 2018: [Integrated electronics for control of large-area piezoelectric arrays for adjustable optics](https://doi.org/10.1016/j.sna.2018.04.036) — Sensors and Actuators A Physical
+- 2018: [Kirigami‐Inspired 3D Organic Light‐Emitting Diode (OLED) Lighting Concepts](https://doi.org/10.1002/admt.201800067) — Advanced Materials Technologies
+- 2018: [Progress in development of adjustable optics for x-ray astronomy](https://doi.org/10.1117/12.2323283) — venue unavailable
+- 2018: [The effect of single atom replacement on organic thin film transistors: case of thieno\[3,2- b \]pyrrole vs. furo\[3,2- b \]pyrrole](https://doi.org/10.1039/c8tc02887g) — Journal of Materials Chemistry C
+- 2017: [Design and fabrication of adjustable x-ray optics using piezoelectric thin films](https://doi.org/10.1117/12.2275351) — venue unavailable
+- 2017: [High-temperature crystallized thin-film PZT on thin polyimide substrates](https://doi.org/10.1063/1.4990052) — Journal of Applied Physics
+- 2017: [Kirigami-based three-dimensional OLED concepts for architectural lighting](https://doi.org/10.1117/12.2274154) — venue unavailable
+- 2017: [Lynx Mission concept status](https://doi.org/10.1117/12.2273911) — venue unavailable
+- 2017: [Offset Drain ZnO Thin-Film Transistors for High-Voltage Operation](https://doi.org/10.1109/led.2017.2721953) — IEEE Electron Device Letters
+- 2017: [Piezoelectric thin films on polyimide substrates for flexible piezoelectric devices](https://doi.org/10.1109/drc.2017.7999459) — Conference digest
+- 2017: [Portable High-Frequency Ultrasound Imaging System Design and Hardware Considerations](https://doi.org/10.1201/b15511-9) — CRC Press eBooks
+- 2016: [Controlling Chain Conformations of High‐k Fluoropolymer Dielectrics to Enhance Charge Mobilities in Rubrene Single‐Crystal Field‐Effect Transistors](https://doi.org/10.1002/adma.201602873) — Advanced Materials
+- 2016: [Drain-offset ZnO thin film transistors for high voltage operations](https://doi.org/10.1109/drc.2016.7548469) — Conference digest
+- 2016: [Fabrication and Characterization of Flexible Thin Film Transistors on Thin Solution-Cast Substrates](https://doi.org/10.1109/wmed.2016.7458277) — IEEE Workshop on Microelectronics and Electron Devices (WMED)
+- 2016: [Flexibility Testing Strategies and Apparatus for Flexible Electronics](https://doi.org/10.1109/ted.2016.2545706) — IEEE Transactions on Electron Devices
+- 2016: [High flex cycle testing of CVD monolayer WS 2 TFTs on thin flexible polyimide](https://doi.org/10.1088/2053-1583/3/2/021008) — 2D Materials
+- 2016: [Influence of Carbon in Metalorganic Chemical Vapor Deposition of Few-Layer WSe2 Thin Films](https://doi.org/10.1007/s11664-016-5033-0) — Journal of Electronic Materials
+- 2016: [Low-Power Double-Gate ZnO TFT Active Rectifier](https://doi.org/10.1109/led.2016.2527832) — IEEE Electron Device Letters
+- 2016: [Mobility overestimation due to gated contacts in organic field-effect transistors](https://doi.org/10.1038/ncomms10908) — Nature Communications
+- 2016: [Thin Film Transistors Using Wafer-Scale Low-Temperature MOCVD WSe2](https://doi.org/10.1007/s11664-016-4987-2) — Journal of Electronic Materials
+- 2016: [Toward large-area sub-arcsecond x-ray telescopes II](https://doi.org/10.1117/12.2238247) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE

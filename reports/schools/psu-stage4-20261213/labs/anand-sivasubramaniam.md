@@ -1,0 +1,77 @@
+# Anand Sivasubramaniam
+
+71 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Asynchrony and GPUs: Bridging this Dichotomy for I/O with AGIO](https://doi.org/10.1145/3779212.3790130) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2026: [Taking Analytic Databases to the Bank](https://doi.org/10.1109/isca66397.2026.00039) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2025: [Pirate: No Compromise Low-Bandwidth VR Streaming for Edge Devices](https://doi.org/10.1145/3676641.3716268) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2024: [BASS: A Resource Orchestrator to Account for Vagaries in Network Conditions in Community Wi-Fi Mesh](https://doi.org/10.1145/3652892.3700754) — International Middleware Conference
+- 2024: [Data Center Power and Energy Management: Past, Present, and Future](https://doi.org/10.1109/mm.2024.3426478) — IEEE Micro
+- 2024: [Fast and Accurate DNN Performance Estimation across Diverse Hardware Platforms](https://doi.org/10.1109/mascots64422.2024.10786578) — venue unavailable
+- 2024: [GMT: GPU Orchestrated Memory Tiering for the Big Data Era](https://doi.org/10.1145/3620666.3651353) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2024: [Pushing the Performance Envelope of DNN-based Recommendation Systems Inference on GPUs](https://doi.org/10.1109/micro61859.2024.00091) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [ACIC: Admission-Controlled Instruction Cache](http://dx.doi.org/10.1109/hpca56546.2023.10071033) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2023: [Iterator Interface Extended LSM-tree-based KVSSD for Range Queries](https://doi.org/10.1145/3579370.3594775) — ACM International Conference on Systems and Storage
+- 2023: [Optimizing CPU Performance for Recommendation Systems At-Scale](https://doi.org/10.1145/3579371.3589112) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2023: [SplitRPC: A {Control + Data} Path Splitting RPC Stack for ML Inference Serving](https://doi.org/10.1145/3589974) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2022: [Exploiting Frame Similarity for Efficient Inference on Edge Devices](https://doi.org/10.1109/icdcs54860.2022.00107) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [GraphGuess: Approximate Graph Processing System with Adaptive Correction](https://doi.org/10.1007/978-3-031-12597-3_18) — Lecture notes in computer science
+- 2022: [IoTRepair: Flexible Fault Handling in Diverse IoT Deployments](https://doi.org/10.1145/3532194) — ACM Transactions on Internet of Things
+- 2022: [Learn Locally, Correct Globally: A Distributed Algorithm for Training Graph Neural Networks](http://arxiv.org/abs/2111.08202) — arXiv (Cornell University)
+- 2022: [Overflowing emerging neural network inference tasks from the GPU to the CPU on heterogeneous servers](https://doi.org/10.1145/3534056.3534935) — ACM International Conference on Systems and Storage
+- 2022: [To PIM or not for emerging general purpose processing in DDR memory systems](https://doi.org/10.1145/3470496.3527431) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2021: [Design space for scaling-in general purpose computing within the DDR DRAM hierarchy for map-reduce workloads](https://doi.org/10.1145/3457388.3458661) — ACM International Conference on Computing Frontiers (CF)
+- 2021: [HoloAR: On-the-fly Optimization of 3D Holographic Processing for Augmented Reality](https://doi.org/10.1145/3466752.3480056) — venue unavailable
+- 2021: [To move or not to move?](https://doi.org/10.1145/3456727.3463766) — ACM International Conference on Systems and Storage
+- 2021: [User Placement and Optimal Cooling Energy for Co-working Building Spaces](https://doi.org/10.1145/3432818) — ACM Transactions on Cyber-Physical Systems
+- 2020: [Déjà View: Spatio-Temporal Compute Reuse for‘ Energy-Efficient 360° VR Video Streaming](https://doi.org/10.1109/isca45697.2020.00030) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [GCN meets GPU: Decoupling “When to Sample” from “How to Sample”](https://proceedings.neurips.cc/paper/2020/file/d714d2c5a796d5814c565d78dd16188d-Paper.pdf) — neural information processing systems
+- 2020: [IoTRepair: Systematically Addressing Device Faults in Commodity IoT](https://doi.org/10.1109/iotdi49375.2020.00021) — IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI)
+- 2020: [IoTRepair: Systematically Addressing Device Faults in Commodity IoT (Extended Paper)](http://arxiv.org/abs/2002.07641) — arXiv (Cornell University)
+- 2020: [MARCO - Multi-Agent Reinforcement learning based COntrol of building HVAC systems](https://doi.org/10.1145/3396851.3397694) — ACM International Conference on Future Energy Systems (e-Energy)
+- 2020: [Mediating Power Struggles on a Shared Server](https://doi.org/10.1109/ispass48437.2020.00030) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2020: [Pocolo: Power Optimized Colocation in Power Constrained Environments](https://doi.org/10.1109/iiswc50251.2020.00010) — IEEE International Symposium on Workload Characterization
+- 2020: [Selective Event Processing for Energy Efficient Mobile Gaming with SNIP](https://doi.org/10.1109/iiswc50251.2020.00035) — IEEE International Symposium on Workload Characterization
+- 2020: [The Fast and The Frugal: Tail Latency Aware Provisioning for Coping with Load Variations](https://doi.org/10.1145/3366423.3380117) — venue unavailable
+- 2020: [Uberizing the Charging Ecosystem for Electric Vehicles](https://doi.org/10.1145/3396851.3397758) — ACM International Conference on Future Energy Systems (e-Energy)
+- 2019: [City Scale Monitoring of On-Street Parking Violations with StreetHAWK](https://doi.org/10.1145/3360322.3360841) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Distilling the Essence of Raw Video to Reduce Memory Usage and Energy at Edge Devices](https://doi.org/10.1145/3352460.3358298) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2019: [Getting more performance with polymorphism from emerging memory technologies](https://doi.org/10.1145/3319647.3325826) — ACM International Conference on Systems and Storage
+- 2019: [Large-scale graph processing on emerging storage devices](https://www.usenix.org/system/files/fast19-elyasi.pdf) — File and Storage Technologies
+- 2019: [One for all, All for one](https://doi.org/10.1145/3360322.3360850) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Opportunistic computing in GPU architectures](https://doi.org/10.1145/3307650.3322212) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2019: [Trimming the Tail for Deterministic Read Performance in SSDs](https://doi.org/10.1109/iiswc47752.2019.9042073) — IEEE International Symposium on Workload Characterization
+- 2019: [Understanding Energy Efficiency in IoT App Executions](https://doi.org/10.1109/icdcs.2019.00079) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [sUncover: Estimating the Hidden Behind-the-meter Solar Rooftop and Battery Capacities in Grids](https://doi.org/10.1109/isgt.2019.8791573) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2018: [Collective learning of lithium-ion aging model parameters for battery health-conscious demand response in datacenters](https://doi.org/10.1016/j.energy.2018.04.070) — Energy
+- 2018: [Content Popularity-Based Selective Replication for Read Redirection in SSDs](https://doi.org/10.1109/mascots.2018.00009) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2018: [CritICs Critiquing Criticality in Mobile Apps](https://doi.org/10.1109/micro.2018.00075) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [FLOSS](https://doi.org/10.1145/3195970.3196052) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [FLOSS: FLOw Sensitive Scheduling on Mobile Platforms](https://doi.org/10.1109/dac.2018.8465877) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Good set-points make good neighbors](https://doi.org/10.1145/3276774.3276781) — venue unavailable
+- 2018: [Predicting Vehicular Travel Times by Modeling Heterogeneous Influences Between Arterial Roads](https://doi.org/10.1609/aaai.v32i1.11858) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Reviving Zombie Pages on SSDs](https://doi.org/10.1109/iiswc.2018.8573481) — IEEE International Symposium on Workload Characterization
+- 2017: [A Stochastic Optimal Control Approach for Exploring Tradeoffs between Cost Savings and Battery Aging in Datacenter Demand Response](https://doi.org/10.1109/tcst.2016.2643569) — IEEE Transactions on Control Systems Technology
+- 2017: [Characterizing diverse handheld apps for customized hardware acceleration](https://doi.org/10.1109/iiswc.2017.8167776) — IEEE International Symposium on Workload Characterization
+- 2017: [Cracks Under Pressure? Burst Prediction in Water Networks Using Dynamic Metrics](https://doi.org/10.1609/aaai.v31i2.19096) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Energy efficient thermal comfort in open-plan office buildings](https://doi.org/10.1016/j.enbuild.2017.01.043) — Energy and Buildings
+- 2017: [Evaluating energy storage for a multitude of uses in the datacenter](https://doi.org/10.1109/iiswc.2017.8167752) — IEEE International Symposium on Workload Characterization
+- 2017: [Exploiting Intra-Request Slack to Improve SSD Performance](https://doi.org/10.1145/3037697.3037728) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2017: [Exploring the impact of memory block permutation on performance of a crossbar ReRAM main memory](https://doi.org/10.1109/iiswc.2017.8167774) — IEEE International Symposium on Workload Characterization
+- 2017: [HL-PCM: MLC PCM Main Memory with Accelerated Read](https://doi.org/10.1109/tpds.2017.2705125) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [Race-to-sleep + content caching + display caching](https://doi.org/10.1145/3123939.3123948) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [Rain or Shine? — Making Sense of Cloudy Reliability Data](https://doi.org/10.1109/icdcs.2017.103) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Right-Sizing Geo-distributed Data Centers for Availability and Latency](https://doi.org/10.1109/icdcs.2017.118) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [Battery health-conscious online power management for stochastic datacenter demand response](https://doi.org/10.1109/acc.2016.7525411) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [Boosting access parallelism to PCM-based main memory](https://doi.org/10.1145/3007787.3001211) — ACM SIGARCH Computer Architecture News
+- 2016: [Exploring the Potentials of Parallel Garbage Collection in SSDs for Enterprise Storage Systems](https://doi.org/10.1109/sc.2016.47) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2016: [HB-Phone: A Bed-Mounted Geophone-Based Heartbeat Monitoring System](https://doi.org/10.1109/ipsn.2016.7460676) — ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN)
+- 2016: [Harmoney](https://doi.org/10.1145/2939912.2942353) — venue unavailable
+- 2016: [MLC PCM main memory with accelerated read](https://doi.org/10.1109/ispass.2016.7482082) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2016: [Multi-objective optimization of demand response in a datacenter with lithium-ion battery storage](https://doi.org/10.1016/j.est.2016.08.002) — Journal of Energy Storage
+- 2016: [SSD Failures in Datacenters](https://doi.org/10.1145/2896377.2901489) — venue unavailable
+- 2016: [Sense and sensibility – The utility of HVAC sensors for large zones](https://doi.org/10.1016/j.enbuild.2016.12.032) — Energy and Buildings
+- 2016: [Stochastic Modeling and Optimization of Stragglers](https://doi.org/10.1109/tcc.2016.2552516) — IEEE Transactions on Cloud Computing
+- 2016: [Storage consolidation: Not always a panacea, but can we ease the pain?](https://doi.org/10.1109/ispass.2016.7482090) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)

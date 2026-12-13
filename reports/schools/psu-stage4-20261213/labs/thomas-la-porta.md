@@ -1,0 +1,114 @@
+# Thomas La Porta
+
+108 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Copot-2025: Six-month Observation of Honeypots](https://doi.org/10.1109/iccworkshops63917.2026.11586397) — IEEE International Conference on Communications workshops
+- 2025: [Constant playout rates: Resource allocation for improved user experience with live video streaming in 5G](https://doi.org/10.1016/j.comnet.2025.111481) — Computer Networks
+- 2025: [Efficient Lightweight Coordinated Sampling for Dynamic Flows: Theory and Implementation](https://doi.org/10.1109/ton.2025.3644238) — IEEE Transactions on Networking
+- 2025: [Improved Methods of Task Assignment and Resource Allocation With Preemption in Edge Computing Systems](https://doi.org/10.1109/tpds.2025.3583966) — IEEE Transactions on Parallel and Distributed Systems
+- 2025: [Learning-Based Internet of Things Honeypots for Cyber Deception](https://doi.org/10.1109/msec.2025.3601986) — IEEE Security & Privacy
+- 2025: [Privacy-Aware Short-Term Electrical Load Forecasting Using Reinforcement Learning Optimized Transformer](https://doi.org/10.1115/imece2025-167135) — venue unavailable
+- 2024: [Impact of Client Choice on Distributed Resource Allocation in Edge Computing](http://dx.doi.org/10.1109/icccn61486.2024.10637581) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2024: [Lightweight Coordinated Sampling for Dynamic Flows under Budget Constraints](https://doi.org/10.1109/icccn61486.2024.10637612) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2024: [Manipulating OpenFlow Link Discovery Packet Forwarding for Topology Poisoning](https://doi.org/10.1145/3658644.3690345) — venue unavailable
+- 2024: [Minimizing Rate Variability With Effective Resource Utilization in Cellular Networks](https://doi.org/10.1109/tmc.2024.3389589) — IEEE Transactions on Mobile Computing
+- 2024: [Modeling and Analysis of mMTC Traffic in 5G Core Networks](https://doi.org/10.1109/tnsm.2024.3481240) — IEEE Transactions on Network and Service Management
+- 2024: [Securing Cloud File Systems With Trusted Execution](https://doi.org/10.1109/tdsc.2024.3474423) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [Stealthy Misreporting Attacks Against Load Balancing](http://dx.doi.org/10.1109/tnet.2024.3396387) — IEEE/ACM Transactions on Networking
+- 2023: [5G multi-numerology applications in power distribution systems](https://doi.org/10.1109/mass58611.2023.00009) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2023: [A Method for Parallelized Fast Dynamic Cascading Failure Simulation of Power System](http://dx.doi.org/10.1109/pesgm52003.2023.10252227) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2023: [Dynamic Modeling and Mitigation of Cascading Failures in Power Grids With Interdependent Cyber and Physical Layers](https://doi.org/10.1109/tsg.2023.3338181) — IEEE Transactions on Smart Grid
+- 2023: [EDIR: Efficient Distributed Image Retrieval of Novel Objects in Mobile Networks](https://doi.org/10.1109/tmc.2023.3257268) — IEEE Transactions on Mobile Computing
+- 2023: [Efficient Resource Allocation With Provisioning Constrained Rate Variability in Cellular Networks](https://doi.org/10.1109/tmc.2023.3303097) — IEEE Transactions on Mobile Computing
+- 2023: [HoneyIoT: Adaptive High-Interaction Honeypot for IoT Devices Through Reinforcement Learning](https://doi.org/10.1145/3558482.3590195) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2023: [Misreporting Attacks Against Load Balancers in Software-Defined Networking](https://doi.org/10.1007/s11036-023-02156-0) — Mobile Networks and Applications
+- 2023: [QoE-Analysis of 5G Network Resource Allocation Schemes for Competitive Multi-User Video Streaming Applications](http://dx.doi.org/10.1109/vtc2023-spring57618.2023.10200845) — IEEE Vehicular Technology Conference
+- 2022: [An approach for fast cascading failure simulation in dynamic models of power systems](https://doi.org/10.1016/j.apenergy.2022.120534) — Applied Energy
+- 2022: [EQMS: An improved energy-aware and QoE-aware video streaming policy across multiple competitive mobile devices](https://doi.org/10.1007/s11276-022-03199-z) — Wireless Networks
+- 2022: [Enforcing Multilevel Security Policies in Unstable Networks](https://doi.org/10.1109/tnsm.2022.3176820) — IEEE Transactions on Network and Service Management
+- 2022: [HoneyCam: Scalable High-Interaction Honeypot for IoT Cameras Based on 360-Degree Video](https://doi.org/10.1109/cns56114.2022.9947265) — IEEE Conference on Communications and Network Security
+- 2022: [Improvement of SCADA-Based Preventive Control Under Budget Constraints](https://doi.org/10.1109/tnse.2022.3166926) — IEEE Transactions on Network Science and Engineering
+- 2022: [Link State Estimation Under Cyber-Physical Attacks: Theory and Algorithms](https://doi.org/10.1109/tsg.2022.3171169) — IEEE Transactions on Smart Grid
+- 2022: [Modeling and Analysis of mMTC Traffic in 5G Base Stations](https://doi.org/10.1109/ccnc49033.2022.9700727) — IEEE Consumer Communications & Networking Conference (CCNC)
+- 2022: [Optimal Resource Allocation for Crowdsourced Image Processing](https://doi.org/10.1109/tmc.2022.3182317) — IEEE Transactions on Mobile Computing
+- 2022: [Preventing Outages Under Coordinated Cyber–Physical Attack With Secured PMUs](https://doi.org/10.1109/tsg.2022.3165768) — IEEE Transactions on Smart Grid
+- 2022: [Resource allocation in 5G multi-tenancy network slicing for balancing distribution power systems](https://doi.org/10.1109/mass56207.2022.00029) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2022: [Scalable Resource Allocation Techniques for Edge Computing Systems](https://doi.org/10.1109/icccn54977.2022.9868909) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2022: [Trustable service discovery for highly dynamic decentralized workflows](https://doi.org/10.1016/j.future.2022.03.035) — Future Generation Computer Systems
+- 2022: [VidQ: Video Query Using Optimized Audio-Visual Processing](https://doi.org/10.1109/tnet.2022.3215601) — IEEE/ACM Transactions on Networking
+- 2021: [A More Realistic AC-QSS Cascading Failure Model with Decentralized UVLS and Centralized RAS](https://doi.org/10.1109/pesgm46819.2021.9637881) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2021: [Admission Control for URLLC Users in 5G Networks](https://doi.org/10.1145/3479239.3485686) — International ACM Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)
+- 2021: [Admission Control for mMTC Traffic in 5G Networks](https://doi.org/10.1145/3479242.3487324) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2021: [Analyzing a 5G Dataset and Modeling Metrics of Interest](https://doi.org/10.1109/msn53354.2021.00027) — International Conference on Mobility, Sensing and Networking (MSN)
+- 2021: [Budget-Constrained Reinforcement of SCADA for Cascade Mitigation](https://doi.org/10.1109/icccn52240.2021.9522250) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2021: [Efficient Resource Allocation with Constrained Rate Variability in Cellular Networks](https://doi.org/10.1145/3479242.3487315) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2021: [Inclusion of Pre-Existing Undervoltage Load Shedding Schemes in AC-QSS Cascading Failure Models](https://doi.org/10.1109/tpwrs.2021.3075210) — IEEE Transactions on Power Systems
+- 2021: [Minimizing Rate Variability with Effective Resource Utilization in 5G Networks](https://doi.org/10.1145/3479241.3486692) — ACM International Symposium on Mobility Management and Wireless Access (MobiWac)
+- 2021: [Online Resource Allocation in Edge Computing Using Distributed Bidding Approaches](https://doi.org/10.1109/mass52906.2021.00038) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2021: [Quality of Information in Gathering Information via Video Analytics for Military Networks](https://doi.org/10.1109/mcom.001.2000852) — IEEE Communications Magazine
+- 2021: [Resource Allocation for Improved User Experience with Live Video Streaming in 5G](https://doi.org/10.1145/3479242.3487316) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2021: [Service Placement and Request Scheduling for Data-Intensive Applications in Edge Clouds](https://doi.org/10.1109/tnet.2020.3048613) — IEEE/ACM Transactions on Networking
+- 2021: [Themis](https://doi.org/10.1145/3474370.3485669) — ACM Workshop on Moving Target Defense (MTD)
+- 2021: [Themis: Ambiguity-Aware Network Intrusion Detection based on Symbolic Model Comparison](https://doi.org/10.1145/3460120.3484762) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [VidQ](https://doi.org/10.1145/3479242.3487320) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2020: [Co-residency Attacks on Containers are Real](https://doi.org/10.1145/3411495.3421357) — venue unavailable
+- 2020: [Context-Aware and Energy-Aware Video Streaming on Smartphones](https://doi.org/10.1109/tmc.2020.3019341) — IEEE Transactions on Mobile Computing
+- 2020: [Decentralized placement of data and analytics in wireless networks for energy-efficient execution](https://doi.org/10.1109/infocom41043.2020.9155222) — venue unavailable
+- 2020: [Enabling Discoverable Trusted Services for Highly Dynamic Decentralized Workflows](https://doi.org/10.1109/works51914.2020.00011) — venue unavailable
+- 2020: [Improving Robustness of a Popular Probabilistic Clustering Algorithm Against Insider Attacks](https://doi.org/10.1007/978-3-030-63086-7_21) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2020: [MLSNet: A Policy Complying Multilevel Security Framework for Software Defined Networking](https://doi.org/10.1109/tnsm.2020.3045998) — IEEE Transactions on Network and Service Management
+- 2020: [Misreporting Attacks in Software-Defined Networking](https://doi.org/10.1007/978-3-030-63086-7_16) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2020: [Multi-User Competitive Energy-Aware and QoE-Aware Video Streaming on Mobile Devices](https://doi.org/10.1145/3416013.3426455) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2020: [On Interference Aware Power Adjustment and Scheduling in Femtocell Networks](https://doi.org/10.1109/tnet.2020.2973833) — IEEE/ACM Transactions on Networking
+- 2020: [Packet Header Obfuscation Using MIMO](https://doi.org/10.1109/tnet.2020.2998398) — IEEE/ACM Transactions on Networking
+- 2020: [Power Grid State Estimation under General Cyber-Physical Attacks](https://doi.org/10.1109/smartgridcomm47815.2020.9303007) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Reducing the Cost of Consistency: Performance Improvements in Next Generation Cellular Networks with Optimal Resource Reallocation](https://doi.org/10.1109/tmc.2020.3039757) — IEEE Transactions on Mobile Computing
+- 2020: [Solving the Divergence Problem in AC-QSS Cascading Failure Model by Introducing the Effect of a Realistic UVLS Scheme](https://doi.org/10.1109/isgt-europe47291.2020.9248846) — IEEE PES Innovative Smart Grid Technologies Europe
+- 2020: [Strategyproof Reinforcement Learning for Online Resource Allocation](https://doi.org/10.65109/bogr5272) — Adaptive Agents and Multi-Agents Systems
+- 2019: [A Truthful Online Mechanism for Allocating Fog Computing Resources](https://doi.org/10.65109/wabu9865) — Adaptive Agents and Multi-Agents Systems
+- 2019: [A Truthful Online Mechanism for Resource Allocation in Fog Computing](https://doi.org/10.1007/978-3-030-29894-4_30) — Lecture notes in computer science
+- 2019: [Admission Control for Consistent Users in Next Generation Cellular Networks](https://doi.org/10.1109/icc.2019.8761242) — International Conference on Communications
+- 2019: [Augur: Modeling the Resource Requirements of ConvNets on Mobile Devices](https://doi.org/10.1109/tmc.2019.2946538) — IEEE Transactions on Mobile Computing
+- 2019: [Catch Me if You Can: A Closer Look at Malicious Co-Residency on the Cloud](https://doi.org/10.1109/tnet.2019.2891528) — IEEE/ACM Transactions on Networking
+- 2019: [Large-Scale Hybrid ad hoc Network for Mobile Platforms: Challenges and Experiences](https://doi.org/10.1109/smartcomp.2019.00070) — IEEE International Conference on Smart Computing
+- 2019: [Modeling, Monitoring and Scheduling Techniques for Network Recovery from Massive Failures](https://dblp.uni-trier.de/db/conf/im/im2019.html#TootaghajP019) — Immunotechnology
+- 2019: [NetVision: On-Demand Video Processing in Wireless Networks](https://doi.org/10.1109/tnet.2019.2954909) — IEEE/ACM Transactions on Networking
+- 2019: [Optimizing 5G Performance by Reallocating Unused Resources](https://doi.org/10.1109/icccn.2019.8847091) — International Conference on Computer Communication and Networks (ICCCN)
+- 2019: [PicSys: Energy-Efficient Fast Image Search on Distributed Mobile Networks](https://doi.org/10.1109/tmc.2019.2963150) — IEEE Transactions on Mobile Computing
+- 2019: [Poster: a minimally disruptive network reconfiguration approach in SDN](https://doi.org/10.23919/ifipnetworking46909.2019.8999448) — IFIP Networking Conference (IFIP Networking)
+- 2017: [Adversarial Network Forensics in Software Defined Networking](https://doi.org/10.1145/3050220.3050223) — Symposium on SDN Research
+- 2017: [Autonomous Mobile Sensor Placement in Complex Environments](https://doi.org/10.1145/3050439) — ACM Transactions on Autonomous and Adaptive Systems
+- 2017: [Coalitions of things: supporting ISR tasks via internet of things approaches](https://doi.org/10.1117/12.2266460) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Controlling Cascading Failures in Interdependent Networks under Incomplete Knowledge](https://doi.org/10.1109/srds.2017.14) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2017: [Cooperative Data Offload in Opportunistic Networks: From Mobile Devices to Infrastructure](https://doi.org/10.1109/tnet.2017.2747621) — IEEE/ACM Transactions on Networking
+- 2017: [Deceiving Network Reconnaissance Using SDN-Based Virtual Topologies](https://doi.org/10.1109/tnsm.2017.2724239) — IEEE Transactions on Network and Service Management
+- 2017: [Malicious co-residency on the cloud: Attacks and defense](https://doi.org/10.1109/infocom.2017.8056951) — venue unavailable
+- 2017: [Modeling the Resource Requirements of Convolutional Neural Networks on Mobile Devices](https://doi.org/10.1145/3123266.3123389) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Network recovery from massive failures under uncertain knowledge of damages](https://doi.org/10.23919/ifipnetworking.2017.8264831) — IFIP Networking Conference (IFIP Networking)
+- 2017: [On Critical Service Recovery After Massive Network Failures](https://doi.org/10.1109/tnet.2017.2688330) — IEEE/ACM Transactions on Networking
+- 2017: [On-demand Information Retrieval from Videos Using Deep Learning in Wireless Networks](https://doi.org/10.1145/3054977.3057296) — ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)
+- 2017: [Optimal Cyber-Defense Strategies for Advanced Persistent Threats: A Game Theoretical Analysis](https://doi.org/10.1109/srds.2017.29) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2017: [Physics-inspired models for agile code and data in federated edges](https://doi.org/10.1109/uic-atc.2017.8397418) — venue unavailable
+- 2017: [Progressive damage assessment and network recovery after massive failures](https://doi.org/10.1109/infocom.2017.8057042) — venue unavailable
+- 2017: [Resource Allocation for Pragmatically-Assisted Quality of Information-Aware Networking](https://doi.org/10.1109/icccn.2017.8038434) — International Conference on Computer Communication and Networks (ICCCN)
+- 2017: [Scalability and Satisfiability of Quality-of-Information in Wireless Networks](https://doi.org/10.1109/tnet.2017.2781202) — IEEE/ACM Transactions on Networking
+- 2017: [Stealth migration: Hiding virtual machines on the network](https://doi.org/10.1109/infocom.2017.8057195) — venue unavailable
+- 2017: [TeamPhone: Networking SmartPhones for Disaster Recovery](https://doi.org/10.1109/tmc.2017.2695452) — IEEE Transactions on Mobile Computing
+- 2016: [Cooperative data offloading in opportunistic mobile networks](https://doi.org/10.1109/infocom.2016.7524494) — venue unavailable
+- 2016: [Cyber Deception](https://doi.org/10.1145/2995959.2995962) — venue unavailable
+- 2016: [Integrating quality of information with pragmatic assistance](https://doi.org/10.1109/percomw.2016.7457127) — IEEE International Conference on Pervasive Computing and Communication Workshops (PerCom Workshops)
+- 2016: [Managing Redundant Content in Bandwidth Constrained Wireless Networks](https://doi.org/10.1109/tnet.2016.2616901) — IEEE/ACM Transactions on Networking
+- 2016: [Mapping sample scenarios to operational models](https://doi.org/10.1109/milcom.2016.7795293) — IEEE Military Communications Conference (MILCOM)
+- 2016: [Network Recovery After Massive Failures](https://doi.org/10.1109/dsn.2016.18) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2016: [Network coding efficiency in the presence of an intermittent backhaul network](https://doi.org/10.1109/icc.2016.7511500) — International Conference on Communications
+- 2016: [Networking smartphones for disaster recovery](https://doi.org/10.1109/percom.2016.7456503) — IEEE International Conference on Pervasive Computing and Communications
+- 2016: [On Propagation of Phenomena in Interdependent Networks](https://doi.org/10.1109/tnse.2016.2600033) — IEEE Transactions on Network Science and Engineering
+- 2016: [On Selective Activation in Dense Femtocell Networks](https://doi.org/10.1109/twc.2016.2594784) — IEEE Transactions on Wireless Communications
+- 2016: [On the Vulnerabilities of Voronoi-Based Approaches to Mobile Sensor Deployment](https://doi.org/10.1109/tmc.2016.2524630) — IEEE Transactions on Mobile Computing
+- 2016: [On-demand video processing in wireless networks](https://doi.org/10.1109/icnp.2016.7784438) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2016: [Power adjustment and scheduling in OFDMA femtocell networks](https://doi.org/10.1109/infocom.2016.7524487) — venue unavailable
+- 2016: [Service Placement for Detecting and Localizing Failures Using End-to-End Observations](https://doi.org/10.1109/icdcs.2016.21) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [Symptotics: a framework for estimating the scalability of real-world wireless networks](https://doi.org/10.1007/s11276-016-1204-4) — Wireless Networks
+- 2016: [Video processing of complex activity detection in resource-constrained networks](https://doi.org/10.1109/globalsip.2016.7906060) — IEEE Global Conference on Signal and Information Processing

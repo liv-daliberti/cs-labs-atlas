@@ -1,0 +1,172 @@
+# Joan Marie Redwing
+
+166 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [1T‐to‐2H Phase Evolution During Epitaxial Growth of Transition Metal Dichalcogenides](https://doi.org/10.1002/adma.75272) — Advanced Materials
+- 2026: [Advancing Electronic-Grade 2D Materials: Challenges, Opportunities, and Vision](https://doi.org/10.1088/2053-1583/aeaa65) — 2D Materials
+- 2026: [Defect Engineered 2D MoS2 Materials for ML-enabled Neurotransmitter SERS Detection](https://arxiv.org/abs/2606.25235) — arXiv (Cornell University)
+- 2026: [Defect engineered 2D MoS 2 materials for ML-enabled SERS detection of neurotransmitters](https://doi.org/10.1039/d6nr00550k) — Nanoscale
+- 2026: [Effect of Substrate Miscut on the Epitaxial Growth of MoS2 on Sapphire](https://doi.org/10.1021/acsami.6c13549) — ACS Applied Materials & Interfaces
+- 2026: [Electrically Reconfigurable Floating Gate Optoelectronic Synaptic Pixels for In-sensor Convolutional Image Feature Extraction with Built-in Contrast Enhancement](https://doi.org/10.1021/acsnano.6c03713) — ACS Nano
+- 2026: [Evaluation of surface preparation methods for epitaxial growth on miscut (100) β-Ga2O3 substrates](https://doi.org/10.1016/j.apsusc.2026.167611) — Applied Surface Science
+- 2026: [Exploiting the Photoresponse in LiInP 2 Se 6 for Image Processing](https://doi.org/10.1021/acs.nanolett.5c05227) — Nano Letters
+- 2026: [Hardware acceleration of simulated annealing for constraint satisfaction problems](https://doi.org/10.1038/s41467-026-74893-1) — Nature Communications
+- 2026: [Heteroepitaxy of MOCVD grown MoS2 and WS2 multilayers on AlN(0001)/sapphire(0001) characterized by azimuthal RHEED](https://doi.org/10.1016/j.physe.2026.116569) — Physica E Low-dimensional Systems and Nanostructures
+- 2026: [High thermal boundary conductance across a GaN/SiC interface characterized via signal-ratio-based dual-frequency time-domain thermoreflectance](https://doi.org/10.1063/5.0303711) — Journal of Applied Physics
+- 2026: [Intercalation-assisted remote epitaxy of GaN on epitaxial graphene](https://doi.org/10.1063/5.0342809) — Applied Physics Letters
+- 2026: [Lifetime Sample Tracking (LiST): A data platform for materials science](https://doi.org/10.1063/5.0344984) — APL Machine Learning
+- 2026: [Longitudinal Transport Properties in All-epitaxial $\text{Fe}_{5-x} \text{GeTe}_{2} / \text{WSe}_{2}$ Van der Waals Heterostructures](https://doi.org/10.1109/intermagshortpapers68882.2026.11596249) — IEEE International Magnetic Conference - Short Papers (INTERMAG Short Papers)
+- 2026: [Monolithic three-dimensional integration of heterogeneous electronics for self-powered sensing and processing](https://doi.org/10.1038/s41928-026-01624-1) — Nature Electronics
+- 2026: [Scalable Edge Contacts to Two-dimensional Semiconductors](https://doi.org/10.21203/rs.3.rs-8708358/v1) — Research Square
+- 2026: [Selectively Demarcating and Modifying Defects in Two-Dimensional Semiconductors in a 300 mm Fab](https://doi.org/10.21203/rs.3.rs-9853431/v1) — Research Square
+- 2026: [Solid-state thermometry via ionic–electronic coupling in two-dimensional heterostructures](https://doi.org/10.1038/s44460-026-00034-2) — Nature Sensors
+- 2026: [Thermally Tunable Fading Memory Enabled by Opto-Ionic-Electronic Coupling in AgInP2S6-Gated Two-Dimensional Field-Effect Transistors](https://doi.org/10.1021/acsnano.5c21149) — ACS Nano
+- 2026: [van der Waals dielectrics for threshold engineering in two-dimensional field effect transistors](https://doi.org/10.1038/s41467-026-69089-6) — Nature Communications
+- 2025: [3D Integration of functionally diverse 2D materials for optoelectronic reservoir computing](https://doi.org/10.1038/s41467-025-65109-z) — Nature Communications
+- 2025: [A complementary two-dimensional material-based one instruction set computer](https://doi.org/10.1038/s41586-025-08963-7) — Nature
+- 2025: [Chemical-mechanical polishing improvements and subsurface damage elimination for Cz grown (010) β-Ga2O3 substrates](https://doi.org/10.1016/j.mssp.2025.109341) — Materials Science in Semiconductor Processing
+- 2025: [Comparison of the MOCVD growth and properties of wafer-scale transition metal dichalcogenide epitaxial monolayers](https://doi.org/10.1088/2053-1583/adf567) — 2D Materials
+- 2025: [Complementary Photoresponse in van der Waals Heterostructures for Insect-Inspired Neuromorphic Vision](https://doi.org/10.1021/acsnano.5c14746) — ACS Nano
+- 2025: [Cross‐Modal Characterization of Thin‐Film MoS 2 Using Generative Models](https://doi.org/10.1002/aisy.202500613) — Advanced Intelligent Systems
+- 2025: [Enabling static random-access memory cell scaling with monolithic 3D integration of 2D field-effect transistors](https://doi.org/10.1038/s41467-025-59993-8) — Nature Communications
+- 2025: [Evidence for In-Plane Electrical Polarization in 3R-β’-In2Se3 Thin Films Grown by Molecular Beam Epitaxy](https://doi.org/10.1021/acsami.5c01185) — ACS Applied Materials & Interfaces
+- 2025: [High Current and Carrier Densities in 2D MoS2/AlScN Field-Effect Transistors via Ferroelectric Gating and Ohmic Contacts](https://doi.org/10.1021/acsnano.4c17301) — ACS Nano
+- 2025: [High-performance p-type bilayer WSe2 field effect transistors by nitric oxide doping](https://doi.org/10.1038/s41467-025-59684-4) — Nature Communications
+- 2025: [Large-scale crossbar arrays based on three-terminal MoS2 memtransistors](https://doi.org/10.1038/s41467-025-64536-2) — Nature Communications
+- 2025: [Low-voltage ferroelectric field-effect transistors with ultrathin aluminum scandium nitride and 2D channels](https://doi.org/10.1016/j.device.2025.100989) — Device
+- 2025: [Metal–organic chemical vapour deposition for 2D chalcogenides](https://doi.org/10.1038/s43586-025-00429-4) — Nature Reviews Methods Primers
+- 2025: [Nanosheets Derived from Titanium Diboride as Gate Insulators for Atomically Thin Transistors](https://doi.org/10.1021/acsnano.4c18634) — ACS Nano
+- 2025: [Phonon regulated memory enabled by opto-ionic-electronic coupling in AgInP2S6/MoS2 van der Waals heterostructure](https://doi.org/10.21203/rs.3.rs-7457111/v1) — Research Square
+- 2025: [Phonon transport in Al-rich AlxGa1−xN thin films](https://doi.org/10.1063/5.0280298) — Journal of Applied Physics
+- 2025: [Pseudosymmetric Epitaxy for Scalable Growth of Uniform Two-Dimensional Ferroelectric α-In 2 Se 3 Monolayer](https://doi.org/10.1021/acs.nanolett.5c01935) — Nano Letters
+- 2025: [Thermophysical property measurement of GaN/SiC, GaN/AlN, and AlN/SiC epitaxial wafers using multi-frequency/spot-size time-domain thermoreflectance](https://doi.org/10.1063/5.0245381) — Journal of Applied Physics
+- 2025: [Variability in 2D Field Effect Transistors](https://doi.org/10.21203/rs.3.rs-7823534/v1) — Research Square
+- 2024: [> 2π Phase Modulation using Exciton-Polaritons in a Two-Dimensional Superlattice](http://arxiv.org/abs/2407.09328) — arXiv (Cornell University)
+- 2024: [A stochastic encoder using point defects in two-dimensional materials](https://doi.org/10.1038/s41467-024-54283-1) — Nature Communications
+- 2024: [Above Room Temperature Ferromagnetism in All-Epitaxial Fe5-xGeTe2/Graphene and Fe5-xGeTe2/WSe2 Van Der Waals Heterostructures](https://doi.org/10.1109/intermagshortpapers61879.2024.10577072) — IEEE International Magnetic Conference - Short Papers (INTERMAG Short Papers)
+- 2024: [All-Epitaxial Fe5-xGeTe2/Graphene and Fe5-xGeTe2/WSe2 van der Waals Heterostructures With Above Room Temperature Ferromagnetism](https://doi.org/10.1109/tmag.2024.3426954) — IEEE Transactions on Magnetics
+- 2024: [Assessment of wafer scale MoS 2 atomic layers grown by metal–organic chemical vapor deposition using organo-metal, organo-sulfide, and H 2 S precursors](https://doi.org/10.1039/d4ra04279d) — RSC Advances
+- 2024: [Broadband Light Harvesting from Scalable Two-Dimensional Semiconductor Heterostructures](http://arxiv.org/abs/2407.05170) — arXiv (Cornell University)
+- 2024: [Broadband Light Harvesting from Scalable Two-Dimensional Semiconductor Multi-Heterostructures](https://doi.org/10.1021/acs.nanolett.4c02963) — Nano Letters
+- 2024: [Confinement of excited states in two-dimensional, in-plane, quantum heterostructures](https://doi.org/10.1038/s41467-024-50653-x) — Nature Communications
+- 2024: [Effect of growth temperature on the microstructure and properties of epitaxial MoS2 monolayers grown by metalorganic chemical vapor deposition](https://doi.org/10.1116/6.0003296) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2024: [Ferroelectric Al1−xBxN–GaN heterostructures](https://doi.org/10.1063/5.0190556) — Applied Physics Letters
+- 2024: [Full 2π phase modulation using exciton-polaritons in a two-dimensional superlattice](https://doi.org/10.1016/j.device.2024.100639) — Device
+- 2024: [Growth of 2D semiconductors and topological insulators](https://doi.org/10.1016/b978-0-323-96027-4.00031-0) — Elsevier eBooks
+- 2024: [High-Performance Ferroelectric Field-Effect Transistors with Ultra-High Current and Carrier Densities](http://arxiv.org/abs/2406.02008) — arXiv (Cornell University)
+- 2024: [In-Plane and Out-of-Plane Domain Orientation Dispersions in 1 to 3 Monolayers Epitaxial Ws2 and Mos2 Films on Gan(0001) Film/Sapphire(0001)](http://dx.doi.org/10.2139/ssrn.4895216) — SSRN Electronic Journal
+- 2024: [Light-driven C–H activation mediated by 2D transition metal dichalcogenides](https://doi.org/10.1038/s41467-024-49783-z) — Nature Communications
+- 2024: [Low-Frequency Raman Study of Large-Area Twisted Bilayers of WS2 Stacked by an Etchant-Free Transfer Method](https://doi.org/10.1021/acsami.3c14708) — ACS Applied Materials & Interfaces
+- 2024: [Metalorganic chemical vapor deposition of wafer-scale transition metal dichalcogenide monolayer and heterostructures](https://doi.org/10.1117/12.3003476) — venue unavailable
+- 2024: [Modeling the coverage of MoS2 and WS2 thin films using in-situ spectroscopic ellipsometry](https://doi.org/10.1016/j.jcrysgro.2024.127741) — Journal of Crystal Growth
+- 2024: [Monolithic and heterogeneous three-dimensional integration of two-dimensional materials with high-density vias](https://doi.org/10.1038/s41928-024-01251-8) — Nature Electronics
+- 2024: [Monolithic three-dimensional integration of complementary two-dimensional field-effect transistors](https://doi.org/10.1038/s41565-024-01705-2) — Nature Nanotechnology
+- 2024: [Multifunctional 2D FETs exploiting incipient ferroelectricity in freestanding SrTiO3 nanomembranes at sub-ambient temperatures](https://doi.org/10.1038/s41467-024-54231-z) — Nature Communications
+- 2024: [Nonvolatile Control of Valley Polarized Emission in 2D WSe2-AlScN Heterostructures](https://doi.org/10.1021/acsnano.4c04684) — ACS Nano
+- 2024: [Perspectives and progress on wurtzite ferroelectrics: Synthesis, characterization, theory, and device applications](https://doi.org/10.1063/5.0185066) — Applied Physics Letters
+- 2024: [Quantum Confined Luminescence in Two Dimensions](https://doi.org/10.1021/acsphotonics.4c01739) — ACS Photonics
+- 2024: [ReaxFF Study of Surface Chemical Reactions between α-Al2O3 Substrates and H2O/H2 Gas-Phase Molecules](https://doi.org/10.1021/acs.jpcc.4c04669) — The Journal of Physical Chemistry C
+- 2024: [Three-Dimensional Optothermal Manipulation of Light-Absorbing Particles in Phase-Change Gel Media](https://doi.org/10.1021/acsnano.3c11162) — ACS Nano
+- 2024: [Three-dimensional integration of two-dimensional field-effect transistors](https://doi.org/10.1038/s41586-023-06860-5) — Nature
+- 2024: [Tilted ab-Axes MgB2 Films With High Tc and Anomalous Upper Critical Field Anisotropy](http://dx.doi.org/10.1109/tasc.2024.3369573) — IEEE Transactions on Applied Superconductivity
+- 2024: [Tuning Polarity in WSe2/AlScN FeFETs via Contact Engineering](https://doi.org/10.1021/acsnano.3c09279) — ACS Nano
+- 2024: [Two-dimensional-materials-based transistors using hexagonal boron nitride dielectrics and metal gate electrodes with high cohesive energy](https://doi.org/10.1038/s41928-024-01233-w) — Nature Electronics
+- 2023: [A Peripheral-Free True Random Number Generator Based on Integrated Circuits Enabled by Atomically Thin Two-Dimensional Materials](https://doi.org/10.1021/acsnano.3c03581) — ACS Nano
+- 2023: [Comparison of Physical and Chemical Vapor Deposition for Magnesium Intercalation Underneath Epitaxial Graphene](https://doi.org/10.1016/j.jcrysgro.2023.127521) — Journal of Crystal Growth
+- 2023: [Exciton Confinement in Two-Dimensional, In-Plane, Quantum Heterostructures](https://doi.org/10.21203/rs.3.rs-3131966/v1) — Research Square
+- 2023: [Growth of Nanometer-Thick γ-InSe on Si(111) 7 × 7 by Molecular Beam Epitaxy for Field-Effect Transistors and Optoelectronic Devices](https://doi.org/10.1021/acsanm.3c02602) — ACS Applied Nano Materials
+- 2023: [MOCVD Growth of Tungsten Ditelluride Thin Films](https://doi.org/10.1016/j.jcrysgro.2023.127436) — Journal of Crystal Growth
+- 2023: [Magnetotransport Signatures of Superconducting Cooper Pairs Carried by Topological Surface States in Bismuth Selenide](http://dx.doi.org/10.1021/acs.nanolett.3c02795) — Nano Letters
+- 2023: [Modulation Effect of Substrate Interactions on Nucleation and Growth of MoS2 on Silica](https://doi.org/10.1021/acs.jpcc.3c01010) — The Journal of Physical Chemistry C
+- 2023: [Monolithic and heterogeneous three-dimensional (3D) integration of two-dimensional (2D) materials using dense vias](https://doi.org/10.21203/rs.3.rs-3713636/v1) — Research Square
+- 2023: [Monolithic three-dimensional (3D) integration of two-dimensional (2D) field effect transistors](https://doi.org/10.21203/rs.3.rs-2512945/v1) — Research Square
+- 2023: [Quantifying interfacial energetics of 2D semiconductor electrodes using in situ spectroelectrochemistry and many-body theory](https://doi.org/10.1039/d3ee01165h) — Energy & Environmental Science
+- 2023: [Radiation Resilient Two-Dimensional Electronics](https://doi.org/10.1021/acsami.3c02406) — ACS Applied Materials & Interfaces
+- 2023: [Recent Advances in 2D Material Theory, Synthesis, Properties, and Applications](https://doi.org/10.1021/acsnano.2c12759) — ACS Nano
+- 2023: [Role of Bilayer Graphene Microstructure on the Nucleation of WSe 2 Overlayers](https://doi.org/10.1021/acsnano.2c12621) — ACS Nano
+- 2023: [Scalable CMOS back-end-of-line-compatible AlScN/two-dimensional channel ferroelectric field-effect transistors](https://doi.org/10.1038/s41565-023-01399-y) — Nature Nanotechnology
+- 2023: [Scalable synthesis of 2D materials](https://doi.org/10.1016/b978-0-12-821505-0.00003-4) — Elsevier eBooks
+- 2023: [Step engineering for nucleation and domain orientation control in WSe2 epitaxy on c-plane sapphire](https://doi.org/10.1038/s41565-023-01456-6) — Nature Nanotechnology
+- 2023: [Toward High-Performance p-Type Two-Dimensional Field Effect Transistors: Contact Engineering, Scaling, and Doping](https://doi.org/10.1021/acsnano.3c03060) — ACS Nano
+- 2023: [Towards high-performance p-type two-dimensional field effect transistors: contact engineering, scaling, and doping](https://doi.org/10.21203/rs.3.rs-2566925/v1) — Research Square
+- 2023: [Ultra-scaled phototransistors based on monolayer MoS2](https://doi.org/10.1016/j.device.2023.100102) — Device
+- 2023: [Ultrascaled Contacts to Monolayer MoS2 Field Effect Transistors](https://doi.org/10.1021/acs.nanolett.3c00466) — Nano Letters
+- 2022: [A Low-power 2D Active Pixel Sensor Matrix with Spectral Uniformity, High Dynamic Range, Fast Reset, and De-noising Capabilities](https://doi.org/10.21203/rs.3.rs-1684214/v1) — Research Square
+- 2022: [A Monolithic Stochastic Computing Architecture for Energy Efficient Arithmetic](https://doi.org/10.1002/adma.202206168) — Advanced Materials
+- 2022: [A Monolithic Stochastic Computing Architecture for Energy and Area Efficient Arithmetic](https://doi.org/10.21203/rs.3.rs-1196783/v1) — Research Square
+- 2022: [A computational framework for guiding the MOCVD-growth of wafer-scale 2D materials](https://doi.org/10.1038/s41524-022-00936-y) — npj Computational Materials
+- 2022: [Active pixel sensor matrix based on monolayer MoS2 phototransistor array](https://doi.org/10.1038/s41563-022-01398-9) — Nature Materials
+- 2022: [All-in-one, bio-inspired, and low-power crypto engines for near-sensor security based on two-dimensional memtransistors](https://doi.org/10.1038/s41467-022-31148-z) — Nature Communications
+- 2022: [Bioinspired and Low-Power 2D Machine Vision with Adaptive Machine Learning and Forgetting](https://doi.org/10.1021/acsnano.2c02906) — ACS Nano
+- 2022: [Co-deposition of MoS 2 films by reactive sputtering and formation of tree-like structures](https://doi.org/10.1088/1361-6528/ac70e3) — Nanotechnology
+- 2022: [Correlation of Atomic Structure and Luminescence of Two-dimensional MoSe2/WSe2 In-plane Nanodot Heterostructures](https://doi.org/10.1017/s1431927622007632) — Microscopy and Microanalysis
+- 2022: [Effects of Pre-Metallization on the MOCVD Growth and Properties of Ge-doped AlGaN on AlN/Sapphire Templates](https://doi.org/10.1007/s11664-022-10104-z) — Journal of Electronic Materials
+- 2022: [Epitaxial growth of wafer-scale transition metal dichalcogenide monolayers by metalorganic chemical vapor deposition](https://doi.org/10.1109/edtm53872.2022.9797981) — IEEE Electron Devices Technology & Manufacturing Conference (EDTM)
+- 2022: [Graphene and Beyond: Recent Advances in Two-Dimensional Materials Synthesis, Properties, and Devices](https://doi.org/10.1021/acsnanoscienceau.2c00017) — ACS Nanoscience Au
+- 2022: [Growth-microstructure-thermal property relations in AlN thin films](https://doi.org/10.1063/5.0106916) — Journal of Applied Physics
+- 2022: [Hardware implementation of Bayesian network based on two-dimensional memtransistors](https://doi.org/10.1038/s41467-022-33053-x) — Nature Communications
+- 2022: [Heterogeneous Integration of Atomically Thin Semiconductors for Non‐von Neumann CMOS](https://doi.org/10.1002/smll.202202590) — Small
+- 2022: [High-Density, Localized Quantum Emitters in Strained 2D Semiconductors](https://doi.org/10.1021/acsnano.2c02974) — ACS Nano
+- 2022: [Light-driven C-H bond activation mediated by 2D transition metal dichalcogenides](http://arxiv.org/abs/2208.07902) — arXiv (Cornell University)
+- 2022: [Low-temperature processed beta-phase In 2 Se 3 ferroelectric semiconductor thin film transistors](https://doi.org/10.1088/2053-1583/ac5b17) — 2D Materials
+- 2022: [Mocvd of Wse2 Crystals on Highly Crystalline Single- and Multi-Layer Cvd Graphene](https://doi.org/10.2139/ssrn.4184433) — SSRN Electronic Journal
+- 2022: [Photoluminescence Induced by Substitutional Nitrogen in Single-Layer Tungsten Disulfide](https://doi.org/10.1021/acsnano.1c09809) — ACS Nano
+- 2022: [Quantification of Metal Atom Ordering in Engineered W1-xMoxS2 Monolayers](https://doi.org/10.1017/s1431927622009588) — Microscopy and Microanalysis
+- 2022: [Scalable CMOS-BEOL compatible AlScN/2D Channel FE-FETs](http://arxiv.org/abs/2201.02153) — arXiv (Cornell University)
+- 2022: [Toward a Mechanistic Understanding of the Formation of 2D-GaNx in Epitaxial Graphene](https://doi.org/10.1021/acsnano.2c07091) — ACS Nano
+- 2022: [Tuning of the electronic and vibrational properties of epitaxial MoS2 through He-ion beam modification](https://doi.org/10.1088/1361-6528/aca3af) — Nanotechnology
+- 2022: [Two-dimensional materials-based probabilistic synapses and reconfigurable neurons for measuring inference uncertainty using Bayesian neural networks](https://doi.org/10.1038/s41467-022-33699-7) — Nature Communications
+- 2021: [A ReaxFF Force Field for 2D-WS 2 and Its Interaction with Sapphire](https://doi.org/10.1021/acs.jpcc.1c03605) — The Journal of Physical Chemistry C
+- 2021: [Atomic-Scale Probing of Defect-Assisted Ga Intercalation Through Graphene Using ReaxFF Molecular Dynamics Simulations](https://doi.org/10.2139/ssrn.3962876) — SSRN Electronic Journal
+- 2021: [Benchmarking monolayer MoS2 and WS2 field-effect transistors](https://doi.org/10.1038/s41467-020-20732-w) — Nature Communications
+- 2021: [Gas source chemical vapor deposition of hexagonal boron nitride on C-plane sapphire using B2H6 and NH3](https://doi.org/10.1557/s43578-021-00446-5) — Journal of materials research/Pratt's guide to venture capital sources
+- 2021: [Hexagonal Boron Nitride Crystal Growth from Iron, a Single Component Flux](https://doi.org/10.1021/acsnano.1c00115) — ACS Nano
+- 2021: [Illuminating Invisible Grain Boundaries in Coalesced Single-Orientation WS 2 Monolayer Films](https://doi.org/10.1021/acs.nanolett.1c01517) — Nano Letters
+- 2021: [Influence of the Underlying Substrate on the Physical Vapor Deposition of Zn-Phthalocyanine on Graphene](https://doi.org/10.1021/acsomega.1c02758) — ACS Omega
+- 2021: [Light–matter coupling in large-area van der Waals superlattices](https://doi.org/10.1038/s41565-021-01023-x) — Nature Nanotechnology
+- 2021: [Orientation domain dispersions in wafer scale epitaxial monolayer WSe2 on sapphire](https://doi.org/10.1016/j.apsusc.2021.150798) — Applied Surface Science
+- 2021: [S/TEM Characterization of Vertical Heterostructures Formed by Mono- to Multi-layer Graphene and WSe2](https://doi.org/10.1017/s1431927621003457) — Microscopy and Microanalysis
+- 2021: [Substrate Modification during Chemical Vapor Deposition of hBN on Sapphire](https://doi.org/10.1021/acsami.1c14591) — ACS Applied Materials & Interfaces
+- 2021: [Support for the 19th International Conference on Crystal Growth and Epitaxy](https://doi.org/10.2172/1825933) — venue unavailable
+- 2021: [Theoretical modeling of edge-controlled growth kinetics and structural engineering of 2D-MoSe2](https://doi.org/10.1016/j.mseb.2021.115263) — Materials Science and Engineering B
+- 2021: [Wafer-Scale Epitaxial Growth of Unidirectional WS2 Monolayers on Sapphire](https://doi.org/10.1021/acsnano.0c06750) — ACS Nano
+- 2020: [A low-power biomimetic collision detector based on an in-memory molybdenum disulfide photodetector](https://doi.org/10.1038/s41928-020-00466-9) — Nature Electronics
+- 2020: [Cathodoluminescence spatially resolves optical transitions in thick group-III and N-polar InGaN films](https://doi.org/10.1063/5.0025361) — Journal of Applied Physics
+- 2020: [Experimental Demonstration of Charge- Balanced GaN Super-Heterojunction Schottky Barrier Diode Capable of 2.8 kV Switching](https://doi.org/10.1109/led.2020.3029619) — IEEE Electron Device Letters
+- 2020: [Formation of metal vacancy arrays in coalesced WS 2 monolayer films](https://doi.org/10.1088/2053-1583/abc905) — 2D Materials
+- 2020: [Fundamental limitations in transferred CVD graphene caused by Cu catalyst surface morphology](https://doi.org/10.1016/j.carbon.2020.02.074) — Carbon
+- 2020: [Hexagonal Boron Nitride Single Crystal Growth from Solution with a Temperature Gradient](https://doi.org/10.1021/acs.chemmater.0c00830) — Chemistry of Materials
+- 2020: [Interdependence of Electronic and Thermal Transport in Al x Ga 1–x N Channel HEMTs](https://doi.org/10.1109/led.2020.2969515) — IEEE Electron Device Letters
+- 2020: [Modeling for Structural Engineering and Synthesis of Two-Dimensional WSe2 Using a Newly Developed ReaxFF Reactive Force Field](https://doi.org/10.1021/acs.jpcc.0c09155) — The Journal of Physical Chemistry C
+- 2020: [Monolayer MoS 2 on sapphire: an azimuthal reflection high-energy electron diffraction perspective](https://doi.org/10.1088/2053-1583/abce08) — 2D Materials
+- 2020: [Scalable Substitutional Re‐Doping and its Impact on the Optical and Electronic Properties of Tungsten Diselenide](https://doi.org/10.1002/adma.202005159) — Advanced Materials
+- 2020: [Stochastic resonance in MoS2 photodetector](https://doi.org/10.1038/s41467-020-18195-0) — Nature Communications
+- 2020: [Temperature-Dependent RF Characteristics of Al₂O₃-Passivated WSe₂ MOSFETs](https://doi.org/10.1109/led.2020.2999906) — IEEE Electron Device Letters
+- 2020: [Van der Waals epitaxy and composition control of layered SnSxSe2−x alloy thin films](https://doi.org/10.1557/jmr.2020.19) — Journal of materials research/Pratt's guide to venture capital sources
+- 2019: [A roadmap for electronic grade 2D materials](https://doi.org/10.1088/2053-1583/aaf836) — 2D Materials
+- 2019: [Atomic layer deposition of ZnO on MoS2 and WSe2](https://doi.org/10.1016/j.apsusc.2019.02.182) — Applied Surface Science
+- 2019: [Chiral Metamaterials: Room‐Temperature Active Modulation of Valley Dynamics in a Monolayer Semiconductor through Chiral Purcell Effects (Adv. Mater. 49/2019)](https://doi.org/10.1002/adma.201970347) — Advanced Materials
+- 2019: [Defect creation in WSe 2 with a microsecond photoluminescence lifetime by focused ion beam irradiation](https://doi.org/10.1039/c9nr08390a) — Nanoscale
+- 2019: [Defect-Controlled Nucleation and Orientation of WSe 2 on hBN: A Route to Single-Crystal Epitaxial Monolayers](https://doi.org/10.1021/acsnano.8b09230) — ACS Nano
+- 2019: [Effect of Ge doping on growth stress and conductivity in AlxGa1-xN](https://doi.org/10.1063/1.5080680) — Applied Physics Letters
+- 2019: [Epitaxial growth of few-layer β-In2Se3 thin films by metalorganic chemical vapor deposition](https://doi.org/10.1016/j.jcrysgro.2019.125471) — Journal of Crystal Growth
+- 2019: [GaN Heteroepitaxy on Strain-Engineered (111) Si/Si1−xGex](https://doi.org/10.1007/s11664-019-07031-x) — Journal of Electronic Materials
+- 2019: [Locally defined quantum emission from epitaxial few-layer tungsten diselenide](https://doi.org/10.1063/1.5091779) — Applied Physics Letters
+- 2019: [Multi-scale modeling of gas-phase reactions in metal-organic chemical vapor deposition growth of WSe2](https://doi.org/10.1016/j.jcrysgro.2019.125247) — Journal of Crystal Growth
+- 2019: [Multi-wafer batch synthesis of graphene on Cu films by quasi-static flow chemical vapor deposition](https://doi.org/10.1088/2053-1583/ab33ae) — 2D Materials
+- 2019: [Multidimensional thermal analysis of an ultrawide bandgap AlGaN channel high electron mobility transistor](https://doi.org/10.1063/1.5115013) — Applied Physics Letters
+- 2019: [Room‐Temperature Active Modulation of Valley Dynamics in a Monolayer Semiconductor through Chiral Purcell Effects](https://doi.org/10.1002/adma.201904132) — Advanced Materials
+- 2018: [Aluminum-Catalyzed Growth of Silicon Nanowires in High-Energy Growth Directions](https://doi.org/10.1021/acsanm.8b00925) — ACS Applied Nano Materials
+- 2018: [Atomic Structure of W1-xMoxS2 Alloys and Heterostructures](https://doi.org/10.1017/s1431927618008620) — Microscopy and Microanalysis
+- 2018: [Chalcogen Precursor Effect on Cold-Wall Gas-Source Chemical Vapor Deposition Growth of WS2](https://doi.org/10.1021/acs.cgd.8b00306) — Crystal Growth & Design
+- 2018: [Considerations for Utilizing Sodium Chloride in Epitaxial Molybdenum Disulfide](https://doi.org/10.1021/acsami.8b16374) — ACS Applied Materials & Interfaces
+- 2018: [Diffusion-Controlled Epitaxy of Large Area Coalesced WSe 2 Monolayers on Sapphire](https://doi.org/10.1021/acs.nanolett.7b04521) — Nano Letters
+- 2018: [Effect of substrate on the growth and properties of thin 3R NbS2 films grown by chemical vapor deposition](https://doi.org/10.1016/j.jcrysgro.2018.01.031) — Journal of Crystal Growth
+- 2018: [Heteroepitaxy of Highly Oriented GaN Films on Non‐Single Crystal Substrates Using a Si(111) Template Layer Formed by Aluminum‐Induced Crystallization](https://doi.org/10.1002/pssr.201700392) — physica status solidi (RRL) - Rapid Research Letters
+- 2018: [Heteroepitaxy of Highly Oriented GaN Films on Non‐Single Crystal Substrates Using a Si(111) Template Layer Formed by Aluminum‐Induced Crystallization (Phys. Status Solidi RRL 3/2018)](https://doi.org/10.1002/pssr.201870311) — physica status solidi (RRL) - Rapid Research Letters
+- 2018: [High Resolution S/TEM Study of Defects in MOCVD Grown Mono to Few Layer WS2](https://doi.org/10.1017/s1431927618008668) — Microscopy and Microanalysis
+- 2018: [Realizing Large-Scale, Electronic-Grade Two-Dimensional Semiconductors](https://doi.org/10.1021/acsnano.7b07059) — ACS Nano
+- 2018: [Room Temperature Photonic Crystal Surface Emitting Laser with Synthesized Monolayer Tungsten Disulfide](https://doi.org/10.1109/islc.2018.8516219) — IEEE International Semiconductor Laser Conference (ISLC)
+- 2018: [Understanding Interlayer Coupling in TMD-hBN Heterostructure by Raman Spectroscopy](https://doi.org/10.1109/ted.2018.2847230) — IEEE Transactions on Electron Devices

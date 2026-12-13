@@ -1,0 +1,255 @@
+# Ram Narayanan
+
+249 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [High-dynamic range measurements for the development of a harmonic radar system](https://doi.org/10.1117/12.3093710) — venue unavailable
+- 2026: [Labeled RFS Filter Improvements Using Measurements of Doppler Frequency](https://doi.org/10.1109/trs.2026.3712106) — IEEE Transactions on Radar Systems
+- 2026: [Micro-Doppler signature analysis for aerial target detection and classification](https://doi.org/10.1117/12.3093709) — venue unavailable
+- 2025: [An Efficient Synchronization Method Robust to the Effects of Wideband Doppler](https://doi.org/10.1109/naecon65708.2025.11235325) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2025: [Constellation Prediction for Reconfigurable Metasurface-Inspired Media-Based Modulation Using Residual Neural Networks](https://doi.org/10.1109/mapcon65020.2025.11425944) — IEEE Microwaves, Antennas, and Propagation Conference (MAPCON)
+- 2025: [Decentralized Coalition-Forming Radar Tracking Network Using the Overmind Framework](https://doi.org/10.1109/naecon65708.2025.11235441) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2025: [Design and Implementation of a Binary Phase-Shift Keying Frequency Diverse Array: Considerations and Challenges](https://doi.org/10.3390/s25010193) — Sensors
+- 2025: [Emerging Trends in Radar: Natural Language Processing](https://doi.org/10.1109/maes.2025.3533946) — IEEE Aerospace and Electronic Systems Magazine
+- 2025: [Experimental Test of Continuous Wave Frequency Diverse Array Doppler Radar](https://doi.org/10.3390/app15137337) — Applied Sciences
+- 2025: [Extending radar micro-Doppler analysis to various types of gait abnormalities](https://doi.org/10.1117/12.3053359) — venue unavailable
+- 2025: [Gradient-Based Optimization of Coherent Distributed Arrays](https://doi.org/10.1109/jsen.2024.3524327) — IEEE Sensors Journal
+- 2025: [Investigating information elasticity in complex trajectory state estimation using particle filters](https://doi.org/10.1117/12.3053366) — venue unavailable
+- 2025: [MICRO-DOPPLER RADAR CAN IDENTIFY PREVIOUS ANTERIOR CRUCIATE LIGAMENT INJURY VERSUS CONTROL](https://doi.org/10.1249/01.mss.0001156624.12543.8b) — Medicine & Science in Sports & Exercise
+- 2025: [Micro-Doppler Signal Features of Idling Vehicle Vibrations: Dependence on Gear Engagements and Occupancy](https://doi.org/10.3390/signals6030035) — Signals
+- 2025: [POSTER: Analysis of Fog Node Placement Algorithms Using Information Elasticity](https://doi.org/10.1145/3704413.3765315) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2025: [Passive Radar-Based Parameter Estimation of Low Earth Orbit Debris Targets](https://doi.org/10.3390/aerospace12010053) — Aerospace
+- 2025: [Passive radar-based target localization through self-mixing processing and binary search minimization](https://doi.org/10.1117/12.3053593) — venue unavailable
+- 2025: [Radar Yolo: Resolving Radar Ambiguities With a Tracker](https://doi.org/10.1109/naecon65708.2025.11235428) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2025: [Super-Resolution Angle Estimation Algorithm using Low Complexity MUSIC-Based RELAX for MIMO FMCW Radar](https://doi.org/10.26866/jees.2025.1.r.277) — Journal of electromagnetic engineering and science
+- 2025: [Transfer Learning and Double U-Net Empowered Wave Propagation Model in Complex Indoor Environments](https://doi.org/10.1109/tap.2025.3553952) — IEEE Transactions on Antennas and Propagation
+- 2024: [A Data-Driven Approach to Modeling Sea Clutter Stochastic Differential Equations](https://doi.org/10.1109/taes.2024.3394456) — IEEE Transactions on Aerospace and Electronic Systems
+- 2024: [Age of Information-Aware Networks for Low-Power IoT Sensor Applications](https://doi.org/10.3390/iot5040037) — IoT
+- 2024: [Applying Machine Learning to Adaptive Array Signal Processing Weight Generation](http://dx.doi.org/10.1109/taes.2024.3382620) — IEEE Transactions on Aerospace and Electronic Systems
+- 2024: [Combined Kalman and Kalman-Levy filter for maneuvering target tracking](https://doi.org/10.1117/12.3013553) — venue unavailable
+- 2024: [Demonstration of the frequency and correlation behavior of a forward scatter baseline crossing event](https://doi.org/10.1117/12.3013568) — venue unavailable
+- 2024: [Effects on Age of Information From Forward Error Correction in LoRa Transmissions](https://doi.org/10.1109/jsen.2024.3442917) — IEEE Sensors Journal
+- 2024: [Electromagnetic modeling and analysis of micro-Doppler characteristics of simulated human limping gaits](https://doi.org/10.1117/12.3013558) — venue unavailable
+- 2024: [Experimental Test of a Frequency Diverse Array Radar Target Detection System Using SDRs: Preliminary Results](https://doi.org/10.1109/radarconf2458775.2024.10548270) — Proceedings of the IEEE National Radar Conference
+- 2024: [Extending language-based cost functions with deep learning](https://doi.org/10.1117/12.3013555) — venue unavailable
+- 2024: [Frequency center randomization in the recursive sidelobe minimization algorithm](http://dx.doi.org/10.1117/12.3014063) — venue unavailable
+- 2024: [Image enhancement methods for inspection of planar and non-planar FRP structures using a noise-based microwave NDT inspection system](https://doi.org/10.1016/j.ndteint.2024.103264) — NDT & E International
+- 2024: [Large Scale Multispectral Image Dataset Change Detection Based on Self-Supervised Learning with Novel Evaluation Metric](http://dx.doi.org/10.1109/naecon61878.2024.10670690) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2024: [MIMO Imaging Method with Extrapolation-Iterative Adaptive Approach-Based Super-Resolution Technique for Automotive Radar](http://dx.doi.org/10.1109/radarconf2458775.2024.10549243) — Proceedings of the IEEE National Radar Conference
+- 2024: [MIMO imaging method with iterative-based super-resolution for automotive radar](https://doi.org/10.1109/icassp48485.2024.10447186) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [Micro-Doppler radar characterization of vehicle vibrations](https://doi.org/10.1117/12.3013552) — venue unavailable
+- 2024: [Multi-Sensor Adaptive Birth for Autonomous Driving Labeled RFS Filters using Doppler Measurements](http://dx.doi.org/10.1109/naecon61878.2024.10670621) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2024: [Optimizing Radar Parameter Values with Language and Genetic Algorithms](http://dx.doi.org/10.1109/naecon61878.2024.10670614) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2024: [Radar Ambiguity Functions of Binary-Coded and Frequency-Hopped Waveforms Designed Based on the Permutations of Sudoku Matrix](https://doi.org/10.1109/taes.2024.3449246) — IEEE Transactions on Aerospace and Electronic Systems
+- 2024: [Radar Cross-Section Modeling of Space Debris](https://doi.org/10.1007/978-3-031-52670-1_8) — Lecture notes in computer science
+- 2024: [Radar spectrum-image fusion using dual 2D-3D convolutional neural network to transformer inspired multi-headed self-attention bi-long short-term memory network for vehicle recognition](http://dx.doi.org/10.1117/1.jei.33.4.043010) — Journal of Electronic Imaging
+- 2024: [TDD Mode Identification for Spectrum Sharing Applications](https://doi.org/10.1109/taes.2024.3385742) — IEEE Transactions on Aerospace and Electronic Systems
+- 2023: [A Computational Electromagnetics Framework for a Matched Illumination Approach to Waveform Optimization](http://dx.doi.org/10.1109/radarconf2351548.2023.10149590) — Proceedings of the IEEE National Radar Conference
+- 2023: [A Fast Indoor Coverage Prediction Scheme at 60 GHz Based on Image Processing, Geometrical Optics, and Transport Theory](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238144) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [A Pattern Shaping Approach for Distributed Collaborative Beamforming](https://doi.org/10.1109/radarconf2351548.2023.10149638) — Proceedings of the IEEE National Radar Conference
+- 2023: [A proposed concept for metacognitive configuration switching for tracking radar systems](https://doi.org/10.1117/12.2663376) — venue unavailable
+- 2023: [Assessment of Various Multimodal Fusion Approaches Using Synthetic Aperture Radar (SAR) and Electro-Optical (EO) Imagery for Vehicle Classification via Neural Networks](https://doi.org/10.3390/s23042207) — Sensors
+- 2023: [Classification and Discrimination of Birds and Small Drones Using Radar Micro-Doppler Spectrogram Images](https://doi.org/10.3390/signals4020018) — Signals
+- 2023: [Clutter and Ambiguity Reduction Using 3-dimensional Side-looking Synthetic Aperture Radar](http://dx.doi.org/10.2528/pierb23050903) — Progress In Electromagnetics Research B
+- 2023: [Design and processing of a self-mixing passive forward scatter radar fence for space debris tracking](https://doi.org/10.1117/12.2663481) — venue unavailable
+- 2023: [Effects of Lossy Compression on the Age of Information in a Low Power Network](https://doi.org/10.1109/wowmom57956.2023.00068) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2023: [Micro-doppler radar to evaluate risk for musculoskeletal injury: Protocol for a case-control study with gold standard comparison](https://doi.org/10.1371/journal.pone.0292675) — PLoS ONE
+- 2023: [Mitigation of Clutter Modulation in Cognitive Radar for Spectrum Sharing Applications](https://doi.org/10.1109/trs.2023.3284716) — IEEE Transactions on Radar Systems
+- 2023: [Multimodal feature assessment using multibranch 3D CNN to BI-LSTM for feature level multi-polarization SAR image data fusion and vehicle identification](http://dx.doi.org/10.1117/12.2663374) — venue unavailable
+- 2023: [Multiple-Criteria Operational Reliability Performance Metric of a Metacognitive Tracking Radar](https://doi.org/10.1109/taes.2023.3234457) — IEEE Transactions on Aerospace and Electronic Systems
+- 2023: [Range-Doppler Imaging Method Based on FFT-MUSIC for FMCW Radar](https://doi.org/10.23919/amta58553.2023.10293381) — Antenna Measurement Techniques Association Symposium (AMTA)
+- 2023: [Restless Bandits for Metacognitive Spectrum Sharing With Software Defined Radar](https://doi.org/10.1109/trs.2023.3306309) — IEEE Transactions on Radar Systems
+- 2023: [Statistical analysis of radar parameters from published research](https://doi.org/10.1117/12.2663479) — venue unavailable
+- 2023: [Sudoku sequences, Costas sequences, and random permutations in a multi-sub-FDA radar](http://dx.doi.org/10.1117/12.2663474) — venue unavailable
+- 2023: [Symbolic Dynamics for Radar Target Maneuver Detection With High Data Rates](https://doi.org/10.1109/taes.2023.3341055) — IEEE Transactions on Aerospace and Electronic Systems
+- 2023: [Tripartite Correlations in Quantum Radar and Communication Systems](http://dx.doi.org/10.2528/pierm23011003) — Progress In Electromagnetics Research M
+- 2023: [Vehicle Detection and Attribution from a Multi-Sensor Dataset Using a Rule-Based Approach Combined with Data Fusion](https://doi.org/10.3390/s23218811) — Sensors
+- 2022: [A Computational Electromagnetics and Sparsity-Based Feature Extraction Approach to Ground-Penetrating Radar Imaging](https://doi.org/10.1109/tgrs.2022.3182939) — IEEE Transactions on Geoscience and Remote Sensing
+- 2022: [A Proposed Paradigm for Evaluating Spectrum Sharing Between a Cognitive Radar and 4G/5G Communications](https://doi.org/10.1109/radarconf2248738.2022.9764212) — Proceedings of the IEEE National Radar Conference
+- 2022: [Analysis of antenna array patterns for multiple squad configurations](https://doi.org/10.1117/12.2622403) — venue unavailable
+- 2022: [Application of multidomain sensor image fusion and training data augmentation for enhanced CNN image classification](https://doi.org/10.1117/1.jei.31.1.013014) — Journal of Electronic Imaging
+- 2022: [COMPARISON OF CORRELATION PERFORMANCE FOR VARIOUS MEASUREMENT SCHEMES IN QUANTUM BIPARTITE RADAR AND COMMUNICATION SYSTEMS](https://doi.org/10.2528/pier22022506) — Electromagnetic waves
+- 2022: [Design and experimentation of a dual-band, full-polarization, side-looking synthetic aperture radar using an RF system-on-a-chip](https://doi.org/10.1117/12.2622404) — venue unavailable
+- 2022: [Domain fusion based feature extraction for SAR ATR](https://doi.org/10.1117/12.2622400) — venue unavailable
+- 2022: [Experimental analysis of micro-Doppler characteristics of drones and birds for classification purposes](https://doi.org/10.1117/12.2622408) — venue unavailable
+- 2022: [Fusing SAR and EO imagery using CNN RGB-input channels, feature level, and decision level fusion](https://doi.org/10.1117/12.2622409) — venue unavailable
+- 2022: [Generation and estimation of randomly maneuvering target trajectories towards metacognitive tracking radar applications](https://doi.org/10.1117/12.2622407) — venue unavailable
+- 2022: [Improving Quality of Service in a Mesh Network Using Age of Information](http://dx.doi.org/10.1109/milcom55135.2022.10017855) — IEEE Military Communications Conference (MILCOM)
+- 2022: [Many-Objective RadarCom Signal Design via NSGA-II Genetic Algorithm Implementation and Simulation Analysis](https://doi.org/10.3390/rs14153787) — Remote Sensing
+- 2022: [Mie region radar cross-section of high-speed and rotational space debris](https://doi.org/10.1117/12.2622691) — venue unavailable
+- 2022: [Mobile distributed mesh network optimization with a black box optimizer](https://doi.org/10.1117/12.2622391) — venue unavailable
+- 2022: [Optimization of 5G Infrastructure Deployment Through Machine Learning](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887015) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [Radar Target Classification Receiver Using Sparse Regression and Target Tailored Matched Filters](https://doi.org/10.1109/taes.2022.3187387) — IEEE Transactions on Aerospace and Electronic Systems
+- 2022: [Radar applications of orthogonal Sudoku arrays and Costas cubes](https://doi.org/10.1117/12.2622406) — venue unavailable
+- 2022: [Radar technical language modeling with named entity recognition and text classification](https://doi.org/10.1117/12.2622410) — venue unavailable
+- 2022: [Sudoku Binary Codes and Signaling Schemes for the Applications of Radar and Wireless Communications](https://doi.org/10.1109/icecta57148.2022.9990043) — International Conference on Electrical and Computing Technologies and Applications (ICECTA)
+- 2021: [A Formal Study of the Doppler Tolerance of Costas and Sudoku Waveforms](https://doi.org/10.1109/radarconf2147009.2021.9455184) — Proceedings of the IEEE National Radar Conference
+- 2021: [A Model for Coherent Communication Gain in Distributed Wireless Networks](https://doi.org/10.1109/mass52906.2021.00036) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2021: [A Wideband Method of Moments Target Modeling and Feature Extraction Approach for GPR Imaging](https://doi.org/10.1109/igarss47720.2021.9554858) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2021: [Ambiguity and Doppler tolerance analyses of frequency-stepped, Sudoku-variant waveforms](https://doi.org/10.1117/12.2586679) — venue unavailable
+- 2021: [Analysis of a Dynamic Calibration Target for Through-Wall and Through-Rubble Motion Sensing Doppler Radar](https://doi.org/10.3390/instruments5040037) — Instruments
+- 2021: [Analysis of machine learning methods for clutter classification](https://doi.org/10.1117/12.2588310) — venue unavailable
+- 2021: [Analysis of planar arrays using Sudoku puzzles for multiple beamforming](https://doi.org/10.1117/12.2588314) — venue unavailable
+- 2021: [Application of multidomain data fusion, machine learning and feature learning paradigms towards enhanced image-based SAR class vehicle recognition](https://doi.org/10.1117/12.2588307) — venue unavailable
+- 2021: [Closing the Loop on Cognitive Radar for Spectrum Sharing](https://doi.org/10.1109/maes.2021.3072698) — IEEE Aerospace and Electronic Systems Magazine
+- 2021: [Derivation ofK-Factor Detection Statistics to Discriminate Between LOS and NLOS Scenarios](https://doi.org/10.1109/twc.2021.3114614) — IEEE Transactions on Wireless Communications
+- 2021: [Distributed network communication using B.A.T.M.A.N. algorithm over LoRa](https://doi.org/10.1117/12.2588317) — venue unavailable
+- 2021: [LTE Interference Effects on Radar Performance](https://doi.org/10.1109/radarconf2147009.2021.9455220) — Proceedings of the IEEE National Radar Conference
+- 2021: [Language-Based Cost Functions: Another Step Toward a Truly Cognitive Radar](https://doi.org/10.1109/taes.2021.3082714) — IEEE Transactions on Aerospace and Electronic Systems
+- 2021: [Operational Reliability Metric to Characterize Radar Detection Performability](https://doi.org/10.23940/ijpe.21.04.p3.354363) — International Journal of Performability Engineering
+- 2021: [QoS Extension to a B.A.T.M.A.N. based LoRa Mesh Network](https://doi.org/10.1109/milcom52596.2021.9653022) — IEEE Military Communications Conference (MILCOM)
+- 2021: [Radar Detection Performability under Graceful Degradation](https://doi.org/10.23940/ijpe.21.08.p2.666675) — International Journal of Performability Engineering
+- 2021: [Roadmap on signal processing for next generation measurement systems](https://doi.org/10.1088/1361-6501/ac2dbd) — Measurement Science and Technology
+- 2021: [SMART Hub: Solving the Spectrum Crisis through Joint Research in Policy, Technology, Security, and Economics for Future Adaptive and Reconfigurable Wireless Systems](https://doi.org/10.1109/wmcs52222.2021.9493277) — IEEE Texas Symposium on Wireless and Microwave Circuits and Systems (WMCS)
+- 2021: [Sudoku based phase-coded radar waveforms](https://doi.org/10.1117/12.2588316) — venue unavailable
+- 2021: [Symbolic dynamics for radar target maneuver detection](https://doi.org/10.1117/12.2588309) — venue unavailable
+- 2021: [Target Classification in Synthetic Aperture Radar Images Using Quantized Wavelet Scattering Networks](https://doi.org/10.3390/s21154981) — Sensors
+- 2021: [The accuracy and predictability of micro Doppler radar signature projection algorithm measuring functional movement in NCAA athletes](https://doi.org/10.1016/j.gaitpost.2021.01.021) — Gait & Posture
+- 2021: [Tripartite correlation performance for use in quantum radar systems](https://doi.org/10.1117/12.2588308) — venue unavailable
+- 2021: [Vehicle Length Estimation Using an LTE Transmitter Combined With a Software-Defined Receiver](https://doi.org/10.1109/lsens.2021.3086055) — IEEE Sensors Letters
+- 2021: [Waveform Optimization for Multistatic Radar Imaging Using Mutual Information](https://doi.org/10.1109/taes.2021.3061811) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [An Information Elasticity Framework for the Adaptive Matched Filter](https://doi.org/10.1109/taes.2020.3009508) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [Artificial intelligence implementation for multi-domain sensor suite optimization](https://doi.org/10.1117/12.2567139) — venue unavailable
+- 2020: [Correlation properties of single photon binary waveforms used in quantum radar/lidar](https://doi.org/10.1117/12.2560184) — venue unavailable
+- 2020: [Electric field correlations in quantum radar and the quantum advantage](https://doi.org/10.1117/12.2562749) — venue unavailable
+- 2020: [Equivalence of Classical and Quantum Electromagnetic Scattering in the Far-Field Regime](https://doi.org/10.1109/maes.2020.2970264) — IEEE Aerospace and Electronic Systems Magazine
+- 2020: [Evaluation of Real-Time Predictive Spectrum Sharing for Cognitive Radar](https://doi.org/10.1109/taes.2020.3031766) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [Experimental Assessment of Joint Range-Doppler Processing to Address Clutter Modulation from Dynamic Radar Spectrum Sharing](https://doi.org/10.1109/radar42522.2020.9114683) — IEEE International Radar Conference
+- 2020: [Exploring transmit null forming in open-loop coherent distributed arrays](https://doi.org/10.1117/12.2560302) — venue unavailable
+- 2020: [Impact damage characterization for varying areal-weight unidirectional carbon fiber-reinforced polymer circuit-analog absorbers](https://doi.org/10.1016/j.compositesb.2020.108427) — Composites Part B Engineering
+- 2020: [Language-Based Cost Functions for Fully Adaptive Radar Under Imprecise Performance Standards](https://doi.org/10.1109/radar42522.2020.9114559) — IEEE International Radar Conference
+- 2020: [Letter to the Editor](https://doi.org/10.1109/maes.2020.3033134) — IEEE Aerospace and Electronic Systems Magazine
+- 2020: [Matched Illumination Waveform Optimization for Radar Imaging](https://doi.org/10.1109/radar42522.2020.9114628) — IEEE International Radar Conference
+- 2020: [Metacognition for Radar Coexistence](https://doi.org/10.1109/radar42522.2020.9114775) — IEEE International Radar Conference
+- 2020: [Moving target detection using bistatic radar](https://doi.org/10.1117/12.2560370) — venue unavailable
+- 2020: [Operational reliability of a moving target indication (MTI) radar](https://doi.org/10.1117/12.2560305) — venue unavailable
+- 2020: [Performance Analysis of Pulse-Agile SDRadar with Hardware Accelerated Processing](https://doi.org/10.1109/radar42522.2020.9114561) — IEEE International Radar Conference
+- 2020: [Practical Aspects of Cognitive Radar](https://doi.org/10.1109/radarconf2043947.2020.9266646) — Proceedings of the IEEE National Radar Conference
+- 2020: [Practical Implementation of Adaptive Threshold Energy Detection using Software Defined Radio](https://doi.org/10.1109/taes.2020.3040059) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [Quantum Electromagnetic Scattering and the Sidelobe Advantage](https://doi.org/10.1109/radar42522.2020.9114591) — IEEE International Radar Conference
+- 2020: [Real-time emulation of LTE emissions for testing spectrum sharing systems](https://doi.org/10.1117/12.2559123) — venue unavailable
+- 2020: [Remote sensing performance enhancement due to quantum + classical cooperative sensor](https://doi.org/10.1117/12.2562739) — venue unavailable
+- 2020: [SAR imaging of moving targets based on fusion of range-Doppler and probabilistic multi-hypothesis tracking algorithms](https://doi.org/10.1117/12.2560306) — venue unavailable
+- 2020: [Spectral Prediction and Notching of RF Emitters for Cognitive Radar Coexistence](https://doi.org/10.1109/radar42522.2020.9114764) — IEEE International Radar Conference
+- 2020: [The Use Of Micro-doppler Radar For Motion Analysis In NCAA Athletes](https://doi.org/10.1249/01.mss.0000681336.68591.36) — Medicine & Science in Sports & Exercise
+- 2020: [Transmission scheduling in spatio-temporal process monitoring based wireless sensor networks](https://doi.org/10.1117/12.2560303) — venue unavailable
+- 2020: [Wavefront curvature correction for radar imaging in a degraded visual environment](https://doi.org/10.1117/12.2560300) — venue unavailable
+- 2020: [Wireless underwater-to-air communications via water surface modulation and radar detection](https://doi.org/10.1117/12.2557815) — venue unavailable
+- 2019: [A DUAL-MESH MICROWAVE RECONSTRUCTION METHOD BASED ON COMPRESSIVE SAMPLING MATCHING PURSUIT ALGORITHM](https://doi.org/10.2528/pier19090203) — Electromagnetic waves
+- 2019: [A Stochastic Model for Prediction and Avoidance of RF Interference to Cognitive Radars](https://doi.org/10.1109/radar.2019.8835523) — Proceedings of the IEEE National Radar Conference
+- 2019: [A compound Gaussian-based waveform design approach for enhanced target detection in multistatic radar imaging](https://doi.org/10.1117/12.2522428) — venue unavailable
+- 2019: [Abnormal gait detection and classification using micro-Doppler radar signatures](https://doi.org/10.1117/12.2519663) — venue unavailable
+- 2019: [Additive manufacturing for microwave and millimeter-wave antennas: a summary of current technology and experimentation](https://doi.org/10.1117/12.2519549) — venue unavailable
+- 2019: [Analyzing receiver bandwidth for near-range ultra-wideband pulse compression imaging radar systems](https://doi.org/10.1117/12.2520239) — venue unavailable
+- 2019: [Application of microwave noiselets for nondestructive testing of unidirectional carbon fiber reinforced polymers](https://doi.org/10.1117/12.2519678) — venue unavailable
+- 2019: [Channel-hopping blind rendezvous for cognitive radio networks using channel occupancy prediction](https://doi.org/10.1117/12.2519676) — venue unavailable
+- 2019: [Cognitive Software-Defined Radar: Evaluation of Target Detection with RFI Avoidance](https://doi.org/10.1109/radar.2019.8835498) — Proceedings of the IEEE National Radar Conference
+- 2019: [Comparing stochastic and Markov decision process approaches for predicting radio frequency interference](https://doi.org/10.1117/12.2519675) — venue unavailable
+- 2019: [Comparison of noise and chirp waveforms for radar target detection in clutter](https://doi.org/10.1049/iet-rsn.2018.5311) — IET Radar Sonar & Navigation
+- 2019: [Cost function design for modeling information overload in radar systems](https://doi.org/10.1117/12.2519726) — venue unavailable
+- 2019: [Design of spectrally adaptive noise radar waveforms](https://doi.org/10.1117/12.2520004) — venue unavailable
+- 2019: [Electromagnetic response changes of unidirectional carbon fiber-reinforced polymer circuit-analog absorbers due to post-processing impact damage](https://doi.org/10.1117/12.2519679) — venue unavailable
+- 2019: [FM radio passive multistatic radar using data fusion](https://doi.org/10.1117/12.2520054) — venue unavailable
+- 2019: [Investigation of Surface Treatment Methods for 3D Printed Optical Components](https://doi.org/10.1364/cleo_at.2019.jtu2a.15) — Conference on Lasers and Electro-Optics
+- 2019: [Investigation of airborne synthetic aperture radar parameters for buried target detection](https://doi.org/10.1117/12.2519674) — venue unavailable
+- 2019: [Lower Bounds for Wideband Direction-Finding with Mutual Coupling](https://doi.org/10.1109/radar.2019.8835581) — Proceedings of the IEEE National Radar Conference
+- 2019: [Microwave imaging of multilayered structures using ultrawideband noise signals](https://doi.org/10.1016/j.ndteint.2019.02.009) — NDT & E International
+- 2019: [Mitigation of target distortion in pulse‐agile sensors via Richardson–Lucy deconvolution](https://doi.org/10.1049/el.2019.2650) — Electronics Letters
+- 2019: [Modified transmitted reference technique for multi-resolution radar timing and synchronization](https://doi.org/10.1117/12.2518616) — venue unavailable
+- 2019: [Multistatic Doppler Estimation Using Global Positioning System Passive Coherent Location](https://doi.org/10.1109/taes.2019.2899771) — IEEE Transactions on Aerospace and Electronic Systems
+- 2019: [Non-cooperative emitter classification and localization with vector sensing and machine learning in indoor environments](https://doi.org/10.1117/12.2519661) — venue unavailable
+- 2019: [Quantized wavelet scattering networks for signal classification](https://doi.org/10.1117/12.2519659) — venue unavailable
+- 2019: [Robust decision making method for adaptive ordered-statistics CFAR technique using information elasticity](https://doi.org/10.1117/12.2519677) — venue unavailable
+- 2019: [SDR Based Indoor Beacon Localization Using 3D Probabilistic Multipath Exploitation and Deep Learning](https://doi.org/10.3390/electronics8111323) — Electronics
+- 2019: [Simulation of the dynamic radar cross section variations of a human emulator calibration target for through-wall and through-rubble radar](https://doi.org/10.1117/12.2520005) — venue unavailable
+- 2019: [Surface methodology for 3D printed multispectral systems](https://doi.org/10.1117/12.2519548) — venue unavailable
+- 2019: [Total reliability of radar systems: incorporating component degradation effects in operational reliability](https://doi.org/10.1117/12.2519725) — venue unavailable
+- 2018: [A thorough analysis of various geometries for a dynamic calibration target for through-wall and through-rubble radar](https://doi.org/10.1117/12.2305980) — venue unavailable
+- 2018: [Analysis of Damage in Unidirectional CFRP Circuit Analog Absorbers](https://doi.org/10.1109/naecon.2018.8556636) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2018: [Application and performance of convolutional neural networks to SAR](https://doi.org/10.1117/12.2305852) — venue unavailable
+- 2018: [Application of Unidirectional Carbon-Fiber-Reinforced-Polymer Laminas in Circuit-Analog Absorbers](https://doi.org/10.1109/temc.2017.2781142) — IEEE Transactions on Electromagnetic Compatibility
+- 2018: [Applying Periodic Retraining to Survival Analysis-Based Dynamic Spectrum Access Algorithms](https://doi.org/10.1109/milcom.2018.8599767) — IEEE Military Communications Conference (MILCOM)
+- 2018: [Avoidance of Time-Varying Radio Frequency Interference With Software-Defined Cognitive Radar](https://doi.org/10.1109/taes.2018.2886614) — IEEE Transactions on Aerospace and Electronic Systems
+- 2018: [Characterization of the electromagnetic parameter uncertainty in single-ply unidirectional carbon-fiber-reinforced-polymer laminas](https://doi.org/10.1016/j.compositesb.2018.10.089) — Composites Part B Engineering
+- 2018: [Cognitive software defined radar: A reactive approach to RFI avoidance](https://doi.org/10.1109/radar.2018.8378632) — Proceedings of the IEEE National Radar Conference
+- 2018: [Considerations and Framework for Foveated Imaging Systems †](https://doi.org/10.3390/photonics5030018) — Photonics
+- 2018: [Considerations in the development of a foveated imaging system for unmanned aerial vehicles (UAVs)](https://doi.org/10.1117/12.2305520) — venue unavailable
+- 2018: [Energy allocation for tailored waveform design using the Taguchi method for clutter suppression and enhanced detection of targets](https://doi.org/10.1117/12.2305851) — venue unavailable
+- 2018: [Examination of radar imagery from recent data collections using the spectrally agile frequency-incrementing reconfigurable (SAFIRE) radar system](https://doi.org/10.1117/12.2307302) — venue unavailable
+- 2018: [Experimental demonstration of cognitive spectrum sensing & notching for radar](https://doi.org/10.1109/radar.2018.8378690) — Proceedings of the IEEE National Radar Conference
+- 2018: [Hardware Design of a High Dynamic Range Radio Frequency (RF) Harmonic Measurement System](https://doi.org/10.3390/instruments2030016) — Instruments
+- 2018: [Information elasticity in pseudorandom code pulse compression](https://doi.org/10.1117/12.2305853) — venue unavailable
+- 2018: [Information elasticity in radar systems](https://doi.org/10.1049/el.2018.0295) — Electronics Letters
+- 2018: [Information elasticity in ultra-wideband target detection amongst distributed clutter](https://doi.org/10.1117/12.2305854) — venue unavailable
+- 2018: [MULTILAYER STRUCTURAL DIAGNOSIS WITH QUASI-3D MICROWAVE IMAGING USING ULTRAWIDEBAND RADIO FREQUENCY NOISELET WAVEFORMS](https://doi.org/10.2528/pierb18082908) — Progress In Electromagnetics Research B
+- 2018: [Microwave Imaging of Nonsparse Object Using Dual-Mesh Method and Iterative Method With Adaptive Thresholding](https://doi.org/10.1109/tap.2018.2876164) — IEEE Transactions on Antennas and Propagation
+- 2018: [Microwave Nondestructive Testing of Galvanic Corrosion and Impact Damage in Carbon Fiber Reinforced Polymer Composites](https://doi.org/10.30534/ijma/2018/01712018) — International Journal of Microwaves Applications
+- 2018: [Microwave imaging using ultrawideband noise waveforms for nondestructive testing of multilayer structures](https://doi.org/10.1117/12.2305850) — venue unavailable
+- 2018: [Multifunctional Radar and Communications Waveform Using Chaos](https://doi.org/10.1109/naecon.2018.8556756) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2018: [Operational Reliability of Radar Systems](https://doi.org/10.1109/naecon.2018.8556638) — IEEE National Aerospace and Electronics Conference (NAECON)
+- 2018: [Optimized radar design parameters for synthetic aperture radar with limited swath](https://doi.org/10.1117/12.2305856) — venue unavailable
+- 2018: [Passive Vector Sensing for Non-Cooperative Emitter Localization in Indoor Environments](https://doi.org/10.3390/electronics7120442) — Electronics
+- 2018: [Predictive energy detection for inferring radio frequency activity](https://doi.org/10.1117/12.2305857) — venue unavailable
+- 2018: [Radar tools for spectrum assessment and prediction](https://doi.org/10.1109/radar.2018.8378635) — Proceedings of the IEEE National Radar Conference
+- 2018: [Software-defined radar: recent experiments and results](https://doi.org/10.1117/12.2322850) — venue unavailable
+- 2018: [Software-defined radios for the implementation of randomized arrays](https://doi.org/10.1117/12.2306181) — venue unavailable
+- 2018: [The Spectrum Analysis Solution (SAS) System: Theoretical Analysis, Hardware Design and Implementation](https://doi.org/10.3390/s18020652) — Sensors
+- 2018: [Ultra-wideband direction-of-arrival considerations for antenna arrays in the presence of mutual coupling](https://doi.org/10.1117/12.2305855) — venue unavailable
+- 2018: [WIDEBAND RADIO FREQUENCY NOISELET WAVEFORMS FOR MULTIRESOLUTION NONDESTRUCTIVE TESTING OF MULTILAYERED STRUCTURES](https://doi.org/10.2528/pierb18033007) — Progress In Electromagnetics Research B
+- 2018: [X-Band Circuit-Analog Absorbers Using Unidirectional Carbon Fiber](https://doi.org/10.1109/lawp.2018.2831909) — IEEE Antennas and Wireless Propagation Letters
+- 2017: [Analysis of Sudoku coded waveforms and application to planar phased arrays](https://doi.org/10.1109/radar.2017.7944394) — Proceedings of the IEEE National Radar Conference
+- 2017: [Analysis of sparse co-prime sensing array performance using wideband noise signals](https://doi.org/10.1109/acssc.2017.8335530) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [Cognitive software defined radar: waveform design for clutter and interference suppression](https://doi.org/10.1117/12.2262305) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Comparison of RF spectrum prediction methods for dynamic spectrum access](https://doi.org/10.1117/12.2262306) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Design and Performance of a Microwave Nondestructive Testing System for Damage Analysis of FRP Composites](https://doi.org/10.12783/asc2017/15356) — American Society for Composites Technical Conference (ASC)
+- 2017: [Design of Ultrawideband Stepped-Frequency Radar for Imaging of Obscured Targets](https://doi.org/10.1109/jsen.2017.2707340) — IEEE Sensors Journal
+- 2017: [Electric and magnetic target polarization in quantum radar](https://doi.org/10.1117/12.2263517) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Foveal scale space generation with the log-polar transform](https://doi.org/10.1117/12.2262308) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Global positioning system processing methods for GPS passive coherent location](https://doi.org/10.1049/iet-rsn.2017.0010) — IET Radar Sonar & Navigation
+- 2017: [High-resolution nondestructive testing of multilayer dielectric materials using wideband microwave synthetic aperture radar imaging](https://doi.org/10.1117/12.2259798) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Initial processing and analysis of forward- and side-looking data from the Spectrally Agile Frequency-Incrementing Reconfigurable (SAFIRE) radar](https://doi.org/10.1117/12.2266270) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Modeling and Simulation of Environmental Impact Damage of Aerospace Composites and Its Detection Scheme](https://doi.org/10.12783/asc2017/15355) — American Society for Composites Technical Conference (ASC)
+- 2017: [Multistatic passive coherent location resource optimization](https://doi.org/10.1117/12.2262301) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Multistatic radar Doppler estimation for passive coherent location](https://doi.org/10.1109/radar.2017.7944222) — Proceedings of the IEEE National Radar Conference
+- 2017: [Nonlinear Radar for Finding RF Electronics: System Design and Recent Advancements](https://doi.org/10.1109/tmtt.2016.2640953) — IEEE Transactions on Microwave Theory and Techniques
+- 2017: [Passive coherent location direct signal suppression using hardware mixing techniques](https://doi.org/10.1117/12.2262300) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Passive coherent location matched filter alternative](https://doi.org/10.1109/radar.2017.7944273) — Proceedings of the IEEE National Radar Conference
+- 2017: [Prognostic investigation of galvanic corrosion precursors in aircraft structures and their detection strategy](https://doi.org/10.1117/12.2259797) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Radar detection of buried targets in coastal environments](https://doi.org/10.1117/12.2270418) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Radar for Disease Detection and Monitoring](https://doi.org/10.1201/9781315155340-13) — CRC Press eBooks
+- 2017: [Radar research at The Pennsylvania State University Radar and Communications Laboratory](https://doi.org/10.1117/12.2268910) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Recent non-linear radar research at the Army Research Laboratory](https://doi.org/10.1117/12.2266266) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [SPARSELY SAMPLED WIDEBAND RADAR HOLOGRAPHIC IMAGING FOR DETECTION OF CONCEALED OBJECTS](https://doi.org/10.2528/pierb16091908) — Progress In Electromagnetics Research B
+- 2017: [Static and Moving Target Imaging Using Harmonic Radar](https://doi.org/10.3390/electronics6020030) — Electronics
+- 2017: [Sudoku Inspired Designs for Radar Waveforms and Antenna Arrays](https://doi.org/10.3390/electronics6010013) — Electronics
+- 2017: [System upgrades and performance evaluation of the spectrally agile, frequency incrementing reconfigurable (SAFIRE) radar system](https://doi.org/10.1117/12.2266217) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [The Effect of Polarization on the Quantum Radar Cross Section Response](https://doi.org/10.1109/jqe.2017.2657321) — IEEE Journal of Quantum Electronics
+- 2017: [Theoretical considerations for a dynamic calibration target for through-wall and through-rubble motion-sensing Doppler radar](https://doi.org/10.1117/12.2262304) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Through-Wall Single and Multiple Target Imaging Using MIMO Radar](https://doi.org/10.3390/electronics6040070) — Electronics
+- 2017: [Two-port representation of propagation and scattering in radar](https://doi.org/10.1109/radar.2017.7944366) — Proceedings of the IEEE National Radar Conference
+- 2016: [A dynamic spectrum analysis solution for the characterization of the UHF spectrum](https://doi.org/10.1117/12.2224482) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [An overview of spectrum sensing for harmonic radar](https://doi.org/10.1109/isfee.2016.7803226) — International Symposium on Fundamentals of Electrical Engineering
+- 2016: [Analysis and implementation of the foveated vision of the raptor eye](https://doi.org/10.1117/12.2224127) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Analytical formulation of the quantum electromagnetic cross section](https://doi.org/10.1117/12.2224026) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Circuit models for Salisbury screens made from unidirectional carbon fiber composite sandwich structures](https://doi.org/10.1117/12.2224486) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Derivation and validation of the nonlinear radar range equation](https://doi.org/10.1117/12.2224478) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Feature analysis for indoor radar target classification](https://doi.org/10.1117/12.2224041) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Frequency notching effects on GPR imagery while operating in crowded spectrum scenarios](https://doi.org/10.1117/12.2224483) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Instantaneous stepped-frequency, non-linear radar part 2: experimental confirmation](https://doi.org/10.1117/12.2228473) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Investigation of correlation characteristics for random array collaborative beamforming using noise signals](https://doi.org/10.1117/12.2224208) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Investigation of target and ground clutter reflections on the correlation between transmitted and received noise signals](https://doi.org/10.1117/12.2224221) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [MIMO radar for through-wall target identification in single and two wall scenarios](https://doi.org/10.1117/12.2224229) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Maximizing harmonic-radar target response: Duty cycle vs. peak power](https://doi.org/10.1109/secon.2016.7506726) — Proceedings of IEEE Southeastcon
+- 2016: [Microwave reconstruction method using a circular antenna array cooperating with an internal transmitter](https://doi.org/10.1117/12.2228287) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Multistatic micro-doppler radar for determining target orientation and activity classification](https://doi.org/10.1109/taes.2015.130595) — IEEE Transactions on Aerospace and Electronic Systems
+- 2016: [Multistatic passive coherent location using multilateration techniques](https://doi.org/10.1117/12.2224116) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Multistatic radar exploitation of forward scattering nulls](https://doi.org/10.1109/radar.2016.7485128) — Proceedings of the IEEE National Radar Conference
+- 2016: [Phase responses of harmonics reflected from radio-frequency electronics](https://doi.org/10.1117/12.2218472) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Radar ambiguity functions and resolution characteristics of Sudoku-based waveforms](https://doi.org/10.1109/radar.2016.7485192) — Proceedings of the IEEE National Radar Conference
+- 2016: [Radar classification of indoor targets using support vector machines](https://doi.org/10.1049/iet-rsn.2015.0580) — IET Radar Sonar & Navigation
+- 2016: [Radar micro-Doppler based human activity classification for indoor and outdoor environments](https://doi.org/10.1117/12.2228397) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Sources and Reduction of Noise in Circuits and Systems](https://doi.org/10.1080/09747338.2016.1173527) — IETE Journal of Education
+- 2016: [Theoretical and computational analysis of the quantum radar cross section for simple geometrical targets](https://doi.org/10.1007/s11128-016-1494-6) — Quantum Information Processing
+- 2016: [Ultrawideband Noise Radar Tomography: Principles, Simulation, and Experimental Validation](https://doi.org/10.1155/2016/5787895) — International Journal of Microwave Science and Technology
+- 2016: [Waveform design for cognitive radar: target detection in heavy clutter](https://doi.org/10.1117/12.2224477) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE

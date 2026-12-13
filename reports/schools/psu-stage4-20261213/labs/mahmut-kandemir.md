@@ -1,0 +1,229 @@
+# Mahmut Kandemir
+
+223 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AsymVLM: Asymmetric Token Pruning for Efficient Vision-Language Model Inference](https://arxiv.org/abs/2605.29535) — arXiv (Cornell University)
+- 2026: [AutoGNN: End-to-End Hardware-Driven Graph Preprocessing for Enhanced GNN Performance](https://doi.org/10.1109/hpca68181.2026.11408516) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2026: [Diagnosing FP4 inference: a layer-wise and block-wise sensitivity analysis of NVFP4 and MXFP4](http://arxiv.org/abs/2603.08747) — arXiv (Cornell University)
+- 2026: [Efficient and Practical Black-Box Verification of Quantum Metric Learning Algorithms](https://doi.org/10.1109/qcnc69040.2026.00095) — International Conference on Quantum Communications, Networking, and Computing (QCNC)
+- 2026: [EmuCSD: A Scalable Framework For Emulating Computational Storage Devices](https://doi.org/10.1109/ipdpsw71298.2026.00159) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2026: [FDP: The Data Placement Promise of Modern NVMe SSDs](https://arxiv.org/abs/2610.02676) — arXiv (Cornell University)
+- 2026: [Fairness in Reliability: Equitable Use of Reliability Enhancement in Caches](https://doi.org/10.1109/tetc.2026.3723060) — IEEE Transactions on Emerging Topics in Computing
+- 2026: [Making Variable-Size I/O Practical in ZNS SSDs](https://doi.org/10.1109/ccgrid68966.2026.00053) — IEEE International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2026: [Parallel Context Compaction for Long-Horizon LLM Agent Serving](https://arxiv.org/abs/2605.23296) — arXiv (Cornell University)
+- 2026: [Parallelization Strategies for Dense LLM Deployment: Navigating Through Application-Specific Tradeoffs and Bottlenecks](http://arxiv.org/abs/2603.05692) — arXiv (Cornell University)
+- 2026: [Pretraining large language models with MXFP4 on Native FP4 Hardware](https://arxiv.org/abs/2605.09825) — arXiv (Cornell University)
+- 2026: [Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs](https://arxiv.org/abs/2604.16715) — arXiv (Cornell University)
+- 2026: [SpotFed: Cost-Efficient Federated Learning with Spot Instance Compensation](https://doi.org/10.1109/ccgridw69005.2026.00047) — venue unavailable
+- 2026: [Structure-Preserving Quantum Simulation of Wave Equations on a Trapped-Ion Processor](https://arxiv.org/abs/2607.28499) — arXiv (Cornell University)
+- 2025: [AnyKey: A Key-Value SSD for All Workload Types](https://doi.org/10.1145/3669940.3707279) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [CORD: Parallelizing Query Processing Across Multiple Computational Storage Devices](https://doi.org/10.1109/ipdps64566.2025.00104) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2025: [Containerized In-Storage Processing and Computing-Enabled Solid-State Drive Disaggregation](https://doi.org/10.1109/mm.2025.3574261) — IEEE Micro
+- 2025: [Dally: A Network-Placement Sensitive Cluster Scheduler for Deep Learning](https://doi.org/10.1109/bigdata66926.2025.11402074) — IEEE International Conference on Big Data (BigData)
+- 2025: [Enhancing Graph Transformer Training through Adaptive Graph Parallelism](https://doi.org/10.1109/ipdpsw66978.2025.00208) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2025: [FLEXI: Phase-Aware Function Resizing for Heterogeneous Serverless GPU Workloads](https://doi.org/10.1109/bigdata66926.2025.11401442) — IEEE International Conference on Big Data (BigData)
+- 2025: [FPGA-based accelerator for adaptive banded event alignment in nanopore sequencing data analysis](https://doi.org/10.1186/s12859-024-06011-1) — BMC Bioinformatics
+- 2025: [GSCoder: Enabling Fast and Efficient Encoding for Game Streaming Applications](https://doi.org/10.1109/mascots67699.2025.11283370) — Proceedings - International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
+- 2025: [KegAlign: optimizing pairwise alignments with diagonal partitioning](https://doi.org/10.1186/s13059-025-03830-0) — Genome biology
+- 2025: [Load and MLP-Aware Thread Orchestration for Recommendation Systems Inference on CPUs](https://doi.org/10.1145/3676641.3716003) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [MLAM: A Machine Learning-Aided Architectural BottleneckAnalysis Model for x86 Architectures](https://doi.org/10.1145/3764944.3764985) — ACM SIGMETRICS Performance Evaluation Review
+- 2025: [Multi-Dimensional ML-Pipeline Optimization in Cost-Effective Disaggregated Datacenter](https://doi.org/10.1145/3725843.3756088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2025: [Pirate: No Compromise Low-Bandwidth VR Streaming for Edge Devices](https://doi.org/10.1145/3676641.3716268) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [Quantum Circuit Resizing via Serial Execution](https://doi.org/10.1007/978-3-032-02436-7_10) — Lecture notes in computer science
+- 2025: [Salient Store: Enabling Smart Storage for Continuous Learning Edge Servers](https://doi.org/10.1109/pact65351.2025.00038) — International Conference on Parallel Architectures and Compilation Techniques
+- 2025: [TPNM: A CXL Based General Purpose Tiered Process Near Memory Framework](https://doi.org/10.1109/ispass64960.2025.00048) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2025: [Uncertainty-Guided Exploration for Efficient AlphaZero Training](https://doi.org/10.52202/085713-1361) — neural information processing systems
+- 2024: [An Autonomic Resource Allocating SSD](https://doi.org/10.23919/date58400.2024.10546802) — venue unavailable
+- 2024: [FAAStloop: Optimizing Loop-Based Applications for Serverless Computing](https://doi.org/10.1145/3698038.3698560) — ACM Symposium on Cloud Computing (SoCC)
+- 2024: [Foveated HDR: Efficient HDR Content Generation on Edge Devices Leveraging User's Visual Attention](https://doi.org/10.1145/3676536.3676729) — venue unavailable
+- 2024: [GPU Cluster Scheduling for Network-Sensitive Deep Learning](http://arxiv.org/abs/2401.16492) — arXiv (Cornell University)
+- 2024: [GameStreamSR: Enabling Neural-Augmented Game Streaming on Commodity Mobile Platforms](http://dx.doi.org/10.1109/isca59077.2024.00097) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2024: [Impact of Write-Allocate Elimination on Fujitsu A64FX](https://doi.org/10.1145/3636480.3637283) — venue unavailable
+- 2024: [Minimizing Coherence Errors via Dynamic Decoupling](https://doi.org/10.1145/3650200.3656617) — ACM International Conference on Supercomputing (ICS)
+- 2024: [PIFS-Rec: Process-In-Fabric-Switch for Large-Scale Recommendation System Inferences](https://doi.org/10.1109/micro61859.2024.00052) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [Paldia: Enabling SLO-Compliant and Cost-Effective Serverless Computing on Heterogeneous Hardware](https://doi.org/10.1109/ipdps57955.2024.00018) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2024: [Parallelization Strategies for DLRM Embedding Bag Operator on AMD CPUs](https://doi.org/10.1109/mm.2024.3423785) — IEEE Micro
+- 2024: [Pushing the Performance Envelope of DNN-based Recommendation Systems Inference on GPUs](https://doi.org/10.1109/micro61859.2024.00091) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [SmartGraph: A Framework for Graph Processing in Computational Storage](https://doi.org/10.1145/3698038.3698538) — ACM Symposium on Cloud Computing (SoCC)
+- 2024: [SpotVerse: Optimizing Bioinformatics Workflows with Multi-Region Spot Instances in Galaxy and Beyond](https://doi.org/10.1145/3652892.3700750) — International Middleware Conference
+- 2024: [Studying CPU and memory utilization of applications on Fujitsu A64FX and Nvidia Grace Superchip](https://doi.org/10.1145/3695794.3695813) — International Symposium on Memory Systems (MEMSYS)
+- 2024: [Thorough Characterization and Analysis of Large Transformer Model Training At-Scale](https://doi.org/10.1145/3639034) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2024: [Towards SLO-Compliant and Cost-Effective Serverless Computing on Emerging GPU Architectures](https://doi.org/10.1145/3652892.3700760) — International Middleware Conference
+- 2024: [Usas: A Sustainable Continuous-Learning´ Framework for Edge Servers](https://doi.org/10.1109/hpca57654.2024.00073) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2024: [Veiled Pathways: Investigating Covert and Side Channels Within GPU Uncore](https://doi.org/10.1109/micro61859.2024.00088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [A Graphical Representation of Sensor Mapping for Machine Tool Fault Monitoring and Prognostics for Smart Manufacturing](https://doi.org/10.1520/ssms20220031) — Smart and Sustainable Manufacturing Systems
+- 2023: [Architecture-Aware Currying](https://doi.org/10.1109/pact58117.2023.00029) — International Conference on Parallel Architectures and Compilation Techniques
+- 2023: [Data Recomputation for Multithreaded Applications](https://doi.org/10.1109/iccad57390.2023.10323776) — venue unavailable
+- 2023: [Design of a High-Performance, High-Endurance Key-Value SSD for Large-Key Workloads](https://doi.org/10.1109/lca.2023.3282276) — IEEE Computer Architecture Letters
+- 2023: [EdgePC: Efficient Deep Learning Analytics for Point Clouds on Edge Devices](https://doi.org/10.1145/3579371.3589113) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2023: [Federated Learning with Spiking Neural Networks in Heterogeneous Systems](https://doi.org/10.1109/isvlsi59464.2023.10238618) — IEEE Computer Society Annual Symposium on VLSI
+- 2023: [Hardware Support for Constant-Time Programming](https://doi.org/10.1145/3613424.3623796) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [License Forecasting and Scheduling for HPC](http://dx.doi.org/10.1109/mascots59514.2023.10387539) — Proceedings - International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
+- 2023: [MBFGraph](https://zenodo.org/record/8072657) — Zenodo (CERN European Organization for Nuclear Research)
+- 2023: [MBFGraph: An SSD-Based Analytics System for Evolving Graphs (SC'23)](https://zenodo.org/record/8076831) — Zenodo (CERN European Organization for Nuclear Research)
+- 2023: [MBFGraph: An SSD-Based Analytics System for Evolving Graphs (SC'23) Larger Dataset](https://zenodo.org/record/8088562) — Zenodo (CERN European Organization for Nuclear Research)
+- 2023: [MBFGraph: An SSD-based External Graph System for Evolving Graphs](https://doi.org/10.1145/3581784.3607070) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2023: [MicroBlend: An Automated Service-Blending Framework for Microservice-Based Cloud Applications](https://doi.org/10.1109/cloud60044.2023.00062) — IEEE ... International Conference on Cloud Computing
+- 2023: [Optimizing CPU Performance for Recommendation Systems At-Scale](https://doi.org/10.1145/3579371.3589112) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2023: [Quantifying and Mitigating Cache Side Channel Leakage with Differential Set](https://doi.org/10.1145/3622850) — Proceedings of the ACM on Programming Languages
+- 2023: [Quantization for Bayesian Deep Learning: Low-Precision Characterization and Robustness](https://doi.org/10.1109/iiswc59245.2023.00020) — IEEE International Symposium on Workload Characterization
+- 2023: [SCOOP: A Scalable Object-Oriented Serverless Platform](http://dx.doi.org/10.1109/cloud60044.2023.00069) — IEEE ... International Conference on Cloud Computing
+- 2023: [Stash: A Comprehensive Stall-Centric Characterization of Public Cloud VMs for Distributed Deep Learning](http://dx.doi.org/10.1109/icdcs57875.2023.00023) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2023: [TRIM: crossTalk-awaRe qubIt Mapping for multiprogrammed quantum systems](https://doi.org/10.1109/qsw59989.2023.00025) — IEEE International Conference on Quantum Software (QSW)
+- 2022: [A Scheduling Framework for Decomposable Kernels on Energy Harvesting IoT Edge Nodes](https://doi.org/10.1145/3526241.3530350) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [An Efficient Edge–Cloud Partitioning of Random Forests for Distributed Sensor Networks](https://doi.org/10.1109/les.2022.3207968) — IEEE Embedded Systems Letters
+- 2022: [An architecture interface and offload model for low-overhead, near-data, distributed accelerators](https://doi.org/10.1109/micro56248.2022.00083) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Athena](https://doi.org/10.1145/3559009.3569684) — International Conference on Parallel Architectures and Compilation Techniques
+- 2022: [Cypress](https://doi.org/10.1145/3542929.3563464) — Symposium on Cloud Computing
+- 2022: [Data Convection](https://doi.org/10.1145/3508027) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2022: [End-to-end Characterization of Game Streaming Applications on Mobile Platforms](https://doi.org/10.1145/3508030) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2022: [Exploiting Frame Similarity for Efficient Inference on Edge Devices](https://doi.org/10.1109/icdcs54860.2022.00107) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [Fine-Granular Computation and Data Layout Reorganization for Improving Locality](https://doi.org/10.1145/3508352.3549386) — venue unavailable
+- 2022: [GPU-accelerated and pipelined methylation calling](https://doi.org/10.1093/bioadv/vbac088) — Bioinformatics Advances
+- 2022: [GraphGuess: Approximate Graph Processing System with Adaptive Correction](https://doi.org/10.1007/978-3-031-12597-3_18) — Lecture notes in computer science
+- 2022: [Learn Locally, Correct Globally: A Distributed Algorithm for Training Graph Neural Networks](http://arxiv.org/abs/2111.08202) — arXiv (Cornell University)
+- 2022: [Memory Space Recycling](https://doi.org/10.1145/3508034) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2022: [Multi-resource fair allocation for consolidated flash-based caching systems](https://doi.org/10.1145/3528535.3565245) — venue unavailable
+- 2022: [Paralellism-Based Techniques for Slowing Down Soft Error Propagation](https://doi.org/10.1109/dasc/picom/cbdcom/cy55231.2022.9927870) — IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)
+- 2022: [Predicting Protein–Ligand Docking Structure with Graph Neural Network](https://doi.org/10.1021/acs.jcim.2c00127) — Journal of Chemical Information and Modeling
+- 2022: [Pushing Point Cloud Compression to the Edge](https://doi.org/10.1109/micro56248.2022.00031) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Quantifying the impact of data replication on error propagation](https://doi.org/10.1007/s10586-022-03726-9) — Cluster Computing
+- 2022: [Quantum Circuit Resizing](http://arxiv.org/abs/2301.00720) — arXiv (Cornell University)
+- 2022: [SandPiper: A Cost-Efficient Adaptive Framework for Online Recommender Systems](http://dx.doi.org/10.1109/bigdata55660.2022.10020465) — IEEE International Conference on Big Data (BigData)
+- 2022: [Skipper: Enabling efficient SNN training through activation-checkpointing and time-skipping](https://doi.org/10.1109/micro56248.2022.00047) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Splice: An Automated Framework for Cost-and Performance-Aware Blending of Cloud Services](https://doi.org/10.1109/ccgrid54584.2022.00021) — IEEE International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2022: [Studying error propagation on application data structure and hardware](https://doi.org/10.1007/s11227-022-04625-x) — The Journal of Supercomputing
+- 2021: [Compiler support for near data computing](https://doi.org/10.1145/3437801.3441600) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2021: [Cross-Platform Performance Evaluation of Stateful Serverless Workflows](https://doi.org/10.1109/iiswc53511.2021.00017) — IEEE International Symposium on Workload Characterization
+- 2021: [Distance-in-time versus distance-in-space](https://doi.org/10.1145/3453483.3454069) — venue unavailable
+- 2021: [Fluid: a framework for approximate concurrency via controlled dependency relaxation](https://doi.org/10.1145/3453483.3454042) — venue unavailable
+- 2021: [GPU-Accelerated Flexible Molecular Docking](https://doi.org/10.1021/acs.jpcb.0c09051) — The Journal of Physical Chemistry B
+- 2021: [GSSA: A Resource Allocation Scheme Customized for 3D NAND SSDs](https://doi.org/10.1109/hpca51647.2021.00043) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2021: [GYAN: Accelerating Bioinformatics Tools in Galaxy with GPU-Aware Computation Mapping](https://doi.org/10.1109/ipdpsw52791.2021.00037) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2021: [Ghost Thread](https://doi.org/10.1145/3422337.3447846) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2021: [HoloAR: On-the-fly Optimization of 3D Holographic Processing for Augmented Reality](https://doi.org/10.1145/3466752.3480056) — venue unavailable
+- 2021: [Increasing GPU Translation Reach by Leveraging Under-Utilized On-Chip Resources](https://doi.org/10.1145/3466752.3480105) — venue unavailable
+- 2021: [Kraken](https://doi.org/10.1145/3472883.3486992) — ACM Symposium on Cloud Computing (SoCC)
+- 2021: [MaxTracker: Continuously Tracking the Maximum Computation Progress for Energy Harvesting ReRAM-based CNN Accelerators](https://doi.org/10.1145/3477009) — ACM Transactions on Embedded Computing Systems
+- 2021: [Mix and Match: Reorganizing Tasks for Enhancing Data Locality](https://doi.org/10.1145/3410220.3460103) — venue unavailable
+- 2021: [Morphable Convolutional Neural Network for Biomedical Image Segmentation](https://doi.org/10.23919/date51398.2021.9474153) — Design, Automation, and Test in Europe
+- 2021: [Origin: Enabling On-Device Intelligence for Human Activity Recognition Using Energy Harvesting Wireless Sensor Networks](https://doi.org/10.23919/date51398.2021.9474017) — Design, Automation, and Test in Europe
+- 2021: [PowerPrep: A power management proposal for user-facing datacenter workloads](https://doi.org/10.1109/nas51552.2021.9605364) — IEEE International Conference on Networking, Architecture and Storage (NAS)
+- 2021: [Prolonging 3D NAND SSD lifetime via read latency relaxation](https://doi.org/10.1145/3445814.3446733) — venue unavailable
+- 2021: [Revamping Storage Class Memory With Hardware Automated Memory-Over-Storage Solution](https://doi.org/10.1109/isca52012.2021.00065) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2021: [SpecSafe: detecting cache side channels in a speculative world](https://doi.org/10.1145/3485506) — Proceedings of the ACM on Programming Languages
+- 2020: [AMOEBA](https://doi.org/10.1145/3392717.3392738) — ACM International Conference on Supercomputing (ICS)
+- 2020: [AMOEBA: A Coarse Grained Reconfigurable Architecture for Dynamic GPU Scaling](http://arxiv.org/abs/1911.03364) — arXiv (Cornell University)
+- 2020: [Alleviating Bottlenecks for DNN Execution on GPUs via Opportunistic Computing](https://doi.org/10.1109/isqed48828.2020.9136967) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Centaur](https://doi.org/10.1145/3410048.3410102) — ACM SIGMETRICS Performance Evaluation Review
+- 2020: [Centaur: A Novel Architecture for Reliable, Low-Wear, High-Density 3D NAND Storage](https://doi.org/10.1145/3393691.3394177) — venue unavailable
+- 2020: [Characterizing Bottlenecks in Scheduling Microservices on Serverless Platforms](https://doi.org/10.1109/icdcs47774.2020.00195) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2020: [Collective Affinity Aware Computation Mapping](https://doi.org/10.1145/3410463.3414661) — venue unavailable
+- 2020: [DSM](https://doi.org/10.1145/3410048.3410101) — ACM SIGMETRICS Performance Evaluation Review
+- 2020: [DSM: A Case for Hardware-Assisted Merging of DRAM Rows with Same Content](https://doi.org/10.1145/3393691.3394182) — venue unavailable
+- 2020: [Déjà View: Spatio-Temporal Compute Reuse for‘ Energy-Efficient 360° VR Video Streaming](https://doi.org/10.1109/isca45697.2020.00030) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [Enhancing Address Translations in Throughput Processors via Compression](https://doi.org/10.1145/3410463.3414633) — venue unavailable
+- 2020: [Fair Write Attribution and Allocation for Consolidated Flash Cache](https://doi.org/10.1145/3373376.3378502) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2020: [FastDrain: Removing Page Victimization Overheads in NVMe Storage Stack](https://doi.org/10.1109/lca.2020.3005507) — IEEE Computer Architecture Letters
+- 2020: [Fifer](https://doi.org/10.1145/3423211.3425683) — International Middleware Conference
+- 2020: [GCN meets GPU: Decoupling “When to Sample” from “How to Sample”](https://proceedings.neurips.cc/paper/2020/file/d714d2c5a796d5814c565d78dd16188d-Paper.pdf) — neural information processing systems
+- 2020: [Guiding Conventional Protein–Ligand Docking Software with Convolutional Neural Networks](https://doi.org/10.1021/acs.jcim.0c00542) — Journal of Chemical Information and Modeling
+- 2020: [Implications of Public Cloud Resource Heterogeneity for Inference Serving](https://doi.org/10.1145/3429880.3430093) — venue unavailable
+- 2020: [Minimal Variance Sampling with Provable Guarantees for Fast Training of Graph Neural Networks](https://doi.org/10.1145/3394486.3403192) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Multiverse: Dynamic VM Provisioning for Virtualized High Performance Computing Clusters](https://doi.org/10.1109/ccgrid49817.2020.00-80) — IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGrid)
+- 2020: [On a Caching System with Object Sharing](https://doi.org/10.1145/3429881.3430107) — venue unavailable
+- 2020: [Optimization of Intercache Traffic Entanglement in Tagless Caches With Tiling Opportunities](https://doi.org/10.1109/tcad.2020.3012789) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [ResiRCA: A Resilient Energy Harvesting ReRAM Crossbar-Based Accelerator for Intelligent Embedded Processors](https://doi.org/10.1109/hpca47549.2020.00034) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2020: [Selective Caching: Avoiding Performance Valleys in Massively Parallel Architectures](https://doi.org/10.1109/pdp50117.2020.00051) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2020: [Selective Event Processing for Energy Efficient Mobile Gaming with SNIP](https://doi.org/10.1109/iiswc50251.2020.00035) — IEEE International Symposium on Workload Characterization
+- 2020: [SplitServe](https://doi.org/10.1145/3423211.3425695) — International Middleware Conference
+- 2019: [Architecture-Aware Approximate Computing](https://doi.org/10.1145/3309697.3331508) — venue unavailable
+- 2019: [Architecture-Centric Bottleneck Analysis for Deep Neural Network Applications](https://doi.org/10.1109/hipc.2019.00034) — IEEE International Conference on High Performance Computing, Data, and Analytics
+- 2019: [CASH](https://doi.org/10.1145/3357526.3357536) — International Symposium on Memory Systems (MEMSYS)
+- 2019: [CaSym: Cache Aware Symbolic Execution for Side Channel Detection and Mitigation](https://doi.org/10.1109/sp.2019.00022) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2019: [Co-optimizing memory-level parallelism and cache-level parallelism](https://doi.org/10.1145/3314221.3314599) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2019: [Computing with Near Data](https://doi.org/10.1145/3309697.3331487) — venue unavailable
+- 2019: [Design of a Host Interface Logic for GC-Free SSDs](https://doi.org/10.1109/tcad.2019.2919035) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [Distilling the Essence of Raw Video to Reduce Memory Usage and Energy at Edge Devices](https://doi.org/10.1145/3352460.3358298) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2019: [Effect of Distributed Directories in Mesh Interconnects](https://doi.org/10.1145/3316781.3317808) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [FUSE: Fusing STT-MRAM into GPUs to Alleviate Off-Chip Memory Access Overheads](https://doi.org/10.1109/hpca.2019.00055) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2019: [Fair Resource Allocation in Consolidated Flash Systems](https://www.usenix.org/system/files/hotstorage19-paper-choi.pdf) — venue unavailable
+- 2019: [Kube-Knots: Resource Harvesting through Dynamic Container Orchestration in GPU-based Datacenters](https://doi.org/10.1109/cluster.2019.8891040) — Proceedings
+- 2019: [Opportunistic computing in GPU architectures](https://doi.org/10.1145/3307650.3322212) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2019: [Quantifying Data Locality in Dynamic Parallelism in GPUs](https://doi.org/10.1145/3309697.3331473) — venue unavailable
+- 2019: [SOML Read](https://doi.org/10.1145/3297858.3304035) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2019: [Scheduling opportunities for asymmetrically reliable caches](https://doi.org/10.1016/j.jpdc.2019.01.005) — Journal of Parallel and Distributed Computing
+- 2019: [SpIitServe](https://doi.org/10.1145/3357223.3366027) — ACM Symposium on Cloud Computing (SoCC)
+- 2019: [Spock: Exploiting Serverless Functions for SLO and Cost Aware Resource Procurement in Public Cloud](https://doi.org/10.1109/cloud.2019.00043) — IEEE ... International Conference on Cloud Computing
+- 2019: [Understanding Energy Efficiency in IoT App Executions](https://doi.org/10.1109/icdcs.2019.00079) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2018: [A Learning-Guided Hierarchical Approach for Biomedical Image Segmentation](https://doi.org/10.1109/socc.2018.8618537) — IEEE International System-on-Chip Conference (SOCC)
+- 2018: [Affine Modeling of Program Traces](https://doi.org/10.1109/tc.2018.2853747) — IEEE Transactions on Computers
+- 2018: [Amber: Enabling Precise Full-System Simulation with Detailed Modeling of All SSD Resources](https://doi.org/10.1109/micro.2018.00045) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [CHAMELEON: A Dynamically Reconfigurable Heterogeneous Memory System](https://doi.org/10.1109/micro.2018.00050) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [CachedGC: Cache-Assisted Garbage Collection in Modern Solid State Drives](https://doi.org/10.1109/mascots.2018.00015) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2018: [Content Popularity-Based Selective Replication for Read Redirection in SSDs](https://doi.org/10.1109/mascots.2018.00009) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2018: [CritICs Critiquing Criticality in Mobile Apps](https://doi.org/10.1109/micro.2018.00075) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [Data access skipping for recursive partitioning methods](https://doi.org/10.1016/j.cl.2018.03.003) — Computer Languages
+- 2018: [Efficient K nearest neighbor algorithm implementations for throughput-oriented architectures](https://doi.org/10.1109/isqed.2018.8357279) — International Symposium on Quality Electronic Design (ISQED)
+- 2018: [Enhancing computation-to-core assignment with physical location information](https://doi.org/10.1145/3192366.3192386) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2018: [FLOSS](https://doi.org/10.1145/3195970.3196052) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [FLOSS: FLOw Sensitive Scheduling on Mobile Platforms](https://doi.org/10.1109/dac.2018.8465877) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Flashshare: punching through server storage stack from kernel to firmware for ultra-low latency SSDs](https://hdl.handle.net/10371/186706) — Seoul National University Open Repository (Seoul National University)
+- 2018: [Hybrid-comp: A criticality-aware compressed last-level cache](https://doi.org/10.1109/isqed.2018.8357260) — International Symposium on Quality Electronic Design (ISQED)
+- 2018: [IAA: Incidental Approximate Architectures for Extremely Energy-Constrained Energy Harvesting Scenarios using IoT Nonvolatile Processors](https://doi.org/10.1109/mm.2018.043191121) — IEEE Micro
+- 2018: [Invalid Data-Aware Coding to Enhance the Read Performance of High-Density Flash Memories](https://doi.org/10.1109/micro.2018.00046) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [MDACache: Caching for Multi-Dimensional-Access Memories](https://doi.org/10.1109/micro.2018.00073) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [NEOFog](https://doi.org/10.1145/3173162.3177154) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2018: [Parallel Read Partitioning for Concurrent Assembly of Metagenomic Data](https://doi.org/10.1109/hipc.2018.00044) — IEEE International Conference on High Performance Computing (HiPC)
+- 2018: [Parallelizing garbage collection with I/O to improve flash resource utilization](https://doi.org/10.1145/3208040.3208048) — ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)
+- 2018: [Pen: Design and evaluation of partial-erase for 3D NAND-based high density SSDs](https://www.usenix.org/system/files/conference/fast18/fast18-liu.pdf) — File and Storage Technologies
+- 2018: [Performance and Power-Efficient Design of Dense Non-Volatile Cache in CMPs](https://doi.org/10.1109/tc.2018.2796067) — IEEE Transactions on Computers
+- 2018: [Quantifying and Optimizing Data Access Parallelism on Manycores](https://doi.org/10.1109/mascots.2018.00022) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2018: [ReveNAND](https://doi.org/10.1145/3184744) — ACM Transactions on Architecture and Code Optimization
+- 2018: [Reviving Zombie Pages on SSDs](https://doi.org/10.1109/iiswc.2018.8573481) — IEEE International Symposium on Workload Characterization
+- 2018: [Soft Error Characterization on Scientific Applications](https://doi.org/10.1109/dasc/picom/datacom/cyberscitec.2018.00109) — IEEE International Conference on Dependable, Autonomic and Secure Computing, International Conference on Pervasive Intelligence and Computing, International Conference on Big Data Intelligence and Computing and Cyber Science and Technology Congress (DASC/PiCom/DataCom/CyberSciTech)
+- 2018: [The Curious Case of Container Orchestration and Scheduling in GPU-based Datacenters](https://doi.org/10.1145/3267809.3275466) — ACM Symposium on Cloud Computing (SoCC)
+- 2018: [Tolerating Write Disturbance Errors in PCM: Experimental Characterization, Analysis, and Mechanisms](https://doi.org/10.1109/mascots.2018.00013) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2017: [A Scale-Out Enterprise Storage Architecture](https://doi.org/10.1109/iccd.2017.96) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2017: [A Study on Performance and Power Efficiency of Dense Non-Volatile Caches in Multi-Core Systems](https://doi.org/10.1145/3078505.3078547) — ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS)
+- 2017: [A framework for accelerating bottlenecks in GPU execution with assist warps](https://doi.org/10.1016/b978-0-12-803738-6.00015-x) — Elsevier eBooks
+- 2017: [Characterizing diverse handheld apps for customized hardware acceleration](https://doi.org/10.1109/iiswc.2017.8167776) — IEEE International Symposium on Workload Characterization
+- 2017: [Congestion-aware memory management on NUMA platforms: A VMware ESXi case study](https://doi.org/10.1109/iiswc.2017.8167772) — IEEE International Symposium on Workload Characterization
+- 2017: [Controlled Kernel Launch for Dynamic Parallelism in GPUs](https://doi.org/10.1109/hpca.2017.14) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2017: [DEMM: A Dynamic Energy-Saving Mechanism for Multicore Memories](https://doi.org/10.1109/mascots.2017.16) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2017: [Data movement aware computation partitioning](https://doi.org/10.1145/3123939.3123954) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [Exploiting Data Longevity for Enhancing the Lifetime of Flash-based Storage Class Memory](https://doi.org/10.1145/3078505.3078527) — ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS)
+- 2017: [Exploiting Intra-Request Slack to Improve SSD Performance](https://doi.org/10.1145/3037697.3037728) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2017: [Exploring the impact of memory block permutation on performance of a crossbar ReRAM main memory](https://doi.org/10.1109/iiswc.2017.8167774) — IEEE International Symposium on Workload Characterization
+- 2017: [HL-PCM: MLC PCM Main Memory with Accelerated Read](https://doi.org/10.1109/tpds.2017.2705125) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [Hardware-Software Co-design to Mitigate DRAM Refresh Overheads](https://doi.org/10.1145/3037697.3037724) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2017: [Incidental computing on IoT nonvolatile processors](https://doi.org/10.1145/3123939.3124533) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [Leveraging value locality for efficient design of a hybrid cache in multicore processors](https://doi.org/10.1109/iccad.2017.8203753) — venue unavailable
+- 2017: [Optimizing Energy Consumption in GPUs Through Feedback-Driven CTA Scheduling](https://doi.org/10.22360/springsim.2017.hpc.041) — venue unavailable
+- 2017: [POSTER: Location-Aware Computation Mapping for Manycore Processors](https://doi.org/10.1109/pact.2017.20) — International Conference on Parallel Architectures and Compilation Techniques
+- 2017: [Phoenix: A Constraint-Aware Scheduler for Heterogeneous Datacenters](https://doi.org/10.1109/icdcs.2017.262) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Quantifying the Potential Benefits of On-chip Near-Data Computing in Manycore Processors](https://doi.org/10.1109/mascots.2017.26) — IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS)
+- 2017: [REMAP](https://doi.org/10.1145/3132402.3132421) — International Symposium on Memory Systems (MEMSYS)
+- 2017: [Race-to-sleep + content caching + display caching](https://doi.org/10.1145/3123939.3123948) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2017: [SimpleSSD: Modeling Solid State Drives for Holistic System Simulation](https://doi.org/10.1109/lca.2017.2750658) — IEEE Computer Architecture Letters
+- 2017: [TraceTracker: Hardware/software co-evaluation for large-scale I/O workload reconstruction](https://doi.org/10.1109/iiswc.2017.8167759) — IEEE International Symposium on Workload Characterization
+- 2016: [A selective protection scheme of applications using asymmetrically reliable caches](https://doi.org/10.1016/j.sysarc.2016.12.004) — Journal of Systems Architecture
+- 2016: [An in-depth study of next generation interface for emerging non-volatile memories](https://doi.org/10.1109/nvmsa.2016.7547177) — venue unavailable
+- 2016: [Asymmetrically reliable caches for multicore architectures under performance and energy constraints](https://doi.org/10.1007/s10586-016-0641-2) — Cluster Computing
+- 2016: [Boosting access parallelism to PCM-based main memory](https://doi.org/10.1145/3007787.3001211) — ACM SIGARCH Computer Architecture News
+- 2016: [Cache Hierarchy-Aware Query Mapping on Emerging Multicore Architectures](https://doi.org/10.1109/tc.2016.2605682) — IEEE Transactions on Computers
+- 2016: [Cache-Aware Approximate Computing for Decision Tree Learning](https://doi.org/10.1109/ipdpsw.2016.116) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2016: [Exploiting Core Criticality for Enhanced GPU Performance](https://doi.org/10.1145/2896377.2901468) — venue unavailable
+- 2016: [Exploring the Potentials of Parallel Garbage Collection in SSDs for Enterprise Storage Systems](https://doi.org/10.1109/sc.2016.47) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2016: [Improving bank-level parallelism for irregular applications](https://doi.org/10.1109/micro.2016.7783760) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2016: [MLC PCM main memory with accelerated read](https://doi.org/10.1109/ispass.2016.7482082) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2016: [NANDFlashSim](https://doi.org/10.1145/2700310) — ACM Transactions on Storage
+- 2016: [Protecting Code Regions on Asymmetrically Reliable Caches](https://doi.org/10.1007/978-3-319-30695-7_28) — Lecture notes in computer science
+- 2016: [Re-NUCA: A Practical NUCA Architecture for ReRAM Based Last-Level Caches](https://doi.org/10.1109/ipdps.2016.79) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2016: [Scheduling Techniques for GPU Architectures with Processing-In-Memory Capabilities](https://doi.org/10.1145/2967938.2967940) — International Conference on Parallel Architectures and Compilation Techniques
+- 2016: [Stochastic Modeling and Optimization of Stragglers](https://doi.org/10.1109/tcc.2016.2552516) — IEEE Transactions on Cloud Computing
+- 2016: [Storage consolidation: Not always a panacea, but can we ease the pain?](https://doi.org/10.1109/ispass.2016.7482090) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2016: [Trace-based affine reconstruction of codes](https://doi.org/10.1145/2854038.2854056) — International Symposium on Code Generation and Optimization (CGO)
+- 2016: [μC-States](https://doi.org/10.1145/2967938.2967941) — International Conference on Parallel Architectures and Compilation Techniques

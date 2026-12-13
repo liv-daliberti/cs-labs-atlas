@@ -1,0 +1,75 @@
+# Dinghao Wu
+
+69 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Antitoxin: A Framework for Controlling Persistent Backdoors in Federated Learning](https://doi.org/10.1007/978-3-032-23447-6_17) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2026: [From Distortion to Expression: Parallel Multi-Hop Graph Signal Processing Under Heterophily](https://doi.org/10.1109/icassp55912.2026.11463683) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [N-SIM: Enhancing Program Similarity Analysis with Over-Basic-Block Semantic Comparison](https://doi.org/10.5220/0015037400004015) — International Conference on Evaluation of Novel Approaches to Software Engineering
+- 2026: [Threat-Preserving Representation Sensitivity in Agent-Security Benchmarks](https://arxiv.org/abs/2610.03585) — arXiv (Cornell University)
+- 2026: [Your Agent's Memories Are Not Its Own: Forged Reasoning Attacks on LLM Agent Memory and Defenses](https://arxiv.org/abs/2607.05029) — arXiv (Cornell University)
+- 2025: [FlatD: Protecting Deep Neural Network Program from Reversing Attacks](https://doi.org/10.1109/icse-seip66354.2025.00062) — IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2025: [LiteRSan: Lightweight Memory Safety Via Rust-specific Program Analysis and Selective Instrumentation](http://arxiv.org/abs/2509.16389) — arXiv (Cornell University)
+- 2025: [Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity](http://arxiv.org/abs/2502.08788) — arXiv (Cornell University)
+- 2024: [DOS-GNN: Dual-Feature Aggregations with Over-Sampling for Class-Imbalanced Fraud Detection On Graphs](https://doi.org/10.1109/ijcnn60899.2024.10650494) — venue unavailable
+- 2024: [Enhancing Malware Classification via Self-Similarity Techniques](https://doi.org/10.1109/tifs.2024.3433372) — IEEE Transactions on Information Forensics and Security
+- 2024: [H$$^2$$GNN: Graph Neural Networks with Homophilic and Heterophilic Feature Aggregations](https://doi.org/10.1007/978-981-97-5572-1_23) — Lecture notes in computer science
+- 2024: [Jailbreak Open-Sourced Large Language Models via Enforced Decoding](https://doi.org/10.18653/v1/2024.acl-long.299) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Veiled Pathways: Investigating Covert and Side Channels Within GPU Uncore](https://doi.org/10.1109/micro61859.2024.00088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2021: [Abacus: A Tool for Precise Side-Channel Analysis](https://doi.org/10.1109/icse-companion52605.2021.00110) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2021: [Abacus: Precise Side-Channel Analysis](https://doi.org/10.1109/icse43902.2021.00078) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2021: [Characterizing AI Model Inference Applications Running in the SGX Environment](https://doi.org/10.1109/nas51552.2021.9605445) — IEEE International Conference on Networking, Architecture and Storage (NAS)
+- 2021: [Deep Learning for COVID-19](https://doi.org/10.1007/978-3-030-74761-9_23) — Studies in computational intelligence
+- 2021: [Enhancing Robustness of Graph Convolutional Networks via Dropping Graph Connections](https://doi.org/10.1007/978-3-030-67664-3_25) — Lecture notes in computer science
+- 2021: [Fine-Grained Compiler Identification With Sequence-Oriented Neural Modeling](https://doi.org/10.1109/access.2021.3069227) — IEEE Access
+- 2021: [One Engine to Fuzz ’em All: Generic Language Processor Testing with Semantic Validation](https://doi.org/10.1109/sp40001.2021.00071) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2021: [Parema: an unpacking framework for demystifying VM-based Android packers](https://doi.org/10.1145/3460319.3464839) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2021: [Shedding light into the darknet](https://doi.org/10.1145/3485983.3493347) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2021: [Watermarking-based Defense against Adversarial Attacks on Deep Neural Networks](https://doi.org/10.1109/ijcnn52387.2021.9534236) — venue unavailable
+- 2020: [Large-Scale Third-Party Library Detection in Android Markets](https://doi.org/10.1109/tse.2018.2872958) — IEEE Transactions on Software Engineering
+- 2020: [Model Checking – Case Study of a Temporary Structures Monitoring System](https://doi.org/10.1007/978-3-030-41560-0_8) — Springer eBooks
+- 2020: [Not All Coverage Measurements Are Equal: Fuzzing by Coverage Accounting for Input Prioritization](https://doi.org/10.14722/ndss.2020.24422) — Network and Distributed System Security Symposium
+- 2020: [PackerGrind: An Adaptive Unpacking System for Android Apps](https://doi.org/10.1109/tse.2020.2996433) — IEEE Transactions on Software Engineering
+- 2020: [Plagiarism Detection of Multi-Threaded Programs via Siamese Neural Networks](https://doi.org/10.1109/access.2020.3021184) — IEEE Access
+- 2020: [Plagiarism Detection of Multi-threaded Programs Using Frequent Behavioral Pattern Mining](https://doi.org/10.1142/s0218194020400252) — International Journal of Software Engineering and Knowledge Engineering
+- 2020: [Quantitative Assessment on the Limitations of Code Randomization for Legacy Binaries](https://doi.org/10.1109/eurosp48549.2020.00009) — IEEE European Symposium on Security and Privacy
+- 2020: [SQUIRREL: Testing Database Management Systems with Language Validity and Coverage Feedback](https://doi.org/10.1145/3372297.3417260) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2020: [Semi-Synchronized Non-Blocking Concurrent Kernel Cruising](https://doi.org/10.1109/tcc.2020.2970183) — IEEE Transactions on Cloud Computing
+- 2020: [Unexpected Data Dependency Creation and Chaining: A New Attack to SDN](https://doi.org/10.1109/sp40000.2020.00017) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2019: [A Lightweight Framework for Regular Expression Verification](https://doi.org/10.1109/hase.2019.00011) — Proceedings - IEEE International Symposium on High-Assurance Systems Engineering/Proceedings
+- 2019: [Automatic Grading of Programming Assignments: An Approach Based on Formal Semantics](https://doi.org/10.1109/icse-seet.2019.00022) — IEEE/ACM International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)
+- 2019: [Bridging the Gap Between Security Tools and SDN Controllers](https://doi.org/10.4108/eai.10-1-2019.156242) — ICST Transactions on Security and Safety
+- 2019: [DeepFuzz: Automatic Generation of Syntax Valid C Programs for Fuzz Testing](https://doi.org/10.1609/aaai.v33i01.33011044) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Higher-order Weighted Graph Convolutional Networks](http://arxiv.org/abs/1911.04129) — arXiv (Cornell University)
+- 2019: [Identifying Cache-Based Side Channels through Secret-Augmented Abstract Interpretation](http://arxiv.org/abs/1905.13332) — arXiv (Cornell University)
+- 2019: [MetaHunt](https://doi.org/10.1145/3338503.3357720) — venue unavailable
+- 2019: [Xmark: Dynamic Software Watermarking Using Collatz Conjecture](https://doi.org/10.1109/tifs.2019.2908071) — IEEE Transactions on Information Forensics and Security
+- 2017: [Adaptive Unpacking of Android Apps](https://doi.org/10.1109/icse.2017.40) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2017: [Automated Synthesis of Access Control Lists](https://doi.org/10.1109/icssa.2017.26) — International Conference on Software Security and Assurance (ICSSA)
+- 2017: [BinSIM: Trace-based semantic binary diffing via system call sliced segment equivalence checking](https://atc.usenix.org/system/files/conference/usenixsecurity17/sec17-ming.pdf) — USENIX Security Symposium
+- 2017: [Binary Code Retrofitting and Hardening Using SGX](https://doi.org/10.1145/3141235.3141244) — venue unavailable
+- 2017: [CacheD: Identifying Cache-Based Timing Channels in Production Software](http://repository.hkust.edu.hk/ir/Record/1783.1-95276) — Rare & Special e-Zone (The Hong Kong University of Science and Technology)
+- 2017: [Composite Software Diversification](https://doi.org/10.1109/icsme.2017.61) — IEEE International Conference on Software Maintenance and Evolution (ICSME)
+- 2017: [Cryptographic Function Detection in Obfuscated Binaries via Bit-Precise Symbolic Loop Mapping](https://doi.org/10.1109/sp.2017.56) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2017: [FEAST 2017](https://doi.org/10.1145/3133956.3137052) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [In-memory fuzzing for binary code similarity analysis](https://doi.org/10.1109/ase.2017.8115645) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2017: [LibD: Scalable and Precise Third-Party Library Detection in Android Markets](https://doi.org/10.1109/icse.2017.38) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2017: [Semantics-Aware Machine Learning for Function Recognition in Binary Code](https://doi.org/10.1109/icsme.2017.59) — IEEE International Conference on Software Maintenance and Evolution (ICSME)
+- 2017: [Semantics-Based Obfuscation-Resilient Binary Code Similarity Comparison with Applications to Software and Algorithm Plagiarism Detection](https://doi.org/10.1109/tse.2017.2655046) — IEEE Transactions on Software Engineering
+- 2016: [An Analysis of BIM Web Service Requirements and Design to Support Energy Efficient Building Lifecycle](https://doi.org/10.3390/buildings6020020) — Buildings
+- 2016: [BinCFP: Efficient Multi-threaded Binary Code Control Flow Profiling](https://doi.org/10.1109/scam.2016.21) — IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM)
+- 2016: [Deviation-Based Obfuscation-Resilient Program Equivalence Checking With Application to Software Plagiarism Detection](https://doi.org/10.1109/tr.2016.2570554) — IEEE Transactions on Reliability
+- 2016: [Feature-Based Software Customization: Preliminary Analysis, Formalization, and Methods](https://doi.org/10.1109/hase.2016.27) — Proceedings - IEEE International Symposium on High-Assurance Systems Engineering/Proceedings
+- 2016: [Generalized Dynamic Opaque Predicates: A New Control Flow Obfuscation Method](https://doi.org/10.1007/978-3-319-45871-7_20) — Lecture notes in computer science
+- 2016: [Impeding behavior-based malware analysis via replacement attacks to malware specifications](https://doi.org/10.1007/s11416-016-0281-3) — Journal of Computer Virology and Hacking Techniques
+- 2016: [JRed: Program Customization and Bloatware Mitigation Based on Static Analysis](https://doi.org/10.1109/compsac.2016.146) — IEEE Annual Computer Software and Applications Conference (COMPSAC)
+- 2016: [MalwareHunt: semantics-based malware diffing speedup by normalized basic block memoization](https://doi.org/10.1007/s11416-016-0279-x) — Journal of Computer Virology and Hacking Techniques
+- 2016: [Moving Target Defense Against Network Reconnaissance with Software Defined Networking](https://doi.org/10.1007/978-3-319-45871-7_13) — Lecture notes in computer science
+- 2016: [Natural Shell](https://doi.org/10.4018/ijpop.2016010101) — International Journal of People-Oriented Programming
+- 2016: [Program-object Level Data Flow Analysis with Applications to Data Leakage and Contamination Forensics](https://doi.org/10.1145/2857705.2857747) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2016: [Repackage-Proofing Android Apps](https://doi.org/10.1109/dsn.2016.56) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2016: [StraightTaint: decoupled offline symbolic taint analysis](https://doi.org/10.1145/2970276.2970299) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2016: [Translingual Obfuscation](https://doi.org/10.1109/eurosp.2016.21) — IEEE European Symposium on Security and Privacy
+- 2016: [UROBOROS: Instrumenting Stripped Binaries with Static Reassembling](https://doi.org/10.1109/saner.2016.106) — IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+- 2016: [iCruiser: Protecting Kernel Link-Based Data Structures with Secure Canary](https://doi.org/10.1109/qrs-c.2016.9) — IEEE International Conference on Software Quality, Reliability and Security Companion (QRS-C)

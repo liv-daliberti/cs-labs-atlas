@@ -1,0 +1,65 @@
+# Trent Jaeger
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2023: [All Your PC Are Belong to Us: Exploiting Non-control-Transfer Instruction BTB Updates for Dynamic PC Extraction](https://doi.org/10.1145/3579371.3589100) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2023: [Assessing the Impact of Efficiently Protecting Ten Million Stack Objects from Memory Errors Comprehensively](https://doi.org/10.1109/secdev56634.2023.00021) — IEEE Secure Development Conference (SecDev)
+- 2023: [Evolving Operating System Kernels Towards Secure Kernel-Driver Interfaces](https://doi.org/10.1145/3593856.3595914) — Workshop on Hot Topics in Operating Systems
+- 2023: [Impact of Emerging Hardware on Security and Privacy](https://doi.org/10.1109/msec.2023.3258206) — IEEE Security & Privacy
+- 2023: [Looking Backwards (and Forwards): NSF Secure and Trustworthy Computing 20-Year Retrospective Panel Transcription](https://doi.org/10.1109/msec.2022.3208721) — IEEE Security & Privacy
+- 2023: [No Free Lunch: On the Increased Code Reuse Attack Surface of Obfuscated Programs](https://doi.org/10.1109/dsn58367.2023.00039) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2023: [On Bridges and Software](http://dx.doi.org/10.1109/msec.2023.3258207) — IEEE Security & Privacy
+- 2023: [PolyScope: Multi-Policy Access Control Analysis to Triage Android Scoped Storage](https://doi.org/10.1109/tdsc.2023.3310402) — IEEE Transactions on Dependable and Secure Computing
+- 2023: [Triaging Android Systems Using Bayesian Attack Graphs](https://doi.org/10.1109/secdev56634.2023.00031) — IEEE Secure Development Conference (SecDev)
+- 2023: [Unsafe at Any Copy: Name Collisions from Mixing Case Sensitivities](http://arxiv.org/abs/2211.16735) — arXiv (Cornell University)
+- 2022: [Enforcing Multilevel Security Policies in Unstable Networks](https://doi.org/10.1109/tnsm.2022.3176820) — IEEE Transactions on Network and Service Management
+- 2022: [IOTA: A Framework for Analyzing System-Level Security of IoTs](https://doi.org/10.1109/iotdi54339.2022.00017) — IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI)
+- 2022: [Pagoda: Towards Binary Code Privacy Protection with SGX-based Execute-Only Memory](https://doi.org/10.1109/seed55351.2022.00019) — venue unavailable
+- 2022: [Progressive Scrutiny: Incremental Detection of UBI bugs in the Linux Kernel](https://doi.org/10.14722/ndss.2022.24380) — Network and Distributed System Security Symposium
+- 2022: [The Taming of the Stack: Isolating Stack Data from Memory Errors](https://doi.org/10.14722/ndss.2022.23060) — Network and Distributed System Security Symposium
+- 2022: [Towards System-Level Security Analysis of IoT Using Attack Graphs](https://doi.org/10.1109/tmc.2022.3231567) — IEEE Transactions on Mobile Computing
+- 2021: [A Survey on Sensor-Based Threats and Attacks to Smart Devices and Applications](https://doi.org/10.1109/comst.2021.3064507) — IEEE Communications Surveys & Tutorials
+- 2021: [A model checking-based security analysis framework for IoT systems](https://doi.org/10.1016/j.hcc.2021.100004) — High-Confidence Computing
+- 2021: [Analyzing the Overhead of File Protection by Linux Security Modules](https://doi.org/10.1145/3433210.3453078) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Analyzing the Overhead of Filesystem Protection Using Linux Security Modules](http://arxiv.org/abs/2101.11611) — arXiv (Cornell University)
+- 2021: [Demystifying Android’s Scoped Storage Defense](https://doi.org/10.1109/msec.2021.3090564) — IEEE Security & Privacy
+- 2021: [Exploitation Techniques for Data-oriented Attacks with Existing and Potential Defense Approaches](https://doi.org/10.1145/3462699) — ACM Transactions on Privacy and Security
+- 2021: [Fine-grained Program Partitioning for Security](https://doi.org/10.1145/3447852.3458717) — venue unavailable
+- 2021: [SolarWinds and the Challenges of Patching: Can We Ever Stop Dancing With the Devil?](https://doi.org/10.1109/msec.2021.3050433) — IEEE Security & Privacy
+- 2021: [Towards Practical Integrity in the Smart Home with HomeEndorser](http://arxiv.org/abs/2109.05139) — arXiv (Cornell University)
+- 2020: [Hardware Assisted Buffer Protection Mechanisms for Embedded RISC-V](https://doi.org/10.1109/tcad.2020.2984407) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Lightweight kernel isolation with virtualization and VM functions](https://doi.org/10.1145/3381052.3381328) — ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)
+- 2020: [MLSNet: A Policy Complying Multilevel Security Framework for Software Defined Networking](https://doi.org/10.1109/tnsm.2020.3045998) — IEEE Transactions on Network and Service Management
+- 2020: [Static Analysis Opportunities for Improving Agile and Moving Target Defenses](https://doi.org/10.1145/3411496.3421230) — ACM Workshop on Moving Target Defense (MTD)
+- 2020: [Types and Abstract Interpretation for Authorization Hook Advice](https://doi.org/10.1109/csf49147.2020.00018) — Proceedings - Computer Security Foundations Workshop/Proceedings
+- 2019: [Employing attack graphs for intrusion detection](https://doi.org/10.1145/3368860.3368862) — New Security Paradigms Workshop
+- 2019: [EnTrust: Regulating Sensor Access by Cooperating Programs via Delegation Graphs](https://www.usenix.org/system/files/sec19-petracca.pdf) — USENIX Security Symposium
+- 2019: [Exploitation Techniques and Defenses for Data-Oriented Attacks](https://doi.org/10.1109/secdev.2019.00022) — IEEE Cybersecurity Development (SecDev)
+- 2019: [FIXER: Flow Integrity Extensions for Embedded RISC-V](https://doi.org/10.23919/date.2019.8714980) — Design, Automation, and Test in Europe
+- 2019: [ForeSee: A Cross-Layer Vulnerability Detection Framework for the Internet of Things](https://doi.org/10.1109/mass.2019.00036) — IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)
+- 2019: [Program-mandering](https://doi.org/10.1145/3319535.3354218) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2018: [Block Oriented Programming](https://doi.org/10.1145/3243734.3243739) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2018: [Block Oriented Programming: Automating Data-Only Attacks](http://arxiv.org/abs/1805.04767) — arXiv (Cornell University)
+- 2018: [Building a Trustworthy Execution Environment to Defeat Exploits from both Cyber Space and Physical Space for ARM](https://doi.org/10.1109/tdsc.2018.2861756) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [Mission-Oriented Security Model, Incorporating Security Risk, Cost and Payout](https://doi.org/10.1007/978-3-030-01704-0_11) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Security namespace: making Linux security frameworks available to containers](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-sun.pdf) — USENIX Security Symposium
+- 2017: [Adversarial Network Forensics in Software Defined Networking](https://doi.org/10.1145/3050220.3050223) — Symposium on SDN Research
+- 2017: [Aware: Preventing abuse of privacy-sensitive sensors via operation bindings](https://atc.usenix.org/system/files/conference/usenixsecurity17/sec17-petracca.pdf) — USENIX Security Symposium
+- 2017: [Building on the Success of Building Security In](https://doi.org/10.1109/msp.2017.3151336) — IEEE Security & Privacy
+- 2017: [CFG Construction Soundness in Control-Flow Integrity](https://doi.org/10.1145/3139337.3139339) — venue unavailable
+- 2017: [GRIFFIN](https://doi.org/10.1145/3037697.3037716) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2017: [Jaal](https://doi.org/10.1145/3143361.3143399) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2017: [Long-Span Program Behavior Modeling and Attack Detection](https://doi.org/10.1145/3105761) — ACM Transactions on Privacy and Security
+- 2017: [On Risk in Access Control Enforcement](https://doi.org/10.1145/3078861.3078872) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2017: [PtrSplit](https://doi.org/10.1145/3133956.3134066) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [Taming the Costs of Trustworthy Provenance through Policy Reduction](https://doi.org/10.1145/3062180) — ACM Transactions on Internet Technology
+- 2017: [TrustShadow: Secure Execution of Unmodified Applications with ARM TrustZone](https://doi.org/10.1145/3081333.3081349) — International Conference on Mobile Systems, Applications, and Services
+- 2017: [{ACCESSPROV}: Tracking the Provenance of Access Control Decisions](https://www.usenix.org/system/files/conference/tapp2017/tapp17_paper_capobianco.pdf) — venue unavailable
+- 2016: [Agility maneuvers to mitigate inference attacks on sensed location data](https://doi.org/10.1109/milcom.2016.7795336) — IEEE Military Communications Conference (MILCOM)
+- 2016: [Aware: Controlling App Access to I/O Devices on Mobile Platforms](http://arxiv.org/abs/1604.02171) — arXiv (Cornell University)
+- 2016: [Fine-Grained Control-Flow Integrity for Kernel Software](https://doi.org/10.1109/eurosp.2016.24) — IEEE European Symposium on Security and Privacy
+- 2016: [Leveraging Data Provenance to Enhance Cyber Resilience](https://doi.org/10.1109/secdev.2016.034) — IEEE Cybersecurity Development (SecDev)
+- 2016: [Maintaining Authorization Hook Placements Across Program Versions](https://doi.org/10.1109/secdev.2016.024) — IEEE Cybersecurity Development (SecDev)
+- 2016: [Pileus](https://doi.org/10.1145/2991079.2991109) — venue unavailable

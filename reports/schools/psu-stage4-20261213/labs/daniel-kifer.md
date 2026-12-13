@@ -1,0 +1,98 @@
+# Daniel Kifer
+
+92 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Accurate and Scalable Matrix Mechanisms via Divide and Conquer](http://arxiv.org/abs/2604.00868) — arXiv (Cornell University)
+- 2026: [Automatic Extraction of a Generalized Physics‐Based Feature From Time‐Lapse Active Source Ultrasonic Waveforms for Prediction of Shear Stress in Laboratory Friction Experiments](https://doi.org/10.1029/2026jh001256) — Journal of Geophysical Research Machine Learning and Computation
+- 2026: [Composition for Pufferfish Privacy](https://doi.org/10.14778/3828612.3828632) — Proceedings of the VLDB Endowment
+- 2026: [DP4SQL: Differentially Private SQL with Flexible Privacy Policies](https://arxiv.org/abs/2606.07883) — arXiv (Cornell University)
+- 2026: [Fast Private Adaptive Query Answering for Large Data Domains](http://arxiv.org/abs/2602.05674) — arXiv (Cornell University)
+- 2026: [ResidualPlanner+: a scalable matrix mechanism for marginals and beyond.](https://doi.org/10.1007/s00778-026-00981-9) — The VLDB Journal
+- 2026: [Statistics-Friendly Confidentiality Protection for Establishment Data, with Applications to the QCEW](https://doi.org/10.56553/popets-2026-0100) — Proceedings on Privacy Enhancing Technologies
+- 2025: [A Transfer Learning Approach to the Prediction of Porosity in Additively Manufactured Metallic Components](https://doi.org/10.1016/j.ndteint.2025.103531) — NDT & E International
+- 2025: [Avoiding Floating-Point Side Channels in the Report Noisy Max with Gap Mechanism](https://doi.org/10.29012/jpc.894) — Journal of Privacy and Confidentiality
+- 2025: [Click Without Compromise: Online Advertising Measurement via Per User Differential Privacy](https://doi.org/10.1109/sp61157.2025.00187) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [Disclosure Avoidance for the 2020 Census Demographic and Housing Characteristics File](https://doi.org/10.1162/99608f92.f1065159) — Harvard Data Science Review
+- 2025: [The Value of Terrain Pattern, High‐Resolution Data and Ensemble Modeling for Landslide Susceptibility Prediction](https://doi.org/10.1029/2024jh000460) — Journal of Geophysical Research Machine Learning and Computation
+- 2025: [Toward a Principled Framework for Disclosure Avoidance](https://doi.org/10.1162/99608f92.db29c137) — Harvard Data Science Review
+- 2024: [A Physics-Informed Clustering Approach for Ultrasonics-Based Nondestructive Evaluation](https://doi.org/10.1016/j.ndteint.2025.103362) — NDT & E International
+- 2024: [Exact Privacy Analysis of the Gaussian Sparse Histogram Mechanism](https://doi.org/10.29012/jpc.823) — Journal of Privacy and Confidentiality
+- 2024: [Geographic Spines in the 2020 Census Disclosure Avoidance System](https://doi.org/10.29012/jpc.875) — Journal of Privacy and Confidentiality
+- 2024: [Investigating Symbolic Capabilities of Large Language Models](http://arxiv.org/abs/2405.13209) — arXiv (Cornell University)
+- 2024: [PatchRefineNet: Improving Binary Segmentation by Incorporating Signals from Optimal Patch-wise Binarization](http://dx.doi.org/10.1109/wacv57701.2024.00139) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [Physics informed neural network can retrieve rate and state friction parameters from acoustic monitoring of laboratory stick-slip experiments](https://doi.org/10.1038/s41598-024-75826-y) — Scientific Reports
+- 2024: [Precision, Stability, and Generalization: A Comprehensive Assessment of RNNs learnability capability for Classifying Counter and Dyck Languages](http://arxiv.org/abs/2410.03118) — arXiv (Cornell University)
+- 2024: [Reconstruction Attacks on Aggressive Relaxations of Differential Privacy](https://doi.org/10.29012/jpc.871) — Journal of Privacy and Confidentiality
+- 2024: [SAMIC: Segment Anything with In-Context Spatial Prompt Engineering](http://arxiv.org/abs/2412.11998) — arXiv (Cornell University)
+- 2024: [Stability Analysis of Various Symbolic Rule Extraction Methods from Recurrent Neural Network](http://arxiv.org/abs/2402.02627) — arXiv (Cornell University)
+- 2023: [A Simulated Reconstruction and Reidentification Attack on the 2010 U.S. Census: Full Technical Report](https://doi.org/10.2139/ssrn.4675183) — SSRN Electronic Journal
+- 2023: [An in-depth examination of requirements for disclosure risk assessment](https://doi.org/10.1073/pnas.2220558120) — Proceedings of the National Academy of Sciences
+- 2023: [Answering Private Linear Queries Adaptively Using the Common Mechanism](https://doi.org/10.14778/3594512.3594519) — Proceedings of the VLDB Endowment
+- 2023: [Backpropagation-Free Deep Learning with Recursive Local Representation Alignment](https://doi.org/10.1609/aaai.v37i8.26118) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Differentiable modeling to unify machine learning and physical models and advance Geosciences](http://arxiv.org/abs/2301.04027) — arXiv (Cornell University)
+- 2023: [Differentiable modelling to unify machine learning and physical models for geosciences](https://doi.org/10.1038/s43017-023-00450-9) — Nature Reviews Earth & Environment
+- 2023: [Estimating Uncertainty in Landslide Segmentation Models](http://arxiv.org/abs/2311.11138) — arXiv (Cornell University)
+- 2023: [On the Computational Complexity and Formal Hierarchy of Second Order Recurrent Neural Networks](http://arxiv.org/abs/2309.14691) — arXiv (Cornell University)
+- 2023: [On the Tensor Representation and Algebraic Homomorphism of the Neural State Turing Machine](http://arxiv.org/abs/2309.14690) — arXiv (Cornell University)
+- 2023: [Using a physics-informed neural network and fault zone acoustic monitoring to predict lab earthquakes](https://doi.org/10.1038/s41467-023-39377-6) — Nature Communications
+- 2022: [Bayesian and Frequentist Semantics for Common Variations of Differential Privacy: Applications to the 2020 Census](http://arxiv.org/abs/2209.03310) — arXiv (Cornell University)
+- 2022: [Constructing a Large-Scale Landslide Database Across Heterogeneous Environments Using Task-Specific Model Updates](https://doi.org/10.1109/jstars.2022.3177025) — IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- 2022: [Free gap estimates from the exponential mechanism, sparse vector, noisy max and related algorithms](https://doi.org/10.1007/s00778-022-00728-2) — The VLDB Journal
+- 2022: [Neural JPEG: End-to-End Image Compression Leveraging a Standard JPEG Encoder-Decoder](https://doi.org/10.1109/dcc52660.2022.00082) — DCC
+- 2022: [The 2020 Census Disclosure Avoidance System TopDown Algorithm](https://doi.org/10.1162/99608f92.529e3cb9) — Harvard Data Science Review
+- 2022: [The Data Synergy Effects of Time‐Series Deep Learning Models in Hydrology](https://doi.org/10.1029/2021wr029583) — Water Resources Research
+- 2022: [The neural coding framework for learning generative models](https://doi.org/10.1038/s41467-022-29632-7) — Nature Communications
+- 2021: [An Empirical Analysis of Recurrent Learning Algorithms in Neural Lossy Image Compression Systems](https://doi.org/10.1109/dcc50243.2021.00073) — DCC
+- 2021: [An Uncertainty Principle is a Price of Privacy-Preserving Microdata](http://arxiv.org/abs/2110.13239) — arXiv (Cornell University)
+- 2021: [DPGen: Automated Program Synthesis for Differential Privacy](https://doi.org/10.1145/3460120.3484781) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [Deep Learning Can Predict Laboratory Quakes From Active Source Seismic Data](https://doi.org/10.1029/2021gl093187) — Geophysical Research Letters
+- 2021: [OmniLayout: Room Layout Reconstruction from Indoor Spherical Panoramas](https://doi.org/10.1109/cvprw53098.2021.00411) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Optimizing fitness-for-use of differentially private linear queries](https://doi.org/10.14778/3467861.3467864) — Proceedings of the VLDB Endowment
+- 2021: [Physics-informed deep learning for prediction of CO2 storage site response](https://doi.org/10.1016/j.jconhyd.2021.103835) — Journal of Contaminant Hydrology
+- 2021: [Recognizing Long Grammatical Sequences Using Recurrent Networks Augmented With An External Differentiable Stack](http://arxiv.org/abs/2004.07623) — arXiv (Cornell University)
+- 2021: [Recognizing and Verifying Mathematical Equations using Multiplicative Differential Neural Units](https://doi.org/10.1609/aaai.v35i6.16634) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [CheckDP: An Automated and Integrated Approach for Proving Differential Privacy or Finding Precise Counterexamples](https://doi.org/10.1145/3372297.3417282) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2020: [Continual Learning of Recurrent Neural Networks by Locally Aligning Distributed Representations](https://doi.org/10.1109/tnnls.2019.2953622) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Differentially Private Deep Learning with Direct Feedback Alignment](http://arxiv.org/abs/2010.03701) — arXiv (Cornell University)
+- 2020: [Evaluating the Potential and Challenges of an Uncertainty Quantification Method for Long Short‐Term Memory Models for Soil Moisture Predictions](https://doi.org/10.1029/2020wr028095) — Water Resources Research
+- 2020: [Follow The Curve: Arbitrarily Oriented Scene Text Detection Using Key Points Spotting And Curve Prediction](https://doi.org/10.1109/icme46284.2020.9102770) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2020: [Guidelines for Implementing and Auditing Differentially Private Systems](http://arxiv.org/abs/2002.04049) — arXiv (Cornell University)
+- 2020: [Large-Scale Gradient-Free Deep Learning with Recursive Local Representation Alignment](http://arxiv.org/abs/2002.03911) — arXiv (Cornell University)
+- 2020: [Scaling up Differentially Private Deep Learning with Fast Per-Example Gradient Clipping](https://doi.org/10.2478/popets-2021-0008) — Proceedings on Privacy Enhancing Technologies
+- 2019: [A Neural Temporal Model for Human Motion Prediction](https://doi.org/10.1109/cvpr.2019.01239) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [A Simple Baseline for Travel Time Estimation using Large-scale Trip Data](https://doi.org/10.1145/3293317) — ACM Transactions on Intelligent Systems and Technology
+- 2019: [A learning-based text synthesis engine for scene text detection](https://dblp.uni-trier.de/db/conf/bmvc/bmvc2019.html#YangHKG19) — venue unavailable
+- 2019: [Adversarial Training for Community Question Answer Selection Based on Multi-Scale Matching](https://doi.org/10.1609/aaai.v33i01.3301395) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Differentially Private Confidence Intervals for Empirical Risk Minimization](https://doi.org/10.29012/jpc.660) — Journal of Privacy and Confidentiality
+- 2019: [ET-Lasso](https://doi.org/10.1145/3292500.3330910) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2019: [ET-Lasso: A New Efficient Tuning of Lasso-type Regularization for High-Dimensional Data](http://arxiv.org/abs/1810.04513) — arXiv (Cornell University)
+- 2019: [Free gap information from the differentially private sparse vector and noisy max mechanisms](https://doi.org/10.14778/3368289.3368295) — Proceedings of the VLDB Endowment
+- 2019: [Large Scale Scene Text Verification with Guided Attention](https://doi.org/10.1007/978-3-030-20873-8_17) — Lecture notes in computer science
+- 2019: [Network Spillovers and Neighborhood Crime: A Computational Statistics Analysis of Employment-Based Networks of Neighborhoods](https://doi.org/10.1080/07418825.2019.1602160) — Justice Quarterly
+- 2019: [Proving differential privacy with shadow execution](https://doi.org/10.1145/3314221.3314619) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2019: [TextContourNet: A Flexible and Effective Framework for Improving Scene Text Detection Architecture With a Multi-Task Cascade](https://doi.org/10.1109/wacv.2019.00077) — IEEE Winter Conference on Applications of Computer Vision
+- 2018: [Concentrated Differentially Private Gradient Descent with Adaptive per-Iteration Privacy Budget](https://doi.org/10.1145/3219819.3220076) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2018: [Detecting Outliers in Data with Correlated Measures](https://doi.org/10.1145/3269206.3271798) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Detecting Violations of Differential Privacy](https://doi.org/10.1145/3243734.3243818) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2018: [Differentially private hierarchical count-of-counts histograms](https://doi.org/10.14778/3236187.3236202) — Proceedings of the VLDB Endowment
+- 2018: [HESS Opinions: Incubating deep-learning-powered hydrologic science advances as a community](https://doi.org/10.5194/hess-22-5639-2018) — Hydrology and earth system sciences
+- 2018: [Reminiscenses of Steve Fienberg](https://doi.org/10.29012/jpc.705) — Journal of Privacy and Confidentiality
+- 2018: [Statistical Approximating Distributions Under Differential Privacy](https://doi.org/10.29012/jpc.666) — Journal of Privacy and Confidentiality
+- 2017: [A New Class of Private Chi-Square Hypothesis Tests.](http://proceedings.mlr.press/v54/rogers17a/rogers17a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2017: [Aggregating Local Context for Accurate Scene Text Detection](https://doi.org/10.1007/978-3-319-54193-8_18) — Lecture notes in computer science
+- 2017: [Differential Privacy: Protecting Individuals from Re-Identification](https://doi.org/10.5281/zenodo.4122000) — Zenodo (CERN European Organization for Nuclear Research)
+- 2017: [Improving Offline Handwritten Chinese Character Recognition by Iterative Refinement](https://doi.org/10.1109/icdar.2017.11) — venue unavailable
+- 2017: [Learning to Extract Semantic Structure from Documents Using Multimodal Fully Convolutional Neural Networks](https://doi.org/10.1109/cvpr.2017.462) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Learning to Read Irregular Text with Attention Mechanisms](https://doi.org/10.24963/ijcai.2017/458) — International Joint Conference on Artificial Intelligence
+- 2017: [LightDP: towards automating differential privacy proofs](https://doi.org/10.1145/3093333.3009884) — ACM SIGPLAN Notices
+- 2017: [Multi-Scale Multi-Task FCN for Semantic Page Segmentation and Table Detection](https://doi.org/10.1109/icdar.2017.50) — venue unavailable
+- 2017: [Multi-scale FCN with Cascaded Instance Aware Segmentation for Arbitrary Oriented Word Spotting in the Wild](https://doi.org/10.1109/cvpr.2017.58) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Non-Stationary Model for Crime Rate Inference Using Modern Urban Data](https://doi.org/10.1109/tbdata.2017.2786405) — IEEE Transactions on Big Data
+- 2017: [Predicting Demographics of High-Resolution Geographies with Geotagged Tweets](https://doi.org/10.1609/aaai.v31i1.10757) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Prolongation of SMAP to Spatiotemporally Seamless Coverage of Continental U.S. Using a Deep Learning Neural Network](https://doi.org/10.1002/2017gl075619) — Geophysical Research Letters
+- 2017: [Smart Library: Identifying Books on Library Shelves Using Supervised Deep Learning for Scene Text Reading](https://doi.org/10.1109/jcdl.2017.7991581) — ACM/IEEE Joint Conference on Digital Libraries
+- 2017: [Unifying Adversarial Training Algorithms with Data Gradient Regularization](https://doi.org/10.1162/neco_a_00928) — Neural Computation
+- 2016: [Crime Rate Inference with Big Data](https://doi.org/10.1145/2939672.2939736) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
+- 2016: [Detecting Arbitrary Oriented Text in the Wild with a Visual Attention Model](https://doi.org/10.1145/2964284.2967282) — ACM International Conference on Multimedia (ACM MM)

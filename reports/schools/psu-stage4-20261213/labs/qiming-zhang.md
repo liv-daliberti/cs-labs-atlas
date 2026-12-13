@@ -1,0 +1,80 @@
+# Qiming Zhang
+
+74 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [Boosting Discharge Energy Density of Commercially Available Polyethylene via Post-Polymerization Modification](https://doi.org/10.1021/acs.macromol.5c02326) — Macromolecules
+- 2025: [Dual‐Functional High‐Entropy Polymer Exhibiting Giant Cross‐Energy Couplings at Low Fields](https://doi.org/10.1002/smsc.202400624) — Small Science
+- 2025: [Enhanced breakdown strength and reduced polarization hysteresis in relaxor ferroelectric polymers with increased gamma phase content for energy storage capacitors](https://doi.org/10.1063/5.0246289) — Applied Physics Letters
+- 2025: [Fluorine-free strongly dipolar polymers exhibit tunable ferroelectricity](https://doi.org/10.1126/science.ads4702) — Science
+- 2025: [High crystallinity and polar-phase content in electrospun P(VDF-TrFE) nanofibers with low molecular weight](https://doi.org/10.1063/5.0267697) — Journal of Applied Physics
+- 2025: [Multicalorics II](https://doi.org/10.1063/5.0275277) — Journal of Applied Physics
+- 2024: [AFM-IR study of interfacial nanostructures in high-temperature dilute nanocomposites](https://doi.org/10.1063/5.0205468) — Applied Physics Letters
+- 2024: [Dilute Nanocomposites: Tuning Polymer Chain Local Nanostructures to Enhance Dielectric Responses](https://doi.org/10.1002/adma.202311739) — Advanced Materials
+- 2024: [High-temperature semicrystalline/amorphous polymer blends exhibiting enhanced dielectric constant with high breakdown strength](https://doi.org/10.1016/j.nanoen.2024.109898) — Nano Energy
+- 2024: [Scalable all polymer dielectrics with self-assembled nanoscale multiboundary exhibiting superior high temperature capacitive performance](https://doi.org/10.1038/s41467-024-53674-8) — Nature Communications
+- 2023: [A self-actuated electrocaloric polymer heat pump design exploiting the synergy of electrocaloric effect and electrostriction](https://doi.org/10.1088/2515-7655/acc278) — Journal of Physics Energy
+- 2023: [Correlation between cation order/disorder and the electrocaloric effect in the MLCCs of complex perovskite ferroelectrics](https://doi.org/10.1016/j.actamat.2023.118990) — Acta Materialia
+- 2023: [Fluoropolymer ferroelectrics: Multifunctional platform for polar-structured energy conversion](https://doi.org/10.1126/science.adg0902) — Science
+- 2023: [Giant Electrostriction Enabled by Defect-Induced Critical Phenomena in Relaxor Ferroelectric Polymers](https://doi.org/10.1021/acs.macromol.2c01952) — Macromolecules
+- 2023: [Influence of annealing temperature on ferroelectric and electromechanical responses of P(VDF-TrFE-CFE-FA) tetrapolymer](https://doi.org/10.1016/j.polymer.2023.126309) — Polymer
+- 2023: [Interfacial origin of dielectric constant enhancement in high-temperature polymer dilute nanocomposites](https://doi.org/10.1063/5.0143938) — Applied Physics Letters
+- 2023: [Piezoelectric nanogenerators enabled neuromodulation rescued dopaminergic neuron loss in Parkinson’s disease](https://doi.org/10.1016/j.nanoen.2023.109187) — Nano Energy
+- 2022: [Electrocaloric cooling—From materials to devices](https://doi.org/10.1063/5.0132533) — Journal of Applied Physics
+- 2022: [High Energy Storage Density in Nanocomposites of P(VDF-TrFE-CFE) Terpolymer and BaZr0.2Ti0.8O3 Nanoparticles](https://doi.org/10.3390/ma15093151) — Materials
+- 2022: [High dielectric response in dilute nanocomposites via hierarchical tailored polymer nanostructures](https://doi.org/10.1063/5.0087495) — Applied Physics Letters
+- 2022: [Relaxor ferroelectric polymer exhibits ultrahigh electromechanical coupling at low electric field](https://doi.org/10.1126/science.abn0936) — Science
+- 2021: [Advanced dielectric polymers for energy storage](https://doi.org/10.1016/j.ensm.2021.10.010) — Energy storage materials
+- 2021: [Effect of Composition on Polarization Hysteresis and Energy Storage Ability of P(VDF-TrFE-CFE) Relaxor Terpolymers](https://doi.org/10.3390/polym13081343) — Polymers
+- 2021: [Equivalent circuit analysis of a shear-shear mode resonance LiNbO3/Metglas bilayer composites with giant magnetoelectric response](https://doi.org/10.1016/j.measurement.2021.109210) — Measurement
+- 2021: [Flexophotovoltaic Effect in Potassium Sodium Niobate/Poly(Vinylidene Fluoride‐Trifluoroethylene) Nanocomposite](https://doi.org/10.1002/advs.202004554) — Advanced Science
+- 2021: [High-entropy polymer produces a giant electrocaloric effect at low fields](https://doi.org/10.1038/s41586-021-04189-5) — Nature
+- 2021: [High-temperature polymers with record-high breakdown strength enabled by rationally designed chain-packing behavior in blends](https://doi.org/10.1016/j.matt.2021.04.026) — Matter
+- 2021: [Hydrogel Ionic Diodes toward Harvesting Ultralow‐Frequency Mechanical Energy](https://doi.org/10.1002/adma.202103056) — Advanced Materials
+- 2021: [Improving electric thermal stability of polypropylene by chemically linking small amount of hindered phenol groups](https://doi.org/10.1557/s43580-021-00016-1) — MRS Advances
+- 2021: [Maxwell relation, giant (negative) electrocaloric effect, and polarization hysteresis](https://doi.org/10.1063/5.0042333) — Applied Physics Letters
+- 2021: [Morphology-induced dielectric enhancement in polymer nanocomposites](https://doi.org/10.1039/d1nr00165e) — Nanoscale
+- 2021: [Topological structure enhanced nanostructure of high temperature polymer exhibiting more than ten times enhancement of dipolar response](https://doi.org/10.1016/j.nanoen.2021.106225) — Nano Energy
+- 2020: [A highly scalable dielectric metamaterial with superior capacitor performance over a broad temperature](https://doi.org/10.1126/sciadv.aax6622) — Science Advances
+- 2020: [Composition Dependence of Microstructures and Ferroelectric Properties in Poly(vinylidene fluoride-ter-trifluoroethylene-ter-chlorodifluoroethylene) Terpolymers](https://doi.org/10.1021/acs.macromol.0c00370) — Macromolecules
+- 2020: [Creating an Eco‐Friendly Building Coating with Smart Subambient Radiative Cooling](https://doi.org/10.1002/adma.201906751) — Advanced Materials
+- 2020: [Dielectric polymers and dielectric metamaterials for high-energy capacitors](https://doi.org/10.1049/pbpo158e_ch3) — Institution of Engineering and Technology eBooks
+- 2020: [Influence of nanoparticle interface on enhancing dielectric constant by low loading nanofillers](https://doi.org/10.1109/ceidp49254.2020.9437464) — IEEE Conference on Electrical Insulation and Dielectric Phenomena (CEIDP)
+- 2020: [Investigation into the Atomistic Scale Mechanisms Responsible for the Enhanced Dielectric Response in the Interfacial Region of Polymer Nanocomposites](https://doi.org/10.1021/acs.jpcc.0c02847) — The Journal of Physical Chemistry C
+- 2020: [Pyroelectric and Electrocaloric Materials](https://doi.org/10.1142/9789811210433_0007) — WORLD SCIENTIFIC eBooks
+- 2020: [Room temperature magnetoelectric sensor arrays for application of detecting iron profiles in organs](https://doi.org/10.1016/j.sna.2020.112064) — Sensors and Actuators A Physical
+- 2019: [Electrocaloric Cooling Materials and Devices for Zero-Global-Warming-Potential, High-Efficiency Refrigeration](https://doi.org/10.1016/j.joule.2019.03.021) — Joule
+- 2019: [Enhancing discharged energy density of polymer dielectrics at high temperature by nanofillers](https://doi.org/10.1109/ceidp47102.2019.9010532) — IEEE Conference on Electrical Insulation and Dielectric Phenomena (CEIDP)
+- 2019: [Giant permittivity materials with low dielectric loss over a broad temperature range enabled by weakening intermolecular hydrogen bonds](https://doi.org/10.1016/j.nanoen.2019.103916) — Nano Energy
+- 2019: [On the use of personal cooling suits to mitigate heat strain of mascot actors in a hot and humid environment](https://doi.org/10.1016/j.enbuild.2019.109561) — Energy and Buildings
+- 2019: [Relaxor Ferroelectric Capacitors Embrace Polymorphic Nanodomains](https://doi.org/10.1016/j.joule.2019.09.008) — Joule
+- 2018: [A novel magnetoelectric biomagnetic susceptometer on iron level detection with mice tissue in vitro](https://doi.org/10.1002/mds3.10004) — Medical Devices & Sensors
+- 2018: [Enhancement of the electrocaloric effect over a wide temperature range in PLZT ceramics by doping with Gd3+ and Sn4+ ions](https://doi.org/10.1016/j.jeurceramsoc.2018.11.042) — Journal of the European Ceramic Society
+- 2018: [Enhancing the electrocaloric effect in a relaxor polymer by including minor normal ferroelectric phase](https://doi.org/10.1063/1.5054114) — Applied Physics Letters
+- 2018: [Improving the Charge/Discharge Efficiency and Dielectric Breakdown in High Temperature Polymer Dielectrics](https://doi.org/10.1109/ceidp.2018.8544748) — IEEE Conference on Electrical Insulation and Dielectric Phenomena (CEIDP)
+- 2018: [Towards electrocaloric heat pump—A relaxor ferroelectric polymer exhibiting large electrocaloric response at low electric field](https://doi.org/10.1063/1.5048599) — Applied Physics Letters
+- 2017: [An electrocaloric refrigerator with direct solid to solid regeneration](https://doi.org/10.1063/1.4986508) — Applied Physics Letters
+- 2017: [Doped dielectric polymers with low dielectric constant nanofillers](https://doi.org/10.1109/ceidp.2017.8257447) — venue unavailable
+- 2017: [Enhancement of the dielectric response in polymer nanocomposites with low dielectric constant fillers](https://doi.org/10.1039/c7nr01932g) — Nanoscale
+- 2017: [Reducing conduction losses in high energy density polymer using nanocomposites](https://doi.org/10.1063/1.4979040) — Applied Physics Letters
+- 2017: [Sintering aids modified electrocaloric response in BaZr0.2Ti0.8O3 bilayer films](https://doi.org/10.1016/j.jallcom.2017.07.019) — Journal of Alloys and Compounds
+- 2016: [A Room Temperature Ultrasensitive Magnetoelectric Susceptometer for Quantitative Tissue Iron Detection](https://doi.org/10.1038/srep29740) — Scientific Reports
+- 2016: [An Epoxy Bonding Apparatus for Applications under Extreme Environment](https://doi.org/10.1557/adv.2016.147) — MRS Advances
+- 2016: [An investigation of a thermally steerable electroactive polymer/shape memory polymer hybrid actuator](https://doi.org/10.1063/1.4941802) — Applied Physics Letters
+- 2016: [An ultrasensitive magnetoelectric sensor system for the quantitative detection of liver iron](https://doi.org/10.1109/icsens.2016.7808778) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2016: [Anomalous negative electrocaloric effect in a relaxor/normal ferroelectric polymer blend with controlled nano- and meso-dipolar couplings](https://doi.org/10.1063/1.4944776) — Applied Physics Letters
+- 2016: [Aromatic Polyurea Possessing High Electrical Energy Density and Low Loss](https://doi.org/10.1007/s11664-016-4759-z) — Journal of Electronic Materials
+- 2016: [COMSOL Multiphysics Modeling of Architected Acoustic Transducers in Oil Drilling](https://doi.org/10.1557/adv.2016.46) — MRS Advances
+- 2016: [Electrocaloric response in a relaxor ferroelectric polymer at temperatures far below the dielectric maximum](https://doi.org/10.1080/01411594.2016.1201820) — Phase Transitions
+- 2016: [Electrocaloric response near room temperature in Zr- and Sn-doped BaTiO 3 systems](https://doi.org/10.1098/rsta.2016.0055) — Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2016: [Enhanced electrocaloric effect in composition gradient bilayer thick films](https://doi.org/10.1063/1.4944409) — Applied Physics Letters
+- 2016: [Flexible Ionic Diodes for Low‐Frequency Mechanical Energy Harvesting](https://doi.org/10.1002/aenm.201601983) — Advanced Energy Materials
+- 2016: [Generating high dielectric constant blends from lower dielectric constant dipolar polymers using nanostructure engineering](https://doi.org/10.1016/j.nanoen.2016.12.021) — Nano Energy
+- 2016: [Graphene enabled percolative nanocomposites with large electrocaloric efficient under low electric fields over a broad temperature range](https://doi.org/10.1016/j.nanoen.2016.02.026) — Nano Energy
+- 2016: [Large piezoelectric properties in KNN-based lead-free single crystals grown by a seed-free solid-state crystal growth method](https://doi.org/10.1063/1.4948642) — Applied Physics Letters
+- 2016: [Mitigation of conduction loss in a semi-crystalline polymer with high dielectric constant and high charge-discharge efficiency](https://doi.org/10.1109/icd.2016.7547543) — IEEE International Conference on Dielectrics (ICD)
+- 2016: [Modeling of Smart Heat Pump Using Thermoelectric and Electrocaloric Materials](https://doi.org/10.1115/smasis2016-9033) — venue unavailable
+- 2016: [Modeling of a Smart Heat Pump Made of Laminated Thermoelectric and Electrocaloric Materials](https://doi.org/10.1115/1.4034751) — Journal of Electronic Packaging
+- 2016: [Self-biased magnetoelectric effect in (Pb, Zr)TiO3/metglas laminates by annealing method](https://doi.org/10.1007/s11434-016-1002-5) — 中国科学通报：英文版
+- 2016: [Stable dielectric response of low-loss aromatic polythiourea thin films on Pt/SiO2 substrate](https://doi.org/10.1142/s2010135x1650003x) — Journal of Advanced Dielectrics

@@ -1,0 +1,65 @@
+# Julio Urbina
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Inferring Meteor Fragmentation from Specular Radar Echo Morphology](https://doi.org/10.46620/ursigass26/ypib1093) — venue unavailable
+- 2025: [BeeCam-AprilTag: timing the flight duration of individual honey bees in remote field settings with AprilTag and Raspberry Pi](https://doi.org/10.1016/j.mex.2025.103624) — MethodsX
+- 2025: [Electrically tunable silicon–organic metasurface as demultiplexer for wavelength-division multiplexing systems](https://doi.org/10.1117/1.oe.64.7.077103) — Optical Engineering
+- 2025: [Field-to-Wire Coupling Analysis of Arbitrarily Configured Wires Using the BLT Equation and Diakoptics Techniques](https://doi.org/10.23919/aces66556.2025.11052590) — venue unavailable
+- 2025: [Mutual Inductance of Multilayer Spiral-Inductor Clusters for Small-Form-Factor Wireless Power Transfer (μWPT)](https://doi.org/10.1109/tmag.2025.3579931) — IEEE Transactions on Magnetics
+- 2025: [Periodic pixelated structure for electro-optically and orientationally programmable asymmetric electromagnetic transmission](https://doi.org/10.1364/ao.576049) — Applied Optics
+- 2024: [Automated entrance monitoring to investigate honey bee foraging trips using open-source wireless platform and fiducial tags](https://doi.org/10.1016/j.ohx.2024.e00609) — HardwareX
+- 2024: [Capturing First- and Second-Year Master’s Engineering Students’ Perceptions of Support in Their Transitions to Graduate School](https://doi.org/10.18260/1-2--48443) — ASEE Annual Conference & Exposition
+- 2024: [Identifying Barriers to Recruiting Low-Income Students into Engineering Master’s Programs](https://doi.org/10.18260/1-2--43421) — ASEE Annual Conference & Exposition
+- 2024: [New and Emerging Directions in the Fields of Antennas and Propagation](https://doi.org/10.1109/tap.2024.3514092) — IEEE Transactions on Antennas and Propagation
+- 2024: [Non-metallic magnetostatically tunable metasurface absorber for terahertz waves](https://doi.org/10.1364/josab.509647) — Journal of the Optical Society of America B
+- 2024: [On the relationship between the mesospheric sodium layer and the meteoric input function](https://doi.org/10.5194/angeo-42-285-2024) — Annales Geophysicae
+- 2024: [Peru in State College](http://dx.doi.org/10.18260/1-2--45465) — venue unavailable
+- 2024: [The Non-Metallic Electrical Connector: A New Connector Technology Based on Wireless Power Transfer](https://doi.org/10.1109/access.2024.3452636) — IEEE Access
+- 2024: [Three-dimensional computer vision for exploring heterogeneity in collective Cancer Invasion](https://doi.org/10.1038/s41598-024-73688-y) — Scientific Reports
+- 2024: [Topological optimization of electrically tunable silicon-organic metasurfaces](https://doi.org/10.1117/12.3005180) — Smart Photonic and Optoelectronic Integrated Circuits
+- 2023: [A Machine Learning Algorithm to Detect and Analyze Meteor Echoes Observed by the Jicamarca Radar](https://doi.org/10.3390/rs15164051) — Remote Sensing
+- 2023: [Characterizing the variability and structures in the coupled/complex ionosphere-atmosphere system](http://dx.doi.org/10.3847/25c2cfeb.a310db59) — venue unavailable
+- 2023: [Effects of Microwaves on Burning Velocity, UV–VIS-Spectra, and Exhaust Gas Composition of Premixed Propane Flames](https://doi.org/10.1007/s10494-023-00396-4) — Flow Turbulence and Combustion
+- 2023: [Heliophysics Science Community Contributions to Addressing Climate Change](https://doi.org/10.3847/25c2cfeb.b3218951) — venue unavailable
+- 2023: [Multi-instrument study of a spread-F event at Arecibo linked to solar wind variations](https://doi.org/10.1016/j.jastp.2023.106099) — Journal of Atmospheric and Solar-Terrestrial Physics
+- 2023: [Multi-sensor Analysis of Apparent Arecibo-Local Ionospheric Response to a Minor Solar Wind Pressure Pulse Event](http://doi.org/10.46620/ursigass.2023.3286.gock3628) — venue unavailable
+- 2023: [Next-generation meteor radar networks for MLT science](http://dx.doi.org/10.3847/25c2cfeb.de022358) — venue unavailable
+- 2023: [Sporadic micro-meteoroid source radiant distribution inferred from the Arecibo 430 MHz radar observations with machine learning](https://gfzpublic.gfz-potsdam.de/pubman/item/item_5019097) — Publication Database GFZ (GFZ German Research Centre for Geosciences)
+- 2022: [Meteor Detection With a New Computer Vision Approach](https://doi.org/10.1029/2022rs007515) — Radio Science
+- 2022: [Multi-Instrument Study of a Spread-F Event at Arecibo Linked to Solar Wind Variation](https://doi.org/10.2139/ssrn.4179673) — SSRN Electronic Journal
+- 2022: [Sporadic micro-meteoroid source radiant distribution inferred from the Arecibo 430 MHz radar observations](https://doi.org/10.1093/mnras/stac1921) — Monthly Notices of the Royal Astronomical Society
+- 2022: [Toward non-metallic infrared metasurface filters with electrical and thermal controllability](https://doi.org/10.1109/iceaa49419.2022.9899953) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2021: [An unusual spread-F-like event over Arecibo](https://doi.org/10.23919/ursigass51995.2021.9560326) — venue unavailable
+- 2021: [Bicontrollable metasurface absorber with nine-pixel meta-atoms](https://doi.org/10.1109/iceaa52647.2021.9539631) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2021: [Effect of neutral winds on the creation of non-specular meteor trail echoes](https://doi.org/10.5194/angeo-39-709-2021) — Annales Geophysicae
+- 2021: [General resource for ionospheric transient investigations (GRITI): An open-source code developed in support of the Dinsmore et al. (2021) results](https://doi.org/10.1016/j.mex.2021.101456) — MethodsX
+- 2021: [Grating-coupled excitation of high-phase-speed Dyakonov surface waves](https://doi.org/10.1364/josab.443190) — Journal of the Optical Society of America B
+- 2021: [Morphological effects on the excitation of surface waves in the grating-coupled configuration](https://doi.org/10.1117/12.2594193) — venue unavailable
+- 2021: [Numerical Modeling and Measurement of Apis Mellifera Radar Scattering Properties](https://doi.org/10.1109/lgrs.2020.3048654) — IEEE Geoscience and Remote Sensing Letters
+- 2021: [Open-Source Software-Defined Radio Receiver Platform for Harmonic Radar Applications to Track Airborne Insects](https://doi.org/10.23919/ursigass51995.2021.9560407) — venue unavailable
+- 2021: [Radar Cross Section Estimation For Entomoligcal Applications: Target Dielectric Characterization And Its Impacts](https://doi.org/10.23919/usnc-ursi51813.2021.9703580) — IEEE USNC-URSI Radio Science Meeting
+- 2021: [Surface-plasmonic sensor using a columnar thin film in the grating-coupled configuration \[Invited\]](https://doi.org/10.3788/col202119.083601) — Chinese Optics Letters
+- 2021: [The geoPebble System: Design and Implementation of a Wireless Sensor Network of GPS-Enabled Seismic Sensors for the Study of Glaciers and Ice Sheets](https://doi.org/10.3390/geosciences12010017) — Geosciences
+- 2020: [Board 62: Work In Progress for Developing Project-Based Experiential Learning of Engineering Electromagnetics](https://doi.org/10.18260/1-2--32393) — ASEE Annual Conference & Exposition
+- 2020: [Different Strategies for Preparing Students to Tackle the RF Engineering Challenges of Tomorrow: a Panel Discussion](https://doi.org/10.18260/1-2--30334) — ASEE Annual Conference & Exposition
+- 2020: [Effect of orientation on excitation of surface-plasmon-polariton waves guided by a columnar thin film deposited on a metal grating](https://doi.org/10.1117/1.oe.59.5.055103) — Optical Engineering
+- 2020: [Experience-Based Learning: Global Engineering Culture and Society](https://doi.org/10.18260/1-2--32789) — ASEE Annual Conference & Exposition
+- 2020: [GnuRadar: An Open-Source Software-Defined Radio Receiver Platform for Radar Applications](https://doi.org/10.1109/maes.2019.2961215) — IEEE Aerospace and Electronic Systems Magazine
+- 2020: [Multi-instrument observations of SCIPS: 1. ISR and GPS TEC results](https://doi.org/10.1016/j.jastp.2020.105515) — Journal of Atmospheric and Solar-Terrestrial Physics
+- 2020: [Project Drawdown](https://doi.org/10.18260/1-2--35097) — ASEE Annual Conference & Exposition
+- 2020: [Theory of grating-coupled excitation of Dyakonov surface waves](https://doi.org/10.1117/1.oe.59.7.070503) — Optical Engineering
+- 2020: [Unusual Intensity Patterns of OH(6,2) and O(1S) Airglow Driven by Long‐Period Waves Observed Over the Andes Lidar Observatory](https://doi.org/10.1029/2020ja028091) — Journal of Geophysical Research Space Physics
+- 2019: [An HF Software‐Defined Radar to Study the Ionosphere](https://doi.org/10.1029/2018rs006773) — Radio Science
+- 2019: [Software-Defined Radar Systems for Polar Ice-Sheet Research](https://doi.org/10.1109/jstars.2019.2895616) — IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- 2019: [Work in progress for developing project-based experiential learning of engineering electromagnetics](https://peer.asee.org/32393.pdf) — 126th ASEE Annual Conference and Exposition: Charged Up for the Next 125 Years, ASEE 2019
+- 2018: [Empirical values of branching ratios in the three-body recombination reaction for O(1S) and O2(0,0) airglow chemistry](https://doi.org/10.1016/j.asr.2018.07.018) — Advances in Space Research
+- 2018: [Engineering Pathways Fellows: Four Years of Successful Retention Initiatives, Including International Collaboration](https://doi.org/10.18260/1-2--28259) — ASEE Annual Conference & Exposition
+- 2018: [Metasurfaces with thermal hysteresis](https://doi.org/10.1109/iceaa.2018.8520495) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2017: [Effects of the Equatorial Electrojet on FM-Based Passive Radar Systems](https://doi.org/10.1109/tgrs.2017.2687830) — IEEE Transactions on Geoscience and Remote Sensing
+- 2017: [Modeling of the equatorial electrojet as a multilayer communication channel and investigation of its effects on FM radio signals](https://doi.org/10.1109/siu.2017.7960247) — Signal Processing and Communications Applications Conference (SIU)
+- 2017: [On the importance of an atmospheric reference model: A case study on gravity wave-airglow interactions](https://doi.org/10.1016/j.jastp.2017.08.020) — Journal of Atmospheric and Solar-Terrestrial Physics
+- 2017: [Satellite-Link Attenuation Measurement Technique for Estimating Rainfall Accumulation](https://doi.org/10.1109/tgrs.2017.2753045) — IEEE Transactions on Geoscience and Remote Sensing
+- 2016: [Developments in the Teaching of Engineering Electromagnetics for Improvement in Student Interest and Understanding](https://doi.org/10.18260/p.26834) — ASEE Annual Conference & Exposition

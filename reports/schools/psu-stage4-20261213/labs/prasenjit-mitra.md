@@ -1,0 +1,70 @@
+# Prasenjit Mitra
+
+64 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Applications of Representation Learning Methods in Professional Baseball](https://doi.org/10.21203/rs.3.rs-3958813/v1) — Research Square
+- 2024: [Bridging Semantics: Mobility Analytics Framework for Knowledge Transfer](http://dx.doi.org/10.1137/1.9781611978032.70) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [ClassInSight: Designing Conversation Support Tools to Visualize Classroom Discussion for Personalized Teacher Professional Development](https://doi.org/10.1145/3613904.3642487) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Clock against Chaos: Dynamic Assessment and Temporal Intervention in Reducing Misinformation Propagation](http://dx.doi.org/10.1609/icwsm.v18i1.31327) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2024: [Data Disparity and Temporal Unavailability Aware Asynchronous Federated Learning for Predictive Maintenance on Transportation Fleets](https://doi.org/10.1609/aaai.v38i14.29467) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Embedding and Clustering Multi-Entity Sequences](http://dx.doi.org/10.1109/access.2024.3391820) — IEEE Access
+- 2024: [Improving nonprofit engagement on social media: Using big data, machine-learning, and sentiment analysis to evaluate leading nonprofits’ message strategies on Twitter/X](https://doi.org/10.1007/s41870-024-02263-5) — International Journal of Information Technology
+- 2024: [Milestones in Bengali Sentiment Analysis leveraging Transformer-models: Fundamentals, Challenges and Future Directions](http://arxiv.org/abs/2401.07847) — arXiv (Cornell University)
+- 2024: [Mobilytics: Mobility Analytics Framework for Transferring Semantic Knowledge](https://doi.org/10.1109/tmc.2024.3413589) — IEEE Transactions on Mobile Computing
+- 2024: [Noninvasive Risk Prediction Models for Heart Failure Using Proportional Jaccard Indices and Comorbidity Patterns](https://doi.org/10.31083/j.rcm2505179) — Reviews in Cardiovascular Medicine
+- 2024: [PromptFix: Few-shot Backdoor Removal via Adversarial Prompt Tuning](https://doi.org/10.18653/v1/2024.naacl-long.177) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Towards Efficient Methods in Medical Question Answering using Knowledge Graph Embeddings](https://doi.org/10.1109/bibm62325.2024.10821824) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2024: [Uncovering Human Traits in Determining Real and Spoofed Audio: Insights from Blind and Sighted Individuals](https://doi.org/10.1145/3613904.3642817) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Unlearning Backdoor Attacks in Federated Learning](https://doi.org/10.1109/cns62487.2024.10735680) — IEEE Conference on Communications and Network Security
+- 2024: [WildGraph: Realistic Graph-based Trajectory Generation for Wildlife](http://arxiv.org/abs/2404.08068) — arXiv (Cornell University)
+- 2024: [WildGraph: Realistic Long-Horizon Trajectory Generation with Limited Sample Size](https://doi.org/10.1145/3678717.3691265) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2023: [A Fast Indoor Coverage Prediction Scheme at 60 GHz Based on Image Processing, Geometrical Optics, and Transport Theory](http://dx.doi.org/10.1109/usnc-ursi52151.2023.10238144) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2023: [Adapting Tools of Causality to Analyze the Obesity Paradox](http://dx.doi.org/10.21203/rs.3.rs-2515102/v1) — Research Square
+- 2023: [Analysis of Elephant Movement in Sub-Saharan Africa: Ecological, Climatic, and Conservation Perspectives](https://doi.org/10.1145/3588001.3609357) — ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS)
+- 2023: [Can You Answer This? – Exploring Zero-Shot QA Generalization Capabilities in Large Language Models (Student Abstract)](http://dx.doi.org/10.1609/aaai.v37i13.27019) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Catching Lies in the Act](https://doi.org/10.1145/3603163.3609057) — ACM Conference on Hypertext and Social Media (HT)
+- 2023: [Classification of Tourist Photos with Gorillas and Other Animals to Detect Distancing Violations](http://dx.doi.org/10.47611/jsr.v12i3.1984) — Journal of Student Research
+- 2023: [FaMeSumm: Investigating and Improving Faithfulness of Medical Summarization](https://doi.org/10.18653/v1/2023.emnlp-main.673) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Forecasting User Interests Through Topic Tag Predictions in Online Health Communities](https://doi.org/10.1109/jbhi.2023.3271580) — IEEE Journal of Biomedical and Health Informatics
+- 2023: [How Early Can We Detect? Detecting Misinformation on Social Media Using User Profiling and Network Characteristics](https://doi.org/10.1007/978-3-031-43427-3_11) — Lecture notes in computer science
+- 2023: [Info-Wild: Knowledge Extraction and Management for Wildlife Conservation](https://doi.org/10.1145/3583780.3615313) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Interpretable Hierarchical Deep Learning Model for Noninvasive Alzheimer’s Disease Diagnosis](https://doi.org/10.1287/ijds.2020.0005) — INFORMS Journal on Data Science
+- 2023: [Lumos in the Night Sky: AI-Enabled Visual Tool for Exploring Night-Time Light Patterns](https://doi.org/10.1007/978-3-031-43430-3_27) — Lecture notes in computer science
+- 2023: [Role of Crisis Information Summarization Through Microblogs in Disaster Management](https://doi.org/10.1007/978-981-16-8800-3_174-1) — International Handbook of Disaster Research
+- 2023: [Tweeted Fact vs Fiction: Identifying Vaccine Misinformation and Analyzing Dissent](https://doi.org/10.1145/3625007.3627307) — IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)
+- 2023: [Understanding the Night-Sky? Developing AI-Enabled System for Exploring Night-Light Usage Patterns](http://dx.doi.org/10.24963/ijcai.2023/833) — International Joint Conference on Artificial Intelligence
+- 2023: [WildGEN: Long-horizon Trajectory Generation for Wildlife](http://arxiv.org/abs/2401.05421) — arXiv (Cornell University)
+- 2022: [COVID-19’s impact on visitation behavior to US national parks from communities of color: evidence from mobile phone data](https://doi.org/10.1038/s41598-022-16330-z) — Scientific Reports
+- 2022: [Differentiating geographic movement described in text documents](https://doi.org/10.1111/tgis.12893) — Transactions in GIS
+- 2022: [Exploring Descriptions of Movement Through Geovisual Analytics](https://doi.org/10.1007/s42489-022-00098-3) — KN - Journal of Cartography and Geographic Information
+- 2022: [Exploring the challenges of AI experts to inform AI curriculum](https://doi.org/10.1145/3545947.3576284) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2022: [Federated Unlearning with Knowledge Distillation](http://arxiv.org/abs/2201.09441) — arXiv (Cornell University)
+- 2022: [Food insufficiency and Twitter emotions during a pandemic](https://doi.org/10.1002/aepp.13258) — Applied Economic Perspectives and Policy
+- 2022: [Learning to Describe Player Form in the MLB](https://doi.org/10.1007/978-3-031-02044-5_8) — Communications in computer and information science
+- 2022: [Living Documents: Designing for User Agency over Automated Text Summarization](https://doi.org/10.1145/3491101.3519810) — CHI Conference on Human Factors in Computing Systems Extended Abstracts
+- 2022: [Optimization of 5G Infrastructure Deployment Through Machine Learning](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887015) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [STAPI: An Automatic Scraper for Extracting Iterative Title-Text Structure from Web Documents](https://doi.org/10.63317/3qwmamgyq3tq) — Language Resources and Evaluation Conference (LREC)
+- 2022: [Toward Cleansing Backdoored Neural Networks in Federated Learning](https://doi.org/10.1109/icdcs54860.2022.00084) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2020: [An integrated state-estimation framework for interdependent water and energy systems](https://doi.org/10.1016/j.jhydrol.2020.125393) — Journal of Hydrology
+- 2020: [Crisis Informatics: Human-Centered Research on Tech & Crises: A Guided Bibliography Developed by Crisis Informatics Researchers](https://hal.science/hal-02781763) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2020: [Extractive Summarizer for Scholarly Articles](http://arxiv.org/abs/2008.11290) — arXiv (Cornell University)
+- 2020: [Geographical feature classification from text using (active) convolutional neural networks](https://doi.org/10.1109/icmla51294.2020.00188) — IEEE International Conference on Machine Learning and Applications (ICMLA)
+- 2020: [Investigating and Mitigating Degree-Related Biases in Graph Convoltuional Networks](https://doi.org/10.1145/3340531.3411872) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Joint Modeling of Local and Global Temporal Dynamics for Multivariate Time Series Forecasting with Missing Values](https://doi.org/10.1609/aaai.v34i04.6056) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Knowing your FATE](https://doi.org/10.1145/3394486.3403276) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Machine learning based hierarchy of causative variables for tool failure in friction stir welding](https://doi.org/10.1016/j.actamat.2020.03.047) — Acta Materialia
+- 2020: [Mitigating Backdoor Attacks in Federated Learning](http://arxiv.org/abs/2011.01767) — arXiv (Cornell University)
+- 2020: [Recognition of Implicit Geographic Movement in Text](http://arxiv.org/abs/2201.12799) — arXiv (Cornell University)
+- 2020: [Repurposing TREC-COVID Annotations to Answer the Key Questions of CORD-19](http://arxiv.org/abs/2008.12353) — arXiv (Cornell University)
+- 2020: [Task-Agnostic Object Recognition for Mobile Robots through Few-Shot Image Matching](https://doi.org/10.3390/electronics9030380) — Electronics
+- 2020: [Transferring Robustness for Graph Neural Network Against Poisoning Attacks](https://doi.org/10.1145/3336191.3371851) — venue unavailable
+- 2019: [Automatic Slide Generation for Scientific Papers](https://digitalcommons.odu.edu/computerscience_fac_pubs/285) — ODU Digital Commons (Old Dominion University)
+- 2019: [Cleaning Noisy and Heterogeneous Metadata for Record Linking across Scholarly Big Datasets](https://doi.org/10.1609/aaai.v33i01.33019601) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Guess What's on my Screen? Clustering Smartphone Screenshots with Active Learning](http://arxiv.org/abs/1901.02701) — arXiv (Cornell University)
+- 2019: [Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach](http://arxiv.org/abs/1910.03177) — arXiv (Cornell University)
+- 2019: [Summarizing Situational Tweets in Crisis Scenarios: An Extractive-Abstractive Approach](https://doi.org/10.1109/tcss.2019.2937899) — IEEE Transactions on Computational Social Systems
+- 2017: [Damage Assessment from Social Media Imagery Data During Disasters](https://doi.org/10.1145/3110025.3110109) — IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)
+- 2017: [Robust Classification of Crisis-Related Data on Social Networks Using Convolutional Neural Networks](https://doi.org/10.1609/icwsm.v11i1.14950) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2016: [Enabling Rapid Classification of Social Media Communications During Crises](https://doi.org/10.4018/ijiscram.2016070101) — International Journal of Information Systems for Crisis Response and Management

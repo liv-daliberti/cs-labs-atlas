@@ -1,0 +1,79 @@
+# Paul Medvedev
+
+73 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A k-mer-based estimator of the substitution rate between repetitive sequences](https://doi.org/10.1186/s13015-026-00304-1) — Algorithms for Molecular Biology
+- 2026: [Estimation of substitution and indel rates via k-mer statistics](https://doi.org/10.1186/s13015-026-00299-9) — Algorithms for Molecular Biology
+- 2026: [Hash functions in nucleotide sequence analysis](https://doi.org/10.1101/gr.281453.125) — Genome Research
+- 2026: [Sketching the SRA: experiment-wide similarity search across 4.8 million metagenomes](https://doi.org/10.64898/2026.10.07.757297) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [The gift of novelty: repeat-robust k -mer-based estimators of mutation rates](https://doi.org/10.1093/bioinformatics/btag234) — Bioinformatics
+- 2025: [Efficiency of Learned Indexes on Genome Spectra](https://doi.org/10.1101/2025.07.10.664199) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Applying the Safe-And-Complete Framework to Practical Genome Assembly](https://pubmed.ncbi.nlm.nih.gov/40297742) — PubMed
+- 2024: [Compression algorithm for colored de Bruijn graphs](https://doi.org/10.1186/s13015-024-00254-6) — Algorithms for Molecular Biology
+- 2024: [Constructing and personalizing population pangenome graphs](https://doi.org/10.1038/s41592-024-02402-7) — Nature Methods
+- 2024: [ESKEMAP: exact sketch-based read mapping](https://doi.org/10.1186/s13015-024-00261-7) — Algorithms for Molecular Biology
+- 2024: [Efficient Analysis of Annotation Colocalization Accounting for Genomic Contexts](https://doi.org/10.1007/978-1-0716-3989-4_3) — Lecture notes in computer science
+- 2024: [Fast Context-Aware Analysis of Genome Annotation Colocalization](https://doi.org/10.1089/cmb.2024.0667) — Journal of Computational Biology
+- 2024: [PLA-complexity of k -mer multisets](http://dx.doi.org/10.1101/2024.02.08.579510) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [PLA-index: A k-mer Index Exploiting Rank Curve Linearity](https://pubmed.ncbi.nlm.nih.gov/40297743) — PubMed
+- 2024: [The complete sequence and comparative analysis of ape sex chromosomes](https://doi.org/10.1038/s41586-024-07473-2) — Nature
+- 2023: [Efficient mapping of accurate long reads in minimizer space with mapquik](https://doi.org/10.1101/gr.277679.123) — Genome Research
+- 2023: [Minimal encodings of canonical k-mers for general alphabets and even k-mer sizes](https://doi.org/10.24072/pci.mcb.100188) — Peer Community In Mathematical and Computational Biology
+- 2023: [The complete sequence of a human Y chromosome](https://doi.org/10.1038/s41586-023-06457-y) — Nature
+- 2023: [The omnitig framework can improve genome assembly contiguity in practice](https://doi.org/10.1101/2023.01.30.526175) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Theoretical Analysis of Edit Distance Algorithms](https://doi.org/10.1145/3582490) — Communications of the ACM
+- 2023: [Theoretical Analysis of Sequencing Bioinformatics Algorithms and Beyond](https://doi.org/10.1145/3571723) — Communications of the ACM
+- 2023: [Transcript Isoform Diversity of Ampliconic Genes on the Y Chromosome of Great Apes](https://doi.org/10.1093/gbe/evad205) — Genome Biology and Evolution
+- 2022: [Assembler artifacts include misassembly because of unsafe unitigs and underassembly because of bidirected graphs](https://doi.org/10.1101/gr.276601.122) — Genome Research
+- 2022: [Data structures to represent a set of k-long DNA sequences](http://arxiv.org/abs/1903.12312) — arXiv (Cornell University)
+- 2022: [GPU-accelerated and pipelined methylation calling](https://doi.org/10.1093/bioadv/vbac088) — Bioinformatics Advances
+- 2022: [Mapping-friendly sequence reductions: Going beyond homopolymer compression](https://doi.org/10.1016/j.isci.2022.105305) — iScience
+- 2022: [Markov chains improve the significance computation of overlapping genome annotations](https://doi.org/10.1093/bioinformatics/btac255) — Bioinformatics
+- 2022: [The K-mer File Format: a standardized and compact disk representation of sets ofk-mers](https://doi.org/10.1093/bioinformatics/btac528) — Bioinformatics
+- 2022: [The Statistics of k -mers from a Sequence Undergoing a Simple Mutation Process Without Spurious Matches](https://doi.org/10.1089/cmb.2021.0431) — Journal of Computational Biology
+- 2022: [The minimizer Jaccard estimator is biased and inconsistent](https://doi.org/10.1093/bioinformatics/btac244) — Bioinformatics
+- 2022: [The theoretical analysis of sequencing bioinformatics algorithms and beyond](http://arxiv.org/abs/2205.01785) — arXiv (Cornell University)
+- 2022: [Theoretical analysis of edit distance algorithms: an applied perspective](http://arxiv.org/abs/2204.09535) — arXiv (Cornell University)
+- 2022: [Uncovering Hidden Assembly Artifacts: When Unitigs are not Safe and Bidirected Graphs are not Helpful (ABSTRACT)](https://doi.org/10.1007/978-3-031-04749-7_35) — Lecture notes in computer science
+- 2022: [Uncovering hidden assembly artifacts: when unitigs are not safe and bidirected graphs are not helpful](https://doi.org/10.1101/2022.01.20.477068) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Whole-genome sequence and assembly of the Javan gibbon (Hylobates moloch)](https://doi.org/10.1093/jhered/esac043) — Journal of Heredity
+- 2022: [kmtricks: efficient and flexible construction of Bloom filters for large sequencing data collections](https://doi.org/10.1093/bioadv/vbac029) — Bioinformatics Advances
+- 2022: [mapquik: Efficient low-divergence mapping of long reads in minimizer space](https://doi.org/10.1101/2022.12.23.521809) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Disk compression of k-mer sets](https://doi.org/10.1186/s13015-021-00192-7) — Algorithms for Molecular Biology
+- 2021: [Error correction enables use of Oxford Nanopore technology for reference-free transcriptome analysis](https://doi.org/10.1038/s41467-020-20340-8) — Nature Communications
+- 2021: [GYAN: Accelerating Bioinformatics Tools in Galaxy with GPU-Aware Computation Mapping](https://doi.org/10.1109/ipdpsw52791.2021.00037) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2021: [Recombination Marks the Evolutionary Dynamics of a Recently Endogenized Retrovirus](https://doi.org/10.1093/molbev/msab252) — Molecular Biology and Evolution
+- 2021: [Towards complete and error-free genome assemblies of all vertebrate species](https://doi.org/10.1038/s41586-021-03451-0) — Nature
+- 2021: [What do Eulerian and Hamiltonian cycles have to do with genome assembly?](https://doi.org/10.1371/journal.pcbi.1008928) — PLoS Computational Biology
+- 2020: [Ampliconic Genes on the Great Ape Y Chromosomes: Rapid Evolution of Copy Number but Conservation of Expression Levels](https://doi.org/10.1093/gbe/evaa088) — Genome Biology and Evolution
+- 2020: [Data structures based on k -mers for querying large collections of sequencing data sets](https://doi.org/10.1101/gr.260604.119) — Genome Research
+- 2020: [De Novo Clustering of Long-Read Transcriptome Data Using a Greedy, Quality Value-Based Algorithm](https://doi.org/10.1089/cmb.2019.0299) — Journal of Computational Biology
+- 2020: [Dynamic evolution of great ape Y chromosomes](https://doi.org/10.1073/pnas.2001749117) — Proceedings of the National Academy of Sciences
+- 2020: [Representation of $$k$$-mer Sets Using Spectrum-Preserving String Sets](https://doi.org/10.1007/978-3-030-45257-5_10) — Lecture notes in computer science
+- 2020: [Scalable Pairwise Whole-Genome Homology Mapping of Long Genomes with BubbZ](https://doi.org/10.1016/j.isci.2020.101224) — iScience
+- 2020: [Scalable multiple whole-genome alignment and locally collinear block construction with SibeliaZ](https://doi.org/10.1038/s41467-020-19777-8) — Nature Communications
+- 2020: [Ten Simple Rules for writing algorithmic bioinformatics conference papers](https://doi.org/10.1371/journal.pcbi.1007742) — PLoS Computational Biology
+- 2019: [An Optimal O ( nm ) Algorithm for Enumerating All Walks Common to All Closed Edge-covering Walks of a Graph](https://doi.org/10.1145/3341731) — ACM Transactions on Algorithms
+- 2019: [Bipartite graphs of small readability](https://doi.org/10.1016/j.tcs.2019.07.022) — Theoretical Computer Science
+- 2019: [DiscoverY: a classifier for identifying Y chromosome sequences in male assemblies](https://doi.org/10.1186/s12864-019-5996-3) — BMC Genomics
+- 2019: [Dosage regulation, and variation in gene expression and copy number of human Y chromosome ampliconic genes](https://doi.org/10.1371/journal.pgen.1008369) — PLoS Genetics
+- 2019: [Improved representation of sequence bloom trees](https://doi.org/10.1093/bioinformatics/btz662) — Bioinformatics
+- 2018: [AllSome Sequence Bloom Trees](https://doi.org/10.1089/cmb.2017.0258) — Journal of Computational Biology
+- 2018: [Correcting palindromes in long reads after whole-genome amplification](https://doi.org/10.1186/s12864-018-5164-1) — BMC Genomics
+- 2018: [Deciphering highly similar multigene family transcripts from Iso-Seq data with IsoCon](https://doi.org/10.1038/s41467-018-06910-x) — Nature Communications
+- 2018: [Parallel Read Partitioning for Concurrent Assembly of Metagenomic Data](https://doi.org/10.1109/hipc.2018.00044) — IEEE International Conference on High Performance Computing (HiPC)
+- 2018: [Toward fast and accurate SNP genotyping from whole genome sequencing data for bedside diagnostics](https://doi.org/10.1093/bioinformatics/bty641) — Bioinformatics
+- 2017: [Parallel and Memory-Efficient Preprocessing for Metagenome Assembly](https://doi.org/10.1109/ipdpsw.2017.159) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2017: [RecoverY: k -mer-based read classification for Y-chromosome-specific sequencing and assembly](https://doi.org/10.1093/bioinformatics/btx771) — Bioinformatics
+- 2017: [Y and W Chromosome Assemblies: Approaches and Discoveries](https://doi.org/10.1016/j.tig.2017.01.008) — Trends in Genetics
+- 2016: [A time- and cost-effective strategy to sequence mammalian Y Chromosomes: an application to the de novo assembly of gorilla Y](https://doi.org/10.1101/gr.199448.115) — Genome Research
+- 2016: [Compacting de Bruijn graphs from sequencing data quickly and in low memory](https://doi.org/10.1093/bioinformatics/btw279) — Bioinformatics
+- 2016: [Computational Pan-Genomics: Status, Promises and Challenges](https://doi.org/10.1101/043430) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2016: [Giraffe genome sequence reveals clues to its unique morphology and physiology](https://doi.org/10.1038/ncomms11519) — Nature Communications
+- 2016: [Safe and Complete Contig Assembly Through Omnitigs](https://doi.org/10.1089/cmb.2016.0141) — Journal of Computational Biology
+- 2016: [Safe and Complete Contig Assembly Via Omnitigs](https://doi.org/10.1007/978-3-319-31957-5_11) — Lecture notes in computer science
+- 2016: [The Second Decade of the International Conference on Research in Computational Molecular Biology (RECOMB)](https://doi.org/10.1007/978-3-319-31957-5_1) — Lecture notes in computer science
+- 2016: [TwoPaCo: an efficient algorithm to build the compacted de Bruijn graph from many complete genomes](https://doi.org/10.1093/bioinformatics/btw609) — Bioinformatics
+- 2016: [VarMatch: robust matching of small variant datasets using flexible scoring schemes](https://doi.org/10.1093/bioinformatics/btw797) — Bioinformatics

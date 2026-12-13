@@ -1,0 +1,65 @@
+# Xingjie Ni
+
+59 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Hybrid optical-digital polymorphic computing via volumetric scattering complexity for hardware-defined context switching](https://doi.org/10.1364/prj.584853) — Photonics Research
+- 2026: [Incoherent-light nonlinear optical computing via data reverberation in a liquid-crystal cavity](https://doi.org/10.1117/12.3114323) — venue unavailable
+- 2026: [Metalens Enables Parallel Chromatic Confocal Imaging over a Millimeter-Scale Depth Range with an Axial Space–Bandwidth Product of 68](https://doi.org/10.1021/acs.nanolett.6c01339) — Nano Letters
+- 2026: [Nonlinear Optical Extreme Learner with Incoherent-Light Data Reverberation](https://doi.org/10.1364/cleo_si.2026.sm3b.5) — venue unavailable
+- 2026: [Nonlinear optical extreme learner via data reverberation with incoherent light](https://doi.org/10.1126/sciadv.aeb4237) — Science Advances
+- 2025: [Ensemble nonlinear optical learner by electrically tunable linear scattering](http://arxiv.org/abs/2506.19976) — arXiv (Cornell University)
+- 2025: [Reconfigurable scattering potential for enhanced optical neuromorphic operations](https://doi.org/10.1364/ol.573330) — Optics Letters
+- 2024: [Achromatic metalenses for full visible spectrum with extended group delay control via dispersion-matched layers](https://doi.org/10.1038/s41467-024-53701-8) — Nature Communications
+- 2024: [Enhancing metasurface fabricability through minimum feature size enforcement](https://doi.org/10.1515/nanoph-2024-0150) — Nanophotonics
+- 2024: [Liquid-crystal-based reconfigurable structural nonlinearity](https://doi.org/10.1117/12.3026919) — venue unavailable
+- 2024: [Long-working-distance two-photon microscopy enabled by a high-NA, dual-wavelength metalens](https://doi.org/10.1117/12.3028364) — venue unavailable
+- 2024: [Photonic computing using reconfigurable liquid crystal based scattering media](https://doi.org/10.1117/12.3028859) — venue unavailable
+- 2024: [Polarization-twisting beam-driven rotational doppler effect with nonlinear metasurfaces](https://doi.org/10.1117/12.3030311) — Metamaterials, Metadevices, and Metasystems
+- 2024: [Real-time machine learning–enhanced hyperspectro-polarimetric imaging via an encoding metasurface](https://doi.org/10.1126/sciadv.adp5192) — Science Advances
+- 2023: [All-optical geometric image transformations enabled by ultrathin metasurfaces](https://doi.org/10.1038/s41467-023-43981-x) — Nature Communications
+- 2023: [Citric Acid-Based Intrinsic Band-Shifting Photoluminescent Materials](https://doi.org/10.34133/research.0152) — Research
+- 2023: [Compensation of coupling-induced phase error in meta-optical devices](https://doi.org/10.1117/12.2677111) — Metamaterials, Metadevices, and Metasystems
+- 2023: [Controlled transverse spin generation with a vector field controlling metasurface](http://dx.doi.org/10.1117/12.2677799) — Metamaterials, Metadevices, and Metasystems
+- 2023: [Light trapping in symmetric metasurface via electric octupole resonance](http://dx.doi.org/10.1117/12.2677788) — Metamaterials, Metadevices, and Metasystems
+- 2023: [Metasurface layout correction algorithm for intra-atom fabrication compatibility](https://doi.org/10.1117/12.2677779) — venue unavailable
+- 2023: [Multi-dimensional snapshot imaging with encoding metasurfaces](http://dx.doi.org/10.1117/12.2681472) — venue unavailable
+- 2023: [Near-Field GHz Rotation and Sensing with an Optically Levitated Nanodumbbell](https://doi.org/10.1021/acs.nanolett.3c02442) — Nano Letters
+- 2023: [Smart Snapshot spectropolarimetric imaging enabled by optical metasurfaces and deep learning](https://doi.org/10.1364/cleo_fs.2023.fth4d.1) — venue unavailable
+- 2023: [Ultrafast imaging using spatiotemporal encoding and deep learning](https://doi.org/10.1117/12.2679921) — venue unavailable
+- 2023: [Various Scattering Regimes of Truncated Cone Particles](https://doi.org/10.1364/cleo_at.2023.jtu2a.129) — venue unavailable
+- 2022: [A Robust and Non-Interleaved Full-Color Metasurface Hologram with Suppressed Color Crosstalk](https://doi.org/10.1364/cleo_qels.2022.fm2h.3) — Conference on Lasers and Electro-Optics
+- 2022: [Fabrication-Friendly Random Meta-Atom Generation for Phase-Shifting Metasurfaces](https://doi.org/10.1109/jphot.2022.3144434) — IEEE photonics journal
+- 2022: [Generation of Light Transverse Spin with a Vectorial Field Controlling Metasurface](https://doi.org/10.1364/cleo_qels.2022.fm4h.2) — Conference on Lasers and Electro-Optics
+- 2022: [High-Efficiency, 80 mm Aperture Metalens Telescope](https://doi.org/10.1021/acs.nanolett.2c03561) — Nano Letters
+- 2022: [Metasurface-Dressed Two-Dimensional on-Chip Waveguide for Free-Space Light Field Manipulation](https://doi.org/10.1021/acsphotonics.1c01577) — ACS Photonics
+- 2022: [Metasurface-Enabled Hyperspectral Polarimetric Camera](https://doi.org/10.1364/cleo_qels.2022.fm4h.3) — Conference on Lasers and Electro-Optics
+- 2022: [Photonic Integrated Full-Color Holograms for Visible Light Based on Meta-Waveguides](https://doi.org/10.1364/cleo_qels.2022.fm2h.1) — Conference on Lasers and Electro-Optics
+- 2022: [Resonant Light Trapping via Lattice-Induced Multipole Coupling in Symmetrical Metasurfaces](https://doi.org/10.1021/acsphotonics.2c01066) — ACS Photonics
+- 2022: [Special scattering regimes for conical all-dielectric nanoparticles](https://doi.org/10.1038/s41598-022-25542-2) — Scientific Reports
+- 2022: [Wafer-scale single-aperture near-infrared metalens fabricated by deep UV photolithography](https://doi.org/10.1364/cleo_qels.2022.ff2d.4) — Conference on Lasers and Electro-Optics
+- 2021: [Broadband Polarization-Independent Achromatic Metalenses with Unintuitively-Designed Random-Shaped Meta-Atoms](http://arxiv.org/abs/2103.10845) — arXiv (Cornell University)
+- 2021: [On-chip optical levitation with a metalens in vacuum](https://doi.org/10.1364/optica.438410) — Optica
+- 2021: [Optical meta-waveguides for integrated photonics and beyond](https://doi.org/10.1038/s41377-021-00655-x) — Light Science & Applications
+- 2021: [Single-cavity bi-color laser enabled by optical anti-parity-time symmetry](https://doi.org/10.1364/prj.417296) — Photonics Research
+- 2020: [Achromatic Metalenses Based on Inverse-Designed Random Meta-Atoms](https://doi.org/10.1364/cleo_qels.2020.fw3b.3) — Conference on Lasers and Electro-Optics
+- 2020: [Breaking Reciprocity with Space-Time Phase Modulated Metasurfaces](https://doi.org/10.1364/cleo_qels.2020.fth4q.3) — Conference on Lasers and Electro-Optics
+- 2020: [Electrically Tunable Second Harmonic Generation Enhancement on a Parametrically Excited Metasurface](https://doi.org/10.1364/cleo_qels.2020.fth1c.3) — Conference on Lasers and Electro-Optics
+- 2020: [Encrypting Information with an All-Dielectric Bistable Metasurface](https://doi.org/10.1364/cleo_qels.2020.fm3b.2) — Conference on Lasers and Electro-Optics
+- 2020: [Guided-Wave-Driven Photonic Integrated Metasurface Holograms](https://doi.org/10.1364/cleo_at.2020.jth2b.23) — Conference on Lasers and Electro-Optics
+- 2020: [Molding free-space light with guided wave–driven metasurfaces](https://doi.org/10.1126/sciadv.abb4142) — Science Advances
+- 2020: [Nonlinear Chiral Meta-Mirrors: Enabling Technology for Ultrafast Switching of Light Polarization](https://doi.org/10.1021/acs.nanolett.0c00007) — Nano Letters
+- 2020: [On-chip Integrated Spectrometers based on Metasurfaces on Waveguides](https://doi.org/10.1364/cleo_qels.2020.fth4b.7) — Conference on Lasers and Electro-Optics
+- 2020: [Parametrically Excited Time-varying Metasurfaces for Second Harmonic Generation](http://arxiv.org/abs/2001.03036) — arXiv (Cornell University)
+- 2020: [Ultrafast light manipulation by using nonlinear chiral meta-mirror](https://doi.org/10.1117/12.2570776) — venue unavailable
+- 2019: [A Matrix Pencil Method to Realize Random and Sparse Metalens](https://doi.org/10.1109/compem.2019.8778950) — IEEE International Conference on Computational Electromagnetics
+- 2019: [Direction-dependent lasing under dynamic parity-time symmetry (Conference Presentation) (Withdrawal Notice)](https://doi.org/10.1117/12.2530153) — Metamaterials, Metadevices, and Metasystems
+- 2019: [Dynamic Phase Modulation Induced Nonreciprocity of Optical Metasurfaces](https://doi.org/10.1364/cleo_qels.2019.ff1b.6) — Conference on Lasers and Electro-Optics
+- 2019: [Electrically tunable dynamic phase modulation enhanced second harmonic generation of dielectric metasurfaces](https://doi.org/10.1364/cleo_qels.2019.fw4b.2) — Conference on Lasers and Electro-Optics
+- 2019: [Logic Obfuscation using Metasurface Holography](https://doi.org/10.1109/mwscas.2019.8884968) — Conference proceedings
+- 2019: [Nonreciprocal metasurface with space–time phase modulation](https://doi.org/10.1038/s41377-019-0225-z) — Light Science & Applications
+- 2018: [Optical Metasurfaces: Progress and Applications](https://doi.org/10.1146/annurev-matsci-070616-124220) — Annual Review of Materials Research
+- 2017: [Broadband Optical Metasurfaces and Metamaterials](https://doi.org/10.1201/9781315364438-8) — venue unavailable
+- 2017: [Observation of New Mechanism for Slowing Femtosecond Pulses by Liquid-Crystalline Chiral Photonic Crystals](https://doi.org/10.1364/fio.2017.fw6b.3) — Frontiers in Optics
+- 2016: [Chapter 8: Broadband Optical Metasurfaces and Metamaterials](https://doi.org/10.1201/9781315364438-9) — CRC Press eBooks

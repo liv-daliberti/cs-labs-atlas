@@ -1,0 +1,80 @@
+# Asok Ray
+
+74 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A perspective on the safety of large-format lithium-ion battery in underground mining operations: Thermal runaway and its mitigation](https://doi.org/10.1007/s40789-025-00799-w) — International Journal of Coal Science & Technology
+- 2025: [Diagnosis of Flame Instabilities Using Physics-Based and Data-Driven Approaches](https://doi.org/10.1007/978-981-96-8602-5_15) — Green energy and technology
+- 2025: [Optimal Discrete-Event Supervisory Control in a Setting of Real-Time Artificial Intelligence](https://doi.org/10.1115/1.4070363) — Journal of Dynamic Systems Measurement and Control
+- 2024: [A Data-Driven Approach to Modeling Sea Clutter Stochastic Differential Equations](https://doi.org/10.1109/taes.2024.3394456) — IEEE Transactions on Aerospace and Electronic Systems
+- 2024: [Parametric Shape Optimization of Pin Fin Arrays Using a Multi-Fidelity Surrogate Model Based Bayesian Method](https://doi.org/10.1016/j.applthermaleng.2024.122876) — Applied Thermal Engineering
+- 2024: [State Identification Via Symbolic Time Series Analysis for Reinforcement Learning Control](https://doi.org/10.1115/1.4065501) — Journal of Dynamic Systems Measurement and Control
+- 2024: [Surface texture analysis in polycrystalline alloys via an artificial neural network](https://doi.org/10.1016/j.measurement.2024.114328) — Measurement
+- 2023: [A Unified Mixed Deep Neural Network for Fatigue Damage Detection in Components with Different Stress Concentrations](https://doi.org/10.3390/app13031542) — Applied Sciences
+- 2023: [Convolutional neural network for risk assessment in polycrystalline alloy structures via ultrasonic testing](https://doi.org/10.1111/ffe.14172) — Fatigue & Fracture of Engineering Materials & Structures
+- 2023: [Data Fusion and Pattern Classification in Dynamical Systems Via Symbolic Time Series Analysis](https://doi.org/10.1115/1.4062830) — Journal of Dynamic Systems Measurement and Control
+- 2023: [Feature selection of surface topography parameters for fatigue‐damage detection using Pearson correlation method and neural network analysis](https://doi.org/10.1111/ffe.13963) — Fatigue & Fracture of Engineering Materials & Structures
+- 2023: [Symbolic Dynamics for Radar Target Maneuver Detection With High Data Rates](https://doi.org/10.1109/taes.2023.3341055) — IEEE Transactions on Aerospace and Electronic Systems
+- 2022: [A Concise Tutorial on Functional Analysis for Applications to Signal Processing](https://doi.org/10.3390/sci4040040) — Sci
+- 2022: [A multivariate adaptive gradient algorithm with reduced tuning efforts](https://doi.org/10.1016/j.neunet.2022.05.016) — Neural Networks
+- 2022: [An adaptive polyak heavy-ball method](https://doi.org/10.1007/s10994-022-06215-7) — Machine Learning
+- 2022: [Artificial Neural Network for Automatic Prediction of the Surface Finishing via Classification of the Surface Texture](https://doi.org/10.1115/imece2022-94192) — Volume 9: Mechanics of Solids, Structures, and Fluids; Micro- and Nano-Systems Engineering and Packaging; Safety Engineering, Risk, and Reliability Analysis; Research Posters
+- 2022: [Assessment of Transfer Learning Capabilities for Fatigue Damage Classification and Detection in Aluminum Specimens with Different Notch Geometries](https://doi.org/10.3390/met12111849) — Metals
+- 2022: [Deep Reinforcement Learning Control of a Boiling Water Reactor](https://doi.org/10.1109/tns.2022.3187662) — IEEE Transactions on Nuclear Science
+- 2022: [Fatigue damage detection and risk assessment via neural network modeling of ultrasonic signals](https://doi.org/10.1111/ffe.13678) — Fatigue & Fracture of Engineering Materials & Structures
+- 2022: [Feature extraction and neural network-based fatigue damage detection and classification](https://doi.org/10.1007/s00521-022-07609-3) — Neural Computing and Applications
+- 2022: [Point-kinetics neutron noise modeling and analysis via probabilistic finite state automata](https://doi.org/10.1016/j.nucengdes.2021.111628) — Nuclear Engineering and Design
+- 2022: [Spectral invariants of ergodic symbolic systems for pattern recognition and anomaly detection](https://doi.org/10.1098/rsta.2021.0196) — Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences
+- 2021: [A Data-Driven Framework for Early-Stage Fatigue Damage Detection in Aluminum Alloys Using Ultrasonic Sensors](https://doi.org/10.3390/machines9100211) — Machines
+- 2021: [A Dynamically Stabilized Recurrent Neural Network](https://doi.org/10.1007/s11063-021-10676-7) — Neural Processing Letters
+- 2021: [Early Detection of Fatigue Crack Damage in Ductile Materials: A Projection-Based Probabilistic Finite State Automata Approach](https://doi.org/10.1115/1.4050183) — ASME Letters in Dynamic Systems and Control
+- 2021: [Forecasting and Detection of Fatigue Cracks in Polycrystalline Alloys With Ultrasonic Testing Via Discrete Wavelet Transform](https://doi.org/10.1115/1.4049732) — Journal of Nondestructive Evaluation Diagnostics and Prognostics of Engineering Systems
+- 2021: [Homeostasis and Homeorhesis: Sustaining Order and Normalcy in Human-Engineered Complex Systems](https://doi.org/10.51626/ijeti.2021.02.00014) — International Journal on Engineering Technologies and Informatics
+- 2021: [Identification of Long-Term Behavior of Natural Circulation Loops: A Thresholdless Approach from an Initial Response](https://doi.org/10.3390/sci3010014) — Sci
+- 2021: [Markov Modeling via Spectral Analysis: Application to Detecting Combustion Instabilities](https://doi.org/10.1007/978-3-030-74568-4_6) — Springer eBooks
+- 2021: [Measure invariance of ergodic symbolic systems for low-delay detection of anomalous events](https://doi.org/10.1016/j.ymssp.2021.107746) — Mechanical Systems and Signal Processing
+- 2021: [On Compression of Machine-Derived Context Sets for Fusion of Multi-modal Sensor Data](https://doi.org/10.1007/978-3-030-74568-4_25) — Springer eBooks
+- 2021: [On State-Space Modeling and Signal Localization in Dynamical Systems](https://doi.org/10.1115/1.4051142) — ASME Letters in Dynamic Systems and Control
+- 2021: [Optimal Window-Symbolic Time Series Analysis for Pattern Classification and Anomaly Detection](https://doi.org/10.1109/tii.2021.3089199) — IEEE Transactions on Industrial Informatics
+- 2021: [Optimization of an Additively Manufactured U-Bend Channel Using A Surrogate-Based Bayesian Method](https://doi.org/10.1115/gt2021-59415) — venue unavailable
+- 2021: [Thresholdless Classification of chaotic dynamics and combustion instability via probabilistic finite state automata](https://doi.org/10.1016/j.ymssp.2021.108213) — Mechanical Systems and Signal Processing
+- 2021: [Topology Optimization and Experimental Validation of an Additively Manufactured U-Bend Channel](https://doi.org/10.1115/1.4052928) — Journal of Fluids Engineering
+- 2021: [Transfer Learning for Detection of Combustion Instability Via Symbolic Time-Series Analysis](https://doi.org/10.1115/1.4050847) — Journal of Dynamic Systems Measurement and Control
+- 2021: [Transfer learning of deep neural networks for predicting thermoacoustic instabilities in combustion systems](https://doi.org/10.1016/j.egyai.2021.100085) — Energy and AI
+- 2020: [A dual-imaging framework for multi-scale measurements of fatigue crack evolution in metallic materials](https://doi.org/10.1016/j.ijfatigue.2020.105922) — International Journal of Fatigue
+- 2020: [Classification of fatigue crack damage in polycrystalline alloy structures using convolutional neural networks](https://doi.org/10.1016/j.engfailanal.2020.104908) — Engineering Failure Analysis
+- 2020: [Data-Driven Detection and Classification of Regimes in Chaotic Systems Via Hidden Markov Modeling](https://doi.org/10.1115/1.4047817) — ASME Letters in Dynamic Systems and Control
+- 2020: [Data-driven Detection and Early Prediction of Thermoacoustic Instability in a Multi-nozzle Combustor](https://doi.org/10.1080/00102202.2020.1820495) — Combustion Science and Technology
+- 2020: [Detection and classification of lean blow-out and thermoacoustic instability in turbulent combustors](https://doi.org/10.1016/j.applthermaleng.2020.115808) — Applied Thermal Engineering
+- 2020: [Early Prediction of Lean Blowout from Chemiluminescence Time Series Data](https://doi.org/10.1080/00102202.2020.1804380) — Combustion Science and Technology
+- 2020: [HMM conditional-likelihood based change detection with strict delay tolerance](https://doi.org/10.1016/j.ymssp.2020.107109) — Mechanical Systems and Signal Processing
+- 2020: [Investigation of Melt Pool Geometry Control in Additive Manufacturing Using Hybrid Modeling](https://doi.org/10.3390/met10050683) — Metals
+- 2020: [Multivariable Nonadaptive Controller Design](https://doi.org/10.1109/tie.2020.2998753) — IEEE Transactions on Industrial Electronics
+- 2020: [Neural Network-Based Automated Assessment of Fatigue Damage in Mechanical Structures](https://doi.org/10.3390/machines8040085) — Machines
+- 2020: [On Singular Perturbation of Neutron Point Kinetics in the Dynamic Model of a PWR Nuclear Power Plant](https://doi.org/10.3390/sci2020036) — Sci
+- 2020: [Online Discovery and Classification of Operational Regimes From an Ensemble of Time Series Data](https://doi.org/10.1115/1.4047449) — Journal of Dynamic Systems Measurement and Control
+- 2020: [Reduced-order modelling of thermoacoustic instabilities in a two-heater Rijke tube](https://doi.org/10.1080/13647830.2020.1714080) — Combustion Theory and Modelling
+- 2020: [Shape Optimization of Pin Fin Arrays Using Gaussian Process Surrogate Models Under Design Constraints](https://doi.org/10.1115/gt2020-15277) — venue unavailable
+- 2020: [Symbolic Time Series Analysis for Anomaly Detection in Measure-Invariant Ergodic Systems](https://doi.org/10.1115/1.4046156) — Journal of Dynamic Systems Measurement and Control
+- 2020: [Temporal Learning in Video Data Using Deep Learning and Gaussian Processes](https://doi.org/10.36001/ijphm.2016.v7i4.2460) — International Journal of Prognostics and Health Management
+- 2019: [Hidden Markov Modeling-Based Decision-Making Using Short-Length Sensor Time Series](https://doi.org/10.1115/1.4043428) — Journal of Dynamic Systems Measurement and Control
+- 2019: [Modeling of microscope images for early detection of fatigue cracks in structural materials](https://doi.org/10.1007/s00170-019-04108-z) — The International Journal of Advanced Manufacturing Technology
+- 2019: [Neural Network-Based Learning from Demonstration of an Autonomous Ground Robot](https://doi.org/10.3390/machines7020024) — Machines
+- 2019: [Parametric Shape Optimization of Pin Fin Arrays Using Surrogate Model Based Bayesian Methods](https://doi.org/10.2514/6.2019-3830) — AIAA Propulsion and Energy Forum
+- 2019: [Real-Time Monitoring and Diagnostics of Anomalous Behavior in Dynamical Systems](https://doi.org/10.1007/978-981-15-0536-2_14) — Energy, environment, and sustainability
+- 2019: [Sequential hypothesis tests for streaming data via symbolic time-series analysis](https://doi.org/10.1016/j.engappai.2019.02.015) — Engineering Applications of Artificial Intelligence
+- 2019: [State-Space Representations of Deep Neural Networks](https://doi.org/10.1162/neco_a_01165) — Neural Computation
+- 2019: [Statistical Analysis of the Capabilities of Various Pattern Recognition Algorithms for Fracture Detection Based on Monitoring Drilling Parameters](https://doi.org/10.1007/s00603-019-01965-8) — Rock Mechanics and Rock Engineering
+- 2018: [A Locally Optimal Algorithm for Estimating a Generating Partition from an Observed Time Series and Its Application to Anomaly Detection](https://doi.org/10.1162/neco_a_01101) — Neural Computation
+- 2018: [Analysis of Filtered Thermal-Fluid Video Data From Downward Facing Boiling Experiments](https://doi.org/10.1115/1.4039470) — Journal of Dynamic Systems Measurement and Control
+- 2018: [Bayesian Nonparametric Modeling of Categorical Data for Information Fusion and Causal Inference](https://doi.org/10.3390/e20060396) — Entropy
+- 2018: [Dynamic Data-Driven Combustor Design for Mitigation of Thermoacoustic Instabilities](https://doi.org/10.1115/1.4040210) — Journal of Dynamic Systems Measurement and Control
+- 2018: [Early Detection of Thermoacoustic Instabilities Using Hidden Markov Models](https://doi.org/10.1080/00102202.2018.1523900) — Combustion Science and Technology
+- 2018: [Improving the Capability of Detecting Joint and Fractures in Rock Mass from Roofbolt drilling Data by Using Wavelet Analysis9](https://doi.org/10.1504/ijogct.2018.10011332) — International Journal of Oil Gas and Coal Technology
+- 2018: [Improving the capability of detecting joints and fractures in rock mass from roof bolt drilling data by using wavelet analysis](https://doi.org/10.1504/ijogct.2019.096508) — International Journal of Oil Gas and Coal Technology
+- 2018: [Learning From Multiple Imperfect Instructors in Sensor Networks](https://doi.org/10.1109/tnnls.2018.2791898) — IEEE Transactions on Neural Networks and Learning Systems
+- 2018: [Markov Modeling of Time Series via Spectral Analysis for Detection of Combustion Instabilities](https://doi.org/10.1007/978-3-319-95504-9_6) — Springer eBooks
+- 2018: [Neural Probabilistic Forecasting of Symbolic Sequences With Long Short-Term Memory](https://doi.org/10.1115/1.4039281) — Journal of Dynamic Systems Measurement and Control
+- 2018: [Study of vapor film dynamics and heat transfer through an image processing technique](https://doi.org/10.1016/j.ijheatmasstransfer.2018.04.091) — International Journal of Heat and Mass Transfer
+- 2018: [Symbolic analysis-based reduced order Markov modeling of time series data](https://doi.org/10.1016/j.sigpro.2018.03.004) — Signal Processing

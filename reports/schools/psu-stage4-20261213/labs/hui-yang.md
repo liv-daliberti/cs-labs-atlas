@@ -1,0 +1,118 @@
+# Hui Yang
+
+112 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A Transparent Four-Feature Logistic Model for Depression Screening in Assisted-Living Facilities](https://doi.org/10.1101/2025.07.14.25331539) — medRxiv
+- 2025: [Agentic artificial intelligence in cognitive screening: A translational roadmap for dementia care](https://doi.org/10.1177/25424823251407989) — Journal of Alzheimer s Disease Reports
+- 2025: [CharMark: A Markov Approach to Linguistic Biomarkers in Dementia](https://doi.org/10.1101/2025.07.14.25331543) — medRxiv
+- 2025: [CharMark: character-level Markov modeling for interpretable linguistic biomarkers of cognitive decline](https://doi.org/10.3389/fdgth.2025.1659366) — Frontiers in Digital Health
+- 2025: [Character-level linguistic biomarkers for precision assessment of cognitive decline: a symbolic recurrence approach](https://doi.org/10.3389/fnagi.2025.1681124) — Frontiers in Aging Neuroscience
+- 2025: [Collaborative virtual learning factory for advanced manufacturing: investigating user experience and team dynamics](https://doi.org/10.1016/j.mfglet.2025.11.002) — Manufacturing Letters
+- 2025: [Enhancing adaptive failure risk prognosis for cutting tools in heterogeneous working environments: A comprehensive modeling framework](https://doi.org/10.1016/j.eswa.2025.127527) — Expert Systems with Applications
+- 2025: [Exploring Human-Human Teaming and Human-Machine Interaction in a Collaborative Virtual Learning Factory](https://doi.org/10.18260/1-2--56511) — ASEE Annual Conference & Exposition
+- 2025: [Hierarchical Blockchain for Mapping Manufacturing Process Flow](https://doi.org/10.1109/case58245.2025.11164079) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2025: [Multi-layer encrypted learning for distributed healthcare analytics](https://doi.org/10.1038/s41598-025-23140-6) — Scientific Reports
+- 2025: [Multivariate failure prognosis of cutting tools under heterogeneous operating conditions](https://doi.org/10.1016/j.aei.2025.103198) — Advanced Engineering Informatics
+- 2025: [Optimizing Network Simulation of Cardiac Electrical Dynamics](https://doi.org/10.1109/case58245.2025.11163831) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2025: [Reimagining dementia screening: A stakeholder-informed perspective on artificial intelligence, digital biomarkers, and real-world implementation](https://doi.org/10.1177/25424823251395310) — Journal of Alzheimer s Disease Reports
+- 2025: [Risk-Averse Autonomous Material Handling in Healthcare Systems](https://doi.org/10.1109/case58245.2025.11163993) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2025: [SCOUT: Spatiotemporal Coverage for Optimal Unmanned Tasking](https://doi.org/10.1109/case58245.2025.11163795) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2025: [Self-organizing network simulation of cardiac contraction dynamics](https://doi.org/10.1063/5.0305451) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2025: [Self-organizing network simulation of cardiac electrical dynamics](https://doi.org/10.1063/5.0261019) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2025: [Simulation Optimization of Spatiotemporal Dynamics in 3D Geometries](https://doi.org/10.1109/tase.2024.3524132) — IEEE Transactions on Automation Science and Engineering
+- 2025: [Smart Automation and Robotics in Healthcare: Transforming Hospital Material Handling Systems](https://doi.org/10.1007/978-3-032-02709-2_13) — Internet of things
+- 2025: [The mild cognitive impairment window for optimal Alzheimer's disease intervention](https://doi.org/10.1177/25424823251370768) — Journal of Alzheimer s Disease Reports
+- 2025: [Toward Smart Manufacturing Metaverse via Digital Twinning in Extended Reality](https://doi.org/10.1115/1.4070437) — Journal of Computing and Information Science in Engineering
+- 2024: [Adaptive Virtual Assistant for Virtual Reality-based Remote Learning](https://doi.org/10.18260/1-2--41234) — ASEE Annual Conference & Exposition
+- 2024: [Eye-Track Modeling of Problem-Solving in Virtual Manufacturing Environments](https://doi.org/10.18260/1-2--37169) — ASEE Annual Conference & Exposition
+- 2024: [Federated Learning on Distributed and Encrypted Data for Smart Manufacturing](https://doi.org/10.1115/1.4065571) — Journal of Computing and Information Science in Engineering
+- 2024: [Multi-agent Modeling of Human Traffic Dynamics for Rapid Response to Public Emergency in Spatial Networks](https://doi.org/10.1109/case59546.2024.10711522) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2024: [Multiscale basis modeling of 3D melt-pool morphological variations for manufacturing process monitoring](https://doi.org/10.1007/s00170-024-13377-2) — The International Journal of Advanced Manufacturing Technology
+- 2024: [Self-organizing network representation of human heart](https://doi.org/10.1063/5.0243391) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2024: [Supervised Representation Learning From Problem-Solving Behavior in Virtual Reality Manufacturing Environment Via Long Short-Term Memory](https://doi.org/10.2139/ssrn.4801780) — SSRN Electronic Journal
+- 2023: [A Graphical Representation of Sensor Mapping for Machine Tool Fault Monitoring and Prognostics for Smart Manufacturing](https://doi.org/10.1520/ssms20220031) — Smart and Sustainable Manufacturing Systems
+- 2023: [Behavioral Modeling of Collaborative Problem Solving in Multiplayer Virtual Reality Manufacturing Simulation Games](https://doi.org/10.1115/1.4063089) — Journal of Computing and Information Science in Engineering
+- 2023: [Digital Twinning and Optimization of Manufacturing Process Flows](https://doi.org/10.1115/1.4063234) — Journal of Manufacturing Science and Engineering
+- 2023: [Distributed cryptosystem for service-oriented smart manufacturing](https://doi.org/10.1080/24725854.2023.2291728) — IISE Transactions
+- 2023: [Ensuring Quality in Metal Additive Manufacturing Through a V-Model Framework](https://doi.org/10.1109/access.2023.3327054) — IEEE Access
+- 2023: [Joint optimization of maintenance and quality inspection for manufacturing networks based on deep reinforcement learning](https://doi.org/10.1016/j.ress.2023.109290) — Reliability Engineering & System Safety
+- 2023: [Mining Nonlinear Dynamics in Operational Data for Process Improvement](http://dx.doi.org/10.1287/educ.2023.0261) — venue unavailable
+- 2023: [Model-guided concurrent data assimilation for calibrating cardiac ion-channel kinetics](https://doi.org/10.1080/24725579.2023.2239271) — IISE Transactions on Healthcare Systems Engineering
+- 2023: [Privacy-Preserving Neural Networks for Smart Manufacturing](https://doi.org/10.1115/1.4063728) — Journal of Computing and Information Science in Engineering
+- 2023: [Recurrence Network Analysis of Histopathological Images for the Detection of Invasive Ductal Carcinoma in Breast Cancer](https://doi.org/10.1109/tcbb.2023.3282798) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2023: [Sensing, Modeling and Optimization of Cardiac Systems](https://doi.org/10.1007/978-3-031-35952-1) — SpringerBriefs in service science
+- 2022: [Epidemic Informatics and Control: A Review from System Informatics to Epidemic Response and Risk Management in Public Health](https://doi.org/10.1007/978-3-030-75166-1_1) — Springer proceedings in business and economics
+- 2022: [Multimodal probabilistic modeling of melt pool geometry variations in additive manufacturing](https://doi.org/10.1016/j.addma.2022.103375) — Additive manufacturing
+- 2022: [Ontology Network-Based In-Situ Sensor Selection for Quality Management in Metal Additive Manufacturing](https://doi.org/10.1115/1.4055853) — Journal of Computing and Information Science in Engineering
+- 2022: [Optimal Resource Allocation for Coverage Control of City Crimes](https://doi.org/10.1007/978-3-030-75166-1_9) — Springer proceedings in business and economics
+- 2022: [Sensor-based modeling of problem-solving in virtual reality manufacturing systems](https://doi.org/10.1016/j.eswa.2022.117220) — Expert Systems with Applications
+- 2022: [Simulation Modeling of Reduced Glycosylation Effects on Potassium Channels of Mouse Cardiomyocytes](https://doi.org/10.3389/fphys.2022.816651) — Frontiers in Physiology
+- 2022: [Spatiotemporal Monitoring of Melt-Pool Variations in Metal-Based Additive Manufacturing](https://doi.org/10.1109/lra.2022.3187540) — IEEE Robotics and Automation Letters
+- 2022: [Virtual sensing network for statistical process monitoring](https://doi.org/10.1080/24725854.2022.2148779) — IISE Transactions
+- 2021: [A Virtual Learning Factory for Advanced Manufacturing](https://par.nsf.gov/biblio/10285343-virtual-learning-factory-advanced-manufacturing) — Winter Simulation Conference
+- 2021: [Constrained Markov Decision Process Modeling for Optimal Sensing of Cardiac Events in Mobile Health](https://doi.org/10.1109/tase.2021.3052483) — IEEE Transactions on Automation Science and Engineering
+- 2021: [Deep Learning and Prediction of Survival Period for Breast Cancer Patients](https://doi.org/10.1007/978-3-030-90275-9_1) — Lecture notes in operations research
+- 2021: [Gaussian Process Monitoring of Layerwise-Dependent Imaging Data](https://doi.org/10.1109/lra.2021.3102625) — IEEE Robotics and Automation Letters
+- 2021: [In-Process Data Fusion for Process Monitoring and Control of Metal Additive Manufacturing](https://doi.org/10.1115/detc2021-71813) — venue unavailable
+- 2021: [MPCR-Net: Multiple Partial Point Clouds Registration Network Using a Global Template](https://doi.org/10.3390/app112210535) — Applied Sciences
+- 2021: [Machine and Feedstock Interdependence Modeling for Manufacturing Networks Performance Analysis](https://doi.org/10.1109/tii.2021.3129003) — IEEE Transactions on Industrial Informatics
+- 2021: [Markov Chains for Fault-Tolerance Modeling of Stochastic Networks](https://doi.org/10.1109/tase.2021.3093035) — IEEE Transactions on Automation Science and Engineering
+- 2021: [Network Modeling and Analysis of COVID-19 Testing Strategies](https://doi.org/10.1109/embc46164.2021.9629754) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Ontology-Driven Learning of Bayesian Network for Causal Inference and Quality Assurance in Additive Manufacturing](https://doi.org/10.1109/lra.2021.3090020) — IEEE Robotics and Automation Letters
+- 2021: [Process-structure-property analysis of short carbon fiber reinforced polymer composite via fused filament fabrication](https://doi.org/10.1016/j.jmapro.2021.02.019) — Journal of Manufacturing Processes
+- 2021: [Recurrence network analysis of design-quality interactions in additive manufacturing](https://doi.org/10.1016/j.addma.2021.101861) — Additive manufacturing
+- 2021: [Spatial Modeling and Analysis of Human Traffic and Infectious Virus Spread in Community Networks](https://doi.org/10.1109/embc46164.2021.9630798) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Spatial Tessellation of Infectious Disease Spread for Epidemic Decision Support](https://doi.org/10.1109/lra.2021.3131699) — IEEE Robotics and Automation Letters
+- 2021: [Stable matching of customers and manufacturers for sharing economy of additive manufacturing](https://doi.org/10.1016/j.jmsy.2021.09.013) — Journal of Manufacturing Systems
+- 2021: [Statistical Analysis of Spatial Network Characteristics in Relation to COVID-19 Transmission Risks in US Counties](https://doi.org/10.1109/embc46164.2021.9629892) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [A hybrid deep learning model of process-build interactions in additive manufacturing](https://doi.org/10.1016/j.jmsy.2020.11.001) — Journal of Manufacturing Systems
+- 2020: [Competing Failure Modeling for Performance Analysis of Automated Manufacturing Systems With Serial Structures and Imperfect Quality Inspection](https://doi.org/10.1109/tii.2020.2967030) — IEEE Transactions on Industrial Informatics
+- 2020: [Convolutional Neural Network Analysis of Recurrence Plots for Anomaly Detection](https://doi.org/10.1142/s0218127420500029) — International Journal of Bifurcation and Chaos
+- 2020: [Cross-recurrence analysis for pattern matching of multidimensional physiological signals](https://doi.org/10.1063/5.0030838) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2020: [Dynamic Physician-patient Matching in the Healthcare System](https://doi.org/10.1109/embc44109.2020.9176324) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Gradient Mechanism to Preserve Differential Privacy and Deter Against Model Inversion Attacks in Healthcare Analytics](https://doi.org/10.1109/embc44109.2020.9176834) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Heterogeneous recurrence analysis of spatial data](https://doi.org/10.1063/1.5129959) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2020: [Hierarchical Gaussian Process Modeling and Estimation of State-action Transition Dynamics in Breast Cancer](https://doi.org/10.1109/embc44109.2020.9175984) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Markov Decision Process Modeling for Multi-stage Optimization of Intervention and Treatment Strategies in Breast Cancer](https://doi.org/10.1109/embc44109.2020.9175905) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Mosaic Privacy-Preserving Mechanisms for Healthcare Analytics](https://doi.org/10.1109/jbhi.2020.3036422) — IEEE Journal of Biomedical and Health Informatics
+- 2020: [Network modeling and Internet of things for smart and connected health systems—a case study for smart heart health monitoring and management](https://doi.org/10.1080/24725579.2020.1741738) — IISE Transactions on Healthcare Systems Engineering
+- 2020: [Online and interactive simulations to teach manufacturing and supply chain](https://pennstate.pure.elsevier.com/en/publications/online-and-interactive-simulations-to-teach-manufacturing-and-sup) — venue unavailable
+- 2020: [Performance evaluation of serial-parallel manufacturing systems based on the impact of heterogeneous feedstocks on machine degradation](https://doi.org/10.1016/j.ress.2020.107319) — Reliability Engineering & System Safety
+- 2020: [Privacy-Preserving Data Mining for Smart Manufacturing](https://doi.org/10.1520/ssms20190043) — Smart and Sustainable Manufacturing Systems
+- 2020: [Recurrence Quantification Analysis of Postural Stability with Pendant-Based IMU under Varying Balance Conditions](https://doi.org/10.1177/2327857920091027) — Proceedings of the International Symposium on Human Factors and Ergonomics in Health Care
+- 2020: [Reliability Analysis of Manufacturing Machine with Degradation and Low-quality Feedstocks](https://doi.org/10.1109/aparm49247.2020.9209452) — Asia-Pacific International Symposium on Advanced Reliability and Maintenance Modeling (APARM)
+- 2020: [Self-organizing network modelling of 3D objects](https://doi.org/10.1016/j.cirp.2020.04.099) — CIRP Annals
+- 2020: [Sensor-Based Recurrence Analysis of Energy Efficiency in Machining Processes](https://doi.org/10.1109/access.2020.2968172) — IEEE Access
+- 2020: [Sensor-Based Virtual Reality for Clinical Decision Support in the Assessment of Mental Disorders](https://doi.org/10.1109/cog47356.2020.9231896) — IEEE Conference on Games (CoG)
+- 2020: [Six-Sigma Quality Management of Additive Manufacturing](https://doi.org/10.1109/jproc.2020.3034519) — Proceedings of the IEEE
+- 2020: [Spatiotemporal regularization for inverse ECG modeling](https://doi.org/10.1080/24725579.2020.1823531) — IISE Transactions on Healthcare Systems Engineering
+- 2020: [Statistical Analysis of County-Level Contributing Factors to Opioid-Related Overdose Deaths in the United States](https://doi.org/10.1109/embc44109.2020.9176465) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Statistical Analysis of Inter-attribute Relationships in Unfractionated Heparin Injection Problems](https://doi.org/10.1109/embc44109.2020.9176645) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2019: [Deep Learning of Variant Geometry in Layerwise Imaging Profiles for Additive Manufacturing Quality Control](https://doi.org/10.1115/1.4044420) — Journal of Manufacturing Science and Engineering
+- 2019: [Design Rules and In-Situ Quality Monitoring of Thin-Wall Features Made Using Laser Powder Bed Fusion](https://doi.org/10.1115/msec2019-3035) — venue unavailable
+- 2019: [Heterogeneous Recurrence Analysis of Disease-Altered Spatiotemporal Patterns in Multi-Channel Cardiac Signals](https://doi.org/10.1109/jbhi.2019.2952285) — IEEE Journal of Biomedical and Health Informatics
+- 2019: [Image-Guided Variant Geometry Analysis of Layerwise Build Quality in Additive Manufacturing](https://doi.org/10.1115/msec2019-3002) — venue unavailable
+- 2019: [In Situ Monitoring of Thin-Wall Build Quality in Laser Powder Bed Fusion Using Deep Learning](https://doi.org/10.1520/ssms20190027) — Smart and Sustainable Manufacturing Systems
+- 2019: [Joint Multifractal and Lacunarity Analysis of Image Profiles for Manufacturing Quality Control](https://doi.org/10.1115/1.4042579) — Journal of Manufacturing Science and Engineering
+- 2019: [Mechanical properties prediction of injection molded short/long carbon fiber reinforced polymer composites using micro X-ray computed tomography](https://doi.org/10.1016/j.compositesa.2019.105732) — Composites Part A Applied Science and Manufacturing
+- 2019: [Multi-sensor Data Fusion for Online Quality Assurance in Flash Welding](https://doi.org/10.1016/j.promfg.2019.06.162) — Procedia Manufacturing
+- 2019: [Nested Gaussian process modeling and imputation of high-dimensional incomplete data under uncertainty](https://doi.org/10.1080/24725579.2019.1583704) — IISE Transactions on Healthcare Systems Engineering
+- 2019: [Random Forest Modeling for Survival Analysis of Cancer Recurrences](https://doi.org/10.1109/coase.2019.8843271) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2019: [Robust optimization of dynamic route planning in same‐day delivery networks with one‐time observation of new demand](https://doi.org/10.1002/net.21890) — Networks
+- 2019: [The internet of things for smart manufacturing: A review](https://doi.org/10.1080/24725854.2018.1555383) — IISE Transactions
+- 2018: [A Novel Pattern-Frequency Tree for Multisensor Signal Fusion and Transition Analysis of Nonlinear Dynamics](https://doi.org/10.1109/lsens.2018.2884241) — IEEE Sensors Letters
+- 2018: [Constrained Markov Decision Process Modeling for Sequential Optimization of Additive Manufacturing Build Quality](https://doi.org/10.1109/access.2018.2872391) — IEEE Access
+- 2018: [Fractal Pattern Recognition of Image Profiles for Manufacturing Process Monitoring and Control](https://doi.org/10.1115/msec2018-6523) — venue unavailable
+- 2018: [From Design Complexity to Build Quality in Additive Manufacturing—A Sensor-Based Perspective](https://doi.org/10.1109/lsens.2018.2880747) — IEEE Sensors Letters
+- 2018: [Inverse ECG modeling with spatiotemporal regularization for the characterization of myocardial infarctions](https://doi.org/10.1109/bhi.2018.8333384) — IEEE EMBS International Conference on Biomedical & Health Informatics (BHI)
+- 2018: [Layerwise In-Process Quality Monitoring in Laser Powder Bed Fusion](https://doi.org/10.1115/msec2018-6477) — venue unavailable
+- 2018: [Markov Decision Process for Image-Guided Additive Manufacturing](https://doi.org/10.1109/lra.2018.2839973) — IEEE Robotics and Automation Letters
+- 2018: [Multi-scale graph modeling and analysis of locomotion dynamics towards sensor-based dementia assessment](https://doi.org/10.1080/24725579.2018.1530315) — IISE Transactions on Healthcare Systems Engineering
+- 2018: [Optimal Sensor Placement for Space–Time Potential Mapping and Data Fusion](https://doi.org/10.1109/lsens.2018.2884205) — IEEE Sensors Letters
+- 2018: [Parallel computing and network analytics for fast Industrial Internet-of-Things (IIoT) machine information processing and condition monitoring](https://doi.org/10.1016/j.jmsy.2018.01.010) — Journal of Manufacturing Systems
+- 2018: [Process Mapping and In-Process Monitoring of Porosity in Laser Powder Bed Fusion Using Layerwise Optical Imaging](https://doi.org/10.1115/1.4040615) — Journal of Manufacturing Science and Engineering
+- 2018: [Recurrence network modeling and analysis of spatial data](https://doi.org/10.1063/1.5024917) — Chaos An Interdisciplinary Journal of Nonlinear Science
+- 2018: [Sensitivity analysis of wearable textiles for ECG sensing](https://doi.org/10.1109/bhi.2018.8333393) — IEEE EMBS International Conference on Biomedical & Health Informatics (BHI)
+- 2018: [Spatiotemporal characterization of 3D fracture behavior of carbon-fiber-reinforced polymer composites](https://doi.org/10.1016/j.compstruct.2018.07.022) — Composite Structures

@@ -1,0 +1,79 @@
+# Saeed Abdullah
+
+73 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: ["I Am the Gatekeeper": Clinician Visions of AI Collaboration in Exposure Therapy](https://doi.org/10.1145/3785651.3831522) — venue unavailable
+- 2026: [A Real-Time Voice Agent for Delivering Individual Cognitive Stimulation Therapy to Persons Living with Dementia](https://doi.org/10.1145/3816046.3816286) — venue unavailable
+- 2026: [AI Safety Training Can be Clinically Harmful](https://doi.org/10.21203/rs.3.rs-9568253/v1) — Research Square
+- 2026: [Beyond Cultural Targeting: The Role of Cultural and Intersectional Identity among Hispanic Users of Fitness Applications](https://doi.org/10.1145/3808225) — ACM Transactions on Computing for Healthcare
+- 2026: [Characterizing middle-aged and older adults’ perceptions of the cultural sensitivity and quality of generative artificial intelligence-authored text messages to promote physical activity](https://doi.org/10.1093/geronb/gbag062) — The Journals of Gerontology Series B
+- 2026: [Creating Multilingual Mental Health Dialogue Datasets: Limits of Persona-Based Localization via Nationality and Language](https://doi.org/10.18653/v1/2026.clpsych-1.11) — Workshop on Computational Linguistics and Clinical Psychology (CLPsych)
+- 2026: [DOSE: An open-source, iOS watch-based tool for experience sampling](https://doi.org/10.1371/journal.pdig.0001627) — PLOS Digital Health
+- 2026: [Efficacy of digital cognitive stimulation therapy for people with dementia: a systematic review and meta-analysis](https://doi.org/10.1186/s12877-026-07180-9) — BMC Geriatrics
+- 2026: [Fine-Tuning Large Audio-Language Models with Lora for Precise Temporal Localization of Prolonged Exposure Therapy Elements](https://doi.org/10.1109/icassp55912.2026.11461247) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Optimizing generative artificial intelligence prompts to engage urges for physical activity in middle-aged and older adults](https://doi.org/10.1093/abm/kaag028) — Annals of Behavioral Medicine
+- 2026: [Prompt Coaching for Inclusiveness: A Media Literacy Approach to Increase Users’ Awareness of Algorithmic Bias and Prompting Efficacy](https://doi.org/10.1145/3772318.3791542) — CHI Conference on Human Factors in Computing Systems
+- 2025: [10$th$ International Workshop on Mental Health and Well-being: From Research to Practice in Mental Healthcare](https://doi.org/10.1145/3714394.3750563) — venue unavailable
+- 2025: [Artificial Intelligence as a Feedback Teammate for Treatment Delivery: Cognitive Behavioral Therapists’ Hopes and Fears](https://doi.org/10.1016/j.cbpra.2025.06.007) — Cognitive and Behavioral Practice
+- 2025: [Cognitive performance measurements and the impact of sleep quality using wearable and mobile sensors](https://doi.org/10.1007/s00779-025-01847-7) — Personal and Ubiquitous Computing
+- 2025: [Effects of Physical Activity on Health Among Informal Caregivers of People With Cognitive Decline: A Systematic Review and Meta-Analysis](https://doi.org/10.1177/01939459251341197) — Western Journal of Nursing Research
+- 2025: [Future of Money and HCI](https://doi.org/10.1145/3706599.3706711) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [Generative Artificial Intelligence for Exposure Therapy: Guidelines for Clinicians and Patients](https://doi.org/10.1891/jcp-2025-0036) — Journal of Cognitive Psychotherapy
+- 2025: [How Real Are Synthetic Therapy Conversations? Evaluating Fidelity in Prolonged Exposure Dialogues](https://doi.org/10.18653/v1/2025.findings-emnlp.1144) — venue unavailable
+- 2025: [Teaming with Artificial Intelligence to Learn and Sustain Psychotherapy Delivery Skills: Workplace, Ethical, and Research Implications](https://doi.org/10.1007/s41347-025-00484-4) — Journal of Technology in Behavioral Science
+- 2025: [Technoskepticism or Justified Caution? The Future of Human-Centered AI in Mental Health Care](https://doi.org/10.1145/3706599.3716286) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [The Currency of Mood: Assessing Acceptance and Privacy Preferences of Third-party Financial Data Sharing in Bipolar Disorder](https://doi.org/10.31234/osf.io/syrwu_v1) — venue unavailable
+- 2025: [The Pursuit of Empathy: Evaluating Small Language Models for PTSD Dialogue Support](https://doi.org/10.18653/v1/2025.emnlp-main.1573) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [There's No "I" in TEAMMAIT: Impacts of Domain and Expertise on Trust in AI Teammates for Mental Health Work](https://doi.org/10.1145/3710917) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Thousand Voices of Trauma: A Large-Scale Synthetic Dataset for Modeling Prolonged Exposure Therapy Conversations](https://doi.org/10.52202/085713-2092) — neural information processing systems
+- 2025: [Voice Assistants to Deliver Cognitive Stimulation Therapy for Persons Living with Dementia](https://doi.org/10.1145/3706599.3719707) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [9 th International Workshop on Mental Health and Well-being: New Research Directions](https://doi.org/10.1145/3675094.3677564) — venue unavailable
+- 2024: [Assessing acceptance and feasibility of a conversational agent to support individuals living with post-traumatic stress disorder](https://doi.org/10.1177/20552076241286133) — Digital Health
+- 2024: [Conversational Agents in Palliative Care: Potential Benefits, Risks, and Next Steps](https://doi.org/10.1089/jpm.2023.0534) — Journal of Palliative Medicine
+- 2024: [Exploring user engagement with real-time verbal feedback from an exoskeleton-based virtual exercise coach](https://doi.org/10.1177/20552076241302652) — Digital Health
+- 2024: [Managing Finances for Persons Living with Dementia: Current Practices and Challenges for Care Partners](https://doi.org/10.1145/3613905.3650809) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Speaking of Health: Leveraging Large Language Models to assess Exercise Motivation and Behavior of Rehabilitation Patients](https://doi.org/10.21437/interspeech.2024-121) — Interspeech (USB)
+- 2024: [Supportive Fintech for Individuals with Bipolar Disorder: Financial Data Sharing Preferences for Longitudinal Care Management](https://doi.org/10.1145/3613904.3642645) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Using a Smartwatch App to Understand Young Adult Substance Use: Mixed Methods Feasibility Study](https://doi.org/10.2196/50795) — JMIR Human Factors
+- 2023: [A First Step To Enhance Step Counts In Women With Metastatic Breast Cancer: An Exploratory Study](http://dx.doi.org/10.1249/01.mss.0000982572.60724.1e) — Medicine & Science in Sports & Exercise
+- 2023: [Addressing metastatic individuals everyday: Rationale and design of the nurse AMIE for Amazon Echo Show trial among metastatic breast cancer patients](https://doi.org/10.1016/j.conctc.2023.101058) — Contemporary Clinical Trials Communications
+- 2023: [Busting the one-voice-fits-all myth: Effects of similarity and customization of voice-assistant personality](https://doi.org/10.1016/j.ijhcs.2023.103126) — International Journal of Human-Computer Studies
+- 2023: [Designing for and Reflecting upon Resilience in Health and Wellbeing](https://doi.org/10.1145/3563703.3591456) — Designing Interactive Systems Conference
+- 2023: [Designing voice interfaces to support mindfulness-based pain management](https://doi.org/10.1177/20552076231204418) — Digital Health
+- 2023: [Knowing How Long a Storm Might Last Makes it Easier to Weather: Exploring Needs and Attitudes Toward a Data-driven and Preemptive Intervention System for Bipolar Disorder](https://doi.org/10.1145/3544548.3581563) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Motivation to Use Fitness Application for Improving Physical Activity Among Hispanic Users: The Pivotal Role of Interactivity and Relatedness](https://doi.org/10.1145/3544548.3581200) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Preliminary Evaluation of a Conversational Agent to Support Self-management of Individuals Living With Posttraumatic Stress Disorder: Interview Study With Clinical Experts](https://doi.org/10.2196/45894) — JMIR Formative Research
+- 2023: [Technology-based supportive care for metastatic breast cancer patients](https://doi.org/10.1007/s00520-023-07884-3) — Supportive Care in Cancer
+- 2023: [Women with metastatic breast cancer don't just follow step-count trends, they exceed them: an exploratory study](https://doi.org/10.1007/s10549-023-06980-6) — Breast Cancer Research and Treatment
+- 2022: [Alexa as an Active Listener: How Backchanneling Can Elicit Self-Disclosure and Promote User Experience](https://doi.org/10.1145/3555164) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Automatic Classification of Dementia Using Text and Speech Data](https://doi.org/10.1007/978-3-031-14771-5_29) — Studies in computational intelligence
+- 2022: [Comparing Two Delivery Modes Of A Supportive Care Platform For Metastatic Breast Cancer Patients](https://doi.org/10.1249/01.mss.0000879068.43957.d0) — Medicine & Science in Sports & Exercise
+- 2022: [Financial technologies (FinTech) for mental health: The potential of objective financial data to better understand the relationships between financial behavior and mental health](https://doi.org/10.3389/fpsyt.2022.810057) — Frontiers in Psychiatry
+- 2022: [Overcoming Clinician Technophobia: What We Learned from Our Mass Exposure to Telehealth During the COVID-19 Pandemic](https://doi.org/10.1007/s41347-022-00273-3) — Journal of Technology in Behavioral Science
+- 2022: [Privacy Sensitive Speech Analysis Using Federated Learning to Assess Depression](https://doi.org/10.1109/icassp43922.2022.9746827) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Understanding Design Approaches and Evaluation Methods in mHealth Apps Targeting Substance Use: Protocol for a Systematic Review](https://doi.org/10.2196/35749) — JMIR Research Protocols
+- 2021: [A Query Conundrum: The Mental Challenges of Using a Cognitive Assistant](https://doi.org/10.1007/s42979-021-00621-9) — SN Computer Science
+- 2021: [Assessing Effectiveness and Interpretability of Light Behaviors in Smart Speakers](https://doi.org/10.1145/3469595.3469610) — ACM Conference on Conversational User Interfaces (CUI)
+- 2021: [Nurse AMIE: Using Smart Speakers to Provide Supportive Care Intervention for Women with Metastatic Breast Cancer](https://doi.org/10.1145/3411763.3451827) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [PTSDialogue: Designing a Conversational Agent to Support Individuals with Post-Traumatic Stress Disorder](https://doi.org/10.1145/3460418.3479332) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2021: [Ubiquitous computing for person-environment research: Opportunities, considerations, and future directions](https://doi.org/10.1016/b978-0-12-819200-9.00020-x) — Elsevier eBooks
+- 2021: [Using Tweets to Assess Mental Well-being of Essential Workers During the COVID-19 Pandemic](https://doi.org/10.1145/3411763.3451612) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [Voice Assistants for Speech Therapy](https://doi.org/10.1145/3460418.3479336) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2020: [5 th international workshop on mental health and well-being](https://doi.org/10.1145/3410530.3414615) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2020: [Alexa as Coach: Leveraging Smart Speakers to Build Social Agents that Reduce Public Speaking Anxiety](https://doi.org/10.1145/3313831.3376561) — CHI Conference on Human Factors in Computing Systems
+- 2020: [It Didn't Sound Good with My Cochlear Implants](https://doi.org/10.1145/3432194) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [Opportunities for Collaborative Clinical Work](https://doi.org/10.1145/3421937.3421947) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2020: [WatchOver](https://doi.org/10.1145/3410530.3414373) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2020: [Will Deleting History Make Alexa More Trustworthy?](https://doi.org/10.1145/3313831.3376551) — CHI Conference on Human Factors in Computing Systems
+- 2019: [4 th international workshop on mental health and well-being](https://doi.org/10.1145/3341162.3347764) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2019: [Can Alexa be your Therapist?](https://doi.org/10.1145/3311957.3359502) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2019: [Investigating Users' Perceptions of Light Behaviors in Smart-Speakers](https://doi.org/10.1145/3311957.3359479) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2019: [Understanding the Needs and Challenges of Using Conversational Agents for Deaf Older Adults](https://doi.org/10.1145/3311957.3359487) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2018: [3 rd international workshop on mental health and well-being:Sensing and intervention](https://orbit.dtu.dk/en/publications/bbf08b82-401d-4884-81c6-7ed4d087b742) — Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU)
+- 2018: [AlertnessScanner](https://doi.org/10.1145/3229434.3229456) — International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI)
+- 2018: [Conversational Agents to Provide Couple Therapy for Patients with PTSD](https://doi.org/10.1145/3240925.3240933) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Sensing Technologies for Monitoring Serious Mental Illnesses](https://doi.org/10.1109/mmul.2018.011921236) — IEEE Multimedia
+- 2018: [Supporting Constructive Mental Health Discourse in Social Media](https://doi.org/10.1145/3240925.3240930) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Understanding Challenges in Prehabilitation for Patients with Multiple Chronic Conditions](https://doi.org/10.1145/3240925.3240959) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)

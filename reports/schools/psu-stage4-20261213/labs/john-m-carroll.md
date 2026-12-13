@@ -1,0 +1,147 @@
+# John M. Carroll
+
+141 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A Systematic Literature Review of Infrastructure Studies in SIGCHI](https://doi.org/10.1145/3757545) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [AI in Higher Education: An Exploratory Study of Administrative Perspectives](https://doi.org/10.1109/tale66047.2025.11346765) — IEEE International Conference on Teaching, Assessment, and Learning for Engineering
+- 2025: [Beyond Visual Perception: Insights from Smartphone Interaction of Visually Impaired Users with Large Multimodal Models](https://doi.org/10.1145/3706598.3714210) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Body Management Information Practices on a Female-dominant Platform](https://doi.org/10.1145/3786995.3787006) — venue unavailable
+- 2025: [Challenges of Providing Social Support on a Women-Centric Platform: Insights from REDnote](https://doi.org/10.1145/3715070.3749271) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2025: [Distance Matters in Citizen-Based Water Quality Monitoring](https://doi.org/10.1145/3757470) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Evolving Perspectives on Generative AI in Higher Education: Insights from Two Years of University Stakeholder Analysis](https://doi.org/10.1007/s11528-025-01150-5) — TechTrends
+- 2025: [Generative AI in Virtual Reality Communities: A Preliminary Analysis of the VRChat Discord Community](https://doi.org/10.1145/3706599.3720120) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [Harnessing the power of AI in qualitative research: Exploring, using and redesigning ChatGPT](https://doi.org/10.1016/j.chbah.2025.100144) — Computers in Human Behavior Artificial Humans
+- 2025: [Parental Collaboration and Closeness: Envisioning with New Couple Parents](https://doi.org/10.1145/3715336.3735837) — ACM Designing Interactive Systems Conference (DIS)
+- 2025: [Psychological Barriers and Facilitators in the Sharing Economy: Exploring Recognition, Visibility, Social Costs, Community Belonging, and Efficacies](https://doi.org/10.1145/3711052) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: ["Because Some Sighted People, They Don't Know What the Heck You're Talking About:" A Study of Blind Tokers' Infrastructuring Work to Build Independence](https://doi.org/10.1145/3637297) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: ["I Got Flagged for Supposed Bullying, Even Though It Was in Response to Someone Harassing Me About My Disability.": A Study of Blind TikTokers’ Content Moderation Experiences](https://doi.org/10.1145/3613904.3642148) — CHI Conference on Human Factors in Computing Systems
+- 2024: ["I Upload... All Types of Different Things to Say the World of Blindness Is More Than What They Think It Is": A Study of Blind TikTokers' Identity Work from a Flourishing Perspective](https://doi.org/10.1145/3687013) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: ["Ultimately We're Together": Understanding New Parents' Experiences of Co-parenting](https://doi.org/10.1145/3687018) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [AI Governance in Higher Education: Case Studies of Guidance at Big Ten Universities](https://doi.org/10.3390/fi16100354) — Future Internet
+- 2024: [BubbleCam: Engaging Privacy in Remote Sighted Assistance](https://doi.org/10.1145/3613904.3642030) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Citizen Art: A Creative Mural Project for Community Building](http://dx.doi.org/10.15353/joci.v20i1.5566) — The Journal of Community Informatics
+- 2024: [Emerging Practices for Large Multimodal Model (LMM) Assistance for People with Visual Impairments: Implications for Design](http://arxiv.org/abs/2407.08882) — arXiv (Cornell University)
+- 2024: [Enhancing the Travel Experience for People with Visual Impairments through Multimodal Interaction: NaviGPT, A Real-Time AI-Driven Mobile Navigation System](https://doi.org/10.1145/3688828.3699636) — venue unavailable
+- 2024: [Ensuring Transparency in Using ChatGPT for Public Sentiment Analysis](https://doi.org/10.1145/3657054.3657128) — Conference on Digital Government Research
+- 2024: [Exploring Virtual Reality Through Ihde’s Instrumental Realism](https://doi.org/10.1007/978-3-031-57860-1_6) — Lecture notes in computer science
+- 2024: [Human–AI Collaboration for Remote Sighted Assistance: Perspectives from the LLM Era](https://doi.org/10.3390/fi16070254) — Future Internet
+- 2024: [Infrastructuring Community Fridges for Food Commoning](https://doi.org/10.1145/3637352) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Integrating measures of replicability into scholarly search: Challenges and opportunities](https://doi.org/10.1145/3613904.3643043) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Reacting to Generative AI: Insights from Student and Faculty Discussions on Reddit](https://doi.org/10.1145/3614419.3644014) — ACM Web Science Conference (WebSci)
+- 2024: [Self-presentation and social networking online: The professional identity of PhD students in HCI](https://doi.org/10.1016/j.iheduc.2024.100951) — The Internet and Higher Education
+- 2024: [Solidarity not Charity! Empowering Local Communities for Disaster Relief during COVID-19 through Grassroots Support](https://doi.org/10.1007/s10606-023-09484-5) — Computer Supported Cooperative Work (CSCW)
+- 2024: [Teaching as Innovation](https://doi.org/10.1007/978-3-031-61290-9_1) — Springer eBooks
+- 2024: [The Future of Learning: Large Language Models through the Lens of Students](https://doi.org/10.1145/3686852.3687069) — venue unavailable
+- 2024: [Third-Party Developers and Tool Development For Community Management on Live Streaming Platform Twitch](https://doi.org/10.1145/3613904.3642787) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Understanding Fear Responses and Coping Mechanisms in VR Horror Gaming: Insights From Semistructured Interviews](https://doi.org/10.1109/tg.2024.3403768) — IEEE Transactions on Games
+- 2024: [Understanding and Balancing Trade-offs of Visibility in Support Requests](https://doi.org/10.1145/3613905.3650978) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [VRMN-bD: A Multi-modal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games](https://doi.org/10.1109/vr58804.2024.00054) — IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
+- 2023: [Are Two Heads Better than One? Investigating Remote Sighted Assistance with Paired Volunteers](https://doi.org/10.1145/3563657.3596019) — ACM Designing Interactive Systems Conference (DIS)
+- 2023: [Codeless App Development: Evaluating A Cloud-Native Domain-Specific Functions Approach](https://doi.org/10.24251/hicss.2023.837) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2023: [Coproducing Support Together: Sustainable and Reciprocal Civic Disaster Relief during COVID-19](https://doi.org/10.1145/3579474) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Food with Dignity: Public Values in the Supplemental Nutrition Assistance Program Mobile Applications](https://doi.org/10.1145/3582515.3609541) — venue unavailable
+- 2023: [Multi-channel Sensor Network Construction, Data Fusion and Challenges for Smart Home](https://doi.org/10.1145/3629606.3629638) — International Symposium of Chinese CHI (Chinese CHI)
+- 2023: [Reconnecting An International Travel Network: The Personal Infrastructuring Work of International Travelers in A Multi-facet Crisis](https://doi.org/10.1145/3629606.3629655) — International Symposium of Chinese CHI (Chinese CHI)
+- 2023: [Redefining Qualitative Analysis in the AI Era: Utilizing ChatGPT for Efficient Thematic Analysis](http://arxiv.org/abs/2309.10771) — arXiv (Cornell University)
+- 2023: [When Pinocchio becomes a real boy: Capability and felicity in AI and interactive depictions](https://doi.org/10.1017/s0140525x22001479) — Behavioral and Brain Sciences
+- 2022: [AIGuide: Augmented Reality Hand Guidance in a Visual Prosthetic](https://doi.org/10.1145/3508501) — ACM Transactions on Accessible Computing
+- 2022: [Community Acknowledgment](https://doi.org/10.1145/3492839) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Cultural Influences on Chinese Citizens’ Adoption of Digital Contact Tracing: A Human Infrastructure Perspective](https://doi.org/10.1145/3491102.3517572) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Design and Evaluation Challenges of Conversational Agents in Health Care and Well-being: Selective Review Study](https://doi.org/10.2196/38525) — Journal of Medical Internet Research
+- 2022: [Feasibility of Interactive 3D Map for Remote Sighted Assistance](http://arxiv.org/abs/2202.01365) — arXiv (Cornell University)
+- 2022: [Helping Helpers: Supporting Volunteers in Remote Sighted Assistance with Augmented Reality Maps](https://doi.org/10.1145/3532106.3533560) — Designing Interactive Systems Conference
+- 2022: [Instagram of Rivers: Facilitating Distributed Collaboration in Hyperlocal Citizen Science](https://doi.org/10.1145/3512944) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Iterative Design and Prototyping of Computer Vision Mediated Remote Sighted Assistance](https://doi.org/10.1145/3501298) — ACM Transactions on Computer-Human Interaction
+- 2022: [Logic and Pragmatics in AI Explanation](https://doi.org/10.1007/978-3-031-04083-2_19) — Lecture notes in computer science
+- 2022: [Making Community Beliefs and Capacities Visible Through Care-mongering During COVID-19](https://doi.org/10.1145/3492847) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Not Another Day Zero: Design Hackathons for Community-Based Water Quality Monitoring](http://arxiv.org/abs/2210.16381) — arXiv (Cornell University)
+- 2022: [Opportunities for Human-AI Collaboration in Remote Sighted Assistance](https://doi.org/10.1145/3490099.3511113) — ACM International Conference on Intelligent User Interfaces (IUI)
+- 2022: [Picturing One's Self: Camera Use in Zoom Classes during the COVID-19 Pandemic](https://doi.org/10.1145/3491140.3528284) — ACM Conference on Learning @ Scale (L@S)
+- 2022: [Playful Meaning-Making as Prosocial Fun](https://doi.org/10.3390/fi14100288) — Future Internet
+- 2022: [Promoting Family Healthy Lifestyles Through Explainable Ai-Mediated Communication](https://doi.org/10.2139/ssrn.4183221) — SSRN Electronic Journal
+- 2022: [SmartGroup: A Tool for Small-Group Learning Activities](https://doi.org/10.3390/fi15010007) — Future Internet
+- 2022: [Using Local Community to Ease Long Haul Uncertainty During the COVID-19 Pandemic](https://doi.org/10.1007/978-3-030-96960-8_15) — Lecture notes in computer science
+- 2022: [Why should humans trust AI?](https://doi.org/10.1145/3538392) — interactions
+- 2022: [Workout connections: Investigating social interactions in online group exercise classes](https://doi.org/10.1016/j.ijhcs.2022.102870) — International Journal of Human-Computer Studies
+- 2022: [YouTube Videos as Data: Seeing Daily Challenges for People with Visual Impairments During COVID-19](https://doi.org/10.1145/3524458.3547224) — venue unavailable
+- 2021: [Aggregating Community Information to Explore Social Connections](https://doi.org/10.1609/icwsm.v7i5.14489) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [COVID-19 Kindness: Patterns of Neighborly Cooperation during a Global Pandemic](https://doi.org/10.1145/3461564.3461587) — venue unavailable
+- 2021: [Commentary: Should humans look forward to autonomous others?](https://doi.org/10.1080/07370024.2021.1976639) — Human-Computer Interaction
+- 2021: [Constructing Well-being Together: Older Adults Engagement in Coproduction Through Volunteering](https://doi.org/10.1145/3461564.3461586) — venue unavailable
+- 2021: [Cultivating and Leveraging Continuous Accountability Through Mundane Infrastructures for Critical Thinking](https://doi.org/10.1007/978-3-030-77614-5_2) — Educational communications and technology: issues and innovations
+- 2021: [Designing for Independence for People with Visual Impairments](https://doi.org/10.1145/3449223) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Exploring and Promoting Diagnostic Transparency and Explainability in Online Symptom Checkers](https://doi.org/10.1145/3411764.3445101) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Local Community Support for Tangible Food Aid During COVID-19](https://doi.org/10.1145/3462204.3481766) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2021: [Making Space for Support: An Exploratory Analysis of Pandemic-Response Mutual Aid Platforms](https://doi.org/10.1145/3461564.3461567) — venue unavailable
+- 2021: [Not in my Backyard!? Lessons from a Community Conflict](https://doi.org/10.1145/3461564.3461588) — venue unavailable
+- 2021: [Seek and Reflect: A Mobile Scavenger Hunt to Develop Community Engagement](https://doi.org/10.1145/3461564.3461573) — venue unavailable
+- 2021: [With Help from Afar: Cross-Local Communication in an Online COVID-19 Pandemic Community](https://doi.org/10.1145/3476062) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Working Together in a PhamilySpace](https://doi.org/10.1145/3449198) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [A General Methodology to Quantify Biases in Natural Language Data](https://doi.org/10.1145/3334480.3382949) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [AIGuide: An Augmented Reality Hand Guidance Application for People with Visual Impairments](https://doi.org/10.1145/3373625.3417028) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2020: [Design Space Analysis of Health Technologies for Families](https://doi.org/10.1145/3421937.3421988) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2020: [Experiencing the Transition to Remote Teaching and Learning during the COVID-19 Pandemic](https://doi.org/10.55612/s-5002-046-004) — Interaction design & architecture(s)/ID&A Interaction design & architecture(s)
+- 2020: [Family’s health: Opportunities for non-collocated intergenerational families collaboration on healthy living](https://doi.org/10.1016/j.ijhcs.2020.102559) — International Journal of Human-Computer Studies
+- 2020: [Human-Computer Synergies in Prosthetic Interactions](https://doi.org/10.55612/s-5002-044-002) — Interaction design & architecture(s)/ID&A Interaction design & architecture(s)
+- 2020: [Inciting Incidents: How Can We Motivate Family Conversations about Health?](https://doi.org/10.1080/10447318.2020.1720442) — International Journal of Human-Computer Interaction
+- 2020: [Prehabilitation: Care Challenges and Technological Opportunities](https://doi.org/10.1145/3313831.3376594) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Relational Aspects in Patient-provider Interactions: A Facial Paralysis Case Study](https://doi.org/10.1145/3313831.3376867) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Sustaining Engagement in Volunteer Activities for Older Adults](https://doi.org/10.1145/3406865.3418337) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2020: [The Emerging Professional Practice of Remote Sighted Assistance for People with Visual Impairments](https://doi.org/10.1145/3313831.3376591) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Towards family‐centered health technologies that support distributed families on sustainable healthy practices together](https://doi.org/10.1002/pra2.274) — Proceedings of the Association for Information Science and Technology
+- 2019: [Beyond Leaders and Followers: Understanding Participation Dynamics in Event-Based Social Networks](https://doi.org/10.1080/10447318.2019.1578548) — International Journal of Human-Computer Interaction
+- 2019: [Co-designing platform collectivism](https://doi.org/10.1080/15710882.2019.1631353) — CoDesign
+- 2019: [Communicating design-related intellectual influence](https://doi.org/10.1145/3328020.3353947) — ACM International Conference on the Design of Communication (SIGDOC)
+- 2019: [Context-Aware Coproduction: Implications for Recommendation Algorithms](https://doi.org/10.1007/978-3-030-15742-5_54) — Lecture notes in computer science
+- 2019: [Crafting in a Community of Practice](https://doi.org/10.1145/3325480.3325487) — venue unavailable
+- 2019: [Creating Dialectics to Learn: Infrastructures, Practices, and Challenges](https://doi.org/10.1007/978-981-13-8265-9_3) — Smart computing and intelligence
+- 2019: [Creating Persona Skeletons from Imbalanced Datasets - A Case Study using U.S. Older Adults' Health Data](https://doi.org/10.1145/3322276.3322285) — venue unavailable
+- 2019: [Day Re-construction: Understanding How College Students Manage Their Time Through Self-monitoring](https://doi.org/10.24251/hicss.2019.462) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2019: [Empowering Community Water Data Stakeholders](https://doi.org/10.1093/iwcomp/iwz032) — Interacting with Computers
+- 2019: [Engaging the Community Through Places: An User Study of People’s Festival Stories](https://doi.org/10.1007/978-3-030-15742-5_31) — Lecture notes in computer science
+- 2019: [How Professionals Support Amateurs' Creativity Within the Brewing Community](https://doi.org/10.1145/3311957.3359446) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2019: [It's Time There Was an App for That Too](https://doi.org/10.4018/978-1-5225-7909-0.ch014) — IGI Global eBooks
+- 2019: [Managing conflict in online debate communities](https://doi.org/10.5210/fm.v24i7.9585) — First Monday
+- 2019: [Materializing interactions with paper prototyping: A case study of designing social, collaborative systems with older adults](https://doi.org/10.1016/j.destud.2019.06.002) — Design Studies
+- 2019: [Never Stop Creating](https://doi.org/10.1145/3329189.3329192) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2019: [Promoting Online Learning Community with Identity Transparency](https://doi.org/10.1007/978-981-13-8265-9_7) — Smart computing and intelligence
+- 2019: [Shared Practices in Articulating and Sharing Rationale](https://doi.org/10.4018/978-1-5225-8362-2.ch081) — IGI Global eBooks
+- 2019: [Synthesizing family perspectives on health](https://doi.org/10.1145/3374768) — interactions
+- 2019: [Turning Points: Motivating Intergenerational Families to Engage on Sustainable Health Information Sharing](https://doi.org/10.1007/978-3-030-15742-5_70) — Lecture notes in computer science
+- 2019: [Understanding and Designing for Deaf or Hard of Hearing Drivers on Uber](https://doi.org/10.1145/3290605.3300759) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Using Key Player Analysis as a Method for Examining the Role of Community Animators in Technology Adoption](http://arxiv.org/abs/1902.05630) — arXiv (Cornell University)
+- 2019: [Withshare](https://doi.org/10.4018/ijmhci.2019010103) — International Journal of Mobile Human Computer Interaction
+- 2017: [Adolescent Online Safety](https://doi.org/10.1145/3078072.3079722) — ACM Conference on Interaction Design and Children (IDC)
+- 2017: [Capturing community in mobility: Mobile methods for community informatics](https://doi.org/10.1177/2050157917730095) — Mobile Media & Communication
+- 2017: [Constructing a holistic view of shopping with people with visual impairment: a participatory design approach](https://doi.org/10.1007/s10209-017-0577-1) — Universal Access in the Information Society
+- 2017: [Coordinating community cooperation: Integrating timebanks and nonprofit volunteering by design](http://iu.tind.io/record/454) — IUScholarWorks Open (Indiana University)
+- 2017: [Critical Thinker: Supporting Collaborative Argumentation with Structure and Awareness](https://doi.org/10.1109/icalt.2017.61) — IEEE International Conference on Advanced Learning Technologies (ICALT)
+- 2017: [Critical Thinking in Collaboration](https://doi.org/10.1145/3027063.3053250) — venue unavailable
+- 2017: [Examining Parents' Technical Mediation of Teens' Mobile Devices](https://doi.org/10.1145/3022198.3026306) — venue unavailable
+- 2017: [How Are Social Capital and Parental Mediation Associated with Cyberbullying and Cybervictimization Among Youth in the United States?](https://doi.org/10.1007/978-3-319-58753-0_90) — Communications in computer and information science
+- 2017: [I Didn't Know that You Knew I Knew](https://doi.org/10.1145/3134753) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [If It’s Convenient](https://doi.org/10.1145/3130913) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2017: [Intergenerational sharing of health data among family members](https://doi.org/10.1145/3154862.3154895) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2017: [Investigating older adults' social networks and coproduction activities for health](https://doi.org/10.1145/3154862.3154876) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2017: [Is there social capital in service exchange tools?: Investigating timebanking use and social capital development](https://doi.org/10.1016/j.chb.2017.12.029) — Computers in Human Behavior
+- 2017: [Most Teens Bounce Back](https://doi.org/10.1145/3134711) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Parental Control vs. Teen Self-Regulation](https://doi.org/10.1145/2998181.2998352) — venue unavailable
+- 2017: [Parents Just Don't Understand](https://doi.org/10.1145/2998181.2998236) — venue unavailable
+- 2017: [Public opinion formation for democratic decision-making in local governments](https://doi.org/10.3233/ip-170409) — Information Polity
+- 2017: [Reaching Out](https://doi.org/10.1145/3132525.3134817) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2017: [The Third Eye](https://doi.org/10.1145/3027063.3049786) — venue unavailable
+- 2017: [The appropriation of GitHub for curation](https://doi.org/10.7717/peerj-cs.134) — PeerJ Computer Science
+- 2017: [Third Eye: A Shopping Assistant for the Visually Impaired](https://doi.org/10.1109/mc.2017.36) — Computer
+- 2017: [TweetSight](https://doi.org/10.1145/3097286.3097308) — venue unavailable
+- 2016: ['MASTerful' Matchmaking in Service Transactions](https://doi.org/10.1145/2858036.2858263) — CHI Conference on Human Factors in Computing Systems
+- 2016: [A Diagnostic Method for Analysis of Teachers’ Technology Education](https://www.learntechlib.org/primary/p/171856/) — Society for Information Technology & Teacher Education International Conference
+- 2016: [Ask the Instructors](https://doi.org/10.1145/2818048.2820082) — ACM Conference on Computer-Supported Cooperative Work & Social Computing (CSCW)
+- 2016: [Coproduction as an Approach to Technology-Mediated Citizen Participation in Emergency Management](https://doi.org/10.3390/fi8030041) — Future Internet
+- 2016: [Dear Diary](https://doi.org/10.1145/2858036.2858317) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Exploring Interactive Surface Designs for Eliciting Social Activity from Elderly Adults](https://doi.org/10.1145/2992154.2996789) — ACM International Conference on Interactive Surfaces and Spaces (ISS)
+- 2016: [In Search of Coproduction: Smart Services as Reciprocal Activities](https://doi.org/10.1109/mc.2016.194) — Computer
+- 2016: [Science and Service, Innovation and Inspiration](https://doi.org/10.1145/2851581.2886420) — venue unavailable
+- 2016: [The Internet of Places at Community-Scale](https://doi.org/10.4018/978-1-5225-0827-4.ch001) — Advances in human and social aspects of technology book series
+- 2016: [The Role of Social Media in MOOCs](https://doi.org/10.1145/2876034.2876047) — ACM Conference on Learning @ Scale (L@S)

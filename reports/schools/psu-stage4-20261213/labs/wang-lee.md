@@ -1,0 +1,93 @@
+# Wang Lee
+
+87 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Survey on Modern Deep Learning Techniques for Traffic Volume Prediction](https://doi.org/10.1007/s41019-025-00340-8) — Data Science and Engineering
+- 2026: [AMOS: Active Mining with Observable Steps for Agenda-Driven Review Knowledge Discovery](https://doi.org/10.1145/3770855.3817839) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Design and Implementation of Decentralized Data Protection Protocol for Generative AI](https://doi.org/10.1007/978-981-95-3830-0_9) — Lecture notes in computer science
+- 2026: [ECLAIR: Explainable Causal Learning for Robust GNNs with Disentangled Uncertainty via Interventional Reasoning](https://doi.org/10.1145/3834860) — ACM Transactions on Intelligent Systems and Technology
+- 2026: [Geography-Aware Large Language Models for Next POI Recommendation](https://doi.org/10.1109/icde65706.2026.00170) — Proceedings - International Conference on Data Engineering
+- 2026: [Quantum Computing and Data Processing for Frequent Itemset Mining](https://arxiv.org/abs/2606.09209) — arXiv (Cornell University)
+- 2026: [SMart: A Multi-source Multi-phase Time Series Representation Transfer Framework](https://arxiv.org/abs/2609.02203) — arXiv (Cornell University)
+- 2026: [TGCM: Topic-Guided Consistency Modeling for One-Step Disentanglement of Interleaved APT Technique Sequences](https://arxiv.org/abs/2606.18651) — arXiv (Cornell University)
+- 2026: [TraveL: Transformer-based Multi-view Path Distributional Representation Learning](https://arxiv.org/abs/2609.03427) — arXiv (Cornell University)
+- 2025: [A Data-Driven Deep Learning Framework for Prediction of Traffic Crashes at Road Intersections](https://doi.org/10.3390/app15020752) — Applied Sciences
+- 2025: [Breeding-aware Revenue Maximization for NFT Viral Marketing on Social Networks](https://doi.org/10.1145/3711896.3736867) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Equilibrium-Based NFT Marketplace Recommendation for NFTs with Breeding](https://doi.org/10.1109/icdm65498.2025.00094) — Proceedings
+- 2025: [MREF: Metric-Based Instance Re-Weighting for Rationale Enhancement](https://doi.org/10.1109/icdm65498.2025.00042) — Proceedings
+- 2025: [Poster: When Logs Misbehave: Retrieving Known APTs from Noisy Graphs](https://doi.org/10.1145/3719027.3760722) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [Virtual Reinforcement Learning for Defect Prediction in Smart Manufacturing](https://doi.org/10.1109/tetc.2025.3546244) — IEEE Transactions on Emerging Topics in Computing
+- 2024: [A Novel Cross-Domain Recommendation with Evolution Learning](https://doi.org/10.1145/3639567) — ACM Transactions on Internet Technology
+- 2024: [Learning to Solve Combinatorial Optimization Problems on Graphs with State-Aware Multi-Relation Aggregation](https://doi.org/10.1145/3605098.3636100) — ACM/SIGAPP Symposium on Applied Computing (SAC)
+- 2024: [Leveraging Transfer Learning for Enhancing Graph Optimization Problem Solving](https://doi.org/10.1007/978-981-97-2253-2_27) — Lecture notes in computer science
+- 2024: [Social-Aware Group Display Configuration in VR Conference](https://doi.org/10.1609/aaai.v38i8.28695) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [An Evolving Preference-Based Recommendation System](https://doi.org/10.1109/tetci.2023.3343998) — IEEE Transactions on Emerging Topics in Computational Intelligence
+- 2023: [CMINet: a Graph Learning Framework for Content-aware Multi-channel Influence Diffusion](https://doi.org/10.1145/3543507.3583465) — ACM Web Conference (WWW)
+- 2023: [Keyword-based Socially Tenuous Group Queries](https://doi.org/10.1109/icde55515.2023.00079) — Proceedings - International Conference on Data Engineering
+- 2023: [On Efficient Processing of Queries for Live Multi-Streaming Soiree Organization](http://dx.doi.org/10.1109/tsc.2023.3248321) — IEEE Transactions on Services Computing
+- 2023: [Planning Data Poisoning Attacks on Heterogeneous Recommender Systems in a Multiplayer Setting](http://dx.doi.org/10.1109/icde55515.2023.00193) — Proceedings - International Conference on Data Engineering
+- 2022: [Continuous Geo-Social Group Monitoring in Dynamic LBSNs](https://doi.org/10.1109/tkde.2022.3218844) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [Continuous Geo-Social Group Monitoring over Moving Users](https://doi.org/10.1109/icde53745.2022.00028) — Proceedings - International Conference on Data Engineering
+- 2022: [Density Personalized Group Query](https://doi.org/10.14778/3574245.3574249) — Proceedings of the VLDB Endowment
+- 2022: [Epidemic Spread Optimization for Disease Containment with NPIs and Vaccination](https://doi.org/10.1109/icde53745.2022.00258) — Proceedings - International Conference on Data Engineering
+- 2022: [LinE: Logical Query Reasoning over Hierarchical Knowledge Graphs](https://doi.org/10.1145/3534678.3539338) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Rel-CNN: Learning Relationship Features in Time Series for Classification](https://doi.org/10.1109/tkde.2022.3186963) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [The most tenuous group query](https://doi.org/10.1007/s11704-022-1462-5) — Frontiers of Computer Science
+- 2021: [CINES](https://doi.org/10.1145/3404835.3462903) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Cost-Effective Knowledge Graph Reasoning for Complex Factoid Questions](https://doi.org/10.1109/ijcnn52387.2021.9533753) — venue unavailable
+- 2021: [Influence Maximization Based on Dynamic Personal Perception in Knowledge Graph](https://doi.org/10.1109/icde51399.2021.00132) — Proceedings - International Conference on Data Engineering
+- 2021: [ProgRPGAN](https://doi.org/10.1145/3447548.3467406) — venue unavailable
+- 2021: [Querying Optimal Routes for Group Meetup](https://doi.org/10.1007/s41019-021-00153-5) — Data Science and Engineering
+- 2021: [Structure-Aware Parameter-Free Group Query via Heterogeneous Information Network Transformer](https://doi.org/10.1109/icde51399.2021.00203) — Proceedings - International Conference on Data Engineering
+- 2021: [Towards Keyword-based Geo-Social Group Query Services](https://doi.org/10.1109/tsc.2021.3115132) — IEEE Transactions on Services Computing
+- 2020: [Activity Organization for Friend-Making Optimization in Online Social Networks](https://doi.org/10.1109/tkde.2020.2980516) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [CO2Vec: Embeddings of Co-Ordered Networks Based on Mutual Reinforcement](https://doi.org/10.1109/dsaa49011.2020.00027) — IEEE International Conference on Data Science and Advanced Analytics (DSAA)
+- 2020: [Economic Worth-Aware Word Embeddings](https://doi.org/10.1109/dsaa49011.2020.00048) — IEEE International Conference on Data Science and Advanced Analytics (DSAA)
+- 2020: [Efficient Algorithms towards Network Intervention](https://doi.org/10.1145/3366423.3380269) — venue unavailable
+- 2020: [Live Multi-Streaming and Donation Recommendations via Coupled Donation-Response Tensor Factorization](https://doi.org/10.1145/3340531.3411925) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [MIDIA: exploring denoising autoencoders for missing data imputation](https://doi.org/10.1007/s10618-020-00706-8) — Data Mining and Knowledge Discovery
+- 2020: [On Extracting Socially Tenuous Groups for Online Social Networks with k-Triangles](https://doi.org/10.1109/tkde.2020.3025911) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [On Representation Learning for Road Networks](https://doi.org/10.1145/3424346) — ACM Transactions on Intelligent Systems and Technology
+- 2020: [Optimizing item and subgroup configurations for social-aware VR shopping](https://doi.org/10.14778/3389133.3389143) — Proceedings of the VLDB Endowment
+- 2020: [Processing Continuous k Nearest Neighbor Queries in Obstructed Space with Voronoi Diagrams](https://doi.org/10.1145/3425955) — ACM Transactions on Spatial Algorithms and Systems
+- 2020: [REMIAN](https://doi.org/10.1145/3412364) — ACM Transactions on Knowledge Discovery from Data
+- 2020: [Trembr](https://doi.org/10.1145/3361741) — ACM Transactions on Intelligent Systems and Technology
+- 2019: [DeepIST](https://doi.org/10.1145/3357384.3357870) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [Improving Data Analytics with Fast and Adaptive Regularization](https://doi.org/10.1109/tkde.2019.2916683) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Learning Embeddings of Intersections on Road Networks](https://doi.org/10.1145/3347146.3359075) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2019: [On VR Spatial Query for Dual Entangled Worlds](https://doi.org/10.1145/3357384.3357957) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [One-Class Order Embedding for Dependency Relation Prediction](https://doi.org/10.1145/3331184.3331249) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2019: [Order-Sensitive Imputation for Clustered Missing Values (Extended Abstract)](https://doi.org/10.1109/icde.2019.00268) — Proceedings - International Conference on Data Engineering
+- 2019: [Private Trajectory Data Publication for Trajectory Classification](https://doi.org/10.1007/978-3-030-30952-7_35) — Lecture notes in computer science
+- 2019: [Social-Aware VR Configuration Recommendation via Multi-Feedback Coupled Tensor Factorization](https://doi.org/10.1145/3357384.3357952) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Adaptive Lightweight Regularization Tool for Complex Analytics](https://doi.org/10.1109/icde.2018.00051) — Proceedings - International Conference on Data Engineering
+- 2018: [Cuckoo Feature Hashing: Dynamic Weight Sharing for Sparse Analytics](https://doi.org/10.24963/ijcai.2018/295) — International Joint Conference on Artificial Intelligence
+- 2018: [Detecting outdated POI relations via web‐derived features](https://doi.org/10.1111/tgis.12461) — Transactions in GIS
+- 2018: [Inferring Trip Occupancies in the Rise of Ride-Hailing Services](https://doi.org/10.1145/3269206.3272025) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Modeling Dynamic Competition on Crowdfunding Markets](https://doi.org/10.1145/3178876.3186170) — venue unavailable
+- 2018: [Newsfeed Filtering and Dissemination for Behavioral Therapy on Social Network Addictions](https://doi.org/10.1145/3269206.3271689) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [On Efficient Processing of Group and Subsequent Queries for Social Activity Planning](https://doi.org/10.1109/tkde.2018.2875911) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [On Organizing Online Soirees with Live Multi-Streaming](https://doi.org/10.1609/aaai.v32i1.11310) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Order-Sensitive Imputation for Clustered Missing Values](https://doi.org/10.1109/tkde.2018.2822662) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [A Comprehensive Study on Social Network Mental Disorders Detection via Online Social Media Mining](https://doi.org/10.1109/tkde.2017.2786695) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [BTCI: A new framework for identifying congestion cascades using bus trajectory data](https://doi.org/10.1109/bigdata.2017.8258039) — IEEE International Conference on Big Data (BigData)
+- 2017: [Efficient Cache-Supported Path Planning on Roads (Extended Abstract)](https://doi.org/10.1109/icde.2017.14) — Proceedings - International Conference on Data Engineering
+- 2017: [Geo-social group queries with minimum acquaintance constraints](https://doi.org/10.1007/s00778-017-0473-6) — The VLDB Journal
+- 2017: [HIN2Vec](https://doi.org/10.1145/3132847.3132953) — venue unavailable
+- 2017: [Modeling Menu Bundle Designs of Crowdfunding Projects](https://doi.org/10.1145/3132847.3132958) — venue unavailable
+- 2017: [On Finding Socially Tenuous Groups for Online Social Networks](https://doi.org/10.1145/3097983.3097995) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
+- 2017: [On the semantic annotation of Wi-Fi SSID logs in mobile applications](https://doi.org/10.1016/j.pmcj.2017.12.003) — Pervasive and Mobile Computing
+- 2017: [Optimizing Word2Vec Performance on Multicore Systems](https://doi.org/10.1145/3149704.3149768) — venue unavailable
+- 2017: [Range-Based Nearest Neighbor Queries with Complex-Shaped Obstacles](https://doi.org/10.1109/tkde.2017.2779487) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Analysis of rewards on reward-based crowdfunding platforms](http://ieeexplore.ieee.org/document/7752281/) — Advances in Social Networks Analysis and Mining
+- 2016: [Distributed in-memory processing of All K Nearest Neighbor queries](https://doi.org/10.1109/icde.2016.7498389) — Proceedings - International Conference on Data Engineering
+- 2016: [Mining Online Social Data for Detecting Social Network Mental Disorders](https://doi.org/10.1145/2872427.2882996) — International World Wide Web Conference (WWW)
+- 2016: [Modeling Time Lags in Citation Networks](https://doi.org/10.1109/icdm.2016.0104) — Proceedings
+- 2016: [Probabilistic Group Recommendation Model for Crowdfunding Domains](https://doi.org/10.1145/2835776.2835793) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2016: [Range-based Obstructed Nearest Neighbor Queries](https://doi.org/10.1145/2882903.2915234) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2016: [Routing and Scheduling of Social Influence Diffusion in Online Social Networks](https://doi.org/10.1109/icdcs.2016.45) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [Social Influence-Aware Reverse Nearest Neighbor Search](https://doi.org/10.1145/2964906) — ACM Transactions on Spatial Algorithms and Systems
+- 2016: [Spatial-Proximity Optimization for Rapid Task Group Deployment](https://doi.org/10.1145/2818714) — ACM Transactions on Knowledge Discovery from Data
+- 2016: [When Social Influence Meets Item Inference](https://doi.org/10.1145/2939672.2939758) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)

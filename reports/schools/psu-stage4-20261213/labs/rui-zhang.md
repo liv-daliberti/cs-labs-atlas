@@ -1,0 +1,75 @@
+# Rui Zhang
+
+69 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [CleanCodec: Efficient and Robust Speech Tokenization via Perceptually Guided Encoding](https://arxiv.org/abs/2606.04418) — arXiv (Cornell University)
+- 2026: [Efficient PRM Training Data Synthesis via Formal Verification](https://doi.org/10.18653/v1/2026.findings-acl.403) — venue unavailable
+- 2026: [Evaluating LLM-Simulated Conversations in Modeling Inconsistent and Uncollaborative Behaviors in Human Social Interaction](https://arxiv.org/abs/2603.17094) — arXiv (Cornell University)
+- 2026: [Nexus : An Agentic Framework for Time Series Forecasting](https://arxiv.org/abs/2605.14389) — arXiv (Cornell University)
+- 2026: [SIMMER: Benchmarking Latent Failures in LLM Executable Planning with a World Model](https://arxiv.org/abs/2606.14574) — arXiv (Cornell University)
+- 2026: [TIAR: Trajectory-Informed Advantage Reweighting for LLM Abstention Learning](https://arxiv.org/abs/2605.25850) — arXiv (Cornell University)
+- 2026: [When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise](https://doi.org/10.18653/v1/2026.alvr-main.14) — venue unavailable
+- 2025: [Accelerating Causal Network Discovery of Alzheimer's Disease Biomarkers via Scientific Literature-Based Retrieval Augmented Generation](https://doi.org/10.1109/bigdata66926.2025.11402087) — IEEE International Conference on Big Data (BigData)
+- 2025: [Coverage-based Fairness in Multi-document Summarization](https://doi.org/10.18653/v1/2025.naacl-long.494) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Demystify Verbosity Compensation Behavior of Large Language Models](https://doi.org/10.18653/v1/2025.uncertainlp-main.14) — venue unavailable
+- 2025: [Examine the Relationship Between the Composer, Performer, and Audience](https://en.front-sci.com/index.php/asc/article/view/3329) — Arts Studies and Criticism
+- 2025: [From Lazy to Prolific: Tackling Missing Labels in Open Vocabulary Extreme Classification by Positive-Unlabeled Sequence Learning](https://doi.org/10.18653/v1/2025.findings-naacl.1) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [GReaTer: Gradients over Reasoning Makes Smaller Language Models Strong Prompt Optimizers](http://arxiv.org/abs/2412.09722) — arXiv (Cornell University)
+- 2025: [GreaterPrompt: A Unified, Customizable, and High-Performing Open-Source Toolkit for Prompt Optimization](https://doi.org/10.18653/v1/2025.acl-demo.39) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [HRScene: How Far are VLMs from Effective High-Resolution Image Understanding?](https://doi.org/10.1109/iccv51701.2025.02128) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Improving Fairness of Large Language Models in Multi-document Summarization](https://doi.org/10.18653/v1/2025.acl-short.90) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Self-adaptive physics-informed parallel neural networks for creep damage identification](https://doi.org/10.1016/j.engstruct.2025.121314) — Engineering Structures
+- 2025: [SiReRAG: Indexing Similar and Related Information for Multihop Reasoning](https://doi.org/10.32388/93o2s3) — Qeios
+- 2025: [Survey on Neural Network Parameter Acquisition: from Optimization to Generation](https://doi.org/10.36227/techrxiv.176148836.67515701/v1) — venue unavailable
+- 2025: [TaxoAdapt: Aligning LLM-Based Multidimensional Taxonomy Construction to Evolving Research Corpora](https://doi.org/10.18653/v1/2025.acl-long.1442) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Assessment of Transverse Deck Cracking in Bridges during Staged Construction](https://doi.org/10.1061/jpcfev.cfeng-4629) — Journal of Performance of Constructed Facilities
+- 2024: [Direct-Inverse Prompting: Analyzing LLMs' Discriminative Capacity in Self-Improving Generation](http://arxiv.org/abs/2407.11017) — arXiv (Cornell University)
+- 2024: [DocMath-Eval: Evaluating Math Reasoning Capabilities of LLMs in Understanding Long and Specialized Documents](https://doi.org/10.18653/v1/2024.acl-long.852) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Evaluating LLMs at Detecting Errors in LLM Responses](http://arxiv.org/abs/2404.03602) — arXiv (Cornell University)
+- 2024: [FOLIO: Natural Language Reasoning with First-Order Logic](https://doi.org/10.18653/v1/2024.emnlp-main.1229) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [FinanceMATH: Knowledge-Intensive Math Reasoning in Finance Domains](https://doi.org/10.18653/v1/2024.acl-long.693) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Hermes: Unlocking Security Analysis of Cellular Network Protocols by Synthesizing Finite State Machines from Natural Language Specifications](http://arxiv.org/abs/2310.04381) — arXiv (Cornell University)
+- 2024: [LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing](https://doi.org/10.18653/v1/2024.emnlp-main.292) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Large Language Models for Mathematical Reasoning: Progresses and Challenges](https://doi.org/10.18653/v1/2024.eacl-srw.17) — venue unavailable
+- 2024: [MT-Ranker: Reference-free machine translation evaluation by inter-system ranking](http://arxiv.org/abs/2401.17099) — arXiv (Cornell University)
+- 2024: [Physics-Informed Parallel Neural Networks with self-adaptive loss weighting for the identification of continuous structural systems](https://doi.org/10.1016/j.cma.2024.117042) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Pruning as a Domain-specific LLM Extractor](https://doi.org/10.18653/v1/2024.findings-naacl.91) — Findings of the Association for Computational Linguistics: NAACL
+- 2024: [Simulation-Based Transfer Learning for Concrete Strength Prediction](https://doi.org/10.1007/978-3-031-53389-1_98) — Rilem bookseries
+- 2024: [System Identification of a Structure Equipped with a Cable‐Bracing Inerter System Using Adaptive Extended Kalman Filter](https://doi.org/10.1155/2024/4930237) — Structural Control and Health Monitoring
+- 2024: [Veiled Pathways: Investigating Covert and Side Channels Within GPU Uncore](https://doi.org/10.1109/micro61859.2024.00088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [Verbosity $\neq$ Veracity: Demystify Verbosity Compensation Behavior of Large Language Models](http://arxiv.org/abs/2411.07858) — arXiv (Cornell University)
+- 2024: [VisOnlyQA: Large Vision Language Models Still Struggle with Visual Perception of Geometric Information](http://arxiv.org/abs/2412.00947) — arXiv (Cornell University)
+- 2024: [When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs](https://doi.org/10.1162/tacl_a_00713) — Transactions of the Association for Computational Linguistics
+- 2023: [Additional damping force identification of passively controlled structures based on a Gillijn De Moor filter](https://doi.org/10.1016/j.measurement.2023.113883) — Measurement
+- 2023: [Can domain knowledge benefit machine learning for concrete property prediction?](https://doi.org/10.1111/jace.19549) — Journal of the American Ceramic Society
+- 2023: [ConEntail: An Entailment-based Framework for Universal Zero and Few Shot Classification with Supervised Contrastive Pretraining](http://dx.doi.org/10.18653/v1/2023.eacl-main.142) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2023: [Dual state-parameter estimation of continuous structural systems with physics-informed parallel neural networks](https://doi.org/10.1016/j.jsv.2023.118138) — Journal of Sound and Vibration
+- 2023: [Exploring the Potential of Large Language Models in Generating Code-Tracing Questions for Introductory Programming Courses](https://doi.org/10.18653/v1/2023.findings-emnlp.496) — venue unavailable
+- 2023: [FaMeSumm: Investigating and Improving Faithfulness of Medical Summarization](https://doi.org/10.18653/v1/2023.emnlp-main.673) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [MACSum : Controllable Summarization with Mixed Attributes](https://doi.org/10.1162/tacl_a_00575) — Transactions of the Association for Computational Linguistics
+- 2023: [Selective Annotation Makes Language Models Better Few-Shot Learners](http://arxiv.org/abs/2209.01975) — arXiv (Cornell University)
+- 2023: [Unified Low-Resource Sequence Labeling by Sample-Aware Dynamic Sparse Finetuning](https://doi.org/10.18653/v1/2023.emnlp-main.433) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [XSemPLR: Cross-Lingual Semantic Parsing in Multiple Natural Languages and Meaning Representations](https://doi.org/10.18653/v1/2023.acl-long.887) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning](https://doi.org/10.18653/v1/2022.acl-long.439) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Code Comment Inconsistency Detection with BERT and Longformer](http://arxiv.org/abs/2207.14444) — arXiv (Cornell University)
+- 2022: [DYLE: Dynamic Latent Extraction for Abstractive Long-Input Summarization](https://doi.org/10.18653/v1/2022.acl-long.118) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [FeTaQA: Free-form Table Question Answering](https://doi.org/10.1162/tacl_a_00446) — Transactions of the Association for Computational Linguistics
+- 2022: [MIA 2022 Shared Task: Evaluating Cross-lingual Open-Retrieval Question Answering for 16 Diverse Languages](https://doi.org/10.18653/v1/2022.mia-1.11) — venue unavailable
+- 2022: [Machine learning in concrete science: applications, challenges, and best practices](https://doi.org/10.1038/s41524-022-00810-x) — npj Computational Materials
+- 2022: [MultiHiertt: Numerical Reasoning over Multi Hierarchical Tabular and Textual Data](https://doi.org/10.18653/v1/2022.acl-long.454) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [ReasTAP: Injecting Table Reasoning Skills During Pre-training via Synthetic Reasoning Examples](https://doi.org/10.18653/v1/2022.emnlp-main.615) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [SummN: A Multi-Stage Summarization Framework for Long Input Dialogues and Documents: A Multi-Stage Summarization Framework for Long Input Dialogues and Documents](https://doi.org/10.18653/v1/2022.acl-long.112) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Summ^N: A Multi-Stage Summarization Framework for Long Input Dialogues and Documents](http://arxiv.org/abs/2110.10150) — arXiv (Cornell University)
+- 2022: [UnifiedSKG: Unifying and Multi-Tasking Structured Knowledge Grounding with Text-to-Text Language Models](https://doi.org/10.18653/v1/2022.emnlp-main.39) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [XRICL: Cross-lingual Retrieval-Augmented In-Context Learning for Cross-lingual Text-to-SQL Semantic Parsing](https://doi.org/10.18653/v1/2022.findings-emnlp.384) — venue unavailable
+- 2021: [An Exploratory Study on Long Dialogue Summarization: What Works and What’s Next](https://doi.org/10.18653/v1/2021.findings-emnlp.377) — venue unavailable
+- 2021: [Cross-Lingual Training of Dense Retrievers for Document Retrieval](https://doi.org/10.18653/v1/2021.mrl-1.24) — Workshop on Multilingual Representation Learning (MRL)
+- 2021: [Cross-language Sentence Selection via Data Augmentation and Rationale Training](https://doi.org/10.18653/v1/2021.acl-long.300) — venue unavailable
+- 2021: [DART: Open-Domain Structured Data Record to Text Generation](https://doi.org/10.18653/v1/2021.naacl-main.37) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Logic-Consistency Text Generation from Semantic Parses](https://doi.org/10.18653/v1/2021.findings-acl.388) — venue unavailable
+- 2021: [Prefix-to-SQL: Text-to-SQL Generation from Incomplete User Questions](http://arxiv.org/abs/2109.13066) — arXiv (Cornell University)
+- 2021: [SCoRe: Pre-Training for Context Representation in Conversational Semantic Parsing](https://openreview.net/pdf?id=oyZxhRI2RiE) — International Conference on Learning Representations
+- 2021: [TURINGBENCH: A Benchmark Environment for Turing Test in the Age of Neural Text Generation](https://doi.org/10.18653/v1/2021.findings-emnlp.172) — venue unavailable
+- 2020: [Did You Ask a Good Question? A Cross-Domain Question Intention Classification Benchmark for Text-to-SQL](http://arxiv.org/abs/2010.12634) — arXiv (Cornell University)

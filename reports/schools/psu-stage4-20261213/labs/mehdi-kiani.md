@@ -1,0 +1,67 @@
+# Mehdi Kiani
+
+61 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A Comparative Study of Advanced Techniques for Wireless Power Transfer to Miniature Medical Implants](https://doi.org/10.1109/iscas56072.2025.11043881) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [A Deep Learning Framework for Predicting Ultrasound Array Geometry and Skull Shape in Precision Ultrasound Neuromodulation](https://doi.org/10.1109/mwscas53549.2025.11244513) — Conference proceedings
+- 2025: [Energy-Recycling High-Voltage Resonant Driver for Ultrasound Systems](https://doi.org/10.1109/mwscas53549.2025.11244493) — Conference proceedings
+- 2025: [Fully Wireless ASIC With MagSonic Operation Using Magnetoelectric Transducer for Neural Stimulation and Recording](https://doi.org/10.1109/tbcas.2025.3598568) — IEEE Transactions on Biomedical Circuits and Systems
+- 2025: [Magnetoelectric composites for biomedical applications](https://doi.org/10.1016/b978-0-443-18606-6.00006-x) — Elsevier eBooks
+- 2025: [Structural Health Monitoring System using Active Ultrasonic Nodes Powered by Optical Fiber](https://doi.org/10.1109/iscas56072.2025.11043408) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [Wearable Wireless System for Microbubble Cavitation Detection and Localization](https://doi.org/10.1109/mwscas53549.2025.11244485) — Conference proceedings
+- 2024: [High-Voltage Phased Array Electronics for Ultrasound Neuromodulation](https://doi.org/10.1109/mwscas60917.2024.10658940) — Conference proceedings
+- 2024: [Improving Health Monitoring of Construction Workers Using Physiological Data-Driven Techniques: An Ensemble Learning-Based Framework to Address Distributional Shifts](https://doi.org/10.1061/9780784485248.076) — ASCE International Conference on Computing in Civil Engineering (i3CE)
+- 2024: [Magnetic field and ultrasound induced simultaneous wireless energy harvesting](https://doi.org/10.1039/d3ee03889k) — Energy & Environmental Science
+- 2024: [Self-image-guided ultrasonic transceiver design for reliably powering mm-sized implants](https://doi.org/10.1016/j.aeue.2024.155125) — AEU - International Journal of Electronics and Communications
+- 2023: [A Comparative Study on Wireless Power Transfer to Millimeter-Scale Biomedical Implants with Ultrasound and Magnetoelectric Technologies](https://doi.org/10.1109/biocas58349.2023.10388751) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2023: [A Review of Ultrasound Neuromodulation Technologies](https://doi.org/10.1109/tbcas.2023.3299750) — IEEE Transactions on Biomedical Circuits and Systems
+- 2023: [A Study on Ultrasonic Wireless Power Transfer With Phased Array for Biomedical Implants](https://doi.org/10.1109/tbcas.2023.3282197) — IEEE Transactions on Biomedical Circuits and Systems
+- 2023: [MagSonic: Hybrid Magnetic-Ultrasonic Wireless Interrogation of Millimeter-Scale Biomedical Implants With Magnetoelectric Transducer](https://doi.org/10.1109/tbcas.2023.3334166) — IEEE Transactions on Biomedical Circuits and Systems
+- 2023: [Short-Range Communication for Small Biomedical Implants using Magnetoelectric Effect](https://doi.org/10.1109/iscas46773.2023.10181393) — IEEE International Symposium on Circuits and Systems proceedings
+- 2023: [Towards High-Resolution Ultrasound Neuromodulation With Crossed-Beam Phased Arrays](https://doi.org/10.1109/tbcas.2023.3285724) — IEEE Transactions on Biomedical Circuits and Systems
+- 2022: [32 Element Piezoelectric Micromachined Ultrasound Transducer (PMUT) Phased Array for Neuromodulation](https://doi.org/10.1109/ojuffc.2022.3196823) — IEEE Open Journal of Ultrasonics Ferroelectrics and Frequency Control
+- 2022: [A 16-Channel High-Voltage ASIC with Programmable Delay Lines for Image-Guided Ultrasound Neuromodulation](https://doi.org/10.1109/biocas54905.2022.9948689) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2022: [Design and Optimization of Ultrasonic Links With Phased Arrays for Wireless Power Transmission to Biomedical Implants](https://doi.org/10.1109/tbcas.2022.3140591) — IEEE Transactions on Biomedical Circuits and Systems
+- 2022: [Insole embedded lead zirconate-titanate film force sensor array](https://doi.org/10.1016/j.sna.2022.114097) — Sensors and Actuators A Physical
+- 2022: [Optimization of an unscented Kalman filter for an embedded platform](https://doi.org/10.1016/j.compbiomed.2022.105557) — Computers in Biology and Medicine
+- 2022: [Packaging Methods for Magnetoelectric Transducers Used as Wireless Power Receivers](https://doi.org/10.1109/biocas54905.2022.9948603) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2022: [Systematic investigation of self-image-guided ultrasonic transceiver using time interval measurements for wireless power transfer](https://doi.org/10.1016/j.bspc.2022.104482) — Biomedical Signal Processing and Control
+- 2022: [Towards an Implantable Gastric Electrical-Wave Recording System Powered with Ultrasonic Beamforming](https://doi.org/10.1109/biocas54905.2022.9948658) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2021: [A Comprehensive Study on Magnetoelectric Transducers for Wireless Power Transfer Using Low-Frequency Magnetic Fields](https://doi.org/10.1109/tbcas.2021.3118981) — IEEE Transactions on Biomedical Circuits and Systems
+- 2021: [Design and Optimization of Ultrasound Phased Arrays for Large-Scale Ultrasound Neuromodulation](https://doi.org/10.1109/tbcas.2021.3133133) — IEEE Transactions on Biomedical Circuits and Systems
+- 2020: [Large Power Amplification in Magneto‐Mechano‐Electric Harvesters through Distributed Forcing](https://doi.org/10.1002/aenm.201903689) — Advanced Energy Materials
+- 2020: [The Characterization and Assembly of an Efficient, Cost Effective Focused Ultrasound Transducer](https://doi.org/10.1109/dcas51144.2020.9330669) — IEEE Dallas Circuits and Systems Conference (DCAS)
+- 2019: [27.4 Multi-Beam Shared-Inductor Reconfigurable Voltage/SECE-Mode Piezoelectric Energy Harvesting of Multi-Axial Human Motion](https://doi.org/10.1109/isscc.2019.8662414) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2019: [A Dual-Modal Assistive Technology Employing Eyelid and Head Movements](https://doi.org/10.1109/biocas.2019.8919092) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2019: [A Dual-Output Reconfigurable Shared-Inductor Boost-Converter/Current-Mode Inductive Power Management ASIC With 750% Extended Output-Power Range, Adaptive Switching Control, and Voltage-Power Regulation](https://doi.org/10.1109/tbcas.2019.2937253) — IEEE Transactions on Biomedical Circuits and Systems
+- 2019: [A High-Resolution Wireless Power Transfer and Data Communication System for Studying Gastric Slow Waves](https://doi.org/10.1109/embc.2019.8856619) — venue unavailable
+- 2019: [A Multi-Beam Shared-Inductor Reconfigurable Voltage/SECE Mode Piezoelectric Energy Harvesting Interface Circuit](https://doi.org/10.1109/tbcas.2019.2942261) — IEEE Transactions on Biomedical Circuits and Systems
+- 2019: [An Ultrasonically Powered Wireless System for In Vivo Gastric Slow-Wave Recording](https://doi.org/10.1109/embc.2019.8857243) — venue unavailable
+- 2019: [Eyelid Movement Command Classification Using Machine Learning](https://doi.org/10.1109/embc.2019.8857766) — venue unavailable
+- 2019: [Gastric Seed: Toward Distributed Ultrasonically Interrogated Millimeter-Sized Implants for Large-Scale Gastric Electrical-Wave Recording](https://doi.org/10.1109/tcsii.2019.2908072) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2019: [Optimal Ultrasonic Pulse Transmission for Miniaturized Biomedical Implants](https://doi.org/10.1109/biocas.2019.8918704) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2019: [Self-Image-Guided Ultrasonic Wireless Power Transmission to Millimeter-Sized Biomedical Implants](https://doi.org/10.1109/embc.2019.8857559) — venue unavailable
+- 2019: [Skull Impact on the Ultrasound Beam Profile of Transcranial Focused Ultrasound Stimulation](https://doi.org/10.1109/embc.2019.8857269) — venue unavailable
+- 2019: [Toward a Wearable Data Assimilation Platform](https://doi.org/10.1109/biocas.2019.8919195) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2019: [Towards Wireless Addressable Optoelectronic Implants for Large-Scale Optogenetics](https://doi.org/10.1109/iscas.2019.8702343) — IEEE International Symposium on Circuits and Systems proceedings
+- 2018: [A Comprehensive Comparative Study on Inductive and Ultrasonic Wireless Power Transmission to Biomedical Implants](https://doi.org/10.1109/jsen.2018.2812420) — IEEE Sensors Journal
+- 2018: [A Miniature Wireless 64-channel System for Monitoring Gastrointestinal Activity](https://doi.org/10.1109/imbioc.2018.8428913) — venue unavailable
+- 2018: [A self-regulated voltage/current-mode integrated power management with seamless mode transition and extended input-voltage range](https://doi.org/10.1109/cicc.2018.8357022) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2018: [An Inductive Voltage-/Current-Mode Integrated Power Management With Seamless Mode Transition and Energy Recycling](https://doi.org/10.1109/jssc.2018.2884322) — IEEE Journal of Solid-State Circuits
+- 2018: [Eyelid Drive System: An Assistive Technology Employing Inductive Sensing of Eyelid Movement](https://doi.org/10.1109/tbcas.2018.2882510) — IEEE Transactions on Biomedical Circuits and Systems
+- 2018: [Microscopic Ultrasound Stimulation of Neural Tissue](https://doi.org/10.1109/biocas.2018.8584692) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2017: [22.3 Adaptive reconfigurable voltage/current-mode power management with self-regulation for extended-range inductive power transmission](https://doi.org/10.1109/isscc.2017.7870417) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2017: [A Multi-Cycle Switching Technique for Efficient Ultrasonic Wireless Power Delivery](https://doi.org/10.1109/tcsii.2017.2689014) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2017: [Inductive and ultrasonic wireless power transmission to biomedical implants](https://doi.org/10.1109/iscas.2017.8050939) — IEEE International Symposium on Circuits and Systems proceedings
+- 2017: [Self-Regulated Reconfigurable Voltage/Current-Mode Inductive Power Management](https://doi.org/10.1109/jssc.2017.2737138) — IEEE Journal of Solid-State Circuits
+- 2016: [A Figure-of-Merit for Design and Optimization of Inductive Power Transmission Links for Millimeter-Sized Biomedical Implants](https://doi.org/10.1109/tbcas.2016.2515541) — IEEE Transactions on Biomedical Circuits and Systems
+- 2016: [A Hybrid Inductive-Ultrasonic Link for Wireless Power Transmission to Millimeter-Sized Biomedical Implants](https://doi.org/10.1109/tcsii.2016.2626151) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2016: [A resonant voltage multiplier for long-range inductive power transmission](https://doi.org/10.1109/wmcas.2016.7577478) — Texas Symposium on Wireless and Microwave Circuits and Systems (WMCS)
+- 2016: [An inductive narrow-pulse RFID telemetry system for gastric slow waves monitoring](https://doi.org/10.1109/embc.2016.7591806) — venue unavailable
+- 2016: [Current-Based Resonant Power Delivery With Multi-Cycle Switching for Extended-Range Inductive Power Transmission](https://doi.org/10.1109/tcsi.2016.2579258) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2016: [Design and Optimization of Ultrasonic Wireless Power Transmission Links for Millimeter-Sized Biomedical Implants](https://doi.org/10.1109/tbcas.2016.2583783) — IEEE Transactions on Biomedical Circuits and Systems
+- 2016: [Inductive power transmission to millimeter-sized biomedical implants using printed spiral coils](https://doi.org/10.1109/embc.2016.7591801) — venue unavailable
+- 2016: [Optimal resonance configuration for ultrasonic wireless power transmission to millimeter-sized biomedical implants](https://doi.org/10.1109/embc.2016.7591101) — venue unavailable
+- 2016: [Optimal wireless receiver structure for omnidirectional inductive power transmission to biomedical implants](https://doi.org/10.1109/embc.2016.7591111) — venue unavailable

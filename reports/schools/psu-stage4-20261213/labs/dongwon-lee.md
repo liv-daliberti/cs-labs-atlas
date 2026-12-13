@@ -1,0 +1,138 @@
+# Dongwon Lee
+
+132 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AOR-Bench: Do Large Audio Language Models Over-Refuse Pseudo-Harmful Queries?](https://arxiv.org/abs/2606.21147) — arXiv (Cornell University)
+- 2026: [BLUFF: Benchmarking the Detection of False and Synthetic Content across 58 Low-Resource Languages](https://doi.org/10.1145/3770855.3817546) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Beyond Speculation: Measuring the Growing Presence of Large Language Model-Generated Texts in Multilingual Disinformation](https://doi.org/10.1109/mc.2025.3592765) — Computer
+- 2026: [Collaborative Evaluation of Deepfake Text with Deliberation-Enhancing Dialogue Systems](https://doi.org/10.1609/icwsm.v20i1.42701) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2026: [Context-Aware Multimodal Claim Verification in Spoken Dialogues](https://arxiv.org/abs/2606.11420) — arXiv (Cornell University)
+- 2026: [DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects](https://doi.org/10.18653/v1/2026.acl-long.144) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Evidencing LLM Misuse: A Hands-on Forensic Tutorial on Copyright Infringement and Plagiarism Detection](https://doi.org/10.1145/3770855.3816473) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [From crowdsourced data to policy design: monitoring and forecasting homeless tents](https://doi.org/10.1140/epjds/s13688-026-00631-8) — EPJ Data Science
+- 2026: [Generative Active Testing: Efficient LLM Evaluation via Proxy Task Adaptation](http://arxiv.org/abs/2603.19264) — arXiv (Cornell University)
+- 2026: [LLM Benchmark Datasets Should Be Contamination-Resistant](https://arxiv.org/abs/2605.19999) — arXiv (Cornell University)
+- 2026: [Lost in Speech: Trilingual Spoken Hallucination Detection Across Audio and Transcripts](https://arxiv.org/abs/2608.24707) — arXiv (Cornell University)
+- 2026: [M2-Verify: A Large-Scale Multidomain Benchmark for Checking Multimodal Claim Consistency](https://arxiv.org/abs/2604.01306) — arXiv (Cornell University)
+- 2026: [MEVER: Multi-Modal and Explainable Claim Verification with Graph-based Evidence Retrieval](https://doi.org/10.18653/v1/2026.eacl-long.242) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2026: [Moltbook Moderation: Uncovering Hidden Intent Through Multi-Turn Dialogue](https://arxiv.org/abs/2605.12856) — arXiv (Cornell University)
+- 2026: [PPE-Bench: A Benchmark for Evaluating MLLM Unlearning under Private-Public Entanglement](https://arxiv.org/abs/2607.02897) — arXiv (Cornell University)
+- 2026: [Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems](https://doi.org/10.18653/v1/2026.acl-long.727) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [TRILOGUE: A Trilingual Spoken Dialogue Fact-Checking Benchmark with Evidence and Paired Audio](https://arxiv.org/abs/2609.04452) — arXiv (Cornell University)
+- 2026: [When Misinformation Speaks and Converses: Rethinking Fact-Checking in Audio Platforms](https://doi.org/10.18653/v1/2026.acl-long.93) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [A New Lens on Homelessness: Daily Tent Monitoring with 311 Calls and Street Images](https://doi.org/10.1007/978-3-032-07715-8_4) — Lecture notes in computer science
+- 2025: [A Study of Training Strategies on Enhancing Human Detection of AI-Synthesized Faces](https://doi.org/10.1609/icwsm.v19i1.35821) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2025: [Beyond Checkmate: Exploring the Creative Choke Points for AI Generated Texts](https://doi.org/10.18653/v1/2025.emnlp-main.600) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Beyond checkmate: exploring the creative chokepoints in AI text](http://arxiv.org/abs/2501.19301) — arXiv (Cornell University)
+- 2025: [CAPER: Enhancing Career Trajectory Prediction using Temporal Knowledge Graph and Ternary Relationship](https://doi.org/10.1145/3690624.3709329) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [CORDIAL: Can Multimodal Large Language Models Effectively Understand Coherence Relationships?](https://doi.org/10.18653/v1/2025.acl-long.1033) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [CORRECT: Context- and Reference-Augmented Reasoning and Prompting for Fact-Checking](https://doi.org/10.18653/v1/2025.naacl-long.154) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Catch me if you search: When contextual web search results affect the detection of hallucinations](https://doi.org/10.1016/j.chb.2025.108763) — Computers in Human Behavior
+- 2025: [Divide-Verify-Refine: Can LLMs Self-align with Complex Instructions?](https://doi.org/10.18653/v1/2025.findings-acl.709) — venue unavailable
+- 2025: [Echoes of Automation: The Increasing Use of LLMs in Newsmaking](https://doi.org/10.1007/978-3-032-07715-8_1) — Lecture notes in computer science
+- 2025: [Generative Artificial Intelligence Policies under the Microscope](https://doi.org/10.1145/3720536) — Communications of the ACM
+- 2025: [Guiding the uncharted: the emerging (and missing) policies on Generative AI in higher education](https://doi.org/10.3389/feduc.2025.1644081) — Frontiers in Education
+- 2025: [IRONIC: Coherence-Aware Reasoning Chains for Multi-Modal Sarcasm Detection](http://arxiv.org/abs/2505.16258) — arXiv (Cornell University)
+- 2025: [LaMP-Cap: Personalized Figure Caption Generation With Multimodal Figure Profiles](https://doi.org/10.18653/v1/2025.findings-emnlp.521) — venue unavailable
+- 2025: [NoisyHate: Mining Online Human-Written Perturbations for Realistic Robustness Benchmarking of Content Moderation Models](https://doi.org/10.1609/icwsm.v19i1.35961) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2025: [Partisan Fact-Checkers' Warnings Can Effectively Correct Individuals' Misbeliefs About Political Misinformation](https://doi.org/10.1609/icwsm.v19i1.35862) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2025: [PlagBench: Exploring the Duality of Large Language Models in Plagiarism Generation and Detection](https://doi.org/10.18653/v1/2025.naacl-long.384) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Predicting Eviction Status Using Airbnb Data in the Absence of Ground-Truth Eviction Records](https://doi.org/10.1145/3701551.3703549) — venue unavailable
+- 2025: [RONA: Pragmatically Diverse Image Captioning with Coherence Relations](https://doi.org/10.18653/v1/2025.in2writing-1.8) — venue unavailable
+- 2025: [SUA: Stealthy Multimodal Large Language Model Unlearning Attack](https://doi.org/10.18653/v1/2025.emnlp-main.565) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Safer Ways for Researchers to Share Sensitive Data](https://doi.org/10.3389/frym.2025.1575140) — Frontiers for Young Minds
+- 2025: [Socioeconomic Threats of Deepfakes and the Role of Cyber-Wellness Education in Defense](https://doi.org/10.1145/3715317) — Communications of the ACM
+- 2025: [Unmasking Fake Careers: Detecting Machine-Generated Career Trajectories via Multi-layer Heterogeneous Graphs](https://doi.org/10.18653/v1/2025.emnlp-main.1055) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [A novel policy-graph approach with natural language and counterfactual abstractions for explaining reinforcement learning agents](https://doi.org/10.1007/s10458-023-09615-8) — Autonomous Agents and Multi-Agent Systems
+- 2023: [ANNA: Abstractive Text-to-Image Synthesis with Filtered News Captions](http://arxiv.org/abs/2301.02160) — arXiv (Cornell University)
+- 2023: [Associative Inference Can Increase People’s Susceptibility to Misinformation](http://dx.doi.org/10.1609/icwsm.v17i1.22166) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2023: [Attribution and Obfuscation of Neural Text Authorship: A Data Mining Perspective](https://doi.org/10.1145/3606274.3606276) — ACM SIGKDD Explorations Newsletter
+- 2023: [CrypText: Database and Interactive Toolkit of Human-Written Text Perturbations in the Wild](http://dx.doi.org/10.1109/icde55515.2023.00287) — Proceedings - International Conference on Data Engineering
+- 2023: [Do Language Models Plagiarize?](https://doi.org/10.1145/3543507.3583199) — ACM Web Conference (WWW)
+- 2023: [Does Human Collaboration Enhance the Accuracy of Identifying LLM-Generated Deepfake Texts?](https://doi.org/10.1609/hcomp.v11i1.27557) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2023: [Fighting Fire with Fire: The Dual Role of LLMs in Crafting and Detecting Elusive Disinformation](https://doi.org/10.18653/v1/2023.emnlp-main.883) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [HANSEN: Human and AI Spoken Text Benchmark for Authorship Analysis](https://doi.org/10.18653/v1/2023.findings-emnlp.916) — venue unavailable
+- 2023: [Imputing Knowledge Tracing Data with Subject-Based Training via LSTM Variational Autoencoders Frameworks](http://arxiv.org/abs/2302.12910) — arXiv (Cornell University)
+- 2023: [Information Operations in Turkey: Manufacturing Resilience with Free Twitter Accounts](https://doi.org/10.1609/icwsm.v17i1.22175) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2023: [Investigating the Impact of Skill-Related Videos on Online Learning](https://doi.org/10.1145/3573051.3593376) — ACM Conference on Learning @ Scale (L@S)
+- 2023: [JAMES: Normalizing Job Titles with Multi-Aspect Graph Embeddings and Reasoning](https://doi.org/10.1109/dsaa60987.2023.10302559) — IEEE International Conference on Data Science and Advanced Analytics (DSAA)
+- 2023: [LANCER: A Lifetime-Aware News Recommender System](https://doi.org/10.1609/aaai.v37i4.25530) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Learning to compensate for lack of information: Extracting latent knowledge for effective temporal knowledge graph completion](https://doi.org/10.1016/j.ins.2023.119857) — Information Sciences
+- 2023: [MULTITuDE: Large-Scale Multilingual Machine-Generated Text Detection Benchmark](https://doi.org/10.18653/v1/2023.emnlp-main.616) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Tutorials at The Web Conference 2023](https://doi.org/10.1145/3543873.3587713) — ACM Web Conference (WWW)
+- 2023: [UPTON: Preventing Authorship Leakage from Public Text Release via Data Poisoning](http://dx.doi.org/10.18653/v1/2023.findings-emnlp.800) — venue unavailable
+- 2023: [“Fact-checking” fact checkers: A data-driven approach](https://doi.org/10.37016/mr-2020-126) — Harvard Kennedy School Misinformation Review
+- 2022: [(In)effectiveness of Accumulated Correction on COVID-19 Misinformation](https://doi.org/10.1037/tms0000004) — TMS Proceedings 2021
+- 2022: [ALLIE: Active Learning on Large-scale Imbalanced Graphs](https://doi.org/10.1145/3485447.3512229) — ACM Web Conference (WWW)
+- 2022: [Achieving User-Side Fairness in Contextual Bandits](https://doi.org/10.1007/s44230-022-00008-w) — Human-Centric Intelligent Systems
+- 2022: [CAPS: Comprehensible Abstract Policy Summaries for Explaining Reinforcement Learning Agents](https://doi.org/10.65109/huql1884) — Adaptive Agents and Multi-Agents Systems
+- 2022: [Detecting False Claims in Low-Resource Regions: A Case Study of Caribbean Islands](https://doi.org/10.18653/v1/2022.constraint-1.11) — venue unavailable
+- 2022: [Forecasting the Number of Tenants At-Risk of Formal Eviction: A Machine Learning Approach to Inform Public Policy](https://doi.org/10.24963/ijcai.2022/719) — International Joint Conference on Artificial Intelligence
+- 2022: [If You Have a Reliable Source, Say Something: Effects of Correction Comments on COVID-19 Misinformation](https://doi.org/10.1609/icwsm.v16i1.19344) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2022: [KETCH](https://doi.org/10.1145/3477495.3532008) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Mitigating Low Agricultural Productivity of Smallholder Farms in Africa: Time-Series Forecasting for Environmental Stressors](https://doi.org/10.1609/aaai.v36i11.21534) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Not All Layers Are Equal: A Layer-Wise Adaptive Approach Toward Large-Scale DNN Training](https://doi.org/10.1145/3485447.3511989) — ACM Web Conference (WWW)
+- 2022: [Perturbations in the Wild: Leveraging Human-Written Text Perturbations for Realistic Adversarial Attack and Defense](https://doi.org/10.18653/v1/2022.findings-acl.232) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [SHIELD: Defending Textual Neural Networks against Multiple Black-Box Adversarial Attacks with Stochastic Multi-Expert Patcher](https://doi.org/10.18653/v1/2022.acl-long.459) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Socialbots on Fire: Modeling Adversarial Behaviors of Socialbots via Multi-Agent Hierarchical Reinforcement Learning](https://doi.org/10.1145/3485447.3512215) — ACM Web Conference (WWW)
+- 2022: [THOR: Self-Supervised Temporal Knowledge Graph Embedding via Three-Tower Graph Convolutional Networks](https://doi.org/10.1109/icdm54844.2022.00127) — Proceedings
+- 2022: [WARNER: Weakly-Supervised Neural Network to Identify Eviction Filing Hotspots in the Absence of Court Records](https://doi.org/10.1145/3511808.3557128) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [A PLAN for Tackling the Locust Crisis in East Africa](https://doi.org/10.1145/3447548.3467184) — venue unavailable
+- 2021: [A Sweet Rabbit Hole by DARCY: Using Honeypots to Detect Universal Trigger’s Adversarial Attacks](https://doi.org/10.18653/v1/2021.acl-long.296) — venue unavailable
+- 2021: [A systematic review on fake news research through the lens of news creation and consumption: Research efforts, challenges, and future directions](https://doi.org/10.1371/journal.pone.0260080) — PLoS ONE
+- 2021: [ALADDIN](https://doi.org/10.1145/3459637.3482412) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [CHECKER: Detecting Clickbait Thumbnails with Weak Supervision and Co-teaching](https://doi.org/10.1007/978-3-030-86517-7_26) — Lecture notes in computer science
+- 2021: [ChamberBreaker: Mitigating the Echo Chamber Effect and Supporting Information Hygiene through a Gamified Inoculation System](https://doi.org/10.1145/3479859) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Classifying Math Knowledge Components via Task-Adaptive Pre-Trained BERT](https://doi.org/10.1007/978-3-030-78292-4_33) — Lecture notes in computer science
+- 2021: [Does Clickbait Actually Attract More Clicks? Three Clickbait Studies You Must Read](https://doi.org/10.1145/3411764.3445753) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Fairness-aware Bandit-based Recommendation](https://doi.org/10.1109/bigdata52589.2021.9671959) — IEEE International Conference on Big Data (BigData)
+- 2021: [Large-Scale Data-Driven Airline Market Influence Maximization](https://doi.org/10.1145/3447548.3467423) — venue unavailable
+- 2021: [Look Before You Leap: Confirming Edge Signs in Random Walk with Restart for Personalized Node Ranking in Signed Networks](https://doi.org/10.1145/3404835.3462923) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [MASCOT: A Quantization Framework for Efficient Matrix Factorization in Recommender Systems](https://doi.org/10.1109/icdm51629.2021.00039) — Proceedings
+- 2021: [MathBERT: A Pre-trained Language Model for General NLP Tasks in Mathematics Education](http://arxiv.org/abs/2106.07340) — arXiv (Cornell University)
+- 2021: [MelBERT: Metaphor Detection via Contextualized Late Interaction using Metaphorical Identification Theories](https://doi.org/10.18653/v1/2021.naacl-main.141) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [PROMO for Interpretable Personalized Social Emotion Mining](https://doi.org/10.1007/978-3-030-67658-2_15) — Lecture notes in computer science
+- 2021: [TURINGBENCH: A Benchmark Environment for Turing Test in the Age of Neural Text Generation](https://doi.org/10.18653/v1/2021.findings-emnlp.172) — venue unavailable
+- 2020: [Beyond Cognitive Ability: Susceptibility to Fake News Is Also Explained by Associative Inference](https://doi.org/10.1145/3334480.3383077) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Characterization and Early Detection of Evergreen News Articles](https://doi.org/10.1007/978-3-030-46133-1_33) — Lecture notes in computer science
+- 2020: [CoAID: COVID-19 Healthcare Misinformation Dataset](http://arxiv.org/abs/2006.00885) — arXiv (Cornell University)
+- 2020: [DETERRENT: Knowledge Guided Graph Attention Network for Detecting Healthcare Misinformation](https://doi.org/10.1145/3394486.3403092) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [FakeNewsNet: A Data Repository with News Content, Social Context, and Spatiotemporal Information for Studying Fake News on Social Media](https://doi.org/10.1089/big.2020.0062) — Big Data
+- 2020: [GRACE: Generating Concise and Informative Contrastive Sample to Explain Neural Network Model's Prediction](https://doi.org/10.1145/3394486.3403066) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Gatekeeper: Analyzing G-Indexes and Improving Service Quantification](https://doi.org/10.1145/3383583.3398528) — venue unavailable
+- 2020: [Identifying Homeless Youth At-Risk of Substance Use Disorder](https://doi.org/10.1145/3394486.3403360) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [MALCOM: Generating Malicious Comments to Attack Neural Fake News Detection Models](https://doi.org/10.1109/icdm50108.2020.00037) — Proceedings
+- 2020: [Making AI Machines Work for Humans in FoW](https://doi.org/10.1145/3442322.3442327) — ACM SIGMOD Record
+- 2020: [Mining Disinformation and Fake News: Concepts, Methods, and Recent Advancements](https://doi.org/10.1007/978-3-030-42699-6_1) — Lecture notes in social networks
+- 2020: [SIENA: Stochastic Multi-Expert Neural Patcher.](https://arxiv.org/pdf/2011.08908.pdf) — arXiv (Cornell University)
+- 2020: [TOMATO: A Topic-Wise Multi-Task Sparsity Model](https://doi.org/10.1145/3340531.3411972) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Understanding emotions in SNS images from posters' perspectives](https://doi.org/10.1145/3341105.3373923) — ACM Symposium on Applied Computing
+- 2019: [#DontTweetThis: Scoring Private Information in Social Networks](https://doi.org/10.2478/popets-2019-0059) — Proceedings on Privacy Enhancing Technologies
+- 2019: [5 sources of clickbaits you should know!](https://doi.org/10.1145/3341161.3342875) — IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)
+- 2019: [A Reverse Turing Test for Detecting Machine-Made Texts](https://doi.org/10.1145/3292522.3326042) — ACM Conference on Web Science (WebSci)
+- 2019: [Arcana: Enabling Private Posts on Public Microblog Platforms](https://doi.org/10.1007/978-3-030-22312-0_19) — IFIP advances in information and communication technology
+- 2019: [Characterizing Man-made vs. Machine-made Chatbot Dialogs](https://doi.org/10.36370/tto.2019.27) — venue unavailable
+- 2019: [Constrained Local Graph Clustering by Colored Random Walk](https://doi.org/10.1145/3308558.3313719) — venue unavailable
+- 2019: [Gatekeeper: Quantifying the Impacts of Service to the Scientific Community](https://doi.org/10.1007/978-3-030-30760-8_11) — Lecture notes in computer science
+- 2019: [How Gullible Are You?](https://doi.org/10.1145/3292522.3326055) — ACM Conference on Web Science (WebSci)
+- 2019: [PATHFINDER: Graph-Based Itemset Embedding for Learning Course Recommendation and Beyond](https://doi.org/10.1109/icdmw.2019.00168) — IEEE ... International Conference on Data Mining workshops
+- 2019: [Predicting Influence Probabilities using Graph Convolutional Networks](https://doi.org/10.1109/bigdata47090.2019.9006450) — IEEE International Conference on Big Data (BigData)
+- 2019: [SAME](https://doi.org/10.1145/3341161.3342894) — IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)
+- 2019: [Trust It or Not](https://doi.org/10.1145/3292522.3326012) — ACM Conference on Web Science (WebSci)
+- 2019: [dEFEND](https://doi.org/10.1145/3292500.3330935) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2019: [“Fake News” Is Not Simply False Information: A Concept Explication and Taxonomy of Online Content](https://doi.org/10.1177/0002764219878224) — American Behavioral Scientist
+- 2017: [CrowdK: Answering top- k queries with crowdsourcing](https://doi.org/10.1016/j.ins.2017.03.010) — Information Sciences
+- 2017: [Injection: Toward Effective Collaborative Filtering Using Uninteresting Items](https://doi.org/10.1109/tkde.2017.2698461) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [Motivation-Aware Task Assignment in Crowdsourcing](https://hal.science/hal-01498801) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2017: [Stateless Puzzles for Real Time Online Fraud Preemption](https://doi.org/10.1145/3091478.3091507) — venue unavailable
+- 2017: [Understanding Temporal Backing Patterns in Online Crowdfunding Communities](https://doi.org/10.1145/3091478.3091480) — venue unavailable
+- 2017: [Wearing Many (Social) Hats: How Different Are Your Different Social Network Personae?](https://doi.org/10.1609/icwsm.v11i1.14897) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2016: [Improving the accuracy of top-N recommendation using a preference model](https://doi.org/10.1016/j.ins.2016.02.005) — Information Sciences
+- 2016: [Likeology](https://doi.org/10.1145/2908131.2908141) — ACM Conference on Web Science (WebSci)
+- 2016: [Teens Engage More with Fewer Photos](https://doi.org/10.1145/2914586.2914602) — ACM Conference on Hypertext and Social Media (HT)
+- 2016: [Teens are from mars, adults are from venus](https://doi.org/10.1145/2908131.2908160) — ACM Conference on Web Science (WebSci)
+- 2016: [Uncovering Fake Likers in Online Social Networks](https://doi.org/10.1145/2983323.2983695) — venue unavailable
+- 2016: [Virtual World-Based Information Security Learning: Design and Evaluation](https://doi.org/10.1633/jistap.2016.4.3.1) — Journal of Information Science Theory and Practice
+- 2016: [“Told you i didn't like it”: Exploiting uninteresting items for effective collaborative filtering](https://doi.org/10.1109/icde.2016.7498253) — Proceedings - International Conference on Data Engineering

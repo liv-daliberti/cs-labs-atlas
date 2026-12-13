@@ -1,0 +1,88 @@
+# Vasant Honavar
+
+82 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Eliminating Inconsistencies among CP-Theory Qualitative Preferences](https://doi.org/10.65109/wocs8295) — venue unavailable
+- 2026: [PAC-Bayes Beyond Parameter Space: Behavioral Equivalence, Z-Information, and Exact Complexity Decomposition](https://arxiv.org/abs/2608.11465) — arXiv (Cornell University)
+- 2026: [Parameter-free Adaptive Sparse Attention via Compression-Based Content Selection](https://arxiv.org/abs/2607.21752) — arXiv (Cornell University)
+- 2026: [Restoring the Sweet Spot: Pass-Rate Weighted Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.27765) — arXiv (Cornell University)
+- 2025: [A practical guide to machine learning interatomic potentials – Status and future](https://doi.org/10.1016/j.cossms.2025.101214) — Current Opinion in Solid State and Materials Science
+- 2025: [Beyond training data: how elemental features enhance ML-based formation energy predictions](https://doi.org/10.1039/d5dd00182j) — Digital Discovery
+- 2025: [C-HDNet: Hyperdimensional Computing for Causal Effect Estimation from Observational Data Under Network Interference](https://doi.org/10.1007/s13278-025-01502-2) — Social Network Analysis and Mining
+- 2025: [Checking Consistency of CP-Theory Preferences in Polynomial Time](https://doi.org/10.1609/aaai.v39i14.33659) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [CombiGraph-Vis: A Curated Multimodal Olympiad Benchmark for Discrete Mathematical Reasoning](http://arxiv.org/abs/2510.27094) — arXiv (Cornell University)
+- 2025: [DGX: Uncovering General Behavior of Deep Graph Models With Model-Level Explanation](https://doi.org/10.1109/tcbbio.2025.3593917) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2025: [Deep Learning within Tabular Data: Foundations, Challenges, Advances and Future Directions](http://arxiv.org/abs/2501.03540) — arXiv (Cornell University)
+- 2025: [DiaLLMs: EHR-Enhanced Clinical Conversational System for Clinical Test Recommendation and Diagnosis Prediction](https://doi.org/10.18653/v1/2025.findings-acl.1313) — venue unavailable
+- 2025: [Hyperdimensional Representation Learning for Node Classification and Link Prediction](https://doi.org/10.1145/3701551.3703492) — venue unavailable
+- 2025: [Machine learning identifies clinical and sociodemographic factors contributing to post-COVID hospitalization and cardiovascular risk in patients with peripheral artery disease](https://doi.org/10.1038/s41598-025-26468-1) — Scientific Reports
+- 2025: [RefGrader: Automated Grading of Mathematical Competition Proofs using Agentic Workflows](http://arxiv.org/abs/2510.09021) — arXiv (Cornell University)
+- 2025: [Reinforcement Learning for Large Language Models via Group Preference Reward Shaping](https://doi.org/10.18653/v1/2025.emnlp-main.1085) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [SimPER: A Minimalist Approach to Preference Alignment without Hyperparameters](http://arxiv.org/abs/2502.00883) — arXiv (Cornell University)
+- 2025: [Simple Denoising Diffusion Language Models](http://arxiv.org/abs/2510.22926) — arXiv (Cornell University)
+- 2025: [Simple Distillation for One-Step Diffusion Models](https://doi.org/10.52202/085713-3080) — neural information processing systems
+- 2024: [Can machine learning predict late seizures after intracerebral hemorrhages? Evidence from real-world data](https://doi.org/10.1016/j.yebeh.2024.109835) — Epilepsy & Behavior
+- 2024: [Causal Effect Estimation Using Random Hyperplane Tessellations](http://arxiv.org/abs/2404.10907) — arXiv (Cornell University)
+- 2024: [EsaCL: An Efficient Continual Learning Algorithm](http://dx.doi.org/10.1137/1.9781611978032.19) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [EsaCL: Efficient Continual Learning of Sparse Models](http://arxiv.org/abs/2401.05667) — arXiv (Cornell University)
+- 2024: [GeomCLIP: Contrastive Geometry-Text Pre-training for Molecules](https://doi.org/10.1109/bibm62325.2024.10822346) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2024: [How to Leverage Demonstration Data in Alignment for Large Language Model? A Self-Imitation Learning Perspective](https://doi.org/10.18653/v1/2024.emnlp-main.744) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Inducing Clusters Deep Kernel Gaussian Process for Longitudinal Data](http://dx.doi.org/10.1609/aaai.v38i12.29279) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Large datasets from Electronic Health Records predict seizures after ischemic strokes: A Machine Learning approach](http://dx.doi.org/10.1101/2024.01.24.24301755) — medRxiv
+- 2024: [MolBind: Multimodal Alignment of Language, Molecules, and Proteins](http://arxiv.org/abs/2403.08167) — arXiv (Cornell University)
+- 2023: [Forecasting User Interests Through Topic Tag Predictions in Online Health Communities](https://doi.org/10.1109/jbhi.2023.3271580) — IEEE Journal of Biomedical and Health Informatics
+- 2023: [MetaScore: A Novel Machine-Learning-Based Approach to Improve Traditional Scoring Functions for Scoring Protein–Protein Docking Conformations](https://doi.org/10.3390/biom13010121) — Biomolecules
+- 2023: [Performance of an open machine learning model to classify sleep/wake from actigraphy across ∼24-hour intervals without knowledge of rest timing](https://doi.org/10.1016/j.sleh.2023.07.001) — Sleep Health
+- 2023: [Representing and Reasoning with Multi-Stakeholder Qualitative Preference Queries](https://doi.org/10.3233/faia230272) — Frontiers in artificial intelligence and applications
+- 2022: [Connected in health: Place-to-place commuting networks and COVID-19 spillovers](https://doi.org/10.1016/j.healthplace.2022.102891) — Health & Place
+- 2022: [Detecting and Interpreting Changes in Scanning Behavior in Large Network Telescopes](https://doi.org/10.1109/tifs.2022.3211644) — IEEE Transactions on Information Forensics and Security
+- 2022: [Machine-learning guided biophysical model development: application to ribosome catalysis](https://doi.org/10.1016/j.bpj.2021.11.2053) — Biophysical Journal
+- 2021: [Explainable Multivariate Time Series Classification](https://doi.org/10.1145/3437963.3441815) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2021: [FARE: Enabling Fine-grained Attack Categorization under Low-quality Labeled Data](https://doi.org/10.14722/ndss.2021.24403) — Network and Distributed System Security Symposium
+- 2021: [Feeding the machine: Challenges to reproducible predictive modeling in resting-state connectomics](https://doi.org/10.1162/netn_a_00212) — Network Neuroscience
+- 2021: [Longitudinal Deep Kernel Gaussian Process Regression](https://doi.org/10.1609/aaai.v35i10.17038) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Shedding light into the darknet](https://doi.org/10.1145/3485983.3493347) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2021: [SrVARM: State Regularized Vector Autoregressive Model for Joint Learning of Hidden State Transitions and State-Dependent Inter-Variable Dependencies from Multi-variate Time Series](https://doi.org/10.1145/3442381.3450116) — venue unavailable
+- 2020: [A Causal Lens for Peeking into Black Box Predictive Models: Predictive Model Interpretation via Causal Attribution](http://arxiv.org/abs/2008.00357) — arXiv (Cornell University)
+- 2020: [Adversarial Attacks on Graph Neural Networks via Node Injections: A Hierarchical Reinforcement Learning Approach](https://doi.org/10.1145/3366423.3380149) — venue unavailable
+- 2020: [Algorithmic Bias in Recidivism Prediction: A Causal Perspective (Student Abstract)](https://doi.org/10.1609/aaai.v34i10.7192) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Commuting Network Spillovers and COVID-19 Deaths Across US Counties](http://arxiv.org/abs/2010.01101) — arXiv (Cornell University)
+- 2020: [Dynamical Gaussian Process Latent Variable Model for Representation Learning from Longitudinal Data](https://doi.org/10.1145/3412815.3416894) — venue unavailable
+- 2020: [LMLFM: Longitudinal Multi-Level Factorization Machine](https://doi.org/10.1609/aaai.v34i04.5916) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [The Virtual Data Collaboratory: A Regional Cyberinfrastructure for Collaborative Data-Driven Research](https://doi.org/10.1109/mcse.2019.2908850) — Computing in Science & Engineering
+- 2020: [Two-dimensional hybrid organic–inorganic perovskites as emergent ferroelectric materials](https://doi.org/10.1063/5.0016010) — Journal of Applied Physics
+- 2020: [iScore: An MPI supported software for ranking protein–protein docking models based on a random walk graph kernel and support vector machines](https://doi.org/10.1016/j.softx.2020.100462) — SoftwareX
+- 2019: [Adaptive Structural Co-regularization for Unsupervised Multi-view Feature Selection](https://doi.org/10.1109/icbk.2019.00020) — IEEE International Conference on Big Knowledge (ICBK)
+- 2019: [Algorithmic Bias in Recidivism Prediction: A Causal Perspective](http://arxiv.org/abs/1911.10640) — arXiv (Cornell University)
+- 2019: [Biomarker discovery in inflammatory bowel diseases using network-based feature selection](https://doi.org/10.1371/journal.pone.0225382) — PLoS ONE
+- 2019: [Fairness in Algorithmic Decision Making: An Excursion Through the Lens of Causality](https://doi.org/10.1145/3308558.3313559) — venue unavailable
+- 2019: [Improving Image Captioning by Leveraging Knowledge Graphs](https://doi.org/10.1109/wacv.2019.00036) — IEEE Winter Conference on Applications of Computer Vision
+- 2019: [MEGAN: A Generative Adversarial Network for Multi-View Network Embedding](https://doi.org/10.24963/ijcai.2019/489) — International Joint Conference on Artificial Intelligence
+- 2019: [Minimum Intervention Cover of a Causal Graph](https://doi.org/10.1609/aaai.v33i01.33012876) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Personalized Sleep Parameters Estimation from Actigraphy: A Machine Learning Approach](https://doi.org/10.2147/nss.s220716) — Nature and Science of Sleep
+- 2019: [The Dynamical Gaussian Process Latent Variable Model in the Longitudinal Scenario](http://arxiv.org/abs/1909.11630) — arXiv (Cornell University)
+- 2019: [iScore: a novel graph kernel-based function for scoring protein–protein docking models](https://doi.org/10.1093/bioinformatics/btz496) — Bioinformatics
+- 2018: [A user similarity-based Top-N recommendation approach for mobile in-application advertising](https://doi.org/10.1016/j.eswa.2018.02.012) — Expert Systems with Applications
+- 2018: [Acceptability of Personal Sensing to Develop a Digital Biomarker of Stress-Related Injury Risk in Athletes](https://doi.org/10.1249/01.mss.0000537080.70348.c2) — Medicine & Science in Sports & Exercise
+- 2018: [Compositional Stochastic Average Gradient for Machine Learning and Related Applications](https://doi.org/10.1007/978-3-030-03493-1_77) — Lecture notes in computer science
+- 2018: [Microbiomarkers Discovery in Inflammatory Bowel Diseases using Network-Based Feature Selection](https://doi.org/10.1145/3233547.3233602) — ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)
+- 2018: [Min-redundancy and max-relevance multi-view feature selection for predicting ovarian cancer survival using multi-omics data](https://doi.org/10.1186/s12920-018-0388-0) — BMC Medical Genomics
+- 2018: [Multi-view Network Embedding via Graph Factorization Clustering and Co-regularized Multi-view Agreement](https://doi.org/10.1109/icdmw.2018.00145) — IEEE ... International Conference on Data Mining workshops
+- 2018: [PATENet: Pairwise Alignment of Time Evolving Networks](https://doi.org/10.1007/978-3-319-96136-1_8) — Lecture notes in computer science
+- 2018: [Partner‐specific prediction of RNA‐binding residues in proteins: A critical assessment](https://doi.org/10.1002/prot.25639) — Proteins Structure Function and Bioinformatics
+- 2018: [Top-N-Rank: A Scalable List-wise Ranking Method for Recommender Systems](https://doi.org/10.1109/bigdata.2018.8621994) — IEEE International Conference on Big Data (BigData)
+- 2018: [Toward personalized sleep-wake prediction from actigraphy](https://doi.org/10.1109/bhi.2018.8333456) — IEEE EMBS International Conference on Biomedical & Health Informatics (BHI)
+- 2017: [A kernel conditional independence test for relational data](https://hdl.handle.net/10371/201564) — Seoul National University Open Repository (Seoul National University)
+- 2017: [Self-Discrepancy Conditional Independence Test](https://hdl.handle.net/10371/201563) — Seoul National University Open Repository (Seoul National University)
+- 2017: [Sleep/wake state prediction and sleep parameter estimation using unsupervised classification via clustering](https://doi.org/10.1109/bibm.2017.8217742) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2016: [A characterization of Markov equivalence classes of relational causal models under path semantics](https://hdl.handle.net/10371/201567) — Seoul National University Open Repository (Seoul National University)
+- 2016: [FastRNABindR: Fast and Accurate Prediction of Protein-RNA Interface Residues](https://doi.org/10.1371/journal.pone.0158445) — PLoS ONE
+- 2016: [In Silico Prediction of Linear B-Cell Epitopes on Proteins](https://doi.org/10.1007/978-1-4939-6406-2_17) — Methods in molecular biology
+- 2016: [On Learning Causal Models from Relational Data](https://doi.org/10.1609/aaai.v30i1.10417) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [PlasmoSEP: Predicting surface‐exposed proteins on the malaria parasite using semisupervised self‐training and expert‐annotated data](https://doi.org/10.1002/pmic.201600249) — PROTEOMICS
+- 2016: [Representing and Reasoning with Qualitative Preferences](https://doi.org/10.1007/978-3-031-01573-1) — Synthesis lectures on artificial intelligence and machine learning
+- 2016: [Representing and Reasoning with Qualitative Preferences: Tools and Applications](https://doi.org/10.2200/s00689ed1v01y201512aim031) — Synthesis lectures on artificial intelligence and machine learning
+- 2016: [Sequence-Based Prediction of RNA-Binding Residues in Proteins](https://doi.org/10.1007/978-1-4939-6406-2_15) — Methods in molecular biology
+- 2016: [Temporal Causality Analysis of Sentiment Change in a Cancer Survivor Network](https://doi.org/10.1109/tcss.2016.2591880) — IEEE Transactions on Computational Social Systems

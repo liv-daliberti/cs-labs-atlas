@@ -1,0 +1,205 @@
+# Swaroop Ghosh
+
+199 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adversarial Threats in Quantum Machine Learning: A Survey of Attacks and Defenses](https://doi.org/10.1007/978-3-032-11153-1_3) — Quantum science and technology
+- 2026: [Design Automation in Quantum Error Correction](https://doi.org/10.1007/978-3-032-09303-5_6) — Springer eBooks
+- 2026: [Efficient Optimization of Variational Quantum Algorithms via Gradient-Free Parameter Prediction](https://doi.org/10.1109/access.2026.3674830) — IEEE Access
+- 2026: [Forensics of Quantum Processors using Program Queue Depth Analysis](https://doi.org/10.1109/vts69484.2026.11563328) — Proceedings - IEEE VLSI Test Symposium/Proceedings of the ... IEEE VLSI Test Symposium
+- 2026: [No Tile Left Behind: Multiprogramming for Surface-Code Architectures](https://arxiv.org/abs/2604.25976) — arXiv (Cornell University)
+- 2026: [Parameter-free Adaptive Sparse Attention via Compression-Based Content Selection](https://arxiv.org/abs/2607.21752) — arXiv (Cornell University)
+- 2026: [Program Queue Analysis for Forensics of Quantum Backends](https://doi.org/10.1109/dcas69364.2026.11544699) — IEEE Dallas Circuits and Systems Conference (DCAS)
+- 2026: [Rings Around the Ancilla: A Workload-Aware FTQC Architecture](https://arxiv.org/abs/2604.19855) — arXiv (Cornell University)
+- 2026: [Survival of the Optimized: An Evolutionary Approach to T-depth Reduction](https://doi.org/10.1109/asp-dac66049.2026.11420525) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2026: [The Art of Optimizing T-Depth for Quantum Error Correction in Large-Scale Quantum Computing](https://doi.org/10.1109/isqed69900.2026.11534776) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [A Graph-Based Forensic Framework for Inferring Hardware Noise of Cloud Quantum Backend](http://arxiv.org/abs/2512.14541) — arXiv (Cornell University)
+- 2025: [A Primer on Security of Quantum Computing Hardware](https://doi.org/10.1109/jproc.2025.3630989) — Proceedings of the IEEE
+- 2025: [AI-Driven Reverse Engineering of QML Models](https://doi.org/10.1109/isqed65160.2025.11014316) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [Adversarial Data Poisoning Attack on Quantum Machine Learning in the NISQ Era](https://doi.org/10.1145/3716368.3735244) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Dataset Distillation for Quantum Neural Networks](https://doi.org/10.1109/isvlsi65124.2025.11130240) — IEEE Computer Society Annual Symposium on VLSI
+- 2025: [Evaluating Effects of Augmented SELFIES for Molecular Understanding Using QK-LSTM](http://arxiv.org/abs/2504.20789) — arXiv (Cornell University)
+- 2025: [Forensics of Error Rates of Quantum Hardware](https://doi.org/10.1109/iccd65941.2025.00054) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2025: [Forensics of Transpiled Quantum Circuits](https://doi.org/10.1145/3716368.3735240) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Guardians of the Quantum GAN](https://doi.org/10.1109/isqed65160.2025.11014340) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [Impact of Error Rate Misreporting on Resource Allocation in Multi-tenant Quantum Computing and Defense](https://doi.org/10.1145/3716368.3735191) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Inverse-Transpilation: Reverse-Engineering Quantum Compiler Optimization Passes from Circuit Snapshots](https://doi.org/10.1145/3716368.3735298) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Investigating Impact of Bit-flip Errors in Control Electronics on Quantum Computation](https://doi.org/10.1109/vlsid64188.2025.00108) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2025: [Invited Paper: Toward Secure In-Sensor Intelligence: Threats and Defenses in SNNs](https://doi.org/10.1109/iccad66269.2025.11240674) — venue unavailable
+- 2025: [Lattice Surgery for Dummies](https://doi.org/10.3390/s25061854) — Sensors
+- 2025: [MITS: A Quantum Sorcerer’s Stone for Designing Surface Codes](https://doi.org/10.3390/e27080812) — Entropy
+- 2025: [Not All Qubits are Utilized Equally](https://doi.org/10.1109/tps-isa67132.2025.00069) — IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)
+- 2025: [Optimization of Quantum Error Correcting Code under Temporal Variation of Qubit Quality](https://doi.org/10.1109/isvlsi65124.2025.11130303) — IEEE Computer Society Annual Symposium on VLSI
+- 2025: [Optimizing Quantum Embedding using Genetic Algorithm for QML Applications](https://doi.org/10.1109/isqed65160.2025.11014359) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [Q-Fusion: Diffusing Quantum Circuits](https://doi.org/10.1109/isvlsi65124.2025.11130315) — IEEE Computer Society Annual Symposium on VLSI
+- 2025: [Q-Pandora Unboxed: Characterizing Resilience of Quantum Error Correction Codes Under Biased Noise](https://doi.org/10.3390/app15084555) — Applied Sciences
+- 2025: [QuaLITi: Quantum Machine Learning Hardware Selection for Inferencing with Top-Tier Performance](https://doi.org/10.1109/vlsid64188.2025.00064) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2025: [Quantum Computing and Cybersecurity Education: A Novel Curriculum for Enhancing Graduate STEM Learning](https://doi.org/10.18260/1-2--57092) — ASEE Annual Conference & Exposition
+- 2025: [Quantum Data Breach: Reusing Training Dataset by Untrusted Quantum Clouds](https://doi.org/10.1109/isqed65160.2025.11014467) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [Quantum Prometheus: Defying Overhead with Recycled Ancillas in Quantum Error Correction](https://doi.org/10.1109/isqed65160.2025.11014328) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [Quantum Quandaries: Unraveling Encoding Vulnerabilities in Quantum Neural Networks](https://doi.org/10.1109/isqed65160.2025.11014416) — International Symposium on Quality Electronic Design (ISQED)
+- 2025: [STIQ: Safeguarding Training and Inferencing of Quantum Neural Networks from Untrusted Cloud](https://doi.org/10.1109/host64725.2025.11050015) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2025: [Secure Quantum Circuit Compilation Methodology for Untrusted Compilers](https://doi.org/10.1109/qce65121.2025.00239) — IEEE International Conference on Quantum Computing and Engineering (QCE)
+- 2025: [Software Flow for Quantum Computing](https://doi.org/10.1007/978-3-031-81981-0_18) — Communications in computer and information science
+- 2025: [Watermarking of Quantum Circuits](https://doi.org/10.1109/isqed65160.2025.11014402) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [A Reconfigurable and Modular Hardware for Remote Learning of Analog Circuit Design](https://doi.org/10.18260/1-2--36281) — venue unavailable
+- 2024: [Adversarial Data Poisoning Attacks on Quantum Machine Learning in the NISQ Era](http://arxiv.org/abs/2411.14412) — arXiv (Cornell University)
+- 2024: [AltGraph: Redesigning Quantum Circuits Using Generative Graph Models for Efficient Optimization](https://doi.org/10.1145/3649476.3658747) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [Application of Quantum Tensor Networks for Protein Classification](https://doi.org/10.1145/3649476.3658701) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [Architectures for Quantum Information Processing](https://doi.org/10.1007/978-981-97-9314-3_64) — Springer eBooks
+- 2024: [Designing Hash and Encryption Engines using Quantum Computing](https://doi.org/10.1109/vlsid60093.2024.00101) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2024: [Evaluating Efficacy of Model Stealing Attacks and Defenses on Quantum Neural Networks](https://doi.org/10.1145/3649476.3658806) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [Hardware Trojans in Quantum Circuits, Their Impacts, and Defense](https://doi.org/10.1109/isqed60706.2024.10528740) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [ISLPED 2023: International Symposium on Low-Power Electronics and Design](https://doi.org/10.1109/mdat.2023.3324518) — IEEE Design and Test
+- 2024: [MITS: A Quantum Sorcerer Stone For Designing Surface Codes](http://arxiv.org/abs/2402.11027) — arXiv (Cornell University)
+- 2024: [Magic Mirror on the Wall, How to Benchmark Quantum Error Correction Codes, Overall?](https://doi.org/10.1109/qce60285.2024.00050) — IEEE International Conference on Quantum Computing and Engineering (QCE)
+- 2024: [Non-parametric Greedy Optimization of Parametric Quantum Circuits](https://doi.org/10.1109/isqed60706.2024.10528696) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [Obfuscating Quantum Hybrid-Classical Algorithms for Security and Privacy](https://doi.org/10.1109/isqed60706.2024.10528769) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [Predicting Side Effect of Drug Molecules Using Recurrent Neural Networks](https://doi.org/10.1109/tetci.2024.3389778) — IEEE Transactions on Emerging Topics in Computational Intelligence
+- 2024: [Q-Embroidery: A Study on Weaving Quantum Error Correction into the Fabric of Quantum Classifiers](https://doi.org/10.1145/3649476.3658750) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [Quantum Computing at the Intersection of Engineering, Technology, Science, and Societal Need: Design of NGSS-aligned Quantum Drug Discovery Lessons for Middle School Students](https://doi.org/10.18260/1-2--36315) — venue unavailable
+- 2024: [SHARE: Secure Hardware Allocation and Resource Efficiency in Quantum Systems](https://doi.org/10.1109/qce60285.2024.00130) — IEEE International Conference on Quantum Computing and Engineering (QCE)
+- 2024: [Security Concerns in Quantum Machine Learning as a Service](http://arxiv.org/abs/2408.09562) — arXiv (Cornell University)
+- 2024: [SoK Paper: Security Concerns in Quantum Machine Learning as a Service](https://doi.org/10.1145/3696843.3696846) — venue unavailable
+- 2024: [Stealthy SWAPs: Adversarial SWAP Injection in Multi-Tenant Quantum Computing](https://doi.org/10.1109/vlsid60093.2024.00085) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2024: [The Quantum Imitation Game: Reverse Engineering of Quantum Machine Learning Models](https://doi.org/10.1145/3689939.3695783) — venue unavailable
+- 2024: [Trojan Attacks on Variational Quantum Circuits and Countermeasures](https://doi.org/10.1109/isqed60706.2024.10528776) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [Trojan Taxonomy in Quantum Computing](https://doi.org/10.1109/isvlsi61997.2024.00123) — IEEE Computer Society Annual Symposium on VLSI
+- 2024: [Trustworthy and reliable computing using untrusted and unreliable quantum hardware](https://doi.org/10.3389/fcomp.2024.1431788) — Frontiers in Computer Science
+- 2023: [A First Order Survey of Quantum Supply Dynamics and Threat Landscapes](http://arxiv.org/abs/2308.09772) — arXiv (Cornell University)
+- 2023: [DyPP: Dynamic Parameter Prediction to Accelerate Convergence of Variational Quantum Algorithms](http://arxiv.org/abs/2307.12449) — arXiv (Cornell University)
+- 2023: [Energy-based generative models for target-specific drug discovery](https://doi.org/10.3389/fmmed.2023.1160877) — Frontiers in Molecular Medicine
+- 2023: [Exploring Topological Semi-Metals for Interconnects](https://doi.org/10.3390/jlpea13010016) — Journal of Low Power Electronics and Applications
+- 2023: [Knowledge Distillation in Quantum Neural Network Using Approximate Synthesis](https://doi.org/10.1145/3566097.3567877) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2023: [Q-Pandora Unboxed: Characterizing Noise Resilience of Quantum Error Correction Codes](https://doi.org/10.21203/rs.3.rs-3663236/v1) — Research Square
+- 2023: [Quantum Error Correction For Dummies](https://doi.org/10.1109/qce57702.2023.00017) — IEEE International Conference on Quantum Computing and Engineering (QCE)
+- 2023: [Quantum Random Access Memory for Dummies](https://doi.org/10.3390/s23177462) — Sensors
+- 2023: [Random Relabeling for Efficient Machine Unlearning](http://arxiv.org/abs/2305.12320) — arXiv (Cornell University)
+- 2023: [Randomized Reversible Gate-Based Obfuscation for Secured Compilation of Quantum Circuit](http://arxiv.org/abs/2305.01133) — arXiv (Cornell University)
+- 2023: [Retina-inspired narrowband perovskite sensor array for panchromatic imaging](https://doi.org/10.1126/sciadv.ade2338) — Science Advances
+- 2023: [SCANN: Side Channel Analysis of Spiking Neural Networks](https://doi.org/10.3390/cryptography7020017) — Cryptography
+- 2023: [Shot Optimization in Quantum Machine Learning Architectures to Accelerate Training](https://doi.org/10.1109/access.2023.3270419) — IEEE Access
+- 2023: [SoK: A First Order Survey of Quantum Supply Dynamics and Threat Landscapes](https://doi.org/10.1145/3623652.3623664) — venue unavailable
+- 2023: [Trainable PQC-Based QRAM for Quantum Storage](https://doi.org/10.1109/access.2023.3278600) — IEEE Access
+- 2023: [TrojanNet: Detecting Trojans in Quantum Circuits using Machine Learning](http://arxiv.org/abs/2306.16701) — arXiv (Cornell University)
+- 2023: [Trustworthy Computing using Untrusted Cloud-Based Quantum Hardware](http://arxiv.org/abs/2305.01826) — arXiv (Cornell University)
+- 2022: [A Shuttle-Efficient Qubit Mapper for Trapped-Ion Quantum Computers](https://doi.org/10.1145/3526241.3530366) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [Addressing Resiliency of In-Memory Floating Point Computation](https://doi.org/10.1109/tvlsi.2022.3170542) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2022: [Analysis of Power-Oriented Fault Injection Attacks on Spiking Neural Networks](https://doi.org/10.23919/date54114.2022.9774577) — Design, Automation, and Test in Europe
+- 2022: [DeepQMLP: A Scalable Quantum-Classical Hybrid Deep Neural Network Architecture for Classification](https://doi.org/10.1109/vlsid2022.2022.00060) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2022: [ENTT/ENTTR: A Family of Improved Emerging NVM-Based Trojan Triggers and Resets](https://doi.org/10.3389/fnano.2022.822017) — Frontiers in Nanotechnology
+- 2022: [Error-Tolerant Mapping for Quantum Computing](https://doi.org/10.1007/978-981-16-7487-7_12) — Computer architecture and design methodologies
+- 2022: [Fault Injection Attacks in Spiking Neural Networks and Countermeasures](https://doi.org/10.3389/fnano.2021.801999) — Frontiers in Nanotechnology
+- 2022: [HeapSafe: Securing Unprotected Heaps in RISC-V](https://doi.org/10.1109/vlsid2022.2022.00034) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2022: [Large-Scale Quantum Approximate Optimization via Divide-and-Conquer](https://doi.org/10.1109/tcad.2022.3212196) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [Muzzle the Shuttle: Efficient Compilation for Multi-Trap Trapped-Ion Quantum Computers](https://doi.org/10.23919/date54114.2022.9774619) — Design, Automation, and Test in Europe
+- 2022: [Optimization of Quantum Read-Only Memory Circuits](https://doi.org/10.1109/iccd56317.2022.00027) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [QNet: A Scalable and Noise-Resilient Quantum Neural Network Architecture for Noisy Intermediate-Scale Quantum Computers](https://doi.org/10.3389/fphy.2021.755139) — Frontiers in Physics
+- 2022: [Quantum Machine Learning for Material Synthesis and Hardware Security](http://arxiv.org/abs/2208.08273) — arXiv (Cornell University)
+- 2022: [Quantum Machine Learning for Material Synthesis and Hardware Security (Invited Paper)](https://doi.org/10.1145/3508352.3561115) — venue unavailable
+- 2022: [Quantum True Random Number Generator](https://doi.org/10.1007/978-3-031-15699-1_4) — Springer eBooks
+- 2022: [Robust and Secure Hybrid Quantum-Classical Computation on Untrusted Cloud-Based Quantum Hardware](https://doi.org/10.1145/3569562.3569569) — venue unavailable
+- 2022: [Scalable Variational Quantum Circuits for Autoencoder-based Drug Discovery](https://doi.org/10.23919/date54114.2022.9774564) — Design, Automation, and Test in Europe
+- 2022: [Security Aspects of Quantum Machine Learning: Opportunities, Threats and Defenses](https://doi.org/10.1145/3526241.3530833) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [Special Session: On the Reliability of Conventional and Quantum Neural Network Hardware](https://doi.org/10.1109/vts52500.2021.9794194) — Proceedings - IEEE VLSI Test Symposium/Proceedings of the ... IEEE VLSI Test Symposium
+- 2021: [2020 BEST PIC I PAPER WINNER - Hands-On Cybersecurity Curriculum Using a Modular Training Kit](https://doi.org/10.18260/1-2--36541) — ASEE Annual Conference & Exposition
+- 2021: [A Morphable Physically Unclonable Function and True Random Number Generator Using a Commercial Magnetic Memory](https://doi.org/10.3390/jlpea11010005) — Journal of Low Power Electronics and Applications
+- 2021: [A Quantum Circuit Obfuscation Methodology for Security and Privacy](http://arxiv.org/abs/2104.05943) — arXiv (Cornell University)
+- 2021: [A Survey and Tutorial on Security and Resilience of Quantum Computing](https://doi.org/10.1109/ets50041.2021.9465397) — Proceedings/Proceedings - European Test Workshop
+- 2021: [Comprehensive Study of Security and Privacy of Emerging Non-Volatile Memories](https://doi.org/10.3390/jlpea11040036) — Journal of Low Power Electronics and Applications
+- 2021: [Comprehensive Study of Side-Channel Attack on Emerging Non-Volatile Memories](https://doi.org/10.3390/jlpea11040038) — Journal of Low Power Electronics and Applications
+- 2021: [Drug Discovery Approaches using Quantum Machine Learning](http://arxiv.org/abs/2104.00746) — arXiv (Cornell University)
+- 2021: [Impact of Noise on the Resilience and the Security of Quantum Computing](https://doi.org/10.1109/isqed51717.2021.9424258) — International Symposium on Quality Electronic Design (ISQED)
+- 2021: [Invited: Drug Discovery Approaches using Quantum Machine Learning](https://doi.org/10.1109/dac18074.2021.9586268) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Quantum Generative Models for Small Molecule Drug Discovery](https://doi.org/10.1109/tqe.2021.3104804) — IEEE Transactions on Quantum Engineering
+- 2021: [Quantum PUF for Security and Trust in Quantum Computing](https://doi.org/10.1109/jetcas.2021.3077024) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2021: [Quantum-Classical Hybrid Machine Learning for Image Classification (ICCAD Special Session Paper)](https://doi.org/10.1109/iccad51958.2021.9643516) — venue unavailable
+- 2021: [Qubit Sensing: A New Attack Model for Multi-programming Quantum Computing](http://arxiv.org/abs/2104.05899) — arXiv (Cornell University)
+- 2021: [SCARE: Side Channel Attack on In-Memory Computing for Reverse Engineering](https://doi.org/10.1109/tvlsi.2021.3110744) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2021: [SecNVM: Power Side-Channel Elimination Using On-Chip Capacitors for Highly Secure Emerging NVM](https://doi.org/10.1109/tvlsi.2021.3087734) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2021: [Short Paper: A Quantum Circuit Obfuscation Methodology for Security and Privacy](https://doi.org/10.1145/3505253.3505260) — venue unavailable
+- 2021: [Shuttle-Exploiting Attacks and Their Defenses in Trapped-Ion Quantum Computers](https://doi.org/10.1109/access.2021.3139085) — IEEE Access
+- 2021: [Split Compilation for Security of Quantum Circuits](https://doi.org/10.1109/iccad51958.2021.9643478) — venue unavailable
+- 2020: [Accelerating Quantum Approximate Optimization Algorithm using Machine Learning](https://doi.org/10.23919/date48585.2020.9116348) — Design, Automation, and Test in Europe
+- 2020: [An Efficient Circuit Compilation Flow for Quantum Approximate Optimization Algorithm](https://doi.org/10.1109/dac18072.2020.9218558) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [Analysis of crosstalk in NISQ devices and security implications in multi-programming regime](https://doi.org/10.1145/3370748.3406570) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2020: [Assuring Security and Reliability of Emerging Non-Volatile Memories](https://doi.org/10.1109/itc44778.2020.9325231) — Proceedings/Proceedings - International Test Conference
+- 2020: [Cache-Out: Leaking Cache Memory Using Hardware Trojan](https://doi.org/10.1109/tvlsi.2020.2982188) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2020: [Circuit Compilation Methodologies for Quantum Approximate Optimization Algorithm](https://doi.org/10.1109/micro50266.2020.00029) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2020: [Design-Space Exploration of Quantum Approximate Optimization Algorithm under Noise](https://doi.org/10.1109/cicc48029.2020.9075903) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2020: [Domain Wall Memory-Based Design of Deep Neural Network Convolutional Layers](https://doi.org/10.1109/access.2020.2968081) — IEEE Access
+- 2020: [Experimental Characterization, Modeling, and Analysis of Crosstalk in a Quantum Computer](https://doi.org/10.1109/tqe.2020.3023338) — IEEE Transactions on Quantum Engineering
+- 2020: [FAuto: An Efficient GMM-HMM FPGA Implementation for Behavior Estimation in Autonomous Systems](https://doi.org/10.1109/ijcnn48605.2020.9207313) — venue unavailable
+- 2020: [Hands-on Cybersecurity Curriculum Using a Modular Training Kit](https://doi.org/10.18260/1-2--34719) — ASEE Annual Conference & Exposition
+- 2020: [HarTBleed: Using Hardware Trojans for Data Leakage Exploits](https://doi.org/10.1109/tvlsi.2019.2961358) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2020: [Hardware Assisted Buffer Protection Mechanisms for Embedded RISC-V](https://doi.org/10.1109/tcad.2020.2984407) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Hierarchical Improvement of Quantum Approximate Optimization Algorithm for Object Detection: (Invited Paper)](https://doi.org/10.1109/isqed48828.2020.9136973) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Improving Reliability of Quantum True Random Number Generator using Machine Learning](https://doi.org/10.1109/isqed48828.2020.9137054) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Multi-Bit Read and Write Methodologies for Diode-MTJ Crossbar Array](https://doi.org/10.1109/isqed48828.2020.9137015) — International Symposium on Quality Electronic Design (ISQED)
+- 2020: [Noise resilient compilation policies for quantum approximate optimization algorithm](https://doi.org/10.1145/3400302.3415745) — venue unavailable
+- 2020: [Power side channel attack analysis and detection](https://doi.org/10.1145/3400302.3415692) — venue unavailable
+- 2020: [Quantum-Soft QUBO Suppression for Accurate Object Detection](https://doi.org/10.1007/978-3-030-58526-6_10) — Lecture notes in computer science
+- 2020: [ReLOPE: Resistive RAM-Based Linear First-Order Partial Differential Equation Solver](https://doi.org/10.1109/tvlsi.2020.3035769) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2020: [Recent Advances in Emerging Technology-based Security Primitives, Attacks and Mitigation](https://doi.org/10.1109/mwscas48704.2020.9184637) — Conference proceedings
+- 2020: [Resiliency analysis and improvement of variational quantum factoring in superconducting qubit](https://doi.org/10.1145/3370748.3406586) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2019: [A Family of Compact Non-Volatile Flip-Flops With Ferroelectric FET](https://doi.org/10.1109/tcsi.2019.2927347) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2019: [A Perspective on Test Methodologies for Supervised Machine Learning Accelerators](https://doi.org/10.1109/jetcas.2019.2933678) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2019: [Addressing Temporal Variations in Qubit Quality Metrics for Parameterized Quantum Circuits](https://doi.org/10.1109/islped.2019.8824907) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2019: [Analysis of Quantum Approximate Optimization Algorithm under Realistic Noise in Superconducting Qubits](http://arxiv.org/abs/1907.09631) — arXiv (Cornell University)
+- 2019: [Armor PLC: A Platform for Cyber Security Threats Assessments for PLCs](https://doi.org/10.1016/j.promfg.2020.01.334) — Procedia Manufacturing
+- 2019: [ENTT: A Family of Emerging NVM-based Trojan Triggers](https://doi.org/10.1109/hst.2019.8740836) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2019: [FIXER: Flow Integrity Extensions for Embedded RISC-V](https://doi.org/10.23919/date.2019.8714980) — Design, Automation, and Test in Europe
+- 2019: [FPCAS: In-Memory Floating Point Computations for Autonomous Systems](https://doi.org/10.1109/ijcnn.2019.8852109) — venue unavailable
+- 2019: [Hardware Trojans in Emerging Non-Volatile Memories](https://doi.org/10.23919/date.2019.8714843) — Design, Automation, and Test in Europe
+- 2019: [Logic Obfuscation using Metasurface Holography](https://doi.org/10.1109/mwscas.2019.8884968) — Conference proceedings
+- 2019: [MUQUT: Multi-Constraint Quantum Circuit Mapping on NISQ Computers: Invited Paper](https://doi.org/10.1109/iccad45719.2019.8942132) — venue unavailable
+- 2019: [Meeting the Conflicting Goals of Low-Power and Resiliency Using Emerging Memories : (Invited Paper)](https://doi.org/10.1109/iolts.2019.8854412) — IEEE International Symposium on On-Line Testing and Robust System Design (IOLTS)
+- 2019: [QURE](https://doi.org/10.1145/3316781.3317888) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [RF-Trojan: Leaking Kernel Data Using Register File Trojan](http://arxiv.org/abs/1904.07144) — arXiv (Cornell University)
+- 2019: [ROBIN: Monolithic-3D SRAM for Enhanced Robustness with In-Memory Computation Support](https://doi.org/10.1109/tcsi.2019.2897497) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2019: [Reconfigurable and Dense Analog Circuit Design Using Two Terminal Resistive Memory](https://doi.org/10.1109/tetc.2019.2938440) — IEEE Transactions on Emerging Topics in Computing
+- 2019: [SHINE: A Novel SHA-3 Implementation Using ReRAM-based In-Memory Computing](https://doi.org/10.1109/islped.2019.8824979) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2019: [Sensitivity based Error Resilient Techniques for Energy Efficient Deep Neural Network Accelerators](https://doi.org/10.1145/3316781.3317908) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Sensitivity-Based Error Resilient Techniques With Heterogeneous Multiply–Accumulate Unit for Voltage Scalable Deep Neural Network Accelerators](https://doi.org/10.1109/jetcas.2019.2933862) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2019: [Study of Decoherence in Quantum Computers: A Circuit-Design Perspective](http://arxiv.org/abs/1904.04323) — arXiv (Cornell University)
+- 2019: [TCAD EIC Message: February 2019](https://doi.org/10.1109/tcad.2018.2890315) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [TOIC](https://doi.org/10.1145/3299874.3318001) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2019: [True Random Number Generator using Superconducting Qubits](https://doi.org/10.1109/drc46940.2019.9046456) — Conference digest
+- 2019: [iMACE: In-Memory Acceleration of Classic McEliece Encoder](https://doi.org/10.1109/isvlsi.2019.00098) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [A Monolithic-3D SRAM Design with Enhanced Robustness and In-Memory Computation Support](https://doi.org/10.1145/3218603.3218645) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [Analysis of Row Hammer Attack on STTRAM](https://doi.org/10.1109/iccd.2018.00021) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2018: [CSRO-Based Reconfigurable True Random Number Generator Using RRAM](https://doi.org/10.1109/tvlsi.2018.2823274) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [CTCG: Charge-trap based camouflaged gates for reverse engineering prevention](https://doi.org/10.1109/hst.2018.8383897) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2018: [Design Space Exploration for Selector Diode-STTRAM Crossbar Arrays](https://doi.org/10.1109/tmag.2018.2810185) — IEEE Transactions on Magnetics
+- 2018: [Design, Analysis and Application of Embedded Resistive RAM Based Strong Arbiter PUF](https://doi.org/10.1109/tdsc.2018.2866425) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [Dynamic Computing in Memory (DCIM) in Resistive Crossbar Arrays](https://doi.org/10.1109/iccd.2018.00036) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2018: [Fault injection attacks on emerging non-volatile memory and countermeasures](https://doi.org/10.1145/3214292.3214302) — venue unavailable
+- 2018: [How Multi-Threshold Designs Can Protect Analog IPs](https://doi.org/10.1109/iccd.2018.00075) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2018: [Information Leakage Attacks on Emerging Non-Volatile Memory and Countermeasures](https://doi.org/10.1145/3218603.3218649) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [Novel Magnetic Burn-In for Retention and Magnetic Tolerance Testing of STTRAM](https://doi.org/10.1109/tvlsi.2018.2820508) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Novel application of spintronics in computing, sensing, storage and cybersecurity](https://doi.org/10.23919/date.2018.8341991) — Design, Automation, and Test in Europe
+- 2018: [Sensing of Phase-Change Memory](https://doi.org/10.1007/978-3-319-97347-0_4) — Springer eBooks
+- 2018: [Test of Supply Noise for Emerging Non-Volatile Memory](https://doi.org/10.1109/test.2018.8624896) — Proceedings/Proceedings - International Test Conference
+- 2018: [Threshold Defined Camouflaged Gates in 65nm Technology for Reverse Engineering Protection](https://doi.org/10.1145/3218603.3218641) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2018: [Threshold-Defined Logic and Interconnect for Protection Against Reverse Engineering](https://doi.org/10.1109/tcad.2018.2887056) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2017: [A Novel Interconnect Camouflaging Technique using Transistor Threshold Voltage](http://arxiv.org/abs/1705.02707) — arXiv (Cornell University)
+- 2017: [Cache Bypassing and Checkpointing to Circumvent Data Security Attacks on STTRAM](https://doi.org/10.1109/tetc.2017.2653813) — IEEE Transactions on Emerging Topics in Computing
+- 2017: [Design and Analysis of STTRAM-Based Ternary Content Addressable Memory Cell](https://doi.org/10.1145/3060578) — ACM Journal on Emerging Technologies in Computing Systems
+- 2017: [Droop mitigating last level cache architecture for STTRAM](https://doi.org/10.23919/date.2017.7926994) — Design, Automation, and Test in Europe
+- 2017: [Hardware Trojans and Piracy of PCBs](https://doi.org/10.1007/978-3-319-68511-3_6) — Springer eBooks
+- 2017: [Impact of Process Variation on Self-Reference Sensing Scheme and Adaptive Current Modulation for Robust STTRAM Sensing](https://doi.org/10.1145/3132577) — ACM Journal on Emerging Technologies in Computing Systems
+- 2017: [Investigation of magnetic field attacks on commercial Magneto-Resistive Random Access Memory](https://doi.org/10.1109/isqed.2017.7918309) — International Symposium on Quality Electronic Design (ISQED)
+- 2017: [Methodologies to exploit ATPG tools for de-camouflaging](https://doi.org/10.1109/isqed.2017.7918324) — International Symposium on Quality Electronic Design (ISQED)
+- 2017: [Novel magnetic burn-in for retention testing of STTRAM](https://doi.org/10.23919/date.2017.7927073) — Design, Automation, and Test in Europe
+- 2017: [Preventing Reverse Engineering using threshold voltage defined multi-input camouflaged gates](https://doi.org/10.1109/ths.2017.7943443) — IEEE International Symposium on Technologies for Homeland Security (HST)
+- 2017: [Replacing eFlash with STTRAM in IoTs: Security Challenges and Solutions](https://doi.org/10.1007/s41635-017-0026-x) — Journal of Hardware and Systems Security
+- 2017: [Side-Channel Attack on STTRAM Based Cache for Cryptographic Application](https://doi.org/10.1109/iccd.2017.14) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2017: [Threshold voltage defined multi-input complex gates](https://doi.org/10.1109/hst.2017.7951828) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2017: [VFAB: A Novel 2-Stage STTRAM Sensing Using Voltage Feedback and Boosting](https://doi.org/10.1109/tcsi.2017.2766058) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Welcome](https://doi.org/10.1109/isqed.2017.7918277) — International Symposium on Quality Electronic Design (ISQED)
+- 2016: [Authentication of Printed Circuit Boards](https://doi.org/10.31399/asm.cp.istfa2016p0605) — Proceedings - International Symposium for Testing and Failure Analysis
+- 2016: [Overview of Circuits, Systems, and Applications of Spintronics](https://doi.org/10.1109/jetcas.2016.2601310) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2016: [Security and privacy threats to on-chip non-volatile memories and countermeasures](https://doi.org/10.1145/2966986.2980064) — venue unavailable
+- 2016: [Side channel attacks on STTRAM and low-overhead countermeasures](https://doi.org/10.1109/dft.2016.7684086) — IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems (DFT)
+- 2016: [Spintronics and Security: Prospects, Vulnerabilities, Attack Models, and Preventions](https://doi.org/10.1109/jproc.2016.2583419) — Proceedings of the IEEE

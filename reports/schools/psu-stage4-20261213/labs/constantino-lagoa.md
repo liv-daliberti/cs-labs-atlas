@@ -1,0 +1,106 @@
+# Constantino Lagoa
+
+100 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Dynamic Phasor Framework for Analysis of IBR-Induced SSOs in Multi-Machine Systems](https://doi.org/10.1109/pesgm58988.2026.11693215) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2026: [A Dynamic Phasor Framework for Analysis of Subsynchronous Oscillations in Multi-Machine Systems with IBRs and Large Loads](https://arxiv.org/abs/2607.01688) — arXiv (Cornell University)
+- 2026: [A Kernel-Based Approach to Physics-Informed Nonlinear System Identification](https://doi.org/10.1109/tac.2026.3663111) — IEEE Transactions on Automatic Control
+- 2026: [Decision-Scaled Scenario Approach for Rare Chance-Constrained Optimization](http://arxiv.org/abs/2603.17344) — arXiv (Cornell University)
+- 2025: [A Risk Minimization Approach to Messaging Intervention for Physical Activity](https://doi.org/10.23919/acc63710.2025.11107538) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2025: [A scalable, gradient-stable approach to multi-step, nonlinear system identification using first-order methods](https://doi.org/10.1016/j.ifacol.2025.10.054) — IFAC-PapersOnLine
+- 2025: [Analysis of Oscillation Energy Flow in IBRs Causing Poorly-Damped Natural SSO Modes](https://doi.org/10.1109/pesgm52009.2025.11225343) — venue unavailable
+- 2025: [Combining off-white and sparse black models in multi-step physics-based systems identification](https://doi.org/10.1016/j.automatica.2025.112409) — Automatica
+- 2025: [Healthy Mom Zone Adaptive Intervention With a Novel Control System and Digital Platform to Manage Gestational Weight Gain in Pregnant Women With Overweight or Obesity: Study Design and Protocol for a Randomized Controlled Trial](https://doi.org/10.2196/66637) — JMIR Research Protocols
+- 2025: [Recovering nonlinear dynamics from non-uniform observations: A physics-based identification approach with practical case studies](https://doi.org/10.1016/j.conengprac.2025.106411) — Control Engineering Practice
+- 2025: [Recreational and aesthetic values of forest landscapes (RAFL): Quantifying management impacts and trade-offs with provisioning and regulatory ecosystem services](https://doi.org/10.1016/j.fecs.2025.100318) — Forest Ecosystems
+- 2025: [Robust Adaptive Supplementary Control for Damping Weak-Grid SSOs Involving IBRs](https://doi.org/10.1109/tpwrs.2025.3544541) — IEEE Transactions on Power Systems
+- 2025: [Robust Data-Driven Receding Horizon Control](http://arxiv.org/abs/2510.06153) — arXiv (Cornell University)
+- 2025: [Robust Data-Driven Receding Horizon Control1](https://doi.org/10.1016/j.ifacol.2025.10.074) — IFAC-PapersOnLine
+- 2024: [A blended physics-based and black-box identification approach for spacecraft inertia estimation](https://doi.org/10.1109/cdc56724.2024.10886338) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [A reference frame-based microgrid primary control for ensuring global convergence to a periodic orbit](http://arxiv.org/abs/2408.00916) — arXiv (Cornell University)
+- 2024: [Assessing the impact of message relevance and frequency on physical activity change: A secondary data analysis from the random AIM trial](https://doi.org/10.1177/20552076241255656) — Digital Health
+- 2024: [Assessment of tradeoffs between ecosystem services in large spatially constrained forest management planning problems](https://doi.org/10.3389/ffgc.2024.1368608) — Frontiers in Forests and Global Change
+- 2024: [Lp quasi-norm minimization: algorithm and applications](https://doi.org/10.1186/s13634-024-01114-6) — EURASIP Journal on Advances in Signal Processing
+- 2024: [Novel approach for forest road maintenance using smartphone sensor data and deep learning methods](https://doi.org/10.1080/14942119.2024.2373009) — International Journal of Forest Engineering
+- 2024: [One-shot backpropagation for multi-step prediction in physics-based system identification](https://doi.org/10.1016/j.ifacol.2024.08.540) — IFAC-PapersOnLine
+- 2024: [Physical Activity Dependence on Relative Temperature and Humidity Characteristics in a Young, Insufficiently Active Population: A Weather Typing Analysis](https://doi.org/10.1123/jpah.2023-0438) — Journal of Physical Activity and Health
+- 2024: [Reduced Sample Complexity in Scenario-Based Control System Design via Constraint Scaling](https://doi.org/10.1109/lcsys.2024.3515861) — IEEE Control Systems Letters
+- 2024: [The Specification of a Computational Model of Physical Activity Habit](https://doi.org/10.1249/jes.0000000000000340) — Exercise and Sport Sciences Reviews
+- 2023: [Dose–response relations between the frequency of two types of momentary feedback prompts and daily physical activity.](https://doi.org/10.1037/hea0001271) — Health Psychology
+- 2023: [Global Resolution of Chance-Constrained Optimization Problems: Minkowski Functionals and Monotone Inclusions](http://dx.doi.org/10.1109/cdc49753.2023.10383862) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2023: [Motivational Message Framing Effects on Physical Activity Dynamics in a Digital Messaging Intervention: Secondary Analysis](https://doi.org/10.2196/41414) — JMIR Formative Research
+- 2023: [Multi-Input Multi-Output Dynamic Modelling of Type 2 Diabetes Progression](https://doi.org/10.3233/shti230784) — Studies in health technology and informatics
+- 2023: [Nonlinear Model Predictive Control for Droop-Based Grid Forming Converters Providing Fast Frequency Support](https://doi.org/10.1109/tpwrd.2023.3336868) — IEEE Transactions on Power Delivery
+- 2023: [Parsimonious System Identification from Fragmented Quantized Measurements](http://arxiv.org/abs/2301.12043) — arXiv (Cornell University)
+- 2023: [Parsimonious system identification from fragmented quantised measurements](https://doi.org/10.1080/00207179.2023.2228943) — International Journal of Control
+- 2023: [Unsupervised Learning for Reference Signals Overhead Reduction in 3GPP MIMO Systems](https://doi.org/10.1109/tmlcn.2023.3342750) — IEEE Transactions on Machine Learning in Communications and Networking
+- 2023: [Wearable device adherence among insufficiently-active young adults is independent of identity and motivation for physical activity](https://doi.org/10.1007/s10865-023-00444-4) — Journal of Behavioral Medicine
+- 2022: [Affective judgments, environmental determinants, and physical activity in emerging and young adults](https://doi.org/10.1080/08870446.2022.2074419) — Psychology and Health
+- 2022: [Broad versus narrow bandwidth measures of experienced automaticity for physical activity](https://doi.org/10.1080/08870446.2022.2146690) — Psychology and Health
+- 2022: [Fast Frequency Support from Grid-forming Converters Under dc- and ac-side Current Limits](https://doi.org/10.1109/tpwrs.2022.3196638) — IEEE Transactions on Power Systems
+- 2022: [Fast Stochastic MPC Implementation via Policy Learning](https://doi.org/10.1109/lcsys.2022.3182643) — IEEE Control Systems Letters
+- 2022: [Large-Scale Wildfire Mitigation Through Deep Reinforcement Learning](https://doi.org/10.3389/ffgc.2022.734330) — Frontiers in Forests and Global Change
+- 2022: [Physical Activity Dynamics During a Digital Messaging Intervention Changed After the Pandemic Declaration](https://doi.org/10.1093/abm/kaac051) — Annals of Behavioral Medicine
+- 2022: [Probability maximization via Minkowski functionals: convex representations and tractable resolution](https://doi.org/10.1007/s10107-022-01859-8) — Mathematical Programming
+- 2021: [Dynamic models of stress-smoking responses based on high-frequency sensor data](https://doi.org/10.1038/s41746-021-00532-2) — npj Digital Medicine
+- 2021: [Dynamical Outcome Modeling of Fragmented Intensive Longitudinal Data](https://doi.org/10.31219/osf.io/3d5n9) — venue unavailable
+- 2021: [Ergodic Opinion Dynamics Over Networks: Learning Influences From Partial Observations](https://doi.org/10.1109/tac.2021.3056362) — IEEE Transactions on Automatic Control
+- 2021: [Model Predictive Control approach to adaptive messaging intervention for physical activity](http://arxiv.org/abs/2108.11499) — arXiv (Cornell University)
+- 2021: [Parsimonious System Identification from Quantized Observations](https://doi.org/10.1109/cdc45484.2021.9683192) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [Quantifiable Frequency Support from Grid-Forming Converters with DC-side Current Limits in Grids with Synchronous Generators](https://doi.org/10.1109/cdc45484.2021.9683077) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [Seasons, weather, and device-measured movement behaviors: a scoping review from 2006 to 2020](https://doi.org/10.1186/s12966-021-01091-1) — International Journal of Behavioral Nutrition and Physical Activity
+- 2021: [Steps towards digital tools for personalised physical activity promotion](https://doi.org/10.1136/bjsports-2021-104169) — British Journal of Sports Medicine
+- 2021: [Wayset-based guidance of multirotor aerial vehicles using robust tube-based model predictive control](https://doi.org/10.1016/j.isatra.2021.12.002) — ISA Transactions
+- 2020: [A Distributed Algorithm for Nonconvex Quadratically Constrained Programs](https://doi.org/10.1016/j.ifacol.2020.12.2474) — IFAC-PapersOnLine
+- 2020: [Engineering Person-Specific Behavioral Interventions to Promote Physical Activity](https://doi.org/10.1249/jes.0000000000000232) — Exercise and Sport Sciences Reviews
+- 2020: [HOLNET: A Holistic Traffic Control Framework for Datacenter Networks](https://doi.org/10.1109/icnp49622.2020.9259410) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2020: [Identification of Markov Jump Autoregressive Processes from Large Noisy Data Sets](https://doi.org/10.1016/j.ifacol.2020.12.1300) — IFAC-PapersOnLine
+- 2020: [Identification of switched autoregressive exogenous systems from large noisy datasets](https://doi.org/10.1002/rnc.4968) — International Journal of Robust and Nonlinear Control
+- 2020: [Probabilistic Discrete Time Robust H2 Controller Design](https://doi.org/10.1109/cdc42340.2020.9304278) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2020: [Recursive approximation of complex behaviours with IoT-data imperfections](https://doi.org/10.1109/jas.2020.1003126) — IEEE/CAA Journal of Automatica Sinica
+- 2020: [Temporal Dynamics of Treatment Receipt in a Text Message Intervention for Physical Activity: Single-Group, Within-Person Trial](https://doi.org/10.2196/14270) — JMIR mhealth and uhealth
+- 2019: [A fully distributed traffic allocation algorithm for nonconcave utility maximization in connectionless communication networks](https://doi.org/10.1016/j.automatica.2019.108506) — Automatica
+- 2019: [A kernel-based approach to supervised nonparametric identification of Wiener systems](https://doi.org/10.1049/pbce123e_ch2) — Institution of Engineering and Technology eBooks
+- 2019: [Comparison of Different Spike Sorting Subtechniques Based on Rat Brain Basolateral Amygdala Neuronal Activity](https://doi.org/10.1109/bibm47256.2019.8982994) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2019: [Continuous-time model identification: application on a behavioural (miLife) study](https://doi.org/10.1080/00207179.2019.1706101) — International Journal of Control
+- 2019: [Distributionally Robust Portfolio Optimization](https://doi.org/10.1109/cdc40024.2019.9029381) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2019: [Identification of Switched Autoregressive Systems from Large Noisy Data Sets](https://doi.org/10.23919/acc.2019.8814621) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2019: [Identification of Switched Autoregressive and Switched Autoregressive Exogenous Systems from Large Noisy Data Sets](http://arxiv.org/abs/1908.11713) — arXiv (Cornell University)
+- 2019: [Lp Quasi-norm Minimization](https://doi.org/10.1109/ieeeconf44664.2019.9048923) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Malicious Corruption Resilience in PMU Data and Wide-Area Damping Control](https://doi.org/10.1109/tsg.2019.2928340) — IEEE Transactions on Smart Grid
+- 2019: [Probabilistically Robust AC Optimal Power Flow](https://doi.org/10.1109/tcns.2019.2921300) — IEEE Transactions on Control of Network Systems
+- 2018: [Algorithms for Optimal AC Power Flow in the Presence of Renewable Sources](https://arxiv.org/abs/1811.05397) — arXiv (Cornell University)
+- 2018: [Design of Dynamic Inversion and Explicit Model Following Control Laws for Quadrotor Inner and Outer Loops](https://doi.org/10.4050/f-0074-2018-12837) — Vertical Flight Society Annual Forum and Technology Display
+- 2018: [End-to-End Distributed Flow Control for Networks with Nonconcave Utilities](https://doi.org/10.1109/tnse.2018.2851844) — IEEE Transactions on Network Science and Engineering
+- 2018: [Governing Dynamics of Crude Oil and LNG Prices](https://doi.org/10.1109/icca.2018.8444188) — International Conference on Control and Automation
+- 2018: [Hankel Matrix Rank as Indicator of Ghost in Bearing-Only Tracking](https://doi.org/10.1109/taes.2018.2828218) — IEEE Transactions on Aerospace and Electronic Systems
+- 2018: [Parsimonious Volterra System Identification](https://doi.org/10.23919/acc.2018.8431084) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2018: [Personalized models of physical activity responses to text message micro-interventions: A proof-of-concept application of control systems engineering methods](https://doi.org/10.1016/j.psychsport.2018.06.011) — Psychology of sport and exercise
+- 2018: [Predictive analytics of crude oil prices by utilizing the intelligent model search engine](https://doi.org/10.1016/j.apenergy.2018.07.071) — Applied Energy
+- 2018: [Probability Maximization with Random Linear Inequalities: Alternative Formulations and Stochastic Approximation Schemes](https://doi.org/10.23919/acc.2018.8431483) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2018: [Randomized opinion dynamics over networks: influence estimation from partial observations](https://doi.org/10.1109/cdc.2018.8619770) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2018: [Recursive Parsimonious System Identification Algorithm for Dynamical Systems](https://doi.org/10.1109/ccta.2018.8511460) — IEEE Conference on Control Technology and Applications (CCTA)
+- 2017: [A Method for Identification of Markovian Jump ARX Processes](https://doi.org/10.1016/j.ifacol.2017.08.1846) — IFAC-PapersOnLine
+- 2017: [A Randomized Algorithm for Parsimonious Model Identification](https://doi.org/10.1109/tac.2017.2723959) — IEEE Transactions on Automatic Control
+- 2017: [A Sum-of-Squares Polynomial Approach for Road Anomaly Detection Using Vehicle Sensor Measurements](https://doi.org/10.1115/dscc2017-5155) — venue unavailable
+- 2017: [A distributed algorithm with consistency for PageRank-like linear algebraic systems](https://doi.org/10.1016/j.ifacol.2017.08.441) — IFAC-PapersOnLine
+- 2017: [A linear temporal logic based approach for vehicle motion planning](https://doi.org/10.1109/icmech.2017.7921075) — IEEE International Conference on Mechatronics (ICM)
+- 2017: [An Internet of Things compliant model identification methodology for smart buildings](https://doi.org/10.1109/cdc.2017.8264314) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2017: [Applying sum‐of‐squares decomposition technique to power system robust control problem](https://doi.org/10.1002/tee.22517) — IEEJ Transactions on Electrical and Electronic Engineering
+- 2017: [Bridging the gap between sensor noise modeling and sensor characterization](https://doi.org/10.1016/j.measurement.2017.09.012) — Measurement
+- 2017: [Evaluating the effect of smoking cessation treatment on a complex dynamical system](https://doi.org/10.1016/j.drugalcdep.2017.07.037) — Drug and Alcohol Dependence
+- 2017: [Non-concave network utility maximization in connectionless networks: A fully distributed traffic allocation algorithm](https://doi.org/10.23919/acc.2017.7963565) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2017: [Non-concave network utility maximization: A distributed optimization approach](https://doi.org/10.1109/infocom.2017.8057155) — venue unavailable
+- 2017: [Simple approximations of semialgebraic sets and their applications to control](https://doi.org/10.1016/j.automatica.2016.11.021) — Automatica
+- 2017: [Suboptimal l∞ → l∞ Control of Switched Linear Models: a Superstability Approach](https://doi.org/10.1016/j.ifacol.2017.08.2433) — IFAC-PapersOnLine
+- 2017: [System Identification Algorithm for Non-Uniformly Sampled Data](https://doi.org/10.1016/j.ifacol.2017.08.1460) — IFAC-PapersOnLine
+- 2017: [Validation of Model Order Assumption and Noise Reduction Method for the Impact Resonance Testing of Asphalt Concrete](https://doi.org/10.1007/s10921-017-0436-2) — Journal of Nondestructive Evaluation
+- 2016: [A nonlinear term selection method for improving synchronous machine parameters estimation](https://doi.org/10.1016/j.ijepes.2016.08.004) — International Journal of Electrical Power & Energy Systems
+- 2016: [An efficient approach to the radar ghost elimination problem](https://doi.org/10.1109/acc.2016.7525458) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [Control Engineering Methods for the Design of Robust Behavioral Treatments](https://doi.org/10.1109/tcst.2016.2580661) — IEEE Transactions on Control Systems Technology
+- 2016: [Convex Chance Constrained Model Predictive Control](https://doi.org/10.1109/cdc.2016.7799223) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2016: [Optimization-based, QoS-aware distributed traffic control laws for networks with time-varying link capacities](https://doi.org/10.1016/j.automatica.2016.06.003) — Automatica
+- 2016: [Robust stabilization of discrete-time piecewise affine systems subject to bounded disturbances](https://doi.org/10.1109/cdc.2016.7799388) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2016: [The role of sparsity and dynamics in extracting information sparsely encoded in very large data sets](https://doi.org/10.1109/cca.2016.7587864) — IEEE Conference on Control Applications (CCA)

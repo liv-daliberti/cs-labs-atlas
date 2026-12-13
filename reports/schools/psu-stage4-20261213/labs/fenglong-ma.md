@@ -1,0 +1,133 @@
+# Fenglong Ma
+
+127 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AutoRAN: Automated Hijacking of Safety Reasoning in Large Reasoning Models](https://doi.org/10.18653/v1/2026.acl-long.1988) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [CALM-ECG: Toward Accurate and Explainable ECG Analysis Through Deep Learning and Vision-Language Model Integration](https://doi.org/10.1007/978-981-92-1465-5_1) — Lecture notes in computer science
+- 2026: [Can Factual Opinions Be Edited (Manipulated) in Large Language Models?](https://doi.org/10.18653/v1/2026.acl-long.627) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Co-Evolving Skill Generation and Policy Optimization](https://arxiv.org/abs/2606.08755) — arXiv (Cornell University)
+- 2026: [Enhancing Medical Large Vision-Language Models via Alignment Distillation](https://doi.org/10.1609/aaai.v40i24.39079) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [GrocLM: Grocery Category Recommendation in E-Commerce with Large Language Models](https://doi.org/10.18653/v1/2026.acl-industry.25) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Hierarchical Graph-Bag-Network for Self-Supervised Multi-Graph Learning](https://doi.org/10.1145/3774904.3792416) — ACM Web Conference (WWW)
+- 2026: [ICDAGENT: Empowering Agentic Large Language Models for Explainable Medical Coding](https://doi.org/10.18653/v1/2026.acl-long.643) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [KAMR: Grounding Generation via Knowledge-Aligned Multi-hop Retrieval](https://arxiv.org/abs/2607.27136) — arXiv (Cornell University)
+- 2026: [LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation](https://arxiv.org/abs/2605.30651) — arXiv (Cornell University)
+- 2026: [MKG-RAG-Bench: Benchmarking Retrieval in Multimodal Knowledge Graph–Augmented Generation](https://doi.org/10.1145/3770855.3817570) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [MeCaMIL: Causality-Aware Multiple Instance Learning for Fair and Interpretable Whole Slide Image Diagnosis](https://doi.org/10.1109/tmi.2026.3711803) — IEEE Transactions on Medical Imaging
+- 2026: [MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models](https://arxiv.org/abs/2606.06760) — arXiv (Cornell University)
+- 2026: [Multi-Granularity Context-Enhanced RAG over Multimodal Knowledge Graphs](https://arxiv.org/abs/2608.25986) — arXiv (Cornell University)
+- 2026: [Multi-graph Fusion Cross-model Contrastive Learning for Recommendation](https://doi.org/10.1609/aaai.v40i18.38580) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Pru-CoT: Towards Efficient Reasoning Distillation via Pruning Chain-of-Thought](https://doi.org/10.18653/v1/2026.findings-acl.1684) — venue unavailable
+- 2026: [SEP-Attack: A Simple and Effective Paradigm for Transfer-Based Textual Adversarial Attack](https://arxiv.org/abs/2605.24958) — arXiv (Cornell University)
+- 2026: [Self-Supervised Contrastive Re-Learning for Multi-Graph Multi-Label Classification](https://doi.org/10.1609/aaai.v40i31.39842) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Two-Stage Decoupling Framework for Variable-Length Glaucoma Prognosis](https://doi.org/10.1007/978-3-032-16128-4_9) — Lecture notes in computer science
+- 2025: [A Novel Approach for Perceptions of Physician Decision-Making and Latent Topic Refinement in Large Language Model-Enhanced Medical Dialog Generation](https://doi.org/10.1109/tnnls.2025.3569168) — IEEE Transactions on Neural Networks and Learning Systems
+- 2025: [A Survey on Side Information-Driven Session-Based Recommendation: From a Data-Centric Perspective](https://doi.org/10.1109/tkde.2025.3569549) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [AdaDHP: Fine-Grained Fine-Tuning via Dual Hadamard Product and Adaptive Parameter Selection](https://doi.org/10.18653/v1/2025.acl-long.467) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Asymmetrical Reciprocity-based Federated Learning for Resolving Disparities in Medical Diagnosis](https://doi.org/10.1145/3690624.3709235) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Brain Effective Connectivity Estimation via Fourier Spatiotemporal Attention](https://doi.org/10.1145/3690624.3709226) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Coloring Learning for Heterophilic Graph Representation](https://doi.org/10.52202/085713-2684) — neural information processing systems
+- 2025: [DyESP: Accelerating Hyperparameter-Architecture Search via Dynamic Exploration and Space Pruning](https://doi.org/10.1609/aaaiss.v5i1.35585) — Proceedings of the AAAI Symposium Series
+- 2025: [Focus on What Matters: Enhancing Medical Vision-Language Models with Automatic Attention Alignment Tuning](https://doi.org/10.18653/v1/2025.acl-long.460) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [HQA-VLAttack: Towards High Quality Adversarial Attack on Vision-Language Pre-Trained Models](https://doi.org/10.52202/085713-5694) — neural information processing systems
+- 2025: [MEDMKG: Benchmarking Medical Knowledge Exploitation with Multimodal Knowledge Graph](http://arxiv.org/abs/2505.17214) — arXiv (Cornell University)
+- 2025: [Machine Intelligence in Pancreatic Cancer](https://doi.org/10.1007/978-3-032-00773-5_317) — Springer eBooks
+- 2025: [MedDiTPro: A Prompt-Guided Diffusion Transformer for Multimodal Longitudinal Medical Data Synthesis](https://doi.org/10.1145/3711896.3737045) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Multi-Label Few-Shot Image Classification via Pairwise Feature Augmentation and Flexible Prompt Learning](https://doi.org/10.1609/aaai.v39i5.32578) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Rethinking contrastive learning in session-based recommendation](https://doi.org/10.1016/j.patcog.2025.111924) — Pattern Recognition
+- 2025: [SEPTQ: A Simple and Effective Post-Training Quantization Paradigm for Large Language Models](https://doi.org/10.1145/3690624.3709287) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Shadow-Activated Backdoor Attacks on Multimodal Large Language Models](https://doi.org/10.18653/v1/2025.findings-acl.248) — venue unavailable
+- 2025: [Toward Generalizable, General-Purpose, and Multimodal Knowledge Editing for Foundation Models](https://doi.org/10.1109/icdmw69685.2025.00304) — IEEE ... International Conference on Data Mining workshops
+- 2025: [Towards Collaborative Fairness in Federated Learning Under Imbalanced Covariate Shift](https://doi.org/10.1145/3711896.3737161) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Asymmetric Mutual Learning for Decentralized Federated Medical Imaging](https://doi.org/10.1145/3698587.3701344) — ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)
+- 2024: [Automated Fusion of Multimodal Electronic Health Records for Better Medical Predictions](https://doi.org/10.1137/1.9781611978032.41) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [BIPEFT: Budget-Guided Iterative Search for Parameter Efficient Fine-Tuning of Large Pretrained Language Models](https://doi.org/10.18653/v1/2024.findings-emnlp.437) — venue unavailable
+- 2024: [Boosting Deep Learning for Interpretable Brain MRI Lesion Detection through the Integration of Radiology Report Information](https://doi.org/10.1148/ryai.230520) — Radiology Artificial Intelligence
+- 2024: [Bridging Model Heterogeneity in Federated Learning via Uncertainty-based Asymmetrical Reciprocity Learning](https://pubmed.ncbi.nlm.nih.gov/40303379) — PubMed
+- 2024: [Clinical Trial Retrieval via Multi-grained Similarity Learning](https://doi.org/10.1145/3626772.3661366) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Deep learning methods in biomedical informatics](https://doi.org/10.1016/j.ymeth.2024.04.002) — Methods
+- 2024: [DeepApnea: Deep Learning Based Sleep Apnea Detection Using Smartwatches](https://doi.org/10.1109/percom59722.2024.10494473) — IEEE International Conference on Pervasive Computing and Communications
+- 2024: [Depression Detection via Capsule Networks with Contrastive Learning](https://doi.org/10.1609/aaai.v38i20.30228) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Disentangling ID and Modality Effects for Session-based Recommendation](https://doi.org/10.1145/3626772.3657748) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [FEDKIM: Adaptive Federated Knowledge Injection into Medical Foundation Models](https://doi.org/10.18653/v1/2024.emnlp-main.464) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [FineRec: Exploring Fine-grained Sequential Recommendation](https://doi.org/10.1145/3626772.3657761) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Generative AI in the Wild: Prospects, Challenges, and Strategies](https://doi.org/10.1145/3613904.3642160) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://doi.org/10.1007/978-3-031-70378-2_25) — Lecture notes in computer science
+- 2024: [Liberating Seen Classes: Boosting Few-Shot and Zero-Shot Text Classification via Anchor Generation and Classification Reframing](https://doi.org/10.1609/aaai.v38i17.29827) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [MedDiffusion: Boosting Health Risk Prediction via Diffusion-based Data Augmentation](https://doi.org/10.1137/1.9781611978032.58) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [Mitigating Pooling Bias in E-commerce Search via False Negative Estimation](https://doi.org/10.1145/3637528.3671630) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Recent Advances in Predictive Modeling with Electronic Health Records](https://doi.org/10.24963/ijcai.2024/914) — venue unavailable
+- 2024: [Rethinking Personalized Federated Learning with Clustering-Based Dynamic Graph Propagation](https://doi.org/10.1007/978-981-97-2259-4_12) — Lecture notes in computer science
+- 2024: [Supporting physical activity adoption through recommender system technology: A pilot study](https://doi.org/10.1177/13591053241242541) — Journal of Health Psychology
+- 2024: [Synthesizing Multimodal Electronic Health Records via Predictive Diffusion Models](https://doi.org/10.1145/3637528.3671836) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Towards Modeling Uncertainties of Self-Explaining Neural Networks via Conformal Prediction](https://doi.org/10.1609/aaai.v38i13.29382) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Unity in Diversity: Collaborative Pre-training Across Multimodal Medical Sources](https://doi.org/10.18653/v1/2024.acl-long.199) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [VQAttack: Transferable Adversarial Attacks on Visual Question Answering via Pre-trained Models](https://doi.org/10.1609/aaai.v38i7.28499) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Zero-Resource Hallucination Prevention for Large Language Models](https://doi.org/10.18653/v1/2024.findings-emnlp.204) — venue unavailable
+- 2023: [AutoML in The Wild: Obstacles, Workarounds, and Expectations](https://doi.org/10.1145/3544548.3581082) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Beyond Co-Occurrence: Multi-Modal Session-Based Recommendation](https://doi.org/10.1109/tkde.2023.3309995) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Beyond Self-diagnosis: How a Chatbot-based Symptom Checker Should Respond](https://doi.org/10.1145/3589959) — ACM Transactions on Computer-Human Interaction
+- 2023: [Bi-preference Learning Heterogeneous Hypergraph Networks for Session-based Recommendation](https://doi.org/10.1145/3631940) — ACM Transactions on Information Systems
+- 2023: [Boosting Decision-Based Black-Box Adversarial Attack with Gradient Priors](https://doi.org/10.24963/ijcai.2023/133) — International Joint Conference on Artificial Intelligence
+- 2023: [Boosting Few-Shot Text Classification via Distribution Estimation](https://doi.org/10.1609/aaai.v37i11.26552) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Boosting Meta-Learning Cold-Start Recommendation with Graph Neural Network](https://doi.org/10.1145/3583780.3615283) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [ClinicalRisk: A New Therapy-related Clinical Trial Dataset for Predicting Trial Status and Failure Reasons](https://doi.org/10.1145/3583780.3615113) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Forecasting User Interests Through Topic Tag Predictions in Online Health Communities](https://doi.org/10.1109/jbhi.2023.3271580) — IEEE Journal of Biomedical and Health Informatics
+- 2023: [Hate Speech Detection via Dual Contrastive Learning](https://doi.org/10.1109/taslp.2023.3294715) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2023: [Hierarchical Pretraining on Multimodal Electronic Health Records](https://doi.org/10.18653/v1/2023.emnlp-main.171) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Knowledge-Enhanced Semi-Supervised Federated Learning for Aggregating Heterogeneous Lightweight Clients in IoT](http://dx.doi.org/10.1137/1.9781611977653.ch56) — Society for Industrial and Applied Mathematics eBooks
+- 2023: [Multimodal Federated Learning: A Survey](https://doi.org/10.3390/s23156986) — Sensors
+- 2023: [PAT: Geometry-Aware Hard-Label Black-Box Adversarial Attacks on Text](https://doi.org/10.1145/3580305.3599461) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Predicting line of therapy transition via similar patient augmentation](https://doi.org/10.1016/j.jbi.2023.104511) — Journal of Biomedical Informatics
+- 2023: [SSPAttack: A Simple and Sweet Paradigm for Black-Box Hard-Label Textual Adversarial Attack](https://doi.org/10.1609/aaai.v37i11.26553) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Towards Federated COVID-19 Vaccine Side Effect Prediction](https://doi.org/10.1007/978-3-031-26422-1_27) — Lecture notes in computer science
+- 2023: [Who Gets the Flu? Individualized Validation of Influenza-like Illness in Urban Spaces](https://doi.org/10.3390/ijerph20105865) — International Journal of Environmental Research and Public Health
+- 2023: [pADR: Towards Personalized Adverse Drug Reaction Prediction by Modeling Multi-sourced Data](https://doi.org/10.1145/3583780.3615490) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2022: [AUTOMED: Automated Medical Risk Predictive Modeling on Electronic Health Records](https://doi.org/10.1109/bibm55620.2022.9995209) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2022: [AccSleepNet: An Axis-Aware Hybrid Deep Fusion Model for Sleep Stage Classification Using Wrist-Worn Accelerometer Data](http://dx.doi.org/10.1109/bibm55620.2022.9994962) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2022: [Dual Memory Network for Medical Dialogue Generation](http://dx.doi.org/10.1109/hpcc-dss-smartcity-dependsys57074.2022.00048) — venue unavailable
+- 2022: [Dynamic intent-aware iterative denoising network for session-based recommendation](https://doi.org/10.1016/j.ipm.2022.102936) — Information Processing & Management
+- 2022: [Heterogeneous Information Enhanced Prerequisite Learning in Massive Open Online Courses](https://doi.org/10.1109/icdm54844.2022.00155) — Proceedings
+- 2022: [LeapAttack: Hard-Label Adversarial Attack on Text via Gradient-Based Optimization](https://doi.org/10.1145/3534678.3539357) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [MedAttacker: Exploring Black-Box Adversarial Attacks on Risk Prediction Models in Healthcare](http://dx.doi.org/10.1109/bibm55620.2022.9994898) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2022: [MedSkim: Denoised Health Risk Prediction via Skimming Medical Claims Data](http://dx.doi.org/10.1109/icdm54844.2022.00018) — Proceedings
+- 2022: [Medical Dialogue Generation via Extracting Heterogenous Information](http://dx.doi.org/10.1109/hpcc-dss-smartcity-dependsys57074.2022.00058) — venue unavailable
+- 2022: [Modeling Driver Takeover Intention in Automated Vehicles With Attention-Based CNN Algorithm](https://doi.org/10.1177/1071181322661303) — Proceedings of the Human Factors and Ergonomics Society Annual Meeting
+- 2022: [Predicting Ulnar Collateral Ligament Injury in Rookie Major League Baseball Pitchers](http://arxiv.org/abs/2207.00585) — arXiv (Cornell University)
+- 2022: [Price DOES Matter!](https://doi.org/10.1145/3477495.3532043) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [QUALIFIER: Question-Guided Self-Attentive Multimodal Fusion Network for Audio Visual Scene-Aware Dialog](https://doi.org/10.1109/wacv51458.2022.00256) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [TextHoaxer: Budgeted Hard-Label Adversarial Attacks on Text](https://doi.org/10.1609/aaai.v36i4.20303) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [TrustSleepNet: A Trustable Deep Multimodal Network for Sleep Stage Classification](https://doi.org/10.1109/bhi56158.2022.9926875) — IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)
+- 2022: [WiLCA: Accelerating Contactless Authentication with Limited Data](https://doi.org/10.1109/secon55815.2022.9918594) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2021: [Advances in Mining Heterogeneous Healthcare Data](https://doi.org/10.1145/3447548.3470789) — venue unavailable
+- 2021: [ConCAD: Contrastive Learning-Based Cross Attention for Sleep Apnea Detection](https://doi.org/10.1007/978-3-030-86517-7_5) — Lecture notes in computer science
+- 2021: [FedCon: A Contrastive Framework for Federated Semi-Supervised Learning](http://arxiv.org/abs/2109.04533) — arXiv (Cornell University)
+- 2021: [FedTriNet: A Pseudo Labeling Method with Three Players for Federated Semi-supervised Learning](https://doi.org/10.1109/bigdata52589.2021.9671374) — IEEE International Conference on Big Data (BigData)
+- 2021: [Fusion: Towards Automated ICD Coding via Feature Compression](https://doi.org/10.18653/v1/2021.findings-acl.184) — venue unavailable
+- 2021: [Integrating Multimodal Electronic Health Records for Diagnosis Prediction.](https://pubmed.ncbi.nlm.nih.gov/35309013) — PubMed
+- 2021: [Knowledge-Guided Paraphrase Identification](https://doi.org/10.18653/v1/2021.findings-emnlp.72) — venue unavailable
+- 2021: [MedPath: Augmenting Health Risk Prediction via Medical Knowledge Paths](https://doi.org/10.1145/3442381.3449860) — venue unavailable
+- 2021: [MedRetriever](https://doi.org/10.1145/3459637.3482273) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [Multimodal Emergent Fake News Detection via Meta Neural Process Networks](https://doi.org/10.1145/3447548.3467153) — venue unavailable
+- 2021: [SafeDrug: Dual Molecular Graph Encoders for Recommending Effective and Safe Drug Combinations](https://doi.org/10.24963/ijcai.2021/514) — venue unavailable
+- 2021: [SafeDrug: Dual Molecular Graph Encoders for Safe Drug Recommendations.](http://export.arxiv.org/pdf/2105.02711) — arXiv (Cornell University)
+- 2021: [Towards Learning Outcome Prediction via Modeling Question Explanations and Student Responses](https://doi.org/10.1137/1.9781611976700.78) — Society for Industrial and Applied Mathematics eBooks
+- 2021: [Towards graph-based class-imbalance learning for hospital readmission](https://doi.org/10.1016/j.eswa.2021.114791) — Expert Systems with Applications
+- 2021: [UNITE: Uncertainty-based Health Risk Prediction Leveraging Multi-sourced Data](https://doi.org/10.1145/3442381.3450087) — venue unavailable
+- 2021: [Writing by Memorizing: Hierarchical Retrieval-based Medical Report Generation](https://doi.org/10.18653/v1/2021.acl-long.387) — venue unavailable
+- 2021: [i-Algebra: Towards Interactive Interpretability of Deep Neural Networks](https://doi.org/10.1609/aaai.v35i13.17390) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Attackability Characterization of Adversarial Evasion Attack on Discrete Data](https://doi.org/10.1145/3394486.3403194) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [DETERRENT: Knowledge Guided Graph Attention Network for Detecting Healthcare Misinformation](https://doi.org/10.1145/3394486.3403092) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [DeepMV](https://doi.org/10.1145/3380980) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [Efficient Knowledge Graph Validation via Cross-Graph Representation Learning](https://doi.org/10.1145/3340531.3411902) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [FedSiam: Towards Adaptive Federated Semi-Supervised Learning](http://arxiv.org/abs/2012.03292) — arXiv (Cornell University)
+- 2020: [HiTANet: Hierarchical Time-Aware Attention Networks for Risk Prediction on Electronic Health Records](https://doi.org/10.1145/3394486.3403107) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Joint imbalanced classification and feature selection for hospital readmissions](https://doi.org/10.1016/j.knosys.2020.106020) — Knowledge-Based Systems
+- 2020: [LP-Explain: Local Pictorial Explanation for Outliers](https://doi.org/10.1109/icdm50108.2020.00046) — Proceedings
+- 2020: [LSAN: Modeling Long-term Dependencies and Short-term Correlations with Hierarchical Attention for Risk Prediction](https://doi.org/10.1145/3340531.3411864) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Learning with Small Data](https://doi.org/10.1145/3336191.3371874) — venue unavailable
+- 2020: [The Prediction of Collisions in Connected Vehicle Systems with A Long Short-Term Memory Model](https://doi.org/10.1177/1071181320641178) — Proceedings of the Human Factors and Ergonomics Society Annual Meeting
+- 2020: [Weak Supervision for Fake News Detection via Reinforcement Learning](https://doi.org/10.1609/aaai.v34i01.5389) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [WiWrite: An Accurate Device-Free Handwriting Recognition System with COTS WiFi](https://doi.org/10.1109/icdcs47774.2020.00079) — IEEE International Conference on Distributed Computing Systems (ICDCS)

@@ -1,0 +1,120 @@
+# Vishal Monga
+
+114 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Automated Brain and CSF Volume Assessment in Infant Hydrocephalus Using Deep Learning](https://doi.org/10.64898/2026.05.07.26352592) — medRxiv
+- 2026: [EUMD: Event-Based Unrolled Motion Deblurring Via Learnable Prior Optimization](https://doi.org/10.1109/wacvw68408.2026.00074) — IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+- 2026: [Hemibrain growth as a biomarker for whole-brain growth](https://doi.org/10.3171/2026.4.peds25541) — Journal of Neurosurgery Pediatrics
+- 2026: [Hydrocephalic Brain Volume Estimation from Low-Field MRI: Topologically-Enriched Cross-Modal Enhancement and Segmentation](https://doi.org/10.64898/2026.08.17.26360618) — medRxiv
+- 2026: [Leveraging Phase Information to Boost Unrolled Network Learning for Image Deblurring](https://doi.org/10.1007/978-3-032-37098-3_4) — Lecture notes in computer science
+- 2025: [A Methodology Framework for Analyzing Health Misinformation to Develop Inoculation Intervention Using Large Language Models: A case study on covid-19](https://doi.org/10.1101/2025.05.22.25327931) — medRxiv
+- 2025: [A Methodology Framework for Analyzing Health Misinformation to Develop Inoculation Intervention Using Large Language Models: A case study on covid-19 (Preprint)](https://doi.org/10.2196/preprints.75500) — venue unavailable
+- 2025: [CLIF-Net: Intersection-Guided Cross-View Fusion Network for Infection Detection From Cranial Ultrasound](https://doi.org/10.1109/tmi.2025.3570316) — IEEE Transactions on Medical Imaging
+- 2025: [Domain enriched learning for skull induced phase aberration correction in ultrasound neuromodulation](https://doi.org/10.55092/neuroelectronics20250008) — Neuroelectronics.
+- 2025: [Five-year outcomes after surgical treatment of infant postinfectious hydrocephalus in sub-Saharan Africa: results of a randomized trial](https://doi.org/10.3171/2025.1.peds24417) — Journal of Neurosurgery Pediatrics
+- 2025: [GLAPAL-H: Global, Local, and Parts Aware Learner for Hydrocephalus Infection Diagnosis in Low-Field MRI](https://doi.org/10.1109/tbme.2025.3578541) — IEEE Transactions on Biomedical Engineering
+- 2025: [Intervention in Health Misinformation Using Large Language Models for Automated Detection, Thematic Analysis, and Inoculation: Case Study on COVID-19](https://doi.org/10.2196/75500) — Journal of Medical Internet Research
+- 2025: [Model-Based Learning for MIMO Radar Waveform Design in the Presence of Multiple Targets](https://doi.org/10.1109/taes.2025.3536446) — IEEE Transactions on Aerospace and Electronic Systems
+- 2025: [Modular Transformer Architecture for Precision Agriculture Imaging](http://arxiv.org/abs/2508.03751) — arXiv (Cornell University)
+- 2025: [Physically Enriched Product Adaptive Deep Networks for Industrial Metal Detection](https://doi.org/10.1109/jsen.2025.3562705) — IEEE Sensors Journal
+- 2025: [Quality-Aware Modular Deep Learning Approach for Weed Segmentation](https://doi.org/10.1109/aiot66900.2025.00103) — venue unavailable
+- 2025: [Regularized Weighted Descent: Model-Based Learner for Multi-Target Radar Waveform Design](https://doi.org/10.1109/icassp49660.2025.10888296) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [Target Induced Angle Grid Regularized Estimation for Ghost Identification in Automotive Radar](https://doi.org/10.1109/ieeeconf67917.2025.11443705) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2025: [Towards Developing Frequency Robustness via Domain Enriched AI for Industrial Metal Detection](https://doi.org/10.1109/sensors59705.2025.11331104) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2024: [Deep Adaptive Phase Learning: Enhancing Synthetic Aperture Sonar Imagery Through Learned Coherent Autofocus](https://doi.org/10.1109/jstars.2024.3393139) — IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- 2024: [Deep, Convergent, Unrolled Half-Quadratic Splitting for Image Deconvolution](https://doi.org/10.1109/tci.2024.3377132) — IEEE Transactions on Computational Imaging
+- 2024: [Edge Guided Segmentation Mask Prediction for 3D CT Fracture Imagery](https://doi.org/10.1109/ieeeconf60004.2024.10942843) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Fast and Physically Enriched Deep Network for Joint Low-Light Enhancement and Image Deblurring](https://doi.org/10.1109/icassp48485.2024.10446650) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [MIMO Radar Beampattern Design via Algorithm Unrolling](https://doi.org/10.1109/taes.2024.3443020) — IEEE Transactions on Aerospace and Electronic Systems
+- 2024: [Progressive Diffusion Autofocus for Synthetic Aperture Sonar Imagery](http://dx.doi.org/10.1109/igarss53475.2024.10641695) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [Sum-of-Reciprocal Exact Descent: Waveform Design for Multi-Target Detection](https://doi.org/10.1109/radarconf2458775.2024.10549267) — Proceedings of the IEEE National Radar Conference
+- 2023: [A Convergent Neural Network for Non-Blind Image Deblurring](https://doi.org/10.1109/icip49359.2023.10222656) — Proceedings - International Conference on Image Processing
+- 2023: [Deep Learning for Radar Waveform Design: Retrospectives and the Road Ahead](https://doi.org/10.1109/radar54928.2023.10371126) — IEEE International Radar Conference
+- 2023: [Deep Multi-Look Sequence Processing for Synthetic Aperture Sonar Image Segmentation](https://doi.org/10.1109/tgrs.2023.3234229) — IEEE Transactions on Geoscience and Remote Sensing
+- 2023: [Infection diagnosis in hydrocephalus CT images: a domain enriched attention learning approach](https://doi.org/10.1088/1741-2552/acd9ee) — Journal of Neural Engineering
+- 2023: [Interpretable, Unrolled Deep Radar Beampattern Design](https://doi.org/10.1109/icassp49357.2023.10096525) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Resonant Scattering-Inspired Deep Networks for Munition Detection in 3D Sonar Imagery](https://doi.org/10.1109/tgrs.2023.3324223) — IEEE Transactions on Geoscience and Remote Sensing
+- 2023: [Small-signal stability enhancement of islanded microgrids via domain-enriched optimization](https://doi.org/10.1016/j.apenergy.2023.122172) — Applied Energy
+- 2023: [TransER: Hybrid Model and Ensemble-based Sequential Learning for Non-homogenous Dehazing](https://doi.org/10.1109/cvprw59228.2023.00168) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2022: [Domain Enriched Deep Networks for Munition Detection in Underwater 3D Sonar Imagery](https://doi.org/10.1109/igarss46834.2022.9884793) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2022: [Enhancing Dynamic Resilience of Networked Microgrids with a High Penetration of Power-Electronic-Interfaced DERs](https://doi.org/10.1109/pesgm48719.2022.9916816) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2022: [GlideNet: Global, Local and Intrinsic based Dense Embedding NETwork for Multi-category Attributes Prediction](https://doi.org/10.1109/cvpr52688.2022.00479) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Investigating Useful Features for Overall Survival Prediction in Patients with Low-Grade Glioma Using Histology Slides](https://doi.org/10.1109/embc48229.2022.9871027) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Iterative, Deep Synthetic Aperture Sonar Image Segmentation](https://doi.org/10.1109/tgrs.2022.3162420) — IEEE Transactions on Geoscience and Remote Sensing
+- 2022: [Preliminary Results on Distribution Shift Performance of Deep Networks for Synthetic Aperture Sonar Classification](https://doi.org/10.1109/oceans47191.2022.9977362) — OCEANS 2022, Hampton Roads
+- 2022: [Structural Prior Models for 3-D Deep Vessel Segmentation](https://doi.org/10.1109/icassp43922.2022.9747782) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Synthetic Aperture Sonar Image Segmentation Using Adaptive, Learned Beam Steering](https://doi.org/10.1109/igarss46834.2022.9883235) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2022: [Worker-in-the-Loop Cyber-Physical System for Safe Human-Robot Collaboration in Construction](https://doi.org/10.1061/9780784483893.132) — ASCE International Conference on Computing in Civil Engineering (i3CE)
+- 2021: [A Learnable Image Compression Scheme for Synthetic Aperture Sonar Imagery](https://doi.org/10.23919/oceans44145.2021.9705685) — MTS/IEEE OCEANS Conference (OCEANS)
+- 2021: [Algorithm Unrolling: Interpretable, Efficient Deep Learning for Signal and Image Processing](https://doi.org/10.1109/msp.2020.3016905) — IEEE Signal Processing Magazine
+- 2021: [Assessing the utility of low resolution brain imaging: treatment of infant hydrocephalus](https://doi.org/10.1016/j.nicl.2021.102896) — NeuroImage Clinical
+- 2021: [Brain growth after surgical treatment for infant postinfectious hydrocephalus in Sub-Saharan Africa: 2-year results of a randomized trial](https://doi.org/10.3171/2021.2.peds20949) — Journal of Neurosurgery Pediatrics
+- 2021: [CAR -- Cityscapes Attributes Recognition A Multi-category Attributes Dataset for Autonomous Vehicles](http://arxiv.org/abs/2111.08243) — arXiv (Cornell University)
+- 2021: [Deep Scattering Network With Fractional Wavelet Transform](https://doi.org/10.1109/tsp.2021.3098936) — IEEE Transactions on Signal Processing
+- 2021: [Iterative, Deep, and Unsupervised Synthetic Aperture Sonar Image Segmentation](https://doi.org/10.23919/oceans44145.2021.9705927) — MTS/IEEE OCEANS Conference (OCEANS)
+- 2021: [Normal childhood brain growth and a universal sex and anthropomorphic relationship to cerebrospinal fluid](https://doi.org/10.3171/2021.2.peds201006) — Journal of Neurosurgery Pediatrics
+- 2021: [Preoperative risk and postoperative outcome from subdural fluid collections in African infants with postinfectious hydrocephalus](https://doi.org/10.3171/2021.7.peds21209) — Journal of Neurosurgery Pediatrics
+- 2021: [Real-Time, Deep Synthetic Aperture Sonar (SAS) Autofocus](https://doi.org/10.1109/igarss47720.2021.9554141) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2021: [Simultaneous Denoising and Localization Network for Photoacoustic Target Localization](https://doi.org/10.1109/tmi.2021.3077187) — IEEE Transactions on Medical Imaging
+- 2021: [Structural Prior Driven Regularized Deep Learning for Sonar Image Classification](https://doi.org/10.1109/tgrs.2020.3045649) — IEEE Transactions on Geoscience and Remote Sensing
+- 2020: [Attention-Mask Dense Merger (Attendense) Deep HDR for Ghost Removal](https://doi.org/10.1109/icassp40776.2020.9053180) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Correlation-Gradient-Descent: Efficient Optimization Methods for Unimodular Waveform Design with Desirable Correlation Properties](https://doi.org/10.1109/radar42522.2020.9114771) — IEEE International Radar Conference
+- 2020: [Data Adaptive Image Enhancement and Classification for Synthetic Aperture Sonar](https://doi.org/10.1109/igarss39084.2020.9324047) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2020: [Efficient and Interpretable Deep Blind Image Deblurring Via Algorithm Unrolling](https://doi.org/10.1109/tci.2020.2964202) — IEEE Transactions on Computational Imaging
+- 2020: [Ensemble Dehazing Networks for Non-homogeneous Haze](https://doi.org/10.1109/cvprw50498.2020.00233) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2020: [Group Based Deep Shared Feature Learning for Fine-grained Image Classification](http://arxiv.org/abs/2004.01817) — arXiv (Cornell University)
+- 2020: [MIMO Radar Waveform Design in the Presence of Multiple Targets and Practical Constraints](https://doi.org/10.1109/tsp.2020.2979602) — IEEE Transactions on Signal Processing
+- 2020: [Multi-Class Micro-CT Image Segmentation Using Sparse Regularized Deep Networks](https://doi.org/10.1109/ieeeconf51394.2020.9443322) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [Multiview Automatic Target Recognition for Infrared Imagery Using Collaborative Sparse Priors](https://doi.org/10.1109/tgrs.2020.2973969) — IEEE Transactions on Geoscience and Remote Sensing
+- 2020: [NonLocal Channel Attention for NonHomogeneous Image Dehazing](https://doi.org/10.1109/cvprw50498.2020.00234) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2020: [Reinforced Depth-Aware Deep Learning for Single Image Dehazing](https://doi.org/10.1109/icassp40776.2020.9054504) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Spectrally Compatible MIMO Radar Beampattern Design Under Constant Modulus Constraints](https://doi.org/10.1109/taes.2020.3003976) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [Unimodular MIMO Radar Waveform Design Under Spectral Interference Constraints](https://doi.org/10.1109/radar42522.2020.9114738) — IEEE International Radar Conference
+- 2019: [Ambiguity Function Shaping Via Quartic Descent On the Complex Circle Manifold](https://doi.org/10.1109/radar.2019.8835538) — Proceedings of the IEEE National Radar Conference
+- 2019: [An Algorithm Unrolling Approach to Deep Image Deblurring](https://doi.org/10.1109/icassp.2019.8682542) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [Analysis–Synthesis Learning With Shared Features: Algorithms for Histology Image Classification](https://doi.org/10.1109/tbme.2019.2928997) — IEEE Transactions on Biomedical Engineering
+- 2019: [Convex Optimization for Adaptive Radar](https://doi.org/10.1109/radar.2019.8835834) — Proceedings of the IEEE National Radar Conference
+- 2019: [Deep Retinal Image Segmentation With Regularization Under Geometric Priors](https://doi.org/10.1109/tip.2019.2946078) — IEEE Transactions on Image Processing
+- 2019: [Dense '123' Color Enhancement Dehazing Network](https://doi.org/10.1109/cvprw.2019.00266) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2019: [Dense Scene Information Estimation Network for Dehazing](https://doi.org/10.1109/cvprw.2019.00265) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2019: [Domain-Enriched Deep Network for Micro-CT Image Segmentation](https://doi.org/10.1109/ieeeconf44664.2019.9048654) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Multi-Scale Regularized Deep Network for Retinal Vessel Segmentation](https://doi.org/10.1109/icip.2019.8803762) — Proceedings - International Conference on Image Processing
+- 2019: [Practically Constrained Waveform Design for MIMO Radar in the Presence of Multiple Targets](https://doi.org/10.1109/ieeeconf44664.2019.9048984) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Prior Information Guided Regularized Deep Learning for Cell Nucleus Detection](https://doi.org/10.1109/tmi.2019.2895318) — IEEE Transactions on Medical Imaging
+- 2019: [Quartic Gradient Descent for Tractable Radar Slow-Time Ambiguity Function Shaping](https://doi.org/10.1109/taes.2019.2934336) — IEEE Transactions on Aerospace and Electronic Systems
+- 2019: [Transmit MIMO Radar Beampattern Design via Optimization on the Complex Circle Manifold](https://doi.org/10.1109/tsp.2019.2914884) — IEEE Transactions on Signal Processing
+- 2018: [A Visually Interpretable, Dictionary-Based Approach to Imaging-Genomic Modeling, With Low-Grade Glioma as a Case Study](https://doi.org/10.1177/1176935118802796) — Cancer Informatics
+- 2018: [Analysis-synthesis model learning with shared features: A new framework for histopathological image classification](https://doi.org/10.1109/isbi.2018.8363555) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2018: [Bridging The GAP: Simultaneous Fine Tuning for Data Re-Balancing](https://doi.org/10.1109/igarss.2018.8518664) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2018: [Classifying Multichannel UWB SAR Imagery via Tensor Sparsity Learning Techniques](https://doi.org/10.1109/taes.2018.2875504) — IEEE Transactions on Aerospace and Electronic Systems
+- 2018: [Collaborative Sparse Priors for Infrared Image Multi-View ATR](https://doi.org/10.1109/igarss.2018.8518896) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2018: [Collaborative sparse priors for multi-view ATR](https://doi.org/10.1117/12.2305387) — venue unavailable
+- 2018: [Deep Image Super Resolution via Natural Image Priors](https://doi.org/10.1109/icassp.2018.8462270) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [Deep Mr Image Super-Resolution Using Structural Priors](https://doi.org/10.1109/icip.2018.8451496) — Proceedings - International Conference on Image Processing
+- 2018: [Deep Networks with Shape Priors for Nucleus Detection](https://doi.org/10.1109/icip.2018.8451797) — Proceedings - International Conference on Image Processing
+- 2018: [Deep network for simultaneous decomposition and classification in UWB-SAR imagery](https://doi.org/10.1109/radar.2018.8378619) — Proceedings of the IEEE National Radar Conference
+- 2018: [MIMO Radar Beampattern Design Under Joint Constant Modulus and Orthogonality Constraints](https://doi.org/10.1109/acssc.2018.8645373) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2018: [Orthogonally Regularized Deep Networks for Image Super-Resolution](https://doi.org/10.1109/icassp.2018.8462555) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [Spatio-Spectral Radar Beampattern Design for Coexistence With Wireless Communication Systems](https://doi.org/10.1109/taes.2018.2864408) — IEEE Transactions on Aerospace and Electronic Systems
+- 2017: [Adaptive matching pursuit for sparse signal recovery](https://doi.org/10.1109/icassp.2017.7952974) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2017: [Deep Wavelet Prediction for Image Super-Resolution](https://doi.org/10.1109/cvprw.2017.148) — IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2017: [Endoscopic Treatment versus Shunting for Infant Hydrocephalus in Uganda](https://doi.org/10.1056/nejmoa1707568) — New England Journal of Medicine
+- 2017: [Fast stochastic hierarchical Bayesian map for tomographic imaging](https://doi.org/10.1109/acssc.2017.8335171) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [Introduction](https://doi.org/10.1007/978-3-319-61609-4_1) — Springer eBooks
+- 2017: [Learning Based Segmentation of CT Brain Images: Application to Post-Operative Hydrocephalic Scans](https://pubmed.ncbi.nlm.nih.gov/29989926) — PubMed
+- 2017: [NTIRE 2017 Challenge on Single Image Super-Resolution: Methods and Results](https://doi.org/10.1109/cvprw.2017.149) — IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2017: [Robust Sonar ATR Through Bayesian Pose-Corrected Sparse Classification](https://doi.org/10.1109/tgrs.2017.2710040) — IEEE Transactions on Geoscience and Remote Sensing
+- 2017: [Sparsity Constrained Estimation in Image Processing and Computer Vision](https://doi.org/10.1007/978-3-319-61609-4_8) — Springer eBooks
+- 2017: [Tensor sparsity for classifying low-frequency ultra-wideband (UWB) SAR imagery](https://doi.org/10.1109/radar.2017.7944265) — Proceedings of the IEEE National Radar Conference
+- 2017: [Tractable Transmit MIMO Beampattern Design Under a Constant Modulus Constraint](https://doi.org/10.1109/tsp.2017.2664040) — IEEE Transactions on Signal Processing
+- 2017: [Using Frame Theoretic Convolutional Gridding for Robust Synthetic Aperture Sonar Imaging](https://arxiv.org/abs/1706.08575) — arXiv (Cornell University)
+- 2017: [What's Mine is Yours: Pretrained CNNs for Limited Training Sonar ATR](http://arxiv.org/abs/1706.09858) — arXiv (Cornell University)
+- 2016: [Deep learning based image super-resolution with coupled backpropagation](https://doi.org/10.1109/globalsip.2016.7905839) — IEEE Global Conference on Signal and Information Processing
+- 2016: [Expected likelihood approach for determining constraints in covariance estimation](https://doi.org/10.1109/taes.2016.150819) — IEEE Transactions on Aerospace and Electronic Systems
+- 2016: [Learning a low-rank shared dictionary for object classification](https://doi.org/10.1109/icip.2016.7533197) — Proceedings - International Conference on Image Processing
+- 2016: [Localized dictionary design for geometrically robust sonar ATR](https://doi.org/10.1109/igarss.2016.7729251) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2016: [Sparsity based super resolution using color channel constraints](https://doi.org/10.1109/icip.2016.7532423) — Proceedings - International Conference on Image Processing
+- 2016: [Successive QCQP Refinement for MIMO Radar Waveform Design Under Practical Constraints](https://doi.org/10.1109/tsp.2016.2552501) — IEEE Transactions on Signal Processing
+- 2016: [Tractable MIMO beampattern design under constant modulus waveform constraint](https://doi.org/10.1109/radar.2016.7485317) — Proceedings of the IEEE National Radar Conference

@@ -1,0 +1,73 @@
+# Xiang Zhang
+
+67 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Decoding Time Series with LLMs: A Multi-Agent Framework for Cross-Domain Annotation](https://doi.org/10.18653/v1/2026.findings-eacl.329) — Findings of the Association for Computational Linguistics: EACL
+- 2026: [Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents](https://arxiv.org/abs/2605.30621) — arXiv (Cornell University)
+- 2026: [How Far Are LLMs from Real Search: Rethinking the Complementary Roles of Search and Learning](https://doi.org/10.1145/3834774) — ACM Transactions on Knowledge Discovery from Data
+- 2026: [Image Corruption-Inspired Membership Inference Attacks against Large Vision-Language Models](https://doi.org/10.18653/v1/2026.eacl-long.371) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2026: [MemMA: Coordinating the Memory Cycle through Multi-Agent Reasoning and In-Situ Self-Evolution](https://arxiv.org/abs/2603.18718) — arXiv (Cornell University)
+- 2025: [Are You Using Reliable Graph Prompts? Trojan Prompt Attacks on Graph Neural Networks](https://doi.org/10.1145/3711896.3736845) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [DyExplainer: Self-explainable Dynamic Graph Neural Network with Sparse Attentions](https://doi.org/10.1145/3729173) — ACM Transactions on Knowledge Discovery from Data
+- 2025: [Humanizing the Machine: Proxy Attacks to Mislead LLM Detectors](http://arxiv.org/abs/2410.19230) — arXiv (Cornell University)
+- 2025: [LLM and GNN Are Complementary: Distilling LLM for Multimodal Graph Learning](https://doi.org/10.1109/bigdata66926.2025.11402034) — IEEE International Conference on Big Data (BigData)
+- 2025: [Stealing Training Graphs from Graph Neural Networks](https://doi.org/10.1145/3690624.3709289) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Through the Theory of Mind’s Eye: Reading Minds with Multimodal Video Large Language Models](https://doi.org/10.1109/ijcnn64981.2025.11229224) — venue unavailable
+- 2024: [Chiseling the Graph: An Edge-Sculpting Method for Explaining Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-5414037/v1) — Research Square
+- 2024: [Disambiguated Node Classification with Graph Neural Networks](https://doi.org/10.1145/3589334.3645637) — ACM Web Conference (WWW)
+- 2024: [Imbalanced Node Classification With Synthetic Over-Sampling](https://doi.org/10.1109/tkde.2024.3443160) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Interpretable Imitation Learning with Dynamic Causal Relations](https://doi.org/10.1145/3616855.3635827) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2024: [Multi-source Unsupervised Domain Adaptation on Graphs with Transferability Modeling](https://doi.org/10.1145/3637528.3671829) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Shape-aware Graph Spectral Learning](https://doi.org/10.1145/3627673.3679604) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2024: [Towards Inductive and Efficient Explanations for Graph Neural Networks](https://doi.org/10.1109/tpami.2024.3362584) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Universal Prompt Optimizer for Safe Text-to-Image Generation](https://doi.org/10.18653/v1/2024.naacl-long.351) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2023: [DyExplainer: Explainable Dynamic Graph Neural Networks](http://arxiv.org/abs/2310.16375) — arXiv (Cornell University)
+- 2023: [Faithful and Consistent Graph Neural Network Explanations with Rationale Alignment](https://doi.org/10.1145/3616542) — ACM Transactions on Intelligent Systems and Technology
+- 2023: [Skill Disentanglement for Imitation Learning from Suboptimal Demonstrations](https://doi.org/10.1145/3580305.3599506) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Time Series Contrastive Learning with Information-Aware Augmentations](https://doi.org/10.1609/aaai.v37i4.25575) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Towards Faithful and Consistent Explanations for Graph Neural Networks](https://doi.org/10.1145/3539597.3570421) — venue unavailable
+- 2023: [Unnoticeable Backdoor Attacks on Graph Neural Networks](https://doi.org/10.1145/3543507.3583392) — ACM Web Conference (WWW)
+- 2022: [AutoDistil: Few-shot Task-agnostic Neural Architecture Search for Distilling Large Language Models](http://arxiv.org/abs/2201.12507) — arXiv (Cornell University)
+- 2022: [AutoGCL: Automated Graph Contrastive Learning via Learnable View Generators](https://doi.org/10.1609/aaai.v36i8.20871) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [BM-NAS: Bilevel Multimodal Neural Architecture Search](https://doi.org/10.1609/aaai.v36i8.20872) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Exploring Edge Disentanglement for Node Classification](https://doi.org/10.1145/3485447.3511929) — ACM Web Conference (WWW)
+- 2022: [HP-GMN: Graph Memory Networks for Heterophilous Graphs](https://doi.org/10.1109/icdm54844.2022.00165) — Proceedings
+- 2022: [Link Prediction on Heterophilic Graphs via Disentangled Representation Learning](http://arxiv.org/abs/2208.01820) — arXiv (Cornell University)
+- 2022: [Personalized Federated Learning via Heterogeneous Modular Networks](https://doi.org/10.1109/icdm54844.2022.00154) — Proceedings
+- 2022: [Random Walk on Multiple Networks](https://doi.org/10.1109/tkde.2022.3221668) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [Synthetic Over-sampling for Imbalanced Node Classification with Graph Neural Networks](http://arxiv.org/abs/2206.05335) — arXiv (Cornell University)
+- 2022: [TopoImb: Toward Topology-level Imbalance in Learning from Graphs](http://arxiv.org/abs/2212.08689) — arXiv (Cornell University)
+- 2021: [A Collective Approach to Scholar Name Disambiguation (Extended Abstract)](https://doi.org/10.1109/icde51399.2021.00244) — Proceedings - International Conference on Data Engineering
+- 2021: [Brain Activity Fluctuations Propagate as Waves Traversing the Cortical Hierarchy](https://doi.org/10.1093/cercor/bhab064) — Cerebral Cortex
+- 2021: [GraphSMOTE: Imbalanced Node Classification on Graphs with Graph Neural Networks](https://doi.org/10.1145/3437963.3441720) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2021: [Imbalanced Node Classification on Graphs](https://www.wsdm-conference.org/2021/accepted-papers.php#92) — Web Search and Data Mining
+- 2021: [InfoGCL: Information-Aware Graph Contrastive Learning](http://arxiv.org/abs/2110.15438) — arXiv (Cornell University)
+- 2021: [Learning to Drop: Robust Graph Neural Network via Topological Denoising](https://doi.org/10.1145/3437963.3441734) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2021: [Multi-Task Recurrent Modular Networks](https://doi.org/10.1609/aaai.v35i12.17256) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Transformer-Style Relational Reasoning with Dynamic Memory Updating for Temporal Network Modeling](https://doi.org/10.1609/aaai.v35i5.16583) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Unsupervised Document Embedding via Contrastive Augmentation](http://arxiv.org/abs/2103.14542) — arXiv (Cornell University)
+- 2020: [A Collective Approach to Scholar Name Disambiguation](https://doi.org/10.1109/tkde.2020.3011674) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Attentive Social Recommendation: Towards User And Item Diversities](http://arxiv.org/abs/2011.04797) — arXiv (Cornell University)
+- 2020: [Deep Multi-Graph Clustering via Attentive Cross-Graph Association](https://doi.org/10.1145/3336191.3371806) — venue unavailable
+- 2020: [Local Community Detection in Multiple Networks](https://doi.org/10.1145/3394486.3403069) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Neuroimaging contrast across the cortical hierarchy is the feature maximally linked to behavior and demographics](https://doi.org/10.1016/j.neuroimage.2020.116853) — NeuroImage
+- 2020: [Parameterized Explainer for Graph Neural Network](http://arxiv.org/abs/2011.04573) — arXiv (Cornell University)
+- 2020: [Rethinking Local Community Detection: Query Nodes Replacement](https://doi.org/10.1109/icdm50108.2020.00104) — Proceedings
+- 2020: [Semi-Supervised Graph-to-Graph Translation](https://doi.org/10.1145/3340531.3411977) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Tensorized LSTM with Adaptive Shared Memory for Learning Trends in Multivariate Time Series](https://doi.org/10.1609/aaai.v34i02.5496) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Adaptive Neural Network for Node Classification in Dynamic Networks](https://doi.org/10.1109/icdm.2019.00181) — Proceedings
+- 2019: [Constrained Local Graph Clustering by Colored Random Walk](https://doi.org/10.1145/3308558.3313719) — venue unavailable
+- 2019: [Memory-based random walk for multi-query local community detection](https://doi.org/10.1007/s10115-019-01398-3) — Knowledge and Information Systems
+- 2019: [On Generating Dominators of Customer Preferences](https://doi.org/10.1109/bigdata47090.2019.9006194) — IEEE International Conference on Big Data (BigData)
+- 2019: [Sparse Regression Models for Unraveling Group and Individual Associations in eQTL Mapping](https://doi.org/10.1007/978-1-0716-0026-9_8) — Methods in molecular biology
+- 2019: [Spatio-Temporal Attentive RNN for Node Classification in Temporal Attributed Graphs](https://doi.org/10.24963/ijcai.2019/548) — International Joint Conference on Artificial Intelligence
+- 2017: [Automated Medical Diagnosis by Ranking Clusters Across the Symptom-Disease Network](https://doi.org/10.1109/icdm.2017.130) — Proceedings
+- 2017: [ComClus: A Self-Grouping Framework for Multi-Network Clustering](https://doi.org/10.1109/tkde.2017.2771762) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [Cross-Network Clustering and Cluster Ranking for Medical Diagnosis](https://doi.org/10.1109/icde.2017.65) — Proceedings - International Conference on Data Engineering
+- 2017: [HyCLASSS: A Hybrid Classifier for Automatic Sleep Stage Scoring](https://doi.org/10.1109/jbhi.2017.2668993) — IEEE Journal of Biomedical and Health Informatics
+- 2017: [Many Heads are Better than One: Local Community Detection by the Multi-walker Chain](https://doi.org/10.1109/icdm.2017.11) — Proceedings
+- 2017: [Ranking Causal Anomalies by Modeling Local Propagations on Networked Systems](https://doi.org/10.1109/icdm.2017.129) — Proceedings
+- 2017: [Ranking Causal Anomalies for System Fault Diagnosis via Temporal and Dynamical Analysis on Vanishing Correlations](https://doi.org/10.1145/3046946) — ACM Transactions on Knowledge Discovery from Data
+- 2017: [Second-order random walk-based proximity measures in graph analysis: formulations and algorithms](https://doi.org/10.1007/s00778-017-0490-5) — The VLDB Journal

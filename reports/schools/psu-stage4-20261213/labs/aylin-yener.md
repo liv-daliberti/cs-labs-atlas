@@ -1,0 +1,73 @@
+# Aylin Yener
+
+67 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2019: [Age of Information Minimization for Wireless Ad Hoc Networks: A Deep Reinforcement Learning Approach](https://doi.org/10.1109/globecom38437.2019.9013454) — Globecom
+- 2019: [Age of Information Minimization for an Energy Harvesting Cognitive Radio](https://doi.org/10.1109/tccn.2019.2916097) — IEEE Transactions on Cognitive Communications and Networking
+- 2019: [Age of Information for Wireless Energy Harvesting Secondary Users in Cognitive Radio Networks](https://doi.org/10.1109/mass.2019.00049) — IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)
+- 2019: [An Optimization Framework for Secure Delivery in Heterogeneous Coded Caching Systems](https://doi.org/10.1109/ieeeconf44664.2019.9048895) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Benefits of Cache Assignment on Degraded Broadcast Channels](https://doi.org/10.1109/tit.2019.2926714) — IEEE Transactions on Information Theory
+- 2019: [Cache-Aided Combination Networks with Asymmetric End Users](https://doi.org/10.1109/spawc.2019.8815479) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2019: [Coded Caching for Heterogeneous Systems: An Optimization Perspective](https://doi.org/10.1109/tcomm.2019.2914393) — IEEE Transactions on Communications
+- 2019: [Coded Placement for Systems with Shared Caches](https://doi.org/10.1109/icc.2019.8761409) — International Conference on Communications
+- 2019: [Device-to-Device Secure Coded Caching](https://doi.org/10.1109/tifs.2019.2940885) — IEEE Transactions on Information Forensics and Security
+- 2019: [Generalizing Multiple Access Wiretap and Wiretap II Channel Models: Achievable Rates and Cost of Strong Secrecy](https://doi.org/10.1109/tit.2019.2908832) — IEEE Transactions on Information Theory
+- 2019: [Impact of Imperfect Spectrum Sensing on Age of Information in Energy Harvesting Cognitive Radios](https://doi.org/10.1109/icc.2019.8761911) — International Conference on Communications
+- 2019: [In-Band Sensing of the Adversary’s Channel for Secure Communication in Wireless Channels](https://doi.org/10.1109/isit.2019.8849506) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Learning an Adversary’s Actions for Secret Communication](https://doi.org/10.1109/tit.2019.2940960) — IEEE Transactions on Information Theory
+- 2019: [Minimizing Age of Information for an Energy Harvesting Cognitive Radio](https://doi.org/10.1109/wcnc.2019.8885469) — IEEE Wireless Communications and Networking Conference
+- 2019: [Non-Asymptotic Achievable Rates for Gaussian Energy-Harvesting Channels: Save-and-Transmit and Best-Effort](https://doi.org/10.1109/tit.2019.2927006) — IEEE Transactions on Information Theory
+- 2019: [QoS and Jamming-Aware Wireless Networking Using Deep Reinforcement Learning](https://doi.org/10.1109/milcom47813.2019.9020985) — IEEE Military Communications Conference (MILCOM)
+- 2019: [Relay-Centric Two-Hop Networks With Asymmetric Wireless Energy Transfer: Stackelberg Games](https://doi.org/10.1109/tgcn.2019.2910222) — IEEE Transactions on Green Communications and Networking
+- 2019: [Secret-Key Generation in Many-to-One Networks: An Integrated Game-Theoretic and Information-Theoretic Approach](https://doi.org/10.1109/tit.2019.2902068) — IEEE Transactions on Information Theory
+- 2019: [Secure Caching and Delivery for Combination Networks with Asymmetric Connectivity](https://doi.org/10.1109/itw44776.2019.8989151) — IEEE Information Theory Workshop (ITW)
+- 2019: [Strongly Secure Multiuser Communication and Authentication With Anonymity Constraints](https://doi.org/10.1109/tit.2019.2946252) — IEEE Transactions on Information Theory
+- 2019: [The Degraded Gaussian Many-Access Wiretap Channel](https://doi.org/10.1109/isit.2019.8849675) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Untrusted Caches in Two-layer Networks](https://doi.org/10.1109/isit.2019.8849365) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Benefits of Coded Placement for Networks with Heterogeneous Cache Sizes](https://doi.org/10.1109/acssc.2018.8645503) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2018: [Cache-aided combination networks with secrecy guarantees](https://doi.org/10.1109/ciss.2018.8362296) — Conference on Information Sciences and Systems
+- 2018: [Combination Networks With or Without Secrecy Constraints: The Impact of Caching Relays](https://doi.org/10.1109/jsac.2018.2844941) — IEEE Journal on Selected Areas in Communications
+- 2018: [Lossy Coding of Correlated Sources Over a Multiple Access Channel: Necessary Conditions and Separation Results](https://doi.org/10.1109/tit.2018.2844833) — IEEE Transactions on Information Theory
+- 2018: [Non-Asymptotic Achievable Rates for Gaussian Energy-Harvesting Channels: Best-Effort and Save-and-Transmit](https://doi.org/10.1109/isit.2018.8437918) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [On Coded Caching with Heterogeneous Distortion Requirements](https://doi.org/10.1109/ita.2018.8503143) — Information Theory and Applications Workshop (ITA)
+- 2018: [Polar Coding for the Multiple Access Wiretap Channel via Rate-Splitting and Cooperative Jamming](https://doi.org/10.1109/tit.2018.2865741) — IEEE Transactions on Information Theory
+- 2018: [Subset Source Coding](https://doi.org/10.1109/tit.2018.2854601) — IEEE Transactions on Information Theory
+- 2018: [The Caching Broadcast Channel with a Wire and Cache Tapping Adversary of Type II](https://doi.org/10.1109/itw.2018.8613490) — IEEE Information Theory Workshop (ITW)
+- 2018: [The Caching Broadcast Channel with a Wire and Cache Tapping Adversary of Type II: Multiple Library Files](https://doi.org/10.1109/allerton.2018.8635931) — Allerton Conference on Communication, Control, and Computing
+- 2018: [The Semantic Communication Game](https://doi.org/10.1109/tccn.2018.2872596) — IEEE Transactions on Cognitive Communications and Networking
+- 2018: [The Wiretap Channel with a Cache](https://doi.org/10.1109/isit.2018.8437516) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [A New Wiretap Channel Model and Its Strong Secrecy Capacity](https://doi.org/10.1109/tit.2017.2786541) — IEEE Transactions on Information Theory
+- 2017: [A game theoretic treatment for pair-wise secret-key generation in many-to-one networks](https://doi.org/10.1109/isit.2017.8006784) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [A new broadcast wiretap channel model](https://doi.org/10.1109/isit.2017.8006905) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Age-optimal constrained cache updating](https://doi.org/10.1109/isit.2017.8006506) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Coded caching for combination networks with cache-aided relays](https://doi.org/10.1109/isit.2017.8006966) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Energy Cooperative Multiple Access Channels with Energy Harvesting Transmitters and Receiver](https://doi.org/10.1109/glocomw.2017.8269105) — IEEE Globecom Workshops (GC Wkshps)
+- 2017: [Gaussian broadcast channels with receiver cache assignment](https://doi.org/10.1109/icc.2017.7997395) — International Conference on Communications
+- 2017: [Learning adversary's actions for secret communication](https://doi.org/10.1109/isit.2017.8007021) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [MIMO Wiretap Channels](https://doi.org/10.1017/9781316450840.007) — Cambridge University Press eBooks
+- 2017: [Matching Games for Ad Hoc Networks with Wireless Energy Transfer](https://doi.org/10.1109/tgcn.2017.2751643) — IEEE Transactions on Green Communications and Networking
+- 2017: [Multi-Terminal Two-Hop Untrusted-Relay Networks With Hierarchical Security Guarantees](https://doi.org/10.1109/tifs.2017.2695163) — IEEE Transactions on Information Forensics and Security
+- 2017: [New models for interference and broadcast channels with confidential messages](https://doi.org/10.1109/isit.2017.8006841) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [On the necessary conditions for transmitting correlated sources over a multiple access channel](https://doi.org/10.1109/isit.2017.8006663) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Resource Allocation in Body Area Networks for Energy Harvesting Healthcare Monitoring](https://doi.org/10.1007/978-3-319-58280-1_20) — Scalable computing and communications
+- 2017: [State-adaptive coded caching for symmetric broadcast channels](https://doi.org/10.1109/acssc.2017.8335421) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [StoryLine](https://doi.org/10.1145/3054977.3054992) — ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)
+- 2017: [The Binary Energy Harvesting Channel With a Unit-Sized Battery](https://doi.org/10.1109/tit.2017.2690997) — IEEE Transactions on Information Theory
+- 2017: [The Gaussian multiple access wiretap channel when the eavesdropper can arbitrarily jam](https://doi.org/10.1109/isit.2017.8006871) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [The degraded Gaussian multiple access wiretap channel with selfish transmitters: A coalitional game theory perspective](https://doi.org/10.1109/isit.2017.8006820) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [Two-Party Zero-Error Function Computation with Asymmetric Priors](https://doi.org/10.3390/e19120635) — Entropy
+- 2016: [Coded caching for resolvable networks with security requirements](https://doi.org/10.1109/cns.2016.7860560) — IEEE Conference on Communications and Network Security
+- 2016: [Delay Constrained Energy Harvesting Networks with Limited Energy and Data Storage](https://doi.org/10.1109/jsac.2016.2545418) — IEEE Journal on Selected Areas in Communications
+- 2016: [Fundamental limits of secure device-to-device coded caching](https://doi.org/10.1109/acssc.2016.7869609) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2016: [Green Distributed Storage Using Energy Harvesting Nodes](https://doi.org/10.1109/jsac.2016.2545538) — IEEE Journal on Selected Areas in Communications
+- 2016: [Interactive Function Compression with Asymmetric Priors](https://doi.org/10.1109/dcc.2016.109) — DCC
+- 2016: [Learning causal information flow structures in multi-layer networks](https://doi.org/10.1109/globalsip.2016.7906059) — IEEE Global Conference on Signal and Information Processing
+- 2016: [Matching games for wireless networks with energy cooperation](https://doi.org/10.1109/wiopt.2016.7492899) — International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt)
+- 2016: [Multiuser authentication with anonymity constraints over noisy channels](https://doi.org/10.1109/isit.2016.7541737) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [On Source Dependency Models for Reliable Social Sensing: Algorithms and Fundamental Error Bounds](https://doi.org/10.1109/icdcs.2016.75) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [On lossy transmission of correlated sources over a multiple access channel](https://doi.org/10.1109/isit.2016.7541651) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Recursive Ground Truth Estimator for Social Data Streams](https://doi.org/10.1109/ipsn.2016.7460719) — ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN)
+- 2016: [The multiple access wiretap channel II with a noisy main channel](https://doi.org/10.1109/isit.2016.7541846) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Two-way lossy compression via a relay with self source](https://doi.org/10.1109/isit.2016.7541279) — IEEE International Symposium on Information Theory (ISIT)

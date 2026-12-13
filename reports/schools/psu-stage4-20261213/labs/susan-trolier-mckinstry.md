@@ -1,0 +1,222 @@
+# Susan Trolier-McKinstry
+
+216 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [An Automated Magnetron Sputtering Chamber for Ferroelectric Thin Film Deposition](https://arxiv.org/abs/2608.08647) — arXiv (Cornell University)
+- 2026: [Closed-loop discovery of out-of-distribution processing protocols by evolutionary search and uncertainty-aware learning](https://arxiv.org/abs/2606.13859) — arXiv (Cornell University)
+- 2026: [Detection of Degraded Formulated BaTiO 3 Induced by Oxygen Vacancy Migration Using Ultrasonic Attenuation](https://doi.org/10.1002/advs.77083) — Advanced Science
+- 2026: [Effect of methane-hydrogen gas admixture on the selectivity toward platinum in dry etching of lead zirconate titanate (PZT) thin films by inductively coupled plasma reactive ion etching](https://doi.org/10.1116/6.0005188) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2026: [Electrode chemistry impact on retention performance of ferroelectric hafnium zirconium oxide (Hf0.5Zr0.5O2− x ) capacitors](https://doi.org/10.1063/5.0308254) — Journal of Applied Physics
+- 2026: [Enhancing magnetoelectric coupling in Ni/PMN-PZT/Ni laminates by Ni electroplating](https://doi.org/10.1063/5.0308076) — Applied Physics Letters
+- 2026: [First Demonstration of Bit-Cost Scalable and BEOL-Compatible Monolithic 4-Tier FeRAM Operating at 125 °C](https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577577) — venue unavailable
+- 2026: [Indirect tunneling enabled spontaneous time-reversal symmetry breaking and Josephson diode effect in TiN / Al 2 O 3 / Hf 0.8 Zr 0.2 O 2 / Nb tunnel junctions](https://doi.org/10.1103/b5pl-fcby) — Physical review. B./Physical review. B
+- 2026: [Linking Domain Structure Evolution at a Grain Boundary to Piezoelectric Response via Nano‐Diffraction](https://doi.org/10.1111/jace.70725) — Journal of the American Ceramic Society
+- 2026: [Material-level characterization of the intrinsic mechanical quality factor of Al1-xScxN](https://doi.org/10.1016/j.actamat.2026.122604) — Acta Materialia
+- 2026: [Metal–Organic Chemical Vapor Deposition of MgGeN 2 –AlN Alloy Thin Films](https://doi.org/10.1002/pssr.70262) — physica status solidi (RRL) - Rapid Research Letters
+- 2026: [PiezoMEMS Fabrication on Flexible Stainless-Steel Substrates](https://doi.org/10.3390/s26072246) — Sensors
+- 2026: [Polarity-Dependent Charge Transport and Resistance Degradation Enabled by Oxygen-Vacancy Gradients in BiFeO 3 Films](https://doi.org/10.1021/acsami.6c00718) — ACS Applied Materials & Interfaces
+- 2026: [Probing the role of 3D intergranular interactions in local subcoercive switching of textured piezoelectric ceramics](https://doi.org/10.1016/j.actamat.2026.122633) — Acta Materialia
+- 2026: [Revealing the Defect‐Driven Ferroelectric Mechanisms of Aluminum Nitride](https://doi.org/10.1002/adma.202520258) — Advanced Materials
+- 2026: [Thermal conductivity and optical phonon scattering of CMOS compatible aluminum nitride based ferroelectric thin films](https://doi.org/10.1038/s41467-026-77264-y) — Nature Communications
+- 2026: [Towards realizing adjustable x-ray optics for astronomy using TFT-addressed thin-film PZT actuators](https://doi.org/10.1117/12.3105222) — Space Telescopes and Instrumentation: Ultraviolet to Gamma Ray
+- 2025: [A comparative consideration of the link between poling procedure, induced damage, and piezoelectric response in perovskite ferroelectrics](https://doi.org/10.1063/5.0270025) — Journal of Applied Physics
+- 2025: [A new era of ferroelectric thin films for nonvolatile memories](https://doi.org/10.1557/s43577-025-00969-w) — MRS Bulletin
+- 2025: [Artificial Morphotropic Phase Boundary Associated with Nano‐Clustering in Lead Zirconate – Lead Titanate Composite Films](https://doi.org/10.1002/adfm.202525400) — Advanced Functional Materials
+- 2025: [Does a Morphotropic Phase Boundary Exist in Zr x Hf 1‐x O 2 ‐Based Thin Films?](https://doi.org/10.1002/adfm.202522802) — Advanced Functional Materials
+- 2025: [Electrical degradation in dielectric and piezoelectric oxides: Review of defect chemistry and characterization methods](https://doi.org/10.1016/j.pmatsci.2025.101473) — Progress in Materials Science
+- 2025: [Evidence for In-Plane Electrical Polarization in 3R-β’-In2Se3 Thin Films Grown by Molecular Beam Epitaxy](https://doi.org/10.1021/acsami.5c01185) — ACS Applied Materials & Interfaces
+- 2025: [Ferroelectricity in Atomic Layer Deposited Wurtzite Zinc Magnesium Oxide Zn 1– x Mg x O](https://doi.org/10.1021/acs.nanolett.5c02005) — Nano Letters
+- 2025: [Flexoelectricity in structured solids: Stacking and strain gradient modulation](https://doi.org/10.1016/j.ijmecsci.2025.111122) — International Journal of Mechanical Sciences
+- 2025: [Nitrogen Vacancies Induce Fatigue in Ferroelectric Al0.93B0.07N](https://doi.org/10.1021/acsnano.5c10170) — ACS Nano
+- 2025: [Proximity ferroelectricity in wurtzite heterostructures](https://doi.org/10.1038/s41586-024-08295-y) — Nature
+- 2025: [Quantitative nonlinear optical polarimetry with high spatial resolution](https://doi.org/10.1364/optica.559060) — Optica
+- 2025: [Response of ferroelastic domains to an applied field](https://doi.org/10.1088/978-0-7503-6089-0ch4) — Institute of Physics eBooks
+- 2025: [Reward based optimization of resonance-enhanced piezoresponse spectroscopy](https://doi.org/10.1063/5.0249686) — Applied Physics Letters
+- 2025: [Surface displacements of a PMUT array: Interferometric characterization and mechanical crosstalk evaluation](https://doi.org/10.1016/j.oceram.2025.100820) — Open Ceramics
+- 2025: [Switching kinetics in ferroelectric zinc magnesium oxide thin films](https://doi.org/10.1016/j.actamat.2025.121483) — Acta Materialia
+- 2025: [The effect of surface termination on dielectric nonlinearity in potassium sodium niobate thin films](https://doi.org/10.1111/jace.70084) — Journal of the American Ceramic Society
+- 2025: [Thermal analysis of base metal electrode multilayer ceramic capacitors](https://doi.org/10.1111/jace.70020) — Journal of the American Ceramic Society
+- 2025: [Thickness scaling and ferroelectric switching in wurtzite structure zinc magnesium oxide thin films](https://doi.org/10.1063/5.0293746) — Applied Physics Letters
+- 2025: [Tunable oxygen vacancy diffusion and electronic conduction through strain engineering in PZT films](https://doi.org/10.1038/s41598-025-13261-3) — Scientific Reports
+- 2024: [Adjustable X-ray optics: thin-film actuator measurement and figure correction performance](https://doi.org/10.1117/1.jatis.10.3.039003) — Journal of Astronomical Telescopes Instruments and Systems
+- 2024: [Colossal Strain Tuning of Ferroelectric Transitions in KNbO 3 Thin Films](https://doi.org/10.1002/adma.202408664) — Advanced Materials
+- 2024: [Efficient data processing using tunable entropy-stabilized oxide memristors](https://doi.org/10.1038/s41928-024-01169-1) — Nature Electronics
+- 2024: [Ferroelectric Al1−xBxN–GaN heterostructures](https://doi.org/10.1063/5.0190556) — Applied Physics Letters
+- 2024: [Frequency dependence of wake-up and fatigue characteristics in ferroelectric Al0.93B0.07N thin films](https://doi.org/10.1016/j.actamat.2024.119678) — Acta Materialia
+- 2024: [Integration of scanning probe microscope with high-performance computing: Fixed-policy and reward-driven workflows implementation](https://doi.org/10.1063/5.0219990) — Review of Scientific Instruments
+- 2024: [Mapping domain structures near a grain boundary in a lead zirconate titanate ferroelectric film using X-ray nanodiffraction](https://doi.org/10.1107/s1600576724009026) — Journal of Applied Crystallography
+- 2024: [PbZrO3-based thin film capacitors with high energy storage efficiency](https://doi.org/10.1063/5.0237948) — Applied Physics Letters
+- 2024: [Perspectives and progress on wurtzite ferroelectrics: Synthesis, characterization, theory, and device applications](https://doi.org/10.1063/5.0185066) — Applied Physics Letters
+- 2024: [Polarization Stability and its Influence on Electrocaloric Effects of High Entropy Perovskite Oxide Films](https://doi.org/10.1016/j.actamat.2024.120576) — Acta Materialia
+- 2024: [Quantitative piezoelectric measurements of partially released Pb(Zr, Ti)O3 structures](https://doi.org/10.1063/5.0215677) — Journal of Applied Physics
+- 2024: [Strain Fluctuations Unlock Ferroelectricity in Wurtzites](https://doi.org/10.1002/aelm.202400567) — Advanced Electronic Materials
+- 2024: [Substrate dependence of the self-heating in lead zirconate titanate (PZT) MEMS actuators](https://doi.org/10.1063/5.0204385) — Journal of Applied Physics
+- 2024: [Thermal Characterization of Ferroelectric Al1–xBxN for Nonvolatile Memory](https://doi.org/10.1021/acsami.4c14022) — ACS Applied Materials & Interfaces
+- 2023: [Advancements in Modeling the Space Charge Induced Flexoelectric Effect](http://dx.doi.org/10.1109/powermems59329.2023.10417634) — IEEE International Conference on Micro and Nanotechnology for Power Generation and Energy Conversion Applications (PowerMEMS)
+- 2023: [Anomalously Abrupt Switching of Ferroelectric Wurtzites](http://arxiv.org/abs/2303.06103) — arXiv (Cornell University)
+- 2023: [Anomalously abrupt switching of wurtzite-structured ferroelectrics: simultaneous non-linear nucleation and growth model](https://doi.org/10.1039/d3mh00365e) — Materials Horizons
+- 2023: [Applied in-plane strain effects on the polarization response of ferroelectric hafnium zirconium oxide thin films](https://doi.org/10.1063/5.0165072) — Applied Physics Letters
+- 2023: [Assessment of flaws in cold‐sintered ZnO via acoustic wave speed and attenuation measurements](https://doi.org/10.1111/jace.19108) — Journal of the American Ceramic Society
+- 2023: [Atomic-scale polarization switching in wurtzite ferroelectrics](https://doi.org/10.1126/science.adh7670) — Science
+- 2023: [Correlation between cation order/disorder and the electrocaloric effect in the MLCCs of complex perovskite ferroelectrics](https://doi.org/10.1016/j.actamat.2023.118990) — Acta Materialia
+- 2023: [Deposition and dielectric characterization of highly oriented V2O5 thin films](https://doi.org/10.1557/s43579-023-00502-7) — MRS Communications
+- 2023: [Domain Wall Motion Across Microstructural Features in Polycrystalline Ferroelectric Films](https://doi.org/10.1016/j.actamat.2023.118871) — Acta Materialia
+- 2023: [Enhancement of second-order optical nonlinearities and UV second harmonic generation from periodically poled boron-substituted aluminum nitride thin films](https://doi.org/10.1117/12.2677814) — UV and Higher Energy Photonics: From Materials to Applications
+- 2023: [Exceptional high temperature retention in Al0.93B0.07N films](https://doi.org/10.1063/5.0152821) — Applied Physics Letters
+- 2023: [High field dielectric response in κ-Ga2O3 films](https://doi.org/10.1063/5.0169420) — Journal of Applied Physics
+- 2023: [Influence of doping and thickness on domain avalanches in lead zirconate titanate thin films](https://doi.org/10.1063/5.0149457) — Applied Physics Letters
+- 2023: [Large Enhancements in Optical and Piezoelectric Properties in Ferroelectric Zn1‐xMgxO Thin Films through Engineering Electronic and Ionic Anharmonicities](https://doi.org/10.1002/apxr.202300003) — Advanced Physics Research
+- 2023: [Polarity effects on wake‐up behavior of Al 0.94 B 0.06 N ferroelectrics](https://doi.org/10.1111/jace.19382) — Journal of the American Ceramic Society
+- 2023: [Reliability of piezoelectric films for MEMS](https://doi.org/10.35848/1347-4065/acf5f8) — Japanese Journal of Applied Physics
+- 2023: [Scaling up the cold sintering process of ceramics](https://doi.org/10.1016/j.jeurceramsoc.2023.04.061) — Journal of the European Ceramic Society
+- 2023: [Temperature dependence of dielectric nonlinearity of BaTiO 3 ceramics](https://doi.org/10.20517/microstructures.2023.43) — Microstructures
+- 2023: [The Interplay Between Ferroelectricity and Electrochemical Reactivity on the Surface of Binary Ferroelectric AlxB1‐xN](https://doi.org/10.1002/aelm.202300489) — Advanced Electronic Materials
+- 2023: [Thin-film PZT actuator performance in adjustable x-ray optic segments](http://dx.doi.org/10.1117/12.2675949) — venue unavailable
+- 2023: [Toward new ferroelectric nitride materials and devices: Aluminum boron nitride and aluminum scandium nitride ferroelectric high electron mobility transistors (FerroHEMTs)](https://doi.org/10.1016/bs.semsem.2023.09.016) — Semiconductors and semimetals
+- 2023: [Tuning Nb Solubility, Electrical Properties, and Imprint through PbO Stoichiometry in PZT Films](https://doi.org/10.3390/ma16113970) — Materials
+- 2023: [Wake up and retention in zinc magnesium oxide ferroelectric films](https://doi.org/10.1063/5.0153750) — Journal of Applied Physics
+- 2022: [32 Element Piezoelectric Micromachined Ultrasound Transducer (PMUT) Phased Array for Neuromodulation](https://doi.org/10.1109/ojuffc.2022.3196823) — IEEE Open Journal of Ultrasonics Ferroelectrics and Frequency Control
+- 2022: [Assessment of flaws in cold sintered ZnO via longitudinal ultrasonic wave speed and attenuation measurements](https://doi.org/10.1121/10.0016273) — The Journal of the Acoustical Society of America
+- 2022: [Automated Experiments of Local Non‐Linear Behavior in Ferroelectric Materials](https://doi.org/10.1002/smll.202204130) — Small
+- 2022: [Challenges in double-beam laser interferometry measurements of fully released piezoelectric films](https://doi.org/10.1063/5.0090278) — Journal of Applied Physics
+- 2022: [Correlation between Cation Order/Disorder and the Electrocaloric Effect in Relaxor Ferroelectrics](https://doi.org/10.2139/ssrn.4272554) — SSRN Electronic Journal
+- 2022: [Cracking behavior in lead zirconate titanate films with different Zr/Ti ratios](https://doi.org/10.1063/5.0106340) — Applied Physics Letters
+- 2022: [Development of Polymer-Ceramic-Metal Graded Acoustic Matching Layers via Cold Sintering](https://doi.org/10.1109/tuffc.2022.3148792) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2022: [Effect of Mg-doping and Fe-doping in lead zirconate titanate (PZT) thin films on electrical reliability](https://doi.org/10.1063/5.0101308) — Journal of Applied Physics
+- 2022: [Electrocaloric Effect of Perovskite High Entropy Oxide Films](https://doi.org/10.1002/aelm.202200352) — Advanced Electronic Materials
+- 2022: [Exploring leakage in dielectric films via automated experiments in scanning probe microscopy](https://doi.org/10.1063/5.0079217) — Applied Physics Letters
+- 2022: [Growth-microstructure-thermal property relations in AlN thin films](https://doi.org/10.1063/5.0106916) — Journal of Applied Physics
+- 2022: [Heat generation in PZT MEMS actuator arrays](https://doi.org/10.1063/5.0114670) — Applied Physics Letters
+- 2022: [Improving PMUT Receive Sensitivity via DC Bias and Piezoelectric Composition](https://doi.org/10.3390/s22155614) — Sensors
+- 2022: [Insole embedded lead zirconate-titanate film force sensor array](https://doi.org/10.1016/j.sna.2022.114097) — Sensors and Actuators A Physical
+- 2022: [Links between defect chemistry, conduction, and lifetime in heavily Nb doped lead zirconate titanate films](https://doi.org/10.1063/5.0117583) — Applied Physics Letters
+- 2022: [Machine Learning-Driven Automated Scanning Probe Microscopy for Ferroelectrics](https://doi.org/10.1017/s1431927622010972) — Microscopy and Microanalysis
+- 2022: [Space Charge Induced Flexoelectric Transducers for Energy Harvesting](https://doi.org/10.1109/powermems56853.2022.10007549) — International Conference on Micro and Nanotechnology for Power Generation and Energy Conversion Applications (PowerMEMS)
+- 2022: [Stress-balancing in piezoelectric adjustable x-ray optics](https://doi.org/10.1117/1.jatis.8.2.029004) — Journal of Astronomical Telescopes Instruments and Systems
+- 2022: [Thermal stress accommodation in dip cast lead zirconate‐titanate ferroelectric films on flexible substrates](https://doi.org/10.1111/jace.18355) — Journal of the American Ceramic Society
+- 2022: [Unique Ferroelectric Fatigue Behavior and Exceptional High Temperature Retention in Al0.93B0.07N Films](http://arxiv.org/abs/2208.06486) — arXiv (Cornell University)
+- 2021: [Activation energies for crystallization of manganese‐doped (K,Na)NbO 3 thin films deposited from a chemical solution](https://doi.org/10.1111/jace.17915) — Journal of the American Ceramic Society
+- 2021: [Adjustable X-ray Optics](https://doi.org/10.1142/9789811203800_0004) — WORLD SCIENTIFIC eBooks
+- 2021: [Antiferroelectrics: History, fundamentals, crystal chemistry, crystal structures, size effects, and applications](https://doi.org/10.1111/jace.17834) — Journal of the American Ceramic Society
+- 2021: [Cold Sintering of PZT 2-2 Composites for High Frequency Ultrasound Transducer Arrays](https://doi.org/10.3390/act10090235) — Actuators
+- 2021: [Cold sintering of the ceramic potassium sodium niobate, (K0.5Na0.5)NbO3, and influences on piezoelectric properties](https://doi.org/10.1016/j.jeurceramsoc.2021.10.002) — Journal of the European Ceramic Society
+- 2021: [Comparison of K0.5Na0.5NbO3 and PbZr0.52Ti0.48O3 compliant-mechanism-design energy harvesters](https://doi.org/10.1063/5.0037731) — Journal of Applied Physics
+- 2021: [Comparison of different sintering aids in cold sinter‐assisted densification of lead zirconate titanate](https://doi.org/10.1111/jace.17934) — Journal of the American Ceramic Society
+- 2021: [Ferroelectricity in boron-substituted aluminum nitride thin films](https://doi.org/10.1103/physrevmaterials.5.044412) — Physical Review Materials
+- 2021: [Ferroelectrics everywhere: Ferroelectricity in magnesium substituted zinc oxide thin films](https://doi.org/10.1063/5.0053755) — Journal of Applied Physics
+- 2021: [Flexible Thin-Film PZT Ultrasonic Transducers on Polyimide Substrates](https://doi.org/10.3390/s21031014) — Sensors
+- 2021: [Flexoelectric barium strontium titanate (BST) hydrophones](https://doi.org/10.1063/5.0038756) — Journal of Applied Physics
+- 2021: [Influence of graded doping on the long-term reliability of Nb-doped lead zirconate titanate films](https://doi.org/10.1016/j.actamat.2021.117251) — Acta Materialia
+- 2021: [Leakage current characteristics and DC resistance degradation mechanisms in Nb doped PZT films](https://doi.org/10.1063/5.0041927) — Journal of Applied Physics
+- 2021: [MEMS-based platforms for characterization of advanced functional materials](https://laas.hal.science/hal-03210652) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2021: [MEMS-based platforms for characterization of advanced functional materials: from Substantia to Potentia](https://laas.hal.science/hal-03424049) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2021: [Optical metrology of an adjustable x-ray mirror prototype](https://doi.org/10.1117/12.2594726) — venue unavailable
+- 2021: [Process development for adjustable x-ray mirrors](https://doi.org/10.1117/12.2595316) — venue unavailable
+- 2021: [Residual stress analysis of aluminum nitride piezoelectric micromachined ultrasonic transducers using Raman spectroscopy](https://doi.org/10.1063/5.0056302) — Journal of Applied Physics
+- 2021: [Strain gauging for on-orbit figure monitoring of adjustable X-ray optics: systems analyses](https://doi.org/10.1117/12.2595160) — venue unavailable
+- 2021: [Strongly temperature dependent ferroelectric switching in AlN, Al1-xScxN, and Al1-xBxN thin films](https://doi.org/10.1063/5.0057869) — Applied Physics Letters
+- 2021: [The influence of Mn doping on the leakage current mechanisms and resistance degradation behavior in lead zirconate titanate films](https://doi.org/10.1016/j.actamat.2021.116680) — Acta Materialia
+- 2021: [Thermal Conductivity of Aluminum Scandium Nitride for 5G Mobile Applications and Beyond](https://doi.org/10.1021/acsami.1c02912) — ACS Applied Materials & Interfaces
+- 2021: [Thermally stimulated depolarization current measurements on degraded lead zirconate titanate films](https://doi.org/10.1111/jace.17891) — Journal of the American Ceramic Society
+- 2021: [Wake‐Up in Al1−xBxN Ferroelectric Films](https://doi.org/10.1002/aelm.202100931) — Advanced Electronic Materials
+- 2020: [10 MHz Thin-Film PZT-Based Flexible PMUT Array: Finite Element Design and Characterization](https://doi.org/10.3390/s20154335) — Sensors
+- 2020: [Comparative Solution Synthesis of Mn Doped (Na,K)NbO3 Thin Films](https://doi.org/10.1002/chem.202000537) — Chemistry - A European Journal
+- 2020: [Design and Ultrasonic Characterization of a Thin-Film, Flexible, PMUT Array](https://doi.org/10.31399/asm.amp.2020-08.p015) — AM&P Technical Articles
+- 2020: [Electric field induced metallic behavior in thin crystals of ferroelectric α -In2Se3](https://doi.org/10.1063/5.0014945) — Applied Physics Letters
+- 2020: [Electrochemically driven degradation of chemical solution deposited ferroelectric thin-films in humid ambient](https://doi.org/10.1063/5.0003989) — Journal of Applied Physics
+- 2020: [Extrinsic contributions to the dielectric and pyroelectric properties of Pb0.99\[(Zr0.52Ti0.48)0.98Nb0.02\]O3 thin films on Si and Ni substrates](https://doi.org/10.1063/5.0014405) — Journal of Applied Physics
+- 2020: [Fabrication of Bimorph Lead Zirconate Titanate Thick Films on Metal Substrates Via the Cold Sintering Process](https://doi.org/10.2139/ssrn.3525136) — SSRN Electronic Journal
+- 2020: [Fabrication of bimorph lead zirconate titanate thick films on metal substrates via the cold sintering-assisted process](https://doi.org/10.1016/j.actamat.2020.05.053) — Acta Materialia
+- 2020: [Failure Mechanisms of Lead Zirconate Titanate Thin Films during Electromechanical Loading](https://doi.org/10.1109/ifcs-isaf41089.2020.9234833) — venue unavailable
+- 2020: [Ferroelectric Switching in Sub-20 nm Aluminum Scandium Nitride Thin Films](https://doi.org/10.1109/led.2020.3034576) — IEEE Electron Device Letters
+- 2020: [Local measurements of domain wall-induced self-heating in released PbZr0.52Ti0.48O3 films](https://doi.org/10.1063/5.0029582) — Journal of Applied Physics
+- 2020: [Mechanical failure dependence on the electrical history of lead zirconate titanate thin films](https://doi.org/10.1016/j.jeurceramsoc.2020.11.002) — Journal of the European Ceramic Society
+- 2020: [Model for the cold sintering of lead zirconate titanate ceramic composites](https://doi.org/10.1111/jace.17269) — Journal of the American Ceramic Society
+- 2020: [Non-linearity in engineered lead magnesium niobate (PbMg1/3Nb2/3O3) thin films](https://doi.org/10.1063/5.0003635) — Journal of Applied Physics
+- 2020: [Oxygen octahedral tilt ordering in (Na1/2Bi1/2)TiO3 ferroelectric thin films](https://doi.org/10.1063/1.5127212) — Applied Physics Letters
+- 2020: [Residual Stress and Ferroelastic Domain Reorientation in Declamped {001} Pb(Zr 0.3 Ti 0.7 )O 3 Films](https://doi.org/10.1109/tuffc.2020.2987438) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2020: [Thickness Dependence of crack initiation and propagation in stacks for piezoelectric microelectromechanical systems](https://doi.org/10.1016/j.actamat.2020.03.030) — Acta Materialia
+- 2019: [27.4 Multi-Beam Shared-Inductor Reconfigurable Voltage/SECE-Mode Piezoelectric Energy Harvesting of Multi-Axial Human Motion](https://doi.org/10.1109/isscc.2019.8662414) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2019: [A Multi-Beam Shared-Inductor Reconfigurable Voltage/SECE Mode Piezoelectric Energy Harvesting Interface Circuit](https://doi.org/10.1109/tbcas.2019.2942261) — IEEE Transactions on Biomedical Circuits and Systems
+- 2019: [A Photoacoustic Imaging Device Using Piezoelectric Micromachined Ultrasound Transducers (PMUTs)](https://doi.org/10.1109/tuffc.2019.2956463) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2019: [Additive Manufacturing of Ferroelectric-Oxide Thin-Film Multilayer Devices](https://doi.org/10.1021/acsami.9b17912) — ACS Applied Materials & Interfaces
+- 2019: [Dynamical Magnetic Field Accompanying the Motion of Ferroelectric Domain Walls](https://doi.org/10.1103/physrevlett.123.127601) — Physical Review Letters
+- 2019: [Effect of stresses on the dielectric and piezoelectric properties of Pb(Zr0.52Ti0.48)O3 thin films](https://doi.org/10.1063/1.5095765) — Journal of Applied Physics
+- 2019: [Experiments on a wireless power transfer system for wearable device with sol-gel thin-film PZT](https://doi.org/10.1088/1742-6596/1407/1/012063) — Journal of Physics Conference Series
+- 2019: [Modelling of the vertical deflection of ferroelectric bending tongues loaded at their free end](https://doi.org/10.1063/1.5082392) — AIP Advances
+- 2019: [Multi-Channel Signal-Generator ASIC for Acoustic Holograms](https://doi.org/10.1109/tuffc.2019.2938917) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2019: [Optimizing the energy balance to achieve autonomous self-powering for vigilant health and IoT applications](https://doi.org/10.1088/1742-6596/1407/1/012001) — Journal of Physics Conference Series
+- 2019: [Piezoelectric nanoelectromechanical systems integrating microcontact printed lead zirconate titanate films](https://doi.org/10.1088/1361-6439/ab60bf) — Journal of Micromechanics and Microengineering
+- 2019: [Polarity dependent DC resistance degradation and electrical breakdown in Nb doped PZT films](https://doi.org/10.1063/1.5115391) — APL Materials
+- 2019: [Ring PMUT array based miniaturized photoacoustic endoscopy device](https://doi.org/10.1117/12.2510000) — Photons Plus Ultrasound: Imaging and Sensing
+- 2019: [The effect of imprint on remanent piezoelectric properties and ferroelectric aging of PbZr 0.52 Ti 0.48 O 3 thin films](https://doi.org/10.1111/jace.16367) — Journal of the American Ceramic Society
+- 2019: [Thickness distribution of sputtered films on curved substrates for adjustable x-ray optics](https://doi.org/10.1117/1.jatis.5.2.021005) — Journal of Astronomical Telescopes Instruments and Systems
+- 2019: [Thin Film PZT-Based PMUT Arrays for Deterministic Particle Manipulation](https://doi.org/10.1109/tuffc.2019.2926211) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2018: [Annealing behavior and electrical properties of atomic layer deposited PbTiO3 and PZT films](https://doi.org/10.1016/j.jcrysgro.2018.04.004) — Journal of Crystal Growth
+- 2018: [Bismuth niobate thin films for dielectric energy storage applications](https://doi.org/10.1111/jace.15517) — Journal of the American Ceramic Society
+- 2018: [Cobalt doping to influence the electrical conductivity of (Bi 0.91 Dy 0.09 )FeO 3 ceramics](https://doi.org/10.1016/j.matlet.2018.04.125) — Materials Letters
+- 2018: [Cold sintering and electrical characterization of lead zirconate titanate piezoelectric ceramics](https://doi.org/10.1063/1.5004420) — APL Materials
+- 2018: [Design and fabrication of prototype piezoelectric adjustable X-ray mirrors](https://doi.org/10.1364/oe.26.027757) — Optics Express
+- 2018: [Design of piezoMEMS for high strain rate nanomechanical experiments](https://doi.org/10.1016/j.eml.2017.12.006) — Extreme Mechanics Letters
+- 2018: [Deterministic figure correction of piezoelectrically adjustable slumped glass optics](https://doi.org/10.1117/1.jatis.4.1.019004) — Journal of Astronomical Telescopes Instruments and Systems
+- 2018: [Effect of piezoelectric layer thickness and poling conditions on the performance of cantilever piezoelectric energy harvesters on Ni foils](https://doi.org/10.1016/j.sna.2018.02.019) — Sensors and Actuators A Physical
+- 2018: [Evaluation of High Frequency Piezoelectric Micromachined Ultrasound Transducers for Photoacoustic Imaging](https://doi.org/10.1109/icsens.2018.8589733) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2018: [High-Performance Piezoelectric Crystals, Ceramics, and Films](https://doi.org/10.1146/annurev-matsci-070616-124023) — Annual Review of Materials Research
+- 2018: [Improvement of reliability and dielectric breakdown strength of Nb‐doped lead zirconate titanate films via microstructure control of seed](https://doi.org/10.1111/jace.15940) — Journal of the American Ceramic Society
+- 2018: [Influence of PbO content on the dielectric failure of Nb‐doped {100}‐oriented lead zirconate titanate films](https://doi.org/10.1111/jace.16000) — Journal of the American Ceramic Society
+- 2018: [Integrated electronics for control of large-area piezoelectric arrays for adjustable optics](https://doi.org/10.1016/j.sna.2018.04.036) — Sensors and Actuators A Physical
+- 2018: [Materials and approaches for on-body energy harvesting](https://doi.org/10.1557/mrs.2018.33) — MRS Bulletin
+- 2018: [Piezoelectric MEMS Energy Harvesters for Powering Sensor Systems](https://doi.org/10.3390/proceedings2131103) — EUROSENSORS Conference (EUROSENSORS)
+- 2018: [Progress in development of adjustable optics for x-ray astronomy](https://doi.org/10.1117/12.2323283) — venue unavailable
+- 2018: [Pulsed-Laser Deposited 35 Bi(Mg1/2Ti1/2) O3-65 PbTiO3 Thin Films—Part I: Influence of Processing on Composition, Microstructure, and Ferroelectric Hysteresis](https://doi.org/10.1109/tuffc.2018.2824979) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2018: [Pulsed-Laser Deposited 35 Bi(Mg1/2Ti1/2)O3-65 PbTiO3 Thin Films—Part II: Influence of A-Site Deficiency and Thickness Scaling on Electric Properties](https://doi.org/10.1109/tuffc.2018.2825019) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2018: [Relaxor Behavior in Ordered Lead Magnesium Niobate (PbMg1/3Nb2/3O3) Thin Films](https://doi.org/10.1002/adfm.201804258) — Advanced Functional Materials
+- 2018: [Sputtered Lead Zirconate Titanate Thin Films Deposited on Silicon-on-Sapphire Substrates](https://doi.org/10.1109/imws-amp.2018.8457139) — IEEE MTT-S International Microwave Workshop Series on Advanced Materials and Processes for RF and THz Applications (IMWS-AMP)
+- 2018: [Strongly (001) Oriented Bimorph PZT Film on Metal Foils Grown by rf‐Sputtering for Wrist‐Worn Piezoelectric Energy Harvesters](https://doi.org/10.1002/adfm.201801327) — Advanced Functional Materials
+- 2018: [Theory‐Guided Synthesis of a Metastable Lead‐Free Piezoelectric Polymorph](https://doi.org/10.1002/adma.201800559) — Advanced Materials
+- 2018: [Thickness dependent response of domain wall motion in declamped {001} Pb(Zr0·3Ti0.7)O3 thin films](https://doi.org/10.1016/j.actamat.2018.03.046) — Acta Materialia
+- 2018: [Ultraviolet-assisted cold poling of Pb(Zr0.52Ti0.48)O3 films](https://doi.org/10.1007/s10853-018-2069-y) — Journal of Materials Science
+- 2018: [Voltage-Controlled Bistable Thermal Conductivity in Suspended Ferroelectric Thin-Film Membranes](https://doi.org/10.1021/acsami.8b04169) — ACS Applied Materials & Interfaces
+- 2018: [Wearable inertial energy harvester with sputtered bimorph lead zirconate titanate (PZT) thin-film beams](https://doi.org/10.1088/1361-665x/aad037) — Smart Materials and Structures
+- 2017: [A flexible, high-performance magnetoelectric heterostructure of (001) oriented Pb(Zr0.52Ti0.48)O3film grown on Ni foil](https://doi.org/10.1063/1.4993239) — APL Materials
+- 2017: [A wrist-worn rotational energy harvester utilizing magnetically plucked {001} oriented bimorph PZT thin-film beams](https://doi.org/10.1109/transducers.2017.7994065) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2017: [Declamped Piezoelectric Coefficients in Patterned 70/30 Lead Magnesium Niobate–Lead Titanate Thin Films](https://doi.org/10.1002/adfm.201605014) — Advanced Functional Materials
+- 2017: [Development of crystallographic texture in chemical solution deposited lead zirconate titanate seed layers](https://doi.org/10.1111/jace.15019) — Journal of the American Ceramic Society
+- 2017: [Effect of lead content on the performance of niobium‐doped {100} textured lead zirconate titanate films](https://doi.org/10.1111/jace.14892) — Journal of the American Ceramic Society
+- 2017: [Enhanced dielectric and piezoelectric responses in Zn1-xMgxO thin films near the phase separation boundary](https://doi.org/10.1063/1.4973756) — Applied Physics Letters
+- 2017: [Fabrication and characterization of mechanical resonators integrating microcontact printed PZT films](https://doi.org/10.1109/isaf.2017.8000219) — venue unavailable
+- 2017: [High-temperature crystallized thin-film PZT on thin polyimide substrates](https://doi.org/10.1063/1.4990052) — Journal of Applied Physics
+- 2017: [High-temperature thermoelectric characterization of filled strontium barium niobates: power factors and carrier concentrations](https://doi.org/10.1557/jmr.2017.18) — Journal of materials research/Pratt's guide to venture capital sources
+- 2017: [Highly accelerated lifetime testing of potassium sodium niobate thin films](https://doi.org/10.1063/1.4995618) — Applied Physics Letters
+- 2017: [L. Eric Cross of Pennsylvania StateUniversity remembered](https://doi.org/10.1557/mrs.2017.45) — MRS Bulletin
+- 2017: [Lynx Mission concept status](https://doi.org/10.1117/12.2273911) — venue unavailable
+- 2017: [Materials Engineering](https://doi.org/10.1017/9781316217818) — Cambridge University Press eBooks
+- 2017: [Materials Engineering: Bonding, Structure, and Structure-Property Relationships](https://www.amazon.com/Materials-Engineering-Structure-Structure-Property-Relationships/dp/1107103789) — venue unavailable
+- 2017: [Movers, shakers, and storers of charge: The legacy of ferroelectricians L. Eric Cross and Robert E. Newnham](https://doi.org/10.1111/jace.15021) — Journal of the American Ceramic Society
+- 2017: [Physically based DC lifetime model for lead zirconate titanate films](https://doi.org/10.1063/1.4994992) — Applied Physics Letters
+- 2017: [Piezoelectric thin films on polyimide substrates for flexible piezoelectric devices](https://doi.org/10.1109/drc.2017.7999459) — Conference digest
+- 2017: [Portable High-Frequency Ultrasound Imaging System Design and Hardware Considerations](https://doi.org/10.1201/b15511-9) — CRC Press eBooks
+- 2017: [The role of ceramic and glass science research in meeting societal challenges: Report from an NSF ‐sponsored workshop](https://doi.org/10.1111/jace.14881) — Journal of the American Ceramic Society
+- 2017: [Thickness‐dependent domain wall reorientation in 70/30 lead magnesium niobate‐ lead titanate thin films](https://doi.org/10.1111/jace.14927) — Journal of the American Ceramic Society
+- 2016: [Additively patterned ferroelectric thin films with vertical sidewalls](https://doi.org/10.1111/jace.14566) — Journal of the American Ceramic Society
+- 2016: [Coherent Growth of α-Fe2O3in Ti and Nd Co-doped BiFeO3Thin Films](https://doi.org/10.1080/21663831.2016.1160260) — Materials Research Letters
+- 2016: [Effect of Mechanical Constraint on Domain Reorientation in Predominantly {111}‐Textured Lead Zirconate Titanate Films](https://doi.org/10.1111/jace.14159) — Journal of the American Ceramic Society
+- 2016: [Efficient Piezoelectric Energy Harvesters Utilizing (001) Textured Bimorph PZT Films on Flexible Metal Foils](https://doi.org/10.1002/adfm.201601347) — Advanced Functional Materials
+- 2016: [Excimer laser assisted re-oxidation of BaTiO3 thin films on Ni metal foils](https://doi.org/10.1063/1.4937996) — Journal of Applied Physics
+- 2016: [Fast Magnetic Domain-Wall Motion in a Ring-Shaped Nanowire Driven by a Voltage](https://doi.org/10.1021/acs.nanolett.5b05046) — Nano Letters
+- 2016: [Filled oxygen‐deficient strontium barium niobates](https://doi.org/10.1111/jace.14598) — Journal of the American Ceramic Society
+- 2016: [In situ X-ray diffraction of lead zirconate titanate piezoMEMS cantilever during actuation](https://doi.org/10.1016/j.matdes.2016.09.011) — Materials & Design
+- 2016: [Laboratory demonstration of the piezoelectric figure correction of a cylindrical slumped glass optic](https://doi.org/10.1117/12.2233827) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Management of Lead Content for Growth of {001}‐Oriented Lead Magnesium Niobate‐Lead Titanate Thin Films](https://doi.org/10.1111/jace.14191) — Journal of the American Ceramic Society
+- 2016: [Piezoelectric Compliant Mechanism Energy Harvesters Excited Under Large Base Accelerations](https://doi.org/10.1115/detc2016-59196) — venue unavailable
+- 2016: [Piezoelectric compliant mechanism energy harvesters under large base excitations](https://doi.org/10.1088/0964-1726/25/9/095023) — Smart Materials and Structures
+- 2016: [Progress towards a multi-modal capsule endoscopy device featuring microultrasound imaging](https://doi.org/10.1109/ultsym.2016.7728692) — IEEE International Ultrasonics Symposium
+- 2016: [Relaxor Ferroelectric Behavior in Barium Strontium Titanate](https://doi.org/10.1111/jace.14109) — Journal of the American Ceramic Society
+- 2016: [Scaling Effects in Perovskite Ferroelectrics: Fundamental Limits and Process‐Structure‐Property Relations](https://doi.org/10.1111/jace.14387) — Journal of the American Ceramic Society
+- 2016: [The Effects of Low Oxygen Activity Conditions on the Phase Equilibria and Cation Occupancy of Strontium Barium Niobate](https://doi.org/10.1111/jace.14351) — Journal of the American Ceramic Society
+- 2016: [The effect of substrate clamping on the paraelectric to antiferroelectric phase transition in Nd-doped BiFeO3 thin films](https://doi.org/10.1016/j.tsf.2016.10.004) — Thin Solid Films
+- 2016: [Toward large-area sub-arcsecond x-ray telescopes II](https://doi.org/10.1117/12.2238247) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Unleashing Strain Induced Ferroelectricity in Complex Oxide Thin Films via Precise Stoichiometry Control](https://doi.org/10.1002/adfm.201602767) — Advanced Functional Materials
+- 2016: [Visualization of dielectric constant-electric field-temperature phase maps for imprinted relaxor ferroelectric thin films](https://doi.org/10.1063/1.4944774) — Applied Physics Letters

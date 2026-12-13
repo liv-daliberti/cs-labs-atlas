@@ -1,0 +1,71 @@
+# Abhronil Sengupta
+
+65 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Bayesian Optimization of Crossbar-Based Compute-In-Memory System Design for Efficient DNN Inference](https://arxiv.org/abs/2605.08461) — arXiv (Cornell University)
+- 2026: [Leveraging Intrinsic Physics of Spintronic Devices for Neuromorphic Computing](https://doi.org/10.1109/mwscas67364.2026.11680887) — Conference proceedings
+- 2026: [NeuroAI and Beyond: Bridging Between Advances in Neuroscience and Artificial Intelligence](https://repository.cshl.edu/id/eprint/42184/1/10.48550.arXiv.2604.18637.pdf) — Cold Spring Harbor Laboratory Institutional Repository (Cold Spring Harbor Laboratory)
+- 2026: [Neuromorphic Reinforcement Learning for Quadruped Locomotion Control on Uneven Terrain](https://arxiv.org/abs/2605.09595) — arXiv (Cornell University)
+- 2026: [PARADIGM: Programmable, Analog, and Reconfigurable Active Dendrites Implementing Gain Modulation](https://doi.org/10.1145/3801488.3810459) — ACM International Conference on Computing Frontiers: Workshops and Special Sessions (CF Companion)
+- 2026: [RMAAT: Astrocyte-Inspired Memory Compression and Replay for Efficient Long-Context Transformers](http://arxiv.org/abs/2601.00426) — arXiv (Cornell University)
+- 2026: [STAR: Astrocyte-Inspired State-Augmented Repair for Supervised Memristive AI Hardware Systems](https://arxiv.org/abs/2607.15415) — arXiv (Cornell University)
+- 2026: [Scalable Equilibrium Propagation via Intermediate Error Signals for Deep Convolutional CRNNs](https://arxiv.org/abs/2508.15989) — arXiv (Cornell University)
+- 2026: [Trilinear Compute-in-Memory Architecture for Energy-Efficient Transformer Acceleration](http://arxiv.org/abs/2604.07628) — arXiv (Cornell University)
+- 2025: [Astrocyte Regulated Neuromorphic Central Pattern Generator Control of Legged Robotic Locomotion](https://doi.org/10.1109/tcds.2025.3599472) — IEEE Transactions on Cognitive and Developmental Systems
+- 2025: [Benchmarking Spiking Neural Network Learning Methods With Varying Locality](https://doi.org/10.1109/access.2025.3582564) — IEEE Access
+- 2025: [Delving Deeper Into Astromorphic Transformers](https://doi.org/10.1109/tcds.2025.3564285) — IEEE Transactions on Cognitive and Developmental Systems
+- 2025: [Dendritic Computing with Multigate Ferroelectric Field-Effect Transistors](https://doi.org/10.1021/acs.nanolett.5c03241) — Nano Letters
+- 2025: [Introduction to Neuromorphic Computing](https://doi.org/10.1017/9781009564335) — Cambridge University Press eBooks
+- 2025: [Neuromorphic Cybersecurity with Semi-supervised Lifelong Learning](https://doi.org/10.1109/icons69015.2025.00043) — International Conference on Neuromorphic Systems (ICONS)
+- 2025: [P-SpikeSSM: Harnessing Probabilistic Spiking State Space Models for Long-Range Dependency Tasks](http://arxiv.org/abs/2406.02923) — arXiv (Cornell University)
+- 2025: [Spatio-Temporal Pruning for Compressed Spiking Large Language Models](http://arxiv.org/abs/2508.20122) — arXiv (Cornell University)
+- 2025: [Synaptic Weight Cell Enabled by Ferroelectric FETs With Gate Side Charge Injection](https://doi.org/10.1109/led.2025.3566673) — IEEE Electron Device Letters
+- 2025: [Toward Variation-Tolerant Ferroelectric Neural Computing: Special Session Paper](https://doi.org/10.1109/mwscas53549.2025.11244385) — Conference proceedings
+- 2024: [Deep unsupervised learning using spike-timing-dependent plasticity](https://doi.org/10.1088/2634-4386/ad3a95) — Neuromorphic Computing and Engineering
+- 2024: [Device Feasibility Analysis of Multi-level FeFETs for Neuromorphic Computing](https://doi.org/10.1109/aicas59952.2024.10595900) — venue unavailable
+- 2024: [Equilibrium-Based Learning Dynamics in Spiking Architectures](http://dx.doi.org/10.1109/iscas58744.2024.10558225) — IEEE International Symposium on Circuits and Systems proceedings
+- 2024: [Exploring Extreme Quantization in Spiking Language Models](https://doi.org/10.1109/icons62911.2024.00047) — International Conference on Neuromorphic Systems (ICONS)
+- 2024: [Hardware in Loop Learning with Spin Stochastic Neurons](https://doi.org/10.1002/aisy.202300805) — Advanced Intelligent Systems
+- 2024: [Hydrogen-induced tunable remanent polarization in a perovskite nickelate](https://doi.org/10.1038/s41467-024-49213-0) — Nature Communications
+- 2024: [Scaling SNNs Trained Using Equilibrium Propagation to Convolutional Architectures](https://doi.org/10.1109/icons62911.2024.00054) — International Conference on Neuromorphic Systems (ICONS)
+- 2024: [Self-sensitizable neuromorphic device based on adaptive hydrogen gradient](https://doi.org/10.1016/j.matt.2024.03.002) — Matter
+- 2024: [SpikingBERT: Distilling BERT to Train Spiking Language Models Using Implicit Differentiation](https://doi.org/10.1609/aaai.v38i10.28975) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Spintronic neural systems](https://doi.org/10.1038/s44287-024-00107-9) — Nature Reviews Electrical Engineering
+- 2024: [Stochastic Spiking Neural Networks with First-to-Spike Coding](https://doi.org/10.1109/icons62911.2024.00012) — International Conference on Neuromorphic Systems (ICONS)
+- 2024: [Variation-Resilient FeFET-Based In-Memory Computing Leveraging Probabilistic Deep Learning](https://doi.org/10.1109/ted.2024.3378223) — IEEE Transactions on Electron Devices
+- 2023: [Artificial Intelligence-Enhanced, Multi-Level, Modular System Design](https://doi.org/10.2172/2430208) — venue unavailable
+- 2023: [Astromorphic Self-Repair of Neuromorphic Hardware Systems](https://doi.org/10.1609/aaai.v37i6.25947) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Cross-Layer Optimizations for Ferroelectric Neuromorphic Computing](http://dx.doi.org/10.1109/mwscas57524.2023.10406022) — Conference proceedings
+- 2023: [Hybrid stochastic synapses enabled by scaled ferroelectric field-effect transistors](https://doi.org/10.1063/5.0132242) — Applied Physics Letters
+- 2023: [Hydrogenated VO2 Bits for Probabilistic Computing](https://doi.org/10.1109/led.2023.3303875) — IEEE Electron Device Letters
+- 2023: [Leveraging Probabilistic Switching in Superparamagnets for Temporal Information Encoding in Neuromorphic Systems](https://doi.org/10.1109/tcad.2022.3233926) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2023: [Leveraging Voltage-Controlled Magnetic Anisotropy to Solve Sneak Path Issues in Crossbar Arrays](http://dx.doi.org/10.1109/ted.2023.3246949) — IEEE Transactions on Electron Devices
+- 2023: [Selective area doping for Mott neuromorphic electronics](https://doi.org/10.1126/sciadv.ade4838) — Science Advances
+- 2023: [Sequence Learning Using Equilibrium Propagation](http://dx.doi.org/10.24963/ijcai.2023/329) — International Joint Conference on Artificial Intelligence
+- 2022: [All‐Electric Nonassociative Learning in Nickel Oxide](https://doi.org/10.1002/aisy.202200069) — Advanced Intelligent Systems
+- 2022: [Complex Oxides for Brain‐Inspired Computing: A Review](https://doi.org/10.1002/adma.202203352) — Advanced Materials
+- 2022: [Cyber-Neuro RT: Real-time Neuromorphic Cybersecurity](https://doi.org/10.1016/j.procs.2022.11.102) — Procedia Computer Science
+- 2022: [Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware](https://doi.org/10.1145/3571155) — ACM Computing Surveys
+- 2022: [Hybrid Neuromorphic Systems: An Algorithm-Application-Hardware-Neuroscience Co-Design Perspective: Invited Special Session Paper](https://doi.org/10.1109/aicas54282.2022.9869925) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2022: [Neuroevolution Guided Hybrid Spiking Neural Network Training](https://doi.org/10.3389/fnins.2022.838523) — Frontiers in Neuroscience
+- 2022: [Reconfigurable perovskite nickelate electronics for artificial intelligence](https://doi.org/10.1126/science.abj7943) — Science
+- 2022: [Skipper: Enabling efficient SNN training through activation-checkpointing and time-skipping](https://doi.org/10.1109/micro56248.2022.00047) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Switching Dynamics in Vanadium Dioxide-Based Stochastic Thermal Neurons](https://doi.org/10.1109/ted.2022.3168248) — IEEE Transactions on Electron Devices
+- 2022: [Synthesis and electrical behavior of VO2 thin films grown on SrRuO3 electrode layers](https://doi.org/10.1116/6.0001798) — Journal of Vacuum Science & Technology A Vacuum Surfaces and Films
+- 2021: [Emulation of Astrocyte Induced Neural Phase Synchrony in Spin-Orbit Torque Oscillator Neurons](https://doi.org/10.3389/fnins.2021.699632) — Frontiers in Neuroscience
+- 2021: [Gesture-SNN: Co-optimizing accuracy, latency and energy of SNNs for neuromorphic vision sensors](https://doi.org/10.1109/islped52811.2021.9502506) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2021: [Intrinsic synaptic plasticity of ferroelectric field effect transistors for online learning](https://doi.org/10.1063/5.0064860) — Applied Physics Letters
+- 2021: [On the Self-Repair Role of Astrocytes in STDP Enabled Unsupervised SNNs](https://doi.org/10.3389/fnins.2020.603796) — Frontiers in Neuroscience
+- 2020: [All-Spin Bayesian Neural Networks](https://doi.org/10.1109/ted.2020.2968223) — IEEE Transactions on Electron Devices
+- 2020: [Exploiting Oxide Based Resistive RAM Variability for Bayesian Neural Network Hardware Design](https://doi.org/10.1109/tnano.2020.2982819) — IEEE Transactions on Nanotechnology
+- 2020: [Exploring the Connection Between Binary and Spiking Neural Networks](https://doi.org/10.3389/fnins.2020.00535) — Frontiers in Neuroscience
+- 2020: [NEBULA: A Neuromorphic Spin-Based Ultra-Low Power Architecture for SNNs and ANNs](https://doi.org/10.1109/isca45697.2020.00039) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2020: [Power System Disturbance Classification With Online Event-Driven Neuromorphic Computing](https://doi.org/10.1109/tsg.2020.3043782) — IEEE Transactions on Smart Grid
+- 2020: [Revisiting Stochastic Computing in the Era of Nanoscale Nonvolatile Technologies](https://doi.org/10.1109/tvlsi.2020.2991679) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2020: [RxNN: A Framework for Evaluating Deep Neural Networks on Resistive Crossbars](https://doi.org/10.1109/tcad.2020.3000185) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Stochastic magnetoelectric neuron for temporal information encoding](https://doi.org/10.1063/1.5138951) — Applied Physics Letters
+- 2020: [Training Deep Spiking Neural Networks for Energy-Efficient Neuromorphic Computing](https://doi.org/10.1109/icassp40776.2020.9053914) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [Programmable Non-Volatile Memory Design Featuring Reconfigurable In-Memory Operations](https://doi.org/10.1109/iscas.2019.8702534) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [TraNNsformer: Clustered Pruning on Crossbar-Based Architectures for Energy-Efficient Neural Networks](https://doi.org/10.1109/tcad.2019.2946820) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems

@@ -1,0 +1,83 @@
+# Guohong Cao
+
+77 attributed papers in the current PSU build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Copot-2025: Six-month Observation of Honeypots](https://doi.org/10.1109/iccworkshops63917.2026.11586397) — IEEE International Conference on Communications workshops
+- 2026: [Edge-Assisted Cooperative Perception in Vehicular Networks: System Design and Research Challenges](https://doi.org/10.1109/mvt.2026.3679099) — IEEE Vehicular Technology Magazine
+- 2026: [Exploiting Feature Non-IIDness for Untargeted Data Poisoning Attacks in Byzantine-Robust Federated Learning](https://doi.org/10.1109/cns69863.2026.11720876) — IEEE Conference on Communications and Network Security
+- 2025: [Adaptive 360-Degree Video Streaming with Super-Resolution and Interpolation](https://doi.org/10.1109/vr59515.2025.00028) — IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
+- 2025: [Cooperative Traffic Map Construction in Vehicular Networks](https://doi.org/10.1109/infocom55648.2025.11044579) — venue unavailable
+- 2025: [Learning-Based Internet of Things Honeypots for Cyber Deception](https://doi.org/10.1109/msec.2025.3601986) — IEEE Security & Privacy
+- 2025: [Occlusion-Aware Camera Selection in Vehicular Networks](https://doi.org/10.1109/tvt.2025.3559718) — IEEE Transactions on Vehicular Technology
+- 2024: [DeepApnea: Deep Learning Based Sleep Apnea Detection Using Smartwatches](https://doi.org/10.1109/percom59722.2024.10494473) — IEEE International Conference on Pervasive Computing and Communications
+- 2024: [Edge-Assisted Camera Selection in Vehicular Networks](https://doi.org/10.1109/infocom52122.2024.10621152) — venue unavailable
+- 2024: [Edge-Assisted Relevance-Aware Perception Dissemination in Vehicular Networks](https://doi.org/10.1109/icdcs60910.2024.00072) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2024: [HoneyLLM: Enabling Shell Honeypots with Large Language Models](https://doi.org/10.1109/cns62487.2024.10735663) — IEEE Conference on Communications and Network Security
+- 2024: [Mobile-LLaMA: Instruction Fine-Tuning Open-Source LLM for Network Analysis in 5G Networks](https://doi.org/10.1109/mnet.2024.3421306) — IEEE Network
+- 2024: [Thermal-Aware Scheduling for Deep Learning on Mobile Devices With NPU](https://doi.org/10.1109/tmc.2024.3379501) — IEEE Transactions on Mobile Computing
+- 2023: [Communication-Efficient Federated Learning for Heterogeneous Edge Devices Based on Adaptive Gradient Quantization](https://doi.org/10.1109/infocom53939.2023.10228970) — venue unavailable
+- 2023: [Deep Learning on Mobile Devices With Neural Processing Units](https://doi.org/10.1109/mc.2022.3215780) — Computer
+- 2023: [Energy-Efficient 360-Degree Video Streaming on Multicore-Based Mobile Devices](https://doi.org/10.1109/infocom53939.2023.10228863) — venue unavailable
+- 2023: [HoneyIoT: Adaptive High-Interaction Honeypot for IoT Devices Through Reinforcement Learning](https://doi.org/10.1145/3558482.3590195) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2023: [Predicting GPU Failures With High Precision Under Deep Learning Workloads](https://doi.org/10.1145/3579370.3594777) — ACM International Conference on Systems and Storage
+- 2023: [Protecting Control Commands Using Low-Cost EM Sensors in the Smart Grid](http://dx.doi.org/10.1109/cns59707.2023.10288961) — IEEE Conference on Communications and Network Security
+- 2022: [AccSleepNet: An Axis-Aware Hybrid Deep Fusion Model for Sleep Stage Classification Using Wrist-Worn Accelerometer Data](http://dx.doi.org/10.1109/bibm55620.2022.9994962) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2022: [Deep Learning Video Analytics Through Online Learning Based Edge Computing](https://doi.org/10.1109/twc.2022.3164598) — IEEE Transactions on Wireless Communications
+- 2022: [Deep Learning on Mobile Devices Through Neural Processing Units and Edge Computing](https://doi.org/10.1109/infocom48880.2022.9796929) — venue unavailable
+- 2022: [EQMS: An improved energy-aware and QoE-aware video streaming policy across multiple competitive mobile devices](https://doi.org/10.1007/s11276-022-03199-z) — Wireless Networks
+- 2022: [Energy-Efficient and QoE-Aware 360-Degree Video Streaming on Mobile Devices](https://doi.org/10.1109/icdcs54860.2022.00100) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [HoneyCam: Scalable High-Interaction Honeypot for IoT Cameras Based on 360-Degree Video](https://doi.org/10.1109/cns56114.2022.9947265) — IEEE Conference on Communications and Network Security
+- 2022: [Macrotile: Toward QoE-Aware and Energy-Efficient 360-Degree Video Streaming](https://doi.org/10.1109/tmc.2022.3233022) — IEEE Transactions on Mobile Computing
+- 2022: [Worker Selection for On-Demand Crowdsourcing](https://doi.org/10.1109/icccn54977.2022.9868898) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2021: [A Framework for Personalized Location Privacy](https://doi.org/10.1109/tmc.2021.3055865) — IEEE Transactions on Mobile Computing
+- 2021: [ApneaDetector](https://doi.org/10.1145/3463514) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2021: [Caching increases the capacity of wireless networks](https://doi.org/10.1049/pbte096e_ch10) — Institution of Engineering and Technology eBooks
+- 2021: [Deep Learning Video Analytics Through Edge Computing and Neural Processing Units on Mobile Devices](https://doi.org/10.1109/tmc.2021.3105953) — IEEE Transactions on Mobile Computing
+- 2021: [Deep Learning Video Analytics on Edge Computing Devices](https://doi.org/10.1109/secon52354.2021.9491614) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2021: [Deep Reinforcement Learning-Based Server Selection for Mobile Edge Computing](https://doi.org/10.1109/tvt.2021.3124127) — IEEE Transactions on Vehicular Technology
+- 2021: [Efficient Execution of Deep Neural Networks on Mobile Devices with NPU](https://doi.org/10.1145/3412382.3458272) — International Conference on Information Processing in Sensor Networks (IPSN)
+- 2021: [Event Attendance Prediction in Social Networks](https://doi.org/10.1007/978-3-030-89262-3) — SpringerBriefs in statistics
+- 2021: [Popularity-Aware 360-Degree Video Streaming](https://doi.org/10.1109/infocom42981.2021.9488856) — venue unavailable
+- 2020: [Context-Aware and Energy-Aware Video Streaming on Smartphones](https://doi.org/10.1109/tmc.2020.3019341) — IEEE Transactions on Mobile Computing
+- 2020: [FastVA: Deep Learning Video Analytics Through Edge Processing and NPU in Mobile](https://doi.org/10.1109/infocom41043.2020.9155476) — venue unavailable
+- 2020: [MLGuard: Mitigating Poisoning Attacks in Privacy Preserving Distributed Collaborative Learning](https://doi.org/10.1109/icccn49398.2020.9209670) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2020: [Multi-User Competitive Energy-Aware and QoE-Aware Video Streaming on Mobile Devices](https://doi.org/10.1145/3416013.3426455) — ACM Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet)
+- 2020: [Preserving personalized location privacy in ride-hailing service](https://doi.org/10.26599/tst.2020.9010010) — Tsinghua Science & Technology
+- 2020: [TargetFinder](https://doi.org/10.1145/3375878) — ACM Transactions on Internet of Things
+- 2019: [Energy-Aware and Context-Aware Video Streaming on Smartphones](https://doi.org/10.1109/icdcs.2019.00090) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Expertise-Aware Truth Analysis and Task Allocation in Mobile Crowdsourcing](https://doi.org/10.1109/tmc.2019.2955688) — IEEE Transactions on Mobile Computing
+- 2019: [HideMe: Privacy-Preserving Photo Sharing on Social Networks](https://doi.org/10.1109/infocom.2019.8737466) — venue unavailable
+- 2019: [Maintaining Social Connections through Direct Link Placement in Wireless Networks](https://doi.org/10.1109/icdcs.2019.00052) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Multi-Agent Reinforcement Learning for Efficient Content Caching in Mobile D2D Networks](https://doi.org/10.1109/twc.2019.2894403) — IEEE Transactions on Wireless Communications
+- 2019: [Popularity-Aware Caching Increases the Capacity of Wireless Networks](https://doi.org/10.1109/tmc.2019.2892419) — IEEE Transactions on Mobile Computing
+- 2019: [Smartphone-Based Point-of-Care Microfluidic Platform Fabricated with a ZnO Nanorod Template for Colorimetric Virus Detection](https://doi.org/10.1021/acssensors.9b01927) — ACS Sensors
+- 2018: [Energy-Aware CPU Frequency Scaling for Mobile Video Streaming](https://doi.org/10.1109/tmc.2018.2878842) — IEEE Transactions on Mobile Computing
+- 2018: [Energy-Efficient Computation Offloading for Multicore-Based Mobile Devices](https://doi.org/10.1109/infocom.2018.8485875) — venue unavailable
+- 2018: [Mitigating Stealthy False Data Injection Attacks Against State Estimation in Smart Grid](https://doi.org/10.1109/cns.2018.8433215) — IEEE Conference on Communications and Network Security
+- 2018: [Peer-Assisted Computation Offloading in Wireless Networks](https://doi.org/10.1109/twc.2018.2827369) — IEEE Transactions on Wireless Communications
+- 2018: [Point-of-care microfluidic platform using zno nanowire template for virus detection by plasmonic colorimetric reaction](https://pennstate.pure.elsevier.com/en/publications/point-of-care-microfluidic-platform-using-zno-nanowire-template-f) — venue unavailable
+- 2018: [Preserving Location Privacy in Ride-Hailing Service](https://doi.org/10.1109/cns.2018.8433221) — IEEE Conference on Communications and Network Security
+- 2018: [Proactively Placing Static Relays With Social-Link Awareness in Mobile Social Networks](https://doi.org/10.1109/tvt.2018.2889228) — IEEE Transactions on Vehicular Technology
+- 2017: [Characterizing and optimizing background data transfers on smartwatches](https://doi.org/10.1109/icnp.2017.8117536) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2017: [Context-Aware Task Offloading for Wearable Devices](https://doi.org/10.1109/icccn.2017.8038470) — International Conference on Computer Communication and Networks (ICCCN)
+- 2017: [Energy-Aware Advertising Through Quality-Aware Prefetching on Smartphones](https://doi.org/10.1109/mass.2017.24) — IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)
+- 2017: [Graphical approach for influence maximization in social networks under generic threshold-based non-submodular model](https://doi.org/10.1109/bigdata.2017.8258017) — IEEE International Conference on Big Data (BigData)
+- 2017: [Maintaining Social Links through Amplify-and-Forward in Wireless Networks](https://doi.org/10.1145/3084041.3084055) — ACM International Symposium on Mobile Ad Hoc Networking and Computing (MobiHoc)
+- 2017: [Movement-Based Incentive for Crowdsourcing](https://doi.org/10.1109/tvt.2017.2654355) — IEEE Transactions on Vehicular Technology
+- 2017: [Multilayer MANET routing with social-cognitive learning](https://doi.org/10.1109/milcom.2017.8170811) — IEEE Military Communications Conference (MILCOM)
+- 2017: [Photo crowdsourcing for area coverage in resource constrained environments](https://doi.org/10.1109/infocom.2017.8056963) — venue unavailable
+- 2017: [Prefetch-Based Energy Optimization on Smartphones](https://doi.org/10.1109/twc.2017.2769646) — IEEE Transactions on Wireless Communications
+- 2017: [Privacy Disclosure through Smart Meters: Reactive Power Based Attack and Defense](https://doi.org/10.1109/dsn.2017.13) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2017: [Quality-Aware Traffic Offloading in Wireless Networks](https://doi.org/10.1109/tmc.2017.2690296) — IEEE Transactions on Mobile Computing
+- 2017: [SleepMonitor](https://doi.org/10.1145/3130969) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2017: [TIDE: A User-Centric Tool for Identifying Energy Hungry Applications on Smartphones](https://doi.org/10.1109/tnet.2016.2639061) — IEEE/ACM Transactions on Networking
+- 2017: [TeamPhone: Networking SmartPhones for Disaster Recovery](https://doi.org/10.1109/tmc.2017.2695452) — IEEE Transactions on Mobile Computing
+- 2017: [Transient Community Detection and Its Application to Data Forwarding in Delay Tolerant Networks](https://doi.org/10.1109/tnet.2017.2708090) — IEEE/ACM Transactions on Networking
+- 2017: [VideoMec](https://doi.org/10.1145/3055031.3055089) — ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN)
+- 2016: [Cache increases the capacity of wireless networks](https://doi.org/10.1109/infocom.2016.7524443) — venue unavailable
+- 2016: [Improving sensor network immunity under worm attacks: A software diversity approach](https://doi.org/10.1016/j.adhoc.2016.04.011) — Ad Hoc Networks
+- 2016: [Infectious Disease Containment Based on a Wireless Sensor System](https://doi.org/10.1109/access.2016.2551199) — IEEE Access
+- 2016: [Networking smartphones for disaster recovery](https://doi.org/10.1109/percom.2016.7456503) — IEEE International Conference on Pervasive Computing and Communications
+- 2016: [Resource-Aware Approaches for Truth Analysis in Crowdsourcing](https://doi.org/10.1109/mass.2016.014) — IEEE International Conference on Mobile Ad-Hoc and Sensor Systems (MASS)
