@@ -557,3 +557,25 @@ def test_capture_bound_review_does_not_verify_a_changed_snapshot(tmp_path, monke
     out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
     assert out['verified'] is False
     assert out['sha256'] == 'b' * 64
+
+
+@pytest.mark.parametrize('selected_year,verified', [('2020', True), ('2021', False)])
+def test_archived_selected_url_requires_its_actual_capture_version(tmp_path, monkeypatch, selected_year, verified):
+    import hashlib
+    import sqlite3
+    import zlib
+    original_url = 'http://lab.example/people'
+    actual = 'https://web.archive.org/web/20200222124511id_/' + original_url
+    selected = 'https://web.archive.org/web/' + selected_year + '0222124511id_/' + original_url
+    body = b'<h1>Ada Example</h1><p>Own research group</p>'
+    digest = hashlib.sha256(body).hexdigest()
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text,capture_url text,sha256 text,status int,content blob)')
+        con.execute('insert into captures values (?,?,?,?,?)', (original_url, actual, digest, 200, zlib.compress(body)))
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', coverage='website', url=selected, sha256=digest)
+    assert W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]['verified'] is verified
