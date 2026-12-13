@@ -26,7 +26,7 @@ def main():
     records = []
     for seed in seeds:
         u = seed['url']
-        mode = S.host_use('psu', urllib.parse.urlsplit(u).netloc)
+        mode = 'wayback-only' if seed.get('archive_only') else S.host_use('psu', urllib.parse.urlsplit(u).netloc)
         result = None
         if mode == 'live':
             result = W.live(c, u)
