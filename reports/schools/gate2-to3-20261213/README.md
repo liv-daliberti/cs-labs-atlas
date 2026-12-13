@@ -1,10 +1,22 @@
 # Gate 2 → Gate 3 and storage cleanup
 
-The read-only baseline at 2026-12-13 07:23 UTC covered 105 schools: **74 passed Gate 2, 55 passed Gate 3, and 19 Gate-2-passing schools still needed Gate 3 work**. This is a dated baseline, not a claim that subsequent private candidates passed canonical gates.
+The dated read-only baseline at 2026-12-13 07:23 UTC covered 105 schools: **74 passed Gate 2, 55 passed Gate 3, and 19 Gate-2-passing schools still needed Gate 3 work**. This is a dated baseline, not a claim that subsequent private candidates passed canonical gates.
 
 The [storage cleanup](storage-cleanup.md) is complete: 35 parent compatibility links removed, school/report bundles relocated, and 97 verified redundant code copies and two clean merged worktrees retired (217.45 GiB estimated allocated space). Restoration evidence and all scientific originals were retained.
 
 Code changes landed and pushed to `dev` at `447471728`: source-bound cached listing discovery; original URL bases for archived links; faculty-card ownership scoping; exact linked CMS profiles; rejection of feedback forms and identity indices as websites; source-supported unresolved-home holds; identical generated-home-row deduplication without removing source observations. Landing validation: **8,137 tests passed, 25 skipped; lint and all 105 charters passed; history scan reported zero findings**.
+
+## Current gate check and source work
+
+The [full read-only check at 11:36 UTC](live-gates.json) found **76 Gate-2-passing schools, six current Gate 3 passes, and 70 pending**. The strengthened ownership gate exposes preexisting `verified=false` website records that the older headline accepted: 1,219 records in 53 schools, including 899 reporting a missing stored capture. These are unfinished evidence checks, not newly proved missing websites or permission to waive ownership.
+
+A read-only original-byte inventory recovered 1,091 of those selected hashes; 749 bodies carry an already-native full name. These are recovery counts, not ownership verdicts. Independent reviews found real document-URL mismatches and later-institution pages, so name matching alone cannot close the rows. New verification checks the captured original digest and document URL before reading its body; inconsistent older copies are preserved.
+
+The additional source/cache fixes are on `dev` at `ad05e2b2b`: named directory modal scoping, faithful transport-byte import with read-only gzip views, and affiliation filtering of exclusively owned freshly decoded sweep records without a redundant deep copy. Full validation passed **8,152 tests, 25 skipped**, lint, 105 charters and the history scan.
+
+Eight canonical home views are independently sealed and installed: Beihang, SMU, CISPA, UVA, TAU, NJU, UCSC and UCF. The final UCF view has all 219 homes accepted; NJU retains two actual-primary holds. Current native packages for TAU (122 PIs), UVA (125) and UCSC (124) were rebuilt from stable inputs and installed with backups. UCF is rebuilding; OSU remains a private diagnostic trial after two timeouts. POSTECH, OSU and UNC home installs remain staged behind a live peer claim.
+
+All 215 UCF website keys, 124 UCSC keys and 125 UVA keys received independent whole-source-class lead reviews. Private UCF website coverage rose from 16 to 25 after the first omitted-lead batch; seven previously listed but unattempted leads received a separate follow-up. NJU’s nine selected cache-miss rows now verify against recovered originals in a private register. Two qualified native NJU own homepages and one Beihang CMS homepage have source-bound reviewed selections; the Beihang course lecturer biography is rejected with its homepage search left pending. No private website register or incomplete audit is represented as a Gate 3 pass.
 
 ## Reviewed home repairs
 
