@@ -159,6 +159,19 @@ url = "https://seas.harvard.edu/computer-science"
   prefix = false
   title_filter = '''\bComputer Science\b'''
   format = "seas_directory"
+  # The saved 2023-10-17 first page advertises ?page=,0 as its first-page
+  # pager anchor. Nine independently checked pages retain 179 unique names;
+  # the Computer Science title filter remains identical. Source review:
+  # first100-under500-recovery-20261213/next-nine-proposal/harvard-reviewed.
+  [[departments.listings]]
+  slot = "SEAS faculty"
+  kind = "main"
+  url = "seas.harvard.edu/faculty?page=%2C0"
+  from = "20230101"
+  to = "20231231"
+  prefix = false
+  title_filter = '''\bComputer Science\b'''
+  format = "seas_directory"
   # Deep dive 2026-11-09 (T095): exact historical eras found in the Wayback CDX (kept in scratch/harvard-deepdive/cdx1.json).
   # 2016-2019: the Drupal 7 ladder-faculty page (one page, ~105-112 SEAS ladder professors, `/directory/<id>` entries); 2020-2022: the CS people directory on www.seas (paged,
   # `?search=&page=%2CN`); 2023-: seas.harvard.edu/faculty (slot above). No capture is invented for a year the CDX does not hold.
