@@ -3,6 +3,7 @@
 This source inventory does not approve paper genre, appointment or affiliation.
 Group-page links stay explicitly unassigned to a single person's bibliography.
 """
+import base64
 import collections
 import csv
 import gzip
@@ -37,7 +38,15 @@ for db_name, table in [('labpage-audit-captures.sqlite','captures'), ('school-ca
         if hashlib.sha256(raw).hexdigest()!=sha: continue
         candidates[(final or url).rstrip('/')].append(dict(url=url,final_url=final or url,sha256=sha,raw=raw,fetched_at=fetched,store=str(path)))
     con.close()
-rows=[];summary=[];sources={}
+review_root=out.parent/'independent-identity'
+if (review_root/'owned-profile-originals.json.gz').exists():
+    originals=json.load(gzip.open(review_root/'owned-profile-originals.json.gz','rt'))
+    observations=json.loads((review_root/'owned-profile-observations.json').read_text())
+    for record in observations:
+        raw=base64.b64decode(originals[record['sha256']]['raw_base64'])
+        assert hashlib.sha256(raw).hexdigest()==record['sha256']
+        candidates[record['url'].rstrip('/')].append(dict(url=record['url'],final_url=record['capture_url']or record['final_url'],sha256=record['sha256'],raw=raw,fetched_at=record['fetched_at'],store=str(review_root/'owned-profile-originals.json.gz')))
+rows=[];summary=[];sources={} 
 for pi in pis:
     name=pi['pi'];profile=by_name[name].get('profile_url') or (pi.get('lab')or{}).get('url')
     options=candidates.get((profile or '').rstrip('/'),[])
@@ -48,7 +57,7 @@ for pi in pis:
     html=gzip.decompress(raw) if raw.startswith(b'\x1f\x8b') else raw
     soup=BeautifulSoup(html,'html.parser')
     name_tokens=toks(name)
-    own_heading=any(toks(h.get_text(' ',strip=True))==name_tokens for h in soup.select('h1,h2'))
+    own_heading=(any(toks(h.get_text(' ',strip=True))==name_tokens for h in soup.select('h1,h2')) or toks((soup.title.get_text(' ',strip=True)if soup.title else '').split('—')[0])==name_tokens)
     profile_links=[]
     for a in soup.select('a[href]'):
         href=urljoin(source['final_url'],a['href'])
