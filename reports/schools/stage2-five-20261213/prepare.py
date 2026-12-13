@@ -1,7 +1,6 @@
 """Freeze current reviewed inputs and build each census in a private overlay."""
 import hashlib
 import json
-import os
 from pathlib import Path
 import subprocess
 
