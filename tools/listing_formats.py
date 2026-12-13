@@ -5447,10 +5447,13 @@ def usc_cs_people_views(h):
         if kind is None or a is None or title is None:
             continue
         group = ' '.join(kind.get_text(' ', strip=True).split())
-        if 'faculty' not in group.lower():
-            continue
         name = ' '.join(a.get_text(' ', strip=True).split())
         titles = [' '.join(x.split()) for x in title.get_text('\n').split('\n') if x.strip()]
+        # Some historical cards leave the category empty but print the person's
+        # academic appointment in the dedicated title field.
+        titled_faculty = not group and re.search(r'\b(?:professor|lecturer|instructor)\b', ' '.join(titles), re.I)
+        if 'faculty' not in group.lower() and not titled_faculty:
+            continue
         if name and titles:
             out.append(dict(name_listed=name, titles=titles, profile=a.get('href'), homepage=None, division=group))
     return out
