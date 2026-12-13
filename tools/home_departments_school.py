@@ -178,7 +178,10 @@ def apply_reviewed_homes(rows, overrides, normalize):
     for row in rows:
         decision = overrides.get(row['name']) or {}
         home = decision.get('home_department')
-        if not home:
+        unresolved = decision.get('home_department_unresolved', False)
+        if not isinstance(unresolved, bool):
+            raise SystemExit(f"{row['name']}: home_department_unresolved must be a boolean")
+        if not home and not unresolved:
             continue
         evidence = decision.get('home_department_evidence') or []
         if not isinstance(evidence, list) or not evidence or any(
@@ -186,6 +189,17 @@ def apply_reviewed_homes(rows, overrides, normalize):
             or not re.fullmatch(r'[0-9a-f]{64}', str(e.get('sha256') or '')) for e in evidence
         ):
             raise SystemExit(f"{row['name']}: reviewed home_department requires evidence with url, SHA-256 and verbatim quote")
+        if unresolved:
+            why = decision.get('why_home_department')
+            if home or decision.get('primary_stated') or decision.get('primary_unresolved') or decision.get('no_academic_department'):
+                raise SystemExit(f"{row['name']}: an unresolved home cannot assert a department, primary or no-department decision")
+            if not isinstance(why, str) or not why.strip():
+                raise SystemExit(f"{row['name']}: an unresolved home requires a sourced explanation")
+            row['unresolved_prior_home'] = dict(home_department=row.get('home_department'),
+                                                evidence=row.get('evidence'), status=row.get('status'))
+            row.update(home_department=None, status='hold', home_basis='reviewed_unresolved',
+                       evidence=evidence[0], reviewed_home_evidence=evidence, note=why)
+            continue
         selection = decision.get('home_selection_basis')
         if selection is not None:
             kinds = {'first_listed_site': 'faculty_owned_site',

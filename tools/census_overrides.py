@@ -26,6 +26,7 @@ def _read(p):
 
 
 HOME_FIELDS = {'home_department', 'home_department_evidence', 'why_home_department',
+               'home_department_unresolved',
                'primary_stated', 'primary_unresolved', 'also_home_departments', 'no_academic_department', 'home_selection_basis',
                'superseded_home_department', 'why_superseded_home_department', 'superseded_also_home_departments'}
 
