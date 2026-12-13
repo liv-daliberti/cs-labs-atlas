@@ -84,7 +84,7 @@ def selection_gaps(url):
     import labpage_audit as _LA
     if _LA.charter_profile_page(url) and 'selected_url_is_profile_card' not in gaps:
         gaps.append('selected_url_is_profile_card')   # the charter's [web].profile_pages (set_profile_pages)
-    if RESEARCH_OUTPUT_PATH.search(parsed.path):
+    if RESEARCH_OUTPUT_PATH.search(parsed.path) or re.search(r'/(?:zh_CN|en)/(?:lwcg|zlcg|zzcg)/[^/]+/content/\d+\.html?$', parsed.path, re.I):
         gaps.append('selected_url_is_research_output')
     if re.search(r'\.(?:pdf|ps|docx?)$', parsed.path, re.I):
         gaps.append('selected_url_is_document')
@@ -138,7 +138,7 @@ def official_absence_check(check, url):
                 and all(pg.get('url') and pg.get('at') and re.fullmatch(r'[a-fA-F0-9]{64}', pg.get('sha256') or '') for pg in pages))
 
 
-SPACE_HOST = re.compile(r'^(?:staff|faculty|jszy)\.[a-z0-9-]+\.edu\.cn$', re.I)
+SPACE_HOST = re.compile(r'^(?:staff|faculty|jszy|shi)\.[a-z0-9-]+\.edu\.cn$', re.I)
 
 
 def space_root(url, root_only=False):
@@ -962,7 +962,7 @@ def site_kind(url, text='', domains=(), dept_hosts=(), lists_members=False):
     /personal/) is the PI's homepage. Otherwise a lab/group/chair/institute word in the page title or heading, a page that lists members,
     or a dedicated host of the school's own domain (not www/people, not a department host such as ee.ethz.ch) makes a lab site."""
     parts = urlsplit(url or '')
-    if PERSONAL_PATH.search(parts.path):
+    if PERSONAL_PATH.search(parts.path) or space_root(url):
         return 'pi_homepage'
     if re.fullmatch(r'/(?:[a-z]{2}/)?research/groups/[^/]+/?', parts.path):
         return 'lab_site'

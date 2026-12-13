@@ -504,3 +504,16 @@ def test_gzip_official_profile_enrichment_keeps_the_original_capture_identity(mo
     assert check['source_sha256'] == 'b' * 64
     assert check['linked_url'] == 'https://school.edu/lab/'
     assert profile['content'] == original
+
+
+def test_faculty_cms_space_is_personal_despite_dedicated_university_host():
+    import lab_websites as W
+    assert W.site_kind('https://shi.buaa.edu.cn/wangzhiyuan/zh_CN/index.htm', domains=['buaa.edu.cn']) == 'pi_homepage'
+    assert W.site_kind('https://faculty.ustc.edu.cn/person/en/index.htm', domains=['ustc.edu.cn']) == 'pi_homepage'
+    assert W.site_kind('https://vision.example.edu/', domains=['example.edu']) == 'lab_site'
+
+
+def test_faculty_cms_individual_research_output_is_not_a_homepage():
+    import lab_websites as W
+    assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')
+    assert 'selected_url_is_research_output' not in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/index.htm')

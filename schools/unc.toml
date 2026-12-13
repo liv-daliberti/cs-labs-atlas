@@ -122,7 +122,7 @@ legacy_sweep = ""
 [census]
 computing_departments = ["CS", "STOR", "SILS", "SDS"]
 center_units = []
-home_units = { "Computer Science" = '^computer science$', "Statistics and Operations Research" = 'statistics\s+and\s+operations\s+research', "Information and Library Science" = 'information\s+and\s+library\s+science', "Data Science and Society" = 'data\s+science\s+and\s+society' }
+home_units = { "Computer Science" = '^computer science$', "Statistics and Operations Research" = 'statistics\s+and\s+operations\s+research', "Information and Library Science" = 'information\s+and\s+library\s+science', "Data Science and Society" = 'data\s+science\s+and\s+society', "School of Data and Information Sciences" = "^School\\ of\\ Data\\ and\\ Information\\ Sciences$", "Psychiatry" = "^Psychiatry$", "School of Nursing" = "^School\\ of\\ Nursing$", "Economics" = "^Economics$", "Biostatistics" = "^Biostatistics$" }
 rank_words = { emeritus = '\bemerit(?:us|a|i)\b|\bprofessor emerit', teaching = '\bteaching\s+(?:assistant\s+|associate\s+)?professor|\bprofessors? of (?:the )?practice|\blecturer\b', research = '\bresearch\s+(?:(?:assistant|associate)\s+)?professor', adjunct = '\badjunct\b', visiting = '\bvisiting\b', courtesy = '\bjoint professors?\b', ladder = '\bprofessors\b' }
 
 [sweep_check]

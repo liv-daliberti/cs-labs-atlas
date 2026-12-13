@@ -107,7 +107,7 @@ legacy_sweep = ""
 computing_departments = ["CISPA"]
 center_units = []
 profile_id_pattern = ''
-home_units = { "CISPA" = 'cispa|information\s+security|informationssicherheit|it[\s-]*security' }
+home_units = { "CISPA" = 'cispa|information\s+security|informationssicherheit|it[\s-]*security' , "Saarland University legal informatics institute" = "^(?:Saarland\\ University\\ legal\\ informatics\\ institute|UdS\\-Law)$", "Saarland University computer science department" = "^(?:Saarland\\ University\\ computer\\ science\\ department|UdS\\-CS)$", "Max Planck Institute for Informatics" = "^(?:Max\\ Planck\\ Institute\\ for\\ Informatics|MPI\\-INF)$", "Max Planck Institute for Software Systems" = "^(?:Max\\ Planck\\ Institute\\ for\\ Software\\ Systems|MPI\\-SWS)$", "German Research Center for Artificial Intelligence" = "^(?:German\\ Research\\ Center\\ for\\ Artificial\\ Intelligence|DFKI)$" }
 rank_words = { emeritus = '\bemerit(?:us|a|i)\b', research = '\bresearch\s+group\s+leader|\bsenior\s+researcher\b|\bresearch\s+scientist|\bpostdoc', adjunct = '\badjunct\b|\bhonorary\s+professor|\baffiliate', visiting = '\bvisiting\b|\bguest\b', ladder = '\bfaculty\b|\bprofessor\b|\bprof\.|\btenure[\s-]*track|\btenured|\bdirector\b' }
 
 [sweep_check]
