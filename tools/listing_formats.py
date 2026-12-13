@@ -479,7 +479,8 @@ def cuhk_erg_cse_directory(h):
         link = card.select_one('.people-website a[href]')
         if name and title:
             out.append(dict(name_listed=name, titles=[title], homepage=None,
-                            division=None, profile=link['href'] if link else None))
+                            division=None, profile=link['href'] if link else None,
+                            quote_parts=[name, title]))
     return out
 
 

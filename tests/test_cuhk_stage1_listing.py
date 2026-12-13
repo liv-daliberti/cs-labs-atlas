@@ -32,9 +32,9 @@ def test_cuhk_engineering_directory_keeps_only_cse_in_both_name_eras():
     </div>'''
     assert F.parse(page, 'cuhk_erg_cse_directory')[1] == [
         dict(name_listed='CHAN Example', titles=['Professor'], homepage=None,
-             division=None, profile='/chan'),
+             division=None, profile='/chan', quote_parts=['CHAN Example', 'Professor']),
         dict(name_listed='LEE Example', titles=['Associate Professor'], homepage=None,
-             division=None, profile=None),
+             division=None, profile=None, quote_parts=['LEE Example', 'Associate Professor']),
     ]
 
 
