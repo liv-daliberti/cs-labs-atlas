@@ -2,7 +2,7 @@
 
 Current build, 2016–2026. These are attributed records, pending later identity and paper audits; this inventory is not a completeness certification.
 
-293 labs; 10,989 lab–paper links; 9,550 distinct OpenAlex works. Coauthored papers can appear under several labs.
+293 labs; 10,998 lab–paper links; 9,559 distinct OpenAlex works. Coauthored papers can appear under several labs.
 
 [All papers and attribution evidence (CSV)](papers-by-lab.csv)
 
@@ -45,7 +45,7 @@ Current build, 2016–2026. These are attributed records, pending later identity
 | [Bo Cheng](labs/bo-cheng.md) | 41 | 2019–2025 |
 | [Bruce A. Desmarais](labs/bruce-a-desmarais.md) | 39 | 2018–2026 |
 | [C. Lee Giles](labs/c-lee-giles.md) | 132 | 2016–2024 |
-| [Carina Curto](labs/carina-curto.md) | 7 | 2018–2021 |
+| [Carina Curto](labs/carina-curto.md) | 16 | 2016–2024 |
 | [Carleen F. Maitland](labs/carleen-f-maitland.md) | 25 | 2016–2024 |
 | [ChanMin Kim](labs/chanmin-kim.md) | 6 | 2026–2026 |
 | [Chao-Hsien Chu](labs/chao-hsien-chu.md) | 15 | 2016–2020 |
