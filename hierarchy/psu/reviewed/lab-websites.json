@@ -304,8 +304,8 @@
   {
    "pi": "RAJ ACHARYA",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:12:22+00:00",
    "checks": [
     {
@@ -332,6 +332,18 @@
      "url": null,
      "at": "2026-12-12T15:12:22+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.psu.edu/~rua1/",
+     "at": "2026-12-12T22:48:38+00:00",
+     "sha256": "dce349d5ba4962f251edd1954f21f0b30b7ac04e21100dcc3ff0b9b91b3481b3",
+     "name_quote": "RAJ ACHARYA",
+     "tie_quote": "respectively). Prior to this, he has been Head at Penn State for 14 years. He holds an appointment at Penn",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State CSE personal page rua1)."
     }
    ],
    "places_checked": [
@@ -340,11 +352,38 @@
    "checked_at": "2026-12-12T14:57:50+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.cse.psu.edu/~rua1/",
+   "kind": "pi_homepage",
+   "sha256": "dce349d5ba4962f251edd1954f21f0b30b7ac04e21100dcc3ff0b9b91b3481b3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.psu.edu/~rua1/",
+     "at": "2026-12-12T22:48:38+00:00",
+     "sha256": "dce349d5ba4962f251edd1954f21f0b30b7ac04e21100dcc3ff0b9b91b3481b3",
+     "name_quote": "RAJ ACHARYA",
+     "tie_quote": "respectively). Prior to this, he has been Head at Penn State for 14 years. He holds an appointment at Penn",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State CSE personal page rua1)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Penn State CSE personal page rua1).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cse.psu.edu/~rua1/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Mohamed Almekkawy",
@@ -1443,8 +1482,8 @@
   {
    "pi": "Martin Furer",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/cse-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=fhs: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:10:54+00:00",
    "checks": [
     {
@@ -1485,6 +1524,18 @@
      "url": null,
      "at": "2026-12-12T15:10:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.psu.edu/~fhs/",
+     "at": "2026-12-13T03:35:44+00:00",
+     "sha256": "4cd1e524e000edb4e2fd90ab3157f7b660d0b449c04d9fe6d9044c8050947b26",
+     "name_quote": "Martin Fürer",
+     "tie_quote": "Department of Computer Science and Engineering The Pennsylvania State University W209 Westgate University Park, PA",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State CSE home page cited on his Wikipedia article)."
     }
    ],
    "places_checked": [
@@ -1494,11 +1545,38 @@
    "checked_at": "2026-12-12T15:10:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.cse.psu.edu/~fhs/",
+   "kind": "pi_homepage",
+   "sha256": "4cd1e524e000edb4e2fd90ab3157f7b660d0b449c04d9fe6d9044c8050947b26",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.cse.psu.edu/~fhs/",
+     "at": "2026-12-13T03:35:44+00:00",
+     "sha256": "4cd1e524e000edb4e2fd90ab3157f7b660d0b449c04d9fe6d9044c8050947b26",
+     "name_quote": "Martin Fürer",
+     "tie_quote": "Department of Computer Science and Engineering The Pennsylvania State University W209 Westgate University Park, PA",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (Penn State CSE home page cited on his Wikipedia article)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (Penn State CSE home page cited on his Wikipedia article).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.cse.psu.edu/~fhs/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Chris Giebink",
@@ -2658,8 +2736,8 @@
   {
    "pi": "MOHSEN KAVEHRAD",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:20:34+00:00",
    "checks": [
     {
@@ -2686,6 +2764,18 @@
      "url": null,
      "at": "2026-12-12T15:20:34+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://crkckav.com/facstaff/kavehrad/index.html",
+     "at": "2026-12-13T02:59:51+00:00",
+     "sha256": "d013b9114bdc86fa58d636b3c1b122f6c808b540007c2d97d0a2b48412139803",
+     "name_quote": "Mohsen Kavehrad",
+     "tie_quote": "join the Department of Electrical Engineering, Pennsylvania State University - University Park, PA. as the first",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his own site; he directed the Penn State CICTR)."
     }
    ],
    "places_checked": [
@@ -2694,11 +2784,38 @@
    "checked_at": "2026-12-12T15:20:31+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://crkckav.com/facstaff/kavehrad/index.html",
+   "kind": "pi_homepage",
+   "sha256": "d013b9114bdc86fa58d636b3c1b122f6c808b540007c2d97d0a2b48412139803",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://crkckav.com/facstaff/kavehrad/index.html",
+     "at": "2026-12-13T02:59:51+00:00",
+     "sha256": "d013b9114bdc86fa58d636b3c1b122f6c808b540007c2d97d0a2b48412139803",
+     "name_quote": "Mohsen Kavehrad",
+     "tie_quote": "join the Department of Electrical Engineering, Pennsylvania State University - University Park, PA. as the first",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his own site; he directed the Penn State CICTR)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his own site; he directed the Penn State CICTR).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://crkckav.com/facstaff/kavehrad/index.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "George Kesidis",
@@ -3196,8 +3313,8 @@
   {
    "pi": "Wang Lee",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/cse-faculty-list.aspx: ok; dblp_person_url https://dblp.org/pid/14/716: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:35:55+00:00",
    "checks": [
     {
@@ -3231,6 +3348,18 @@
      "url": "https://openalex.org/A5091716232",
      "at": "2026-12-12T15:35:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/wlee/",
+     "at": "2026-12-13T03:35:45+00:00",
+     "sha256": "3b85161e01faa0f913203dc6a52a2e92a25807d28c6535933685df661f2fc512",
+     "name_quote": "Wang-Chien Lee",
+     "tie_quote": "Department of Computer Science and Engineering The Pennsylvania State University University Park, PA 16802, USA E-mail:",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (homepage of Wang-Chien Lee, leader of the iPDA group)."
     }
    ],
    "places_checked": [
@@ -3240,11 +3369,38 @@
    "checked_at": "2026-12-12T15:35:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://sites.psu.edu/wlee/",
+   "kind": "pi_homepage",
+   "sha256": "3b85161e01faa0f913203dc6a52a2e92a25807d28c6535933685df661f2fc512",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.psu.edu/wlee/",
+     "at": "2026-12-13T03:35:45+00:00",
+     "sha256": "3b85161e01faa0f913203dc6a52a2e92a25807d28c6535933685df661f2fc512",
+     "name_quote": "Wang-Chien Lee",
+     "tie_quote": "Department of Computer Science and Engineering The Pennsylvania State University University Park, PA 16802, USA E-mail:",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (homepage of Wang-Chien Lee, leader of the iPDA group)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (homepage of Wang-Chien Lee, leader of the iPDA group).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.psu.edu/wlee/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Zhiwen Liu",
@@ -16561,8 +16717,8 @@
   {
    "pi": "Frederico T. Fonseca",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/directory/faculty: ok_wayback; dblp_person_url https://dblp.org/pid/57/2943: person_not_in_dump_extract.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:18:58+00:00",
    "checks": [
     {
@@ -16590,6 +16746,18 @@
      "url": null,
      "at": "2026-12-12T16:18:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/fuf1/",
+     "at": "2026-12-13T03:35:43+00:00",
+     "sha256": "41a4d71b7ff2bdc9cf59d236d3fe4df7be63989b086afed7b594f5f3a412b406",
+     "name_quote": "Fred Fonseca",
+     "tie_quote": "science and artificial intelligence. Professor, Penn State College of IST. After five years as Professor",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST faculty homepage)."
     }
    ],
    "places_checked": [
@@ -16599,11 +16767,38 @@
    "checked_at": "2026-12-12T16:18:58+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://faculty.ist.psu.edu/fuf1/",
+   "kind": "lab_site",
+   "sha256": "41a4d71b7ff2bdc9cf59d236d3fe4df7be63989b086afed7b594f5f3a412b406",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://faculty.ist.psu.edu/fuf1/",
+     "at": "2026-12-13T03:35:43+00:00",
+     "sha256": "41a4d71b7ff2bdc9cf59d236d3fe4df7be63989b086afed7b594f5f3a412b406",
+     "name_quote": "Fred Fonseca",
+     "tie_quote": "science and artificial intelligence. Professor, Penn State College of IST. After five years as Professor",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Found by search (his IST faculty homepage)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by search (his IST faculty homepage).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://faculty.ist.psu.edu/fuf1/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Gül E. Kremer",
