@@ -1,0 +1,156 @@
+{
+ "school": "umn",
+ "status": "author_source_repair_frozen_requires_fresh_independent_fifty",
+ "worker": "codex-next5-umn-author-1212",
+ "seed": "180db1d474a5",
+ "population": 366,
+ "sample": [
+  "Aaron Halfaker",
+  "Anant Mishra",
+  "Andrew B. Schwartz",
+  "Andrew Lim",
+  "Andrew M. Odlyzko",
+  "Arnab Dey",
+  "Burhaneddin Yaman",
+  "Bérénice Mettler",
+  "Daniel Romero",
+  "David Haynes",
+  "Dev Oliver",
+  "Dhruv Kumar",
+  "Dmitriy Bilyk [source-record:0b2c5efad64c296d2cb4aa1eae15d3cd466881922fcbbc41bb193ed0586f0f4f]",
+  "Edward J. Auerbach",
+  "Elena G. Tolkacheva",
+  "Fatemeh Sheikholeslami",
+  "Gaurav Singh",
+  "Haipeng (Allan) Chen",
+  "Hao Wen",
+  "James C. Wilgenbusch",
+  "James Melbourne",
+  "Liang Zhang",
+  "Liuqing Yang [https://dblp.org/pid/52/6918-1]",
+  "Logan Dowdle",
+  "Lucy E. Dunne",
+  "Maziar Sanjabi",
+  "Mingzhou Yang",
+  "Murti V. Salapaka [https://openalex.org/A5069864205]",
+  "Piet C. de Groen",
+  "Praveen Ravirathinam",
+  "Qi Zhao [https://openalex.org/A5047419128]",
+  "R. Dennis Cook [https://dblp.org/pid/38/6219]",
+  "Sergey G. Bobkov [https://dblp.org/pid/209/3595]",
+  "Sergey G. Bobkov [source-record:af9d737f1014723f791272e081585f1f3187c33820e002f0289bb1c96767778a]",
+  "Shi Chen",
+  "Soheil Mohajer [https://openalex.org/A5026043799]",
+  "Tariq Samad",
+  "Vaibhav Sharma",
+  "Vladimir Cherkassky [source-record:bbce86b9840acacefceb18066530fab3595aa57a6c11c9108f53740ade52722c]",
+  "Wei Chen",
+  "Wenjing Yang",
+  "Xinmiao Zhang",
+  "Xinwei Zhang",
+  "Yang Li",
+  "Yang Zhang [https://dblp.org/pid/06/6785-74]",
+  "Yongchao Wang",
+  "Yunlong Wang",
+  "Zaifu Zhan",
+  "Zhimeng Yin",
+  "Zisheng Zhang"
+ ],
+ "candidates": 515,
+ "original_selectors_conserved": 391,
+ "regenerated_additional_provider_selectors": 3,
+ "counts": {
+  "excluded_unresolved": 366,
+  "accepted": 149
+ },
+ "hand_role_facts": 140,
+ "literal_original_role_rehashes": 140,
+ "addition_rows": 62,
+ "unique_addition_CIDs": 62,
+ "old_native_person_IDs_conserved": 146,
+ "native_persons": 146,
+ "native_PI_flags": 71,
+ "canonical_roster_observations": 1876,
+ "private_roster_observations": 1876,
+ "private_overlay": "/n/fs/resemble/homogenizing-science/scratch/next5-umn-author-1212/overlay",
+ "gates": {
+  "0": {
+   "stage": 0,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "hosts": 10,
+   "snapshot_works": 424931
+  },
+  "1": {
+   "stage": 1,
+   "gate": "pass",
+   "open": 0,
+   "items": [],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [],
+   "departments": 2,
+   "reviewed_gap_years": 2,
+   "roster_coverage": {
+    "CSE": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true
+    },
+    "CSD": {
+     "partial_or_uncovered": [],
+     "has_roster_source": true,
+     "dated_evidence_halves": [
+      "2017 H2: partial department_newsletter (7 names)",
+      "2018 H1: partial department_newsletter (7 names)"
+     ]
+    }
+   },
+   "roster_years_open": 0,
+   "roster_years_partial": 0,
+   "dated_evidence_halves": [
+    "CSD 2017 H2: partial department_newsletter (7 names)",
+    "CSD 2018 H1: partial department_newsletter (7 names)"
+   ]
+  },
+  "2": {
+   "stage": 2,
+   "gate": "fail",
+   "open": 1,
+   "items": [
+    "excluded_unresolved audit: no independent reviewer recorded"
+   ],
+   "waiver": null,
+   "waived_items": [],
+   "unwaived_items": [
+    "excluded_unresolved audit: no independent reviewer recorded"
+   ],
+   "candidates": 515,
+   "excluded_unresolved": 366,
+   "accepted": 149,
+   "excluded_unresolved_by_reason": {
+    "no_source_covers_window": 343,
+    "identity_collision": 6,
+    "native_person_provider_identity_unresolved": 3,
+    "faculty_computing_scope_unresolved": 14
+   },
+   "audit_sample": 50,
+   "audit_failed": 0,
+   "audit_seed": "180db1d474a5",
+   "unresolved_roster_source_groups": 0,
+   "unresolved_roster_source_observations": 0
+  }
+ },
+ "limitations": [
+  "Actual cse.umn.edu HTTP403 refusal retained; no refused request retried or host bypassed.",
+  "One inherited Duluth2017/18 PDF is truncated at1MB: its original byte hash is valid but PDF extraction fails. Existing partial coverage is disclosed and not upgraded.",
+  "Physical source-only faculty cards add zero top-level bibliography anchors; ambiguous provider selectors remain separate unresolved decisions."
+ ],
+ "required_primary_manifest": "reports/schools/stage2-another-five-20261212/evidence/umn/required-primary-manifest.json",
+ "original_signed_failure_preserved": "reports/schools/stage2-another-five-20261212/evidence/umn/original-signed-independent-failure.json",
+ "additional_person_XML_reverified": 3,
+ "additional_original_DBLP_publications": 564
+}

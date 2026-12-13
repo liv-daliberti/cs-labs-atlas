@@ -1,0 +1,871 @@
+{
+ "school": "umn",
+ "author": "codex-umn-bounded-two-author-1213",
+ "at": "2026-12-13T08:06:35.790486+00:00",
+ "status": "twelve_original_canonical_collection_observations_restored_verbatim_requires_root_independent_verification",
+ "problem": "Inherited census_build.main reconstructs collection from native and current additions only; twelve already-canonical bare faculty observations were silently omitted while their role/scope/provider holds remained unresolved.",
+ "correction": "Preserve each exact original collection person object, unchangedID/name/roles/contexts/profileURL. This changes derived collection only; no PI flag, addition/admission, census identity or source-specific exclusion is changed.",
+ "canonical_original_collection": {
+  "path": "/n/fs/resemble/homogenizing-science/schools/umn/derived/collection.json.gz",
+  "sha256": "abb8f54cb193ec7d6ce08b2d88cde9680f86fae755d6af484888fbb24c19c698",
+  "people": 219
+ },
+ "private_collection_before": {
+  "sha256": "05c2a24cbfcfb7f5b21e57658646c876329632695e88d6d360ba5cfe5b0887e7",
+  "people": 209
+ },
+ "private_collection_after": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/derived/collection.json.gz",
+  "sha256": "4db761565cdfe7fdc9176e57a6c238b701c665580b84ad6f5792d7f7f2d1a6b6",
+  "people": 221
+ },
+ "retained_collection_IDs": [
+  "umn_fac_andrew-m-odlyzko",
+  "umn_fac_arnd-scheel",
+  "umn_fac_david-j-lilja",
+  "umn_fac_dmitriy-bilyk",
+  "umn_fac_douglas-n-arnold",
+  "umn_fac_gerald-e-sobelman",
+  "umn_fac_liuqing-yang",
+  "umn_fac_maria-carme-calderer",
+  "umn_fac_sergey-g-bobkov",
+  "umn_fac_victor-reiner",
+  "umn_fac_vladimir-cherkassky",
+  "umn_fac_yahya-tousi"
+ ],
+ "source_record_retention": [
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_andrew-m-odlyzko",
+    "name": "Andrew M. Odlyzko",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Andrew Odlyzko",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/emeritus-faculty",
+     "sha256": "a13a8340526e45b8165afb1ac84f88a47e2bffa5c5afe5ad6d9bf8cfca7e8af8",
+     "quote": "Andrew Odlyzko Professor Emeritus, School of Mathematics",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/math/andrew-odlyzko",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "Andrew M. Odlyzko",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/o/AndrewMOdlyzko"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/andrew-odlyzko",
+     "sha256": "371a520e7aa341e5a88026889aa82f63bb87a6e8c069534eb59e584a5ee842d2",
+     "observed": "20261212",
+     "quote": "Andrew Odlyzko Andrew Odlyzko Professor",
+     "ladder": false,
+     "name": "Andrew M. Odlyzko",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/o/AndrewMOdlyzko"
+     ],
+     "source_person_headings": [
+      "Andrew Odlyzko",
+      "Andrew Odlyzko"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_dmitriy-bilyk",
+    "name": "Dmitriy Bilyk",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Dmitriy Bilyk",
+     "source_rank_as_listed": "Professor, School of Mathematics, \n\t\t\tHonors Program Liason",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Dmitriy Bilyk Professor, School of Mathematics, Honors Program Liason",
+     "observed": "20261212",
+     "ladder": true,
+     "source_person_link": "https://cse.umn.edu/math/dmitriy-bilyk",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "name": "Dmitriy Bilyk",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/37/10580"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/dmitriy-bilyk",
+     "sha256": "f4a033f546a6d6cdfe383234af2020c818a434f721c2265e59456d9de07f5c76",
+     "observed": "20261212",
+     "quote": "Dmitriy Bilyk Dmitriy Bilyk Professor",
+     "ladder": true,
+     "name": "Dmitriy Bilyk",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/37/10580"
+     ],
+     "source_person_headings": [
+      "Dmitriy Bilyk",
+      "Dmitriy Bilyk"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_douglas-n-arnold",
+    "name": "Douglas N. Arnold",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Douglas Arnold",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/emeritus-faculty",
+     "sha256": "a13a8340526e45b8165afb1ac84f88a47e2bffa5c5afe5ad6d9bf8cfca7e8af8",
+     "quote": "Douglas Arnold Professor Emeritus, School of Mathematics",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/math/douglas-arnold",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "Douglas N. Arnold",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/38/3729"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/douglas-arnold",
+     "sha256": "fc49559cc4b9398002704064d6228d0cd9886f00dc87664dd56d1cf544e004c4",
+     "observed": "20261212",
+     "quote": "Douglas Arnold Douglas Arnold Professor",
+     "ladder": false,
+     "name": "Douglas N. Arnold",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/38/3729"
+     ],
+     "source_person_headings": [
+      "Douglas Arnold",
+      "Douglas Arnold"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_gerald-e-sobelman",
+    "name": "Gerald E. Sobelman",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Gerald Sobelman",
+     "source_rank_as_listed": "Professor Emeritus",
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/emeriti-1",
+     "sha256": "8ec1db4d16778d5e0b9adcb24bfa0442686bc63ce0aa905253fabc9229051577",
+     "quote": "Gerald Sobelman Professor Emeritus",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/ece/gerald-sobelman-0",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "Gerald E. Sobelman",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/s/GeraldESobelman"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/gerald-sobelman-0",
+     "sha256": "88d2cc0c81e257bcab62016d961bf7a7e31c2832cdf3952ce1a00fa60a9d4c34",
+     "observed": "20261212",
+     "quote": "Gerald Sobelman Gerald Sobelman Professor",
+     "ladder": false,
+     "name": "Gerald E. Sobelman",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/s/GeraldESobelman"
+     ],
+     "source_person_headings": [
+      "Gerald Sobelman",
+      "Gerald Sobelman"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "ECE",
+     "url": "https://web.archive.org/web/20210619124213id_/https://cse.umn.edu/ece/ece-faculty",
+     "sha256": "4be79b9786ef4259125d5a7822b38f4cea225d3a87cca9e0cd534c976eff25ac",
+     "observed": "20210619124213",
+     "quote": "Gerald Sobelman Professor",
+     "ladder": true,
+     "name": "Gerald E. Sobelman",
+     "source_name": "Gerald Sobelman",
+     "source_date_basis": "Literal named ordinary rank on this exact archived listing date only; later emeritus/foreign roles retained separately. No interval or publication-derived rank backfill.",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_liuqing-yang",
+    "name": "Liuqing Yang",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "unit": "ECE",
+     "url": "https://web.archive.org/web/20210619124213id_/https://cse.umn.edu/ece/ece-faculty",
+     "sha256": "4be79b9786ef4259125d5a7822b38f4cea225d3a87cca9e0cd534c976eff25ac",
+     "observed": "20210619124213",
+     "quote": "Liuqing Yang Professor",
+     "ladder": true,
+     "name": "Liuqing Yang",
+     "source_name": "Liuqing Yang",
+     "source_date_basis": "Literal named ordinary rank on this exact archived listing date only; later emeritus/foreign roles retained separately. No interval or publication-derived rank backfill.",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_maria-carme-calderer",
+    "name": "Maria-Carme Calderer",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Maria-Carme Calderer",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/emeritus-faculty",
+     "sha256": "a13a8340526e45b8165afb1ac84f88a47e2bffa5c5afe5ad6d9bf8cfca7e8af8",
+     "quote": "Maria-Carme Calderer Professor Emeritus, School of Mathematics",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/math/maria-carme-calderer",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "Maria-Carme Calderer",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/71/6010"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/maria-carme-calderer",
+     "sha256": "b83ff3ccbbdb7eb04a5d7828fd304fbcccd46fefbcb7120c366ecb0ab3d7b0ab",
+     "observed": "20261212",
+     "quote": "Maria-Carme Calderer Maria-Carme Calderer Professor",
+     "ladder": false,
+     "name": "Maria-Carme Calderer",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/71/6010"
+     ],
+     "source_person_headings": [
+      "Maria-Carme Calderer",
+      "Maria-Carme Calderer"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus, School of Mathematics",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "name": "Maria-Carme Calderer",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/college/faculty-and-staff/honors-and-awards-2019",
+     "sha256": "2df1a7a4d1242895ef248f7b13e7aad2851c7fbec636ed98566ea8a5520a5922",
+     "quote": "Professor Carme Calderer (math)",
+     "observed": "2019",
+     "ladder": true,
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_name": "Maria-Carme Calderer",
+     "source_date_basis": "The original named2019awards edition is itself dated2019; retrieval2026does not date the appointment. Isolated2019ordinary role point only.",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_sergey-g-bobkov",
+    "name": "Sergey G. Bobkov",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Sergey Bobkov",
+     "source_rank_as_listed": "Professor, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Sergey Bobkov Professor, School of Mathematics",
+     "observed": "20261212",
+     "ladder": true,
+     "source_person_link": "https://cse.umn.edu/math/sergey-bobkov",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "name": "Sergey G. Bobkov",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/209/3595"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/sergey-bobkov",
+     "sha256": "e32060ec3e732ea01e0c335a0805347ae46e4da09e273368dbeba8551af0bbc5",
+     "observed": "20261212",
+     "quote": "Sergey Bobkov Sergey Bobkov Professor",
+     "ladder": true,
+     "name": "Sergey G. Bobkov",
+     "source_candidate_ids": [
+      "https://dblp.org/pid/209/3595"
+     ],
+     "source_person_headings": [
+      "Sergey Bobkov",
+      "Sergey Bobkov"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_david-j-lilja",
+    "name": "David J. Lilja",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "David Lilja",
+     "source_rank_as_listed": "Professor Emeritus",
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/emeriti-1",
+     "sha256": "8ec1db4d16778d5e0b9adcb24bfa0442686bc63ce0aa905253fabc9229051577",
+     "quote": "David Lilja Professor Emeritus",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/ece/david-lilja-0",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "David J. Lilja",
+     "source_candidate_ids": [
+      "https://openalex.org/A5090091276"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/david-lilja-0",
+     "sha256": "fbb77ec25178a71ec42c0573310ba2d396bb04ba82e1bd9e58085f998179f314",
+     "observed": "20261212",
+     "quote": "David Lilja David Lilja Professor",
+     "ladder": false,
+     "name": "David J. Lilja",
+     "source_candidate_ids": [
+      "https://openalex.org/A5090091276"
+     ],
+     "source_person_headings": [
+      "David Lilja",
+      "David Lilja"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "ECE",
+     "url": "https://web.archive.org/web/20210619124213id_/https://cse.umn.edu/ece/ece-faculty",
+     "sha256": "4be79b9786ef4259125d5a7822b38f4cea225d3a87cca9e0cd534c976eff25ac",
+     "observed": "20210619124213",
+     "quote": "David Lilja Professor",
+     "ladder": true,
+     "name": "David J. Lilja",
+     "source_name": "David Lilja",
+     "source_date_basis": "Literal named ordinary rank on this exact archived listing date only; later emeritus/foreign roles retained separately. No interval or publication-derived rank backfill.",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_arnd-scheel",
+    "name": "Arnd Scheel",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Arnd Scheel",
+     "source_rank_as_listed": "Professor, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Arnd Scheel Professor, School of Mathematics",
+     "observed": "20261212",
+     "ladder": true,
+     "source_person_link": "https://cse.umn.edu/math/arnd-scheel",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "name": "Arnd Scheel",
+     "source_candidate_ids": [
+      "https://openalex.org/A5065276682"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/arnd-scheel",
+     "sha256": "3ceaec50a13323fc5f2e566c3117bbe5b4a41665d9a94a6dd918727779185d60",
+     "observed": "20261212",
+     "quote": "Scheel Arnd Scheel Professor",
+     "ladder": true,
+     "name": "Arnd Scheel",
+     "source_candidate_ids": [
+      "https://openalex.org/A5065276682"
+     ],
+     "source_person_headings": [
+      "Arnd Scheel",
+      "Arnd Scheel"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_vladimir-cherkassky",
+    "name": "Vladimir Cherkassky",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Vladimir Cherkassky",
+     "source_rank_as_listed": "Professor Emeritus",
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/emeriti-1",
+     "sha256": "8ec1db4d16778d5e0b9adcb24bfa0442686bc63ce0aa905253fabc9229051577",
+     "quote": "Vladimir Cherkassky Professor Emeritus",
+     "observed": "20261212",
+     "ladder": false,
+     "source_person_link": "https://cse.umn.edu/ece/vladimir-cherkassky-0",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "appointment_rank": "emeritus",
+     "name": "Vladimir Cherkassky",
+     "source_candidate_ids": [
+      "https://openalex.org/A5051555620"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Electrical and Computer Engineering",
+     "url": "https://cse.umn.edu/ece/vladimir-cherkassky-0",
+     "sha256": "ad2907269cc6ad559e4ad3a5325c9f0b285ef4d2d1619ef07d9914a219da23af",
+     "observed": "20261212",
+     "quote": "Cherkassky Vladimir Cherkassky Professor",
+     "ladder": false,
+     "name": "Vladimir Cherkassky",
+     "source_candidate_ids": [
+      "https://openalex.org/A5051555620"
+     ],
+     "source_person_headings": [
+      "Vladimir Cherkassky",
+      "Vladimir Cherkassky"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "appointment_rank": "emeritus",
+     "source_rank_as_listed": "Professor Emeritus",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "qualification_warning": "Qualified current source context is retained; not an unqualified ordinary faculty appointment. See full original source packet for complete named role and later qualifiers.",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "ECE",
+     "url": "https://web.archive.org/web/20210619124213id_/https://cse.umn.edu/ece/ece-faculty",
+     "sha256": "4be79b9786ef4259125d5a7822b38f4cea225d3a87cca9e0cd534c976eff25ac",
+     "observed": "20210619124213",
+     "quote": "Vladimir Cherkassky Professor",
+     "ladder": true,
+     "name": "Vladimir Cherkassky",
+     "source_name": "Vladimir Cherkassky",
+     "source_date_basis": "Literal named ordinary rank on this exact archived listing date only; later emeritus/foreign roles retained separately. No interval or publication-derived rank backfill.",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_victor-reiner",
+    "name": "Victor Reiner",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "source_name": "Victor Reiner",
+     "source_rank_as_listed": "Distinguished McKnight University Professor, School of Mathematics",
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/faculty",
+     "sha256": "d836bc4577768e9f9bc87cc08edefb67398b29059936202e46b89d2debd187f0",
+     "quote": "Victor Reiner Distinguished McKnight University Professor, School of Mathematics",
+     "observed": "20261212",
+     "ladder": true,
+     "source_person_link": "https://cse.umn.edu/math/victor-reiner",
+     "source_semantics": "Complete institutional faculty-card inventory: named person field and separate literal job-role field; contact fields omitted",
+     "name": "Victor Reiner",
+     "source_candidate_ids": [
+      "https://openalex.org/A5009173643"
+     ],
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    },
+    {
+     "unit": "Mathematics",
+     "url": "https://cse.umn.edu/math/victor-reiner",
+     "sha256": "7fe2ddbd22b48845515f38e64d25d5cc7549dc44c2732d1c300756eb1e05dc34",
+     "observed": "20261212",
+     "quote": "Victor Reiner Victor Reiner He/Him/His Distinguished McKnight University Professor",
+     "ladder": true,
+     "name": "Victor Reiner",
+     "source_candidate_ids": [
+      "https://openalex.org/A5009173643"
+     ],
+     "source_person_headings": [
+      "Victor Reiner",
+      "Victor Reiner"
+     ],
+     "semantic_named_h1": true,
+     "provider_owned_original_url": false,
+     "source_date_basis": "Actual current retained named profile observed in2026; no historical appointment years inferred from older publication dates",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "MATH",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "live",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  },
+  {
+   "original_collection_person_object": {
+    "id": "umn_fac_yahya-tousi",
+    "name": "Yahya Tousi",
+    "roles": [
+     "faculty"
+    ],
+    "contexts": [],
+    "profileUrl": null
+   },
+   "disposition": "retain_original_collection_only_observation_verbatim_no_PI_admission_no_provider_binding",
+   "literal_source_role_contexts": [
+    {
+     "unit": "ECE",
+     "url": "https://web.archive.org/web/20210619124213id_/https://cse.umn.edu/ece/ece-faculty",
+     "sha256": "4be79b9786ef4259125d5a7822b38f4cea225d3a87cca9e0cd534c976eff25ac",
+     "observed": "20210619124213",
+     "quote": "Yahya Tousi Assistant Professor",
+     "ladder": true,
+     "name": "Yahya Tousi",
+     "source_name": "Yahya Tousi",
+     "source_date_basis": "Literal named ordinary rank on this exact archived listing date only; later emeritus/foreign roles retained separately. No interval or publication-derived rank backfill.",
+     "reviewed_by": "codex-next5-umn-author-1212",
+     "reviewed_on": "2026-12-12",
+     "source_unit_code": "ECE",
+     "original_hash_and_literal_quote_reverified": true,
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/umn-bounded-two/overlay/school-data/umn/raw/school-captures.sqlite",
+     "source_table": "captures",
+     "original_bytes_rehashed": true
+    }
+   ],
+   "source_context_limit": "Contexts retained as positive/qualified observations. No new identity join or ordinary computing appointment is inferred. Existing separate provider decisions and all native flags are unchanged."
+  }
+ ],
+ "canonical_relationship_counts": {
+  "works": 0,
+  "personLinks": 0,
+  "unitLinks": 0,
+  "units": 0,
+  "facultyPeriods": 0
+ },
+ "relationships_lost": 0,
+ "old_collection_IDs_lost": [],
+ "native_IDs_unchanged": 146,
+ "native_PI_flags_unchanged": 71,
+ "raw_observations_unchanged": 1876,
+ "remaining_negative_fingerprints_unchanged": 364,
+ "reviewed_inputs_byte_identical": true,
+ "audit_seed": "180db1d474a5",
+ "audit_draw_unchanged": true,
+ "durability_limit": "Collection retention must be preserved by subsequent rebuilds; rerunning census_build.main without replaying these explicit held collection observations would recreate the inherited omission. No synthetic faculty admission was created to conceal this builder limitation.",
+ "all219original_person_objects_preserved_verbatim": true,
+ "changed_original_person_objects": 0,
+ "new_person_IDs_relative_to_canonical": [
+  "umn_fac_xiaotong-shen",
+  "umn_fac_lucy-e-dunne"
+ ],
+ "source_replay_job": "32862120",
+ "source_replay_status": "COMPLETED0:0"
+}

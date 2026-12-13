@@ -1,0 +1,38 @@
+{
+ "school": "umn",
+ "author_commit": "dc8de3901",
+ "reviewer": "codex-stage2-five-20261212",
+ "seed": "180db1d474a5",
+ "population": 366,
+ "actual_sample": 50,
+ "pass_count": 48,
+ "fail_count": 2,
+ "failed_names": [
+  "Lucy E. Dunne",
+  "Qi Zhao [https://openalex.org/A5047419128]"
+ ],
+ "all_failures_fixed": false,
+ "findings": [
+  "excluded_unresolved audit: failed row Lucy E. Dunne is still excluded (fix it, then record fixed)",
+  "excluded_unresolved audit: failed row Qi Zhao [https://openalex.org/A5047419128] is still excluded (fix it, then record fixed)"
+ ],
+ "counts": {
+  "excluded_unresolved": 366,
+  "excluded_unresolved_by_reason": {
+   "no_source_covers_window": 343,
+   "identity_collision": 6,
+   "native_person_provider_identity_unresolved": 3,
+   "faculty_computing_scope_unresolved": 14
+  },
+  "audit_sample": 50,
+  "audit_failed": 2,
+  "audit_seed": "180db1d474a5"
+ },
+ "original_primary_versions": 255,
+ "original_person_XML": 292,
+ "original_raw_authorships": 5551,
+ "original_API_pages": 848,
+ "known_unreadable_source": "Original1MBtruncatedDuluth2017/18PDF hashvalid;notusedasnegativecoverage",
+ "new_access_refusals": "Bilyk/Bobkov literalresearchsite robotsheld;Qi originalownedhost charterbarred;OdlyzkoACM403;Hayneshealthinformaticschallenge999. None retried or treated as absence.",
+ "required_action": "Bounded two author repair permitted. Preserve original366population, seed and actual50; remove only two proved source selectors from unresolved, independently verify corrections; no redraw."
+}
