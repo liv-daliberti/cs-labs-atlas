@@ -419,9 +419,8 @@
   },
   {
    "pi": "Mahdi Bojnordi",
-   "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "status": "pending",
+   "reason": "The selected self-authored body clearly gives its own name Mahdi Nazm Bojnordi and a former Utah role, but the existing native key/name-anchor context is Mahdi Bojnordi and ~bojnordi. No original literal URL chain, native alias, or redirect currently inspected bridges the selected GitHub URL to that native key. Similar name, research topic and former employer alone do not supply the requested source-bound ownership proof. This is an unresolved verification hold, not evidence that the page belongs to a different person.",
    "audited_at": "2026-12-12T14:57:14+00:00",
    "checks": [
     {
@@ -468,37 +467,68 @@
    "checked_at": "2026-12-12T14:57:06+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "pending",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://mnbojnordi.github.io/",
-   "kind": "pi_homepage",
-   "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
    "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://mnbojnordi.github.io/",
-     "at": "2026-12-12T15:59:10+00:00",
-     "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
-     "name_quote": "Mahdi Nazm Bojnordi",
-     "tie_quote": "Former Assistant Professor of School of Computing, University of Utah Home Publications Teaching Contact Information",
-     "reviewer": "claude-s3-1212",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "Found by a web search lead (2026-12-12) naming https://mnbojnordi.github.io/ as this person's own page; the page was fetched (robots honoured) and prints the full name and a University of Utah tie."
-    }
-   ],
-   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "Found by a web search lead (2026-12-12) naming https://mnbojnordi.github.io/ as this person's own page; the page was fetched (robots honoured) and prints the full name and a University of Utah tie.",
    "review_prior": {
-    "coverage": "reason",
-    "reason_code": "no_web_presence_found",
-    "url": null,
-    "rejected_url": null
-   }
+    "coverage": "website",
+    "url": "https://mnbojnordi.github.io/",
+    "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website. Graduated own students establish member evidence; preserve explicit former Utah/current Qualcomm language and dated degree labels. No active Utah/current-student inference.",
+    "status": "none_found"
+   },
+   "reviewed_kind": {
+    "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_graduated_member_roster",
+    "qualification": "Graduated own students establish member evidence; preserve explicit former Utah/current Qualcomm language and dated degree labels. No active Utah/current-student inference.",
+    "sources": [
+     {
+      "url": "https://mnbojnordi.github.io/",
+      "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+      "quote": "Students Graduated Manikanth Miryala, ECE, M.S. 2017"
+     },
+     {
+      "url": "https://mnbojnordi.github.io/",
+      "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+      "quote": "Arjun Pal Chowdhury, CS, M.S. 2017"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "unverified_reason": "stored page does not carry the PI full name (surname present)",
+   "pending_url": "https://mnbojnordi.github.io/",
+   "reason_type": "source_review_pending",
+   "review_sources": [
+    {
+     "url": "https://mnbojnordi.github.io/",
+     "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+     "quote": "Mahdi Nazm Bojnordi"
+    },
+    {
+     "url": "https://mnbojnordi.github.io/",
+     "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+     "quote": "Principal Engineer, Qualcomm AI Research"
+    },
+    {
+     "url": "https://mnbojnordi.github.io/",
+     "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+     "quote": "Former Assistant Professor of School of Computing, University of Utah"
+    },
+    {
+     "url": "https://mnbojnordi.github.io/",
+     "sha256": "bdb407d40349e0bfbc5257a457846a6eb2cb88c79620cf95e4baca3985b0f190",
+     "quote": "Last Update 5/15/2021"
+    }
+   ]
   },
   {
    "pi": "Richard Brown",
@@ -1856,9 +1886,8 @@
   },
   {
    "pi": "Bob Kessler",
-   "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "status": "pending",
+   "reason": "The selected Utah Games page is an institutional faculty biography, not an owned website. Six native original rosters literally link the personal ~kessler URL. Its bounded policy check returned 301; the literal destination has a retained 404. Keep the own-site search pending; no claim that no archive or site exists.",
    "audited_at": "2026-12-12T14:57:23+00:00",
    "checks": [
     {
@@ -1905,37 +1934,39 @@
    "checked_at": "2026-12-12T14:57:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "website",
+   "coverage": "pending",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "url": "https://games.utah.edu/robertkessler/",
-   "kind": "lab_site",
-   "sha256": "57003a8982caefeab2a519072de532b2aacf7ecaec180200dee376ff23cbb539",
    "found_via": "web_search_reviewed",
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://games.utah.edu/robertkessler/",
-     "at": "2026-12-12T15:54:03+00:00",
-     "sha256": "57003a8982caefeab2a519072de532b2aacf7ecaec180200dee376ff23cbb539",
-     "name_quote": "Robert Kessler",
-     "tie_quote": "Architecture and Planning Search Site Powered by the University of Utah Powered by Search Campus Utah Games College of",
-     "reviewer": "claude-s3-1212",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "Found by a web search lead (2026-12-12) naming https://games.utah.edu/robertkessler/ as this person's own page; the page was fetched (robots honoured) and prints the full name and a University of Utah tie."
-    }
-   ],
-   "verified": true,
    "verified_by": "hand_review",
    "verification_reason": "Found by a web search lead (2026-12-12) naming https://games.utah.edu/robertkessler/ as this person's own page; the page was fetched (robots honoured) and prints the full name and a University of Utah tie.",
    "review_prior": {
-    "coverage": "reason",
-    "reason_code": "no_web_presence_found",
-    "url": null,
-    "rejected_url": null
-   }
+    "coverage": "website",
+    "url": "https://games.utah.edu/robertkessler/",
+    "sha256": "57003a8982caefeab2a519072de532b2aacf7ecaec180200dee376ff23cbb539",
+    "reason_code": "lab_site",
+    "reason": "Captured lab/group website.",
+    "status": "none_found"
+   },
+   "pending_url": "https://games.utah.edu/robertkessler/",
+   "reason_type": "source_review_pending",
+   "review_sources": [
+    {
+     "url": "https://games.utah.edu/robertkessler/",
+     "sha256": "57003a8982caefeab2a519072de532b2aacf7ecaec180200dee376ff23cbb539",
+     "quote": "Biography"
+    },
+    {
+     "url": "http://www.cs.utah.edu/~kessler/",
+     "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+     "status": 301
+    },
+    {
+     "url": "https://users.cs.utah.edu/~kessler/",
+     "sha256": "f5774fc02d013c480240e26491165d4f5f6c65be5ea298a2d206d4b64a9a13ec",
+     "status": 404
+    }
+   ]
   },
   {
    "pi": "Mike Kirby",
@@ -2384,8 +2415,8 @@
   {
    "pi": "Matthew Might",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. 2016 archived source only; named own students/alumni are distinct from nearby blog links and colleagues. Do not carry them as current2026 members.",
    "audited_at": "2026-12-12T14:58:42+00:00",
    "checks": [
     {
@@ -2436,7 +2467,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20161201124836id_/https://matt.might.net/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -2462,7 +2493,41 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_students_and_alumni_on_archived_root",
+    "qualification": "2016 archived source only; named own students/alumni are distinct from nearby blog links and colleagues. Do not carry them as current2026 members.",
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20161201124836id_/https://matt.might.net/",
+      "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
+      "quote": "Students and alums (who have web pages):"
+     },
+     {
+      "url": "https://web.archive.org/web/20161201124836id_/https://matt.might.net/",
+      "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
+      "quote": "Christopher Earl"
+     },
+     {
+      "url": "https://web.archive.org/web/20161201124836id_/https://matt.might.net/",
+      "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
+      "quote": "Shuying Liang"
+     },
+     {
+      "url": "https://web.archive.org/web/20161201124836id_/https://matt.might.net/",
+      "sha256": "e6455c3172090df2fe05f38f96ca4ad6a47dd0c5475f66b9391dd3871266fa9e",
+      "quote": "Petey Aldous"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "y acm author profile proceedings papers kimball germane and matthew might posteriori environment analysis with pushdown delta cfa accepted to 44th annual"
   },
   {
    "pi": "Valerio Pascucci",
@@ -4087,8 +4152,8 @@
   {
    "pi": "Robert Ricci",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:59:31+00:00",
    "checks": [
     {
@@ -4156,7 +4221,7 @@
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://ricci.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "8d07ae0e41e840214b705bd4ea22623c083b63910f3eacf6e8eef0f856c61781",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -4182,7 +4247,36 @@
     "reason_code": "host_access_blocked",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "8d07ae0e41e840214b705bd4ea22623c083b63910f3eacf6e8eef0f856c61781",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_current_and_alumni_member_roster",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://ricci.io/",
+      "sha256": "8d07ae0e41e840214b705bd4ea22623c083b63910f3eacf6e8eef0f856c61781",
+      "quote": "Students Current Mugahed Izzeldin (PhD since 2021)"
+     },
+     {
+      "url": "https://ricci.io/",
+      "sha256": "8d07ae0e41e840214b705bd4ea22623c083b63910f3eacf6e8eef0f856c61781",
+      "quote": "Shreeman Gautam (PhD since 2022)"
+     },
+     {
+      "url": "https://ricci.io/",
+      "sha256": "8d07ae0e41e840214b705bd4ea22623c083b63910f3eacf6e8eef0f856c61781",
+      "quote": "Alumni Sachin Kumar Singh (PhD, 2026)"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "robert ricci robert ricci research professor flux research group school of computing univers"
   },
   {
    "pi": "Neal Patwari",
@@ -4765,8 +4859,8 @@
   {
    "pi": "Eliane Wiese",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T15:14:52+00:00",
    "checks": [
     {
@@ -4832,7 +4926,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
    "url": "https://eliane-s-wiese.owlstown.net/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://eliane-s-wiese.owlstown.net/publications",
@@ -4860,7 +4954,35 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "ve other elements z index 1 home publications prof eliane s wiese lab director curriculum vitae email protected kahlert school of computing "
+   "verification_quote": "s appears above other elements index home publications prof eliane wiese lab director curriculum vitae email protected kahlert school of computing unive",
+   "reviewed_kind": {
+    "sha256": "5a4315484cae3ad9954aeeee774f808331c9b3f14d5b7ce6047e0094b407b8ce",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: The Code in Context Lab",
+    "source_basis": "literal_primary_own_lab_heading_and_director",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://eliane-s-wiese.owlstown.net/",
+      "sha256": "5a4315484cae3ad9954aeeee774f808331c9b3f14d5b7ce6047e0094b407b8ce",
+      "quote": "The Code in Context Lab"
+     },
+     {
+      "url": "https://eliane-s-wiese.owlstown.net/",
+      "sha256": "5a4315484cae3ad9954aeeee774f808331c9b3f14d5b7ce6047e0094b407b8ce",
+      "quote": "Prof. Eliane S. Wiese Lab Director"
+     },
+     {
+      "url": "https://eliane-s-wiese.owlstown.net/",
+      "sha256": "5a4315484cae3ad9954aeeee774f808331c9b3f14d5b7ce6047e0094b407b8ce",
+      "quote": "Kahlert School of Computing University of Utah"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Qingyao Ai",
@@ -5119,8 +5241,8 @@
   {
    "pi": "Pavel Panchekha",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T15:14:57+00:00",
    "checks": [
     {
@@ -5174,7 +5296,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://pavpanchekha.com/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -5201,7 +5323,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "pavel panchekha by pavel panchekha blog wbe herbie github papers cv share under cc by "
+   "verification_quote": "pavel panchekha by pavel panchekha blog wbe herbie github papers cv share under cc by sa pavel ",
+   "reviewed_kind": {
+    "sha256": "24d94decf3c9d97e0a1c80efc63f195a7deed3980514c0da4b13467042fa275d",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_advising_member_roster",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://pavpanchekha.com/",
+      "sha256": "24d94decf3c9d97e0a1c80efc63f195a7deed3980514c0da4b13467042fa275d",
+      "quote": "Students I am currently advising Bhargav Kulkarni (PhD), Yumeng He (PhD), Artem Yadrov (PhD), Andrew Riachi (PhD), Jesus Ponce (BS), Jonas Regehr (BS)."
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Saday Sadayappan",
@@ -6745,8 +6885,8 @@
   {
    "pi": "Prashant Pandey",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Exact2024 archived source; preserve then-current Utah and announced Spring2025Northeastern move as source states. No actual later move date is inferred.",
    "audited_at": "2026-12-12T14:57:39+00:00",
    "checks": [
     {
@@ -6797,7 +6937,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20241119211837id_/https://prashantpandey.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "29038fdc3285621313ed9b27300ceed60dad11e270ca8dd1898ce2744557be9c",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -6823,13 +6963,42 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "29038fdc3285621313ed9b27300ceed60dad11e270ca8dd1898ce2744557be9c",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_PhD_member_roster_in_exact_archived_root",
+    "qualification": "Exact2024 archived source; preserve then-current Utah and announced Spring2025Northeastern move as source states. No actual later move date is inferred.",
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20241119211837id_/https://prashantpandey.github.io/",
+      "sha256": "29038fdc3285621313ed9b27300ceed60dad11e270ca8dd1898ce2744557be9c",
+      "quote": "Students Hunter McCoy PhD (Started Fall 2022)"
+     },
+     {
+      "url": "https://web.archive.org/web/20241119211837id_/https://prashantpandey.github.io/",
+      "sha256": "29038fdc3285621313ed9b27300ceed60dad11e270ca8dd1898ce2744557be9c",
+      "quote": "Yuvraj Chesetti PhD (Started Fall 2023)"
+     },
+     {
+      "url": "https://web.archive.org/web/20241119211837id_/https://prashantpandey.github.io/",
+      "sha256": "29038fdc3285621313ed9b27300ceed60dad11e270ca8dd1898ce2744557be9c",
+      "quote": "Aaditya Rangarajan PhD (Started Fall 2024)"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "prashant pandey search prashant pandey prashant pandey home awards projects talks publications "
   },
   {
    "pi": "Vineet Pandey",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Own ResearchGroup section only; adjacent committee-member roster and recruitment text are not used as members.",
    "audited_at": "2026-12-12T14:59:00+00:00",
    "checks": [
     {
@@ -6883,7 +7052,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://vineetp13.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://vineetp13.github.io/",
    "alumni_page": null,
    "pubs_page": null,
@@ -6910,7 +7079,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "vineet pandey homepage hello i m vineet pandey i m a human computer interaction hci res"
+   "verification_quote": "vineet pandey homepage hello vineet pandey human computer interaction hci researcher and an a",
+   "reviewed_kind": {
+    "sha256": "3dcb9d74c49b609b14c04a88733b45c4f2681109c0d13ffa207622c731d3f047",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: Research Group for 2026 Spring (Jan-May) PhD students Sujit K Kamaraj",
+    "source_basis": "actual_own_research_group_roster_separate_from_committee_service",
+    "qualification": "Own ResearchGroup section only; adjacent committee-member roster and recruitment text are not used as members.",
+    "sources": [
+     {
+      "url": "https://vineetp13.github.io/",
+      "sha256": "3dcb9d74c49b609b14c04a88733b45c4f2681109c0d13ffa207622c731d3f047",
+      "quote": "Research Group for 2026 Spring (Jan-May) PhD students Sujit K Kamaraj"
+     },
+     {
+      "url": "https://vineetp13.github.io/",
+      "sha256": "3dcb9d74c49b609b14c04a88733b45c4f2681109c0d13ffa207622c731d3f047",
+      "quote": "Mutaz Hennawi"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Paul Rosen",
@@ -7222,8 +7414,8 @@
   {
    "pi": "Yin Yang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:57:51+00:00",
    "checks": [
     {
@@ -7274,7 +7466,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://yangzzzy.github.io",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "88010a42bb3eb19225cb34e44015a9f5b86ad19d09667b7ebf838a72f51cad77",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -7300,7 +7492,36 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "88010a42bb3eb19225cb34e44015a9f5b86ad19d09667b7ebf838a72f51cad77",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: Group Members Current: Dewen Guo, Postdoc Haoyang Shi, Ph.D",
+    "source_basis": "actual_own_current_and_alumni_group_roster",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://yangzzzy.github.io",
+      "sha256": "88010a42bb3eb19225cb34e44015a9f5b86ad19d09667b7ebf838a72f51cad77",
+      "quote": "Group Members Current: Dewen Guo, Postdoc Haoyang Shi, Ph.D"
+     },
+     {
+      "url": "https://yangzzzy.github.io",
+      "sha256": "88010a42bb3eb19225cb34e44015a9f5b86ad19d09667b7ebf838a72f51cad77",
+      "quote": "Chun Yuan, Ph.D"
+     },
+     {
+      "url": "https://yangzzzy.github.io",
+      "sha256": "88010a42bb3eb19225cb34e44015a9f5b86ad19d09667b7ebf838a72f51cad77",
+      "quote": "Alumni: Lei Lan, Postdoc 2024"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "yin yang homepage yin yang associate professor kahlert school of computing the universit"
   },
   {
    "pi": "Anna Fariha",
@@ -7381,8 +7602,8 @@
   {
    "pi": "El Kindi Rezig",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:57:53+00:00",
    "checks": [
     {
@@ -7453,7 +7674,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
    "url": "https://elkindi.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
@@ -7488,7 +7709,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "el kindi rezig el kindi rezig email elkindi dot rezig at utah dot edu cv dblp google scho"
+   "verification_quote": "el kindi rezig el kindi rezig email elkindi dot rezig at utah dot edu cv dblp google scholar l",
+   "reviewed_kind": {
+    "sha256": "becda6474dfcdc6775894bd533567e6ac53743fc241d16e20a904bcdd9231dd3",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_students_and_alums_roster",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://elkindi.github.io/",
+      "sha256": "becda6474dfcdc6775894bd533567e6ac53743fc241d16e20a904bcdd9231dd3",
+      "quote": "Students and alums Mir Mahathir Mohammad (Ph.D. student) Rabeya Hossain (Ph.D. student)"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Luis Garcia",
@@ -7902,8 +8141,8 @@
   {
    "pi": "Guanhong Tao",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:59:13+00:00",
    "checks": [
     {
@@ -7983,7 +8222,7 @@
    "students_page_status": "no_people_section",
    "papers_page_status": "page_unparseable",
    "url": "https://tao.aisec.world/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://tao.aisec.world/publications/",
@@ -8018,7 +8257,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "guanhong tao toggle navigation about current publications guanhong tao i am an assistant "
+   "verification_quote": "guanhong tao toggle navigation about current publications guanhong tao am an assistant profe",
+   "reviewed_kind": {
+    "sha256": "dce0f2bfcd1804ab8e77f627dd9a23de5444cbed32c5301ef9eb172400e03024",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_degree_labeled_member_roster",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://tao.aisec.world/",
+      "sha256": "dce0f2bfcd1804ab8e77f627dd9a23de5444cbed32c5301ef9eb172400e03024",
+      "quote": "Students PhD Shih-Chieh Dai Zhiyuan Zhong Haichuan Zhang Xinyu Sun"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Mark Gillespie",
@@ -8110,8 +8367,8 @@
   {
    "pi": "Yue Jiang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Keep long/short-term, visiting, expected and revision labels as printed; no completion or new school-window inference.",
    "audited_at": "2026-12-12T14:57:44+00:00",
    "checks": [
     {
@@ -8165,7 +8422,7 @@
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
    "url": "https://yuejiang-nj.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://yuejiang-nj.github.io/",
    "alumni_page": null,
    "pubs_page": null,
@@ -8192,13 +8449,36 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "yue jiang yue jiang gvv group max planck institute for informatics germany a v willi"
+   "verification_quote": "yue jiang yue jiang gvv group max planck institute for informatics germany williams bldg ",
+   "reviewed_kind": {
+    "sha256": "75e2d9821feebcb00b0f10134da6c253f6e40391652d62def871ffbf872407d4",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "actual_own_students_section_not_recruitment",
+    "qualification": "Keep long/short-term, visiting, expected and revision labels as printed; no completion or new school-window inference.",
+    "sources": [
+     {
+      "url": "https://yuejiang-nj.github.io/",
+      "sha256": "75e2d9821feebcb00b0f10134da6c253f6e40391652d62def871ffbf872407d4",
+      "quote": "My Lovely Students since I started faculty job Ph.D. Students: Kewen Astrid Peng 2026 – Now"
+     },
+     {
+      "url": "https://yuejiang-nj.github.io/",
+      "sha256": "75e2d9821feebcb00b0f10134da6c253f6e40391652d62def871ffbf872407d4",
+      "quote": "Long-term Students (working with me for over one year): Beichen Xue"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Jenny Lin",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:58:29+00:00",
    "checks": [
     {
@@ -8261,7 +8541,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://jlin98.github.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://jlin98.github.io/",
    "alumni_page": null,
    "pubs_page": "https://jlin98.github.io/#publications",
@@ -8288,7 +8568,30 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "jenny han lin jenny han lin cv publications teaching service about me jenny h lin at utah "
+   "verification_quote": "lin jenny han lin cv publications teaching service about me jenny lin at utah dot edu meb 3464 am an assistant professor in the university of utah ka",
+   "reviewed_kind": {
+    "sha256": "7a6cc5a4dc1ed0bdb13c1dbcef37a1f0ad0f61c2c61aae9bdf6d2e0b4968f485",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: ",
+    "source_basis": "literal_actual_own_advisee_names_and_degree_roles",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://jlin98.github.io/",
+      "sha256": "7a6cc5a4dc1ed0bdb13c1dbcef37a1f0ad0f61c2c61aae9bdf6d2e0b4968f485",
+      "quote": "I'm fortunate to advise some pretty cool students:"
+     },
+     {
+      "url": "https://jlin98.github.io/",
+      "sha256": "7a6cc5a4dc1ed0bdb13c1dbcef37a1f0ad0f61c2c61aae9bdf6d2e0b4968f485",
+      "quote": "Ziheng Liu (PhD, co-advised with Prof. Cem Yuksel) Colin Galbraith (PhD) Andi Moss (Undergrad)"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Weiyu Liu",
@@ -8440,8 +8743,8 @@
   {
    "pi": "Joshua Levine",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:59:15+00:00",
    "checks": [
     {
@@ -8520,7 +8823,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "https://jalevine.bitbucket.io/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "people_page": "https://jalevine.bitbucket.io/",
    "alumni_page": "https://jalevine.bitbucket.io/alumni.html",
    "pubs_page": "https://jalevine.bitbucket.io/pubs/",
@@ -8547,7 +8850,25 @@
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "joshua a levine joshua a levine notes news publications teaching i mm an associate profes"
+   "verification_quote": "joshua levine joshua levine notes news publications teaching mm an associate professor in the",
+   "reviewed_kind": {
+    "sha256": "d63e416c2d75f31585313c0d7268b49134954b451bd76ae93793c5e6bfb3c0a1",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: I work with an awesome research group: Tanner Finken (PhD CS) . Alumni of my group .",
+    "source_basis": "literal_actual_own_named_research_group_member",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://jalevine.bitbucket.io/",
+      "sha256": "d63e416c2d75f31585313c0d7268b49134954b451bd76ae93793c5e6bfb3c0a1",
+      "quote": "I work with an awesome research group: Tanner Finken (PhD CS) . Alumni of my group ."
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   }
   },
   {
    "pi": "Benjie Wang",
@@ -8648,8 +8969,8 @@
   {
    "pi": "Aaron L. Fogelson",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:58:34+00:00",
    "checks": [
     {
@@ -8701,7 +9022,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://sites.google.com/view/aaronfogelsonutahmath/home",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "240cdab2bb64cb949c9bb0042bdb999b374a262126676e4cf752cbbe46d4e2eb",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -8727,13 +9048,32 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "240cdab2bb64cb949c9bb0042bdb999b374a262126676e4cf752cbbe46d4e2eb",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: Fogelson Research Group University of Utah Aaron Fogelson",
+    "source_basis": "literal_primary_own_research_group_heading",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://sites.google.com/view/aaronfogelsonutahmath/home",
+      "sha256": "240cdab2bb64cb949c9bb0042bdb999b374a262126676e4cf752cbbe46d4e2eb",
+      "quote": "Fogelson Research Group University of Utah Aaron Fogelson"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "hing people news fogelson research group university of utah aaron fogelson department of mathematics 155 south 1400 east 233 jwb university of utah salt l"
   },
   {
    "pi": "Akil Narayan",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback. Selected /~akil/ personal path overrides group words/member links. Retain actual own groups/roles; this does not assert absence of a lab.",
    "audited_at": "2026-12-12T14:58:17+00:00",
    "checks": [
     {
@@ -8822,7 +9162,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.sci.utah.edu/~akil/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://www.sci.utah.edu/~akil/people.html",
    "alumni_page": null,
    "pubs_page": "https://www.sci.utah.edu/~akil/research.html",
@@ -8849,13 +9189,36 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "akil narayan akil narayan people publications teaching akil narayan professor departm"
+   "verification_quote": "akil narayan akil narayan people publications teaching akil narayan professor department of ",
+   "reviewed_kind": {
+    "sha256": "03d6b9b3be09fa7419c78d7531134f3ffeaa11efbd2edba027b783b741f88160",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: I am a Professor in the Department of Mathematics and a member of the Scientific Computing and Imaging (SCI) Institute at the University of Utah.",
+    "source_basis": "personal_path_precedence",
+    "qualification": "Selected /~akil/ personal path overrides group words/member links. Retain actual own groups/roles; this does not assert absence of a lab.",
+    "sources": [
+     {
+      "url": "http://www.sci.utah.edu/~akil/",
+      "sha256": "03d6b9b3be09fa7419c78d7531134f3ffeaa11efbd2edba027b783b741f88160",
+      "quote": "Akil Narayan"
+     },
+     {
+      "url": "http://www.sci.utah.edu/~akil/",
+      "sha256": "03d6b9b3be09fa7419c78d7531134f3ffeaa11efbd2edba027b783b741f88160",
+      "quote": "I am a Professor in the Department of Mathematics and a member of the Scientific Computing and Imaging (SCI) Institute at the University of Utah."
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "pi_homepage",
+    "author_kind": "pi_homepage"
+   }
   },
   {
    "pi": "Bao Wang",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback. Selected /~bwang/index.html personal path has priority despite literal DataScienceResearchLab brand and actual member/group facts. Preserve these facts; no absence-of-lab claim.",
    "audited_at": "2026-12-12T14:58:17+00:00",
    "checks": [
     {
@@ -8950,7 +9313,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.math.utah.edu/~bwang/index.html",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "http://www.math.utah.edu/~bwang/pages/people.html",
    "alumni_page": null,
    "pubs_page": "http://www.math.utah.edu/~bwang/pages/publications.html",
@@ -8982,7 +9345,25 @@
     "url": "http://www.math.utah.edu/~bwang/pages/people.html",
     "sha256": "22556e60127284b2d1ee35213d4890ddb906763c798be1f3d79ecd465c8fca8d"
    },
-   "verification_quote": "sentation opening contact people principal investigator bao wang cv data science deep learning scientific computing post doctoral fellows fa"
+   "verification_quote": " presentation opening contact people principal investigator bao wang cv data science deep learning scientific computing post doctoral fellows fan ji",
+   "reviewed_kind": {
+    "sha256": "af3821639ae45e55fbf29a9a13e427727cd5b627486bb43006e9f5574204134b",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: Data Science Research Lab@U of Utah",
+    "source_basis": "personal_path_precedence_despite_actual_group_branding",
+    "qualification": "Selected /~bwang/index.html personal path has priority despite literal DataScienceResearchLab brand and actual member/group facts. Preserve these facts; no absence-of-lab claim.",
+    "sources": [
+     {
+      "url": "http://www.math.utah.edu/~bwang/index.html",
+      "sha256": "af3821639ae45e55fbf29a9a13e427727cd5b627486bb43006e9f5574204134b",
+      "quote": "Data Science Research Lab @U of Utah"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "pi_homepage",
+    "author_kind": "pi_homepage"
+   }
   },
   {
    "pi": "Behrouz Farhang-Boroujeny",
@@ -9764,7 +10145,7 @@
    "pi": "Michael S. Zhdanov",
    "status": "none_found",
    "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason": "Captured PI homepage used as the lab-page fallback. Exact 2024 archived Utah research-consortium website, linked by the existing native full-name official profile. Its heading and captured content do not prove an own-member roster, so the existing fallback kind is retained. No academic-department, alias or student attribution is inferred.",
    "audited_at": "2026-12-12T14:58:33+00:00",
    "checks": [
     {
@@ -9836,19 +10217,42 @@
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Consortium for Electromagnetic Modeling and Inversion (CEMI), which he heads since 1995; live host refuses our client, archived 2024-05-14 copy read.",
+   "verification_reason": "The existing native full-name official profile literally links CEMI and identifies its director since 1995. The selected exact archived CEMI original identifies Prof. M. S. Zhdanov as heading that same Utah program since 1995. The official link and matching role/date anchor the initials to this native key without adding an alias or external identity binding. Selected CEMI body is a 2024 historical snapshot; official profile captured 2026-12-11 supplies its own dated 1993/1995 appointment context. No inference of live-site access or new current employer/student/period claims.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
+   },
+   "reviewed_kind": {
+    "sha256": "dd4f032941c89583acc9b62f728c1fad6270b80baa1cf9e9ffbad3e8a9f4eee4",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: ",
+    "source_basis": "own_research_program_heading_PI_lead_and_dedicated_school_host",
+    "qualification": "Exact 2024 archived Utah research-consortium website, linked by the existing native full-name official profile. Its heading and captured content do not prove an own-member roster, so the existing fallback kind is retained. No academic-department, alias or student attribution is inferred.",
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20240514045153id_/http://cemi.utah.edu/",
+      "sha256": "dd4f032941c89583acc9b62f728c1fad6270b80baa1cf9e9ffbad3e8a9f4eee4",
+      "quote": "Consortium for Electromagnetic Modeling and Inversion (CEMI) is a research and educational program in applied geophysical electromagnetics based at the University of Utah."
+     },
+     {
+      "url": "https://web.archive.org/web/20240514045153id_/http://cemi.utah.edu/",
+      "sha256": "dd4f032941c89583acc9b62f728c1fad6270b80baa1cf9e9ffbad3e8a9f4eee4",
+      "quote": "is headed by Prof. M. S. Zhdanov since 1995."
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "pi_homepage",
+    "author_kind": "pi_homepage"
    }
   },
   {
    "pi": "Ross M. Walker",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Exact2017 archive /people is a lab roster, not /people/<person>. Preserve historical professor/member roles; do not infer current2026 lab or advising.",
    "audited_at": "2026-12-12T14:58:46+00:00",
    "checks": [
     {
@@ -9900,7 +10304,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://web.archive.org/web/20170905133553id_/http://issl.ece.utah.edu/people/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "e4d09c1096abd8479bb61bb36ac96e1309f74aaa85a18cbbba0f9d0b1f1fc9ed",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -9926,7 +10330,36 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "e4d09c1096abd8479bb61bb36ac96e1309f74aaa85a18cbbba0f9d0b1f1fc9ed",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: True; group heading: People «  Integrated Sensor Systems Lab",
+    "source_basis": "literal_group_site_title_and_actual_multimember_roster",
+    "qualification": "Exact2017 archive /people is a lab roster, not /people/<person>. Preserve historical professor/member roles; do not infer current2026 lab or advising.",
+    "sources": [
+     {
+      "url": "https://web.archive.org/web/20170905133553id_/http://issl.ece.utah.edu/people/",
+      "sha256": "e4d09c1096abd8479bb61bb36ac96e1309f74aaa85a18cbbba0f9d0b1f1fc9ed",
+      "quote": "People « Integrated Sensor Systems Lab"
+     },
+     {
+      "url": "https://web.archive.org/web/20170905133553id_/http://issl.ece.utah.edu/people/",
+      "sha256": "e4d09c1096abd8479bb61bb36ac96e1309f74aaa85a18cbbba0f9d0b1f1fc9ed",
+      "quote": "Ross Walker, Ph.D. Assistant Professor, Elect & Computer Engineering, University of Utah"
+     },
+     {
+      "url": "https://web.archive.org/web/20170905133553id_/http://issl.ece.utah.edu/people/",
+      "sha256": "e4d09c1096abd8479bb61bb36ac96e1309f74aaa85a18cbbba0f9d0b1f1fc9ed",
+      "quote": "Jason Silver, Ph.D. Research Assistant Professor"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "nd publications resources contact people home people people ross walker ph assistant professor elect computer engineering university of utah ross walke"
   },
   {
    "pi": "Stanley M. Huff",
@@ -10486,8 +10919,8 @@
   {
    "pi": "Rob MacLeod",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback. Selected /~macleod/ is personal path despite actual group/director roles. Preserve all qualified affiliations; no home-department or active appointment inference.",
    "audited_at": "2026-12-12T14:58:50+00:00",
    "checks": [
     {
@@ -10575,7 +11008,7 @@
    "students_page_status": "audited",
    "papers_page_status": "audited",
    "url": "http://www.sci.utah.edu/~macleod/",
-   "kind": "lab_site",
+   "kind": "pi_homepage",
    "people_page": "https://www.sci.utah.edu/~macleod/people",
    "alumni_page": null,
    "pubs_page": "https://www.sci.utah.edu/~macleod/papers",
@@ -10602,7 +11035,30 @@
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
    "evidence_gaps": [],
    "verified": true,
-   "verification_quote": "rob macleod rob macleod ph d professor of biomedical engineering and medicine affili"
+   "verification_quote": "rob macleod rob macleod ph professor of biomedical engineering and medicine affiliations de",
+   "reviewed_kind": {
+    "sha256": "3d47d85cafcf5be86ec5b7f24a4f484fa01090ce8ae7e8f59499f93ebd8e3b0f",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: Co-Director, Computational Electrocardiology Group (CEG)",
+    "source_basis": "personal_path_precedence",
+    "qualification": "Selected /~macleod/ is personal path despite actual group/director roles. Preserve all qualified affiliations; no home-department or active appointment inference.",
+    "sources": [
+     {
+      "url": "http://www.sci.utah.edu/~macleod/",
+      "sha256": "3d47d85cafcf5be86ec5b7f24a4f484fa01090ce8ae7e8f59499f93ebd8e3b0f",
+      "quote": "Rob MacLeod, Ph.D."
+     },
+     {
+      "url": "http://www.sci.utah.edu/~macleod/",
+      "sha256": "3d47d85cafcf5be86ec5b7f24a4f484fa01090ce8ae7e8f59499f93ebd8e3b0f",
+      "quote": "Co-Director, Computational Electrocardiology Group (CEG)"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "pi_homepage",
+    "author_kind": "pi_homepage"
+   }
   },
   {
    "pi": "Guilherme Del Fiol",
@@ -11137,8 +11593,8 @@
   {
    "pi": "Kam K. Leang",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website. Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
    "audited_at": "2026-12-12T14:59:21+00:00",
    "checks": [
     {
@@ -11189,7 +11645,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
    "url": "https://www.kam.k.leang.com/academics/",
-   "kind": "pi_homepage",
+   "kind": "lab_site",
    "sha256": "0195bdaa5217a3cf73f9373dcc5bc9c84a27e0d14699fd8377e610ccdba19677",
    "found_via": "web_search_reviewed",
    "official_link_status": "recorded",
@@ -11215,7 +11671,31 @@
     "reason_code": "no_web_presence_found",
     "url": null,
     "rejected_url": null
-   }
+   },
+   "reviewed_kind": {
+    "sha256": "0195bdaa5217a3cf73f9373dcc5bc9c84a27e0d14699fd8377e610ccdba19677",
+    "reviewer": "codex-eighth-five-measured-20261212",
+    "reviewed_on": "2026-12-13",
+    "note": "lists members: False; group heading: Kam K. Leang Research — DARC Lab",
+    "source_basis": "literal_primary_own_lab_title_and_heading",
+    "qualification": "Preserve literal roles, member dates/degree/visitor qualifiers and original capture date. No student/faculty admission, alias, institution, source or selected URL changes.",
+    "sources": [
+     {
+      "url": "https://www.kam.k.leang.com/academics/",
+      "sha256": "0195bdaa5217a3cf73f9373dcc5bc9c84a27e0d14699fd8377e610ccdba19677",
+      "quote": "Kam K. Leang Research — DARC Lab"
+     },
+     {
+      "url": "https://www.kam.k.leang.com/academics/",
+      "sha256": "0195bdaa5217a3cf73f9373dcc5bc9c84a27e0d14699fd8377e610ccdba19677",
+      "quote": "Welcome to the DARC Lab at the Univ. of Utah, Dept. of Mechanical Engineering and Robotics Center!"
+     }
+    ],
+    "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+    "independent_proposed_kind": "lab_site",
+    "author_kind": "lab_site"
+   },
+   "verification_quote": "kam leang research darc lab kam leang research darc lab home about news people projects p"
   },
   {
    "pi": "Joseph Finkelstein",

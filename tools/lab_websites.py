@@ -1159,6 +1159,12 @@ def verify_websites(school, doc, near=None):
     for r in rows:
         body = text.get(r.get('sha256')) if normalized_link(r['url']) in bound_urls.get(r.get('sha256'), set()) else None
         rv = review.get((r['pi'], r['url']))
+        kind_review = (rv or {}).get('kind_review') or {}
+        if kind_review.get('sha256') == r.get('sha256') and kind_review.get('reviewer') and kind_review.get('note'):
+            kind = reviewed_site_kind(dict(url=r['url'], note=kind_review['note']), doms, dhosts)
+            r.update(kind=kind, reason_code='lab_site' if kind == 'lab_site' else 'pi_homepage_only_no_lab_site',
+                     reason=('Captured lab/group website.' if kind == 'lab_site' else 'Captured PI homepage used as the lab-page fallback.') + ' ' + kind_review.get('qualification', ''),
+                     reviewed_kind=kind_review)
         if rv and rv['decision'] == 'verified' and (not rv.get('sha256') or rv['sha256'] == r.get('sha256')):
             r['verified'], r['verified_by'], r['verification_reason'] = True, 'hand_review', rv['reason']
             r.pop('unverified_reason', None)

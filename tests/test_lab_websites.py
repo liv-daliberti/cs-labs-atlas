@@ -593,3 +593,27 @@ def test_reviewed_pending_source_retracts_completion_without_asserting_absence(t
     assert not out.get('url') and not out.get('reason_code')
     assert out['review_prior']['coverage'] == prior['coverage']
     assert out['pending_url'] == 'https://school.edu/ada'
+
+
+@pytest.mark.parametrize('same_capture,kind', [(True, 'lab_site'), (False, 'pi_homepage')])
+def test_kind_review_is_capture_bound_and_does_not_supply_ownership(tmp_path, monkeypatch, same_capture, kind):
+    import hashlib
+    import sqlite3
+    import zlib
+    body = b'<h1>Ada Example</h1><h2>Example Research Lab</h2>'
+    digest = hashlib.sha256(body).hexdigest()
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text,sha256 text,status int,content blob)')
+        con.execute('insert into captures values (?,?,?,?)', ('https://ada.example/', digest, 200, zlib.compress(body)))
+    review = dict(person='Ada Example', url='https://ada.example/', decision='kind_review', kind_review=dict(sha256=digest if same_capture else 'a' * 64, reviewer='independent', note='lists members: False; group heading: Example Research Lab'))
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {('Ada Example', review['url']): review})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', coverage='website', kind='pi_homepage', url=review['url'], sha256=digest)
+    out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
+    assert out['kind'] == kind and out['verified']
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [])
+    row = dict(pi='Ada Example', coverage='website', kind='pi_homepage', url=review['url'], sha256=digest)
+    assert W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]['verified'] is False
