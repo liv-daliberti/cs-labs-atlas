@@ -1,0 +1,105 @@
+{
+  "school": "renmin",
+  "reviewer": "codex-stage2-nextbatch-independent-1212",
+  "original_author_freeze": "24aba4fdf",
+  "verified_positive_only_correction": "0e1df043cae08f64a459ea7312b19e3fa6869cf9",
+  "population": 233,
+  "seed": "08a1e5fdc5f4",
+  "actual_sample": 50,
+  "passed": 50,
+  "failed": 0,
+  "findings": [],
+  "all233negativefingerprints_unchanged_after_positive_correction": true,
+  "scientific_review": "Every actual source-specific sampled selector independently read against exact original WWW or exact original raw authorships and primary source scope/role/date; native persons preserved separately from bibliographic holds. No pinyin/name-only merges or faculty absence inferred from failed/uncollected routes.",
+  "original_integrity": {
+    "captured_source_versions": 308,
+    "selected_original_WWW": 199,
+    "raw_OA_pages": 163,
+    "exact_selected_OA_authorships": 2208,
+    "raw_hash_or_decode_errors": 0,
+    "referenced_originals_unlocated": 0,
+    "additional_owned_personal_profiles_rehashed": 8,
+    "additional_original_WWW_persons_for_existing_binding_verification": 6,
+    "exact_personally_credited_original_publication_records_rehashed": 28
+  },
+  "native_conservation": {
+    "school": "renmin",
+    "reviewer": "codex-stage2-nextbatch-independent-1212",
+    "scope": "INDEPENDENT_AUTHOR_PRIVATE_NATIVE_CONSERVATION",
+    "inputs": {
+      "census-faculty.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/author/renmin/overlay/school-data/renmin/derived/census-faculty.json",
+        "sha256": "61a3c78699a7a94dc77905431765f930042a6bec5f0afc4168bd2ef055ceb022",
+        "old_count": 129,
+        "new_count": 129,
+        "old_native_ids_lost": [],
+        "pi_flag_changes": []
+      },
+      "rows.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/author/renmin/overlay/school-data/renmin/listings/derived/rows.json",
+        "sha256": "23fdf45354e3e5b36eb3227e4de902584dcce5c5bff32d91f3b6cff0705f9da2",
+        "old_count": 739,
+        "new_count": 739,
+        "removed_original_observation_multiplicities": 0,
+        "added_observations": 0
+      },
+      "cs-related-candidates.json": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/author/renmin/overlay/school-data/renmin/derived/cs-related-candidates.json",
+        "sha256": "cced3a1261fe678db03cda94a1d43caa5fc61d82fc5d88b6e2868eb8d6161e28",
+        "old_count": 308,
+        "new_count": 308,
+        "removed_original_selector_multiplicities": {},
+        "added_selectors": {}
+      },
+      "collection.json.gz": {
+        "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/author/renmin/overlay/school-data/renmin/derived/collection.json.gz",
+        "sha256": "8d57677da6b80f8881e20d7df68bee248a379c78a62962be0a6ee0282a99200c",
+        "old_count": 151,
+        "new_count": 146,
+        "lost_ids": [
+          "renmin_fac_jianjun-huang",
+          "renmin_fac_jing-zhang",
+          "renmin_fac_xiao-zhang",
+          "renmin_fac_yankai-lin",
+          "renmin_fac_yunpeng-chai"
+        ],
+        "added_ids": [],
+        "source_proven_bare_ID_supersessions": {
+          "renmin_fac_xiao-zhang": {
+            "source_bound_existing_native_name": "张骁",
+            "native_collection_person_id": "renmin_fac_name-6c8f1cc1e5fd38755bd99c39",
+            "physical_person_and_native_PI_preserved": true
+          },
+          "renmin_fac_yunpeng-chai": {
+            "source_bound_existing_native_name": "柴云鹏",
+            "native_collection_person_id": "renmin_fac_name-7c1e33fdda2cc3b8655a4496",
+            "physical_person_and_native_PI_preserved": true
+          },
+          "renmin_fac_jianjun-huang": {
+            "source_bound_existing_native_name": "黄建军",
+            "native_collection_person_id": "renmin_fac_name-3f21859eda1e9cbdaf2c0708",
+            "physical_person_and_native_PI_preserved": true
+          },
+          "renmin_fac_jing-zhang": {
+            "source_bound_existing_native_name": "张静",
+            "native_collection_person_id": "renmin_fac_name-70a0d9b5869b2c1088eeac23",
+            "physical_person_and_native_PI_preserved": true
+          },
+          "renmin_fac_yankai-lin": {
+            "source_bound_existing_native_name": "林衍凯",
+            "native_collection_person_id": "renmin_fac_name-4588b42dbf12e801c340d689",
+            "physical_person_and_native_PI_preserved": true
+          }
+        },
+        "source_proof_files": [
+          "xiao-exact-source-distinction-independent-originals.json",
+          "independent-consolidation-original-records.json",
+          "source-bound-five-old-collection-person-consolidations.json"
+        ],
+        "old_bare_ID_relationships_to_rekey": 0
+      }
+    }
+  },
+  "separate_preflight_issue_resolved": "Accepted AI-sourceXiao card had wrongly mapped to distinct CS张孝. Exact owned English→Chinese self-link proves张骁, source-author correction verified; unsupported globalOAcluster alias withdrawn from张孝, its exactDBLP49/4478-1 retained. No new globalOAanchor created.",
+  "prior_failed_audits_preserved": "Original276/fivefail and later242/threefail histories stay onauthorbranch. This exact233fresh50 has independent50pass0fail, not copied old verdicts."
+}
