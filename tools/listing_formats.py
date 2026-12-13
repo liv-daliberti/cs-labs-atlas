@@ -1071,7 +1071,14 @@ def gt_card(h):
             continue
         sub = re.search(r'<h6 class="card-block__subtitle[^"]*">(.*?)</h6>', p, re.S)
         link = re.search(r'href="([^"]+)"', nm.group(1))
-        out.append(dict(name_listed=clean(nm.group(1)), titles=_titles(sub.group(1)) if sub else [], homepage=link.group(1) if link else None, division=None))
+        titles = _titles(sub.group(1)) if sub else []
+        category = re.search(r'<p[^>]+class="[^"]*card-block__text[^"]*"[^>]*>(.*?)</p>', p, re.S)
+        if category:
+            for label in re.findall(r'<a\b[^>]*>(.*?)</a>', category[1], re.S):
+                printed = clean(label)
+                if printed.casefold() == 'adjunct faculty' and printed not in titles:
+                    titles.append(printed)
+        out.append(dict(name_listed=clean(nm.group(1)), titles=titles, homepage=link.group(1) if link else None, division=None))
     return out
 
 
