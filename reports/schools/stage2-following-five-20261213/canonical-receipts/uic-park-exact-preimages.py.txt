@@ -1,0 +1,20 @@
+import datetime,hashlib,json,os,subprocess,sys
+from pathlib import Path
+base=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/uic-main-incoming-preimages'); original=json.loads((base/'verified-incoming-preimage-manifest.json').read_text());out=Path('/n/fs/resemble/homogenizing-science/scratch/uic-mechanical-land-1213');mode=sys.argv[1];parked=out/'parked';manifest=out/'parked-manifest.json';main=Path('/n/fs/resemble/homogenizing-science/code')
+subprocess.run([str(main/'bin/atlas'),'task','land-lock','check'],check=True)
+if mode=='park':
+ assert not manifest.exists(),'Never overwrite an earlier parking manifest'
+ for f in original['files']:
+  p=Path(f['path']);b=Path(f['immutable_backup']);assert hashlib.sha256(p.read_bytes()).hexdigest()==hashlib.sha256(b.read_bytes()).hexdigest()==f['sha256'];assert not subprocess.check_output(['git','ls-files','--',f['relative_path']],cwd=main).strip();assert not (parked/f['relative_path']).exists()
+ items=[]
+ for f in original['files']:
+  p=Path(f['path']);q=parked/f['relative_path'];q.parent.mkdir(parents=True,exist_ok=True);os.rename(p,q);assert hashlib.sha256(q.read_bytes()).hexdigest()==f['sha256'];items.append(dict(f,parked_path=str(q)))
+ manifest.write_text(json.dumps({'status':'parked','at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'files':items},indent=2)+'\n');print('EXACT_UIC_UNTRACKED_PREIMAGES_PARKED',len(items))
+elif mode=='restore':
+ if not manifest.exists():raise SystemExit(0)
+ d=json.loads(manifest.read_text());restored=[]
+ for f in d['files']:
+  p=Path(f['path']);q=Path(f['parked_path']);assert hashlib.sha256(q.read_bytes()).hexdigest()==f['sha256']
+  if not p.exists():p.parent.mkdir(parents=True,exist_ok=True);__import__('shutil').copy2(q,p);restored.append(str(p))
+ d['restored_only_absent_paths']=restored;manifest.write_text(json.dumps(d,indent=2)+'\n');print('RESTORED_ABSENT_PREIMAGE_PATHS',restored)
+else:raise ValueError(mode)

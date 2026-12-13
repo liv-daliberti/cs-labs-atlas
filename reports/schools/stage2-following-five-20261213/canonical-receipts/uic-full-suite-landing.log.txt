@@ -1,0 +1,393 @@
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -u /n/fs/resemble/homogenizing-science/worktrees/stage2-uic-ready-land-1213/tools/work_queue.py land-lock check
+land-lock: ours (codex-uic-mechanical-land-1213, renewed 2026-12-13T22:17:57Z, ttl 3600 s)
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -u /n/fs/resemble/homogenizing-science/code/tools/work_queue.py land-lock check
+land-lock: ours (codex-uic-mechanical-land-1213, renewed 2026-12-13T22:17:57Z, ttl 3600 s)
+EXACT_UIC_UNTRACKED_PREIMAGES_PARKED 2
+Current branch agent/stage2-uic-ready-land-1213 is up to date.
+land: running the full tests on a compute node (srun, partition all); waiting for the allocation...
+srun: job 32873570 queued and waiting for resources
+srun: job 32873570 has been allocated resources
+land: tests started on node806.ionic.cs.princeton.edu
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -m pytest
+........................................................................ [  0%]
+........................................................................ [  1%]
+..................sssss................................................. [  2%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+.................................................................s.s.... [ 99%]
+................................................                         [100%]
+=============================== warnings summary ===============================
+tests/test_build_report_counter.py: 3 warnings
+tests/test_paper_claim_review.py: 3 warnings
+tests/test_pi_lab_evidence_schema.py: 3 warnings
+tests/test_primary_pdf_affiliations_integration.py: 3 warnings
+tests/test_primary_pdf_footnotes.py: 3 warnings
+tests/test_reviewed_dblp_orcids.py: 6 warnings
+tests/test_reviewed_identity_holds.py: 3 warnings
+tests/test_schemas.py: 9 warnings
+tests/test_student_authorship_reviews.py: 1 warning
+tests/test_title_enrichment.py: 3 warnings
+  /n/fs/resemble/homogenizing-science/worktrees/stage2-uic-ready-land-1213/tools/pihier/build.py:58: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    rep = dict(school=school, builtAt=datetime.datetime.utcnow().isoformat() + 'Z', counts=dict(n), excluded=excluded,
+
+tests/test_census_profile_links.py: 1 warning
+tests/test_census_rejected_identity.py: 2 warnings
+tests/test_cjk_member_identities.py: 1 warning
+tests/test_native_source_qualified_census.py: 1 warning
+tests/test_source_identity_groups.py: 2 warnings
+tests/test_source_role_corrections.py: 3 warnings
+  /n/fs/resemble/homogenizing-science/worktrees/stage2-uic-ready-land-1213/tools/census_build.py:701: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    P.data_w('census-faculty.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.utcnow().isoformat() + 'Z', rule=rule, faculty=census, source_observation_partition=source_partition),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8177 passed, 25 skipped, 47 warnings in 618.73s (0:10:18)
+Terminated
+land: srun wait 45 s, run 622 s, srun rc=0
+Updating files:  61% (73/118)Updating files:  62% (74/118)Updating files:  63% (75/118)Updating files:  64% (76/118)Updating files:  65% (77/118)Updating files:  66% (78/118)Updating files:  67% (80/118)Updating files:  68% (81/118)Updating files:  69% (82/118)Updating files:  70% (83/118)Updating files:  71% (84/118)Updating files:  72% (85/118)Updating files:  73% (87/118)Updating files:  74% (88/118)Updating files:  75% (89/118)Updating files:  76% (90/118)Updating files:  77% (91/118)Updating files:  78% (93/118)Updating files:  79% (94/118)Updating files:  80% (95/118)Updating files:  81% (96/118)Updating files:  82% (97/118)Updating files:  83% (98/118)Updating files:  84% (100/118)Updating files:  85% (101/118)Updating files:  86% (102/118)Updating files:  87% (103/118)Updating files:  88% (104/118)Updating files:  89% (106/118)Updating files:  90% (107/118)Updating files:  91% (108/118)Updating files:  92% (109/118)Updating files:  93% (110/118)Updating files:  94% (111/118)Updating files:  95% (113/118)Updating files:  96% (114/118)Updating files:  97% (115/118)Updating files:  98% (116/118)Updating files:  99% (117/118)Updating files: 100% (118/118)Updating files: 100% (118/118), done.
+Updating 4d7bb0fe4..1c26f73ba
+Fast-forward
+ hierarchy/ucl/reports/STAGE-2.md                   |    13 +
+ hierarchy/uic/reviewed/census-additions.json       |  4810 ++
+ .../uic/reviewed/census-overrides-school.json      |  1639 +
+ hierarchy/uic/reviewed/cs-related-hand.json        |   889 +
+ hierarchy/uic/reviewed/cs-related-review.json      | 30385 ++++++++
+ .../uic/reviewed/excluded-converted-ledger.json    |     1 +
+ .../uic/reviewed/excluded-unresolved-audit.json    |  1573 +
+ hierarchy/uic/reviewed/pi-basis-evidence.json      |    42 +
+ .../INDEPENDENT-FAILED-HANDOFF.json                |    33 +
+ ...all-fifty-person-specific-source-judgments.json |  2196 +
+ .../four-source-proven-failures.json               |  6636 ++
+ .../independent-original-replay-summary.json       |    27 +
+ .../original129-signed-failed-audit.json           |   497 +
+ .../original129-unsigned-frozen-audit.json         |   195 +
+ .../independent-uic-r2/README.md                   |     5 +
+ .../bounded-script-archive-manifest.json           |     5 +
+ .../independent-uic-r2/contexts.py.txt             |    33 +
+ .../fifty-person-independent-review.json           |  1497 +
+ .../independent-original-replay.json               |  3927 +
+ .../original122-unsigned-audit.json                |   188 +
+ .../independent-uic-r2/recheck_bounded.py.txt      |    39 +
+ .../independent-uic-r2/replay.py.txt               |    37 +
+ .../script-archive-manifest.json                   |    17 +
+ .../independent-uic-r2/sign_review.py.txt          |    73 +
+ .../turan-bounded-independent-recheck.json         |   179 +
+ .../independent-uic-r2/verdicts.json               |  1378 +
+ .../uic-author/AUTHOR-HANDOFF.json                 |   130 +
+ .../uic-author/AUTHOR-HANDOFF.md                   |     7 +
+ ...ete-IDS-BHIS-owned-roster-profile-receipts.json |   458 +
+ ...inite-whole170-primary-search-source-leads.json | 70966 +++++++++++++++++++
+ ...rst-eight-physical-faculty-source-receipts.json |   442 +
+ .../uic-author/frozen-audit.json                   |   195 +
+ ...in-literal-date-quote-preflight-correction.json |    10 +
+ .../original-canonical-conservation-baseline.json  | 57005 +++++++++++++++
+ ...-review-preserved-before-wholeclass-rework.json | 10443 +++
+ .../uic-author/private-validation.json             |   141 +
+ .../qualified-source-followup-queue.json           |  3908 +
+ .../uic-author/required-primary-manifest.json      | 19540 +++++
+ ...seventeen-physical-faculty-source-receipts.json |   930 +
+ .../uic-author/source-boundary-manifest.json       |    30 +
+ .../source-specific-provider-facet-repairs.json    |  8730 +++
+ ...e-current-physical-faculty-source-receipts.json |  1720 +
+ .../thirty-physical-faculty-source-receipts.json   |  1646 +
+ ...istorical-physical-faculty-source-receipts.json |   184 +
+ .../twenty-physical-faculty-source-receipts.json   |  1092 +
+ ...her-computing-object-primary-faculty-cards.json |    78 +
+ ...istorical-physical-faculty-source-receipts.json |   114 +
+ ...hole-class-final-original-source-packet.json.gz |   Bin 0 -> 6486905 bytes
+ .../whole170-authored-source-dispositions.json     |  1300 +
+ .../uic-bounded-turan/README.md                    |     5 +
+ .../uic-bounded-turan/author_bounded_turan.py.txt  |    24 +
+ .../bounded-source-repair-proof.json               |   886 +
+ .../original-failed-source-decision.json           |   372 +
+ ...riginal122-signed-49pass-one-failure-audit.json |  1566 +
+ .../uic-bounded-turan/private-validation.json      |    85 +
+ .../uic-bounded-turan/validate_bounded.py.txt      |    51 +
+ .../uic-import-script-archives/manifest.json       |     5 +
+ .../uic-repair-r2/AUTHOR-HANDOFF.json              |   115 +
+ .../uic-repair-r2/AUTHOR-HANDOFF.md                |     7 +
+ .../uic-repair-r2/author_repair.py.txt             |    97 +
+ .../uic-repair-r2/finalize_source_fields.py.txt    |    29 +
+ .../fourteen-physical-source-repair-receipts.json  |  2254 +
+ .../uic-repair-r2/frozen-audit.json                |   188 +
+ .../uic-repair-r2/original-provider-replay.json    |    10 +
+ .../original129-signed-failed-audit.json           |   497 +
+ .../uic-repair-r2/pre-repair206-decisions.json     | 26673 +++++++
+ .../uic-repair-r2/pre-repair65-additions.json      |  3713 +
+ .../uic-repair-r2/private-validation.json          |   141 +
+ .../uic-repair-r2/required-primary-manifest.json   | 20572 ++++++
+ .../uic-repair-r2/seal_handoff.py.txt              |    47 +
+ ...seven-source-specific-person-facet-repairs.json |  3857 +
+ .../uic-repair-r2/validate_and_freeze.py.txt       |    43 +
+ ...hole-class-final-original-source-packet.json.gz |   Bin 0 -> 6527999 bytes
+ .../uic-repair-r2/whole170-source-rework.json      | 43753 ++++++++++++
+ .../uic-root-final-preflight/archive-manifest.json |    48 +
+ .../complete_private_sources.py.txt                |    34 +
+ .../final-private-gates.json                       |    60 +
+ .../final-promotion-plan.json                      |    90 +
+ .../uic-root-final-preflight/final_prepare.py.txt  |   103 +
+ .../uic-root-final-preflight/final_promote.py.txt  |    89 +
+ .../inherited-exact-source-imports.json            |     8 +
+ .../uic-root-final-preflight/input_guards.py.txt   |     6 +
+ .../promotion_source_locators.py.txt               |    66 +
+ .../schools/stage2-next-five-20261212/README.md    |    24 +-
+ .../archive-manifest.json                          |   163 +
+ .../canonical-five-school-certification.json       |  1205 +
+ .../certify.py.txt                                 |    29 +
+ .../current/nju/stage-0-gate.json                  |    11 +
+ .../current/nju/stage-1-gate.json                  |    56 +
+ .../current/nju/stage-2-gate.json                  |    25 +
+ .../current/osu/stage-0-gate.json                  |    11 +
+ .../current/osu/stage-1-gate.json                  |    49 +
+ .../current/osu/stage-2-gate.json                  |    25 +
+ .../current/postech/stage-0-gate.json              |    11 +
+ .../current/postech/stage-1-gate.json              |    48 +
+ .../current/postech/stage-2-gate.json              |    23 +
+ .../current/ucl/stage-0-gate.json                  |    11 +
+ .../current/ucl/stage-1-gate.json                  |    19 +
+ .../current/ucl/stage-2-gate.json                  |    24 +
+ .../current/unc/stage-0-gate.json                  |    11 +
+ .../current/unc/stage-1-gate.json                  |    83 +
+ .../current/unc/stage-2-gate.json                  |    26 +
+ .../recorded/nju/stage-0-gate.json                 |    16 +
+ .../recorded/nju/stage-1-gate.json                 |    61 +
+ .../recorded/nju/stage-2-gate.json                 |    30 +
+ .../recorded/osu/stage-0-gate.json                 |    16 +
+ .../recorded/osu/stage-1-gate.json                 |    54 +
+ .../recorded/osu/stage-2-gate.json                 |    30 +
+ .../recorded/postech/stage-0-gate.json             |    16 +
+ .../recorded/postech/stage-1-gate.json             |    53 +
+ .../recorded/postech/stage-2-gate.json             |    28 +
+ .../recorded/unc/stage-0-gate.json                 |    16 +
+ .../recorded/unc/stage-1-gate.json                 |    88 +
+ .../recorded/unc/stage-2-gate.json                 |    31 +
+ .../ucl/final-canonical-promotion.json             |  1085 +
+ .../ucl/final-canonical-recorded-gates.jsonl       |     6 +
+ .../ucl/final-private-gates.json                   |    56 +
+ schools/uic.toml                                   |    56 +
+ 118 files changed, 344363 insertions(+), 10 deletions(-)
+ create mode 100644 hierarchy/ucl/reports/STAGE-2.md
+ create mode 100644 hierarchy/uic/reviewed/census-additions.json
+ create mode 100644 hierarchy/uic/reviewed/census-overrides-school.json
+ create mode 100644 hierarchy/uic/reviewed/cs-related-hand.json
+ create mode 100644 hierarchy/uic/reviewed/cs-related-review.json
+ create mode 100644 hierarchy/uic/reviewed/excluded-converted-ledger.json
+ create mode 100644 hierarchy/uic/reviewed/excluded-unresolved-audit.json
+ create mode 100644 hierarchy/uic/reviewed/pi-basis-evidence.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/INDEPENDENT-FAILED-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/all-fifty-person-specific-source-judgments.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/four-source-proven-failures.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/independent-original-replay-summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/original129-signed-failed-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-postech/original129-unsigned-frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/bounded-script-archive-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/contexts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/fifty-person-independent-review.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/independent-original-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/original122-unsigned-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/recheck_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/replay.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/script-archive-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/sign_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/turan-bounded-independent-recheck.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-uic-r2/verdicts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/AUTHOR-HANDOFF.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/finite-complete-IDS-BHIS-owned-roster-profile-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/finite-whole170-primary-search-source-leads.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/first-eight-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/heejin-literal-date-quote-preflight-correction.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/original-canonical-conservation-baseline.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/original-provider-review-preserved-before-wholeclass-rework.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/qualified-source-followup-queue.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/seventeen-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/source-boundary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/source-specific-provider-facet-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/thirty-one-current-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/thirty-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/three-historical-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/twenty-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/two-further-computing-object-primary-faculty-cards.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/two-historical-physical-faculty-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/whole-class-final-original-source-packet.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-author/whole170-authored-source-dispositions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/author_bounded_turan.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/bounded-source-repair-proof.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/original-failed-source-decision.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/original122-signed-49pass-one-failure-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-bounded-turan/validate_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-import-script-archives/manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/AUTHOR-HANDOFF.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/author_repair.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/finalize_source_fields.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/fourteen-physical-source-repair-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/original-provider-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/original129-signed-failed-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/pre-repair206-decisions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/pre-repair65-additions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/seal_handoff.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/seven-source-specific-person-facet-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/validate_and_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/whole-class-final-original-source-packet.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-repair-r2/whole170-source-rework.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/archive-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/complete_private_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/final-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/final-promotion-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/final_prepare.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/final_promote.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/inherited-exact-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/input_guards.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/uic-root-final-preflight/promotion_source_locators.py.txt
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/archive-manifest.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/canonical-five-school-certification.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/certify.py.txt
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/nju/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/nju/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/nju/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/osu/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/osu/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/osu/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/postech/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/postech/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/postech/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/ucl/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/ucl/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/ucl/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/unc/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/unc/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/current/unc/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/nju/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/nju/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/nju/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/osu/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/osu/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/osu/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/postech/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/postech/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/postech/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/unc/stage-0-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/unc/stage-1-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/recorded/unc/stage-2-gate.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/ucl/final-canonical-promotion.json
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/ucl/final-canonical-recorded-gates.jsonl
+ create mode 100644 reports/schools/stage2-next-five-20261212/canonical-certification-20261213/ucl/final-private-gates.json
+main fast-forwarded to agent/stage2-uic-ready-land-1213 (1c26f73ba)
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -u /n/fs/resemble/homogenizing-science/worktrees/stage2-uic-ready-land-1213/tools/work_queue.py land-lock release
+land-lock release: ok

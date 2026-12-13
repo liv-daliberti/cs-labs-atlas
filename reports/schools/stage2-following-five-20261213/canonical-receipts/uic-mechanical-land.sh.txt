@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+export TMPDIR=/dev/shm ATLAS_SESSION=codex-uic-mechanical-land-1213
+cd /n/fs/resemble/homogenizing-science/worktrees/stage2-uic-ready-land-1213
+. ./paths.sh
+landed=0
+finish(){ rc=$?; if [ "$landed" = 0 ]; then "$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/uic-mechanical-land-1213/park_uic.py restore || true; fi; bin/atlas task land-lock release || true; exit "$rc"; }
+trap finish EXIT
+bin/atlas task land-lock check
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/uic-mechanical-land-1213/park_uic.py park
+tools/agent_worktree.sh land stage2-uic-ready-land-1213
+landed=1
+git rev-parse HEAD > /n/fs/resemble/homogenizing-science/scratch/uic-mechanical-land-1213/landed-commit.txt
