@@ -782,6 +782,53 @@ def json_hand(body, quote, *, pointer=None, sha=None, capture_text=None):
     return C.hand_evidence('example', db, entries=[entry])
 
 
+def test_pdf_superscript_footnote_is_separate_from_year_but_ordinary_digit_is_not():
+    import pymupdf
+    with pymupdf.open() as doc:
+        page = doc.new_page()
+        date = 'February 24, 2017'
+        page.insert_text((50, 50), date, fontsize=12)
+        x = 50 + pymupdf.get_text_length(date, fontsize=12)
+        page.insert_text((x, 46), '1', fontsize=8)
+        page.insert_text((50, 80), 'February 24, 20171', fontsize=12)
+        body = doc.tobytes()
+    text = C.pdf_superscript_text(body)
+    assert 'February 24, 2017 1 ' in text
+    assert 'February 24, 20171' in text
+    # The normal date boundary still rejects the same-baseline five-digit year.
+    assert not C.re.search(r'February 24, 2017(?!\w)', text.splitlines()[-1])
+
+
+def test_hand_pdf_superscript_mode_requires_exact_original_url_hash_and_glyph_text():
+    import hashlib
+    import pymupdf
+    import sqlite3
+    import zlib
+    with pymupdf.open() as doc:
+        page = doc.new_page()
+        page.insert_text((50, 50), 'February 24, 2017', fontsize=12)
+        x = 50 + pymupdf.get_text_length('February 24, 2017', fontsize=12)
+        page.insert_text((x, 46), '1', fontsize=8)
+        body = doc.tobytes()
+    db = sqlite3.connect(':memory:')
+    db.execute('create table captures (sha256 text, text text)')
+    db.execute('create table live (url text, sha256 text, raw_zlib blob)')
+    sha = hashlib.sha256(body).hexdigest()
+    url = 'https://school.example/cv.pdf'
+    db.execute('insert into live values (?,?,?)', (url, sha, zlib.compress(body)))
+    entry = dict(name='Avery Scientist', unit='CS', url=url, sha256=sha,
+                 quote='February 24, 2017 1', observed='20261116', pdf_text_mode='superscript-separated')
+    assert C.hand_evidence('example', db, entries=[entry])['avery scientist'][0]['pdf_text_mode'] == 'superscript-separated'
+    with pytest.raises(SystemExit, match='exact source URL'):
+        C.hand_evidence('example', db, entries=[dict(entry, url=url + '?other')])
+    with pytest.raises(SystemExit, match='the quote'):
+        C.hand_evidence('example', db, entries=[dict(entry, quote='February 24, 2018 1')])
+    bad = '0' * 64
+    db.execute('insert into live values (?,?,?)', (url, bad, zlib.compress(body)))
+    with pytest.raises(SystemExit, match='hash-verified'):
+        C.hand_evidence('example', db, entries=[dict(entry, sha256=bad)])
+
+
 def test_hand_json_uses_literal_decoded_values():
     result = json_hand(b'{"role":"Assistant Professor","bio":"Studies caf\\u00e9 networks"}',
                        'Studies café networks', pointer='/bio')

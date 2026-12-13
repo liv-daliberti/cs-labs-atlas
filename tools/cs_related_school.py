@@ -1246,6 +1246,26 @@ def nih_post_source(key, entry):
     return body
 
 
+def pdf_superscript_text(body):
+    """Keep PDF glyph text, separating glyph spans explicitly marked superscript.
+
+    A footnote after a year is a separate raised span, not a fifth year digit.
+    Ordinary same-baseline digit suffixes remain joined and fail date bounds.
+    """
+    import pymupdf
+    with pymupdf.open(stream=body, filetype='pdf') as doc:
+        pages = []
+        for page in doc:
+            lines = []
+            for block in page.get_text('dict')['blocks']:
+                for line in block.get('lines', []):
+                    spans = line['spans']
+                    lines.append(''.join((' ' if span['flags'] & 1 else '') + span['text']
+                                         + (' ' if span['flags'] & 1 else '') for span in spans))
+            pages.append('\n'.join(lines))
+        return '\f'.join(pages)
+
+
 def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
     """{normalised name: [evidence]} from reviewed/cs-related-hand.json, each entry verified: its sha256 is a stored capture (or live page) whose text holds the quote."""
     ents = read(P.data('cs-related-hand.json', key), []) if entries is None else entries
@@ -1255,12 +1275,16 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
     out = {}
     json_by_sha = {}
     pdf_by_sha = {}
+    superscript_by_sha = {}
+    superscript_shas = {e['sha256'] for e in ents if e.get('pdf_text_mode') == 'superscript-separated'}
     rosters_by_sha = {}
     roster_shas = {e['sha256'] for e in ents if e.get('dated_roster') is not None}
     texts_by_sha = {}  # a catalog PDF can support many reviewed names; extract it once per raw hash
     for e in ents:
         if not all(e.get(k) for k in ('name', 'unit', 'url', 'sha256', 'quote')):
             raise SystemExit(f"{label}: entry without name/unit/url/sha256/quote: {e.get('name')}")
+        if 'pdf_text_mode' in e and e['pdf_text_mode'] != 'superscript-separated':
+            raise SystemExit(f"{label}: unsupported PDF text mode for {e['name']}")
         if e.get('post_source_binding'):
             json_by_sha[e['sha256']] = nih_post_source(key, e)
         if e['sha256'] not in texts_by_sha:
@@ -1288,6 +1312,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                         texts.append(text)
                         if hashlib.sha256(body).hexdigest() == e['sha256']:
                             pdf_by_sha.setdefault(e['sha256'], {})[url] = text
+                            if e['sha256'] in superscript_shas:
+                                superscript_by_sha.setdefault(e['sha256'], {})[url] = pdf_superscript_text(body)
                             if e['sha256'] in roster_shas:
                                 from appointment_rosters import illinois_graybook
                                 layout = subprocess.run(['pdftotext', '-layout', '-', '-'], input=body,
@@ -1304,7 +1330,12 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                 pass
             texts_by_sha[e['sha256']] = texts
         texts = texts_by_sha[e['sha256']]
-        if 'html_attribute' in e:
+        if e.get('pdf_text_mode') == 'superscript-separated':
+            text = (superscript_by_sha.get(e['sha256']) or {}).get(e['url'])
+            if text is None:
+                raise SystemExit(f"{label}: PDF text mode needs hash-verified PDF bytes at its exact source URL for {e['name']}")
+            texts = [text]
+        elif 'html_attribute' in e:
             from bs4 import BeautifulSoup
             attr = e['html_attribute']
             if (not isinstance(attr, dict) or attr.get('attribute') not in ('title', 'aria-label')
@@ -1355,6 +1386,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    ladder=bool(e.get('ladder', True)), hand=True,
                                                                    **({'json_pointer': e['json_pointer']} if 'json_pointer' in e else {}),
                                                                    **({'html_attribute': e['html_attribute']} if 'html_attribute' in e else {}),
+                                                                   **({'pdf_text_mode': e['pdf_text_mode']} if 'pdf_text_mode' in e else {}),
                                                                    **({'appointment_rank': e['appointment_rank']} if e.get('appointment_rank') else {}),
                                                                    **({'dated_listing': dated} if dated else {}),
                                                                    **({'dated_roster': roster} if roster else {}),
