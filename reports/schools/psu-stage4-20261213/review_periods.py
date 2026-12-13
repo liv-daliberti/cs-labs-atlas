@@ -34,13 +34,15 @@ def source(dbs, spec):
     else:
         texts = [W.flat(W.extract.blocks(raw, ct, url))]
     assert any(spec['quote'] in text for text in texts), f'Quote missing: {spec["name"]}'
-    if spec.get('date_quote'):
-        assert any(spec['date_quote'] in text for text in texts), f'Source date missing: {spec["name"]}'
+    for field in ('date_quote', 'move_quote'):
+        if spec.get(field):
+            assert any(spec[field] in text for text in texts), f'Source qualification missing ({field}): {spec["name"]}'
     observed = f'{captured[:4]}-{captured[4:6]}-{captured[6:8]}' if re.fullmatch(r'\d{14}', captured) else captured[:10]
     if spec.get('kind') == 'dated_official_document' and not spec.get('date_quote'):
         assert observed[:4] == spec['start'][:4], 'Archive year must be the original capture year'
     return dict(url=url, sha256=sha, quote=spec['quote'], observedAt=spec.get('asof') or observed,
-                capturedAt=observed, kind=spec.get('kind', 'source_stated_professor_career_span'))
+                capturedAt=observed, kind=spec.get('kind', 'source_stated_professor_career_span'),
+                **({'move_quote': spec['move_quote']} if spec.get('move_quote') else {}))
 
 
 def main():
