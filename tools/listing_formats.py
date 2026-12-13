@@ -7520,9 +7520,19 @@ def hku_cs_groups(h):
             continue
         for td in tr.find_all('td', recursive=False):
             a = next((x for x in td.find_all('a', href=True) if 'profile' in x['href'] and x.get_text(strip=True)), None)
-            if a is None or group is None:
+            if group is None:
                 continue
-            raw = ' '.join(a.get_text(' ').split())
+            if a is None:
+                # Honorary appointments can be plain text or link to a personal
+                # homepage. Their printed qualifier, not a URL shape, identifies
+                # these bounded person cells.
+                raw = ' '.join(td.get_text(' ').split())
+                if (group != 'Honorary Staff' or not _HKU_HONOR.match(raw)
+                        or not re.search(r',\s*Honorary\s+', raw)):
+                    continue
+                a = next((x for x in td.find_all('a', href=True) if x.get_text(strip=True)), None)
+            else:
+                raw = ' '.join(a.get_text(' ').split())
             name, _, tail = raw.partition(',')
             name = _HKU_HONOR.sub('', name.strip())
             titles = [group]
@@ -7531,7 +7541,11 @@ def hku_cs_groups(h):
             em = td.find('em')
             if em and em.get_text(strip=True):
                 titles.append(' '.join(em.get_text(' ').split()))
-            out.append(dict(name_listed=name, titles=titles, homepage=None, profile=a['href']))
+            parts = [raw, group]
+            if em and em.get_text(strip=True):
+                parts.append(' '.join(em.get_text(' ').split()))
+            out.append(dict(name_listed=name, titles=titles, homepage=None,
+                            profile=a['href'] if a else None, quote_parts=parts))
     return out
 
 
