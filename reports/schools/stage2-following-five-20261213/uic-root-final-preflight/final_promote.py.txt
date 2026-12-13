@@ -1,0 +1,89 @@
+import datetime,hashlib,json,os,shutil,sqlite3,subprocess,zlib
+from pathlib import Path
+import atlas_paths as P,stage_gate as G
+from promotion_source_locators import collect,catalog_originals
+k=os.environ['NEXT5_SCHOOL'];out=P.SCRATCH/'stage2-following-five-20261213'/k;plan=json.loads((out/'final-promotion-plan.json').read_text());backup=out/'before-final-canonical-promotion';backup.mkdir(exist_ok=True)
+dry=os.environ.get('NEXT5_PROMOTE_DRY_RUN')=='1'
+assert P.CODE==P.ROOT/'code'
+if not dry:
+ guards=plan.get('reviewed_input_guards')
+ if guards:
+  for rel,expected in guards.items():
+   assert hashlib.sha256((P.CODE/rel).read_bytes()).hexdigest()==expected,('landed school input changed',rel)
+   if rel.startswith('hierarchy/'+k+'/reviewed/'):
+    native_input=P.school_part(k,'reviewed')/Path(rel).name
+    assert native_input.exists() and native_input.resolve()==(P.CODE/rel).resolve(),('canonical native reviewed alias must point to the exact landed input',native_input,rel)
+ else:subprocess.run(['git','merge-base','--is-ancestor',plan['branch_commit'],'main'],cwd=P.CODE,check=True)
+for f in plan['files']:
+ p=P.data(f['slot'],k);assert str(p)==f['canonical'];assert (hashlib.sha256(p.read_bytes()).hexdigest()if p.exists()else None)==f['canonical_sha256'],('canonical changed: rebuild guarded plan',f['slot']);assert hashlib.sha256(Path(f['private']).read_bytes()).hexdigest()==f['private_sha256']
+# Derive required original locators from actual accepted role/identity evidence, then append exact originals only.
+repo=Path(os.environ['TASK_REPO'])if dry else P.CODE
+locators,provider_references=collect(repo,k)
+typed_catalog_originals=catalog_originals(repo,k)
+source=Path(plan['source_overlay']);ov=out/'final-overlay';rel=P.data('school-captures.sqlite',k).relative_to(P.school_dir(k));srcdb=ov/'school-data'/k/rel;target=P.data('school-captures.sqlite',k);imports=[];missing=[];derived_text_updates=[];host_probe_contexts=[]
+if not dry:
+ original_backup=backup/'school-captures.sqlite.before'
+ assert not original_backup.exists(),('Existing raw preimage: inspect prior promotion before retry',original_backup)
+ with sqlite3.connect(target.resolve().as_uri()+'?mode=ro',uri=True)as original,sqlite3.connect(original_backup)as saved:original.backup(saved)
+with sqlite3.connect(srcdb.as_uri()+'?mode=ro',uri=True)as src,sqlite3.connect(target)as dst:
+ src.row_factory=sqlite3.Row
+ tables={r[0]for r in src.execute("select name from sqlite_master where type='table'")}
+ for url,h in sorted(locators):
+  found=False
+  for table,uc,hc,bc,sc in [('live','url','sha256','raw_zlib','status'),('captures','capture_url','sha256','raw_zlib','http_status'),('js_render','url','dom_sha256','dom_zlib','status')]:
+   if table not in tables:continue
+   r=src.execute(f'select * from {table} where {uc}=? and {hc}=?',(url,h)).fetchone()
+   if not r:continue
+   assert r[bc]and hashlib.sha256(zlib.decompress(r[bc])).hexdigest()==h
+   assert r[sc]in (['ok','not_settled']if table=='js_render'else[200])
+   old=dst.execute(f'select {hc} from {table} where {uc}=?',(url,)).fetchall();assert not old or any(v[0]==h for v in old),('conflicting exact source version preserved',url)
+   cols=[v[1]for v in dst.execute('pragma table_info('+table+')')];assert cols,('missing schema, prepare canonical exact table explicitly',table)
+   if not dry:
+    dst.execute('insert or ignore into '+table+'('+','.join(cols)+')values('+','.join('?'for _ in cols)+')',[r[c]if c in r.keys()else None for c in cols])
+    # Re-extracted archival PDF text is derived from the same original bytes.
+    # Preserve the literal URL, timestamp, status, hash and compressed body.
+    if table=='captures'and r['text']and old:
+     body=zlib.decompress(r[bc])
+     while body.startswith(b'\x1f\x8b'):body=__import__('gzip').decompress(body)
+     if body.startswith(b'%PDF-'):
+      checked=subprocess.run(['pdftotext','-raw','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace')
+      if checked==r['text']:
+       dst.execute('update captures set text=? where capture_url=? and sha256=?',(checked,url,h));derived_text_updates.append(dict(url=url,sha256=h,derived_text_sha256=hashlib.sha256(checked.encode()).hexdigest()))
+   imports.append({'url':url,'sha256':h,'table':table});found=True;break
+  if not found:missing.append({'url':url,'sha256':h})
+ assert not missing,('source locators not in exact private school capture store',missing)
+ # Host-mode probes include actual access refusals, separate from accepted primary evidence.
+ if any(f['slot']=='hosts.json'for f in plan['files']):
+  host_file=next(Path(f['private'])for f in plan['files']if f['slot']=='hosts.json')
+  host_doc=json.loads(host_file.read_text())
+  for probe in host_doc.get('cached_original_replay',[]):
+   table=probe['source_table'];assert table=='live'
+   row=src.execute('select * from live where url=? and sha256=?',(probe['url'],probe['sha256'])).fetchone()
+   assert row and row['status']==probe['status']and row['raw_zlib']
+   assert hashlib.sha256(zlib.decompress(row['raw_zlib'])).hexdigest()==probe['sha256']
+   old=dst.execute('select sha256 from live where url=?',(probe['url'],)).fetchall()
+   assert not old or any(v[0]==probe['sha256']for v in old),('conflicting host probe version',probe['url'])
+   cols=[v[1]for v in dst.execute('pragma table_info(live)')]
+   if not dry:dst.execute('insert or ignore into live('+','.join(cols)+')values('+','.join('?'for _ in cols)+')',[row[c]if c in row.keys()else None for c in cols])
+   host_probe_contexts.append({key:probe[key]for key in ['host','url','sha256','status','observed','use']})
+ policy_dbs=[srcdb]
+ if k=='unc':policy_dbs.append(P.SCRATCH/'next5-unc-author-1212/medical-class-followups.sqlite')
+ if k=='umn':policy_dbs.append(P.SCRATCH/'stage2-following-five-20261213/root/umn-independent/bounded-originals.sqlite')
+ for db in policy_dbs:
+  if not db.exists():continue
+  with sqlite3.connect(db.resolve().as_uri()+'?mode=ro',uri=True)as policy:
+   if not policy.execute("select 1 from sqlite_master where type='table'and name='blocked'").fetchone():continue
+   if policy.execute("select 1 from sqlite_master where type='table'and name='robots'").fetchone():
+    for host,at,status,body in policy.execute('select host,fetched_at,status,body from robots'):
+     old=dst.execute('select fetched_at from robots where host=?',(host,)).fetchone()
+     if not dry and(not old or(at or'')>(old[0]or'')):dst.execute('insert or replace into robots(host,fetched_at,status,body)values(?,?,?,?)',(host,at,status,body))
+   for host,at,why in policy.execute('select host,at,why from blocked'):
+    if not dry:dst.execute('insert or ignore into blocked(host,at,why)values(?,?,?)',(host,at,why))
+if dry:
+ (out/'exact-source-promotion-dry-run.json').write_text(json.dumps({'school':k,'exact_primary_originals':imports,'host_probe_contexts':host_probe_contexts,'retained_typed_catalog_originals':typed_catalog_originals,'missing':missing},ensure_ascii=False,indent=1)+'\n');print(k,'dry-run exact sources',len(imports));raise SystemExit(0)
+for f in plan['files']:
+ p=P.data(f['slot'],k)
+ if p.exists():shutil.copy2(p,backup/(f['slot']+'.before'))
+for f in plan['files']:
+ p=P.data(f['slot'],k);tmp=p.with_name(p.name+'.next5-promotion');assert not tmp.exists();shutil.copy2(f['private'],tmp);assert hashlib.sha256(tmp.read_bytes()).hexdigest()==f['private_sha256'];os.replace(tmp,p)
+r={s:G.evaluate(k,s)for s in ['0','1','2']};receipt=dict(plan,status='canonical_promoted',at=datetime.datetime.now(datetime.timezone.utc).isoformat(),gates=r,exact_primary_originals=imports,retained_actual_host_probe_contexts=host_probe_contexts,retained_typed_provider_XML_references=provider_references,retained_typed_catalog_originals=typed_catalog_originals,derived_pdf_text_updates=derived_text_updates);(out/'final-canonical-promotion.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=1)+'\n');print(k,{s:(v['gate'],v['open'],v['items'][:3])for s,v in r.items()},flush=True);assert all(v['gate']=='pass'for v in r.values())

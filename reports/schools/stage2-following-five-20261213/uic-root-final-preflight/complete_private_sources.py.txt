@@ -1,0 +1,34 @@
+import hashlib,json,os,sqlite3,zlib
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+from promotion_source_locators import collect,catalog_originals
+k=os.environ['NEXT5_SCHOOL'];repo=Path.cwd();out=P.SCRATCH/'stage2-following-five-20261213'/k;plan=json.loads((out/'final-promotion-plan.json').read_text());ov=out/'final-overlay';rel=P.data('school-captures.sqlite',k).relative_to(P.school_dir(k));target=ov/'school-data'/k/rel;locs=set()
+extras=[P.SCRATCH/('requested18-stage2-20261211/resume-overlays/'+k+'/school-data/'+k+'/raw/school-captures.sqlite'),P.data('listings-captures.sqlite',k)]
+locs,provider_references=collect(repo,k)
+typed_catalog_originals=catalog_originals(repo,k)
+if k=='ucl':extras.append(P.SCRATCH/'next5-ucl-independent-1212/independent-followup.sqlite')
+if k=='uic':
+ manifest=repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2/required-primary-manifest.json'
+ boundary=json.loads(manifest.read_text())
+ extras.extend(Path(v['source_database'])for v in boundary['primary_sources'])
+ extras=list(dict.fromkeys(extras))
+missing=[];imports=[]
+with sqlite3.connect(target)as dst:
+ dst.row_factory=sqlite3.Row
+ for url,h in sorted(locs):
+  found=False
+  for db in [target]+[p for p in extras if p.exists()]:
+   with sqlite3.connect(db.resolve().as_uri()+'?mode=ro',uri=True)as src:
+    src.row_factory=sqlite3.Row;tables={v[0]for v in src.execute("select name from sqlite_master where type='table'")}
+    for table,uc,hc,bc,sc in [('live','url','sha256','raw_zlib','status'),('captures','capture_url','sha256','raw_zlib','http_status'),('js_render','url','dom_sha256','dom_zlib','status')]:
+     if table not in tables:continue
+     row=src.execute(f'select * from {table} where {uc}=? and {hc}=?',(url,h)).fetchone()
+     if not row:continue
+     assert row[bc]and hashlib.sha256(zlib.decompress(row[bc])).hexdigest()==h;assert row[sc]in(['ok','not_settled']if table=='js_render'else[200]);found=True
+     if db!=target:
+      old=dst.execute(f'select {hc} from {table} where {uc}=?',(url,)).fetchall();assert not old or any(v[0]==h for v in old),('conflicting original preserved',url)
+      cols=[v[1]for v in dst.execute('pragma table_info('+table+')')];dst.execute('insert or ignore into '+table+'('+','.join(cols)+')values('+','.join('?'for _ in cols)+')',[row[c]if c in row.keys()else None for c in cols]);imports.append({'url':url,'sha256':h,'source_database':str(db),'source_table':table})
+     break
+   if found:break
+  if not found:missing.append({'url':url,'sha256':h})
+(out/'inherited-exact-source-imports.json').write_text(json.dumps({'school':k,'imported':imports,'missing':missing,'retained_typed_provider_XML_references':provider_references,'retained_typed_catalog_originals':typed_catalog_originals,'canonical_untouched':True},ensure_ascii=False,indent=1)+'\n');print(k,'primary locators',len(locs),'typed provider XML references',len(provider_references),'additional originals',len(imports),'missing',missing,flush=True);assert not missing
