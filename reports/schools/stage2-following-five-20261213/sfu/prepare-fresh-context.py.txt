@@ -1,0 +1,14 @@
+import gzip,hashlib,json,re,sys
+from pathlib import Path
+out=Path(__file__).parent;repo=Path('/n/fs/resemble/homogenizing-science/worktrees/stage2-following-five-root-1213');sys.path.insert(0,str(repo/'tools'));import excluded_audit as E
+rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());v=rd(out/'private-validation.json');a=rd(repo/'hierarchy/sfu/reviewed/excluded-unresolved-audit.json');contexts=rd(out/'whole268-source-contexts.json.gz')['items'];bank=rd(out/'whole-primary-source-bank.json.gz');review=rd(repo/'hierarchy/sfu/reviewed/cs-related-review.json');by=E.excluded_rows(review['decisions']);original=rd(out/'whole-source-original-inventory.json.gz');items=[]
+normal=lambda t:re.sub(r'[^a-z0-9]','',(t or'').lower())
+for case_key in a['sample']:
+ sample=dict(name=case_key,fingerprint=a['population'][case_key])
+ d=by[case_key];name=d['name'];i=d['source_author_baseline_index'];ctx=contexts[i];assert ctx['row']['name']==name;forms=[name]+ctx['row'].get('aliases',[]);owned=(ctx.get('www')or{}).get('owned_urls',[])
+ receipts=[s for s in bank['all_primary_receipts']if s['url']in owned or any(normal(n)in normal(s.get('native_name',''))for n in forms if len(normal(n))>=6)]
+ items.append(dict(name=case_key,display_name=name,original_index=i,sampled_audit_row=sample,current_decision=d,original_metadata_and_retained_source_context=ctx,actual_literal_owned_or_named_source_receipts=receipts,source_role_and_provider_identity_must_be_reviewed_separately=True))
+packet=dict(school='sfu',kind='AUTHOR_CONTEXT_ONLY_UNSIGNED_NOT_AN_INDEPENDENT_AUDIT',source_author='codex-sfu-finish-author-20261213',freeze=v,items=items,private_original_packets={str(out/f):hashlib.sha256((out/f).read_bytes()).hexdigest()for f in ['whole-source-original-inventory.json.gz','whole-provider-publication-originals.json.gz','whole-primary-source-bank.json.gz']},scope='Actual retained originals, typed author decisions and raw page locators are context only. Fresh reviewer must independently inspect and adjudicate every sampled case; no author verdicts are supplied.')
+p=out/'fresh-50-source-contexts.json.gz'
+with gzip.open(p,'wt')as f:json.dump(packet,f,ensure_ascii=False)
+print('FRESH_CONTEXT',len(items),str(p),hashlib.sha256(p.read_bytes()).hexdigest())

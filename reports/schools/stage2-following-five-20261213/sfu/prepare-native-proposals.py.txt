@@ -1,0 +1,32 @@
+import gzip,json,re,hashlib,sqlite3,zlib,datetime
+from pathlib import Path
+p=Path(__file__).parent;inv=json.load(gzip.open(p/'whole-source-original-inventory.json.gz','rt'));src=list(inv['original_primary_sources'])
+for d in sorted(p.iterdir()):
+ f=d/'bounded-primary-receipts.json'
+ if d.is_dir()and f.exists():src+=json.loads(f.read_text())
+by={(s['url'],s['sha256']):s for s in src if s.get('status')==200 and s.get('sha256')};sources=list(by.values());notes=json.loads((p/'manual-whole-class-notes.json').read_text());ctx=json.load(gzip.open(p/'whole268-source-contexts.json.gz','rt'))['items'];native=json.loads((p/'baseline/census-faculty.json').read_text())['faculty'];nby={n['name']:n for n in native};review=json.loads((p/'baseline/cs-related-review.json').read_text())['decisions'];prop=[]
+def findsha(prefix):
+ a=[s for s in sources if s['sha256'].startswith(prefix)];assert a,prefix;return a[-1]
+def owned(i):
+ q=ctx[i];a=[h for h in q['hits']if h['exact_original_owned_URL']and h.get('text')];assert a,(i,q['row']['name']);return by[(a[0]['url'],a[0]['sha256'])]
+special={19:'310fe73f',20:'310fe73f',25:'310fe73f',34:'310fe73f',36:'310fe73f',0:'f2bbe817',3:'ee2b93c3',8:'ee2b93c3',11:'81b74d64',21:'310fe73f',24:'310fe73f',65:'b008d584',70:'250960cf'}
+terms={0:['random forests'],2:['pCODE'],3:['Monte Carlo','MCMC'],5:['LASSSO'],6:['algorithms'],8:['MCMC'],11:['statistical computing'],13:['Markov','MCMC'],14:['machine learning'],15:['computational','registration'],16:['microprocessor'],18:['computational robotics','motion'],19:['signal processing'],20:['artificial intelligence','AI'],21:['wireless sensor'],22:['networks'],23:['compression'],24:['robot','machine'],25:['simulation'],26:['haptic'],31:['computer vision'],33:['reconfigurable'],34:['VLSI'],35:['machine learning','networks'],36:['signal processing'],40:['tangible','computer'],41:['visual','visualization'],42:['generative','expert system'],44:['artificial intelligence','AI'],45:['computational design','RaBBiT'],46:['visualization'],48:['VR systems'],49:['semantic','ontology'],51:['telepresence','computing'],52:['Metacreation','computational'],53:['Pranic','interface'],54:['virtual reality'],55:['wearable','movement'],56:['visual analytics'],57:['interaction'],58:['computational'],59:['computational'],62:['interaction'],63:['computer-based','machine learning'],65:['machine learning','bioinformatics'],66:['architecture','compiler'],67:['computational'],68:['computer','emulation'],70:['statistical learning'],74:['computational','computing'],75:['computation','machine learning'],76:['Cree','programming'],77:['networks'],79:['visual','computing'],81:['computing'],82:['computing']}
+def focused(t):
+ if 'SEE Grad FAS Graduation'in t:t=t.split('SEE Grad FAS Graduation',1)[1].split('Faculty of Applied Sciences About Schools Study')[0]
+ if 'Contact Staff & faculty resources'in t:t=t.split('Contact Staff & faculty resources',1)[1].split('School of Interactive Arts & Technology People Research Programs')[0]
+ return t
+fixed_scope={19:'Paul K.M. Ho Modulation techniques, signal processing, communication theory, adaptive error control techniques.',20:'John D. Jones Applications of artificial intelligence to engineering design, design for manufacturing, finite-element analysis, heat transfer and thermodynamics.',21:'Bozena Kaminska Wireless sensor networks, micro-medical devices, biosensors, wearable electronics, physiological, behavioral, and environmental monitoring.',24:'Carlo Menon Robotics and Biomimetics. My interdisciplinary research involves several disciplines including Mechatronics, Dynamics, Control, MEMS.',25:'IC design microelectronic processing, process and device simulation.',34:'Marek Syrzycki Microelectronics, semiconductor devices, digital and analog VLSI design, integrated circuit technology, integrated sensors, IC fabrication defects, yield and reliability',36:'Rodney Vaughan Personal and mobile communications, compact antennas, diversity antennas, propagation, signal theory, signal processing, DSP techniques wireless systems'}
+def snippet(t,keys):
+ for k in keys:
+  m=re.search(re.escape(k),t,re.I)
+  if m:
+   start=max(t.rfind('.',0,m.start())+1,m.start()-90);tail=t[start:m.end()+180].split();return ' '.join(tail[:25])
+ raise AssertionError(('scope term absent',keys,t[:160]))
+for q in ctx[:83]:
+ i=q['index'];note=notes[str(i)]
+ if note['status']!='accepted':continue
+ name=q['row']['name'];n=nby[name];assert not n['is_pi'];old=next(d for d in review if d['name']==name and d['source']=='affiliated_department');e=old['faculty_evidence'][0];role=by[(e['url'],e['sha256'])];t=' '.join((role.get('text')or'').split());left,right=e['quote'].split('[...]')[:2];matches=[(m.start(),t.find(right.strip(),m.end()))for m in re.finditer(re.escape(left.strip()),t)];matches=[(a,b)for a,b in matches if 0<=b-a<220];assert matches,(i,name,left,right);a,b=matches[0];quote=t[a:b+len(right.strip())];s=findsha(special[i])if i in special else owned(i);mt=focused(' '.join((s.get('text')or'').split()));mq=fixed_scope[i]if i in fixed_scope else snippet(mt,terms[i]);assert mq in mt,(i,mq);point=e['observed'][:4]+'-'+e['observed'][4:6]+'-'+e['observed'][6:8];ev={**e,'name':name,'quote':quote,'role':right.strip(),'source_role_observation_point':point,'appointment_rank':'ladder'}
+ def locator(s):return dict(database=s['source_database'],table=s['source_table'],url=s['url'],sha256=s['sha256'],observed=s.get('observed')or s.get('observed_at'),status=200)
+ prop.append(dict(index=i,name=name,collection_person_id=n['collection_person_id'],original_native_object=n,proposed_is_pi=True,role_evidence=ev,role_source=locator(role),scope_evidence={**locator(s),'quote':mq},source_author_judgment=note['notes'],limits='Existing native person and all historical/current qualified rank observations preserved. This proposes an ordinary-role point on the exact dated original roster; no continuous appointment or current ordinary rank inferred from emeritus/adjunct status. No new global provider IDs, students or publications; roster coverage unmeasured.',reviewer_required=True))
+result=dict(author='codex-sfu-finish-author-20261213',scope='SOURCE_PROPOSALS_ONLY; NO_PI_FLAGS_CHANGED; whole native affiliated-class positive corrections require independent primary-source assessment',at=datetime.datetime.now(datetime.timezone.utc).isoformat(),proposals=prop)
+(p/'fifty-six-native-source-proposals.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('PROPOSALS',len(prop))

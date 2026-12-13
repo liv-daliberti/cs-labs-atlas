@@ -1,0 +1,5 @@
+Five fresh independent source approvals for root-authored unapplied SFU R2 native corrections.5PASS0HOLD; seven genuine source bodies independently rehashed and read. Only approved is_pi/pi_basis values and deletion of not_pi_reason are authorized. Historical JohnBowes role point is2016-05-31; BoxinTang point2024-02-23. Preserve all original/current rank labels, IDs, aliases, otherfields and role periods. No native/scientific mutations by reviewer.
+
+Separate sixth approval: StephenRobinovitch from the complete June2022 AssetMap (heading382,personrow384), only2022-06 month-point. Same three native fields authorized; no invented day,2022November or2026currentPI. Six total positive approvals, zero holds.
+
+Representation clarification: for all six exact approved corrections, clearing not_pi_reason may delete the key or retain the standard key with JSON null. The original approval JSON files/hashes and every source judgment/PI basis/role point remain unchanged; see native-reason-clearing-representation-clarification.json.

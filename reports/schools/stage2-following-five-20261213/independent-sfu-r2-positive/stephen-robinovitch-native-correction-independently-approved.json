@@ -1,0 +1,53 @@
+{
+ "school": "sfu",
+ "reviewer": "codex-sfu-negative-fresh-20261213",
+ "source_author": "codex-stage2-five-20261212",
+ "name": "Stephen Robinovitch",
+ "collection_person_id": "sfu_fac_stephen-robinovitch",
+ "verdict": "pass",
+ "at": "2026-12-13T21:50:05.157000+00:00",
+ "proposal_input": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r2-author/one-senate-map-native-proposal.json",
+  "sha256": "2b6259d6e7bf407793a9962356258e7a17c618597440b7b245a1841394a6213c"
+ },
+ "frozen_native_fullobject_equal": true,
+ "proposal_original_object_sha256_as_supplied": "d61d5c501f31dcd80ad7bd14247c5afb111b1059449cfff60a3467fab79f97ca",
+ "actual_original": {
+  "url": "https://www.sfu.ca/content/dam/sfu/senate/senate-documents/2022/1205/S.22-109.pdf",
+  "sha256": "6d56c08fa6bdddd88246c7aeed31acb1ff3891fe315a1d5d7cf9712b161a37d8",
+  "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author/seven-scope-identity/bounded-originals.sqlite",
+  "source_table": "live",
+  "independently_reopened_rehashed": true
+ },
+ "source_date": {
+  "literal_table_heading": "Appendix B: SFU STAR Institute - SFU AgeTech and Innovation Asset Map June 2022",
+  "heading_PDF_page_one_based": 382,
+  "person_row_PDF_page_one_based": 384,
+  "role_observation_point": "2022-06",
+  "precision": "month point only; June2022 table edition, not senate issue date or download date"
+ },
+ "literal_complete_row_neighborhood": "SFU   Faculty of Science           Kinesiology (BPK)             Dan       Marigold      Associate Professor                  daniel_marigold@sfu.ca    control of movement                                 neuroscience-undergraduate-program.html)        Burnaby      BC\n                                                                                                                                                        biomechanics, injury and mobility impairment,      Principle Investigator,\n                                   Biomedical Physiology and                                                                                            human movement dynamics, computer based            Injury Prevention and Mobility Laboratory\nSFU   Faculty of Science           Kinesiology (BPK)             Stephen   Robinovitch   Professor                            stever@sfu.ca             modeling, fall prevention, wearable sensors        (http://www.sfu.ca/tips.html);             Burnaby            BC",
+ "literal_role_quote": "Stephen Robinovitch Professor",
+ "independent_rationale": "PASS. In the complete finite AppendixB table, the StephenRobinovitch Professor row is in SFU BiomedicalPhysiologyandKinesiology and carries stever@sfu.ca. Its aligned expertise includes computer-based modeling and wearable sensors; the same row’s community-responsibility column explicitly names him PrincipleInvestigator of InjuryPreventionandMobilityLaboratory. Computing-method research and independentPI responsibility are directly attributed to the same physicalperson. The existing frozen native person has this full name and Professor source history; no new provider identity or global identifier adopted.",
+ "approved_exact_native_field_values": {
+  "is_pi": true,
+  "pi_basis": {
+   "kind": "ladder_faculty",
+   "url": "https://www.sfu.ca/content/dam/sfu/senate/senate-documents/2022/1205/S.22-109.pdf",
+   "sha256": "6d56c08fa6bdddd88246c7aeed31acb1ff3891fe315a1d5d7cf9712b161a37d8",
+   "quote": "Stephen Robinovitch Professor",
+   "observed": "2022-06",
+   "role": "Professor"
+  }
+ },
+ "approved_exact_native_field_deletions": [
+  "not_pi_reason"
+ ],
+ "authorized_fields_only": [
+  "is_pi",
+  "pi_basis",
+  "not_pi_reason"
+ ],
+ "limits": "Only June2022 month-point basis is approved. Preserve native IDs, aliases, department/rank/current qualified labels, and all role periods. Do not convert the month into an invented day,2022November or2026 currentPI. Reviewer changes no scientific/native inputs.",
+ "no_native_mutations_by_reviewer": true
+}

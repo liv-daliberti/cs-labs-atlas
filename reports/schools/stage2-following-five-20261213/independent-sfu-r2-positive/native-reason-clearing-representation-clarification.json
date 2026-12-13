@@ -1,0 +1,111 @@
+{
+ "school": "sfu",
+ "reviewer": "codex-sfu-negative-fresh-20261213",
+ "at": "2026-12-13T21:56:57.118159+00:00",
+ "kind": "representation-only clarification of six independently approved native source corrections",
+ "original_approval_commit": "edc48b00b2c243a66d8f1b337abeea68f178d58b",
+ "original_approval_files_and_SHA256": {
+  "/n/fs/resemble/homogenizing-science/worktrees/sfu-negative-fresh-1213/reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/five-native-corrections-independently-approved.json": "9b8e673445e7fd24d7326a054da8b4c4f6691429edad88aee3ff33d09474d89b",
+  "/n/fs/resemble/homogenizing-science/worktrees/sfu-negative-fresh-1213/reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/stephen-robinovitch-native-correction-independently-approved.json": "c09ad0e497ddf40cdbf0a30db952fe0709294a548bd74f14c3d5c51d4d658e65"
+ },
+ "clarification": "For these exact six approved corrections, clearing the stale native not_pi_reason may be represented either by deleting that key or by retaining the standard native key with JSON null. The native builder retains standard keys, so not_pi_reason:null is expressly authorized and is semantically equivalent to the previously authorized deletion. This changes no source judgment or approved PI basis, role point, identity, scope or scientific decision.",
+ "authorized_native_field_clear_values": {
+  "not_pi_reason": null
+ },
+ "authorized_native_field_deletion_alternative": [
+  "not_pi_reason"
+ ],
+ "cases": [
+  {
+   "name": "Kate Hennessy",
+   "collection_person_id": "sfu_fac_kate-hennessy",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://www.sfu.ca/siat/people/research-faculty/kate-hennessy.html",
+     "sha256": "9cb4c27cd45a153c11c758fabef1cc988f6634c03dc3a052e68e9477b4daa69b",
+     "quote": "Kate Hennessy Professor, Graduate Program Chair",
+     "observed": "2026-12-13",
+     "role": "Professor"
+    }
+   }
+  },
+  {
+   "name": "Jean-François Bégin",
+   "collection_person_id": "sfu_fac_jean-francois-begin",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "http://www.sfu.ca/~jbegin/",
+     "sha256": "aef31e9ecd115c5826b693145fd719acbfef5d6c00a9b502249064e79107051f",
+     "quote": "I am an Associate Professor in the Department of Statistics and Actuarial Science at Simon Fraser University",
+     "observed": "2026-12-13",
+     "role": "Associate Professor"
+    }
+   }
+  },
+  {
+   "name": "Boxin Tang",
+   "collection_person_id": "sfu_fac_boxin-tang",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://web.archive.org/web/20240223105320id_/https://www.sfu.ca/stat-actsci/department/profiles/boxint.html",
+     "sha256": "eafde73c8c8e7855ecd1c39fd9456011c0431121cadf06a04dd7469572c59c72",
+     "quote": "Boxin Tang Professor",
+     "observed": "2024-02-23",
+     "role": "Professor"
+    }
+   }
+  },
+  {
+   "name": "Michael Adachi",
+   "collection_person_id": "sfu_fac_michael-adachi",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/michael-adachi.html",
+     "sha256": "71251edb2eeefbe9bcb116ceb8205d1a707ba0bcf563c1e1c09f6d3cf1e221ba",
+     "quote": "Michael Adachi Associate Professor Engineering Science",
+     "observed": "2026-12-13",
+     "role": "Associate Professor"
+    }
+   }
+  },
+  {
+   "name": "John Bowes",
+   "collection_person_id": "sfu_fac_john-bowes",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://web.archive.org/web/20160531234928id_/http://www.sfu.ca:80/siat/people/faculty.html",
+     "sha256": "1c3475b44a89f4140b7dc5d53fd0987703ae55e209fd90e99384a24b7cd38308",
+     "quote": "John Bowes Professor",
+     "observed": "2016-05-31",
+     "role": "Professor"
+    }
+   }
+  },
+  {
+   "name": "Stephen Robinovitch",
+   "collection_person_id": "sfu_fac_stephen-robinovitch",
+   "existing_exact_approved_native_field_values": {
+    "is_pi": true,
+    "pi_basis": {
+     "kind": "ladder_faculty",
+     "url": "https://www.sfu.ca/content/dam/sfu/senate/senate-documents/2022/1205/S.22-109.pdf",
+     "sha256": "6d56c08fa6bdddd88246c7aeed31acb1ff3891fe315a1d5d7cf9712b161a37d8",
+     "quote": "Stephen Robinovitch Professor",
+     "observed": "2022-06",
+     "role": "Professor"
+    }
+   }
+  }
+ ],
+ "limits": "Only the representation of the cleared not_pi_reason is clarified. All approved is_pi/pi_basis values, historical observation precision, native IDs, aliases, current/qualified labels, other full-object fields and role periods remain as originally approved. No native/scientific inputs are mutated by this reviewer."
+}

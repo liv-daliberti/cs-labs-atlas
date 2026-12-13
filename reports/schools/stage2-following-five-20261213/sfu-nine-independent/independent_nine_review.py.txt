@@ -1,0 +1,103 @@
+"""Read-only independent source replay; no network or scientific-input writes.
+Run with PYTHONPATH=tools and atlas Python from this review worktree.
+"""
+import argparse, datetime, hashlib, json, re, sqlite3, subprocess, tempfile, zlib
+from pathlib import Path
+from bs4 import BeautifulSoup
+import school_web as W
+
+ap=argparse.ArgumentParser()
+ap.add_argument('--author-root',default='/n/fs/resemble/homogenizing-science/worktrees/stage2-following-five-root-1213')
+ap.add_argument('--out',default=str(Path(__file__).parent))
+a=ap.parse_args(); out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
+proposal=Path(a.author_root)/'reports/schools/stage2-following-five-20261213/sfu-r2/nine-physical-source-proposals.json'
+pbytes=proposal.read_bytes(); proposals=json.loads(pbytes); items=proposals['proposals']
+assert len(items)==9 and all(x['proposal_unapplied'] for x in items)
+assert all(x['global_provider_arrays']=={'dblp':[],'openalex':[],'orcid':[]} for x in items)
+reviewer='codex-sfu-nine-independent-1213'
+norm=lambda s:re.sub(r'\s+',' ',s).strip()
+dbpath=items[0]['role_evidence']['source_database']
+db=sqlite3.connect('file:'+dbpath+'?mode=ro',uri=True);db.row_factory=sqlite3.Row
+sources={};pdf=None; rawtext=None;layout=None
+for item in items:
+ es=[item['role_evidence'],item['computing_evidence']]
+ if 'current_qualified_observation' in item:es.append(item['current_qualified_observation'])
+ for e in es:
+  key=(e['url'],e['sha256'])
+  if key in sources:continue
+  row=db.execute('select * from live where url=? and sha256=?',key).fetchone()
+  assert row is not None and row['status']==200,key
+  served=zlib.decompress(row['raw_zlib']);assert hashlib.sha256(served).hexdigest()==e['sha256']
+  body=W.body(row['raw_zlib'])
+  receipt={'url':key[0],'sha256':key[1],'source_database':dbpath,'source_table':'live','actual_http_status':row['status'],'served_bytes':len(served),'decoded_bytes':len(body)}
+  if body.startswith(b'%PDF'):
+   with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+    f.write(body);f.flush()
+    rawtext=subprocess.check_output(['pdftotext','-raw',f.name,'-']).decode()
+    layout=subprocess.check_output(['pdftotext','-layout','-f','382','-l','385',f.name,'-']).decode()
+   assert 'SFU AgeTech and Innovation Asset Map June 2022' in layout
+   receipt['actual_source_context']=layout
+   receipt['extraction']='pdftotext -raw for literal contiguous quotations; -layout physical382–385 independently read for field alignment'
+  else:
+   soup=BeautifulSoup(body,'html.parser');main=soup.find('main') or soup
+   for t in main(['script','style','noscript']):t.decompose()
+   receipt['actual_source_context']=main.get_text(' ',strip=True)
+  sources[key]=receipt
+
+judgments=[]
+notes={
+ 'Jan Kietzmann':('Human-computer interaction and information systems are explicit personal research objects; ordinary historical Assistant Professor is sufficient.','Six ordinary June2022 cases use ladder_faculty; current ContinuingStudies Instructor remains separately qualified and establishes no currentPI.'),
+ 'Faranak Farzan':('Own bio-signal processing is an explicit computing method; Associate Professor plus own named eBrainLab chair supports research responsibility.','No requirement for a new algorithm or named enrolled students.'),
+ 'Carolyn Sparrey':('Own computational models of injury are a computing method; Assistant Professor and Director NeuroSpineLab independently establish responsibility.','Injury subject matter does not negate the explicit computational method.'),
+ 'Richard Smith':('Games/online communities, wireless information society, and seniors and the internet are personal computing research objects; ordinary Professor and named CPROST Director support responsibility.','Apply computing OBJECT OR METHOD; no method-only exclusion.'),
+ 'Linda Harasim':('Computer-mediated communication, educational technology, telelearning and virtual learning are explicit computing research objects; own ordinary Professor row suffices.','Community Connections information not readily available is not absence of independent faculty research.'),
+ 'Sun-ha Hong':('Big data/AI, digital culture, surveillance/privacy and online disinformation are explicit computing research objects in his own Assistant Professor row.','Apply computing OBJECT OR METHOD, without imposing a methods-only or algorithmic novelty requirement.'),
+ 'Xiaowei Song':('The same individually named row attributes computational health informatics/data mining and MRI Program Lead, SFU ImageTechLab in Surrey MemorialHospital. Named leadership of that research programme is sufficient independent responsibility, beyond AdjunctProfessor rank alone.','Approve own_group solely for named MRI programme leadership at SFU ImageTechLab, not whole-lab Director. SeniorClinicalScientist alone is not the basis; no neighboring Glasser PI/founder or Lim Director text is borrowed.'),
+ 'Yue Wang':('Exact named institutional personal profile says Professor, Department of Linguistics, Director LanguageandBrainLab and explicitly dates Professor appointment beginning2017; computational linguistics and own research computational modelling/automated lipreading establish scope.','Physical source-only admission at the printed2017 Professor/LabDirector observation is approved. Proposed2026 employment/PIpoint is held: undated personal header and 2017-current wording do not independently date employment in2026; 2023–2028grant must not become faculty dates. No contrary departure inferred.'),
+ 'Richard Frank':('Own named official departmental faculty page explicitly identifies ICCRC Director, creator of DarkCrawler collection/analysis tool, data-mining/classification and computational criminology. Fall2026 student-intake notice supplies direct contemporaneous context.','Retain headerProfessor and biographyAssociateProfessor literally without inventing promotiondate; both ordinary ranks suffice. Not accepting new students inFall2026 does not negate research responsibility.'),
+}
+for i,item in enumerate(items):
+ name=item['name']; e=item['role_evidence'];ce=item['computing_evidence']; src=sources[(e['url'],e['sha256'])]
+ text=rawtext if e['url'].endswith('.pdf') else src['actual_source_context']
+ assert norm(e['quote']) in norm(text),(name,'role literal mismatch')
+ assert norm(ce['quote']) in norm(text),(name,'computing literal mismatch')
+ historical=i<7
+ if historical:
+  assert item['proposed_source_role_observation_point']=='2022-06'
+  assert 'June 2022' in e['quote'],name
+  assert e['historical_appointment']['start']==e['historical_appointment']['end']=='2022-06'
+  assert item['no_current2026_PI_claim'] is True
+ row={'name':name,'collection_person_id':item['collection_person_id'],'unit':item['unit'],'reviewer':reviewer,
+      'verdict':'HOLD_AS_PROPOSED' if name=='Yue Wang' else 'APPROVE',
+      'physical_source_only_admission_approved':True,
+      'approved_source_role_observation_point':'2017' if name=='Yue Wang' else item['proposed_source_role_observation_point'],
+      'approved_role':e['role'],'approved_appointment_rank':e['appointment_rank'],
+      'approved_PI_basis_kind':'own_group' if name=='Xiaowei Song' else 'ladder_faculty',
+      'role_evidence':e,'computing_evidence':ce,'role_and_computing_quotes_replayed_against_actual_original':True,
+      'independent_judgment':notes[name][0],'constraints':notes[name][1],
+      'global_provider_arrays':{'dblp':[],'openalex':[],'orcid':[]},
+      'new_physical_only':True,'no_native_mutations_authorized':True,
+      'no_interval_or_provider_binding_authorized':True}
+ if historical:row['table_date_proof']='Own AppendixB AgeTech and Innovation AssetMap header June2022; physical382–385. November2022 report cover/capture2026 is not this observation date.'
+ if name=='Jan Kietzmann':
+  cur=item['current_qualified_observation'];ct=sources[(cur['url'],cur['sha256'])]['actual_source_context']
+  assert 'Jan Kietzmann Instructor Project Management' in ct
+  row['separate_current_qualified_observation']=cur
+ if name=='Xiaowei Song':
+  row['source_column_alignment']='SFU Title: AdjunctProfessor; Expertise: computational healthinformatics/data mining; CommunityConnections: SeniorClinicalScientist and MRIProgramLead at named SFU ImageTechLab. Leadership belongs to Song row.'
+ if name=='Yue Wang':
+  assert '2017 – current Professor , Director of Language and Brain Lab' in text
+  assert 'computational linguistics' in text
+  row['precise_missing_proof']='A dated2026 namedfaculty/employment/role source; none established by the reopened personal page. Grant dates are not such a source.'
+  row['historical_role_literal']='2017 – current Professor , Director of Language and Brain Lab, Department of Linguistics, Simon Fraser University (SFU)'
+ if name=='Richard Frank':assert 'Not accepting new students in Fall 2026' in text
+ judgments.append(row)
+report={'reviewer':reviewer,'signed_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+ 'scope':'Independent positive-source review of root-authored nine UNAPPLIED SFU physical-admission proposals only. No SFU science/native/negative-audit mutations.',
+ 'source_author':proposals['source_author'],'proposal_original_path':str(proposal),'proposal_sha256':hashlib.sha256(pbytes).hexdigest(),
+ 'actual_original_versions_reopened_rehashed':len(sources),'new_network_requests':0,'global_archive_STOP_preserved':True,
+ 'proposal_APPROVE':8,'proposal_HOLD_AS_PROPOSED':1,'physical_source_only_admissions_approved_at_exact_restricted_points':9,
+ 'signed_negative_sample':False,'items':judgments,'original_source_receipts_and_contexts':list(sources.values())}
+(out/'nine-physical-source-independent-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+(out/'original-unapplied-nine-proposals.json').write_bytes(pbytes)
+print(json.dumps({'proposal_sha256':report['proposal_sha256'],'approved':8,'held_as_proposed':1,'physical_admissions_restricted_points':9,'actual_original_versions':len(sources),'network_requests':0}))

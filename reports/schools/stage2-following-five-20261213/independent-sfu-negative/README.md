@@ -1,0 +1,3 @@
+SFU independent negative audit failed: original196/defaultf820022072c2/actual50 retained;3formalFAIL(AngelX.Chang,KateHennessy,YueWang),47explicitUNJUDGED,0PASS. No native/science repairs. Whole-class rework by a separate author and fresh default draw required. Prior56 positive approvals remain independent reviews.
+
+385actualprimarypayloads,12,299originalPUBXML,208rawAPIpages,35sampledWWWheaders,2,851exactsamplednamespacepositions and263sampledrawAPIcreditpositions independently reopened/rehashed/replayed. Full actual source contexts are SHA-sealed in the private packet named by the replay summary; raw originalbytes remain outsideGit. No newnetwork.

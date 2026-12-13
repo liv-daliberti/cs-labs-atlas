@@ -1,0 +1,37 @@
+import json,gzip,sqlite3,zlib,hashlib,re,html,subprocess,datetime
+from pathlib import Path
+from bs4 import BeautifulSoup
+B=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author');D=B.parent.parent/'sfu-negative-independent';D.mkdir(exist_ok=True)
+sha=lambda b:hashlib.sha256(b).hexdigest()
+p=json.load(gzip.open(B/'fresh-50-source-contexts.json.gz','rt'));assert sha((B/'fresh-50-source-contexts.json.gz').read_bytes())=='05b9a725a69064561a57430f74ac78ebadf5e8c1c8c9a28f463883f1aed74ae4'
+for path,digest in p['private_original_packets'].items():assert sha(Path(path).read_bytes())==digest
+bank=json.load(gzip.open(B/'whole-primary-source-bank.json.gz','rt'));pub=json.load(gzip.open(B/'whole-provider-publication-originals.json.gz','rt'));out=[];dbs={};pages={};allpub=[]
+for r in bank['sources']:
+ db=r['source_database']; c=dbs.setdefault(db,sqlite3.connect('file:'+db+'?mode=ro',uri=True));t=r['source_table'];urlcol='url'if t=='live'else'capture_url'
+ row=c.execute(f'select raw_zlib,sha256 from {t} where {urlcol}=? and sha256=?',(r['url'],r['sha256'])).fetchone();assert row,(r['url'],db);raw=zlib.decompress(row[0]);assert sha(raw)==r['sha256']==row[1]
+ transportgzip=raw.startswith(b'\x1f\x8b');body=gzip.decompress(raw)if transportgzip else raw
+ if body.startswith(b'%PDF'):
+  text=subprocess.run(['pdftotext','-layout','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace');blocks=[' '.join(b.split()) for b in re.split(r'\n\s*\n',text) if b.strip()];links=[];headings=[]
+ else:
+  s=BeautifulSoup(body,'html.parser')
+  for tag in s(['script','style','noscript','nav','footer','header']):tag.decompose()
+  text=' '.join(s.get_text(' ',strip=True).split());blocks=list(dict.fromkeys(' '.join(t.get_text(' ',strip=True).split())for t in s.find_all(['h1','h2','h3','h4','p','li','tr'])if not t.find(['p','li','tr']) and t.get_text(' ',strip=True)));links=[dict(href=a['href'],label=a.get_text(' ',strip=True))for a in s.select('a[href]')];headings=[dict(tag=t.name,text=t.get_text(' ',strip=True))for t in s.find_all(['h1','h2','h3','h4'])]
+ out.append(dict(url=r['url'],sha256=r['sha256'],source_database=db,source_table=t,raw_rehashed=True,transport_gzip_decoded=transportgzip,actual_decoded_text=text,actual_blocks=blocks,literal_links=links,headings=headings));print('PRIMARY',len(out),flush=True)if len(out)%100==0 else None
+for r in pub['original_API_pages']:
+ db=r['database'];c=dbs.setdefault(db,sqlite3.connect('file:'+db+'?mode=ro',uri=True));blob=c.execute('select body from pages where year=? and page=?',(r['year'],r['page'])).fetchone()[0];assert sha(blob)==r['stored_blob_sha256'];body=zlib.decompress(blob);assert sha(body)==r['decoded_page_sha256'];j=json.loads(body);works=j if isinstance(j,list)else j['results'];pages[db,r['year'],r['page']]={w['id']:w for w in works}
+for key,r in pub['original_publication_records'].items():
+ xml=r['original_XML'];assert sha(xml.encode())==r['original_record_sha256'];authors=re.findall(r'<author\b[^>]*>.*?</author>',xml,re.S);allpub.append(dict(key=key,sha256=r['original_record_sha256'],year=r['year'],authors=authors))
+checks=[]
+for m in p['items']:
+ o=m['original_metadata_and_retained_source_context'];w=o.get('www');ns=[];oa=[]
+ if w:assert sha(w['original_xml'].encode())==w['sha256']==pub['actual_original_headers_reverified'][w['source_id']]
+ pid=(w or{}).get('source_id')
+ for pos in pub['exact_namespace_publications'].get(pid,[]):
+  xml=pub['original_publication_records'][pos['key']]['original_XML'];authors=re.findall(r'<author\b[^>]*>.*?</author>',xml,re.S);assert authors[pos['exact_original_author_position']]==pos['exact_original_author_XML'];ns.append(dict(pos,actual_original_XML=xml))
+ for credit in o['original_oa_credits']:
+  page=credit['original_page'];k=page['database'],page['year'],page['page'];work=pages[k][credit['work_id']];ap=credit['authorship_position_in_original'];actual=work['authorships'][ap];assert actual==credit['original_authorship'];oa.append(dict(credit,independently_replayed=True))
+ checks.append(dict(name=m['name'],sampled_audit_row=m['sampled_audit_row'],actual_original_WWW=w,actual_namespace_publications=ns,actual_original_API_credits=oa,source_primary_receipts=m['actual_literal_owned_or_named_source_receipts'],retained_context_locators=[dict(url=h['url'],sha256=h['sha256'])for h in o['hits']]))
+result=dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(),scope='Independently reopened originals and parsed exact source contexts; no auto-judgments.',author_freeze='05460be00',seed='f820022072c2',population=196,primary_sources=out,case_originals=checks,all_publication_hash_checks=allpub,raw_API_page_checks=pub['original_API_pages'])
+with gzip.open(D/'independently-replayed-original-contexts.json.gz','wt')as f:json.dump(result,f,ensure_ascii=False)
+summary=dict(actual_primary_payloads=len(out),original_publications_rehashed=len(allpub),raw_API_pages_reopened=len(pages),sampled_WWW_rehashed=sum(bool(x['actual_original_WWW'])for x in checks),sampled_namespace_publication_positions=sum(len(x['actual_namespace_publications'])for x in checks),sampled_raw_API_authorship_positions=sum(len(x['actual_original_API_credits'])for x in checks),private_full_packet=str(D/'independently-replayed-original-contexts.json.gz'),private_full_packet_sha256=sha((D/'independently-replayed-original-contexts.json.gz').read_bytes()),no_network=True,no_verdicts_generated=True)
+(D/'independent-original-replay-summary.json').write_text(json.dumps(summary,indent=2)+'\n');print('COMPLETE',json.dumps(summary),flush=True)

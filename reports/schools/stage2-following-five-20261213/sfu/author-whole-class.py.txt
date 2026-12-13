@@ -1,0 +1,106 @@
+import collections,copy,gzip,hashlib,json,os,re,sqlite3,subprocess,unicodedata,zlib
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E,school_web as W
+repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;root=repo/'hierarchy/sfu/reviewed';ep=repo/'reports/schools/stage2-following-five-20261213/sfu';root.mkdir(parents=True,exist_ok=True);ep.mkdir(parents=True,exist_ok=True)
+rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text())
+put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+owner='codex-sfu-finish-author-20261213';day='2026-12-13';base=out/'baseline';oldreview=rd(base/'cs-related-review.json');candidates=rd(base/'cs-related-candidates.json');native=rd(base/'census-faculty.json')['faculty'];notes=rd(out/'manual-whole-class-notes.json');contexts=rd(out/'whole268-source-contexts.json.gz')['items'];iv=rd(out/'whole-source-original-inventory.json.gz');pub=rd(out/'whole-provider-publication-originals.json.gz');bank=rd(out/'whole-primary-source-bank.json.gz');receipts=bank['all_primary_receipts'];sources=bank['sources'];props=rd(out/'physical-source-only-proposals.json')['admissions'];approved_path='reports/schools/stage2-following-five-20261213/independent-sfu-positive/fifty-six-native-corrections-independently-approved.json';approved=rd(repo/approved_path);assert len(approved['results'])==56
+for f in ['cs-related-review.json','cs-related-candidates.json','census-faculty.json']:
+ (ep/('original-'+f)).write_bytes((base/f).read_bytes())
+def norm(t):return' '.join((t or'').split())
+def src(url=None,sha256=None):
+ ss=[s for s in sources if(not url or s['url']==url)and(not sha256 or s['sha256']==sha256)];assert ss,(url,sha256);return ss[-1]
+def compact(s):return{k:s.get(k)for k in ['url','sha256','source_database','source_table','status','observed','observed_at','policy']if s.get(k)is not None}
+def compact_context(h):return{**compact(h),'exact_original_owned_URL':h.get('exact_original_owned_URL'),'contexts':[norm(t)[:550]for t in(h.get('contexts')or[])[:2]]}
+def public_binding(m):
+ v=copy.deepcopy(m)
+ for hit in v['exact_nontrivial_title_matches']:
+  credit=hit.pop('original_authorship',None)
+  if credit:hit['original_author_fields']={k:credit.get(k)for k in ['author','author_position','raw_author_name']}
+ return v
+def physical_slug(name):
+ s=unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower();return re.sub('[^a-z0-9]+','-',s).strip('-')
+def evidence_for(p):
+ s=src(**{k:p['role_source'][k]for k in ['url','sha256']});point=p['source_role_observation_point'];quote=p['role_quote'];date=p.get('source_date_quote');t=norm(s['text'])
+ # The source's actual full dated passage is quoted contiguously. PDF raw
+ # extraction is what hand_evidence reads; preserve that exact ordering.
+ db=sqlite3.connect('file:'+s['source_database']+'?mode=ro',uri=True);table=s['source_table'];col='url'if table=='live'else'capture_url';raw=db.execute('select raw_zlib from '+table+' where '+col+'=? and sha256=?',(s['url'],s['sha256'])).fetchone();assert raw;db.close();body=zlib.decompress(raw[0]);assert hashlib.sha256(body).hexdigest()==s['sha256']
+ if body.startswith(b'%PDF-'):
+  t=norm(subprocess.run(['pdftotext','-raw','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace'))
+  if quote not in t:
+   if p['name']=='Luis Goddyn':
+    a=t.index('Goddyn');quote=t[a:a+120];assert'Professor'in quote
+   else:raise AssertionError((p['name'],'raw PDF role quote differs'))
+ else:t=norm(W.flat(W.extract.blocks(body,'text/html',s['url'])))
+ assert quote in t,(p['name'],quote)
+ if point!=day:
+  ms=list(re.finditer(re.escape(date),t));assert ms,(p['name'],date);a=t.index(quote);m=min(ms,key=lambda m:abs(m.start()-a));quote=t[min(a,m.start()):max(a+len(quote),m.end())]
+ observed=re.sub(r'\D','',s.get('observed')or s.get('observed_at')or day)[:14]
+ e=dict(name=p['name'],unit=p['unit'],url=s['url'],sha256=s['sha256'],observed=observed,quote=quote,ladder=True,appointment_rank='ladder',role=p['role'],reviewed_by=owner,reviewed_on=day,source_role_observation_point=point,interpretation_limit='Actual single source-supported role point only; preserve current qualified status and other historical roles. No continuous appointment, source-capture employment start, or student/publication completeness inferred.')
+ if point!=day:e['historical_appointment']=dict(start=point,end=point,start_quote=date,end_quote=date)
+ return e
+hand=[];over={};decisions=[];adds=[];new_candidates=[];physical={};admission_report=[]
+for p in props:
+ name=p['name'];e=evidence_for(p);point=p['source_role_observation_point'];method=copy.deepcopy(p['computing_source']);method.update(scope=p['source_author_scope_judgment']);cid='sfu_fac_'+physical_slug(name);assert cid not in{x['collection_person_id']for x in native}
+ candidate=dict(name=name,aliases=p['aliases'],source='official_profile_ladder',unit=p['unit'],source_url=e['url'],source_sha256=e['sha256']);sid=E.source_selector(candidate);assert sid;new_candidates.append(candidate);hand.append(e)
+ basis=dict(kind='ladder_faculty',**{k:e[k]for k in ['url','sha256','quote','observed','role','source_role_observation_point','interpretation_limit']},computing_method_evidence=method)
+ if e.get('historical_appointment'):basis['historical_appointment']=copy.deepcopy(e['historical_appointment'])
+ period=dict(id='source_verified_appointment_point_'+point,start=point,end=point,datePrecision={4:'year',7:'month',10:'day'}[len(point)],evidence=[e],reviewed_by=owner,reviewed_on=day,note=e['interpretation_limit']);over[name]=dict(periods=[period])
+ qualified=p.get('current_qualified_observation')or{};rank=qualified.get('rank')or'ladder'
+ a=dict(name=name,aliases=p['aliases'],collection_person_id=cid,profile_url=e['url'],dblp=[],openalex=[],orcid=[],rank=rank,title_as_listed=p['role'],departments=[p['unit']],years_listed=[int(point[:4])],sources=[dict(url=e['url'],sha256=e['sha256'],quote=e['quote'],observed=e['observed'],kind=('historical_appointment:'if point!=day else'unit_listing:')+p['unit'],source_role_observation_point=point,**({'historical_appointment':copy.deepcopy(e['historical_appointment'])}if e.get('historical_appointment')else{}))],is_pi=True,pi_basis=basis,cs_related=dict(computing_method_evidence=method,no_global_bibliography_anchor=True,physical_source_only=True),lab_units=[],coverage_status='needs_followup',student_count=None,publication_coverage=None,current_qualified_observation=qualified,reviewed_by=owner,added='whole268_primary_source_repair_20261213')
+ adds.append(a);d=dict(name=name,aliases=p['aliases'],source=candidate['source'],source_id=sid,source_record=candidate,decision='accepted',reason='Physical source-only faculty admission from actual ordinary role point and personally owned computing research. Provider namespace identities remain separately reviewed; no global identifier arrays added.',faculty_evidence=[e],years_listed=[int(point[:4])],cs_basis=dict(dblp=[],dblp_window=0,evidence=[method],object_method_review=method),computing_method_evidence=method,reviewed_by=owner,reviewed_on=day,identity_review=dict(kind='source_only_physical_person',no_new_global_bibliographic_anchor=True,provider_identity_remains_separate=True),coverage_status='needs_followup',student_count=None,publication_coverage=None)
+ physical[name]=dict(addition=a,decision=d);admission_report.append(dict(proposal=p,evidence=e,addition=a,decision=d))
+approved_by={r['name']:r for r in approved['results']};oldby={x['name']:x for x in native}
+for name,r in approved_by.items():
+ assert r['verdict']=='PASS_SOURCE_CORRECTION'and not oldby[name]['is_pi'];v=r['approved_native_override'];over[name]=dict(pi_basis=copy.deepcopy(v['pi_basis']),periods=[copy.deepcopy(v['additional_role_period'])],independent_source_review=dict(reviewer=approved['reviewer'],commit='f569f0dd7',report=approved_path));hand.append(copy.deepcopy(r['approved_role_evidence']))
+matches={x['index']:x for x in rd(out/'source-owned-bibliography-exact-matches.json')if x['match_count']>=2}
+metadata_map={89:'Arne Eigenfeldt',92:'Bing Lu',102:'Cédric Chauve',105:'Daniel Lee',131:'Jason Jiacheng Wang',155:'Matthew DeVos',158:'Michael Monagan',163:'Paul Tupper',165:'Petr Lisonek',169:'Razvan C. Fetecau',179:'S. Cenk Sahinalp',225:'Abraham P. Punnen',233:'Maite Taboada',235:'Ahmad Rad',252:'Mariana Resener'}
+direct_owned={102:'http://www.cecm.sfu.ca/~cchauve/',105:'http://www.sfu.ca/~dchlee',155:'http://www.sfu.ca/~mdevos/',158:'http://www.cecm.sfu.ca/~mmonagan/',165:'http://www.cecm.sfu.ca/~lisonek/',179:'http://www.cs.sfu.ca/~cenk/'}
+metadata_proofs=[]
+for i,(c,old)in enumerate(zip(candidates,oldreview['decisions'])):
+ assert c['name']==old['name']and c['source']==old['source'],i
+ d=copy.deepcopy(old);d.update(source_record=copy.deepcopy(c),reviewed_by=owner,reviewed_on=day,coverage_status='needs_followup',student_count=None,publication_coverage=None,nonoperative_pre_repair_decision=copy.deepcopy(old),source_author_baseline_index=i)
+ if E.source_selector(c):d['source_id']=E.source_selector(c)
+ note=notes.get(str(i),{});ctx=contexts[i];assert ctx['index']==i
+ owned=(ctx.get('www')or{}).get('owned_urls',[]);attempts=[compact(s)for s in receipts if s['url']in owned];w=ctx.get('www')or{};original=dict(true_WWW={k:w.get(k)for k in ['source_id','sha256','names','owned_urls','dump']}if w else None,original_selected_API_authorship_count=len(ctx.get('original_oa_credits')or[]),original_selected_API_replay_packet=str(out/'whole-source-original-inventory.json.gz'),exact_PID_original_publication_count=len(pub['exact_namespace_publications'].get(E.source_selector(c),[])),no_cluster_identity_adoption=True)
+ d['source_review']=dict(typed_author_note=note.get('notes'),actual_original_metadata=original,literal_owned_route_receipts=attempts,primary_context_observations=[compact_context(h)for h in(ctx.get('hits')or[])],source_person_identity_separate_from_physical_admission=True)
+ if c['name']in approved_by and c['source']=='affiliated_department':
+  r=approved_by[c['name']];method={**r['scope_source'],'scope':r['independent_assessment']};d.update(decision='accepted',reason=r['independent_assessment'],faculty_evidence=[copy.deepcopy(r['approved_role_evidence'])],cs_basis=dict(dblp=[],dblp_window=0,evidence=[method],object_method_review=method),computing_method_evidence=method,independent_source_review=dict(reviewer=approved['reviewer'],commit='f569f0dd7',report=approved_path));d.pop('reason_code',None);d.pop('sources_tried',None)
+ elif i==64:
+  d.update(decision='census_alias',census_name='Will Odom',collection_person_id='sfu_fac_will-odom',reason=note['notes'],identity_review=dict(kind='actual_fullname_and_same_native_email',native_legacy_ID_retained='sfu_fac_william-odom',native_target_ID='sfu_fac_will-odom',no_global_provider_binding=True))
+ elif i in metadata_map:
+  target=metadata_map[i];proof=dict(kind='case_local_owned_bibliography_or_literal_WWW_identity',target_physical_name=target,source_selector=E.source_selector(c),no_global_provider_binding=True)
+  if i in matches:
+   proof['exact_owned_bibliography']=public_binding(matches[i]);proof['judgment']='The actual named individual owns this primary bibliography; at least two distinct exact nontrivial titles match original namespace-specific publication/authorship records. Match transcriptions preserve original author positions and raw authorship values. This case-local selector bridge does not certify the complete provider cluster or adopt global anchors.'
+  else:
+   uri=direct_owned[i];w=iv['original_www_records'][E.source_selector(c)];assert uri in w['owned_urls'],(i,uri,w['owned_urls']);proof.update(actual_true_WWW=w,literal_owned_URI=uri)
+   if i==105:proof['judgment']='Exact trueWWW owns literal unslashed dchlee URI. Actual original301 Location leads to slash homepage; native Daniel Lee source owns that same URI and native SFU email;2016original institutional methods roster explicitly names Daniel C. Lee. No URL scheme equivalence invented.'
+   elif i==179:proof['judgment']='Exact trueWWW owns literal URI identical to this native CS faculty profile_url. Actual original faculty-roster link and full native Cenk name support this case-local source form. Held current cs.sfu.ca body is not used as a fetched success.'
+   else:proof['judgment']='Actual trueWWW owns this exact literal personal URI. The independently read owned primary faculty body identifies this physical person with the stated SFU role and personally attributed research; locally bind this selector only, with no top-level global identifier adoption.'
+  pe=physical.get(target);r=approved_by.get(target)
+  assert pe or r or target in oldby,(i,target)
+  cid=pe['addition']['collection_person_id']if pe else oldby[target]['collection_person_id'];d.update(decision='census_alias',census_name=target,collection_person_id=cid,reason='This exact selector is locally source-bound to the already admitted physical faculty person; retain one physical PI and original native identities.',identity_review=proof,faculty_evidence=copy.deepcopy(pe['decision']['faculty_evidence']if pe else[r['approved_role_evidence']]if r else old['faculty_evidence']),cs_basis={('dblp'if c['source']=='dblp_affiliation'else'openalex'):[E.source_selector(c)],'source_record_identity':'case_local_source_owned_selector_only','no_global_provider_anchor_adoption':True})
+  metadata_proofs.append(dict(index=i,name=c['name'],proof=proof,target=target,collection_person_id=cid))
+ else:
+  physical_target=next((a for a in adds if c['name']in[a['name']]+a['aliases']),None)
+  name_native=next((x for x in native if c['name']in[x['name']]+x.get('aliases',[])),None)
+  reason=note.get('notes')or'Actual provider metadata, retained primary contexts and literal owned-route outcomes do not yet establish this exact selector as one source-owned faculty identity and a qualifying SFU ordinary or independently responsible appointment point. A metadata affiliation, author byline, historical student/postdoc role or display-name match does not supply that proof.'
+  if physical_target:reason+=' The independently source-proved physical faculty person is positively admitted separately under '+physical_target['collection_person_id']+'; only this provider identity remains qualified.'
+  if name_native and name_native.get('is_pi'):reason+=' The compatible native faculty person remains PI-eligible under '+name_native['collection_person_id']+'; this uncertain provider selector does not remove that person.'
+  if i==258:reason+=' Actual2022retirement news positively calls Dianne Cyr Professor of management information systems; own homepage is policy-unreadable and no captured personally attributed in-window research-body proof has been adopted. Retain positive ordinary-role fact and qualified computing-scope/identity hold, never faculty absence.'
+  if i==256:reason+=' Actual current Patricia Brantingham profile is Professor Emerita with computational-criminology interests. Indexed2017Senate lead returned actual404; historical ordinary in-window role point remains unproved, not disproved.'
+  if i==254:reason+=' Urs Ribary is separately positively admitted from actual2019Professor/director point and personally named application-development PI grant. Current emeritus label remains visible; this provider AID is unbound.'
+  d.update(decision='excluded_unresolved',reason=reason,reason_code=('source_scope_or_PI_basis_unresolved'if c['source']=='affiliated_department'else'exact_source_person_identity_or_appointment_unresolved'),sources_tried=dict(original_metadata=original,owned_routes=attempts,retained_source_contexts=[compact_context(h)for h in(ctx.get('hits')or[])],finite_school_primary_search='Completed root bounded ordinary-source discovery groups0–31 tool results were interrupted before file persistence; no missing result or failed source is negative evidence. Last13queries and actual10primary bodies are separately saved.',archive_policy='STOP D-0157/Q-0374; no new Wayback/CDX requests; refusals retained without protocol/endpoint bypass.'),converted_on=day,pi_status='unresolved',no_absence_or_zero_roster_claim=True)
+ decisions.append(d)
+decisions+= [physical[p['name']]['decision']for p in props]
+review=copy.deepcopy(oldreview);review.update(reviewed=day,reviewed_by=owner,workers=list(dict.fromkeys([owner,'codex-stage2-five-20261212'])),counts=dict(collections.Counter(d['decision']for d in decisions)),decisions=decisions,whole_class_source_repaired=True,source_coverage_limit='All268original candidate forms preserved and re-adjudicated. Existing raw roster and native IDs are conserved. Exact source-owned physical admissions are separate from metadata selector identity. Qualified holds never assert faculty absence, non-PI status, zero students or complete publications. No new global provider anchors.',original_selector_count=268,new_source_only_candidates=len(new_candidates))
+put(root/'cs-related-review.json',review);put(root/'cs-related-hand.json',hand);put(root/'census-additions.json',adds);put(root/'census-overrides-school.json',over);put(out/'authored-source-only-candidates.json',new_candidates)
+put(ep/'whole-class-source-adjudications.json',dict(author=owner,original_candidate_count=268,new_physical_admissions=admission_report,case_local_metadata_bindings=metadata_proofs,source_proof_packets={f:hashlib.sha256((out/f).read_bytes()).hexdigest()for f in ['whole-source-original-inventory.json.gz','whole-provider-publication-originals.json.gz','whole-primary-source-bank.json.gz','source-owned-bibliography-exact-matches.json']},source_original_packet_locations=str(out),no_global_provider_anchor_adoption=True,independent_final_audit_required=True))
+put(ep/'primary-source-receipt-manifest.json',[{k:s.get(k)for k in ['url','sha256','source_database','source_table','status','observed','observed_at','policy','native_name','provenance']}for s in receipts])
+text=(repo/'schools/sfu.toml').read_text()
+units={'MATH':'Mathematics','SCA':'School for the Contemporary Arts','MSE':'Mechatronic Systems Engineering','SEE':'Sustainable Energy Engineering','LING':'Linguistics','GEOG':'Geography','EDUC':'Education','PSYC':'Psychology','BPK':'Biomedical Physiology and Kinesiology'}
+for code,name in units.items():
+ if f'code = "{code}"'not in text:
+  text+='\n# Individually sourced faculty only; no complete unit roster or archived coverage asserted.\n[[affiliated_units]]\ncode = '+json.dumps(code)+'\nname = '+json.dumps(name)+'\nurl = '+json.dumps(next(a['profile_url']for a in adds if code in a['departments']))+'\nlistings = []\n'
+(repo/'schools/sfu.toml').write_text(text)
+print('AUTHOR_CLASS',len(decisions),review['counts'],'SOURCE_ONLY',len(adds),'APPROVED_NATIVE',len(approved_by),flush=True)

@@ -1,0 +1,99 @@
+import collections,datetime,gzip,hashlib,json,re,sqlite3,subprocess
+from pathlib import Path
+from urllib.parse import urljoin,urlsplit,unquote
+from bs4 import BeautifulSoup
+import excluded_audit as E
+W=Path('/n/fs/resemble/homogenizing-science/worktrees/sfu-negative-fresh-1213');B=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author');D=Path(__file__).parent
+sha=lambda b:hashlib.sha256(b).hexdigest();read=lambda p:json.loads(p.read_text());gz=lambda p:json.load(gzip.open(p,'rt'));norm=lambda s:' '.join(s.split());packet=gz(B/'whole268-source-contexts.json.gz');contexts={x['index']:x for x in packet['items']};bank=gz(B/'whole-primary-source-bank.json.gz');review=read(W/'hierarchy/sfu/reviewed/cs-related-review.json');rows=E.excluded_rows(review['decisions']);audit=read(W/'reports/schools/stage2-following-five-20261213/independent-sfu-negative/unsigned-frozen196-audit-preimage.json');assert len(rows)==196 and audit['population']=={k:E.fingerprint(v)for k,v in rows.items()}
+v=read(W/'reports/schools/stage2-following-five-20261213/sfu/private-validation.json');native=read(Path(v['files']['census-faculty.json']['path']))['faculty'];sealed=v['sealed_primary_database'];assert sha(Path(sealed['path']).read_bytes())==sealed['sha256'];sd=sqlite3.connect('file:'+sealed['path']+'?mode=ro',uri=True);sd.row_factory=sqlite3.Row;conns={};pub=gz(B/'whole-provider-publication-originals.json.gz');originalchecks=[];sources={};rosterkeys=set();locators=read(W/'reports/schools/stage2-following-five-20261213/sfu/sealed-original-locators.json');locmap=collections.defaultdict(list)
+for r in locators:locmap[r['url'],r['sha256']].append(r)
+needed_names=set()
+for key,row in rows.items():needed_names.update(x['name']for x in contexts[row['source_author_baseline_index']]['compatible_native_discovery'])
+needed_native=[p for p in native if p['name']in needed_names]
+req={}
+for r in bank['sources']:req[r['url'],r['sha256']]=dict(r)
+for p in needed_native:
+ for r in p['sources']:
+  key=r['url'],r['sha256'];rosterkeys.add(key)
+  if key not in req:
+   ls=locmap.get(key,[]);req[key]=dict((ls[0]if ls else{}),url=key[0],sha256=key[1],native_observation_hint=r)
+def underlying(uri):
+ m=re.search(r'/web/\d+(?:[a-z_]+)?/(https?://.*)',uri)
+ return m.group(1)if m else uri
+def shape(uri):
+ u=urlsplit(underlying(unquote(uri)));return(u.netloc.lower(),u.path.rstrip('/')or'/',u.query)
+def actualsource(r):
+ key=r['url'],r['sha256'];tables=[r.get('source_table')]if r.get('source_table')else['live','captures'];found=None
+ for t in tables:
+  if t not in ['live','captures']:continue
+  col='url'if t=='live'else'capture_url';x=sd.execute(f'select * from {t} where {col}=? and sha256=?',key).fetchone()
+  if x:found=(sd,t,dict(x),sealed['path']);break
+ if not found and r.get('source_database'):
+  db=r['source_database'];c=conns.setdefault(db,sqlite3.connect('file:'+db+'?mode=ro',uri=True));c.row_factory=sqlite3.Row
+  for t in tables:
+   if t not in ['live','captures']:continue
+   col='url'if t=='live'else'capture_url';x=c.execute(f'select * from {t} where {col}=? and sha256=?',key).fetchone()
+   if x:found=(c,t,dict(x),db);break
+ assert found,key
+ c,t,row,db=found;raw=zlib.decompress(row['raw_zlib']);assert sha(raw)==key[1];body=gzip.decompress(raw)if raw.startswith(b'\x1f\x8b')else raw
+ status=row.get('status',row.get('http_status'));meta=dict(url=key[0],sha256=key[1],raw_source_database=db,raw_source_table=t,original_locator_databases=[x['source_database']for x in locmap.get(key,[])],observed_at=row.get('observed_at',row.get('fetched_at')),wayback_timestamp=row.get('wayback_timestamp'),source_page_uri=row.get('page_url')or underlying(key[0]),status=status,raw_bytes_rehashed=True)
+ if body.startswith(b'%PDF'):
+  text=subprocess.run(['pdftotext','-layout','-','-'],input=body,capture_output=True,check=True,timeout=90).stdout.decode('utf8','replace');return dict(meta,extraction='actual PDF pdftotext-layout, no navigation deletion',literal_document_title=None,literal_first_main_H1=None,full_personal_main_text=text,full_source_text=text,links=[],literal_mailto_links=[],literal_ORCID_links=[])
+ soup=BeautifulSoup(body,'html.parser');title=soup.title.get_text(' ',strip=True)if soup.title else None
+ # Main content starts at the actual person header on current SFU FAS/SIAT pages.
+ chosen=soup.select_one('#content-start') or soup.select_one('.page-content__main') or soup.select_one('.main_content') or soup.select_one('#main_content') or soup.find('main') or soup.body or soup
+ chosen=BeautifulSoup(str(chosen),'html.parser')
+ for t in chosen.select('script,style,noscript,nav,footer,aside,.side-nav__menu,.page-content__side,.sidebar,.sidebar_content'):t.decompose()
+ full=norm(soup.get_text(' ',strip=True));h=chosen.find('h1');person=h.get_text(' ',strip=True)if h else None;main=norm(chosen.get_text(' ',strip=True));boundary='Faculty of Applied Sciences About Schools Study Research News & Events Contact Contact us'
+ if boundary in main:main=main.split(boundary,1)[0].rstrip()
+ links=[]
+ for a in chosen.select('a[href]'):
+  href=a['href'];parent=a
+  for ancestor in list(a.parents)[:4]:
+   cand=norm(ancestor.get_text(' ',strip=True))
+   if len(cand)>2200:break
+   parent=ancestor
+  links.append(dict(literal_href=href,literal_label=norm(a.get_text(' ',strip=True)),image_alt=[x.get('alt','')for x in a.find_all('img')],literal_surrounding_context=norm(parent.get_text(' ',strip=True)),resolved_URI_for_comparison_only=urljoin(meta['source_page_uri'],href)))
+ return dict(meta,extraction='actual HTML #content-start, .page-content__main, .main_content, #main_content, main, body in that order; literal H1 may be a directory heading, not a person identification; remove script/style/noscript/navigation/sidebar/footer; no author labels or eligibility inference',literal_document_title=title,literal_first_main_H1=person,full_personal_main_text=main,full_source_text=full,links=links,literal_mailto_links=[l for l in links if l['literal_href'].lower().startswith('mailto:')],literal_ORCID_links=[l for l in links if 'orcid.org/'in l['literal_href'].lower()])
+# zlib imported only after fixed immutable input setup.
+import zlib
+for i,(key,r)in enumerate(req.items(),1):
+ sources[key]=actualsource(r)
+ if i%100==0:print('SOURCE',i,'of',len(req),flush=True)
+# Match only literal URI route shapes, exact anchor text or exact actual mailto strings. All joins remain discovery contexts.
+byshape=collections.defaultdict(list)
+for key,s in sources.items():byshape[shape(s['url'])].append(key)
+casefacts=[]
+for key,row in rows.items():
+ ctx=contexts[row['source_author_baseline_index']];www=ctx['www'];baseurls=[dict(origin='original_WWW_literal_URL',uri=u)for u in(www or{}).get('owned_urls',[])];nativeleads=[]
+ for n in ctx['compatible_native_discovery']:
+  actual=next((p for p in native if p['collection_person_id']==n['collection_person_id']),None)
+  if actual:
+   nativeleads.append(dict(name=actual['name'],collection_person_id=actual['collection_person_id'],literal_native_profile_URI=actual['profile_url'],original_native_source_observations=actual['sources']))
+   if actual['profile_url']:baseurls.append(dict(origin='supplied_compatible_native_profile_discovery_ONLY',uri=actual['profile_url']))
+ # Exact header XML is a primary original metadata body, not an institutional role source.
+ if www:assert sha(www['original_xml'].encode())==www['sha256']==pub['actual_original_headers_reverified'][www['source_id']]
+ routefacts=[];names={row['name'],*row.get('aliases',[])};names.update((www or{}).get('names',[]));names.update(x['name']for x in nativeleads);namekeys={norm(n).lower()for n in names};shapes={shape(x['uri'])for x in baseurls};directkeys=set()
+ for route in baseurls:
+  skeys=byshape.get(shape(route['uri']),[]);directkeys.update(skeys);rs=[r for r in bank['all_primary_receipts']if r.get('url')and shape(r['url'])==shape(route['uri'])]
+  routefacts.append(dict(route,literal_URI_match_versions=[dict(url=k[0],sha256=k[1],exact_spelling=(k[0]==route['uri']),scheme_path_comparison_only=(k[0]!=route['uri']))for k in skeys],actual_recorded_access_receipts=rs,notice='Access receipts are literal outcomes, never faculty absence. URI shape comparison decodes percent escapes and ignores scheme/trailing slash for discovery only; no redirect or person identity asserted.'))
+ roster=[]
+ for rk in rosterkeys:
+  s=sources[rk]
+  for link in s['links']:
+   matches=[]
+   if norm(link['literal_label']).lower()in namekeys:matches.append('exact_literal_anchor_label_matches_supplied_name_form')
+   if shape(link['resolved_URI_for_comparison_only'])in shapes:matches.append('literal_href_route_shape_matches_supplied_URI')
+   if matches:roster.append(dict(roster_url=rk[0],roster_sha256=rk[1],observed_at=s['observed_at'],wayback_timestamp=s['wayback_timestamp'],match_basis_discovery_only=matches,**link))
+ retained=[dict(url=h['url'],sha256=h['sha256'],notice='Supplied original268 name/URI discovery context only; may describe another person or navigation, never adopted as identity.')for h in ctx['hits']if(h['url'],h['sha256'])in sources]
+ sourcekeys=directkeys|{(r['url'],r['sha256'])for r in retained};emails=collections.defaultdict(list)
+ for sk in sourcekeys:
+  for l in sources[sk]['literal_mailto_links']:emails[l['literal_href']].append(dict(source_url=sk[0],sha256=sk[1],label=l['literal_label']))
+ exact_shared=[dict(literal_mailto_uri=e,source_versions=refs)for e,refs in emails.items()if len({x['source_url']for x in refs})>1]
+ pubs=pub['exact_namespace_publications'].get((www or{}).get('source_id'),[])
+ casefacts.append(dict(audit_key=key,frozen_exclusion_fingerprint=audit['population'][key],original_selector_name=row['name'],original_selector_source_id=row.get('source_id'),original_selector_source=row.get('source'),original_context_index=ctx['index'],original_row=ctx['row'],actual_original_WWW=www,original_API_credit_positions=ctx['original_oa_credits'],original_PID_namespace_publication_positions=pubs,supplied_compatible_native_discovery_only=nativeleads,literal_owned_URI_and_access_contexts=routefacts,original_roster_literal_anchor_contexts=roster,literal_exact_mailto_strings_repeated_between_source_versions=exact_shared,retained_original268_discovery_source_contexts=retained,source_context_refs=[dict(url=k[0],sha256=k[1])for k in sorted(sourcekeys)],no_identity_scope_PI_or_admission_adjudication=True))
+assert len(casefacts)==196;inputpaths=[B/'whole268-source-contexts.json.gz',B/'whole-primary-source-bank.json.gz',B/'whole-provider-publication-originals.json.gz',W/'reports/schools/stage2-following-five-20261213/sfu/sealed-original-locators.json'];result=dict(scope='Factual source extraction and discovery joins only across unchanged196. No admissions, PI judgments, scope decisions, provider bindings or author input edits. All source versions remain keyed by exact URL and raw SHA. Repeated exact URI/mailto/name facts do not constitute person identity decisions.',created_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),frozen_population=196,frozen_seed=audit['seed'],input_hashes={str(p):sha(p.read_bytes())for p in inputpaths},immutable_sealed_database=sealed,source_counts=dict(retained_primary_bank_versions=len(bank['sources']),additional_native_source_reference_versions=len(rosterkeys),actual_unique_URL_SHA_versions=len(sources),cases=len(casefacts),native_discovery_subjects=len(needed_native)),cases=casefacts,sources=list(sources.values()))
+with gzip.open(D/'whole196-literal-personal-contexts.json.gz','wt')as f:json.dump(result,f,ensure_ascii=False)
+# A compact index is not a scientific disposition table.
+summary=dict(scope=result['scope'],counts=result['source_counts'],private_packet=dict(path=str(D/'whole196-literal-personal-contexts.json.gz'),sha256=sha((D/'whole196-literal-personal-contexts.json.gz').read_bytes())),input_hashes=result['input_hashes'],case_index=[dict(audit_key=x['audit_key'],original_selector_name=x['original_selector_name'],source_id=x['original_selector_source_id'],original_context_index=x['original_context_index'],original_owned_URIs=[y['uri']for y in x['literal_owned_URI_and_access_contexts']if y['origin']=='original_WWW_literal_URL'],native_profile_URIs=[y['literal_native_profile_URI']for y in x['supplied_compatible_native_discovery_only']],actual_personal_body_source_versions=x['source_context_refs'],roster_literal_anchor_context_count=len(x['original_roster_literal_anchor_contexts']),exact_shared_mailto_context_count=len(x['literal_exact_mailto_strings_repeated_between_source_versions']),actual_access_receipt_count=sum(len(y['actual_recorded_access_receipts'])for y in x['literal_owned_URI_and_access_contexts']))for x in casefacts],source_index=[{k:s[k]for k in ['url','sha256','raw_source_database','raw_source_table','observed_at','wayback_timestamp','status','literal_document_title','literal_first_main_H1','extraction']}for s in sources.values()])
+(D/'whole196-factual-index.json').write_text(json.dumps(summary,ensure_ascii=False,indent=1)+'\n');print('COMPLETE',json.dumps(result['source_counts']),summary['private_packet'],flush=True)

@@ -1,0 +1,19 @@
+import json,gzip,hashlib,copy
+from pathlib import Path
+out=Path(__file__).parent
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/stage2-following-five-root-1213')
+facts=json.loads(gzip.decompress((out.parents[1]/'sfu-whole196-facts/whole196-literal-personal-contexts.json.gz').read_bytes()))
+native=json.loads((repo/'reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair-R1-native.json').read_text())
+if isinstance(native,dict):native=native['faculty']
+rows=[]
+for name,tail,role,quote,why in [
+('Andrew Rawicz','andrew-rawicz.html','Professor','An Eye-Gaze Tracking and Human Computer Interface System for People with ALS and Other Locked-In Diseases','Current ordinary Professor in his personally named official page; personally selected and credited eye-gaze tracking/human-computer-interface system is a computing research object and assistive technology method. Older2011 publication date does not date the2026 role or require a new algorithm; own current research includes rehabilitation/assistive device engineering.'),
+('Bernhard Rabus','bernhard-rabus.html','Professor','Integration of field characterization, mine production, and InSAR monitoring data to constrain and calibrate 3-D numerical modelling of block caving-induced subsidence','Current ordinary Professor/Industrial Research Chair on personally named official page, with personally credited numerical modelling and InSAR computational reconstruction methods. This is attributed numerical computation in his research, not only a radar-equipment label. Older bibliography dates remain distinct from current2026 role.'),
+('Gabriela Aceves-Sepulveda','gabriela-aceves-sepulveda.html','Associate Professor','She produces video installations, sculptures, digital projects, print media and live performances that investigate the body as a site of cultural, gendered and techno-scientific inscriptions.','Current ordinary AssociateProfessor and own CriticalMediaArtsStudio director with explicit personal DigitalHumanities/AestheticsOfInteraction research. Digital/new-media projects and investigation of technological mediation are proposed as computing research OBJECTS, without requiring algorithm development. Own studio research/recruitment proves responsibility. Reviewer must hold if actual computing-object attribution remains insufficient.')]:
+ n=next(n for n in native if n['name']==name);assert not n['is_pi']
+ s=next(s for s in facts['sources']if s['url'].endswith(tail));text=' '.join(s['full_personal_main_text'].split());rq=name+' '+role;assert rq in text and quote in text
+ e={k:s[k]for k in ['url','sha256']};e.update(source_database=s['raw_source_database'],source_table=s['raw_source_table'],observed=s['observed_at'],quote=rq,actual_complete_retained_personal_text=s['full_personal_main_text'])
+ m=copy.deepcopy(e);m['quote']=quote
+ rows.append(dict(name=name,collection_person_id=n['collection_person_id'],original_frozen_R1_native_object=n,original_frozen_R1_object_sha256=hashlib.sha256(json.dumps(n,ensure_ascii=False,sort_keys=True).encode()).hexdigest(),proposed_is_pi=True,proposed_native_changes_only=['is_pi','pi_basis','not_pi_reason'],role_evidence=e,source_role_observation_point='2026-12-13',computing_evidence=m,source_author_judgment=why,source_author='codex-stage2-five-20261212',requires_fresh_independent_positive_approval=True,limits=['Unapplied until fresh source review','All protected native fields/IDs/role histories preserved','No earlier/continuous role or complete lab coverage inferred']))
+v=dict(school='sfu',author='codex-stage2-five-20261212',scope='THREE_UNAPPLIED_FURTHER_NATIVE_SOURCE_PROPOSALS',baseline_frozen_native_PI=141,proposals=rows)
+p=out/'three-more-native-source-proposals.json';p.write_text(json.dumps(v,ensure_ascii=False,indent=1)+'\n');print(p,hashlib.sha256(p.read_bytes()).hexdigest())

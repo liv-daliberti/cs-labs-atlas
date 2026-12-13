@@ -1,0 +1,353 @@
+# Simon Fraser University charter. Owner scope D-0135 (2026-12-09), refining D-0099 / D-0103: the legal university and its three domestic campuses (Burnaby, Surrey, Vancouver; one legal
+# university, GRAS ranks it as one entry); hospitals related, regex-only, only where OpenAlex ties them to SFU; separately incorporated or joint entities (PIMS, TRIUMF, Bamfield, PICS,
+# CANSSI and the joint BC institutes) out. Computing units: School of Computing Science in full; Engineering Science, SIAT (Surrey) and Statistics and Actuarial Science through the
+# CS-related-faculty rule (affiliated).
+key = "sfu"
+name = "Simon Fraser University"
+short = "SFU"
+site_uni = "simon-fraser-university"
+status = "onboarding"
+order = 1117
+stage = 0
+started = "2026-12-09"
+window = [2016, 2026]
+
+[ids]
+openalex = ["I18014758"]
+openalex_related = ["I4210153200", "I4210164805", "I4210136721"]
+openalex_excluded = ["I4387153203", "I2802902549", "I4210094865", "I4388891788", "I4405269517", "I178133122", "I170606269", "I220249241", "I2802850869", "I1304378839"]
+ror = "https://ror.org/0213rcc28"
+ids_note = """Verified 2026-12-09 against the local OpenAlex institutions snapshot (bin/atlas run tools/oa_institutions.py search 'Simon Fraser' --country CA and lineage I18014758; no API call, no live ROR query): I18014758 'Simon Fraser University', ROR 0213rcc28, CA, education, lineage [I18014758], the only SFU record (Burnaby, Surrey and Vancouver campuses roll into it; no separate campus id exists). The primary id is the first entry.
+Lineage children kept: none. children-counts (snapshot, 2016-2026) for I18014758 itself: 40,293 works. Each child was read and excluded.
+Lineage children excluded (per-affiliation exclusion; an author's own SFU affiliation still counts, and I18014758 itself is never excluded). Works / of them without I18014758: Public Knowledge Project I4387153203 (94 / 70; a multi-partner open-source publishing project run from the SFU Library, flagged as an owner question), Bamfield Marine Sciences Centre I2802902549 (198 / 181; consortium of five western universities, its lineage names SFU, UBC, UVic, Alberta and Calgary), Pacific Institute for Climate Solutions I4210094865 (82 / 68; joint UBC/UVic/SFU/UNBC institute, five-university lineage), Canadian Statistical Sciences Institute I4388891788 (24 / 3; national multi-university institute), Pacific Institute on Pathogens, Pandemics and Society I4405269517 (29 / 0; BC-wide multi-university institute hosted by SFU; joint BC institute, flagged as an owner question).
+Related, regex-only (D-0135 hospitals; OpenAlex 'related' associations of I18014758; an authorship tagged only with one counts when its raw string matches the regex and never adds a PI): BC Children's Hospital I4210153200, BC Women's Hospital and Health Centre I4210164805, Sunny Hill Health Centre for Children I4210136721. Hospitals OpenAlex does not tie to SFU are not swept (Surrey Memorial Hospital I2800668805, Burnaby Hospital I2802647910, Vancouver General Hospital, Fraser Health).
+Excluded, not lineage: Fraser Health I178133122 (health authority, a different body), University of the Fraser Valley I170606269 (different university), Fraser Institute I220249241 (think tank), Pacific Institute for the Mathematical Sciences I2802850869 (multi-university, separately incorporated), TRIUMF I1304378839 (consortium of universities, separately incorporated). University of British Columbia I141945490 is a different university and is not listed. Vancouver Fraser Port Authority I4405270615 and West Fraser I4210096485 are name look-alikes only."""
+
+[evidence]
+source = "json"
+
+[web]
+domains = ["sfu.ca"]
+email_domains = ["sfu.ca", "cs.sfu.ca", "ensc.sfu.ca", "stat.sfu.ca", "siat.sfu.ca", "math.sfu.ca"]
+wayback_only_suffixes = []
+excluded_hosts = ["fraserhealth.ca", "ufv.ca", "fraserinstitute.org", "pims.math.ca", "triumf.ca", "bamfieldmarinescience.ca", "pics.uvic.ca", "canssi.ca"]
+
+[affiliation]
+regex = '''\b(?:the\s+)?(?:simon\s+fraser\s+(?:university\b|univ\b\.?)|universit[ée]\s+simon\s+fraser)|(?<![\w.-])(?:[\w-]+\.)*sfu\.ca\b|\bSFU\b(?=[^;]{0,80}?\b(?:Burnaby|Surrey|Vancouver|British\s+Columbia|B\.?C\.?|Canada)\b)'''
+excluded_regex = '''\bfraser\s+health\b|\buniversity\s+of\s+the\s+fraser\s+valley\b|\bfraser\s+institute\b|\bpacific\s+institute\s+for\s+the\s+mathematical\s+sciences\b|\btriumf\b|\bbamfield\b|\bpacific\s+institute\s+for\s+climate\s+solutions\b|\bcanadian\s+statistical\s+sciences\s+institute\b'''
+loose = '''\bsimon\s+fraser\b|\bsfu\.ca\b|\bsfu\b'''
+own_units = ''''''
+must_match = [
+  "Simon Fraser University",
+  "Simon Fraser University, Burnaby, BC, Canada",
+  "School of Computing Science, Simon Fraser University, Burnaby, Canada",
+  "Simon Fraser Univ., Burnaby, BC",
+  "The Simon Fraser University, Surrey, British Columbia",
+  "School of Interactive Arts and Technology, Simon Fraser University, Surrey",
+  "Universit\u00e9 Simon Fraser, Burnaby, Canada",
+  "Simon Fraser University Vancouver Campus",
+  "Beedie School of Business, Simon Fraser University",
+  "SFU, Burnaby, BC, Canada",
+  "School of Computing Science, SFU, Burnaby, Canada",
+  "TRIUMF and Simon Fraser University, Vancouver, Canada",
+  "person@sfu.ca",
+  "person@cs.sfu.ca",
+  "https://www.sfu.ca/fas/computing/people/faculty.html",
+  "Simon Fraser University (DBLP note)",
+  "Simon Fraser University (SFU), School of Computing Science, Burnaby, BC, Canada",
+  "Simon Fraser University, School of Mechatronic Systems Engineering, Surrey, BC, Canada",
+]
+must_not_match = [
+  "Fraser Health Authority, Surrey, BC",
+  "Surrey Memorial Hospital, Fraser Health, Surrey, BC",
+  "University of the Fraser Valley, Abbotsford, BC",
+  "The Fraser Institute, Vancouver, BC",
+  "Fraser University",
+  "University College of the Fraser Valley, Department of Business Administration, Abbotsford, BC, Canada",
+  "Hewlett Packard Labs, Burnaby, Canada",
+  "University of Surrey, Department of Electronic Engineering",
+  "Huawei Technologies Canada, Vancouver Research Center, Burnaby, Canada",
+  "Simon Fraser High School",
+  "University of British Columbia, Vancouver, BC",
+  "University of Victoria, Victoria, BC",
+  "University of Northern British Columbia, Prince George",
+  "British Columbia Institute of Technology, Burnaby, BC",
+  "Pacific Institute for the Mathematical Sciences, Vancouver",
+  "TRIUMF, Vancouver, BC, Canada",
+  "Bamfield Marine Sciences Centre, Bamfield, BC",
+  "BC Children's Hospital, Vancouver, BC",
+  "Vancouver Fraser Port Authority",
+  "Southern Federal University (SFU), Rostov-on-Don, Russia",
+  "Siberian Federal University, Krasnoyarsk, Russia",
+  "Sigmund Freud University, Vienna, Austria",
+  "SFU Linz, Austria",
+  "Burnaby, British Columbia, Canada",
+  "Douglas College, Burnaby, BC",
+  "https://notsfu.ca.example.org/",
+]
+
+[dblp]
+affiliation_strings = ["Simon Fraser University", "Simon Fraser Univ."]
+legacy_sweep = ""
+
+[census]
+unit_wayback_years = [2016, 2019, 2022]
+computing_departments = ["CS", "ENSC", "SIAT", "STAT"]
+center_units = []
+home_units = { "Computing Science" = 'computing\s+science|computer\s+science|\bcmpt\b', "Engineering Science" = 'engineering\s+science|\bensc\b', "Interactive Arts and Technology" = 'interactive\s+arts|\bsiat\b', "Statistics and Actuarial Science" = 'statistics|actuarial', "Mathematics" = '^mathematics|department\s+of\s+mathematics', "Physics" = '^physics', "Biomedical Physiology and Kinesiology" = 'biomedical\s+physiology|kinesiology', "Beedie School of Business" = 'beedie|business\s+administration', "Linguistics" = '^linguistics', "Psychology" = '^psychology', "Education" = 'faculty\s+of\s+education', "Communication" = 'school\s+of\s+communication', "Health Sciences" = 'health\s+sciences', "Molecular Biology and Biochemistry" = 'molecular\s+biology', "Biological Sciences" = 'biological\s+sciences', "Chemistry" = '^chemistry', "Economics" = '^economics' }
+rank_words = { teaching = '\bprofessor\s+of\s+teaching\b|\bteaching\s+professor\b|\blecturer\b|\buniversity\s+lecturer\b', emeritus = '\bemerit(?:us|a|i)\b|\bprofessor\s+emerit', adjunct = '\badjunct\b|\bassociate\s+member\b|\badjoint\b', research = '\bresearch\s+(?:assistant\s+|associate\s+)?professor|\bresearch\s+associate\b', visiting = '\bvisiting\b', courtesy = '\bcourtesy\b', not_ladder = '\b(?:emerit\w*|research|teaching|lecturer|adjunct|adjoint|visiting|courtesy|sessional)\b', ladder = '\b(?:assistant\s+|associate\s+)?prof(?:essor)?\b' }
+
+[sweep_check]
+exceptions = []
+
+[cs_related]
+not_faculty = {}
+share_test_settles = []
+
+[site]
+depts = { CS = "School of Computing Science", ENSC = "School of Engineering Science", SIAT = "School of Interactive Arts and Technology", STAT = "Department of Statistics and Actuarial Science" }
+full_codes = ["CS"]
+
+[periods]
+school_regex = '''\b(?:the\s+)?simon\s+fraser\s+(?:university\b|univ\b\.?)|\bsfu\b(?=[^;]{0,80}?\b(?:Burnaby|Surrey|Vancouver|British\s+Columbia|Canada)\b)'''
+
+[rules]
+foreign_title_exception = false
+listing_continuity = false
+
+# Listing URLs are the sites' known people pages (CDX keys), written at stage 0 from the live site structure; stage 1 verifies each against the archive and fixes eras and formats.
+# The School of Computing Science site moved from www.cs.sfu.ca to www.sfu.ca/fas/schools/computing-science and then www.sfu.ca/fas/computing (the live /computing and /engineering-science paths redirect there); the 2021 era boundary and any middle era are verified at stage 1.
+[[departments]]
+code = "CS"
+name = "School of Computing Science"
+unit = "Faculty of Applied Sciences"
+title_match = 'computing\s+science|computer\s+science|\bcmpt\b'
+coverage = "full"
+url = "https://www.sfu.ca/fas/computing/people/faculty.html"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.sfu.ca/computing/people/faculty.html"
+  from = "20160101"
+  to = "20241130"
+  format = "sfu_cs_any"
+  [[departments.listings]]
+  slot = "CS faculty"
+  kind = "main"
+  url = "www.sfu.ca/fas/computing/people/faculty.html"
+  from = "20241201"
+  to = "20261231"
+  format = "sfu_cs_any"
+
+[[departments]]
+code = "ENSC"
+name = "School of Engineering Science"
+unit = "Faculty of Applied Sciences"
+title_match = 'engineering\s+science|\bensc\b'
+coverage = "affiliated"
+url = "https://www.sfu.ca/fas/schools/engineering-science/faculty.html"
+  [[departments.listings]]
+  slot = "ENSC faculty"
+  kind = "main"
+  url = "www.sfu.ca/engineering/faculty-and-staff/faculty.html"
+  from = "20160101"
+  to = "20241031"
+  format = "sfu_ensc_any2"
+  [[departments.listings]]
+  slot = "ENSC faculty"
+  kind = "main"
+  url = "www.sfu.ca/fas/schools/engineering-science/faculty/"
+  from = "20241101"
+  to = "20261231"
+  format = "sfu_ensc_any2"
+
+[[departments]]
+code = "SIAT"
+name = "School of Interactive Arts and Technology"
+unit = "Faculty of Communication, Art and Technology (Surrey campus)"
+title_match = 'interactive\s+arts|\bsiat\b'
+coverage = "affiliated"
+url = "https://www.sfu.ca/siat/people.html"
+listing_gaps = {2016 = "NOT APPLICABLE (slot SIAT teaching faculty only): the teaching-faculty page exists from 2019-01 (CDX 2026-12-10); in 2016-2018 lecturers and research professors share one page, which slot SIAT faculty covers (people/faculty.html, 32-34 people a year)", 2017 = "NOT APPLICABLE: same as 2016", 2018 = "NOT APPLICABLE: same as 2016"}
+  [[departments.listings]]
+  slot = "SIAT faculty"
+  kind = "main"
+  url = "www.sfu.ca/siat/people/faculty.html"
+  from = "20160101"
+  to = "20181231"
+  format = "sfu_siat_any"
+  [[departments.listings]]
+  slot = "SIAT faculty"
+  kind = "main"
+  url = "www.sfu.ca/siat/people/research-faculty.html"
+  from = "20190101"
+  to = "20261231"
+  format = "sfu_siat_any"
+  [[departments.listings]]
+  slot = "SIAT teaching faculty"
+  kind = "main"
+  url = "www.sfu.ca/siat/people/teaching-faculty.html"
+  from = "20190101"
+  to = "20261231"
+  format = "sfu_siat_any"
+
+[[departments]]
+code = "STAT"
+name = "Department of Statistics and Actuarial Science"
+unit = "Faculty of Science"
+title_match = 'statistics|actuarial'
+coverage = "affiliated"
+url = "https://www.sfu.ca/stat-actsci/department/faculty.html"
+listing_gaps = {2019 = "UNRESOLVED 2019H1 (searched 2026-12-10). Ladder 1: exact-URL CDX of www.stat.sfu.ca/people/faculty.html and the bare host stat.sfu.ca (http, :80) show captures 2018-04..2018-09 and 2019-08/09 only, none 2019-01..06; people.html, staff.html and grads.html likewise none in 2019H1; the prefix query www.stat.sfu.ca/people lists only awards.html in 2019-01. Ladder 3: the Spring 2019 SFU Calendar (edition printed in the page, captured 2018-11) has a Statistics and Actuarial Science faculty-members entry that links back to www.stat.sfu.ca/people/faculty.html, so it holds no independent list. Steps 2, 4 and 5 not possible: no other dept page in that half-year, the page is static HTML, and per-person profiles would need a profile slot the tools do not have. For orientation only (not accepted): 2018H2 and 2019H2 rosters differ by 2 names of 55/57.", 2024 = "UNRESOLVED 2024H1 (searched 2026-12-10). Ladder 1: faculty-regular.html is archived 2023-12-07 and 2024-07-25 only (CDX of the prefix www.sfu.ca/stat-actsci/department); no other URL form. Ladder 2: limited-term (2024-03), visiting-faculty (2024-05) and adjunct-faculty (2024-06) pages exist in 2024H1 but not the regular-faculty list; department/profiles.html (2024-03, 2024-06) is a navigation page with no entries. Ladder 5: per-person profile pages dated 2024-02..05 exist (profiles/<id>.html) but cannot enter as slot rows; needs a profile-page capture mode (tooling). For orientation only: 2023H2 and 2024H2 rosters differ by 1 name of 27/28."}
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "www.stat.sfu.ca/people/faculty.html"
+  from = "20160101"
+  to = "20210228"
+  format = "sfu_stat_any"
+  [[departments.listings]]
+  slot = "STAT faculty"
+  kind = "main"
+  url = "www.sfu.ca/stat-actsci/department/faculty/faculty-regular.html"
+  from = "20210301"
+  to = "20261231"
+  format = "sfu_stat_any"
+
+  # Ladder step 5 for the two STAT half-years with no archived roster (tools/profile_evidence.py): the archived profile/personal pages of the people
+  # the adjacent rosters (2018H2/2019H2 and 2023H2/2024H2) list. 2024 rows link the department profile (www.sfu.ca/stat-actsci/department/profiles/<id>.html);
+  # 2018-19 rows link personal pages, kept to sfu.ca hosts (other hosts would each need their own robots check).
+  [departments.profile_evidence]
+  halves = ["2019H1", "2024H1"]
+  format = "sfu_stat_profile"
+  link_fields = ["profile", "homepage"]
+  link_match = '^https?://(?:[\w-]+\.)*sfu\.ca/'
+  adjacent = {"2019H1" = ["2018H2", "2019H2"], "2024H1" = ["2023H2", "2024H2"]}
+
+[thesis]
+kind = "none"
+base_url = "https://summit.sfu.ca/"
+endpoints = []
+robots = "allowed"
+note = "Summit (summit.sfu.ca), SFU's institutional repository (theses and dissertations with supervisor metadata), runs Islandora on Drupal 11, not DSpace; robots.txt answers 200 and the probe is 200 (2026-12-09). No thesis adapter exists for it and none is enabled at stage 0 (stage 1 decides whether a public-metadata adapter is worth building). A student relation is never inferred from authorship alone."
+
+[collector]
+channels = ["oa_arxiv", "openalex", "s2", "core", "core_bulk", "europepmc", "pmc", "labpages"]
+
+[students]
+directories = []
+adviser_directories = []
+defense_lists = []
+adviser_alumni = []
+rosters = []
+sources = ["Summit thesis records with explicit supervisor metadata", "PI-owned lab member and alumni pages", "student-owned pages naming their supervisor"]
+
+[labpages]
+skip_pages = []
+hints = ["https://www.sfu.ca/fas/computing/research.html"]
+
+[repository]
+name = "Summit (SFU's institutional repository; through OpenAlex and CORE, direct reads only where robots permits)"
+pattern = 'summit\.sfu\.ca|\bsummit\b.{0,20}\bsfu\b|hdl\.handle\.net/1892/'
+
+[store]
+path = "stores/sfu"
+
+[[hosts]]
+host = "www.sfu.ca"
+use = "live"
+purpose = "SFU main site (Computing Science, Engineering Science, SIAT, Statistics and Actuarial Science people pages)"
+probe = "https://www.sfu.ca/fas/computing/people/faculty.html"
+
+[[hosts]]
+host = "www.cs.sfu.ca"
+use = "wayback-only"
+purpose = "School of Computing Science legacy site (people, research groups); robots.txt answers 403"
+probe = "https://www.cs.sfu.ca/"
+
+[[hosts]]
+host = "www.ensc.sfu.ca"
+use = "wayback-only"
+purpose = "School of Engineering Science legacy site; robots.txt answers 403"
+probe = "https://www.ensc.sfu.ca/"
+
+[[hosts]]
+host = "www.siat.sfu.ca"
+use = "wayback-only"
+purpose = "School of Interactive Arts and Technology legacy site; robots.txt unreachable"
+probe = "https://www.siat.sfu.ca/"
+
+[[hosts]]
+host = "www.stat.sfu.ca"
+use = "wayback-only"
+purpose = "Statistics and Actuarial Science legacy site; robots.txt answers 403"
+probe = "https://www.stat.sfu.ca/"
+
+[[hosts]]
+host = "summit.sfu.ca"
+use = "live"
+purpose = "Summit institutional repository (theses with supervisor metadata)"
+probe = "https://summit.sfu.ca/"
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "MATH"
+name = "Mathematics"
+url = "https://www.sfu.ca/math/people/faculty/"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "SCA"
+name = "School for the Contemporary Arts"
+url = "https://www.sfu.ca/sca/people/faculty.html"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "MSE"
+name = "Mechatronic Systems Engineering"
+url = "https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "SEE"
+name = "Sustainable Energy Engineering"
+url = "https://www.sfu.ca/fas/schools/sustainable-energy-engineering/faculty/faculty-members/mariana_resener.html"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "LING"
+name = "Linguistics"
+url = "https://www.sfu.ca/~mtaboada/"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "GEOG"
+name = "Geography"
+url = "https://www.sfu.ca/geography/about/our-people/profiles/Suzana-Dragicevic.html"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "EDUC"
+name = "Education"
+url = "https://www.sfu.ca/education/news-events/2020/dr-phil-winne-distinguished-sfu-professor-designation.html"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "PSYC"
+name = "Psychology"
+url = "https://www.sfu.ca/content/dam/sfu/senate/senate-documents/2019/1104/S.19-105.pdf"
+listings = []
+
+# Individually sourced faculty only; no complete unit roster or archived coverage asserted.
+[[affiliated_units]]
+code = "BPK"
+name = "Biomedical Physiology and Kinesiology"
+url = "https://www.sfu.ca/bpk/about/people/faculty/andrew-blaber.html"
+listings = []

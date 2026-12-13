@@ -1,0 +1,20 @@
+import json,gzip,unicodedata,re,html,xml.etree.ElementTree as ET
+from pathlib import Path
+p=Path(__file__).parent;bank=json.load(gzip.open(p/'whole-primary-source-bank.json.gz','rt'))['sources'];by={(s['url'],s['sha256']):s for s in bank};ctx=json.load(gzip.open(p/'whole268-source-contexts.json.gz','rt'))['items'];pub=json.load(gzip.open(p/'whole-provider-publication-originals.json.gz','rt'));inv=json.load(gzip.open(p/'whole-source-original-inventory.json.gz','rt'))
+def src(n):
+ a=[s for s in bank if s['url']==n]or[s for s in bank if s['sha256'].startswith(n)];assert a,n;return a[-1]
+def norm(t):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().lower())
+# Every target is the literal publication/CV page owned by the individually named faculty source, never a generic coauthor or unit-wide publication aggregation.
+owned={89:'ec29c2a3',92:'85b9e1ee',131:'https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html',163:'20578dd6',169:'http://www.sfu.ca/~van/publicationssp.html',223:'b9d58638',225:'http://www.sfu.ca/~apunnen/jp1.html',233:'30bdea9d',235:'87e1ebca',248:'https://www.sfu.ca/education/faculty-profiles/jnesbit/publications/articles.html',252:'https://www.sfu.ca/fas/schools/sustainable-energy-engineering/faculty/faculty-members/mariana_resener.html'};results=[]
+for i,url in owned.items():
+ q=ctx[i];s=src(url);t=norm(s.get('text')or'');sid=q['www']['source_id']if q.get('www')else q['row']['openalex'][0];matches=[]
+ if q.get('www'):
+  for edge in pub['exact_namespace_publications'][sid]:
+   r=pub['original_publication_records'][edge['key']];xml=ET.fromstring(re.sub(r'&(?!amp;|quot;|apos;|lt;|gt;)([A-Za-z][A-Za-z0-9]+);',lambda m:html.unescape(m.group()),r['original_XML']));title=''.join(xml.find('title').itertext())if xml.find('title')is not None else'';nt=norm(title)
+   if len(nt)>=30 and nt in t:matches.append(dict(title=title,year=r['year'],DBLP_original_key=edge['key'],exact_namespace_edge=edge,original_record_sha256=r['original_record_sha256'],exact_source_title_normalization='Case/diacritics/punctuation/whitespace only; no fuzzy title matching'))
+ else:
+  for r in inv['exact_selected_original_authorships'].get(sid,[]):
+   title=r['title'];nt=norm(title)
+   if len(nt)>=30 and nt in t:matches.append(dict(title=title,year=r['year'],work_id=r.get('work_id'),doi=r.get('doi'),exact_original_authorship_position=r['authorship_position_in_original'],original_authorship=r['original_authorship'],exact_original_page=r['original_page'],exact_source_title_normalization='Case/diacritics/punctuation/whitespace only; no fuzzy title matching'))
+ result=dict(index=i,name=q['row']['name'],source_id=sid,primary_owned_bibliography={k:s.get(k)for k in ['url','sha256','source_database','source_table','observed','observed_at']},exact_nontrivial_title_matches=matches,match_count=len(matches),no_global_provider_anchor=True,scope='Factual exact citation matcher only; human source-person ownership and identity adjudication required. Original primary author.orcid kept distinct from observed_orcids.');results.append(result);print(i,q['row']['name'],len(matches),[x['title']for x in matches[:2]])
+(p/'source-owned-bibliography-exact-matches.json').write_text(json.dumps(results,ensure_ascii=False,indent=1)+'\n')

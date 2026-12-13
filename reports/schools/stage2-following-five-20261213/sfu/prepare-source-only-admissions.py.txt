@@ -1,0 +1,61 @@
+import gzip,json,re,datetime,unicodedata
+from pathlib import Path
+p=Path(__file__).parent;iv=json.load(gzip.open(p/'whole-source-original-inventory.json.gz','rt'));a=list(iv['original_primary_sources'])
+for d in sorted(p.iterdir()):
+ f=d/'bounded-primary-receipts.json'
+ if d.is_dir()and f.exists():a+=json.loads(f.read_text())
+by={(s['url'],s['sha256']):s for s in a if s.get('status')==200 and s.get('sha256')};sources=list(by.values())
+def source(needle):
+ x=[s for s in sources if s['sha256'].startswith(needle)]or[s for s in sources if s['url']==needle];assert x,needle;return x[-1]
+def flat(s):return ' '.join((s.get('text')or'').split())
+def literal(s,quote):
+ m=re.search(re.escape(quote),flat(s),re.I);assert m,(s['url'],quote);return m.group()
+def snippet(s,term):
+ t=flat(s)
+ if 'SEE Grad FAS Graduation'in t:t=t.split('SEE Grad FAS Graduation',1)[1].split('Faculty of Applied Sciences About Schools Study')[0]
+ if 'Contact Staff & faculty resources'in t:t=t.split('Contact Staff & faculty resources',1)[1].split('School of Interactive Arts & Technology People Research Programs')[0]
+ m=re.search(re.escape(term),t,re.I);assert m,(s['url'],term);start=max(0,t.rfind('.',0,m.start())+1,m.start()-70);out=' '.join(t[start:m.end()+180].split()[:25]);assert out in flat(s);return out
+ad=[]
+def add(name,unit,role,r,scope_term,m=None,role_quote=None,point='2026-12-13',date_quote=None,current=None,aliases=None,scope_note=None):
+ s=source(r);ms=source(m)if m else s;rq=literal(s,role_quote or role);mq=snippet(ms,scope_term);q=dict(name=name,aliases=aliases or[],unit=unit,role=role,role_source={k:s.get(k)for k in ['url','sha256','source_database','source_table','observed_at','observed']},role_quote=rq,source_role_observation_point=point,computing_source={**{k:ms.get(k)for k in ['url','sha256','source_database','source_table','observed_at','observed']},'quote':mq},source_author_scope_judgment=scope_note or'Actual individually attributed research concerns computing systems or computational methods; no share-only, coauthor-only or name-only admission.',no_global_provider_anchors=True,appointment_status='source_confirmed_single_point',coverage_status='needs_followup',unmeasured_students_and_publications=True)
+ if date_quote:q['source_date_quote']=literal(s,date_quote)
+ if current:q['current_qualified_observation']=current
+ ad.append(q)
+add('Cédric Chauve','MATH','Professor','1772480c','algorithm',m='cbca45c5',role_quote='Chauve, Cedric Professor & Department Chair')
+add('Arne Eigenfeldt','SCA','Professor','11520481','algorithmic',m='11520481')
+add('Michael Monagan','MATH','Professor','195d9591','computer algebra')
+add('Matthew DeVos','MATH','Associate Professor','876e9221','graph',aliases=['Matt DeVos'],scope_note='Actual owned faculty homepage studies structural graph theory; its exact trueWWW owns this literal URI and the original individually-owned publication namespace has more than five in-window DBLP works. No same-name count or new global anchor.')
+add('Mary Catherine Kropinski','MATH','Professor (On Leave)','997fc5e3','fast algorithms')
+add('Luis Goddyn','MATH','Professor','f5062453','designed and programmed',role_quote='Goddyn Luis SFU Professor',point='2021',date_quote='2021',current=dict(rank='emeritus',source_url='https://www.sfu.ca/math/people/faculty/',source_sha256='1772480c15bfcd2d6b6cd82ce05a2ac3c63c7fd49b199ce4f84f4be5eb007965',limit='Current Emeriti section retained; 2021report namedmember Professor point only. CECM old live AssociateProfessor label is not a2026ordinary-rank upgrade.'))
+add('Paul Tupper','MATH','Professor','9e8b9fdd','scientific computing')
+add('Petr Lisonek','MATH','Professor','https://www.cecm.sfu.ca/~lisonek/contact.html','algorithmic',m='4a69ba95')
+add('Razvan C. Fetecau','MATH','Professor of Mathematics','d035ee30','numerical algorithms')
+add('Ben Adcock','MATH','Professor','db27f6a3','deep neural networks',current=dict(leave_qualifier='Professor (On Leave)',source_url='https://www.sfu.ca/math/people/faculty/',source_sha256='1772480c15bfcd2d6b6cd82ce05a2ac3c63c7fd49b199ce4f84f4be5eb007965'))
+add('Abraham P. Punnen','MATH','Professor of Operations Research','http://www.sfu.ca/~apunnen/','optimization models and algorithms')
+add('Steven Ruuth','MATH','Professor','17b9a4e4','software for computer vision',aliases=['Steve Ruuth'])
+add('Marni Mishna','MATH','Full Professor','e8d1dd61','algorithmic')
+add('Nilima Nigam','MATH','Professor','815cc6a9','computational electromagnetics')
+add('Ladislav Stacho','MATH','Professor','12bd1090','communication algorithms')
+add('Tamon Stephen','MATH','Professor','36c450d2','algorithms')
+add('Manfred Trummer','MATH','Professor','bb41b691','computational methods')
+add('Bojan Mohar','MATH','Distinguished Professor','1772480c','theoretical computing',m='85203f6d',role_quote='Mohar, Bojan Distinguished Professor')
+add('Jason Jiacheng Wang','MSE','Associate Professor','https://www.sfu.ca/fas/schools/mechatronic-systems-engineering/faculty/faculty-members/jiacheng_wang.html','Computer Simulation and Tools',aliases=['Jiacheng Wang'])
+add('Siamak Arzanpour','MSE','Professor','0b5e6fa3','Haptic devices and Interfaces')
+add('Behraad Bahreyni','MSE','Professor','93c8d75e','Sensor signal processing')
+add('Farid Golnaraghi','MSE','Professor','f951ee89','Modified Kalman Filter',scope_note='Own current research applies intelligent sensor systems, and its own selected bibliography explicitly credits a multi-camera/SDINS fusion method with modified Kalman filter. Source-owned research contribution, not general microfabrication or outside coauthor attribution. No paper date supplies appointment.')
+add('Mehrdad Moallem','MSE','Professor','4d87c4f3','Mechatronics and Robotics',scope_note='Own current research field is mechatronics/robotics and control applications; computing systems are the research object. No claim of a particular unprinted algorithm, and teaching courses alone are not the basis.')
+add('Patrick Palmer','MSE','Professor','db448346','Multi-physics computer simulation and optimisation methods')
+add('Edward Park','MSE','Professor','7f96bfd6','Biorobotics',scope_note='Individually owned current research concerns biorobotics and wearable systems; own selected works describe automated biomanipulator and distributed control/design and simulation. Computing systems/methods as research object; no robotics coauthor rank borrowed.')
+add('Ahmad Rad','MSE','Professor','87e1ebca','Simultaneous Localization and Mapping')
+add('Mariana Resener','SEE','Assistant Professor','https://www.sfu.ca/fas/schools/sustainable-energy-engineering/faculty/faculty-members/mariana_resener.html','MILP Model',scope_note='Own current research develops optimization models for power systems; personally selected MILP formulation and scheduling papers make the computational optimization method explicit. Electrical power is the application, not a faculty identity proxy.')
+add('Maite Taboada','LING','Distinguished SFU Professor','30bdea9d','methods and algorithms to process')
+add('Suzana Dragicevic','GEOG','Professor','https://www.sfu.ca/geography/about/our-people/profiles/Suzana-Dragicevic.html','geographic automata',m='db8ad58d',scope_note='Actual named ownFenvfacultycard personally attributes geographic automata, agent-based modeling, geosimulations and artificial intelligence; individually owned official profile supplies ordinaryProfessor role. No JSshellbody treated as research proof.')
+add('Bing Lu','GEOG','Associate Professor','9670b46a','PolSARConvMixer',m='https://www.sfu.ca/people/binglu/publications.html',scope_note='Own literal publications page explicitly attributes PolSARConvMixer convolutional classification, deep vision transformers and neural retrieval methods to this faculty person across multiple works; own research page uses remote-sensing big data. No claim that generic sensing-tool use alone establishes computing scope.')
+add('Nicholas Hedley','GEOG','Professor','http://www.sfu.ca/geography/about/our-people/profiles/Nicholas-Hedley.html','designing, developing and testing new geovisualization interfaces',aliases=['Nick Hedley'])
+add('Phil Winne','EDUC','Distinguished SFU Professor','17069d9e','design and build software tools',m='4a768d12',role_quote='Distinguished SFU Professor',point='2020-07-27',date_quote='July 27, 2020',current=dict(rank='emeritus',source_url='https://www.sfu.ca/education/faculty-research/faculty-directory/emeriti-and-retired-faculty/emeriti/pwinne.html',limit='Current ProfessorEmeritus preserved; actual2020ordinary designation and personally named independentPIsoftwareproject are separate. No2026ordinary backfill.'))
+add('John Nesbit','EDUC','Professor','a894a1c0','argument visualization tool',role_quote='John Nesbit is a professor in the Faculty of Education',point='2025-01-24',date_quote='January 24, 2025')
+add('David Kaufman','EDUC','Professor','https://www.sfu.ca/grc/events/friesen/2017.html','digital games for learning',m='690f841f',role_quote='David Kaufman, Professor, Faculty of Education, SFU',point='2017-05-18',date_quote='May 18, 2017',current=dict(rank='emeritus',source_url='https://www.sfu.ca/education/faculty-research/faculty-directory/emeriti-and-retired-faculty/emeriti/dkaufman.html',limit='Current ProfessorEmeritus/2023retirement retained. Ordinaryrole belongs actualDay1May18,2017conference block only. Research computingobject is design/evaluation of digital learning games; no2026ordinary rank.'))
+add('Urs Ribary','PSYC','Professor','55097598','Application Development for Data and Brain Visualization',role_quote='Director: Urs Ribary, Professor and BC LEEF Chair (SFU, BCCH, UBC)',point='2019',date_quote='2019',current=dict(rank='emeritus',source_url='https://www.sfu.ca/psychology/about/people/retired-faculty---staff.html',limit='Current retired-faculty Professor Emeritus observation retained. The actual2019annualreport ordinaryProfessor and personally namedPIsoftware-development grant are historical points only.'),scope_note='Actual2019institute annualreport personally names U.Ribary as PI of Application Development for Data and Brain Visualization, alongside his full-name institute director/Professor role. Computing application development is explicitly the contribution; no generic brain-imaging tool use or group-wide rank inference.')
+add('Andrew Blaber','BPK','Professor','256370b5','Determining the respiratory state from a seismocardiographic signal-A machine learning approach',m='4bc01d89',role_quote='Dr. Andrew Blaber Professor',aliases=['Andrew P. Blaber','Andrew Philip Blaber'],scope_note='Actual own lab current members identifies Andrew Blaber as Director with native email ablaber@sfu.ca. That personally led lab bibliography expressly credits Blaber AP in the2018machine-learning seismocardiographic method and2021machine-learning Parkinson detection works; actual current named research associate works under Blaber on physiological modelling and signal processing. These are his research contributions, not a borrowed student or coauthor appointment. Provider AID remains a separate qualified hold.')
+(p/'physical-source-only-proposals.json').write_text(json.dumps(dict(author='codex-sfu-finish-author-20261213',scope='Individually sourced physical faculty admissions independent of unresolved provider identities; no new global identifier arrays',admissions=ad),ensure_ascii=False,indent=1)+'\n');print('SOURCE_ONLY_ADMISSIONS',len(ad))
+with gzip.open(p/'whole-primary-source-bank.json.gz','wt')as f:json.dump(dict(sources=sources,all_primary_receipts=a),f,ensure_ascii=False)

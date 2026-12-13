@@ -1,0 +1,64 @@
+import gzip,json,os,subprocess,sys
+from pathlib import Path
+import overlay_root as O
+repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;overlay=out/('author-overlay-'+os.environ['SLURM_JOB_ID']);O.build('sfu',overlay,worktree=repo,private=True)
+env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),SFU_R2_SCRATCH=str(out))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as CS,excluded_audit as E,stage_gate as G,school_config as S
+out=Path(os.environ['SFU_R2_SCRATCH']);oldout=out.parent/'sfu-author';repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/sfu-r2';base=oldout/'baseline'
+rd=lambda p:json.loads(gzip.decompress(Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True)
+def dest(name):
+ p=P.data(name,'sfu');assert str(p).startswith(os.environ['CS_ATLAS_CODE']),p;p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+reviewed=['cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','pi-basis-evidence.json']
+for name in reviewed:shutil.copy2(repo/'hierarchy/sfu/reviewed'/name,dest(name))
+rows=dest('rows.json');rows.write_bytes((base/'rows.json').read_bytes());candidates=dest('cs-related-candidates.json');oldc=rd(base/'cs-related-candidates.json');newc=rd(out/'authored-source-only-candidates.json');put(candidates,oldc+newc)
+immutable=oldout/'sealed-primary-originals.sqlite';before_sha=sha(immutable);assert before_sha=='0e4209e8a278263c4ba03b07256ae38b1e73e51ea39926efb2ac92ca7ecebfdc'
+dbpath=out/('sealed-primary-originals-'+os.environ['SLURM_JOB_ID']+'.sqlite');assert not dbpath.exists()
+with sqlite3.connect(immutable.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(dbpath)as b:a.backup(b)
+for name,source in [('school-captures.sqlite',dbpath),('listings-captures.sqlite',base/'listings-captures.sqlite')]:
+ p=dest(name)
+ if p.exists():p.unlink()
+ with sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(p)as b:a.backup(b)
+assert sha(immutable)==before_sha
+unit=dest('units-done.json');done=rd(base/'units-done.json')
+for u in S.get('sfu').get('affiliated_units')or[]:
+ if u['code']not in done['units']:done['units'][u['code']]=dict(listings=[],captures=0,shell_years=[],source_only_faculty_role=True,coverage_status='unknown_no_unit_roster_asserted',actual_source=u['url'],note='Only individually sourced faculty; no complete unit roster asserted.')
+put(unit,done);assert CS.units_current('sfu');CS.hand_evidence('sfu');CS.reviewed_pi_basis('sfu');C.main('sfu')
+native=rd(P.data('census-faculty.json','sfu'))['faculty'];prior=rd(ep/'pre-repair-R1-native.json');prior=prior['faculty']if isinstance(prior,dict)else prior;old={x['collection_person_id']:x for x in prior};now={x['collection_person_id']:x for x in native};assert len(now)==301 and set(now)==set(old)
+approvals=rd(repo/'reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/five-native-corrections-independently-approved.json')['results']+[rd(repo/'reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/stephen-robinovitch-native-correction-independently-approved.json')]+rd(repo/'reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/three-more-native-corrections-independently-reviewed.json')['results'];approved={r['name']:r['approved_exact_native_field_values']for r in approvals if r['verdict']=='pass'};assert len(approved)==8
+diff=[];positives=[];reason_only=[]
+for cid,before in old.items():
+ after=now[cid]
+ if before==after:continue
+ changed={k for k in before.keys()|after.keys()if before.get(k)!=after.get(k)};diff.append(dict(name=before['name'],changed=sorted(changed),before=before,after=after))
+ if before['name']in approved:
+  assert not before['is_pi']and after['is_pi']and changed<={'is_pi','pi_basis','not_pi_reason'},(before['name'],changed);assert after['pi_basis']==approved[before['name']]['pi_basis'];positives.append(before['name'])
+ else:
+  assert not before['is_pi']and not after['is_pi']and changed=={'not_pi_reason'},(before['name'],changed);reason_only.append(before['name'])
+assert set(positives)==set(approved);assert sum(x['is_pi']for x in native)==149;assert not now['sfu_fac_william-odom']['is_pi']and now['sfu_fac_will-odom']['is_pi'];put(out/'native-object-differences.json',diff)
+original=rd(base/'census-faculty.json')['faculty'];origby={n['collection_person_id']:n for n in original};unchanged=sum(origby[k]==now[k]for k in now);assert unchanged==218
+colpath=P.data('collection.json.gz','sfu');col=rd(colpath);priorcol=rd(oldout/'author-overlay-32872228/school-data/invalid')if False else None
+frozen=rd(oldout/'private-validation.json');r1col=rd(frozen['files']['collection.json.gz']['path']);people={x['id']:x for x in col['people']};restored=[]
+for person in r1col['people']:
+ assert person['id']in people
+ if people[person['id']]!=person:restored.append(person['id']);people[person['id']]=copy.deepcopy(person)
+col['people']=[people[x['id']]for x in col['people']]
+for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,r1col.get(k,[])))-collections.Counter(map(enc,col.get(k,[]))))
+assert all(k in col.get('works',{})and col['works'][k]==v for k,v in r1col.get('works',{}).items());assert len(col['people'])==346;assert all(people[p['id']]==p for p in r1col['people']);colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert rd(rows)==rd(base/'rows.json')and rd(candidates)[:268]==oldc
+assert rd(repo/'hierarchy/sfu/reviewed/census-additions.json')[:36]==rd(ep/'pre-repair36-additions.json');assert len(rd(candidates))==313
+gates={str(i):G.evaluate('sfu',i)for i in range(2)};put(out/'preflight-private-validation.json',dict(gates=gates,native_IDs=301,native_PIs=149,source_only=45,collection_people=346,original337fullcollectionobjects_verbatim=True,original3918rawobservations_verbatim=True,original268candidateobjects_verbatim=True,new_native_positive_changes=positives,remaining_native_reason_only_changes=reason_only));assert all(g['gate']=='pass'for g in gates.values()),gates
+E.convert('sfu');review=rd(E.review_path('sfu'));review['counts']=dict(collections.Counter(d['decision']for d in review['decisions']));put(E.review_path('sfu'),review);pop={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert len(review['decisions'])==313 and len(pop)==180
+put(E.ledger_path('sfu'),{E._row_key(d):dict(content=E._content(d),converted_on=d['converted_on'])for d in review['decisions']if d.get('decision')=='excluded_unresolved'and d.get('converted_on')});seed=hashlib.sha256(json.dumps(pop,sort_keys=True).encode()).hexdigest()[:12];auditpath=E.audit_path('sfu')
+if auditpath.is_symlink():auditpath.unlink()
+a=E.draw('sfu','codex-stage2-five-20261212',n=50,seed=seed,redraw=True);assert len(a['sample'])==50
+for source,target in [(E.review_path('sfu'),repo/'hierarchy/sfu/reviewed/cs-related-review.json'),(E.ledger_path('sfu'),repo/'hierarchy/sfu/reviewed/excluded-converted-ledger.json'),(auditpath,repo/'hierarchy/sfu/reviewed/excluded-unresolved-audit.json')]:
+ if source.resolve()!=target.resolve():shutil.copy2(source,target)
+gates['2']=G.evaluate('sfu',2);assert gates['2']['items']==['excluded_unresolved audit: no independent reviewer recorded'],gates['2']
+files={n:dict(path=str(P.data(n,'sfu')),sha256=sha(P.data(n,'sfu')))for n in ['rows.json','census-faculty.json','census-report.md','listings.json','collection.json.gz','cs-related-candidates.json','units-done.json','hosts.json',*reviewed,'excluded-unresolved-audit.json']};result=dict(school='sfu',author='codex-stage2-five-20261212',code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],job=os.environ['SLURM_JOB_ID'],overlay=os.environ['CS_ATLAS_CODE'],population=len(pop),seed=seed,sample=50,native_IDs=301,native_PI_flags=149,new_independently_approved_native_PI_changes=positives,original_native_PI_changes=64,native_fullobjects_wholly_unchanged_from_original301=unchanged,original337collection_fullobjects_verbatim=True,collection_original_objects_restored=restored,collection_people=346,source_only_additions=45,original36additionrows_verbatim=True,original3918rawrows_verbatim=True,original268candidateobjects_verbatim=True,candidate_records=313,decisions=313,new_global_provider_anchors=0,gates=gates,files=files,sealed_primary_database=dict(path=str(dbpath),sha256=sha(dbpath),R1_original_preserved_sha256=before_sha),canonical_mutations=False,independent_final_audit_required=True)
+put(out/'private-validation.json',result);put(ep/'private-validation.json',result);put(ep/'frozen-audit.json',a);print('SFU_R2_AUTHOR_FREEZE_READY',len(pop),seed,301,149,346,flush=True)
+'''
+raise SystemExit(subprocess.run([sys.executable,'-u','-c',code],env=env).returncode)
