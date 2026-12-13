@@ -1,17 +1,21 @@
 {
-  "observed_at_utc": "2026-12-13T11:36:56.744919+00:00",
-  "code_commit": "fabf87cf787d1dfdd27cdbba781eecd5950ae264",
+  "observed_at_utc": "2026-12-13T13:29:09.039278+00:00",
+  "code_commit": "851a0a0b54df3e221231b5d25d2d38944be6bf8b",
   "schools": 105,
-  "stage2_pass": 76,
-  "stage3_pass": 6,
-  "stage3_pending": 70,
+  "stage2_pass": 77,
+  "stage3_pass": 10,
+  "stage3_pending": 67,
   "passing_schools": [
     "gatech",
     "utaustin",
     "hit",
     "tsinghua",
+    "vt",
     "sjtu",
-    "ucr"
+    "uestc",
+    "ucla",
+    "ucr",
+    "uci"
   ],
   "pending_schools": [
     "princeton",
@@ -32,7 +36,6 @@
     "whu",
     "hkust",
     "purdue",
-    "vt",
     "ntu",
     "ustc",
     "seu",
@@ -44,7 +47,6 @@
     "cuhk",
     "ethz",
     "nus",
-    "uestc",
     "zju",
     "kaist",
     "northeastern",
@@ -54,14 +56,12 @@
     "uwmadison",
     "columbia",
     "tum",
-    "ucla",
     "upenn",
     "uwaterloo",
     "edinburgh",
     "technion",
     "umass",
     "tau",
-    "uci",
     "uva",
     "rutgers",
     "psu",
@@ -78,6 +78,7 @@
     "beihang",
     "brown",
     "cispa",
+    "monash",
     "postech",
     "smu",
     "tudelft",
@@ -228,8 +229,8 @@
     {
       "school": "vt",
       "gate2": "pass",
-      "gate3": "fail",
-      "gate3_open": 1
+      "gate3": "pass",
+      "gate3_open": 0
     },
     {
       "school": "ntu",
@@ -306,8 +307,8 @@
     {
       "school": "uestc",
       "gate2": "pass",
-      "gate3": "fail",
-      "gate3_open": 3
+      "gate3": "pass",
+      "gate3_open": 0
     },
     {
       "school": "zju",
@@ -372,8 +373,8 @@
     {
       "school": "ucla",
       "gate2": "pass",
-      "gate3": "fail",
-      "gate3_open": 2
+      "gate3": "pass",
+      "gate3_open": 0
     },
     {
       "school": "upenn",
@@ -415,7 +416,7 @@
       "school": "tau",
       "gate2": "pass",
       "gate3": "fail",
-      "gate3_open": 28
+      "gate3_open": 26
     },
     {
       "school": "stonybrook",
@@ -438,8 +439,8 @@
     {
       "school": "uci",
       "gate2": "pass",
-      "gate3": "fail",
-      "gate3_open": 1
+      "gate3": "pass",
+      "gate3_open": 0
     },
     {
       "school": "uva",
@@ -451,7 +452,7 @@
       "school": "rutgers",
       "gate2": "pass",
       "gate3": "fail",
-      "gate3_open": 13
+      "gate3_open": 5
     },
     {
       "school": "duke",
@@ -475,7 +476,7 @@
       "school": "utah",
       "gate2": "pass",
       "gate3": "fail",
-      "gate3_open": 8
+      "gate3_open": 2
     },
     {
       "school": "asu",
@@ -535,7 +536,7 @@
       "school": "ucsc",
       "gate2": "pass",
       "gate3": "fail",
-      "gate3_open": 128
+      "gate3_open": 125
     },
     {
       "school": "buffalo",
@@ -659,9 +660,9 @@
     },
     {
       "school": "monash",
-      "gate2": "fail",
-      "gate3": null,
-      "gate3_open": null
+      "gate2": "pass",
+      "gate3": "fail",
+      "gate3_open": 289
     },
     {
       "school": "polyu",
@@ -703,7 +704,7 @@
       "school": "ucf",
       "gate2": "pass",
       "gate3": "fail",
-      "gate3_open": 219
+      "gate3_open": 216
     },
     {
       "school": "ucl",
@@ -718,5 +719,5 @@
       "gate3_open": 194
     }
   ],
-  "private_source_sha256": "712fbf323acf6828bcfb8704b859b15736874b482d64141abdd2884372714cd7"
+  "private_source_sha256": "a301471824e610c2a17fda5c2a8d27158134883bc7181fe949b931505a341704"
 }

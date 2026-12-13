@@ -636,3 +636,32 @@ def test_legacy_cache_without_document_metadata_cannot_verify_a_site(tmp_path, m
     row = dict(pi='Ada Example', coverage='website', url='https://ada.example/', sha256=digest)
     out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
     assert out['verified'] is False and out['url'] == row['url']
+
+
+@pytest.mark.parametrize('prior_coverage', ['website', 'reason'])
+@pytest.mark.parametrize('matching_document', [True, False])
+def test_reviewed_discovery_verifies_its_replacement_original(tmp_path, monkeypatch, prior_coverage, matching_document):
+    import hashlib
+    import sqlite3
+    import zlib
+    url = 'https://ada.example/'
+    body = b'<h1>Ada Example</h1><p>Professor at Example University</p>'
+    digest = hashlib.sha256(body).hexdigest()
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text,status int,sha256 text,content blob)')
+        con.execute('insert into captures values (?,?,?,?)', (url if matching_document else url + 'news', 200, digest, zlib.compress(body)))
+    review = dict(person='Ada Example', url=url, decision='website_found', sha256=digest,
+                  reviewer='source-reviewer', name_quote='Ada Example', tie_quote='Professor at Example University', reason='Exact own homepage source')
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {('Ada Example', url): review})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', coverage=prior_coverage)
+    if prior_coverage == 'website':
+        row.update(url='https://old.example/', sha256='a' * 64)
+    out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
+    assert out['url'] == url and out['sha256'] == digest
+    assert out['verified'] is matching_document
+    if not matching_document:
+        assert out['unverified_reason'] == 'stored capture belongs to a different document URL'

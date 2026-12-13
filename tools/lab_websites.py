@@ -1053,13 +1053,14 @@ def verify_websites(school, doc, near=None):
         reg_names = {x['pi']: x.get('names') for x in json.loads(P.data('pis.json', school).read_text())}   # the registry's Latin names for Han-keyed PIs
     except (OSError, ValueError, KeyError, TypeError):
         reg_names = {}
-    shared = {}
-    for r in doc['labs']:
-        if r.get('url'):
-            shared.setdefault(normalized_link(r['url']), set()).add(r['pi'])
+    review = website_review(school, near)
+    found = [rv for rv in review.values() if rv.get('decision') == 'website_found' and rv.get('reviewer') and rv.get('sha256') and rv.get('name_quote') and rv.get('tie_quote')]
     # a row the reviewed register retains (`retained_review`) is a reviewed decision: build-time verification and move checks never reject or rewrite it
     rows = [r for r in doc['labs'] if r.get('url') and r.get('coverage') == 'website' and not retained_review(r)]
     shas = {r['sha256'] for r in rows if r.get('sha256')}
+    # A reviewed discovery may replace a row's selected capture below. Load its
+    # original now, rather than judging the new SHA against the old row's cache.
+    shas |= {rv['sha256'] for rv in found}
     shas |= {c['sha256'] for r in rows for c in r.get('checks') or [] if c.get('source') == 'people_link' and c.get('sha256')}
     text, bound_urls = {}, {}
     for path in capture_stores(school):
@@ -1079,9 +1080,7 @@ def verify_websites(school, doc, near=None):
         if view is not None:
             text.setdefault(sha, view)
             bound_urls.setdefault(sha, set()).update((normalized_link(url), capture_document_link(url)))
-    review = website_review(school, near)
     wbcaps = wayback_captures(school)
-    found = [rv for rv in review.values() if rv.get('decision') == 'website_found' and rv.get('reviewer') and rv.get('sha256') and rv.get('name_quote') and rv.get('tie_quote')]
     for rv in found:   # a reviewed site discovery missed (a profile naming it as text, a unit profile discovery never read): owner ruling 2026-11-11
         for r in doc['labs']:
             if r['pi'] == rv['person']:
@@ -1126,7 +1125,12 @@ def verify_websites(school, doc, near=None):
                 r.pop(k, None)
             r.update(coverage='pending', status='pending', reason=rv['reason'], pending_url=rv['url'],
                      reason_type='source_review_pending', review_sources=rv.get('sources') or [], review_prior=prior)
-    rows = [r for r in rows if r.get('coverage') == 'website' and r.get('url')]
+    # Include discoveries that replaced an absence/pending row as well as sites
+    # that were already selected. They require the same original/document check.
+    rows = [r for r in doc['labs'] if r.get('coverage') == 'website' and r.get('url') and not retained_review(r)]
+    shared = {}
+    for r in rows:
+        shared.setdefault(normalized_link(r['url']), set()).add(r['pi'])
     for r in rows:
         def live_dest(c):   # the destination of a LIVE fetch (an archived capture's final URL is its Wayback address: never a move)
             f = c.get('final_url') or ''
