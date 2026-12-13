@@ -28,17 +28,17 @@ def main():
     src = sqlite3.connect(src_path.as_uri() + '?mode=ro', uri=True)
     dst = sqlite3.connect(dst_path, timeout=60)
     lab = sqlite3.connect(lab_path.as_uri() + '?mode=ro', uri=True)
-    hashes = sorted({s['sha256'] for s in json.loads((report / 'appointment-decisions.json').read_text())})
-    def present(sha):
-        return dst.execute('select 1 from live where status=200 and sha256=? union all select 1 from captures where http_status=200 and sha256=?', (sha, sha)).fetchone() or lab.execute('select 1 from captures where status=200 and sha256=?', (sha,)).fetchone()
+    refs = sorted({(s['source']['url'], s['source']['sha256']) for s in json.loads((report / 'source-review.json').read_text()) if s['accepted']})
+    def present(url, sha):
+        return dst.execute('select 1 from live where status=200 and url=? and sha256=? union all select 1 from captures where http_status=200 and capture_url=? and sha256=?', (url, sha, url, sha)).fetchone() or lab.execute('select 1 from captures where status=200 and (url=? or capture_url=?) and sha256=?', (url, url, sha)).fetchone()
     additions = []
-    for sha in hashes:
-        if present(sha):
+    for url, sha in refs:
+        if present(url, sha):
             continue
         found = False
         for table, status in [('live', 'status'), ('captures', 'http_status')]:
             cols = [x[1] for x in src.execute(f'pragma table_info({table})')]
-            for row in src.execute(f'select * from {table} where {status}=200 and sha256=?', (sha,)):
+            for row in src.execute(f'select * from {table} where {status}=200 and sha256=? and {"url" if table == "live" else "capture_url"}=?', (sha, url)):
                 item = dict(zip(cols, row))
                 assert hashlib.sha256(zlib.decompress(item['raw_zlib'])).hexdigest() == sha
                 additions.append((table, cols, row))
@@ -47,7 +47,7 @@ def main():
             if found:
                 break
         assert found, f'No original source bytes for {sha}'
-    plan = dict(canonical=str(dst_path), private=str(src_path), cited_hashes=len(hashes),
+    plan = dict(canonical=str(dst_path), private=str(src_path), cited_hashes=len({sha for _, sha in refs}), cited_url_hash_pairs=len(refs),
                 missing_rows=len(additions), apply=args.apply,
                 rows=[dict(table=t, sha256=dict(zip(c, r))['sha256'], url=dict(zip(c, r)).get('capture_url') or dict(zip(c, r))['url']) for t, c, r in additions])
     if args.apply:
@@ -59,8 +59,8 @@ def main():
             for table, cols, row in additions:
                 placeholders = ','.join('?' for _ in cols)
                 dst.execute(f'insert or ignore into {table} ({",".join(cols)}) values ({placeholders})', row)
-            assert all(present(sha) for sha in hashes), 'Capture-key conflict: transaction rolled back'
-        plan['all_cited_hashes_retained'] = True
+            assert all(present(url, sha) for url, sha in refs), 'Capture-key conflict: transaction rolled back'
+        plan['all_cited_url_hash_pairs_retained'] = True
         (report / 'source-retention-receipt.json').write_text(json.dumps(plan, indent=2) + '\n')
     print(json.dumps(plan, indent=2))
 

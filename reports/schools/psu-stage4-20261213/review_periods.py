@@ -22,6 +22,8 @@ def source(dbs, spec):
             found += [(u, sha, raw, ct, at) for u, sha, raw, ct, at in db.execute('select capture_url,sha256,raw_zlib,content_type,wayback_timestamp from captures where http_status=200 and sha256=?', (spec['sha256'],))]
         else:
             found += [(cap or u, sha, raw, ct, at) for u, cap, sha, raw, ct, at in db.execute('select url,capture_url,sha256,content,content_type,fetched_at from captures where status=200 and sha256=?', (spec['sha256'],))]
+    if spec.get('url'):
+        found = [row for row in found if row[0] == spec['url']]
     assert found, f'Original bytes missing: {spec["name"]}'
     url, sha, compressed, ct, captured = found[0]
     raw = zlib.decompress(compressed)
@@ -35,6 +37,8 @@ def source(dbs, spec):
     if spec.get('date_quote'):
         assert any(spec['date_quote'] in text for text in texts), f'Source date missing: {spec["name"]}'
     observed = f'{captured[:4]}-{captured[4:6]}-{captured[6:8]}' if re.fullmatch(r'\d{14}', captured) else captured[:10]
+    if spec.get('kind') == 'dated_official_document' and not spec.get('date_quote'):
+        assert observed[:4] == spec['start'][:4], 'Archive year must be the original capture year'
     return dict(url=url, sha256=sha, quote=spec['quote'], observedAt=spec.get('asof') or observed,
                 capturedAt=observed, kind=spec.get('kind', 'source_stated_professor_career_span'))
 
