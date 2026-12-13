@@ -1,0 +1,3365 @@
+{
+  "reviewed_by": "codex-tuwien-identity-1213",
+  "worker": "codex-tuwien-1213",
+  "scope": "Collection selected-profile proposals only; these are not accepted native identity bindings. Open rows require individual source reading and do not establish no identity.",
+  "inputs": {
+    "dblp-profile-matches.json": "e4b42e33e4f7986f89b16fa78ea338875da6516530a96829c697709a26ccdf38",
+    "dblp-persons.json.gz": "0b028569545a0082caec81d5054b51ef4393369b25f501edf96ed2acf47bf9af",
+    "integration-dblp-xml.json.gz": "078e0270c71a69967d560d7e483cd2356f4a9cfff91ff6527705e5e62926ac7e",
+    "owned-publications.csv": "8f77cde5ddb15e847fb375503d2cb24b2ae716214dd43553f7abb43ec7e2a2c4"
+  },
+  "counts": {
+    "pass": 56,
+    "fail": 3,
+    "open": 12
+  },
+  "rows": [
+    {
+      "pi": "Ivona Brandic",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/71/2136",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Ivona Brandic"
+          ],
+          "profile_orcid": [
+            "0000-0001-7424-0208"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-7424-0208"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-7424-0208"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "557baff2a28479a7e915571c015d48d7ec5d0f315b70dc01b8bfef5a3298ea07",
+          "owned_bibliography_overlap": 85,
+          "overlap_examples": [
+            {
+              "title": "Accelerating Scientific Applications with the Quantum Edge: A Drug Design Use Case.",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-40843-4_11"
+              ]
+            },
+            {
+              "title": "INAR-VL: Input-Aware Routing for Edge-Cloud Vision-Language Inference.",
+              "year": 2026,
+              "dois": [
+                "10.1145/3812836.3814782"
+              ]
+            },
+            {
+              "title": "Facilitating Near Real Time Analytics on the Edge.",
+              "year": 2019,
+              "dois": [
+                "10.1109/meco.2019.8760130"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "c3072c4a18652abafde624c3014ee204b7d3c0ae015013633f311c9531c71c42",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/ivona-brandic"
+    },
+    {
+      "pi": "Christian Breiteneder",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/b/ChristianBreiteneder",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Christian Breiteneder"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "f7f7936fbcdf21972522c2039f3b5a353a48fc0a16ddb3ed79082de4817f8d0d",
+          "owned_bibliography_overlap": 6,
+          "overlap_examples": [
+            {
+              "title": "Group Feature Selection for Audio-Based Video Genre Classification.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-27671-7_3"
+              ]
+            },
+            {
+              "title": "Interactive segmentation of rock-art in high-resolution 3D reconstructions.",
+              "year": 2015,
+              "dois": [
+                "10.1109/digitalheritage.2015.7419450"
+              ]
+            },
+            {
+              "title": "Unsupervised group feature selection for media classification.",
+              "year": 2017,
+              "dois": [
+                "10.1007/s13735-017-0126-y"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "192a034f0723111b544c0ffedaeab938b6d285d404d6b2c965674d6c35e01c21",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/christian-breiteneder"
+    },
+    {
+      "pi": "Agata Ciabattoni",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/44/6796",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Agata Ciabattoni"
+          ],
+          "profile_orcid": [
+            "0000-0001-6947-8772"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "270d6d36a0605d7f50086635661cd73a816fcd394141447a792dff1597c041b1",
+          "owned_bibliography_overlap": 58,
+          "overlap_examples": [
+            {
+              "title": "Analytic Calculi for Non-Classical Logics: Theory and Applications.",
+              "year": 2016,
+              "dois": [
+                "10.4230/lipics.csl.2016.4"
+              ]
+            },
+            {
+              "title": "Analytic Proofs for Tense Logic.",
+              "year": 2025,
+              "dois": [
+                "10.1007/978-3-032-06085-3_12"
+              ]
+            },
+            {
+              "title": "Bounded Sequent Calculi for Non-classical Logics via Hypersequents.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-030-29026-9_6"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "3b207413bacbb76b56468108d30f0085d94c141f01438ea003f398fbab60aa84",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/agata-ciabattoni"
+    },
+    {
+      "pi": "Jürgen Dorn",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/d/JDorn",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jürgen Dorn"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "977a61e63a9aebb0999aa11355b27ca80233caffaff62f1140e516b9ef8592b9",
+          "owned_bibliography_overlap": 3,
+          "overlap_examples": [
+            {
+              "title": "Extending Linked USDL by Trust Assertion.",
+              "year": 2019,
+              "dois": [
+                "10.1145/3366030.3366057"
+              ]
+            },
+            {
+              "title": "Modeling trust for service e-marketplaces: case study in the manufacturing domain.",
+              "year": 2017,
+              "dois": [
+                "10.1145/3151759.3151813"
+              ]
+            },
+            {
+              "title": "Planning the trip itinerary for tourist groups.",
+              "year": 2017,
+              "dois": [
+                "10.1007/s40558-017-0080-9"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "10f94dfb9d2597526353a4875eb10186c890afa2409ffca5b97d439dc9902ec2",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/juergen-dorn"
+    },
+    {
+      "pi": "Schahram Dustdar",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/d/SDustdar",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Schahram Dustdar",
+            "Scharam Dustdar"
+          ],
+          "profile_orcid": [
+            "0000-0001-6872-8821"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-6872-8821"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-6872-8821"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "83044f89b7c868666de02208f7647ff40d500a1f77cf79edea447576a9ddc34a",
+          "owned_bibliography_overlap": 548,
+          "overlap_examples": [
+            {
+              "title": "Social Interaction Analysis for Team Collaboration.",
+              "year": 2014,
+              "dois": [
+                "10.1007/978-1-4614-6170-8_257"
+              ]
+            },
+            {
+              "title": "Social Interaction Analysis for Team Collaboration.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-1-4939-7131-2_257"
+              ]
+            },
+            {
+              "title": "Discovery.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-1-4614-8265-9_1177"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "406816e33870aadab42fab068a16f4f977585499f981f31195370e4777e09b1f",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/schahram-dustdar"
+    },
+    {
+      "pi": "Uwe Egly",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/e/UweEgly",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Uwe Egly"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "435c61827b2fe4c9c6e621cc866f6f9621a637adc6a964720c47328dfe4e7c33",
+          "owned_bibliography_overlap": 18,
+          "overlap_examples": [
+            {
+              "title": "Evaluating QBF Solvers: Quantifier Alternations Matter.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-98334-9_19"
+              ]
+            },
+            {
+              "title": "Expansion-Based QBF Solving Without Recursion.",
+              "year": 2018,
+              "dois": [
+                "10.23919/fmcad.2018.8603004"
+              ]
+            },
+            {
+              "title": "On Stronger Calculi for QBFs.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-40970-2_26"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "102e8399eeb5cf9d9d636c19d238ef7bae1bb6cba601f559867a3762d831fd67",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/uwe-egly"
+    },
+    {
+      "pi": "Thomas Eiter",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/e/TEiter",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Thomas Eiter"
+          ],
+          "profile_orcid": [
+            "0000-0001-6003-6345"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-6003-6345"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-6003-6345"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "8771b79a918a964b2535a30b09c388548da38e181f30a2daf413a820f3a09115",
+          "owned_bibliography_overlap": 136,
+          "overlap_examples": [
+            {
+              "title": "Stream Reasoning.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-1-4614-8265-9_80715"
+              ]
+            },
+            {
+              "title": "Prolog: The Next 50 Years",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-35254-6"
+              ]
+            },
+            {
+              "title": "Reasoning on Multi-Relational Contextual Hierarchies via Answer Set Programming with Algebraic Measures (Extended Abstract).",
+              "year": 2022,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "e24aa9b18d8c688ce3eea1ac2c9b15b2cb88270d3efce28abaa31f473da6ef2e",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/thomas-eiter"
+    },
+    {
+      "pi": "Geraldine Fitzpatrick",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/46/3111",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Geraldine Fitzpatrick"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "ae5156d12e522323bd67446cc8d6e7d2d86e5e0d42bb243667a7c458b73137e1",
+          "owned_bibliography_overlap": 55,
+          "overlap_examples": [
+            {
+              "title": "A Schnittmuster for Crafting Context-Sensitive Toolkits.",
+              "year": 2018,
+              "dois": [
+                "10.1145/3173574.3173725"
+              ]
+            },
+            {
+              "title": "Artificially Intelligent Technology for the Margins: A Multidisciplinary Design Agenda.",
+              "year": 2021,
+              "dois": [
+                "10.1145/3411763.3441333"
+              ]
+            },
+            {
+              "title": "Reflect, Re-claim, Reconnect: Learning to Say Yes Wisely and Strategically.",
+              "year": 2017,
+              "dois": [
+                "10.1145/3027063.3027113"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "bfb0b4eabde1b5049bd257f053c4e9682be10159face59f9e54c4fabb0493715",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/geraldine-fitzpatrick"
+    },
+    {
+      "pi": "Gerald Futschek",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/f/GeraldFutschek",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Gerald Futschek"
+          ],
+          "profile_orcid": [
+            "0000-0001-7255-2531"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "4c6ced8d02056a65a0574b48707e1b67cd65aa9f8c51a37657f983bb7119b6f7",
+          "owned_bibliography_overlap": 7,
+          "overlap_examples": [
+            {
+              "title": "Informatisches Denken in der Primarstufe: die Wiener Zauberschule der Informatik (WIZIK).",
+              "year": 2016,
+              "dois": []
+            },
+            {
+              "title": "Student Retention: Towards Defining Measures for Improved Quality of Teaching and Learning in the First Year of Computer Science Studies.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-319-74310-3_64"
+              ]
+            },
+            {
+              "title": "Informatics in Schools. A Step Beyond Digital Education - 15th International Conference on Informatics in Schools: Situation, Evolution, and Perspectives, ISSEP 2022, Vienna, Austria, September 26-28, 2022, Proceedings",
+              "year": 2022,
+              "dois": [
+                "10.1007/978-3-031-15851-3"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "25d1ccdbdf0ef3d67244fc173dca89f0f5440a566abb20ecfe0a57df04a85d19",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/gerald-futschek"
+    },
+    {
+      "pi": "Georg Gottlob",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/g/GeorgGottlob",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Georg Gottlob"
+          ],
+          "profile_orcid": [
+            "0000-0002-2353-5230"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "University of Oxford, Department of Computer Science",
+            "TU Vienna, Faculty of Informatics"
+          ],
+          "xml_sha256": "536fa4087130f351aeb5eb581f09b7d935ee2dac2a230d474dd2736b4baa01e4",
+          "owned_bibliography_overlap": 52,
+          "overlap_examples": [
+            {
+              "title": "The Impact of Active Domain Predicates on Guarded Existential Rules.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-45276-0_8"
+              ]
+            },
+            {
+              "title": "Vadalog: Recent Advances and Applications.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-030-19570-0_2"
+              ]
+            },
+            {
+              "title": "Fractional Covers of Hypergraphs with Bounded Multi-Intersection.",
+              "year": 2020,
+              "dois": [
+                "10.4230/lipics.mfcs.2020.41"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "6cdff9aa77bd55be49ed518dafc2f0c2832372d81913866db593a8e19ddc01d4",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/georg-gottlob"
+    },
+    {
+      "pi": "Eduard Gröller",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/g/MEGroller",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "M. Eduard Gröller",
+            "Meister Eduard Gröller",
+            "Eduard Gröller"
+          ],
+          "profile_orcid": [
+            "0000-0002-8569-4149"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-8569-4149"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-8569-4149"
+          ],
+          "affiliations": [
+            "TU Wien, Faculty of Informatics, Vienna, Austria"
+          ],
+          "xml_sha256": "7af2c0c7cb599b81a3a1d8552020bd5069d3d6bae88b359d41ec84effb16745e",
+          "owned_bibliography_overlap": 82,
+          "overlap_examples": [
+            {
+              "title": "Visual Analytics for the Exploration and Assessment of Segmentation Errors.",
+              "year": 2016,
+              "dois": [
+                "10.2312/vcbm.20161287"
+              ]
+            },
+            {
+              "title": "Watergate: Visual Exploration of Water Trajectories in Protein Dynamics.",
+              "year": 2017,
+              "dois": [
+                "10.2312/vcbm.20171235"
+              ]
+            },
+            {
+              "title": "Pelvis Runner: Visualizing Pelvic Organ Variability in a Cohort of Radiotherapy Patients.",
+              "year": 2019,
+              "dois": [
+                "10.2312/vcbm.20191233"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "7f2f4310bcec9e26a6b98887a88f41dd4e21e4dacfbf892877fd633290e5c9ef",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/eduard-groeller"
+    },
+    {
+      "pi": "Radu Grosu",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/94/5421",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Radu Grosu"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "dc52ad1f639553acfa6223397b4502f8e5250ecf9e9ff4b9d38465c602b7c344",
+          "owned_bibliography_overlap": 158,
+          "overlap_examples": [
+            {
+              "title": "Statistical Model Checking.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-319-91908-9_23"
+              ]
+            },
+            {
+              "title": "Temporal Logic as Filtering.",
+              "year": 2017,
+              "dois": [
+                "10.3233/978-1-61499-810-5-164"
+              ]
+            },
+            {
+              "title": "DeepRIoT: Continuous Integration and Deployment of Robotic-IoT Applications.",
+              "year": 2024,
+              "dois": [
+                "10.1145/3649329.3658250"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "818f478d32e2963905bd6022baaf506d3bcda0bb20577ae3e5d70d4be7ee2b66",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/radu-grosu"
+    },
+    {
+      "pi": "Wolfgang Hofkirchner",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/02/2124",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Wolfgang Hofkirchner"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "50973ec8e4711e1dce05ddbe6a596c8a4f865335560303e34f7003282355cc81",
+          "owned_bibliography_overlap": 2,
+          "overlap_examples": [
+            {
+              "title": "Transdisciplinarity Needs Systemism.",
+              "year": 2017,
+              "dois": [
+                "10.3390/systems5010015"
+              ]
+            },
+            {
+              "title": "A paradigm shift for the Great Bifurcation.",
+              "year": 2020,
+              "dois": [
+                "10.1016/j.biosystems.2020.104193"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "d97b5a0f2a26ce9308db78180fa6f88238a7b598da0820b695fc7ff164162bca",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/wolfgang-hofkirchner"
+    },
+    {
+      "pi": "Gerti Kappel",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/k/GKappel",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Gerti Kappel",
+            "Gertrude Kappel"
+          ],
+          "profile_orcid": [
+            "0000-0002-4758-9436"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-4758-9436"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-4758-9436"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austsria"
+          ],
+          "xml_sha256": "9085b423206045de2d3c9e147d6ff0cf9e1c277c324ca7e0dca8c35426a4b042",
+          "owned_bibliography_overlap": 22,
+          "overlap_examples": [
+            {
+              "title": "Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-662-53248-5_94"
+              ]
+            },
+            {
+              "title": "From In-Person to Distance Learning: Teaching Model-Driven Software Engineering in Remote Settings.",
+              "year": 2021,
+              "dois": [
+                "10.1109/models-c53483.2021.00114"
+              ]
+            },
+            {
+              "title": "How do we teach modelling and model-driven engineering?: a survey.",
+              "year": 2018,
+              "dois": [
+                "10.1145/3270112.3270129"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "e29a846331491a899bb18d3bf8b7f4fb8f5c11af0d9554926afeb04414157999",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/gerti-kappel"
+    },
+    {
+      "pi": "Wolfgang Kastner",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/05/6873",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Wolfgang Kastner"
+          ],
+          "profile_orcid": [
+            "0000-0001-5420-404X"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-5420-404X"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-5420-404X"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "41e9381c2b0cabaaa02e81aef4aafeb105cbca9bdd90d38bdaf7194b26bc26bf",
+          "owned_bibliography_overlap": 138,
+          "overlap_examples": [
+            {
+              "title": "Rahmenwerk zur modellbasierten horizontalen und vertikalen Integration von Standards für Industrie 4.0.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-662-53248-5_94"
+              ]
+            },
+            {
+              "title": "Use Cases for Improved Analysis of Energy and Comfort Related Parameters Based on BIM and BEMS Data.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-91638-5_22"
+              ]
+            },
+            {
+              "title": "Combined Modeling Techniques for Safety and Security in Industrial Automation: A Case Study.",
+              "year": 2022,
+              "dois": [
+                "10.1109/sin56466.2022.9970541"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "3b192b8d8c38b2f9ed2ad1380658c71984dd8dfbc963c31fa3d18294fc2682f0",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/wolfgang-kastner"
+    },
+    {
+      "pi": "Jens Knoop",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/k/JensKnoop",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jens Knoop"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [
+            "http://www.complang.tuwien.ac.at/knoop/"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "9c7697e66ee75f75a2e1b2c66159473d79ff87148a8bc9e0d6ca6e3b183d0c9d",
+          "owned_bibliography_overlap": 4,
+          "overlap_examples": [
+            {
+              "title": "The Platin Multi-Target Worst-Case Analysis Tool.",
+              "year": 2024,
+              "dois": [
+                "10.4230/oasics.wcet.2024.2"
+              ]
+            },
+            {
+              "title": "Proceedings of the 2018 International Symposium on Code Generation and Optimization, CGO 2018, Vösendorf / Vienna, Austria, February 24-28, 2018",
+              "year": 2018,
+              "dois": [
+                "10.1145/3179541"
+              ]
+            },
+            {
+              "title": "Architecture of Computing Systems - ARCS 2017 - 30th International Conference, Vienna, Austria, April 3-6, 2017, Proceedings",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-319-54999-6"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "21ebb109854dec4003e87ef77f4bfa4b5425d49419b5c9a3e908b99ab5ae2d2b",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/jens-knoop"
+    },
+    {
+      "pi": "Andreas Krall",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/k/AndreasKrall",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Andreas Krall"
+          ],
+          "profile_orcid": [
+            "0009-0002-7668-6259"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "45381538c15d57acc230721f1134a18a34d4c59288c58df9234995810d801db4",
+          "owned_bibliography_overlap": 6,
+          "overlap_examples": [
+            {
+              "title": "Fast and flexible instruction selection with constraints.",
+              "year": 2018,
+              "dois": [
+                "10.1145/3178372.3179501"
+              ]
+            },
+            {
+              "title": "Pattern Matching, Transformation and Code Replacement on a Polyhedral Representation of Nested Loops.",
+              "year": 2025,
+              "dois": [
+                "10.1145/3719276.3725197"
+              ]
+            },
+            {
+              "title": "A pred-LL(*) Parsable Typed Higher-Order Macro System for Architecture Description Languages.",
+              "year": 2023,
+              "dois": [
+                "10.1145/3624007.3624052"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "cde0708008e26e1aa9d532c513f66d65c291b1c783cea5247cb53f94ac3a9d5c",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/andreas-krall"
+    },
+    {
+      "pi": "Walter Kropatsch",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/72/3002",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Walter G. Kropatsch"
+          ],
+          "profile_orcid": [
+            "0000-0003-4915-4118"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "3c7367a90dbdbce4274621eba11d129e2efb7a08b07bdb4685e5c1db0cbae426",
+          "owned_bibliography_overlap": 26,
+          "overlap_examples": [
+            {
+              "title": "Implicit Encoding and Simplification/Reduction of nGmaps.",
+              "year": 2022,
+              "dois": [
+                "10.1007/978-3-031-19897-7_10"
+              ]
+            },
+            {
+              "title": "Parallel 풪(log(n)) Computation of the Adjacency of Connected Components.",
+              "year": 2022,
+              "dois": [
+                "10.1007/978-3-031-09282-4_9"
+              ]
+            },
+            {
+              "title": "Partitioning 2D Images into Prototypes of Slope Region.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-030-29888-3_29"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "2b5323a124ebf5698dc49511da793eb30d329e2411714e3c0fb046ec27261b3c",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/walter-kropatsch"
+    },
+    {
+      "pi": "Eva Kühn",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/k/evaKuhn",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Eva Kühn",
+            "Eva Maria Kuehn"
+          ],
+          "profile_orcid": [
+            "0000-0001-6902-5925"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [
+            "http://www.complang.tuwien.ac.at/eva/"
+          ],
+          "affiliations": [
+            "TU Wien"
+          ],
+          "xml_sha256": "22df48ea89ee1b3aedce75fb85e8239e87b1ee1046c0a7cc2b441a6175f0267a",
+          "owned_bibliography_overlap": 19,
+          "overlap_examples": [
+            {
+              "title": "Design Patterns For Sharing Economy Within Blockchain-based Community Systems.",
+              "year": 2024,
+              "dois": [
+                "10.1109/bcca62388.2024.10844482"
+              ]
+            },
+            {
+              "title": "Flexible Transactional Coordination in the Peer Model.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-319-68972-2_8"
+              ]
+            },
+            {
+              "title": "An Open Event-Driven Architecture for Reactive Programming and Lifecycle Management in Space-Based Middleware.",
+              "year": 2017,
+              "dois": [
+                "10.1109/seaa.2017.69"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "24fad7f9d759878b13ee50cb7673a3e16445286abe95264c088b37ae48105549",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/eva-kuehn"
+    },
+    {
+      "pi": "Alexander Leitsch",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/23/4864",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Alexander Leitsch"
+          ],
+          "profile_orcid": [
+            "0000-0002-7084-7878"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "01e12838b70204250f8d694a017d7d842cedd8a14372f196c5cd7afca00ec1b1",
+          "owned_bibliography_overlap": 16,
+          "overlap_examples": [
+            {
+              "title": "On Proof Schemata and Primitive Recursive Arithmetic.",
+              "year": 2024,
+              "dois": [
+                "10.29007/4g2q"
+              ]
+            },
+            {
+              "title": "Schematic Cut Elimination and the Ordered Pigeonhole Principle.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-40229-1_17"
+              ]
+            },
+            {
+              "title": "A Sequent-Calculus Based Formulation of the Extended First Epsilon Theorem.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-72056-2_4"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "06d05ce912944b237bfbf04efdaf3af22de9a1ba4b21a2c3ceb63a7fd4e739b2",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/alexander-leitsch"
+    },
+    {
+      "pi": "Silvia Miksch",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/48/4040",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Silvia Miksch"
+          ],
+          "profile_orcid": [
+            "0000-0003-4427-5703"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-4427-5703"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-4427-5703"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "f90f3f6d5f9d342231be61d742dc85a901fb20e9f11c367513fbf61a1a531fcc",
+          "owned_bibliography_overlap": 97,
+          "overlap_examples": [
+            {
+              "title": "Visualization of Time-Oriented Data",
+              "year": 2011,
+              "dois": [
+                "10.1007/978-0-85729-079-3"
+              ]
+            },
+            {
+              "title": "Visualization of Time-Oriented Data, Second Edition",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-1-4471-7527-8"
+              ]
+            },
+            {
+              "title": "Visual Analytics Meets Process Mining: Challenges and Opportunities.",
+              "year": 2021,
+              "dois": [
+                "10.1109/icpm53251.2021.9576854"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "05a2da2698c38529879336e705a389e161e3cc55998e2526212cd9447696526e",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/silvia-miksch"
+    },
+    {
+      "pi": "Reinhard Pichler",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/26/5252",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Reinhard Pichler"
+          ],
+          "profile_orcid": [
+            "0000-0002-1760-122X"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-1760-122X"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-1760-122X"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "100c04a1c0e83e1ebe9b5c88b3aeffc9a635c9350f89a9786e9c317bfbe4296c",
+          "owned_bibliography_overlap": 85,
+          "overlap_examples": [
+            {
+              "title": "Winner Determination in Huge Elections with MapReduce.",
+              "year": 2017,
+              "dois": [
+                "10.1609/aaai.v31i1.10606"
+              ]
+            },
+            {
+              "title": "Fractional Covers of Hypergraphs with Bounded Multi-Intersection.",
+              "year": 2020,
+              "dois": [
+                "10.4230/lipics.mfcs.2020.41"
+              ]
+            },
+            {
+              "title": "From FPT Decision to FPT Enumeration.",
+              "year": 2026,
+              "dois": [
+                "10.1007/978-3-032-21540-6_13"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "0d3fc2c43ee1b3c68c8b8e20999803b8860eb13b38b1ec12ff98bee1ac0e607f",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/reinhard-pichler"
+    },
+    {
+      "pi": "Margit Pohl",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/62/1490",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Margit Pohl"
+          ],
+          "profile_orcid": [
+            "0000-0001-7880-8702"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "388139149b1b1f5947b4a44b85fcad7429e31351049b7718f14e66cee957fd21",
+          "owned_bibliography_overlap": 31,
+          "overlap_examples": [
+            {
+              "title": "Visual Analysis of Multilayer Networks",
+              "year": 2021,
+              "dois": [
+                "10.1007/978-3-031-02608-9",
+                "10.2200/s01094ed1v01y202104vis012"
+              ]
+            },
+            {
+              "title": "Designing cooling stations for food sharing in public spaces.",
+              "year": 2017,
+              "dois": [
+                "10.23919/sustainit.2017.8379793"
+              ]
+            },
+            {
+              "title": "What Moves Players?: Visual Data Exploration of Twitter and Gameplay Data.",
+              "year": 2018,
+              "dois": [
+                "10.1145/3173574.3174134"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "1636d6a8e9a043687f4632bfeaba527fdc11d6c3b52c2d7d39800af803fdf99a",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/margit-pohl"
+    },
+    {
+      "pi": "Werner Purgathofer",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/86/3719",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Werner Purgathofer"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "Vienna University of Technology, Autria"
+          ],
+          "xml_sha256": "fef7f2b4336842a13168b1cf138b9da95b300df495379deb4b4e2d5a35587bd5",
+          "owned_bibliography_overlap": 3,
+          "overlap_examples": [
+            {
+              "title": "A Concept for Re-useable Interactive Tactile Reliefs.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-41267-2_15"
+              ]
+            },
+            {
+              "title": "Gesture-Based Interactive Audio Guide on Tactile Reliefs.",
+              "year": 2016,
+              "dois": [
+                "10.1145/2982142.2982176"
+              ]
+            },
+            {
+              "title": "Pictures in Your Mind: Using Interactive Gesture-Controlled Reliefs to Explore Art.",
+              "year": 2018,
+              "dois": [
+                "10.1145/3155286"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "550366c0a43aebe6162f2eff5c5067bd3b85a6d5c06c275a9a8f5e7fc40f95c3",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/werner-purgathofer"
+    },
+    {
+      "pi": "Ulrich Schmid",
+      "verdict": "fail",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/57/3614-2",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Ulrich Schmid 0002"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Institute of Sensor and Actuator Systems, Vienna, Austria",
+            "TU Wien, MST Department, Institute of Sensor- and Actuator Systems, Vienna, Austria"
+          ],
+          "xml_sha256": "72d1c0e0a5f455a14c9067df0599cfc9545b8997657c96d47c765656ab59af35",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [
+            "wrong_same_school_sensor_actuator_namesake"
+          ],
+          "evidence_status": "fail"
+        },
+        {
+          "pid": "https://dblp.org/pid/57/3614-1",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Ulrich Schmid 0001"
+          ],
+          "profile_orcid": [
+            "0000-0001-9831-8583"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-9831-8583"
+          ],
+          "owned_home_matches": [
+            "http://ti.tuwien.ac.at/ecs/people/schmid",
+            "https://orcid.org/0000-0001-9831-8583"
+          ],
+          "affiliations": [
+            "TU Wien, Faculty of Informatics, Vienna, Austria"
+          ],
+          "xml_sha256": "875237cb278e9f2ae2831a3a0e028c7054795227ffffd38cf8e79b6b71a68b0b",
+          "owned_bibliography_overlap": 71,
+          "overlap_examples": [
+            {
+              "title": "Verifying nonlinear analog and mixed-signal circuits with inputs.",
+              "year": 2018,
+              "dois": [
+                "10.1016/j.ifacol.2018.08.041"
+              ]
+            },
+            {
+              "title": "Round-Oblivious Stabilizing Consensus in Dynamic Networks.",
+              "year": 2021,
+              "dois": [
+                "10.1007/978-3-030-91081-5_11"
+              ]
+            },
+            {
+              "title": "A Topological View of Partitioning Arguments: Reducing k-Set Agreement to Consensus.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-030-34992-9_25"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "529af2ca00351a3d55dc740dbe2c2b8c43f380c18eba477df1205e85d87af67c",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/ulrich-schmid"
+    },
+    {
+      "pi": "Gerald Steinhardt",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/73/3420",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Gerald Steinhardt"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "7d4bf1bbe89093d456f988dd5a9cb6d44d4e05489363d618dd28701770cc77b1",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "dcbb69c843f774f42586ca87ed193c4c4c233c2946ed1c0c48c07e3161254dce",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/gerald-steinhardt"
+    },
+    {
+      "pi": "Stefan Szeider",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/s/StefanSzeider",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Stefan Szeider"
+          ],
+          "profile_orcid": [
+            "0000-0001-8994-1656"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-8994-1656"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-8994-1656"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "29cf1c3915c1fa9303ef90e14b601cade25676cf5f3072770a70abc8312a0a2d",
+          "owned_bibliography_overlap": 174,
+          "overlap_examples": [
+            {
+              "title": "Fixed-Parameter Tractability.",
+              "year": 2021,
+              "dois": [
+                "10.3233/faia201000"
+              ]
+            },
+            {
+              "title": "Learning Small Decision Trees for Data of Low Rank-Width.",
+              "year": 2024,
+              "dois": [
+                "10.1609/aaai.v38i9.28916"
+              ]
+            },
+            {
+              "title": "SAT-based Decision Tree Learning for Large Data Sets.",
+              "year": 2021,
+              "dois": [
+                "10.1609/aaai.v35i5.16509"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "d77c5e65e463c0e9731df5074e95ad8518d524297ea30724019681f720370c31",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/stefan-szeider"
+    },
+    {
+      "pi": "A Min Tjoa",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/t/AMinTjoa",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "A Min Tjoa"
+          ],
+          "profile_orcid": [
+            "0000-0002-8295-9252"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-8295-9252"
+          ],
+          "owned_home_matches": [
+            "https://informatics.tuwien.ac.at/people/a-tjoa",
+            "https://orcid.org/0000-0002-8295-9252"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "Software Competence Center Hagenberg, Austria"
+          ],
+          "xml_sha256": "1cae0458fa2acc76169068c4335ad3d640444bee23c29821384b74d5ce82834f",
+          "owned_bibliography_overlap": 61,
+          "overlap_examples": [
+            {
+              "title": "Database and Expert Systems Applications - DEXA 2021 Workshops - BIOKDD, IWCFS, MLKgraphs, AI-CARES, ProTime, AISys 2021, Virtual Event, September 27-30, 2021, Proceedings",
+              "year": 2021,
+              "dois": [
+                "10.1007/978-3-030-87101-7"
+              ]
+            },
+            {
+              "title": "Database and Expert Systems Applications - DEXA 2023 Workshops - 34th International Conference, DEXA 2023, Penang, Malaysia, August 28-30, 2023, Proceedings",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-39689-2"
+              ]
+            },
+            {
+              "title": "SemIDEA: Towards a Semantic IoT Data Analytic Framework for Facilitating Environmental Protection.",
+              "year": 2019,
+              "dois": [
+                "10.1109/iscit.2019.8905178"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "96c888524d09be4e2e4200650906c0de6a51ff56cfef06bb98a1befa646b3079",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/a-tjoa"
+    },
+    {
+      "pi": "Jesper Larsson Träff",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/t/JLTraff",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jesper Larsson Träff"
+          ],
+          "profile_orcid": [
+            "0000-0002-4864-9226"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-4864-9226"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-4864-9226"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "28dadb8121acd5bf4b0aba2105e9ab77e635f5e00ff762eb5175f032213e178c",
+          "owned_bibliography_overlap": 76,
+          "overlap_examples": [
+            {
+              "title": "Lectures on Parallel Computing",
+              "year": 2026,
+              "dois": [
+                "10.1007/978-3-031-86578-7"
+              ]
+            },
+            {
+              "title": "The EPiGRAM Project: Preparing Parallel Programming Models for Exascale.",
+              "year": 2016,
+              "dois": [
+                "10.1007/978-3-319-46079-6_5"
+              ]
+            },
+            {
+              "title": "Supporting concurrent memory access in TCF-aware processor architectures.",
+              "year": 2017,
+              "dois": [
+                "10.1109/norchip.2017.8124962"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "68fe86a1e2afc639444b015badb9b8c98cb45318575aff20dc29d6600235b609",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/jesper-larsson-traeff"
+    },
+    {
+      "pi": "Hannes Werthner",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/91/3551",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Hannes Werthner"
+          ],
+          "profile_orcid": [
+            "0000-0002-1508-277X"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "561f50efdce3d6a4d33b1f7a4543ae672a5a1910d0db31dd1c4b6e6a0c3e10c4",
+          "owned_bibliography_overlap": 31,
+          "overlap_examples": [
+            {
+              "title": "A recommender system for investing in early-stage enterprises.",
+              "year": 2020,
+              "dois": [
+                "10.1145/3341105.3375767"
+              ]
+            },
+            {
+              "title": "Designing a recommender system for board games.",
+              "year": 2020,
+              "dois": [
+                "10.1145/3341105.3375780"
+              ]
+            },
+            {
+              "title": "Researching Individual Satisfaction with Group Decisions in Tourism: Experimental Evidence.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-319-51168-9_6"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "ebe5e03212e27db9b5f3ed17c616e2fe2f7682354df58431421b9bcd5076ede5",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/hannes-werthner"
+    },
+    {
+      "pi": "Michael Wimmer",
+      "verdict": "fail",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/00/4132-1",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Michael Wimmer 0001"
+          ],
+          "profile_orcid": [
+            "0000-0002-9370-2663"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-9370-2663"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-9370-2663"
+          ],
+          "affiliations": [
+            "Vienna University of Technology, Institute of Visual Computing, Austria"
+          ],
+          "xml_sha256": "6f0c7123f08ffff8b5d282c26c33d59211ada529cd9e11467c1085e995a84ede",
+          "owned_bibliography_overlap": 112,
+          "overlap_examples": [
+            {
+              "title": "On Provisioning Procedural Geometry Workloads on Edge Architectures.",
+              "year": 2021,
+              "dois": [
+                "10.5220/0010687800003058"
+              ]
+            },
+            {
+              "title": "SIG-based Curve Reconstruction.",
+              "year": 2022,
+              "dois": [
+                "10.2312/egp.20221013"
+              ]
+            },
+            {
+              "title": "20 Years of the Central European Seminar on Computer Graphics.",
+              "year": 2016,
+              "dois": [
+                "10.2312/eged.20161022"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        },
+        {
+          "pid": "https://dblp.org/pid/240/8949",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Michael H. Wimmer"
+          ],
+          "profile_orcid": [
+            "0000-0002-7912-2523"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "Vienna University of Technology, Department of Geodesy and Geoinformation, Research Group Photogrammetry, Austria"
+          ],
+          "xml_sha256": "b7c5973061980139bc6b4f714c64033939617786f31c085f46ee81a5ec635d1e",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [
+            "different_explicit_owned_orcid",
+            "wrong_same_school_photogrammetry_namesake_original_isnot"
+          ],
+          "evidence_status": "fail"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "e079ec5e8dea9f537549398b35c38d66d60c5e57266e0d36b9c3d834e7c3687c",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/michael-wimmer"
+    },
+    {
+      "pi": "Stefan Woltran",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/39/6130",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Stefan Woltran"
+          ],
+          "profile_orcid": [
+            "0000-0003-1594-8972"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-1594-8972"
+          ],
+          "owned_home_matches": [
+            "http://www.dbai.tuwien.ac.at/staff/woltran/",
+            "https://orcid.org/0000-0003-1594-8972"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Autria"
+          ],
+          "xml_sha256": "463caf603b36c509826d06e5614ab7f6d6aa00c00b60d6774892d429bf2106d3",
+          "owned_bibliography_overlap": 201,
+          "overlap_examples": [
+            {
+              "title": "Complexity of Secure Sets.",
+              "year": 2015,
+              "dois": [
+                "10.1007/978-3-662-53174-7_5"
+              ]
+            },
+            {
+              "title": "Solving Advanced Argumentation Problems with Answer-Set Programming.",
+              "year": 2017,
+              "dois": [
+                "10.1609/aaai.v31i1.10682"
+              ]
+            },
+            {
+              "title": "Complexity of Abstract Argumentation under a Claim-Centric View.",
+              "year": 2019,
+              "dois": [
+                "10.1609/aaai.v33i01.33012801"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "9aae00c34180d37cd238cb1c4d2aa4b3648cf4d49ad43da5a0002971512478eb",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/stefan-woltran"
+    },
+    {
+      "pi": "Wolfgang Zagler",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/80/5181",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Wolfgang L. Zagler"
+          ],
+          "profile_orcid": [
+            "0000-0003-4410-893X"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "65399bb3b5bd208e756e6f74e57a4c6a782156eed19648304ab81c1504f1e184",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "b2efe0ca6a0d91771271099d8204c7e40f6ec36439afa9f9be74f799023c43d8",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/wolfgang-zagler"
+    },
+    {
+      "pi": "Allan Hanbury",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/55/6683",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Allan Hanbury"
+          ],
+          "profile_orcid": [
+            "0000-0002-7149-5843"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-7149-5843"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-7149-5843"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "1909acb5e8edd35ad7c4c9d97465366cdb63daf1014a4d3030edb9667e28785c",
+          "owned_bibliography_overlap": 130,
+          "overlap_examples": [
+            {
+              "title": "Word Embedding Causes Topic Shifting; Exploit Global Context!",
+              "year": 2017,
+              "dois": [
+                "10.1145/3077136.3080733"
+              ]
+            },
+            {
+              "title": "VoMBaT: A Tool for Visualising Evaluation Measure Behaviour in High-Recall Search Tasks.",
+              "year": 2023,
+              "dois": [
+                "10.1145/3539618.3591802"
+              ]
+            },
+            {
+              "title": "Intra-Document Cascading: Learning to Select Passages for Neural Document Ranking.",
+              "year": 2021,
+              "dois": [
+                "10.1145/3404835.3462889"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "2e72b66aa6b69883b88d18bb707a1ada8e98a04fe3e805eb2077e5b64028527d",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/allan-hanbury"
+    },
+    {
+      "pi": "Hannes Kaufmann",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/53/4919",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Hannes Kaufmann"
+          ],
+          "profile_orcid": [
+            "0000-0002-0322-9869"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-0322-9869"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-0322-9869"
+          ],
+          "affiliations": [],
+          "xml_sha256": "71ef955210d655a35d217d6f4eb9b83e7c7ddedda3b168d706c494776f3c9d85",
+          "owned_bibliography_overlap": 55,
+          "overlap_examples": [
+            {
+              "title": "A Retargeting Approach for Mesopic Vision: Simulation and Compensation.",
+              "year": 2016,
+              "dois": [
+                "10.2352/issn.2470-1173.2016.20.color-323"
+              ]
+            },
+            {
+              "title": "Discovering New Monte Carlo Noise Filters with Genetic Programming.",
+              "year": 2017,
+              "dois": [
+                "10.2312/egsh.20171006"
+              ]
+            },
+            {
+              "title": "A Hybrid Sound Model for 3D Audio Games with Real Walking.",
+              "year": 2016,
+              "dois": [
+                "10.1145/2915926.2915948"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "4f3a69f398c8644f7ca8addb3fbda5f9d2ff65b20d66cfdb31426aa2f5fce600",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/hannes-kaufmann"
+    },
+    {
+      "pi": "Martin Nöllenburg",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/41/4420",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Martin Nöllenburg"
+          ],
+          "profile_orcid": [
+            "0000-0003-0454-3937"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-0454-3937"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-0454-3937",
+            "https://www.ac.tuwien.ac.at/people/noellenburg/"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "b72bbb29000838559a7ccdc5b4578ba38787d5d0f9cbef43ebf3dee9f0377a97",
+          "owned_bibliography_overlap": 219,
+          "overlap_examples": [
+            {
+              "title": "Graph Visualization.",
+              "year": 2019,
+              "dois": [
+                "10.1007/978-3-319-63962-8_324-1"
+              ]
+            },
+            {
+              "title": "External Labeling: Fundamental Concepts and Algorithmic Techniques",
+              "year": 2021,
+              "dois": [
+                "10.1007/978-3-031-02609-6",
+                "10.2200/s01115ed1v01y202107vis014"
+              ]
+            },
+            {
+              "title": "The Peculiarities of Extending Queue Layouts.",
+              "year": 2025,
+              "dois": [
+                "10.1007/978-3-032-11835-6_13"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "3bdea0ee9c042444afd9449cc97a0882c3ed480fc01dc839df984e8f94be452a",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/martin-noellenburg"
+    },
+    {
+      "pi": "Laura Kovacs",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/k/LauraKovacs",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Laura Kovács",
+            "Laura Ildikó Kovács"
+          ],
+          "profile_orcid": [
+            "0000-0001-8263-8689",
+            "0000-0002-8299-2714"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-8299-2714"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-8299-2714"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "Chalmers University, Gothenburg, Sweden"
+          ],
+          "xml_sha256": "95b71171a74ca9091c44bdb3907979b66786a795e892675d4d919427fe07f533",
+          "owned_bibliography_overlap": 156,
+          "overlap_examples": [
+            {
+              "title": "First-Order Interpolation and Grey Areas of Proofs (Invited Talk).",
+              "year": 2017,
+              "dois": [
+                "10.4230/lipics.csl.2017.3"
+              ]
+            },
+            {
+              "title": "Constraint Learning for Non-confluent Proof Search.",
+              "year": 2025,
+              "dois": [
+                "10.1007/978-3-032-06085-3_6"
+              ]
+            },
+            {
+              "title": "Non-Classical Logics in Satisfiability Modulo Theories.",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-43513-3_2"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "570bb70a2fbc4b79b0b52b61686b2bd86c412c1eecff1287b87b234dfeeca3fe",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/laura-kovacs"
+    },
+    {
+      "pi": "Muhammad Shafique",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/s/MuhammadShafique",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Muhammad Shafique 0001",
+            "Muhammed Shafique 0001"
+          ],
+          "profile_orcid": [
+            "0000-0002-2607-8135"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "New York University Abu Dhabi, UAE",
+            "TU Wien, Vienna, Austria",
+            "Karlsruhe Institute of Technology, Germany"
+          ],
+          "xml_sha256": "0537167ee6221b5834b03c9045959750908a6eb367231fac486e9d54a50672c7",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "5824b25687b5f88bd195619ae7870372fea2c6fca769514c451eded14ca586b4",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/muhammad-shafique"
+    },
+    {
+      "pi": "Georg Weissenbacher",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/15/3636",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Georg Weissenbacher"
+          ],
+          "profile_orcid": [
+            "0000-0002-0143-632X"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-0143-632X"
+          ],
+          "owned_home_matches": [
+            "http://www.georg.weissenbacher.science/",
+            "https://orcid.org/0000-0002-0143-632X"
+          ],
+          "affiliations": [
+            "TU Vienna, Institute of Logic and Computation, Austria",
+            "Princeton University, Department of Electrical Engineering, NJ, USA",
+            "ETH Zurich, Computer Systems Institute, Switzerland",
+            "Oxford University, UK"
+          ],
+          "xml_sha256": "91dd3a71e88f38a147a98d9c2dd3161572a2511f0ffad3a5a1556363da3d2d61",
+          "owned_bibliography_overlap": 42,
+          "overlap_examples": [
+            {
+              "title": "Model Checking AUTOSAR Components with CBMC.",
+              "year": 2021,
+              "dois": [
+                "10.34727/2021/isbn.978-3-85448-046-4_18"
+              ]
+            },
+            {
+              "title": "Rely-Guarantee Reasoning for Automated Bound Analysis of Lock-Free Algorithms.",
+              "year": 2018,
+              "dois": [
+                "10.23919/fmcad.2018.8603020"
+              ]
+            },
+            {
+              "title": "Thread-modular Counter Abstraction for Parameterized Program Safety.",
+              "year": 2020,
+              "dois": [
+                "10.34727/2020/isbn.978-3-85448-042-6_13"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "b30e1437cd876b5c824857e9bd2efecc92d1354af8f02e3dfbf06479178bb4ed",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/georg-weissenbacher"
+    },
+    {
+      "pi": "Ezio Bartocci",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/b/EzioBartocci",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Ezio Bartocci"
+          ],
+          "profile_orcid": [
+            "0000-0002-8004-6601"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-8004-6601"
+          ],
+          "owned_home_matches": [
+            "http://www.eziobartocci.com/",
+            "https://orcid.org/0000-0002-8004-6601"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "f7d8a00328e08c102dafa61c25338db5c7107a98f81036e7e0e4dccfaf3b81cc",
+          "owned_bibliography_overlap": 184,
+          "overlap_examples": [
+            {
+              "title": "Lectures on Runtime Verification - Introductory and Advanced Topics",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-75632-5"
+              ]
+            },
+            {
+              "title": "Introduction to Runtime Verification.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-75632-5_1"
+              ]
+            },
+            {
+              "title": "Specification-Based Monitoring of Cyber-Physical Systems: A Survey on Theory, Tools and Applications.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-75632-5_5"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "7a8a7995a1f63483cf9215d26bab59dba4e6c60e5abeef8f6a2dd5c9f7062651",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/ezio-bartocci"
+    },
+    {
+      "pi": "Florian Zuleger",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/69/2671",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Florian Zuleger"
+          ],
+          "profile_orcid": [
+            "0000-0003-1468-8398"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-1468-8398"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-1468-8398"
+          ],
+          "affiliations": [
+            "TU Wien"
+          ],
+          "xml_sha256": "aa5014bfd4704098e616cf9d5fa472419127723dc191e4ea2ce3ef5f83e6e79c",
+          "owned_bibliography_overlap": 67,
+          "overlap_examples": [
+            {
+              "title": "Monadic Second Order Finite Satisfiability and Unbounded Tree-Width.",
+              "year": 2016,
+              "dois": [
+                "10.4230/lipics.csl.2016.13"
+              ]
+            },
+            {
+              "title": "Eliminating Message Counters in Threshold Automata.",
+              "year": 2020,
+              "dois": [
+                "10.1007/978-3-030-59152-6_11"
+              ]
+            },
+            {
+              "title": "Empirical software metrics for benchmarking of verification tools.",
+              "year": 2016,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "8f8f989fefa09617af66b630eceaeb05926338267e1cd4f2503232743df96c34",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/florian-zuleger"
+    },
+    {
+      "pi": "Pavol Cerny",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/34/6556",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Pavol Cerný"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "e567f72dfec644acb62719ad40826478ad5cd853ad8a2f5d376553656d10420b",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "6d96db8025e67bb6a62c5b6470e49f52c36e1ea2300e422ec508c115678f52a4",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/pavol-cerny"
+    },
+    {
+      "pi": "Peter Fleissner",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/27/489",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Peter Fleissner"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "395642b310e1aa4481e8e30eb09b389f6e1c609f281566fa52942b83b22ca82e",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "ba08b0d5c168a857406f468bad4d00e199a4a51a1f97306117a1571ac887a442",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/peter-fleissner"
+    },
+    {
+      "pi": "Rudolf Freund",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/84/472",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Rudolf Freund"
+          ],
+          "profile_orcid": [
+            "0000-0003-1255-1953"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-1255-1953"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-1255-1953"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "ee591beb293a309c866d22517da0db0bd4970835f80c5fa8248495c71d95dbe2",
+          "owned_bibliography_overlap": 51,
+          "overlap_examples": [
+            {
+              "title": "Control Mechanisms for Array Grammars on Cayley Grids.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-92402-1_1"
+              ]
+            },
+            {
+              "title": "Sequential Grammars with Activation and Blocking of Rules.",
+              "year": 2018,
+              "dois": [
+                "10.1007/978-3-319-92402-1_3"
+              ]
+            },
+            {
+              "title": "Prescribed Teams of Rules Working on Several Objects.",
+              "year": 2022,
+              "dois": [
+                "10.1007/978-3-031-13502-6_6"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "a88ff11039836cda547b76f2b4e066d7f57b81db7512f3fdcdd54f9f6483ab47",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/rudolf-freund"
+    },
+    {
+      "pi": "Thomas Gärtner",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/72/6376",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Thomas Gärtner 0001"
+          ],
+          "profile_orcid": [
+            "0000-0001-5985-9213"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-5985-9213"
+          ],
+          "owned_home_matches": [
+            "https://informatics.tuwien.ac.at/people/thomas-gaertner",
+            "https://orcid.org/0000-0001-5985-9213",
+            "https://thomasgaertner.org/"
+          ],
+          "affiliations": [
+            "TU Wien, Institute of Information Systems Engineering, Austria",
+            "Fraunhofer Institute for Intelligent Analysis and Information Systems (IAIS), Sankt Augustin, Germany",
+            "University of Bonn, Institute of Computer Science, Germany"
+          ],
+          "xml_sha256": "532280a3351929df2fa70e27c0801098d0e19c57de44c178fbf450ef31993f2f",
+          "owned_bibliography_overlap": 17,
+          "overlap_examples": [
+            {
+              "title": "Expectation-Complete Graph Representations with Homomorphisms.",
+              "year": 2023,
+              "dois": []
+            },
+            {
+              "title": "WILTing Trees: Interpreting the Distance Between MPNN Embeddings.",
+              "year": 2025,
+              "dois": []
+            },
+            {
+              "title": "Probably Approximately Global Robustness Certification.",
+              "year": 2025,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "3965a5bff8461007537043d7bd02a522563b2a7444482cbe28291cf6bde92636",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/thomas-gaertner"
+    },
+    {
+      "pi": "Peter Knees",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/04/6168",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Peter Knees"
+          ],
+          "profile_orcid": [
+            "0000-0003-3906-1292"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-3906-1292"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-3906-1292"
+          ],
+          "affiliations": [],
+          "xml_sha256": "7f70245a9379b1ca9d1d829b0d51e65026055c111e3de5255e1baa763ec60bdf",
+          "owned_bibliography_overlap": 48,
+          "overlap_examples": [
+            {
+              "title": "Unsupervised cross-modal audio representation learning from unstructured multilingual text.",
+              "year": 2020,
+              "dois": [
+                "10.1145/3341105.3374114"
+              ]
+            },
+            {
+              "title": "Mosaikbox: Improving Fully Automatic DJ Mixing Through Rule-Based Stem Modification and Precise Beat-Grid Estimation.",
+              "year": 2024,
+              "dois": [
+                "10.5281/zenodo.14877463"
+              ]
+            },
+            {
+              "title": "Drum Transcription via Joint Beat and Drum Modeling Using Convolutional Recurrent Neural Networks.",
+              "year": 2017,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "b5920a5ce6c962c937917f052f1f66c8dae48a3adaf22201fd6e2668f4419659",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/peter-knees"
+    },
+    {
+      "pi": "Matteo Maffei",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/25/3571",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Matteo Maffei"
+          ],
+          "profile_orcid": [
+            "0000-0001-8061-1685"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "b8a3d22ae8b821004774f87525e02eca7801935da82d09e8902f68198591548f",
+          "owned_bibliography_overlap": 86,
+          "overlap_examples": [
+            {
+              "title": "A Sound Flow-Sensitive Heap Abstraction for the Static Analysis of Android Applications.",
+              "year": 2017,
+              "dois": [
+                "10.1109/csf.2017.19"
+              ]
+            },
+            {
+              "title": "Towards a Game-Theoretic Security Analysis of Off-Chain Protocols.",
+              "year": 2023,
+              "dois": [
+                "10.1109/csf57540.2023.00003"
+              ]
+            },
+            {
+              "title": "Wappler: Sound Reachability Analysis for WebAssembly.",
+              "year": 2024,
+              "dois": [
+                "10.1109/csf61375.2024.00025"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "fa7c69eea38b7c170903980222e67ccceab010e51b5657517fa3c0700774af7e",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/matteo-maffei"
+    },
+    {
+      "pi": "Ina Wagner",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/00/3466",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Ina Wagner"
+          ],
+          "profile_orcid": [
+            "0000-0003-4416-6259"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "Vienna University of Technology, Austria",
+            "University of Oslo, Norway"
+          ],
+          "xml_sha256": "1acb12cce2d24eefebdc7f6cfff5d0ea1df28bf84f07c714e44a79915d203ed3",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "19743053736cfc494e0de9fe292b342f3741567aacee3f1f9ae858896b70163b",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/ina-wagner"
+    },
+    {
+      "pi": "Jürgen Cito",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/150/6416",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jürgen Cito"
+          ],
+          "profile_orcid": [],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Austria",
+            "MIT CSAIL, MA, USA"
+          ],
+          "xml_sha256": "0fcbbe1939da2b4cb8689fae6840b3a1cae263e7fb0baaca12b23e407049f326",
+          "owned_bibliography_overlap": 34,
+          "overlap_examples": [
+            {
+              "title": "Characterizing Efficiency Optimizations in Solidity Smart Contracts.",
+              "year": 2020,
+              "dois": [
+                "10.1109/blockchain50366.2020.00042"
+              ]
+            },
+            {
+              "title": "Learning CI Configuration Correctness for Early Build Feedback.",
+              "year": 2022,
+              "dois": [
+                "10.1109/saner53432.2022.00118"
+              ]
+            },
+            {
+              "title": "Language-Agnostic Static Analysis of Probabilistic Programs.",
+              "year": 2024,
+              "dois": [
+                "10.1145/3691620.3695031"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "6011772a8f049abebadd25cd4099bf54a893798ef7c68f3a786d669d433c9ab0",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/juergen-cito"
+    },
+    {
+      "pi": "Florian Michahelles",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/m/FlorianMichahelles",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Florian Michahelles"
+          ],
+          "profile_orcid": [
+            "0000-0003-1486-0688"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-1486-0688"
+          ],
+          "owned_home_matches": [
+            "https://media.tuwien.ac.at/people/florian-michahelles/",
+            "https://orcid.org/0000-0003-1486-0688"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "Siemens Corporation"
+          ],
+          "xml_sha256": "e7c503dfb4fba8111c67464e3a2027e03e952af9a035d4ce6c15f05774a640ec",
+          "owned_bibliography_overlap": 43,
+          "overlap_examples": [
+            {
+              "title": "Urban-Engage: Pioneering Urban Planning with Citizen-Driven 15-Minute City Solutions We propose an innovative approach to empo.",
+              "year": 2024,
+              "dois": [
+                "10.18420/muc2024-mci-ws16-393"
+              ]
+            },
+            {
+              "title": "Human-machine collaboration on data annotation of images by semi-automatic labeling.",
+              "year": 2021,
+              "dois": [
+                "10.1145/3473856.3473993"
+              ]
+            },
+            {
+              "title": "Beyond Screen Time: Exploring Smartwatch Interventions for Digital Well-Being.",
+              "year": 2024,
+              "dois": [
+                "10.1145/3670653.3670674"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "5231f073ff349f38a7973e4f978c8c22aeefc55153232cb9db0e267406454ca9",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/florian-michahelles"
+    },
+    {
+      "pi": "Emanuel Sallinger",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/20/9117",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Emanuel Sallinger"
+          ],
+          "profile_orcid": [
+            "0000-0001-7441-129X"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [
+            "http://www.dbai.tuwien.ac.at/staff/sallinger/"
+          ],
+          "affiliations": [
+            "Technische Universität Wien, Austria",
+            "University of Oxford, UK"
+          ],
+          "xml_sha256": "c8912f43e0ed340914c92d4228282454d0f207d7e827599bb0e3f42c0c177638",
+          "owned_bibliography_overlap": 71,
+          "overlap_examples": [
+            {
+              "title": "Knowledge Graphs: The Layered Perspective.",
+              "year": 2020,
+              "dois": [
+                "10.1007/978-3-030-53199-7_2"
+              ]
+            },
+            {
+              "title": "Reasoning in Knowledge Graphs: An Embeddings Spotlight.",
+              "year": 2020,
+              "dois": [
+                "10.1007/978-3-030-53199-7_6"
+              ]
+            },
+            {
+              "title": "Winner Determination in Huge Elections with MapReduce.",
+              "year": 2017,
+              "dois": [
+                "10.1609/aaai.v31i1.10606"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "2557e935bcb215370aa35ff5d0bc3adddf4cbb02546621b8dbd3d008b9eebf2d",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/emanuel-sallinger"
+    },
+    {
+      "pi": "Thomas Meyer",
+      "verdict": "open",
+      "selected_checks": [],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "6d66297ead960a3f0ef9b34c4dff069fbfca443eef77c0d0e674c56b38e99c55",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/thomas-meyer"
+    },
+    {
+      "pi": "Christian Blum",
+      "verdict": "open",
+      "selected_checks": [],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "80328354b00a91d0868084af4924bf96b85801a9e46ea2ffdd14557c2cee37c0",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/christian-blum"
+    },
+    {
+      "pi": "Henderik Proper",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/p/ErikProper",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Henderik A. Proper",
+            "Henderik Alex Proper",
+            "Erik H. A. Proper",
+            "Erik Proper"
+          ],
+          "profile_orcid": [
+            "0000-0002-7318-2496"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-7318-2496"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-7318-2496",
+            "https://www.erikproper.eu/"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "Radboud University Nijmegen, The Netherlands"
+          ],
+          "xml_sha256": "e6011dc1e3e756de2391f51eda948021cadfcfd3dc32dff28e6fff4c0cc7d4a2",
+          "owned_bibliography_overlap": 47,
+          "overlap_examples": [
+            {
+              "title": "Enterprise, Business-Process and Information Systems Modeling - 24th International Conference, BPMDS 2023, and 28th International Conference, EMMSAD 2023, Zaragoza, Spain, June 12-13, 2023, Proceedings",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-34241-7"
+              ]
+            },
+            {
+              "title": "Adding Dynamic Simulation to Business Process Modeling via System Dynamics.",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-50974-2_42"
+              ]
+            },
+            {
+              "title": "Beyond Logs: AI's Internal Representations as the New Process Evidence.",
+              "year": 2025,
+              "dois": [
+                "10.1007/978-3-032-02936-2_17"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "45dfc99ed5558eaa4e1f12560582263071b8ff2c8b7e2de95a4b52111dbf7a36",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/henderik-proper"
+    },
+    {
+      "pi": "Manuel Sorge",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/54/3371",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Manuel Sorge"
+          ],
+          "profile_orcid": [
+            "0000-0001-7394-3147"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "99ce2ec95a1296f81dbb36bd579a7875307c59fad46bf19774e2ee7ef1b918c2",
+          "owned_bibliography_overlap": 50,
+          "overlap_examples": [
+            {
+              "title": "The Influence of Dimensions on the Complexity of Computing Decision Trees.",
+              "year": 2023,
+              "dois": [
+                "10.1609/aaai.v37i7.26006"
+              ]
+            },
+            {
+              "title": "How Hard Is It to Explain Preferences Using Few Boolean Attributes?",
+              "year": 2026,
+              "dois": [
+                "10.1609/aaai.v40i20.38705"
+              ]
+            },
+            {
+              "title": "Witty: An Efficient Solver for Computing Minimum-Size Decision Trees.",
+              "year": 2025,
+              "dois": [
+                "10.1609/aaai.v39i19.34268"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "543c347c8f0f2aaf1f2d295e4ffbc734b323c7704245faf75fe75c97e51eab67",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/manuel-sorge"
+    },
+    {
+      "pi": "Maria Christakis",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/05/7730",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Maria Christakis"
+          ],
+          "profile_orcid": [
+            "0000-0002-2649-1958"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-2649-1958"
+          ],
+          "owned_home_matches": [
+            "https://mariachris.github.io/",
+            "https://orcid.org/0000-0002-2649-1958"
+          ],
+          "affiliations": [
+            "TU Wien, Faculty of Informatics, Vienna, Austria"
+          ],
+          "xml_sha256": "6b22fa62ab602381c5da7a84135a948f4dccd3b95e8be98783149227c654959e",
+          "owned_bibliography_overlap": 28,
+          "overlap_examples": [
+            {
+              "title": "Automatically Testing Functional Properties of Code Translation Models.",
+              "year": 2024,
+              "dois": [
+                "10.1609/aaai.v38i19.30097"
+              ]
+            },
+            {
+              "title": "Fuzzing Processing Pipelines for Zero-Knowledge Circuits.",
+              "year": 2025,
+              "dois": [
+                "10.1145/3719027.3744791"
+              ]
+            },
+            {
+              "title": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis, ISSTA 2024, Vienna, Austria, September 16-20, 2024",
+              "year": 2024,
+              "dois": [
+                "10.1145/3650212"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "3f1a2c42b8cf386b07e666c83f7f46adbc6a1eab54cb6098b317e37259c4bed7",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/maria-christakis"
+    },
+    {
+      "pi": "Thomas Lukasiewicz",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/l/ThomasLukasiewicz",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Thomas Lukasiewicz"
+          ],
+          "profile_orcid": [
+            "0000-0002-7644-1668"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "Vienna University of Technology, Austria",
+            "University of Oxford, UK"
+          ],
+          "xml_sha256": "4a8328861edc642c1e6fe6efc292ee0f7d40e65a569756b64eadbb21ae04b670",
+          "owned_bibliography_overlap": 135,
+          "overlap_examples": [
+            {
+              "title": "Hard Regularization to Prevent Deep Online Clustering Collapse without Data Augmentation.",
+              "year": 2024,
+              "dois": [
+                "10.1609/aaai.v38i13.29340"
+              ]
+            },
+            {
+              "title": "The Defeat of the Winograd Schema Challenge (Abstract Reprint).",
+              "year": 2024,
+              "dois": [
+                "10.1609/aaai.v38i20.30603"
+              ]
+            },
+            {
+              "title": "Universal Hopfield Networks: A General Framework for Single-Shot Associative Memory Models.",
+              "year": 2022,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "ccca3985ac8767f771e456359dc33b81d6462db4056349287cc1e6ba0683cdf4",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/thomas-lukasiewicz"
+    },
+    {
+      "pi": "Matti Tedre",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/68/2809",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Matti Tedre"
+          ],
+          "profile_orcid": [
+            "0000-0003-1037-3313"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "University of Eastern Finland, Finland"
+          ],
+          "xml_sha256": "3714b714b0c31c961979e91f8ad75a314d5796a380420a9cba0980e78add7072",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "83dfabf0bbb6c40d7fe9fb985f20d50d901c59252c3f2aecbacdedb024126a35",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/matti-tedre"
+    },
+    {
+      "pi": "Armin Biere",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/b/ArminBiere",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Armin Biere"
+          ],
+          "profile_orcid": [
+            "0000-0001-7170-9242"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [
+            "Universität Freiburg, Germany",
+            "Johannes Kepler University of Linz, Austria"
+          ],
+          "xml_sha256": "37877ea02951722ea3325d2bc527171df6393027ac777cb99773816e170b6d20",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "ba334609817b61de1c0a2f6718293bd153f712be32795888c3ceb95bdb441871",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/armin-biere"
+    },
+    {
+      "pi": "Katja Hose",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/h/KatjaHose",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Katja Hose"
+          ],
+          "profile_orcid": [
+            "0000-0001-7025-8099"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-7025-8099"
+          ],
+          "owned_home_matches": [
+            "https://informatics.tuwien.ac.at/people/katja-hose",
+            "https://orcid.org/0000-0001-7025-8099"
+          ],
+          "affiliations": [
+            "TU Wien, Austria",
+            "Aalborg University, Denmark"
+          ],
+          "xml_sha256": "25b4f777d8c37b1c888292159b670cd429e38bea97a0727861e2cfb81a2a8476",
+          "owned_bibliography_overlap": 74,
+          "overlap_examples": [
+            {
+              "title": "A Large Scale Test Corpus for Semantic Table Search.",
+              "year": 2024,
+              "dois": [
+                "10.1145/3626772.3657877"
+              ]
+            },
+            {
+              "title": "Patient Event Sequences for Predicting Hospitalization Length of Stay.",
+              "year": 2023,
+              "dois": [
+                "10.1007/978-3-031-34344-5_7"
+              ]
+            },
+            {
+              "title": "Integrating Multi-Modal Spatial Data using Knowledge Graphs - a Case Study of Microflora Danica.",
+              "year": 2024,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "ec8073898a709797913d23628448b563f12daa22ff7e8096d1294185d6eedb54",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/katja-hose"
+    },
+    {
+      "pi": "Magdalena Ortiz",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/71/3644",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Magdalena Ortiz 0001",
+            "Maria Magdalena Ortiz de la Fuente"
+          ],
+          "profile_orcid": [
+            "0000-0002-2344-9658"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-2344-9658"
+          ],
+          "owned_home_matches": [
+            "https://informatics.tuwien.ac.at/people/magdalena-ortiz",
+            "https://orcid.org/0000-0002-2344-9658"
+          ],
+          "affiliations": [
+            "TU Wien, Institute of Information Systems, Vienna, Austria"
+          ],
+          "xml_sha256": "de61fc0b8858b4616307c577d4dfc3e0cddf5d2e062cfebea91b44ff8008018b",
+          "owned_bibliography_overlap": 76,
+          "overlap_examples": [
+            {
+              "title": "Reasoning about Explanations for Non-validation in SHACL (Extended Abstract).",
+              "year": 2021,
+              "dois": []
+            },
+            {
+              "title": "Closed- and Open-world Reasoning in DL-Lite for Cloud Infrastructure Security (Extended Abstract).",
+              "year": 2021,
+              "dois": []
+            },
+            {
+              "title": "Polynomial Disjunctive Datalog Rewritings of Instance Queries in Expressive Description Logics.",
+              "year": 2016,
+              "dois": []
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "dcf34e1b91517ea9094dce80fda473181c83ab011eb4ed13a9f92ec601ac648b",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/magdalena-ortiz"
+    },
+    {
+      "pi": "Jessica Cauchard",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/45/1648",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jessica R. Cauchard",
+            "Jessica Rebecca Cauchard"
+          ],
+          "profile_orcid": [
+            "0000-0002-8916-8787"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-8916-8787"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0002-8916-8787"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "Ben Gurion University of the Negev, Be'er Sheva, Israel"
+          ],
+          "xml_sha256": "df13d0131a7170a805b319f3be309d08afcf63e6adf9c74f263562c543f79a60",
+          "owned_bibliography_overlap": 8,
+          "overlap_examples": [
+            {
+              "title": "Exploring the Effects of Emotion Appropriateness on User Perception: A Delivery Drone Case Study.",
+              "year": 2025,
+              "dois": [
+                "10.1109/hri61500.2025.10974116"
+              ]
+            },
+            {
+              "title": "Roger That: Firefighters' Perspectives on Integrating Drones in Radio Communication.",
+              "year": 2026,
+              "dois": [
+                "10.1145/3772318.3790478"
+              ]
+            },
+            {
+              "title": "ENtry, Occupancy, EXit (NOX): A Model of Human-Robot Territorial Dynamics.",
+              "year": 2026,
+              "dois": [
+                "10.1145/3772318.3791257"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "c12d4165c20c7ed71c0ce35b6dbfe66c94813d7d2398e92c209f75b2ee7cb0fc",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/jessica-cauchard"
+    },
+    {
+      "pi": "Daniel Müller-Gritschneder",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/96/8188",
+          "basis": "existing_identifier",
+          "names": [
+            "Daniel Mueller-Gritschneder",
+            "Daniel Müller-Gritschneder",
+            "Daniel Mueller 0001"
+          ],
+          "profile_orcid": [
+            "0000-0003-0903-631X"
+          ],
+          "owned_orcid_matches": [
+            "0000-0003-0903-631X"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0003-0903-631X"
+          ],
+          "affiliations": [
+            "TU Wien, Vienna, Austria",
+            "TU Munich, Germany"
+          ],
+          "xml_sha256": "a55354ab1f9614f57dd4e67d9fc238ec4d294536f2cad131ac831ac600442eea",
+          "owned_bibliography_overlap": 17,
+          "overlap_examples": [
+            {
+              "title": "SuperFast: Fast Supernet Training Using Initial Knowledge.",
+              "year": 2025,
+              "dois": [
+                "10.1109/dac63849.2025.11132779"
+              ]
+            },
+            {
+              "title": "Automated Graph-level Passes for TinyML Fault Tolerance.",
+              "year": 2025,
+              "dois": [
+                "10.1109/ijcnn64981.2025.11227379"
+              ]
+            },
+            {
+              "title": "DRIP: DRop unImportant data Points - Enhancing Machine Learning Efficiency with Grad-CAM-Based Streaming Data Prioritization for On-Device Training.",
+              "year": 2025,
+              "dois": [
+                "10.1109/ijcnn64981.2025.11228149"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "388b1433816d95551f919c46cb6c5a5102214172729b2584b052befd34fa874f",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder"
+    },
+    {
+      "pi": "Dominique Schröder",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/52/6199",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Dominique Schröder"
+          ],
+          "profile_orcid": [
+            "0000-0001-6943-8914"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-6943-8914"
+          ],
+          "owned_home_matches": [
+            "https://orcid.org/0000-0001-6943-8914",
+            "https://www.pets.wien/"
+          ],
+          "affiliations": [
+            "TU Wien, Austria",
+            "TU Wien, Vienna, Austria",
+            "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+            "Saarland University, Germany",
+            "University of Maryland, MD, USA",
+            "Technische Universität Darmstadt, Germany"
+          ],
+          "xml_sha256": "a851435fb738a828464e653577be97e34a81b3a4f708153dcd3eecaf98c7d36b",
+          "owned_bibliography_overlap": 19,
+          "overlap_examples": [
+            {
+              "title": "A Fully-Adaptive Threshold Partially-Oblivious PRF.",
+              "year": 2025,
+              "dois": [
+                "10.1007/978-3-032-01901-1_18"
+              ]
+            },
+            {
+              "title": "Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH.",
+              "year": 2026,
+              "dois": [
+                "10.1007/978-3-032-25317-0_9"
+              ]
+            },
+            {
+              "title": "Subset Predicate Encryption and Its Applications.",
+              "year": 2017,
+              "dois": [
+                "10.1007/978-3-030-02641-7_6"
+              ]
+            }
+          ],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "0e9caf4c3adb102f0317d35dad5817099362473a2c4d09582fbe420aeb37e8aa",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/dominique-schroeder"
+    },
+    {
+      "pi": "Paweł W. Woźniak",
+      "verdict": "fail",
+      "selected_checks": [],
+      "missed_exact_owned_orcid_profiles": [
+        "https://dblp.org/pid/36/11536"
+      ],
+      "official_source_sha256": "1655f0b7febd19a53a46c0ed247e2ed04aacdaa1a0d5f93b61d0131dfa5e9f6e",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/pawel-wozniak"
+    },
+    {
+      "pi": "Tobias Fiebig",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/150/5174",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Tobias Fiebig"
+          ],
+          "profile_orcid": [
+            "0000-0002-0163-5134"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "d715b888659cbc08d3e53c8548b641f82d6dfe2daed6b79f7cf49be627cb24b2",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "1701076fd9544bf802296037f854a1c74c9fea797b70cd689d81c41338bb476e",
+      "official_source_url": "https://informatics.tuwien.ac.at/people/tobias-fiebig"
+    },
+    {
+      "pi": "Anton ARNOLD",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/63/5651",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Anton Arnold"
+          ],
+          "profile_orcid": [
+            "0000-0001-9923-2888"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-9923-2888"
+          ],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "b4c926cc872222ba4e1f2fbe284a098c0ab80f436ca6abefb018d29f3686e133",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "5eedce1d9a0fa474cde06218f354d376f64db4375b20154cd0f354d21c2b73bb",
+      "official_source_url": "https://www.tuwien.at/en/mg/asc/mana"
+    },
+    {
+      "pi": "Michael FEISCHL",
+      "verdict": "open",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/130/5556",
+          "basis": "unique_dblp_name_needs_review",
+          "names": [
+            "Michael Feischl"
+          ],
+          "profile_orcid": [
+            "0000-0001-7206-1652"
+          ],
+          "owned_orcid_matches": [],
+          "owned_home_matches": [],
+          "affiliations": [],
+          "xml_sha256": "f397c7749058df5b6b561bd41e5698cfcbfe98a09bfd99f24c64989d5af3d1ce",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "needs_individual_source_review"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "6d10cf2d9921a5560154a6643c7850d25eba43c759374abfd203db8f839f85f5",
+      "official_source_url": "https://www.tuwien.at/en/mg/asc/compdes"
+    },
+    {
+      "pi": "Jens Markus MELENK",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/99/150",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Jens Markus Melenk"
+          ],
+          "profile_orcid": [
+            "0000-0001-9024-6028"
+          ],
+          "owned_orcid_matches": [
+            "0000-0001-9024-6028"
+          ],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "de6a49855a2b8e10838bbc8faab96af019f3af58e098272c9f886480297387fa",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "fb0f618df18cda75beda9514c925f428f5ffc190a8df7167cfec61d34daa1d40",
+      "official_source_url": "https://www.tuwien.at/en/mg/asc/compmath"
+    },
+    {
+      "pi": "Dirk PRAETORIUS",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/34/6444",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Dirk Praetorius"
+          ],
+          "profile_orcid": [
+            "0000-0002-1977-9830"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-1977-9830"
+          ],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "054b12f0f2dde5db93233ce61a4a3de7f8c4879ff1aaf31a7b56e2b8d41cb0f9",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "1f22d7c4c72c78b629582df6d6ff000f8cada657892ffacb136725bf186e33cb",
+      "official_source_url": "https://www.tuwien.at/en/mg/asc/numpdes"
+    },
+    {
+      "pi": "Joachim SCHÖBERL",
+      "verdict": "pass",
+      "selected_checks": [
+        {
+          "pid": "https://dblp.org/pid/04/9301",
+          "basis": "tuwien_linked_dblp_profile",
+          "names": [
+            "Joachim Schöberl"
+          ],
+          "profile_orcid": [
+            "0000-0002-1250-5087"
+          ],
+          "owned_orcid_matches": [
+            "0000-0002-1250-5087"
+          ],
+          "owned_home_matches": [],
+          "affiliations": [
+            "TU Wien, Vienna, Austria"
+          ],
+          "xml_sha256": "a9cb25c7e81da006ebe0a4b646dd93a38b5ca90873604dd72ba2910ac8362a1b",
+          "owned_bibliography_overlap": 0,
+          "overlap_examples": [],
+          "errors": [],
+          "evidence_status": "identifier_or_owned_bibliography_supported"
+        }
+      ],
+      "missed_exact_owned_orcid_profiles": [],
+      "official_source_sha256": "9ccfe842fdc4c32568aba61374034ddf353b5c5389a34860648924f565e3b7c8",
+      "official_source_url": "https://www.tuwien.at/en/mg/asc/cme"
+    }
+  ]
+}
