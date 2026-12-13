@@ -3,42 +3,62 @@
   "ranked_by_current_score": true,
   "prior_scores_and_ranks_unused": true,
   "all_pis_counted": true,
-  "all_student_percentages_recounted": false,
+  "all_student_percentages_recounted": true,
   "all_rows_stable_during_read": true,
   "package_student_count_disagreements": [],
   "provisional_scores": {
-    "tau": {
-      "score": 56.356513222331046,
-      "maximum": 90.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "utah": {
-      "score": 48.16947681985135,
-      "maximum": 88.0,
+      "score": 45.887786679006275,
+      "maximum": 86.0,
       "unknown": [
         "native_build_receipt"
       ]
     },
+    "usc": {
+      "score": 43.943260155044705,
+      "maximum": 84.0,
+      "unknown": [
+        "census_review"
+      ]
+    },
+    "northwestern": {
+      "score": 43.13482815715767,
+      "maximum": 86.0,
+      "unknown": [
+        "census_review"
+      ]
+    },
+    "stonybrook": {
+      "score": 42.492063492063494,
+      "maximum": 84.0,
+      "unknown": [
+        "census_review"
+      ]
+    },
     "nju": {
-      "score": 40.18905861938157,
+      "score": 37.98538315170386,
+      "maximum": 86.0,
+      "unknown": [
+        "record_co_reference"
+      ]
+    },
+    "psu": {
+      "score": 35.419795221843,
+      "maximum": 86.0,
+      "unknown": [
+        "native_build_receipt"
+      ]
+    },
+    "cas": {
+      "score": 27.424829753797802,
       "maximum": 86.0,
       "unknown": [
         "census_review",
         "record_co_reference"
       ]
     },
-    "cas": {
-      "score": 29.485070717653223,
-      "maximum": 88.0,
-      "unknown": [
-        "census_review",
-        "record_co_reference"
-      ]
-    },
-    "psu": {
-      "score": 24.703071672354948,
+    "brown": {
+      "score": 22.00311310965064,
       "maximum": 86.0,
       "unknown": [
         "native_build_receipt"
@@ -79,21 +99,7 @@
         "census_review"
       ]
     },
-    "osu": {
-      "score": 6.0,
-      "maximum": 86.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "ucl": {
-      "score": 6.0,
-      "maximum": 86.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "ucdavis": {
       "score": 6.0,
       "maximum": 86.0,
       "unknown": [
@@ -114,13 +120,6 @@
         "census_review"
       ]
     },
-    "ucsc": {
-      "score": 4.137931034482759,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "asu": {
       "score": 4.0,
       "maximum": 84.0,
@@ -129,13 +128,6 @@
       ]
     },
     "bu": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "tudelft": {
       "score": 4.0,
       "maximum": 84.0,
       "unknown": [
@@ -164,20 +156,6 @@
       ]
     },
     "imperial": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "monash": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "renmin": {
       "score": 4.0,
       "maximum": 84.0,
       "unknown": [
@@ -219,13 +197,6 @@
         "census_review"
       ]
     },
-    "unc": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "sydney": {
       "score": 4.0,
       "maximum": 84.0,
@@ -247,28 +218,7 @@
         "census_review"
       ]
     },
-    "ucf": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "cuboulder": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
     "uic": {
-      "score": 4.0,
-      "maximum": 84.0,
-      "unknown": [
-        "census_review"
-      ]
-    },
-    "umn": {
       "score": 4.0,
       "maximum": 84.0,
       "unknown": [
@@ -277,135 +227,10 @@
     }
   },
   "gate_errors": {},
-  "live_native_freshness_scope": [
-    "hust",
-    "korea"
-  ],
-  "newly_measured_schools": [
-    "hust",
-    "korea"
-  ],
-  "other_school_measurements_retained": true,
-  "copy_recounted_schools": [
-    "hust",
-    "korea"
-  ],
-  "stage11_observations_retained": true,
-  "stage01_checkpoint_retained": null,
-  "measurement_note": "Newly measured: hust, korea. Other scientific and code observations retain their recorded evidence and times. Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the two newly measured inventories.",
   "tracked_rows": 105,
   "measured_rows": 105,
   "onboarding_rows": 65,
   "onboarding_measured_rows": 65,
   "onboarding_unknown_denominators": [],
-  "all_tracked_schools_have_native_packages": true,
-  "stage11_recounted_schools": [
-    "hust",
-    "korea"
-  ],
-  "stage11_observations_retained_for": [
-    "asu",
-    "beihang",
-    "berkeley",
-    "brown",
-    "bu",
-    "buffalo",
-    "cambridge",
-    "cas",
-    "cispa",
-    "cityu",
-    "cmu",
-    "columbia",
-    "cornell",
-    "cuboulder",
-    "cuhk",
-    "cuhksz",
-    "duke",
-    "edinburgh",
-    "epfl",
-    "ethz",
-    "fudan",
-    "gatech",
-    "gmu",
-    "harvard",
-    "hit",
-    "hku",
-    "hkust",
-    "imperial",
-    "jhu",
-    "kaist",
-    "mbzuai",
-    "michigan",
-    "mit",
-    "monash",
-    "mpg",
-    "ncsu",
-    "nju",
-    "northeastern",
-    "northwestern",
-    "ntu",
-    "nus",
-    "nyu",
-    "osu",
-    "oxford",
-    "pku",
-    "polyu",
-    "postech",
-    "princeton",
-    "psu",
-    "purdue",
-    "renmin",
-    "rice",
-    "rutgers",
-    "seu",
-    "sfu",
-    "sjtu",
-    "smu",
-    "snu",
-    "stanford",
-    "stonybrook",
-    "sydney",
-    "sysu",
-    "tamu",
-    "tau",
-    "technion",
-    "toronto",
-    "tsinghua",
-    "tudarmstadt",
-    "tudelft",
-    "tum",
-    "tuwien",
-    "ubc",
-    "ucdavis",
-    "ucf",
-    "uchicago",
-    "uci",
-    "ucl",
-    "ucla",
-    "ucr",
-    "ucsb",
-    "ucsc",
-    "ucsd",
-    "uestc",
-    "uic",
-    "uiuc",
-    "umass",
-    "umd",
-    "umn",
-    "unc",
-    "upenn",
-    "usc",
-    "ustc",
-    "utah",
-    "utaustin",
-    "uva",
-    "uwashington",
-    "uwaterloo",
-    "uwmadison",
-    "vt",
-    "washu",
-    "whu",
-    "yale",
-    "zju"
-  ]
+  "all_tracked_schools_have_native_packages": true
 }

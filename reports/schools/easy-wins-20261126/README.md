@@ -1,8 +1,8 @@
-# Current all-school progress — December 12, 2026
+# Current all-school progress — December 13, 2026
 
 [All-school table](table.md) · [CSV](table.csv) · [Machine-readable snapshot](snapshot-ranked.json) · [Validation](validation.json)
 
-**Measured coverage: 105/105 schools; none remain unmeasured.** The final expansion measures source-backed private native candidates for HUST (174 PIs) and Korea University (11 PIs). These are measured populations, not completed censuses or research releases: census, identity, student and paper review remains open where shown. HUST uses the owner-approved listing-continuity trial; Korea retains 55 historical handbook assertions as non-admitted source records. Canonical school inputs and packages were not promoted. The other 103 schools retain their observations and individual timestamps. [Final expansion evidence](FINAL-TWO-MEASURED-EVIDENCE-20261213.json) records the packages, source hashes and validation.
+**Measured coverage: 105/105 schools; none remain unmeasured.** The December 13 full refresh recounts 103 canonical native packages and the two previously sealed private HUST and Korea candidates. Every row has fresh gates 0–9, scientific coverage and code-discovery counts from existing reviewed evidence. The two private candidates remain provisional and are not promoted to canonical packages or research releases. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261213.json) binds the measurements and source hashes. [Original candidate evidence](FINAL-TWO-MEASURED-EVIDENCE-20261213.json) retains their admission limits.
 
 The preceding expansion added CUHK Shenzhen, Sun Yat-sen, Fudan, UCL and Minnesota. [Earlier expansion evidence](EIGHTH-FIVE-MEASURED-EVIDENCE-20261212.json).
 
@@ -20,7 +20,7 @@ An earlier expansion added ASU, Boston University, George Mason, Simon Fraser an
 
 An earlier expansion added NC State, TU Wien, Brown, CISPA and Singapore Management University. [Earlier expansion evidence](MEASURED-EXPANSION-EVIDENCE-20261212.json).
 
-**Original first 100: stage 0 100/100; stage 1 100/100; full historical roster coverage 44/100, with 584 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 105 and 105 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261212.json) binds the measurements, source hashes and generated artifacts.
+**Original first 100: stage 0 100/100; stage 1 100/100; full historical roster coverage 47/100, with 525 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 105 and 105 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261213.json) binds the measurements, source hashes and generated artifacts.
 
 The table now covers every configured school, with a separate, fixed original-100 subtotal for the overnight stage 0/1 work. Each school shows stage 0 and stage 1 explicitly, alongside **open / partial historical roster years**. Stage 1 tests whether each department has a roster source; a passing gate does not mean its historical roster coverage is complete. Open and partial department-years receive no historical-completeness credit.
 
@@ -28,13 +28,13 @@ Available native packages are recounted using the established PI, student-role, 
 
 Scores retain the formula: 30% student coverage, 20% PI-paper coverage, 20% resolved homes/websites, 20% gates and 10% qualifying local-copy coverage. A resolved home/website outcome can include a supported bounded reason. It does not guarantee a working lab website. Native PI and stage-3 process inventories can differ.
 
-Copy recounts use the exact current paper inventory and native quality/identity checks. Counters and new quality-cache entries stay inside this report; existing collectors and shared counters are preserved. Each scientific observation retains its own time and source signatures. Stage 11 code-discovery observations keep their independent measurement times; stale or absent results remain explicitly unmeasured. See [the collection process](../../../docs/PAPER-CODE.md).
+Copy recounts use the exact current paper inventory and native quality/identity checks. Counters and new quality-cache entries stay inside this report; existing collectors and shared counters are preserved. Each scientific observation retains its own time and source signatures. Stage 11 code-discovery observations are freshly recounted from existing reviewed evidence and retain their independent measurement times; this refresh does not collect or approve new code links. See [the collection process](../../../docs/PAPER-CODE.md).
 
 The Live column retains the independently observed provisional website baseline in `website-publication.json`. It is not a fresh deployment check or research-release approval. Scientific scores and website publication remain separate observations.
 
 `atlas submit reports/schools/easy-wins-20261126/refresh.slurm` runs the all-school recipe on a compute node, pinned to the submitted revision. `refresh_all.py` uses three worker processes and per-school checkpoints, then `render.py` regenerates the table and CSV. `--resume` reuses only checkpoints from the same revision whose recorded native/source inputs still agree. `first100-cohort.json` fixes the comparison cohort. `onboarding-snapshot.json` now records every additional school outside the original 40, preserving the original cohort's reviewed notes.
 
-The December 12 full recount used pinned generator commit `6caa2aa833e55d7c5785b383af30c15eff9e5e11` on `agent/table-refresh-1212`. That branch clears superseded partial-refresh labels and recounts Stage 11 from existing reviewed evidence into the report snapshot. The generator fixes remain on that branch; they have not been merged into main. The previous uncommitted report and full per-school checkpoints are preserved in `scratch/table-refresh-1212/` under the project root.
+The December 13 full recount uses pinned generator commit `f5217fe3f2526d9bac6c08fccaad1051580be98c` on `agent/table-stage3-1213`. This refresh incorporates the previously pending generator fixes that clear superseded partial labels and compute Stage 11 counts privately from reviewed evidence. The previous report, complete checkpoints and validation scripts are preserved in `scratch/table-stage3-20261213/` under the project root.
 
 ## Historical completed November 26 batch
 

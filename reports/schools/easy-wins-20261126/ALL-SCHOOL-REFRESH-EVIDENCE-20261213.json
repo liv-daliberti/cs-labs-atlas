@@ -1,0 +1,1961 @@
+{
+  "valid": true,
+  "tracked_schools": 105,
+  "measured_schools": 105,
+  "gate_evaluations": 1050,
+  "gate_passes": {
+    "0": 105,
+    "1": 105,
+    "2": 77,
+    "3": 10,
+    "4": 43,
+    "5": 37,
+    "6": 0,
+    "7": 0,
+    "8": 40,
+    "9": 0
+  },
+  "stage01_summary": {
+    "first100": {
+      "schools": 100,
+      "stage0_pass": 100,
+      "stage1_pass": 100,
+      "stage0_failing": [],
+      "stage1_failing": [],
+      "historical_complete": 47,
+      "incomplete_department_years": 525
+    },
+    "all_configured": {
+      "schools": 105,
+      "stage0_pass": 105,
+      "stage1_pass": 105,
+      "stage0_failing": [],
+      "stage1_failing": [],
+      "historical_complete": 51,
+      "incomplete_department_years": 544
+    }
+  },
+  "paper_code_totals": {
+    "papers": 567682,
+    "searched": 23724,
+    "found": 23724
+  },
+  "tests": "Paper-code regression tests and repository lint/charter checks; see job log and landing receipt",
+  "preserved_baseline": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/before",
+  "schools": [
+    {
+      "school": "asu",
+      "checked_at_utc": "2026-12-13T15:17:30.886942+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "bf13bebfb5f11948a2da6c6e466db1a5756db8969538f9768808b2b7ce16fc1a",
+        "coverage.json": "9cd654d03dc93c1d2da005557f67ba9a89abda797e6ae605f4842be90fe29cae",
+        "hosts.json": "253083261b0a9f6a7a7ad7347682b365b7390ac1829626a9b7ed806215237762",
+        "pis.json": "3f997ffb0167fcc984f94bd99be160259fea9449591895e4870df57ba2be1a84",
+        "students.json": "a6668e947809624806008c43ec91133473e5e79a566318b3056b68e34c9a6492",
+        "report.json": "212ab20b44ce4703be9abf141c39d3efaa68296d3776e895dd3fa25ac56ea91e",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "f557d958ed55a39fb026398a0661101ba7d3eacf89fc83914322b34957b94b0e",
+        "charter": "a0f61087e2238d4d1bc95d0b70ed3e67352703d6ec8e2d323d2e8da66b9150b3"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:36+00:00"
+    },
+    {
+      "school": "beihang",
+      "checked_at_utc": "2026-12-13T15:18:11.176378+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "23d378a0095cde3b3eeffc0fff1b6e9d799a0ce0d235c459f14fea7566c6186d",
+        "coverage.json": "d9dd7e7b2e28dfc3fa4571908e880f5758eb80b508b214953163525c47cae41e",
+        "hosts.json": "e091e0b41313c0b5932ca2fd5b1ff44907e4be8b951cbe0b8626e07fea9f5af3",
+        "pis.json": "0f56660308c2f0fd81071ca7cebd5ef6d77211049a9a0eab3f502604a75dcfbf",
+        "students.json": "ad1a130a66995ec1c8abd6852d5d740fc5df947733718357d699b20a5f6422b4",
+        "report.json": "6b3505367141963994c7edfdb0d0c9180251ff0f35d47b969879f55c65d9e03e",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "d4926ab7d39e10767350e1bbd2ea5f5221f70eca1202c2ac6c13cc5e40187385",
+        "charter": "2bdf45d7fbd0f3dd0e41e86e5961856500e4686aae5cbf6f52a1e33ab72b9765"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:21+00:00"
+    },
+    {
+      "school": "berkeley",
+      "checked_at_utc": "2026-12-13T15:09:12.716656+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7b9efda05a21b1a5df9c44d5692b9ef913a045588d7074920101ba9eafb16e24",
+        "coverage.json": "f39d4aa721ad48ed32b1f2919b8c6b7995cc6cc99b49257e68d1fc0e4f1e6978",
+        "hosts.json": "c5bd0c35df0e4f16c7366e425cc4a76dc56e14722ccaedf50bde199006ea476b",
+        "pis.json": "540dc8e7af965211cba6fce8d75db6dfdccb1b9718bf2167fcce3f8c364fd2a5",
+        "students.json": "31c1c65eba2ea98319c7380d84cee9f7713f70398a8495b73ff2758dbbe3d57a",
+        "report.json": "3f1b7f3d1e020195e99726447f5ad19ec2f9616087618a1210cadd5547e513eb",
+        "lab_papers.jsonl.gz": "608dc9f38529f6a9dfb62d23e92f1e8c99d98f76709a5795ac85a679fc39afff",
+        "census-faculty.json": "579a967a2a3d6220c14d5d7ebf3315add1a58cd3848eb93d0651d90d6a5bd8b6",
+        "charter": "0308f450e4c2c8ff229d517d047fb412a14de704c763d80cfb9aaa2c2686827c"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:09:54+00:00"
+    },
+    {
+      "school": "brown",
+      "checked_at_utc": "2026-12-13T15:18:12.983436+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "341f4f9f576a996e661f508efb0a099f15cdc83f23c16860ad6f7fb0c73ac4f3",
+        "coverage.json": "524c4a1e6455b47613644427bd9eb9164f4a15f14e5e2206610f1c36f2d0f03d",
+        "hosts.json": "4670d988d2ec0f5a278bb383a33dcc205ab6e694c749e860b291f9c08ea3ba57",
+        "pis.json": "8fcd5eb85dd8e35ce4e101cab41277f707db6d71c58b9327feaf63ce3f35a6f6",
+        "students.json": "a92134e5a5ad5ea6d58c2a348cd999c8d3367cd0052c7df027f1498efb4634d2",
+        "report.json": "5b8583a0c213abee85d805b076ef953e95cabf4019734021235b8120ec16c65f",
+        "lab_papers.jsonl.gz": "a3b1e6e6845ac69c1a093f983351d2d2b891182b3221615e3cb977efac6ad821",
+        "census-faculty.json": "26b771a7c09760e53efd5ee74544555d7fccdff98e249fa91c848a5be2aa1d3e",
+        "charter": "8568d102b4c8b7b06d9424ade70e12472670c48abffcb2c3f51d60b5e176605f"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:17+00:00"
+    },
+    {
+      "school": "bu",
+      "checked_at_utc": "2026-12-13T15:17:31.428420+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "54deaca00726ec393e702cc3f515bb3d056c1cc24676fbb40d6605349b8de415",
+        "coverage.json": "e7d70f5e26abab2b14f6ef4b234dc30b023714d06f044d0d5b7d62421c46b3df",
+        "hosts.json": "f20d3fcf54904aaddd58ca946d288aa55c6e5b9d4d06a1b1593319c5aa9fdcfe",
+        "pis.json": "2f669fb4ce0cc20cb5d23465267d83d7da7dc87da35d619cef04cb0bc47ef58e",
+        "students.json": "406430648d4e47e69b0fae351fd4e12a8f9451fc1b2659c54af955232b53bc10",
+        "report.json": "1f20ec1e6e8f7c694bb57d19a2c8f11c3fe85b390a37cdd8556b7c72746e3bbe",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "2d88aa9865870e82d55f4e6eade6e406349a6f777fb7c4bcb87393f6752f3ce2",
+        "charter": "28de41c3bd49ea432fbcc21f1fd4aef21274234a4ea66169d150cc4823f1e660"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:37+00:00"
+    },
+    {
+      "school": "buffalo",
+      "checked_at_utc": "2026-12-13T15:17:47.941385+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "93b4265b078df9e77ca8221264e9e229f6a82b83524d8df50b0cefd5e33d4880",
+        "coverage.json": "a9e736d101a4ff7e65c70c69c5ebda1354f600902d1824fa73359cf18b22a372",
+        "hosts.json": "b5d41adcb72deb1050c71e6ed64e293ff64561b7515c576d9481e9c8781abde2",
+        "pis.json": "9bf74381be8e0f26e899ff21da6ecb873866c83f71c0ddd802e7fba4fea1ba57",
+        "students.json": "3684ac91d6ddfa3972c4815453117e67f28b28df27d5b073f04a25447d275e5f",
+        "report.json": "4d6cba74b4065c04aa114b69db2604473ed8385eaa6ee18b8ea82d4a6ca260fa",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "62041425460aa72bf8ccf829a21a37c23ceb0d64aa078bf53f2be0cf0c628cd6",
+        "charter": "63a5a79806f643e87842cfafa9a0e2056744f4184894897cfc8abde196f10e71"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:51+00:00"
+    },
+    {
+      "school": "cambridge",
+      "checked_at_utc": "2026-12-13T15:11:12.504895+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "1a054d666daf945e8b8a6a08754bfe67fede4ea39f47a8c1543e96183633cef3",
+        "coverage.json": "4cd69f1a2d4e59cba64b262c8ed9d4a07dc59502e3e5841dbd8a6282be37ebd1",
+        "hosts.json": "64202ccb082a553b215fb87c2a1cdac849045ef934ed46ce03bccd9e3bec406f",
+        "pis.json": "a6b97599a646201e28724320f56b0b3001d295e2d74fe3858d77e4faf12596a3",
+        "students.json": "e98fa68a8f5e0cb36309df21effda51b6a0d711186421a3786428c452ec9af0f",
+        "report.json": "ff1a901cc5841955de7f04564cc5d007d44a2ccc3bb61d3a7daa6514f4b5dd70",
+        "lab_papers.jsonl.gz": "13dbf633313de561633db2402d223628e77a8fa735669a51222f9b93ea93a8d0",
+        "census-faculty.json": "f794533fe315b303433cafd0e9021f8471ac90e300ba283def682c4afbe44ca9",
+        "charter": "fa3db4c9ddf2121753861197701b9977b11ed52850aa0d91bea2f1f4254febdb"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:24+00:00"
+    },
+    {
+      "school": "cas",
+      "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "009fa2d8f46341c365738bb75c0780ed4fb8717925b38ff68f2927aab91d2d96",
+        "coverage.json": "091087dd36f3c752b5d8c8e9fb1b7cf827c4f2b1bf1ea58c7913d791402e9573",
+        "hosts.json": "e09dfb6a7579406da98c7e4460a2aa821d6a46b51fd70284521b4be689eb7b54",
+        "pis.json": "409d99d1a0fe028a15d20e2a1ad8a7e6963438d026b780d0f4c8968ca4a5f28a",
+        "students.json": "cf9328b70ae5c11baee9e6a6692a704240a18ab2e2c21d5f987c9f12f602453a",
+        "report.json": "b7e94ce8a3194f49f43c13f01ebd096b0f6035b2e0e833c10fe5a0db9e234f64",
+        "lab_papers.jsonl.gz": "45d75182abc4b03b769eafb4c8b39fe5c41e53c1eba9e0d35191d2d419137814",
+        "census-faculty.json": "1ea2ecc30c032eed6580bef55e2e8f3eb16115599d19cbcaab499c3c3d7d44e0",
+        "charter": "b9dccb39a82f9a18ff9ea163cba69c19d286bb66a6b01d3c15f04144d3774c5f"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:05+00:00"
+    },
+    {
+      "school": "cispa",
+      "checked_at_utc": "2026-12-13T15:18:13.193586+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "4b24273098971863b539cb9576943ba99dcf762434a006eef789a549565d9c21",
+        "coverage.json": "84ce858a3fc248db5ecf0903f824e4cb3eddacae9457454414a857181303a416",
+        "hosts.json": "b7ebf5e291835b0fedef2701fbff1670f5c0788dc4c5fd1c83b14b53ca90d9d2",
+        "pis.json": "45e42707451b11d6fd8f43680fac080ea9a480679d1d8d0e6c400760e089384c",
+        "students.json": "8e1951996f65c8ed4f3135b221319e7132f94eb0dbc92adf20190e8aa431cbaf",
+        "report.json": "e0909806896fecae2fdf551d01e2c073b857207c4c83c99b55c7e5e53f2e52b0",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "72964f3774326f50b8f87c3ccd410a0348ac42ac8cbb9d58ed5f1e3876d43e75",
+        "charter": "0faf71868438631b6a28592f797829109015a4f7491270d1c646555fdefad67d"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:17+00:00"
+    },
+    {
+      "school": "cityu",
+      "checked_at_utc": "2026-12-13T15:17:48.108751+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "b3a4772d32aea2ab903157797fe5995b4771788772a041b01d3a594588aab97f",
+        "coverage.json": "e8263d182c8fc26f515d96f891b4e9caa224bfdfc81f0c10c76491bc0398e151",
+        "hosts.json": "61e300f314a014884901bf7189ff9224e696d487aa05f8ad21f7a2ad439d9fd5",
+        "pis.json": "eb7f4f99cad531f1540b27d70a04b3372ae84d357afa22f607ff96cc6218ede4",
+        "students.json": "9ea5143d9c30f0c1687e82f245dfd07d678b48243cb67fdf55a781ba7477832d",
+        "report.json": "306e37957d361a7484c56036b12fb442501f19e884d6f6dcc50d35653712934c",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "903d394a07dd43c6f8a7296d6e602d0f4a1993874815053275c619aae519eb57",
+        "charter": "7f803ec4942bbed4824492cb97beddaf700d4ab411aa78c0444775df8824a2d1"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:52+00:00"
+    },
+    {
+      "school": "cmu",
+      "checked_at_utc": "2026-12-13T15:08:17.116193+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6233c4f2f7e003e9e83bf40f077e53fc4ef8735c9dfe988850d7f0fd694e51bf",
+        "coverage.json": "50460719c0b63b7bd7fc687e4d34ace1eb2182b492efb28bab3c06711f5ce54f",
+        "hosts.json": "0edf85fda53b47bcc05292356136f37d11aced61b42f67164a559c2757d21b32",
+        "pis.json": "26314452fb51c472250c68b72c584ae5e3c4817fe1ec91b82b39ee5f5d9aea40",
+        "students.json": "8015b94215e10019bfcd305a76051138574335c62e713cfef45e711a72b5aa2b",
+        "report.json": "8bb0615b310fe5473a0ffe3f6b83210f66a6c3341b7f65a58b5000423b241111",
+        "lab_papers.jsonl.gz": "25a3c54efa857d3851c9c4a61d6d5f9e6a3ebd22d5ad5ff4ace237fa01dc256b",
+        "census-faculty.json": "99261721695e638adc808feacee1af600b680830ab6a7122538820ac06a5688b",
+        "charter": "6fd9852f93824b5d74a7a219d3389267dba0a9e73a05803498d292e48cf4610e"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:09:51+00:00"
+    },
+    {
+      "school": "columbia",
+      "checked_at_utc": "2026-12-13T15:16:13.221277+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a03786910ff9acb8fba1ea0174b72a5eea2be1d96cb086022c26749d5a33fba3",
+        "coverage.json": "804a2aebbedeb2ad50d830b4a6794b2a0038f1ec3ae10b0b7057c698c668527e",
+        "hosts.json": "7a2b359e2b445166423fe99d8e2ab59aa23f7bd7bf10239f5a6d2d3f3ed1c0eb",
+        "pis.json": "7d3668adbd2d1a8d9d209f0174093030a3b924d13deae966036761fb11a2368a",
+        "students.json": "115bdabd3951db741df539764a3fb00d77c376e4e3655f0e40b7e24bda7c9c48",
+        "report.json": "4d5de19e3633ae30b70c8c887cdc6b5a39d028747bbb010647687776493f68a0",
+        "lab_papers.jsonl.gz": "ccc5070222f012406b490c95fac5be58a26719df2925430477492014707220f2",
+        "census-faculty.json": "467f9e55968c03a113625e10880017b0956c311a0b0af57fe88f128010174d68",
+        "charter": "fbba6fd76712b62fcebb93cf50248329efce569f8e6831e872d5628c70318303"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:24+00:00"
+    },
+    {
+      "school": "cornell",
+      "checked_at_utc": "2026-12-13T15:14:44.336991+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "263994ae37a551d14310367f95d2e1791a4981a1a0d6c068ed0a0baaf3c6a284",
+        "coverage.json": "603b2655efaee99a6d4bd97fe2a8a0628f4e2fb3b90f02973a77cf2330a35e0e",
+        "hosts.json": "ac96c09b390e59ba9ec630342ab36c28efd5947896d2e7006e48f9135ecfff0a",
+        "pis.json": "641fb3ceaf59157c627fb258c84cdfdf4e995a4f8042a6be47ffc1f251a202c1",
+        "students.json": "0252e3d515e2d368fbb6300131242e943da11fbc675d73f13eb341efb8528811",
+        "report.json": "89119eb35cb4e4a3f2c5767620d14cbd00e41747defaa1a803ccf6c2b4112dd6",
+        "lab_papers.jsonl.gz": "95b001a8465b8060cb7a6a44abf782831f1d9e428967fc7a320519eadfa89315",
+        "census-faculty.json": "58ade262404db386f7930062e78d72c22b41b28a3af415bb606b3d5f71c5eca3",
+        "charter": "ec5d1cc3e3497a7e35584ce125d1e732d3d576608549eed2951aedfb6a943e8e"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:02+00:00"
+    },
+    {
+      "school": "cuboulder",
+      "checked_at_utc": "2026-12-13T15:17:51.772877+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "c9a7ac9d34c0191ded2ed5082a6b83a6a3ae45729abe30465c8a9cdacc8f5214",
+        "coverage.json": "cc2f43b6e721976a318805546a698dc4f2a9ea19fede21f1d9300c523b809de0",
+        "hosts.json": "d56b8b1eb442f9e03b2f4964268d4b3fac0f1cf6a10e581ec67e46b4d10bca1b",
+        "pis.json": "25cf6ea0741a75271ce9c011a847615f2d4864b2e3494f3ddc2ef3441ffb8472",
+        "students.json": "12e4a0f1d84db59c3d1a59be0f28f64755fd933fc4ba090bad430c66ea838b85",
+        "report.json": "61fa03b1c277f6e2225a5019c56e5efd71d23c09f19a62f1bfcc0877272f814a",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "837016e2f362a45d1ee14779d9172a612cfd756c30244bee32f0f72113fd7cf1",
+        "charter": "d08f396f8916c9aab8de9d985fb8295b0a398dd402ed2dfca00c174b0ef7a7e5"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:57+00:00"
+    },
+    {
+      "school": "cuhk",
+      "checked_at_utc": "2026-12-13T15:14:44.558038+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "f78d0c93a496ade7912d88e8688d73a48c1063653342973627666b9f213e60d7",
+        "coverage.json": "2abb22622d706629602b193a0d63c0a8e4cb1e6451b8ffd30fb8cea297dd8caf",
+        "hosts.json": "45f81c335bec3b4da4c409103006e0c63ff902bd5511c296e9dba96b7dd0f216",
+        "pis.json": "496e018bfc223ed12c3e87c2708bc1b13942d0e275fa4f3eb8f78add1d7ce728",
+        "students.json": "455cce6f9736750d8aa986854b078788edc636cfaa2cceacdc78126097afaf66",
+        "report.json": "9c2d995180ed8fd2bf54249cb1a0c23d4351b5961597d7dc57144741728768d8",
+        "lab_papers.jsonl.gz": "12c17a0413783c0120ba8d5cb12eaa252094df777f46c668ddc0783615354bf2",
+        "census-faculty.json": "95482c718ac15d51e1981654adc2dda98f9b4de1e2630b2c4beb730cb602d9d0",
+        "charter": "921d4cfc93f5dcbcdcb86c43da34ccb1502c1665184b1f71a3d3a2900f719e77"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:01+00:00"
+    },
+    {
+      "school": "cuhksz",
+      "checked_at_utc": "2026-12-13T15:18:17.961774+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "734e990e21300c0b10fa9325ec9a07aedf3b260dc87161ada3b94b4a1032cffb",
+        "coverage.json": "396f038bff8e3ac630d8e031c41223b1d40e2d1dc760960896354c99b5cef631",
+        "hosts.json": "621e52017d98c42d3586b68b112faca50d08614bd6b462417866bea8ffffd267",
+        "pis.json": "26fae1f23830cc42a9babdff797e4fb6b9951f2aeb08115c2f262b3cc4468ddd",
+        "students.json": "15f994c47010dad1923623f08e5d462474a411031a258a746820ed6278827488",
+        "report.json": "676a69e9f8fb5eac7f0c7c192276357ffc3cb24726b3ac061079a1546687c88d",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "20c66c60521dee6a4509f939b0f9fa4dbabc3ee65f958890430a2f0d4a1836ed",
+        "charter": "febc308aba8c0ea1ab1884beb852811231579f3fa783c22689115e597bad16c5"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:19+00:00"
+    },
+    {
+      "school": "duke",
+      "checked_at_utc": "2026-12-13T15:17:20.561177+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "9314f671f51c4553d8c583fc8b85a3985e32584ac5ad569930eaa8767efd98e1",
+        "coverage.json": "8dd99d10a62f66e0de61651de0a0587e4accc32c253f8a15ffcc9fbb63080732",
+        "hosts.json": "c24528602af379538c867074750971df35bd570c74f789bedd4006f6f62750e7",
+        "pis.json": "58ddd4dfa6e4d3b98addff5263b00c3482b2ea26ffd2e8ea1658988e13233a44",
+        "students.json": "63344ffc9536cb129ddfd3b3a44f8c6fd5a7c4530756ba4e3c771135522153f4",
+        "report.json": "4659b638912c8e99f30c991445edf8ea95e4444ed71dcd20f4a34ee99083e633",
+        "lab_papers.jsonl.gz": "eb8990096df6d822202cc944aa63117362b36bfbc0a0ed072eb332f9ae4e47d2",
+        "census-faculty.json": "086ab0f79933ad4d97d736505bca8e9865e96543b01a0c08a1e94a9632aa1949",
+        "charter": "74298a7bf230a65513f99eb13fcfb661134a88b724f9b7a457580e2ddc1cf971"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:24+00:00"
+    },
+    {
+      "school": "edinburgh",
+      "checked_at_utc": "2026-12-13T15:16:44.336294+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "ae42c4fb08766064e14e8b449242b9168153c9af68b0d1e6a8667c7719fca26e",
+        "coverage.json": "bd8e22aaee917ef51354977d6b6f552737957f55d5c595e4f7f9bd659263e2a7",
+        "hosts.json": "b23b4b44036b25fdb6a520d913413af197a680f72fdb74b1a2f445e18c087a77",
+        "pis.json": "ee3fddef412b942aa21fa2c88534437422aa5905b1eca6cb4750f79f2d3d12d8",
+        "students.json": "800a53f5e097d46a53741feadf9171f224045b3981174af56f1de38c498dab49",
+        "report.json": "7d37c965f1e876159e4aa76359079828f03eae3d4c44fa1595c9120ff1c878d4",
+        "lab_papers.jsonl.gz": "39b80a099fbd469f000ae7d5078438a798c219791db9bb17eaa7c7f49f2b64e9",
+        "census-faculty.json": "e597656952a2011ef2bd41dc96f6bff51d5f24a8f3639935149eabef646627b0",
+        "charter": "a090beab2aa9a7183377ec750b483ff4b9a734c3fd7802e05ca02bf02dadd5fd"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:58+00:00"
+    },
+    {
+      "school": "epfl",
+      "checked_at_utc": "2026-12-13T15:08:17.019073+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7c3c40e445636c78eee35bf20f716082969477151cb901ae4b4838a6e072ef13",
+        "coverage.json": "305b9d14fbfa1145c0a0189904a24f09f52b51bdee869dec84b446e8d78f5bfa",
+        "hosts.json": "5e4ec34ab05ce4bef8d20f0ef2178d7921f7d56de9cff927d18c59a87d87911c",
+        "pis.json": "8799729c72414c004cc8a06e74f265a7d8f5c3bc70e76d322b5e97b9fdb13394",
+        "students.json": "4d59ff429186352224ff7454e8c94398502a827088000687d2e340b463916971",
+        "report.json": "13fe705010133adcdef84649c394f6407dac3f63e4fbb41ad4e90999f5054a72",
+        "lab_papers.jsonl.gz": "f46de548943542427d9c5a90889fb2d9a4d839c1808a45d52d05779d2e5850a7",
+        "census-faculty.json": "182ea25bc13eac938e89a4f780f91966d6365233f016f492be4ac83bb4783922",
+        "charter": "02bf45bb0d8a5e60219ec1f4f4a5e98be3099b73a598b5dd5130dc5b864ed971"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:09:12+00:00"
+    },
+    {
+      "school": "ethz",
+      "checked_at_utc": "2026-12-13T15:14:46.602984+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "ef30fb00c9593797fc55bf79ed63af798ab7fc2547c1d728a94307a73f034492",
+        "coverage.json": "67b0e6ed9214b743d5bf2d0d052bb531bb079e66c1d20cfc9e459943a39e6e85",
+        "hosts.json": "9695550bc8818db617a21e860a9c0930e93d28a395e50ec869a358fb4072a2a9",
+        "pis.json": "9577f904df16fd9e7aade4906bb02fa9398e7c3ab317d01600b42f806ef347b6",
+        "students.json": "cbebb8533c623b1d5bb6c4ff16325d36d4ff2155bbb96dfeb94ec00a662686a8",
+        "report.json": "a66000d279e7b3a07df9ab5be2947d15a9da4b27bb77054f21bdb05665459983",
+        "lab_papers.jsonl.gz": "94d4f8f926b8ebec0259da5bd7a91d605689053d223ffb68d0b680b3d9fedbc7",
+        "census-faculty.json": "76f0403a2af8c1a2b5fd3a75393910f1d19d6ce18a6dc40c05d8c2e415218c22",
+        "charter": "3de1bed8b7e68bc31abcad980029d2b2e4fb6dfb169bcad8d57b41ce29b668a2"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:16+00:00"
+    },
+    {
+      "school": "fudan",
+      "checked_at_utc": "2026-12-13T15:17:22.957339+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "12ede0f95168d2488c52dfb0fddf864226e9d491fa1b60a4055165e411f14285",
+        "coverage.json": "046dd8efc7f60c37c99b1795d9103eae82fb101e7fe23b5572a20bc7d3e55688",
+        "hosts.json": "89cf81d78de5e1614d85497c9094ad6fa0d79a47cdea2d51dd6c1f363c04e8a4",
+        "pis.json": "e386bd743165cc59a3437e6f9eca97be2506375cf55e76e7c688bc04771e7894",
+        "students.json": "57aace90d5d4093a5ba600380b147ec64d82b69e88a4940507d606d1fb2e1429",
+        "report.json": "e4cc395023731da5b7ea3ac5a3d9625d13c675deafd2cece14424b48ebf19b8e",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "c2ff6733347704ca90e581cfb31a84cd4d3ddb1fbd07145052964588e324dfbf",
+        "charter": "d61edbd26b475d99225c6198bd948ef8b6645fa948a5fba0204161e985ed9cf4"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:30+00:00"
+    },
+    {
+      "school": "gatech",
+      "checked_at_utc": "2026-12-13T15:10:35.761002+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7dfba8d9e4767846eb234168ed65c5fada77351ad49848110cee96f40add0db8",
+        "coverage.json": "d1a410d10766ea82f6829ba3d81c8182c38401a9ddbd65ca99bd6893ad8ce515",
+        "hosts.json": "c53377d6d0a01d03954f456f349fd01937aaa16b667b32b35ee228a526cb80ff",
+        "pis.json": "77bc17679dbbbbf7cdb9485f9f9736c2f25730b600c56d087c4a07b323c20e90",
+        "students.json": "19874d50c282ebcb0c41909de93154a2e51ea1ab4c3c9b05e449b5c21e8792cd",
+        "report.json": "e0bd83ba80e062a16f696ca4f989fe8e3a28ded4b1abc0b408a4b9126ba76e05",
+        "lab_papers.jsonl.gz": "0c54e80e98b0f22a7406448c77bdc4c9ff097a263159978c520a4aec7c4803d7",
+        "census-faculty.json": "6c2515bd643035cb4f843cbefe1c476620e26ab459389d6c7c856409ccff407e",
+        "charter": "0f8ef5010c45c07e3262d4f3dff4999423c3850535fe3fc2a22d333d38145365"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:31+00:00"
+    },
+    {
+      "school": "gmu",
+      "checked_at_utc": "2026-12-13T15:17:32.284227+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "ebdd3ba2a687e785e29ea084ff1ab3b1e3f36b40765a88cae17cd1cf4eff327d",
+        "coverage.json": "2aa5b8c316e583ab128f2a7dedc9d7d5d6fdc49b7f5d5229950639889ecdb50f",
+        "hosts.json": "d9acc37894af811ff705c314c629575cc54ee1c7c0c7ed9946568bb3798addf1",
+        "pis.json": "39dd3422243caad1f5167254c80ac407e82037e799e81c46702dfda2510a48fc",
+        "students.json": "08bcca59dd30e09f1c73556bd696e6cdf15b6bd7e74d58fdf307aadeed286169",
+        "report.json": "2724c0bbc83cebda01b712608ee8f32ed88ce27a4930f1f4fbd562387badcaac",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "e175c3686eeea66e5869a9d60d89d13f71d6d23cb3df0709e94d6ceaacfb647c",
+        "charter": "4598c63ca9b2025a5c0422a45aee90f2fb4541e9668a241eb036a2323770700b"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:38+00:00"
+    },
+    {
+      "school": "harvard",
+      "checked_at_utc": "2026-12-13T15:10:39.444197+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "f80808d5892d731bb5a988d45dd642046bb1518e3b12dc0ca832b159b37edc5b",
+        "coverage.json": "09620b136b13e47327801f20ecc6e14046d8ef450303268077755e7356b97f5c",
+        "hosts.json": "56c8af5fbff8442390eb9f89d2ce285f90bba3e863ce84c4520f9eba904fd8ff",
+        "pis.json": "191a4b95baf6b180c76686fdd1531e244d6615f7bd8b11f83c32becfc36ad17a",
+        "students.json": "4e05a4d097b5684832417639ed3252d34499cc8bb048692b60b6649acbaa268c",
+        "report.json": "81e27b2e1a9f9c5689ce08d6bedfbe794590b451d43ef46ee4fe218b2c79f979",
+        "lab_papers.jsonl.gz": "44b55296b672bd9b3571669f10bcf35dae16efa0d75bb313b8863d4da8aa81c8",
+        "census-faculty.json": "3402ddc70e02829541ecd067664db6bf687158cc2e314ba81d6a2186b7dcd705",
+        "charter": "5093b2acbbe213e2d015dcd6e292e2ab595ea2a6950e5b5b8caf92a6fda82d63"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:03+00:00"
+    },
+    {
+      "school": "hit",
+      "checked_at_utc": "2026-12-13T15:12:11.288495+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "b89e10523e1d0e5f9ea9a3d9ef60d090821f697a4a0f37dd8e0a19ce411796a4",
+        "coverage.json": "3f1504dfcf237d37bfca220f0e6b6639c2e0145a3fb4e026399e2e7ad396a906",
+        "hosts.json": "62e959b1d5fa29c909d4da807ef6d5606a37e671e6bb561331064ce8d6556c76",
+        "pis.json": "c2952a2128330225080b77b9ab692734f92dce184aa7e79ae89121349936cf99",
+        "students.json": "074d7f772b071e67ecdf949611158b1d7ce8c0b3a1b38969d460735dbf512ae6",
+        "report.json": "3a51487012856aeed8d0f172bfb8eb170c1e8dd9c339e1bc2e5d66c587fac5d6",
+        "lab_papers.jsonl.gz": "686d06cd56583b3afdad0165f19ad29da584f14112392cbf83caffeaa43d1877",
+        "census-faculty.json": "f15ffb7795f2c2ec3eaab905f4ae8e6bd273826ba9b354f9dfc205414ea76823",
+        "charter": "23628537a472be9429ca65c5c30fbbf8ab6dd39e5a68f1a2aeb4e90ffdf0ee87"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:28+00:00"
+    },
+    {
+      "school": "hku",
+      "checked_at_utc": "2026-12-13T15:17:52.637328+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a724715d37c9d16f06c1e9bff6c71c49c1fba260686fa422d93ed72e01005806",
+        "coverage.json": "ce28d64ac8ec94b0386e70d7d04ae2ee964653872d4415b9a933d395ccc6627e",
+        "hosts.json": "b25501403e40274ef447d0ca4174b92eca03281faa1cb91a0fa63a000f7bdc29",
+        "pis.json": "1737ebabf0a21d0f546df44e5f75033280e3af638c02a3a973019da43fcf0655",
+        "students.json": "39aabd444f2342ddbd8fb5d685c0c66f0dafbfb316019e71820dabcdfa99a7f1",
+        "report.json": "47370ca71643f8efe9c0801ef04e46f63482aa75c955254dc0b7671d9bdf9279",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "ad2d86d583816e03264a1e590f3a8a322ee3d46db8096f4ca0d05c4356cfc6b3",
+        "charter": "f6e0a2a28515a432f14a0fdb1e2c9f2f82463e4dd074e0ed269b1c634314c2b7"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:56+00:00"
+    },
+    {
+      "school": "hkust",
+      "checked_at_utc": "2026-12-13T15:11:54.675472+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "821bee22f875d0e1c4b11a689d5fcb83199da7a73af123e156f7adbfb68a384a",
+        "coverage.json": "1832de47c65102dd93227d9ef0cc734992bd138b5c1f3aa187a3cd729a60e658",
+        "hosts.json": "79a61f1ad09b4929284bbb382b31ed5d19bd04ea0de06cfa6fd8441671c51b83",
+        "pis.json": "80356ec46030a40366513a588216b97bdb79da44f736aa5722cf37114e7f27e5",
+        "students.json": "6ac104bd487338ffbf483ce0d34b40a5609dcf4ee3c2bd733cb4dbe745b5343f",
+        "report.json": "f97f28021d14403e9dd08f7ed15c7e9cc77a33d289fc85edf581863b2944c6c2",
+        "lab_papers.jsonl.gz": "5a93d5ba31f0db838f63b851e2457ae5e64afbac8a6891487ff130f63bc8e31e",
+        "census-faculty.json": "2ba7d9d739dc97889fe9da2535547fd7e80619e3d68715dc8ff790399961f509",
+        "charter": "a058be1d4f43fb4889fe475df0d5ab0c5d8569704efb4c6ec234afee2a25a7e5"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:12:18+00:00"
+    },
+    {
+      "school": "hust",
+      "checked_at_utc": "2026-12-13T15:19:18.871446+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "cbcddb2ca3e36b406aa1c49b108ba7aba2aad252e4f0f4086b0ba54ac2492297",
+        "coverage.json": "7dd658de4a59fb52a337ecea205e22a97a01e7e1577b776294d36b0378c86a90",
+        "hosts.json": "379a879ea8727275839cb24e8bc57ee201abb1bd6f18279552dcbd03e94f6051",
+        "pis.json": "b7b120d8350bce961fe38e239e9d09ada9f8eab5bd78b826db3ad66ab0f68ec9",
+        "students.json": "dd9fa9353e5a6953263a3726bb85b21c8568a24d8215967aef920c7df3883a7f",
+        "report.json": "003ebf05f3d90aa568b318c58e6bada5894040fddb2328a48bfdc747b3023d51",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "0d0260fd3c53291348af86bb6e5e96b99c9e82a342a5311190a1ac7f3e5ecb93",
+        "charter": "b3599a181f71383289156e0efa668f72a7ef62fae7a2e63ba42f118dadd1b710"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:19:30+00:00"
+    },
+    {
+      "school": "imperial",
+      "checked_at_utc": "2026-12-13T15:17:37.058977+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "120d38a7a0610600d8b4719c2f4921fda4e387f64dcbb405d59f4d566e305bf3",
+        "coverage.json": "baac6a82cbcee7874a3b7877c0d22939fcc31f6bad31cbde7a2cec61fb2e9c15",
+        "hosts.json": "4f05d207a6bac7a29b39c0503d8b25d7f180aeabda0668331fb3e729eb7b983e",
+        "pis.json": "de25fdaa415783c97a62bbae06f2e68279471bd93805ce230107e5af40623965",
+        "students.json": "5b2a64bc2eb9ccc8b77433bba618833e9784583a4eb86229f779f66854f6f5e9",
+        "report.json": "703119d1eb9ab702f0f6963440a6e63f676de2f92ac727d38f17c559f3bb29c4",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "5310a55177b7a1511d0c59ff419f417e802fe313e7e3ded40cebf839d9815ef5",
+        "charter": "0bc5421d71bef93abff1f908445baec58a944dee9274d681dbec189e75113c8c"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:41+00:00"
+    },
+    {
+      "school": "jhu",
+      "checked_at_utc": "2026-12-13T15:10:47.460123+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "279e73145e1dfcaf24e29976d36dad83ae7b847228f275ac3b380b9dbff1cd1a",
+        "coverage.json": "dcb35c9aece3bca24754a3ab8e6a0676bb3bcb27c1acacd11978d0d9efe3f717",
+        "hosts.json": "a6e7fb191c4ccaf6a543bc0c49049b08d64ea85d2f4985c7081034eee0b82eba",
+        "pis.json": "b121c0df9a15a7d9ef70fc0848f7f75eb3bd629eb3806dd3bc00811d63e681d1",
+        "students.json": "00dba651ac92b1874c5803c9295a6bb61d513753e326f3503eb88bd77faa2a95",
+        "report.json": "cf5cce4e214a43415810760fc7236a20338ffdda583127f7418089b229a02ba8",
+        "lab_papers.jsonl.gz": "083a0e667073b766066e32082b4b852ef7d53bbdee678ea6dd356ec04e40e2bf",
+        "census-faculty.json": "7dc11aff9615c5c26eb6bd47660ce6b75cce8c7e071a31907dea6d0a59597ead",
+        "charter": "fffbbb8d9ed8a0d35178c716cb870c6d28d6b0a59706bf2fed60676db58cb339"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:08+00:00"
+    },
+    {
+      "school": "kaist",
+      "checked_at_utc": "2026-12-13T15:15:33.622182+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7effcd083fd969cb89b2cf2536ceabad90fe34880a547cc7944ded79f7415c3a",
+        "coverage.json": "30051cb15261c227a7e87d25440f51355f553fe91f641f83f219662df120e11e",
+        "hosts.json": "a449da9a259fc4c53623f5fede99ecf123b3681f2491106444201ba3120421ee",
+        "pis.json": "290e7fddc4c81ce3d21942c652877d946209b4dcbdcfa6c8d9a715a763a9b611",
+        "students.json": "f0ca31c079589a61492fdd0210658c309c6e108d4ed7c5567f8329899139d072",
+        "report.json": "d3754be2525b9148eaf03d560d0bf209ce635fb71aa3995ccc52ebd765637dff",
+        "lab_papers.jsonl.gz": "cddc7989d770829012ea50fb6e459324e576e2e4ac3910f451bbd7f0c095fa7c",
+        "census-faculty.json": "74a87d32bab8733efab017b44f1395a0586a791d401b4d157d705da6c0ba30d0",
+        "charter": "d5c1d0f3d8e55fda645752b1bc101e66baf372cfb078405efa6328e8d8ae4cbc"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:47+00:00"
+    },
+    {
+      "school": "korea",
+      "checked_at_utc": "2026-12-13T15:19:30.901891+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7af0bbf269a7d8cb17c49ccc983717304e60ca789450a0e2298194c91acdb81d",
+        "coverage.json": "e5646d2423df9fcd55f9cdfb55852c442f2c2e54934a73bf78e7e81e4d7ae8e4",
+        "hosts.json": "15c5bcf6f2a77fe17f0845bd82f735044181422d61b9e47672649faee008b6c3",
+        "pis.json": "e3b491de0a200bb75d32b38b6f3d921da8d09d30313bd11e3bc9d7b3b33fae04",
+        "students.json": "e1ac6d9b360bc15017008ff01616a3843cda3e0c8163ac6535727843b6bc5471",
+        "report.json": "1f679f52fb90cb846f4e5e7227efb35c5c2858e96442bef10414ed430ded07cb",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "68f23bbadff7b0165eeb302d391f4925f446f38d2d0759e3f29cae93b74ea948",
+        "charter": "4c4c46a1802d9aec715ad9d78a358b926ab8d034e09783c22a9d63391987dbd0"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:19:33+00:00"
+    },
+    {
+      "school": "mbzuai",
+      "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "e91ea41a497c7a881bd266bb0bcfb30cbf459c764339530c5de54c5acfd708bc",
+        "coverage.json": "536fe98646d1563e5c62816aebb29ea891ab116c660ce3159c23e0880ed5a600",
+        "hosts.json": "bf5363930186c655cb859e2d394ada7f5ec4058a3701bd9d12776f42062ae21b",
+        "pis.json": "f294555bbb8f0372f5bf7fa193b80e434ab455aeb3d4ed6757b8136f966b791f",
+        "students.json": "68107a7cb79e13de50b400014abb5f8802adae96153b48eb0efb7f928b682368",
+        "report.json": "3e30d734fad676592a2f311d7af0bcddbac2090ad146f0070e8b3768b0ceb53f",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "35658248aa4fe0ffd0128504636742eb0d6709530bbd75f76a5d2d0f098a02a5",
+        "charter": "19e580ad433208127b94bdfc2db3bb5b3aa02ab80922f99dc5a833637f127be1"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:59+00:00"
+    },
+    {
+      "school": "michigan",
+      "checked_at_utc": "2026-12-13T15:09:54.560601+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "0dbec4d3b04414db9baee910e7c3a8ff31c0446aa5ee808a7695b497b33b62ac",
+        "coverage.json": "c2eb339a0b6cf24ca595a5e0d4100ed604f52174abcd9885dae3f4446b605529",
+        "hosts.json": "f4df95f8a86ee0d4277035d77d1c87f59b7b39dc5c4570711a227b95afefe662",
+        "pis.json": "e6f586edcf2ad796275e597abdf22449867a209b875069ddb8a3e034e5248ae1",
+        "students.json": "5355ca71657ca7270788181f6ad9693bbeccecc1edd475e61ae3ee4a41f98d96",
+        "report.json": "4a3ead518d1a106b926b7993a1c9bfa586d3ee642a08049395f574fb50e6a4c7",
+        "lab_papers.jsonl.gz": "d9bd9da3110071bafed62100c9c4c906823fc02c4e9725cc13b77a4d96e0a8f8",
+        "census-faculty.json": "1195b6ce0ad5f045e9a68be3283c3694e803cad23c7e7ac8a9efd8b008af88b3",
+        "charter": "4eb9ce5cc7a8465cd215653ef6b7c7b5ca44fa3726badec66bce2c563d50d781"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:10:47+00:00"
+    },
+    {
+      "school": "mit",
+      "checked_at_utc": "2026-12-13T15:09:08.492514+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "40a1ecfce828bb66e7d014c0bcd5d6761d91aa4d3fa83edb34c477572f45b038",
+        "coverage.json": "3155e3ba9d77fda9a1fb210714cd1b7caeeeb5bd9634e69a0f9be3332e3b2575",
+        "hosts.json": "2b94840c71cb9f747e3d03cf6424cca707456a0d2e9c0d9ccb46551c3ed76911",
+        "pis.json": "6831bbfe181ae583de25572790b40ebab38485619a4864f450e83019b77d3a14",
+        "students.json": "d1a091d8e8746ef9621c3cc8858676395aebd6428263a00105badac9bc6d01a6",
+        "report.json": "3a9963ef53d12ce6dfd70f7275ebbb01d70af29033ff93b216f2386bc1f58dee",
+        "lab_papers.jsonl.gz": "831f88393022bf0b5243a9f89e8cd1572b238c269f4cff057cc47fa9649482f2",
+        "census-faculty.json": "19848146ae2a40bc54e5ec6f7841843216f126be4f6ec71506f2dd9ae249d99a",
+        "charter": "472282952d9447c0b0554556aa97facdd8fec6860ab99e414bb7b252494755eb"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:10:17+00:00"
+    },
+    {
+      "school": "monash",
+      "checked_at_utc": "2026-12-13T15:18:18.831713+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "e247c19f349b7cf466eb6fe5ea1c83ef3bf34c94ecbffe76b37b5801ab02c284",
+        "coverage.json": "ec0697598f8a5a2f068e7f173af7b6b93c9a6db6a1d47ca419f0599c666e9276",
+        "hosts.json": "3c8fc2673899cf5218bd3b8ef044473846286ba726abe44cc4d652d047a8e2d7",
+        "pis.json": "2af08c31140c4a1587bda6cf2bc21fb188fea109f48ea83ddd6582719b9362e6",
+        "students.json": "079cfc3d4105850aa7c97dce34a9fe85a9df2adb40e62ebda8b771529c191203",
+        "report.json": "0cba0bbc5ef5d5bc08b998eaf66dd24e0546c9c0dbf6a89a750166175ac0fd31",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "19d5116a3cc8ab6ffb2d8e4fc73a1b252aad1f300c34b4c10eee3f9756bc788b",
+        "charter": "bad6b53c290eb3a17f2d650c964ef98eb862eb4bfe8e347579a40b324f0fe626"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:26+00:00"
+    },
+    {
+      "school": "mpg",
+      "checked_at_utc": "2026-12-13T15:15:58.703380+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "32b815105a646d451bdef58aa6cdfc9de255e9d41dcc538cdf1c70cc545b5b24",
+        "coverage.json": "1ffdae1d6717f731e68d07d792b89e1d38e4c2632e5e447f815d81bc03602c79",
+        "hosts.json": "9b2595558b90aae83f64245bcc3cb4ab7d33418f4f8c3217c4073027bfc1c4e4",
+        "pis.json": "06f4e6f58532ab02aa350b9f02e110d70b220b87f286693b72bf6e6bb077d999",
+        "students.json": "f87b4ebb0baeb434f226ae9b5fa3633d1e2125f1ed3a70013ac7aded7ec51c10",
+        "report.json": "caa0ff0dcb24ad08712fd26f37f17ed74112f7c866dc3b50beadadedbf9f3034",
+        "lab_papers.jsonl.gz": "1dfa6b3aa680c263640543bf742eff53f4cb3d7edcaaea266974f40e4df25812",
+        "census-faculty.json": "c5ec89e26204608a4ed898741cd59586043b77d508b6ea4ff60dd6de3ba90116",
+        "charter": "ffe86ab4468775c773bc072ec053b8606e09a32962198f79ae39d914fa9c0c97"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:10+00:00"
+    },
+    {
+      "school": "ncsu",
+      "checked_at_utc": "2026-12-13T15:17:56.458764+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "57fd13453486c7e18fc0cc9744d270a5480d38b083eec16c0d2c102a19af9cf2",
+        "coverage.json": "fc555dd12455f79a466c3c985e7be47d1d660bf1e5db7261103a46874cf1cb97",
+        "hosts.json": "cdc872d671c3b728f4a7c082ace5396f3cc4e8975f1bc8cc3ccef183817c9ab3",
+        "pis.json": "94065a5a4b924038c72eb541997aa532929895cb1f9040d8f223a440ea336a4d",
+        "students.json": "dd4fdb09978612e5c122b704fbf5de41152d6b0c234a3f50eb0ab2bdf5c59ad9",
+        "report.json": "5dae55fa374b46f74fc462c317ce6797e3456750d613f9de12be97be8de8cff3",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "39ebb0a5c06362a1e84828e4072a767a6e14de3a1be46218e09487b4b1b761c0",
+        "charter": "2a830cfd7beca07793e547b03c1e37206388610c07f0dcad10d505996fbe6d05"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:03+00:00"
+    },
+    {
+      "school": "nju",
+      "checked_at_utc": "2026-12-13T15:16:05.797955+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6ff6a0679168b84294c6d77f91de8b1767e9b1d8379b0783a3e71388bd3ff8ec",
+        "coverage.json": "54ce288fb5d4b1c20fbe207c82372004ca6b7b42f9634713f9b3192806003979",
+        "hosts.json": "3d7a7bb923ef5f96833cc5615ae3d90e9e42535a44f95d33a96ceedb6de4f976",
+        "pis.json": "1fe49c79fbe174ae6179485bfd9f945579732f33ff62e564d58102948e9c8a59",
+        "students.json": "87ff925dc0258376b5c53c9eaef55d063959072678ba92a98f590020aec11b24",
+        "report.json": "d925255b73391e79eb281d5e5150da5ccbd57842538dff77ccc9183887477aac",
+        "lab_papers.jsonl.gz": "65b82b297e61ee923ca0c19577216b970ce60036892d6ab827c0f178ecc9c18e",
+        "census-faculty.json": "08377d1c8db6a7684e56adc05edb18fd59aaf48b0a18fc649dc35898599363c5",
+        "charter": "d9979c38919ad6a154530c886266d98b663b6fb235f5749a5d1a57cda6ff7722"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:24+00:00"
+    },
+    {
+      "school": "northeastern",
+      "checked_at_utc": "2026-12-13T15:15:47.845414+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "d361b850ae97e4988f5cdf958844bd5c386d3fdd0cbbfb9aca1a37c0818551c4",
+        "coverage.json": "098991de3726ce1d8ce0263ee63a914f550e164c3a3cc63a9b20c3b7046e9836",
+        "hosts.json": "618b7c838e820bd141d3e70bc19528e5d4be7b0527feb8e841b5913881a7338f",
+        "pis.json": "2fb0df5987007307f927be2aad32cb7eefe484f03d265f1ca929334e7ce5fe0b",
+        "students.json": "a17608469c7ecab6e05401ccddd13d5d04697a72f03ee6d93682383cdb205936",
+        "report.json": "ab48ce990c82c1de7630a9e0b6a374122cd3505325ebc3271e7d1814fe4a7101",
+        "lab_papers.jsonl.gz": "1e04c34ee22af74c68096e1e9cdffdc903f11618e8cf9cdebfdabfe2a4d0c05d",
+        "census-faculty.json": "4cca82137b73a4305a632d61ebdcf583dc7e03eb1ece70e843ce1a693554bad7",
+        "charter": "a22971e3616a11e7e8db38904008a3c65d779510b2a746bf2c1570ef5b0183bb"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:58+00:00"
+    },
+    {
+      "school": "northwestern",
+      "checked_at_utc": "2026-12-13T15:17:06.107282+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "9b028841d5afed28360520a73427da14e4493f1d4852c44b2ee5089721a3d400",
+        "coverage.json": "284989841a7d35eee6a179072fbccbad1094d182c4ca09943ecde97fb51819c8",
+        "hosts.json": "c6be2ca98026e95d2acf5df9e451f5994e4d7040f33820f01bcfd13d6355d9ee",
+        "pis.json": "e5dc40afd51dde8fbfeaeee05f8ee05b3b21077e57f92d6ff9b6e2c663c030c7",
+        "students.json": "bb8d3bef622c34db30654f2aa7bcf675d89959da71b5cd6eec4c9aed3b2f9ad2",
+        "report.json": "967ee243efa92ddf7ec86ccf585228001bba21e340040b1362876bb647b03918",
+        "lab_papers.jsonl.gz": "c2a6b5834d7a7dae0f31b4bb27014520b378dd64accd1037ad9dce3ece5bb31b",
+        "census-faculty.json": "1a10a13b3ec9969eab0779994ef3114d918ffa494fa68a96a46b50fdff6da350",
+        "charter": "1ec4a21431cf0d06a58e0f438391d95d81fd26ff55f22cda05a6664cf2c991bd"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:15+00:00"
+    },
+    {
+      "school": "ntu",
+      "checked_at_utc": "2026-12-13T15:13:04.291484+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "8603b08da2b36112ba00057d062e9d0591e3e0ae0f3ccf3c0fb3242278514f99",
+        "coverage.json": "0517d2ce1e5962e0220c542ff879238d5ba2928e747f1fb59fea7154722a5f4c",
+        "hosts.json": "1c48a558a0fef1a0c7a8b0b382346cc7db11af9a0c756ae96a29e893747334aa",
+        "pis.json": "f52aa83fd0d1cbe4ad1e9910e7f191578cf54b42a679ef3514a03004c40820d4",
+        "students.json": "cec85c4df5ec4d46c0af7ded88ee65fa076e5823352c3dbd099d9e55650c3f75",
+        "report.json": "0c743ad893942efe92e269376ecaa3952fab32e9ad48ba90f31306e3da5fa072",
+        "lab_papers.jsonl.gz": "e093be5b164fa343eb91bcda616ecc48c2c1dcd6858633af997b5a0bb50d9ba8",
+        "census-faculty.json": "2e00d02b93f0d8d2ba03057a47fae16f9304e159505ed040bff21fc051fc481b",
+        "charter": "862ff65aef232e98e7ad351624a96f83c528cb903ebbc41f368f40b297d61eaa"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:18+00:00"
+    },
+    {
+      "school": "nus",
+      "checked_at_utc": "2026-12-13T15:15:01.807348+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "5456beb242420b6decb8fa202b587661a47e526aebcbc98ead3b56fdb2968841",
+        "coverage.json": "377ca6774b358be6a57c755908c0950633585a371eab654202363deb75f7e15b",
+        "hosts.json": "aa06726145c820743d7cac52e84c08a442112ab6300655b25580917f1d7cbd6b",
+        "pis.json": "60404133035b92f12bfa472af197ffe7444f252319313087586c5e3bf9c6ac1e",
+        "students.json": "6c751f2207b1ab137abd186b967e1258a07f92a63dac09d87b31045289cde2c5",
+        "report.json": "d7fc198639e9c980113270cd29e5d6ac81a0340feae565e1f4fe22df2a7db0ff",
+        "lab_papers.jsonl.gz": "e4527eaef300340268cd919b4106af88a25f22777ae43829ca29a957a1aabd2d",
+        "census-faculty.json": "84be164ec4d7644f2a6cf25fa8fbca548d42f8af54c881b3698700534ba496be",
+        "charter": "77594d669719d504143dc0dfbc5d9fffbd71c65190e91cd5d05c00f38958273e"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:14+00:00"
+    },
+    {
+      "school": "nyu",
+      "checked_at_utc": "2026-12-13T15:14:25.809569+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "563762fe716bac095eaa113fb4240676c2ca7019b693ca12ca5bd0bec78355e2",
+        "coverage.json": "a4878828c02948da3e25df6c003032523f5015e88f917a7359cd1c9d0870bbba",
+        "hosts.json": "16c3a5c42ef3cfcc788fb665817e9384b567c950aad752138504a375e3e9f812",
+        "pis.json": "79b967348332b7d21bae7f82f33152a35f203528f7d28935059d363df40183be",
+        "students.json": "bff6383df67c306ef170c138afc3862ae5939f2c81381006630f9920bcd4c37c",
+        "report.json": "1b9a30bb32ecf1ae8cf2a81ae45971941efdf8069c3b8fb83f5600567dd7d7fa",
+        "lab_papers.jsonl.gz": "85a0d5343f87713a18a8402c272499fea88dbb0fee45a007d365e7dbbbd52355",
+        "census-faculty.json": "18abe3c068a0b243fac440481bb1140f9a308b9898c280bf0c16a32bfd301981",
+        "charter": "b194e188c844441ff32b6d8a715440e92ea886101d3f84c7c0289e72b42e4b85"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:44+00:00"
+    },
+    {
+      "school": "osu",
+      "checked_at_utc": "2026-12-13T15:17:57.186925+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "aca4641ae0eb625a61c77d57e9cce1e33474a961bca10e58d2452cfda3309b9a",
+        "coverage.json": "afae362ae0961018cb0be0a1f7c285c6b77329bba9f77ffe5562d748a102e508",
+        "hosts.json": "ce24d1aea417a9742318a2733fb1c32adf28b0f26104967ec24b86fa5bb6cfea",
+        "pis.json": "aa02040488459c78ec7ffc5047180586756c17f0984cc1d108079b9431fd7ce9",
+        "students.json": "0e8201fa6e13c326032eecdf773015d7de0c234041cd0aa165ca0d7a2dca23a8",
+        "report.json": "9702aefc9edafa1435e83805497d636dc3465a34b49aa235b215b60e385c558a",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "7a9610a1b7bd430b153d1331da1fe8e016d9e4903faba574e884e479fe5d8161",
+        "charter": "0d1c17421a5468ca0decfc524a1d9d03f7c0093aad894958d7debea7061ef0de"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:59+00:00"
+    },
+    {
+      "school": "oxford",
+      "checked_at_utc": "2026-12-13T15:11:08.834252+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "572538449824e71fb24f0d879589ce25c8a5af35d0165f806b72286a076c10ad",
+        "coverage.json": "265cd545e9affee099da25396562a14b41a508e5b11563bd0f6bde15be4c8181",
+        "hosts.json": "088c722bfa275fdd77a006c4728e692b35927cc6751d3d8eca91018e94191dc4",
+        "pis.json": "cf92ae6aa99d612d933c2ce13b64d8f4cb95ad3bb6daa3038a28f966072e9e74",
+        "students.json": "0fb169e9301e193ae25bc322bb495e6876a6f131b014558bea6b3f559f029e2e",
+        "report.json": "6bd9d5e6ef3507ff6602de1a0cbfb378f386a54d1348bcacb1430ccefc2da8a9",
+        "lab_papers.jsonl.gz": "2a9e6714d5fae16160266357b07be923fdf1824879e62af90c3ce3bce4e8e8fc",
+        "census-faculty.json": "6c663c4b7417d71b9a9606f1a142e9c5003c7ff6befcc501921e2b98b8cac2a5",
+        "charter": "c95abaabb10e48d22a9852f287b6292d290a52762c69977132f725884d2c2cdc"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:35+00:00"
+    },
+    {
+      "school": "pku",
+      "checked_at_utc": "2026-12-13T15:11:56.516656+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6df00f343444e828b43d78ce1a2895abc60dd85c4e626d0c109ea3c7af1a80b3",
+        "coverage.json": "134488350a7c5bafb4de9284752e9e62128a92c0a9ed8ff83ff36f45effb9d99",
+        "hosts.json": "fadbe69e752c0e542ecbd1bdc131790099e2d4bab7f078b017e38cf2bb051d49",
+        "pis.json": "3a145fd8a3731caac3dd4836ae0742287f352c4a30c6d3fcdf5366af64ae3c1d",
+        "students.json": "d49fc27c8e831551a806f4c4731064e79405c74852c444313c31ba39a94e4f02",
+        "report.json": "ddb235e7e2aa2c10b4661fd591ead5f486100a45a9994630d147da94ef10fa17",
+        "lab_papers.jsonl.gz": "9ab72e9f0513cf76a127dd485e23d23bebd906670e6bdb9d203a502c231564d3",
+        "census-faculty.json": "c67edd92368a6ac61a70e24ffdbd75adbcce39a58403c5f07a873f2b437ceca1",
+        "charter": "87f622752c4ce7f09dfc4863e8517e7b5a6b57966277cf82f4855e780d74e052"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:12:11+00:00"
+    },
+    {
+      "school": "polyu",
+      "checked_at_utc": "2026-12-13T15:18:19.275508+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "c1934a5cd3870ab99f5ef84628dd26795c3d19f5d9fb816f77fa80af95fb5089",
+        "coverage.json": "5d1a12fd1e8bd7e0db3356b1fce1cf8dedf787dcba7d8333378bbe2760e205a3",
+        "hosts.json": "a1dcae1b2eb96306eee39bfb9d8215b59f512c798f83d6ae71f797aaef92e1d8",
+        "pis.json": "60afbef35f9dc6fcfc98b1d34f438c8aec884fc44a967df28102677e7726fbd9",
+        "students.json": "1c63ef5852982b6117cee6cd0735d79571696efc9a5d79ac5feaf0001ad8bcf2",
+        "report.json": "a7466c7a356a70833615bbb7f48ef35423ab76bae0c45f47e03f007ba24b4348",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "9a2a17603f47e8573f935d659c9e83c8dd210211ffb2cbc32d2b97e5a9380269",
+        "charter": "297aba4d79762ce17d17ff51414e1a72249eb2443de1c45f8f9b469ec2a4ebeb"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:23+00:00"
+    },
+    {
+      "school": "postech",
+      "checked_at_utc": "2026-12-13T15:18:21.357651+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "d65b4f8718429c0954dc33f3398b182d71721837b4cbb748f5658f16e1fca18a",
+        "coverage.json": "08d1f2412f0f41b6a0d165455c2e496e7f32a3b8b065b011ec383afb16a02b26",
+        "hosts.json": "826d1f27aad30837fa921d2a33e527bed77e9ee454662fa6d81ac39f3bbbd505",
+        "pis.json": "d2aab9918c8a54ea6770fc849f554259c23e3ff4b9e558e9b4206946d74eb65f",
+        "students.json": "41fd3ae9f807a8374d56807b10c98fbcd6cbb3208cf4a353bff1c50683b8d2da",
+        "report.json": "22c5cdfab4b5d5da2fe6bacd202671e107e874e39d6d491c2191be365cc51f63",
+        "lab_papers.jsonl.gz": "e640ab72143b309d56385fb87b3e8741ba1e20b769c8811b813ebd2f6830c2dd",
+        "census-faculty.json": "1d4635bd57aa4bf58cb83b51a308e12b4032e348c90e23be46cb3c0e66b77904",
+        "charter": "1fca73f1d683cd50a4fe49e248157aef6aeb691cb5988b1a0c253d0ac4e3ec64"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:26+00:00"
+    },
+    {
+      "school": "princeton",
+      "checked_at_utc": "2026-12-13T15:08:17.045380+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "70f344c905d26c76e77e2ed57f087488f004aca9b9082f48d34a1e89e67f731e",
+        "coverage.json": "603b2655efaee99a6d4bd97fe2a8a0628f4e2fb3b90f02973a77cf2330a35e0e",
+        "hosts.json": "7deffaced0a23342562fdd2eb5706a50293821711f440babec88f640603630e2",
+        "pis.json": "6981789f0888bbec7ff62c27f56e0c0a40b1aa65138b21ea606bf38c52fa731a",
+        "students.json": "9af2cfc132165c5eaf775e743a95c1560e1f880d6fa7e474238b7c31b892f07b",
+        "report.json": "b0145d97a75b5ede3f59959c74934258e8d070d64c09724a21bac06aab249a65",
+        "lab_papers.jsonl.gz": "7ee3bdf59d23ba090c014e2dcf1bc2579234f8e1c9272c3b213a6585e1ee6bb1",
+        "census-faculty.json": "5bf880cf2f5ec11ce4fefa9c3785ffa193e40501d6f33ee30895304acf5a4e37",
+        "charter": "3a40ed1ed1345966131a56581a452fa940e2d4ea27eb8facce8aeb4c2a7c9451"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:09:08+00:00"
+    },
+    {
+      "school": "psu",
+      "checked_at_utc": "2026-12-13T15:17:23.441403+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "db1bfe7d7630ad96fd90c2806682cd315c21c1cf7a9e0b9b3140d7abf436881b",
+        "coverage.json": "eaba7be82ff91fbf558de735bbf1078ed0675d8e10be1d4987f3454cc63589a6",
+        "hosts.json": "de3ee729d2f5cea8d5030b737e3a5c0eb41da9d35decc8ab3da3f568bf615369",
+        "pis.json": "5bf578898dd8a48e2dd7896d85526e3a6bb7d9416f4155da32059a4bd89ac726",
+        "students.json": "0911fd2586fc85c3b4181e38e0444edaa9f064839b9dc617e99a68bb5d10509d",
+        "report.json": "8329a948e48a93ed8fdddac4ed4f43776baa97b1319d829d84d2454505b0269e",
+        "lab_papers.jsonl.gz": "237e1d48a45de5c55070d70bb2612d9baccceec01dfbeb50abeb7852cc642337",
+        "census-faculty.json": "f36d9489dbdd4a2ee2d3fc5be6b4609f4b7ddd6dc58620c10ecbcfdbe6d25f59",
+        "charter": "b16fe71c7da11f8c9ed999ea44fb02727e24c3f6ea392923c93b5d8df3bd9280"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:32+00:00"
+    },
+    {
+      "school": "purdue",
+      "checked_at_utc": "2026-12-13T15:12:18.561688+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7e8aba709f3533d64c4087f05888f17954802d25b8bd92a5d92913e847eebc9d",
+        "coverage.json": "598bb00e5e7c28256614c00c777ff3884270dabab802e8e7686c44e94bc11003",
+        "hosts.json": "844572dec6fa959e908cccf16beca497f987e6353e26e9ee8824c00cc3500a9f",
+        "pis.json": "9e7d5b42e4018b1380bfc46ec825858ad1a9337b8045e2e51405abd0f4b024bc",
+        "students.json": "38359505fb906a2ea2eb0474e0999deab88e7821cf200b31df8c0d6dea923cd9",
+        "report.json": "bcbef9ec440a5fb9db1ba3a884cf5ed3b61a5007b37bd534b8ffe90937aa7529",
+        "lab_papers.jsonl.gz": "b76251bc0f7472f313408feff25fd5d171ca1543775f5e30f08be6ab8f0fab4d",
+        "census-faculty.json": "34c62c91795152294e95c2f8f240b32102441c6d21bc8542888c43dade4b1938",
+        "charter": "4450fe81a64d65504f67fd04ed9ba23ce097d8a86f455c4e230cd244a437638f"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:12:46+00:00"
+    },
+    {
+      "school": "renmin",
+      "checked_at_utc": "2026-12-13T15:17:59.584908+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "23fdf45354e3e5b36eb3227e4de902584dcce5c5bff32d91f3b6cff0705f9da2",
+        "coverage.json": "2d62ce45528c9a20ac8b29dd74ea547e70dfe1c664e6d2f4d674d51778636a9d",
+        "hosts.json": "450fe6f084d53bf0701ece8ced2e909e325527c8f8487190bd58dcbe9186c848",
+        "pis.json": "d68851054a59bd20fc05f3b1f2606914f69b698914d2ad061755b309bc9db032",
+        "students.json": "88d6b7dcfa91a5c4d137bb7a07113118db34626fed61bb116291daee4956f7f3",
+        "report.json": "361a8a0c1c57b6638adf7c66f6fa2f1347bfda1584f844361cf3ea5ff503583c",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "61a3c78699a7a94dc77905431765f930042a6bec5f0afc4168bd2ef055ceb022",
+        "charter": "f94d68391979d182e1fae86392135c3935f964e38c279d886dedffa71a802e5d"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:05+00:00"
+    },
+    {
+      "school": "rice",
+      "checked_at_utc": "2026-12-13T15:18:00.222727+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6c2b68a275994c5a3f287eb6e7f6151a1f87a101e210d2f50ba281c9df61ee58",
+        "coverage.json": "5efa51b4107e39d542c8fe452be3cd17109494d0a42368f3141cfe95d2690d88",
+        "hosts.json": "ae8aed1b0ed6f63ad03d623b299e387cd16748aea86d8b601fb369699e6f5a92",
+        "pis.json": "39ad76c53c085ff1e3b2e72bab6157b1692a55c0be7ecff329e90a9224aa384a",
+        "students.json": "b5e2481bd15904f16739012f6fdb8138ad0999ecc2284e58184804027a535fe3",
+        "report.json": "45c268b43b7909030c4ebe329c3e140e9b3c746ca3bc5337d1a5405be60c9efb",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "171c90f2600da432c6bfef48c3e169569229cbbe16090fbb770f3aa939a493ba",
+        "charter": "b7fc6e2e61612349777297d44538298a2d8cdc198b0e39c7527770cea4474f92"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:04+00:00"
+    },
+    {
+      "school": "rutgers",
+      "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "f6501a40c222becc0ba1580dd45f4dff804a384e24a2f1dd9e28b859cc822311",
+        "coverage.json": "f5d307935caad04c271a97ac524dc9f98bc3174e28e5cc49c262b00e83290ccd",
+        "hosts.json": "34b63ef370cce2329839182774cce2edb1c7c328d752158bc1e22965b7ab0c87",
+        "pis.json": "0466e0430dd16c952d1b252dfee934fd1777fe4b6536792ae957c09472348e8f",
+        "students.json": "c599f0089d42779002d7cab0baff5c172019b6e0f233be9007553d96abe70ac7",
+        "report.json": "85f58371806541101cf17a50e107e9282d5e713d8c212aa8f2cf93607f39e399",
+        "lab_papers.jsonl.gz": "b50ba7313fc6fa499da8203d575fdc1c7c6e6ea687f8b28bac95e4b205d29571",
+        "census-faculty.json": "113feade780ada5904c5c4031d4bb73bcbe2723c2c25358d2bed15c41c2208d4",
+        "charter": "3430e4545b8bfb916c3752b588e50e84a930085d2a74332c7b3aa40e4dbcd17d"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:23+00:00"
+    },
+    {
+      "school": "seu",
+      "checked_at_utc": "2026-12-13T15:13:38.855253+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "d7a898734b54c8cc338746b2b03e7e3fec2e02812222074c59f9d787d259e495",
+        "coverage.json": "6ca7ffa006b83706f7c0aef405470f3854d1d7e4792b0c42def50ae26a14f7f7",
+        "hosts.json": "ace5c20972b466a93a9f250c0cb0bf9eeffaf6b27f56ecebc17510365d8ac7c9",
+        "pis.json": "71f0c7167856cf283818394523d3e28d8499d20b62f0aa4408c5b7b07a82ad1d",
+        "students.json": "23a877f65584a5d0d276aedb307a1f241f6bfa12104a569839054c4b3e20c91f",
+        "report.json": "970f1ed99480bebd2cc5017b688af43ddc501523b50cda155065eb7897f88d53",
+        "lab_papers.jsonl.gz": "7a8511f8d33d0015703d6626df1654ce952ef00ff6b92902b52bb4a0c25d3d8e",
+        "census-faculty.json": "847500325cb9dc6827cd47ed5adbe19922e17f6f97afcfaa19402d598a7fd2e1",
+        "charter": "97d8828e4864277a1ff7fc9b6ba80cb5efdedfe1141c89b752a7923cbcf9f5a0"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:13:52+00:00"
+    },
+    {
+      "school": "sfu",
+      "checked_at_utc": "2026-12-13T15:17:37.494186+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "617c41e1d91de814ff8c53fbc900c50f390526a8aa29fe60dce304d0b1e67115",
+        "coverage.json": "eceda662f1a37717e5776aa7b0e92d554fe1b8e0da7449e7faa2002a6c371b85",
+        "hosts.json": "8c11d94f0ee429bf76530702ccdb6f3b79dc7f2fffbbac25e150070cebc259e0",
+        "pis.json": "9306817d0f933213617fb27bff5cb8d16cc78d3b0676ef2453ba5e90cc061a16",
+        "students.json": "fca3a574f16658b1b84514f27d48f7b4f30ef5dd3f5e0014c1dc8ddf6d9dab36",
+        "report.json": "c0912630a103650d7960e070de656a8a48081cd83a47d86ef1bde94cc707f377",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "0c6c71aeb844fd880340f8725bff4af3b1bcb2a25db16294ebbdd00f42de3ae5",
+        "charter": "8c920f52679b2c9bdd9be671e0aceadd0f1b84b1e3860a49404f78c5c29bee16"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:41+00:00"
+    },
+    {
+      "school": "sjtu",
+      "checked_at_utc": "2026-12-13T15:15:02.458611+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "5a7e2201ce8c01d35347a2469fe9b8fb00ed839a3b9ffb88df88f6b2572b44ee",
+        "coverage.json": "c5a9f0e5caf1bcb0827b7bbd9224edc4037fcfb6219cbd0534b711f1c0565dd6",
+        "hosts.json": "2ecebf9313c5753e10993dc3b8d19c920733aa27ad91d9ee6b3f1ba4e50ef9f7",
+        "pis.json": "0f70b41bbdf3c4343b62b9b159e53735d23b06aab37d8def3349027d7478ba4d",
+        "students.json": "35bb85c557c7e5d0682461b30693e13aa51cb498dbda9137d66ba5fe86f34e36",
+        "report.json": "9ab3244202b6534aa51253cea6c89a8079eb1020c7b599097f9c02a64dc1eb72",
+        "lab_papers.jsonl.gz": "bb7ab67355a365dae6eebc48eef291940f3daba4874e639fb95b1b51f024c9ea",
+        "census-faculty.json": "f2c83dbf9f38c1c07930f1216bcd03307f5e4c13636e81ff2c185a3e0f1c7e39",
+        "charter": "05aee96a71ac306e8f57da8e6639d10581d06234ebdf4aa61ec410c0177986a9"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:50+00:00"
+    },
+    {
+      "school": "smu",
+      "checked_at_utc": "2026-12-13T15:18:23.682744+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "37efc9bfef74b61297efac997b5ab326870ed0cf71914e0c9f655e37b883fd26",
+        "coverage.json": "95faea6bebccb0c231a59e632c2eeabddb2f6bc8a81d4f8b75afa5b9b406fa0d",
+        "hosts.json": "08b8abecd5bffbd66abc8613b09c8862b3ab9dbc2ac06eef8c5cf687af74652f",
+        "pis.json": "68f19f7b4a98dece8fa852aebf8b48f1b3413e35b7d2e5ba4270da89834d9b22",
+        "students.json": "e6911664e5cade12b34d00fb8d2a2e6d139aa8c3fb0b0d1789badddb24cfe7f6",
+        "report.json": "c9e17c2e54fd85c6b8c699dfb57de4b43d508a728fa915938f251da1564e4ec6",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "42f31d446eff7d14a706928e3641098308cfc6c7a36802acb03213207393a158",
+        "charter": "2d6ea536824a2c0e05e63620039b4832c38f152a4c7f6bbbe925a26f7b9e0750"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:27+00:00"
+    },
+    {
+      "school": "snu",
+      "checked_at_utc": "2026-12-13T15:15:58.904130+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "199cfbe0f832b0e1d272298bbfb02a4a53e2f5b08b15c5b98102961860b2f440",
+        "coverage.json": "0a57d4d0e7862838e9470c9ffb28a7411e3b969020ee95ee6fb71a76903cd88c",
+        "hosts.json": "42a2390725cf657f56bfe9dd58a8d40c790dbb6e424d9b2d5fe32b5f8ff04ab9",
+        "pis.json": "e65e3460836cc94faa6b84a535c6cdcc7179443f278ea0ef258a3ed20a0f4927",
+        "students.json": "0f149afedb56ebef406dc8dffde3616be5ecde738135aca8d21dd242cf75d896",
+        "report.json": "e2e859bbffe17540bdd878c8681b27584ca49f6077882d14b2ee075cc4c81195",
+        "lab_papers.jsonl.gz": "0650a1454ce6806d23e296ba5e7f6a25b87fbfde5c70213fd4b9da64c984c9d5",
+        "census-faculty.json": "952301d0e5158abd613e0dd029494ec6d6f54420e086bf8c0d9ec3bf8a19262a",
+        "charter": "30ab9ee4322bbee8fb5d982bca2469d282b61c78c37927e5211603e72b9aaa88"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:13+00:00"
+    },
+    {
+      "school": "stanford",
+      "checked_at_utc": "2026-12-13T15:09:51.856219+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "118cf5cf744ec670f8238f93cb701d746db54e435d79f3685a73dcac38d932f9",
+        "coverage.json": "489b427dddbfba306fdffde6705dadce9aafc948d603a6d3913ba51d162ded79",
+        "hosts.json": "297579c7c5bcfc49a878d5923f09a4b4cf9d54b6490dfe05eb9fb9b984dff3c2",
+        "pis.json": "606bcb9c1871af987aab7bc73b1b08c80664c471d02f32c504cf1c7e3e9c9710",
+        "students.json": "b2c8ff4a156850781e11462dafa140ec7fef0671eb2f0125acfe73e1a5fb8d04",
+        "report.json": "6df3f5189b12bd9e64891002fb9000ac57204f35aa52865f55dc00ef3aea7efd",
+        "lab_papers.jsonl.gz": "588632f7029ed699200419b63710d93fc8676502090af7a738a3b3122968071e",
+        "census-faculty.json": "f1f074d30f06a4dd9263d94fbc0f21d3612af9bd59e8968fe5e014b8f5c26677",
+        "charter": "003ef7b93af2e206f548b513f525a2d36afebb961b987a02ec88105c4044b8fc"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:10:39+00:00"
+    },
+    {
+      "school": "stonybrook",
+      "checked_at_utc": "2026-12-13T15:17:00.744383+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "c4fb13e564981d9b7038dd4db442bb90f24710ef93f5b34ef1592368ec12edc3",
+        "coverage.json": "286d9e7fc4096548045ae2852c355e0288a1e03e20a16e80a0f8f94eb03b9ea3",
+        "hosts.json": "10fe5b9fecf169b15d81ce965b1d0122f875cfef82c5d6b2402ea72415c6841f",
+        "pis.json": "94028cd1a6a78fae57381a8262b976ff4cb63dda1b96a06c273e88b24d614fe5",
+        "students.json": "3375b5a6bb0d28aa08dad08aa4e922ad592b55ce52dc649dde874a7594ea5236",
+        "report.json": "0fc93bb4679221b14b0b76a10457ccc7bc4b2d2e2e239bfb2ec278edc609ec75",
+        "lab_papers.jsonl.gz": "27213c964fd484ff94d0bf3725e3ac36271a7d7365d3fffe245e34eea89c10fe",
+        "census-faculty.json": "c700611d34fe3461717b442023eccaec28dcbc56eec2c258d12b35d9a72ad4a0",
+        "charter": "c3b5ebb4cbbecde6d16c4025e7f61d23611e80d69c41cafd2218c31fd8e3b81c"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:06+00:00"
+    },
+    {
+      "school": "sydney",
+      "checked_at_utc": "2026-12-13T15:18:03.766854+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "df767dab8a23bf903cb62610996ff2d4ca2aa4b720e1481bba484a07dc96ae8a",
+        "coverage.json": "78c518c3fa1df2bfd05684d81122f5e67e8ec2a9d865d937b9846b31954a310a",
+        "hosts.json": "a809e6b0f3a803af02b04f0be2b1351a154c1ef0e6b0377f8c88a99c465ddf38",
+        "pis.json": "f6869cfdbcff4639063640108cfea49ba8a528e6659463941b0979be0eef14fe",
+        "students.json": "c0ccc1c11a50d8e4be0adbf6459169cae71cfb63c7fb3f811364e7361b48a58d",
+        "report.json": "7caaa765219ec5de2e80fab358125e299b79dadab7aa8c9bef11cb2b1ba477c1",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "de05653971432ba443c6fbbdb4188db46aab0dd849dd83b0d3478c6fd629b81e",
+        "charter": "436e9af54c333a5c6f0ca2cf258dd75eb9e503a9bd74d3534bd09257e7590e7f"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:07+00:00"
+    },
+    {
+      "school": "sysu",
+      "checked_at_utc": "2026-12-13T15:18:26.058646+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "fbe5552d11442d7a6e35573e223af7534a56067021d3e0eba9ad36d2c1976832",
+        "coverage.json": "5c5b3e3d5e27d04abbeccd43600bc9de5796c9ec400a6534931f1136f392cb50",
+        "hosts.json": "19073afc2d6f704352e90ddd77891852bd06f0ebacacdacd6e6a950912dd3f91",
+        "pis.json": "396503dc7e1299e45a811831d7e1faa33fe87e0313765a534c43eb8076e0e956",
+        "students.json": "0cfa1e5714471155816076dcbcbb70dc226257a6bbdec8149d2eb1022226b5ee",
+        "report.json": "6ac0e6a2b494aaa4663dc8e47c1443191981b803a1cdcaa6338fe81819237d73",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "d169be646c94981c00e9572e765467f5987ee2e685d8ec5965145896cfb7d008",
+        "charter": "8bedab1486f38eb50e940db78df7ec0263ec408fe950f8f2a8f05e597a5df617"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:27+00:00"
+    },
+    {
+      "school": "tamu",
+      "checked_at_utc": "2026-12-13T15:17:38.775414+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "1970f5d114021bc343907bd87a5e89df06e7ee67d9d5114e6eccde815e0737c9",
+        "coverage.json": "c5f079371242bedeccc6697e5d20e8ef5bb611f976ef6694a789a1f2799692e0",
+        "hosts.json": "b9bcbba5d6b3d6d24d113780fed97a4e7addffe7d3879698a32cc0dbb23b1493",
+        "pis.json": "e6d84acfd1b5f67a01d83b15a68477d26de429a513196e8828f5cf61fa12feb7",
+        "students.json": "95be20412bf1b2ea19114e78b2102d819fa64c1a44e2eb3d71f19e40001d23e5",
+        "report.json": "158a4b3bfa0dd261018af57f0ebbec23c32ad83324dbad851f90603a311c11ff",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "0e580ca7a6e74bbda08152b32eeb712a008935c1d5c083c7b69ae753ced2c2e6",
+        "charter": "4dbd4ae2adad3c77117cd218e886d60567727c97f0931465121ea08a48504b2b"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:47+00:00"
+    },
+    {
+      "school": "tau",
+      "checked_at_utc": "2026-12-13T15:16:58.755170+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "c93899a2430ee99f3613f73d6ea4c704233c9192bec165a8bda467ddd7f4d998",
+        "coverage.json": "b9778793a42e13954985aeb4106761474f0e4645f53c6a462bfad83088a173ab",
+        "hosts.json": "cb2918e4e6dda83e2f30e08ccc87b7059384b052970773c1132a113928e8972e",
+        "pis.json": "23d560517ea4c1481ef54730701efa38493f611a4f21b5b2abea6c21eb083698",
+        "students.json": "7051ca0d5fb3a72456739b224a86f11ff965328bf0d85dc6f4585b05208f09d5",
+        "report.json": "e52c24244034a9960746e022385ded44b335a9b5ad16b65fb18d9c55a58ac47b",
+        "lab_papers.jsonl.gz": "9c130b3f52a55e18638de22f3bbac8aed689f95c5de8730dc1d93eda2a782d91",
+        "census-faculty.json": "c5a7ab42fb57b259a33edc0730f2d7caaf9f7c6b0dd011aa2ce17af099eb123a",
+        "charter": "391876215eb93309c9cbe677002227dada7f75830b834426b227412d9348e2cd"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:06+00:00"
+    },
+    {
+      "school": "technion",
+      "checked_at_utc": "2026-12-13T15:16:45.219545+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "79f762171ed83a4f4948e8531092d1b5dcbe6f3d72435642d3c750c536059e7a",
+        "coverage.json": "b850522c24cb79d2565a977af3f9d395558eed25ad485992c7437de1128857c1",
+        "hosts.json": "6fefd30cf797053644c7f04c01280d493bc47e27f97546e9fbf8a5b1501afb79",
+        "pis.json": "9515ea046df49698bad81f14024e7527d3736b863fc0b0c227a8efbe0bb587d1",
+        "students.json": "54bfbe1e1a44e0dda6a7445cd309dd6d36e26b51b3ff08da0230f664cc058bb4",
+        "report.json": "f3f015ecee0cafba425efb7e63f022af2407e12dd9b8d89185563c32e73f50e9",
+        "lab_papers.jsonl.gz": "4c29b8c03ff2eb82f4d7243b29e3b9b512d0d89897d477f3df9f827cd57cc275",
+        "census-faculty.json": "b6873b7c0934c1624bd07d97726026c6f7c7a903fc0ca26f542217a1703663cc",
+        "charter": "8acd2921c90d23c5b142fcedef1a300101fd1214b8e44720c7a7afc1537b9027"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:56+00:00"
+    },
+    {
+      "school": "toronto",
+      "checked_at_utc": "2026-12-13T15:11:25.253032+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a39b3e5176028a591d4477969e47405ad3c958c09f61154a92407808cd32a9ff",
+        "coverage.json": "7d5075e1a44d594a59fcda9e2c10271ed3ed7c171e235aade8b840a5fefa5cde",
+        "hosts.json": "a4f74618acd734e6d318cb896b2f8491ba96f6b6aa0b2a4194e5e1b357db9fb1",
+        "pis.json": "36518b818d72f044e3bd8f5d7348db7f3e3ded38716d6be54587650ac1a06bb3",
+        "students.json": "323ccdb5e6df92df4ecdcc9750876f4ec566c4b467e5eed5babfefa38e62188c",
+        "report.json": "e6c149bda8fa8022d8bfb28ee913fa26a14a383668720805e92b59fe04b3326d",
+        "lab_papers.jsonl.gz": "dbf89a819d9cf74b26708c17b3744437df55c998eedd8e0b65ff396460532a5f",
+        "census-faculty.json": "e128cfef81058a2172f12ae92e5872c3090fda9708c9b888d434a0fb758fb838",
+        "charter": "e0b474b4dd0b45dd66c2fa1a705a5249048864ae257338f796a44a0553ceb7b3"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:54+00:00"
+    },
+    {
+      "school": "tsinghua",
+      "checked_at_utc": "2026-12-13T15:12:21.937277+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "94b6b3d8154f975c47befb440e4aff6ac855cf1c561b9db9e974ebcfa7dbdacd",
+        "coverage.json": "96f1712b956366b2317e559e1cf0e2318697f68d934a8b99f29fc36b430354e1",
+        "hosts.json": "50d3ae336510448e994b7e5ff69a303326d6cbdf01a14246f7755a984f00ad76",
+        "pis.json": "0c4af94c8da4cd5cffbbda5c5831239eae1b5341cc6c19336e1bb56f07d0c5b8",
+        "students.json": "ae25c859940caa9814a8c3b124f593e3e508ca5f6c49f313248172bbedb3ba4e",
+        "report.json": "2b46ead4fb34606e164b266fd59466aeac32b0d3f707dabab328ac3b64c715e2",
+        "lab_papers.jsonl.gz": "e1ce716b47371cc958883e48a568f9391730e4953edb95084edc5c73fe1cdf3f",
+        "census-faculty.json": "d0810e00f8cc8276b34f0f2e8f8479330745f087f85f99f9a057f173a7aeb46d",
+        "charter": "b771f6e1e410e30c397fe4f7654ac328ed74a1fc59b3dbc1019805e335906aab"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:13:16+00:00"
+    },
+    {
+      "school": "tudarmstadt",
+      "checked_at_utc": "2026-12-13T15:18:04.352301+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "4dcf522029b526d55f16d7c514fa3fba506fc446801db4c9e3987e93414ea31b",
+        "coverage.json": "a0c0f3d1b5bdc9fcc01593195443c81f001a6ae8135147c4a4e688a8337250e6",
+        "hosts.json": "069030c1d0781110ee6ad3c50b060a9b60181b3141b62dadd61e0fd1f661a2e9",
+        "pis.json": "ea880403d95e39abaf0b5816f255da2f0aae799252f6d0c14104fa6d48ded40e",
+        "students.json": "7b4ef5b65253bf26f71ae3ff4c4cd70f773bfed652151359ad0c6af16f7d5502",
+        "report.json": "0674302637dac1ac6046de8ecaa301f7ae6a12235fbb7df29e4b596407f383cc",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "4e387ec47c5f668c0e45b0fd244d7524252473e470b5fcc6c50ed328c55b4ab7",
+        "charter": "cbc50c33b26bbf2574ec7e36d046f5db2746909421b219deb2f98055626ee6c4"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:06+00:00"
+    },
+    {
+      "school": "tudelft",
+      "checked_at_utc": "2026-12-13T15:18:26.670170+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "ba20e175a320c9c1a114f15fb898b8da4c9d4b01fd0cad94c659a740b729338b",
+        "coverage.json": "1a9a0167cb060ce0214c810be0f69658670c837e696172155ce00c11aa4f8dc5",
+        "hosts.json": "1687daccbbb68669bb0670c9d5a426a78dafdc7d40b0a592bc99f557243d7d8e",
+        "pis.json": "097b21066d3fcad57c4b0fb432cb9148dd8f86da116f46b26e79fc5515950b5c",
+        "students.json": "19e5fe0f1171e4c00ec3d5bd828c3f0ca23c3fdc415483152941ff0a7392910a",
+        "report.json": "3bbbb363423d946f0009ea7e4dced3f00f2cbbaa6fdd49680e2d36fc26a16e7e",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "ee689a594b425955ba8160965529f9ad9fbbe2eef6525e557afd94a9995e35ad",
+        "charter": "2576a8a8fff33236ac6124bd72a5a42a7746129727ef9aff44cbcc532400bba7"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:31+00:00"
+    },
+    {
+      "school": "tum",
+      "checked_at_utc": "2026-12-13T15:16:24.573862+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "9559922be9504903658e8430b283c19d5aec1798c965ad38de92b3daa7fe17c9",
+        "coverage.json": "ce5d1473976ea975d03b50d0e722781316864e7d9410f80627d95bdb5e67766d",
+        "hosts.json": "bb0c3f0e75db07f8ab1e10310c80fb4ac5718230cf90b93a1f008f8eed2b032b",
+        "pis.json": "4f09331dde1df1c42c420ce50761b8b084d2bf6007a05443859099369f99d464",
+        "students.json": "71d4c8799a1e80ffb07d43d894dc0b43b81fb4de1ee0589aada6c52eeed5a0f0",
+        "report.json": "98af53202a8d1b9e076c889bb89af9d7fc86d084f251657924ee285252182120",
+        "lab_papers.jsonl.gz": "c43709c12dc6dea83ce5c3ed673bc9dcf2fed165c39497b5f9898d589af41eaa",
+        "census-faculty.json": "e5939035765515339e04a3845e408111e9f083f7b2a86080551605de24c493f8",
+        "charter": "7a5bd5f10339c1940f0001e5e24630d671fd70eb8884e0404d921845ba061662"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:44+00:00"
+    },
+    {
+      "school": "tuwien",
+      "checked_at_utc": "2026-12-13T15:18:05.208099+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "46d74e2178273467234703c29b8baa052402642859f8f619ee0af3b870c951e1",
+        "coverage.json": "bb7561410eef52e27a5662dbd9ca5b3d3afa371b629767de1bf5fbb0568917b4",
+        "hosts.json": "6427da45c4126bea91fab83a45ca5168ea8785f02b1f141d9831d7d50a5bacad",
+        "pis.json": "f79df83a534c2aeeda92ef0422d1b1c7a0445fe51441238fe6a03a54779e4dcf",
+        "students.json": "3e739a5979d50580b3f4db6abf43eb80949a00aa72809ead4aa750c40eb2cdd0",
+        "report.json": "78c4682e388a00bbcd0a26dc2c7c9c627e4a97b8592d8b9073e9a033fcfd73ec",
+        "lab_papers.jsonl.gz": "07180fcbbc8a6ac0e62db1b316994aebddc80203e7bb394c59d81d46695cbbc8",
+        "census-faculty.json": "5d9a5aac3ebe33ae5fe2b305329f5c4002f2b77e9e1953e0f78daf39f313c75d",
+        "charter": "59c749c651f2132331156c72c5d305ff9f9a05e4e2df8668d3542087b67bf8ab"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:08+00:00"
+    },
+    {
+      "school": "ubc",
+      "checked_at_utc": "2026-12-13T15:17:41.627604+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "b787966efadb7bd632f2816d37cb2a5f807bad26e2f04f99aafe4fc4d6724ecc",
+        "coverage.json": "7e3c164f14390bf81a8f82bfb021af050e05163f364555b6f75ebb0398d950c4",
+        "hosts.json": "c1492b16cb29c4d89be351976624a744b540f3c66635fe0a726ec5a92b7fbe82",
+        "pis.json": "7db4fd73cdcdb7ab2d5e5861f550229569a3509c52206c0b4d3fd5ee6f04df8b",
+        "students.json": "46025a4e5b7bdf13ccc3810efddccc069f49e774f56c01e4b9e5e14868daa10b",
+        "report.json": "7f417d9341486708024d714cad2c70413fbf5ff378a5aa05a35f8aeeb78b327b",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "8ba6458339fd868804eb170f334f2fce6b3728fc7f1f20d3241420bc063e6309",
+        "charter": "c6ca1da8d2347f36c0cbad7d804e7c69b6e61fdf63824da1d7905deb42ca065d"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:48+00:00"
+    },
+    {
+      "school": "ucdavis",
+      "checked_at_utc": "2026-12-13T15:18:27.550008+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "2ab7289dd8bad5938fe0b4b084aeb74acc18caf7f3f01211f35dfdbd52eb8026",
+        "coverage.json": "9c171ffa19a703002581f6667fcf577164d9d29c60ea72f874324caf64a29942",
+        "hosts.json": "829a175e4317c0c234d35c6888747296a55349ef723468acf5b494770150a0c7",
+        "pis.json": "1a2dd9a9c73f364b4e0c32da37b862e5bfb5cbe501a6750a76573d29798a3d1d",
+        "students.json": "b2c26e21113a9d4e256be0be64dc49fad5ba3e761912bbb442d91cce6e936740",
+        "report.json": "be1319dd702397bd822f51e0d28d29b21857b386441f3baf9706241c7bd56afd",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "b5e61284b4e17680b4216156cd5dfa6ed7b47259d20f14f382efe7a91a3c7c07",
+        "charter": "099709e1357b55136a075c0ee853b96918814a65fd73cbfee83d2bc7da4e71a7"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:32+00:00"
+    },
+    {
+      "school": "ucf",
+      "checked_at_utc": "2026-12-13T15:18:27.665979+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "e29c22c11f46d5abc3c16ba8e660edcf5bcdf42dd3ba52cb1728c9e52fb30489",
+        "coverage.json": "1891e3065d31ac18dbe9b86c5c40b2e2fbb56cddec522deb4a5fb6cc5b624432",
+        "hosts.json": "98f5d31f0b347fa341179650e2f04070741e0afe3235e1901c455bcb9b7a3f90",
+        "pis.json": "5dfbd5440c4a91e27d49192dcf75a30984f0123b9ca85ab23c86b6eced64c4d6",
+        "students.json": "5558ea1f649500336b31a74591b1b9763cec674be2fbe3abb2b61fe08e6046b8",
+        "report.json": "647af73ec78101bf43fddd087f9337fc9b7ce0a5d86881d53686e0987315c3c5",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "0bad9cc2a49d5bf4dad8b3b25934af04d55ebca313c4603869519f34512bc580",
+        "charter": "06783d1716c780462484ab0dc898dc374be62575268d9daec9e6ce35b8dc0887"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:36+00:00"
+    },
+    {
+      "school": "uchicago",
+      "checked_at_utc": "2026-12-13T15:10:17.406702+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "4207430a4a7f65549f051ac710c5fb2b6d0f32144d512659bca0953c7172d8c6",
+        "coverage.json": "30076d3c6946b4b41a6eeabc52a9bfe0fc34f190dedd49bea2d64d46a19d3276",
+        "hosts.json": "760464b15bbb1eed7dcc26951527a1411730c7b0778f018c14a80b0f488a6f9d",
+        "pis.json": "1cd4330832c7d80a7c0ae3b618f49cee0d08dc6ff90254b446f5c5c4c3897f3b",
+        "students.json": "b11174e71d8321fd456c58de81192eed4cefa99e4574ba9684cc481d5603b310",
+        "report.json": "b2a5b9774515c86f986de3fb717649df39777d9c7e510b793b47538bfae3b59b",
+        "lab_papers.jsonl.gz": "d2711ec0031abed7337e6683de447d9c08b532f7e202f02be6e55de4f968fcfa",
+        "census-faculty.json": "269277f03aa9b6fb07b1b64c4c1ab375bc86b6d989d74702022b7c66744e40a3",
+        "charter": "c0fa0c2f8a9f3944f5e5a5077f481a8b784d6eadf86094b290aaac4bedb565f8"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:10:35+00:00"
+    },
+    {
+      "school": "uci",
+      "checked_at_utc": "2026-12-13T15:17:07.247949+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "63fd0c9d698d12df5f910079f2c90537fbf5792bf61a030fc3ade3713163a4a8",
+        "coverage.json": "d79ac47c00194a6ac520843391c8e1947c9d9206a86926bc44e7473e7d807387",
+        "hosts.json": "16bee9c69436011be9f528728b8cecd791ed17c0a8383be389dedf9b40f3f6fb",
+        "pis.json": "338298f3cfa0e0845ab2836f5490619643d8a41ca526cf139a5fb042f2fc6f01",
+        "students.json": "8f319ffe5126a2b191944b96ead864db58116e05711fc5909581d3bf312b317c",
+        "report.json": "c5cb412075b87d6748a2b273817af539b9922be21b0f6bb5227a66d9bb12e09a",
+        "lab_papers.jsonl.gz": "f70c98c6c6097b8bd6ec44176876a74e7edf966a093596aaf89e6b27ff5ad819",
+        "census-faculty.json": "61949ea359d94cb34dcc45b28dc19c689d407f880864d7989160bc3977aee391",
+        "charter": "710ca3288d41b7cece3fc27dd2629e3ceca5dbdf289319573a416d78a4dee44c"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:22+00:00"
+    },
+    {
+      "school": "ucl",
+      "checked_at_utc": "2026-12-13T15:18:31.512960+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "09b276b04c1454838c05ad0cc182072de3ec25540bb13a62257cf21f508e84d2",
+        "coverage.json": "598bb00e5e7c28256614c00c777ff3884270dabab802e8e7686c44e94bc11003",
+        "hosts.json": "ce005830184962c16db744313fa73e937b4051149d995a370d1e1197c0ca3c1f",
+        "pis.json": "bc69c6d2cc35d331b2ee6bc1574c6d40dfd64c7d4b11b870bd3dff0b7a3f9ce3",
+        "students.json": "2c27f7d9cb3cc20ea5e03956108ecccc170de537edc33d767152061cec16cb81",
+        "report.json": "6d6d7305d0003eb435bc0536db46c47449d4bd40d8ef647df9be23887a2d6865",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "9d13757184ed4b2e8c3bc9c531a9273e966a7bb967d0e6b0d6d22c4535cd34ff",
+        "charter": "af930913e9688a94c1f5239593ec8023e1d53d2ad1f290b31690373d005a1bae"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:37+00:00"
+    },
+    {
+      "school": "ucla",
+      "checked_at_utc": "2026-12-13T15:16:25.397544+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "acb439de9637b5afc00c4a81d0414249faa2d9c2250b0b6e6062ca88ccd7a88a",
+        "coverage.json": "28448ead3093fd5191b4755acbb5d29a7b78bbd5cde4bc3eff82fd65e2ad72ce",
+        "hosts.json": "0cf6b2c939b03b262d0e5a345eb8a9345780df8d599d54891d483ae5f47dec54",
+        "pis.json": "6c28796ad7f571bcef9fe4703acf818c5333b76bbce129dc4be92bad84b82a35",
+        "students.json": "b34699d7022f573a77d1b1fa940f5851f381d864a27b4b8b4dcffac9fff95837",
+        "report.json": "a58f2fea270915d1183d484fd290b58836d7bb6011010c3825ad7310a432044f",
+        "lab_papers.jsonl.gz": "a5def829a465ffcd85fe4cf61a3599fbd152aff89444c2b1528bd2a044c051b6",
+        "census-faculty.json": "ab92b1617b8e7b950b2d0db63b89b3571b763dd7e7f4af5d4120952981a69de1",
+        "charter": "e6fcb697782b61a4205639a00391427d49adf86b007feeb4ac832d7361717fdd"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:43+00:00"
+    },
+    {
+      "school": "ucr",
+      "checked_at_utc": "2026-12-13T15:17:06.894143+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "37bb24bea80560d1b47f60877b56c8bb2313ac033399c220b8ebac7ca1ae084f",
+        "coverage.json": "5900cdeb1d09a88b1c21f1e144c9e65d76810c602b9975107fc6d569d3d910f3",
+        "hosts.json": "da070a2532204bb8e7f71c585aed0e60652038879557c842e596dbe1aaf060c0",
+        "pis.json": "56f818c586532abdaa3abf946c87ff3729206a5439c6510d65ce5e47a91782f8",
+        "students.json": "35d8f1212c9320529dac5f94447aa56ee605915773637b6319742641f344587d",
+        "report.json": "96828a36944d5f5e6c32c22051f9b0eaf61a8e774d4e6cb1b5a06f258eb9a227",
+        "lab_papers.jsonl.gz": "94d4701e95b4eebb9826111d7d74c17d32b8fa3316d039acffab8af64bfd9505",
+        "census-faculty.json": "2990bda23d1b63e7a59dd621fc4ee7c38193362b6a7488ce05ac1d01e7858920",
+        "charter": "fa3024d5c0acd40e9203157e6fecb785307a4edc25ae6df247ffe6f4bcf6da7f"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:15+00:00"
+    },
+    {
+      "school": "ucsb",
+      "checked_at_utc": "2026-12-13T15:17:41.891446+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "8305c51c74a7bcc946a17549af772af2d87704156731e8c10176b6a40c95b2ae",
+        "coverage.json": "bdd5d8a2ad476d3f6726afd1019fb87e18a7dd0716669c0f6df64b02a72dc4e2",
+        "hosts.json": "6bd5925cacecef04f1117261613b1ce4b88967258b093b71f6931b62f68b6068",
+        "pis.json": "f0720dd399776ec56b70074e5ba6e216e0990228492eb9b9ae80cb77a7fa7952",
+        "students.json": "878f1cd164a2ff9d4997635e769fcb3c58a2ed55c60d1f6184b80257ffd10c84",
+        "report.json": "fe6f8acb01ade63ae85e91426c008d82c3bb211e384e51c1c036a99bd350f13d",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "d8a1ee827e356e4ec810da78b836451605a8636b2319df0230eabfd654544dab",
+        "charter": "e043fb90fb52500b2c4d2411af0898049d3e998304a941addd170b28abcde9b8"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:47+00:00"
+    },
+    {
+      "school": "ucsc",
+      "checked_at_utc": "2026-12-13T15:17:47.681070+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "3ffae80ce1f0a520278f6d827beb52109d00cb454e2737ae9caed6eddb7e62c5",
+        "coverage.json": "b8c83144805f3437476c1790b7c71f6b4e84a4543d6b75b3ad363d066b56520c",
+        "hosts.json": "dd30c15ccda936f9d336c72b93f292bdc264d666d7eedbc89c81d0223c4965f5",
+        "pis.json": "f24f8ad0b11fcc5a3d4a25f084162f621954f49ca5864b702f95866b2883cc86",
+        "students.json": "5b4d0d7e580f002af372d02b5edeb9076717e99d76cfb977a0450cf90180e974",
+        "report.json": "8fc0f6104e1faf2e2900bad8750574134899fc799b76c6b6ff3b00fcb01f2b7b",
+        "lab_papers.jsonl.gz": "46f2aac485ae1cb3a34bdb69cb05e6df7770b09ced4da6432d655b5efdbc2a29",
+        "census-faculty.json": "c585af7de970276068af6c8f400fa18814c3b672af259a4bb852b3f51f934f21",
+        "charter": "fc13bacb708a89f2c79154ee905a0f72d0b1e19c1214246df3f9b80e9bfe2d25"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:53+00:00"
+    },
+    {
+      "school": "ucsd",
+      "checked_at_utc": "2026-12-13T15:14:18.480364+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "08c566a4ffff577a9faafe590d3e152f0a5c346e87f3c1202a9c41fc9465d763",
+        "coverage.json": "57a0a244bb4aac14b3da7d3125e2059534dd082f89e4c34bb1c112c5b5cc8fed",
+        "hosts.json": "3f8d43c26c77e83dfe8ebdb1e02708d495d188658419d88eaca13c12fa295285",
+        "pis.json": "d5d1c76ab80c23119de828705a0592e6475ac6a4ce8438014e93276ca981dc48",
+        "students.json": "07c7b9bcfdf498f95bfa9dd3921514fb7be3479103008f3370580b937514bfc0",
+        "report.json": "2ebd59cce6a1d108b3865439e9e8d6b319e8c4376725286cb901c3d2a07a06a0",
+        "lab_papers.jsonl.gz": "8d594e0d067a5dbbb0c4b923a865b614a21fce4d665fc70e7e865be779ffa15c",
+        "census-faculty.json": "f57770c054f2489fdd3c830a5cf1f70fee5832cbc4fe28204c1888ad2e9e2b3a",
+        "charter": "74a81dbc12a3cdd8c55ae0ea1dfe006fa73be48e5181f9bbeb16536d6d9b5497"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:46+00:00"
+    },
+    {
+      "school": "uestc",
+      "checked_at_utc": "2026-12-13T15:15:14.978046+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "afa441b18b652251bc82c1c1de0d7eeb76203cb1928bfc072a3f3544143c328b",
+        "coverage.json": "425c787476e8c4162f7de1182e564cf5bb2b5cbbf99a70477c1ef7f01d05c6e4",
+        "hosts.json": "622461a0ae700f9ce5362dba024aaa647b5a05c3d245e824fa2dc619a8e1703a",
+        "pis.json": "be6a745c277d634e54e36758772234966e65a54a0bfda218dd241664d961bad5",
+        "students.json": "7eb107b922112e5ae3df07fd53e5e4efb4aba9286a1514f4ceb1348d3e0d4224",
+        "report.json": "213cfd59bea235faa9ae14f5ca94950d117011fefa70c4cb1766eb599a1e7d07",
+        "lab_papers.jsonl.gz": "188706d81307e84fba9d8c2288bfc3e59424b8624c342d709f714268b597cd81",
+        "census-faculty.json": "f194f4e48df1364fa275e6dcadc30cd96c57ff207d3d7b276e269c45ff303fca",
+        "charter": "fda0906f6153f9bdaa8721c14a86abc5c054c145a5892d5a252c03b877412304"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:33+00:00"
+    },
+    {
+      "school": "uic",
+      "checked_at_utc": "2026-12-13T15:18:06.099805+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "f6ee6ed9627f0eeb85aa29d00a8d29414b15bab3bf5c92db37132fa7bb948e55",
+        "coverage.json": "52e9626ab57339c01a87c530ac701414d4f4033419db4cbf8dd2cbf8fc7d1fa4",
+        "hosts.json": "ed14f10e34cd26b61d0632b446c024a6ec4d679e473162dfc9d85cae93a6faf6",
+        "pis.json": "8ab085574d838966c3e475b38bb1bb6bee898dda55fe53adaff4bfcb7e823360",
+        "students.json": "0ff460f666d9ebe22be05d978b62efb89ab2166b1981232e588460a4dce628da",
+        "report.json": "a5bef05d2701bae21c61dea669353df5c2471f04244848c225c380e9151d5105",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "68ff5d350e8a2a38f6f1256c434e6603239d5db0d0b9a58425cd4f9b20c73bd6",
+        "charter": "be1577e09e189aca6315a6879d1bc528113e58deb73f40213a94ef04824ef7eb"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:11+00:00"
+    },
+    {
+      "school": "uiuc",
+      "checked_at_utc": "2026-12-13T15:13:52.666765+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "28fe308ccd84db9ebb28a307724f9b56c93750c5e2ddd0b65264d2c1f4f60714",
+        "coverage.json": "975ffab8c7f3f63b78eb513f4a3b29d1e06de342254e138b669719ca407b0eee",
+        "hosts.json": "92f27b39c60d485f20f661bb7961f7a74494920acd1b0a874906ddcb5992d85c",
+        "pis.json": "c6a26bfbf2238a6484a1ca5f387478d0114a4d5b5fc962b97622ccad3e010193",
+        "students.json": "9c695280a0ce8950c4289bc2857c1ecdd25a25fdb1f5873268270060c1a88ae6",
+        "report.json": "786c7d461d6a2db08afce4e6542342a7f2b7554311fcd8a3f736b403ce4268f8",
+        "lab_papers.jsonl.gz": "dc1e808527657bbdab18b90bcd2d2b236c0b6313e3e51631a82f71e3960eb58f",
+        "census-faculty.json": "bcc48306374785b9ef25b52947e6000c18f43c0e0431e08138dcdddf542f0313",
+        "charter": "df4870f62828a18cb1c3d10861a080a55eeb051c80c2d80bddcfdd6abb7e8b3e"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:25+00:00"
+    },
+    {
+      "school": "umass",
+      "checked_at_utc": "2026-12-13T15:16:54.026409+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "dd5f7f1ef4e0310cdf591676179787cbd965dacab8984f63aa2a4c6684ea6a22",
+        "coverage.json": "88a16c98877eb2f1b063553b983ea5f55d1d8171a30b109f6a72e7488cdedeaf",
+        "hosts.json": "c62505f01f4abb07d4c4507d5013e5a5a50bd0b48c0b00f5c4163fbb04243894",
+        "pis.json": "381df55f347b053b6d72ec4d91269d5717d2ed5e4cdb5246a414bae50dd10da1",
+        "students.json": "a86df62998a94d0c9a2bbf34120081430fd8b37a37531509887895d53d9cf968",
+        "report.json": "acbac1f1967a3144a8e434a7247e7f7ddb5d56dc9b4e9629fd8c772b5448de8c",
+        "lab_papers.jsonl.gz": "6b00722bfa532b3537b683f42f626f4f4ea412f6a089d6f0cc0aeb0e0f65cbf7",
+        "census-faculty.json": "8b2ae3d0f1cce2843f1c43c112f3fa51f9ebcb006f5bf332c0bfaeb28de79977",
+        "charter": "563db8013a2823f359bd88559f7138bd53b574edf13788ead446425b5c555012"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:00+00:00"
+    },
+    {
+      "school": "umd",
+      "checked_at_utc": "2026-12-13T15:14:28.569864+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "4105ad7fa68779f3f3ef80897d7c0bea89c28c04dcccd61cb13252955ef43273",
+        "coverage.json": "a76a84c5d9a54717ebf4499fa5c8e06813b08b334a5f9a9e79dcb5f477444837",
+        "hosts.json": "7ca97bcbf9b7b1310c678d572ec2179d882ecc32fad87f66094398f94492aa99",
+        "pis.json": "fa7779a80a59cd202ad388b821e83e849373d61df22e76ad7c3cdef62a8f8cec",
+        "students.json": "37414a63e183d5471bdfeb33416f7ab5fcb364749172e3bede923dae8a02eb71",
+        "report.json": "5f12f7f1441cf94ad8c2076af258408d9e5e3dea581c9aad54a29d9240d8b931",
+        "lab_papers.jsonl.gz": "d8a31539bb01e7ada05e80ed15ca4b97a6156a7f8176f011e572bc772f537a95",
+        "census-faculty.json": "ed6e566f1a46a2914d03515af1b2ce122fdd4b984206ad26e8eaa6f6c149a30f",
+        "charter": "0e58a51de8fbec428be53b40ecd3c87fbfa68a11c8512a0d403812974e79ab8b"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:14:44+00:00"
+    },
+    {
+      "school": "umn",
+      "checked_at_utc": "2026-12-13T15:18:32.499364+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6a6e4a53f8be7548c9bda4c842e8e034960443039a705246fa06190123374396",
+        "coverage.json": "caa20c825317aa1dcdba2ffa28f625e208db9a6a55d6646300ce6ab9e4b5d84c",
+        "hosts.json": "2e40cfce181fdc4f566c839b18441072fc78bb3a452a500c899e4a77a4eacc6b",
+        "pis.json": "4a9b3884c6f68e0e9206ebb635022b1b0b5691c0f0b1886895fc7e81b82bdd4b",
+        "students.json": "0a81cfa19488c775ae07b62515f9b4c6e0769f47b9cba5e6f17706ada6daeab1",
+        "report.json": "a06db4978345d6c5c81c0e253c37f42e8493af505be4862496bd52603ac80af2",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "62a235390159fc59205b16a14ad1368a70837ddc34be534e744d6bcc0e40f29d",
+        "charter": "e3a57a01b0c9f8ef1ce61e16db4be048af7242b55727055c1ecf80e8cf2aa190"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:37+00:00"
+    },
+    {
+      "school": "unc",
+      "checked_at_utc": "2026-12-13T15:18:07.633021+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "abedf20a27d5562a97dab7dd575ecae5bce7f256179c4b8000d1a3adb56e5352",
+        "coverage.json": "744f82b31f149ae49f64656592768d0b48cb41c87a968ac39d1196bbae40d877",
+        "hosts.json": "837a6f6103b7b94aa6a54cc6b016bec58dee84c1a5770f7092f5ffa9a8594108",
+        "pis.json": "e50adae1804eefe72d47a0fae76b1e78df320f05ecf79df4c1e08ba63b9444a8",
+        "students.json": "1f560d5f95983db60001fa266dcc9ffccf41b74035fbd08678a4da5b374c9046",
+        "report.json": "07df09e3ab25b7f326cd0f338aefd2ed366e71220ffff3f071f81dba4c8f95b6",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "9b8a5afcdfd8e6822602508697cfc85c65e5efed00aba49042e18f196fb2d1c4",
+        "charter": "835ac79d27197b4c9ac5fb5532cf9f53956cf0cadabb62fac39ab85f63a755fd"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:12+00:00"
+    },
+    {
+      "school": "upenn",
+      "checked_at_utc": "2026-12-13T15:16:28.166601+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a5966a6c6ebf3a927b34aaa5fd35e0d9d9d44670753c02e9679a766693a432c9",
+        "coverage.json": "ae32f3537972e417dc27d02cda55a1cf7b20f07d8c76ef4d9b74dba1ffefba5c",
+        "hosts.json": "8d8dd3e082c91760ece54a5bb2eaf186d15491c78e8b2adcd50880dad5216156",
+        "pis.json": "442f388ff0c4946af1edcd3b7800f0e6a8aa996f85ea0eab92c65f740d5800ab",
+        "students.json": "8e1c7654bcf21c236edf238b0fa58945e9f877cbe8bd0442523ced91c68940da",
+        "report.json": "b155d06af08085b6c18e660e084bd72e14706bfb398fd07cc752cf6de909f8bb",
+        "lab_papers.jsonl.gz": "669b7d1c4746a4628428838270faa55e7097d36143be0390931fea51beefb02b",
+        "census-faculty.json": "29d22cdbb27653333909dae81b7386bc69a7786fbdc3236c8ba0e3a3c0d0d5a4",
+        "charter": "66743bead44c496961da84d3783730982f0b33fc655e6e50215bd230788d947a"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:40+00:00"
+    },
+    {
+      "school": "usc",
+      "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "feafd9e43e5c19955b668af39e0b8cfb9beef95d8470c007be753365378421d1",
+        "coverage.json": "94744a4cb7547f0fe69f26cc6188cdc79898b1c028101c185c0d62168c560ca0",
+        "hosts.json": "6f6f2c370531ca781669e9f78be3bf1422dbcf5a187003698822be9cd262f2f8",
+        "pis.json": "1db9e2b98e4dcb2ada0998191b67e97f3770d79f1c2495b556424ba551de8853",
+        "students.json": "426a3a31756df340026e4b08eece027228042d05da58c34145d0270cf3492a3d",
+        "report.json": "49ada9ed6527f4acf21db68d687ca1d68e9851823a7c38df72f067e145c769d0",
+        "lab_papers.jsonl.gz": "e2a232a45a79220f3a37ed5e5454e5d377cee7860d13cf54dd2b0ef0b8f8348a",
+        "census-faculty.json": "71eaedcef47f4506e6a2eac133e7a3456f1370e970dffed5732a0049da1994c2",
+        "charter": "3e8c3d7b492b5f439c5146fae9fa8b168a134a4199186117e0cd2f2bb77a138b"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:05+00:00"
+    },
+    {
+      "school": "ustc",
+      "checked_at_utc": "2026-12-13T15:13:17.152250+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "05f2d7dae91187a4db8d29e242131f4a0a7141ab1ab2f7313d559e067be27365",
+        "coverage.json": "8128e6038827f3359f8e983eddc26dd2b3446eec0e4d62363a188bb5f3b8cfcd",
+        "hosts.json": "4c37f743ef39def251abfb5b796f883d46bef939a4a11645064626e7937da4f2",
+        "pis.json": "9befcfb6cd4777fdbd7189a598e3c38b285fcfd32f0541146638ce16bf485ec8",
+        "students.json": "1d02a2e9ddbacf53b6ebc48386be4aea6b0da63cca6b02e42b82e7cdfc36f8d5",
+        "report.json": "185a18e15906be8b8748a8a5d727cc0d675a1f2d0141127c54b6f6965767e9f2",
+        "lab_papers.jsonl.gz": "4699afc47ad3007d4a9608fed9535899d25e36b84cf66c7a2f4b23abcc853b9a",
+        "census-faculty.json": "1e769cb7aaa636103faa259ad4feb1d09ef4989ff1959505f8a906d99de847ba",
+        "charter": "64fd0660d497ee4520e821ddc6f102503ce6026870a620830ac7f47f7ebf2538"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:13:38+00:00"
+    },
+    {
+      "school": "utah",
+      "checked_at_utc": "2026-12-13T15:17:24.356755+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "450206aaa425dbc7dbf550983e7ac2e3095e5cb302cc5e8f501b1d2b3d6c407f",
+        "coverage.json": "7073f7f9d38cc2e21b924db5c195d121002389259d0424365a8a9ca063aeae05",
+        "hosts.json": "9f76222b157e92b793aed0d5289c39cbc6c1baa70d71691da0d03a6a86da8323",
+        "pis.json": "6a7390fea0ae0fb30e067e4db31e691e2e978c25f09eb3c6ec255515238c7226",
+        "students.json": "f59c134cb41575dd1346b22cdf6e1ff129f764decd8f1ebdd85cc113c7424867",
+        "report.json": "921ade5e81250ab87c01a46e9bd4da2c0e4765c059d06b244635799fea2f27ee",
+        "lab_papers.jsonl.gz": "192d971d55bd0a472e3e9dac41e2f8a3ae40d1d4e65e39215c761caa00946189",
+        "census-faculty.json": "064f7c89b3c20305bb0402b45be1d4eaae5c6b738a12b2354271b7b874bcff2d",
+        "charter": "dbfea22885517e3a1f2bea9498b8d5da1a339fa93d9f9db7ea7216160015e47b"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:31+00:00"
+    },
+    {
+      "school": "utaustin",
+      "checked_at_utc": "2026-12-13T15:12:01.714080+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "ca42b3fbaef47fff7068d9356c791ee7b5671baff4282aa9aca64e625ce2627a",
+        "coverage.json": "03a3a71b571c9599e1a07d6446003819ad47d90fe4ed682d146fd65580445df2",
+        "hosts.json": "c790ae2a7515cc1cf490a8556fa4179b7d4690b7e1db485b87d0e99d05da1fea",
+        "pis.json": "b7e32544897273f1fbce274172ea4ce933387289a6249ede0e20776ec5f9eb49",
+        "students.json": "65e77072164d706bafca0412c3dd4cff919fe5f2516e9a6f743bbd46e892c89b",
+        "report.json": "222e50743ebf1efda1a42b677528c31e2bcd9a33ff51c07d5dc217328ae1e7c8",
+        "lab_papers.jsonl.gz": "32347b5433131240bc1d76fdd5c85515f740afadd07d7d39c01e9daf418d2c68",
+        "census-faculty.json": "9e925b3af9bcb449c9f98465386b0589cb69b3f89a78f21f82c0b98fbd42aeb9",
+        "charter": "b4227a52e23c444ccf8a7d6be24785bc59ba996e935c1f695295ef33b426a13d"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:12:21+00:00"
+    },
+    {
+      "school": "uva",
+      "checked_at_utc": "2026-12-13T15:17:15.268921+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "7742cc9d6203872409df4620eac266a8959ad38734edff4ecd30976e909831ed",
+        "coverage.json": "4070377a92ad376d4abad98a049e25d12aa41090af742ef7ffd74a44454fe4cd",
+        "hosts.json": "2a6d1c9ce7268b8d7761647ccde8a5d09753d9434dad399c50a3cdcdcc88b82b",
+        "pis.json": "ec42b6134b7384cdd8d6b3f6e0ed7db335f7f929a79a25fd0542fd0d737c7064",
+        "students.json": "3fb2a685ce2966d5f99ff653c8b1b9acb3f1845023980c24336d16a460798be6",
+        "report.json": "eb3cbc594f27eeaeeb8cbb5573f50ef737a576520110aa36ae9c18b12fdc56f5",
+        "lab_papers.jsonl.gz": "3ca7b63029d1fc2f597beb4cd041e06e0d2edb00524dc2a70304e229790c97ea",
+        "census-faculty.json": "32c8b6df87b1a40ccb0b9bdcd318334c040db96a776303d539d3d24e21195f10",
+        "charter": "8364f2d6b39c34a06a85b641537d4dad7f789525b05021663be6b6d09916f324"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:17:20+00:00"
+    },
+    {
+      "school": "uwashington",
+      "checked_at_utc": "2026-12-13T15:11:32.225216+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "36a1eaf8058daf9d1dc354a21b4898aae43567ffa617c89d92c3b6c27e6c9947",
+        "coverage.json": "8aeba266c624d69870e4632b10ab99c530a1c826d309ded323fb4e0f14152300",
+        "hosts.json": "f878f81c56b27dc4b50391aaf1d0242d8002deb146efeb90c0846ea7a06fd8b7",
+        "pis.json": "d8cb25b470308cf5181ea74cda73f3a3e4f0eb4ac63914cf6eec6a7793695892",
+        "students.json": "0e9e903cf023afe939fea231a1d3fa4e4c64123d8d3a3c184b39f8c3e7539dd5",
+        "report.json": "37ba71558a1b88f9414067fd8ea6e6968b9f926af21fc993b54a5be2c3ba7002",
+        "lab_papers.jsonl.gz": "c1e9831affc28c42e3d0d615e5bf8dc6091cf999d784dff12a4b32f7b349c69e",
+        "census-faculty.json": "fcc1a37ba4bed0b5e34107ef45df25c6816f82fc6f1de134e4267cdd5467d356",
+        "charter": "58ddc1d366c2f71a9d2b6da814228daec5b65bbd9ff0b176bbc1180612a55fce"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:56+00:00"
+    },
+    {
+      "school": "uwaterloo",
+      "checked_at_utc": "2026-12-13T15:16:41.144257+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a86aefd7132042bb702437706c7da7cbde6de61656717f13a4a612430650c982",
+        "coverage.json": "77022efc7c4d749a13b1dd51458d2414379da758f29c2d1dab0fa70d932f1637",
+        "hosts.json": "39467c8954adbc304904c0935ec947aa83bd8b566906e0f76c429e4ededc8e8f",
+        "pis.json": "c7965b403c700b78888d4161619be1e84bcadda3e6d85a18655fde4590a7fabb",
+        "students.json": "c8fe5d66fa54619ce160144602bbaed596e03d0fa1afc997feaf5e26d15f5bd9",
+        "report.json": "e684e6deb2c1b4882bfddf1368fc3dd090ba7681cd709229c968363ec2f5f1f4",
+        "lab_papers.jsonl.gz": "36e04c7d8ac8544021f753e67e2a01f93517af30618252d6053f23df22c4ae54",
+        "census-faculty.json": "0e292ce05df8b5f3729e5d05e16bb5afefd19476863009ab87cdbf03a5d98dbb",
+        "charter": "87451bdf448fb067bd6e55e5e5e9a9b7fb9d46795c9c966f2dd902b982ee62cf"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:53+00:00"
+    },
+    {
+      "school": "uwmadison",
+      "checked_at_utc": "2026-12-13T15:16:10.754473+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "5aaa0c95488081ac225d529d746ad38e2a536d4a262231173034b55a804c5351",
+        "coverage.json": "ae9a74817b32b00d365d0847e5177c7c6305563ed980cb3bff0efd1b1a4c0c54",
+        "hosts.json": "ec2b65d58e038ab5dfaab544e36f0efbbfa08d9eeb981b7fd6ecf9511cddb69d",
+        "pis.json": "c17324aff1e2307bc766481a357602db471f9b7a1c9006fb98880da33cf0d41b",
+        "students.json": "8c4d91a06b214c342b0a8234f8afa05e8248196a450c491c4f762c4d817241c2",
+        "report.json": "f4be29a361ac046bc6f0583e142cbd17524721a1fd7e1d57c0b2165e3a09fece",
+        "lab_papers.jsonl.gz": "d21119f7388f7e5cbc038e7865419db45220fd572f0eea9a2b1ec6ba8e897517",
+        "census-faculty.json": "53c45a881a219dd806a1b0ccdc258be7cf82156c6c1035a746aa0f51bf19abd2",
+        "charter": "c5fdba9f0357d53464cea061eabc122e8fa1d99ebd92a13df33856ddf9744412"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:16:28+00:00"
+    },
+    {
+      "school": "vt",
+      "checked_at_utc": "2026-12-13T15:12:46.675758+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "2a53c212a9ff64078f164debda3651d5e8cfe0f2f52d978232ca321c244a408f",
+        "coverage.json": "c8255c0123edbb87bc0b8908a199dfa9dd1afda194967b63527267bdbef46e37",
+        "hosts.json": "e5a0bde8bd69ddbbe386dd306dd97e215204b5ff8fe5b4c4da6aa319e1f0648c",
+        "pis.json": "01d2b5c921a6d38a7cf1cdbc950b566ddffc4c8b7d16fb9fabc164972037ec73",
+        "students.json": "4a4b17d9bc9e2147cf006fb36456b54bab1be6076936e46fab958033d445df1b",
+        "report.json": "9eb5daa25f61a665303a3d301f5ec3d27f980e69962bda850b152d6f6b44bc3a",
+        "lab_papers.jsonl.gz": "4776d2addf96aba2de77ad279545a624fe16d1fe67ab360f5adb86eff98090d4",
+        "census-faculty.json": "3b41877bdd4596e916f9bba93db4f5cd05e2b002c5e2f8b56b0e21a4e2cf94be",
+        "charter": "180a8dbe31e69f93e160989eb72d5bc2469f74ae0335e5be895be83e32e0f2a6"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:13:04+00:00"
+    },
+    {
+      "school": "washu",
+      "checked_at_utc": "2026-12-13T15:11:03.446732+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "6b679bbeebfa1007455a0336846384d4b01307dae4c225bc89ce69b12d535357",
+        "coverage.json": "e0622072c990d0992d8418161db24f2c2cd8184d8c9e1583628fdec5d201f389",
+        "hosts.json": "f15428135e103bb69b0f892b415ac68b91137888a948735c5069964894a14d58",
+        "pis.json": "d3e9b4f30383ce59297c537e99a9b33f43711047ef654653ad77a401ce4e1f7b",
+        "students.json": "8735e97ed5b0f39ce2ce9287815d684530a858db4b2a396dd89171a85e06838c",
+        "report.json": "56a76693f5898b728781482873cc1ed60f0eed9f2b5991d32f1109e6a5bbfc14",
+        "lab_papers.jsonl.gz": "d58b9672a4c36f44c2a192ef8b84fb6c55e98dc851d80a7e98f7e6779702bcba",
+        "census-faculty.json": "a45d56325c90f8c81195ffa50a69271a2e300ae590be34c657a8bf4a6fd44404",
+        "charter": "8d6d267b54f276edc28beef2bfd4f16a86c6ca53d3badde92dcb80ded7db75e2"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:11:12+00:00"
+    },
+    {
+      "school": "whu",
+      "checked_at_utc": "2026-12-13T15:11:35.308624+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "56bcbe23902ad9e4f5fa85fe6eb5b92fc1553507d603c180ff7939a2646287e9",
+        "coverage.json": "db300bf5676b4bf96991bb6c9b23b40e0902253f648cf40564dbc1ba21e1e555",
+        "hosts.json": "ab158a42f9df7c4c9ece64956f0245bbd15b1fb3065284ad81b067d2a23ebb24",
+        "pis.json": "4174ec791c643cbcb27d7f4d950768ef1a15cf00421d3345c0d194323e891adb",
+        "students.json": "0f3b4602643b69a378a43e0321cc42e98323e9c03f970d77ac914aabfd406b62",
+        "report.json": "698cc2887cdb7771a8bf9c1b0cf691c0aed71ee56c33e5a28b6314f3f73e9feb",
+        "lab_papers.jsonl.gz": "a51197a24e720dad88257fd09e61b1e65f1babb6df3f07e8d2958a9c3fd44cd0",
+        "census-faculty.json": "a8343261d08e3173ea981a5520df5b09f63e41c9f92031f5f31ffa5818ac8d3d",
+        "charter": "ee6fb0c905a84bcb81ed74fcfcc7ed5c8d4b87de9b0e10da9106405740c5f9c8"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:12:01+00:00"
+    },
+    {
+      "school": "yale",
+      "checked_at_utc": "2026-12-13T15:18:08.788329+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "a8b4c986a4837917781148922f841cb1791da71d74f37a57e63dd2d208492cf1",
+        "coverage.json": "9d4a2f83fbde31c05cc14f1c391f70ac3cd755464e718930b5c45bac550cb40a",
+        "hosts.json": "99ddac55fe9846ea3c5fcd43147b38b9bda610eae6fda8ef8a54c8a022b9c598",
+        "pis.json": "16855f4d17f4864e3833f450257da50890fce6c83a1879d5625187997f0f638b",
+        "students.json": "af1421313954daf6fe27f5bf1f410debc96aad8e22f92629fa52a2e275b3c36f",
+        "report.json": "4fcc59345c4c54d3cbc951cffe4cd94861ce9dcd6d1d03bae66397e999d0970b",
+        "lab_papers.jsonl.gz": "067488612b4a310c51eb02c9669e838ea6f71134d755e839dcff8bea68641003",
+        "census-faculty.json": "a66b57e870cd641855e1e187053dc3a632eef3a328f1d31465168081466244da",
+        "charter": "9ebb408552492015fa1aa1c7ff329d32a4f55dc70ef6de675f84f646b012edb2"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:18:13+00:00"
+    },
+    {
+      "school": "zju",
+      "checked_at_utc": "2026-12-13T15:15:16.862853+00:00",
+      "measurement_code": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "source_sha256": {
+        "rows.json": "897a73704c3a9e7afc7f1e6ea27ae1b5201b1116642588ff9975eca876756832",
+        "coverage.json": "d742c506997a0980b2530832fdf5296e01dcad078b22aa530e5936a26e821e84",
+        "hosts.json": "c85ff1531332049fcd235c56e609b09f7f242ec65ee9478ee71d42b80f1302f5",
+        "pis.json": "cb09a789394fdb95b144bb79de9e96804ac09e6c00749ff7a0a8a8e9dbad72ce",
+        "students.json": "647552ea016171e45610ca2ee4f1c6f2528f3ea2090d9d0c4696b85edfdfe390",
+        "report.json": "f0e66fdcb8f4be288f36b9ba46798afe3f361e6df92b2731a7e2554f3656520d",
+        "lab_papers.jsonl.gz": "1b87f52fae1e2d81ac211aadb25e5375bdb95429026e2c1f8a2e5534fafb1ade",
+        "census-faculty.json": "b4596f598a4190a076fa9708058e8898e5cff30eca9ae306fa125a107a9bf9b8",
+        "charter": "e3cdf4864530d89339d300cbe50e86cc62675e1b7a6baa230e3b85341979bfe2"
+      },
+      "native_status": "measured",
+      "paper_code_measured_at": "2026-12-13T15:15:58+00:00"
+    }
+  ],
+  "artifact_sha256": {
+    "snapshot.json": "3ed6b1a9361d09b60681d10afb4db239c50a6d4654aee8c8e01c829e3e3dd19d",
+    "onboarding-snapshot.json": "c20e183dda73a976dfc455b77092eb7aad04d9a60a2e4985fd5dac8296ebe5ef",
+    "snapshot-ranked.json": "6ba4c9eb053fa6cb29d755f63ce610276575d3929635b9b85e9ebd921cb58150",
+    "table.md": "c9109d49b039f665f07cfd49422c854a992c156dde3748abc275b2a4878d24d8",
+    "table.csv": "d1ff20a2ad35c4d89e44a0e95580fc9af9800fb9d872fc7afa2a78a706a1d41e",
+    "table.txt": "5ccca48bdddcf5810694429266718dc1143586aee83c686332e3f8898ceac899",
+    "validation.json": "0e6d03d73c20adb1e15ced4b226256d9d6efa5a07d05329347844dd3afd86d0b",
+    "README.md": "537533e61a04d39c0dd2b5343d60bfadb5e0b3143c8c28a7f98424abfb561a60"
+  },
+  "installed_at_utc": "2026-12-13T15:22:00.593181+00:00",
+  "slurm_jobs": [
+    "32867173",
+    "32867438"
+  ],
+  "generator_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+  "generator_branch": "agent/table-stage3-1213",
+  "private_candidates": [
+    "hust",
+    "korea"
+  ],
+  "method": "Fresh 105-school gates and counts; 103 canonical packages and two hash-checked sealed private candidates. No faculty, student, paper or code-link admissions and no canonical package promotion.",
+  "validation_script": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/validate_report.py",
+  "checkpoints": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/current/all-school-results"
+}

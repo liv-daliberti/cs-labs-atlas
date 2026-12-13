@@ -184,6 +184,8 @@ def main():
                                                   r['roster_coverage']['roster_years_partial']) for r in rr),
                     incomplete_department_years=sum(r['roster_coverage']['roster_years_open'] +
                                                     r['roster_coverage']['roster_years_partial'] for r in rr))
+    # A resumed assembly can reuse earlier measurements; retain their actual window.
+    started = min(row['checked_at_utc'] for row in results.values())
     original.update(rows=original_rows, started_at_utc=started, generated_at_utc=stamp.isoformat(),
                     generated_at_eastern=stamp.astimezone(ZoneInfo('America/New_York')).isoformat(),
                     main_commit=commit, stage01_summary=dict(first100=summary(first100), all_configured=summary(keys)),
