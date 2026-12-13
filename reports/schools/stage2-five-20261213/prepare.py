@@ -39,7 +39,7 @@ def main():
             if src.is_file():
                 entries.append(freeze(src, P.reviewed_path(str(src.relative_to(reviewed)), key, code=overlay)))
         # Freeze shared reviewed files too: builders may consult school-specific slices.
-        shared = Path(P.HIERARCHY) / 'reviewed'
+        shared = P.data('census-overrides.json').parent
         for src in sorted(shared.rglob('*.json')):
             entries.append(freeze(src, overlay / 'hierarchy/reviewed' / src.relative_to(shared)))
         charter = P.SCHOOL_CONFIGS / (key + '.toml')
