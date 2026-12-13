@@ -1525,6 +1525,51 @@ def excluded_campus_only(school, txt):
     return bool(re.search(aff['excluded_regex'], txt or '', re.I) and not re.search(aff['regex'], txt or '', re.I))
 
 
+def retained_listing_source(school, listing):
+    """Read the exact census source bytes before requesting a newer page.
+
+    A later refusal does not erase an already captured historical source. URL,
+    successful capture status and the reviewed original SHA must all match;
+    extracted text and unverified cache metadata never stand in for the body.
+    """
+    url, sha = listing.get('url'), listing.get('sha256')
+    if not url or not re.fullmatch(r'[a-f0-9]{64}', sha or ''):
+        return None
+    for name in ('school-captures.sqlite', 'listings-captures.sqlite'):
+        path = P.data(name, school)
+        if not path.exists():
+            continue
+        with sqlite3.connect(f'file:{path}?mode=ro', uri=True) as con:
+            tables = {r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+            for table, digest, raw in (('live', 'sha256', 'raw_zlib'),
+                                       ('captures', 'sha256', 'raw_zlib'),
+                                       ('js_render', 'dom_sha256', 'dom_zlib')):
+                if table not in tables:
+                    continue
+                cols = {r[1] for r in con.execute(f'PRAGMA table_info("{table}")')}
+                status = 'http_status' if 'http_status' in cols else 'status'
+                urls = [c for c in ('url', 'page_url', 'capture_url') if c in cols]
+                if not {digest, raw, status} <= cols or not urls:
+                    continue
+                query = (f'SELECT * FROM "{table}" WHERE "{digest}"=? AND "{status}"=200 AND ('
+                         + ' OR '.join(f'"{c}"=?' for c in urls) + ')')
+                cur = con.execute(query, (sha, *([url] * len(urls))))
+                for record in cur:
+                    row = dict(zip((c[0] for c in cur.description), record))
+                    try:
+                        body = zlib.decompress(row[raw])
+                    except (zlib.error, TypeError):
+                        continue
+                    if hashlib.sha256(body).hexdigest() != sha:
+                        continue
+                    return dict(url=url, final_url=row.get('final_url') or url,
+                                capture_url=row.get('capture_url'), fetched_at=row.get('fetched_at'),
+                                status=200, sha256=sha, content=body,
+                                content_type=row.get('content_type') or 'text/html',
+                                retained_source=f'{name}:{table}')
+    return None
+
+
 def card_website_links(kit, row, base, names):
     """Links labelled 'Personal Website' / 'Homepage' ... inside the directory card of this PI. A card (CUHK ERG: div.people-wrap) carries the name as a
     plain element and the link text names no one, so the name-anchor scan of the listing misses it (CUHK 2026-11-25: 13 of 50 sampled websites
@@ -1577,6 +1622,13 @@ def site_links(kit, row, base):
         return kit.lpcap.links(row['content'], base)
     except Exception:  # noqa: BLE001 (malformed bytes: no links)
         return []
+
+
+def profile_outgoing_links(kit, row, base, names):
+    """An alumni roster at a name-bearing URL still contains several people."""
+    if re.search(r'/(?:people|members)/(?:alumni|former)(?:[-/]|$)', urlsplit(base).path, re.I):
+        return card_website_links(kit, row, base, names)
+    return site_links(kit, row, base)
 
 
 def classify_links(lks, site_url, domain_rx):
@@ -1759,8 +1811,9 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             if key_ in seen_l or len(seen_l) >= 2:
                 continue
             seen_l.add(key_)
-            r = kit.get(lu)
-            add('department_listing', lu, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'))
+            r = retained_listing_source(ctx['school'], l) or kit.get(lu)
+            add('department_listing', lu, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'),
+                retained_source=r.get('retained_source'), source_url=l.get('url'))
             if unit_profile_path(lu, names_):
                 profiles.append(lu)   # the census listing page IS the unit's own profile of the PI ('/eezhiyao'): its links are read as a school profile
             if r.get('status') == 200 and r.get('content'):
@@ -1791,11 +1844,14 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
             elif re.search(dom, urlsplit(u).hostname or '') and str(e.get('kind') or '').startswith('unit_listing') and unit_profile_path(u, names_):
                 profiles.append(u)   # a unit's own short profile address ('/eezhiyao', '/zilim': the unit handle carries a name token of the PI) that the census recorded as the PI's listing page
         for prof in list(dict.fromkeys(profiles))[:3]:
-            r = kit.get(prof)
-            add('school_profile', prof, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'))
+            r = next((saved for l in lst if unwayback(l['url']).replace('http://', 'https://') == prof.replace('http://', 'https://')
+                      if (saved := retained_listing_source(ctx['school'], l))), None) or kit.get(prof)
+            add('school_profile', prof, result_of(r), capture_url=r.get('capture_url'), sha256=r.get('sha256'),
+                retained_source=r.get('retained_source'))
             if r.get('status') == 200 and r.get('content'):
                 ph = urlsplit(prof).hostname
-                for href, txt in site_links(kit, r, link_base(r, prof)):
+                roster = bool(re.search(r'/(?:people|members)/(?:alumni|former)(?:[-/]|$)', urlsplit(prof).path, re.I))
+                for href, txt in profile_outgoing_links(kit, r, link_base(r, prof), names_):
                     hh = urlsplit(href).hostname or ''
                     if social(href) or not href.startswith('http'):
                         continue
@@ -1803,11 +1859,12 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
                     named = any(t in fold(href) for t in fam_toks) and len(pth) <= 1  # a site named for the PI, not a deep page
                     # a personal-page link on the profile's own host ('Personal web pages with links' -> /people/samson.abramsky/home.html, Oxford CS) when its path carries the PI's name
                     own_host_personal = own_host_personal_link(href, txt, ph, fam_toks) or same_account_personal_link(href, txt, prof)
-                    if (WEBWORD.search(txt or '') and hh != ph) or (named and hh != ph) or own_host_personal or \
+                    own_host_group = hh == ph and WEBWORD.search(txt or '') and bool(re.fullmatch(r'/(?:[a-z]{2}/)?research/groups/[^/]+/?', urlsplit(href).path))
+                    if (WEBWORD.search(txt or '') and hh != ph) or (named and hh != ph) or own_host_personal or own_host_group or \
                             (re.match(r'^\s*https?://', txt or '') and hh != ph):
                         add('school_profile_link', href, 'listed', anchor=(txt or '')[:80], on=prof)
                         cand(href, 'school_profile_link')
-                for href, txt in profile_website_links(r['content'], link_base(r, prof)):   # the profile's own 'Website:' field (cs.umd.edu), also on the profile's host
+                for href, txt in ([] if roster else profile_website_links(r['content'], link_base(r, prof))):   # the profile's own 'Website:' field (cs.umd.edu), also on the profile's host
                     if social(href) or href.rstrip('/') == prof.rstrip('/'):
                         continue
                     if any(c.get('source') == 'school_profile_link' and c.get('url') == href for c in checks):

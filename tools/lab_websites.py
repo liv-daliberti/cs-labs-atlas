@@ -964,6 +964,8 @@ def site_kind(url, text='', domains=(), dept_hosts=(), lists_members=False):
     parts = urlsplit(url or '')
     if PERSONAL_PATH.search(parts.path):
         return 'pi_homepage'
+    if re.fullmatch(r'/(?:[a-z]{2}/)?research/groups/[^/]+/?', parts.path):
+        return 'lab_site'
     if lists_members or LAB_WORDS.search(text or ''):
         return 'lab_site'
     host = (parts.hostname or '').lower()
@@ -1245,6 +1247,8 @@ def gate(doc, expected_pis, require_official=True):
         if not dated_checks(r.get('checks') or []):
             bad.append(f'{pi}: website audit lacks a dated source check')
         if r.get('url') and r.get('reason_code') in WEBSITE_REASONS:
+            if r.get('verified') is False:
+                bad.append(f'{pi}: selected website ownership is unverified')
             for problem in selection_gaps(r['url']):
                 description = {'selected_url_is_profile_card': 'an institutional profile card or identity index',
                                'selected_url_is_research_output': 'a research-output page',

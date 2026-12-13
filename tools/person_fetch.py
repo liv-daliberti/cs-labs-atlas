@@ -66,9 +66,20 @@ def names_person(body, person, names=None):
                 i = min((t.find(f) for f, _ in N.readings(person, names) if f in t), default=0)
                 return True, t[max(0, i - 60):i + 80]
         return False, None
-    if toks[0] in t.split() and toks[-1] in t.split():
-        i = t.find(toks[-1])
-        return True, t[max(0, i - 60):i + 80]
+    # A surname in the heading and a given name in an unrelated publication
+    # are not one person's name (Jong-Hyeok Lee on WonKee Lee's website).
+    # Ignore single-letter middle initials, but require a complete reviewed
+    # spelling together, including the given-name parts of hyphenated names.
+    page = ' '.join(w for w in t.split() if len(w) > 1)
+    for name in [person] + list(names or []):
+        words = [w for w in text_of(str(name).encode()).split() if len(w) > 1]
+        if len(words) < 2:
+            continue
+        phrase = ' '.join(words)
+        hit = re.search(r'(?<!\w)' + re.escape(phrase) + r'(?!\w)', page)
+        if hit:
+            i = hit.start()
+            return True, page[max(0, i - 60):hit.end() + 80]
     return False, None
 
 

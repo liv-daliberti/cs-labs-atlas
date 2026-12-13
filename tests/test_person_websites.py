@@ -49,6 +49,16 @@ def test_names_person_needs_first_and_last_name_on_the_page():
     assert not F.names_person(b'<html>Ada Smith', 'Ada Example')[0]
 
 
+def test_name_parts_in_different_people_do_not_prove_website_ownership():
+    import person_fetch as F
+    body = b'<h1>WonKee Lee</h1><p>Publication with Jong Smith and Hyeok Jones.</p>'
+    assert not F.names_person(body, 'Jong-Hyeok Lee')[0]
+    assert F.names_person(b'<h1>Jong-Hyeok Lee</h1>', 'Jong-Hyeok Lee')[0]
+    assert F.names_person(b'<h1>Ada A. Example</h1>', 'Ada Example')[0]
+    assert F.names_person(b'<h1>J. Christopher Example</h1>', 'John Christopher Example', ['J. Christopher Example'])[0]
+    assert not F.names_person(b'<h1>Notada Exampleton</h1>', 'Ada Example')[0]
+
+
 def test_redirects_stay_on_the_registrable_domain_and_are_bounded():
     import person_fetch as F
 

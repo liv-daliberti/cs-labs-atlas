@@ -114,6 +114,17 @@ def test_missing_and_stale_audits_preserve_every_current_pi(tmp_path, monkeypatc
     assert W.counts(doc)['neither'] == 1
 
 
+def test_gate_rejects_an_explicitly_unverified_selected_website():
+    row = W.entry(record())
+    row['verified'] = False
+    assert any('ownership is unverified' in b for b in W.gate({'labs': [row]}, ['Ada Example']))
+
+
+def test_research_group_detail_is_a_lab_site_but_group_index_is_not():
+    assert W.site_kind('https://institute.example/en/research/groups/ada') == 'lab_site'
+    assert W.site_kind('https://institute.example/en/research/groups/') == 'pi_homepage'
+
+
 def test_gate_checks_every_census_pi_and_does_not_trust_coverage_label():
     row = W.entry(record())
     row['coverage'] = 'website'
