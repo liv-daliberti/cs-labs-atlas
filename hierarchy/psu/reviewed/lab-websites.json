@@ -2809,8 +2809,8 @@
   {
    "pi": "Mahmut Kandemir",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/cse-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=MTK2: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T15:10:12+00:00",
    "checks": [
     {
@@ -2851,6 +2851,18 @@
      "url": null,
      "at": "2026-12-12T15:10:12+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.psu.edu/~kandemir/",
+     "at": "2026-12-13T20:24:38+00:00",
+     "sha256": "2798fb331b6ca32e8ddc9b1d3482d45365bd2679da9c0e3201841ffe646362b4",
+     "name_quote": "Mahmut Taylan Kandemir",
+     "tie_quote": "Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own cse.psu.edu/~kandemir site (Wayback capture 2015-03-13); live path redirect-loops."
     }
    ],
    "places_checked": [
@@ -2860,11 +2872,38 @@
    "checked_at": "2026-12-12T15:10:12+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.cse.psu.edu/~kandemir/",
+   "kind": "pi_homepage",
+   "sha256": "2798fb331b6ca32e8ddc9b1d3482d45365bd2679da9c0e3201841ffe646362b4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.cse.psu.edu/~kandemir/",
+     "at": "2026-12-13T20:24:38+00:00",
+     "sha256": "2798fb331b6ca32e8ddc9b1d3482d45365bd2679da9c0e3201841ffe646362b4",
+     "name_quote": "Mahmut Taylan Kandemir",
+     "tie_quote": "Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own cse.psu.edu/~kandemir site (Wayback capture 2015-03-13); live path redirect-loops."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own cse.psu.edu/~kandemir site (Wayback capture 2015-03-13); live path redirect-loops.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://www.cse.psu.edu/~kandemir/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Timothy Kane",
@@ -5201,8 +5240,8 @@
   {
    "pi": "Victor Pasko",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.eecs.psu.edu/departments/faculty-staff-list.aspx: ok; department_listing https://www.eecs.psu.edu/departments/ee-faculty-list.aspx: ok; school_profile https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=VPP1: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): The EECS profile (read 2026-12-12) gives office, email and a bio but no website link. Department listings carry no link. The old pasko.ee.psu.edu host in Wayback (2004 capture) only says to use /Nature/, and the 2025-02-13 capture of /Nature/ is a supplement page for one 2002 Nature paper, not a personal or group site. No ORCID, DBLP or OpenAlex homepage recorded; no other own site found. A full dated Wayback homepage search beyond these two captures was not done.",
    "audited_at": "2026-12-12T15:35:33+00:00",
    "checks": [
     {
@@ -5243,6 +5282,22 @@
      "url": null,
      "at": "2026-12-12T15:35:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=VPP1@a4fff7a01807c47694d41f9b545726bbc57406fe7cd1292c7b09e37aa3dfd988",
+     "at": "2026-12-13T20:26:23+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a4fff7a01807c47694d41f9b545726bbc57406fe7cd1292c7b09e37aa3dfd988",
+     "quote": "Victor Pasko Professor"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://pasko.ee.psu.edu/Nature/@42bc0ebf4bfe2891adae5402b6febc392dd7babda1ed086d9d2546ff0b5de257",
+     "at": "2026-12-13T20:26:23+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "42bc0ebf4bfe2891adae5402b6febc392dd7babda1ed086d9d2546ff0b5de257",
+     "quote": "Supplementary information for Pasko"
     }
    ],
    "places_checked": [
@@ -5256,7 +5311,19 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The EECS profile (read 2026-12-12) gives office, email and a bio but no website link. Department listings carry no link. The old pasko.ee.psu.edu host in Wayback (2004 capture) only says to use /Nature/, and the 2025-02-13 capture of /Nature/ is a supplement page for one 2002 Nature paper, not a personal or group site. No ORCID, DBLP or OpenAlex homepage recorded; no other own site found. A full dated Wayback homepage search beyond these two captures was not done.",
+   "review_sources": [
+    {
+     "url": "https://www.eecs.psu.edu/departments/directory-detail-g.aspx?q=VPP1@a4fff7a01807c47694d41f9b545726bbc57406fe7cd1292c7b09e37aa3dfd988",
+     "sha256": "a4fff7a01807c47694d41f9b545726bbc57406fe7cd1292c7b09e37aa3dfd988",
+     "quote": "Victor Pasko Professor"
+    },
+    {
+     "url": "http://pasko.ee.psu.edu/Nature/@42bc0ebf4bfe2891adae5402b6febc392dd7babda1ed086d9d2546ff0b5de257",
+     "sha256": "42bc0ebf4bfe2891adae5402b6febc392dd7babda1ed086d9d2546ff0b5de257",
+     "quote": "Supplementary information for Pasko"
+    }
+   ]
   },
   {
    "pi": "Susan Quick",
@@ -14503,8 +14570,8 @@
   {
    "pi": "Akhil Kumar",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.smeal.psu.edu/scis/people/faculty: ok_wayback; school_profile https://directory.smeal.psu.edu/axk41: ok; school_profile_link https://smeal.psu.edu/academics/undergrad/visit: listed; school_profile_link https://smeal.psu.edu/about/visit: listed; 7 further dated checks retained.",
+   "reason_code": "host_access_blocked",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): The Smeal directory profile (read 2026-12-12) lists a Personal Website link, https://drakhilkumar.com. Our live fetch of that host is refused: its robots.txt request does not return a readable robots file (HTTP redirect with empty body), so under the project rule it is not fetched. A CDX search of Wayback for that exact URL, 2015-2026, found no 200 capture. No readable copy exists, so ownership and Penn State affiliation of the page are unverified; owner may decide whether the profile link alone suffices.",
    "audited_at": "2026-12-12T16:28:55+00:00",
    "checks": [
     {
@@ -14602,6 +14669,14 @@
      "at": "2026-12-12T16:28:55+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://directory.smeal.psu.edu/axk41@61cb17e8dcfa39ea883c4ec35e1878ab43213012e154ddcd8a4811f63d9dcafb",
+     "at": "2026-12-13T20:26:24+00:00",
+     "result": "reviewed_host_access_blocked",
+     "sha256": "61cb17e8dcfa39ea883c4ec35e1878ab43213012e154ddcd8a4811f63d9dcafb",
+     "quote": "Research Faculty Directory/ Akhil Kumar"
     }
    ],
    "places_checked": [
@@ -14617,9 +14692,16 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "access_blocked",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "The Smeal directory profile (read 2026-12-12) lists a Personal Website link, https://drakhilkumar.com. Our live fetch of that host is refused: its robots.txt request does not return a readable robots file (HTTP redirect with empty body), so under the project rule it is not fetched. A CDX search of Wayback for that exact URL, 2015-2026, found no 200 capture. No readable copy exists, so ownership and Penn State affiliation of the page are unverified; owner may decide whether the profile link alone suffices.",
+   "review_sources": [
+    {
+     "url": "https://directory.smeal.psu.edu/axk41@61cb17e8dcfa39ea883c4ec35e1878ab43213012e154ddcd8a4811f63d9dcafb",
+     "sha256": "61cb17e8dcfa39ea883c4ec35e1878ab43213012e154ddcd8a4811f63d9dcafb",
+     "quote": "Research Faculty Directory/ Akhil Kumar"
+    }
+   ]
   },
   {
    "pi": "Alan M. MacEachren",
@@ -15015,8 +15097,8 @@
   {
    "pi": "Alexander Klippel",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/directory: ok_wayback; department_listing https://www.geog.psu.edu/people/Faculty: ok_wayback; school_profile http://www.geog.psu.edu:80/people/klippel-alexander: ok_wayback; dblp_person_url https://dblp.org/pid/17/5404: person_not_in_dump_extract.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:34:40+00:00",
    "checks": [
     {
@@ -15060,6 +15142,18 @@
      "url": null,
      "at": "2026-12-12T16:34:40+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/auk23/",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "f721c24dda4b555ff8682fa3f929147fbad7c0d0cc60965bd72a46177a403547",
+     "name_quote": "Alexander Klippel",
+     "tie_quote": "Geography at The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu page (auk23); retired host, Wayback capture 2017-03-17."
     }
    ],
    "places_checked": [
@@ -15070,11 +15164,38 @@
    "checked_at": "2026-12-12T16:34:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.personal.psu.edu/auk23/",
+   "kind": "lab_site",
+   "sha256": "f721c24dda4b555ff8682fa3f929147fbad7c0d0cc60965bd72a46177a403547",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/auk23/",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "f721c24dda4b555ff8682fa3f929147fbad7c0d0cc60965bd72a46177a403547",
+     "name_quote": "Alexander Klippel",
+     "tie_quote": "Geography at The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu page (auk23); retired host, Wayback capture 2017-03-17."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal.psu.edu page (auk23); retired host, Wayback capture 2017-03-17.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.personal.psu.edu/auk23/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Andrea H. Tapia",
@@ -19638,8 +19759,8 @@
   {
    "pi": "Madhu C. Reddy",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/02/693: person_not_in_dump_extract; pi_evidence_url https://faculty.ist.psu.edu/reddy/: listed; meta_refresh_target http://ist.psu.edu/directory/faculty: ok_wayback; candidate_site http://ist.psu.edu/directory/faculty: redirects_to_school_profile.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:32:25+00:00",
    "checks": [
     {
@@ -19682,6 +19803,18 @@
      "via": "pi_evidence_url",
      "final_url": "https://ist.psu.edu/directory/faculty",
      "sha256": "5b45025786302e91de4a13172134b7868e5f06a9a1b8768a52a40db7be909b72"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.ist.psu.edu/reddy",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56",
+     "name_quote": "Madhu C.Reddy, Ph.D.",
+     "tie_quote": "The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own IST faculty-site page (Wayback capture 2018-11-10); live path now redirects to the directory."
     }
    ],
    "places_checked": [
@@ -19693,11 +19826,38 @@
    "checked_at": "2026-12-12T16:32:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://faculty.ist.psu.edu/reddy",
+   "kind": "lab_site",
+   "sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://faculty.ist.psu.edu/reddy",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "c89513252ba1bba3d54e9c0b87c861b8e6698b33973f975eab83ae6cbbcc3f56",
+     "name_quote": "Madhu C.Reddy, Ph.D.",
+     "tie_quote": "The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own IST faculty-site page (Wayback capture 2018-11-10); live path now redirects to the directory."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own IST faculty-site page (Wayback capture 2018-11-10); live path now redirects to the directory.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://faculty.ist.psu.edu/reddy",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Mary Beth Rosson",
@@ -22498,8 +22658,8 @@
   {
    "pi": "Ting-Hao 'Kenneth' Huang",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ist.psu.edu/about/directory/faculty: ok; department_listing https://www.ist.psu.edu/directory: ok_wayback; school_profile https://ist.psu.edu/directory/txh710: ok; school_profile_link http://KennethHuang.cc: listed; 4 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:45:37+00:00",
    "checks": [
     {
@@ -22571,6 +22731,18 @@
      "at": "2026-12-12T16:45:37+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://crowd.ist.psu.edu/",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "37687f245c4e466b630715112ec16fde0505b61c1af012d1b68136894433bbb3",
+     "name_quote": "Ting-Hao 'Kenneth' Huang",
+     "tie_quote": "Associate Professor, The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own site and Crowd-AI Lab; live host has a TLS error, Wayback capture 2026-05-20."
     }
    ],
    "places_checked": [
@@ -22585,11 +22757,38 @@
    "checked_at": "2026-12-12T16:45:37+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://crowd.ist.psu.edu/",
+   "kind": "lab_site",
+   "sha256": "37687f245c4e466b630715112ec16fde0505b61c1af012d1b68136894433bbb3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://crowd.ist.psu.edu/",
+     "at": "2026-12-13T20:24:37+00:00",
+     "sha256": "37687f245c4e466b630715112ec16fde0505b61c1af012d1b68136894433bbb3",
+     "name_quote": "Ting-Hao 'Kenneth' Huang",
+     "tie_quote": "Associate Professor, The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own site and Crowd-AI Lab; live host has a TLS error, Wayback capture 2026-05-20."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own site and Crowd-AI Lab; live host has a TLS error, Wayback capture 2026-05-20.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://crowd.ist.psu.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Vernon M. Chinchilli",
@@ -25462,8 +25661,8 @@
   {
    "pi": "Vittaldas Prabhu",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://www.ime.psu.edu/department/faculty-list.aspx: ok_wayback; school_profile https://www.ime.psu.edu/department/directory-detail-g.aspx?q=VXP7: ok_wayback; school_profile_link http://www.personal.psu.edu/faculty/v/x/vxp7/: listed; candidate_site http://www.personal.psu.edu/faculty/v/x/vxp7/: robots_unknown.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:50:34+00:00",
    "checks": [
     {
@@ -25514,6 +25713,18 @@
      "at": "2026-12-12T16:50:34+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/faculty/v/x/vxp7/",
+     "at": "2026-12-13T20:24:39+00:00",
+     "sha256": "ffdbe0cd7bec011ac20ae32ac0c09bc27f38754cbc22d96faf1f4f7458dd6f43",
+     "name_quote": "Dr. Vittal Prabhu",
+     "tie_quote": "The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu/faculty/v/x/vxp7 page (Wayback capture 2023-06-02)."
     }
    ],
    "places_checked": [
@@ -25525,17 +25736,44 @@
    "checked_at": "2026-12-12T16:50:34+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.personal.psu.edu/faculty/v/x/vxp7/",
+   "kind": "lab_site",
+   "sha256": "ffdbe0cd7bec011ac20ae32ac0c09bc27f38754cbc22d96faf1f4f7458dd6f43",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/faculty/v/x/vxp7/",
+     "at": "2026-12-13T20:24:39+00:00",
+     "sha256": "ffdbe0cd7bec011ac20ae32ac0c09bc27f38754cbc22d96faf1f4f7458dd6f43",
+     "name_quote": "Dr. Vittal Prabhu",
+     "tie_quote": "The Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu/faculty/v/x/vxp7 page (Wayback capture 2023-06-02)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal.psu.edu/faculty/v/x/vxp7 page (Wayback capture 2023-06-02).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.personal.psu.edu/faculty/v/x/vxp7/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Jinchao Xu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://ist.psu.edu/directory: ok_wayback; department_listing https://www.ist.psu.edu/directory: ok_wayback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T16:20:44+00:00",
    "checks": [
     {
@@ -25571,6 +25809,18 @@
      "url": null,
      "at": "2026-12-12T16:20:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/jxx1/",
+     "at": "2026-12-13T20:24:38+00:00",
+     "sha256": "01f8ec38db4e8bdc0bde4fa7fb2946bbdb2645241519a4c7711a91f28625aa8e",
+     "name_quote": "Jinchao Xu",
+     "tie_quote": "Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu/jxx1 page linked from his profile (Wayback capture 2023-03-24)."
     }
    ],
    "places_checked": [
@@ -25579,11 +25829,38 @@
    "checked_at": "2026-12-12T16:20:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://www.personal.psu.edu/jxx1/",
+   "kind": "lab_site",
+   "sha256": "01f8ec38db4e8bdc0bde4fa7fb2946bbdb2645241519a4c7711a91f28625aa8e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://www.personal.psu.edu/jxx1/",
+     "at": "2026-12-13T20:24:38+00:00",
+     "sha256": "01f8ec38db4e8bdc0bde4fa7fb2946bbdb2645241519a4c7711a91f28625aa8e",
+     "name_quote": "Jinchao Xu",
+     "tie_quote": "Pennsylvania State University",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own personal.psu.edu/jxx1 page linked from his profile (Wayback capture 2023-03-24)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own personal.psu.edu/jxx1 page linked from his profile (Wayback capture 2023-03-24).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://www.personal.psu.edu/jxx1/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "David Reitter",
@@ -30015,8 +30292,8 @@
   {
    "pi": "Jeremy Blum",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://harrisburg.psu.edu/directory/school-science-engineering-and-technology/computer-science-mathematics: ok_wayback; school_profile https://harrisburg.psu.edu/faculty-and-staff/jeremy-blum-dsc: ok_wayback; school_profile_link http://cs.hbg.psu.edu/~jjb24/: listed; candidate_site http://cs.hbg.psu.edu/~jjb24/: robots_unknown.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T17:04:22+00:00",
    "checks": [
     {
@@ -30068,6 +30345,18 @@
      "at": "2026-12-12T17:04:22+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.hbg.psu.edu/~jjb24/",
+     "at": "2026-12-13T20:24:39+00:00",
+     "sha256": "b4de75bd1be699219b1b4d62de348485edd0b88123f0f0f140c9fdc864c7762e",
+     "name_quote": "Jeremy J. Blum",
+     "tie_quote": "Penn State Harrisburg",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own cs.hbg.psu.edu/~jjb24 page (Wayback capture 2015-08-02)."
     }
    ],
    "places_checked": [
@@ -30079,11 +30368,38 @@
    "checked_at": "2026-12-12T17:04:22+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://cs.hbg.psu.edu/~jjb24/",
+   "kind": "pi_homepage",
+   "sha256": "b4de75bd1be699219b1b4d62de348485edd0b88123f0f0f140c9fdc864c7762e",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://cs.hbg.psu.edu/~jjb24/",
+     "at": "2026-12-13T20:24:39+00:00",
+     "sha256": "b4de75bd1be699219b1b4d62de348485edd0b88123f0f0f140c9fdc864c7762e",
+     "name_quote": "Jeremy J. Blum",
+     "tie_quote": "Penn State Harrisburg",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own cs.hbg.psu.edu/~jjb24 page (Wayback capture 2015-08-02)."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own cs.hbg.psu.edu/~jjb24 page (Wayback capture 2015-08-02).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://cs.hbg.psu.edu/~jjb24/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "ChanMin Kim",
@@ -30755,8 +31071,8 @@
   {
    "pi": "Jessica M. Conway",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Department listing(s) read: https://math.psu.edu/people/ (sha 3337db752c78); they give no link to a site for this name. The Mathematics people listing links her name to http://jmconway.org, which returns HTTP 404 today. Web searches on 2026-12-12 for the name with Penn State, homepage and lab found only Huck Institutes center pages and no other site. No dated Wayback search for an archived personal-site copy was completed for this person in this pass (the shared archive queue); the register's earlier discovery checks (DBLP, ORCID, OpenAlex) recorded no homepage.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T16:43:55+00:00",
    "checks": [
     {
@@ -30792,12 +31108,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://math.psu.edu/people/",
-     "at": "2026-12-13T04:22:47+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "3337db752c78ee4f6d80c3ba42d49314df7c335bd7d5a7003a5b32ab9c4776eb",
-     "quote": null
+     "source": "web_search_reviewed",
+     "url": "http://jmconway.org/",
+     "at": "2026-12-13T20:24:36+00:00",
+     "sha256": "f3afd012d9352b5706c3c9feeddb58fb01195e186a055b07f2953d59f8a4e799",
+     "name_quote": "Jessica M. Conway",
+     "tie_quote": "The Conway Group is an interdisciplinary group at Penn State",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own group site led by Conway (Wayback capture 2025-02-07 of live jmconway.org)."
     }
    ],
    "places_checked": [
@@ -30807,18 +31127,38 @@
    "checked_at": "2026-12-12T16:43:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Department listing(s) read: https://math.psu.edu/people/ (sha 3337db752c78); they give no link to a site for this name. The Mathematics people listing links her name to http://jmconway.org, which returns HTTP 404 today. Web searches on 2026-12-12 for the name with Penn State, homepage and lab found only Huck Institutes center pages and no other site. No dated Wayback search for an archived personal-site copy was completed for this person in this pass (the shared archive queue); the register's earlier discovery checks (DBLP, ORCID, OpenAlex) recorded no homepage.",
-   "review_sources": [
+   "url": "http://jmconway.org/",
+   "kind": "pi_homepage",
+   "sha256": "f3afd012d9352b5706c3c9feeddb58fb01195e186a055b07f2953d59f8a4e799",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://math.psu.edu/people/",
-     "sha256": "3337db752c78ee4f6d80c3ba42d49314df7c335bd7d5a7003a5b32ab9c4776eb",
-     "quote": null
+     "source": "web_search_reviewed",
+     "url": "http://jmconway.org/",
+     "at": "2026-12-13T20:24:36+00:00",
+     "sha256": "f3afd012d9352b5706c3c9feeddb58fb01195e186a055b07f2953d59f8a4e799",
+     "name_quote": "Jessica M. Conway",
+     "tie_quote": "The Conway Group is an interdisciplinary group at Penn State",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Own group site led by Conway (Wayback capture 2025-02-07 of live jmconway.org)."
     }
-   ]
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Own group site led by Conway (Wayback capture 2025-02-07 of live jmconway.org).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://jmconway.org/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Tao Yao",
