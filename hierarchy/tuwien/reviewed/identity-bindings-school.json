@@ -4,51 +4,25 @@
       "https://dblp.org/pid/96/8188"
     ],
     "dblp_identity_review": {
-      "decision": "owned_person_identifier",
-      "reviewed_by": "codex-s2-audit-c-1211",
-      "reviewed_on": "2026-12-11",
-      "basis": "Exact original DBLP person record explicitly lists both the discovery name and the literal official roster name as aliases, with consistent school affiliation. No phonetic or name-similarity expansion. No rank or appointment upgrade.",
-      "primary_evidence": [
-        {
-          "url": "https://web.archive.org/web/20260401075214id_/https://informatics.tuwien.ac.at/people/professors",
-          "sha256": "49ee9e9398ae9b512d77a72330fc809016f3cb5362d5cd2f65177122ab614910",
-          "quote": "Daniel Müller-Gritschneder",
-          "observed": "20260401075214",
-          "observed_rank": "ladder",
-          "observed_titles": [
-            "Full Professor"
-          ],
-          "source_person_link": "https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder",
-          "source_edition": null
-        },
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
         {
           "url": "https://dblp.org/pid/96/8188",
-          "sha256": "7528878f4411c006d3abf781a96d0e111bb90f45ef3a14e469f2062e299d9523",
-          "hash_scope": "exact_www_record_including_opening_and_closing_www_tags",
-          "quote": "<www mdate=\"2026-05-07\" key=\"homepages/96/8188\">\n<author>Daniel Mueller-Gritschneder</author>\n<author>Daniel M&uuml;ller-Gritschneder</author>\n<author>Daniel Mueller 0001</author>\n<title>Home Page</title>\n<note type=\"affiliation\">TU Wien, Vienna, Austria</note>\n<note type=\"affiliation\" label=\"former\">TU Munich, Germany</note>\n<url>https://ti.tuwien.ac.at/ecs/</url>\n<url>https://scholar.google.com/citations?user=uIy75_wAAAAJ</url>\n<url>https://dl.acm.org/profile/81416609386</url>\n<url>https://orcid.org/0000-0003-0903-631X</url>\n</www>",
-          "source": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+          "sha256": "a55354ab1f9614f57dd4e67d9fc238ec4d294536f2cad131ac831ac600442eea",
+          "quote": "https://orcid.org/0000-0003-0903-631X",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder/",
+          "sha256": "388b1433816d95551f919c46cb6c5a5102214172729b2584b052befd34fa874f",
+          "orcid": "0000-0003-0903-631X",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Müller-Gritschneder\",\"givenName\":\"Daniel\",\"honorificPrefix\":\"Univ.Prof. Dr.-Ing. Dipl.-Ing.\",\"jobTitle\":\"Full Professor\",\"name\":\"Daniel Müller-Gritschneder\",\"sameAs\":[\"https://ti.tuwien.ac.at/ecs/people/daniel-mueller-gritschneder/\",\"https://orcid.org/0000-0003-0903-631X\",\"https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder\",\"https://tiss.tuwien.ac.at/person/396715\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=396715\"],\"url\":\"https://informatics.tuwien.ac.at/people/daniel-mueller-gritschneder\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Embedded Computing Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
         }
       ],
-      "retained_qualification": {
-        "is_pi": true,
-        "not_pi_reason": null,
-        "ranks_by_year": {
-          "2024": [
-            "ladder"
-          ],
-          "2025": [
-            "ladder"
-          ],
-          "2026": [
-            "ladder"
-          ]
-        }
-      },
-      "scope_limit": "Provider identity only. Existing source rank, emeritus, adjunct, other-rank and computing-scope decisions remain separate; no appointment interval is inferred.",
-      "explicit_provider_names_retained_for_audit": [
-        "Daniel Mueller",
-        "Daniel Mueller-Gritschneder"
-      ]
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
     },
     "openalex": [
       "https://openalex.org/A5011419637"
@@ -114,7 +88,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/71/2136"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/71/2136",
+          "sha256": "557baff2a28479a7e915571c015d48d7ec5d0f315b70dc01b8bfef5a3298ea07",
+          "quote": "https://orcid.org/0000-0001-7424-0208",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/ivona-brandic/",
+          "sha256": "c3072c4a18652abafde624c3014ee204b7d3c0ae015013633f311c9531c71c42",
+          "orcid": "0000-0001-7424-0208",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/ivona-brandic#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Brandic\",\"givenName\":\"Ivona\",\"honorificPrefix\":\"Univ.Prof.in Mag.a rer.soc.oec. Dr.in rer.soc.oec.\",\"jobTitle\":\"Full Professor\",\"name\":\"Ivona Brandic\",\"sameAs\":[\"https://orcid.org/0000-0001-7424-0208\",\"https://informatics.tuwien.ac.at/people/ivona-brandic\",\"https://tiss.tuwien.ac.at/person/51423\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=51423\"],\"telephone\":\"+43-1-58801-191500\",\"url\":\"https://informatics.tuwien.ac.at/people/ivona-brandic\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Computational Sustainability\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Jürgen Dorn": {
     "orcid": [
@@ -148,7 +146,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/d/SDustdar"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/d/SDustdar",
+          "sha256": "83044f89b7c868666de02208f7647ff40d500a1f77cf79edea447576a9ddc34a",
+          "quote": "https://orcid.org/0000-0001-6872-8821",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/schahram-dustdar/",
+          "sha256": "406816e33870aadab42fab068a16f4f977585499f981f31195370e4777e09b1f",
+          "orcid": "0000-0001-6872-8821",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/schahram-dustdar#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Dustdar\",\"givenName\":\"Schahram\",\"honorificPrefix\":\"Univ.Prof. Mag.rer.soc.oec. Dr.rer.soc.oec.\",\"jobTitle\":\"Full Professor\",\"name\":\"Schahram Dustdar\",\"sameAs\":[\"https://dsg.tuwien.ac.at/team/sd/\",\"https://orcid.org/0000-0001-6872-8821\",\"https://informatics.tuwien.ac.at/people/schahram-dustdar\",\"https://tiss.tuwien.ac.at/person/42248\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=42248\"],\"telephone\":\"+43-1-58801-18414\",\"url\":\"https://informatics.tuwien.ac.at/people/schahram-dustdar\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Distributed Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Thomas Eiter": {
     "orcid": [
@@ -165,7 +187,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/e/TEiter"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/e/TEiter",
+          "sha256": "8771b79a918a964b2535a30b09c388548da38e181f30a2daf413a820f3a09115",
+          "quote": "https://orcid.org/0000-0001-6003-6345",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/thomas-eiter/",
+          "sha256": "e24aa9b18d8c688ce3eea1ac2c9b15b2cb88270d3efce28abaa31f473da6ef2e",
+          "orcid": "0000-0001-6003-6345",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/thomas-eiter#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Eiter\",\"givenName\":\"Thomas\",\"honorificPrefix\":\"O.Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Thomas Eiter\",\"sameAs\":[\"http://www.kr.tuwien.ac.at/staff/eiter\",\"https://orcid.org/0000-0001-6003-6345\",\"https://informatics.tuwien.ac.at/people/thomas-eiter\",\"https://tiss.tuwien.ac.at/person/129556\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=129556\"],\"telephone\":\"+43-1-58801-18460\",\"url\":\"https://informatics.tuwien.ac.at/people/thomas-eiter\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Knowledge-Based Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Geraldine Fitzpatrick": {
     "orcid": [
@@ -199,7 +245,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/g/MEGroller"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/g/MEGroller",
+          "sha256": "7af2c0c7cb599b81a3a1d8552020bd5069d3d6bae88b359d41ec84effb16745e",
+          "quote": "https://orcid.org/0000-0002-8569-4149",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/eduard-groeller/",
+          "sha256": "7f2f4310bcec9e26a6b98887a88f41dd4e21e4dacfbf892877fd633290e5c9ef",
+          "orcid": "0000-0002-8569-4149",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/eduard-groeller#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Gröller\",\"givenName\":\"Eduard\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Eduard Gröller\",\"sameAs\":[\"http://www.cg.tuwien.ac.at\",\"https://orcid.org/0000-0002-8569-4149\",\"https://informatics.tuwien.ac.at/people/eduard-groeller\",\"https://tiss.tuwien.ac.at/person/143572\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=143572\"],\"telephone\":\"+43-1-58801-18682\",\"url\":\"https://informatics.tuwien.ac.at/people/eduard-groeller\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Computer Graphics\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Radu Grosu": {
     "orcid": [
@@ -233,7 +303,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/k/GKappel"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/k/GKappel",
+          "sha256": "9085b423206045de2d3c9e147d6ff0cf9e1c277c324ca7e0dca8c35426a4b042",
+          "quote": "https://orcid.org/0000-0002-4758-9436",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/gerti-kappel/",
+          "sha256": "e29a846331491a899bb18d3bf8b7f4fb8f5c11af0d9554926afeb04414157999",
+          "orcid": "0000-0002-4758-9436",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/gerti-kappel#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Kappel\",\"givenName\":\"Gerti\",\"honorificPrefix\":\"O.Univ.Prof.in Dipl.-Ing.in Mag.a Dr.in techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Gerti Kappel\",\"sameAs\":[\"http://www.big.tuwien.ac.at\",\"http://www.big.tuwien.ac.at/staff/gkappel\",\"https://orcid.org/0000-0002-4758-9436\",\"https://informatics.tuwien.ac.at/people/gerti-kappel\",\"https://tiss.tuwien.ac.at/person/147972\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=147972\"],\"telephone\":\"+43-1-58801-18870\",\"url\":\"https://informatics.tuwien.ac.at/people/gerti-kappel\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Business Informatics\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Wolfgang Kastner": {
     "orcid": [
@@ -250,7 +344,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/05/6873"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/05/6873",
+          "sha256": "41e9381c2b0cabaaa02e81aef4aafeb105cbca9bdd90d38bdaf7194b26bc26bf",
+          "quote": "https://orcid.org/0000-0001-5420-404X",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/wolfgang-kastner/",
+          "sha256": "3b192b8d8c38b2f9ed2ad1380658c71984dd8dfbc963c31fa3d18294fc2682f0",
+          "orcid": "0000-0001-5420-404X",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/wolfgang-kastner#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Kastner\",\"givenName\":\"Wolfgang\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Wolfgang Kastner\",\"sameAs\":[\"https://www.auto.tuwien.ac.at/\",\"https://informatics.tuwien.ac.at/people/wolfgang-kastner\",\"https://orcid.org/0000-0001-5420-404X\",\"https://tiss.tuwien.ac.at/person/119612\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=119612\"],\"telephone\":\"+43-1-58801-406300\",\"url\":\"https://informatics.tuwien.ac.at/people/wolfgang-kastner\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Automation Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Silvia Miksch": {
     "orcid": [
@@ -267,7 +385,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/48/4040"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/48/4040",
+          "sha256": "f90f3f6d5f9d342231be61d742dc85a901fb20e9f11c367513fbf61a1a531fcc",
+          "quote": "https://orcid.org/0000-0003-4427-5703",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/silvia-miksch/",
+          "sha256": "05a2da2698c38529879336e705a389e161e3cc55998e2526212cd9447696526e",
+          "orcid": "0000-0003-4427-5703",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/silvia-miksch#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Miksch\",\"givenName\":\"Silvia\",\"honorificPrefix\":\"Univ.Prof.in Mag.a rer.soc.oec. Dr.in rer.soc.oec.\",\"jobTitle\":\"Full Professor\",\"name\":\"Silvia Miksch\",\"sameAs\":[\"https://www.cvast.tuwien.ac.at/team/silvia-miksch\",\"https://orcid.org/0000-0003-4427-5703\",\"https://informatics.tuwien.ac.at/people/silvia-miksch\",\"https://tiss.tuwien.ac.at/person/134749\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=134749\"],\"telephone\":\"+43-1-58801-18824\",\"url\":\"https://informatics.tuwien.ac.at/people/silvia-miksch\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Visual Analytics\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Reinhard Pichler": {
     "orcid": [
@@ -284,7 +426,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/26/5252"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/26/5252",
+          "sha256": "100c04a1c0e83e1ebe9b5c88b3aeffc9a635c9350f89a9786e9c317bfbe4296c",
+          "quote": "https://orcid.org/0000-0002-1760-122X",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/reinhard-pichler/",
+          "sha256": "0d3fc2c43ee1b3c68c8b8e20999803b8860eb13b38b1ec12ff98bee1ac0e607f",
+          "orcid": "0000-0002-1760-122X",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/reinhard-pichler#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Pichler\",\"givenName\":\"Reinhard\",\"honorificPrefix\":\"Univ.Prof. Mag.rer.nat. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Reinhard Pichler\",\"sameAs\":[\"https://orcid.org/0000-0002-1760-122X\",\"https://informatics.tuwien.ac.at/people/reinhard-pichler\",\"https://tiss.tuwien.ac.at/person/135034\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=135034\"],\"telephone\":\"+43-1-58801-18422\",\"url\":\"https://informatics.tuwien.ac.at/people/reinhard-pichler\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Databases and Artificial Intelligence\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Werner Purgathofer": {
     "orcid": [
@@ -318,7 +484,35 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/57/3614-1"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/57/3614-1",
+          "sha256": "875237cb278e9f2ae2831a3a0e028c7054795227ffffd38cf8e79b6b71a68b0b",
+          "quote": "https://orcid.org/0000-0001-9831-8583",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/ulrich-schmid/",
+          "sha256": "529af2ca00351a3d55dc740dbe2c2b8c43f380c18eba477df1205e85d87af67c",
+          "orcid": "0000-0001-9831-8583",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/ulrich-schmid#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Schmid\",\"givenName\":\"Ulrich\",\"honorificPrefix\":\"Univ.-Prof. i.R. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Retired Professor\",\"name\":\"Ulrich Schmid\",\"sameAs\":[\"http://ti.tuwien.ac.at/ecs/people/schmid\",\"https://ti.tuwien.ac.at/ecs/people/schmid\",\"https://orcid.org/0000-0001-9831-8583\",\"https://informatics.tuwien.ac.at/people/ulrich-schmid\",\"https://tiss.tuwien.ac.at/person/148297\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=148297\"],\"telephone\":\"+43-1-58801-18250\",\"url\":\"https://informatics.tuwien.ac.at/people/ulrich-schmid\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Embedded Computing Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    },
+    "dblp_drop": [
+      "https://dblp.org/pid/57/3614-2"
+    ],
+    "why_dblp_drop": "Independent whole-source review found a different same-university namesake. The selected own official ORCID binds a different exact DBLP person; same-school affiliation does not establish identity."
   },
   "Stefan Szeider": {
     "orcid": [
@@ -335,7 +529,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/s/StefanSzeider"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/s/StefanSzeider",
+          "sha256": "29cf1c3915c1fa9303ef90e14b601cade25676cf5f3072770a70abc8312a0a2d",
+          "quote": "https://orcid.org/0000-0001-8994-1656",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/stefan-szeider/",
+          "sha256": "d77c5e65e463c0e9731df5074e95ad8518d524297ea30724019681f720370c31",
+          "orcid": "0000-0001-8994-1656",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/stefan-szeider#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Szeider\",\"givenName\":\"Stefan\",\"honorificPrefix\":\"Univ.Prof. Mag.rer.nat. Dr.rer.nat.\",\"jobTitle\":\"Full Professor\",\"name\":\"Stefan Szeider\",\"sameAs\":[\"https://orcid.org/0000-0001-8994-1656\",\"https://informatics.tuwien.ac.at/people/stefan-szeider\",\"https://tiss.tuwien.ac.at/person/127285\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=127285\"],\"telephone\":\"+43-1-58801-192100\",\"url\":\"https://informatics.tuwien.ac.at/people/stefan-szeider\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Algorithms and Complexity\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "A Min Tjoa": {
     "orcid": [
@@ -352,7 +570,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/t/AMinTjoa"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/t/AMinTjoa",
+          "sha256": "1cae0458fa2acc76169068c4335ad3d640444bee23c29821384b74d5ce82834f",
+          "quote": "https://orcid.org/0000-0002-8295-9252",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/a-tjoa/",
+          "sha256": "96c888524d09be4e2e4200650906c0de6a51ff56cfef06bb98a1befa646b3079",
+          "orcid": "0000-0002-8295-9252",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/a-tjoa#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Tjoa\",\"givenName\":\"A Min\",\"honorificPrefix\":\"Em.O.Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Emerit. Professor\",\"name\":\"A Min Tjoa\",\"sameAs\":[\"http://www.ifs.tuwien.ac.at\",\"https://orcid.org/0000-0002-8295-9252\",\"https://informatics.tuwien.ac.at/people/a-tjoa\",\"https://tiss.tuwien.ac.at/person/39902\"],\"telephone\":\"+43-1-58801-18800\",\"url\":\"https://informatics.tuwien.ac.at/people/a-tjoa\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Data Science\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Jesper Larsson Träff": {
     "orcid": [
@@ -369,7 +611,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/t/JLTraff"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/t/JLTraff",
+          "sha256": "28dadb8121acd5bf4b0aba2105e9ab77e635f5e00ff762eb5175f032213e178c",
+          "quote": "https://orcid.org/0000-0002-4864-9226",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/jesper-larsson-traeff/",
+          "sha256": "68fe86a1e2afc639444b015badb9b8c98cb45318575aff20dc29d6600235b609",
+          "orcid": "0000-0002-4864-9226",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/jesper-larsson-traeff#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Träff\",\"givenName\":\"Jesper Larsson\",\"honorificPrefix\":\"Univ.Prof. i.R. Dr.\",\"honorificSuffix\":\"MSc PhD\",\"jobTitle\":\"Retired Professor\",\"name\":\"Jesper Larsson Träff\",\"sameAs\":[\"http://www.par.tuwien.ac.at/\",\"https://orcid.org/0000-0002-4864-9226\",\"https://informatics.tuwien.ac.at/people/jesper-larsson-traeff\",\"https://tiss.tuwien.ac.at/person/240502\"],\"telephone\":\"+43-1-58801-191410\",\"url\":\"https://informatics.tuwien.ac.at/people/jesper-larsson-traeff\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Parallel Computing\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Michael Wimmer": {
     "orcid": [
@@ -386,7 +652,35 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/00/4132-1"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/00/4132-1",
+          "sha256": "6f0c7123f08ffff8b5d282c26c33d59211ada529cd9e11467c1085e995a84ede",
+          "quote": "https://orcid.org/0000-0002-9370-2663",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/michael-wimmer/",
+          "sha256": "e079ec5e8dea9f537549398b35c38d66d60c5e57266e0d36b9c3d834e7c3687c",
+          "orcid": "0000-0002-9370-2663",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/michael-wimmer#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Wimmer\",\"givenName\":\"Michael\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Michael Wimmer\",\"sameAs\":[\"http://www.cg.tuwien.ac.at/staff/MichaelWimmer.html\",\"https://orcid.org/0000-0002-9370-2663\",\"https://informatics.tuwien.ac.at/people/michael-wimmer\",\"https://tiss.tuwien.ac.at/person/40666\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=40666\"],\"telephone\":\"+43-1-58801-18687\",\"url\":\"https://informatics.tuwien.ac.at/people/michael-wimmer\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Computer Graphics\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    },
+    "dblp_drop": [
+      "https://dblp.org/pid/240/8949"
+    ],
+    "why_dblp_drop": "Independent whole-source review found a different same-university namesake. The selected own official ORCID binds a different exact DBLP person; same-school affiliation does not establish identity."
   },
   "Stefan Woltran": {
     "orcid": [
@@ -403,7 +697,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/39/6130"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/39/6130",
+          "sha256": "463caf603b36c509826d06e5614ab7f6d6aa00c00b60d6774892d429bf2106d3",
+          "quote": "https://orcid.org/0000-0003-1594-8972",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/stefan-woltran/",
+          "sha256": "9aae00c34180d37cd238cb1c4d2aa4b3648cf4d49ad43da5a0002971512478eb",
+          "orcid": "0000-0003-1594-8972",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/stefan-woltran#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Woltran\",\"givenName\":\"Stefan\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Stefan Woltran\",\"sameAs\":[\"http://www.dbai.tuwien.ac.at/staff/woltran/\",\"http://www.dbai.tuwien.ac.at/staff/woltran/cv.pdf\",\"https://orcid.org/0000-0003-1594-8972\",\"https://informatics.tuwien.ac.at/people/stefan-woltran\",\"https://tiss.tuwien.ac.at/person/52478\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=52478\"],\"telephone\":\"+43-1-58801-18429\",\"url\":\"https://informatics.tuwien.ac.at/people/stefan-woltran\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Databases and Artificial Intelligence\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Allan Hanbury": {
     "orcid": [
@@ -420,7 +738,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/55/6683"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/55/6683",
+          "sha256": "1909acb5e8edd35ad7c4c9d97465366cdb63daf1014a4d3030edb9667e28785c",
+          "quote": "https://orcid.org/0000-0002-7149-5843",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/allan-hanbury/",
+          "sha256": "2e72b66aa6b69883b88d18bb707a1ada8e98a04fe3e805eb2077e5b64028527d",
+          "orcid": "0000-0002-7149-5843",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/allan-hanbury#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Hanbury\",\"givenName\":\"Allan\",\"honorificPrefix\":\"Univ.Prof. Dr.\",\"jobTitle\":\"Full Professor\",\"name\":\"Allan Hanbury\",\"sameAs\":[\"https://informatics.tuwien.ac.at/office-of-the-dean/\",\"https://informatics.tuwien.ac.at/people/allan-hanbury\",\"https://orcid.org/0000-0002-7149-5843\",\"https://tiss.tuwien.ac.at/person/48222\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=48222\"],\"telephone\":\"+43-1-58801-188310\",\"url\":\"https://informatics.tuwien.ac.at/people/allan-hanbury\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Data Science\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Hannes Kaufmann": {
     "orcid": [
@@ -437,7 +779,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/53/4919"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/53/4919",
+          "sha256": "71ef955210d655a35d217d6f4eb9b83e7c7ddedda3b168d706c494776f3c9d85",
+          "quote": "https://orcid.org/0000-0002-0322-9869",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/hannes-kaufmann/",
+          "sha256": "4f3a69f398c8644f7ca8addb3fbda5f9d2ff65b20d66cfdb31426aa2f5fce600",
+          "orcid": "0000-0002-0322-9869",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/hannes-kaufmann#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Kaufmann\",\"givenName\":\"Hannes\",\"honorificPrefix\":\"Univ.Prof. Mag.rer.nat. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Hannes Kaufmann\",\"sameAs\":[\"https://www.vr.tuwien.ac.at/people/hannes-kaufmann/\",\"https://orcid.org/0000-0002-0322-9869\",\"https://informatics.tuwien.ac.at/people/hannes-kaufmann\",\"https://tiss.tuwien.ac.at/person/46406\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=46406\"],\"telephone\":\"+43-1-58801-18860\",\"url\":\"https://informatics.tuwien.ac.at/people/hannes-kaufmann\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Virtual and Augmented Reality\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Martin Nöllenburg": {
     "orcid": [
@@ -454,7 +820,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/41/4420"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/41/4420",
+          "sha256": "b72bbb29000838559a7ccdc5b4578ba38787d5d0f9cbef43ebf3dee9f0377a97",
+          "quote": "https://orcid.org/0000-0003-0454-3937",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/martin-noellenburg/",
+          "sha256": "3bdea0ee9c042444afd9449cc97a0882c3ed480fc01dc839df984e8f94be452a",
+          "orcid": "0000-0003-0454-3937",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/martin-noellenburg#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Nöllenburg\",\"givenName\":\"Martin\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Inform. Dr.rer.nat.\",\"jobTitle\":\"Full Professor\",\"name\":\"Martin Nöllenburg\",\"sameAs\":[\"http://www.ac.tuwien.ac.at/people/noellenburg\",\"https://orcid.org/0000-0003-0454-3937\",\"https://informatics.tuwien.ac.at/people/martin-noellenburg\",\"https://tiss.tuwien.ac.at/person/293301\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=293301\"],\"telephone\":\"+43-1-58801-192120\",\"url\":\"https://informatics.tuwien.ac.at/people/martin-noellenburg\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Algorithms and Complexity\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Laura Kovacs": {
     "orcid": [
@@ -471,7 +861,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/k/LauraKovacs"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/k/LauraKovacs",
+          "sha256": "95b71171a74ca9091c44bdb3907979b66786a795e892675d4d919427fe07f533",
+          "quote": "https://orcid.org/0000-0002-8299-2714",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/laura-kovacs/",
+          "sha256": "570bb70a2fbc4b79b0b52b61686b2bd86c412c1eecff1287b87b234dfeeca3fe",
+          "orcid": "0000-0002-8299-2714",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/laura-kovacs#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Kovacs\",\"givenName\":\"Laura\",\"honorificPrefix\":\"Univ.Prof.in Dr.in techn.\",\"honorificSuffix\":\"MSc\",\"jobTitle\":\"Full Professor\",\"name\":\"Laura Kovacs\",\"sameAs\":[\"https://orcid.org/0000-0002-8299-2714\",\"https://informatics.tuwien.ac.at/people/laura-kovacs\",\"https://tiss.tuwien.ac.at/person/191912\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=191912\"],\"telephone\":\"+43-1-58801-18430\",\"url\":\"https://informatics.tuwien.ac.at/people/laura-kovacs\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Formal Methods in Systems Engineering\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Georg Weissenbacher": {
     "orcid": [
@@ -488,7 +902,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/15/3636"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/15/3636",
+          "sha256": "91dd3a71e88f38a147a98d9c2dd3161572a2511f0ffad3a5a1556363da3d2d61",
+          "quote": "https://orcid.org/0000-0002-0143-632X",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/georg-weissenbacher/",
+          "sha256": "b30e1437cd876b5c824857e9bd2efecc92d1354af8f02e3dfbf06479178bb4ed",
+          "orcid": "0000-0002-0143-632X",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/georg-weissenbacher#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Weissenbacher\",\"givenName\":\"Georg\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing.\",\"honorificSuffix\":\"D.Phil.\",\"jobTitle\":\"Full Professor\",\"name\":\"Georg Weissenbacher\",\"sameAs\":[\"http://forsyte.at/~weissenbacher/\",\"http://www.georg.weissenbacher.science\",\"https://orcid.org/0000-0002-0143-632X\",\"https://informatics.tuwien.ac.at/people/georg-weissenbacher\",\"https://tiss.tuwien.ac.at/person/251491\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=251491\"],\"telephone\":\"+43-1-58801-18435\",\"url\":\"https://informatics.tuwien.ac.at/people/georg-weissenbacher\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Formal Methods in Systems Engineering\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Ezio Bartocci": {
     "orcid": [
@@ -505,7 +943,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/b/EzioBartocci"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/b/EzioBartocci",
+          "sha256": "f7d8a00328e08c102dafa61c25338db5c7107a98f81036e7e0e4dccfaf3b81cc",
+          "quote": "https://orcid.org/0000-0002-8004-6601",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/ezio-bartocci/",
+          "sha256": "7a8a7995a1f63483cf9215d26bab59dba4e6c60e5abeef8f6a2dd5c9f7062651",
+          "orcid": "0000-0002-8004-6601",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/ezio-bartocci#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Bartocci\",\"givenName\":\"Ezio\",\"honorificPrefix\":\"Univ.Prof.\",\"jobTitle\":\"Full Professor\",\"name\":\"Ezio Bartocci\",\"sameAs\":[\"http://www.eziobartocci.com\",\"https://orcid.org/0000-0002-8004-6601\",\"https://informatics.tuwien.ac.at/people/ezio-bartocci\",\"https://tiss.tuwien.ac.at/person/251490\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=251490\"],\"telephone\":\"+43-1-58801-18226\",\"url\":\"https://informatics.tuwien.ac.at/people/ezio-bartocci\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Cyber-Physical Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Florian Zuleger": {
     "orcid": [
@@ -522,7 +984,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/69/2671"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/69/2671",
+          "sha256": "aa5014bfd4704098e616cf9d5fa472419127723dc191e4ea2ce3ef5f83e6e79c",
+          "quote": "https://orcid.org/0000-0003-1468-8398",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/florian-zuleger/",
+          "sha256": "8f8f989fefa09617af66b630eceaeb05926338267e1cd4f2503232743df96c34",
+          "orcid": "0000-0003-1468-8398",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/florian-zuleger#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Zuleger\",\"givenName\":\"Florian\",\"honorificPrefix\":\"Privatdoz. Dipl.-Math. Dr.techn.\",\"jobTitle\":\"Affiliated\",\"name\":\"Florian Zuleger\",\"sameAs\":[\"https://orcid.org/0000-0003-1468-8398\",\"https://informatics.tuwien.ac.at/people/florian-zuleger\",\"https://tiss.tuwien.ac.at/person/191914\"],\"telephone\":\"+43-1-58801-18449\",\"url\":\"https://informatics.tuwien.ac.at/people/florian-zuleger\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Databases and Artificial Intelligence\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Rudolf Freund": {
     "orcid": [
@@ -539,7 +1025,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/84/472"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/84/472",
+          "sha256": "ee591beb293a309c866d22517da0db0bd4970835f80c5fa8248495c71d95dbe2",
+          "quote": "https://orcid.org/0000-0003-1255-1953",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/rudolf-freund/",
+          "sha256": "a88ff11039836cda547b76f2b4e066d7f57b81db7512f3fdcdd54f9f6483ab47",
+          "orcid": "0000-0003-1255-1953",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/rudolf-freund#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Freund\",\"givenName\":\"Rudolf\",\"honorificPrefix\":\"Ao.Univ.-Prof.i.R. Mag.rer.nat. Dipl.-Ing. Dr.techn. Univ.Doz.\",\"jobTitle\":\"Retired Professor\",\"name\":\"Rudolf Freund\",\"sameAs\":[\"https://orcid.org/0000-0003-1255-1953\",\"https://informatics.tuwien.ac.at/people/rudolf-freund\",\"https://tiss.tuwien.ac.at/person/39227\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=39227\"],\"telephone\":\"+43-1-58801-18542\",\"url\":\"https://informatics.tuwien.ac.at/people/rudolf-freund\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Theory and Logic\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Thomas Gärtner": {
     "orcid": [
@@ -556,7 +1066,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/72/6376"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/72/6376",
+          "sha256": "532280a3351929df2fa70e27c0801098d0e19c57de44c178fbf450ef31993f2f",
+          "quote": "https://orcid.org/0000-0001-5985-9213",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/thomas-gaertner/",
+          "sha256": "3965a5bff8461007537043d7bd02a522563b2a7444482cbe28291cf6bde92636",
+          "orcid": "0000-0001-5985-9213",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/thomas-gaertner#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Gärtner\",\"givenName\":\"Thomas\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing.(BA) Dr.rer.nat.\",\"honorificSuffix\":\"MSc\",\"jobTitle\":\"Full Professor\",\"name\":\"Thomas Gärtner\",\"sameAs\":[\"https://thomasgaertner.org/\",\"https://orcid.org/0000-0001-5985-9213\",\"https://informatics.tuwien.ac.at/people/thomas-gaertner\",\"https://tiss.tuwien.ac.at/person/330800\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=330800\"],\"telephone\":\"+43-1-58801-194601\",\"url\":\"https://informatics.tuwien.ac.at/people/thomas-gaertner\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Machine Learning\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Peter Knees": {
     "orcid": [
@@ -573,7 +1107,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/04/6168"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/04/6168",
+          "sha256": "7f70245a9379b1ca9d1d829b0d51e65026055c111e3de5255e1baa763ec60bdf",
+          "quote": "https://orcid.org/0000-0003-3906-1292",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/peter-knees/",
+          "sha256": "b5920a5ce6c962c937917f052f1f66c8dae48a3adaf22201fd6e2668f4419659",
+          "orcid": "0000-0003-3906-1292",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/peter-knees#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Knees\",\"givenName\":\"Peter\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Ing. Dr.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Peter Knees\",\"sameAs\":[\"https://orcid.org/0000-0003-3906-1292\",\"https://informatics.tuwien.ac.at/people/peter-knees\",\"https://tiss.tuwien.ac.at/person/47426\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=47426\"],\"telephone\":\"+43-1-58801-188312\",\"url\":\"https://informatics.tuwien.ac.at/people/peter-knees\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Data Science\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Florian Michahelles": {
     "orcid": [
@@ -590,7 +1148,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/m/FlorianMichahelles"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/m/FlorianMichahelles",
+          "sha256": "e7c503dfb4fba8111c67464e3a2027e03e952af9a035d4ce6c15f05774a640ec",
+          "quote": "https://orcid.org/0000-0003-1486-0688",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/florian-michahelles/",
+          "sha256": "5231f073ff349f38a7973e4f978c8c22aeefc55153232cb9db0e267406454ca9",
+          "orcid": "0000-0003-1486-0688",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/florian-michahelles#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Michahelles\",\"givenName\":\"Florian\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Inf. Dr.sc.techn.\",\"jobTitle\":\"Full Professor\",\"name\":\"Florian Michahelles\",\"sameAs\":[\"https://media.tuwien.ac.at/people/florian-michahelles/\",\"https://orcid.org/0000-0003-1486-0688\",\"https://informatics.tuwien.ac.at/people/florian-michahelles\",\"https://tiss.tuwien.ac.at/person/333566\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=333566\"],\"telephone\":\"+43-1-58801-193416\",\"url\":\"https://informatics.tuwien.ac.at/people/florian-michahelles\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Artifact-based Computing and User Research\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Henderik Proper": {
     "orcid": [
@@ -607,7 +1189,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/p/ErikProper"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/p/ErikProper",
+          "sha256": "e6011dc1e3e756de2391f51eda948021cadfcfd3dc32dff28e6fff4c0cc7d4a2",
+          "quote": "https://orcid.org/0000-0002-7318-2496",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/henderik-proper/",
+          "sha256": "45dfc99ed5558eaa4e1f12560582263071b8ff2c8b7e2de95a4b52111dbf7a36",
+          "orcid": "0000-0002-7318-2496",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/henderik-proper#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Proper\",\"givenName\":\"Henderik\",\"honorificPrefix\":\"Univ.Prof.\",\"honorificSuffix\":\"PhD\",\"jobTitle\":\"Full Professor\",\"name\":\"Henderik Proper\",\"sameAs\":[\"http://www.erikproper.eu\",\"https://orcid.org/0000-0002-7318-2496\",\"https://informatics.tuwien.ac.at/people/henderik-proper\",\"https://tiss.tuwien.ac.at/person/248458\"],\"telephone\":\"+43-1-58801-194303\",\"url\":\"https://informatics.tuwien.ac.at/people/henderik-proper\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Business Informatics\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Maria Christakis": {
     "orcid": [
@@ -624,7 +1230,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/05/7730"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/05/7730",
+          "sha256": "6b22fa62ab602381c5da7a84135a948f4dccd3b95e8be98783149227c654959e",
+          "quote": "https://orcid.org/0000-0002-2649-1958",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/maria-christakis/",
+          "sha256": "3f1a2c42b8cf386b07e666c83f7f46adbc6a1eab54cb6098b317e37259c4bed7",
+          "orcid": "0000-0002-2649-1958",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/maria-christakis#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Christakis\",\"givenName\":\"Maria\",\"honorificPrefix\":\"Univ.Prof.in Dr.in sc.\",\"jobTitle\":\"Full Professor\",\"name\":\"Maria Christakis\",\"sameAs\":[\"https://mariachris.github.io/\",\"https://orcid.org/0000-0002-2649-1958\",\"https://informatics.tuwien.ac.at/people/maria-christakis\",\"https://tiss.tuwien.ac.at/person/364913\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=364913\"],\"telephone\":\"+43-1-58801-194102\",\"url\":\"https://informatics.tuwien.ac.at/people/maria-christakis\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Software Engineering\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Katja Hose": {
     "orcid": [
@@ -641,7 +1271,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/h/KatjaHose"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/h/KatjaHose",
+          "sha256": "25b4f777d8c37b1c888292159b670cd429e38bea97a0727861e2cfb81a2a8476",
+          "quote": "https://orcid.org/0000-0001-7025-8099",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/katja-hose/",
+          "sha256": "ec8073898a709797913d23628448b563f12daa22ff7e8096d1294185d6eedb54",
+          "orcid": "0000-0001-7025-8099",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/katja-hose#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Hose\",\"givenName\":\"Katja\",\"honorificPrefix\":\"Univ.Prof. Dr.-Ing.\",\"jobTitle\":\"Full Professor\",\"name\":\"Katja Hose\",\"sameAs\":[\"http://katja-hose.de/\",\"https://orcid.org/0000-0001-7025-8099\",\"https://informatics.tuwien.ac.at/people/katja-hose\",\"https://tiss.tuwien.ac.at/person/373729\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=373729\"],\"telephone\":\"+43-1-58801-192221\",\"url\":\"https://informatics.tuwien.ac.at/people/katja-hose\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Data Management\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Magdalena Ortiz": {
     "orcid": [
@@ -658,7 +1312,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/71/3644"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/71/3644",
+          "sha256": "de61fc0b8858b4616307c577d4dfc3e0cddf5d2e062cfebea91b44ff8008018b",
+          "quote": "https://orcid.org/0000-0002-2344-9658",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/magdalena-ortiz/",
+          "sha256": "dcf34e1b91517ea9094dce80fda473181c83ab011eb4ed13a9f92ec601ac648b",
+          "orcid": "0000-0002-2344-9658",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/magdalena-ortiz#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Ortiz\",\"givenName\":\"Magdalena\",\"honorificPrefix\":\"Univ.Prof.in Dr.in techn.\",\"honorificSuffix\":\"MSc\",\"jobTitle\":\"Full Professor\",\"name\":\"Magdalena Ortiz\",\"sameAs\":[\"https://orcid.org/0000-0002-2344-9658\",\"https://informatics.tuwien.ac.at/people/magdalena-ortiz\",\"https://tiss.tuwien.ac.at/person/55361\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=55361\"],\"telephone\":\"+43-1-58801-18462\",\"url\":\"https://informatics.tuwien.ac.at/people/magdalena-ortiz\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Knowledge-Based Systems\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Jessica Cauchard": {
     "orcid": [
@@ -675,7 +1353,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/45/1648"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/1648",
+          "sha256": "df13d0131a7170a805b319f3be309d08afcf63e6adf9c74f263562c543f79a60",
+          "quote": "https://orcid.org/0000-0002-8916-8787",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/jessica-cauchard/",
+          "sha256": "c12d4165c20c7ed71c0ce35b6dbfe66c94813d7d2398e92c209f75b2ee7cb0fc",
+          "orcid": "0000-0002-8916-8787",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/jessica-cauchard#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Cauchard\",\"givenName\":\"Jessica\",\"honorificPrefix\":\"Univ.Prof.in\",\"honorificSuffix\":\"PhD\",\"jobTitle\":\"Full Professor\",\"name\":\"Jessica Cauchard\",\"sameAs\":[\"https://orcid.org/0000-0002-8916-8787\",\"https://informatics.tuwien.ac.at/people/jessica-cauchard\",\"https://tiss.tuwien.ac.at/person/411044\",\"https://tiss.tuwien.ac.at/fpl/person/index.xhtml?oid=411044\"],\"telephone\":\"+43-1-58801-193417\",\"url\":\"https://informatics.tuwien.ac.at/people/jessica-cauchard\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Artifact-based Computing and User Research\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Dominique Schröder": {
     "orcid": [
@@ -692,7 +1394,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/52/6199"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/52/6199",
+          "sha256": "a851435fb738a828464e653577be97e34a81b3a4f708153dcd3eecaf98c7d36b",
+          "quote": "https://orcid.org/0000-0001-6943-8914",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/dominique-schroeder/",
+          "sha256": "0e9caf4c3adb102f0317d35dad5817099362473a2c4d09582fbe420aeb37e8aa",
+          "orcid": "0000-0001-6943-8914",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/dominique-schroeder#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Schröder\",\"givenName\":\"Dominique\",\"honorificPrefix\":\"Univ.Prof. Dipl.-Inform. Dr.rer.nat.\",\"jobTitle\":\"Full Professor\",\"name\":\"Dominique Schröder\",\"sameAs\":[\"https://www.pets.wien\",\"https://www.dominique-schroeder.de\",\"https://orcid.org/0000-0001-6943-8914\",\"https://informatics.tuwien.ac.at/people/dominique-schroeder\",\"https://tiss.tuwien.ac.at/person/407822\"],\"telephone\":\"+43-1-58801-192620\",\"url\":\"https://informatics.tuwien.ac.at/people/dominique-schroeder\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Privacy Enhancing Technologies\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Paweł W. Woźniak": {
     "orcid": [
@@ -709,7 +1435,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/36/11536"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/36/11536",
+          "sha256": "3f3ec4a84957669680091c333da72f1d62cfc8ff7eaa23dd36cf6f15e280e59b",
+          "quote": "https://orcid.org/0000-0003-3670-1813",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://informatics.tuwien.ac.at/people/pawel-wozniak/",
+          "sha256": "1655f0b7febd19a53a46c0ed247e2ed04aacdaa1a0d5f93b61d0131dfa5e9f6e",
+          "orcid": "0000-0003-3670-1813",
+          "quote": "{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at/people/pawel-wozniak#schema.org-Person\",\"@type\":\"Person\",\"familyName\":\"Woźniak\",\"givenName\":\"Paweł W.\",\"honorificPrefix\":\"Univ.Prof. tekn.dr.\",\"jobTitle\":\"Full Professor\",\"name\":\"Paweł W. Woźniak\",\"sameAs\":[\"http://pawelwozniak.eu\",\"https://orcid.org/0000-0003-3670-1813\",\"https://informatics.tuwien.ac.at/people/pawel-wozniak\",\"https://tiss.tuwien.ac.at/person/387794\"],\"telephone\":\"+43-1-58801-18735\",\"url\":\"https://informatics.tuwien.ac.at/people/pawel-wozniak\",\"worksFor\":{\"@context\":\"http://schema.org\",\"@id\":\"https://www.tuwien.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@id\":\"https://informatics.tuwien.ac.at#schema.org-CollegeOrUniversity\",\"@type\":\"CollegeOrUniversity\",\"department\":{\"@context\":\"http://schema.org\",\"@type\":\"CollegeOrUniversity\",\"name\":\"Human Computer Interaction\"},\"name\":\"TU Wien Informatics\",\"url\":\"https://informatics.tuwien.ac.at\"},\"name\":\"TU Wien\",\"url\":\"https://www.tuwien.at\"}}",
+          "kind": "named_person_schema_sameAs"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Ina Wagner": {
     "year_proofs": [
@@ -751,7 +1501,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/63/5651"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/63/5651",
+          "sha256": "b4c926cc872222ba4e1f2fbe284a098c0ab80f436ca6abefb018d29f3686e133",
+          "quote": "https://orcid.org/0000-0001-9923-2888",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://www.tuwien.at/en/mg/asc/mana",
+          "sha256": "5eedce1d9a0fa474cde06218f354d376f64db4375b20154cd0f354d21c2b73bb",
+          "orcid": "0000-0001-9923-2888",
+          "quote": "<a href=\"https://orcid.org/0000-0001-9923-2888\" style=\"word-break: break-all\" target=\"_blank\"><img alt=\"\" aria-hidden=\"true\" height=\"16\" src=\"/_assets/4dfdf856eed4955795708554bbe0315c/Images/orcid.svg\" width=\"16\"/><span aria-hidden=\"true\">\n                    https://orcid.org/0000-0001-9923-2888\n                </span><span class=\"visually-hidden\">\n                    ORCID iD of Anton Arnold\n                </span><span class=\"visually-hidden\">\n                    , opens an external URL in a new window\n                </span></a>",
+          "kind": "literal_named_orcid_anchor"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Jens Markus MELENK": {
     "orcid": [
@@ -768,7 +1542,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/99/150"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/99/150",
+          "sha256": "de6a49855a2b8e10838bbc8faab96af019f3af58e098272c9f886480297387fa",
+          "quote": "https://orcid.org/0000-0001-9024-6028",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://www.tuwien.at/en/mg/asc/compmath",
+          "sha256": "fb0f618df18cda75beda9514c925f428f5ffc190a8df7167cfec61d34daa1d40",
+          "orcid": "0000-0001-9024-6028",
+          "quote": "<a href=\"https://orcid.org/0000-0001-9024-6028\" style=\"word-break: break-all\" target=\"_blank\"><img alt=\"\" aria-hidden=\"true\" height=\"16\" src=\"/_assets/4dfdf856eed4955795708554bbe0315c/Images/orcid.svg\" width=\"16\"/><span aria-hidden=\"true\">\n                    https://orcid.org/0000-0001-9024-6028\n                </span><span class=\"visually-hidden\">\n                    ORCID iD of Jens Markus Melenk\n                </span><span class=\"visually-hidden\">\n                    , opens an external URL in a new window\n                </span></a>",
+          "kind": "literal_named_orcid_anchor"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Dirk PRAETORIUS": {
     "orcid": [
@@ -785,7 +1583,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/34/6444"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/34/6444",
+          "sha256": "054b12f0f2dde5db93233ce61a4a3de7f8c4879ff1aaf31a7b56e2b8d41cb0f9",
+          "quote": "https://orcid.org/0000-0002-1977-9830",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://www.tuwien.at/en/mg/asc/numpdes",
+          "sha256": "1f22d7c4c72c78b629582df6d6ff000f8cada657892ffacb136725bf186e33cb",
+          "orcid": "0000-0002-1977-9830",
+          "quote": "<a href=\"https://orcid.org/0000-0002-1977-9830\" style=\"word-break: break-all\" target=\"_blank\"><img alt=\"\" aria-hidden=\"true\" height=\"16\" src=\"/_assets/4dfdf856eed4955795708554bbe0315c/Images/orcid.svg\" width=\"16\"/><span aria-hidden=\"true\">\n                    https://orcid.org/0000-0002-1977-9830\n                </span><span class=\"visually-hidden\">\n                    ORCID iD of Dirk Praetorius\n                </span><span class=\"visually-hidden\">\n                    , opens an external URL in a new window\n                </span></a>",
+          "kind": "literal_named_orcid_anchor"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Joachim SCHÖBERL": {
     "orcid": [
@@ -802,7 +1624,31 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded."
+    "why_orcid": "The named official Person schema or an individually named ORCID anchor declares this exact identifier. Other identifiers on shared group pages are excluded.",
+    "dblp": [
+      "https://dblp.org/pid/04/9301"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/04/9301",
+          "sha256": "a9cb25c7e81da006ebe0a4b646dd93a38b5ca90873604dd72ba2910ac8362a1b",
+          "quote": "https://orcid.org/0000-0002-1250-5087",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://www.tuwien.at/en/mg/asc/cme",
+          "sha256": "9ccfe842fdc4c32568aba61374034ddf353b5c5389a34860648924f565e3b7c8",
+          "orcid": "0000-0002-1250-5087",
+          "quote": "<a href=\"https://orcid.org/0000-0002-1250-5087\" style=\"word-break: break-all\" target=\"_blank\"><img alt=\"\" aria-hidden=\"true\" height=\"16\" src=\"/_assets/4dfdf856eed4955795708554bbe0315c/Images/orcid.svg\" width=\"16\"/><span aria-hidden=\"true\">\n                    https://orcid.org/0000-0002-1250-5087\n                </span><span class=\"visually-hidden\">\n                    ORCID iD of Joachim Schöberl\n                </span><span class=\"visually-hidden\">\n                    , opens an external URL in a new window\n                </span></a>",
+          "kind": "literal_named_orcid_anchor"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   },
   "Michael FEISCHL": {
     "orcid": [
@@ -824,6 +1670,35 @@
     ],
     "reviewed_by": "codex-tuwien-1213",
     "reviewed_on": "2026-12-13",
-    "why_orcid": "The FWF grant investigator record explicitly names Michael Feischl beside this ORCID. His official TU Wien personal page independently confirms the named faculty subject; group-member ORCIDs are not used."
+    "why_orcid": "The FWF grant investigator record explicitly names Michael Feischl beside this ORCID. His official TU Wien personal page independently confirms the named faculty subject; group-member ORCIDs are not used.",
+    "dblp": [
+      "https://dblp.org/pid/130/5556"
+    ],
+    "dblp_identity_review": {
+      "decision": "accepted_owned_orcid_match",
+      "reviewed_by": "codex-tuwien-1213",
+      "reviewed_on": "2026-12-13",
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/130/5556",
+          "sha256": "f397c7749058df5b6b561bd41e5698cfcbfe98a09bfd99f24c64989d5af3d1ce",
+          "quote": "https://orcid.org/0000-0001-7206-1652",
+          "dump": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+        },
+        {
+          "url": "https://www.fwf.ac.at/en/research-radar/10.55776/I6667",
+          "sha256": "3ac6070b283bc383d89f611b05dcb41338321ff0366da580835995c74772f120",
+          "quote": "Michael Feischl ( ORCID: 0000-0001-7206-1652 )",
+          "kind": "named_primary_funder_investigator_orcid"
+        },
+        {
+          "url": "https://www.tuwien.at/en/mg/asc/feischl/",
+          "sha256": "eec3d989323c990ff041f2f12f13a1871c0eeeabdeea573602fc1ca18a6634a7",
+          "quote": "Michael Feischl",
+          "kind": "official_named_personal_page"
+        }
+      ],
+      "why": "The retained official DBLP person XML carries the exact ORCID independently declared by this named official/primary person source. This identifier route resolves accents and same-school namesakes without name-only attribution."
+    }
   }
 }

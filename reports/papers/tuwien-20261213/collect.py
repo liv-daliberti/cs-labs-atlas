@@ -53,7 +53,11 @@ def read_native():
     pis = json.loads(P.data('pis.json', SCHOOL).read_text())
     with gzip.open(P.data('lab_papers.jsonl.gz', SCHOOL), 'rt') as f:
         native = [json.loads(line) for line in f]
+    bindings = json.loads(P.data('identity-bindings-school.json', SCHOOL).read_text())
     for pi in pis:
+        binding = bindings.get(pi['pi'], {})
+        pi['orcid'] = list(dict.fromkeys(pi.get('orcid', []) + binding.get('orcid', [])))
+        pi['dblp'] = list(dict.fromkeys(pi.get('dblp', []) + binding.get('dblp', [])))
         pi['names'] = list(dict.fromkeys(pi.get('names', []) + ALIASES.get(pi['pi'], {}).get('aliases', [])))
     return pis, native
 
@@ -159,7 +163,8 @@ def main():
         for pid, per in db['persons'].items():
             if per.get('disambiguation'):
                 continue
-            if not any(name_match(n, re.sub(r'\s+\d{4}$', '', s), strict=True) for n in p.get('names', []) + p.get('latinAliases', []) + [p['pi']] for s in per['names']):
+            exact_owned_orcid = bool(set(per.get('orcid', [])) & {o.rsplit('/', 1)[-1] for o in p.get('orcid', [])})
+            if not exact_owned_orcid and not any(name_match(n, re.sub(r'\s+\d{4}$', '', s), strict=True) for n in p.get('names', []) + p.get('latinAliases', []) + [p['pi']] for s in per['names']):
                 continue
             candidates.append(pid)
             known_pid = pid in p.get('dblp', []) + p.get('dblpPids', [])
@@ -168,6 +173,9 @@ def main():
             school_note = any(re.search(r'\b(?:TU Wien|Vienna University of Technology|Technische Universit.t Wien)\b', a, re.I) for a in per.get('affiliations', []))
             if known_pid or known_orcid or school_link or school_note:
                 selected.append((pid, 'existing_identifier' if known_pid or known_orcid else 'tuwien_linked_dblp_profile'))
+        orcid_selected = [(pid, 'owned_orcid_matched_dblp_profile') for pid in candidates if set(db['persons'][pid].get('orcid', [])) & {o.rsplit('/', 1)[-1] for o in p.get('orcid', [])}]
+        if orcid_selected:
+            selected = orcid_selected
         if not selected and len(candidates) == 1:
             selected = [(candidates[0], 'unique_dblp_name_needs_review')]
         selected_profiles[p['pi']] = dict(selected=selected, candidate_profiles=candidates)
