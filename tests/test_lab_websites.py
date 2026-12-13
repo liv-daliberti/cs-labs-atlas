@@ -517,3 +517,32 @@ def test_faculty_cms_individual_research_output_is_not_a_homepage():
     import lab_websites as W
     assert 'selected_url_is_research_output' in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/lwcg/188339/content/22553.htm')
     assert 'selected_url_is_research_output' not in W.selection_gaps('https://shi.buaa.edu.cn/wangzulin/en/index.htm')
+
+
+@pytest.mark.parametrize('case,verified', [('decoded_legacy', False), ('different_document', False), ('faithful_append', True)])
+def test_verification_requires_original_digest_and_selected_document(tmp_path, monkeypatch, case, verified):
+    import hashlib
+    import sqlite3
+    import zlib
+    url = 'https://lab.example/'
+    original = gzip.compress(b'<h1>Ada Example</h1><p>Example University research laboratory</p>')
+    digest = hashlib.sha256(original).hexdigest()
+    body = gzip.decompress(original) if case != 'different_document' else original
+    source = 'https://lab.example/news/appointment' if case == 'different_document' else url
+    db = tmp_path / 'captures.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(url text, sha256 text, fetched_at text, status int, content blob)')
+        con.execute('insert into captures values (?,?,?,?,?)', (source, digest, '2026-12-13', 200, zlib.compress(body)))
+        if case == 'faithful_append':
+            con.execute('insert into captures values (?,?,?,?,?)', (url, digest, '2026-12-13', 200, zlib.compress(original)))
+        before = con.execute('select * from captures').fetchall()
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', coverage='website', url=url, sha256=digest)
+    out = W.verify_websites('unknown-fixture', {'labs': [row]})['labs'][0]
+    assert out['verified'] is verified
+    assert out['url'] == url and out['sha256'] == digest
+    with sqlite3.connect(db) as con:
+        assert con.execute('select * from captures').fetchall() == before

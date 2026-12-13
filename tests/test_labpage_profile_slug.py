@@ -102,3 +102,10 @@ def test_fallback_roster_links_are_scoped_to_the_named_modal():
     assert L.profile_outgoing_links(kit, row, 'https://www.cs.ucf.edu/people/index.php', ['Unknown Person']) == []
     duplicate = html + b'<a data-reveal-id="3">Ulas Bagci</a><div id="3"><a href="https://other.example/">Homepage</a></div>'
     assert L.profile_outgoing_links(kit, dict(content=duplicate), 'https://www.cs.ucf.edu/people/index.php', ['Ulas Bagci']) == []
+
+
+def test_website_field_reads_only_its_direct_sibling_links():
+    page = b'<div><p><label>Web Site</label></p><a href="https://ntzia.github.io">Personal</a><br/></div><div><p><label>Email</label></p><a href="https://neighbor.example/">Neighbor</a></div>'
+    assert L.profile_website_links(page, 'https://directory.example/nikos') == [('https://ntzia.github.io', 'Personal')]
+    ambiguous = b'<div><p><label>Web Site</label></p><p><label>Other person</label></p><a href="https://neighbor.example/">Homepage</a></div>'
+    assert L.profile_website_links(ambiguous, 'https://directory.example/nikos') == []

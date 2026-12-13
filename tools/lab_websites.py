@@ -6,6 +6,7 @@ Outputs are generated audit records, not reviewed student admission evidence.
 """
 import argparse
 import gzip
+import hashlib
 import json
 import re
 import sqlite3
@@ -54,6 +55,22 @@ def capture_body_view(content):
         except (OSError, EOFError, zlib.error):
             return b''
     return content
+
+
+def verified_capture_view(content, sha):
+    """Read only bytes whose stored transport digest matches their evidence SHA."""
+    try:
+        original = zlib.decompress(content)
+    except (zlib.error, TypeError):
+        original = content
+    if not isinstance(original, (bytes, bytearray)) or hashlib.sha256(original).hexdigest() != sha:
+        return None
+    return capture_body_view(original)
+
+
+def capture_document_link(url):
+    original = re.sub(r'^https?://web\.archive\.org/web/\d+(?:[a-z]+_)?/', '', url or '')
+    return normalized_link(original)
 
 
 def how_found(lp):
@@ -642,11 +659,11 @@ def stored_captures(school, urls):
     for path in capture_stores(school):
         con = sqlite3.connect(f'file:{path}?mode=ro', uri=True)
         for url, sha, at, blob in con.execute("select url, sha256, fetched_at, content from captures where status=200 and sha256 is not null and content is not null"):
-            if url in urls and url not in out:
-                out[url] = (sha, at, capture_body_view(blob).decode('utf-8', 'replace'))
+            if url in urls and url not in out and (view := verified_capture_view(blob, sha)) is not None:
+                out[url] = (sha, at, view.decode('utf-8', 'replace'))
     for url, (sha, at, body) in wayback_captures(school).items():
-        if url in urls and url not in out:
-            out[url] = (sha, at, capture_body_view(body).decode('utf-8', 'replace'))
+        if url in urls and url not in out and (view := verified_capture_view(body, sha)) is not None:
+            out[url] = (sha, at, view.decode('utf-8', 'replace'))
     return out
 
 
@@ -1043,15 +1060,22 @@ def verify_websites(school, doc, near=None):
     rows = [r for r in doc['labs'] if r.get('url') and r.get('coverage') == 'website' and not retained_review(r)]
     shas = {r['sha256'] for r in rows if r.get('sha256')}
     shas |= {c['sha256'] for r in rows for c in r.get('checks') or [] if c.get('source') == 'people_link' and c.get('sha256')}
-    text = {}
+    text, bound_urls = {}, {}
     for path in capture_stores(school):
-        con = sqlite3.connect(f'file:{path}?mode=ro', uri=True)
-        for sha in list(shas - set(text)):
-            row = con.execute("select content from captures where sha256=? and content is not null limit 1", (sha,)).fetchone()
-            if row:
-                text[sha] = capture_body_view(row[0])
-    for sha, _at, body in wayback_captures(school).values():
-        text.setdefault(sha, capture_body_view(body))
+        with sqlite3.connect(f'file:{path}?mode=ro', uri=True) as con:
+            cols = {c[1] for c in con.execute('pragma table_info(captures)')}
+            urls = [c for c in ('url', 'final_url', 'capture_url') if c in cols]
+            for sha in shas:
+                for row in con.execute('select ' + ','.join(urls + ['content']) + ' from captures where sha256=? and status=200 and content is not null order by rowid desc', (sha,)):
+                    view = verified_capture_view(row[-1], sha)
+                    if view is not None:
+                        text[sha] = view
+                        bound_urls.setdefault(sha, set()).update(capture_document_link(u) for u in row[:-1] if u)
+    for url, (sha, _at, body) in wayback_captures(school).items():
+        view = verified_capture_view(body, sha)
+        if view is not None:
+            text.setdefault(sha, view)
+            bound_urls.setdefault(sha, set()).add(capture_document_link(url))
     review = website_review(school, near)
     wbcaps = wayback_captures(school)
     found = [rv for rv in review.values() if rv.get('decision') == 'website_found' and rv.get('reviewer') and rv.get('sha256') and rv.get('name_quote') and rv.get('tie_quote')]
@@ -1122,7 +1146,7 @@ def verify_websites(school, doc, near=None):
             r.update(kind='lab_site', reason_code='lab_site', reason='Captured lab/group website.')
     rows = [r for r in rows if r.get('coverage') == 'website' and r.get('url')]
     for r in rows:
-        body = text.get(r.get('sha256'))
+        body = text.get(r.get('sha256')) if normalized_link(r['url']) in bound_urls.get(r.get('sha256'), set()) else None
         rv = review.get((r['pi'], r['url']))
         if rv and rv['decision'] == 'verified':
             r['verified'], r['verified_by'], r['verification_reason'] = True, 'hand_review', rv['reason']
@@ -1130,7 +1154,7 @@ def verify_websites(school, doc, near=None):
             continue
         if rv and rv['decision'] == 'unresolved':
             if r['url'] in wbcaps:   # the slow lane has since read the page: judge it on its text
-                body = capture_body_view(wbcaps[r['url']][2])
+                body = verified_capture_view(wbcaps[r['url']][2], wbcaps[r['url']][0])
                 r['sha256'] = wbcaps[r['url']][0]
             else:
                 r['verified'], r['unverified_reason'] = False, rv['reason']
@@ -1158,7 +1182,7 @@ def verify_websites(school, doc, near=None):
             r['reason'] = rv['reason'] + '; a new search is needed'
             continue
         if body is None:
-            r['verified'], r['unverified_reason'] = False, 'no stored capture of the page to check against'
+            r['verified'], r['unverified_reason'] = False, ('stored capture belongs to a different document URL' if r.get('sha256') in text else 'no stored capture with matching original bytes to check against')
             continue
         r['verified'], quote = names_person(body, r['pi'], reg_names.get(r['pi']))
         if not r['verified'] and any(official_check(c, r['url']) for c in r.get('checks') or []):
@@ -1169,7 +1193,7 @@ def verify_websites(school, doc, near=None):
                                                   if c.get('source') == 'meta_refresh_target' and c.get('result') == 'ok'
                                                   and normalized_link(c.get('on')) == normalized_link(r['url'])}
             for c in r.get('checks') or []:
-                pb = text.get(c.get('sha256')) if c.get('source') == 'people_link' and c.get('result') == 'ok' else None
+                pb = text.get(c.get('sha256')) if c.get('source') == 'people_link' and c.get('result') == 'ok' and normalized_link(c.get('url')) in bound_urls.get(c.get('sha256'), set()) else None
                 if pb is not None and normalized_link(c.get('on')) in site:
                     # the full name, or the surname as a word: an officially linked lab's own members page ('J. Christopher Rudell', 'Prof. Rudell')
                     ok, q = names_person(pb, r['pi'], reg_names.get(r['pi']))

@@ -2464,6 +2464,8 @@ def profile_website_links(content, base):
     document order. Unlike the generic anchor-word rule this accepts a page on the profile's OWN host (cs.umd.edu/~amol/), because the profile itself says so.
     Course/class anchors ('Class Web Pages') are skipped."""
     from bs4 import BeautifulSoup
+    from lab_websites import capture_body_view
+    content = capture_body_view(content)
     html = content.decode('utf-8', 'replace') if isinstance(content, (bytes, bytearray)) else (content or '')
     soup = BeautifulSoup(html, 'html.parser')
     out, seen = [], set()
@@ -2482,6 +2484,11 @@ def profile_website_links(content, base):
     for lab in soup.find_all(['strong', 'b', 'dt', 'label', 'span', 'th']):
         if PROFILE_WEBSITE_LABEL.match(lab.get_text(' ', strip=True) or '') and not lab.find('a'):
             parent = lab.parent
+            if parent and parent.name == 'p' and not parent.find('a') and parent.parent.name == 'div':
+                field = parent.parent
+                # A single field's direct sibling anchors; never a neighbouring field/card.
+                if all(c is parent or c.name in ('a', 'br') for c in field.find_all(recursive=False)):
+                    parent = field
             for a in (parent.find_all('a', href=True) if parent else []):
                 take(a)
     return out
