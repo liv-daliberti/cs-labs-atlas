@@ -1,12 +1,12 @@
 # All-school progress refresh
 
-Measured 2026-12-13T15:08:17.019073+00:00 through 2026-12-13T10:19:36.156374-05:00. Code: `f5217fe3f2526d9bac6c08fccaad1051580be98c`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 65 additional schools, checked 2026-12-13T10:19:36.156374-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial native refresh 2026-12-13T16:13:12.985930+00:00: cas, harvard, mbzuai, rutgers, usc. CAS and Rutgers now pass independently audited Stage 3. Changed source inputs were reconciled; other observations retain their individual evidence and measurement times. Measurement code: `5ade90acdac55168a81559188766f5b1b9414092`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 65 additional schools, checked 2026-12-13T10:19:36.156374-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
-Original first 100 schools: **stage 0 100/100; stage 1 100/100; full historical roster coverage 47/100 schools**. There are **525 incomplete department-years**. Stage 1 tests roster-source presence; its pass does not certify complete historical coverage. Open and partial years remain visible separately for each school. This refresh includes every configured school; additional schools are outside the original-100 subtotal.
+Original first 100 schools: **stage 0 100/100; stage 1 100/100; full historical roster coverage 48/100 schools**. There are **520 incomplete department-years**. Stage 1 tests roster-source presence; its pass does not certify complete historical coverage. Open and partial years remain visible separately for each school. This refresh includes every configured school; additional schools are outside the original-100 subtotal.
 
 Remaining stage 0 failures (original 100): none. Remaining stage 1 failures (original 100): none.
 
-Across **all 105 configured schools**: **stage 0 105/105; stage 1 105/105; 544 incomplete department-years**. Historical totals include both open and partial years.
+Across **all 105 configured schools**: **stage 0 105/105; stage 1 105/105; 539 incomplete department-years**. Historical totals include both open and partial years.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -28,7 +28,7 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 14 | Toronto | 84.2 | 219 | 90.9% | 98.6% | 96% (207/216) | 61% | ✅ | 0–2, 4–5, 8 | 3 (9), 6 (4), 7 (1), 9 (6) | 346/9,395 | 346/9,395 | pass | pass | 0 / 0 |
 | 15 | Georgia Tech | 84.0 | 456 | 90.1% | 97.1% | 100% (456/456) | 55% | ✅ | 0–3, 5, 8 | 4 (10), 6 (4), 7 (2), 9 (6) | 539/22,289 | 539/22,289 | pass | pass | 9 / 0 |
 | 16 | Purdue | 83.3 | 358 | 89.9% | 98.3% | 99% (353/358) | 50% | ✅ | 0–2, 4–5, 8 | 3 (5), 6 (6), 7 (2), 9 (2) | 234/14,483 | 234/14,483 | pass | pass | 0 / 0 |
-| 17 | Harvard | 82.8 | 244 | 88.5% | 98.0% | 86% (211/244) | 74% | ✅ | 0–2, 4–5, 8 | 3 (33), 6 (3), 7 (2), 9 (8) | 335/9,125 | 335/9,125 | pass | pass | 1 / 0 |
+| 17 | Harvard | 82.8 | 244 | 88.5% | 98.0% | 86% (211/244) | 74% | ✅ | 0–2, 4–5, 8 | 3 (33), 6 (3), 7 (2), 9 (8) | 427/9,125 | 427/9,125 | pass | pass | 0 / 0 |
 | 18 | Michigan | 82.8 | 378 | 86.2% | 99.2% | 97% (367/378) | 56% | ✅ | 0–2, 4–5, 8 | 3 (11), 6 (4), 7 (2), 9 (8) | 359/14,419 | 359/14,419 | pass | pass | 0 / 0 |
 | 19 | UT Austin | 82.3 | 275 | 81.5% | 98.9% | 100% (275/275) | 60% | ✅ | 0–3, 5, 8 | 4 (13), 6 (3), 7 (2), 9 (1) | 409/7,778 | 409/7,778 | pass | pass | 0 / 0 |
 | 20 | Virginia Tech | 82.1 | 141 | 76.6% | 96.5% | 100% (141/141) | 58% | ✅ | 0–5, 8 | 6 (3), 7 (1), 9 (5) | 156/4,880 | 156/4,880 | pass | pass | 0 / 0 |
@@ -47,11 +47,11 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 33 | ZJU | 55.4 | 359 | 15.0% | 84.4% | 98% (351/359) | 44% | ✅ | 0–2, 5, 8 | 3 (8), 4 (2), 6 (6), 7 (3), 9 (8) | 334/8,120 | 334/8,120 | pass | pass | 2 / 0 |
 | 34 | Northeastern | 55.1 | 255 | 0.0% | 98.0% | 97% (248/255) | 61% | ✅ | 0–2, 5, 8 | 3 (7), 4 (31), 6 (7), 7 (2), 9 (4) | 154/5,265 | 154/5,265 | pass | pass | 5 / 0 |
 | 35 | UCLA | 54.3 | 176 | 0.0% | 94.3% | 100% (176/176) | 55% | — | 0–4 | 5 (16), 6 (7), 7 (2), 8 (1), 9 (1) | 453/8,801 | 453/8,801 | pass | pass | 0 / 0 |
-| 36 | UC Riverside | 53.9 | 90 | 0.0% | 98.9% | 100% (90/90) | 41% | — | 0–4 | 5 (1), 6 (7), 7 (2), 8 (1), 9 (1) | 97/3,782 | 97/3,782 | pass | pass | 0 / 0 |
-| 37 | UESTC | 53.2 | 266 | 8.6% | 81.6% | 100% (266/266) | 23% | ✅ | 0–4, 8 | 5 (85), 6 (8), 7 (3), 9 (1) | 253/12,401 | 253/12,401 | pass | pass | 8 / 0 |
-| 38 | MPG | 52.4 | 152 | 0.0% | 92.1% | 94% (143/152) | 71% | — | 0–2, 4 | 3 (9), 5 (23), 6 (7), 7 (2), 8 (1), 9 (2) | 309/4,340 | 309/4,340 | pass | pass | 3 / 0 |
-| 39 | TUM | 51.4 | 168 | 0.0% | 97.6% | 88% (148/168) | 62% | — | 0–2, 4 | 3 (20), 5 (10), 6 (7), 7 (2), 8 (1), 9 (1) | 503/10,948 | 503/10,948 | pass | pass | 13 / 0 |
-| 40 | Rutgers | 51.1 | 126 | 0.0% | 95.2% | 96% (121/126) | 48% | — | 0–2, 4 | 3 (5), 5 (6), 6 (7), 7 (2), 8 (1), 9 (1) | 129/3,067 | 129/3,067 | pass | pass | 0 / 0 |
+| 36 | Rutgers | 53.9 | 126 | 0.0% | 95.2% | 100% (126/126) | 48% | — | 0–4 | 5 (6), 6 (7), 7 (2), 8 (1), 9 (1) | 154/3,067 | 154/3,067 | pass | pass | 0 / 0 |
+| 37 | UC Riverside | 53.9 | 90 | 0.0% | 98.9% | 100% (90/90) | 41% | — | 0–4 | 5 (1), 6 (7), 7 (2), 8 (1), 9 (1) | 97/3,782 | 97/3,782 | pass | pass | 0 / 0 |
+| 38 | UESTC | 53.2 | 266 | 8.6% | 81.6% | 100% (266/266) | 23% | ✅ | 0–4, 8 | 5 (85), 6 (8), 7 (3), 9 (1) | 253/12,401 | 253/12,401 | pass | pass | 8 / 0 |
+| 39 | MPG | 52.4 | 152 | 0.0% | 92.1% | 94% (143/152) | 71% | — | 0–2, 4 | 3 (9), 5 (23), 6 (7), 7 (2), 8 (1), 9 (2) | 309/4,340 | 309/4,340 | pass | pass | 3 / 0 |
+| 40 | TUM | 51.4 | 168 | 0.0% | 97.6% | 88% (148/168) | 62% | — | 0–2, 4 | 3 (20), 5 (10), 6 (7), 7 (2), 8 (1), 9 (1) | 503/10,948 | 503/10,948 | pass | pass | 13 / 0 |
 | 41 | UC Irvine | 50.8 | 241 | 0.0% | 91.3% | 100% (241/241) | 46% | — | 0–3 | 4 (1), 5 (40), 6 (7), 7 (2), 8 (1), 9 (1) | 128/9,381 | 128/9,381 | pass | pass | 0 / 0 |
 | 42 | Penn | 49.7 | 156 | 0.0% | 92.9% | 92% (144/156) | 67% | — | 0–2 | 3 (12), 4 (1), 5 (19), 6 (7), 7 (2), 8 (1), 9 (2) | 308/6,092 | 308/6,092 | pass | pass | 0 / 0 |
 | 43 | Edinburgh | 48.8 | 190 | 0.0% | 97.9% | 66% (125/190) | 81% | — | 0–2, 4 | 3 (65), 5 (5), 6 (7), 7 (2), 8 (1), 9 (1) | 327/5,258 | 327/5,258 | pass | pass | 1 / 0 |
@@ -63,7 +63,7 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 49 | University of Utah | 45.9* | 142 | 0.0% | 88.7% | 99% (140/142) | 24% | — | 0–2 | 3 (2), 4 (9), 5 (19), 6 (7), 7 (2), 8 (1), 9 (3) | 56/3,409 | 56/3,409 | pass | pass | 0 / 0 |
 | 50 | HIT | 45.8 | 881 | 0.0% | 68.8% | 100% (881/881) | 21% | ✅ | 0–3, 8 | 4 (9), 5 (502), 6 (7), 7 (2), 9 (8) | 214/12,677 | 214/12,677 | pass | pass | 9 / 0 |
 | 51 | UMass Amherst | 45.3 | 126 | 0.0% | 80.2% | 76% (96/126) | 60% | — | 0–2, 4 | 3 (30), 5 (41), 6 (7), 7 (2), 8 (1), 9 (2) | 131/2,731 | 131/2,731 | pass | pass | 0 / 0 |
-| 52 | USC | 43.9* | 179 | 0.0% | 98.9% | 74% (147/198) | 53% | — | 0–1 | 2 (1), 3 (71), 4 (67), 5 (23), 6 (7), 7 (2), 8 (1), 9 (1) | 201/3,975 | 201/3,975 | pass | pass | 8 / 0 |
+| 52 | USC | 43.9* | 179 | 0.0% | 98.9% | 74% (147/198) | 53% | — | 0–1 | 2 (1), 3 (71), 4 (67), 5 (23), 6 (7), 7 (2), 8 (1), 9 (1) | 260/3,975 | 260/3,975 | pass | pass | 5 / 0 |
 | 53 | UVA | 43.9 | 125 | 0.0% | 86.4% | 82% (103/125) | 41% | — | 0–2 | 3 (23), 4 (11), 5 (34), 6 (7), 7 (2), 8 (1), 9 (1) | 63/1,548 | 63/1,548 | pass | pass | 35 / 0 |
 | 54 | Northwestern | 43.1* | 130 | 0.0% | 96.9% | 62% (81/130) | 53% | — | 0–1, 4 | 2 (1), 3 (49), 5 (8), 6 (7), 7 (2), 8 (1), 9 (2) | 127/4,971 | 127/4,971 | pass | pass | 31 / 0 |
 | 55 | Columbia | 43.1 | 153 | 0.0% | 97.4% | 50% (77/153) | 56% | — | 0–2, 4 | 3 (76), 5 (6), 6 (7), 7 (2), 8 (1), 9 (1) | 209/4,495 | 209/4,495 | pass | pass | 0 / 0 |
@@ -74,9 +74,9 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 60 | Nanjing | 38.0* | 282 | 0.0% | 51.1% | 93% (262/282) | 32% | — | 0–2 | 3 (22), 4 (16), 5 (291), 6 (7), 7 (2), 8 (1), 9 (1) | 396/7,380 | 396/7,380 | pass | pass | 8 / 0 |
 | 61 | The Pennsylvania State University | 35.4* | 293 | 0.0% | 93.5% | 54% (157/293) | 0% | — | 0–2 | 3 (148), 4 (44), 5 (29), 6 (7), 7 (2), 8 (1), 9 (3) | 148/9,054 | 148/9,054 | pass | pass | 0 / 0 |
 | 62 | SNU | 30.9 | 255 | 0.0% | 16.9% | 91% (233/255) | 33% | — | 0–2 | 3 (22), 4 (29), 5 (423), 6 (7), 7 (2), 8 (1), 9 (1) | 128/2,915 | 128/2,915 | pass | pass | 5 / 0 |
-| 63 | CAS | 27.4* | 332 | 0.0% | 0.9% | 100% (331/332) | 13% | — | 0–1, 4 | 2 (1), 3 (1), 5 (646), 6 (7), 7 (2), 8 (1), 9 (1) | 0/23 | 0/23 | pass | pass | 24 / 0 |
-| 64 | Mohamed bin Zayed University of Artificial Intelligence | 26.7 | 109 | 0.0% | 0.0% | 94% (102/109) | 0% | — | 0–2, 4 | 3 (8), 5 (219), 6 (7), 7 (2), 8 (1), 9 (3) | 0/0 | 0/0 | pass | pass | 1 / 5 |
-| 65 | TU Wien | 25.4 | 71 | 0.0% | 1.4% | 96% (68/71) | 0% | — | 0–2 | 3 (4), 4 (1), 5 (141), 6 (7), 7 (2), 8 (1), 9 (3) | 1/20 | 1/20 | pass | pass | 20 / 0 |
+| 63 | CAS | 29.5* | 332 | 0.0% | 0.9% | 100% (332/332) | 13% | — | 0–1, 3–4 | 2 (1), 5 (646), 6 (7), 7 (2), 8 (1), 9 (1) | 0/23 | 0/23 | pass | pass | 24 / 0 |
+| 64 | TU Wien | 25.4 | 71 | 0.0% | 1.4% | 96% (68/71) | 0% | — | 0–2 | 3 (4), 4 (1), 5 (141), 6 (7), 7 (2), 8 (1), 9 (3) | 1/20 | 1/20 | pass | pass | 20 / 0 |
+| 65 | Mohamed bin Zayed University of Artificial Intelligence | 24.7* | 109 | 0.0% | 0.0% | 94% (102/109) | 0% | — | 0–1, 4 | 2 (1), 3 (8), 5 (219), 6 (7), 7 (2), 8 (1), 9 (3) | 0/0 | 0/0 | pass | pass | 1 / 4 |
 | 66 | Brown University | 22.0* | 98 | 0.0% | 3.1% | 77% (75/98) | 1% | — | 0–2 | 3 (26), 4 (8), 5 (188), 6 (7), 7 (2), 8 (1), 9 (3) | 0/118 | 0/118 | pass | pass | 2 / 4 |
 | 67 | North Carolina State University | 21.2 | 217 | 0.0% | 0.0% | 76% (163/215) | 0% | — | 0–2 | 3 (53), 4 (9), 5 (406), 6 (7), 7 (2), 8 (1), 9 (3) | 0/0 | 0/0 | pass | pass | 0 / 0 |
 | 68 | University of California, Santa Cruz | 11.7 | 124 | 0.0% | 20.2% | 0% (0/124) | 17% | — | 0–2 | 3 (125), 4 (28), 5 (200), 6 (7), 7 (2), 8 (1), 9 (2) | 0/480 | 0/480 | pass | pass | 0 / 0 |
@@ -122,10 +122,12 @@ Score = 30 × student share + 20 × paper share + 20 × resolved home/website sh
 
 Student coverage counts explicit student-role memberships under R-STU-34. Lab homes and websites use the stage-3 process inventory, which can differ from the native PI census; resolved outcomes do not necessarily mean a working lab website. Open school-wide audit findings remain in the gates column.
 
-Copy counts use the native quality and identity checks for each current unique-paper inventory and retain their actual measurement times. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
+Source-changed schools received fresh copy recounts; other copy observations retain their recorded inventories and dates. Recounting leaves shared catalogs and copy-counter files untouched. Measurement times and source paths are recorded per school in snapshot-ranked.json. A local copy is not by itself a publicly hosted website reader.
 
 An asterisk marks a provisional score because a measurement or census denominator is unresolved. Missing measurements receive no completion credit.
 
 Onboarding schools with native packages are measured and ranked using the same formula. Their scores remain provisional while census review or a stable native build receipt is missing; counts refer to the current admitted package and can change as the census is resolved. Remaining schools are unranked; their provisional scores credit only verified gates. A dash in scientific coverage means unmeasured; roster observations are not admitted PI counts. Stages without a recorded evaluation remain not run; historical roster gaps remain open even when stage 1 passes. Exact gate results and source receipts are retained in onboarding-snapshot.json.
 
 CAS and Nanjing counts are admitted source records with unresolved source co-reference; they do not certify distinct people. Their scores remain provisional.
+
+The earlier full 105-school recount remains the baseline. Only source-changed schools were remeasured after the two Stage 3 repairs; all 105 native source inventories were hash-checked again.

@@ -1,0 +1,109 @@
+{
+  "valid": true,
+  "generated_at_utc": "2026-12-13T16:13:12.985930+00:00",
+  "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
+  "remeasured_schools": [
+    "cas",
+    "harvard",
+    "mbzuai",
+    "rutgers",
+    "usc"
+  ],
+  "changed_input_reasons": {
+    "cas": [
+      "independently audited Stage 3 source repair"
+    ],
+    "rutgers": [
+      "independently audited Stage 3 source repair"
+    ],
+    "harvard": [
+      "rows.json",
+      "coverage.json",
+      "charter"
+    ],
+    "usc": [
+      "rows.json",
+      "coverage.json"
+    ],
+    "mbzuai": [
+      "rows.json",
+      "coverage.json"
+    ]
+  },
+  "unchanged_school_observations_preserved": 100,
+  "native_source_files_hash_checked": 735,
+  "stage3_pass_schools": 12,
+  "repaired_school_gates": {
+    "cas": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 332,
+      "homes": 332,
+      "audit_homes_rows": 332,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "cohort-stage3-cas-homes-20261205-r2",
+      "audit_websites_rows": 332,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 2,
+      "audit_websites_seed": "stage3-cas-websites-20261213-source-binding-r1",
+      "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
+    },
+    "rutgers": {
+      "stage": 3,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "pis": 126,
+      "homes": 127,
+      "audit_homes_rows": 127,
+      "audit_homes_sample": 50,
+      "audit_homes_failed": 0,
+      "audit_homes_seed": "cohort-stage3-rutgers-homes-20261205-r2",
+      "audit_websites_rows": 126,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "stage3-rutgers-websites-20261213-source-binding-r1",
+      "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
+    }
+  },
+  "source_view": "Committed source/audit files in STAGE3_REVIEWED_REPO over canonical native packages; source bytes become identical canonical files at merge.",
+  "prior_full_refresh": {
+    "started_at_utc": "2026-12-13T15:08:17.019073+00:00",
+    "generated_at_utc": "2026-12-13T15:19:36.156374+00:00",
+    "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+  },
+  "artifact_sha256": {
+    "snapshot.json": "4a2cd4cf6ba4c36c91dababf6ce9e7b5d0759641be0472f867d9e301d4d8dc56",
+    "onboarding-snapshot.json": "fd77f4543eb1cf5edcf2d73514a2a533529961d5b0481207737a6efe5d4ab242",
+    "snapshot-ranked.json": "199a20784d0b3bb462cba5478afcce2f9a73f19b984843710bcc4f533f479068",
+    "table.md": "c5c979993be3c8e1462c0c60e6b877facdfd5eb8c0278b942fb6935363688799",
+    "table.csv": "bfeb13c8c40d598b548a68956c1eee138b3d8e7833b984b7a08e0ccbd679858f",
+    "table.txt": "8fd70b15201e4337fdba4ad546722c8196e141dacc3c477dffa60864ba76befc",
+    "validation.json": "8a1bca2cf4c0ac7352ca43475180c1fc6fb3c9b480109444d89aebf900dc83ee",
+    "README.md": "b1ae17efc166c1951cd5288626d6ca689b9c707ff3fc047219474cc50bc261ed"
+  },
+  "independent_audits": {
+    "cas": {
+      "sample": 50,
+      "pass": 48,
+      "fail": 2,
+      "all_failures_fixed": true
+    },
+    "rutgers": {
+      "sample": 50,
+      "pass": 50,
+      "fail": 0
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 **Measured coverage: 105/105 schools; none remain unmeasured.** The December 13 full refresh recounts 103 canonical native packages and the two previously sealed private HUST and Korea candidates. Every row has fresh gates 0–9, scientific coverage and code-discovery counts from existing reviewed evidence. The two private candidates remain provisional and are not promoted to canonical packages or research releases. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261213.json) binds the measurements and source hashes. [Original candidate evidence](FINAL-TWO-MEASURED-EVIDENCE-20261213.json) retains their admission limits.
 
+**CAS and Rutgers now pass Stage 3.** Their fresh independent website audits cover 50 rows each: Rutgers passed 50/50; CAS retained 48 passes and two failures, both source-fixed and independently postchecked on the same draw. Their scientific packages and PI keys were preserved; CAS census/source co-reference limitations remain provisional. The closeout also remeasured Harvard, USC and MBZUAI because their roster inputs changed during this work. All 735 recorded native source-file hashes were checked again. Other scientific and code observations retain their individual measurement times. [Source review and native gate receipts](../stage3-two-20261213/native-candidate-checks.json) · [Latest table evidence](STAGE3-TWO-REFRESH-EVIDENCE-20261213.json).
+
 The preceding expansion added CUHK Shenzhen, Sun Yat-sen, Fudan, UCL and Minnesota. [Earlier expansion evidence](EIGHTH-FIVE-MEASURED-EVIDENCE-20261212.json).
 
 An earlier expansion added Rice, Beihang, POSTECH, TU Darmstadt and Delft. [Earlier expansion evidence](SEVENTH-FIVE-MEASURED-EVIDENCE-20261212.json).
@@ -20,7 +22,7 @@ An earlier expansion added ASU, Boston University, George Mason, Simon Fraser an
 
 An earlier expansion added NC State, TU Wien, Brown, CISPA and Singapore Management University. [Earlier expansion evidence](MEASURED-EXPANSION-EVIDENCE-20261212.json).
 
-**Original first 100: stage 0 100/100; stage 1 100/100; full historical roster coverage 47/100, with 525 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 105 and 105 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261213.json) binds the measurements, source hashes and generated artifacts.
+**Original first 100: stage 0 100/100; stage 1 100/100; full historical roster coverage 48/100, with 520 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 105 and 105 respectively. [Latest reconciliation evidence](STAGE3-TWO-REFRESH-EVIDENCE-20261213.json) records the source checks and updated observations.
 
 The table now covers every configured school, with a separate, fixed original-100 subtotal for the overnight stage 0/1 work. Each school shows stage 0 and stage 1 explicitly, alongside **open / partial historical roster years**. Stage 1 tests whether each department has a roster source; a passing gate does not mean its historical roster coverage is complete. Open and partial department-years receive no historical-completeness credit.
 

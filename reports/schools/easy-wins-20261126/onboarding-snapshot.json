@@ -21,8 +21,8 @@
     {
       "school": "cas",
       "label": "CAS",
-      "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-      "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
       "gates": {
         "0": {
           "stage": 0,
@@ -34,8 +34,8 @@
           "unwaived_items": [],
           "hosts": 11,
           "snapshot_works": 18136,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "1": {
           "stage": 1,
@@ -99,8 +99,8 @@
           },
           "roster_years_open": 24,
           "roster_years_partial": 0,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "2": {
           "stage": 2,
@@ -126,21 +126,17 @@
           "audit_sample": 50,
           "audit_failed": 2,
           "audit_seed": "87d44ffb382f",
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "3": {
           "stage": 3,
-          "gate": "fail",
-          "open": 1,
-          "items": [
-            "Haifeng Zhang: selected website ownership is unverified"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Haifeng Zhang: selected website ownership is unverified"
-          ],
+          "unwaived_items": [],
           "pis": 332,
           "homes": 332,
           "audit_homes_rows": 332,
@@ -150,9 +146,9 @@
           "audit_websites_rows": 332,
           "audit_websites_sample": 50,
           "audit_websites_failed": 2,
-          "audit_websites_seed": "cohort-stage3-cas-websites-20261205-r2",
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "audit_websites_seed": "stage3-cas-websites-20261213-source-binding-r1",
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "4": {
           "stage": 4,
@@ -164,8 +160,8 @@
           "unwaived_items": [],
           "contiguous_listings": 330,
           "period": 2,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "5": {
           "stage": 5,
@@ -1477,8 +1473,8 @@
           "pi_cov_students_gap": 332,
           "pi_cov_links_gap": 332,
           "audit_identity_rows": 0,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "6": {
           "stage": 6,
@@ -1490,7 +1486,7 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 332 of 332 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw cas; read 30 sampled member-list pages; student_recall.py check cas)",
-            "PI coverage students: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 272, website_without_members 54, website_dead 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas",
+            "PI coverage students: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 272, website_without_members 55, website_dead 4. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas",
             "PI coverage links: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 332. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas"
           ],
           "waiver": null,
@@ -1501,7 +1497,7 @@
             "one_person: 1 unexplained of 1",
             "recall Z: 332 of 332 PIs (100.0%) have no recorded student and no researched reason (> 5%); collect their students (rosters, CVs, group pages) or record a researched non-boilerplate reason with >= 2 sources",
             "recall record: reviewed/student-recall-check.json missing (student_recall.py draw cas; read 30 sampled member-list pages; student_recall.py check cas)",
-            "PI coverage students: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 272, website_without_members 54, website_dead 5. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas",
+            "PI coverage students: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 60%; ratchet level 1 of 3); top causes: no_website 272, website_without_members 55, website_dead 4. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas",
             "PI coverage links: 332 of 332 PIs (100%) have neither evidence nor a researched reason (> 80%; ratchet level 1 of 3); top causes: no_students 332. ratchet level 1 of 3: gap share lab_papers <= 50%, students <= 60%, links <= 80%; next level 2: lab_papers <= 20%, students <= 25%, links <= 40%; all dimensions: cas: 332 PIs; gap lab_papers 329, students 332, links 332 (reason lab_papers 0, students 0, links 0). Ledger: pi_coverage.py report cas"
           ],
           "students": 0,
@@ -1515,8 +1511,8 @@
           "pi_cov_students_gap": 332,
           "pi_cov_links_gap": 332,
           "audit_students_rows": 0,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "7": {
           "stage": 7,
@@ -1534,8 +1530,8 @@
           ],
           "papers": 3,
           "links": 0,
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "8": {
           "stage": 8,
@@ -1549,8 +1545,8 @@
           "unwaived_items": [
             "copies: schools/cas/derived/copies.json missing (tools/lab_paper_copies.py cas)"
           ],
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "9": {
           "stage": 9,
@@ -1564,8 +1560,8 @@
           "unwaived_items": [
             "accuracy: accuracy/summary-cas.json missing (accuracy/sample.py --school cas, then the verdicts and summarize.py)"
           ],
-          "checked_at_utc": "2026-12-13T15:15:50.667899+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.037437+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         }
       },
       "roster_observations": 7356,
@@ -1596,7 +1592,7 @@
         "report_pis_with_members": 0,
         "student_rows": 0,
         "member_rows": 0,
-        "stage3_done": 331,
+        "stage3_done": 332,
         "stage3_total": 332,
         "copies": {
           "school": "cas",
@@ -1604,12 +1600,12 @@
           "local": 3,
           "queued": 20,
           "local_share": 0.13,
-          "counted_at": "2026-12-13T15:16:05Z"
+          "counted_at": "2026-12-13T16:13:00Z"
         },
         "unique_papers": 23,
         "pi_paper_rows": 23,
         "built_at": "2026-12-04T16:43:46.080701Z",
-        "measured_at_utc": "2026-12-13T15:16:05.696555+00:00",
+        "measured_at_utc": "2026-12-13T16:13:00.720519+00:00",
         "sources": {
           "pis.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/pis.json",
           "students.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/students.json",
@@ -1617,7 +1613,7 @@
           "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/cas/derived/lab_papers.jsonl.gz",
           "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/census-faculty.json",
           "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/home-departments.json",
-          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/cas/reviewed/lab-websites.json"
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/hierarchy/cas/reviewed/lab-websites.json"
         },
         "source_signatures": {
           "pis.json": [
@@ -1645,8 +1641,8 @@
             226476
           ],
           "lab-websites.json": [
-            1796885905229669000,
-            1066849
+            1797177545319511000,
+            1114357
           ]
         },
         "source_sha256": {
@@ -1656,9 +1652,9 @@
           "lab_papers.jsonl.gz": "45d75182abc4b03b769eafb4c8b39fe5c41e53c1eba9e0d35191d2d419137814",
           "census-faculty.json": "1ea2ecc30c032eed6580bef55e2e8f3eb16115599d19cbcaab499c3c3d7d44e0",
           "home-departments-school.json": "c73788973c8ba85992e6503afc931bc4432b562a7083deff33fd51ecc6fabdde",
-          "lab-websites.json": "130ac79416c99da0b0cf49120dedfc0f377fa66f35b5e81f855e2a246bae433b"
+          "lab-websites.json": "fed691984474639e3ec8f42854f344315e46e06292e2e97a92680215df7bb4ca"
         },
-        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/current/onboarding-copy-counts/cas/copies.json",
+        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/after-stage3/onboarding-copy-counts/cas/copies.json",
         "native_build_receipt_present": true,
         "native_provenance": {
           "at": "2026-12-04T16:43:46Z",
@@ -3151,7 +3147,7 @@
           "source": "/n/fs/resemble/homogenizing-science/schools/cas/store/catalog.sqlite",
           "sha256": "b488bcc07135deb9e40eb24959af44957ee66735396da84e9fdde41e60328527",
           "bytes": 135168,
-          "observed_at_utc": "2026-12-13T15:16:05.062417+00:00",
+          "observed_at_utc": "2026-12-13T16:13:00.294847+00:00",
           "method": "Consistent read-only SQLite backup; original asset paths retained."
         }
       },
@@ -3252,7 +3248,7 @@
         "report.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/report.json",
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/cas/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/cas/derived/census-faculty.json",
-        "charter": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/schools/cas.toml"
+        "charter": "/dev/shm/table-stage3-closeout-32868582/atlas-code-od2961-32868582/schools/cas.toml"
       },
       "input_signatures": {
         "rows.json": [
@@ -3288,14 +3284,14 @@
           3173283
         ],
         "charter": [
-          1797174434233479000,
+          1797178003000000000,
           23293
         ]
       },
       "paper_code": {
         "school": "cas",
         "stage": 11,
-        "measured_at": "2026-12-13T15:16:05+00:00",
+        "measured_at": "2026-12-13T16:13:00+00:00",
         "gate": "fail",
         "source": {
           "path": "/n/fs/resemble/homogenizing-science/schools/cas/derived/lab_papers.jsonl.gz",
@@ -31329,8 +31325,8 @@
     {
       "school": "usc",
       "label": "USC",
-      "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-      "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
       "gates": {
         "0": {
           "stage": 0,
@@ -31342,8 +31338,8 @@
           "unwaived_items": [],
           "hosts": 13,
           "snapshot_works": 295318,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "1": {
           "stage": 1,
@@ -31366,18 +31362,15 @@
                 "2017: never planned",
                 "2018: never planned",
                 "2019: never planned",
-                "2021: never planned",
-                "2022: never planned",
-                "2023: never planned",
                 "2025: never planned"
               ],
               "has_roster_source": true
             }
           },
-          "roster_years_open": 8,
+          "roster_years_open": 5,
           "roster_years_partial": 0,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "2": {
           "stage": 2,
@@ -31406,8 +31399,8 @@
           "audit_seed": "whole-both-primary-class-20261204-r8",
           "unresolved_roster_source_groups": 0,
           "unresolved_roster_source_observations": 0,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "3": {
           "stage": 3,
@@ -31571,8 +31564,8 @@
           "audit_websites_sample": 50,
           "audit_websites_failed": 2,
           "audit_websites_seed": "cohort-stage3-usc-websites-20261205-r2",
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "4": {
           "stage": 4,
@@ -31721,8 +31714,8 @@
           "period": 83,
           "contiguous_listings": 48,
           "gap_unresolved": 5,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "5": {
           "stage": 5,
@@ -31788,8 +31781,8 @@
           "pi_cov_students_gap": 179,
           "pi_cov_links_gap": 179,
           "audit_identity_rows": 0,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "6": {
           "stage": 6,
@@ -31826,8 +31819,8 @@
           "pi_cov_students_gap": 179,
           "pi_cov_links_gap": 179,
           "audit_students_rows": 0,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "7": {
           "stage": 7,
@@ -31845,8 +31838,8 @@
           ],
           "papers": 177,
           "links": 0,
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "8": {
           "stage": 8,
@@ -31860,8 +31853,8 @@
           "unwaived_items": [
             "copies: schools/usc/derived/copies.json missing (tools/lab_paper_copies.py usc)"
           ],
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "9": {
           "stage": 9,
@@ -31875,15 +31868,15 @@
           "unwaived_items": [
             "accuracy: accuracy/summary-usc.json missing (accuracy/sample.py --school usc, then the verdicts and summarize.py)"
           ],
-          "checked_at_utc": "2026-12-13T15:16:56.559235+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:13:00.985812+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         }
       },
       "roster_observations": 172,
       "unique_printed_roster_names": 168,
       "source_sha256": {
-        "rows.json": "feafd9e43e5c19955b668af39e0b8cfb9beef95d8470c007be753365378421d1",
-        "coverage.json": "94744a4cb7547f0fe69f26cc6188cdc79898b1c028101c185c0d62168c560ca0",
+        "rows.json": "d3f82d46879ba1d68fcb32006b6dbcf0148a298de209ab028429de86d60c075a",
+        "coverage.json": "9e5e5f9cace18bfed0d980b265b1b727c4bba9c0d2eb46cef2dbc0df871d8e1a",
         "hosts.json": "6f6f2c370531ca781669e9f78be3bf1422dbcf5a187003698822be9cd262f2f8",
         "pis.json": "1db9e2b98e4dcb2ada0998191b67e97f3770d79f1c2495b556424ba551de8853",
         "students.json": "426a3a31756df340026e4b08eece027228042d05da58c34145d0270cf3492a3d",
@@ -31921,12 +31914,12 @@
           "not_in_catalog": 749,
           "identity_unconfirmed": 27,
           "local_share": 0.532,
-          "counted_at": "2026-12-13T15:17:02Z"
+          "counted_at": "2026-12-13T16:13:07Z"
         },
         "unique_papers": 3975,
         "pi_paper_rows": 4204,
         "built_at": "2026-12-09T16:51:11.190146Z",
-        "measured_at_utc": "2026-12-13T15:17:02.452954+00:00",
+        "measured_at_utc": "2026-12-13T16:13:07.123665+00:00",
         "sources": {
           "pis.json": "/n/fs/resemble/homogenizing-science/schools/usc/derived/pis.json",
           "students.json": "/n/fs/resemble/homogenizing-science/schools/usc/derived/students.json",
@@ -31975,7 +31968,7 @@
           "home-departments-school.json": "61a7c3ea2a0ce5f7ff89e2f8ab3bc41a21c0c60f2f79c044064d58d41244f2d4",
           "lab-websites.json": "f0e24a274d89697c5f7e341385d0faf2faf7965c41907f1aacf88fb18fd7dcb8"
         },
-        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/current/onboarding-copy-counts/usc/copies.json",
+        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/after-stage3/onboarding-copy-counts/usc/copies.json",
         "native_build_receipt_present": true,
         "native_provenance": {
           "at": "2026-12-09T16:51:11Z",
@@ -33570,9 +33563,9 @@
         },
         "catalog_snapshot": {
           "source": "/n/fs/resemble/homogenizing-science/schools/usc/store/catalog.sqlite",
-          "sha256": "ed68d336430b00dd6263016474f01c54d63982a38b00bd37af178892a1e2e5ce",
+          "sha256": "83285bd9160f743f35491ede74fa345e14aabbe55f3725d482539ddc47bb7f04",
           "bytes": 12185600,
-          "observed_at_utc": "2026-12-13T15:17:00.358926+00:00",
+          "observed_at_utc": "2026-12-13T16:13:04.282240+00:00",
           "method": "Consistent read-only SQLite backup; original asset paths retained."
         }
       },
@@ -33621,15 +33614,12 @@
               "2017: never planned",
               "2018: never planned",
               "2019: never planned",
-              "2021: never planned",
-              "2022: never planned",
-              "2023: never planned",
               "2025: never planned"
             ],
             "has_roster_source": true
           }
         },
-        "roster_years_open": 8,
+        "roster_years_open": 5,
         "roster_years_partial": 0
       },
       "input_paths": {
@@ -33641,16 +33631,16 @@
         "report.json": "/n/fs/resemble/homogenizing-science/schools/usc/derived/report.json",
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/usc/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/usc/derived/census-faculty.json",
-        "charter": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/schools/usc.toml"
+        "charter": "/dev/shm/table-stage3-closeout-32868582/atlas-code-od2961-32868582/schools/usc.toml"
       },
       "input_signatures": {
         "rows.json": [
-          1797174825108768000,
-          3029324
+          1797175916722946000,
+          3085814
         ],
         "coverage.json": [
-          1797174825121752000,
-          2015
+          1797175916736831000,
+          2285
         ],
         "hosts.json": [
           1796279064100516000,
@@ -33677,14 +33667,14 @@
           717426
         ],
         "charter": [
-          1797174434515844000,
+          1797178003000000000,
           23018
         ]
       },
       "paper_code": {
         "school": "usc",
         "stage": 11,
-        "measured_at": "2026-12-13T15:17:05+00:00",
+        "measured_at": "2026-12-13T16:13:07+00:00",
         "gate": "fail",
         "source": {
           "path": "/n/fs/resemble/homogenizing-science/schools/usc/derived/lab_papers.jsonl.gz",
@@ -33694,21 +33684,21 @@
           "inventory_sha256": "db377495839480566f603c21cb3eee94b8e8a31a4e6f8bb7a988149ba05039ce"
         },
         "review_signature": [
-          1797152727528915000,
-          50028544
+          1797177490079489000,
+          56385536
         ],
         "summary": {
           "papers": 3975,
-          "searched": 201,
-          "found": 201,
+          "searched": 260,
+          "found": 260,
           "not_found": 0,
           "not_applicable": 0,
           "blocked": 0,
-          "pending": 3774,
+          "pending": 3715,
           "candidates": 0,
-          "open": 3774,
-          "search_share": 0.050566037735849056,
-          "code_share": 0.050566037735849056
+          "open": 3715,
+          "search_share": 0.06540880503144654,
+          "code_share": 0.06540880503144654
         }
       }
     },
@@ -47163,8 +47153,8 @@
     {
       "school": "rutgers",
       "label": "Rutgers",
-      "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-      "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
       "gates": {
         "0": {
           "stage": 0,
@@ -47176,8 +47166,8 @@
           "unwaived_items": [],
           "hosts": 11,
           "snapshot_works": 293501,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "1": {
           "stage": 1,
@@ -47209,8 +47199,8 @@
           },
           "roster_years_open": 0,
           "roster_years_partial": 0,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "2": {
           "stage": 2,
@@ -47234,29 +47224,17 @@
           "audit_seed": "rutgers-source-only-scope-20261204-r5",
           "unresolved_roster_source_groups": 0,
           "unresolved_roster_source_observations": 0,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "3": {
           "stage": 3,
-          "gate": "fail",
-          "open": 5,
-          "items": [
-            "Shantenu Jha: selected website ownership is unverified",
-            "Laleh Najafizadeh: selected website ownership is unverified",
-            "Salim El Rouayheb: selected website ownership is unverified",
-            "Bo Yuan: selected website ownership is unverified",
-            "Saman A. Zonouz: selected website ownership is unverified"
-          ],
+          "gate": "pass",
+          "open": 0,
+          "items": [],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [
-            "Shantenu Jha: selected website ownership is unverified",
-            "Laleh Najafizadeh: selected website ownership is unverified",
-            "Salim El Rouayheb: selected website ownership is unverified",
-            "Bo Yuan: selected website ownership is unverified",
-            "Saman A. Zonouz: selected website ownership is unverified"
-          ],
+          "unwaived_items": [],
           "pis": 126,
           "homes": 127,
           "audit_homes_rows": 127,
@@ -47266,9 +47244,9 @@
           "audit_websites_rows": 126,
           "audit_websites_sample": 50,
           "audit_websites_failed": 0,
-          "audit_websites_seed": "cohort-stage3-rutgers-websites-20261205-r2",
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "audit_websites_seed": "stage3-rutgers-websites-20261213-source-binding-r1",
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "4": {
           "stage": 4,
@@ -47280,8 +47258,8 @@
           "unwaived_items": [],
           "contiguous_listings": 65,
           "period": 61,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "5": {
           "stage": 5,
@@ -47313,8 +47291,8 @@
           "pi_cov_students_gap": 126,
           "pi_cov_links_gap": 126,
           "audit_identity_rows": 0,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "6": {
           "stage": 6,
@@ -47351,8 +47329,8 @@
           "pi_cov_students_gap": 126,
           "pi_cov_links_gap": 126,
           "audit_students_rows": 0,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "7": {
           "stage": 7,
@@ -47370,8 +47348,8 @@
           ],
           "papers": 120,
           "links": 0,
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "8": {
           "stage": 8,
@@ -47385,8 +47363,8 @@
           "unwaived_items": [
             "copies: schools/rutgers/derived/copies.json missing (tools/lab_paper_copies.py rutgers)"
           ],
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "9": {
           "stage": 9,
@@ -47400,8 +47378,8 @@
           "unwaived_items": [
             "accuracy: accuracy/summary-rutgers.json missing (accuracy/sample.py --school rutgers, then the verdicts and summarize.py)"
           ],
-          "checked_at_utc": "2026-12-13T15:17:15.656069+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:55.967083+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         }
       },
       "roster_observations": 249,
@@ -47434,7 +47412,7 @@
         "report_pis_with_members": 0,
         "student_rows": 0,
         "member_rows": 0,
-        "stage3_done": 121,
+        "stage3_done": 126,
         "stage3_total": 126,
         "copies": {
           "school": "rutgers",
@@ -47445,12 +47423,12 @@
           "queued": 1260,
           "identity_unconfirmed": 22,
           "local_share": 0.482,
-          "counted_at": "2026-12-13T15:17:21Z"
+          "counted_at": "2026-12-13T16:13:02Z"
         },
         "unique_papers": 3067,
         "pi_paper_rows": 3183,
         "built_at": "2026-12-07T14:44:06.746708Z",
-        "measured_at_utc": "2026-12-13T15:17:21.298854+00:00",
+        "measured_at_utc": "2026-12-13T16:13:02.699947+00:00",
         "sources": {
           "pis.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/pis.json",
           "students.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/students.json",
@@ -47458,7 +47436,7 @@
           "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/lab_papers.jsonl.gz",
           "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/census-faculty.json",
           "home-departments-school.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/home-departments.json",
-          "lab-websites.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/reviewed/lab-websites.json"
+          "lab-websites.json": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/hierarchy/rutgers/reviewed/lab-websites.json"
         },
         "source_signatures": {
           "pis.json": [
@@ -47486,8 +47464,8 @@
             87806
           ],
           "lab-websites.json": [
-            1797168475591292000,
-            625070
+            1797177218532475000,
+            829941
           ]
         },
         "source_sha256": {
@@ -47497,9 +47475,9 @@
           "lab_papers.jsonl.gz": "b50ba7313fc6fa499da8203d575fdc1c7c6e6ea687f8b28bac95e4b205d29571",
           "census-faculty.json": "113feade780ada5904c5c4031d4bb73bcbe2723c2c25358d2bed15c41c2208d4",
           "home-departments-school.json": "18b588c4034703e3ad73d25ae94841d67197b16d9b946b59c954cfd808323190",
-          "lab-websites.json": "039b3b72322216c21be3893edfc846e480c4d69bd5d3b3e55862b67e17d29a27"
+          "lab-websites.json": "180dffdb1297b6c5a93710120a44e9e4b2ff3edf379715903c363c9b8dc849ef"
         },
-        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/current/onboarding-copy-counts/rutgers/copies.json",
+        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/after-stage3/onboarding-copy-counts/rutgers/copies.json",
         "native_build_receipt_present": true,
         "native_provenance": {
           "at": "2026-12-07T14:44:06Z",
@@ -49082,9 +49060,9 @@
         },
         "catalog_snapshot": {
           "source": "/n/fs/resemble/homogenizing-science/schools/rutgers/store/catalog.sqlite",
-          "sha256": "a3e322f4972e97bf41a47ecb07a30a9810e1dd29767ae12f6af55b4284663f5b",
+          "sha256": "339482d46b1da8879e5215ac55b15487accec3aa6cd983f9fc4d54c401ae7f8d",
           "bytes": 10072064,
-          "observed_at_utc": "2026-12-13T15:17:19.397725+00:00",
+          "observed_at_utc": "2026-12-13T16:13:00.580623+00:00",
           "method": "Consistent read-only SQLite backup; original asset paths retained."
         }
       },
@@ -49142,7 +49120,7 @@
         "report.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/report.json",
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/census-faculty.json",
-        "charter": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/schools/rutgers.toml"
+        "charter": "/dev/shm/table-stage3-closeout-32868582/atlas-code-od2961-32868582/schools/rutgers.toml"
       },
       "input_signatures": {
         "rows.json": [
@@ -49178,14 +49156,14 @@
           2027410
         ],
         "charter": [
-          1797174434392852000,
+          1797178003000000000,
           18151
         ]
       },
       "paper_code": {
         "school": "rutgers",
         "stage": 11,
-        "measured_at": "2026-12-13T15:17:23+00:00",
+        "measured_at": "2026-12-13T16:13:03+00:00",
         "gate": "fail",
         "source": {
           "path": "/n/fs/resemble/homogenizing-science/schools/rutgers/derived/lab_papers.jsonl.gz",
@@ -49195,21 +49173,21 @@
           "inventory_sha256": "012d2454b4341fbc5acfca8d5d7ba4c01672f590d064623f103f5aafcd6ee79e"
         },
         "review_signature": [
-          1797153490408074000,
-          36470784
+          1797177515318491000,
+          39759872
         ],
         "summary": {
           "papers": 3067,
-          "searched": 129,
-          "found": 129,
+          "searched": 154,
+          "found": 154,
           "not_found": 0,
           "not_applicable": 0,
           "blocked": 0,
-          "pending": 2938,
+          "pending": 2913,
           "candidates": 0,
-          "open": 2938,
-          "search_share": 0.042060645582001954,
-          "code_share": 0.042060645582001954
+          "open": 2913,
+          "search_share": 0.05021193348549071,
+          "code_share": 0.05021193348549071
         }
       }
     },
@@ -107759,8 +107737,8 @@
           "unwaived_items": [],
           "hosts": 2,
           "snapshot_works": 5401,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "1": {
           "stage": 1,
@@ -107811,9 +107789,6 @@
               "dated_evidence_halves": [
                 "2022 H1: partial study_showcase (2 names)",
                 "2026 H2: partial directory_first_page (1 names)"
-              ],
-              "profile_evidence_years": [
-                2022
               ]
             },
             "ROB": {
@@ -107848,7 +107823,7 @@
             }
           },
           "roster_years_open": 1,
-          "roster_years_partial": 5,
+          "roster_years_partial": 4,
           "dated_evidence_halves": [
             "ML 2020 H1: partial study_showcase_later_dept (1 names)",
             "ML 2020 H2: partial study_showcase_later_dept (2 names)",
@@ -107926,17 +107901,21 @@
             "CB 2022",
             "CB 2023"
           ],
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "2": {
           "stage": 2,
-          "gate": "pass",
-          "open": 0,
-          "items": [],
+          "gate": "fail",
+          "open": 1,
+          "items": [
+            "source identity groups: census observation partition missing or stale"
+          ],
           "waiver": null,
           "waived_items": [],
-          "unwaived_items": [],
+          "unwaived_items": [
+            "source identity groups: census observation partition missing or stale"
+          ],
           "candidates": 50,
           "excluded_unresolved": 43,
           "accepted": 5,
@@ -107949,8 +107928,8 @@
           "audit_seed": "d3257165b278",
           "unresolved_roster_source_groups": 0,
           "unresolved_roster_source_observations": 0,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "3": {
           "stage": 3,
@@ -107985,8 +107964,8 @@
           "audit_homes_failed": 1,
           "audit_homes_seed": "0d63c1c5ef6e",
           "audit_websites_rows": 109,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "4": {
           "stage": 4,
@@ -107997,8 +107976,8 @@
           "waived_items": [],
           "unwaived_items": [],
           "contiguous_listings": 109,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "5": {
           "stage": 5,
@@ -108453,8 +108432,8 @@
           "pi_cov_students_gap": 109,
           "pi_cov_links_gap": 109,
           "audit_identity_rows": 0,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "6": {
           "stage": 6,
@@ -108491,8 +108470,8 @@
           "pi_cov_students_gap": 109,
           "pi_cov_links_gap": 109,
           "audit_students_rows": 0,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "7": {
           "stage": 7,
@@ -108510,8 +108489,8 @@
           ],
           "papers": 0,
           "links": 0,
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "8": {
           "stage": 8,
@@ -108525,8 +108504,8 @@
           "unwaived_items": [
             "copies: schools/mbzuai/derived/copies.json missing (tools/lab_paper_copies.py mbzuai)"
           ],
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         },
         "9": {
           "stage": 9,
@@ -108544,8 +108523,8 @@
             "stale: stage-2-gate.json is older than cs-related-review.json; the recorded gate no longer describes the data (`atlas stage-gate mbzuai 2 --record` re-evaluates and records it)",
             "stale: stage-3-gate.json is older than home-departments.json; the recorded gate no longer describes the data (`atlas stage-gate mbzuai 3 --record` re-evaluates and records it)"
           ],
-          "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-          "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c"
+          "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+          "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
         }
       },
       "native": {
@@ -108567,12 +108546,12 @@
           "school": "mbzuai",
           "lab_papers": 0,
           "local_share": 0.0,
-          "counted_at": "2026-12-13T15:17:59Z"
+          "counted_at": "2026-12-13T16:12:55Z"
         },
         "unique_papers": 0,
         "pi_paper_rows": 0,
         "built_at": "2026-12-13T02:59:32.582611Z",
-        "measured_at_utc": "2026-12-13T15:17:59.661543+00:00",
+        "measured_at_utc": "2026-12-13T16:12:55.541324+00:00",
         "sources": {
           "pis.json": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/pis.json",
           "students.json": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/students.json",
@@ -108621,7 +108600,7 @@
           "home-departments-school.json": "7ffea3063f2616d4c52562ee024523a9fda0a7d23a9a2a4957bd9ae9e9310fdb",
           "lab-websites.json": "2d254bb9a3775a167674ff491186160e12f8d54c8c570ff5d237704554cff406"
         },
-        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/current/onboarding-copy-counts/mbzuai/copies.json",
+        "copy_recount_path": "/n/fs/resemble/homogenizing-science/scratch/table-stage3-20261213/after-stage3/onboarding-copy-counts/mbzuai/copies.json",
         "native_build_receipt_present": true,
         "native_provenance": {
           "at": "2026-12-13T02:59:32Z",
@@ -110287,12 +110266,12 @@
           "source": "/n/fs/resemble/homogenizing-science/schools/mbzuai/store/catalog.sqlite",
           "sha256": "23f944d130a20e762977d17aaff7bb420a8a97066c635ca4ab04b8f296bcf6bc",
           "bytes": 94208,
-          "observed_at_utc": "2026-12-13T15:17:59.536788+00:00",
+          "observed_at_utc": "2026-12-13T16:12:55.394073+00:00",
           "method": "Consistent read-only SQLite backup; original asset paths retained."
         }
       },
-      "checked_at_utc": "2026-12-13T15:17:53.751355+00:00",
-      "code_commit": "f5217fe3f2526d9bac6c08fccaad1051580be98c",
+      "checked_at_utc": "2026-12-13T16:12:44.055188+00:00",
+      "code_commit": "5ade90acdac55168a81559188766f5b1b9414092",
       "roster_coverage": {
         "departments": 7,
         "reviewed_gap_years": 19,
@@ -110335,9 +110314,6 @@
             "dated_evidence_halves": [
               "2022 H1: partial study_showcase (2 names)",
               "2026 H2: partial directory_first_page (1 names)"
-            ],
-            "profile_evidence_years": [
-              2022
             ]
           },
           "ROB": {
@@ -110372,7 +110348,7 @@
           }
         },
         "roster_years_open": 1,
-        "roster_years_partial": 5,
+        "roster_years_partial": 4,
         "dated_evidence_halves": [
           "ML 2020 H1: partial study_showcase_later_dept (1 names)",
           "ML 2020 H2: partial study_showcase_later_dept (2 names)",
@@ -110460,16 +110436,16 @@
         "report.json": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/report.json",
         "lab_papers.jsonl.gz": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/lab_papers.jsonl.gz",
         "census-faculty.json": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/census-faculty.json",
-        "charter": "/n/fs/resemble/homogenizing-science/worktrees/table-stage3-1213/schools/mbzuai.toml"
+        "charter": "/dev/shm/table-stage3-closeout-32868582/atlas-code-od2961-32868582/schools/mbzuai.toml"
       },
       "input_signatures": {
         "rows.json": [
-          1797031643473994000,
-          438981
+          1797176918027895000,
+          496632
         ],
         "coverage.json": [
-          1797031643491961000,
-          15321
+          1797176918038787000,
+          16093
         ],
         "hosts.json": [
           1796866502338253000,
@@ -110496,13 +110472,13 @@
           455172
         ],
         "charter": [
-          1797174434317883000,
+          1797178003000000000,
           35023
         ]
       },
       "source_sha256": {
-        "rows.json": "e91ea41a497c7a881bd266bb0bcfb30cbf459c764339530c5de54c5acfd708bc",
-        "coverage.json": "536fe98646d1563e5c62816aebb29ea891ab116c660ce3159c23e0880ed5a600",
+        "rows.json": "59423bb22b9f454a79ad2cc94210f380c8362907213a8455d741d7ed58262ad5",
+        "coverage.json": "ca27e0f5163036893ce15fedb0bf7edbf72e8afce7a61da8754e090e24ea69da",
         "hosts.json": "bf5363930186c655cb859e2d394ada7f5ec4058a3701bd9d12776f42062ae21b",
         "pis.json": "f294555bbb8f0372f5bf7fa193b80e434ab455aeb3d4ed6757b8136f966b791f",
         "students.json": "68107a7cb79e13de50b400014abb5f8802adae96153b48eb0efb7f928b682368",
@@ -110514,7 +110490,7 @@
       "paper_code": {
         "school": "mbzuai",
         "stage": 11,
-        "measured_at": "2026-12-13T15:17:59+00:00",
+        "measured_at": "2026-12-13T16:12:55+00:00",
         "gate": "fail",
         "source": {
           "path": "/n/fs/resemble/homogenizing-science/schools/mbzuai/derived/lab_papers.jsonl.gz",
@@ -182125,5 +182101,16 @@
     ],
     "observed_at_utc": "2026-12-13T03:35:53.680599+00:00",
     "source": "refresh_partial.py"
+  },
+  "latest_partial_refresh": {
+    "schools": [
+      "cas",
+      "harvard",
+      "mbzuai",
+      "rutgers",
+      "usc"
+    ],
+    "observed_at_utc": "2026-12-13T16:13:12.985930+00:00",
+    "code_commit": "5ade90acdac55168a81559188766f5b1b9414092"
   }
 }
