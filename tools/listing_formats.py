@@ -8952,8 +8952,30 @@ def cispa_faculty_section(h):
     return out
 
 
+def polyu_legacy_academic_cards(soup):
+    """Retained COMP staff-post cards (2016–2021), with the role before the name."""
+    out = []
+    for card in soup.select('li.staff-post-inner'):
+        info = card.select_one('.staff-info')
+        if info is None:
+            continue
+        name = info.select_one('a.name-link[href]')
+        role = info.select_one('p > strong')
+        if name is None or role is None:
+            continue
+        shown, title = clean(str(name)), clean(str(role))
+        if not shown or not title:
+            continue
+        home = card.select_one('.website-icon a[href]')
+        out.append(dict(name_listed=re.sub(r'^(?:Prof\.?|Dr\.?)\s+', '', shown),
+                        quote_name=shown, titles=[title], profile=name['href'],
+                        homepage=home['href'] if home else None, division=None,
+                        quote=f'{title} {shown}'))
+    return out
+
+
 def polyu_academic_cards(h):
-    """PolyU named academic cards; degrees and contact details are omitted."""
+    """PolyU named academic cards, including retained legacy COMP staff-post cards."""
     soup = BeautifulSoup(h, 'html.parser')
     out = []
     for card in soup.select('.ppl-detail-blk__main'):
@@ -8965,7 +8987,7 @@ def polyu_academic_cards(h):
         home = next((a['href'] for a in card.select('a[href]') if clean(str(a)) == 'Personal Website'), None)
         out.append(dict(name_listed=re.sub(r'^(?:Prof\.?|Dr\.?)\s+', '', shown), quote_name=shown,
                         titles=[title], homepage=home, division=None, **({'profile': link['href']} if link else {})))
-    return out
+    return out or polyu_legacy_academic_cards(soup)
 
 
 # Explicit formats avoid broad existing detectors stealing unrelated pages.
