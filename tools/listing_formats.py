@@ -2174,17 +2174,42 @@ def tsinghua_ee_embedded(h):
     import json as _json
     inst = dict(re.findall(r'<li id="yjs_(\d+)">\s*<div class="con">\s*<div class="type">(.*?)</div>', h, re.S))
     band = {'1': '高级', '2': '副高级', '3': '中级'}
+    # Bind the data function to its own visible line and target <ul>. The
+    # function suffix alone cannot establish a printed appointment category.
+    bound = {}
+    for line in BeautifulSoup(h, 'html.parser').select('li[id^=yjs_] div.line'):
+        heading = line.select_one('div.l')
+        target = line.select_one('ul[id]')
+        script = line.find('script')
+        if not heading or not target or not script:
+            continue
+        code = script.string or script.get_text()
+        function = re.search(r'function topage_(\d+)_(\d+)\(keyword, yjly, szm\)', code)
+        item = re.search(r'var qh_itemid = "([^"]+)"', code)
+        institute = line.find_parent('li', id=re.compile(r'^yjs_\d+$'))
+        printed = heading.get_text('', strip=True).rstrip('：:')
+        if (function and item and institute and item[1] == target['id']
+                and institute['id'] == 'yjs_' + function[1]
+                and re.sub(r'\s+', '', printed) == band.get(function[2])
+                and printed in h):
+            bound[function.groups()] = printed
     out = []
-    for m in re.finditer(r'function topage_(\d)_(\d)\(keyword, yjly, szm\)\s*\{\s*var qh_itemid = "[^"]+";\s*var qh_data = (\[.*?\]);', h, re.S):
+    for m in re.finditer(r'function topage_(\d+)_(\d+)\(keyword, yjly, szm\)\s*\{\s*var qh_itemid = "[^"]+";\s*var qh_data = (\[.*?\]);', h, re.S):
         i, j, js = m.groups()
         try:
             rows = _json.loads(js)
         except ValueError:
             continue
+        fields = {}
+        for field in re.finditer(r'"showTitle"\s*:\s*"(?:\\.|[^"\\])*"', js):
+            fields[_json.loads('{' + field.group() + '}')['showTitle']] = field.group()
         for e in rows:
             name = clean(e.get('showTitle') or '')
             if name:
-                out.append(dict(name_listed=name, titles=[band.get(j, j)], profile=(e.get('url') or {}).get('asString'), homepage=None, division=clean(inst.get(i, '')) or None))
+                printed = bound.get((i, j))
+                quote = fields.get(e.get('showTitle'))
+                extra = ({'quote_raw_parts': [quote, printed]} if printed and quote and name in quote else {})
+                out.append(dict(name_listed=name, titles=[printed or band.get(j, j)], profile=(e.get('url') or {}).get('asString'), homepage=None, division=clean(inst.get(i, '')) or None, **extra))
     return out
 
 
