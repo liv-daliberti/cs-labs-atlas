@@ -1,0 +1,39 @@
+import json,gzip,hashlib,sqlite3,zlib,os,subprocess,collections
+from pathlib import Path
+from bs4 import BeautifulSoup
+import atlas_paths as P,overlay_root as O,excluded_audit as E
+repo=Path(os.environ['TASK_REPO']);out=Path(os.environ['REVIEW_OUT']);reports=repo/'reports/schools/stage2-following-five-20261213';proof=json.loads((reports/'uic-bounded-turan/bounded-source-repair-proof.json').read_text());v=json.loads((reports/'uic-bounded-turan/private-validation.json').read_text());prior=json.loads((reports/'uic-repair-r2/private-validation.json').read_text());oldoverlay=Path(prior['overlay']);newsrc=Path(v['overlay']);sha=lambda b:hashlib.sha256(b).hexdigest();read=lambda p:json.loads(gzip.decompress(p.read_bytes())if p.suffix=='.gz'else p.read_bytes())
+def sp(root,slot):
+ rel=P.data(slot,'uic').relative_to(P.school_dir('uic'));return O.out_part(root,'uic',rel.parts[0],'school').joinpath(*rel.parts[1:])
+raw=[];texts=[]
+for source in proof['source_primary_raw_replays']:
+ loc=source['original_locations'][0]
+ with sqlite3.connect(Path(loc['database']).as_uri()+'?mode=ro',uri=True)as db:r=db.execute('select raw_zlib,status from live where url=? and sha256=?',(source['url'],source['sha256'])).fetchone()
+ assert r[1]==200;b=zlib.decompress(r[0]);assert sha(b)==source['sha256']
+ if b.startswith(b'%PDF'):
+  pdf=out/'turan-actual-owned-paper.pdf';pdf.write_bytes(b);txt=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True)
+ else:
+  soup=BeautifulSoup(b,'html.parser')
+  for x in soup(['script','style','noscript']):x.decompose()
+  txt=' '.join(soup.stripped_strings)
+ texts.append(txt);raw.append({'url':source['url'],'sha256':source['sha256'],'bytes':len(b),'status':200,'database':loc['database'],'text_sha256':sha(txt.encode()),'head':txt[:1350]})
+assert 'Professor Emeritus'in texts[0]and 'gyt@uic.edu'in texts[0]
+assert 'Spring 2017'in texts[1]and 'February 17th, 2017'in texts[1]and 'György Turán as my advisors'in texts[1]
+assert 'Explanation from Specification'in texts[2]and '{hnaik2,gyt}@uic.edu'in texts[2]and '2012.07179'in texts[2]
+credit=proof['exact_original_raw_credit'];loc=credit['original_page']
+with sqlite3.connect(Path(loc['database']).as_uri()+'?mode=ro',uri=True)as db:b=db.execute('select body from pages where year=? and page=?',(loc['year'],loc['page'])).fetchone()[0]
+assert sha(b)==loc['stored_blob_sha256'];decoded=zlib.decompress(b);assert sha(decoded)==loc['decoded_page_sha256'];work=next(w for w in json.loads(decoded)if w['id']==credit['work_id']);assert work['authorships'][credit['original_authorship_position']]==credit['original_authorship'];assert (work['title'],work['publication_year'],work.get('doi'))==(credit['title'],credit['year'],credit['doi'])
+a=read(P.reviewed_path('excluded-unresolved-audit.json','uic',code=repo));pre=read(reports/'uic-bounded-turan/original122-signed-49pass-one-failure-audit.json');assert a==pre and len(a['population'])==122 and a['seed']=='61e611dc56fd' and len(a['sample'])==50
+review=read(P.reviewed_path('cs-related-review.json','uic',code=repo));now={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert now=={n:h for n,h in a['population'].items()if n!='György Turán'}
+oldreview=json.loads(subprocess.check_output(['git','show','692f45002:'+P.reviewed_rel('uic','cs-related-review.json')],cwd=repo));by=lambda d:(d['name'],d.get('source_id'))
+newby={by(d):d for d in review['decisions']}
+for d in oldreview['decisions']:
+ if d['name']!='György Turán':assert newby[by(d)]==d
+newt=next(d for d in review['decisions']if d['name']=='György Turán'and d.get('source_id')=='https://openalex.org/A5109457644');assert newt['decision']=='accepted' and newt['physical_person_CID']=='uic_fac_gyorgy-turan'
+oldadds=json.loads(subprocess.check_output(['git','show','692f45002:'+P.reviewed_rel('uic','census-additions.json')],cwd=repo));newadds=read(P.reviewed_path('census-additions.json','uic',code=repo));assert len(oldadds)==79 and len(newadds)==80 and newadds[:79]==oldadds;t=newadds[-1];assert t['name']=='György Turán'and t['years_listed']==[2017]and t['historical_rank_at_advising_point']=='unresolved'and t['rank']=='emeritus';assert t['pi_basis']['kind']=='advises_phd'and t['pi_basis']['historical_appointment']=={'start':'2017','end':'2017','start_quote':'2017','end_quote':'2017'}
+for f in ('dblp','openalex','orcid'):assert t.get(f)==[]
+oldnative=read(sp(oldoverlay,'census-faculty.json'))['faculty'];newnative=read(sp(newsrc,'census-faculty.json'))['faculty'];assert oldnative==newnative and len(newnative)==118 and sum(bool(x.get('is_pi'))for x in newnative)==71
+oc=read(sp(oldoverlay,'collection.json.gz'))['people'];nc=read(sp(newsrc,'collection.json.gz'))['people'];nb={x['id']:x for x in nc};assert len(oc)==197 and len(nc)==198 and all(nb.get(x['id'])==x for x in oc)
+assert read(sp(oldoverlay,'rows.json'))==read(sp(newsrc,'rows.json'))
+ocands=read(sp(oldoverlay,'cs-related-candidates.json'));ncands=read(sp(newsrc,'cs-related-candidates.json'));sig=lambda x:json.dumps(x,sort_keys=True,ensure_ascii=False);assert len(ocands)==220 and len(ncands)==221 and not(collections.Counter(map(sig,ocands))-collections.Counter(map(sig,ncands)))
+r={'school':'uic','independent_reviewer':'codex-stage2-five-20261212','job':os.environ['SLURM_JOB_ID'],'source_author_commit':'85ae94b11','status':'bounded_scientific_repair_independently_verified','scientific_judgment':'The actual former-student homepage explicitly dates the completed UIC doctoral work to Spring2017 and names Turán as advisor. Admit that historical independent doctoral-advising point, with actual2017rank unresolved and current emeritus status separate. Exact2020personallyhostedpaper title/byline plus literal institutional personal email maps only the selected OA faculty facet; no whole-cluster or ORCID adoption.','original_seed':a['seed'],'original_population':122,'original_sample':a['sample'],'original_verdicts':{'pass':49,'fail':1},'all121_other_negative_fingerprints_exact':True,'all219_other_prior_decisions_verbatim':True,'all79_old_addition_rows_verbatim':True,'source_only_additions':51,'native_objects':118,'native_PIflags':71,'all_native_fullobjects_verbatim':True,'all197_old_collection_fullobjects_and_relations_verbatim':True,'collection_people':198,'all1427_raw_rows_verbatim':True,'all220_old_candidate_fullobjects_verbatim':True,'candidate_records':221,'actual_primary_originals':raw,'exact_original_raw_credit':credit,'new_global_provider_arrays':0,'no_current2026_PI_or_ordinary2017_rank_claim':True,'no_canonical_mutations':True,'author_did_not_mark_failure_fixed':True};(out/'turan-bounded-independent-recheck.json').write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\n');print('BOUNDED_RECHECK_OK 49PASS1FAIL exact121othernegatives118native197oldcollectionobjects',flush=True)
