@@ -10612,8 +10612,8 @@
   {
    "pi": "Guilherme Del Fiol",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's official profile (School of Medicine page); none links a personal or lab website, and a web search (2026-12-12) found no site of theirs that names the University of Utah.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T14:59:19+00:00",
    "checks": [
     {
@@ -10642,12 +10642,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.utah.edu/faculty/guilherme-del-fiol",
-     "at": "2026-12-12T16:14:04+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9e21b2038aa04314941567c4beb6b2b8eb2f195ca914315005050ea4e639829f",
-     "quote": "Guilherme Del Fiol, MD, PhD, FACMI Languages spoken: English, Portuguese,"
+     "source": "web_search_reviewed",
+     "url": "https://reimagineehr.utah.edu/about/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+     "name_quote": "Guilherme Del Fiol, MD, PhD, FACMI, Associate Professor and Vice Chair for Research, Research Director of ReImagine EHR",
+     "tie_quote": "The University of Utah Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12)."
     }
    ],
    "places_checked": [
@@ -10656,18 +10660,37 @@
    "checked_at": "2026-12-12T14:59:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the person's official profile (School of Medicine page); none links a personal or lab website, and a web search (2026-12-12) found no site of theirs that names the University of Utah.",
-   "review_sources": [
+   "url": "https://reimagineehr.utah.edu/about/",
+   "kind": "lab_site",
+   "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://medicine.utah.edu/faculty/guilherme-del-fiol",
-     "sha256": "9e21b2038aa04314941567c4beb6b2b8eb2f195ca914315005050ea4e639829f",
-     "quote": "Guilherme Del Fiol, MD, PhD, FACMI Languages spoken: English, Portuguese,"
+     "source": "web_search_reviewed",
+     "url": "https://reimagineehr.utah.edu/about/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+     "name_quote": "Guilherme Del Fiol, MD, PhD, FACMI, Associate Professor and Vice Chair for Research, Research Director of ReImagine EHR",
+     "tie_quote": "The University of Utah Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Paul Jen-Hwa Hu",
@@ -10772,8 +10795,8 @@
   {
    "pi": "Kensaku Kawamoto",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's official profile (School of Medicine page); none links a personal or lab website, and a web search (2026-12-12) found no site of theirs that names the University of Utah.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T14:58:19+00:00",
    "checks": [
     {
@@ -10802,12 +10825,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://medicine.utah.edu/faculty/kensaku-kawamoto",
-     "at": "2026-12-12T16:14:04+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "8d536668073806f447f5bca803fa438c5715cb9fed081cf6de8dacbe61a0e700",
-     "quote": "Kensaku Kawamoto, MD, PhD, MHS, FACMI, FAMIA Languages spoken: English,"
+     "source": "web_search_reviewed",
+     "url": "https://reimagineehr.utah.edu/about/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+     "name_quote": "Kensaku (Ken) Kawamoto, MD, PhD, MHS, FACMI, FAMIA, Associate CMIO, Associate Professor and Vice Chair for Clinical Research, Director of ReImagine EHR",
+     "tie_quote": "The University of Utah Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12)."
     }
    ],
    "places_checked": [
@@ -10816,18 +10843,37 @@
    "checked_at": "2026-12-12T14:58:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the person's official profile (School of Medicine page); none links a personal or lab website, and a web search (2026-12-12) found no site of theirs that names the University of Utah.",
-   "review_sources": [
+   "url": "https://reimagineehr.utah.edu/about/",
+   "kind": "lab_site",
+   "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://medicine.utah.edu/faculty/kensaku-kawamoto",
-     "sha256": "8d536668073806f447f5bca803fa438c5715cb9fed081cf6de8dacbe61a0e700",
-     "quote": "Kensaku Kawamoto, MD, PhD, MHS, FACMI, FAMIA Languages spoken: English,"
+     "source": "web_search_reviewed",
+     "url": "https://reimagineehr.utah.edu/about/",
+     "at": "2026-12-13T03:14:18+00:00",
+     "sha256": "fcb33452669f6960c91a29dfd5af2e045032cf9d4e814a32b95adcfc0bf6ec1b",
+     "name_quote": "Kensaku (Ken) Kawamoto, MD, PhD, MHS, FACMI, FAMIA, Associate CMIO, Associate Professor and Vice Chair for Clinical Research, Director of ReImagine EHR",
+     "tie_quote": "The University of Utah Department of Biomedical Informatics",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12)."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Site of the ReImagine EHR group (U of U Health), whose About page lists the person among its 'Biomedical Informatics Leaders' (Kawamoto: Director; Del Fiol: Research Director). Replaces a profile_only absence row that missed it (websites audit r2 fail, fixed 2026-12-12).",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Rong-Rong Chen",
