@@ -1,0 +1,33 @@
+import json,gzip,re,sys,unicodedata
+from pathlib import Path
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/uic-r2-root-independent-1213')
+p=json.loads(gzip.decompress((repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2/whole-class-final-original-source-packet.json.gz').read_bytes()))
+a=p['actual_fresh_unsigned_audit']
+def norm(s):return ' '.join(''.join(c for c in unicodedata.normalize('NFKD',s).casefold() if not unicodedata.combining(c)).split())
+start=int(sys.argv[1]);end=int(sys.argv[2])
+for idx,name in list(enumerate(a['sample']))[start:end]:
+ base=name.split(' [')[0]; sid=name.split(' [',1)[1][:-1] if ' [' in name else None
+ ds=[d for d in p['current_decisions'] if d['name']==base and (not sid or d.get('source_id')==sid)]
+ d=next(d for d in ds if d['decision']=='excluded_unresolved')
+ item=next((x for x in p['source_items'] if x['source_id']==d.get('source_id')),None)
+ print('\nCASE',idx,name,'SELECTOR',d.get('source_id'),'REASON',d['reason_code'])
+ if d.get('physical_person_CID'):print('PHYSICAL',d['physical_person_CID'])
+ if item:
+  print('OWNED',item.get('literal_owned_URLs'))
+  print('WWW',[(x.get('literal_names'),x.get('literal_owned_URLs'))for x in item['original_WWW_headers']])
+  print('RAW',len(item['original_raw_authorships']),'PUB',len(item['original_publications']))
+  print('ORCID',sorted(set(str(x['original_authorship'].get('author',{}).get('orcid'))for x in item['original_raw_authorships'])))
+ forms=[base]+d.get('aliases',[]); sourceids=set(d.get('whole_class_round2_source_review',{}).get('original_source_context_indices',[]))
+ if item: sourceids.update(x['source_index'] for x in item.get('primary_discovery_matches',[]))
+ seen=set()
+ for si in sorted(sourceids):
+  s=p['primary_sources'][si]; text=s.get('text','');nt=norm(text)
+  snippets=[]
+  for f in forms:
+   nf=norm(f)
+   for m in list(re.finditer(re.escape(nf),nt))[:3]:
+    lo=max(0,m.start()-130);hi=min(len(text),m.end()+520);snippets.append(text[lo:hi])
+  if not snippets:snippets=[text[:1100]]
+  combined=' | '.join(dict.fromkeys(snippets))
+  if (s['url'],combined) in seen:continue
+  seen.add((s['url'],combined));print('PRIMARY',si,s['url'],s['sha256'][:12],s.get('observed'),'\n',combined[:2300])

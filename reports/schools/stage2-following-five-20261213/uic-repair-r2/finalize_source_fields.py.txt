@@ -1,0 +1,29 @@
+import json,os,copy,gzip
+from pathlib import Path
+import atlas_paths as P
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213/uic-repair-r2';ep=repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2';rd=lambda p:json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');review=rd(P.reviewed_path('cs-related-review.json','uic',code=repo));adds=rd(P.reviewed_path('census-additions.json','uic',code=repo));hand=rd(P.reviewed_path('cs-related-hand.json','uic',code=repo));over=rd(P.reviewed_path('census-overrides-school.json','uic',code=repo));receipts=rd(ep/'fourteen-physical-source-repair-receipts.json')
+for e in hand:
+ if e.get('reviewed_by')!='codex-uic-repair-1213b':continue
+ hist=e.pop('historical_appointment',None)
+ if hist:e['source_supported_historical_role_point_or_period']=hist
+for r in receipts:
+ name=r['name'];a=next(a for a in adds if a['name']==name);e=next(e for e in hand if e['name']==name and e.get('reviewed_by')=='codex-uic-repair-1213b')
+ if name in ['Andrew Suk','Yu Cheng']:
+  proof=r['closed_period_source'];h=a['pi_basis']['historical_appointment'];pe=dict(proof,name=name,unit='MSCS',observed=e['observed'],ladder=True,appointment_rank='ladder',role='Former UIC faculty; UIC Assistant Professor rank independently verified by exact CV/profile, never foreign present-position rank',historical_appointment=h,reviewed_by=e['reviewed_by'],reviewed_on=e['reviewed_on']);hand.append(pe);over[name]['periods'][0]['evidence']=[e,pe];a['sources'].append(dict(pe,kind='historical_appointment:MSCS'));a['pi_basis']['historical_period_evidence']=pe
+ r['decision']['faculty_evidence']=[e];r['addition']=a;r['decision']['source_date_binding_note']='Closed historical bounds come from the separate exact UIC Former Faculty row; printed role points come from their own dated document; live institutional profiles establish only their observed current point.'
+ for d in review['decisions']:
+  if d['name']==name and d['decision']=='accepted':d['faculty_evidence']=[copy.deepcopy(e)];d['date_binding_note']=r['decision']['source_date_binding_note']
+for d in review['decisions'][:170]:
+ if d['decision']=='accepted' and d.get('reviewed_by')=='codex-uic-repair-1213b':d['cs_basis']['dblp']=[d['source_id']]if d['source_id'].startswith('https://dblp.org/')else[];d['cs_basis']['openalex']=[d['source_id']]if d['source_id'].startswith('https://openalex.org/')else[]
+for f,v in [('cs-related-review.json',review),('census-additions.json',adds),('cs-related-hand.json',hand),('census-overrides-school.json',over)]:put(P.reviewed_path(f,'uic',code=repo),v)
+put(ep/'fourteen-physical-source-repair-receipts.json',receipts)
+facets=rd(ep/'seven-source-specific-person-facet-repairs.json')
+for f in facets:f['repaired_decision']=next(d for d in review['decisions']if d['source_id']==f['repaired_decision']['source_id'])
+put(ep/'seven-source-specific-person-facet-repairs.json',facets)
+whole=rd(ep/'whole170-source-rework.json')
+for r in whole['whole_class']:r['final_decision']=review['decisions'][r['index']]
+put(ep/'whole170-source-rework.json',whole)
+charter=repo/'schools/uic.toml';text=charter.read_text()
+for code,name,url in [('COMM','Communication','https://comm.uic.edu/profiles/taylor-samuel/'),('EDPS','Educational Psychology','https://education.uic.edu/profiles/yue-yin/'),('MGMT','Managerial Studies','https://business.uic.edu/profiles/mary-beth-watson-manheim/'),('PHARM','Pharmacology and Regenerative Medicine','https://chicago.medicine.uic.edu/pharmacology/profiles/xiaowei-wang/')]:
+ if f'code = "{code}"'not in text:text+='\n# Exact named primary faculty source; complete unit-roster coverage remains unknown.\n[[affiliated_units]]\ncode = '+json.dumps(code)+'\nname = '+json.dumps(name)+'\nurl = '+json.dumps(url)+'\nlistings = []\n'
+charter.write_text(text)

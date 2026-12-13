@@ -1,0 +1,43 @@
+import json,os,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213/uic-repair-r2';overlay=out/'overlay';units=out/'canonical-units-done.json'
+if not units.exists():units.write_bytes(P.data('units-done.json','uic').read_bytes())
+O.build('uic',overlay,worktree=repo,private=True);env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),UIC_AUTHOR_SCRATCH=str(out))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as CS,excluded_audit as E,stage_gate as G,school_config as S
+out=Path(os.environ['UIC_AUTHOR_SCRATCH']);repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest();enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True);base=rd(out/'canonical-baseline.json')
+def dest(name):
+ p=P.data(name,'uic');assert str(p).startswith(os.environ['CS_ATLAS_CODE']),p;p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+rows=dest('rows.json');put(rows,base['complete_raw_rows']);cp=dest('cs-related-candidates.json');new=rd(out/'authored-source-only-candidates.json');put(cp,base['candidate_records']+new);assert len(new)==50
+for name,source in [('school-captures.sqlite',out/'final-owned-source-checkpoint.sqlite'),('listings-captures.sqlite',out/'sealed-inherited-source-boundary/listing-originals.sqlite')]:
+ target=dest(name)
+ if target.exists():target.unlink()
+ with sqlite3.connect(source.as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(target)as b:a.backup(b)
+up=dest('units-done.json');done=rd(up)if up.exists()else rd(out/'canonical-units-done.json')
+for unit in S.get('uic').get('affiliated_units')or[]:
+ if unit['code']not in done['units']:
+  assert not unit.get('listings');done['units'][unit['code']]=dict(listings=[],captures=0,shell_years=[],source_only_faculty_role=True,coverage_status='unknown_no_complete_unit_roster_asserted',actual_source=unit['url'],note='Actual named primary faculty source only; no fresh archive requests or complete affiliated-unit roster assertion.')
+put(up,done);assert CS.units_current('uic');assert not P.data('dblp-ids.json','uic').exists()and not P.data('identity-bindings-school.json','uic').exists()and not P.data('homepage-identity.json','uic').exists();CS.hand_evidence('uic');CS.reviewed_pi_basis('uic');C.main('uic')
+native=rd(P.data('census-faculty.json','uic'))['faculty'];old={p['collection_person_id']:p for p in base['native_faculty']};now={p['collection_person_id']:p for p in native};diff=[dict(name=old[c]['name'],before=old[c],after=now.get(c))for c in old if old[c]!=now.get(c)];put(out/'native-object-differences.json',diff);assert set(now)==set(old)and len(now)==118;assert sum(p['is_pi']for p in native)==71;assert not diff,diff
+colpath=P.data('collection.json.gz','uic');col=rd(colpath);oldcol=base['collection'];people={p['id']:p for p in col['people']};restored=[]
+for p in oldcol['people']:
+ if people.get(p['id'])!=p:restored.append(dict(id=p['id'],was_missing=p['id']not in people));people[p['id']]=copy.deepcopy(p)
+col['people']=list(people.values())
+for key in ['personLinks','unitLinks','units','facultyPeriods']:
+ prev=oldcol.get(key,[]);assert not(collections.Counter(map(enc,prev))-collections.Counter(map(enc,col.get(key,[])))),key
+assert all(k in col.get('works',{})and col['works'][k]==v for k,v in oldcol.get('works',{}).items());adds=rd(P.data('census-additions.json','uic'));assert adds[:29]==base['original_additions'];assert all(not a.get(k)for a in adds[29:]for k in['dblp','openalex','orcid']);expected_people=len(oldcol['people'])+len({a['collection_person_id']for a in adds}-{p['id']for p in oldcol['people']});assert len(col['people'])==expected_people;assert all(people[p['id']]==p for p in oldcol['people']);colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert rd(rows)==base['complete_raw_rows']and rd(cp)[:170]==base['candidate_records']and len(rd(cp))==220
+gates={str(i):G.evaluate('uic',i)for i in range(2)};put(out/'preflight-private-validation.json',dict(job=os.environ['SLURM_JOB_ID'],native_fullobjects=118,native_PIflags=71,collection_people=expected_people,original_collection_objects_restored=restored,candidates=220,raw_rows=1427,source_only_additions=50,gates=gates,no_draw=True));assert all(g['gate']=='pass'for g in gates.values()),gates
+if os.environ.get('UIC_PREFLIGHT_ONLY')=='1':print('UIC_PREFLIGHT_PASS_NO_DRAW',expected_people,flush=True);raise SystemExit(0)
+E.convert('uic');review=rd(E.review_path('uic'));review['counts']=dict(collections.Counter(d['decision']for d in review['decisions']));put(E.review_path('uic'),review);pop={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert len(pop)==122;put(E.ledger_path('uic'),{E._row_key(d):dict(content=E._content(d),converted_on=d['converted_on'])for d in review['decisions']if d.get('decision')=='excluded_unresolved'and d.get('converted_on')});seed=hashlib.sha256(json.dumps(pop,sort_keys=True).encode()).hexdigest()[:12];ap=E.audit_path('uic')
+if ap.is_symlink():ap.unlink()
+audit=E.draw('uic','codex-uic-repair-1213b',n=50,seed=seed,redraw=True);assert len(audit['sample'])==50
+for source,target in [(E.review_path('uic'),P.reviewed_path('cs-related-review.json','uic',code=repo)),(E.ledger_path('uic'),P.reviewed_path('excluded-converted-ledger.json','uic',code=repo)),(ap,P.reviewed_path('excluded-unresolved-audit.json','uic',code=repo))]:
+ if source.resolve()!=target.resolve():shutil.copy2(source,target)
+gates={str(i):G.evaluate('uic',i)for i in range(3)};put(out/'private-gates.json',gates);assert gates['0']['gate']==gates['1']['gate']=='pass';assert gates['2']['items']==['excluded_unresolved audit: no independent reviewer recorded'],gates['2'];files={n:dict(path=str(P.data(n,'uic')),sha256=sha(P.data(n,'uic')))for n in['rows.json','census-faculty.json','census-report.md','listings.json','collection.json.gz','cs-related-candidates.json','units-done.json','hosts.json','cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','excluded-unresolved-audit.json']};result=dict(school='uic',author='codex-uic-repair-1213b',code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],job=os.environ['SLURM_JOB_ID'],overlay=os.environ['CS_ATLAS_CODE'],population=len(pop),seed=seed,sample=50,original170candidate_objects_and_multiplicities_verbatim=True,candidate_records=220,decisions=220,all118native_fullobjects_and71PIflags_verbatim=True,all118original_collection_fullobjects_and_relations_verbatim=True,original_collection_object_restoration=restored,collection_people=expected_people,all1427rawrows_verbatim=True,established29additionrows_verbatim=True,source_only_additions=50,new_global_provider_anchors=0,gates=gates,files=files,no_canonical_mutation=True,independent_final_audit_required=True);put(out/'private-validation.json',result);put(ep/'private-validation.json',result);put(ep/'frozen-audit.json',audit);print('UIC_PRIVATE_AUTHOR_FREEZE_READY',len(pop),seed,118,71,expected_people,flush=True)
+'''
+subprocess.run([sys.executable,'-u','-c',code],env=env,check=True)

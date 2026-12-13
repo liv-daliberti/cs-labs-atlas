@@ -1,0 +1,97 @@
+import copy,gzip,hashlib,html,json,os,re,sqlite3,unicodedata,zlib
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E
+repo=Path(os.environ['TASK_REPO']); out=P.SCRATCH/'stage2-following-five-20261213/uic-repair-r2'; prior=P.SCRATCH/'stage2-following-five-20261213/uic-repair-author'; ep=repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2';ep.mkdir(parents=True,exist_ok=True)
+rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text())
+put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+norm=lambda t:re.sub(r'[^\w]+',' ',unicodedata.normalize('NFKC',html.unescape(t)).casefold()).strip()
+p=rd(repo/'reports/schools/stage2-following-five-20261213/uic-author/whole-class-final-original-source-packet.json.gz');base=rd(prior/'canonical-baseline.json');review=rd(P.reviewed_path('cs-related-review.json','uic',code=repo));adds=rd(P.reviewed_path('census-additions.json','uic',code=repo));hand=rd(P.reviewed_path('cs-related-hand.json','uic',code=repo));over=rd(P.reviewed_path('census-overrides-school.json','uic',code=repo));candidates=rd(prior/'authored-source-only-candidates.json');owner='codex-uic-repair-1213b';day='2026-12-13';assert len(adds)==65 and len(candidates)==36 and len(review['decisions'])==206
+put(ep/'pre-repair206-decisions.json',review);put(ep/'pre-repair65-additions.json',adds);put(ep/'original129-signed-failed-audit.json',rd(P.reviewed_path('excluded-unresolved-audit.json','uic',code=repo)))
+receipts=[]; reopened=[]
+# Reopen every retained primary original, including actual HTML/PDF bytes. A
+# control, shell, footer date or provider affiliation is never a role proof.
+for i,s in enumerate(p['primary_sources']):
+ locs=s.get('original_locations')or[{k:s[k]for k in ['database','table','url','sha256','observed']}]; good=[]
+ for loc in locs:
+  with sqlite3.connect(Path(loc['database']).as_uri()+'?mode=ro',uri=True)as db:
+   if loc['table']=='live': row=db.execute('select raw_zlib,sha256 from live where url=? and sha256=?',(loc['url'],loc['sha256'])).fetchone()
+   else: row=db.execute('select raw_zlib,sha256 from captures where capture_url=? and sha256=?',(loc['url'],loc['sha256'])).fetchone()
+  assert row,(i,loc);raw=zlib.decompress(row[0]);assert hashlib.sha256(raw).hexdigest()==s['sha256']==row[1];good.append(loc)
+ reopened.append(dict(index=i,url=s['url'],sha256=s['sha256'],original_locations=good,nbytes=len(raw)))
+# name, aliases, unit, rank/title source, literal role quote, method/object source,
+# literal research quote, explicit point or closed period; no date backfill.
+specs=[
+('Andrew Suk',[],'MSCS',327,'Assistant Professor, 2014–present.',327,'A polynomial regularity lemma for semi-algebraic hypergraphs and its applications in geometry and property testing','2014','2017','Assistant Professor','ladder'),
+('Yu Cheng',[],'MSCS',269,'Assistant Professor Mathematics, Statistics, and Computer Science',125,'My recent work focuses on the design and analysis of scalable and provably robust algorithms for machine learning','2019','2022','Assistant Professor','ladder'),
+('Maxine D. Brown',['Maxine Brown'],'CS',354,'Maxine Brown, EVL Director, CS',354,'Visualization and Virtual Reality Collaboration Systems','2018','2018','Director, Electronic Visualization Laboratory; EVL Interdisciplinary Faculty','research'),
+('C. Ranganathan',['Ranganathan Chandrasekaran','Chandrasekaran Ranganathan'],'IDS',51,'Professor, Department of Information and Decision Sciences, College of Business Administration at University of Illinois at Chicago.',51,'Healthcare IT - Implementation EHR Systems and Health Information Exchanges Electronic Security and Privacy','2026-12-13','2026-12-13','Professor','ladder'),
+('Lin Li',[],'MIE',190,'Currently, he is a Professor and Director of Industrial Engineering Program in the Department of Mechanical and Industrial Engineering in UIC.',190,'joint production and energy modeling and control, electricity demand response of manufacturing systems','2026-12-13','2026-12-13','Professor','ladder'),
+('Samuel Hardman Taylor',[],'COMM',218,'Samuel Hardman Taylor is an associate professor in the Department of Communication at the University of Illinois Chicago.',218,'He studies the interpersonal and psychological processes that unfold on social media, mobile phones, AI, algorithms, and human-computer interaction.','2026-12-13','2026-12-13','Associate Professor','ladder'),
+('Yue Yin',[],'EDPS',236,'Yue Yin is a professor in the Department of Educational Psychology',236,'Currently, Dr. Yin and her doctoral students are conducting research on assessments used to measure and improve complex skills, e.g., computational thinking and three-dimensional (3D) learning.','2026-12-13','2026-12-13','Professor','ladder'),
+('J. Christopher Westland',['James Christopher Westland'],'IDS',207,'J. Christopher Westland is a Professor in the Department of Information & Decision Sciences at the University of Illinois Chicago.',207,'Assessing privacy and security of information systems from audit data.','2026-12-13','2026-12-13','Professor','ladder'),
+('Mary Beth Watson-Manheim',[],'MGMT',423,'Mary Beth  Watson-Manheim Professor Department of Managerial Studies',423,'Individual and Organizational Implications of Computer-mediated communication, including use of New Social Media','2026-12-13','2026-12-13','Professor','ladder'),
+('Steve Jones',[],'COMM',217,'UIC Distinguished Professor of Communication',217,'he has made numerous presentations focusing on the Internet’s social and commercial uses, and social changes in the Internet age.','2026-12-13','2026-12-13','UIC Distinguished Professor of Communication','ladder'),
+('Siddhartha Bhattacharyya',['Sid Bhattacharyya'],'IDS',203,'UIC Business Professor Siddhartha Bhattacharyya',50,'Business analytics, machine learning, data mining, decision support. Social computing, e-business, information management Evolutionary computation, agent-based models, complexity, computational models in business','2026-04-02','2026-04-02','Professor','ladder'),
+('Will Perkins',['William Perkins'],'MSCS',238,'Will Perkins, assistant professor of mathematics, statistics and computer science',238,'foundations of machine learning, high-dimensional data analysis and inference, and data science and society','2022-08-01','2022-08-01','Assistant Professor','ladder'),
+('Roberto Paoli',[],'MIE',260,'Roberto Paoli, a research assistant professor in mechanical and industrial engineering, is launching a project',260,'high-resolution numerical simulations that rely extensively on high-performance computing','2019-08-07','2019-08-07','Research Assistant Professor','research'),
+('Xiaowei Wang',[],'PHARM',213,'Xiaowei  Wang, PhD Professor Department of Pharmacology & Regenerative Medicine',213,'We have developed multiple bioinformatics tools and experimental methods to facilitate miRNA studies.','2026-12-13','2026-12-13','Professor','ladder'),
+]
+for name,aliases,unit,ri,q,mi,m,start,end,title,rank in specs:
+ s=p['primary_sources'][ri];ms=p['primary_sources'][mi];assert norm(q)in norm(s['text']),(name,'role');assert norm(m)in norm(ms['text']),(name,'scope');assert not any(a['name']==name for a in adds+base['native_faculty']),name
+ obs=re.sub(r'\D','',s['observed'])[:14];e=dict(name=name,unit=unit,url=s['url'],sha256=s['sha256'],quote=q,observed=obs,ladder=rank=='ladder',appointment_rank=rank,role=title,reviewed_by=owner,reviewed_on=day)
+ limit='Exact current institutional role observation only; no continuous earlier appointment or employment start inferred from capture, publication, footer, or old open-ended CV.'
+ if name in ['Andrew Suk','Yu Cheng']:
+  roster=p['primary_sources'][313];rq='Andrew Suk 2014 - 2017 Professor at UC San Diego'if name=='Andrew Suk'else'Yu Cheng 2019 - 2022 Assistant Professor at Brown';assert rq in roster['text'];period=dict(start=start,end=end,start_quote=start,end_quote=end);e['historical_appointment']=period;periodproof=dict(url=roster['url'],sha256=roster['sha256'],quote=rq,section='Former Faculty; distinct from Current and Former Postdocs',foreign_present_position_not_UIC_rank=True);limit='Only the closed UIC faculty years in its own Former Faculty table, with ordinary UIC rank independently printed in the own CV/UIC profile. No2026continuation from stale present; no foreign present rank as UIC rank.'
+ else:
+  e['historical_appointment']=dict(start=start,end=end,start_quote=start,end_quote=end)if start!='2026-12-13'else None
+  if e['historical_appointment']is None:e.pop('historical_appointment');e['source_role_observation_point']=start
+  periodproof=None
+  if start!='2026-12-13':e['source_role_observation_point']=start;limit='Only the printed person-specific historical source role point. Neither grant duration, site footer, document modification nor capture supplies a longer faculty interval.'
+ e['interpretation_limit']=limit;method=dict(url=ms['url'],sha256=ms['sha256'],quote=m,scope='Computing OBJECT OR METHOD, including HCI, algorithms, information systems, computational thinking, bioinformatics and computational systems modeling. A new algorithm is not required.')
+ candidate=dict(name=name,aliases=aliases,source='official_profile_ladder',unit=unit,source_url=s['url'],source_sha256=s['sha256']);sid=E.source_selector(candidate);cid='uic_fac_'+re.sub('[^a-z0-9]+','-',name.lower()).strip('-');years=list(range(max(2016,int(start[:4])),min(2026,int(end[:4]))+1));basis=dict(kind='ladder_faculty'if rank=='ladder'else'source_verified_independent_research_responsibility',url=s['url'],sha256=s['sha256'],quote=q,observed=obs,role=title,interpretation_limit=limit,computing_method_evidence=method)
+ basis.update({k:e[k]for k in ['historical_appointment','source_role_observation_point']if k in e})
+ if periodproof:basis['closed_faculty_period_source']=periodproof
+ if name=='Maxine D. Brown':
+  basis.update(kind='own_group',independent_research_responsibility_quote='EVL Interdisciplinary Faculty; Maxine Brown, EVL Director, CS; How to Get Involved in EVL; Contact Maxine Brown <maxine@uic.edu>',responsibility_context='Named director personally presents the research lab, visualization/VR/collaboration system research, and research/student contact in the2018department presentation. No invented Professor rank or zero roster.');basis['current_qualified_role_separate']=dict(url=p['primary_sources'][397]['url'],sha256=p['primary_sources'][397]['sha256'],quote='emeritus Maxine Brown Director (2014-2020) Department of Computer Science',no_current2026_PI_claim=True)
+ if name=='Roberto Paoli':basis.update(independent_research_responsibility_quote='Paoli received a new National Science Foundation (NSF) grant to study, research and model aircraft contrails.',project_title='High-performance Computing and Data-driven Modeling of Aircraft Contrails',grant_duration_not_faculty_period=True,no_named_student_or_own_lab_inferred=True)
+ d=dict(name=name,aliases=aliases,source='official_profile_ladder',source_id=sid,source_record=candidate,decision='accepted',reason='Exact source-only physical faculty admission under computing OBJECT OR METHOD, at the stated ordinary role or qualified independent research role and its own supported point/closed years. Bibliographic selector remains a separate identity decision.',faculty_evidence=[e],years_listed=years,cs_basis=dict(dblp=[],dblp_window=0,evidence=[method],object_method_review=method),computing_method_evidence=method,physical_person_CID=cid,reviewed_by=owner,reviewed_on=day,identity_review=dict(kind='source_only_physical_person',no_new_global_bibliographic_anchor=True))
+ addition=dict(name=name,aliases=aliases,collection_person_id=cid,profile_url=s['url'],dblp=[],openalex=[],orcid=[],rank=rank,title_as_listed=title,departments=[unit],years_listed=years,sources=[dict(url=s['url'],sha256=s['sha256'],quote=q,observed=obs,kind='historical_appointment:'+unit if start!='2026-12-13'else'unit_listing:'+unit,**{k:e[k]for k in['historical_appointment','source_role_observation_point']if k in e})],is_pi=True,pi_basis=basis,cs_related=dict(computing_method_evidence=method,no_global_bibliography_anchor=True,physical_source_only=True),lab_units=[],reviewed_by=owner,added='whole170_source_repair_round2_20261213')
+ review['decisions'].append(d);adds.append(addition);hand.append(e);candidates.append(candidate)
+ over[name]=dict(periods=[dict(id='r2_source_verified_'+start.replace('-','')+'_'+end.replace('-',''),start=start,end=end,datePrecision='year'if len(start)==4 else'day',evidence=[e]+([periodproof]if periodproof else[]),reviewed_by=owner,reviewed_on=day,note=limit)])
+ receipts.append(dict(name=name,physical_candidate=candidate,decision=d,addition=addition,primary_role_index=ri,primary_scope_index=mi,closed_period_source=periodproof,full_role_source_text=s['text'],full_scope_source_text=ms['text']))
+# Bind only manually read own-bibliography facets. The original WWW/raw/PUB
+# observations and every unmatched record remain unchanged; no whole cluster.
+facet_indices={'Andrew Suk':327,'Jie Liang':209,'J. Christopher Westland':207,'Siddhartha Bhattacharyya':50,'Xiaowei Wang':213,'Yue Yin':236};facet_receipts=[]
+physical={a['name']:a for a in adds};cards={d['name']:d for d in review['decisions'][170:]}
+for i,d in enumerate(review['decisions'][:170]):
+ if d['decision']!='excluded_unresolved':continue
+ c=p['source_items'][i];name=d['name'];matches=[];identity=None
+ if name in facet_indices:
+  ss=p['primary_sources'][facet_indices[name]];body=norm(ss['text'])
+  for typ,records in [('original_publication',c['original_publications']),('original_raw_authorship',c['original_raw_authorships'])]:
+   for original in records:
+    title=norm(original['title'])
+    if len(title.split())>=6 and title in body:
+     j=body.index(title);matches.append(dict(kind=typ,original=original,source_url=ss['url'],source_sha256=ss['sha256'],normalized_primary_personal_credit_context=body[max(0,j-180):j+len(title)+180]))
+  assert len(matches)>=2,(name,len(matches));identity=dict(kind='personally_credited_exact_original_works',matches=matches,primary_bibliography_ownership_read_by=owner)
+ if name=='Yu Cheng':
+  ss=p['primary_sources'][125];assert ss['url']in c['literal_owned_URLs'];roster=p['primary_sources'][313];assert any(x['resolved_url']==ss['url']for x in roster['literal_links']);identity=dict(kind='original_WWW_exact_owned_URI_and_institutional_faculty_link',original_WWW=c['original_WWW_headers'],owned_url=ss['url'],owned_sha256=ss['sha256'],faculty_roster_url=roster['url'],faculty_roster_sha256=roster['sha256'])
+ if identity:
+  card=cards[name];a=physical[name];before=copy.deepcopy(d);d.update(decision='accepted',reason='Exact source-owned URI or personally credited original title/byline matches resolve only this physical faculty person facet. Independent primary role dates and computing OBJECT OR METHOD are preserved. Every unmatched provider record remains unadopted; no global bibliography anchor.',faculty_evidence=copy.deepcopy(card['faculty_evidence']),years_listed=card['years_listed'],computing_method_evidence=card['computing_method_evidence'],cs_basis=dict(dblp=[],dblp_window=0,evidence=[card['computing_method_evidence']],source_specific_person_facet_only=True,no_whole_provider_cluster_or_global_anchor_adoption=True),physical_person_CID=a['collection_person_id'],identity_review=dict(**identity,source_specific_person_facet_only=True,whole_provider_cluster_adopted=False,new_global_provider_anchor=False,all_unmatched_provider_records_retained_as_unadopted_metadata=True),reviewed_by=owner,reviewed_on=day);facet_receipts.append(dict(original_decision=before,repaired_decision=d))
+# Rework the complete remaining negative class using positive sources without
+# conflating the physical card with unresolved provider identity.
+whole=[]
+for i,d in enumerate(review['decisions'][:170]):
+ c=p['source_items'][i];record=dict(index=i,name=d['name'],source_id=d['source_id'],original_WWW_versions=len(c['original_WWW_headers']),original_raw_credits=len(c['original_raw_authorships']),original_PUB_XML=len(c['original_publications']),primary_contexts=c['primary_discovery_matches'])
+ if d['decision']=='excluded_unresolved':
+  local=physical.get(d['name'])
+  if local:
+   d.update(reason='The genuine physical faculty person is separately admitted as '+local['collection_person_id']+' from exact primary role, supported dates, and computing OBJECT OR METHOD. This provider selector is still an identity hold: no owned personal URI or personally credited original work bridge was established. Name, affiliation and coauthorship do not adopt the provider cluster.',reason_code='provider_identity_unresolved_physical_faculty_preserved',physical_faculty_admission=dict(collection_person_id=local['collection_person_id'],source_only=True,provider_identity_unresolved=True))
+  else:
+   d['reason']=d['reason'].replace('new computing-method contribution','explicit computing OBJECT OR METHOD').replace('a computing-method/system contribution','computing as the OBJECT OR METHOD').replace('computing-method/system contribution','computing as the OBJECT OR METHOD').replace('substantive computing-method contribution','computing as the OBJECT OR METHOD').replace('substantive computing-method/system contribution','computing as the OBJECT OR METHOD')
+  d.update(reviewed_by=owner,reviewed_on=day,whole_class_round2_source_review=dict(all170original_selectors_reworked=True,computing_rule='OBJECT OR METHOD; no new algorithm requirement',all429_primary_originals_reopened=True,original_source_context_indices=[m['source_index']for m in c['primary_discovery_matches']],provider_identity_separate_from_physical_admission=True,access_refusals_preserved=True),pi_status='unresolved',coverage_status='needs_followup',no_absence_or_zero_roster_claim=True)
+ record['final_decision']=d;whole.append(record)
+assert adds[:65]==rd(ep/'pre-repair65-additions.json');assert len(adds)==79 and len(candidates)==50;assert all(not a.get(k)for a in adds[29:]for k in['dblp','openalex','orcid'])
+review['counts']={k:sum(d['decision']==k for d in review['decisions'])for k in sorted({d['decision']for d in review['decisions']})};review['reviewed']=day
+for f,v in [('cs-related-review.json',review),('census-additions.json',adds),('cs-related-hand.json',hand),('census-overrides-school.json',over)]:put(P.reviewed_path(f,'uic',code=repo),v)
+put(out/'authored-source-only-candidates.json',candidates);put(ep/'fourteen-physical-source-repair-receipts.json',receipts);put(ep/'seven-source-specific-person-facet-repairs.json',facet_receipts);put(ep/'whole170-source-rework.json',dict(author=owner,original_failed_audit_preserved=True,all170_original_candidates_preserved=True,all429_actual_primary_bodies_reopened=True,reopened_originals=reopened,whole_class=whole));print('UIC_R2_REPAIRED',review['counts'],'PHYSICAL',len(receipts),'FACETS',len(facet_receipts),flush=True)

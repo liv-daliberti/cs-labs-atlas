@@ -1,0 +1,73 @@
+import json,gzip,hashlib,shutil,os
+from pathlib import Path
+import excluded_audit as E
+repo=Path(os.environ['TASK_REPO']);scratch=Path(os.environ['REVIEW_OUT']);ep=repo/'reports/schools/stage2-following-five-20261213/independent-uic-r2';ep.mkdir(parents=True,exist_ok=True)
+p=json.loads(gzip.decompress((repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2/whole-class-final-original-source-packet.json.gz').read_bytes()));a=json.loads((repo/'hierarchy/uic/reviewed/excluded-unresolved-audit.json').read_text());r=json.loads((scratch/'independent-original-replay.json').read_text());assert len(r['primary_originals'])==429 and r['XML_records_rehashed']==6345 and r['exact_raw_authorships']==2868
+assert a==p['actual_fresh_unsigned_audit'];rows=E.excluded_rows(p['current_decisions']);assert {n:E.fingerprint(d)for n,d in rows.items()}==a['population'];assert E.pick(a['population'],50,a['seed'],'uic')==a['sample']
+notes=[
+'Actual Bing Liu sources identify an earlier student/coauthor; EVL lists a PhD22 namesake. Neither establishes this exact PID as independent UIC faculty in-window.',
+'Actual ARRAY alumni body explicitly records Ahmed Metwally as Fall2018 Bioinformatics PhD and subsequent Stanford postdoctoral fellow. No faculty responsibility is supplied.',
+'Actual psychiatry/BME sources support the separately admitted physical Alex Leow; their named research bodies do not own the OA author URI/ORCID. All143 original author credits were replayed, with no adoption from shared name alone.',
+'The exact disambiguated PID owns ORCID0000-0001-5264-3305. Saved finite named-source search and primary corpus contain no attributed faculty role/window; affiliation and39 bibliographic records alone do not supply one.',
+'Exact Chetan Gupta0001 WWW has no owned URI. Hitachi/HP/UIC affiliation notes and110 original publications do not establish in-window UIC independent faculty; hold is explicitly unknown, not absence.',
+'All41 selected raw OA credits preserve primary ORCID0000-0002-6179-0793. No corresponding primary role/date/computing responsibility body was recovered in the finite source boundary. Retain unresolved coverage, without a clinical-rank or present-day assumption.',
+'Actual SMSRL card and alumni roster state research engineer at AFE.Inc, PhD2022; do not turn alumni employment or coauthorship into UIC faculty.',
+'The named occurrence is a coauthor in Theja Tulabandhula\'s publication list; it does not describe Hussain\'s own faculty appointment or PI responsibility.',
+'Literal WWW-owned ssggreg.github.io names Fournier as a UIC Mathematics PhD candidate seeking data-science/AI opportunities. Computing research does not change student rank into faculty.',
+'FAIL: actual Adam D. Lelkes institutional homepage explicitly states UIC MathPhD Spring2017, dissertation defended2017-02-17, and György Turán as an advisor. This is in-window independent doctoral advising in computing, separate from today\'s emeritus label. Named MSCS profile owns gyt@uic.edu; the personally hosted Naik-Turan-XAI PDF has the same printed faculty email and exact title/byline matching original OA W3111070973. Source-bound historical faculty/PI facet is missing. Do not infer ordinary rank in2017, current2026 PI status, or adopt the whole OA cluster.',
+'Actual EVL list marks Harish Naik PhD25; the XAI paper supplies a UIC authorship, not faculty/independent PI rank. WWW-owned route remains a retained lead, without role inference.',
+'Cornelia Caragea\'s actual CV lists Hoang Nguyen under written-candidacy proceedings, with Caragea as committee chair; this is a student/exam context, not Nguyen as faculty chair.',
+'Actual named MIE profile and PROMINENT group independently support physical Houshang Darabi already admitted. PID WWW owns only an unproved ORCID and Wikidata; shared names/affiliation do not bind that namespace.',
+'Actual James Patton institutional profile and owned pattonj page support the separately admitted physical professor/robotics PI. These bodies do not own the OA URI/ORCID, and no exact selected original-title ownership bridge is present.',
+'Actual Sommars homepage says graduate student/recent UIC PhD; CV records PhD2013–2018(expected). Coding-sprint awards listing PI do not establish faculty employment, and the second AWS application is explicitly under review.',
+'Literal PID-owned Jianguo Zhang homepage states UIC CS PhD and current Recursive/Salesforce research employment. Caragea CV independently puts him in the dissertation-student list. No UIC faculty responsibility follows.',
+'Exact Jing Yuan0002 PID/ORCID and89 original PUBs are preserved. Named finite source search produces no safely attributed UIC faculty role/window; this remains coverage unknown.',
+'Literal owned John T. Baldwin homepage explicitly says Professor Emeritus. Its2017 structure essay establishes authorship and logic subject matter, without independent doctoral/group/project responsibility in-window. Do not upgrade emeritus automatically.',
+'Exact Jorge Lobo0001 WWW owns an ICREA route/ORCID, while original UIC notes are undated. No retained actual primary body establishes a UIC faculty appointment in2016–2026; preserve outside-school/historical uncertainty.',
+'Literal PID-owned Junyi Wu homepage explicitly says UIC CS PhD student since Spring2023, advised by Yan Yan. Publications do not override this student role.',
+'Exact Ke Xu0018 original WWW/ORCID and17 PUB records preserve the selector; neither contains an admissible UIC faculty appointment body in the saved source boundary.',
+'Actual occurrence on Philip Yu\'s page is a tensor-decomposition coauthor citation. No Ke Yu faculty appointment, independent advising or dated school role is stated.',
+'Actual Polakis research roster lists Kostas Solomos among past PhD students.2026 paper explicitly gives Brandeis affiliation; earlier UIC papers give author affiliation only. No UIC faculty role is supplied.',
+'Literal PID-owned Lei Shu homepage identifies Google DeepMind research employment and UIC PhD2020 under Bing Liu. Actual Caragea CV is a dissertation committee/student context. Research leadership at Google is not UIC faculty.',
+'Literal PID-owned Liming Wang homepage explicitly records UIC degrees2011, subsequent academic posts at Columbia/Duke/Ohio State/UCL and HERE industry since2017. No in-window UIC faculty role appears.',
+'Actual WWW-owned Ilmenau page explicitly names TU Ilmenau professor, retired2022-10-01. Computing expertise and former UIC affiliation do not date a UIC appointment in-window.',
+'Exact Masud H. Chowdhury WWW retains the old ece.uic.edu/~masud/ URI and ORCID; no readable attributed role/date original in the frozen corpus establishes an in-window UIC appointment. Refusal/missing coverage is not absence.',
+'Physical Maxine Brown is separately admitted from actual2018 EVL director/independent lab source. PID WWW owns Wikipedia/authority identifiers, not a personally owned role or bibliography bridge; keep provider metadata unadopted.',
+'Actual Carrithers neurology profile establishes Associate Professor and neuroimmune/translational clinical research. Its complete substantive body does not establish computing as research object or method; OA primary ORCID alone is not a faculty-scope bridge.',
+'Exact Mingjie Wang0001 WWW/ORCID and13 original publications remain preserved; no primary faculty role/window was attributed in the frozen source corpus. This is unknown coverage.',
+'Exact Muhammad Tahir0002 WWW owns UET/ORCID routes. Original affiliation and30 publications do not establish a UIC faculty role/window; access/missing source coverage stays unresolved.',
+'Physical Pranav Bhounsule is admitted from the actual MIE profile and owned Robotics and Motion Lab. Neither body owns the OA identifier; selected official citations do not exactly match retained selected OA titles. Provider hold is distinct from the preserved PI.',
+'Exact Qun Li0003 WWW owns Scholar/LinkedIn only.24 original records and a school affiliation note do not supply an attributed independent faculty appointment in-window.',
+'Exact Ravindra B. Bapat0001 WWW owns IEEE only;34 original records and an undated affiliation are retained. No actual source places this selector in a UIC faculty role/window.',
+'Actual Communication profile establishes physical Samuel Hardman Taylor as Associate Professor studying AI/algorithms/HCI with graduate research responsibility; he is separately admitted. Its body does not own OA URI/ORCID or an exact selected-work bridge.',
+'Actual Philip Yu citations and Caragea dissertation committee CV identify Shen Wang in publication/student contexts. Neither describes him as independently appointed faculty.',
+'Actual Caragea CV lists Shuai Wang as a dissertation student; Bing Liu bodies name a group contributor/coauthor. Those retain positive computing research without establishing faculty status.',
+'Physical Steve Jones is separately admitted from the actual Distinguished Professor Communication profile under computing as research object. Additional Adjunct/Research labels stay qualified; the PID itself has no proven personal URI/owned bibliography bridge.',
+'Exact Tang Liu0002 original WWW/ORCID and20 PUB records survive. No actual named primary role/window supports independent UIC faculty; retain unknown coverage.',
+'Actual Venkat homepage/research/CV support an already preserved physical professor (two original native IDs remain). The OA cluster has no personally owned URI/ORCID bridge; older CV/publication bodies are not silently adopted as whole-cluster identity proof.',
+'Actual institutional news explicitly calls Wei Tian a graduate student; Jie Liang\'s profile occurrences are coauthor citations. Neither establishes faculty/PI rank for this PID.',
+'Actual retained occurrences are coauthored publications in Caragea/Yankai Chen sources, without a Weizhi Zhang faculty role. Original qualified PID and ORCID are retained as an identity/role hold.',
+'Actual Wenting Zhao occurrence is an EACL2021 coauthor citation on Jianguo Zhang\'s page. It does not establish a faculty appointment or independent PI responsibility.',
+'Actual Wenyu Jin occurrences are algorithm-paper coauthor citations on Xiaorui Sun\'s page. They establish research authorship, not independent UIC faculty status.',
+'Actual Xinhua Zhang group/CV lists Wenzhe Fan as a current PhD student, with topic and August2020 start. Computing papers do not make that student a faculty PI.',
+'Exact Yang Gao0041 WWW/ORCID and7 original records preserved; no safely attributed primary faculty role/window exists in the finite source corpus.',
+'Literal owned Yibo Wang homepage says fourth-year PhD student supervised by Philip Yu. Preserve role rather than promote based on papers.',
+'Exact Zhuo Wang0003 original WWW/ORCID and45 PUB records preserved; no named primary faculty role/window supports admission in the frozen boundary.',
+'Literal owned Zihe Song homepage explicitly says second-year UIC CS PhD student supervised by Philip Yu; publication citations give no independent faculty role.',
+'Actual Jianguo Zhang page identifies Ziwei Fan as a Salesforce intern2022; other occurrences are coauthor citations. No UIC faculty role/window is established.'
+]
+assert len(notes)==50
+verdicts=[];details=[]
+for idx,(name,note) in enumerate(zip(a['sample'],notes)):
+ d=rows[name];item=next(x for x in p['source_items']if x['source_id']==d['source_id']);inds=set(d.get('whole_class_round2_source_review',{}).get('original_source_context_indices',[]));inds.update(x['source_index']for x in item['primary_discovery_matches'])
+ if idx==9:inds.update((80,89,289))
+ evidence={'report':'reports/schools/stage2-following-five-20261213/independent-uic-r2/fifty-person-independent-review.json','case_index':idx,'note':note,'primary_originals':[{'index':i,'url':p['primary_sources'][i]['url'],'sha256':p['primary_sources'][i]['sha256']}for i in sorted(inds)]}
+ verdicts.append(dict(name=name,verdict='fail'if idx==9 else'pass',evidence=evidence,fixed=False))
+ details.append(dict(index=idx,name=name,source_id=d['source_id'],frozen_fingerprint=E.fingerprint(d),verdict=verdicts[-1]['verdict'],manual_source_judgment=note,primary_originals=evidence['primary_originals'],original_WWW_versions=len(item['original_WWW_headers']),original_PUB_records=len(item['original_publications']),exact_selected_raw_authorships=len(item['original_raw_authorships'])))
+(ep/'original122-unsigned-audit.json').write_bytes((repo/'hierarchy/uic/reviewed/excluded-unresolved-audit.json').read_bytes())
+shutil.copyfile(scratch/'independent-original-replay.json',ep/'independent-original-replay.json')
+(ep/'fifty-person-independent-review.json').write_text(json.dumps(dict(school='uic',reviewer='codex-stage2-five-20261212',source_commit='82330cf59c90c63ac13dd865d85252f06ebfb159',population=122,seed=a['seed'],sample=a['sample'],pass_count=49,fail_count=1,unjudged=0,root_authored_no_UIC_repairs=True,all_original429_primary_bodies_independently_reopened=True,all6345_XML_rehashed=True,actual393_API_pages_and2868_selected_author_slots_replayed=True,negative_metadata_holds_not_real_world_absence=True,computing_rule='OBJECT OR METHOD',bounded_author_repair_required=True,cases=details),ensure_ascii=False,indent=1)+'\n')
+(ep/'verdicts.json').write_text(json.dumps(verdicts,ensure_ascii=False,indent=1)+'\n')
+assert E.audit_path('uic').resolve()==(repo/'hierarchy/uic/reviewed/excluded-unresolved-audit.json').resolve(),E.audit_path('uic')
+E.record('uic','codex-stage2-five-20261212',verdicts)
+print('SIGNED49PASS1FAIL bounded repair required; original122/seed/sample unchanged')

@@ -1,0 +1,37 @@
+import gzip,json,hashlib,sqlite3,zlib,os
+from pathlib import Path
+from bs4 import BeautifulSoup
+repo=Path(os.environ['TASK_REPO']);out=Path(os.environ['REVIEW_OUT']);p=json.loads(gzip.decompress((repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2/whole-class-final-original-source-packet.json.gz').read_bytes())); sha=lambda b:hashlib.sha256(b).hexdigest()
+replayed=[];con={};rawtext={}
+for i,s in enumerate(p['primary_sources']):
+ locs=s.get('original_locations') or [s];found=None
+ for loc in locs:
+  dbpath=loc['database'];table=loc.get('table','live');assert table in ('live','captures')
+  if dbpath not in con:con[dbpath]=sqlite3.connect(Path(dbpath).as_uri()+'?mode=ro',uri=True)
+  cols={x[1] for x in con[dbpath].execute('pragma table_info('+table+')')};urlcol='capture_url' if table=='captures' else 'url';statuscol='http_status' if table=='captures' else 'status'
+  rows=con[dbpath].execute('select raw_zlib,'+statuscol+' from '+table+' where '+urlcol+'=? and sha256=?',(s['url'],s['sha256'])).fetchall()
+  for row in rows:
+   b=zlib.decompress(row[0]);assert sha(b)==s['sha256'];assert row[1]==200,(i,row[1]);found=(loc,b);break
+  if found:break
+ assert found,('missing',i,s['url']);loc,b=found
+ replayed.append(dict(index=i,url=s['url'],sha256=s['sha256'],status=200,database=loc['database'],table=loc.get('table','live'),bytes=len(b)))
+ if not b.startswith(b'%PDF'):
+  soup=BeautifulSoup(b,'html.parser')
+  for el in soup(['script','style','noscript']):el.decompose()
+  rawtext[str(i)]={'url':s['url'],'sha256':s['sha256'],'text':' '.join(soup.stripped_strings),'links':[{'text':a.get_text(' ',strip=True),'href':a.get('href')}for a in soup.find_all('a',href=True)]}
+provider=json.loads(gzip.decompress(Path(p['original_provider_packet']).read_bytes()));xml=0
+for h in list(provider['original_WWW_headers'].values())+list(provider['global_WWW_headers_matching_explicit_raw_ORCID'].values()):assert sha(h['original_XML'].encode())==h['sha256'];xml+=1
+for rr in provider['original_publications'].values():
+ for h in rr:assert sha(h['original_XML'].encode())==h['original_record_sha256'];xml+=1
+pages={};credits=0
+for c in p['source_items']:
+ for r in c['original_raw_authorships']:
+  loc=r['original_page'];key=(loc['database'],loc['year'],loc['page'])
+  if key not in pages:
+   if key[0] not in con:con[key[0]]=sqlite3.connect(Path(key[0]).as_uri()+'?mode=ro',uri=True)
+   b=con[key[0]].execute('select body from pages where year=? and page=?',key[1:]).fetchone()[0];assert sha(b)==loc['stored_blob_sha256'];decoded=zlib.decompress(b);assert sha(decoded)==loc['decoded_page_sha256'];pages[key]={w['id']:w for w in json.loads(decoded)}
+  w=pages[key][r['work_id']];assert w['authorships'][r['original_authorship_position']]==r['original_authorship'];assert (w['title'],w['publication_year'],w.get('doi'))==(r['title'],r['year'],r['doi']);credits+=1
+(out/'reopened-original-html.json.gz').write_bytes(gzip.compress(json.dumps(rawtext,ensure_ascii=False).encode(),mtime=0))
+a=json.loads((repo/'hierarchy/uic/reviewed/excluded-unresolved-audit.json').read_text());assert a==p['actual_fresh_unsigned_audit'];assert len(a['sample'])==50 and not a.get('reviewer')
+r=dict(reviewer='codex-stage2-five-20261212',job=os.environ['SLURM_JOB_ID'],source_commit='82330cf59',packet_sha256=sha((repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2/whole-class-final-original-source-packet.json.gz').read_bytes()),primary_originals=replayed,XML_records_rehashed=xml,actual_raw_API_pages=len(pages),exact_raw_authorships=credits,population=len(a['population']),seed=a['seed'],sample=a['sample'],verdicts_not_assigned=True)
+(out/'independent-original-replay.json').write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\n');print('INDEPENDENT_REPLAY_OK',len(replayed),xml,len(pages),credits,flush=True)

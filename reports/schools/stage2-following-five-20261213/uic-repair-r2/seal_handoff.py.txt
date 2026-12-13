@@ -1,0 +1,47 @@
+import collections,gzip,hashlib,json,os,sqlite3,zlib
+from pathlib import Path
+import atlas_paths as P
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213/uic-repair-r2';prior=out.parent/'uic-repair-author';ep=repo/'reports/schools/stage2-following-five-20261213/uic-repair-r2';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest();p=rd(repo/'reports/schools/stage2-following-five-20261213/uic-author/whole-class-final-original-source-packet.json.gz');v=rd(out/'private-validation.json');review=rd(P.reviewed_path('cs-related-review.json','uic',code=repo));audit=rd(P.reviewed_path('excluded-unresolved-audit.json','uic',code=repo));old=rd(ep/'original129-signed-failed-audit.json');assert len(audit['sample'])==50 and not audit.get('reviewer');assert v['population']==122 and len(review['decisions'])==220
+provider=rd(prior/'sealed-inherited-source-boundary/whole-class-provider-originals.json.gz');xml=0
+for h in list(provider['original_WWW_headers'].values())+list(provider['global_WWW_headers_matching_explicit_raw_ORCID'].values()):assert hashlib.sha256(h['original_XML'].encode()).hexdigest()==h['sha256'];xml+=1
+for records in provider['original_publications'].values():
+ for r in records:assert hashlib.sha256(r['original_XML'].encode()).hexdigest()==r['original_record_sha256'];xml+=1
+pages={};credits=0
+for c in p['source_items']:
+ for r in c['original_raw_authorships']:
+  loc=r['original_page'];key=(loc['database'],loc['year'],loc['page'])
+  if key not in pages:
+   with sqlite3.connect(Path(loc['database']).as_uri()+'?mode=ro',uri=True)as db:body=db.execute('select body from pages where year=? and page=?',key[1:]).fetchone()[0]
+   assert hashlib.sha256(body).hexdigest()==loc['stored_blob_sha256'];decoded=zlib.decompress(body);assert hashlib.sha256(decoded).hexdigest()==loc['decoded_page_sha256'];doc=json.loads(decoded);pages[key]={w['id']:w for w in doc};assert len(pages[key])==len(doc)
+  w=pages[key][r['work_id']];assert w['authorships'][r['original_authorship_position']]==r['original_authorship'];assert w['title']==r['title']and w['publication_year']==r['year']and w.get('doi')==r['doi'];credits+=1
+put(ep/'original-provider-replay.json',dict(author='codex-uic-repair-1213b',job=os.environ['SLURM_JOB_ID'],all170_original_source_items=True,original_XML_records_rehashed=xml,actual_original_raw_API_pages_reopened=len(pages),exact_original_selected_author_slots_replayed=credits,all_exact_author_objects_work_titles_years_and_DOIs_equal=True,errors=[]))
+required=collections.defaultdict(list);positive=set()
+def walk(x,context,pos=False):
+ if isinstance(x,dict):
+  if x.get('url')and x.get('sha256'):
+   required[x['url'],x['sha256']].append(dict(context=context,name=x.get('name'),quote=x.get('quote'),observed=x.get('observed')))
+   if pos:positive.add((x['url'],x['sha256']))
+  for k,value in x.items():walk(value,context+'/'+k,pos or k in {'faculty_evidence','computing_method_evidence','object_method_review','own_group'})
+ elif isinstance(x,list):
+  for i,value in enumerate(x):walk(value,context+'/'+str(i),pos)
+for f in ['cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json']:walk(rd(P.reviewed_path(f,'uic',code=repo)),f,f!='cs-related-review.json')
+for person in rd(prior/'canonical-baseline.json')['native_faculty']:walk(person,person['collection_person_id'],True)
+databases=[prior/'final-owned-source-checkpoint.sqlite',prior/'sealed-inherited-source-boundary/listing-originals.sqlite'];sources=[];controls=[];missing=[]
+for (url,h),uses in sorted(required.items()):
+ found=None
+ for path in databases:
+  with sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)as db:
+   for table,uc,sc in [('captures','capture_url','http_status'),('live','url','status')]:
+    row=db.execute('select raw_zlib,'+sc+' from '+table+' where '+uc+'=? and sha256=?',(url,h)).fetchone()
+    if row:
+     assert hashlib.sha256(zlib.decompress(row[0])).hexdigest()==h;assert row[1]==200 or(url,h)not in positive,(url,row[1]);found=dict(url=url,sha256=h,status=row[1],source_database=str(path),source_table=table,raw_bytes_rehashed=True,uses=uses);break
+  if found:break
+ if not found:missing.append(dict(url=url,sha256=h,uses=uses))
+ elif found['status']==200:sources.append(found)
+ else:controls.append(dict(found,primary_role_proof=False))
+assert not missing,missing
+manifest=dict(school='uic',job=os.environ['SLURM_JOB_ID'],primary_source_count=len(sources),primary_sources=sources,non_primary_access_response_receipts=controls,missing=missing,canonical_mutations=False);put(ep/'required-primary-manifest.json',manifest)
+p.update(final_author='codex-uic-repair-1213b',final_scientific_input_commit=v['code_commit'],final_native_validation=v,current_decisions=review['decisions'],actual_fresh_unsigned_audit=audit,prior_failed129_audit=old,required_primary_manifest=manifest,round2_original_replay=rd(ep/'original-provider-replay.json'),all_sources_replayed_from_original_bytes=True,no_author_independent_verdicts=True)
+dest=ep/'whole-class-final-original-source-packet.json.gz';dest.write_bytes(gzip.compress(json.dumps(p,ensure_ascii=False).encode(),mtime=0))
+handoff=dict(school='uic',author='codex-uic-repair-1213b',branch='agent/following5-uic-repair-author-1213',native_job=v['job'],seal_job=os.environ['SLURM_JOB_ID'],overlay=v['overlay'],population=122,seed=v['seed'],sample=50,audit_unsigned=True,no_author_review_verdicts=True,old_failed_population=129,old_failed_pass=46,old_failed_fail=4,original_failed_audit_preserved=True,whole_class_source_reworked=True,original_native_people=118,current_native_people=118,original_PI_flags=71,current_PI_flags=71,all_native_fullobjects_and_flags_verbatim=True,original_collection_people=118,current_collection_people=v['collection_people'],all_original_collection_fullobjects_and_relationships_verbatim=True,raw_observations=1427,all_raw_rows_verbatim=True,original_candidate_records=170,current_candidate_records=220,all_original_candidate_objects_and_multiplicities_verbatim=True,old_addition_rows=29,all_old_addition_rows_verbatim=True,all_previous65_addition_rows_verbatim=True,physical_source_only_additions=50,round2_physical_additions=14,round2_source_specific_provider_facet_repairs=7,positive_decisions=98,unresolved_decisions=122,new_global_provider_anchors=0,primary_original_versions=429,all_original_XML_records_replayed=xml,exact_original_raw_author_slots=credits,actual_original_raw_API_pages=len(pages),required_primary_originals=len(sources),whole_source_packet=str(dest.relative_to(repo)),whole_source_packet_sha256=sha(dest),gates=v['gates'],canonical_mutations=False,archive_provider_STOP='D-0157/Q-0374 preserved; no new archive/network requests',reviewer_instruction='Freshly adjudicate exact frozen122 class, seed/sample50, using actual retained original primary role/method/date/ownership and WWW/raw PUB/API contexts. The original129 46PASS/4FAIL draw is retained. Do not redraw, conflate identity holds with physical omissions, infer current2026from stale old homepages, or require novel algorithms where computing is the research OBJECT. Stop at third FAIL with remaining UNJUDGED. A different independent reviewer is required.',promotion_requires_independent_review=True)
+put(ep/'AUTHOR-HANDOFF.json',handoff);(ep/'AUTHOR-HANDOFF.md').write_text('UIC R2 author freeze:122 unresolved selectors; fresh unsigned50, seed '+v['seed']+'.\n\nThe original129 draw (46PASS/4FAIL) is preserved. Complete170-source class rework adds14physical faculty cards (50total) and7exact source-specific provider facets. Computing is admitted as research OBJECT OR METHOD; ordinary and qualified ranks, date points and closed historical years remain separate. New global provider arrays are empty.\n\nAll118nativeobjects/71PIflags,118oldcollectionobjects and their relations,1427rawrows,170originalcandidates,29establishedadditionrows and36previoussource-onlycards remain verbatim. Privatecollection197, candidates220.\n\nPrivate gates0–1pass; gate2awaits a fresh independent reviewer. All429primary originals,6345XMLrecords and the actual raw API credits/pages were rehashed/replayed. No canonical data or access-policy changes.\n');print('UIC_R2_SEALED',122,v['seed'],v['collection_people'],xml,credits,len(pages),len(sources),sha(dest),flush=True)
