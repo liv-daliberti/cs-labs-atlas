@@ -1,0 +1,3282 @@
+{
+ "school": "brown",
+ "generated_at": "2026-12-12T23:38:12+00:00",
+ "tool": "tools/labpage_audit.py",
+ "standard": "docs/LAB-PAGES.md",
+ "status": "proposed, unreviewed: not read by tools/pi_hierarchy.py until wired (docs/LAB-PAGES.md, integration)",
+ "rules": {
+  "LP-STU-01": "A person listed on the PI's own lab page (people, members, alumni section; live page or a Wayback id_ capture), under a people heading, not the PI, not in a faculty/collaborator/staff section, not another PI of the school, whose stated years do not end before 2016 or before the PI's appointment at the school, and who is dated or listed as current on a 2016+ capture (undated alumni only when the lab has only ever been at this school) is a lab member: the same admission the 2026-10-22 lab-page rows had (labpage-evidence.json, R-STU-01 'researched advisees'), with url, sha256 and a verbatim quote naming the person.",
+  "LP-PAP-01": "A paper listed on the PI's own lab publications page whose resolved work carries the PI on the byline, falls in the PI's appointment (R-PAP-01) and whose PI authorship lists the school (or page 1 ties the school to the PI) is a lab paper with identity 'labpage_listing' (R-PAP-04: the lab's own publications page), exactly the rows tools/labpage_recover.py accepts into labpage-recovered.jsonl.gz."
+ },
+ "students": [
+  {
+   "name": "Michael Vu",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://nurmikko.engin.brown.edu/team/",
+   "sha256": "3202f9003ff85466af642a423eecf6143268aaa13e5f96c96fb4441323334005",
+   "quote": "Michael Vu is a MS candidate in Biomedical Engineering and received his BS degrees in Neurobiology and",
+   "note": "lab-page audit 2026-12-12; section: Team > Michael Vu > Master Student",
+   "pi": "Arto Nurmikko",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Dang Mohamed Diagne",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://nurmikko.engin.brown.edu/team/",
+   "sha256": "3202f9003ff85466af642a423eecf6143268aaa13e5f96c96fb4441323334005",
+   "quote": "Dang Mohamed Diagne Ph.D. Students",
+   "note": "lab-page audit 2026-12-12; section: Current Members",
+   "pi": "Arto Nurmikko",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Makarona Lu Chen",
+   "role": "masters",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://nurmikko.engin.brown.edu/team/",
+   "sha256": "3202f9003ff85466af642a423eecf6143268aaa13e5f96c96fb4441323334005",
+   "quote": "Makarona Lu Chen Master Students",
+   "note": "lab-page audit 2026-12-12; section: Current Members",
+   "pi": "Arto Nurmikko",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "capture_year_current"
+  },
+  {
+   "name": "Miles Miller-Dickson",
+   "role": "phd",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://cnmirose.github.io/people.html",
+   "sha256": "032795243e3342fe7edfc3cbd39739f3f42fbf50971592417a715980e5682703",
+   "quote": "Miles Miller-Dickson PhD",
+   "note": "lab-page audit 2026-12-12; section: Students > Mine, precious and otherwise",
+   "pi": "Christopher Rose",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Selahaddin Gumus",
+   "role": "phd",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Selahaddin Gumus, Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kangping Hu",
+   "role": "phd",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Kangping Hu, Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chris Arcadia",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Chris Arcadia, Ph.D. 2019 and Postdoctoral",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Pratistha Shakya",
+   "role": "phd",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Pratistha Shakya, Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shanshan Dai",
+   "role": "phd",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Shanshan Dai, Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yutong Wu",
+   "role": "masters",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Yutong Wu, Sc.M. thesis, Class of",
+   "note": "lab-page audit 2026-12-12; section: Masters Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jay O’Neill",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Jay O’Neill, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tamar Kreitman",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Tamar Kreitman, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Calvin Weaver",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Calvin Weaver, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Scott Huson",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Scott Huson, Sc.B. (honors), Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Midan Yoseph",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Midan Yoseph, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jenna Chu",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2023
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Jenna Chu, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Laura Dayton",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Laura Dayton, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Garrett Warren",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Garrett Warren, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Gabriel Weedon",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Gabriel Weedon, Sc.B. 2019, computer engineer",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Caleb Tuloss",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Caleb Tuloss, Sc.B. (honors) 2018, electrical engineer",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jason Webster",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Jason Webster, Sc.B. 2018, electrical engineer",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Michael Caplan",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Michael Caplan, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shiv Raikundalia",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Shiv Raikundalia, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haeri Yoon",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Haeri Yoon, Sc.B. (honors) 2016, electrical engineer",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Carlos Reyes",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Carlos Reyes, Sc.B. (honors) 2016, electrical engineer",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nikhil Trehan",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Nikhil Trehan, 2016, applied mathematics",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Jung",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://rosenstein.engin.brown.edu/people/",
+   "sha256": "122926e8a4378fc3618ac1ecc0f00cc8250c80a86eec7eb220abe26802a0f92d",
+   "quote": "Kevin Jung, Class of",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Alumni",
+   "pi": "Jacob Rosenstein",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rebecca Chou",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Rebecca Chou Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Ji Won Chung Ph.D. Student",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Audrey Chou",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Audrey Chou Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eric Chen",
+   "role": "masters",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Eric Chen Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Melvin He",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Melvin He Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amy Xiao",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Amy Xiao Cognitive Science Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Hsu",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Kevin Hsu Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ivery Chen",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Ivery Chen Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Neil Xu",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Neil Xu Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Connie Liu",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Connie Liu Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Dominik Meier",
+   "role": "visiting",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Dominik Meier Visiting Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Anika Ahluwalia",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Anika Ahluwalia Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mia Hines",
+   "role": "other",
+   "years": [
+    null,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Mia Hines Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Karen Liu",
+   "role": "other",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Karen Liu Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lauren Choi",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Lauren Choi Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alejandro Romero",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Alejandro Romero Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "John Roy",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "John Roy Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Enmin Zhou",
+   "role": "masters",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Enmin Zhou Data Science Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sara Syed",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Sara Syed Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Diana Lee",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Diana Lee Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alice Marbach",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Alice Marbach Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yusuf Karim",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Yusuf Karim Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jordan Idehen",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Jordan Idehen Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Cole Horvitz",
+   "role": "undergraduate",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Cole Horvitz Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jiaju Ma",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Jiaju Ma Brown-RISD Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Catherine Li",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Catherine Li Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Reet Agrawal",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Reet Agrawal Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sarah Bawabe",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Sarah Bawabe Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Laura Wilson",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Laura Wilson Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Liyaan Maskati",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Liyaan Maskati Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Matthew Bejtlich",
+   "role": "masters",
+   "years": [
+    null,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Matthew Bejtlich RISD Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiangyu Li",
+   "role": "other",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Xiangyu Li Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Cintia Araujo",
+   "role": "undergraduate",
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Cintia Araujo Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xander Koo",
+   "role": "other",
+   "years": [
+    null,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Xander Koo Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chong Wang",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Chong Wang Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Shiying Li",
+   "role": "masters",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Shiying Li Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Andrew Kim",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Andrew Kim Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ari Kintisch",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Ari Kintisch Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Angel Cheung",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Angel Cheung Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mounika Dandu",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Mounika Dandu Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Zhengyi Peng",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Zhengyi Peng Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Claire Chen",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Claire Chen Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Ouyang",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Kevin Ouyang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Nikita Ramoji",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Nikita Ramoji Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yibing Wang",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Yibing Wang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Varun Mathur",
+   "role": "undergraduate",
+   "years": [
+    2020,
+    2020
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Varun Mathur Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Valentina Cano",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Valentina Cano Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tzofi Klinghoffer",
+   "role": "other",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Tzofi Klinghoffer Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Maria Kloiber",
+   "role": "other",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Maria Kloiber Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Andrew Park",
+   "role": "other",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Andrew Park Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eindra Kyi",
+   "role": "other",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Eindra Kyi Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Valerie Nguon",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Valerie Nguon Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ishaan Agarwal",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Ishaan Agarwal Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Parinda Wongbenjarat",
+   "role": "masters",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Parinda Wongbenjarat Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kelly Wang",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Kelly Wang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Linda Park",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Linda Park Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Benjamin Attal",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Benjamin Attal Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aaron Gokaslan",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Aaron Gokaslan Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Palak Goel",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Palak Goel Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Haoming Lai",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Haoming Lai Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aman Haq",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Aman Haq Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jina Yoon",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Jina Yoon Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Philip Hinch",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Philip Hinch Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Tiffany Chen",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Tiffany Chen Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Susan Liu",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Susan Liu Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Sachin Pendse",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Sachin Pendse Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Aarthi Anbalagan",
+   "role": "masters",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Aarthi Anbalagan Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Linda Chang",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Linda Chang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rico Lizbinski",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2018
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Rico Lizbinski Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yuze He",
+   "role": "masters",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Yuze He Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Han Sha",
+   "role": "masters",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Han Sha Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Jessica Fu",
+   "role": "masters",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Jessica Fu Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Abraham Peterkin",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Abraham Peterkin Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Arielle Chapin",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Arielle Chapin Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Guillermo Beltran",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Guillermo Beltran Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Guo Wang",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Guo Wang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Polina Tamarina",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Polina Tamarina Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Lucy Van Kleunen",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Lucy Van Kleunen Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Marianne Aubin-Le Quere",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Marianne Aubin-Le Quere Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Klaas Nelissen",
+   "role": "visiting",
+   "years": [
+    null,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Klaas Nelissen Visiting Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yirui Huang",
+   "role": "other",
+   "years": [
+    2017,
+    2017
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Yirui Huang Visit",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Adrienne Tran",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Adrienne Tran Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Eda Celen",
+   "role": "masters",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "Eda Celen Masters",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "James Laskey",
+   "role": "undergraduate",
+   "years": [
+    2016,
+    2016
+   ],
+   "url": "https://jeffhuang.com/students/",
+   "sha256": "8762ba550afa32af3799960f70e9da8ac6696e2d548deade4b7c16c389ace690",
+   "quote": "James Laskey Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Alexandra Papoutsaki Ph.D. Student (2017)",
+   "pi": "Jeff Huang",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "I-Hsun Chen",
+   "role": "phd",
+   "years": [
+    2022,
+    null
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "I-Hsun Chen (2022-) | Recipient of a 2-year GSAA Scholarship from the Taiwan Government",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Students",
+   "pi": "Kavita Ramanan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yanqiu Guo",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Yanqiu Guo (2023-) Yanqiu's academic interests are Probability Theory, and stochastic processes on networks.",
+   "note": "lab-page audit 2026-12-12; section: Ph.D. Students",
+   "pi": "Kavita Ramanan",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kevin Hu",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Kevin Hu (Ph.D. 2025) Junior",
+   "note": "lab-page audit 2026-12-12; section: Graduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Juniper Cocomello",
+   "role": "phd",
+   "years": [
+    null,
+    2025
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Juniper Cocomello (Ph.D",
+   "note": "lab-page audit 2026-12-12; section: Graduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xiaoyu (Darryl) Xie",
+   "role": "phd",
+   "years": [
+    null,
+    2024
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Xiaoyu (Darryl) Xie (Ph.D. 2024) | Recipient of the Sigma Xi Award",
+   "note": "lab-page audit 2026-12-12; section: People > Graduate Student Alumni > Graduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ivan Lee",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Ivan Lee (Summer 2023-) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yizhong Hu",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Yizhong Hu (Summer 2023-Spring 2024) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Chen Li",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2024
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Chen Li (Fall 2023-Spring 2024) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Caroline Kibbe",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Caroline Kibbe (Spring 2023) Sprint/UTRA Award",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alan Chen",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Alan Chen (Spring 2023) Sprint/UTRA Award",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Alexei Izmailov",
+   "role": "undergraduate",
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Alexei Izmailov (Spring 2023) Sprint/UTRA Award: PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mira Gordin",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2020
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Mira Gordin (2019-2020) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Timothy Sudijono",
+   "role": "undergraduate",
+   "years": [
+    2018,
+    2019
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Timothy Sudijono (2018-2019) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Misha Sohan",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Misha Sohan (2019 Spring) PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Rajita Chandak",
+   "role": "undergraduate",
+   "years": [
+    2019,
+    2019
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Rajita Chandak (2019 Spring) Honors Thesis; PhD",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mitchell Wortsman",
+   "role": "undergraduate",
+   "years": [
+    2017,
+    2018
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Mitchell Wortsman (2017-2018) Researcher, Allen Institute; then PhD student, UW, Honors Thesis | Recipient of the",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Wonho Rhee",
+   "role": "undergraduate",
+   "years": [
+    null,
+    2016
+   ],
+   "url": "https://sites.google.com/brown.edu/kavita-ramanan/people",
+   "sha256": "0b0067a54bf2d04e81e04edcd2e638483928a37182cd7c2a2bad68c4004116d8",
+   "quote": "Wonho Rhee (2016) Honors Thesis; Derivatives Trader, Optiver US LLC",
+   "note": "lab-page audit 2026-12-12; section: People > Undergraduate Student Alumni > Undergraduate Student Alumni",
+   "pi": "Kavita Ramanan",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Yiwen Huang",
+   "role": "phd",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "2025– Yiwen (Nick) Huang",
+   "note": "lab-page audit 2026-12-12; section: Doctoral Students > 2025–",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Runfeng Li",
+   "role": "masters",
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "2025– Publications: Magnitude-preserving Discriminators Enable Efficient GANs (2026) Runfeng Li",
+   "note": "lab-page audit 2026-12-12; section: Masters Students > 2025–",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Mikhail Okunev",
+   "role": "phd",
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "2022– Publications: Active Appearance and Spatial Variation Can Improve Visibility in Area Labels for Augmented Reality (2024) Mikhail Okunev",
+   "note": "lab-page audit 2026-12-12; section: Doctoral Students > 2022–",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Hojung Kwon",
+   "role": "phd",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "2024– Publications: Magnitude-preserving Discriminators Enable Efficient GANs (2026) The GAN is Dead; Long Live the GAN! A Modern GAN Baseline (2024) Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation (2025) Removing the Quality Tax in Controllable Face Generation (2024) Hojung Ashley Kwon",
+   "note": "lab-page audit 2026-12-12; section: Doctoral Students > 2024–",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Hanspeter Pfister",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "Hanspeter Pfister Medical Image Computing and Computer-Assisted Intervention (MICCAI), 2020 View-consistent 4D Light",
+   "note": "lab-page audit 2026-12-12; section: Brown student researcher? Group Onboarding Process > 2025",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Daniel Haehn",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "Daniel Haehn , John Hoffer, Brian Matejek, Adi Suissa-Peleg, Ali K. Al-Awami, Lee Kamentsky, Felix Gonda, Eagon",
+   "note": "lab-page audit 2026-12-12; section: Brown student researcher? Group Onboarding Process > 2025",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Gaurav Bharaj",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "Gaurav Bharaj , David I.W. Levin,",
+   "note": "lab-page audit 2026-12-12; section: Brown student researcher? Group Onboarding Process > 2025",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Joel Salzman",
+   "role": "phd",
+   "years": [
+    2026,
+    2026
+   ],
+   "url": "https://jamestompkin.com/#lab",
+   "sha256": "690508047b8736c50d14b00c3ec98d8ca161c65e9dec5e294fb79bfa643d8525",
+   "quote": "2026– Co-advised with Srinath Sridhar Joel Salzman",
+   "note": "lab-page audit 2026-12-12; section: Doctoral Students > 2026–",
+   "pi": "James Tompkin",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "section_heading",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Apoorv Khandelwal",
+   "role": "phd",
+   "years": null,
+   "url": "http://chensun.me/",
+   "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
+   "quote": "Apoorv Khandelwal (Presidential Fellow, co-advised with Ellie Pavlick )",
+   "note": "lab-page audit 2026-12-12; section: PhD students",
+   "pi": "Chen Sun",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zilai Zeng",
+   "role": "phd",
+   "years": null,
+   "url": "http://chensun.me/",
+   "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
+   "quote": "PhD students Apoorv Khandelwal (Presidential Fellow, co-advised with Ellie Pavlick ) Zilai Zeng",
+   "note": "lab-page audit 2026-12-12; section: PhD students",
+   "pi": "Chen Sun",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Zitian Tang",
+   "role": "phd",
+   "years": null,
+   "url": "http://chensun.me/",
+   "sha256": "cc4bd723d9db4011972f3c7e64b5b95e0b1299bca52c323c8e81a72a77bcd961",
+   "quote": "PhD students Apoorv Khandelwal (Presidential Fellow, co-advised with Ellie Pavlick ) Zilai Zeng Zitian Tang",
+   "note": "lab-page audit 2026-12-12; section: PhD students",
+   "pi": "Chen Sun",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2020,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Laura Lytle",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://act.cs.brown.edu/group.html",
+   "sha256": "31799761e1692ed15d9f959920872b5f3a8796b3347dc0780dfbe8a8c5db7df5",
+   "quote": "Undergraduate Students Laura Lytle",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Students",
+   "pi": "Nora Ayanian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Eric Yi Han Chen",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://act.cs.brown.edu/group.html",
+   "sha256": "31799761e1692ed15d9f959920872b5f3a8796b3347dc0780dfbe8a8c5db7df5",
+   "quote": "Undergraduate Students Laura Lytle Eric Yi Han Chen",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Students",
+   "pi": "Nora Ayanian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Andrew Opem",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://act.cs.brown.edu/group.html",
+   "sha256": "31799761e1692ed15d9f959920872b5f3a8796b3347dc0780dfbe8a8c5db7df5",
+   "quote": "Undergraduate Students Laura Lytle Eric Yi Han Chen Andrew Opem",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Students",
+   "pi": "Nora Ayanian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Pilar Luiz",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://act.cs.brown.edu/group.html",
+   "sha256": "31799761e1692ed15d9f959920872b5f3a8796b3347dc0780dfbe8a8c5db7df5",
+   "quote": "Undergraduate Students Laura Lytle Eric Yi Han Chen Andrew Opem Pilar Luiz",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Students",
+   "pi": "Nora Ayanian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Natalie Abreu",
+   "role": "undergraduate",
+   "years": null,
+   "url": "http://act.cs.brown.edu/group.html",
+   "sha256": "31799761e1692ed15d9f959920872b5f3a8796b3347dc0780dfbe8a8c5db7df5",
+   "quote": "Undergraduate Students Laura Lytle Eric Yi Han Chen Andrew Opem Pilar Luiz Natalie Abreu",
+   "note": "lab-page audit 2026-12-12; section: Undergraduate Students",
+   "pi": "Nora Ayanian",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2022,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Jeremy Flics",
+   "role": "phd",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Jeremy Flics (Fall 2026-)",
+   "note": "lab-page audit 2026-12-12; section: PhD Students",
+   "pi": "Ellis Hershkowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Willem (Will) Fletcher",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Willem (Will) Fletcher (Fall 2023-)",
+   "note": "lab-page audit 2026-12-12; section: PhD Students",
+   "pi": "Ellis Hershkowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Richard Z Huang",
+   "role": "phd",
+   "years": [
+    2023,
+    null
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Richard Z Huang (Fall 2023-)",
+   "note": "lab-page audit 2026-12-12; section: PhD Students",
+   "pi": "Ellis Hershkowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ryan Liu",
+   "role": "undergraduate",
+   "years": [
+    2026,
+    null
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Ryan Liu (Fall 2026-)",
+   "note": "lab-page audit 2026-12-12; section: Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Manas Korimilli",
+   "role": "undergraduate",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Manas Korimilli (Fall 2025-)",
+   "note": "lab-page audit 2026-12-12; section: Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Luke Choi",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Luke Choi (Fall 2024); UTRA",
+   "note": "lab-page audit 2026-12-12; section: Former Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Mohammad Hijaz",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Mohammad Hijaz (Fall 2024); UTRA",
+   "note": "lab-page audit 2026-12-12; section: Former Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Derek Yang",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Derek Yang (Fall 2024)",
+   "note": "lab-page audit 2026-12-12; section: Former Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Kenneth Zhang",
+   "role": "undergraduate",
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://dhershko.github.io/group.html",
+   "sha256": "6995e8e0a6dd5d510e43775dc30182ac3f9634922aa2d392850bf227954ca133",
+   "quote": "Kenneth Zhang (Fall 2024)",
+   "note": "lab-page audit 2026-12-12; section: Former Undergrads",
+   "pi": "Ellis Hershkowitz",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2023,
+   "role_basis": "section_heading",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Junyi Luo",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Junyi Luo PhD",
+   "note": "lab-page audit 2026-12-12; section: PhD Students > PhD Candidate",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Ruichen Qi",
+   "role": "phd",
+   "years": [
+    2025,
+    null
+   ],
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Ruichen Qi PhD",
+   "note": "lab-page audit 2026-12-12; section: PhD Students > PhD Candidate",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Xinting Jiang",
+   "role": "phd",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "PhD Candidate Started 2023 Mixed-signal circuits, body-coupled-communication, and ultra-low-power circuits. Email Anhang Li Anhang Li on LinkedIn Hongyi Wu PhD Candidate Started 2024 Analog and mixed-signal CMOS IC design, nanofabrication technologies for biomedical, sensing, and memory applications. Email Hongyi Wu Hongyi Wu on LinkedIn Guanchen Tao PhD Candidate Started 2024 Cryogenic circuits, quantum error correction, edge AI acceleration, and hardware-software co-design. Email Guanchen Tao Junyi Luo PhD Candidate Started 2025 Digital circuit design, AI accelerator design, hardware-software co-design, and FPGAs. Email Junyi Luo Junyi Luo on LinkedIn Ruichen Qi PhD Candidate Started 2025 Low-power circuits design, memory, and mixed-signal circuits. Email Ruichen Qi Ruichen Qi on LinkedIn Xinting Jiang",
+   "note": "lab-page audit 2026-12-12; section: PhD Students > PhD Candidate",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "section_heading",
+   "years_basis": "none"
+  },
+  {
+   "name": "Mingxin Chu",
+   "role": "masters",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Mingxin Chu Master's",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Atharv Chowdhary",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Atharv Chowdhary Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ema Dimitrova",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Ema Dimitrova Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shine Gerkariah",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Shine Gerkariah Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Alex Wang",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Alex Wang Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Martin Atilla",
+   "role": "undergraduate",
+   "years": null,
+   "url": "https://www.saliganelab.com/team",
+   "sha256": "36ee66b66aca9325f1d77c071a4979bd6db3d45dcd8f7f6426be38634161a32a",
+   "quote": "Martin Atilla Undergrad",
+   "note": "lab-page audit 2026-12-12; section: Master's and Undergraduate Students",
+   "pi": "Mehdi Saligane",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": 2025,
+   "role_basis": "entry",
+   "years_basis": "none"
+  },
+  {
+   "name": "Ashwin Reddy",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2025 Khunte, Mihir (Interventional Radiology, University of Michigan Hospitals, University of Michigan) Kumar, Soryan (Radiology, Massachusetts General Hospital, Harvard Medical School) Windsor, Gabrielle (Radiology, Medical University of South Carolina) Reddy, Ashwin",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2025",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Mihir Khunte",
+   "role": null,
+   "years": null,
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Mihir Khunte is an MD candidate at Warren Alpert Medical School of Brown University, class of 2025. He obtained",
+   "note": "lab-page audit 2026-12-12; section: Medical Students > Medical Students",
+   "pi": "Zhicheng Jiao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Soryan Kumar",
+   "role": null,
+   "years": null,
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Soryan Kumar is an MD candidate at Warren Alpert Medical School of Brown University, class of 2025. He obtained",
+   "note": "lab-page audit 2026-12-12; section: Medical Students > Medical Students",
+   "pi": "Zhicheng Jiao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Gabrielle Windsor",
+   "role": null,
+   "years": null,
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Gabrielle Windsor is an MD candidate at the Warren Alpert Medical School of Brown University, class of 2025. She",
+   "note": "lab-page audit 2026-12-12; section: Medical Students > Medical Students",
+   "pi": "Zhicheng Jiao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Hossam Zaki",
+   "role": null,
+   "years": null,
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Hossam Zaki is an MD candidate at the Warren Alpert Medical School of Brown University. He earned a B.S in",
+   "note": "lab-page audit 2026-12-12; section: Medical Students > Medical Students",
+   "pi": "Zhicheng Jiao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "none"
+  },
+  {
+   "name": "Shreyas Kulkarni",
+   "role": null,
+   "years": [
+    null,
+    2026
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Shreyas Kulkarni is an MD Candidate at Warren Alpert Medical School Class of 2026. He graduated with a B.S in",
+   "note": "lab-page audit 2026-12-12; section: Medical Students > Medical Students",
+   "pi": "Zhicheng Jiao",
+   "alumni": false,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "stated_in_entry"
+  },
+  {
+   "name": "Amanda Laguna",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2025 Khunte, Mihir (Interventional Radiology, University of Michigan Hospitals, University of Michigan) Kumar, Soryan (Radiology, Massachusetts General Hospital, Harvard Medical School) Windsor, Gabrielle (Radiology, Medical University of South Carolina) Reddy, Ashwin (Radiology, New York Presbyterian Hospital, Columbia University Medical Center) Laguna, Amanda",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2025",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Jesse Menville",
+   "role": null,
+   "years": [
+    2025,
+    2025
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2025 Khunte, Mihir (Interventional Radiology, University of Michigan Hospitals, University of Michigan) Kumar, Soryan (Radiology, Massachusetts General Hospital, Harvard Medical School) Windsor, Gabrielle (Radiology, Medical University of South Carolina) Reddy, Ashwin (Radiology, New York Presbyterian Hospital, Columbia University Medical Center) Laguna, Amanda (Internal Medicine, UCSF School of Medicine, University of California San Francisco) Menville, Jesse",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2025",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Daniel Kim",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2024 Sollee , John (Feinberg School of Medicine, Northwestern University) Kim, Daniel",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2024",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Braden Vogt",
+   "role": null,
+   "years": [
+    2024,
+    2024
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2024 Sollee , John (Feinberg School of Medicine, Northwestern University) Kim, Daniel (Radiology, Perelman School of Medicine, University of Pennsylvania) Vogt, Braden",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2024",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Ji Whae",
+   "role": null,
+   "years": [
+    2023,
+    2023
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "Ji Whae (Urology, Rutgers University – NJ Medical School) Tran , Thi My Linh (Medicine, Johns Hopkins",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2023",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Thomas Yi",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2022 Yi, Thomas",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2022",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Celina Hsieh",
+   "role": null,
+   "years": [
+    2022,
+    2022
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2022 Yi, Thomas (Radiology, The Warren Alpert Medical School of Brown University) Hsieh, Celina",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2022",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  },
+  {
+   "name": "Subhanik Purkayastha",
+   "role": null,
+   "years": [
+    2021,
+    2021
+   ],
+   "url": "https://sites.brown.edu/airadiology/people/#Faculty",
+   "sha256": "ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d",
+   "quote": "2021 Purkayastha, Subhanik",
+   "note": "lab-page audit 2026-12-12; section: Alumni > 2021",
+   "pi": "Zhicheng Jiao",
+   "alumni": true,
+   "rule": "LP-STU-01",
+   "auto": true,
+   "pi_first_year": null,
+   "role_basis": "none",
+   "years_basis": "section_year_heading"
+  }
+ ],
+ "papers": []
+}
