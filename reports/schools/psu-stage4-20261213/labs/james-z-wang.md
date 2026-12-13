@@ -1,6 +1,6 @@
 # James Z. Wang
 
-79 attributed papers in the current PSU build.
+91 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -50,6 +50,10 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2022: [Reducing Bias in AI-based Analysis of Visual Artworks](https://doi.org/10.1109/mbits.2022.3197102) — IEEE BITS the Information Theory Magazine
 - 2022: [Using Navigational Information to Learn Visual Representations](http://arxiv.org/abs/2202.08114) — arXiv (Cornell University)
 - 2022: [Vision-Language Contrastive Learning Approach to Robust Automatic Placenta Analysis Using Photographic Images](https://doi.org/10.1007/978-3-031-16437-8_68) — Lecture notes in computer science
+- 2021: [LambdaUNet: 2.5D Stroke Lesion Segmentation of Diffusion-Weighted MR Images](https://doi.org/10.1007/978-3-030-87193-2_69) — Lecture notes in computer science
+- 2021: [Pareto Efficient Fairness in Supervised Learning: From Extraction to Tracing](http://arxiv.org/abs/2104.01634) — arXiv (Cornell University)
+- 2021: [Robust Precipitation Bias Correction Through an Ordinal Distribution Autoencoder](https://doi.org/10.1109/mis.2021.3088543) — IEEE Intelligent Systems
+- 2021: [SSAS: Spatiotemporal Scale Adaptive Selection for Improving Bias Correction on Precipitation](https://doi.org/10.1109/tcyb.2021.3072483) — IEEE Transactions on Cybernetics
 - 2020: [AI-PLAX: AI-based placental assessment and examination using photos](https://doi.org/10.1016/j.compmedimag.2020.101744) — Computerized Medical Imaging and Graphics
 - 2020: [MEBOW: Monocular Estimation of Body Orientation in the Wild](https://doi.org/10.1109/cvpr42600.2020.00351) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
 - 2020: [Modeling Aesthetics and Emotions in Visual Content](https://doi.org/10.1145/3423268.3423586) — venue unavailable
@@ -63,6 +67,14 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [PaDNet: Pan-Density Crowd Counting](https://doi.org/10.1109/tip.2019.2952083) — IEEE Transactions on Image Processing
 - 2019: [PlacentaNet: Automatic Morphological Characterization of Placenta Photos with Deep Learning](https://doi.org/10.1007/978-3-030-32239-7_54) — Lecture notes in computer science
 - 2019: [The stomatal flexoskeleton: how the biomechanics of guard cell walls animate an elastic pressure vessel](https://doi.org/10.1093/jxb/erz178) — Journal of Experimental Botany
+- 2018: [A flexible data acquisition system for storing the interactions on mashup user interfaces](https://doi.org/10.1016/j.csi.2018.02.002) — Computer Standards & Interfaces
+- 2018: [A recommender system for component-based applications using machine learning techniques](https://doi.org/10.1016/j.knosys.2018.10.019) — Knowledge-Based Systems
+- 2018: [Balancing Strength and Flexibility: How the Synthesis, Organization, and Modification of Guard Cell Walls Govern Stomatal Development and Dynamics](https://doi.org/10.3389/fpls.2018.01202) — Frontiers in Plant Science
+- 2018: [Crowd Counting With Limited Labeling Through Submodular Frame Selection](https://doi.org/10.1109/tits.2018.2829987) — IEEE Transactions on Intelligent Transportation Systems
+- 2018: [Development and validation of Image Stimuli for Emotion Elicitation (ISEE): A novel affective pictorial system with test-retest repeatability](https://doi.org/10.1016/j.psychres.2017.12.068) — Psychiatry Research
+- 2018: [Facial Aging and Rejuvenation by Conditional Multi-Adversarial Autoencoder with Ordinal Regression](http://arxiv.org/abs/1804.02740) — arXiv (Cornell University)
+- 2018: [Mechanical Effects of Cellulose, Xyloglucan, and Pectins on Stomatal Guard Cells of Arabidopsis thaliana](https://doi.org/10.3389/fpls.2018.01566) — Frontiers in Plant Science
+- 2018: [Rethinking the Smaller-Norm-Less-Informative Assumption in Channel Pruning of Convolution Layers](http://arxiv.org/abs/1802.00124) — arXiv (Cornell University)
 - 2017: [A Simulated Annealing based Inexact Oracle for Wasserstein Loss Minimization](http://arxiv.org/abs/1608.03859) — arXiv (Cornell University)
 - 2017: [A microservice-based architecture for enhancing the user experience in cross-device distributed mashup UIs with multiple forms of interaction](https://doi.org/10.1007/s10209-017-0606-0) — Universal Access in the Information Society
 - 2017: [An investigation into three visual characteristics of complex scenes that evoke human emotion](https://doi.org/10.1109/acii.2017.8273637) — International Conference on Affective Computing and Intelligent Interaction (ACII)

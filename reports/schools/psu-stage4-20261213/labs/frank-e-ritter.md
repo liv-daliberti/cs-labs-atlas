@@ -1,6 +1,6 @@
 # Frank E. Ritter
 
-21 attributed papers in the current PSU build.
+25 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -15,6 +15,10 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Modeling human cognitive behavior for system design](https://doi.org/10.1016/b978-0-12-816713-7.00037-4) — Elsevier eBooks
 - 2019: [Some tips for academic writing and using Microsoft Word](https://doi.org/10.1145/3351470) — XRDS Crossroads The ACM Magazine for Students
 - 2019: [Understanding strategy differences in a fault-finding task](https://doi.org/10.1016/j.cogsys.2019.09.017) — Cognitive Systems Research
+- 2018: [ACT‐R: A cognitive architecture for modeling cognition](https://doi.org/10.1002/wcs.1488) — Wiley Interdisciplinary Reviews Cognitive Science
+- 2018: [Generative models as a third paradigm for decision making: A response to Markman.](https://doi.org/10.1016/j.jarmac.2017.12.005) — Journal of Applied Research in Memory and Cognition
+- 2018: [Modeling visual search in interactive graphic interfaces: Adding visual pattern matching algorithms to ACT-R](https://pennstate.pure.elsevier.com/en/publications/modeling-visual-search-in-interactive-graphic-interfaces-adding-v) — venue unavailable
+- 2018: [Predicting Learning and Retention of a Complex Task](https://pennstate.pure.elsevier.com/en/publications/predicting-learning-and-retention-of-a-complex-task) — venue unavailable
 - 2017: [A Standard Model of the Mind Needs a Body](https://dblp.uni-trier.de/db/conf/aaaifs/aaaifs2017.html#DancyR17) — National Conference on Artificial Intelligence
 - 2017: [An Eyes and Hands Model for Cognitive Architectures to Interact with User Interfaces.](http://ceur-ws.org/Vol-1964/CS3.pdf) — venue unavailable
 - 2017: [Fitting a model to behavior reveals what changes cognitively when under stress and with caffeine](https://doi.org/10.1016/j.bica.2017.09.008) — Biologically Inspired Cognitive Architectures

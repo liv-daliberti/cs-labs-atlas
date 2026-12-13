@@ -1,6 +1,6 @@
 # Shomir Wilson
 
-33 attributed papers in the current PSU build.
+42 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -11,6 +11,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2026: [Rethinking How We Discuss the Guidance of Student Researchers in Computing](https://doi.org/10.1145/3770762.3772504) — ACM Technical Symposium on Computer Science Education (SIGCSE)
 - 2026: [The Hidden Curriculum of Faculty Careers in Computing](https://doi.org/10.1145/3770761.3777246) — ACM Technical Symposium on Computer Science Education (SIGCSE)
 - 2025: [SoAC and SoACer: A Sector-Based Corpus and LLM-Based Framework for Sectoral Website Classification](https://doi.org/10.1145/3704268.3742691) — ACM Symposium on Document Engineering (DocEng)
+- 2024: [An Audit on the Perspectives and Challenges of Hallucinations in NLP](https://doi.org/10.18653/v1/2024.emnlp-main.375) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Automated Detection and Analysis of Data Practices Using A Real-World Corpus](https://doi.org/10.18653/v1/2024.findings-acl.271) — venue unavailable
+- 2024: [Do Generative AI Models Output Harm while Representing Non-Western Cultures: Evidence from A Community-Centered Approach](https://doi.org/10.1609/aies.v7i1.31651) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2024: [Documenting the Unwritten Curriculum of Student Research](http://dx.doi.org/10.18653/v1/2024.teachingnlp-1.1) — venue unavailable
+- 2024: [Incorporating Taxonomic Reasoning and Regulatory Knowledge into Automated Privacy Question Answering](https://doi.org/10.1007/978-981-96-0579-8_31) — Lecture notes in computer science
+- 2024: [Professor in a Strange Land: An Expat Metaphor for Classroom Discussions](https://doi.org/10.1007/978-3-031-61290-9_3) — Springer eBooks
+- 2024: [Race and Privacy in Broadcast Police Communications](https://doi.org/10.1145/3686921) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Sociodemographic Bias in Language Models: A Survey and Forward Path](https://doi.org/10.18653/v1/2024.gebnlp-1.19) — Workshop on Gender Bias in Natural Language Processing (GeBNLP)
+- 2024: [Understanding How to Inform Blind and Low-Vision Users about Data Privacy through Privacy Question Answering Assistants](http://arxiv.org/abs/2310.08687) — arXiv (Cornell University)
 - 2023: [Automated Ableism: An Exploration of Explicit Disability Biases in Sentiment and Toxicity Analysis Models](https://doi.org/10.18653/v1/2023.trustnlp-1.3) — venue unavailable
 - 2023: [CALM : A Multi-task Benchmark for Comprehensive Assessment of Language Model Bias](http://arxiv.org/abs/2308.12539) — arXiv (Cornell University)
 - 2023: [Creation and Analysis of a Corpus of Scam Emails Targeting Universities](https://doi.org/10.1145/3543873.3587303) — ACM Web Conference (WWW)

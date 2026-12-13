@@ -1,6 +1,6 @@
 # Mary Beth Rosson
 
-41 attributed papers in the current PSU build.
+50 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -21,6 +21,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Materializing interactions with paper prototyping: A case study of designing social, collaborative systems with older adults](https://doi.org/10.1016/j.destud.2019.06.002) — Design Studies
 - 2019: [Promoting Online Learning Community with Identity Transparency](https://doi.org/10.1007/978-981-13-8265-9_7) — Smart computing and intelligence
 - 2019: [Reaching Out to Diverse Learners with Non-Formal Workshops on Computing Concepts and Skills](https://doi.org/10.1109/vlhcc.2019.8818931) — Proceedings/Proceedings -- IEEE Symposium on Visual Languages and Human-Centric Computing
+- 2018: [A Matter of Control or Safety?](https://doi.org/10.1145/3173574.3173768) — CHI Conference on Human Factors in Computing Systems
+- 2018: [An Exploration of Design Cues for Heuristic-Based Decision-Making About Information Sharing](https://doi.org/10.1007/978-3-319-78105-1_78) — Lecture notes in computer science
+- 2018: [An Implementation and Evaluation of Progressive Authentication Using Multiple Level Pattern Locks](https://doi.org/10.1109/pst.2018.8514215) — Conference on Privacy, Security and Trust
+- 2018: [Coming of old age: understanding older adults’ engagement and needs in coproduction activities for healthy ageing](https://doi.org/10.1080/0144929x.2018.1432686) — Behaviour and Information Technology
+- 2018: [Conversations for Vision: Remote Sighted Assistants Helping People with Visual Impairments](http://arxiv.org/abs/1812.00148) — arXiv (Cornell University)
+- 2018: [Fun for All: Promoting Engagement and Participation in Community Programming Projects](https://doi.org/10.1007/978-3-319-68213-6_33) — Human-computer interaction series
+- 2018: [Interface Cues to Promote Disclosure and Build Community](https://doi.org/10.1145/3274359) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [When social media traumatizes teens](https://doi.org/10.1108/intr-02-2017-0077) — Internet Research
+- 2018: [Where is Community Among Online Learners?](https://doi.org/10.1145/3173574.3173866) — CHI Conference on Human Factors in Computing Systems
 - 2017: [Adolescent Online Safety](https://doi.org/10.1145/3078072.3079722) — ACM Conference on Interaction Design and Children (IDC)
 - 2017: [Analyzing the Communicability of Configuration Decision Space Over Time in Collaborative Systems through a Case Study](https://doi.org/10.5753/jis.2017.683) — Journal on Interactive Systems
 - 2017: [Connection Enablers in Online Learning Community](https://doi.org/10.1145/3022198.3026348) — venue unavailable

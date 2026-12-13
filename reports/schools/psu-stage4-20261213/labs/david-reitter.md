@@ -1,6 +1,6 @@
 # David Reitter
 
-22 attributed papers in the current PSU build.
+28 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -8,6 +8,12 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Like a Baby: Visually Situated Neural Language Acquisition](https://doi.org/10.18653/v1/p19-1506) — Annual Meeting of the Association for Computational Linguistics (ACL)
 - 2019: [The role of working memory in syntactic sentence realization: A modeling & simulation approach](https://doi.org/10.1016/j.cogsys.2019.01.001) — Cognitive Systems Research
 - 2019: [Treat the Word As a Whole or Look Inside? Subword Embeddings Model Language Change and Typology](https://doi.org/10.18653/v1/w19-4717) — venue unavailable
+- 2018: [An Emerging Political Economy of the BlockChain: Enhancing Regulatory Opportunities](https://doi.org/10.2139/ssrn.3299598) — SSRN Electronic Journal
+- 2018: [How Language Processing can Shape a Common Model of Cognition](https://doi.org/10.1016/j.procs.2018.11.047) — Procedia Computer Science
+- 2018: [Impatience in Timing Decisions: Effects and Moderation](https://doi.org/10.1163/22134468-20181118) — Timing & Time Perception
+- 2018: [Integrated, Not Isolated: Defining Typological Proximity in an Integrated Multilingual Architecture](https://doi.org/10.3389/fpsyg.2017.02212) — Frontiers in Psychology
+- 2018: [Not that much power: Linguistic alignment is influenced more by low-level linguistic features rather than social power](https://doi.org/10.18653/v1/p18-1056) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2018: [The Timing of Lexical Memory Retrievals in Language Production](https://doi.org/10.18653/v1/n18-1183) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
 - 2017: [Examining Working Memory during Sentence Construction with an ACT-R Model of Grammatical Encoding](https://doi.org/10.31234/osf.io/rxhnd) — venue unavailable
 - 2017: [Holographic Declarative Memory: Using Distributional Semantics within ACT-R](https://doi.org/10.31234/osf.io/f75z8_v1) — venue unavailable
 - 2017: [How Emotional Support and Informational Support Relate to Linguistic Alignment](https://doi.org/10.1007/978-3-319-60240-0_3) — Lecture notes in computer science

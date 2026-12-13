@@ -1,6 +1,6 @@
 # Xinyu Xing
 
-39 attributed papers in the current PSU build.
+47 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -32,6 +32,14 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Tainting-Assisted and Context-Migrated Symbolic Execution of Android Framework for Vulnerability Discovery and Exploit Generation](https://doi.org/10.1109/tmc.2019.2936561) — IEEE Transactions on Mobile Computing
 - 2019: [{DEEPVSA}: Facilitating Value-set Analysis with Deep Learning for Postmortem Program Analysis](https://www.usenix.org/system/files/sec19-guo.pdf) — USENIX Security Symposium
 - 2019: [{KEPLER}: Facilitating Control-flow Hijacking Primitive Evaluation for Linux Kernel Vulnerabilities](https://atc.usenix.org/system/files/sec19-wu-wei.pdf) — venue unavailable
+- 2018: [A Comparative Study of Rule Extraction for Recurrent Neural Networks](http://arxiv.org/abs/1801.05420) — arXiv (Cornell University)
+- 2018: [An Empirical Evaluation of Rule Extraction from Recurrent Neural Networks](https://doi.org/10.1162/neco_a_01111) — Neural Computation
+- 2018: [Building a Trustworthy Execution Environment to Defeat Exploits from both Cyber Space and Physical Space for ARM](https://doi.org/10.1109/tdsc.2018.2861756) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [Defending Against Adversarial Samples Without Security through Obscurity](https://doi.org/10.1109/icdm.2018.00029) — Proceedings
+- 2018: [Explaining Deep Learning Models - A Bayesian Non-parametric Approach](http://arxiv.org/abs/1811.03422) — arXiv (Cornell University)
+- 2018: [LEMNA](https://doi.org/10.1145/3243734.3243792) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2018: [Understanding the reproducibility of crowd-reported security vulnerabilities](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-mu.pdf) — USENIX Security Symposium
+- 2018: [{FUZE}: Towards Facilitating Exploit Generation for Kernel Use-After-Free Vulnerabilities](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-wu_0.pdf) — USENIX Security Symposium
 - 2017: [Adversary Resistant Deep Neural Networks with an Application to Malware Detection](https://doi.org/10.1145/3097983.3098158) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
 - 2017: [FlashGuard](https://doi.org/10.1145/3133956.3134035) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
 - 2017: [Postmortem Program Analysis with Hardware-Enhanced Post-Crash Artifacts.](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-xu.pdf) — USENIX Security Symposium

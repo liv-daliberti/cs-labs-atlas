@@ -1,6 +1,6 @@
 # Dongwon Lee
 
-132 attributed papers in the current PSU build.
+158 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -45,6 +45,22 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2025: [Safer Ways for Researchers to Share Sensitive Data](https://doi.org/10.3389/frym.2025.1575140) — Frontiers for Young Minds
 - 2025: [Socioeconomic Threats of Deepfakes and the Role of Cyber-Wellness Education in Defense](https://doi.org/10.1145/3715317) — Communications of the ACM
 - 2025: [Unmasking Fake Careers: Detecting Machine-Generated Career Trajectories via Multi-layer Heterogeneous Graphs](https://doi.org/10.18653/v1/2025.emnlp-main.1055) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [A Ship of Theseus: Curious Cases of Paraphrasing in LLM-Generated Texts](https://doi.org/10.18653/v1/2024.acl-long.357) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [ALISON: Fast and Effective Stylometric Authorship Obfuscation](http://dx.doi.org/10.1609/aaai.v38i17.29901) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Authorship Obfuscation in Multilingual Machine-Generated Text Detection](https://doi.org/10.18653/v1/2024.findings-emnlp.369) — venue unavailable
+- 2024: [Comprehensive Attribution: Inherently Explainable Vision Model with Feature Detector](https://doi.org/10.1007/978-3-031-73004-7_12) — Lecture notes in computer science
+- 2024: [Disinformation 2.0 in the Age of AI: A Cybersecurity Perspective](https://doi.org/10.1145/3624721) — Communications of the ACM
+- 2024: [Fake Resume Attacks: Data Poisoning on Online Job Platforms](https://doi.org/10.1145/3589334.3645524) — ACM Web Conference (WWW)
+- 2024: [Fakes of Varying Shades: How Warning Affects Human Perception and Engagement Regarding LLM Hallucinations](http://arxiv.org/abs/2404.03745) — arXiv (Cornell University)
+- 2024: [GPT-who: An Information Density-based Machine-Generated Text Detector](https://doi.org/10.18653/v1/2024.findings-naacl.8) — Findings of the Association for Computational Linguistics: NAACL
+- 2024: [Generative AI Disproportionately Harms Long Tail Users](https://doi.org/10.1109/mc.2024.3408594) — Computer
+- 2024: [Hotspots of Eviction: Guiding Dual-Track Policy Intervention with Spatial Analysis](https://doi.org/10.1109/bigdata62323.2024.10825701) — IEEE International Conference on Big Data (BigData)
+- 2024: [OpenResume: Advancing Career Trajectory Modeling with Anonymized and Synthetic Resume Datasets](https://doi.org/10.1109/bigdata62323.2024.10825519) — IEEE International Conference on Big Data (BigData)
+- 2024: [Reliability Matters: Exploring the Effect of AI Explanations on Misinformation Detection with a Warning](https://doi.org/10.1609/icwsm.v18i1.31397) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2024: [The Longtail Impact of Generative AI on Disinformation: Harmonizing Dichotomous Perspectives](https://doi.org/10.1109/mis.2024.3439109) — IEEE Intelligent Systems
+- 2024: [The Strange Case of Jekyll and Hyde: Analysis of R/ToastMe and R/RoastMe Users on Reddit](http://dx.doi.org/10.1609/icwsm.v18i1.31352) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2024: [TopFormer: Topology-Aware Authorship Attribution of Deepfake Texts with Diverse Writing Styles](https://doi.org/10.3233/faia240647) — Frontiers in artificial intelligence and applications
+- 2024: [Toward brain-inspired foundation model for EEG signal processing: our opinion](https://doi.org/10.3389/fnins.2024.1507654) — Frontiers in Neuroscience
 - 2023: [A novel policy-graph approach with natural language and counterfactual abstractions for explaining reinforcement learning agents](https://doi.org/10.1007/s10458-023-09615-8) — Autonomous Agents and Multi-Agent Systems
 - 2023: [ANNA: Abstractive Text-to-Image Synthesis with Filtered News Captions](http://arxiv.org/abs/2301.02160) — arXiv (Cornell University)
 - 2023: [Associative Inference Can Increase People’s Susceptibility to Misinformation](http://dx.doi.org/10.1609/icwsm.v17i1.22166) — Proceedings of the International AAAI Conference on Web and Social Media
@@ -123,6 +139,16 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Trust It or Not](https://doi.org/10.1145/3292522.3326012) — ACM Conference on Web Science (WebSci)
 - 2019: [dEFEND](https://doi.org/10.1145/3292500.3330935) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
 - 2019: [“Fake News” Is Not Simply False Information: A Concept Explication and Taxonomy of Online Content](https://doi.org/10.1177/0002764219878224) — American Behavioral Scientist
+- 2018: [29 th ACM International Conference on Hypertext and Social Media](https://doi.org/10.1145/3183639.3183642) — ACM SIGWEB Newsletter
+- 2018: [Community-Based Recommendation for Cold-Start Problem: A Case Study of Reciprocal Online Dating Recommendation](https://doi.org/10.1007/978-3-319-78196-9_10) — Lecture notes in social networks
+- 2018: [Deep Headline Generation for Clickbait Detection](https://doi.org/10.1109/icdm.2018.00062) — Proceedings
+- 2018: [My Friend Leaks My Privacy](https://doi.org/10.1145/3205977.3205981) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2018: [ROAR: Robust Label Ranking for Social Emotion Mining](https://doi.org/10.1609/aaai.v32i1.11724) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Regularizing Matrix Factorization with User and Item Embeddings for Recommendation](https://doi.org/10.1145/3269206.3271730) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Task Relevance and Diversity as Worker Motivation in Crowdsourcing](https://doi.org/10.1109/icde.2018.00041) — Proceedings - International Conference on Data Engineering
+- 2018: [Understanding Users’ Privacy Attitudes through Subjective and Objective Assessments: An Instagram Case Study](https://doi.org/10.1109/mc.2018.2701648) — Computer
+- 2018: [gOCCF: Graph-Theoretic One-Class Collaborative Filtering Based on Uninteresting Items](https://doi.org/10.1609/aaai.v32i1.11707) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [“Is a picture really worth a thousand words?”: A case study on classifying user attributes on Instagram](https://doi.org/10.1371/journal.pone.0204938) — PLoS ONE
 - 2017: [CrowdK: Answering top- k queries with crowdsourcing](https://doi.org/10.1016/j.ins.2017.03.010) — Information Sciences
 - 2017: [Injection: Toward Effective Collaborative Filtering Using Uninteresting Items](https://doi.org/10.1109/tkde.2017.2698461) — IEEE Transactions on Knowledge and Data Engineering
 - 2017: [Motivation-Aware Task Assignment in Crowdsourcing](https://hal.science/hal-01498801) — HAL (Le Centre pour la Communication Scientifique Directe)

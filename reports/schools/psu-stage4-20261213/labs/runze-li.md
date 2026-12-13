@@ -1,9 +1,17 @@
 # Runze Li
 
-37 attributed papers in the current PSU build.
+129 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
+- 2026: [A nonparametric independence test via penalized mutual information](https://doi.org/10.1007/s11425-024-2486-1) — Science China Mathematics
+- 2026: [Distributed Nonparametric Regression with Heterogeneity Through Prediction-Based Aggregation](https://doi.org/10.1080/10618600.2026.2626382) — Journal of Computational and Graphical Statistics
+- 2026: [Estimation and Inference for Multi-Threshold Regression with Endogeneity](https://doi.org/10.1080/07350015.2026.2668046) — Journal of Business and Economic Statistics
+- 2026: [High-dimensional Parameter Transfer With Fused-Regularizer.](https://pubmed.ncbi.nlm.nih.gov/42583144) — PubMed
+- 2026: [Model-Free and Distributionally Robust Feature Screening with False Discovery Control for High-Dimensional Heterogeneous Data](https://doi.org/10.1080/07350015.2026.2703863) — Journal of Business and Economic Statistics
+- 2026: [Model-free Feature Screening and False Discovery Control for High-dimensional Quantile Regressions](https://doi.org/10.1080/01621459.2026.2729128) — Journal of the American Statistical Association
+- 2026: [Simultaneous Feature- and Sample-Splitting ADMM for Penalized Rank Regression](https://doi.org/10.1080/10618600.2026.2703277) — Journal of Computational and Graphical Statistics
+- 2026: [The Shape of Care: Planning for Telemedicine Rollout under Heterogeneous Adoption](https://doi.org/10.2139/ssrn.7234558) — SSRN Electronic Journal
 - 2025: [Federated feature selection with false discovery rate control](https://doi.org/10.1093/jrsssb/qkaf074) — Journal of the Royal Statistical Society Series B (Statistical Methodology)
 - 2025: [How Michaelis–Menten kinetics can represent ecosystem-scale respiration: scale and applicability](https://doi.org/10.1088/1748-9326/adc31a) — Environmental Research Letters
 - 2025: [Risk-Sensitive Deep RL: Variance-Constrained Actor-Critic Provably Finds Globally Optimal Policy](https://doi.org/10.1080/01621459.2025.2583501) — Journal of the American Statistical Association
@@ -26,6 +34,78 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [Testing high-dimensional regression coefficients in linear models](https://doi.org/10.1214/24-aos2420) — The Annals of Statistics
 - 2024: [Tests for Large-Dimensional Shape Matrices via Tyler’s M Estimators](https://doi.org/10.1080/01621459.2024.2350573) — Journal of the American Statistical Association
 - 2024: [Water limitation regulates positive feedback of increased ecosystem respiration](https://doi.org/10.1038/s41559-024-02501-w) — Nature Ecology & Evolution
+- 2023: [A Causal Approach to Functional Mediation Analysis with Application to a Smoking Cessation Intervention](https://doi.org/10.1080/00273171.2022.2149449) — Multivariate Behavioral Research
+- 2023: [Data science in economics and finance: Introduction](https://doi.org/10.1016/j.jeconom.2023.105627) — Journal of Econometrics
+- 2023: [Dependence motives and use contexts that predicted smoking cessation and vaping cessation: A two-year longitudinal study with 13 waves](https://doi.org/10.1016/j.drugalcdep.2023.110871) — Drug and Alcohol Dependence
+- 2023: [Enhancing Robustness of Gradient-Boosted Decision Trees through One-Hot Encoding and Regularization](http://arxiv.org/abs/2304.13761) — arXiv (Cornell University)
+- 2023: [Estimations and Tests for Generalized Mediation Models with High-Dimensional Potential Mediators](https://doi.org/10.1080/07350015.2023.2174548) — Journal of Business and Economic Statistics
+- 2023: [Feature-splitting algorithms for ultrahigh dimensional quantile regression](https://doi.org/10.1016/j.jeconom.2023.01.028) — Journal of Econometrics
+- 2023: [Functional-Coefficient Quantile Regression for Panel Data with Latent Group Structure](https://doi.org/10.1080/07350015.2023.2277172) — Journal of Business and Economic Statistics
+- 2023: [Invariance Principle and Clt for the Spiked Eigenvalues of Large-dimensional Fisher Matrices and Applications](https://doi.org/10.5705/ss.202022.0377) — Statistica Sinica
+- 2023: [Probabilistic HIV recency classification—a logistic regression without labeled individual level training data](http://dx.doi.org/10.1214/22-aoas1618) — The Annals of Applied Statistics
+- 2023: [Variable Selection for High-Dimensional Nodal Attributes in Social Networks with Degree Heterogeneity](https://doi.org/10.1080/01621459.2023.2187815) — Journal of the American Statistical Association
+- 2022: [Causal Structural Learning on MPHIA Individual Dataset](https://doi.org/10.1080/01621459.2022.2077209) — Journal of the American Statistical Association
+- 2022: [Causal discoveries for high dimensional mixed data](https://doi.org/10.1002/sim.9544) — Statistics in Medicine
+- 2022: [Daily Food Insecurity Predicts Lower Positive and Higher Negative Affect: An Ecological Momentary Assessment Study](https://doi.org/10.3389/fnut.2022.790519) — Frontiers in Nutrition
+- 2022: [Daily food insecurity is associated with diet quality, but not energy intake, in winter and during COVID-19, among low-income adults](https://doi.org/10.1186/s12937-022-00768-y) — Nutrition Journal
+- 2022: [Estimation and inference for the mediation effect in a time-varying mediation model](https://doi.org/10.1186/s12874-022-01585-x) — BMC Medical Research Methodology
+- 2022: [Feature Screening for Interval-Valued Response with Application to Study Association between Posted Salary and Required Skills](https://doi.org/10.1080/01621459.2022.2152342) — Journal of the American Statistical Association
+- 2022: [High-Dimensional Mediation Analysis for Selecting DNA Methylation Loci Mediating Childhood Trauma and Cortisol Stress Reactivity](https://doi.org/10.1080/01621459.2022.2053136) — Journal of the American Statistical Association
+- 2022: [Local Linear Approximation Algorithm for Neural Network](https://doi.org/10.3390/math10030494) — Mathematics
+- 2022: [Model-Free Conditional Feature Screening with FDR Control](https://doi.org/10.1080/01621459.2022.2063130) — Journal of the American Statistical Association
+- 2022: [Nearly Dimension-Independent Sparse Linear Bandit over Small Action Spaces via Best Subset Selection](https://doi.org/10.1080/01621459.2022.2108816) — Journal of the American Statistical Association
+- 2022: [Power-Enhanced Simultaneous Test of High-Dimensional Mean Vectors and Covariance Matrices with Application to Gene-Set Testing](https://doi.org/10.1080/01621459.2022.2061354) — Journal of the American Statistical Association
+- 2022: [Projection Test for Mean Vector in High Dimensions](https://doi.org/10.1080/01621459.2022.2142592) — Journal of the American Statistical Association
+- 2022: [Propensity Score Regression for Causal Inference With Treatment Heterogeneity](https://doi.org/10.5705/ss.202022.0008) — Statistica Sinica
+- 2022: [Regularized Linear Programming Discriminant Rule with Folded Concave Penalty for Ultrahigh-Dimensional Data](https://doi.org/10.1080/10618600.2022.2143785) — Journal of Computational and Graphical Statistics
+- 2022: [Statistical inference for linear mediation models with high-dimensional mediators and application to studying stock reaction to COVID-19 pandemic](https://doi.org/10.1016/j.jeconom.2022.03.001) — Journal of Econometrics
+- 2022: [Subtypes of Dual Users of Combustible and Electronic Cigarettes: Longitudinal Changes in Product Use and Dependence Symptomatology](https://doi.org/10.1093/ntr/ntac151) — Nicotine & Tobacco Research
+- 2022: [Testing the Effects of High-Dimensional Covariates via Aggregating Cumulative Covariances](https://doi.org/10.1080/01621459.2022.2044334) — Journal of the American Statistical Association
+- 2022: [The situational contexts and subjective effects of co-use of electronic cigarettes and alcohol among college students: An ecological momentary assessment (EMA) study](https://doi.org/10.1016/j.drugalcdep.2022.109594) — Drug and Alcohol Dependence
+- 2021: [A Distribution Free Conditional Independence Test with Applications to Causal Discovery](http://arxiv.org/abs/2105.07555) — arXiv (Cornell University)
+- 2021: [An overview of tests on high-dimensional means](https://doi.org/10.1016/j.jmva.2021.104813) — Journal of Multivariate Analysis
+- 2021: [Analysis Methods for Supersaturated Design: Some Comparisons](https://doi.org/10.6339/jds.2003.01(3).134) — Journal of Data Science
+- 2021: [Central limit theorem for linear spectral statistics of large dimensional Kendall’s rank correlation matrices and its applications](https://doi.org/10.1214/20-aos2013) — The Annals of Statistics
+- 2021: [Folded concave penalized learning of high-dimensional MRI data in Parkinson’s disease](https://doi.org/10.1016/j.jneumeth.2021.109157) — Journal of Neuroscience Methods
+- 2021: [Food Insecurity and Affective Well-Being in Low-Income Adults: An Ecological Momentary Assessment Study Over Two Months](https://doi.org/10.1093/cdn/nzab035_073) — Current Developments in Nutrition
+- 2021: [Inference in high dimensional linear measurement error models](https://doi.org/10.1016/j.jmva.2021.104759) — Journal of Multivariate Analysis
+- 2021: [Inference on covariance-mean regression](https://doi.org/10.1016/j.jeconom.2021.05.004) — Journal of Econometrics
+- 2021: [Multiple-Splitting Projection Test for High-Dimensional Mean Vectors](http://arxiv.org/abs/2110.15480) — arXiv (Cornell University)
+- 2021: [Stable correlation and robust feature screening](https://doi.org/10.1007/s11425-019-1702-5) — Science China Mathematics
+- 2021: [Subcortical Iron Accumulation Pattern May Predict Neuropsychological Outcomes After Subthalamic Nucleus Deep Brain Stimulation: A Pilot Study](https://doi.org/10.3233/jpd-212833) — Journal of Parkinson s Disease
+- 2021: [Threshold Selection in Feature Screening for Error Rate Control](https://doi.org/10.1080/01621459.2021.2011735) — Journal of the American Statistical Association
+- 2021: [Trajectories of mortality risk among patients with cancer and associated end-of-life utilization](https://doi.org/10.1038/s41746-021-00477-6) — npj Digital Medicine
+- 2021: [Validating E-Cigarette Dependence Scales Based on Dynamic Patterns of Vaping Behaviors](https://doi.org/10.1093/ntr/ntab050) — Nicotine & Tobacco Research
+- 2021: [Variable selection for partially linear models via Bayesian subset modeling with diffusing prior](https://doi.org/10.1016/j.jmva.2021.104733) — Journal of Multivariate Analysis
+- 2021: [Varying Coefficient Mediation Model and Application to Analysis of Behavioral Economics Data](https://doi.org/10.1080/07350015.2021.1971089) — Journal of Business and Economic Statistics
+- 2020: [A Tuning-free Robust and Efficient Approach to High-dimensional Regression](https://doi.org/10.1080/01621459.2020.1840989) — Journal of the American Statistical Association
+- 2020: [Challenges and Opportunities in Collecting and Modeling Ambulatory Electrodermal Activity Data](https://doi.org/10.2196/17106) — JMIR Biomedical Engineering
+- 2020: [Comment: Feature Screening and Variable Selection via Iterative Ridge Regression](https://doi.org/10.1080/00401706.2020.1801256) — Technometrics
+- 2020: [Consistent selection of the number of change-points via sample-splitting](https://doi.org/10.1214/19-aos1814) — The Annals of Statistics
+- 2020: [Covariate Information Number for Feature Screening in Ultrahigh-Dimensional Supervised Problems](https://doi.org/10.1080/01621459.2020.1864380) — Journal of the American Statistical Association
+- 2020: [Empirical likelihood test for a large-dimensional mean vector](https://doi.org/10.1093/biomet/asaa005) — Biometrika
+- 2020: [Feature selection for generalized varying coefficient mixed-effect models with application to obesity GWAS](https://doi.org/10.1214/19-aoas1310) — The Annals of Applied Statistics
+- 2020: [Large-Scale Datastreams Surveillance via Pattern-Oriented-Sampling](https://doi.org/10.1080/01621459.2020.1819295) — Journal of the American Statistical Association
+- 2020: [Model-Free Feature Screening and FDR Control With Knockoff Features](https://doi.org/10.1080/01621459.2020.1783274) — Journal of the American Statistical Association
+- 2020: [Prioritizing genetic variants in GWAS with lasso using permutation-assisted tuning](https://doi.org/10.1093/bioinformatics/btaa229) — Bioinformatics
+- 2020: [Projection Test with Sparse Optimal Direction for High-Dimensional One Sample Mean Problem](https://doi.org/10.1007/978-3-030-46161-4_19) — Springer eBooks
+- 2020: [Rejoinder to “A Tuning-Free Robust and Efficient Approach to High-Dimensional Regression”](https://doi.org/10.1080/01621459.2020.1843865) — Journal of the American Statistical Association
+- 2020: [Statistical Inference for High-Dimensional Models via Recursive Online-Score Estimation](https://doi.org/10.1080/01621459.2019.1710154) — Journal of the American Statistical Association
+- 2020: [Test of significance for high-dimensional longitudinal data](https://doi.org/10.1214/19-aos1900) — The Annals of Statistics
+- 2020: [The association between short-term emotion dynamics and cigarette dependence: A comprehensive examination of dynamic measures](https://doi.org/10.1016/j.drugalcdep.2020.108341) — Drug and Alcohol Dependence
+- 2019: [Examining measurement reactivity in daily diary data on substance use: Results from a randomized experiment](https://doi.org/10.1016/j.addbeh.2019.106198) — Addictive Behaviors
+- 2019: [Feature Screening for Network Autoregression Model](https://doi.org/10.5705/ss.202018.0400) — Statistica Sinica
+- 2019: [Homogeneity tests of covariance matrices with high-dimensional longitudinal data](https://doi.org/10.1093/biomet/asz011) — Biometrika
+- 2019: [Hypothesis testing on linear structures of high-dimensional covariance matrix](https://doi.org/10.1214/18-aos1779) — The Annals of Statistics
+- 2019: [Linear hypothesis testing for high dimensional generalized linear models](https://doi.org/10.1214/18-aos1761) — The Annals of Statistics
+- 2019: [Model-Free Forward Screening Via Cumulative Divergence](https://doi.org/10.1080/01621459.2019.1632078) — Journal of the American Statistical Association
+- 2019: [Portal nodes screening for large scale social networks](https://doi.org/10.1016/j.jeconom.2018.12.021) — Journal of Econometrics
+- 2019: [Scalar-on-function regression for predicting distal outcomes from intensively gathered longitudinal data: Interpretability for applied scientists](https://doi.org/10.1214/19-ss126) — Statistics Surveys
+- 2019: [Semiparametric regression for measurement error model with heteroscedastic error](https://doi.org/10.1016/j.jmva.2018.12.012) — Journal of Multivariate Analysis
+- 2019: [Sensitivity and specificity of information criteria](https://doi.org/10.1093/bib/bbz016) — Briefings in Bioinformatics
+- 2019: [Time-varying Effects of GABRG1 and Maladaptive Peer Behavior on Externalizing Behavior from Childhood to Adulthood: Testing Gene × Environment × Development Effects](https://doi.org/10.1007/s10964-019-01171-3) — Journal of Youth and Adolescence
+- 2019: [Ultrahigh dimensional precision matrix estimation via refitted cross validation](https://doi.org/10.1016/j.jeconom.2019.08.004) — Journal of Econometrics
+- 2019: [Variable Selection and Feature Screening](https://doi.org/10.1007/978-3-030-31150-6_10) — Advanced studies in theoretical and applied econometrics
 - 2018: [Changes in healthcare expenditures after the autism insurance mandate](https://doi.org/10.1016/j.rasd.2018.10.004) — Research in Autism
 - 2018: [Feature Screening in Ultrahigh Dimensional Generalized Varying-coefficient Models](https://doi.org/10.5705/ss.202017.0362) — Statistica Sinica
 - 2018: [Feature screening in ultrahigh-dimensional varying-coefficient Cox model](https://doi.org/10.1016/j.jmva.2018.12.009) — Journal of Multivariate Analysis
@@ -41,3 +121,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2017: [Projection correlation between two random vectors](https://doi.org/10.1093/biomet/asx043) — Biometrika
 - 2017: [Sex-Specific Biology of the Human Malaria Parasite Revealed from the Proteomes of Mature Male and Female Gametocytes](https://doi.org/10.1074/mcp.m116.061804) — Molecular & Cellular Proteomics
 - 2017: [Variable Selection via Partial Correlation](https://doi.org/10.5705/ss.202015.0473) — Statistica Sinica
+- 2016: [A Consistent Information Criterion for Support Vector Machines in Diverging Model Spaces.](https://pubmed.ncbi.nlm.nih.gov/27239164) — PubMed
+- 2016: [A block mixture model to map eQTLs for gene clustering and networking](https://doi.org/10.1038/srep21193) — Scientific Reports
+- 2016: [A time‐varying effect model for examining group differences in trajectories of zero‐inflated count outcomes with applications in substance abuse research](https://doi.org/10.1002/sim.7177) — Statistics in Medicine
+- 2016: [Error Variance Estimation in Ultrahigh-Dimensional Additive Models](https://doi.org/10.1080/01621459.2016.1251440) — Journal of the American Statistical Association
+- 2016: [Feature screening for time-varying coefficient models with ultrahigh-dimensional longitudinal data](https://doi.org/10.1214/16-aoas912) — The Annals of Applied Statistics
+- 2016: [Folded concave penalized learning in identifying multimodal MRI marker for Parkinson’s disease](https://doi.org/10.1016/j.jneumeth.2016.04.016) — Journal of Neuroscience Methods
+- 2016: [Global solutions to folded concave penalized nonconvex learning](https://doi.org/10.1214/15-aos1380) — The Annals of Statistics
+- 2016: [Model-free conditional independence feature screening for ultrahigh dimensional data](https://doi.org/10.1007/s11425-016-0186-8) — Science China Mathematics
+- 2016: [On the Feasibility of Distributed Kernel Regression for Big Data](https://doi.org/10.1109/tkde.2016.2594060) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Testing a Single Regression Coefficient in High Dimensional Regression Model](https://doi.org/10.2139/ssrn.2783153) — SSRN Electronic Journal
+- 2016: [Testing a single regression coefficient in high dimensional linear models](https://doi.org/10.1016/j.jeconom.2016.05.016) — Journal of Econometrics
+- 2016: [Variable Screening via Quantile Partial Correlation](https://doi.org/10.1080/01621459.2016.1156545) — Journal of the American Statistical Association

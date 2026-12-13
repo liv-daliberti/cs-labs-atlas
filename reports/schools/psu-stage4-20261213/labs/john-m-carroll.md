@@ -1,6 +1,6 @@
 # John M. Carroll
 
-141 attributed papers in the current PSU build.
+166 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -113,6 +113,31 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Understanding and Designing for Deaf or Hard of Hearing Drivers on Uber](https://doi.org/10.1145/3290605.3300759) — CHI Conference on Human Factors in Computing Systems
 - 2019: [Using Key Player Analysis as a Method for Examining the Role of Community Animators in Technology Adoption](http://arxiv.org/abs/1902.05630) — arXiv (Cornell University)
 - 2019: [Withshare](https://doi.org/10.4018/ijmhci.2019010103) — International Journal of Mobile Human Computer Interaction
+- 2018: [A Matter of Control or Safety?](https://doi.org/10.1145/3173574.3173768) — CHI Conference on Human Factors in Computing Systems
+- 2018: [A Safety Net](https://doi.org/10.1145/3170427.3188591) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [A Study of Citation Motivations in HCI Research](https://doi.org/10.31235/osf.io/me8zd) — venue unavailable
+- 2018: [Assessing timebanking use and coordination: implications for service exchange tools](https://doi.org/10.1108/itp-09-2017-0311) — Information Technology and People
+- 2018: [Coming of old age: understanding older adults’ engagement and needs in coproduction activities for healthy ageing](https://doi.org/10.1080/0144929x.2018.1432686) — Behaviour and Information Technology
+- 2018: [Conversations for Vision: Remote Sighted Assistants Helping People with Visual Impairments](http://arxiv.org/abs/1812.00148) — arXiv (Cornell University)
+- 2018: [Fun for All: Promoting Engagement and Participation in Community Programming Projects](https://doi.org/10.1007/978-3-319-68213-6_33) — Human-computer interaction series
+- 2018: [Healthcare Opportunities](https://doi.org/10.1145/3272973.3274042) — venue unavailable
+- 2018: [Intelligent positive computing with mobile, wearable, and IoT devices: Literature review and research directions](https://doi.org/10.1016/j.adhoc.2018.08.021) — Ad Hoc Networks
+- 2018: [Investigating the Amazon Mechanical Turk Market Through Tool Design](https://doi.org/10.1007/s10606-018-9312-6) — Computer Supported Cooperative Work (CSCW)
+- 2018: [Managing Conflict in Online Debate Communities: Foregrounding Moderators' Beliefs and Values on Kialo](https://doi.org/10.31219/osf.io/cdfq7) — venue unavailable
+- 2018: [Multidisciplinary Care for Facial Paralysis Patients](https://doi.org/10.1145/3272973.3274052) — venue unavailable
+- 2018: [Ordinary Innovations of Older Adults](https://doi.org/10.1145/3272973.3274068) — venue unavailable
+- 2018: [PhamilyHealth](https://doi.org/10.1145/3272973.3274091) — venue unavailable
+- 2018: [Recruiting Older Adults in the Wild](https://doi.org/10.1145/3240925.3240947) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Sharing Community Data: Platform Collectivism for Managing Water Quality](https://doi.org/10.1007/978-3-319-92022-1_6) — Smart innovation, systems and technologies
+- 2018: [SmartGroup](https://doi.org/10.1145/3272973.3274070) — venue unavailable
+- 2018: [Strengthening community data](https://doi.org/10.1145/3209281.3209312) — venue unavailable
+- 2018: [Supporting Effective Sharing of Health Information among Intergenerational Family Members](https://doi.org/10.1145/3240925.3240936) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [The Internet of Places](https://doi.org/10.1007/978-3-319-94659-7_2) — Internet of things
+- 2018: [The Safety Net of Aging in Place](https://doi.org/10.1145/3240925.3240935) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Understanding Challenges in Prehabilitation for Patients with Multiple Chronic Conditions](https://doi.org/10.1145/3240925.3240959) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Understanding How GitHub Supports Curation Repositories](https://doi.org/10.3390/fi10030029) — Future Internet
+- 2018: [When social media traumatizes teens](https://doi.org/10.1108/intr-02-2017-0077) — Internet Research
+- 2018: [Where is Community Among Online Learners?](https://doi.org/10.1145/3173574.3173866) — CHI Conference on Human Factors in Computing Systems
 - 2017: [Adolescent Online Safety](https://doi.org/10.1145/3078072.3079722) — ACM Conference on Interaction Design and Children (IDC)
 - 2017: [Capturing community in mobility: Mobile methods for community informatics](https://doi.org/10.1177/2050157917730095) — Mobile Media & Communication
 - 2017: [Constructing a holistic view of shopping with people with visual impairment: a participatory design approach](https://doi.org/10.1007/s10209-017-0577-1) — Universal Access in the Information Society

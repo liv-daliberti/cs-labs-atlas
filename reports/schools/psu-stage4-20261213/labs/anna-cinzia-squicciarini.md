@@ -1,6 +1,6 @@
 # Anna Cinzia Squicciarini
 
-52 attributed papers in the current PSU build.
+63 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -31,6 +31,17 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [REMIND: Risk Estimation Mechanism for Images in Network Distribution](https://doi.org/10.1109/tifs.2019.2924853) — IEEE Transactions on Information Forensics and Security
 - 2019: [Rating Mechanisms for Sustainability of Crowdsourcing Platforms](https://doi.org/10.1145/3357384.3357933) — ACM International Conference on Information and Knowledge Management (CIKM)
 - 2019: [Toward Image Privacy Classification and Spatial Attribution of Private Content](https://doi.org/10.1109/bigdata47090.2019.9006510) — IEEE International Conference on Big Data (BigData)
+- 2018: [Combating Behavioral Deviance via User Behavior Control](https://doi.org/10.65109/zdjy8615) — Adaptive Agents and Multi-Agents Systems
+- 2018: [Combating Crowdsourced Review Manipulators](https://doi.org/10.1145/3159652.3159726) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2018: [CrowdEval: A Cost-Efficient Strategy to Evaluate Crowdsourced Worker's Reliability](https://doi.org/10.65109/mmjs7280) — Adaptive Agents and Multi-Agents Systems
+- 2018: [Detecting Suspicious File Migration or Replication in the Cloud](https://doi.org/10.1109/tdsc.2018.2885271) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [Multi-Party Access Control](https://doi.org/10.1145/3205977.3205999) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2018: [Opinion Dynamics in the Presence of Increasing Agreement Pressure](https://doi.org/10.1109/tcyb.2018.2799858) — IEEE Transactions on Cybernetics
+- 2018: [Privacy-Aware Tag Recommendation for Image Sharing](https://doi.org/10.1145/3209542.3209574) — venue unavailable
+- 2018: [Server-Based Manipulation Attacks Against Machine Learning Models](https://doi.org/10.1145/3176258.3176321) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2018: [Survey on Access Control for Community-Centered Collaborative Systems](https://doi.org/10.1145/3146025) — ACM Computing Surveys
+- 2018: [Toward Automated Multiparty Privacy Conflict Detection](https://doi.org/10.1145/3269206.3269329) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Uncovering Scene Context for Predicting Privacy of Online Shared Images](https://doi.org/10.1609/aaai.v32i1.12180) — Proceedings of the AAAI Conference on Artificial Intelligence
 - 2017: [A Group-Based Personalized Model for Image Privacy Classification and Labeling](https://doi.org/10.24963/ijcai.2017/552) — International Joint Conference on Artificial Intelligence
 - 2017: [An Ultimatum Game Model for the Evolution of Privacy in Jointly Managed Content](https://doi.org/10.1007/978-3-319-68711-7_7) — Lecture notes in computer science
 - 2017: [An emotional step toward automated trust detection in crisis social media](https://doi.org/10.1080/1369118x.2016.1272618) — Information Communication & Society

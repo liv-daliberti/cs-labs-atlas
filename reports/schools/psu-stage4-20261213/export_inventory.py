@@ -30,7 +30,7 @@ def main():
         slugs[name] = slug
     lab_dir = out / 'labs'
     lab_dir.mkdir(exist_ok=True)
-    fields = ['pi', 'title', 'year', 'date', 'doi', 'openalex', 'venue', 'landing', 'identity', 'appointment', 'pi_affiliations']
+    fields = ['pi', 'title', 'year', 'date', 'doi', 'openalex', 'venue', 'landing', 'identity', 'appointment', 'pi_affiliations', 'editions']
     with (out / 'papers-by-lab.csv').open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
@@ -40,6 +40,7 @@ def main():
                                      doi=paper.get('doi'), openalex=paper.get('oa'), venue=paper.get('venue'),
                                      landing=paper.get('landing'), identity=paper.get('identity'),
                                      appointment=json.dumps(paper.get('appointment'), ensure_ascii=False),
+                                     editions=json.dumps(paper.get('editions') or [], ensure_ascii=False),
                                      pi_affiliations=json.dumps((paper.get('authorship') or {}).get('raw_affiliations') or [], ensure_ascii=False)))
     index = ['# PSU paper inventory by lab', '',
              'Current build, 2016–2026. These are attributed records, pending later identity and paper audits; this inventory is not a completeness certification.', '',

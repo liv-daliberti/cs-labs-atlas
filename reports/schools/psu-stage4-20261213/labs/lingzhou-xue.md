@@ -1,6 +1,6 @@
 # Lingzhou Xue
 
-59 attributed papers in the current PSU build.
+74 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -37,13 +37,29 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [Sparse kernel sufficient dimension reduction](https://doi.org/10.1080/10485252.2024.2360551) — Journal of nonparametric statistics
 - 2024: [Statistical Convergence Rates of Optimal Transport Map Estimation between General Distributions](http://arxiv.org/abs/2412.08064) — arXiv (Cornell University)
 - 2024: [Wastewaters Coproduced with Shale Gas Drive Slight Regional Salinization of Groundwater](https://doi.org/10.1021/acs.est.4c03371) — Environmental Science & Technology
+- 2023: [Dimension Reduction for Fréchet Regression](https://doi.org/10.1080/01621459.2023.2277406) — Journal of the American Statistical Association
+- 2023: [Power enhancement for testing multi-factor asset pricing models via Fisher’s method](https://doi.org/10.1016/j.jeconom.2023.05.004) — Journal of Econometrics
+- 2022: [An Additive Graphical Model for Discrete Data](https://doi.org/10.1080/01621459.2022.2119983) — Journal of the American Statistical Association
+- 2022: [Fisher’s Combined Probability Test for High-Dimensional Covariance Matrices](https://doi.org/10.1080/01621459.2022.2126781) — Journal of the American Statistical Association
+- 2022: [Identification of microbial features in multivariate regression under false discovery rate control](https://doi.org/10.1016/j.csda.2022.107621) — Computational Statistics & Data Analysis
+- 2022: [Improving neural network robustness through neighborhood preserving layers](https://doi.org/10.1016/j.imavis.2022.104469) — Image and Vision Computing
+- 2022: [Model‐based clustering of semiparametric temporal exponential‐family random graph models](https://doi.org/10.1002/sta4.459) — Stat
+- 2022: [Power-Enhanced Simultaneous Test of High-Dimensional Mean Vectors and Covariance Matrices with Application to Gene-Set Testing](https://doi.org/10.1080/01621459.2022.2061354) — Journal of the American Statistical Association
+- 2022: [Riemannian Stochastic Proximal Gradient Methods for Nonsmooth Optimization over the Stiefel Manifold](http://arxiv.org/abs/2005.01209) — arXiv (Cornell University)
+- 2022: [Robust Covariance Matrix Estimation for High-Dimensional Compositional Data with Application to Sales Data Analysis](https://doi.org/10.1080/07350015.2022.2106990) — Journal of Business and Economic Statistics
+- 2022: [Robust High-Dimensional Regression with Coefficient Thresholding and Its Application to Imaging Data Analysis](https://doi.org/10.1080/01621459.2022.2142590) — Journal of the American Statistical Association
+- 2021: [A Manifold Proximal Linear Method for Sparse Spectral Clustering with Application to Single-Cell RNA Sequencing Data Analysis](https://doi.org/10.1287/ijoo.2021.0064) — INFORMS Journal on Optimization
+- 2021: [A Selective Overview of Recent Advances in Spectral Clustering and Their Applications](https://doi.org/10.1007/978-3-030-72437-5_12) — Emerging topics in statistics and biostatistics
+- 2021: [Analyzing Attention Mechanisms through Lens of Sample Complexity and Loss Landscape](https://openreview.net/pdf?id=8KhxoxKP3iL) — venue unavailable
+- 2021: [Estimating Finite Mixtures of Ordinal Graphical Models](https://doi.org/10.1007/s11336-021-09781-2) — Psychometrika
+- 2021: [Innovated Power Enhancement for Testing Multi-factor Asset Pricing Models](https://doi.org/10.2139/ssrn.3809369) — SSRN Electronic Journal
+- 2021: [Inverse moment methods for sufficient forecasting using high-dimensional predictors](https://doi.org/10.1093/biomet/asab037) — Biometrika
+- 2021: [Statisticians Engage in Gun Violence Research](https://doi.org/10.1080/2330443x.2021.1978354) — Statistics and Public Policy
 - 2020: [An Alternating Manifold Proximal Gradient Method for Sparse Principal Component Analysis and Sparse Canonical Correlation Analysis](https://doi.org/10.1287/ijoo.2019.0032) — INFORMS Journal on Optimization
 - 2020: [Assessing Contamination of Stream Networks near Shale Gas Development Using a New Geospatial Tool](https://doi.org/10.1021/acs.est.9b06761) — Environmental Science & Technology
 - 2020: [Compositional knockoff filter for high‐dimensional regression analysis of microbiome data](https://doi.org/10.1111/biom.13336) — Biometrics
 - 2020: [Diagonally Dominant Principal Component Analysis](https://doi.org/10.1080/10618600.2020.1713798) — Journal of Computational and Graphical Statistics
-- 2020: [Fisher's combined probability test for high-dimensional covariance matrices](http://arxiv.org/abs/2006.00426) — arXiv (Cornell University)
 - 2020: [Hawkesian Graphical Event Models](http://proceedings.mlr.press/v138/yu20a/yu20a.pdf) — Probabilistic Graphical Models
-- 2020: [Improving Neural Network Robustness through Neighborhood Preserving Layers](http://arxiv.org/abs/2101.11766) — arXiv (Cornell University)
 - 2020: [Nonparametric Estimation and Conformal Inference of the Sufficient Forecasting With a Diverging Number of Factors](https://doi.org/10.1080/07350015.2020.1813589) — Journal of Business and Economic Statistics
 - 2019: [An Adaptive Multivariate Two-Sample Test With Application to Microbiome Differential Abundance Analysis](https://doi.org/10.3389/fgene.2019.00350) — Frontiers in Genetics
 - 2019: [An Alternating Manifold Proximal Gradient Method for Sparse PCA and Sparse CCA](http://arxiv.org/abs/1903.11576) — arXiv (Cornell University)
@@ -62,4 +78,3 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2017: [Discovery of Causal Time Intervals](https://doi.org/10.1137/1.9781611974973.90) — Society for Industrial and Applied Mathematics eBooks
 - 2017: [Nonparametric Finite Mixture of Gaussian Graphical Models](https://doi.org/10.1080/00401706.2017.1408497) — Technometrics
 - 2017: [Sufficient forecasting using factor models](https://doi.org/10.1016/j.jeconom.2017.08.009) — Journal of Econometrics
-- 2016: [Inverse Moment Methods for Sufficient Forecasting Using High-Dimensional Predictors](https://doi.org/10.2139/ssrn.2961010) — SSRN Electronic Journal

@@ -1,6 +1,6 @@
 # Bharath K. Sriperumbudur
 
-29 attributed papers in the current PSU build.
+38 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -16,6 +16,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [Regularized Stein Variational Gradient Flow](https://doi.org/10.1007/s10208-024-09663-w) — Foundations of Computational Mathematics
 - 2024: [Shrinkage estimation of higher-order Bochner integrals](http://dx.doi.org/10.3150/23-bej1692) — Bernoulli
 - 2024: [Spectral regularized kernel two-sample tests](https://doi.org/10.1214/24-aos2383) — The Annals of Statistics
+- 2023: [Convergence analysis of kernel conjugate gradient for functional linear regression](https://doi.org/10.30970/ana.2023.1.33) — Journal of Applied and Numerical Analysis
+- 2023: [Kernel $ε$-Greedy for Multi-Armed Bandits with Covariates](http://arxiv.org/abs/2306.17329) — arXiv (Cornell University)
+- 2023: [Optimal function-on-scalar regression over complex domains](https://doi.org/10.1214/22-ejs2096) — Electronic Journal of Statistics
+- 2023: [Spectral Regularized Kernel Goodness-of-Fit Tests](http://arxiv.org/abs/2308.04561) — arXiv (Cornell University)
+- 2022: [Adversarially Robust Topological Inference](http://arxiv.org/abs/2206.01795) — arXiv (Cornell University)
+- 2022: [Approximate kernel PCA: Computational versus statistical trade-off](https://doi.org/10.1214/22-aos2204) — The Annals of Statistics
+- 2022: [Local minimax rates for closeness testing of discrete distributions](https://doi.org/10.3150/21-bej1382) — Bernoulli
+- 2021: [Cycle Consistent Probability Divergences Across Different Spaces](http://arxiv.org/abs/2111.11328) — arXiv (Cornell University)
+- 2021: [Statistical Optimality and Computational Efficiency of Nyström Kernel PCA](http://arxiv.org/abs/2105.08875) — arXiv (Cornell University)
 - 2020: [Gain with no Pain: Efficiency of Kernel-PCA by Nystrom Sampling](https://hdl.handle.net/11567/1044157) — CINECA IRIS Institutial Research Information System (University of Genoa)
 - 2020: [Mean Shrinkage Estimation for High-Dimensional Diagonal Natural Exponential Families](https://arxiv.org/pdf/2010.08071) — arXiv (Cornell University)
 - 2020: [Robust Persistence Diagrams using Reproducing Kernels](http://arxiv.org/abs/2006.10012) — arXiv (Cornell University)

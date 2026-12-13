@@ -1,6 +1,6 @@
 # Dinghao Wu
 
-69 attributed papers in the current PSU build.
+95 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -17,6 +17,23 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [H$$^2$$GNN: Graph Neural Networks with Homophilic and Heterophilic Feature Aggregations](https://doi.org/10.1007/978-981-97-5572-1_23) — Lecture notes in computer science
 - 2024: [Jailbreak Open-Sourced Large Language Models via Enforced Decoding](https://doi.org/10.18653/v1/2024.acl-long.299) — Annual Meeting of the Association for Computational Linguistics (ACL)
 - 2024: [Veiled Pathways: Investigating Covert and Side Channels Within GPU Uncore](https://doi.org/10.1109/micro61859.2024.00088) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [Adversary for Social Good: Leveraging Adversarial Attacks to Protect Personal Attribute Privacy](https://doi.org/10.1145/3614098) — ACM Transactions on Knowledge Discovery from Data
+- 2023: [Adversary for Social Good: Leveraging Attribute-Obfuscating Attack to Protect User Privacy on Social Networks](https://doi.org/10.1007/978-3-031-25538-0_37) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2023: [FusionRetro: Molecule Representation Fusion via In-Context Learning for Retrosynthetic Planning](http://arxiv.org/abs/2209.15315) — arXiv (Cornell University)
+- 2023: [Hardware Support for Constant-Time Programming](https://doi.org/10.1145/3613424.3623796) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [Hierarchical Graph Neural Network for Patient Treatment Preference Prediction with External Knowledge](https://doi.org/10.1007/978-3-031-33380-4_16) — Lecture notes in computer science
+- 2023: [Knowledge Distillation on Cross-Modal Adversarial Reprogramming for Data-Limited Attribute Inference](https://doi.org/10.1145/3543873.3587313) — ACM Web Conference (WWW)
+- 2023: [LibSteal: Model Extraction Attack Towards Deep Learning Compilers by Reversing DNN Binary Library](https://doi.org/10.5220/0011754900003464) — International Conference on Evaluation of Novel Approaches to Software Engineering
+- 2023: [On the Safety of Open-Sourced Large Language Models: Does Alignment Really Prevent Them From Being Misused?](http://arxiv.org/abs/2310.01581) — arXiv (Cornell University)
+- 2023: [Pseudo-Labeling with Graph Active Learning for Few-shot Node Classification](https://doi.org/10.1109/icdm58522.2023.00133) — Proceedings
+- 2023: [Quantifying and Mitigating Cache Side Channel Leakage with Differential Set](https://doi.org/10.1145/3622850) — Proceedings of the ACM on Programming Languages
+- 2023: [Source Code Implied Language Structure Abstraction through Backward Taint Analysis](https://doi.org/10.5220/0012129000003538) — International Conference on Software Technologies (ICSOFT)
+- 2022: [ALPHAPROG: Reinforcement Generation of Valid Programs for Compiler Fuzzing](https://doi.org/10.1609/aaai.v36i11.21527) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Detecting and Interpreting Changes in Scanning Behavior in Large Network Telescopes](https://doi.org/10.1109/tifs.2022.3211644) — IEEE Transactions on Information Forensics and Security
+- 2022: [Distilling Knowledge on Text Graph for Social Media Attribute Inference](https://doi.org/10.1145/3477495.3531968) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [FuzzBoost: Reinforcement Compiler Fuzzing](https://doi.org/10.1007/978-3-031-15777-6_20) — Lecture notes in computer science
+- 2022: [How Powerful is Implicit Denoising in Graph Neural Networks](http://arxiv.org/abs/2209.14514) — arXiv (Cornell University)
+- 2022: [Local Augmentation for Graph Neural Networks](http://arxiv.org/abs/2109.03856) — arXiv (Cornell University)
 - 2021: [Abacus: A Tool for Precise Side-Channel Analysis](https://doi.org/10.1109/icse-companion52605.2021.00110) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
 - 2021: [Abacus: Precise Side-Channel Analysis](https://doi.org/10.1109/icse43902.2021.00078) — IEEE/ACM International Conference on Software Engineering (ICSE)
 - 2021: [Characterizing AI Model Inference Applications Running in the SGX Environment](https://doi.org/10.1109/nas51552.2021.9605445) — IEEE International Conference on Networking, Architecture and Storage (NAS)
@@ -45,6 +62,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Identifying Cache-Based Side Channels through Secret-Augmented Abstract Interpretation](http://arxiv.org/abs/1905.13332) — arXiv (Cornell University)
 - 2019: [MetaHunt](https://doi.org/10.1145/3338503.3357720) — venue unavailable
 - 2019: [Xmark: Dynamic Software Watermarking Using Collatz Conjecture](https://doi.org/10.1109/tifs.2019.2908071) — IEEE Transactions on Information Forensics and Security
+- 2018: [Field experience with obfuscating million‐user iOS apps in large enterprise mobile development](https://doi.org/10.1002/spe.2648) — Software Practice and Experience
+- 2018: [From Natural Language to Programming Language](https://doi.org/10.4018/978-1-5225-5969-6.ch004) — Advances in computer and electrical engineering book series
+- 2018: [Lambda Obfuscation](https://doi.org/10.1007/978-3-319-78813-5_11) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Protecting million-user iOS apps with obfuscation](https://doi.org/10.1145/3183519.3183524) — International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2018: [RedDroid: Android Application Redundancy Customization Based on Static Analysis](https://doi.org/10.1109/issre.2018.00029) — IEEE International Symposium on Software Reliability Engineering (ISSRE)
+- 2018: [SecControl: Bridging the Gap Between Security Tools and SDN Controllers](https://doi.org/10.1007/978-3-319-78816-6_2) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Software protection on the go](https://doi.org/10.1145/3180155.3180169) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2018: [Turing Obfuscation](https://doi.org/10.1007/978-3-319-78813-5_12) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [VMHunt](https://doi.org/10.1145/3243734.3243827) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
 - 2017: [Adaptive Unpacking of Android Apps](https://doi.org/10.1109/icse.2017.40) — IEEE/ACM International Conference on Software Engineering (ICSE)
 - 2017: [Automated Synthesis of Access Control Lists](https://doi.org/10.1109/icssa.2017.26) — International Conference on Software Security and Assurance (ICSSA)
 - 2017: [BinSIM: Trace-based semantic binary diffing via system call sliced segment equivalence checking](https://atc.usenix.org/system/files/conference/usenixsecurity17/sec17-ming.pdf) — USENIX Security Symposium

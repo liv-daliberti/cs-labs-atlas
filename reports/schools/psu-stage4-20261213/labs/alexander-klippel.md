@@ -1,6 +1,6 @@
 # Alexander Klippel
 
-51 attributed papers in the current PSU build.
+54 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -46,6 +46,9 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Visualizing Natural Environments from Data in Virtual Reality: Combining Realism and Uncertainty](https://doi.org/10.1109/vr.2019.8797996) — IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
 - 2019: [Warping Space and Time-Reviving Educational Tools of the 19th Century](https://doi.org/10.1109/vr.2019.8797897) — IEEE Conference on Virtual Reality and 3D User Interfaces (VR)
 - 2019: [Where are we now? Re-visiting the Digital Earth through human-centered virtual and augmented reality geovisualization environments](https://doi.org/10.1080/17538947.2018.1560986) — International Journal of Digital Earth
+- 2018: [Acquisition and transfer of spatial knowledge during wayfinding.](https://doi.org/10.1037/xlm0000654) — Journal of Experimental Psychology Learning Memory and Cognition
+- 2018: [From Archive, to Access, to Experience––Historical Documents as a Basis for Immersive Experiences](https://doi.org/10.1080/15420353.2018.1498427) — Journal of Map & Geography Libraries
+- 2018: [Remote Studio Site Experiences: Investigating the Potential to Develop the Immersive Site Visit](https://doi.org/10.52842/conf.caadria.2018.1.421) — Proceedings of the International Conference on Computer-Aided Architectural Design Research in Asia
 - 2017: [A FRAMEWORK FOR LOW-COST MULTI-PLATFORM VR AND AR SITE EXPERIENCES](https://doi.org/10.5194/isprs-archives-xlii-2-w8-263-2017) — The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences
 - 2017: [Collaborating remotely: an evaluation of immersive capabilities on spatial experiences and team membership](https://doi.org/10.1080/17538947.2017.1381191) — International Journal of Digital Earth
 - 2017: [Developing and Evaluating VR Field Trips](https://doi.org/10.1007/978-3-319-63946-8_22) — Lecture notes in geoinformation and cartography

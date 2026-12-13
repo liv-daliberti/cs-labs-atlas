@@ -1,6 +1,6 @@
 # Peng Liu
 
-184 attributed papers in the current PSU build.
+209 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -142,6 +142,31 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Tainting-Assisted and Context-Migrated Symbolic Execution of Android Framework for Vulnerability Discovery and Exploit Generation](https://doi.org/10.1109/tmc.2019.2936561) — IEEE Transactions on Mobile Computing
 - 2019: [Towards large-scale hunting for Android negative-day malware](https://www.usenix.org/system/files/raid2019-yuan.pdf) — Recent Advances in Intrusion Detection
 - 2019: [Unsupervised multi-stage attack detection framework without details on single-stage attacks](https://doi.org/10.1016/j.future.2019.05.032) — Future Generation Computer Systems
+- 2018: [A Large-Scale Study of Android Malware Development Phenomenon on Public Malware Submission and Scanning Platform](https://doi.org/10.1109/tbdata.2018.2790439) — IEEE Transactions on Big Data
+- 2018: [A cyber security data triage operation retrieval system](https://doi.org/10.1016/j.cose.2018.02.011) — Computers & Security
+- 2018: [A policy‐centric approach to protecting OS kernel from vulnerable LKMs](https://doi.org/10.1002/spe.2576) — Software Practice and Experience
+- 2018: [Android STAR](https://doi.org/10.1145/3212480.3212503) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2018: [Assessing Attack Impact on Business Processes by Interconnecting Attack Graphs and Entity Dependency Graphs](https://doi.org/10.1007/978-3-319-95729-6_21) — Lecture notes in computer science
+- 2018: [Building a Trustworthy Execution Environment to Defeat Exploits from both Cyber Space and Physical Space for ARM](https://doi.org/10.1109/tdsc.2018.2861756) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [CryptMe: Data Leakage Prevention for Unmodified Programs on ARM Devices](https://doi.org/10.1007/978-3-030-00470-5_18) — Lecture notes in computer science
+- 2018: [Cybersecurity for digital manufacturing](https://doi.org/10.1016/j.jmsy.2018.03.006) — Journal of Manufacturing Systems
+- 2018: [Feedback control can make data structure layout randomization more cost-effective under zero-day attacks](https://doi.org/10.1186/s42400-018-0003-x) — Cybersecurity
+- 2018: [Learning From Experts’ Experience: Toward Automated Cyber Security Data Triage](https://doi.org/10.1109/jsyst.2018.2828832) — IEEE Systems Journal
+- 2018: [My Friend Leaks My Privacy](https://doi.org/10.1145/3205977.3205981) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2018: [Nonlinear Unknown Input and State Estimation Algorithm in Mobile Robots](https://arxiv.org/abs/1804.02814) — arXiv (Cornell University)
+- 2018: [Probabilistic Inference of the Stealthy Bridges between Enterprise Networks in Cloud](https://doi.org/10.4108/eai.4-1-2018.153526) — ICST Transactions on Security and Safety
+- 2018: [Retrieval of Relevant Historical Data Triage Operations in Security Operation Centers](https://doi.org/10.1007/978-3-030-04834-1_12) — Lecture notes in computer science
+- 2018: [RoboADS: Anomaly Detection Against Sensor and Actuator Misbehaviors in Mobile Robots](https://doi.org/10.1109/dsn.2018.00065) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2018: [Running OS Kernel in Separate Domains: A New Architecture for Applications and OS Services Quarantine](https://doi.org/10.1109/apsec.2018.00036) — Proceedings - Asia Pacific Software Engineering Conference/Proceedings
+- 2018: [Security-first architecture: deploying physically isolated active security processors for safeguarding the future of computing](https://doi.org/10.1186/s42400-018-0001-z) — Cybersecurity
+- 2018: [Take It or Leave It](https://doi.org/10.1145/3274694.3274733) — Annual Computer Security Applications Conference
+- 2018: [The Effect of IoT New Features on Security and Privacy: New Threats, Existing Solutions, and Challenges Yet to Be Solved](https://doi.org/10.1109/jiot.2018.2847733) — IEEE Internet of Things Journal
+- 2018: [Toward Cyberresiliency in the Context of Cloud Computing \[Resilient Security\]](https://doi.org/10.1109/msec.2018.2882122) — IEEE Security & Privacy
+- 2018: [Towards Cyber Resiliency in the Context of Cloud Computing](https://csrc.nist.gov/publications/detail/journal-article/2018/toward-cyberresiliency-in-cloud-computing) — venue unavailable
+- 2018: [Using Bayesian Networks for Probabilistic Identification of Zero-Day Attack Paths](https://doi.org/10.1109/tifs.2018.2821095) — IEEE Transactions on Information Forensics and Security
+- 2018: [Using IM-Visor to stop untrusted IME apps from stealing sensitive keystrokes](https://doi.org/10.1186/s42400-018-0007-6) — Cybersecurity
+- 2018: [VCIDS: Collaborative Intrusion Detection of Sensor and Actuator Attacks on Connected Vehicles](https://doi.org/10.1007/978-3-319-78813-5_19) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [VaultIME: Regaining User Control for Password Managers Through Auto-Correction](https://doi.org/10.1007/978-3-319-78813-5_35) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
 - 2017: [Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)](https://doi.org/10.1145/3098954.3104052) — International Conference on Availability, Reliability and Security (ARES)
 - 2017: [Attack-resilient estimation of switched nonlinear cyber-physical systems](https://doi.org/10.23919/acc.2017.7963621) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
 - 2017: [Computer-Aided Human Centric Cyber Situation Awareness](https://doi.org/10.1007/978-3-319-61152-5_1) — Lecture notes in computer science

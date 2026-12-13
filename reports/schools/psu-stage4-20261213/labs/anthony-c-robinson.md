@@ -1,6 +1,6 @@
 # Anthony C. Robinson
 
-23 attributed papers in the current PSU build.
+45 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -17,6 +17,28 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [Protected areas and disparate data: understanding geospatial data synthesis in poaching mitigation](https://doi.org/10.1080/23754931.2024.2406470) — Papers in Applied Geography
 - 2024: [Understanding How Maps Work in Infectious Disease Response](https://doi.org/10.5194/ica-abs-8-19-2024) — Abstracts of the ICA
 - 2024: [Using AI to Generate Accessibility Descriptions for Maps](https://doi.org/10.5194/ica-abs-7-139-2024) — Abstracts of the ICA
+- 2023: [Artificial intelligence and visual analytics in geographical space and cyberspace: Research opportunities and challenges](https://doi.org/10.1016/j.earscirev.2023.104438) — Earth-Science Reviews
+- 2023: [Cartography in GeoAI](https://doi.org/10.1145/3615886.3627734) — ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery (GeoAI)
+- 2023: [Geovisualization for Pollinator Decision Support with Beescape NexGen](http://dx.doi.org/10.5194/ica-abs-6-212-2023) — Abstracts of the ICA
+- 2023: [New directions for the state of the art and science in Cartography](https://doi.org/10.1080/23729333.2023.2216334) — International Journal of Cartography
+- 2023: [Sensemaking in the Wild: A Review of Practitioner Collected Geospatial Data and its Synthesis within Protected Areas for Poaching Mitigation](https://doi.org/10.1080/19475683.2023.2192761) — Annals of GIS
+- 2023: [Thematic tactile maps for accessible flood mitigation planning: design and evaluation](https://doi.org/10.1080/15230406.2023.2264747) — Cartography and Geographic Information Science
+- 2022: [Adapting mobile map application designs to map use context: a review and call for action on potential future research themes](https://doi.org/10.1080/15230406.2021.2015720) — Cartography and Geographic Information Science
+- 2022: [Characterizing user needs for Beescape: A spatial decision support tool focused on pollinator health](https://doi.org/10.1016/j.jenvman.2022.116416) — Journal of Environmental Management
+- 2022: [Evaluating User Needs for Geovisualization of Pollinator Health and Ecosystems](https://doi.org/10.5194/ica-abs-5-157-2022) — Abstracts of the ICA
+- 2022: [Large university with high COVID-19 incidence is not associated with excess cases in non-student population](https://doi.org/10.1038/s41598-022-07155-x) — Scientific Reports
+- 2022: [The impact of user characteristics of smallholder farmers on user experiences with collaborative map applications](https://doi.org/10.1371/journal.pone.0264426) — PLoS ONE
+- 2022: [Visualizing Viral Cartography with MapReverse](https://doi.org/10.1553/giscience2022_01_s91) — GI_Forum
+- 2021: [Affective Congruence in Visualization Design: Influences on Reading Categorical Maps](https://doi.org/10.1109/tvcg.2021.3050118) — IEEE Transactions on Visualization and Computer Graphics
+- 2021: [Approaches for Visualizing the Presence of Absence in Cartography](https://doi.org/10.5194/ica-abs-3-251-2021) — Abstracts of the ICA
+- 2021: [Beescape: Characterizing user needs for environmental decision support in beekeeping](https://doi.org/10.1016/j.ecoinf.2021.101366) — Ecological Informatics
+- 2021: [Passive surveillance assesses compliance with COVID-19 behavioural restrictions in a rural US county](https://doi.org/10.1017/s0950268821002107) — Epidemiology and Infection
+- 2021: [The role of user context in the design of mobile map applications](https://doi.org/10.1080/15230406.2021.1933595) — Cartography and Geographic Information Science
+- 2020: [Evaluating geovisualization for spatial learning analytics](https://doi.org/10.1080/23729333.2020.1735034) — International Journal of Cartography
+- 2019: [A Virtual Globe Using a Discrete Global Grid System to Illustrate the Modifiable Areal Unit Problem](https://doi.org/10.3138/cart.54.1.2018-0015) — Cartographica The International Journal for Geographic Information and Geovisualization
+- 2019: [Design, Dissemination, and Disinformation in Viral Maps](https://doi.org/10.5194/ica-abs-1-314-2019) — Abstracts of the ICA
+- 2019: [Designing Geovisual Analytics Environments and Displays with Humans in Mind](https://doi.org/10.3390/ijgi8120572) — ISPRS International Journal of Geo-Information
+- 2019: [Geospatial Information Visualization and Extended Reality Displays](https://doi.org/10.1007/978-981-32-9915-3_7) — Springer eBooks
 - 2018: [A brute force method for spatially-enhanced multivariate facet analysis](https://doi.org/10.1016/j.compenvurbsys.2017.12.003) — Computers Environment and Urban Systems
 - 2018: [Elements of viral cartography](https://doi.org/10.1080/15230406.2018.1484304) — Cartography and Geographic Information Science
 - 2018: [Representing the Presence of Absence in Cartography](https://doi.org/10.1080/24694452.2018.1473754) — Annals of the American Association of Geographers

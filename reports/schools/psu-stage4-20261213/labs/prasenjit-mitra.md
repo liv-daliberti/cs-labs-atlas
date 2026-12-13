@@ -1,6 +1,6 @@
 # Prasenjit Mitra
 
-64 attributed papers in the current PSU build.
+75 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -47,6 +47,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2022: [Optimization of 5G Infrastructure Deployment Through Machine Learning](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887015) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
 - 2022: [STAPI: An Automatic Scraper for Extracting Iterative Title-Text Structure from Web Documents](https://doi.org/10.63317/3qwmamgyq3tq) — Language Resources and Evaluation Conference (LREC)
 - 2022: [Toward Cleansing Backdoored Neural Networks in Federated Learning](https://doi.org/10.1109/icdcs54860.2022.00084) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2021: [AIDCOV: An Interpretable Artificial Intelligence Model for Detection of COVID-19 from Chest Radiography Images](https://doi.org/10.1145/3466690) — ACM Transactions on Management Information Systems
+- 2021: [An Analysis of Elephants' Movement Data in Sub-Saharan Africa Using Clustering](http://arxiv.org/abs/2111.03533) — arXiv (Cornell University)
+- 2021: [Are BERTs Sensitive to Native Interference in L2 Production?](https://doi.org/10.18653/v1/2021.insights-1.6) — venue unavailable
+- 2021: [Combining Hashing and Abstraction in Sparse High Dimensional Feature Spaces](https://doi.org/10.1609/aaai.v26i1.8117) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Extractive Research Slide Generation Using Windowed Labeling Ranking](https://doi.org/10.18653/v1/2021.sdp-1.11) — Workshop on Scholarly Document Processing (SDP)
+- 2021: [Interpretable machine learning for analysing heterogeneous drivers of geographic events in space-time](https://doi.org/10.1080/13658816.2021.1965608) — International Journal of Geographical Information Systems
+- 2021: [SlideGen](https://doi.org/10.1145/3469096.3474939) — ACM Symposium on Document Engineering (DocEng)
+- 2021: [Table Header Detection and Classification](https://doi.org/10.1609/aaai.v26i1.8206) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Using machine learning approach to predict short-term mortality risk of acute myocardial infarction after emergency admission](https://doi.org/10.1109/bibm52615.2021.9669473) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
 - 2020: [An integrated state-estimation framework for interdependent water and energy systems](https://doi.org/10.1016/j.jhydrol.2020.125393) — Journal of Hydrology
 - 2020: [Crisis Informatics: Human-Centered Research on Tech & Crises: A Guided Bibliography Developed by Crisis Informatics Researchers](https://hal.science/hal-02781763) — HAL (Le Centre pour la Communication Scientifique Directe)
 - 2020: [Extractive Summarizer for Scholarly Articles](http://arxiv.org/abs/2008.11290) — arXiv (Cornell University)
@@ -65,6 +74,8 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Guess What's on my Screen? Clustering Smartphone Screenshots with Active Learning](http://arxiv.org/abs/1901.02701) — arXiv (Cornell University)
 - 2019: [Read, Highlight and Summarize: A Hierarchical Neural Semantic Encoder-based Approach](http://arxiv.org/abs/1910.03177) — arXiv (Cornell University)
 - 2019: [Summarizing Situational Tweets in Crisis Scenarios: An Extractive-Abstractive Approach](https://doi.org/10.1109/tcss.2019.2937899) — IEEE Transactions on Computational Social Systems
+- 2018: [Identifying Sub-events and Summarizing Disaster-Related Information from Microblogs](https://doi.org/10.1145/3209978.3210030) — venue unavailable
+- 2018: [Visually-Enabled Active Deep Learning for (Geo) Text and Image Classification: A Review](https://doi.org/10.3390/ijgi7020065) — ISPRS International Journal of Geo-Information
 - 2017: [Damage Assessment from Social Media Imagery Data During Disasters](https://doi.org/10.1145/3110025.3110109) — IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)
 - 2017: [Robust Classification of Crisis-Related Data on Social Networks Using Convolutional Neural Networks](https://doi.org/10.1609/icwsm.v11i1.14950) — Proceedings of the International AAAI Conference on Web and Social Media
 - 2016: [Enabling Rapid Classification of Social Media Communications During Crises](https://doi.org/10.4018/ijiscram.2016070101) — International Journal of Information Systems for Crisis Response and Management

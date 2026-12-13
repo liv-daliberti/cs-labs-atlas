@@ -1,6 +1,6 @@
 # Aleksandra B. Slavkovic
 
-23 attributed papers in the current PSU build.
+31 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -9,6 +9,14 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2025: [Gaussian Differentially Private Human Faces Under a Face Radial Curve Representation](http://arxiv.org/abs/2409.08301) — arXiv (Cornell University)
 - 2024: [Differentially Private Quantile Regression](https://doi.org/10.1007/978-3-031-69651-0_2) — Lecture notes in computer science
 - 2024: [Launching the Society for Privacy and Confidentiality Research to Own the Journal of Privacy and Confidentiality](https://doi.org/10.29012/jpc.939) — Journal of Privacy and Confidentiality
+- 2023: [Assessing Utility of Differential Privacy for RCTs](http://arxiv.org/abs/2309.14581) — arXiv (Cornell University)
+- 2022: [A Latent Class Modeling Approach for Differentially Private Synthetic Data for Contingency Tables](https://doi.org/10.29012/jpc.768) — Journal of Privacy and Confidentiality
+- 2022: [Consistent Spectral Clustering of Network Block Models under Local Differential Privacy](https://doi.org/10.29012/jpc.811) — Journal of Privacy and Confidentiality
+- 2022: [Formal Privacy for Partially Private Data](http://arxiv.org/abs/2204.01102) — arXiv (Cornell University)
+- 2022: [Perturbed M-Estimation: A Further Investigation of Robust Statistics for Differential Privacy](https://doi.org/10.1007/978-3-030-75460-0_19) — Springer series in the data sciences
+- 2022: [Statistical Data Privacy: A Song of Privacy and Utility](https://doi.org/10.1146/annurev-statistics-033121-112921) — Annual Review of Statistics and Its Application
+- 2021: [Automatable Distributed Regression Analysis of Vertically Partitioned Data Facilitated by PopMedNet: Feasibility and Enhancement Study](https://doi.org/10.2196/21459) — JMIR Medical Informatics
+- 2021: [Exact Privacy Guarantees for Markov Chain Implementations of the Exponential Mechanism with Artificial Atoms](http://arxiv.org/abs/2204.01132) — arXiv (Cornell University)
 - 2020: [Differentially Private Inference for Binomial Data](https://doi.org/10.29012/jpc.725) — Journal of Privacy and Confidentiality
 - 2020: [Formal Privacy for Modern Nonparametric Statistics](https://doi.org/10.1080/09332480.2020.1847959) — CHANCE
 - 2020: [How to Achieve Optimal Statistical Inference under Formal Privacy](https://doi.org/10.5281/zenodo.4122300) — Zenodo (CERN European Organization for Nuclear Research)

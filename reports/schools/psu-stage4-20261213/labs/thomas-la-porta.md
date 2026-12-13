@@ -1,6 +1,6 @@
 # Thomas La Porta
 
-108 attributed papers in the current PSU build.
+121 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -78,6 +78,19 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Optimizing 5G Performance by Reallocating Unused Resources](https://doi.org/10.1109/icccn.2019.8847091) — International Conference on Computer Communication and Networks (ICCCN)
 - 2019: [PicSys: Energy-Efficient Fast Image Search on Distributed Mobile Networks](https://doi.org/10.1109/tmc.2019.2963150) — IEEE Transactions on Mobile Computing
 - 2019: [Poster: a minimally disruptive network reconfiguration approach in SDN](https://doi.org/10.23919/ifipnetworking46909.2019.8999448) — IFIP Networking Conference (IFIP Networking)
+- 2018: [A Computing Platform for Video Crowdprocessing Using Deep Learning](https://doi.org/10.1109/infocom.2018.8486406) — venue unavailable
+- 2018: [A Framework for MIMO-based Packet Header Obfuscation](https://doi.org/10.1109/infocom.2018.8486370) — venue unavailable
+- 2018: [Balancing distributed analytics' energy consumption using physics-inspired models](https://doi.org/10.1117/12.2304485) — venue unavailable
+- 2018: [CrowdVision: A Computing Platform for Video Crowdprocessing Using Deep Learning](https://doi.org/10.1109/tmc.2018.2864212) — IEEE Transactions on Mobile Computing
+- 2018: [Fast Network Configuration in Software Defined Networking](https://doi.org/10.1109/tnsm.2018.2874051) — IEEE Transactions on Network and Service Management
+- 2018: [It's Hard to Share: Joint Service Placement and Request Scheduling in Edge Clouds with Sharable and Non-Sharable Resources](https://doi.org/10.1109/icdcs.2018.00044) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2018: [Learning Service Semantics for Self-Organization in Distributed Environments: Concepts and Research Directions](https://doi.org/10.1109/milcom.2018.8599809) — IEEE Military Communications Conference (MILCOM)
+- 2018: [Mission-Oriented Security Model, Incorporating Security Risk, Cost and Payout](https://doi.org/10.1007/978-3-030-01704-0_11) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Mitigation and Recovery From Cascading Failures in Interdependent Networks Under Uncertainty](https://doi.org/10.1109/tcns.2018.2843168) — IEEE Transactions on Control of Network Systems
+- 2018: [On Progressive Network Recovery From Massive Failures Under Uncertainty](https://doi.org/10.1109/tnsm.2018.2880155) — IEEE Transactions on Network and Service Management
+- 2018: [On the Design of Resource Allocation Algorithms for Low-Latency Video Analytics](https://doi.org/10.1109/milcom.2018.8599750) — IEEE Military Communications Conference (MILCOM)
+- 2018: [On the Detection of Adaptive Side-Channel Attackers in Cloud Environments](https://doi.org/10.1109/glocom.2018.8647868) — Globecom
+- 2018: [Parsimonious Tomography](https://doi.org/10.1145/3199524.3199533) — ACM SIGMETRICS Performance Evaluation Review
 - 2017: [Adversarial Network Forensics in Software Defined Networking](https://doi.org/10.1145/3050220.3050223) — Symposium on SDN Research
 - 2017: [Autonomous Mobile Sensor Placement in Complex Environments](https://doi.org/10.1145/3050439) — ACM Transactions on Autonomous and Adaptive Systems
 - 2017: [Coalitions of things: supporting ISR tasks via internet of things approaches](https://doi.org/10.1117/12.2266460) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE

@@ -1,6 +1,6 @@
 # Guido Cervone
 
-59 attributed papers in the current PSU build.
+68 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -23,6 +23,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2023: [Growing season convective systems in the US Corn Belt in relation to land use-land cover and synoptic patterns](https://doi.org/10.1007/s00704-023-04794-6) — Theoretical and Applied Climatology
 - 2023: [Machine Learning Weather Analogs for Near-Surface Variables](http://dx.doi.org/10.1007/s10546-022-00779-6) — Boundary-Layer Meteorology
 - 2023: [Multiscale Observation Product (MOP) for Temporal Flood Inundation Mapping of the 2015 Dallas Texas Flood](https://doi.org/10.3390/rs15061615) — Remote Sensing
+- 2022: [A Machine Learning Approach for Mining the Multidimensional Impact of Urban Form on Community Scale Energy Consumption in Cities](https://doi.org/10.1007/978-3-030-90625-2_36) — Springer eBooks
+- 2022: [A comparative study of deep learning-based time-series forecasting techniques for fine-scale urban extreme heat prediction using Internet of Things observations](https://doi.org/10.1016/b978-0-323-91166-5.00014-8) — Elsevier eBooks
+- 2022: [A new hourly dataset for photovoltaic energy production for the continental USA](https://doi.org/10.1016/j.dib.2022.107824) — Data in Brief
+- 2021: [A Bayesian Approach to Estimate the Spatial Distribution of Crowdsourced Radiation Measurements around Fukushima](https://doi.org/10.3390/ijgi10120822) — ISPRS International Journal of Geo-Information
+- 2021: [Assessing boundary condition and parametric uncertainty in numerical-weather-prediction-modeled, long-term offshore wind speed through machine learning and analog ensemble](https://doi.org/10.5194/wes-6-1363-2021) — Wind energy science
+- 2021: [NAM-NMM Temperature Downscaling Using Personal Weather Stations to Study Urban Heat Hazards](https://doi.org/10.3390/geohazards2030014) — GeoHazards
+- 2021: [Quantifying Linkages between Navigational Conditions and Maritime Traffic in the Arctic Ocean](https://doi.org/10.1002/essoar.10509537.1) — venue unavailable
+- 2021: [Using Long Short-Term Memory (LSTM) and Internet of Things (IoT) for Localized Surface Temperature Forecasting in an Urban Environment](https://doi.org/10.1109/access.2021.3116809) — IEEE Access
+- 2021: [Weather Analogs with a Machine Learning Similarity Metric for Renewable Resource Forecasting](http://arxiv.org/abs/2103.04530) — arXiv (Cornell University)
 - 2020: [Automatic Detection of Volcanic Surface Deformation Using Deep Learning](https://doi.org/10.1029/2020jb019840) — Journal of Geophysical Research Solid Earth
 - 2020: [Automatic atmospheric correction for shortwave hyperspectral remote sensing data using a time-dependent deep neural network](https://doi.org/10.31223/osf.io/jhqvz) — venue unavailable
 - 2020: [Changes in air quality and human mobility in the USA during the COVID-19 pandemic](https://doi.org/10.1007/s42865-020-00019-0) — Bulletin of Atmospheric Science and Technology

@@ -1,6 +1,6 @@
 # Matthew Reimherr
 
-39 attributed papers in the current PSU build.
+57 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -15,6 +15,24 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2024: [On Hypothesis Transfer Learning of Functional Linear Models](http://arxiv.org/abs/2206.04277) — arXiv (Cornell University)
 - 2024: [Pure Differential Privacy for Functional Summaries with a Laplace-like Process](http://arxiv.org/abs/2309.00125) — arXiv (Cornell University)
 - 2024: [Smoothness Adaptive Hypothesis Transfer Learning](http://arxiv.org/abs/2402.14966) — arXiv (Cornell University)
+- 2023: [Differentially Private Synthetic Heavy-tailed Data](http://arxiv.org/abs/2309.02416) — arXiv (Cornell University)
+- 2023: [Fast and fair simultaneous confidence bands for functional parameters](https://doi.org/10.1093/jrsssb/qkad026) — Journal of the Royal Statistical Society Series B (Statistical Methodology)
+- 2023: [Modern non-linear function-on-function regression](https://doi.org/10.1007/s11222-023-10299-z) — Statistics and Computing
+- 2023: [Nonlinear Functional Modeling Using Neural Networks](https://doi.org/10.1080/10618600.2023.2165498) — Journal of Computational and Graphical Statistics
+- 2023: [Optimal function-on-scalar regression over complex domains](https://doi.org/10.1214/22-ejs2096) — Electronic Journal of Statistics
+- 2022: [A machine learning approach to classification for traders in financial markets](https://doi.org/10.1002/sta4.465) — Stat
+- 2022: [Formal Privacy for Partially Private Data](http://arxiv.org/abs/2204.01102) — arXiv (Cornell University)
+- 2022: [Highly Irregular Functional Generalized Linear Regression with Electronic Health Records](https://doi.org/10.1111/rssc.12556) — Journal of the Royal Statistical Society Series C (Applied Statistics)
+- 2022: [The Use of Brexpiprazole Combined With a Stimulant in Adults With Treatment-Resistant Attention-Deficit/Hyperactivity Disorder](https://doi.org/10.1097/jcp.0000000000001592) — Journal of Clinical Psychopharmacology
+- 2021: [A Highly-Efficient Group Elastic Net Algorithm with an Application to Function-On-Scalar Regression](https://openreview.net/forum?id=U7M1yp1vJ8) — neural information processing systems
+- 2021: [Adaptive function-on-scalar regression with a smoothing elastic net](https://doi.org/10.1016/j.jmva.2021.104765) — Journal of Multivariate Analysis
+- 2021: [Constructing a polygenic risk score for childhood obesity using functional data analysis](https://doi.org/10.1016/j.ecosta.2021.10.014) — Econometrics and Statistics
+- 2021: [Differential Privacy Over Riemannian Manifolds](http://arxiv.org/abs/2111.02516) — arXiv (Cornell University)
+- 2021: [Exact Privacy Guarantees for Markov Chain Implementations of the Exponential Mechanism with Artificial Atoms](http://arxiv.org/abs/2204.01132) — arXiv (Cornell University)
+- 2021: [Metabolomic profiling of stool of two‐year old children from the INSIGHT study reveals links between butyrate and child weight outcomes](https://doi.org/10.1111/ijpo.12833) — Pediatric Obesity
+- 2021: [Prior Sample Size Extensions for Assessing Prior Impact and Prior-Likelihood Discordance](https://doi.org/10.1111/rssb.12414) — Journal of the Royal Statistical Society Series B (Statistical Methodology)
+- 2021: [Psychometric data and versions of the Wender Utah Rating Scale including the WURS-25 & WURS-45](https://doi.org/10.1016/j.dib.2021.107232) — Data in Brief
+- 2021: [Wender Utah Rating Scale: Psychometrics, clinical utility and implications regarding the elements of ADHD](https://doi.org/10.1016/j.jpsychires.2021.01.013) — Journal of Psychiatric Research
 - 2020: [An Efficient Semi-smooth Newton Augmented Lagrangian Method for Elastic Net](http://arxiv.org/abs/2006.03970) — arXiv (Cornell University)
 - 2020: [Feature selection for generalized varying coefficient mixed-effect models with application to obesity GWAS](https://doi.org/10.1214/19-aoas1310) — The Annals of Applied Statistics
 - 2020: [Formal Privacy for Modern Nonparametric Statistics](https://doi.org/10.1080/09332480.2020.1847959) — CHANCE

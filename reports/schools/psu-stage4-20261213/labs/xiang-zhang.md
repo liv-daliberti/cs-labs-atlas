@@ -1,6 +1,6 @@
 # Xiang Zhang
 
-67 attributed papers in the current PSU build.
+72 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -63,6 +63,11 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [On Generating Dominators of Customer Preferences](https://doi.org/10.1109/bigdata47090.2019.9006194) — IEEE International Conference on Big Data (BigData)
 - 2019: [Sparse Regression Models for Unraveling Group and Individual Associations in eQTL Mapping](https://doi.org/10.1007/978-1-0716-0026-9_8) — Methods in molecular biology
 - 2019: [Spatio-Temporal Attentive RNN for Node Classification in Temporal Attributed Graphs](https://doi.org/10.24963/ijcai.2019/548) — International Joint Conference on Artificial Intelligence
+- 2018: [Co-Regularized Deep Multi-Network Embedding](https://doi.org/10.1145/3178876.3186113) — venue unavailable
+- 2018: [Dual-regularized one-class collaborative filtering with implicit feedback](https://doi.org/10.1007/s11280-018-0574-1) — World Wide Web
+- 2018: [Local Graph Clustering by Multi-network Random Walk with Restart](https://doi.org/10.1007/978-3-319-93040-4_39) — Lecture notes in computer science
+- 2018: [On Multi-query Local Community Detection](https://doi.org/10.1109/icdm.2018.00016) — Proceedings
+- 2018: [The multi-walker chain and its application in local community detection](https://doi.org/10.1007/s10115-018-1247-1) — Knowledge and Information Systems
 - 2017: [Automated Medical Diagnosis by Ranking Clusters Across the Symptom-Disease Network](https://doi.org/10.1109/icdm.2017.130) — Proceedings
 - 2017: [ComClus: A Self-Grouping Framework for Multi-Network Clustering](https://doi.org/10.1109/tkde.2017.2771762) — IEEE Transactions on Knowledge and Data Engineering
 - 2017: [Cross-Network Clustering and Cluster Ranking for Medical Diagnosis](https://doi.org/10.1109/icde.2017.65) — Proceedings - International Conference on Data Engineering

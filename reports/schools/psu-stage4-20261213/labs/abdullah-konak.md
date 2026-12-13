@@ -1,6 +1,6 @@
 # Abdullah Konak
 
-28 attributed papers in the current PSU build.
+46 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -20,6 +20,24 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2025: [The power of belonging: engaging underrepresented students in innovation pathways](https://doi.org/10.1007/s41959-025-00140-1) — Entrepreneurship Education
 - 2025: [Usability of agricultural drought vulnerability and resilience indicators in planning strategies for small farms: A principal component approach](https://doi.org/10.1016/j.cliser.2025.100569) — Climate Services
 - 2025: [WIP: Understanding Student Motivations in Innovation Ecosystems](https://doi.org/10.1109/fie63693.2025.11328254) — 2022 IEEE Frontiers in Education Conference (FIE)
+- 2024: [A Lightweight Collaborative Virtual Computer Laboratory for Cybersecurity Education](https://doi.org/10.18260/1-2--29244) — ASEE Mid-Atlantic Section Spring Conference
+- 2024: [Assessment of Progressive Learning of Ethics in Engineering Students Based on the Model of Domain Learning](http://dx.doi.org/10.18260/1-2--29367) — venue unavailable
+- 2024: [Augmenting Critical Thinking Skills in Programming Education through Leveraging Chat GPT: Analysis of its Opportunities and Consequences](https://doi.org/10.18260/1-2--45117) — venue unavailable
+- 2024: [Board 420: Using a Situational Leadership Framework to Understand the Role of Mentors in Cultivating Innovative Thinking Skills in STEM Education](https://doi.org/10.18260/1-2--42755) — ASEE Annual Conference & Exposition
+- 2024: [Brief communication: Lessons learned and experiences gained from building up a global survey on societal resilience to changing droughts](https://doi.org/10.5194/nhess-24-2165-2024) — Natural hazards and earth system sciences
+- 2024: [Challenges Experienced in Innovation Competitions and Programs from Student Perspectives](https://doi.org/10.18260/1-2--45708) — ASEE Mid-Atlantic Section Spring Conference
+- 2024: [Comparative Analysis of Human versus AI-Generated Codes Regarding the Challenges Faced by Students in Innovation Competitions and Programs](https://doi.org/10.18260/1-2--49429) — venue unavailable
+- 2024: [Decoding Challenges in Organizing Innovation Competitions and Programs: A Thematic Analysis of Interviews with Organizers](http://dx.doi.org/10.18260/1-2--45710) — ASEE Mid-Atlantic Section Spring Conference
+- 2024: [Enhancing student learning in innovation competitions and programs](https://doi.org/10.1080/03043797.2024.2394945) — European Journal of Engineering Education
+- 2024: [Entrepreneurial Mindset & Innovative Thinking Skills](https://doi.org/10.18260/1-2--45066) — venue unavailable
+- 2024: [Exploring Students’ Perceived Values, Cost, and Barriers for Inclusive and Diverse Entrepreneurial Ecosystems](https://doi.org/10.1177/25151274241263070) — Entrepreneurship Education and Pedagogy
+- 2024: [Fostering Innovation Mindset through Student Innovation Competitions and Programs](https://doi.org/10.18260/1-2--45065) — venue unavailable
+- 2024: [Fostering Interest and Knowledge in the Information Security Industry for K-12 Students Using Virtual Machines](http://dx.doi.org/10.18260/1-2--29379) — venue unavailable
+- 2024: [Innovation Competitions in STEM Education: A Comprehensive Analysis of Attributes and Student Experiences](https://doi.org/10.1109/isec61299.2024.10664927) — IEEE Integrated STEM Education Conference (ISEC)
+- 2024: [Solving Sequential Competitive Facility Location Challenges: Using Parallel Genetic Algorithms](http://dx.doi.org/10.1109/smartcomp61445.2024.00052) — IEEE International Conference on Smart Computing
+- 2024: [The Role of Mentors in Student Innovation Competitions and Programs](https://doi.org/10.18260/1-2--44686) — venue unavailable
+- 2024: [Virtual Creative Problem-solving Workshops](https://doi.org/10.18260/1-2--38012) — ASEE Annual Conference & Exposition
+- 2024: [WIP: Belonging Matters: Exploring Student Engagement in Innovation Ecosystems](https://doi.org/10.1109/fie61694.2024.10893478) — 2022 IEEE Frontiers in Education Conference (FIE)
 - 2023: [Best Practices for Cultivating Innovative Thinking Skills in Innovation Competitions and Programs](https://doi.org/10.1109/fie58773.2023.10343440) — 2022 IEEE Frontiers in Education Conference (FIE)
 - 2023: [Building Inclusive Student Innovation Competitions, Exhibitions, and Training Programs](https://doi.org/10.24251/hicss.2023.578) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
 - 2023: [Designing Facilities to Improve Flexibility: Zone-based Dynamic Facility Layout with Embedded Input/Output Points](http://arxiv.org/abs/2309.02453) — arXiv (Cornell University)

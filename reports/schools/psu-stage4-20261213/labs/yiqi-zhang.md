@@ -1,6 +1,6 @@
 # Yiqi Zhang
 
-42 attributed papers in the current PSU build.
+45 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -10,6 +10,9 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2026: [Simulated, Real World, and Preferred Driving Styles: Passenger Perceptions of Robotaxi Aggressiveness and Trust](https://doi.org/10.1177/10711813261485953) — Proceedings of the Human Factors and Ergonomics Society Annual Meeting
 - 2026: [Training Drivers in Advanced Driver Assistance Systems: How Training Content Shapes Driver Knowledge, Decision-Making, and Performance](https://doi.org/10.1177/03611981261431732) — Transportation Research Record Journal of the Transportation Research Board
 - 2026: [When Automated Vehicles Cannot Retaliate: Driver-Initiated Takeover Under Aggression in Mixed Traffic](https://doi.org/10.1177/10711813261484482) — Proceedings of the Human Factors and Ergonomics Society Annual Meeting
+- 2025: [Mitigating aggression toward AVs in mixed traffic: Effects of automated driving styles and human driving styles](https://doi.org/10.1016/j.trf.2025.103431) — Transportation Research Part F Traffic Psychology and Behaviour
+- 2025: [Understanding driver response to multi-stage takeover requests across varied modalities: A computational cognitive modeling approach](https://doi.org/10.1016/j.trc.2025.105114) — Transportation Research Part C Emerging Technologies
+- 2025: [When there is no rush to take over: evaluating multi-stage takeover request designs in conditionally automated driving](https://doi.org/10.1016/j.trf.2025.103465) — Transportation Research Part F Traffic Psychology and Behaviour
 - 2024: [Development and classification of autonomous vehicle’s ambiguous driving scenario](https://doi.org/10.1016/j.aap.2024.107501) — Accident Analysis & Prevention
 - 2024: [Driver Situation Awareness for Regaining Control from Conditionally Automated Vehicles: A Systematic Review of Empirical Studies](https://doi.org/10.1177/00187208241272071) — Human Factors The Journal of the Human Factors and Ergonomics Society
 - 2023: [Analyzing Driver Strategy for Scheduled Takeovers Under the Effect of Multi-stage Takeover Request Design](https://doi.org/10.1177/21695067231192422) — Proceedings of the Human Factors and Ergonomics Society Annual Meeting

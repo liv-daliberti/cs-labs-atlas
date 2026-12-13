@@ -1,9 +1,23 @@
 # Zhenhui Jessie Li
 
-35 attributed papers in the current PSU build.
+57 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
+- 2025: [Learning Urban Climate Dynamics via Physics-Guided Urban Surface–Atmosphere Interactions](https://doi.org/10.52202/085713-4194) — neural information processing systems
+- 2022: [Bayesian Model-Based Offline Reinforcement Learning for Product Allocation](https://doi.org/10.1609/aaai.v36i11.21523) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [HMES: A Scalable Human Mobility and Epidemic Simulation System with Fast Intervention Modeling](http://dx.doi.org/10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00085) — venue unavailable
+- 2021: [App2Vec: Context-Aware Application Usage Prediction](https://doi.org/10.1145/3451396) — ACM Transactions on Knowledge Discovery from Data
+- 2021: [Boosting Offline Reinforcement Learning with Residual Generative Modeling](https://doi.org/10.24963/ijcai.2021/492) — venue unavailable
+- 2021: [Functionally Regionalized Knowledge Transfer for Low-resource Drug Discovery](https://openreview.net/pdf?id=Dti5bw14YZF) — neural information processing systems
+- 2021: [How Do We Move: Modeling Human Movement with System Dynamics](https://doi.org/10.1609/aaai.v35i5.16571) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Knowledge-based Residual Learning](https://doi.org/10.24963/ijcai.2021/228) — venue unavailable
+- 2021: [Learning to Route via Theory-Guided Residual Network](http://arxiv.org/abs/2105.08279) — arXiv (Cornell University)
+- 2021: [Learning to Simulate on Sparse Trajectory Data](https://doi.org/10.1007/978-3-030-67667-4_32) — Lecture notes in computer science
+- 2021: [Neural Utility Functions](https://doi.org/10.1609/aaai.v35i9.16966) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Objective-aware Traffic Simulation via Inverse Reinforcement Learning](https://doi.org/10.24963/ijcai.2021/519) — venue unavailable
+- 2021: [Rebuilding City-Wide Traffic Origin Destination from Road Speed Data](https://doi.org/10.1109/icde51399.2021.00033) — Proceedings - International Conference on Data Engineering
+- 2021: [Recent Advances in Reinforcement Learning for Traffic Signal Control](https://doi.org/10.1145/3447556.3447565) — ACM SIGKDD Explorations Newsletter
 - 2020: [Few-Shot Knowledge Graph Completion](https://doi.org/10.1609/aaai.v34i03.5698) — Proceedings of the AAAI Conference on Artificial Intelligence
 - 2020: [Graph Few-Shot Learning via Knowledge Transfer](https://doi.org/10.1609/aaai.v34i04.6142) — Proceedings of the AAAI Conference on Artificial Intelligence
 - 2020: [Learning to Simulate Vehicle Trajectories from Demonstrations](https://doi.org/10.1109/icde48307.2020.00179) — Proceedings - International Conference on Data Engineering
@@ -27,6 +41,14 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Targeted Knowledge Transfer for Learning Traffic Signal Plans](https://doi.org/10.1007/978-3-030-16145-3_14) — Lecture notes in computer science
 - 2019: [Targeted Source Detection for Environmental Data](http://arxiv.org/abs/1908.11056) — arXiv (Cornell University)
 - 2019: [Unsupervised Representation Learning of Spatial Data via Multimodal Embedding](https://doi.org/10.1145/3357384.3358001) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Context-Aware Location Annotation on Mobility Records Through User Grouping](https://doi.org/10.1007/978-3-319-93040-4_46) — Lecture notes in computer science
+- 2018: [DRN](https://doi.org/10.1145/3178876.3185994) — venue unavailable
+- 2018: [Deep Multi-View Spatial-Temporal Network for Taxi Demand Prediction](https://doi.org/10.1609/aaai.v32i1.11836) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Detecting Outliers in Data with Correlated Measures](https://doi.org/10.1145/3269206.3271798) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [Inferring Mobility Relationship via Graph Embedding](https://doi.org/10.1145/3264957) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2018: [IntelliLight](https://doi.org/10.1145/3219819.3220096) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2018: [Representation Learning for Large-Scale Dynamic Networks](https://doi.org/10.1007/978-3-319-91458-9_32) — Lecture notes in computer science
+- 2018: [Scientist–Nonscientist Teams Explore Methane Sources in Streams Near Oil/Gas Development](https://doi.org/10.1111/j.1936-704x.2018.03286.x) — Journal of Contemporary Water Research & Education
 - 2017: [ACM TIST Special Issue on Urban Intelligence](https://doi.org/10.1145/3154942) — ACM Transactions on Intelligent Systems and Technology
 - 2017: [Contextual Spatial Outlier Detection with Metric Learning](https://doi.org/10.1145/3097983.3098143) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
 - 2017: [Discovery of Causal Time Intervals](https://doi.org/10.1137/1.9781611974973.90) — Society for Industrial and Applied Mathematics eBooks

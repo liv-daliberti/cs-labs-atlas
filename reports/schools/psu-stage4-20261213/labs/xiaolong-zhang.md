@@ -1,6 +1,6 @@
 # Xiaolong Zhang
 
-35 attributed papers in the current PSU build.
+44 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
@@ -29,6 +29,15 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2019: [Dual Aptamer-Functionalized in Situ Injectable Fibrin Hydrogel for Promotion of Angiogenesis via Codelivery of Vascular Endothelial Growth Factor and Platelet-Derived Growth Factor-BB](https://doi.org/10.1021/acsami.9b02462) — ACS Applied Materials & Interfaces
 - 2019: [Understanding Behavioural Conflict between the Drivers and Adaptive Cruise Control (ACC) System in Cut-in Scenario](https://doi.org/10.5220/0008053600970103) — International Conference on Computer-Human Interaction Research and Applications (CHIRA)
 - 2019: [User-defined gesture interaction for in-vehicle information systems](https://doi.org/10.1007/s11042-019-08075-1) — Multimedia Tools and Applications
+- 2018: [An Automated Segmentation Method for Lung Parenchyma Image Sequences Based on Fractal Geometry and Convex Hull Algorithm](https://doi.org/10.3390/app8050832) — Applied Sciences
+- 2018: [Community-Based Recommendation for Cold-Start Problem: A Case Study of Reciprocal Online Dating Recommendation](https://doi.org/10.1007/978-3-319-78196-9_10) — Lecture notes in social networks
+- 2018: [Interaction paradigm in intelligent systems](https://doi.org/10.1360/n112017-00217) — Scientia Sinica Informationis
+- 2018: [MessageLens: A Visual Analytics System to Support Multifaceted Exploration of MOOC Forum Discussions](https://doi.org/10.1016/j.visinf.2018.04.005) — Visual Informatics
+- 2018: [Seeking common ground while reserving differences in gesture elicitation studies](https://doi.org/10.1007/s11042-018-6853-0) — Multimedia Tools and Applications
+- 2018: [Structure-Based Suggestive Exploration: A New Approach for Effective Exploration of Large Networks](https://doi.org/10.1109/tvcg.2018.2865139) — IEEE Transactions on Visualization and Computer Graphics
+- 2018: [The Gesture Disagreement Problem in Free-hand Gesture Interaction](https://doi.org/10.1080/10447318.2018.1510607) — International Journal of Human-Computer Interaction
+- 2018: [Understanding the Uncertainty in 1D Unidirectional Moving Target Selection](https://doi.org/10.1145/3173574.3173811) — CHI Conference on Human Factors in Computing Systems
+- 2018: [User-defined gesture interaction for immersive VR shopping applications](https://doi.org/10.1080/0144929x.2018.1552313) — Behaviour and Information Technology
 - 2017: [A segmentation method for lung nodule image sequences based on superpixels and density-based spatial clustering of applications with noise](https://doi.org/10.1371/journal.pone.0184290) — PLoS ONE
 - 2017: [E-Map: A Visual Analytics Approach for Exploring Significant Event Evolutions in Social Media](https://doi.org/10.1109/vast.2017.8585638) — IEEE Conference on Visual Analytics Science and Technology (VAST)
 - 2017: [EnseWing](https://doi.org/10.1145/3025453.3025583) — CHI Conference on Human Factors in Computing Systems

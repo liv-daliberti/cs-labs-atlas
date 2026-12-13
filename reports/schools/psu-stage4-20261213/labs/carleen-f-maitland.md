@@ -1,9 +1,11 @@
 # Carleen F. Maitland
 
-19 attributed papers in the current PSU build.
+25 attributed papers in the current PSU build.
 
 Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
 
+- 2024: [HCI, Mobility Justice, and Migration in the Face of Climate Crisis](https://doi.org/10.1145/3678884.3681830) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2022: [Digital Platform Use for Refugee Crisis Response](http://dx.doi.org/10.1145/3572334.3572376) — venue unavailable
 - 2021: [Agency and Extraction in Emerging Industrial Drone Applications](https://doi.org/10.1145/3432932) — Proceedings of the ACM on Human-Computer Interaction
 - 2021: [Exploring the relationship between information and communication technology collective behaviors and sense of community: an urban refugee analysis](https://doi.org/10.1108/itp-03-2020-0112) — Information Technology and People
 - 2021: [Information Sources and Anxiety among Refugees in Kenya during COVID-19](http://arxiv.org/abs/2108.09935) — arXiv (Cornell University)
@@ -13,6 +15,10 @@ Attribution is provisional until the later identity and paper audits pass. See t
 - 2020: [The Expression of Power in ICT's Knowledge Enterprise](https://doi.org/10.1145/3392561.3397580) — International Conference on Information and Communication Technologies and Development (ICTD)
 - 2019: [Dynamics of technological mediation](https://doi.org/10.1145/3287098.3287121) — International Conference on Information and Communication Technologies and Development (ICTD)
 - 2019: [The built environment and Syrian refugee integration in Turkey](https://doi.org/10.1145/3356991.3365472) — venue unavailable
+- 2018: [A Cellular Network Radio Access Performance Measurement System: Results from a Ugandan Refugee Settlements Field Trial](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3141865) — SSRN Electronic Journal
+- 2018: [I Legal, Social, and Information Science Perspectives](https://ieeexplore.ieee.org/document/8555204/) — venue unavailable
+- 2018: [Now You See It, Now You Don’t: Digital Connectivity in Marginalized Communities](https://doi.org/10.1109/mc.2018.2701624) — Computer
+- 2018: [Wireless Network Recovery Following Natural Disaster: Puerto Rico after Hurricane Maria](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID3182928_code395832.pdf?abstractid=3142393&mirid=1) — SSRN Electronic Journal
 - 2017: [Balancing Security and Other Requirements in Hastily Formed Networks: The Case of the Syrian Refugee Response](https://doi.org/10.2139/ssrn.2944147) — SSRN Electronic Journal
 - 2017: [Bringing Community Back to Community Health Worker Studies: Community interactions, data collection, and health information flows](https://doi.org/10.15353/joci.v13i3.3329) — The Journal of Community Informatics
 - 2017: [Community Building with Co-located Social Media](https://doi.org/10.1145/3136560.3136580) — International Conference on Information and Communication Technologies and Development (ICTD)
