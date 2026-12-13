@@ -1688,8 +1688,31 @@ def faculty_basis_cms_profile(p, domain):
     return None
 
 
+def modal_website_links(kit, row, base, names):
+    """Follow only the uniquely named directory trigger's own modal."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(row.get('content') or b'', 'html.parser')
+    triggers = soup.select('[data-reveal-id]')
+    if not triggers:
+        return None
+    ids = {a.get('data-reveal-id') for a in triggers
+           if any(kit.names.match_one(a.get_text(' ', strip=True), n) for n in names)
+           or any(kit.names.match_one(im.get('alt') or '', n) for im in a.find_all('img') for n in names)}
+    if len(ids) != 1:
+        return []
+    targets = soup.find_all(id=next(iter(ids)))
+    if len(targets) != 1:
+        return []
+    return [(urljoin(base, a['href']), a.get_text(' ', strip=True))
+            for a in targets[0].find_all('a', href=True)
+            if WEBWORD.search(a.get_text(' ', strip=True))]
+
+
 def profile_outgoing_links(kit, row, base, names):
-    """An alumni roster at a name-bearing URL still contains several people."""
+    """Keep directory links inside the native person’s own card or modal."""
+    modal = modal_website_links(kit, row, base, names)
+    if modal is not None:
+        return modal
     if re.search(r'/(?:people|members)/(?:alumni|former)(?:[-/]|$)', urlsplit(base).path, re.I):
         return card_website_links(kit, row, base, names)
     return list(dict.fromkeys(site_links(kit, row, base) + printed_profile_homepages(row.get('content') or b'')))

@@ -73,10 +73,14 @@ def gate_related(w, gate, joint=None):
     a separate direct primary entry and the authorship's own raw text remain. Related entries retain the
     existing raw-text or documented joint-appointment exception. Joint appointments never override exclusion.
     Three-item gates remain accepted for callers using the original related-only interface."""
+    return _gate_fresh_related(copy.deepcopy(w), gate, joint)
+
+
+def _gate_fresh_related(w, gate, joint=None):
+    """Scope one freshly decoded, exclusively owned work in place."""
     rel, rx, inst = gate[:3]
     excluded = gate[3] if len(gate) > 3 else set()
     sch = inst.rsplit('/', 1)[-1]
-    w = copy.deepcopy(w)
     for a in w.get('authorships') or []:
         raws = a.get('raw_affiliation_strings') or []
         who = ' '.join(re.findall(r'\w+', unicodedata.normalize('NFKD', (a.get('raw_author_name') or (a.get('author') or {}).get('display_name') or '')).lower()))
@@ -177,10 +181,10 @@ def sweep_works(school, here=None, n=None):
     for (body,) in c.execute('select body from pages order by year, page'):
         for w in json.loads(zlib.decompress(body)):
             seen.add(w.get('id'))
-            yield gate_related(w, gate, joint) if gate else w
+            yield _gate_fresh_related(w, gate, joint) if gate else w
     for w in post_snapshot_works(school, here, n):   # D-0073: reviewed additions after the snapshot (never a work the snapshot already holds)
         if w.get('id') not in seen:
-            yield gate_related(w, gate, joint) if gate else w
+            yield _gate_fresh_related(w, gate, joint) if gate else w
 
 
 def best_sources(srcs, k=2):

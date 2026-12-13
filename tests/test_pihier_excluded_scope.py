@@ -136,3 +136,27 @@ def test_shared_school_clause_explicitly_names_only_the_coauthor():
     ctx = SimpleNamespace(school='princeton', inst=INST, aff=C._S.aff_rx('princeton'), n=collections.Counter(), hits=[])
     ev = dict(basis='openalex_authorship', oa=w['id'], openalex_work=w)
     assert papers.recovered_scope_via(ctx, dict(pi='Ada Lovelace', names=['Ada Lovelace']), ev) == []
+
+
+def test_sweep_scope_uses_fresh_records_without_copying_or_changing_source(tmp_path, monkeypatch):
+    source = work('W1', 'Original snapshot', 2020, [child()])
+    db = tmp_path / 'sweep.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table pages(year int, page int, body blob)')
+        con.execute('insert into pages values (2020, 1, ?)', (zlib.compress(json.dumps([source]).encode()),))
+    gate = (set(), re.compile('Princeton University'), INST, {'I999999'})
+    expected = C.gate_related(source, gate)
+    monkeypatch.setattr(C.P, 'data', lambda *args, **kwargs: db)
+    monkeypatch.setattr(C, 'related_gate', lambda school: gate)
+    monkeypatch.setattr(C, 'joint_appointments', lambda school: {})
+    monkeypatch.setattr(C, 'post_snapshot_works', lambda *args: iter([]))
+    def no_copy(*args, **kwargs):
+        raise AssertionError('Fresh database records must not be deep-copied')
+    monkeypatch.setattr(C.copy, 'deepcopy', no_copy)
+    actual = list(C.sweep_works('x'))
+    assert actual == [expected]
+    actual[0]['authorships'][0]['institutions'][0]['lineage'].append('mutated')
+    assert list(C.sweep_works('x')) == [expected]
+    with sqlite3.connect(db) as con:
+        stored = json.loads(zlib.decompress(con.execute('select body from pages').fetchone()[0]))
+    assert stored == [source]

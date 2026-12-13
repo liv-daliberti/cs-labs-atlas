@@ -91,3 +91,14 @@ def test_embedded_roster_uses_literal_homepage_field_of_exact_card():
     assert L.embedded_roster_homepages(body, ['Different Person']) == []
     ambiguous = ('var ret = ' + json.dumps([cards[0], cards[0]])).encode()
     assert L.embedded_roster_homepages(ambiguous, ['马帅']) == []
+
+
+def test_fallback_roster_links_are_scoped_to_the_named_modal():
+    from types import SimpleNamespace
+    kit = SimpleNamespace(names=SimpleNamespace(match_one=lambda text, name: text == name))
+    html = b'<a data-reveal-id="172"><img alt="Ulas Bagci"><span>Ulas Bagci</span><span>Ulas Bagci</span></a><a data-reveal-id="2">Mostafa Bassiouni</a><div id="172"><h4>Ulas Bagci</h4><a href="/~bagci">Faculty Homepage</a></div><div id="2"><a href="/csdept/faculty/bassi.html">Faculty Homepage</a></div>'
+    row = dict(content=html)
+    assert L.profile_outgoing_links(kit, row, 'https://www.cs.ucf.edu/people/index.php', ['Ulas Bagci']) == [('https://www.cs.ucf.edu/~bagci', 'Faculty Homepage')]
+    assert L.profile_outgoing_links(kit, row, 'https://www.cs.ucf.edu/people/index.php', ['Unknown Person']) == []
+    duplicate = html + b'<a data-reveal-id="3">Ulas Bagci</a><div id="3"><a href="https://other.example/">Homepage</a></div>'
+    assert L.profile_outgoing_links(kit, dict(content=duplicate), 'https://www.cs.ucf.edu/people/index.php', ['Ulas Bagci']) == []
