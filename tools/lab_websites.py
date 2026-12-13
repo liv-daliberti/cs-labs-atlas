@@ -13,6 +13,7 @@ import sqlite3
 import sys
 import unicodedata
 import zlib
+from contextlib import closing
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -1062,8 +1063,10 @@ def verify_websites(school, doc, near=None):
     shas |= {c['sha256'] for r in rows for c in r.get('checks') or [] if c.get('source') == 'people_link' and c.get('sha256')}
     text, bound_urls = {}, {}
     for path in capture_stores(school):
-        with sqlite3.connect(f'file:{path}?mode=ro', uri=True) as con:
+        with closing(sqlite3.connect(f'file:{path}?mode=ro', uri=True)) as con:
             cols = {c[1] for c in con.execute('pragma table_info(captures)')}
+            if not {'url', 'status', 'sha256', 'content'} <= cols:
+                continue  # unknown cache schemas cannot prove a captured document
             urls = [c for c in ('url', 'final_url', 'capture_url') if c in cols]
             for sha in shas:
                 for row in con.execute('select ' + ','.join(urls + ['content']) + ' from captures where sha256=? and status=200 and content is not null order by rowid desc', (sha,)):

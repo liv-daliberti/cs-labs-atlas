@@ -617,3 +617,22 @@ def test_kind_review_is_capture_bound_and_does_not_supply_ownership(tmp_path, mo
     monkeypatch.setattr(W, 'capture_stores', lambda school: [])
     row = dict(pi='Ada Example', coverage='website', kind='pi_homepage', url=review['url'], sha256=digest)
     assert W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]['verified'] is False
+
+
+def test_legacy_cache_without_document_metadata_cannot_verify_a_site(tmp_path, monkeypatch):
+    import hashlib
+    import sqlite3
+    import zlib
+    body = b'<h1>Ada Example</h1>'
+    digest = hashlib.sha256(body).hexdigest()
+    db = tmp_path / 'legacy.sqlite'
+    with sqlite3.connect(db) as con:
+        con.execute('create table captures(sha256 text,content blob)')
+        con.execute('insert into captures values (?,?)', (digest, zlib.compress(body)))
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [db])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', coverage='website', url='https://ada.example/', sha256=digest)
+    out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
+    assert out['verified'] is False and out['url'] == row['url']

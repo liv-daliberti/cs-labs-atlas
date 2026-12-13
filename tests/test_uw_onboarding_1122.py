@@ -1,4 +1,5 @@
 """UW onboarding 2026-11-22: archived HCDE directory eras, profile-page faculty evidence, and official links from the school's own stored pages."""
+import hashlib
 import sqlite3
 import zlib
 
@@ -146,22 +147,26 @@ def test_surname_first_card_without_middle_initial_supplies_the_listing_link():
 def test_shared_group_site_is_verified_by_its_own_people_page_when_an_official_profile_links_it(monkeypatch, tmp_path):
     db = tmp_path / 'caps.sqlite'
     con = sqlite3.connect(db)
-    con.execute('create table captures(sha256 text, content blob)')
-    con.execute('insert into captures values (?,?)', ('a' * 64, zlib.compress(b'<h1>Systems Lab</h1><p>We build systems.</p>')))
-    con.execute('insert into captures values (?,?)', ('b' * 64, zlib.compress(b'<p>Top row: Dan Ports, Tom Anderson, Hank Levy</p>')))
+    con.execute('create table captures(url text, status int, sha256 text, content blob)')
+    site_body = b'<h1>Systems Lab</h1><p>We build systems.</p>'
+    site_sha = hashlib.sha256(site_body).hexdigest()
+    con.execute('insert into captures values (?,?,?,?)', ('https://syslab.school.edu/', 200, site_sha, zlib.compress(site_body)))
+    people_body = b'<p>Top row: Dan Ports, Tom Anderson, Hank Levy</p>'
+    people_sha = hashlib.sha256(people_body).hexdigest()
+    con.execute('insert into captures values (?,?,?,?)', ('https://syslab.school.edu/people/', 200, people_sha, zlib.compress(people_body)))
     con.commit()
     monkeypatch.setattr(W, 'capture_stores', lambda s: [db])
     monkeypatch.setattr(W, 'wayback_captures', lambda s: {})
     monkeypatch.setattr(W, 'website_review', lambda s, near=None: {})
     monkeypatch.setattr(W.P, 'data', lambda name, school=None, **k: tmp_path / name)
     prof = 'https://www.school.edu/people/faculty/tom-anderson/'
-    row = dict(pi='Tom Anderson', url='https://syslab.school.edu/', coverage='website', sha256='a' * 64, official_link_status='recorded',
+    row = dict(pi='Tom Anderson', url='https://syslab.school.edu/', coverage='website', sha256=site_sha, official_link_status='recorded',
                checks=[dict(source='school_profile_link', url='https://syslab.school.edu/', on=prof, result='listed'),
-                       dict(source='people_link', url='https://syslab.school.edu/people/', on='https://syslab.school.edu/', result='ok', sha256='b' * 64)])
+                       dict(source='people_link', url='https://syslab.school.edu/people/', on='https://syslab.school.edu/', result='ok', sha256=people_sha)])
     other = dict(row, pi='Hank Levy', checks=[c for c in row['checks'] if c['source'] == 'people_link'])   # no official link: never via the people page
     doc = W.verify_websites('u', {'labs': [row, other]})
     a, b = doc['labs']
-    assert a['verified'] and a['verified_via']['sha256'] == 'b' * 64 and a['url'] == 'https://syslab.school.edu/'
+    assert a['verified'] and a['verified_via']['sha256'] == people_sha and a['url'] == 'https://syslab.school.edu/'
     assert not b.get('verified')
 
 
@@ -226,17 +231,21 @@ def test_press_articles_are_not_websites_and_cross_listing_starts_are_not_arriva
 def test_an_officially_linked_page_that_never_names_the_pi_is_rejected(monkeypatch, tmp_path):
     db = tmp_path / 'caps.sqlite'
     con = sqlite3.connect(db)
-    con.execute('create table captures(sha256 text, content blob)')
-    con.execute('insert into captures values (?,?)', ('c' * 64, zlib.compress(b'<h1>Neuroplasticity Lab</h1><p>The lab director is Dr. Qi Cheng.</p>')))
-    con.execute('insert into captures values (?,?)', ('d' * 64, zlib.compress(b'<p>People: Qi Cheng (director), students</p>')))
+    con.execute('create table captures(url text, status int, sha256 text, content blob)')
+    site_body = b'<h1>Neuroplasticity Lab</h1><p>The lab director is Dr. Qi Cheng.</p>'
+    site_sha = hashlib.sha256(site_body).hexdigest()
+    con.execute('insert into captures values (?,?,?,?)', ('https://sites.uw.edu/nllab/', 200, site_sha, zlib.compress(site_body)))
+    people_body = b'<p>People: Qi Cheng (director), students</p>'
+    people_sha = hashlib.sha256(people_body).hexdigest()
+    con.execute('insert into captures values (?,?,?,?)', ('https://sites.uw.edu/nllab/people/', 200, people_sha, zlib.compress(people_body)))
     con.commit()
     monkeypatch.setattr(W, 'capture_stores', lambda s: [db])
     monkeypatch.setattr(W, 'wayback_captures', lambda s: {})
     monkeypatch.setattr(W, 'website_review', lambda s, near=None: {})
     monkeypatch.setattr(W.P, 'data', lambda name, school=None, **k: tmp_path / name)
-    row = dict(pi='Chantel S. Prat', url='https://sites.uw.edu/nllab/', coverage='website', sha256='c' * 64, official_link_status='recorded',
+    row = dict(pi='Chantel S. Prat', url='https://sites.uw.edu/nllab/', coverage='website', sha256=site_sha, official_link_status='recorded',
                checks=[dict(source='school_profile_link', url='https://sites.uw.edu/nllab/', on='https://linguistics.washington.edu/people/chantel-prat', result='listed'),
-                       dict(source='people_link', url='https://sites.uw.edu/nllab/people/', on='https://sites.uw.edu/nllab/', result='ok', sha256='d' * 64)])
+                       dict(source='people_link', url='https://sites.uw.edu/nllab/people/', on='https://sites.uw.edu/nllab/', result='ok', sha256=people_sha)])
     r = W.verify_websites('u', {'labs': [row]})['labs'][0]
     assert r['coverage'] == 'pending' and r['rejected_url'] == 'https://sites.uw.edu/nllab/' and 'people page' in r['rejected_reason']
 
@@ -286,8 +295,10 @@ def test_listing_links_are_absolute_urls_of_the_listed_page():
 def test_reviewed_profile_only_decision_records_the_absence_reason(monkeypatch, tmp_path):
     db = tmp_path / 'caps.sqlite'
     con = sqlite3.connect(db)
-    con.execute('create table captures(sha256 text, content blob)')
-    con.execute('insert into captures values (?,?)', ('c' * 64, zlib.compress(b'<h1>Tactile Lab</h1>')))
+    con.execute('create table captures(url text, status int, sha256 text, content blob)')
+    site_body = b'<h1>Tactile Lab</h1>'
+    site_sha = hashlib.sha256(site_body).hexdigest()
+    con.execute('insert into captures values (?,?,?,?)', ('http://depts.washington.edu/tatlab/', 200, site_sha, zlib.compress(site_body)))
     con.commit()
     monkeypatch.setattr(W, 'capture_stores', lambda s: [db])
     monkeypatch.setattr(W, 'wayback_captures', lambda s: {})
@@ -295,7 +306,7 @@ def test_reviewed_profile_only_decision_records_the_absence_reason(monkeypatch, 
                                                                      reason='lab site names her nowhere; HCDE profile only', reviewer='r', reviewed_on='2026-11-23', sources=['https://www.hcde.washington.edu/kolko'])}
     monkeypatch.setattr(W, 'website_review', lambda s, near=None: rv)
     monkeypatch.setattr(W.P, 'data', lambda name, school=None, **k: tmp_path / name)
-    row = dict(pi='Beth Kolko', url='http://depts.washington.edu/tatlab/', coverage='website', sha256='c' * 64, official_link_status='recorded', checks=[])
+    row = dict(pi='Beth Kolko', url='http://depts.washington.edu/tatlab/', coverage='website', sha256=site_sha, official_link_status='recorded', checks=[])
     r = W.verify_websites('u', {'labs': [row]})['labs'][0]
     assert r['coverage'] == 'reason' and r['reason_code'] == 'profile_only_no_homepage' and r['rejected_url'].endswith('/tatlab/') and 'url' not in r
 
