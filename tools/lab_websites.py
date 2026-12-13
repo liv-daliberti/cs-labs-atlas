@@ -55,6 +55,11 @@ def capture_body_view(content):
             return gzip.decompress(content)
         except (OSError, EOFError, zlib.error):
             return b''
+    if content.startswith((b'\xff\xfe', b'\xfe\xff')):   # UTF-16 page with a byte-order mark (Brown, Herlihy 2026-12-12): read it as text
+        try:
+            return content.decode('utf-16').encode('utf-8')
+        except UnicodeError:
+            return content
     return content
 
 
