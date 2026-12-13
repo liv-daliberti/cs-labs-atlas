@@ -58,3 +58,10 @@ def test_numeric_cms_profile_can_use_an_archived_listing_origin():
     p = dict(lab=dict(url='https://scse.example.edu/info/1131/3256.htm'),
              listings=[dict(year=2026, url='https://web.archive.org/web/20260301000000id_/https://scse.example.edu/szdw/qtjs.htm')])
     assert L.lab_profile_url(p) == 'https://scse.example.edu/info/1131/3256.htm'
+
+
+def test_explicit_lab_host_adviser_page_remains_eligible(monkeypatch):
+    import labpage_audit as L
+    monkeypatch.setattr(L, 'PROFILE_PAGES', [])
+    assert not L.is_profile('https://ics-lab.postech.ac.kr/people/advisor', r'postech\.ac\.kr')
+    assert L.is_profile('https://cse.postech.ac.kr/people/advisor', r'postech\.ac\.kr')

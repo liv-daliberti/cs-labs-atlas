@@ -1509,6 +1509,8 @@ def is_profile(url, dom):
         return '~' not in (url or '')
     m = re.search(dom, h)
     before = [l for l in h[:m.start()].strip('.').split('.') if l]
+    if before and re.search(r'(?:^|-)lab(?:-|$)', before[0], re.I):
+        return False   # an explicitly named lab's adviser page is not a department-directory card
     if len(before) >= 2 and before[0] not in ('www', 'people', 'faculty', 'ihome', 'ee', 'cs') and not re.fullmatch(r'www\d+', before[0]):   # a lab on a school sub-domain (nics.ee, hcsi.cs, fi.ee ...): its /people/<name>/ pages are the lab's, not a directory profile (Tsinghua site-finder, \u674e\u5b66\u6e05)
         return False
     return bool(PROFILE_RX.search(urlsplit(url).path or '') and '~' not in (url or ''))
