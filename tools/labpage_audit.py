@@ -1021,6 +1021,11 @@ class Kit:
         sys.path.insert(0, str(HT / PM))
         import lpcap, lpev, autom, pubx, names  # noqa: E401
         self.lpcap, self.lpev, self.autom, self.pubx, self.names = lpcap, lpev, autom, pubx, names
+        # Keep captured transport bytes intact; decode HTTP gzip only for views.
+        if not hasattr(lpcap, '_atlas_original_texts'):
+            from lab_websites import capture_body_view
+            lpcap._atlas_original_texts = lpcap.texts
+            lpcap.texts = lambda content, ctype=None: lpcap._atlas_original_texts(capture_body_view(content), ctype)
         if os.environ.get('CS_ATLAS_LABPAGE_LIVE_ONLY') == '1':
             send = lpcap._sess.send
             lpcap._sess.send = lambda request, **kw: live_only_send(
@@ -1331,8 +1336,7 @@ class Kit:
     def import_school_web(self, path, urls):
         """Copy a protocol school's stored pages (tools/school_web.py container: tables live and captures) for these page URLs
         into the audit store, unchanged (their own fetched_at and sha256; copied_from names the container), so the
-        extractors read them without fetching again. Bodies Wayback served gzip-encoded are stored decoded."""
-        import gzip as gz
+        extractors read them without fetching again. Original transport bytes and their SHA stay paired; gzip is decoded only in reading views."""
         if not os.path.exists(path):
             return 0
         src = sqlite3.connect(f'file:{path}?mode=ro', uri=True, timeout=60)
@@ -1353,11 +1357,15 @@ class Kit:
                 'select page_url, capture_url, fetched_at, http_status, sha256, content_type, raw_zlib from captures '
                 'where (page_url=? or capture_url=?) and http_status=200', (u, u))]
             for url, cap, f, st, sha, ct, raw in rows:
-                if not raw or dst.execute('select 1 from captures where url=? and capture_url is ? and sha256=?', (url, cap, sha)).fetchone():
+                if not raw:
                     continue
                 body = zlib.decompress(raw)
-                if body[:2] == b'\x1f\x8b':
-                    body = gz.decompress(body)
+                if hashlib.sha256(body).hexdigest() != sha:
+                    continue  # inconsistent originals cannot supply verified bytes
+                existing = dst.execute('select content from captures where url=? and capture_url is ? and sha256=?', (url, cap, sha))
+                if any(saved and zlib.decompress(saved) == body for (saved,) in existing):
+                    continue
+                # Append a faithful copy; retain any older inconsistent copy for review.
                 dst.execute('insert into captures(url,final_url,capture_url,fetched_at,status,sha256,content_type,content,error,copied_from) '
                             'values (?,?,?,?,?,?,?,?,?,?)', (url, cap or url, cap, f, st, sha, ct, zlib.compress(body, 9), None,
                                                              os.path.basename(path)))
@@ -1586,7 +1594,8 @@ def card_website_links(kit, row, base, names):
 
     want = [tokens(n) for n in names if len(tokens(n)) >= 2]
     try:
-        soup = BeautifulSoup(row['content'], 'html.parser')
+        from lab_websites import capture_body_view
+        soup = BeautifulSoup(capture_body_view(row['content']), 'html.parser')
     except Exception:  # noqa: BLE001 (malformed bytes: no links)
         return []
     found = []   # (rank, card element id, href, text): rank 0 = exact name form, 1 = one extra token
@@ -1651,7 +1660,8 @@ def embedded_roster_homepages(content, names):
 
 def site_links(kit, row, base):
     try:
-        return kit.lpcap.links(row['content'], base)
+        from lab_websites import capture_body_view
+        return kit.lpcap.links(capture_body_view(row['content']), base)
     except Exception:  # noqa: BLE001 (malformed bytes: no links)
         return []
 
@@ -1691,7 +1701,8 @@ def faculty_basis_cms_profile(p, domain):
 def modal_website_links(kit, row, base, names):
     """Follow only the uniquely named directory trigger's own modal."""
     from bs4 import BeautifulSoup
-    soup = BeautifulSoup(row.get('content') or b'', 'html.parser')
+    from lab_websites import capture_body_view
+    soup = BeautifulSoup(capture_body_view(row.get('content') or b''), 'html.parser')
     triggers = soup.select('[data-reveal-id]')
     if not triggers:
         return None

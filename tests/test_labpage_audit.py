@@ -1025,3 +1025,34 @@ def test_hkust_review_fixes_split_markup_postgraduate_and_postdoc_phd_from():
     assert A.entry_role('(Ph.D from Univ. of Macao, Fall 2026)', 'Postdoctoral Scholar', ro) == ('postdoc', 'section_heading')
     assert A.entry_role('(postgraduate student, 2023-2024)', 'Postgraduate Researchers', ro)[0] == 'other'
     assert A.clean_entry_head('Han Su (PhD, 2012 - 2015, from Nanjing University) > Master By Research:') == 'Master By Research:'
+
+
+def test_school_import_retains_gzip_original_and_appends_over_inconsistent_legacy_copy(tmp_path):
+    import gzip
+    import hashlib
+    import sqlite3
+    import zlib
+    from types import SimpleNamespace
+    original = gzip.compress(b'<html><a href="https://own.example/">Homepage</a></html>')
+    digest = hashlib.sha256(original).hexdigest()
+    src = tmp_path / 'original.sqlite'
+    dst = tmp_path / 'audit.sqlite'
+    with sqlite3.connect(src) as con:
+        con.execute('create table live(url text,fetched_at text,status int,sha256 text,content_type text,raw_zlib blob)')
+        con.execute('create table captures(page_url text,capture_url text,fetched_at text,http_status int,sha256 text,content_type text,raw_zlib blob)')
+        con.execute('insert into live values (?,?,?,?,?,?)', ('https://faculty.example/', '2026-12-13', 200, digest, 'text/html', zlib.compress(original)))
+    with sqlite3.connect(dst) as con:
+        con.execute('create table captures(url text,final_url text,capture_url text,fetched_at text,status int,sha256 text,content_type text,content blob,error text,copied_from text)')
+        con.execute('insert into captures values (?,?,?,?,?,?,?,?,?,?)', ('https://faculty.example/', 'https://faculty.example/', None, '2026-12-13', 200, digest, 'text/html', zlib.compress(gzip.decompress(original)), None, src.name))
+    kit = SimpleNamespace(school='x', lpcap=SimpleNamespace(connect=lambda school: sqlite3.connect(dst)), lpev=SimpleNamespace(_cache={}))
+    assert A.Kit.import_school_web(kit, str(src), ['https://faculty.example/']) == 1
+    assert A.Kit.import_school_web(kit, str(src), ['https://faculty.example/']) == 0
+    with sqlite3.connect(dst) as con:
+        rows = con.execute('select sha256,content,fetched_at from captures order by rowid').fetchall()
+    assert len(rows) == 2
+    assert zlib.decompress(rows[0][1]) == gzip.decompress(original)
+    assert zlib.decompress(rows[1][1]) == original
+    assert hashlib.sha256(zlib.decompress(rows[1][1])).hexdigest() == rows[1][0] == digest
+    assert rows[1][2] == '2026-12-13'
+    kit.lpcap.links = lambda body, base: [('https://own.example/', 'Homepage')] if b'<html>' in body else []
+    assert A.site_links(kit, dict(content=original), 'https://faculty.example/') == [('https://own.example/', 'Homepage')]
