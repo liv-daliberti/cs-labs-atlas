@@ -44,7 +44,7 @@ def main():
     audit = json.loads(audit_path.read_text())
     population = E.excluded_rows(review['decisions'])
     # Use the repository's actual validity rule (fixed sampled failures may leave the class).
-    state = E.check(key, review['decisions'])
+    state = E.findings(key, review['decisions'])
     results = {s: SG.evaluate(key, s) for s in ('0', '1', '2')}
     changes = []
     for name in sorted(set(old_rows) & set(rows)):
