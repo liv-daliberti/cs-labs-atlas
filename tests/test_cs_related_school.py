@@ -210,6 +210,24 @@ def test_day_first_date_cannot_match_the_suffix_of_another_day(monkeypatch, tmp_
             period_text='United Kingdom11 Sep 2004 - 1 Sep 2020: Reader at University of Cambridge.')
 
 
+def test_historical_day_keeps_publication_date_when_update_date_is_adjacent(monkeypatch, tmp_path):
+    bounds = dict(start='2018-03-02', end='2018-03-02',
+                  start_quote='March 2, 2018', end_quote='March 2, 2018')
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='March 2, 2018January 7, 2025: Professor at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2018-03-02', end='2018-03-02')
+    assert additions[0]['pi_basis']['historical_appointment'] == dict(start='2018-03-02', end='2018-03-02')
+
+
+@pytest.mark.parametrize('suffix', ['ish', '0', 'JanuaryData', 'January 7, 20250'])
+def test_historical_day_still_rejects_suffixes_that_are_not_a_second_date(monkeypatch, tmp_path, suffix):
+    bounds = dict(start='2018-03-02', end='2018-03-02',
+                  start_quote='March 2, 2018', end_quote='March 2, 2018')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text=f'March 2, 2018{suffix}: Professor at University of Cambridge.')
+
+
 @pytest.mark.parametrize('invalid', [None, 'participant', 'grant_month', 'overlap_year', 'no_faculty_overlap'])
 def test_independent_research_project_keeps_grant_and_faculty_periods_separate(monkeypatch, tmp_path, invalid):
     project = dict(project_identifier='R123',

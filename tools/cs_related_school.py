@@ -1009,8 +1009,16 @@ def historical_appointment(key, entry):
             if expanded >= start:
                 normalized = expanded
         boundary = r'\w' if named_month or named_day or short_range else r'\d'
+        right_boundary = r'(?!' + boundary + ')'
+        if named_day and named_day[1].lower() in ENGLISH_MONTHS:
+            # Adjacent HTML <time> elements can flatten as, for example,
+            # "March 2, 2018January 7, 2025". Recognize the first complete
+            # date without accepting arbitrary suffixes such as "2018ish".
+            months = '|'.join(re.escape(month) for month in ENGLISH_MONTHS)
+            right_boundary = ('(?:' + right_boundary + r'|(?=(?i:' + months
+                              + r')\.?\s+\d{1,2},\s+\d{4}(?!\d)))')
         if (not isinstance(literal, str) or normalized != value
-                or not re.search(r'(?<!' + boundary + ')' + re.escape(literal) + r'(?!' + boundary + ')', entry['quote'])):
+                or not re.search(r'(?<!' + boundary + ')' + re.escape(literal) + right_boundary, entry['quote'])):
             raise SystemExit(f"{entry['name']}: historical appointment bounds are absent from its source quote")
     periods = (CO.section(key).get(entry['name']) or {}).get('periods') or []
     if not any(p.get('start') == start and p.get('end') == end and p.get('datePrecision') == precision
