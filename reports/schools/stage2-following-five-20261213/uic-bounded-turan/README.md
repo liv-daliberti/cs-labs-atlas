@@ -1,0 +1,5 @@
+Bounded author repair of the sole failure in the signed original122 / seed61e611dc56fd / actual50 audit. The49PASS and1FAIL verdicts, fixedfalse flag, sample and all121othernegative fingerprints remain unchanged for independent recheck.
+
+The actual dated institutional student homepage proves Turán advised a completed UIC computing PhD in Spring2017. His current ProfessorEmeritus title remains separate; actual2017rank is explicitly unknown, with no current2026PI or continuous appointment claim. An exact personally hosted2020paper title/byline and gyt@uic.edu shared with the named institutional profile resolve only the selected originalOA person facet. The metadataORCID and remaining16-record namespace are not globally adopted.
+
+One physical source-only card is added, with empty provider arrays. All118nativeobjects/71PIflags,197previouscollectionobjects,79previousadditionrows,220previouscandidates and1427rawrows remain exact. Private job32872295 gives198people/221candidates and gates0–2PASS; author has not marked the failure fixed. Root independently verifies the repair before promotion.

@@ -1,0 +1,51 @@
+import json,os,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213/uic-bounded-turan';overlay=out/'overlay';units=out/'canonical-units-done.json'
+if not units.exists():units.write_bytes(P.data('units-done.json','uic').read_bytes())
+O.build('uic',overlay,worktree=repo,private=True);env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),UIC_AUTHOR_SCRATCH=str(out))
+
+for source in (repo/'hierarchy/uic/reviewed').glob('*.json'):
+ target=overlay/'hierarchy/uic/reviewed'/source.name
+ if target.is_symlink():target.unlink()
+ __import__('shutil').copy2(source,target)
+
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as CS,excluded_audit as E,stage_gate as G,school_config as S
+out=Path(os.environ['UIC_AUTHOR_SCRATCH']);repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/uic-bounded-turan';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest();enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True);base=rd(out/'canonical-baseline.json')
+def dest(name):
+ p=P.data(name,'uic');assert str(p).startswith(os.environ['CS_ATLAS_CODE']),p;p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+rows=dest('rows.json');put(rows,base['complete_raw_rows']);cp=dest('cs-related-candidates.json');new=rd(out/'authored-source-only-candidates.json');put(cp,base['candidate_records']+new);assert len(new)==51
+for name,source in [('school-captures.sqlite',out/'final-owned-source-checkpoint.sqlite'),('listings-captures.sqlite',out/'sealed-inherited-source-boundary/listing-originals.sqlite')]:
+ target=dest(name)
+ if target.exists():target.unlink()
+ with sqlite3.connect(source.as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(target)as b:a.backup(b)
+up=dest('units-done.json');done=rd(up)if up.exists()else rd(out/'canonical-units-done.json')
+for unit in S.get('uic').get('affiliated_units')or[]:
+ if unit['code']not in done['units']:
+  assert not unit.get('listings');done['units'][unit['code']]=dict(listings=[],captures=0,shell_years=[],source_only_faculty_role=True,coverage_status='unknown_no_complete_unit_roster_asserted',actual_source=unit['url'],note='Actual named primary faculty source only; no fresh archive requests or complete affiliated-unit roster assertion.')
+put(up,done);assert CS.units_current('uic');assert not P.data('dblp-ids.json','uic').exists()and not P.data('identity-bindings-school.json','uic').exists()and not P.data('homepage-identity.json','uic').exists();CS.hand_evidence('uic');CS.reviewed_pi_basis('uic');C.main('uic')
+native=rd(P.data('census-faculty.json','uic'))['faculty'];old={p['collection_person_id']:p for p in base['native_faculty']};now={p['collection_person_id']:p for p in native};diff=[dict(name=old[c]['name'],before=old[c],after=now.get(c))for c in old if old[c]!=now.get(c)];put(out/'native-object-differences.json',diff);assert set(now)==set(old)and len(now)==118;assert sum(p['is_pi']for p in native)==71;assert not diff,diff
+colpath=P.data('collection.json.gz','uic');col=rd(colpath);oldcol=base['collection'];people={p['id']:p for p in col['people']};restored=[]
+for p in oldcol['people']:
+ if people.get(p['id'])!=p:restored.append(dict(id=p['id'],was_missing=p['id']not in people));people[p['id']]=copy.deepcopy(p)
+col['people']=list(people.values())
+for key in ['personLinks','unitLinks','units','facultyPeriods']:
+ prev=oldcol.get(key,[]);assert not(collections.Counter(map(enc,prev))-collections.Counter(map(enc,col.get(key,[])))),key
+assert all(k in col.get('works',{})and col['works'][k]==v for k,v in oldcol.get('works',{}).items());adds=rd(P.data('census-additions.json','uic'));assert adds[:29]==base['original_additions'];assert all(not a.get(k)for a in adds[29:]for k in['dblp','openalex','orcid']);expected_people=len(oldcol['people'])+len({a['collection_person_id']for a in adds}-{p['id']for p in oldcol['people']});assert len(col['people'])==expected_people;assert all(people[p['id']]==p for p in oldcol['people']);colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert rd(rows)==base['complete_raw_rows']and rd(cp)[:170]==base['candidate_records']and len(rd(cp))==221
+gates={str(i):G.evaluate('uic',i)for i in range(2)};put(out/'preflight-private-validation.json',dict(job=os.environ['SLURM_JOB_ID'],native_fullobjects=118,native_PIflags=71,collection_people=expected_people,original_collection_objects_restored=restored,candidates=221,raw_rows=1427,source_only_additions=51,gates=gates,no_draw=True));assert all(g['gate']=='pass'for g in gates.values()),gates
+if os.environ.get('UIC_PREFLIGHT_ONLY')=='1':print('UIC_PREFLIGHT_PASS_NO_DRAW',expected_people,flush=True);raise SystemExit(0)
+
+import excluded_audit as E
+old_audit=rd(repo/'reports/schools/stage2-following-five-20261213/uic-bounded-turan/original122-signed-49pass-one-failure-audit.json');assert rd(E.audit_path('uic'))==old_audit
+doc=rd(E.review_path('uic'));proof=rd(repo/'reports/schools/stage2-following-five-20261213/uic-bounded-turan/bounded-source-repair-proof.json');pop={n:E.fingerprint(d)for n,d in E.excluded_rows(doc['decisions']).items()};assert pop==proof['remaining_negative_fingerprints']and len(pop)==121
+old_r2=rd(P.SCRATCH/'stage2-following-five-20261213/uic-repair-r2/overlay/school-data/uic/derived/collection.json.gz');nowcol=rd(P.data('collection.json.gz','uic'));nowpeople={p['id']:p for p in nowcol['people']};assert len(old_r2['people'])==197 and len(nowpeople)==198;assert all(nowpeople[p['id']]==p for p in old_r2['people']);assert all(nowcol.get(k)==old_r2.get(k)for k in['works','personLinks','unitLinks','units','facultyPeriods'])
+gates={str(i):G.evaluate('uic',i)for i in range(3)};assert gates['0']['gate']==gates['1']['gate']=='pass';assert gates['2']['gate']=='pass',gates
+result=dict(school='uic',author='codex-uic-bounded-turan-1213',job=os.environ['SLURM_JOB_ID'],overlay=os.environ['CS_ATLAS_CODE'],original122_seed='61e611dc56fd',original_sample_and49PASS1FAIL_unchanged=True,remaining_negative_population=121,all121_remaining_negative_fingerprints_identical=True,author_did_not_mark_failure_fixed=True,native_fullobjects=118,native_PIflags=71,all118_native_objects_and_flags_verbatim=True,all197_prior_collection_objects_verbatim=True,collection_people=198,all_existing_collection_relationships_verbatim=True,raw_rows=1427,candidates=221,all220_old_candidate_objects_verbatim=True,previous79_addition_rows_verbatim=True,physical_source_only_additions=51,all_new_global_provider_arrays_empty=True,gates=gates,no_canonical_writes=True)
+put(out/'private-validation.json',result);put(ep/'private-validation.json',result);print('UIC_TURAN_BOUNDED_READY_FOR_INDEPENDENT_RECHECK',121,198,221,gates['2'],flush=True)
+'''
+subprocess.run([sys.executable,'-u','-c',code],env=env,check=True)

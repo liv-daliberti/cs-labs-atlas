@@ -1,0 +1,886 @@
+{
+ "author": "codex-uic-bounded-turan-1213",
+ "old_population": 122,
+ "remaining_population": 121,
+ "original_seed_and_fifty_unchanged": true,
+ "all121_other_negative_fingerprints_identical": true,
+ "original_failed_verdict_retained_unfixed_for_independent_recheck": true,
+ "source_primary_raw_replays": [
+  {
+   "url": "https://mscs.uic.edu/profiles/gyt/",
+   "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+   "original_locations": [
+    {
+     "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-repair-author/final-owned-source-checkpoint.sqlite",
+     "table": "live",
+     "url": "https://mscs.uic.edu/profiles/gyt/",
+     "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+     "status": 200,
+     "observed": "2026-12-13T06:22:44"
+    }
+   ],
+   "raw_bytes_rehashed": true,
+   "complete_primary_text": "Gyorgy  Turan Professor Emeritus Contact Building & Room: 425 SEO Email: gyt@uic.edu About Me Copy link Office Hours Have not been set for this semester yet About Me Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC. Research Interests Explainable AI; complexity theory; computational learning theory; combinatorics; logic Primary Affiliated Research Groups Theoretical Computer Science Combinatorics and Probability Education Joszef Attila University, Hungary 1981"
+  },
+  {
+   "url": "http://homepages.math.uic.edu/~alelkes/",
+   "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+   "original_locations": [
+    {
+     "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-repair-author/final-owned-source-checkpoint.sqlite",
+     "table": "live",
+     "url": "http://homepages.math.uic.edu/~alelkes/",
+     "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+     "status": 200,
+     "observed": "2026-12-13T06:23:41"
+    }
+   ],
+   "raw_bytes_rehashed": true,
+   "complete_primary_text": "\"And so it was that even at that time, when Ulrich became a mathematician, there were people who were prophesying\nthe collapse of European civilisation on the grounds that there was no longer any faith, any love, any simplicity\nor any goodness left in mankind; and it is significant that these people were all bad at mathematics at school.\" (Robert Musil: The Man Without Qualities) I am a Senior Software Engineer at the Structured Data Group of Google Research in New York City, currently working on natural language processing for news and fresh content. I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data , on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors. You can read more about my research here , or see my Google Scholar profile . E-mail address: my last name at my employer dot com for professional inquiries; my last name followed by my first initial at gmail dot com otherwise. Last updated: 9/19/2021"
+  },
+  {
+   "url": "https://homepages.math.uic.edu/~gyt/papers/Naik-Turan-XAI.pdf#page=1",
+   "sha256": "cc0a796c1c41a11b645fd5b1d6194a52e887c771b486b731f2024042a80e26a8",
+   "original_locations": [
+    {
+     "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-repair-author/final-owned-source-checkpoint.sqlite",
+     "table": "live",
+     "url": "https://homepages.math.uic.edu/~gyt/papers/Naik-Turan-XAI.pdf#page=1",
+     "sha256": "cc0a796c1c41a11b645fd5b1d6194a52e887c771b486b731f2024042a80e26a8",
+     "status": 200,
+     "observed": "2026-12-13T08:55:21"
+    }
+   ],
+   "raw_bytes_rehashed": true,
+   "complete_primary_text": "Explanation from Specification\nHarish Naik,1\nGyörgy Turán* 1,2\n1\nUniversity of Illinois at Chicago\n2\nMTA-SZTE RGAI, Szeged\n{hnaik2,gyt}@uic.edu,\nAbstract\nExplainable components in XAI algorithms often come from\na familiar set of models, such as linear models or decision\ntrees. We formulate an approach where the type of expla-\nnation produced is guided by a specification. Specifications\nare elicited from the user, possibly using interaction with the\nuser and contributions from other areas. Areas where a spec-\nification could be obtained include forensic, medical and sci-\nentific applications. Providing a menu of possible types of\nspecifications in an area is an exploratory knowledge repre-\nsentation and reasoning task for the algorithm designer, aim-\ning at understanding the possibilities and limitations of ef-\nficiently computable modes of explanations. Two examples\nare discussed: explanations for Bayesian networks using the\ntheory of argumentation, and explanations for graph neural\nnetworks. The latter case illustrates the possibility of having\na representation formalism available to the user for specify-\ning the type of explanation requested, for example, a chemi-\ncal query language for classifying molecules. The approach is\nmotivated by a theory of explanation in the philosophy of sci-\nence, and it is related to current questions in the philosophy\nof science on the role of machine learning.\nIntroduction\nInterpretability, explainability, transparency 1\nand other re-\nquirements for neural networks and other models built using\nmachine learning pose an important challenge in many ap-\nplications. The history of the problem in machine learning\nis illustrated by (Sommer 1996): “This paper reopens the is-\nsue of understandability of induced theories, which, while\nprominent in the early days of ML, seems to have fallen out\nof favor in the sequel.” It is often noted that these notions are\nused with different meanings and precise definitions do not\nexist (see, e.g., (Lipton 2018)). Possibly the notions are in-\nherently ambiguous, and therefore giving formal definitions\n*Partially supported by the National Research, Development\nand Innovation Office of Hungary through the Artificial Intelli-\ngence National Excellence Program (grant no.: 2018-1.2.1-NKP-\n2018-00008).\nCopyright © 2021, Association for the Advancement of Artificial\nIntelligence (www.aaai.org). All rights reserved.\n1\nIn the introductory discussion we use “interpretability” for the\nother related notions as well. The rest of the paper deals with ex-\nplainability.\nis not necessary and perhaps not even possible. Precise defi-\nnitions may not be of interest in themselves, but they can be\nuseful, even in restricted cases, for understanding the possi-\nbilities and limitations of algorithmic approaches.\nIn view of the large variety of algorithms for interpretabil-\nity, several papers provide taxonomies (e.g., (Arrieta et al.\n2020; Guidotti et al. 2019; Henin and Métayer 2019; Sokol\nand Flach 2020)). These are not formal definitions, but de-\nscribe various components of the algorithms, different types\nof those components and their interactions, objectives and\nevaluation methods. (Doshi-Velez and Kim 2017) give a\ntaxonomy of approaches for evaluating interpretability. The\nmain criterion for evaluating interpretability of a result is its\nusefulness for humans.\n(Miller, Howe, and Sonenberg 2017), quoting (Cooper\n2004), refer to AI researchers designing interpretable learn-\ning algorithms without taking into account desiderata based\non philosophy, cognitive science and other areas as “inmates\nrunning the asylum”. While this suggests that computer sci-\nentists have too large a role, it may also be the case that their\ntask is narrow in the sense that interpretable models usually\nare of a familiar kind, such as linear models and decision\ntrees. Are there other options? We formulate an approach\nto post-hoc explainability which, while adhering to Miller’s\nwarning, could help answer this question.\nThe proposed approach is that for an XAI application, in-\nstead of deciding on the explainable model to be used (say,\na decision tree), one can try to obtain a specification of the\nkind of explanation required. The task then is to design an\nexplainable learning model satisfying the requirements, or\nto argue that this is not possible, for informational or com-\nputational reasons. This view is related to the taxonomy of\n(Doshi-Velez and Kim 2017). Another view is that the speci-\nfication represents the type of question or query and the type\nof answer expected by the user, providing an abstraction of\nthe user for the application.\nIt is to be emphasized that the approach is not expected to\nbe feasible in every application, but it is hoped that in some\ncases it could lead to the development of new explainable\nrepresentations. It could also provide an understanding of\nthe relevant features of explainable models or, in the specifi-\ncation phase, provide a better understanding of the explain-\nability requirements of the particular application. Such an\napproach is feasible in forensic, medical and scientific appli-\narXiv:2012.07179v1\n[cs.LG]\n13\nDec\n2020\n\fcations, where the user has an approximate idea of what is\nmeant by an explanation. This approximate idea can then be\nrefined in an interaction with the algorithm designer.\nThe algorithm designer can prepare for such an interac-\ntion by studying various types of explanations that are to be\nexpected in a particular area. Thus the proposed framework\nincludes exploring knowledge representation and reasoning\naspects of explainability. For a given type of explanation,\nan alternative route is to learn a corresponding interpretable\nrepresentation directly. The feasibility of this route can de-\npend on the nature of data available for a particular applica-\ntion.\nIn this paper we give several motivations for explanations\nfrom specifications, including functionally grounded evalu-\nation of explainability methods, the pragmatic theory of ex-\nplanations and the theoretical study of explainability. We de-\nscribe several aspects of the realization of the approach, and\nwe present two examples where there is initial work in the\ndirection proposed: explaining Bayesian network classifiers\nusing argumentation theory and explaining graph neural net-\nwork. Future work is outlined in both cases. The philosophy\nof science gives a motivation for the approach, and we also\nmention a connection in the other direction as well, noting\nthat the exploration of the approach could contribute to the\ndiscussion of current problems on the role of machine learn-\ning in scientific research.\nFunctionally grounded evaluation\nIn the taxonomy of (Doshi-Velez and Kim 2017) for inter-\npretability evaluation methods, functionally grounded eval-\nuation does not use human experiments. Instead, a “formal\ndefinition of interpretability [is used] as a proxy for expla-\nnation quality [...] [which is] most appropriate once we have\na class of models or regularizers that have already been val-\nidated [...] The challenge, of course, is to determine what\nproxies to use. For example, decision trees have been con-\nsidered interpretable in many situations”.\nA project in this direction, proposed in (Doshi-Velez and\nKim 2017), is to create a matrix with rows corresponding\nto real-world tasks, columns corresponding to methods, and\nentries corresponding to the performance of methods on the\ntask (like decision trees of a certain type for a medical in-\nterpretability task). An interesting hypothesis formulated in\n(Doshi-Velez and Kim 2017) is that such a matrix may be\nfactored using latent interpretability requirements of tasks\nsuch as global versus local interpretability and the type of\nuser expertise required, and latent properties of the methods,\ne.g., the structure of methods in terms of cognitive chunks.\nThe approach proposed in this paper promotes these factors\nto a central role and makes their elicitation a separate task\nguiding algorithm design.\nThe pragmatic theory of explanation\nInterpretability and explainability are much studied, distinct\nbut related, notions in philosophy. Scientific explanation,\nin particular, is a central concept in the philosophy of sci-\nence. Several approaches are formulated, starting with the\ndeductive-nomological (DN) approach of (Hempel and Op-\npenheim 1948). The approaches are quite different and there\nis no generally accepted one. Whether this background is\nrelevant for ML is debated (Krishnan 2019; Páez 2019) 2\n.\nOne possible answer is that approaches in the philosophy\nof science are of interest in AI as potentially useful views\nof what constitutes an explanation in ML. This position in-\nvolves no commitment on the relationship between the cor-\nresponding notions in the philosophy of science and AI.\nOne difference to note is that the objective in the phi-\nlosophy of science is to capture the notion of a scientific\nexplanation precisely. Counterarguments against a particu-\nlar approach may refer to capturing too much or too little.\nIn AI, on one hand, the bar is lower, as useful approaches\nare sought for, without any claim of precise characteriza-\ntion. On the other hand, the bar in AI is higher, because the\napproaches are required to be algorithmically tractable. The\ndistinction between explaining the learned model or explain-\ning the phenomenon modeled is an important one. Robust-\nness may provide a distinction between the two (Alvarez-\nMelis and Jaakkola 2018; Hancox-Li 2020).\nThe approach proposed in this paper is inspired by the\npragmatic theory of explanation of (van Fraassen 1980) 3\n.\nThis theory is part of van Fraassen’s constructive empiricist\napproach to the philosophy of science. The main aspects are\nthat explanations are viewed as answers to why-questions in\na contrastive form in the context of a relevance relation 4\n.\nAs summarized in (Cross and Roelofsen 2018), “to ask why\nis to ask for a reason, and [the relevance relation] R varies\naccording to the kind of reason that is being requested in a\ngiven context. One can ask why in order to request causal\nfactors, to request a justification, to request a purpose, to\nrequest a motive, to request a function, and so on”.\nOne objection to van Fraassen’s approach is that it is not\nspecified what counts as a relevance relation. We describe\nbriefly the definition in the version given by (Boniolo 2005).\nA why-question is of the form “why P rather than the other\nelements of X”, where P is a proposition and X is a set of\npropositions containing P. The question also specifies\na knowledge base K, a scientist s and the background\nknowledge Ks ⊆ K of s,\n2\nThe relationship between scientific explanation and explana-\ntion in general is also open to debate.\n3\nHere “pragmatic” does not refer to claim of relevance for prac-\ntice (which would apply to other approaches as well), but to aspects\nof the participation of the agents in the explanation process (the de-\ntails of which are not needed for our discussion). See the distinction\nbetween pragmatic1 and pragmatic2 in (Woodward 2019).\n4\n(Lipton 1990) cites van Fraassen as one of the sources of the\ncontrastive approach. The critical review of (Worrall 1988) on van\nFraassen’s book argues, among other things, that the contrastive ap-\nproach is not applicable to scientific explanation, and context and\nrelevance relations “lead to unnecessary complexity” by moving\nbeyond classical logic. Lipton gives a counter-argument to Wor-\nrall’s first argument. Regarding the second argument, Worrall is\nactually right about complexity (whether the move is necessary or\nnot is another question). Non-classical logics, like non-monotonic\nlogic and argumentation theory, do have problems with intractabil-\nity, and overcoming those is an important problem. See further dis-\ncussion in the section on argumentation.\n\fFigure 1: Diagram of the proposed approach\na context Cs ⊆ Ks containing a relevance relation R, and\npossibly other items,\nwhere R is binary relation between an answer A and pairs of\nthe form hP, Xi. For a proposition A, “Because A” is an an-\nswer to the why-question if R(A, hP, Xi) holds, A is valid\nand plausible w.r.t. Cs, and P is more valid and plausible\nw.r.t. Cs than the other members of X.\nIn AI terms there is a domain with a given background\nknowledge and an agent with its own background knowl-\nedge. The context the agent considers contains its input and\nthe kind of “reasoning” the agent is using. Furthermore, the\ninput has an output P, and the question is: why is P the\noutput in contrast to the other possibilities in X? Here “rea-\nsoning” is used as a suggestive term for the relevance rela-\ntion, which is not restricted to any kind of logical or causal\nreasoning and no notion of truth is involved.\nThe proposed approach\nThe proposed view of explainability is summarized in Fig-\nure 1. The N box represents a black box model (N for net-\nwork, neural or Bayesian), which on a given input X pro-\nduces output f(X). The R module (R for relevance or rea-\nsoning) represents the user’s notion of an explanation. The\nmissing component with the question mark is E (the ex-\nplainer), producing an explanation expl(N, X) which ex-\nplains f(X) according to the user’s requirements. The task\nof the algorithm designer is to design an appropriate ex-\nplainer. It is assumed that the designer knows R, and has\nto develop an explainer module which, given an N and an\nX, produces a suitable explanation for f(X).\nThe contrastive aspect is reduced here to “why f(X) and\nnot something else” for simplicity, but the general version\ncould also be incorporated. The approach includes other sce-\nnarios as well, such as building an interpretable model di-\nrectly or computing explanations from N directly. The setup\nallows for the design of N to take into consideration R,\nfor the incorporation of explanation construction into the\nlearning process (Park et al. 2018), for methods where the\nlearning process of N and the production of explanations\nare intertwined (Al-Shedivat, Dubey, and Xing 2018), and,\ndepending on R, for interaction as well.\nThe diagram, mutatis mutandis, is also related to other\ntasks such as the verification (Katz et al. 2017) or test-\ning (Zhang et al. 2019) of black boxes. (Dhurandhar et al.\n2017) gave a formalization of the user in terms of a target\nmodel, the performance of which is to be improved using in-\nterpretability. (Overton 2011b,a) discusses the formalization\nof various kinds of explanations in science.\nBeing built around the relevance relation R, the approach\nimplements van Fraassen’s theory of explanation. By mov-\ning part of the problem formulation to the user and leaving\n“only” algorithm design to the computer scientist, the “can\nis kicked down the road”. Furthermore, by building on the\nrelevance relation and the context of the user, the approach\nis “as domain-specific as it gets”, thereby adhering to the\ndomain-specificity of interpretability (Rudin 2019).\n(Guidotti et al. 2019) consider an explanation to be an in-\nterface between the decision maker (the black box) and the\nuser, which is an accurate proxy of the decision maker and\nis comprehensible to the user. The diagram suggests a way\nto achieve the simultaneous occurrence of the two condi-\ntions (accurate proxy and comprehensible) required for ex-\nplanations to be useful. The user is supposed to provide R,\nwhich, by definition, is comprehensible to them. This could\ninclude statistical or logical aspects, background knowledge,\netc. Then the designer has to come up with the explainer,\nwhich is an accurate local proxy in the form of the requested\ntype of explanation, which can refer to either the model or\nthe world.\nThe relevance relation should be formulated in cooper-\nation with the user, building on psychology, cognitive sci-\nence, HCI and other areas. This challenge seems to be some-\nwhat different from tasks such as eliciting user preferences\nin terms of parameters of decision trees. It is interesting that\nthe importance of contrastive explanations, emphasized by\n(Miller 2019) is already ‘built in” into van Fraassen’s frame-\nwork. It is noted by (Miller 2019) that eliciting a contrast\ncase from a human observer may be a difficult problem. The\npresent elicitation task may not be easy either, but it may be\nuseful in other contexts as well. Elicitation and related as-\npects are described in (Cassens and Kofod-Petersen 2007;\nLim, Dey, and Avrahami 2009; Kaur et al. 2020).\nThe approach can be relevant for forensic, medical and\nscientific applications, as there are relevance relations in\nthese areas which can serve as specifications. Although it\nis not indicated in the figure above, the use of background\nknowledge is especially important in these areas. Back-\nground knowledge can be incorporated explicitly and im-\nplicitly in different ways, including the design of neural net-\nworks (e.g., architecture, initialization and regularization)\nand the construction of explanations. Recent surveys of work\nrelevant for these aspects are (von Rüden et al. 2019) on uses\nof background knowledge, (Karpatne et al. 2017) on theory-\nguided data science and (Roscher et al. 2020) on explain-\nability aspects of current science research.\nIn biology there is a large variety of explanations, in-\ncluding non-causal forms of explanation as well, such as\nfunctional and evolutional explanation (see (Braillard and\nMalaterre 2015)). Boniolo, in his paper cited above, gave a\n\ftaxonomy of relevance relations for explanations in biology.\nRelevant types of explanation, besides those mentioned by\n(Boniolo 2005), are also given in (Trujillo, Anderson, and\nPelaez 2015). Their MACH (methods, analogies, context,\nhow) model is obtained from interviews and data from ex-\nperts in the context of biology education, and thus it gives\nan example of the elicitation process. (Overton 2012, 2013)\ngives a theory of explanation in science, and relates it to an\nanalysis of papers from Science. He uses the categories the-\nory, model, kind, entity and data. For every pair there is a\ncore relation for explanations involving that pair. These re-\nlations are further candidates to explore in the role of the R\nbox.\nExplanations for Bayesian networks using\nargumentation\nExplanations for Bayesian networks have been studied for\na long time (Lacave and Dı́ez 2002). The issue of inter-\npretability of Bayesian networks requires some clarifica-\ntion. Bayesian networks are a clear and interpretable rep-\nresentation of dependencies in the joint distribution (al-\nthough even that requires care to formulate exactly in terms\nof distribution-independence). On the other hand, inference\ngiven some evidence is computationally involved and hard\nto interpret for users not familiar with details of probabilis-\ntic reasoning.\nKoller (Ford 2018) noted that such models have an inter-\nmediate degree of interpretability. This intermediate position\nsuggests that interpretability of probabilistic models may be\nmore accessible than deep learning and may be of interest\nfor exploring general issues.\nArgumentation is a basic form of human reason-\ning (Mercier and Sperber 2011). important in legal and med-\nical contexts. Argumentation theory is a logic formalism for\nthe mechanism of arriving at a decision making based on ar-\nguments for or against a decision, using relations like defeat,\nrebuttal and undercut between arguments (Pollock 1995).\nThe framework of (Dung 1995) is a directed graph with the\narguments as vertices and directed edges corresponding to\nthe attack relation. This abstract framework is applied to a\nclass of formulas by defining the attack relation over argu-\nments built from those formulas.\nArgumentation has been used for explanations both di-\nrectly and with neural networks (see, e.g., the survey (Kakas\nand Michael 2020), and (Cocarascu, Čyras, and Toni 2018)).\nThese applications build on tractable versions of the general\nframework.\nMotivated by forensic applications, (Timmer et al. 2017)\nconsidered argument-based explanations for Bayesian net-\nwork inference. In terms of the approach proposed above,\nin this case a why-question is a request for arguments. Here\nthe N box is a Bayesian network, X is the evidence, the\nrelevance relation R is implication in some argumentation\nframework, and the explainer E is an algorithm producing\n(probabilistic) arguments replacing network inference. The\nalgorithm produces efficiently computable arguments for a\nclass of networks, giving faithful explanations. (Prakken\n2017) analyzed the translation further, identified desirable\nproperties, and also several undesirable ones in terms of the\ngeneral theory of probabilistic argumentation frameworks.\nThe elicitation of R involves the experimental study of\nargumentation frameworks. This is a recent direction of re-\nsearch (Cerutti, Tintarev, and Oren 2014; Cramer and Guil-\nlaume 2019). The grounded extension semantics in (Tim-\nmer et al. 2017) is not a particularly good match. A rele-\nvant conclusion of (Cerutti, Tintarev, and Oren 2014) is that\ndomain specific knowledge needs to be considered. Taking\nmore forms of background knowledge into account is also a\nconsideration for further work on (Timmer et al. 2017).\nThus further work on argument-based Bayesian network\ninference explanation needs the cooperation of algorithm\ndesigners, cognitive scientists and users. It requires further\nwork to identify desirable characteristics of the argument\nframeworks, followed by the design, if possible, of efficient\nalgorithms producing arguments with those characteristics,\nmaking use of background knowledge.\nExplanations for graph neural networks\nThe graph neural network (GNN) model is a neural network\nvariant for problems on graphs (Hamilton 2020). Nodes in\neach layer correspond to vertices of the input graph. Compu-\ntation and updating between layers are done along the edges\nof the graph, giving a deep learning version of message pass-\ning algorithms. GNN can be used, for example, for classify-\ning nodes of a graph, or for classifying graphs.\nGNN are an important tool for classifying molecules for\nproblems in chemistry, biology and drug design. In these ar-\neas it is often noted that even though significant progress\nhas been made by deep learning in terms of prediction, lack\nof interpretability of the results is a major problem to solve\n(see, e.g., (Ching et al. 2018)). Providing explanations for\nnode and graph classification has been studied recently by\n(Preuer et al. 2019; Ying et al. 2019; Pope et al. 2019; Bal-\ndassarre and Azizpour 2019; Huang et al. 2020).\nProperties of molecules are often studied by looking for\nrelevant substructures. The GNNExplainer method of (Ying\net al. 2019) finds explanations for the classification of a\ngraph by a GNN in the form of a size-bounded subgraph\nand a subset of its node features that have large mutual in-\nformation with the output. Thus in this case N is a neural\nnetwork, X is a graph, an explanation is a subgraph, and the\nrelevance relation is the subgraph relation.\n(Jiménez-Luna, Grisoni, and Schneider 2020) mention the\ndevelopment of new interpretable molecular representations\nas another major research problem. There are many different\nrepresentations and explanation types for molecules, even\nfor a single property (see, for example, the literature on aro-\nmaticity (Stanger 2009; Sola 2017)). (Yang et al. 2019) in-\nvestigate the predictive power of deep learning based repre-\nsentations when compared to fixed molecular input descrip-\ntions. A comparison with respect to explainability would\nalso be interesting. In chemoinformatics there are several\nquery languages describing properties of molecules, such as\nSMILES, SMARTS and CSRML (Yang et al. 2015).\nGNN learning algorithms and explainability methods are\noften evaluated on synthetic graph data as well. Synthetic\n\fproblems appear to be more realistic approximations of real-\nlife properties for molecules than, for example, for image\nrecognition. Therefore it seems to be of interest to explore\nsynthetic problems in this context in more detail.\nOur approach suggests that scientists can use classes of\nqueries in the query languages to specify the type of explana-\ntion that is meaningful to them. As an exploratory research\nproject, one can consider various classes of queries as can-\ndidate explanation types for synthetic problems, and study\nthe possibilities and limitations of producing explanations\nof those types. Going beyond substructures, one could con-\nsider more general queries. Extensions could include, for ex-\nample, properties involving the existence of multiple copies\nof substructures (perhaps in specified positions like being far\naway from each other), Boolean combinations or properties\ninvolving quantification and counting.\nAs noted in the introduction, for each such query class one\ncould consider learning such a description directly. GNN\nare known to have theoretical computational limitations (Xu\net al. 2019; Morris et al. 2019; Garg, Jegelka, and Jaakkola\n2020; Grohe 2020), and so their learning and explanatory as-\npects may differ from general neural networks. Direct learn-\ning is expected to be a hard problem in general.\nAn example of a class of properties going slightly be-\nyond properties considered in (Ying et al. 2019) is having\nbounded radius 5\n. Here we assume that graphs are classified\nas positive if their radius is at most r, for an unknown value\nof r. In this case learning r directly is straightforward, but\nfrom the point of view of explainability it is of interest to\nsee if a learned GNN provides meaningful explanations. For\ngraphs classified positive a natural explanation is a spanning\ntree of bounded depth. Thus the relevant subgraphs do not\nhave bounded size. Nevertheless, the GNNExplainer algo-\nrithm can be used with a minor change in the denoising part,\nwhich remains computationally efficient.\nFigures 2 and 3 give an example of the explanation found\nin our ongoing experiments for the case r = 2. GNNEx-\nplainer assigns weights to the edges reflecting their impor-\ntance for the classification. The denoising procedure (which\ndiffers from the one in (Ying et al. 2019)) then selects an\nexplanatory subgraph. This procedure is designed knowing\nthat the scientist is interested in the role of the radius. There\nare several options to extract a radius-related explanation\nfrom the weighted subgraph, and the preferred one could be\nchosen through interaction with the biologist. The syntactic\ndata assume an idealized case, and it needs to be explored\nhow robust the explanations are if the classification is not in\nterms of the radius alone.\nPrediction without explanation?\nML providing prediction without explanation in the natural\nsciences raises fundamental questions in the philosophy of\nscience. An upcoming special issue of Minds and Machines\nis devoted to these questions 6\n. Some questions are similar\n5\nThe radius of a graph is the smallest number r such that for\nsome vertex v every other vertex can be reached from v by a path\nof length at most r.\n6\nhttps://www.springer.com/journal/11023/updates/18180316 .\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\nFigure 2: Input graph: # vertices=10, # edges=15, radius=2\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\nFigure 3: Explanation graph: spanning tree explanation extracted\nfrom Figure 2 with vertex 1 as the center\nto those about the societal aspects of ML, such as policy\ndecisions and trust, and some are specific to science, such\nas the effect of changing types and roles of explanations.\nThe frequent mention in the scientific literature of lack of\ninterpretability of results produced by ML indicates that the\nproblems are present on the level of scientific practice as\nwell.\nA major dividing line in the philosophy of science is\nbetween realism and anti-realism. Realism, the dominant\napproach, asserts that the goal of scientific research is to\nproduce true theories. Van Fraassen’s anti-realist approach\nclaims that the goal is empirical adequacy or “saving the\nphenomena”. On the other hand, theories and explanations\ndo have a role in his approach as well. For theories, he em-\nphasizes their semantic nature as a collection of models, as\nopposed to the syntactic version as a collection of true sen-\ntences. His notion of explanations has been discussed above.\n(Hooker and Hooker 2018) discuss prediction without ex-\nplanation versus interpretable modelling in the context of the\nrealism versus anti-realism debate. In their conclusion, ML\nleads to “a mode of scientific advance that is alien to our\npresent philosophical conceptions”.\nExplainability from specification can be seen as an at-\ntempt to bridge the gap between ML and the philosophy of\nscience. It is based on van Fraassen’s constructive empiri-\ncism, and, in particular, on his pragmatic theory of explana-\ntion. In a sense, van Fraassen’s philosophy of science seems\nto anticipate, and be able to accommodate, the new develop-\nments involving ML through the role it assigns to theories\nand explanations and its view of the research process. If ex-\nplainability from specification turns out to be achievable in\n\fML (at least to some extent) then ML fits van Fraassen’s\nconstructive empiricist approach as a tool.\nTo put it another way, the gap would be bridged by in-\ncorporating ML into van Fraassen’s philosophy of science.\n(Hooker and Hooker 2018) mention ML interpretability as a\nform of intuitability. It is not a coincidence that explainabil-\nity from specification is applicable for areas such as science,\nwhere a more rigorous form of explanation can be expected.\nIntuitability would apply to the types of explanation consid-\nered in most of XAI, describing explanations expected in\nsocietal contexts. In that sense the gap bridging we suggest\nis a meeting in the middle.\nA neural network predicting a property of molecules ac-\ncurately contains empirically adequate knowledge and ac-\ncording to van Fraassen’s view that is the main objective.\nThe scientist can also be interested in whether the network\nprovides relevant explanations according to their relevance\nrelation, and this is the form of explainability considered in\nthis paper. As the scientist’s relevance relation is presumably\nadapted to the problem studied (like subgraphs for molecule\nclassification), explainability may have a better chance to\noccur than a general purpose notion of explanation (for ex-\nample, a DN explanation).\nThus the main question suggested by this argument is the\nfollowing: to what extent can explainability from specifica-\ntion be achieved in ML scientific applications?\nPositive results on explainability give information on the\ncompatibility of scientific results using empirically adequate\npredictions from ML with the framework of a theory. Corre-\nspondence between concepts of a theory and concepts com-\nputed at a hidden node is a form of interpretability. Using\nthe query languages mentioned above could be helpful in\nfinding such correspondences. Negative results, i.e., the lack\nof interpretability could be a source for predicate invention\n(see, e.g., (Hocquette and Muggleton 2020)).\nA relevant notion for these considerations is the\nRashomon effect, i.e., the existence of multiple good models\nfor data, introduced by (Breiman 2001). This phenomenon is\nexplored further in ML, in particular for its relation to inter-\npretability in (Semenova and Rudin 2019; Dziugaite, Ben-\nDavid, and Roy 2020). This effect also seems to match van\nFraassen’s notion of theories through his semantic approach.\n(Hancox-Li 2020) notes that the Rashomon effect is argued\nas providing possibilities for interpretability in (Semenova\nand Rudin 2019), while he views it as relating to the lack of\nrobustness, which is a limitation for relevance to reality.\nThus philosophy of science not only provided a motiva-\ntion for the approach to XAI proposed in this paper but, in\nthe other direction, it seems that an understanding of the\npossibilities and limitations of explainability by specifica-\ntion could contribute to answering some of the philosophy\nof science questions posed by ML.\nConcluding remarks\nWe described an approach to explainability based on explicit\nspecifications of the kind of explanations which the user\ndeems relevant. Candidates for areas where this approach\ncould be realized are natural sciences, medicine and forensic\nscience, where there are basic forms of explanations, such as\nargumentation, causality and non-causal forms.\nBesides the motivations and justifications mentioned ear-\nlier, the possibility to prove theoretical results on explana-\ntions in well-defined contexts is another reason to consider\nthis approach. Proving such results is an interesting topic in\nitself for theoretical AI, but the considerations of the previ-\nous section give it additional significance.\n(Golea 1996) initiated a study of the complexity of rule\nextraction, and (Barceló et al. 2020) proved several hardness\nresults. Obtaining knowledge representations with given\ntractability properties is related to knowledge compilation\n(Darwiche and Marquis 2002). Here knowledge represen-\ntation formalisms, such as DNF and OBDD, are compared\nwith respect to their expressivity, operations supported and\nefficiently decidable properties. Explainability aspects are\ndiscussed in (Darwiche and Hirth 2020). As learned mod-\nels contain errors, it is of interest to consider approximate\nknowledge compilation. (Chubarian and Turán 2020) prove\nan approximate knowledge compilation result related to in-\nterpretability. (Macdonald et al. 2020) consider explanations\nwith an approximate version of prime implicants.\nBesides positive results, there are also results on limita-\ntions. (Wegener 1994) showed that, assuming prime factor-\ning has no non-uniform polynomial time algorithms, there is\nno data structure for Boolean functions which can represent\na version of multiplication in polynomial size and allows for\nefficient implementation of certain operations. Such nega-\ntive results would be of interest for explainability as well.\nOpening a black box and explaining a computational re-\nsult in a form comprehensible to the user are two hard prob-\nlems. The requirement to solve two interconnected hard\nproblems at the same time contributes to the difficulties of\nXAI. The proposed approach to explainability separates the\nalgorithm design task and the explainability aspect. This\ncould help by disentangling the cognitive and algorithmic\naspects of developing explainable learning algorithms.\n(Rudin 2019) warns against using explanations provided\nby black boxes for high stakes decisions. Even though the\nscope of this warning is not quite clear, e.g., for self-driving\ncars, it seems that the areas suitable for the proposed ap-\nproach are less of a concern from this point of view. The role\nof ML models in these applications is more of an assistant\nrather than a decision maker. Similarly, explainability has to\naddress adversarial aspects, like “gaming” and privacy (see,\ne.g., (Milli et al. 2019)). Another common feature of the ar-\neas mentioned is that these issues seem less relevant there as\nwell.\nAcknowledgement We would like to thank Gábor\nBerend, Karine Chubarian, Nick Huggett, Márk Jelasity, Jie\nLiang and Viktor Weiszfeiler for useful discussions.\nReferences\nAl-Shedivat, M.; Dubey, A.; and Xing, E. P. 2018. The\nIntriguing Properties of Model Explanations. CoRR\nabs/1801.09808.\nAlvarez-Melis, D.; and Jaakkola, T. S. 2018. On the Robust-\nness of Interpretability Methods. CoRR abs/1806.08049.\n\fArrieta, A. B.; Rodrı́guez, N. D.; Ser, J. D.; Bennetot,\nA.; Tabik, S.; Barbado, A.; Garcı́a, S.; Gil-Lopez, S.;\nMolina, D.; Benjamins, R.; Chatila, R.; and Herrera, F.\n2020. Explainable Artificial Intelligence (XAI): Concepts,\ntaxonomies, opportunities and challenges toward responsi-\nble AI. Inf. Fusion 58: 82–115.\nBaldassarre, F.; and Azizpour, H. 2019. Explainability\nTechniques for Graph Convolutional Networks. CoRR\nabs/1905.13686.\nBarceló, P.; Monet, M.; Pérez, J.; and Subercaseaux, B.\n2020. Model Interpretability through the Lens of Compu-\ntational Complexity. CoRR abs/2010.12265.\nBoniolo, G. 2005. A contextualized approach to biological\nexplanation. Philosophy 80(312): 219–247.\nBraillard, P.-A.; and Malaterre, C., eds. 2015. Explanation in\nBiology: An Enquiry into the Diversity of Explanatory Pat-\nterns in the Life Sciences, volume 11 of History, Philosophy\nand the Theory of the Life Sciences. Springer.\nBreiman, L. 2001. Statistical Modeling: The Two Cultures\n(with comments and a rejoinder by the author). Statist. Sci.\n16: 199–231.\nCassens, J.; and Kofod-Petersen, A. 2007. Designing Expla-\nnation Aware Systems: The Quest for Explanation Patterns.\nIn ExaCt, 20–27.\nCerutti, F.; Tintarev, N.; and Oren, N. 2014. Formal Ar-\nguments, Preferences, and Natural Language Interfaces to\nHumans: an Empirical Evaluation. In ECAI 2014 - 21st\nEuropean Conference on Artificial Intelligence, volume 263\nof Frontiers in Artificial Intelligence and Applications, 207–\n212. IOS Press.\nChing, T.; Himmelstein, D. S.; Beaulieu-Jones, B. K.;\nKalinin, A. A.; Do, B. T.; Way, G. P.; Ferrero, E.; Agapow,\nP.-M.; Zietz, M.; Hoffman, M. M.; Xie, W.; Rosen, G. L.;\nLengerich, B. J.; Israeli, J.; Lanchantin, J.; Woloszynek, S.;\nCarpenter, A. E.; Shrikumar, A.; Xu, J.; Cofer, E. M.; Laven-\nder, C. A.; Turaga, S. C.; Alexandari, A. M.; Lu, Z.; Harris,\nD. J.; DeCaprio, D.; Qi, Y.; Kundaje, A.; Peng, Y.; Wiley,\nL. K.; Segler, M. H.; Boca, S. M.; Swamidass, S. J.; Huang,\nA.; Gitter, A.; and Greene, C. S. 2018. Opportunities and ob-\nstacles for deep learning in biology and medicine. bioRxiv\ndoi:10.1101/142760. URL https://www.biorxiv.org/content/\nearly/2018/01/19/142760.\nChubarian, K.; and Turán, G. 2020. Interpretability of\nBayesian Network Classifiers: OBDD Approximation and\nPolynomial Threshold Functions. In International Sym-\nposium on Artificial Intelligence and Mathematics, ISAIM\n2020.\nCocarascu, O.; Čyras, K.; and Toni, F. 2018. Explanatory\npredictions with artificial neural networks and argumenta-\ntion. In IJCAI/ECAI Workshop on Explainable AI (XAI\n2018).\nCooper, A. 2004. The Inmates are Running the Asylum: Why\nHigh-Tech Products Drive Us Crazy and How to Restore the\nSanity. Sams Publishing.\nCramer, M.; and Guillaume, M. 2019. Empirical Study on\nHuman Evaluation of Complex Argumentation Frameworks.\nIn Logics in Artificial Intelligence - 16th European Confer-\nence, JELIA 2019, volume 11468 of Lecture Notes in Com-\nputer Science, 102–115. Springer.\nCross, C.; and Roelofsen, F. 2018. Questions. In Zalta, E. N.,\ned., The Stanford Encyclopedia of Philosophy. Metaphysics\nResearch Lab, Stanford University, spring 2018 edition.\nDarwiche, A.; and Hirth, A. 2020. On the Reasons Behind\nDecisions. In ECAI 2020 - 24th European Conference on\nArtificial Intelligence, 712–720. IOS Press.\nDarwiche, A.; and Marquis, P. 2002. A Knowledge Compi-\nlation Map. J. Artif. Intell. Res. 17: 229–264.\nDhurandhar, A.; Iyengar, V.; Luss, R.; and Shanmugam, K.\n2017. TIP: Typifying the Interpretability of Procedures.\nCoRR abs/1706.02952.\nDoshi-Velez, F.; and Kim, B. 2017. A Roadmap for a Rig-\norous Science of Interpretability. CoRR abs/1702.08608.\nDung, P. M. 1995. On the Acceptability of Arguments and\nits Fundamental Role in Nonmonotonic Reasoning, Logic\nProgramming and n-Person Games. Artif. Intell. 77(2): 321–\n358.\nDziugaite, G. K.; Ben-David, S.; and Roy, D. M. 2020. En-\nforcing Interpretability and its Statistical Impacts: Trade-\noffs between Accuracy and Interpretability. CoRR\nabs/2010.13764.\nFord, M. 2018. Architects of Intelligence: The truth about\nAI from the people who build it. Packt Publ.\nGarg, V. K.; Jegelka, S.; and Jaakkola, T. S. 2020. Gener-\nalization and Representational Limits of Graph Neural Net-\nworks. CoRR abs/2002.06157.\nGolea, M. 1996. On the complexity of rule extraction from\nneural networks and network querying. In Rules and Net-\nworks: Proc. of the Rule Extraction from Trained Artificial\nNetworks Workshop, Society for the Study of AI and Simu-\nlation of Behavior Workshop Series, 51–59. Springer.\nGrohe, M. 2020. word2vec, node2vec, graph2vec, X2vec:\nTowards a Theory of Vector Embeddings of Structured Data.\nIn Proceedings of the 39th ACM SIGMOD-SIGACT-SIGAI\nSymposium on Principles of Database Systems, PODS 2020,\n1–16.\nGuidotti, R.; Monreale, A.; Ruggieri, S.; Turini, F.; Gian-\nnotti, F.; and Pedreschi, D. 2019. A Survey of Methods for\nExplaining Black Box Models. ACM Comput. Surv. 51(5):\n93:1–93:42.\nHamilton, W. L. 2020. Graph Representation Learning.\nMorgan Claypool, forthcoming.\nHancox-Li, L. 2020. Robustness in Machine Learning Ex-\nplanations: Does It Matter? In Proceedings of the 2020\nConference on Fairness, Accountability, and Transparency,\nFAT* ’20, 640–647.\nHempel, C.; and Oppenheim, P. 1948. Studies in the logic\nof explanation. Philosophy of Science 15: 135–175.\n\fHenin, C.; and Métayer, D. L. 2019. Towards a generic\nframework for black-box explanation methods (Extended\nversion). Technical Report RR-9276, Inria Grenoble Rhone-\nAlpes; Ecole des Ponts ParisTech.\nHocquette, C.; and Muggleton, S. H. 2020. Complete\nBottom-Up Predicate Invention in Meta-Interpretive Learn-\ning. In Twenty-Ninth International Joint Conference on Ar-\ntificial Intelligence, IJCAI-20, 2312–2318.\nHooker, G.; and Hooker, C. 2018. Machine learning and the\nfuture of realism. Spontaneous Generations: A Journal for\nthe History and Philosophy of Science 9: 174–182.\nHuang, Q.; Yamada, M.; Tian, Y.; Singh, D.; Yin, D.;\nand Chang, Y. 2020. GraphLIME: Local Interpretable\nModel Explanations for Graph Neural Networks. CoRR\nabs/2001.06216.\nJiménez-Luna, J.; Grisoni, F.; and Schneider, G. 2020. Drug\ndiscovery with explainable artificial intelligence. CoRR\nabs/2007.00523.\nKakas, A. C.; and Michael, L. 2020. Abduction and Ar-\ngumentation for Explainable Machine Learning: A Position\nSurvey. CoRR abs/2010.12896.\nKarpatne, A.; Atluri, G.; Faghmous, J. H.; Steinbach, M. S.;\nBanerjee, A.; Ganguly, A. R.; Shekhar, S.; Samatova, N. F.;\nand Kumar, V. 2017. Theory-Guided Data Science: A New\nParadigm for Scientific Discovery from Data. IEEE Trans.\nKnowl. Data Eng. 29(10): 2318–2331.\nKatz, G.; Barrett, C. W.; Dill, D. L.; Julian, K.; and Kochen-\nderfer, M. J. 2017. Reluplex: An Efficient SMT Solver for\nVerifying Deep Neural Networks. In Computer Aided Verifi-\ncation - 29th International Conference, CAV 2017, Proceed-\nings, Part I, 97–117.\nKaur, H.; Nori, H.; Jenkins, S.; Caruana, R.; Wallach, H. M.;\nand Vaughan, J. W. 2020. Interpreting Interpretability: Un-\nderstanding Data Scientists’ Use of Interpretability Tools for\nMachine Learning. In CHI ’20: CHI Conference on Human\nFactors in Computing Systems, 1–14.\nKrishnan, M. 2019. Against interpretability: a critical exam-\nination of the interpretability problem in machine learning.\nPhilosophy and Technology .\nLacave, C.; and Dı́ez, F. J. 2002. A review of explanation\nmethods for Bayesian networks. Knowledge Eng. Review\n17(2): 107–127.\nLim, B. Y.; Dey, A. K.; and Avrahami, D. 2009. Why and\nwhy not explanations improve the intelligibility of context-\naware intelligent systems. In Proc. of the 27th International\nConf. on Human Factors in Computing Systems, CHI 2009,\n2119–2128. ACM.\nLipton, P. 1990. Contrastive explanation. Royal Institute of\nPhilosophy Supplement 27: 247–266.\nLipton, Z. C. 2018. The mythos of model interpretability.\nCommun. ACM 61(10): 36–43.\nMacdonald, J.; Wäldchen, S.; Hauch, S.; and Kutyniok, G.\n2020. Explaining neural network decisions is hard. In XXAI\nWorkshop, 37th ICML (2020).\nMercier, H.; and Sperber, D. 2011. Why do humans rea-\nson? Arguments for an argumentative theory. Behavioral\nand Brain Sciences 34(2): 57–74.\nMiller, T. 2019. Explanation in artificial intelligence: In-\nsights from the social sciences. Artif. Intell. 267: 1–38.\nMiller, T.; Howe, P.; and Sonenberg, L. 2017. Explain-\nable AI: Beware of Inmates Running the Asylum Or: How\nI Learnt to Stop Worrying and Love the Social and Be-\nhavioural Sciences. CoRR abs/1712.00547.\nMilli, S.; Schmidt, L.; Dragan, A. D.; and Hardt, M. 2019.\nModel Reconstruction from Model Explanations. In Pro-\nceedings of the Conference on Fairness, Accountability, and\nTransparency, FAT* 2019, 1–9.\nMorris, C.; Ritzert, M.; Fey, M.; Hamilton, W. L.; Lenssen,\nJ. E.; Rattan, G.; and Grohe, M. 2019. Weisfeiler and Le-\nman Go Neural: Higher-Order Graph Neural Networks. In\nThe Thirty-Third AAAI Conference on Artificial Intelligence,\nAAAI 2019, 4602–4609.\nOverton, J. A. 2011a. Mechanisms, Types, and Abstractions.\nPhilosophy of Science 78: 941–954.\nOverton, J. A. 2011b. Scientific explanation and computa-\ntion. In Proc. of the 6th Int. Explanation-aware Computing\nWorkshop (ExaCT 2011), IJCAI 2011, 41–50.\nOverton, J. A. 2012. Explanation in Science. Ph.D. thesis,\nUniversity of Western Ontario.\nOverton, J. A. 2013. ”Explain” in scientific discourse. Syn-\nthese 190(8): 1383–1405.\nPáez, A. 2019. The pragmatic turn in Explainable Artificial\nIntelligence (XAI). Minds and Machines 29: 441–459.\nPark, D. H.; Hendricks, L. A.; Akata, Z.; Rohrbach, A.;\nSchiele, B.; Darrell, T.; and Rohrbach, M. 2018. Multimodal\nExplanations: Justifying Decisions and Pointing to the Evi-\ndence. In 2018 IEEE Conference on Computer Vision and\nPattern Recognition, CVPR 2018, 8779–8788. IEEE Com-\nputer Society.\nPollock, J. L. 1995. Cognitive Carpentry: A Blueprint for\nHow to Build a Person. MIT Press.\nPope, P. E.; Kolouri, S.; Rostami, M.; Martin, C. E.; and\nHoffmann, H. 2019. Explainability Methods for Graph Con-\nvolutional Neural Networks. In IEEE Conference on Com-\nputer Vision and Pattern Recognition, CVPR 2019, 10772–\n10781. Computer Vision Foundation / IEEE.\nPrakken, H. 2017. On Relating Abstract and Structured\nProbabilistic Argumentation: A Case Study. In Symbolic\nand Quantitative Approaches to Reasoning with Uncertainty\n- 14th European Conf., ECSQARU 2017, volume 10369 of\nLNCS, 69–79. Springer.\nPreuer, K.; Klambauer, G.; Rippmann, F.; Hochreiter, S.;\nand Unterthiner, T. 2019. Interpretable Deep Learning in\nDrug Discovery. In Samek, W.; Montavon, G.; Vedaldi, A.;\nHansen, L. K.; and Müller, K., eds., Explainable AI: Inter-\npreting, Explaining and Visualizing Deep Learning, volume\n11700 of LNCS, 331–345. Springer.\n\fRoscher, R.; Bohn, B.; Duarte, M. F.; and Garcke, J. 2020.\nExplainable Machine Learning for Scientific Insights and\nDiscoveries. IEEE Access 8: 42200–42216.\nRudin, C. 2019. Stop explaining black box machine learn-\ning models for high stakes decisions and use interpretable\nmodels instead. Nature Machine Intelligence 1: 206–215.\nSemenova, L.; and Rudin, C. 2019. A study in Rashomon\ncurves and volumes: A new perspective on generaliza-\ntion and model simplicity in machine learning. CoRR\nabs/1908.01755.\nSokol, K.; and Flach, P. A. 2020. Explainability fact sheets:\na framework for systematic assessment of explainable ap-\nproaches. In FAT* ’20: Conf. on Fairness, Accountability,\nand Transparency, 56–67.\nSola, M. 2017. Why aromaticity is a suspicious concept?\nWhy? Frontiers in Chemistry 5.\nSommer, E. 1996. An Approach to Measuring Theory Qual-\nity. In Advances in Knowledge Acquisition, 9th European\nKnowledge Acquisition Workshop, EKAW’96, 195–211.\nStanger, A. 2009. What is...aromaticity: a critique of the\nconcept of aromaticity - can it really be defined? Chemical\nCommunications 1939–1947.\nTimmer, S. T.; Meyer, J. C.; Prakken, H.; Renooij, S.; and\nVerheij, B. 2017. A two-phase method for extracting ex-\nplanatory arguments from Bayesian networks. Int. J. Ap-\nprox. Reasoning 80: 475–494.\nTrujillo, C. M.; Anderson, T. R.; and Pelaez, N. J. 2015. A\nmodel of how different biology experts explain molecular\nand cellular mechanisms. CBE - Life Sciences Education\n14: 1–13.\nvan Fraassen, B. C. 1980. The Scientific Image. Oxford\nUniversity Press.\nvon Rüden, L.; Mayer, S.; Garcke, J.; Bauckhage, C.; and\nSchücker, J. 2019. Informed Machine Learning - Towards\na Taxonomy of Explicit Integration of Knowledge into Ma-\nchine Learning. CoRR abs/1903.12394. URL http://arxiv.\norg/abs/1903.12394.\nWegener, I. 1994. Efficient data structures for Boolean func-\ntions. Disc. Math. 136: 347–372.\nWoodward, J. 2019. Scientific Explanation. In Zalta, E. N.,\ned., The Stanford Encyclopedia of Philosophy. Metaphysics\nResearch Lab, Stanford University, winter 2019 edition.\nWorrall, J. 1988. An unreal image. The British Journal for\nthe Philosophy of Science 35: 65–80.\nXu, K.; Hu, W.; Leskovec, J.; and Jegelka, S. 2019. How\nPowerful are Graph Neural Networks? In 7th Interna-\ntional Conference on Learning Representations, ICLR 2010.\nOpenReview.net.\nYang, C.; Tarkhov, A.; Marusczyk, J.; Bienfait, B.;\nGasteiger, J.; Kleinöder, T.; Magdziarz, T.; Sacher, O.;\nSchwab, C. H.; Schwöbel, J.; Terfloth, L.; Arvidson, K.;\nRichard, A.; Worth, A. P.; and Rathman, J. 2015. New\nPublicly Available Chemical Query Language, CSRML, To\nSupport Chemotype Representations for Application to Data\nMining and Modeling. J. Chem. Inf. Model. 55(3): 510–528.\nYang, K.; Swanson, K.; Jin, W.; Coley, C. W.; Eiden, P.; Gao,\nH.; Guzman-Perez, A.; Hopper, T.; Kelley, B.; Mathea, M.;\nPalmer, A.; Settels, V.; Jaakkola, T. S.; Jensen, K. F.; and\nBarzilay, R. 2019. Analyzing learned molecular representa-\ntions for property prediction. CoRR abs/1904.01561.\nYing, R.; Bourgeois, D.; You, J.; Zitnik, M.; and Leskovec,\nJ. 2019. GNN Explainer: A Tool for Post-hoc Explanation\nof Graph Neural Networks. CoRR abs/1903.03894.\nZhang, J. M.; Harman, M.; Ma, L.; and Liu, Y. 2019. Ma-\nchine Learning Testing: Survey, Landscapes and Horizons.\nCoRR abs/1906.10742.\n\f"
+  }
+ ],
+ "exact_original_raw_credit": {
+  "work_id": "https://openalex.org/W3111070973",
+  "title": "Explanation from Specification",
+  "year": 2020,
+  "doi": "https://doi.org/10.48550/arxiv.2012.07179",
+  "original_authorship_position": 1,
+  "original_authorship": {
+   "author": {
+    "display_name": "György Turán",
+    "id": "https://openalex.org/A5109457644",
+    "orcid": "https://orcid.org/0009-0008-3309-0862",
+    "observed_orcids": [
+     "https://orcid.org/0009-0008-3309-0862"
+    ]
+   },
+   "author_position": "last",
+   "institutions": [
+    {
+     "country_code": "HU",
+     "display_name": "University of Szeged",
+     "id": "https://openalex.org/I227486990",
+     "lineage": [
+      "https://openalex.org/I227486990"
+     ],
+     "ror": "https://ror.org/01pnej532",
+     "type": "education"
+    },
+    {
+     "country_code": "US",
+     "display_name": "University of Illinois Chicago",
+     "id": "https://openalex.org/I39422238",
+     "lineage": [
+      "https://openalex.org/I39422238"
+     ],
+     "ror": "https://ror.org/02mpq6x41",
+     "type": "education"
+    },
+    {
+     "country_code": "HU",
+     "display_name": "MTA-SZTE Research Group on Artificial Intelligence",
+     "id": "https://openalex.org/I4210152167",
+     "lineage": [
+      "https://openalex.org/I227486990",
+      "https://openalex.org/I4210152167",
+      "https://openalex.org/I7597260"
+     ],
+     "ror": "https://ror.org/0507fk326",
+     "type": "facility"
+    }
+   ],
+   "raw_affiliation_strings": [
+    "MTA-SZTE RGAI , Szeged",
+    "University of Illinois at Chicago",
+    "University of Illinois at #TAB#Chicago"
+   ],
+   "raw_author_name": "Turán, György",
+   "is_corresponding": false
+  },
+  "original_page": {
+   "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-author/overlay/school-data/uic/raw/openalex-sweep.sqlite",
+   "year": 2020,
+   "page": 30,
+   "fetched_at": "2026-12-11T02:47:02Z",
+   "stored_blob_sha256": "b9c8b9972b026ecca41fa38e394214ff8d00e3dc61c88a33d209c352a81906ac",
+   "decoded_page_sha256": "5c24dc3ed4311ed1121cab5888e4ada59eff4f6f6db2c7a2f8c3849bdfeee505"
+  },
+  "original_locations": null
+ },
+ "identity_facet": {
+  "kind": "exact_personally_hosted_work_title_byline_and_literal_faculty_email",
+  "original_raw_work_and_author_slot": {
+   "work_id": "https://openalex.org/W3111070973",
+   "title": "Explanation from Specification",
+   "year": 2020,
+   "doi": "https://doi.org/10.48550/arxiv.2012.07179",
+   "original_authorship_position": 1,
+   "original_authorship": {
+    "author": {
+     "display_name": "György Turán",
+     "id": "https://openalex.org/A5109457644",
+     "orcid": "https://orcid.org/0009-0008-3309-0862",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-3309-0862"
+     ]
+    },
+    "author_position": "last",
+    "institutions": [
+     {
+      "country_code": "HU",
+      "display_name": "University of Szeged",
+      "id": "https://openalex.org/I227486990",
+      "lineage": [
+       "https://openalex.org/I227486990"
+      ],
+      "ror": "https://ror.org/01pnej532",
+      "type": "education"
+     },
+     {
+      "country_code": "US",
+      "display_name": "University of Illinois Chicago",
+      "id": "https://openalex.org/I39422238",
+      "lineage": [
+       "https://openalex.org/I39422238"
+      ],
+      "ror": "https://ror.org/02mpq6x41",
+      "type": "education"
+     },
+     {
+      "country_code": "HU",
+      "display_name": "MTA-SZTE Research Group on Artificial Intelligence",
+      "id": "https://openalex.org/I4210152167",
+      "lineage": [
+       "https://openalex.org/I227486990",
+       "https://openalex.org/I4210152167",
+       "https://openalex.org/I7597260"
+      ],
+      "ror": "https://ror.org/0507fk326",
+      "type": "facility"
+     }
+    ],
+    "raw_affiliation_strings": [
+     "MTA-SZTE RGAI , Szeged",
+     "University of Illinois at Chicago",
+     "University of Illinois at #TAB#Chicago"
+    ],
+    "raw_author_name": "Turán, György",
+    "is_corresponding": false
+   },
+   "original_page": {
+    "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-author/overlay/school-data/uic/raw/openalex-sweep.sqlite",
+    "year": 2020,
+    "page": 30,
+    "fetched_at": "2026-12-11T02:47:02Z",
+    "stored_blob_sha256": "b9c8b9972b026ecca41fa38e394214ff8d00e3dc61c88a33d209c352a81906ac",
+    "decoded_page_sha256": "5c24dc3ed4311ed1121cab5888e4ada59eff4f6f6db2c7a2f8c3849bdfeee505"
+   },
+   "original_locations": null
+  },
+  "personal_paper_url": "https://homepages.math.uic.edu/~gyt/papers/Naik-Turan-XAI.pdf#page=1",
+  "personal_paper_sha256": "cc0a796c1c41a11b645fd5b1d6194a52e887c771b486b731f2024042a80e26a8",
+  "primary_named_author": "György Turán* 1,2",
+  "primary_shared_author_email": "{hnaik2,gyt}@uic.edu",
+  "institutional_profile_url": "https://mscs.uic.edu/profiles/gyt/",
+  "institutional_profile_sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+  "exact_personal_institutional_email": "gyt@uic.edu",
+  "source_specific_person_facet_only": true,
+  "whole16_record_OA_cluster_adopted": false,
+  "observed_raw_ORCID_not_owned_or_globally_adopted": true,
+  "new_global_provider_anchor": false,
+  "all_unmatched_provider_records_retained_as_unadopted_metadata": true
+ },
+ "qualified_PI_basis": {
+  "pi": "György Turán",
+  "unit": "MSCS",
+  "kind": "advises_phd",
+  "stage2_review": true,
+  "role": "UIC PhD advisor, Spring2017; current emeritus qualifier separately retained",
+  "appointment_rank": "emeritus",
+  "historical_rank_at_advising_point": "unresolved",
+  "url": "http://homepages.math.uic.edu/~alelkes/",
+  "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+  "quote": "I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data, on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors.",
+  "observed": "20261213062341",
+  "historical_appointment": {
+   "start": "2017",
+   "end": "2017",
+   "start_quote": "2017",
+   "end_quote": "2017"
+  },
+  "advising_date_precision": "Spring2017; defense2017-02-17",
+  "supervisee": "Ádám Dániel Lelkes",
+  "supervisee_name_ownership_note": "Original WWW for the student selector owns this exact institutional homepage; its dated first-person dissertation/advisor statement is the role proof.",
+  "current_qualified_role": {
+   "name": "György Turán",
+   "unit": "MSCS",
+   "url": "https://mscs.uic.edu/profiles/gyt/",
+   "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+   "quote": "Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC.",
+   "observed": "20261213062244",
+   "ladder": false,
+   "appointment_rank": "emeritus",
+   "role": "Professor Emeritus",
+   "source_role_observation_point": "2026-12-13",
+   "no_current_PI_claim": true,
+   "reviewed_by": "codex-uic-bounded-turan-1213",
+   "reviewed_on": "2026-12-13"
+  },
+  "interpretation_limit": "Only the explicitly dated Spring2017 completed UIC PhD advising role. Current ProfessorEmeritus is separately observed; actual2017rank is unknown. No ordinary Professor rank, continuous appointment, current2026PI, grant-derived faculty interval, or prior/later supervision is inferred.",
+  "reviewed_by": "codex-uic-bounded-turan-1213",
+  "reviewed_on": "2026-12-13"
+ },
+ "source_only_physical_addition": {
+  "name": "György Turán",
+  "aliases": [
+   "Gyorgy Turan"
+  ],
+  "collection_person_id": "uic_fac_gyorgy-turan",
+  "profile_url": "https://mscs.uic.edu/profiles/gyt/",
+  "dblp": [],
+  "openalex": [],
+  "orcid": [],
+  "rank": "emeritus",
+  "title_as_listed": "Professor Emeritus (current profile); PhD advisor (Spring2017)",
+  "historical_rank_at_advising_point": "unresolved",
+  "departments": [
+   "MSCS"
+  ],
+  "years_listed": [
+   2017
+  ],
+  "sources": [
+   {
+    "url": "http://homepages.math.uic.edu/~alelkes/",
+    "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+    "quote": "I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data, on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors.",
+    "observed": "20261213062341",
+    "kind": "historical_independent_doctoral_advising:MSCS",
+    "historical_appointment": {
+     "start": "2017",
+     "end": "2017",
+     "start_quote": "2017",
+     "end_quote": "2017"
+    }
+   },
+   {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "https://mscs.uic.edu/profiles/gyt/",
+    "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+    "quote": "Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC.",
+    "observed": "20261213062244",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "Professor Emeritus",
+    "source_role_observation_point": "2026-12-13",
+    "no_current_PI_claim": true,
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13"
+   }
+  ],
+  "is_pi": true,
+  "pi_basis": {
+   "pi": "György Turán",
+   "unit": "MSCS",
+   "kind": "advises_phd",
+   "stage2_review": true,
+   "role": "UIC PhD advisor, Spring2017; current emeritus qualifier separately retained",
+   "appointment_rank": "emeritus",
+   "historical_rank_at_advising_point": "unresolved",
+   "url": "http://homepages.math.uic.edu/~alelkes/",
+   "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+   "quote": "I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data, on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors.",
+   "observed": "20261213062341",
+   "historical_appointment": {
+    "start": "2017",
+    "end": "2017",
+    "start_quote": "2017",
+    "end_quote": "2017"
+   },
+   "advising_date_precision": "Spring2017; defense2017-02-17",
+   "supervisee": "Ádám Dániel Lelkes",
+   "supervisee_name_ownership_note": "Original WWW for the student selector owns this exact institutional homepage; its dated first-person dissertation/advisor statement is the role proof.",
+   "current_qualified_role": {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "https://mscs.uic.edu/profiles/gyt/",
+    "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+    "quote": "Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC.",
+    "observed": "20261213062244",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "Professor Emeritus",
+    "source_role_observation_point": "2026-12-13",
+    "no_current_PI_claim": true,
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13"
+   },
+   "interpretation_limit": "Only the explicitly dated Spring2017 completed UIC PhD advising role. Current ProfessorEmeritus is separately observed; actual2017rank is unknown. No ordinary Professor rank, continuous appointment, current2026PI, grant-derived faculty interval, or prior/later supervision is inferred.",
+   "reviewed_by": "codex-uic-bounded-turan-1213",
+   "reviewed_on": "2026-12-13"
+  },
+  "cs_related": {
+   "computing_method_evidence": {
+    "url": "http://homepages.math.uic.edu/~alelkes/",
+    "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+    "quote": "Algorithms and Complexity Results for Learning and Big Data",
+    "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+   },
+   "no_global_bibliography_anchor": true,
+   "physical_source_only": true
+  },
+  "lab_units": [],
+  "reviewed_by": "codex-uic-bounded-turan-1213",
+  "added": "bounded_original122_Turan_advising_counterexample_20261213"
+ },
+ "new_source_decision": {
+  "name": "György Turán",
+  "aliases": [
+   "Gyorgy Turan"
+  ],
+  "source": "official_profile_ladder",
+  "source_id": "source-record:4dbce653fdb53b8a6742024517b0bd0e0aae8423ba90b6e98f24570860176d33",
+  "source_record": {
+   "name": "György Turán",
+   "aliases": [
+    "Gyorgy Turan"
+   ],
+   "source": "official_profile_ladder",
+   "unit": "MSCS",
+   "source_url": "http://homepages.math.uic.edu/~alelkes/",
+   "source_sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7"
+  },
+  "decision": "accepted",
+  "reason": "Source-only physical UIC faculty admission from dated Spring2017 independent doctoral advising in computing. Current emeritus role stays separate and actual2017rank remains unknown.",
+  "faculty_evidence": [
+   {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "http://homepages.math.uic.edu/~alelkes/",
+    "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+    "quote": "I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data, on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors.",
+    "observed": "20261213062341",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "UIC PhD advisor, Spring2017; current emeritus qualifier separately retained",
+    "historical_rank_at_advising_point": "unresolved",
+    "appointment_rank_field_describes_latest_qualified_role_not_invented2017rank": true,
+    "historical_appointment": {
+     "start": "2017",
+     "end": "2017",
+     "start_quote": "2017",
+     "end_quote": "2017"
+    },
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13",
+    "interpretation_limit": "Only the explicitly dated Spring2017 completed UIC PhD advising role. Current ProfessorEmeritus is separately observed; actual2017rank is unknown. No ordinary Professor rank, continuous appointment, current2026PI, grant-derived faculty interval, or prior/later supervision is inferred."
+   },
+   {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "https://mscs.uic.edu/profiles/gyt/",
+    "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+    "quote": "Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC.",
+    "observed": "20261213062244",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "Professor Emeritus",
+    "source_role_observation_point": "2026-12-13",
+    "no_current_PI_claim": true,
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13"
+   }
+  ],
+  "years_listed": [
+   2017
+  ],
+  "computing_method_evidence": {
+   "url": "http://homepages.math.uic.edu/~alelkes/",
+   "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+   "quote": "Algorithms and Complexity Results for Learning and Big Data",
+   "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+  },
+  "cs_basis": {
+   "dblp": [],
+   "dblp_window": 0,
+   "evidence": [
+    {
+     "url": "http://homepages.math.uic.edu/~alelkes/",
+     "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+     "quote": "Algorithms and Complexity Results for Learning and Big Data",
+     "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+    }
+   ],
+   "object_method_review": {
+    "url": "http://homepages.math.uic.edu/~alelkes/",
+    "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+    "quote": "Algorithms and Complexity Results for Learning and Big Data",
+    "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+   }
+  },
+  "physical_person_CID": "uic_fac_gyorgy-turan",
+  "reviewed_by": "codex-uic-bounded-turan-1213",
+  "reviewed_on": "2026-12-13",
+  "identity_review": {
+   "kind": "source_only_physical_person",
+   "no_new_global_bibliographic_anchor": true
+  }
+ },
+ "repaired_original_provider_decision": {
+  "name": "György Turán",
+  "aliases": [
+   "Turán, György",
+   "Gyorgy Turan"
+  ],
+  "source": "openalex_rule",
+  "decision": "accepted",
+  "reason": "Dated Spring2017 UIC doctoral advising establishes independent computing faculty responsibility. Personally hosted Explanation from Specification, exact GyörgyTurán byline and gyt@uic.edu shared with the named institutional profile bind the exact original2020OA author slot to this physical person facet only. No global ORCID or whole OA namespace adoption.",
+  "cs_basis": {
+   "dblp": [],
+   "openalex": [
+    "https://openalex.org/A5109457644"
+   ],
+   "dblp_window": 0,
+   "evidence": [
+    {
+     "url": "http://homepages.math.uic.edu/~alelkes/",
+     "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+     "quote": "Algorithms and Complexity Results for Learning and Big Data",
+     "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+    }
+   ],
+   "source_specific_person_facet_only": true,
+   "no_whole_provider_cluster_or_global_anchor_adoption": true
+  },
+  "faculty_evidence": [
+   {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "http://homepages.math.uic.edu/~alelkes/",
+    "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+    "quote": "I received my Ph.D. in Mathematics at the University of Illinois at Chicago in Spring 2017, after defending my dissertation, Algorithms and Complexity Results for Learning and Big Data, on February 17th, 2017.\nI was fortunate to have Lev Reyzin and György Turán as my advisors.",
+    "observed": "20261213062341",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "UIC PhD advisor, Spring2017; current emeritus qualifier separately retained",
+    "historical_rank_at_advising_point": "unresolved",
+    "appointment_rank_field_describes_latest_qualified_role_not_invented2017rank": true,
+    "historical_appointment": {
+     "start": "2017",
+     "end": "2017",
+     "start_quote": "2017",
+     "end_quote": "2017"
+    },
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13",
+    "interpretation_limit": "Only the explicitly dated Spring2017 completed UIC PhD advising role. Current ProfessorEmeritus is separately observed; actual2017rank is unknown. No ordinary Professor rank, continuous appointment, current2026PI, grant-derived faculty interval, or prior/later supervision is inferred."
+   },
+   {
+    "name": "György Turán",
+    "unit": "MSCS",
+    "url": "https://mscs.uic.edu/profiles/gyt/",
+    "sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+    "quote": "Gyorgy Turan is a Professor Emeritus at the Department of Mathematics, Statistics, and Computer Science at UIC.",
+    "observed": "20261213062244",
+    "ladder": false,
+    "appointment_rank": "emeritus",
+    "role": "Professor Emeritus",
+    "source_role_observation_point": "2026-12-13",
+    "no_current_PI_claim": true,
+    "reviewed_by": "codex-uic-bounded-turan-1213",
+    "reviewed_on": "2026-12-13"
+   }
+  ],
+  "years_listed": [
+   2017
+  ],
+  "units_searched": [
+   "BHIS",
+   "ECE",
+   "IDS",
+   "MSCS"
+  ],
+  "source_id": "https://openalex.org/A5109457644",
+  "source_record": {
+   "name": "György Turán",
+   "aliases": [
+    "Turán, György",
+    "Gyorgy Turan"
+   ],
+   "source": "openalex_rule",
+   "openalex": [
+    "https://openalex.org/A5109457644"
+   ],
+   "oa_works": 13,
+   "oa_dblp_works": 12,
+   "oa_cs_share": 0.923,
+   "oa_years": [
+    2016,
+    2025
+   ]
+  },
+  "reviewed_by": "codex-uic-bounded-turan-1213",
+  "reviewed_on": "2026-12-13",
+  "pi_status": "confirmed",
+  "appointment_status": "source_verified_historical_2017_advising_point_rank_unknown",
+  "coverage_status": "needs_followup",
+  "no_absence_or_zero_roster_claim": true,
+  "computing_method_evidence": {
+   "url": "http://homepages.math.uic.edu/~alelkes/",
+   "sha256": "0ceb65b30bcd4a3827d8dc4d1fc032d4287bca4c0437e4e4dc2e04743fdf2ad7",
+   "quote": "Algorithms and Complexity Results for Learning and Big Data",
+   "scope": "The completed2017dissertation personally advised by Turán concerns computing methods; independently corroborated by his primary AI/learning theory profile and personally hosted XAI work."
+  },
+  "physical_person_CID": "uic_fac_gyorgy-turan",
+  "identity_review": {
+   "kind": "exact_personally_hosted_work_title_byline_and_literal_faculty_email",
+   "original_raw_work_and_author_slot": {
+    "work_id": "https://openalex.org/W3111070973",
+    "title": "Explanation from Specification",
+    "year": 2020,
+    "doi": "https://doi.org/10.48550/arxiv.2012.07179",
+    "original_authorship_position": 1,
+    "original_authorship": {
+     "author": {
+      "display_name": "György Turán",
+      "id": "https://openalex.org/A5109457644",
+      "orcid": "https://orcid.org/0009-0008-3309-0862",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-3309-0862"
+      ]
+     },
+     "author_position": "last",
+     "institutions": [
+      {
+       "country_code": "HU",
+       "display_name": "University of Szeged",
+       "id": "https://openalex.org/I227486990",
+       "lineage": [
+        "https://openalex.org/I227486990"
+       ],
+       "ror": "https://ror.org/01pnej532",
+       "type": "education"
+      },
+      {
+       "country_code": "US",
+       "display_name": "University of Illinois Chicago",
+       "id": "https://openalex.org/I39422238",
+       "lineage": [
+        "https://openalex.org/I39422238"
+       ],
+       "ror": "https://ror.org/02mpq6x41",
+       "type": "education"
+      },
+      {
+       "country_code": "HU",
+       "display_name": "MTA-SZTE Research Group on Artificial Intelligence",
+       "id": "https://openalex.org/I4210152167",
+       "lineage": [
+        "https://openalex.org/I227486990",
+        "https://openalex.org/I4210152167",
+        "https://openalex.org/I7597260"
+       ],
+       "ror": "https://ror.org/0507fk326",
+       "type": "facility"
+      }
+     ],
+     "raw_affiliation_strings": [
+      "MTA-SZTE RGAI , Szeged",
+      "University of Illinois at Chicago",
+      "University of Illinois at #TAB#Chicago"
+     ],
+     "raw_author_name": "Turán, György",
+     "is_corresponding": false
+    },
+    "original_page": {
+     "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/uic-author/overlay/school-data/uic/raw/openalex-sweep.sqlite",
+     "year": 2020,
+     "page": 30,
+     "fetched_at": "2026-12-11T02:47:02Z",
+     "stored_blob_sha256": "b9c8b9972b026ecca41fa38e394214ff8d00e3dc61c88a33d209c352a81906ac",
+     "decoded_page_sha256": "5c24dc3ed4311ed1121cab5888e4ada59eff4f6f6db2c7a2f8c3849bdfeee505"
+    },
+    "original_locations": null
+   },
+   "personal_paper_url": "https://homepages.math.uic.edu/~gyt/papers/Naik-Turan-XAI.pdf#page=1",
+   "personal_paper_sha256": "cc0a796c1c41a11b645fd5b1d6194a52e887c771b486b731f2024042a80e26a8",
+   "primary_named_author": "György Turán* 1,2",
+   "primary_shared_author_email": "{hnaik2,gyt}@uic.edu",
+   "institutional_profile_url": "https://mscs.uic.edu/profiles/gyt/",
+   "institutional_profile_sha256": "88e37fc4e8bca4d104c242bad2ccb7fa0e2712f6c818a30e4d9fc3af35287518",
+   "exact_personal_institutional_email": "gyt@uic.edu",
+   "source_specific_person_facet_only": true,
+   "whole16_record_OA_cluster_adopted": false,
+   "observed_raw_ORCID_not_owned_or_globally_adopted": true,
+   "new_global_provider_anchor": false,
+   "all_unmatched_provider_records_retained_as_unadopted_metadata": true
+  }
+ },
+ "original_negative_fingerprints": {
+  "Abhinav Kumar": "d1c5120b2aceb48e",
+  "Ahmad Khan": "8f653fe74151b3db",
+  "Ahmed Metwally": "63f146b70089ec12",
+  "Andrew Thomas Burks": "630899921ec5c624",
+  "Bo Liu": "d9fbbec193866405",
+  "Bo Xu": "98b3c4f847dc8ca9",
+  "C. Ranganathan [https://dblp.org/pid/r/CRanganathan]": "f3f8559b98221907",
+  "Chen Wang": "2816881664bd87b7",
+  "Chetan Gupta": "0b9d604a02af0178",
+  "Christopher Tran": "021e475b2312b9f7",
+  "Chunyu Liu": "1f7600b8abd4cbd1",
+  "Dan Sandin": "ad9b4dfe0cab336a",
+  "Di Wang": "dd7a59de589fa0bb",
+  "Fangxin Wang": "ec21d79ffdd08127",
+  "Faraz Hussain": "eddf2a451c7279c2",
+  "Gregoire Fournier": "e56e10f3a0496074",
+  "Haoxuan Wang": "8519507798a9d14b",
+  "Harish Naik": "48162c2705928877",
+  "Hoang Nguyen": "307f81f50b5a6dce",
+  "Houshang Darabi [https://dblp.org/pid/46/3656]": "1fe6aac9c8091627",
+  "Hu Xu": "13c1e9dde2d1933f",
+  "Hui Lin": "3d4bd17771f2f690",
+  "Hui Lu": "f533577163ebe486",
+  "Hung-Chin Jang": "8f01d09306ea5fd3",
+  "Jangho Lee": "a1379c43be48aafb",
+  "Jeffrey J. P. Tsai": "5e4f1a9e5642f158",
+  "Jeremy Kun": "866c5916701c205f",
+  "Jianguo Zhang": "94576373160e0671",
+  "Jiawei Zhang": "659a0508dfc23197",
+  "Jing Yuan": "eb117abaa49c7155",
+  "John T. Baldwin": "05ec440049b4fd57",
+  "Jorge Lobo": "e012a1c604e315fa",
+  "Junyi Wu": "a8277de9c701ddc6",
+  "Karl M. Kochendorfer": "aa5214153dc17505",
+  "Ke Xu": "59e9a4de2af61e4f",
+  "Ke Yu": "4613d7b2669ff20a",
+  "Kostas Solomos": "8d8d3956449a8cbb",
+  "Lei Shu": "bc953f9376b569e9",
+  "Lei Zheng": "7194014f96083067",
+  "Li Wang": "91f25e865ad6eb5d",
+  "Liming Wang": "c2162f4cbdc0e8db",
+  "Lin Li [https://dblp.org/pid/73/2252-4]": "a55207f988b2aae8",
+  "Martin Dietzfelbinger": "eaacd789b4b08c8f",
+  "Masud H. Chowdhury": "6eb09b7d225978a0",
+  "Maxine D. Brown [https://dblp.org/pid/77/6785]": "e22fb7b9707851cd",
+  "Mingjie Wang": "36700828a8a18084",
+  "Mingyuan Liu": "3ee0d2a076688a9d",
+  "Muhammad Tahir": "cc2d9314b6299753",
+  "Neil R. Smalheiser": "f4e3bd991374284a",
+  "Nick Green": "6e6fb78ffe74e108",
+  "Qun Li": "62a716bf4a77fddd",
+  "Ravindra B. Bapat": "85d43f5669a5787c",
+  "Sadegh M. Milajerdi": "2e8e82289e785003",
+  "Shen Wang": "09c7e85957b6656a",
+  "Shuai Wang": "250367c2c2119634",
+  "Soumya Banerjee": "d43fce1d6f12d272",
+  "Sruti Bhagavatula": "a5c420b37b6169e5",
+  "Stephen S.-T. Yau": "4149d1e7790fc72c",
+  "Steve Jones [https://dblp.org/pid/90/1082-1]": "d7914eb91027f208",
+  "Tang Liu": "672633db61d4b29c",
+  "Thomas Maranzatto": "8ed00f57822d5eb7",
+  "Tommy Dang": "fe2fd5459cf9cc1a",
+  "Trung Le": "5cf22b5e8ee34e0f",
+  "Vena Jia Li": "a7f92d89d58fbd7a",
+  "Wei Tian": "36f5d838eb7cac0f",
+  "Weizhi Zhang": "c8c0f3464ff6778c",
+  "Wenting Zhao": "4b86c864e8303eab",
+  "Wenyu Jin": "c73f106ec331d4b6",
+  "Wenzhe Fan": "c246aad84f62d3d4",
+  "Will Perkins [https://dblp.org/pid/65/8860]": "932fd139fd97f164",
+  "Wolfgang Maass": "c735f7f91d5b550f",
+  "Xiaohan Li": "bbf808c22d847270",
+  "Xiaolong Liu": "5a0f808eb62b7bcb",
+  "Xin Li": "9381849dfc5a2e8b",
+  "Xin Zhu": "5a26750e9b44268f",
+  "Yang Chen": "94f9908eb8db0534",
+  "Yang Gao": "8386f518b5fcde82",
+  "Yankai Chen": "8d042e1d35b5b862",
+  "Ye Liu": "63ebdc48407b43a8",
+  "Yibo Wang": "b23d2ed9b9621f95",
+  "Yiming Zeng": "d3c2d4ec10708c3c",
+  "Yingjie Li": "e9005347e03d2dd8",
+  "Yu Wang": "828d9db1a020ca59",
+  "Yuqing Liu": "3a06c628363531bc",
+  "Zheng Liu": "937d13f8ce4ae34c",
+  "Zhiwei Liu": "f8d4530276fde8f8",
+  "Zhiyuan Chen": "3b67088436047a86",
+  "Zhuo Wang": "8ab0c99adca5adbb",
+  "Zihe Song": "d1b5cd25ec1e6dbb",
+  "Ziwei Fan": "94f40097516f6327",
+  "Ádám Dániel Lelkes": "ac49c78b2665283c",
+  "Alex Leow [https://openalex.org/A5035692604]": "a45b18a82b22704c",
+  "Henry Peng Zou": "31fd3b0bd64ba21c",
+  "James L. Patton [https://openalex.org/A5004770815]": "80178d4af61a381e",
+  "Liangwei Yang": "18afbff812615590",
+  "Yuheng Hu": "ea511e0055e56880",
+  "Arian Eamaz": "31eb922dee86ca3b",
+  "Angus G. Forbes": "7e2c4e8d7bc243bb",
+  "Selvaprabu Nadarajah [https://openalex.org/A5078820364]": "b4be228a9f6bcddc",
+  "Arkalgud Ramaprasad": "f66931d6293f6b4d",
+  "Pranav A. Bhounsule": "0be388d4aeaef0ec",
+  "Farhang Yeganegi": "6f3b491c57fd698a",
+  "Yang Dai [https://openalex.org/A5025440962]": "239f8634dc65e32c",
+  "Daniel B. Hier": "81c4dc679dad3fe9",
+  "William Galanter": "ff53fa483eff8b06",
+  "David He": "52231487dd2bf1e1",
+  "Boxiao Chen": "0e760abcea77667c",
+  "Heejin Jeong [https://openalex.org/A5068209902]": "a2559c539ca12629",
+  "György Turán": "440babcd36213033",
+  "Mengqi Hu": "645dcde0b164b506",
+  "Changchuan Yin": "cbe78a336b4717cc",
+  "Mary Beth Watson-Manheim [https://openalex.org/A5110945521]": "0ca47c71a184ec3f",
+  "Renata Revelo": "8f82ba38f2d57b11",
+  "Hananeh Esmailbeigi": "e4945eba20e72f96",
+  "Azadeh Haghighi [https://openalex.org/A5027679707]": "07c0493a09719cf5",
+  "Michael D. Carrithers": "67f88c24ba8f27b8",
+  "George C. Alexandropoulos": "0ce9de20c5eff10f",
+  "Jeff Sommars": "3ac2288ea1211662",
+  "Dima Sinapova": "a24bd1d25127008d",
+  "Roberto Paoli [https://openalex.org/A5065040704]": "d9ec1f4083fed219",
+  "Samuel Hardman Taylor [https://openalex.org/A5004638668]": "334c0531281d5a6b",
+  "V.N. Venkatakrishnan": "0fd517eae7980333"
+ },
+ "remaining_negative_fingerprints": {
+  "Abhinav Kumar": "d1c5120b2aceb48e",
+  "Ahmad Khan": "8f653fe74151b3db",
+  "Ahmed Metwally": "63f146b70089ec12",
+  "Andrew Thomas Burks": "630899921ec5c624",
+  "Bo Liu": "d9fbbec193866405",
+  "Bo Xu": "98b3c4f847dc8ca9",
+  "C. Ranganathan [https://dblp.org/pid/r/CRanganathan]": "f3f8559b98221907",
+  "Chen Wang": "2816881664bd87b7",
+  "Chetan Gupta": "0b9d604a02af0178",
+  "Christopher Tran": "021e475b2312b9f7",
+  "Chunyu Liu": "1f7600b8abd4cbd1",
+  "Dan Sandin": "ad9b4dfe0cab336a",
+  "Di Wang": "dd7a59de589fa0bb",
+  "Fangxin Wang": "ec21d79ffdd08127",
+  "Faraz Hussain": "eddf2a451c7279c2",
+  "Gregoire Fournier": "e56e10f3a0496074",
+  "Haoxuan Wang": "8519507798a9d14b",
+  "Harish Naik": "48162c2705928877",
+  "Hoang Nguyen": "307f81f50b5a6dce",
+  "Houshang Darabi [https://dblp.org/pid/46/3656]": "1fe6aac9c8091627",
+  "Hu Xu": "13c1e9dde2d1933f",
+  "Hui Lin": "3d4bd17771f2f690",
+  "Hui Lu": "f533577163ebe486",
+  "Hung-Chin Jang": "8f01d09306ea5fd3",
+  "Jangho Lee": "a1379c43be48aafb",
+  "Jeffrey J. P. Tsai": "5e4f1a9e5642f158",
+  "Jeremy Kun": "866c5916701c205f",
+  "Jianguo Zhang": "94576373160e0671",
+  "Jiawei Zhang": "659a0508dfc23197",
+  "Jing Yuan": "eb117abaa49c7155",
+  "John T. Baldwin": "05ec440049b4fd57",
+  "Jorge Lobo": "e012a1c604e315fa",
+  "Junyi Wu": "a8277de9c701ddc6",
+  "Karl M. Kochendorfer": "aa5214153dc17505",
+  "Ke Xu": "59e9a4de2af61e4f",
+  "Ke Yu": "4613d7b2669ff20a",
+  "Kostas Solomos": "8d8d3956449a8cbb",
+  "Lei Shu": "bc953f9376b569e9",
+  "Lei Zheng": "7194014f96083067",
+  "Li Wang": "91f25e865ad6eb5d",
+  "Liming Wang": "c2162f4cbdc0e8db",
+  "Lin Li [https://dblp.org/pid/73/2252-4]": "a55207f988b2aae8",
+  "Martin Dietzfelbinger": "eaacd789b4b08c8f",
+  "Masud H. Chowdhury": "6eb09b7d225978a0",
+  "Maxine D. Brown [https://dblp.org/pid/77/6785]": "e22fb7b9707851cd",
+  "Mingjie Wang": "36700828a8a18084",
+  "Mingyuan Liu": "3ee0d2a076688a9d",
+  "Muhammad Tahir": "cc2d9314b6299753",
+  "Neil R. Smalheiser": "f4e3bd991374284a",
+  "Nick Green": "6e6fb78ffe74e108",
+  "Qun Li": "62a716bf4a77fddd",
+  "Ravindra B. Bapat": "85d43f5669a5787c",
+  "Sadegh M. Milajerdi": "2e8e82289e785003",
+  "Shen Wang": "09c7e85957b6656a",
+  "Shuai Wang": "250367c2c2119634",
+  "Soumya Banerjee": "d43fce1d6f12d272",
+  "Sruti Bhagavatula": "a5c420b37b6169e5",
+  "Stephen S.-T. Yau": "4149d1e7790fc72c",
+  "Steve Jones [https://dblp.org/pid/90/1082-1]": "d7914eb91027f208",
+  "Tang Liu": "672633db61d4b29c",
+  "Thomas Maranzatto": "8ed00f57822d5eb7",
+  "Tommy Dang": "fe2fd5459cf9cc1a",
+  "Trung Le": "5cf22b5e8ee34e0f",
+  "Vena Jia Li": "a7f92d89d58fbd7a",
+  "Wei Tian": "36f5d838eb7cac0f",
+  "Weizhi Zhang": "c8c0f3464ff6778c",
+  "Wenting Zhao": "4b86c864e8303eab",
+  "Wenyu Jin": "c73f106ec331d4b6",
+  "Wenzhe Fan": "c246aad84f62d3d4",
+  "Will Perkins [https://dblp.org/pid/65/8860]": "932fd139fd97f164",
+  "Wolfgang Maass": "c735f7f91d5b550f",
+  "Xiaohan Li": "bbf808c22d847270",
+  "Xiaolong Liu": "5a0f808eb62b7bcb",
+  "Xin Li": "9381849dfc5a2e8b",
+  "Xin Zhu": "5a26750e9b44268f",
+  "Yang Chen": "94f9908eb8db0534",
+  "Yang Gao": "8386f518b5fcde82",
+  "Yankai Chen": "8d042e1d35b5b862",
+  "Ye Liu": "63ebdc48407b43a8",
+  "Yibo Wang": "b23d2ed9b9621f95",
+  "Yiming Zeng": "d3c2d4ec10708c3c",
+  "Yingjie Li": "e9005347e03d2dd8",
+  "Yu Wang": "828d9db1a020ca59",
+  "Yuqing Liu": "3a06c628363531bc",
+  "Zheng Liu": "937d13f8ce4ae34c",
+  "Zhiwei Liu": "f8d4530276fde8f8",
+  "Zhiyuan Chen": "3b67088436047a86",
+  "Zhuo Wang": "8ab0c99adca5adbb",
+  "Zihe Song": "d1b5cd25ec1e6dbb",
+  "Ziwei Fan": "94f40097516f6327",
+  "Ádám Dániel Lelkes": "ac49c78b2665283c",
+  "Alex Leow [https://openalex.org/A5035692604]": "a45b18a82b22704c",
+  "Henry Peng Zou": "31fd3b0bd64ba21c",
+  "James L. Patton [https://openalex.org/A5004770815]": "80178d4af61a381e",
+  "Liangwei Yang": "18afbff812615590",
+  "Yuheng Hu": "ea511e0055e56880",
+  "Arian Eamaz": "31eb922dee86ca3b",
+  "Angus G. Forbes": "7e2c4e8d7bc243bb",
+  "Selvaprabu Nadarajah [https://openalex.org/A5078820364]": "b4be228a9f6bcddc",
+  "Arkalgud Ramaprasad": "f66931d6293f6b4d",
+  "Pranav A. Bhounsule": "0be388d4aeaef0ec",
+  "Farhang Yeganegi": "6f3b491c57fd698a",
+  "Yang Dai [https://openalex.org/A5025440962]": "239f8634dc65e32c",
+  "Daniel B. Hier": "81c4dc679dad3fe9",
+  "William Galanter": "ff53fa483eff8b06",
+  "David He": "52231487dd2bf1e1",
+  "Boxiao Chen": "0e760abcea77667c",
+  "Heejin Jeong [https://openalex.org/A5068209902]": "a2559c539ca12629",
+  "Mengqi Hu": "645dcde0b164b506",
+  "Changchuan Yin": "cbe78a336b4717cc",
+  "Mary Beth Watson-Manheim [https://openalex.org/A5110945521]": "0ca47c71a184ec3f",
+  "Renata Revelo": "8f82ba38f2d57b11",
+  "Hananeh Esmailbeigi": "e4945eba20e72f96",
+  "Azadeh Haghighi [https://openalex.org/A5027679707]": "07c0493a09719cf5",
+  "Michael D. Carrithers": "67f88c24ba8f27b8",
+  "George C. Alexandropoulos": "0ce9de20c5eff10f",
+  "Jeff Sommars": "3ac2288ea1211662",
+  "Dima Sinapova": "a24bd1d25127008d",
+  "Roberto Paoli [https://openalex.org/A5065040704]": "d9ec1f4083fed219",
+  "Samuel Hardman Taylor [https://openalex.org/A5004638668]": "334c0531281d5a6b",
+  "V.N. Venkatakrishnan": "0fd517eae7980333"
+ },
+ "no_new_global_provider_arrays": true,
+ "no_current2026PI_claim": true,
+ "no_canonical_writes": true
+}
