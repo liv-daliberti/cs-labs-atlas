@@ -299,8 +299,8 @@
   {
    "pi": "Rao Muhammad Anwer",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:56:25+00:00",
    "checks": [
     {
@@ -375,12 +375,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260712212510id_/https://mbzuai.ac.ae/study/faculty/rao-muhammad-anwer/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "ced4b8afc224383444fca5fa6064bdeb0e20c63e1ab905f9aabdb7b8c1f61b50",
-     "quote": "Anwer Rao Muhammad Anwer Assistant Professor of Computer Vision Resear"
+     "source": "web_search_reviewed",
+     "url": "https://raoanwer.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d30c0708602893e6d0a54a6a9b0358bdfd4571396f3b3faa8de3fa24c2af0f58",
+     "name_quote": "Rao Muhammad Anwer",
+     "tie_quote": "n Rao Muhammad Anwer Assistant Professor of Computer Vision Mohamed bin Zayed University of Artificial Intelligence Research in grounded large multimodal mod",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -393,18 +397,37 @@
    "checked_at": "2026-12-12T22:56:25+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://raoanwer.com/",
+   "kind": "pi_homepage",
+   "sha256": "d30c0708602893e6d0a54a6a9b0358bdfd4571396f3b3faa8de3fa24c2af0f58",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260712212510id_/https://mbzuai.ac.ae/study/faculty/rao-muhammad-anwer/",
-     "sha256": "ced4b8afc224383444fca5fa6064bdeb0e20c63e1ab905f9aabdb7b8c1f61b50",
-     "quote": "Anwer Rao Muhammad Anwer Assistant Professor of Computer Vision Resear"
+     "source": "web_search_reviewed",
+     "url": "https://raoanwer.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d30c0708602893e6d0a54a6a9b0358bdfd4571396f3b3faa8de3fa24c2af0f58",
+     "name_quote": "Rao Muhammad Anwer",
+     "tie_quote": "n Rao Muhammad Anwer Assistant Professor of Computer Vision Mohamed bin Zayed University of Artificial Intelligence Research in grounded large multimodal mod",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Hisham Cholakkal",
@@ -542,8 +565,8 @@
   {
    "pi": "Muhammad Haris Khan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:57:28+00:00",
    "checks": [
     {
@@ -618,12 +641,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260712214023id_/https://mbzuai.ac.ae/study/faculty/muhammad-haris-khan/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "a78e67ee733a13c78fba13906be53f6b3efb058cfb83d6cde02ee87986980d7f",
-     "quote": "Khan Muhammad Haris Khan Assistant Professor of Computer Vision Resear"
+     "source": "web_search_reviewed",
+     "url": "https://m-haris-khan.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ed1b745612cee7b2171227ba731a0fcb8debca3ca40b00ce126e187c5e667951",
+     "name_quote": "Muhammad Haris Khan",
+     "tie_quote": "Muhammad Haris Khan Associate Professor of Computer Vision Mohamed bin Zayed University of Artificial Intelligence · Abu Dhabi, UAE I build safe, reliable,",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -636,18 +663,37 @@
    "checked_at": "2026-12-12T22:57:28+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://m-haris-khan.com/",
+   "kind": "pi_homepage",
+   "sha256": "ed1b745612cee7b2171227ba731a0fcb8debca3ca40b00ce126e187c5e667951",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260712214023id_/https://mbzuai.ac.ae/study/faculty/muhammad-haris-khan/",
-     "sha256": "a78e67ee733a13c78fba13906be53f6b3efb058cfb83d6cde02ee87986980d7f",
-     "quote": "Khan Muhammad Haris Khan Assistant Professor of Computer Vision Resear"
+     "source": "web_search_reviewed",
+     "url": "https://m-haris-khan.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ed1b745612cee7b2171227ba731a0fcb8debca3ca40b00ce126e187c5e667951",
+     "name_quote": "Muhammad Haris Khan",
+     "tie_quote": "Muhammad Haris Khan Associate Professor of Computer Vision Mohamed bin Zayed University of Artificial Intelligence · Abu Dhabi, UAE I build safe, reliable,",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_access_blocked",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Hang Dai",
@@ -1756,8 +1802,8 @@
   {
    "pi": "Martin Takáč",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T22:57:01+00:00",
    "checks": [
     {
@@ -1817,12 +1863,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260721094521id_/https://mbzuai.ac.ae/study/faculty/martin-takac/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "04dc6d44ef4c0b9f1d6fa51ffa6a5cffd34bbc0da5395c01aa583c73d53d099a",
-     "quote": "Takáč Martin Takáč Associate Dean for Academic Affairs and Associate P"
+     "source": "web_search_reviewed",
+     "url": "https://mtakac.com/About_me/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "f282a52c12a4c3ac7d778c49d9d35ce7ecf931db1edff4d8a90dd7e95efdcdd7",
+     "name_quote": "Martin Takáč",
+     "tie_quote": "Martin Takáč Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Optimization AI for Science Ener",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -1834,18 +1884,37 @@
    "checked_at": "2026-12-12T22:57:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://mtakac.com/About_me/",
+   "kind": "pi_homepage",
+   "sha256": "f282a52c12a4c3ac7d778c49d9d35ce7ecf931db1edff4d8a90dd7e95efdcdd7",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260721094521id_/https://mbzuai.ac.ae/study/faculty/martin-takac/",
-     "sha256": "04dc6d44ef4c0b9f1d6fa51ffa6a5cffd34bbc0da5395c01aa583c73d53d099a",
-     "quote": "Takáč Martin Takáč Associate Dean for Academic Affairs and Associate P"
+     "source": "web_search_reviewed",
+     "url": "https://mtakac.com/About_me/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "f282a52c12a4c3ac7d778c49d9d35ce7ecf931db1edff4d8a90dd7e95efdcdd7",
+     "name_quote": "Martin Takáč",
+     "tie_quote": "Martin Takáč Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Optimization AI for Science Ener",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Shangsong Liang",
@@ -2905,8 +2974,8 @@
   {
    "pi": "Pengtao Xie",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "site_at_other_institution",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-13): His own site https://pengtaoxie.github.io/ (read live 2026-12-13) lists only his UC San Diego posts and names the university solely as a June 2023 talk venue; Wayback copies of 2024-06-10 and 2025-11-05 (the site names no MBZUAI post in either). Web search for the name with MBZUAI found only third-party pages. The site therefore does not name a post here.",
    "audited_at": "2026-12-12T23:27:13+00:00",
    "checks": [
     {
@@ -2982,16 +3051,12 @@
      "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d"
     },
     {
-     "source": "web_search_reviewed",
+     "source": "reviewed_absence_source",
      "url": "https://pengtaoxie.github.io/",
-     "at": "2026-12-13T03:20:08+00:00",
+     "at": "2026-12-13T20:59:10+00:00",
+     "result": "reviewed_site_at_other_institution",
      "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d",
-     "name_quote": "Pengtao Xie",
-     "tie_quote": "Capabilities on Protein 3D Structures Jun 2023, Mohamed bin Zayed University of Artificial Intelligence Jun 2023, BioMap Self-supervised",
-     "reviewer": "claude-s3-1212",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "The official page https://web.archive.org/web/20260123150004id_/https://mbzuai.ac.ae/study/faculty/pengtao-xie/ (sha ef50938db5ff) links 'Personal website' next to this person to https://pengtaoxie.github.io/."
+     "quote": "Associate Professor, Department of Electrical and Computer Engineering Associate Adjunct Professor, Division of Biomedical Informatics"
     }
    ],
    "places_checked": [
@@ -3004,52 +3069,24 @@
    "checked_at": "2026-12-12T23:27:13+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://pengtaoxie.github.io/",
-   "kind": "pi_homepage",
-   "people_page": "https://pengtaoxie.github.io/",
-   "alumni_page": null,
-   "pubs_page": null,
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://mbzuai.ac.ae/study/faculty/pengtao-xie/",
-   "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d",
-   "evidence": {
-    "url": "https://pengtaoxie.github.io/",
-    "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d",
-    "quote": "Pengtao Xie Skip to the content. Pengtao Xie Associate Professor, Depar"
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://pengtaoxie.github.io/",
-     "at": "2026-12-13T03:20:08+00:00",
-     "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d",
-     "name_quote": "Pengtao Xie",
-     "tie_quote": "Capabilities on Protein 3D Structures Jun 2023, Mohamed bin Zayed University of Artificial Intelligence Jun 2023, BioMap Self-supervised",
-     "reviewer": "claude-s3-1212",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "The official page https://web.archive.org/web/20260123150004id_/https://mbzuai.ac.ae/study/faculty/pengtao-xie/ (sha ef50938db5ff) links 'Personal website' next to this person to https://pengtaoxie.github.io/."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "The official page https://web.archive.org/web/20260123150004id_/https://mbzuai.ac.ae/study/faculty/pengtao-xie/ (sha ef50938db5ff) links 'Personal website' next to this person to https://pengtaoxie.github.io/.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "pi_homepage_only_no_lab_site",
-    "url": "https://pengtaoxie.github.io/",
-    "rejected_url": null
-   },
-   "verification_quote": "pengtao xie skip to the content pengtao xie associate professor department of electrical"
+   "rejected_url": "https://pengtaoxie.github.io/",
+   "rejected_reason": "His own site https://pengtaoxie.github.io/ (read live 2026-12-13) lists only his UC San Diego posts and names the university solely as a June 2023 talk venue; Wayback copies of 2024-06-10 and 2025-11-05 (the site names no MBZUAI post in either). Web search for the name with MBZUAI found only third-party pages. The site therefore does not name a post here.",
+   "reason_type": "other_institution",
+   "review_sources": [
+    {
+     "url": "https://pengtaoxie.github.io/",
+     "sha256": "8a9311cfe31a8b0b0d09bd1ce47d0e1a55a4f6b4b40759d0a7be50197f5f827d",
+     "quote": "Associate Professor, Department of Electrical and Computer Engineering Associate Adjunct Professor, Division of Biomedical Informatics"
+    }
+   ]
   },
   {
    "pi": "Timothy Baldwin",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the person's own site(s) https://eltimster.github.io/www/ (2026-12-12, robots honoured); the pages do not name MBZUAI or a post here, so they do not count under the website rule. The official profile https://web.archive.org/web/20260710171415id_/https://mbzuai.ac.ae/study/faculty/timothy-baldwin/ lists no other site.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:06:44+00:00",
    "checks": [
     {
@@ -3109,20 +3146,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260710171415id_/https://mbzuai.ac.ae/study/faculty/timothy-baldwin/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_site_at_other_institution",
-     "sha256": "5baa1cc6eb563361212687823794c30a6a563e40baa3304f1d381411de1f5873",
-     "quote": "Baldwin Timothy Baldwin Provost and Professor of Natural Language Proc"
-    },
-    {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://eltimster.github.io/www/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_site_at_other_institution",
+     "at": "2026-12-13T20:59:09+00:00",
      "sha256": "1168e54a5f8063cd5c4751a423233b001580060961043eeecaaab6bffef7ad5d",
-     "quote": "Tim Baldwin Home| Publications Page Menu Top Projects Publications Recent Talks Resources "
+     "name_quote": "Tim Baldwin",
+     "tie_quote": "Random Miscellania Professor of Natural Language Processing Mohamed bin Zayed University of Artificial Intelligence Melbourne Laureate Professor School of Co",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-read the own site linked from the official profile (2026-12-13); the page now names MBZUAI."
     }
    ],
    "places_checked": [
@@ -3134,23 +3167,37 @@
    "checked_at": "2026-12-12T23:06:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the person's own site(s) https://eltimster.github.io/www/ (2026-12-12, robots honoured); the pages do not name MBZUAI or a post here, so they do not count under the website rule. The official profile https://web.archive.org/web/20260710171415id_/https://mbzuai.ac.ae/study/faculty/timothy-baldwin/ lists no other site.",
-   "review_sources": [
+   "url": "https://eltimster.github.io/www/",
+   "kind": "pi_homepage",
+   "sha256": "1168e54a5f8063cd5c4751a423233b001580060961043eeecaaab6bffef7ad5d",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260710171415id_/https://mbzuai.ac.ae/study/faculty/timothy-baldwin/",
-     "sha256": "5baa1cc6eb563361212687823794c30a6a563e40baa3304f1d381411de1f5873",
-     "quote": "Baldwin Timothy Baldwin Provost and Professor of Natural Language Proc"
-    },
-    {
+     "source": "web_search_reviewed",
      "url": "https://eltimster.github.io/www/",
+     "at": "2026-12-13T20:59:09+00:00",
      "sha256": "1168e54a5f8063cd5c4751a423233b001580060961043eeecaaab6bffef7ad5d",
-     "quote": "Tim Baldwin Home| Publications Page Menu Top Projects Publications Recent Talks Resources "
+     "name_quote": "Tim Baldwin",
+     "tie_quote": "Random Miscellania Professor of Natural Language Processing Mohamed bin Zayed University of Artificial Intelligence Melbourne Laureate Professor School of Co",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-read the own site linked from the official profile (2026-12-13); the page now names MBZUAI."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Re-read the own site linked from the official profile (2026-12-13); the page now names MBZUAI.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Shady Shehata",
@@ -5116,8 +5163,8 @@
   {
    "pi": "Ted Briscoe",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:51:10+00:00",
    "checks": [
     {
@@ -5177,12 +5224,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20240511024244id_/https://mbzuai.ac.ae/study/faculty/ted-briscoe/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "95ba9427ea97c0d0500302549b0d8690b27fe7cd8232e231030b16fbc74b332b",
-     "quote": "Briscoe Ted Briscoe Deputy Department Chair of Natural Language Proces"
+     "source": "web_search_reviewed",
+     "url": "https://www.cl.cam.ac.uk/~ejb1/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "95535954afc1f8d3719fb1c28273f341a4407e2466d7e62ba0662984f6bf5149",
+     "name_quote": "Ted Briscoe",
+     "tie_quote": "Professor of Computational Linguistics, I have now moved to MBZUAI, Abu Dhabi My new email address is Ted.Briscoe at domain mbzuai.ac.ae My MBZUAI",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -5194,18 +5245,37 @@
    "checked_at": "2026-12-12T23:51:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://www.cl.cam.ac.uk/~ejb1/",
+   "kind": "pi_homepage",
+   "sha256": "95535954afc1f8d3719fb1c28273f341a4407e2466d7e62ba0662984f6bf5149",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20240511024244id_/https://mbzuai.ac.ae/study/faculty/ted-briscoe/",
-     "sha256": "95ba9427ea97c0d0500302549b0d8690b27fe7cd8232e231030b16fbc74b332b",
-     "quote": "Briscoe Ted Briscoe Deputy Department Chair of Natural Language Proces"
+     "source": "web_search_reviewed",
+     "url": "https://www.cl.cam.ac.uk/~ejb1/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "95535954afc1f8d3719fb1c28273f341a4407e2466d7e62ba0662984f6bf5149",
+     "name_quote": "Ted Briscoe",
+     "tie_quote": "Professor of Computational Linguistics, I have now moved to MBZUAI, Abu Dhabi My new email address is Ted.Briscoe at domain mbzuai.ac.ae My MBZUAI",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Alham Fikri Aji",
@@ -5347,8 +5417,8 @@
   {
    "pi": "Hanan Aldarmaki",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:54:32+00:00",
    "checks": [
     {
@@ -5394,12 +5464,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260716103132id_/https://mbzuai.ac.ae/study/faculty/hanan-al-darmaki/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "1e4e505f4cb8ef74000d3b610101c17a4604e74d94cdae04d9b81d7115ce97a9",
-     "quote": "Aldarmaki Hanan Aldarmaki Director for Center of Teaching and Learning"
+     "source": "web_search_reviewed",
+     "url": "https://h-aldarmaki.github.io/about/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "756d66de97397775ddaab269170670627ad6a8e03bf9635c723658fa3a6956e8",
+     "name_quote": "Hanan Aldarmaki",
+     "tie_quote": "Toggle menu Hanan Aldarmaki Assistant Prof. NLP | Speech @ MBZUAI Follow MBZUAI, Abu Dhabi LinkedIn GitHub Instagram I am an assistant professor",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -5409,18 +5483,37 @@
    "checked_at": "2026-12-12T23:54:32+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://h-aldarmaki.github.io/about/",
+   "kind": "pi_homepage",
+   "sha256": "756d66de97397775ddaab269170670627ad6a8e03bf9635c723658fa3a6956e8",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260716103132id_/https://mbzuai.ac.ae/study/faculty/hanan-al-darmaki/",
-     "sha256": "1e4e505f4cb8ef74000d3b610101c17a4604e74d94cdae04d9b81d7115ce97a9",
-     "quote": "Aldarmaki Hanan Aldarmaki Director for Center of Teaching and Learning"
+     "source": "web_search_reviewed",
+     "url": "https://h-aldarmaki.github.io/about/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "756d66de97397775ddaab269170670627ad6a8e03bf9635c723658fa3a6956e8",
+     "name_quote": "Hanan Aldarmaki",
+     "tie_quote": "Toggle menu Hanan Aldarmaki Assistant Prof. NLP | Speech @ MBZUAI Follow MBZUAI, Abu Dhabi LinkedIn GitHub Instagram I am an assistant professor",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ekaterina Kochmar",
@@ -6721,8 +6814,8 @@
   {
    "pi": "Kentaro Inui",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:56:42+00:00",
    "checks": [
     {
@@ -6782,12 +6875,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260811150201id_/https://mbzuai.ac.ae/study/faculty/kentaro-inui/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "47986e7ebf6cf3e386f189be465003801bc0d93cf77afcdac808f32939638ee2",
-     "quote": "Inui Kentaro Inui Professor of Natural Language Processing Research In"
+     "source": "web_search_reviewed",
+     "url": "https://kentaro-inui.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "40e3ff7979b4cedb67f936bc3b39013aaaf3b82be4c8cf5cd62c48e435fdd45b",
+     "name_quote": "Kentaro Inui",
+     "tie_quote": "ssor, Language Model Interpretability Team, NLP Department, MBZUAI, UAE Professor, Tohoku NLP Group (Center for Language AI Research), Tohoku Univ",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -6799,24 +6896,43 @@
    "checked_at": "2026-12-12T23:56:42+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://kentaro-inui.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "40e3ff7979b4cedb67f936bc3b39013aaaf3b82be4c8cf5cd62c48e435fdd45b",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260811150201id_/https://mbzuai.ac.ae/study/faculty/kentaro-inui/",
-     "sha256": "47986e7ebf6cf3e386f189be465003801bc0d93cf77afcdac808f32939638ee2",
-     "quote": "Inui Kentaro Inui Professor of Natural Language Processing Research In"
+     "source": "web_search_reviewed",
+     "url": "https://kentaro-inui.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "40e3ff7979b4cedb67f936bc3b39013aaaf3b82be4c8cf5cd62c48e435fdd45b",
+     "name_quote": "Kentaro Inui",
+     "tie_quote": "ssor, Language Model Interpretability Team, NLP Department, MBZUAI, UAE Professor, Tohoku NLP Group (Center for Language AI Research), Tohoku Univ",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Veselin Stoyanov",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:03:10+00:00",
    "checks": [
     {
@@ -6876,12 +6992,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20251216034359id_/https://mbzuai.ac.ae/study/faculty/veselin-stoyanov/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "995b9843a45729c1d4b0d24c166759eeda8249d81285aab20568c5287e6f1078",
-     "quote": "Stoyanov Veselin Stoyanov Affiliated Professor of Natural Language Pro"
+     "source": "web_search_reviewed",
+     "url": "https://vesstoyanov.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "23ae2720829131aa67aca1d3bad87092cd776b11b440e21c4ea8b7804e0fbb00",
+     "name_quote": "Veselin Stoyanov",
+     "tie_quote": "aradigms for AI-powered products in the productivity space. MBZUAI Abu Dhabi, UAE Adjunct Professor Oct 2023 – Present Advising research efforts o",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -6893,18 +7013,37 @@
    "checked_at": "2026-12-13T00:03:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://vesstoyanov.com/",
+   "kind": "pi_homepage",
+   "sha256": "23ae2720829131aa67aca1d3bad87092cd776b11b440e21c4ea8b7804e0fbb00",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20251216034359id_/https://mbzuai.ac.ae/study/faculty/veselin-stoyanov/",
-     "sha256": "995b9843a45729c1d4b0d24c166759eeda8249d81285aab20568c5287e6f1078",
-     "quote": "Stoyanov Veselin Stoyanov Affiliated Professor of Natural Language Pro"
+     "source": "web_search_reviewed",
+     "url": "https://vesstoyanov.com/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "23ae2720829131aa67aca1d3bad87092cd776b11b440e21c4ea8b7804e0fbb00",
+     "name_quote": "Veselin Stoyanov",
+     "tie_quote": "aradigms for AI-powered products in the productivity space. MBZUAI Abu Dhabi, UAE Adjunct Professor Oct 2023 – Present Advising research efforts o",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Xiaosong Ma",
@@ -6987,8 +7126,8 @@
   {
    "pi": "Ting Yu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:54:11+00:00",
    "checks": [
     {
@@ -7034,12 +7173,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260814132214id_/https://mbzuai.ac.ae/study/faculty/ting-yu/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6a8d667a1ea1718e5fcdffb383b1b50155b51aed280a760d3bf1ba49312ab7a5",
-     "quote": "Yu Ting Yu Program Director of Master of Applied AI, and Professor of"
+     "source": "web_search_reviewed",
+     "url": "https://tingyu-tyu.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "e09f1ca78caa1d7be1a38bca0c7b5dbae031bc546304136d92e42ca43aa8d0c3",
+     "name_quote": "Ting Yu",
+     "tie_quote": "ctor of Master in Applied AI Department of Computer Science Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Email: ting.yu@mbzuai.ac.ae Phon",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -7049,18 +7192,37 @@
    "checked_at": "2026-12-12T23:54:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://tingyu-tyu.github.io",
+   "kind": "pi_homepage",
+   "sha256": "e09f1ca78caa1d7be1a38bca0c7b5dbae031bc546304136d92e42ca43aa8d0c3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260814132214id_/https://mbzuai.ac.ae/study/faculty/ting-yu/",
-     "sha256": "6a8d667a1ea1718e5fcdffb383b1b50155b51aed280a760d3bf1ba49312ab7a5",
-     "quote": "Yu Ting Yu Program Director of Master of Applied AI, and Professor of"
+     "source": "web_search_reviewed",
+     "url": "https://tingyu-tyu.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "e09f1ca78caa1d7be1a38bca0c7b5dbae031bc546304136d92e42ca43aa8d0c3",
+     "name_quote": "Ting Yu",
+     "tie_quote": "ctor of Master in Applied AI Department of Computer Science Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Email: ting.yu@mbzuai.ac.ae Phon",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "profile_only_no_homepage",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Souhaib Ben Taieb",
@@ -7505,8 +7667,8 @@
   {
    "pi": "Youcheng Sun",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:03:26+00:00",
    "checks": [
     {
@@ -7566,12 +7728,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260814115742id_/https://mbzuai.ac.ae/study/faculty/youcheng-sun/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "3631f17864d63b5f24c0fdf0d59fdb1695d2e53e71ee3d4105d6e61be3919f0c",
-     "quote": "Sun Youcheng Sun Assistant Professor of Computer Science Research Inte"
+     "source": "web_search_reviewed",
+     "url": "https://theyoucheng.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ae767fc1bb824cb37b2d4922d951fa6656359b765cd4dee57e34c6b0bffae312",
+     "name_quote": "Youcheng Sun",
+     "tie_quote": "Software Engineering / Secure Agentic Systems youcheng.sun@mbzuai.ac.ae MBZUAI ↗ Google Scholar ↗ 4,105 Citations 27 h-index 58 i10-index Researc",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -7583,24 +7749,43 @@
    "checked_at": "2026-12-13T00:03:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://theyoucheng.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "ae767fc1bb824cb37b2d4922d951fa6656359b765cd4dee57e34c6b0bffae312",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260814115742id_/https://mbzuai.ac.ae/study/faculty/youcheng-sun/",
-     "sha256": "3631f17864d63b5f24c0fdf0d59fdb1695d2e53e71ee3d4105d6e61be3919f0c",
-     "quote": "Sun Youcheng Sun Assistant Professor of Computer Science Research Inte"
+     "source": "web_search_reviewed",
+     "url": "https://theyoucheng.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ae767fc1bb824cb37b2d4922d951fa6656359b765cd4dee57e34c6b0bffae312",
+     "name_quote": "Youcheng Sun",
+     "tie_quote": "Software Engineering / Secure Agentic Systems youcheng.sun@mbzuai.ac.ae MBZUAI ↗ Google Scholar ↗ 4,105 Citations 27 h-index 58 i10-index Researc",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jin Tian",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:01:55+00:00",
    "checks": [
     {
@@ -7660,12 +7845,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20241001061815id_/https://mbzuai.ac.ae/study/faculty/jin-tian/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f81d04713ca33701d5401f149798376d1bc73ab3613a5c67933d57d38243580e",
-     "quote": "Tian Jin Tian Professor of Machine Learning Research interests Tian’s"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.sites.iastate.edu/jtian/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d737964fa044d2e37aa809f2a45b7fd032c20b8c66db2b0844fac1685139c2d6",
+     "name_quote": "Jin Tian",
+     "tie_quote": "aculty and Staff Sign Ons Jin Tian Position I have moved to MBZUAI. Contact Email jtian@iastate.edu Social Media and Websites Google scholar Educa",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -7677,18 +7866,37 @@
    "checked_at": "2026-12-13T00:01:55+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://faculty.sites.iastate.edu/jtian/",
+   "kind": "pi_homepage",
+   "sha256": "d737964fa044d2e37aa809f2a45b7fd032c20b8c66db2b0844fac1685139c2d6",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20241001061815id_/https://mbzuai.ac.ae/study/faculty/jin-tian/",
-     "sha256": "f81d04713ca33701d5401f149798376d1bc73ab3613a5c67933d57d38243580e",
-     "quote": "Tian Jin Tian Professor of Machine Learning Research interests Tian’s"
+     "source": "web_search_reviewed",
+     "url": "https://faculty.sites.iastate.edu/jtian/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d737964fa044d2e37aa809f2a45b7fd032c20b8c66db2b0844fac1685139c2d6",
+     "name_quote": "Jin Tian",
+     "tie_quote": "aculty and Staff Sign Ons Jin Tian Position I have moved to MBZUAI. Contact Email jtian@iastate.edu Social Media and Websites Google scholar Educa",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Nils Lukas",
@@ -8254,8 +8462,8 @@
   {
    "pi": "Dezhen Song",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): The official profile links https://people.engr.tamu.edu/dzsong/index.html; fetching it failed (HTTP 404 live) and no readable archived copy naming the person and MBZUAI exists. This is not a robots.txt block.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T00:08:09+00:00",
    "checks": [
     {
@@ -8333,12 +8541,16 @@
      "final_url": "https://web.archive.org/web/20240605035445id_/https://people.engr.tamu.edu/dzsong/index.html"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250303124315id_/https://mbzuai.ac.ae/study/faculty/dezhen-song/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "c509cd271754f89ed863645f24af2db240c993385fd461c4821cd3d643c3bd26",
-     "quote": "Song Dezhen Song Deputy Department Chair and Professor of Robotics Res"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250618085547id_/https://people.engr.tamu.edu/dzsong/index.html",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "4155873a59bc7be6ad0079104a1b84704d85819e2402b01176805efed5895d31",
+     "name_quote": "Dezhen Song",
+     "tie_quote": "Dezhen Song Professor (On leave, @MBZUAI) Department of Computer Science and Engineering Texas A&M University, TAMU 3112",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI."
     }
    ],
    "places_checked": [
@@ -8351,19 +8563,47 @@
    "checked_at": "2026-12-13T00:08:09+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "url": "https://web.archive.org/web/20250618085547id_/https://people.engr.tamu.edu/dzsong/index.html",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://mbzuai.ac.ae/study/faculty/dezhen-song/",
+   "sha256": "4155873a59bc7be6ad0079104a1b84704d85819e2402b01176805efed5895d31",
+   "evidence": {
+    "url": "https://people.engr.tamu.edu/dzsong/index.html",
+    "sha256": "4155873a59bc7be6ad0079104a1b84704d85819e2402b01176805efed5895d31",
+    "quote": "Dezhen Song's homepage Dezhen Song Professor ( On leave, @MBZUAI ) Depa",
+    "capture_url": "https://web.archive.org/web/20250618085547id_/https://people.engr.tamu.edu/dzsong/index.html"
+   },
+   "coverage": "website",
    "upstream_audit_reason": "the only site found is at another institution (joint or previous appointment): not this school's lab page",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_url": "https://people.engr.tamu.edu/dzsong/index.html",
-   "rejected_reason": "The official profile links https://people.engr.tamu.edu/dzsong/index.html; fetching it failed (HTTP 404 live) and no readable archived copy naming the person and MBZUAI exists. This is not a robots.txt block.",
-   "review_sources": [
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250303124315id_/https://mbzuai.ac.ae/study/faculty/dezhen-song/",
-     "sha256": "c509cd271754f89ed863645f24af2db240c993385fd461c4821cd3d643c3bd26",
-     "quote": "Song Dezhen Song Deputy Department Chair and Professor of Robotics Res"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20250618085547id_/https://people.engr.tamu.edu/dzsong/index.html",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "4155873a59bc7be6ad0079104a1b84704d85819e2402b01176805efed5895d31",
+     "name_quote": "Dezhen Song",
+     "tie_quote": "Dezhen Song Professor (On leave, @MBZUAI) Department of Computer Science and Engineering Texas A&M University, TAMU 3112",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "site_at_other_institution",
+    "url": "https://people.engr.tamu.edu/dzsong/index.html",
+    "rejected_url": null
+   }
   },
   {
    "pi": "Anqing Duan",
@@ -9106,8 +9346,8 @@
   {
    "pi": "Yutong Xie",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:06:26+00:00",
    "checks": [
     {
@@ -9167,12 +9407,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260813191616id_/https://mbzuai.ac.ae/study/faculty/yutong-xie/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "3cecdf6ac15f3c207fa0dd3c71cc1ba05859a2a0242248f8264c05f96e2d0cac",
-     "quote": "Xie Yutong Xie Assistant Professor of Computer Vision Research Interes"
+     "source": "web_search_reviewed",
+     "url": "https://ytongxie.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "57a68c157a4ee90131f9b8caabe631d324d56e490b08a6d2f953d10505d86f27",
+     "name_quote": "Yutong Xie",
+     "tie_quote": "Me News Publications Services Honors and Awards Yutong Xie MBZUAI Yutong Xie Abu Dhabi, UAE Email Github Google Scholar ORCID 😊 About me Yutong X",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -9184,18 +9428,37 @@
    "checked_at": "2026-12-13T00:06:26+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://ytongxie.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "57a68c157a4ee90131f9b8caabe631d324d56e490b08a6d2f953d10505d86f27",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260813191616id_/https://mbzuai.ac.ae/study/faculty/yutong-xie/",
-     "sha256": "3cecdf6ac15f3c207fa0dd3c71cc1ba05859a2a0242248f8264c05f96e2d0cac",
-     "quote": "Xie Yutong Xie Assistant Professor of Computer Vision Research Interes"
+     "source": "web_search_reviewed",
+     "url": "https://ytongxie.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "57a68c157a4ee90131f9b8caabe631d324d56e490b08a6d2f953d10505d86f27",
+     "name_quote": "Yutong Xie",
+     "tie_quote": "Me News Publications Services Honors and Awards Yutong Xie MBZUAI Yutong Xie Abu Dhabi, UAE Email Github Google Scholar ORCID 😊 About me Yutong X",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Michael Jordan",
@@ -9317,8 +9580,8 @@
   {
    "pi": "Salem Lahlou",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): The official profile links https://saleml.github.io/; fetching it failed (host refused our fetch (robots.txt answered 301 with no body)) and no readable archived copy naming the person and MBZUAI exists. This is not a robots.txt block.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-12T23:25:21+00:00",
    "checks": [
     {
@@ -9411,12 +9674,16 @@
      "sha256": "7377d7bdf6aed0daea9ec7470698b7576d67abf6ce604400fdb9808d265b43a8"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20250122144228id_/https://mbzuai.ac.ae/study/faculty/salem-lahlou/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_host_access_blocked",
-     "sha256": "eaef74f5ae04d2494a0fc65ea9d42544cb3fe3bf92de01fe7601393c802e5d2b",
-     "quote": "Lahlou Salem Lahlou Assistant Professor of Machine Learning Research i"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241207220728id_/https://saleml.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d701230743d801fd58ec74cb433eb973b2c23e29fac5d7edd5f634d945b32fb9",
+     "name_quote": "Salem Lahlou",
+     "tie_quote": "sistant Professor at the Machine Learning department of the Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), focusing on uncertainty estimat",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI."
     }
    ],
    "places_checked": [
@@ -9431,18 +9698,46 @@
    "checked_at": "2026-12-12T23:25:20+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://saleml.github.io/",
-   "rejected_reason": "The official profile links https://saleml.github.io/; fetching it failed (host refused our fetch (robots.txt answered 301 with no body)) and no readable archived copy naming the person and MBZUAI exists. This is not a robots.txt block.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20241207220728id_/https://saleml.github.io/",
+   "kind": "lab_site",
+   "people_page": "https://lahlou.org/research-group/",
+   "alumni_page": null,
+   "pubs_page": "https://lahlou.org/publications/",
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://mbzuai.ac.ae/study/faculty/salem-lahlou/",
+   "sha256": "d701230743d801fd58ec74cb433eb973b2c23e29fac5d7edd5f634d945b32fb9",
+   "evidence": {
+    "url": "https://saleml.github.io/",
+    "sha256": "409b5f503ee5841585e922cb8dfa30a7d93a663f82e53f495517365c7d05f87c",
+    "quote": "Salem Lahlou Assistant Professor of Machine Learning Home Publications T"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20250122144228id_/https://mbzuai.ac.ae/study/faculty/salem-lahlou/",
-     "sha256": "eaef74f5ae04d2494a0fc65ea9d42544cb3fe3bf92de01fe7601393c802e5d2b",
-     "quote": "Lahlou Salem Lahlou Assistant Professor of Machine Learning Research i"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20241207220728id_/https://saleml.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "d701230743d801fd58ec74cb433eb973b2c23e29fac5d7edd5f634d945b32fb9",
+     "name_quote": "Salem Lahlou",
+     "tie_quote": "sistant Professor at the Machine Learning department of the Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), focusing on uncertainty estimat",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "Re-checked the own site from the official profile through the Wayback Machine (2026-12-13); the archived copy prints the name and names MBZUAI.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://saleml.github.io/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Abdalla Swikir",
@@ -10189,8 +10484,8 @@
   {
    "pi": "Lingqi Yan",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:17:10+00:00",
    "checks": [
     {
@@ -10250,12 +10545,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260513104625id_/https://mbzuai.ac.ae/study/faculty/lingqi-yan/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5683a3708009822a89836582a913c288240047aad4b00ae26f0827b6773b4f1b",
-     "quote": "Yan Lingqi Yan Associate Professor of Computer Science Research Intere"
+     "source": "web_search_reviewed",
+     "url": "https://lingqiyan.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "84afe1112c6287d22f701cd950f5925614628bf5eb3e00f7c174e89aacdf2062",
+     "name_quote": "Lingqi Yan",
+     "tie_quote": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Home (current) Bio Research Teac",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -10267,18 +10566,37 @@
    "checked_at": "2026-12-13T00:17:10+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://lingqiyan.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "84afe1112c6287d22f701cd950f5925614628bf5eb3e00f7c174e89aacdf2062",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260513104625id_/https://mbzuai.ac.ae/study/faculty/lingqi-yan/",
-     "sha256": "5683a3708009822a89836582a913c288240047aad4b00ae26f0827b6773b4f1b",
-     "quote": "Yan Lingqi Yan Associate Professor of Computer Science Research Intere"
+     "source": "web_search_reviewed",
+     "url": "https://lingqiyan.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "84afe1112c6287d22f701cd950f5925614628bf5eb3e00f7c174e89aacdf2062",
+     "name_quote": "Lingqi Yan",
+     "tie_quote": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Home (current) Bio Research Teac",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Utkarsh Mall",
@@ -10435,8 +10753,8 @@
   {
    "pi": "Junpei Komiyama",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-12T23:38:40+00:00",
    "checks": [
     {
@@ -10496,12 +10814,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260813181731id_/https://mbzuai.ac.ae/study/faculty/junpei-komiyama/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9137a081cbe5d8fd6b1badf3b83ceb874f6bd3a6e00e37761b6aecd021c8a243",
-     "quote": "Komiyama Junpei Komiyama Assistant Professor of Machine Learning Resea"
+     "source": "web_search_reviewed",
+     "url": "https://jkomiyama.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "9c78a398f9a5489487aa9df27808e45101048120ebbbe2cb3396e4b4615b63d4",
+     "name_quote": "Junpei Komiyama",
+     "tie_quote": "ations Tokyo Tips CV Junpei Komiyama Assistant Professor at MBZUAI. Research: Machine Learning, Multi-armed Bandits, LLM Reasoning, Mechanism Desi",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -10513,24 +10835,43 @@
    "checked_at": "2026-12-12T23:38:40+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://jkomiyama.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "9c78a398f9a5489487aa9df27808e45101048120ebbbe2cb3396e4b4615b63d4",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260813181731id_/https://mbzuai.ac.ae/study/faculty/junpei-komiyama/",
-     "sha256": "9137a081cbe5d8fd6b1badf3b83ceb874f6bd3a6e00e37761b6aecd021c8a243",
-     "quote": "Komiyama Junpei Komiyama Assistant Professor of Machine Learning Resea"
+     "source": "web_search_reviewed",
+     "url": "https://jkomiyama.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "9c78a398f9a5489487aa9df27808e45101048120ebbbe2cb3396e4b4615b63d4",
+     "name_quote": "Junpei Komiyama",
+     "tie_quote": "ations Tokyo Tips CV Junpei Komiyama Assistant Professor at MBZUAI. Research: Machine Learning, Multi-armed Bandits, LLM Reasoning, Mechanism Desi",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Lijie Hu",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:18:38+00:00",
    "checks": [
     {
@@ -10576,12 +10917,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260716111638id_/https://mbzuai.ac.ae/study/faculty/lijie-hu/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "f8f932db32f7b7537912777804c3140d978bc5027294f2fa67c34ecc98f54847",
-     "quote": "Human-Computer Interaction Research Machine Learning Research Natural"
+     "source": "web_search_reviewed",
+     "url": "https://lijie-hu.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "52c29a9edc04726f6b397ac02310e5b35791026a7feb6e5e92ed343d1433f679",
+     "name_quote": "Lijie Hu",
+     "tie_quote": "ainable AI, LLM, Differential Privacy Follow Abu Dhabi, UAE MBZUAI Email Google Scholar Github Biography Hi, I am Lijie Hu! I am an Assistant Prof",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -10591,24 +10936,43 @@
    "checked_at": "2026-12-13T00:18:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://lijie-hu.github.io",
+   "kind": "pi_homepage",
+   "sha256": "52c29a9edc04726f6b397ac02310e5b35791026a7feb6e5e92ed343d1433f679",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260716111638id_/https://mbzuai.ac.ae/study/faculty/lijie-hu/",
-     "sha256": "f8f932db32f7b7537912777804c3140d978bc5027294f2fa67c34ecc98f54847",
-     "quote": "Human-Computer Interaction Research Machine Learning Research Natural"
+     "source": "web_search_reviewed",
+     "url": "https://lijie-hu.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "52c29a9edc04726f6b397ac02310e5b35791026a7feb6e5e92ed343d1433f679",
+     "name_quote": "Lijie Hu",
+     "tie_quote": "ainable AI, LLM, Differential Privacy Follow Abu Dhabi, UAE MBZUAI Email Google Scholar Github Biography Hi, I am Lijie Hu! I am an Assistant Prof",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Raul Astudillo Marban",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:09:54+00:00",
    "checks": [
     {
@@ -10668,12 +11032,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260815064607id_/https://mbzuai.ac.ae/study/faculty/raul-astudillo-marban/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "51b82b19ca2dfff1611ac547c2c7b8e2eacf8c50b36b66229ff71469c42fa617",
-     "quote": "Marban Raul Astudillo Marban Assistant Professor of Machine Learning R"
+     "source": "web_search_reviewed",
+     "url": "https://raulastudillo.netlify.app",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "476401fb9609c895df4a59f54c6c455cea3aeafcfae06af37aeb7b90f397c306",
+     "name_quote": "Raul Astudillo",
+     "tie_quote": "rch Raul Astudillo Home News Publications CV Raul Astudillo MBZUAI I am an Assistant Professor in the Department of Machine Learning at MBZUAI. My",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -10685,24 +11053,43 @@
    "checked_at": "2026-12-13T00:09:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2025; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://raulastudillo.netlify.app",
+   "kind": "pi_homepage",
+   "sha256": "476401fb9609c895df4a59f54c6c455cea3aeafcfae06af37aeb7b90f397c306",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260815064607id_/https://mbzuai.ac.ae/study/faculty/raul-astudillo-marban/",
-     "sha256": "51b82b19ca2dfff1611ac547c2c7b8e2eacf8c50b36b66229ff71469c42fa617",
-     "quote": "Marban Raul Astudillo Marban Assistant Professor of Machine Learning R"
+     "source": "web_search_reviewed",
+     "url": "https://raulastudillo.netlify.app",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "476401fb9609c895df4a59f54c6c455cea3aeafcfae06af37aeb7b90f397c306",
+     "name_quote": "Raul Astudillo",
+     "tie_quote": "rch Raul Astudillo Home News Publications CV Raul Astudillo MBZUAI I am an Assistant Professor in the Department of Machine Learning at MBZUAI. My",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Umang Bhatt",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:12:23+00:00",
    "checks": [
     {
@@ -10762,12 +11149,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260513103103id_/https://mbzuai.ac.ae/study/faculty/umang-bhatt/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "8e1f4a4d4ae736088a3e32a93348cdfd7420f0b8faee0fcea11e687d80f72776",
-     "quote": "Bhatt Umang Bhatt Affiliated Assistant Professor of Machine Learning R"
+     "source": "web_search_reviewed",
+     "url": "https://umangsbhatt.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "1f9f258b2a254f4d92e77d659a054b55240c99a10a6fc65b80dbd2c2d618e5dd",
+     "name_quote": "Umang Bhatt",
+     "tie_quote": "n Affiliated Assistant Professor of Machine Learning at the Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi, UAE. Previously, I",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -10779,18 +11170,37 @@
    "checked_at": "2026-12-13T00:12:23+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://umangsbhatt.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "1f9f258b2a254f4d92e77d659a054b55240c99a10a6fc65b80dbd2c2d618e5dd",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260513103103id_/https://mbzuai.ac.ae/study/faculty/umang-bhatt/",
-     "sha256": "8e1f4a4d4ae736088a3e32a93348cdfd7420f0b8faee0fcea11e687d80f72776",
-     "quote": "Bhatt Umang Bhatt Affiliated Assistant Professor of Machine Learning R"
+     "source": "web_search_reviewed",
+     "url": "https://umangsbhatt.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "1f9f258b2a254f4d92e77d659a054b55240c99a10a6fc65b80dbd2c2d618e5dd",
+     "name_quote": "Umang Bhatt",
+     "tie_quote": "n Affiliated Assistant Professor of Machine Learning at the Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi, UAE. Previously, I",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Bashar Alhafni",
@@ -11321,8 +11731,8 @@
   {
    "pi": "Eduard Gorbunov",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:18:54+00:00",
    "checks": [
     {
@@ -11382,12 +11792,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260610215430id_/https://mbzuai.ac.ae/study/faculty/eduard-gorbunov/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "744b9967033a087a39cb07423536196607f02a2eadaac9074005147602cacc33",
-     "quote": "Gorbunov Eduard Gorbunov Assistant Professor of Statistics and Data Sc"
+     "source": "web_search_reviewed",
+     "url": "https://eduardgorbunov.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "f794d5f2e97ed389970c93138d96ef3800ee2b83148a8605543bc07abed2ae73",
+     "name_quote": "Eduard Gorbunov",
+     "tie_quote": "I started as an Assistant Professor of Statistics and Data Science at MBZUAI on August 1, 2025. October 10, 20",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -11399,24 +11813,43 @@
    "checked_at": "2026-12-13T00:18:54+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://eduardgorbunov.github.io",
+   "kind": "pi_homepage",
+   "sha256": "f794d5f2e97ed389970c93138d96ef3800ee2b83148a8605543bc07abed2ae73",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260610215430id_/https://mbzuai.ac.ae/study/faculty/eduard-gorbunov/",
-     "sha256": "744b9967033a087a39cb07423536196607f02a2eadaac9074005147602cacc33",
-     "quote": "Gorbunov Eduard Gorbunov Assistant Professor of Statistics and Data Sc"
+     "source": "web_search_reviewed",
+     "url": "https://eduardgorbunov.github.io",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "f794d5f2e97ed389970c93138d96ef3800ee2b83148a8605543bc07abed2ae73",
+     "name_quote": "Eduard Gorbunov",
+     "tie_quote": "I started as an Assistant Professor of Statistics and Data Science at MBZUAI on August 1, 2025. October 10, 20",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Jian Kang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:20:14+00:00",
    "checks": [
     {
@@ -11476,12 +11909,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260513104504id_/https://mbzuai.ac.ae/study/faculty/jian-kang/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "8d60d1f402daf18f0951499d7f629504375eb2184a61b94231cd00cec6a86670",
-     "quote": "Kang Jian Kang Assistant Professor of Statistics and Data Science, and"
+     "source": "web_search_reviewed",
+     "url": "https://jiank2.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ba8bc1a8c38481e34cdb348660bbd3a4df744e12bdeabcbf989fd37b508614e1",
+     "name_quote": "Jian Kang",
+     "tie_quote": "ter Science Division of Computing and Mathematical Sciences Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Email: $FIRSTNAME$ [dot] $LASTNA",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -11493,18 +11930,37 @@
    "checked_at": "2026-12-13T00:20:14+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://jiank2.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "ba8bc1a8c38481e34cdb348660bbd3a4df744e12bdeabcbf989fd37b508614e1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260513104504id_/https://mbzuai.ac.ae/study/faculty/jian-kang/",
-     "sha256": "8d60d1f402daf18f0951499d7f629504375eb2184a61b94231cd00cec6a86670",
-     "quote": "Kang Jian Kang Assistant Professor of Statistics and Data Science, and"
+     "source": "web_search_reviewed",
+     "url": "https://jiank2.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "ba8bc1a8c38481e34cdb348660bbd3a4df744e12bdeabcbf989fd37b508614e1",
+     "name_quote": "Jian Kang",
+     "tie_quote": "ter Science Division of Computing and Mathematical Sciences Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) Email: $FIRSTNAME$ [dot] $LASTNA",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "host_blocked_by_robots",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Qiang Sun",
@@ -11770,8 +12226,8 @@
   {
    "pi": "Jun Wen",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:11:39+00:00",
    "checks": [
     {
@@ -11823,12 +12279,16 @@
      "via": "school_profile_link"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260610220435id_/https://mbzuai.ac.ae/study/faculty/jun-wen/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9db17ca9c22ab557539dee4ecc8ddbd217c3202b00bc6e33cac656aa3e92d289",
-     "quote": "Wen Jun Wen Assistant Professor of Computational Biology Research Inte"
+     "source": "web_search_reviewed",
+     "url": "https://jungel2star.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "8907b4636dda01590fc75a2f0e5aa87671de6b6bb3208b516839c125f758c5a9",
+     "name_quote": "Jun Wen",
+     "tie_quote": "Skip to main content PAI LabPrecision-medicine AI Lab MBZUAIMohamed bin Zayed University of Artificial Intelligence Google Scholar MBZUAI Pr",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -11840,18 +12300,37 @@
    "checked_at": "2026-12-13T00:11:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://jungel2star.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "8907b4636dda01590fc75a2f0e5aa87671de6b6bb3208b516839c125f758c5a9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260610220435id_/https://mbzuai.ac.ae/study/faculty/jun-wen/",
-     "sha256": "9db17ca9c22ab557539dee4ecc8ddbd217c3202b00bc6e33cac656aa3e92d289",
-     "quote": "Wen Jun Wen Assistant Professor of Computational Biology Research Inte"
+     "source": "web_search_reviewed",
+     "url": "https://jungel2star.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "8907b4636dda01590fc75a2f0e5aa87671de6b6bb3208b516839c125f758c5a9",
+     "name_quote": "Jun Wen",
+     "tie_quote": "Skip to main content PAI LabPrecision-medicine AI Lab MBZUAIMohamed bin Zayed University of Artificial Intelligence Google Scholar MBZUAI Pr",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Chaoyang Song",
@@ -12088,8 +12567,8 @@
   {
    "pi": "Alla Mikheenko",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:13:38+00:00",
    "checks": [
     {
@@ -12125,12 +12604,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260716111152id_/https://mbzuai.ac.ae/study/faculty/alla-mikheenko/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "5c189b8100f26b647ec68b0b4135ef10bdf9567c5cca134f687ba4afb42d51e7",
-     "quote": "Mikheenko Alla Mikheenko Assistant Professor of Computational Biology"
+     "source": "web_search_reviewed",
+     "url": "https://almiheenko.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "eb14b309c4ada5ef9bc8778eee27e69cba5f73c8a196e3e1d92cf9f35ca56b32",
+     "name_quote": "Alla Mikheenko",
+     "tie_quote": "CV Light Dark Automatic Alla Mikheenko Assistant Professor MBZUAI Biography I am currently an Assistant Professor at MBZUAI, focusing on applying",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -12140,18 +12623,37 @@
    "checked_at": "2026-12-13T00:13:38+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "review_sources": [
+   "url": "https://almiheenko.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "eb14b309c4ada5ef9bc8778eee27e69cba5f73c8a196e3e1d92cf9f35ca56b32",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260716111152id_/https://mbzuai.ac.ae/study/faculty/alla-mikheenko/",
-     "sha256": "5c189b8100f26b647ec68b0b4135ef10bdf9567c5cca134f687ba4afb42d51e7",
-     "quote": "Mikheenko Alla Mikheenko Assistant Professor of Computational Biology"
+     "source": "web_search_reviewed",
+     "url": "https://almiheenko.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "eb14b309c4ada5ef9bc8778eee27e69cba5f73c8a196e3e1d92cf9f35ca56b32",
+     "name_quote": "Alla Mikheenko",
+     "tie_quote": "CV Light Dark Automatic Alla Mikheenko Assistant Professor MBZUAI Biography I am currently an Assistant Professor at MBZUAI, focusing on applying",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "new_arrival_no_site_yet",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Ajay Jasra",
@@ -12730,8 +13232,8 @@
   {
    "pi": "Laura Koesten",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T00:19:15+00:00",
    "checks": [
     {
@@ -12805,12 +13307,16 @@
      "sha256": "10c7e5e0225da390fca13fd5ca57a848fff1f788b0facf22f86ea3b90f5be5da"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://web.archive.org/web/20260721104635id_/https://mbzuai.ac.ae/study/faculty/laura-koesten/",
-     "at": "2026-12-13T20:21:20+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "9fb9060fb22893e240a7cad0bd069baa0ac52ad9aeb58f8051371f94f32f6095",
-     "quote": "Koesten Laura Koesten Assistant Professor of Human-Computer Interactio"
+     "source": "web_search_reviewed",
+     "url": "https://laurakoesten.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "10c7e5e0225da390fca13fd5ca57a848fff1f788b0facf22f86ea3b90f5be5da",
+     "name_quote": "Laura Koesten",
+     "tie_quote": "jects News Twitter Email I am an Assistant Professor at the Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI), UAE. I am also affiliated with",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
    ],
    "places_checked": [
@@ -12825,18 +13331,46 @@
    "checked_at": "2026-12-13T00:19:15+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "coverage": "reason",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "rejected_url": "https://laurakoesten.github.io/",
-   "rejected_reason": "Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://laurakoesten.github.io/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": "https://laurakoesten.github.io/#publications",
+   "found_via": "web_search_reviewed",
+   "listed_on": null,
+   "sha256": "10c7e5e0225da390fca13fd5ca57a848fff1f788b0facf22f86ea3b90f5be5da",
+   "evidence": {
+    "url": "https://laurakoesten.github.io/",
+    "sha256": "10c7e5e0225da390fca13fd5ca57a848fff1f788b0facf22f86ea3b90f5be5da",
+    "quote": "Laura Koesten Laura Koesten Researcher About me Awards Publications Talks"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://web.archive.org/web/20260721104635id_/https://mbzuai.ac.ae/study/faculty/laura-koesten/",
-     "sha256": "9fb9060fb22893e240a7cad0bd069baa0ac52ad9aeb58f8051371f94f32f6095",
-     "quote": "Koesten Laura Koesten Assistant Professor of Human-Computer Interactio"
+     "source": "web_search_reviewed",
+     "url": "https://laurakoesten.github.io/",
+     "at": "2026-12-13T20:59:09+00:00",
+     "sha256": "10c7e5e0225da390fca13fd5ca57a848fff1f788b0facf22f86ea3b90f5be5da",
+     "name_quote": "Laura Koesten",
+     "tie_quote": "jects News Twitter Email I am an Assistant Professor at the Mohamed Bin Zayed University of Artificial Intelligence (MBZUAI), UAE. I am also affiliated with",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text."
     }
-   ]
+   ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by a web search for the name plus homepage (2026-12-13), not linked from the official MBZUAI profile; the own site prints the name and names MBZUAI in the quoted text.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://laurakoesten.github.io/",
+    "rejected_url": null
+   },
+   "verification_quote": "laura koesten laura koesten researcher about me awards publications talks organisation"
   },
   {
    "pi": "Ling Shao",
