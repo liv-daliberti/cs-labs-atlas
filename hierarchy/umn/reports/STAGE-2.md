@@ -28,8 +28,9 @@ observations dropped by reconstruction were restored without new PI flags or
 identity joins; original relationship fields are unchanged. Any later census
 rebuild must replay these committed retained observations before promotion.
 
-Ninety-four distinct accepted primary URL/hash locators were verified for
-promotion. Actual access refusals and robots policies remain in force.
+Ninety-five distinct accepted primary URL/hash locators are retained. The
+2019 identity card was additionally copied verbatim from canonical listings
+into the school capture store; the scientific inputs and audit did not change. Actual access refusals and robots policies remain in force.
 Evidence: `reports/schools/stage2-another-five-20261212/independent-umn/`,
 `umn-bounded-two/` and `umn-collection-conservation/`. Canonical receipts:
 `scratch/stage2-another-five-20261212/umn/`. No owner decisions are required.

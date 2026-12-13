@@ -1,0 +1,40 @@
+{
+ "source_db": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/independent/ucdavis-r2/independent-followup-originals.sqlite",
+ "source_policy": {
+  "robots": [
+   {
+    "host": "anson.ucdavis.edu",
+    "fetched_at": "2026-12-12T11:55:13",
+    "status": 301,
+    "body": ""
+   },
+   {
+    "host": "www.frontiersin.org",
+    "fetched_at": "2026-12-13T03:17:14",
+    "status": 200,
+    "body": "User-agent: *\r\nAllow: / \r\nDisallow: /images/\r\nDisallow: /Images/\r\nDisallow: /production/\r\nDisallow: /Production/\r\nDisallow: /review/\r\nDisallow: /Review/\r\nDisallow: /mail/\r\nDisallow: /Mail/\r\nDisallow: /admin/\r\nDisallow: /Admin/\r\nDisallow: /journals/testfieldhumanities/\r\nSitemap: https://www.frontiersin.org/sitemap.xml\r\nSitemap: https://www.frontiersin.org/articles/sitemap-index.xml\r\nSitemap: https://www.frontiersin.org/sitemap-article-pages-2024.xml\r\nSitemap: https://www.frontiersin.org/sitemap-journals.xml\r\n\r\nSitemap: https://www.frontiersin.org/sitemap-home.xml\r\nSitemap: https://www.frontiersin.org/sitemap-science-news.xml\r\nSitemap: https://www.frontiersin.org/sitemap-field-notes.xml\r\nSitemap: https://kids.frontiersin.org/sitemap.xml\r\n\r\nSitemap: https://coronavirus.frontiersin.org/sitemap.xml\r\nSitemap: https://careers.frontiersin.org/sitemap.xml\r\n\r\n"
+   }
+  ],
+  "blocked": []
+ },
+ "actual_original_redirect": {
+  "url": "https://www.frontiersin.org/articles/10.3389/fams.2016.00020/pdf",
+  "discovery": "Literal primary_location.pdf_url of exact original W2546805193, raw2016page32 SHAdeed8c6a5a2fb8e60f4df407ce8cafd8edb941f49d0df6b488a1e198fa5dd567; no guessed endpoint",
+  "status": 301,
+  "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/independent/ucdavis-r2/independent-followup-originals.sqlite",
+  "source_table": "live",
+  "sha256": "379bc8c845a872fd1dc7150bd6315fc6634f04dbbef29008a688ba23fd083c7d",
+  "observed": "2026-12-13T03:17:17",
+  "text": "{\"requested_url\": \"https://www.frontiersin.org/articles/10.3389/fams.2016.00020/pdf\", \"location\": \"/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2016.00020/pdf\", \"status\": \"redirect_requires_policy_review\"}",
+  "links": []
+ },
+ "approved_exact_target_navigation": "Root coordinator explicitly approved one literal sameDOI/samehost target from actual301; targetrobotschecked, genuine200PDF captured, no subsequentredirect or alternatehost/path.",
+ "prior_personal_refusal": {
+  "url": "http://anson.ucdavis.edu/~fushing/",
+  "discovery": "Exact Website href on named FushingHsieh faculty archived20250808233937 sourceb5e43778feb4cfaea4d3ab9ea60d9e84491709cea30fd145c66d621b86bef684",
+  "status": "blocked_or_robots_denied",
+  "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-another-five-20261212/independent/ucdavis-r2/independent-followup-originals.sqlite",
+  "source_table": "live"
+ },
+ "no_new_network": true
+}

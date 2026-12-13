@@ -256,3 +256,89 @@ use = "wayback-only"
 purpose = "UC open-access repository, theses with adviser metadata"
 probe = "https://escholarship.org/"
 
+
+# Stage 2 source-verified unit: Actual Faculty Directory href on Catherine Yang source profile.
+[[affiliated_units]]
+code = "GSM"
+name = "Graduate School of Management"
+url = "https://gsm.ucdavis.edu/faculty-and-research/faculty-directory"
+listings = ["gsm.ucdavis.edu/faculty-and-research/faculty-directory"]
+
+[[hosts]]
+host = "gsm.ucdavis.edu"
+use = "live"
+purpose = "Source-observed Graduate School of Management faculty directory"
+probe = "https://gsm.ucdavis.edu/faculty/catherine-yang"
+
+# Stage 2 source-verified unit: literal Faculty URI annotations in the original Linguistics MA catalog PDF (eeb71228b47b...). The department host's retained challenge is not retried live.
+[[affiliated_units]]
+code = "LING"
+name = "Department of Linguistics"
+url = "https://linguistics.ucdavis.edu/people/faculty"
+listings = ["linguistics.ucdavis.edu/people/faculty"]
+
+[[hosts]]
+host = "linguistics.ucdavis.edu"
+use = "wayback-only"
+purpose = "Source-observed Linguistics faculty directory; original department live challenge preserved, historical sources through Wayback"
+probe = "https://linguistics.ucdavis.edu/people/faculty"
+
+[[affiliated_units]]
+code = "COMM"
+name = "Department of Communication"
+url = "https://communication.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "CHE"
+name = "Department of Chemical Engineering"
+url = "https://che.engineering.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "MAE"
+name = "Department of Mechanical and Aerospace Engineering"
+url = "https://mae.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "EEI"
+name = "Energy and Efficiency Institute"
+url = "https://energy.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "BAE"
+name = "Department of Biological and Agricultural Engineering"
+url = "https://bae.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "CEE"
+name = "Department of Civil and Environmental Engineering"
+url = "https://cee.engineering.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "DESIGN"
+name = "Department of Design"
+url = "https://arts.ucdavis.edu/design"
+listings = []
+
+[[affiliated_units]]
+code = "NURSING"
+name = "Betty Irene Moore School of Nursing"
+url = "https://health.ucdavis.edu/nursing/"
+listings = []
+
+[[affiliated_units]]
+code = "BME"
+name = "Department of Biomedical Engineering"
+url = "https://bme.ucdavis.edu/"
+listings = []
+
+[[affiliated_units]]
+code = "GENOME"
+name = "UC Davis Genome Center"
+url = "https://genomecenter.ucdavis.edu/"
+listings = []
