@@ -540,6 +540,18 @@
      "result": "ok",
      "on": "http://barondror.com",
      "sha256": "66360bfdddca3409021afac10c5d7a8e5d862ce97b9a10816c55d5f54108c673"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://barondror.com",
+     "at": "2026-12-13T20:38:26+00:00",
+     "sha256": "82330f70c927215e9f4427bd708092907074aad9fa0e60968e3730b81e40568a",
+     "name_quote": "Dror Baron",
+     "tie_quote": "Department of Electrical and Computer Engineering North Carolina State University Links Publications Software Videos",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/dzbaron/ (sha 3c284d193e50) links 'http://barondror.com' next to this person to http://barondror.com."
     }
    ],
    "places_checked": [
@@ -558,7 +570,7 @@
    "people_page": "http://barondror.com",
    "alumni_page": null,
    "pubs_page": "http://barondror.com/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/dzbaron/",
    "sha256": "82330f70c927215e9f4427bd708092907074aad9fa0e60968e3730b81e40568a",
    "evidence": {
@@ -569,18 +581,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "http://barondror.com",
-     "at": "2026-12-13T04:15:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/dzbaron/"
+     "at": "2026-12-13T20:38:26+00:00",
+     "sha256": "82330f70c927215e9f4427bd708092907074aad9fa0e60968e3730b81e40568a",
+     "name_quote": "Dror Baron",
+     "tie_quote": "Department of Electrical and Computer Engineering North Carolina State University Links Publications Software Videos",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/dzbaron/ (sha 3c284d193e50) links 'http://barondror.com' next to this person to http://barondror.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/dzbaron/ (sha 3c284d193e50) links 'http://barondror.com' next to this person to http://barondror.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://barondror.com",
+    "rejected_url": null
+   },
    "verification_quote": "dror baron dror baron associate professor department of electrical and computer engin"
   },
   {
@@ -868,6 +891,18 @@
      "result": "ok",
      "on": "https://achakra2.wordpress.ncsu.edu/",
      "sha256": "74c583c669547856c18534d86ec13bb7b1fcfeba6e1b2e532e8f202cb1722be5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://achakra2.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:38:27+00:00",
+     "sha256": "4ca8c5717fabcc6a28833149ffc9e5642bb619411155248fb1d6e23b8df56554",
+     "name_quote": "Aranya Chakrabortty",
+     "tie_quote": "and Computer Engineering FREEDM Systems Center North Carolina State University Raleigh, NC 27695 Tel: 919-513-5867",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/achakra2/ (sha 93f7f973e91a) links 'https://achakra2.wordpress.ncsu.edu/' next to this person to https://achakra2.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -886,36 +921,47 @@
    "people_page": "https://achakra2.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": "https://achakra2.wordpress.ncsu.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/achakra2/",
-   "sha256": "127e64218cfdbc29b43696eb804acc5f870b25d013c17ff176b0cc21e38aa2be",
+   "sha256": "4ca8c5717fabcc6a28833149ffc9e5642bb619411155248fb1d6e23b8df56554",
    "evidence": {
     "url": "https://achakra2.wordpress.ncsu.edu/",
-    "sha256": "127e64218cfdbc29b43696eb804acc5f870b25d013c17ff176b0cc21e38aa2be",
+    "sha256": "4ca8c5717fabcc6a28833149ffc9e5642bb619411155248fb1d6e23b8df56554",
     "quote": "Aranya Chakrabortty Skip to main content Aranya Chakrabortty Menu Close About E"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://achakra2.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:02:09+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/achakra2/"
+     "at": "2026-12-13T20:38:27+00:00",
+     "sha256": "4ca8c5717fabcc6a28833149ffc9e5642bb619411155248fb1d6e23b8df56554",
+     "name_quote": "Aranya Chakrabortty",
+     "tie_quote": "and Computer Engineering FREEDM Systems Center North Carolina State University Raleigh, NC 27695 Tel: 919-513-5867",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/achakra2/ (sha 93f7f973e91a) links 'https://achakra2.wordpress.ncsu.edu/' next to this person to https://achakra2.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/achakra2/ (sha 93f7f973e91a) links 'https://achakra2.wordpress.ncsu.edu/' next to this person to https://achakra2.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://achakra2.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "aranya chakrabortty skip to main content aranya chakrabortty menu close about exogeni w"
   },
   {
    "pi": "Mo-Yuen Chow",
    "status": "none_found",
-   "reason_code": "pi_homepage_only_no_lab_site",
-   "reason": "Captured PI homepage used as the lab-page fallback.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T04:15:47+00:00",
    "checks": [
     {
@@ -982,6 +1028,18 @@
      "result": "ok",
      "on": "http://www4.ncsu.edu/~chow/",
      "sha256": "dd6b972bb0896283c43be5b8d82dbcdf8011538e6ba684a856b44567a8db4dae"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://moyuenchow.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:38:29+00:00",
+     "sha256": "e9fc10e19322473ed59222386c1d5857f71a09f02322230b0ded60cd916ff77d",
+     "name_quote": "Mo-Yuen Chow",
+     "tie_quote": "Professor, Dept. of Elect. and Comp. Engineering, NCSU, Jul 1999 — Present. Distinguished Consultant,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/chow/ (sha 50220ca6ea89) links 'http://www4.ncsu.edu/~chow/' next to this person to http://www4.ncsu.edu/~chow/; the page of that site naming the person is https://moyuenchow.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -995,14 +1053,14 @@
    "checked_at": "2026-12-13T04:15:47+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "http://www4.ncsu.edu/~chow/",
-   "kind": "pi_homepage",
+   "url": "https://moyuenchow.wordpress.ncsu.edu/",
+   "kind": "lab_site",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://moyuenchow.wordpress.ncsu.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/chow/",
-   "sha256": "2523e551e5e1b9d628b0a9a6e5e343b29d8e57b0c235587cd56971077138572a",
+   "sha256": "e9fc10e19322473ed59222386c1d5857f71a09f02322230b0ded60cd916ff77d",
    "evidence": {
     "url": "http://www4.ncsu.edu/~chow/",
     "sha256": "2523e551e5e1b9d628b0a9a6e5e343b29d8e57b0c235587cd56971077138572a",
@@ -1011,19 +1069,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www4.ncsu.edu/~chow/",
-     "at": "2026-12-13T04:15:40+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/chow/"
+     "source": "web_search_reviewed",
+     "url": "https://moyuenchow.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:38:29+00:00",
+     "sha256": "e9fc10e19322473ed59222386c1d5857f71a09f02322230b0ded60cd916ff77d",
+     "name_quote": "Mo-Yuen Chow",
+     "tie_quote": "Professor, Dept. of Elect. and Comp. Engineering, NCSU, Jul 1999 — Present. Distinguished Consultant,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/chow/ (sha 50220ca6ea89) links 'http://www4.ncsu.edu/~chow/' next to this person to http://www4.ncsu.edu/~chow/; the page of that site naming the person is https://moyuenchow.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "mo yuen chow ph d north carolina state university electrical and computer engineering sk"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/chow/ (sha 50220ca6ea89) links 'http://www4.ncsu.edu/~chow/' next to this person to http://www4.ncsu.edu/~chow/; the page of that site naming the person is https://moyuenchow.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://moyuenchow.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Huaiyu Dai",
@@ -1399,6 +1468,18 @@
      "result": "ok",
      "on": "https://dyeun.wordpress.ncsu.edu/",
      "sha256": "60b960ca258ac5e5f0d4ac94957eb5acd5794de9d29519028d6ebe30481fb5bb"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dyeun.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:38:35+00:00",
+     "sha256": "806d538e748d5021dd072cd92a5897c17f6931a1637b878ac7a12e8a6c666732",
+     "name_quote": "Do Young Eun",
+     "tie_quote": "Science and Operation Research EBII 3064, Box 7911 North Carolina State University, Raleigh, NC 27695-7911 Phone: 919-513-7406",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/dyeun/ (sha ead466a2a947) links 'https://dyeun.wordpress.ncsu.edu/' next to this person to https://dyeun.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -1417,29 +1498,40 @@
    "people_page": "https://dyeun.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": "https://dyeun.wordpress.ncsu.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/dyeun/",
-   "sha256": "70e16e9643d29c413be60d7f08de606db80f56b7fde962da870f391c7a7a5e13",
+   "sha256": "806d538e748d5021dd072cd92a5897c17f6931a1637b878ac7a12e8a6c666732",
    "evidence": {
     "url": "https://dyeun.wordpress.ncsu.edu/",
-    "sha256": "70e16e9643d29c413be60d7f08de606db80f56b7fde962da870f391c7a7a5e13",
+    "sha256": "806d538e748d5021dd072cd92a5897c17f6931a1637b878ac7a12e8a6c666732",
     "quote": "Do Young Eun Skip to main content Do Young Eun Menu Close About me Publi"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://dyeun.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:16:45+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/dyeun/"
+     "at": "2026-12-13T20:38:35+00:00",
+     "sha256": "806d538e748d5021dd072cd92a5897c17f6931a1637b878ac7a12e8a6c666732",
+     "name_quote": "Do Young Eun",
+     "tie_quote": "Science and Operation Research EBII 3064, Box 7911 North Carolina State University, Raleigh, NC 27695-7911 Phone: 919-513-7406",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/dyeun/ (sha ead466a2a947) links 'https://dyeun.wordpress.ncsu.edu/' next to this person to https://dyeun.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/dyeun/ (sha ead466a2a947) links 'https://dyeun.wordpress.ncsu.edu/' next to this person to https://dyeun.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://dyeun.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "do young eun skip to main content do young eun menu close about me publications research "
   },
   {
@@ -1634,6 +1726,18 @@
      "via": "school_profile_link",
      "sha256": "83d75667af29465b4cf85c56afd94cf640e01c77eb4ae909c73aef32889df721",
      "final_url": "https://paulfranzon.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://paulfranzon.com",
+     "at": "2026-12-13T20:38:35+00:00",
+     "sha256": "83d75667af29465b4cf85c56afd94cf640e01c77eb4ae909c73aef32889df721",
+     "name_quote": "Paul Franzon",
+     "tie_quote": "Associate Department Head for Graduate Affairs at North Carolina State University and Cirrus Logic Distinguished Professor",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/paulf/ (sha 213d3dced39b) links 'https://paulfranzon.com' next to this person to https://paulfranzon.com."
     }
    ],
    "places_checked": [
@@ -1651,7 +1755,7 @@
    "people_page": "https://paulfranzon.com",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/paulf/",
    "sha256": "83d75667af29465b4cf85c56afd94cf640e01c77eb4ae909c73aef32889df721",
    "evidence": {
@@ -1662,18 +1766,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://paulfranzon.com",
-     "at": "2026-12-13T04:06:15+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/paulf/"
+     "at": "2026-12-13T20:38:35+00:00",
+     "sha256": "83d75667af29465b4cf85c56afd94cf640e01c77eb4ae909c73aef32889df721",
+     "name_quote": "Paul Franzon",
+     "tie_quote": "Associate Department Head for Graduate Affairs at North Carolina State University and Cirrus Logic Distinguished Professor",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/paulf/ (sha 213d3dced39b) links 'https://paulfranzon.com' next to this person to https://paulfranzon.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/paulf/ (sha 213d3dced39b) links 'https://paulfranzon.com' next to this person to https://paulfranzon.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://paulfranzon.com",
+    "rejected_url": null
+   },
    "verification_quote": "paul franzon s website cirrus logic distinguished professor and associate department "
   },
   {
@@ -1879,6 +1994,18 @@
      "result": "ok",
      "on": "https://hamidkrim.com",
      "sha256": "ea1a17718f697988f12f651c3078e4ea25aa7a2e699538e73bf7b12e2b883afa"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://hamidkrim.com",
+     "at": "2026-12-13T20:38:36+00:00",
+     "sha256": "cdf50cd84b36aeeefc1de5ef2e58746493c26df69f3b71fdff1849e7ca84bb8b",
+     "name_quote": "Hamid Krim",
+     "tie_quote": "Office (US Dept. of Defense). SPONSORS LINKS NC State University VISSTAL Lab Google Scholar Linkedin",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/ahk/ (sha 49214730f74e) links 'https://hamidkrim.com' next to this person to https://hamidkrim.com."
     }
    ],
    "places_checked": [
@@ -1898,7 +2025,7 @@
    "people_page": "https://hamidkrim.com/students/",
    "alumni_page": null,
    "pubs_page": "https://hamidkrim.com/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/ahk/",
    "sha256": "cdf50cd84b36aeeefc1de5ef2e58746493c26df69f3b71fdff1849e7ca84bb8b",
    "evidence": {
@@ -1909,18 +2036,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://hamidkrim.com",
-     "at": "2026-12-13T04:15:55+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/ahk/"
+     "at": "2026-12-13T20:38:36+00:00",
+     "sha256": "cdf50cd84b36aeeefc1de5ef2e58746493c26df69f3b71fdff1849e7ca84bb8b",
+     "name_quote": "Hamid Krim",
+     "tie_quote": "Office (US Dept. of Defense). SPONSORS LINKS NC State University VISSTAL Lab Google Scholar Linkedin",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/ahk/ (sha 49214730f74e) links 'https://hamidkrim.com' next to this person to https://hamidkrim.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/ahk/ (sha 49214730f74e) links 'https://hamidkrim.com' next to this person to https://hamidkrim.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://hamidkrim.com",
+    "rejected_url": null
+   },
    "verification_quote": "hamid krim research biography publications students contacts hamid krim professor rese"
   },
   {
@@ -2135,6 +2273,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "6e02111aea501fe6c7af7f461ef9529544404e735da0e22447d8affd19195b08"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/a/ncsu.edu/ninglu/home",
+     "at": "2026-12-13T20:38:37+00:00",
+     "sha256": "beb3a179c9c237b1b032442222aa8bcc176e24d05a0660c7cbd776fea409cfb3",
+     "name_quote": "Ning Lu",
+     "tie_quote": "2_Master 3_Undergrad 4_PostDoc 5_VisitingScholar NCSU Event Useful Resources 0_Food 0_LearningPt A_Activities",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/nlu2/ (sha d99c98353182) links 'https://sites.google.com/a/ncsu.edu/ninglu/home' next to this person to https://sites.google.com/a/ncsu.edu/ninglu/home."
     }
    ],
    "places_checked": [
@@ -2152,29 +2302,40 @@
    "people_page": "https://sites.google.com/a/ncsu.edu/ninglu/home",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/nlu2/",
-   "sha256": "6e02111aea501fe6c7af7f461ef9529544404e735da0e22447d8affd19195b08",
+   "sha256": "beb3a179c9c237b1b032442222aa8bcc176e24d05a0660c7cbd776fea409cfb3",
    "evidence": {
     "url": "https://sites.google.com/a/ncsu.edu/ninglu/home",
-    "sha256": "6e02111aea501fe6c7af7f461ef9529544404e735da0e22447d8affd19195b08",
+    "sha256": "beb3a179c9c237b1b032442222aa8bcc176e24d05a0660c7cbd776fea409cfb3",
     "quote": "NCSUNingLuHomePage Search this site Embedded Files Skip to main conten"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/a/ncsu.edu/ninglu/home",
-     "at": "2026-12-13T04:02:29+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/nlu2/"
+     "at": "2026-12-13T20:38:37+00:00",
+     "sha256": "beb3a179c9c237b1b032442222aa8bcc176e24d05a0660c7cbd776fea409cfb3",
+     "name_quote": "Ning Lu",
+     "tie_quote": "2_Master 3_Undergrad 4_PostDoc 5_VisitingScholar NCSU Event Useful Resources 0_Food 0_LearningPt A_Activities",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/nlu2/ (sha d99c98353182) links 'https://sites.google.com/a/ncsu.edu/ninglu/home' next to this person to https://sites.google.com/a/ncsu.edu/ninglu/home."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/nlu2/ (sha d99c98353182) links 'https://sites.google.com/a/ncsu.edu/ninglu/home' next to this person to https://sites.google.com/a/ncsu.edu/ninglu/home.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/a/ncsu.edu/ninglu/home",
+    "rejected_url": null
+   },
    "verification_quote": "ncsuningluhomepage search this site embedded files skip to main content skip to navigati"
   },
   {
@@ -2472,8 +2633,8 @@
   {
    "pi": "James Tuck",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:02:44+00:00",
    "checks": [
     {
@@ -2532,6 +2693,18 @@
      "via": "school_profile_link",
      "sha256": "62a1f9abd77d8688b5bb41efbddc896dab9a9103a9e9a5972e37449b8516c47a",
      "final_url": "https://sites.google.com/a/ncsu.edu/james-tuck/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/a/ncsu.edu/james-tuck/",
+     "at": "2026-12-13T20:39:37+00:00",
+     "sha256": "dbba8862675b35aa0aabe30c8e567c9462569a5c02bb028fb63290478c83bf1e",
+     "name_quote": "James Tuck",
+     "tie_quote": "main content Skip to navigation James Tuck @ NC State James Tuck Dr. James Tuck is a Professor in the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/jtuck/ (sha 8242f49dfb1e) links 'https://go.ncsu.edu/tuck' next to this person to https://go.ncsu.edu/tuck; the page of that site naming the person is https://sites.google.com/a/ncsu.edu/james-tuck/."
     }
    ],
    "places_checked": [
@@ -2544,14 +2717,14 @@
    "checked_at": "2026-12-13T04:02:44+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://go.ncsu.edu/tuck",
-   "kind": "lab_site",
+   "url": "https://sites.google.com/a/ncsu.edu/james-tuck/",
+   "kind": "pi_homepage",
    "people_page": "https://go.ncsu.edu/tuck",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/jtuck/",
-   "sha256": "62a1f9abd77d8688b5bb41efbddc896dab9a9103a9e9a5972e37449b8516c47a",
+   "sha256": "dbba8862675b35aa0aabe30c8e567c9462569a5c02bb028fb63290478c83bf1e",
    "evidence": {
     "url": "https://go.ncsu.edu/tuck",
     "sha256": "62a1f9abd77d8688b5bb41efbddc896dab9a9103a9e9a5972e37449b8516c47a",
@@ -2560,19 +2733,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://go.ncsu.edu/tuck",
-     "at": "2026-12-13T04:02:40+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/jtuck/"
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/a/ncsu.edu/james-tuck/",
+     "at": "2026-12-13T20:39:37+00:00",
+     "sha256": "dbba8862675b35aa0aabe30c8e567c9462569a5c02bb028fb63290478c83bf1e",
+     "name_quote": "James Tuck",
+     "tie_quote": "main content Skip to navigation James Tuck @ NC State James Tuck Dr. James Tuck is a Professor in the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/jtuck/ (sha 8242f49dfb1e) links 'https://go.ncsu.edu/tuck' next to this person to https://go.ncsu.edu/tuck; the page of that site naming the person is https://sites.google.com/a/ncsu.edu/james-tuck/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "james tuck nc state search this site embedded files skip to main content skip to navig"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/jtuck/ (sha 8242f49dfb1e) links 'https://go.ncsu.edu/tuck' next to this person to https://go.ncsu.edu/tuck; the page of that site naming the person is https://sites.google.com/a/ncsu.edu/james-tuck/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/a/ncsu.edu/james-tuck/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Yannis Viniotis",
@@ -3517,6 +3701,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "1e5e106c857bec275d724b9a0b6ee868f40341f9eaf6ef33350d9ec7b550e0d7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dutta.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:39:45+00:00",
+     "sha256": "f17fe491d294b5b9900099565fc9e039dee5d6d2f0a8e52d476e028bc2c6b802",
+     "name_quote": "Rudra Dutta",
+     "tie_quote": "Skip to content Professor Rudra Dutta, NC State Academic Home Page News Research Teaching Service",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rdutta (sha 47c68e3f1f3f) links 'https://dutta.wordpress.ncsu.edu/' next to this person to https://dutta.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -3533,37 +3729,40 @@
    "people_page": "https://dutta.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/rdutta",
-   "sha256": "1e5e106c857bec275d724b9a0b6ee868f40341f9eaf6ef33350d9ec7b550e0d7",
+   "sha256": "f17fe491d294b5b9900099565fc9e039dee5d6d2f0a8e52d476e028bc2c6b802",
    "evidence": {
     "url": "https://dutta.wordpress.ncsu.edu/",
-    "sha256": "1e5e106c857bec275d724b9a0b6ee868f40341f9eaf6ef33350d9ec7b550e0d7",
+    "sha256": "f17fe491d294b5b9900099565fc9e039dee5d6d2f0a8e52d476e028bc2c6b802",
     "quote": "Professor Rudra Dutta, NC State Skip to content Professor Rudra Dutta, NC State A"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://dutta.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:32:30+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rdutta"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://dutta.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:32:32+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rdutta/"
+     "at": "2026-12-13T20:39:45+00:00",
+     "sha256": "f17fe491d294b5b9900099565fc9e039dee5d6d2f0a8e52d476e028bc2c6b802",
+     "name_quote": "Rudra Dutta",
+     "tie_quote": "Skip to content Professor Rudra Dutta, NC State Academic Home Page News Research Teaching Service",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rdutta (sha 47c68e3f1f3f) links 'https://dutta.wordpress.ncsu.edu/' next to this person to https://dutta.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/rdutta (sha 47c68e3f1f3f) links 'https://dutta.wordpress.ncsu.edu/' next to this person to https://dutta.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://dutta.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "professor rudra dutta nc state skip to content professor rudra dutta nc state academic home page"
   },
   {
@@ -3682,6 +3881,18 @@
      "url": "https://enck.org/vita/#student-advising",
      "at": "2026-12-13T04:16:49+00:00",
      "result": "0 of 0 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://enck.org/",
+     "at": "2026-12-13T20:39:46+00:00",
+     "sha256": "433aef4d155f0bd091838e832496d1f2e68f16bbdcaca484cb4636cd54c5a62b",
+     "name_quote": "William Enck",
+     "tie_quote": "Sciences in the Department of Computer Science at NC State University, co-director of the Secure Computing",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/whenck (sha 609134800d9e) links 'https://enck.org/' next to this person to https://enck.org/."
     }
    ],
    "places_checked": [
@@ -3701,7 +3912,7 @@
    "people_page": "https://enck.org/",
    "alumni_page": "https://enck.org/vita/#student-advising",
    "pubs_page": "https://enck.org/pubs/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/whenck",
    "sha256": "433aef4d155f0bd091838e832496d1f2e68f16bbdcaca484cb4636cd54c5a62b",
    "evidence": {
@@ -3712,26 +3923,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://enck.org/",
-     "at": "2026-12-13T04:16:36+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/whenck"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://enck.org/",
-     "at": "2026-12-13T04:16:39+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/whenck/"
+     "at": "2026-12-13T20:39:46+00:00",
+     "sha256": "433aef4d155f0bd091838e832496d1f2e68f16bbdcaca484cb4636cd54c5a62b",
+     "name_quote": "William Enck",
+     "tie_quote": "Sciences in the Department of Computer Science at NC State University, co-director of the Secure Computing",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/whenck (sha 609134800d9e) links 'https://enck.org/' next to this person to https://enck.org/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/whenck (sha 609134800d9e) links 'https://enck.org/' next to this person to https://enck.org/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://enck.org/",
+    "rejected_url": null
+   },
    "verification_quote": "william enck william enck short bio research publications grants tools teaching vita i a"
   },
   {
@@ -3972,6 +4186,18 @@
      "via": "school_profile_link",
      "sha256": "324acfb9251b77be7a5fe2839e849a10400f8b681a6fbcc702683bf90f8196a9",
      "final_url": "https://dance.csc.ncsu.edu/gu/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dance.csc.ncsu.edu/gu/",
+     "at": "2026-12-13T20:39:51+00:00",
+     "sha256": "324acfb9251b77be7a5fe2839e849a10400f8b681a6fbcc702683bf90f8196a9",
+     "name_quote": "Xiaohui (Helen) Gu",
+     "tie_quote": "(顾晓晖） Professor Department of Computer Science North Carolina State University Ph.D., University of Illinois at Urbana-Champaign,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/xgu (sha 9f1f83669314) links 'http://dance.csc.ncsu.edu/gu/' next to this person to http://dance.csc.ncsu.edu/gu/; the page of that site naming the person is https://dance.csc.ncsu.edu/gu/."
     }
    ],
    "places_checked": [
@@ -3983,12 +4209,12 @@
    "checked_at": "2026-12-13T04:21:23+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "http://dance.csc.ncsu.edu/gu/",
+   "url": "https://dance.csc.ncsu.edu/gu/",
    "kind": "lab_site",
    "people_page": "http://dance.csc.ncsu.edu/gu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/xgu",
    "sha256": "324acfb9251b77be7a5fe2839e849a10400f8b681a6fbcc702683bf90f8196a9",
    "evidence": {
@@ -3999,26 +4225,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://dance.csc.ncsu.edu/gu/",
-     "at": "2026-12-13T04:21:17+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/xgu"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://dance.csc.ncsu.edu/gu/",
-     "at": "2026-12-13T04:21:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/xgu/"
+     "source": "web_search_reviewed",
+     "url": "https://dance.csc.ncsu.edu/gu/",
+     "at": "2026-12-13T20:39:51+00:00",
+     "sha256": "324acfb9251b77be7a5fe2839e849a10400f8b681a6fbcc702683bf90f8196a9",
+     "name_quote": "Xiaohui (Helen) Gu",
+     "tie_quote": "(顾晓晖） Professor Department of Computer Science North Carolina State University Ph.D., University of Illinois at Urbana-Champaign,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/xgu (sha 9f1f83669314) links 'http://dance.csc.ncsu.edu/gu/' next to this person to http://dance.csc.ncsu.edu/gu/; the page of that site naming the person is https://dance.csc.ncsu.edu/gu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/xgu (sha 9f1f83669314) links 'http://dance.csc.ncsu.edu/gu/' next to this person to http://dance.csc.ncsu.edu/gu/; the page of that site naming the person is https://dance.csc.ncsu.edu/gu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://dance.csc.ncsu.edu/gu/",
+    "rejected_url": null
+   },
    "verification_quote": "prof xiaohui helen gu s homepage xgu normal ibm user 155 770 2004 04 03t18 52 00z 2007 12 17t06 28 "
   },
   {
@@ -4185,6 +4414,18 @@
      "result": "ok",
      "on": "http://healey.csc.ncsu.edu/",
      "sha256": "b61ace64abf99e5a3dde3f176daf5eb6f16cdf0dfb91e1214e8515047b63d9a6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://healey.csc.ncsu.edu/",
+     "at": "2026-12-13T20:39:53+00:00",
+     "sha256": "1a48f3245cf37bdd1e0db13dd8f50f960bd1394cd661e5b13df5a5b3ce0b50a1",
+     "name_quote": "Christopher G. Healey",
+     "tie_quote": "the Department of Computer Science, located at NC State University in Raleigh, North Carolina. My research",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/healey (sha f708b100aa18) links 'http://healey.csc.ncsu.edu/' next to this person to http://healey.csc.ncsu.edu/; the page of that site naming the person is https://healey.csc.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -4198,14 +4439,14 @@
    "checked_at": "2026-12-13T04:32:55+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://healey.csc.ncsu.edu/",
+   "url": "https://healey.csc.ncsu.edu/",
    "kind": "lab_site",
    "people_page": "https://healey.csc.ncsu.edu/pages/2620",
    "alumni_page": null,
    "pubs_page": "https://healey.csc.ncsu.edu/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/healey",
-   "sha256": "07701d40b0e29ff09f9c0143ee069cc954888f1969318a65bd461ec9ddde0fc5",
+   "sha256": "1a48f3245cf37bdd1e0db13dd8f50f960bd1394cd661e5b13df5a5b3ce0b50a1",
    "evidence": {
     "url": "http://healey.csc.ncsu.edu/",
     "sha256": "07701d40b0e29ff09f9c0143ee069cc954888f1969318a65bd461ec9ddde0fc5",
@@ -4214,27 +4455,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://healey.csc.ncsu.edu/",
-     "at": "2026-12-13T04:32:40+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/healey"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://healey.csc.ncsu.edu/",
-     "at": "2026-12-13T04:32:43+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/healey/"
+     "source": "web_search_reviewed",
+     "url": "https://healey.csc.ncsu.edu/",
+     "at": "2026-12-13T20:39:53+00:00",
+     "sha256": "1a48f3245cf37bdd1e0db13dd8f50f960bd1394cd661e5b13df5a5b3ce0b50a1",
+     "name_quote": "Christopher G. Healey",
+     "tie_quote": "the Department of Computer Science, located at NC State University in Raleigh, North Carolina. My research",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/healey (sha f708b100aa18) links 'http://healey.csc.ncsu.edu/' next to this person to http://healey.csc.ncsu.edu/; the page of that site naming the person is https://healey.csc.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "christopher g healey home career publications projects students courses schedule cv contact po"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/healey (sha f708b100aa18) links 'http://healey.csc.ncsu.edu/' next to this person to http://healey.csc.ncsu.edu/; the page of that site naming the person is https://healey.csc.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://healey.csc.ncsu.edu/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Steffen Heber",
@@ -4314,6 +4558,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "1051d6c402a1fe0f512fff490a9536f4f27be7699699ee91fd2541f81229b632"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sheber.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:39:54+00:00",
+     "sha256": "17a1f0cf8e8d22f815c634ce3881cf767510c2533e3584c510d23a326447330f",
+     "name_quote": "Steffen Heber",
+     "tie_quote": "support the Bioinformatics Research Center at NCSU. Dr. Heber has studied mathematics and biology",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/sheber (sha b0b0a1cbaa83) links 'https://sheber.wordpress.ncsu.edu/' next to this person to https://sheber.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -4330,37 +4586,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/sheber",
-   "sha256": "1051d6c402a1fe0f512fff490a9536f4f27be7699699ee91fd2541f81229b632",
+   "sha256": "17a1f0cf8e8d22f815c634ce3881cf767510c2533e3584c510d23a326447330f",
    "evidence": {
     "url": "https://sheber.wordpress.ncsu.edu/",
-    "sha256": "1051d6c402a1fe0f512fff490a9536f4f27be7699699ee91fd2541f81229b632",
+    "sha256": "17a1f0cf8e8d22f815c634ce3881cf767510c2533e3584c510d23a326447330f",
     "quote": "Steffen Heber's Website Skip to main content Steffen Heber's Website Menu"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sheber.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:33:58+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/sheber"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sheber.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:34:00+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/sheber/"
+     "at": "2026-12-13T20:39:54+00:00",
+     "sha256": "17a1f0cf8e8d22f815c634ce3881cf767510c2533e3584c510d23a326447330f",
+     "name_quote": "Steffen Heber",
+     "tie_quote": "support the Bioinformatics Research Center at NCSU. Dr. Heber has studied mathematics and biology",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/sheber (sha b0b0a1cbaa83) links 'https://sheber.wordpress.ncsu.edu/' next to this person to https://sheber.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/sheber (sha b0b0a1cbaa83) links 'https://sheber.wordpress.ncsu.edu/' next to this person to https://sheber.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://sheber.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "steffen heber s website skip to main content steffen heber s website menu close about me"
   },
   {
@@ -4512,6 +4771,18 @@
      "result": "ok",
      "on": "https://www.kapravelos.com/",
      "sha256": "fbc34e7316fbdaee76a693bb9a7bd6ed6e2d737d0b6ae4bf62de5023a2d341e8"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.kapravelos.com/",
+     "at": "2026-12-13T20:39:55+00:00",
+     "sha256": "c1dfde53f82b21d74786fec8fdf9c5f3612f735bb0d623d62819ae74347219e1",
+     "name_quote": "Alexandros Kapravelos",
+     "tie_quote": "Head of Research, Socket Associate Professor, NC State University I lead research at Socket and am an",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/akaprav (sha 9720d7a693b2) links 'https://www.kapravelos.com/' next to this person to https://www.kapravelos.com/."
     }
    ],
    "places_checked": [
@@ -4529,37 +4800,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://www.kapravelos.com/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/akaprav",
-   "sha256": "fbc34e7316fbdaee76a693bb9a7bd6ed6e2d737d0b6ae4bf62de5023a2d341e8",
+   "sha256": "c1dfde53f82b21d74786fec8fdf9c5f3612f735bb0d623d62819ae74347219e1",
    "evidence": {
     "url": "https://www.kapravelos.com/",
-    "sha256": "fbc34e7316fbdaee76a693bb9a7bd6ed6e2d737d0b6ae4bf62de5023a2d341e8",
+    "sha256": "c1dfde53f82b21d74786fec8fdf9c5f3612f735bb0d623d62819ae74347219e1",
     "quote": "Alexandros Kapravelos Home Publications Teaching Advice CV Contact ☰ Alexandros K"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://www.kapravelos.com/",
-     "at": "2026-12-13T04:18:28+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/akaprav"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.kapravelos.com/",
-     "at": "2026-12-13T04:18:30+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/akaprav/"
+     "at": "2026-12-13T20:39:55+00:00",
+     "sha256": "c1dfde53f82b21d74786fec8fdf9c5f3612f735bb0d623d62819ae74347219e1",
+     "name_quote": "Alexandros Kapravelos",
+     "tie_quote": "Head of Research, Socket Associate Professor, NC State University I lead research at Socket and am an",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/akaprav (sha 9720d7a693b2) links 'https://www.kapravelos.com/' next to this person to https://www.kapravelos.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/akaprav (sha 9720d7a693b2) links 'https://www.kapravelos.com/' next to this person to https://www.kapravelos.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.kapravelos.com/",
+    "rejected_url": null
+   },
    "verification_quote": "alexandros kapravelos home publications teaching advice cv contact alexandros kapravelos he"
   },
   {
@@ -4774,6 +5048,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "da290f741a4c0218bcb12375b71c691f250fbeac7fedf661cf301ba5ca5b9167"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://research.csc.ncsu.edu/arglab/people/cflynch.html",
+     "at": "2026-12-13T20:39:55+00:00",
+     "sha256": "da290f741a4c0218bcb12375b71c691f250fbeac7fedf661cf301ba5ca5b9167",
+     "name_quote": "Collin Lynch",
+     "tie_quote": "Gender Cognitive Science (Top of the page) [bib] NCSU CSC CEI made with GrapesJS facebook twitter linkedin",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/cflynch (sha aba28bf0c449) links 'https://research.csc.ncsu.edu/arglab/people/cflynch.html' next to this person to https://research.csc.ncsu.edu/arglab/people/cflynch.html."
     }
    ],
    "places_checked": [
@@ -4790,7 +5076,7 @@
    "people_page": "https://research.csc.ncsu.edu/arglab/people/cflynch.html",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/cflynch",
    "sha256": "da290f741a4c0218bcb12375b71c691f250fbeac7fedf661cf301ba5ca5b9167",
    "evidence": {
@@ -4801,26 +5087,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://research.csc.ncsu.edu/arglab/people/cflynch.html",
-     "at": "2026-12-13T04:58:48+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/cflynch"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://research.csc.ncsu.edu/arglab/people/cflynch.html",
-     "at": "2026-12-13T04:58:51+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/cflynch/"
+     "at": "2026-12-13T20:39:55+00:00",
+     "sha256": "da290f741a4c0218bcb12375b71c691f250fbeac7fedf661cf301ba5ca5b9167",
+     "name_quote": "Collin Lynch",
+     "tie_quote": "Gender Cognitive Science (Top of the page) [bib] NCSU CSC CEI made with GrapesJS facebook twitter linkedin",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/cflynch (sha aba28bf0c449) links 'https://research.csc.ncsu.edu/arglab/people/cflynch.html' next to this person to https://research.csc.ncsu.edu/arglab/people/cflynch.html."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/cflynch (sha aba28bf0c449) links 'https://research.csc.ncsu.edu/arglab/people/cflynch.html' next to this person to https://research.csc.ncsu.edu/arglab/people/cflynch.html.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://research.csc.ncsu.edu/arglab/people/cflynch.html",
+    "rejected_url": null
+   },
    "verification_quote": "versity contact publications projects people mission collin lynch phd email cflych ncsu edu faculty profile full cv hover me dr collin f lyn"
   },
   {
@@ -5068,6 +5357,18 @@
      "result": "ok",
      "on": "http://moss.csc.ncsu.edu/~mueller/",
      "sha256": "31bf4bf894e20961748b251e45274ef3ac23850310c710a71ca0a5a07f259e87"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://arcm.csc.ncsu.edu/~mueller/",
+     "at": "2026-12-13T20:39:57+00:00",
+     "sha256": "8aa93a3d9d6ea0dfbf605c6fc4d921d55c3c8b0b8d409173fc0c3e3fb2bde558",
+     "name_quote": "Frank Mueller",
+     "tie_quote": "Frank Mueller, Ph.D. -- Distinguished Professor North Carolina State University, Department of Computer Science Travel",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/fmuelle (sha 253b8d0a46be) links 'http://moss.csc.ncsu.edu/~mueller/' next to this person to http://moss.csc.ncsu.edu/~mueller/; the page of that site naming the person is https://arcm.csc.ncsu.edu/~mueller/."
     }
    ],
    "places_checked": [
@@ -5081,12 +5382,12 @@
    "checked_at": "2026-12-13T04:15:11+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://moss.csc.ncsu.edu/~mueller/",
+   "url": "https://arcm.csc.ncsu.edu/~mueller/",
    "kind": "pi_homepage",
    "people_page": "https://arcm.csc.ncsu.edu/~mueller/students.html",
    "alumni_page": null,
    "pubs_page": "https://arcm.csc.ncsu.edu/~mueller/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/fmuelle",
    "sha256": "8aa93a3d9d6ea0dfbf605c6fc4d921d55c3c8b0b8d409173fc0c3e3fb2bde558",
    "evidence": {
@@ -5097,26 +5398,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://moss.csc.ncsu.edu/~mueller/",
-     "at": "2026-12-13T04:14:56+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/fmuelle"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://moss.csc.ncsu.edu/~mueller/",
-     "at": "2026-12-13T04:15:01+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/fmuelle/"
+     "source": "web_search_reviewed",
+     "url": "https://arcm.csc.ncsu.edu/~mueller/",
+     "at": "2026-12-13T20:39:57+00:00",
+     "sha256": "8aa93a3d9d6ea0dfbf605c6fc4d921d55c3c8b0b8d409173fc0c3e3fb2bde558",
+     "name_quote": "Frank Mueller",
+     "tie_quote": "Frank Mueller, Ph.D. -- Distinguished Professor North Carolina State University, Department of Computer Science Travel",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/fmuelle (sha 253b8d0a46be) links 'http://moss.csc.ncsu.edu/~mueller/' next to this person to http://moss.csc.ncsu.edu/~mueller/; the page of that site naming the person is https://arcm.csc.ncsu.edu/~mueller/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/fmuelle (sha 253b8d0a46be) links 'http://moss.csc.ncsu.edu/~mueller/' next to this person to http://moss.csc.ncsu.edu/~mueller/; the page of that site naming the person is https://arcm.csc.ncsu.edu/~mueller/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://arcm.csc.ncsu.edu/~mueller/",
+    "rejected_url": null
+   },
    "verification_quote": "frank mueller frank mueller address systems lab frank mueller ph d distinguished profe"
   },
   {
@@ -5379,6 +5683,18 @@
      "result": "ok",
      "on": "https://harryperros.com/",
      "sha256": "5cea051f26b95828e605d19cae61d6d8a9b11366f99474142869642a22f9b00b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://harryperros.com/",
+     "at": "2026-12-13T20:40:00+00:00",
+     "sha256": "9774651625378dfc5a00c32930e772880a90c5d2a07fd7b120dbb4f18ac0d613",
+     "name_quote": "Harry Perros",
+     "tie_quote": "Perros Emeritus Professor of Computer Science, NC State University. Dr. Harry Perros is a retired NC",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/hp (sha 686884116d3a) links 'https://harryperros.com/' next to this person to https://harryperros.com/."
     }
    ],
    "places_checked": [
@@ -5396,7 +5712,7 @@
    "people_page": "https://harryperros.com/students",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/hp",
    "sha256": "9774651625378dfc5a00c32930e772880a90c5d2a07fd7b120dbb4f18ac0d613",
    "evidence": {
@@ -5407,18 +5723,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://harryperros.com/",
-     "at": "2026-12-13T04:15:15+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/hp"
+     "at": "2026-12-13T20:40:00+00:00",
+     "sha256": "9774651625378dfc5a00c32930e772880a90c5d2a07fd7b120dbb4f18ac0d613",
+     "name_quote": "Harry Perros",
+     "tie_quote": "Perros Emeritus Professor of Computer Science, NC State University. Dr. Harry Perros is a retired NC",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/hp (sha 686884116d3a) links 'https://harryperros.com/' next to this person to https://harryperros.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/hp (sha 686884116d3a) links 'https://harryperros.com/' next to this person to https://harryperros.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://harryperros.com/",
+    "rejected_url": null
+   },
    "verification_quote": "dr harry perros home books research students dr harry perros emeritus professor of comput"
   },
   {
@@ -5922,6 +6249,18 @@
      "result": "ok",
      "on": "https://rouskas.wordpress.ncsu.edu/",
      "sha256": "17460d876cb26e3621e9ce52f0fe6989050442005c2a4b11938ffb134786c18f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rouskas.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "71792f8f60cae67f0fda65674163685d3ef827133903c34d7665d1a386452f2c",
+     "name_quote": "George N. Rouskas",
+     "tie_quote": "Professor with the Department of Computer Science at North Carolina State University, Associate Department Head and Director",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rouskas/ (sha f3cd840d3c42) links 'https://rouskas.wordpress.ncsu.edu/' next to this person to https://rouskas.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -5940,37 +6279,40 @@
    "people_page": "https://rouskas.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": "https://rouskas.wordpress.ncsu.edu/publication/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/rouskas/",
-   "sha256": "a27b55ae19228f6584ac6bfd80e2d2d55de2339483221e0f462be3cc2657f8f2",
+   "sha256": "71792f8f60cae67f0fda65674163685d3ef827133903c34d7665d1a386452f2c",
    "evidence": {
     "url": "https://rouskas.wordpress.ncsu.edu/",
-    "sha256": "a27b55ae19228f6584ac6bfd80e2d2d55de2339483221e0f462be3cc2657f8f2",
+    "sha256": "71792f8f60cae67f0fda65674163685d3ef827133903c34d7665d1a386452f2c",
     "quote": "Dr. George N. Rouskas Skip to main content Dr. George N. Rouskas Menu Close About"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://rouskas.wordpress.ncsu.edu/",
-     "at": "2026-12-13T05:05:34+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rouskas/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://rouskas.wordpress.ncsu.edu/",
-     "at": "2026-12-13T05:05:37+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rouskas"
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "71792f8f60cae67f0fda65674163685d3ef827133903c34d7665d1a386452f2c",
+     "name_quote": "George N. Rouskas",
+     "tie_quote": "Professor with the Department of Computer Science at North Carolina State University, Associate Department Head and Director",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rouskas/ (sha f3cd840d3c42) links 'https://rouskas.wordpress.ncsu.edu/' next to this person to https://rouskas.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/rouskas/ (sha f3cd840d3c42) links 'https://rouskas.wordpress.ncsu.edu/' next to this person to https://rouskas.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://rouskas.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "dr george n rouskas skip to main content dr george n rouskas menu close about news teaching "
   },
   {
@@ -6338,8 +6680,8 @@
   {
    "pi": "Munindar Singh",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.ncsu.edu/graduate/engineering/computer-science/: ok_wayback; department_listing https://csc.ncsu.edu/directories/faculty.php: ok_wayback; school_profile https://csc.ncsu.edu/people/mpsingh: ok; school_profile_link https://www.csc2.ncsu.edu/faculty/mpsingh/: listed; 2 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T04:14:43+00:00",
    "checks": [
     {
@@ -6405,6 +6747,18 @@
      "url": null,
      "at": "2026-12-13T04:14:43+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/",
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "a7ef2e76232944373b8e9f56ae5df4cf0d1aee7dae9d418edb8f9137ea444d93",
+     "name_quote": "Munindar P. Singh",
+     "tie_quote": "Singh Box 8206 Department of Computer Science North Carolina State University Raleigh, NC 27695-8206, USA Courier",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mpsingh (sha 9b933a7178be) links 'https://www.csc2.ncsu.edu/faculty/mpsingh/' next to this person to https://www.csc2.ncsu.edu/faculty/mpsingh/."
     }
    ],
    "places_checked": [
@@ -6415,11 +6769,38 @@
    "checked_at": "2026-12-13T04:14:43+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/",
+   "kind": "lab_site",
+   "sha256": "a7ef2e76232944373b8e9f56ae5df4cf0d1aee7dae9d418edb8f9137ea444d93",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/",
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "a7ef2e76232944373b8e9f56ae5df4cf0d1aee7dae9d418edb8f9137ea444d93",
+     "name_quote": "Munindar P. Singh",
+     "tie_quote": "Singh Box 8206 Department of Computer Science North Carolina State University Raleigh, NC 27695-8206, USA Courier",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mpsingh (sha 9b933a7178be) links 'https://www.csc2.ncsu.edu/faculty/mpsingh/' next to this person to https://www.csc2.ncsu.edu/faculty/mpsingh/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/mpsingh (sha 9b933a7178be) links 'https://www.csc2.ncsu.edu/faculty/mpsingh/' next to this person to https://www.csc2.ncsu.edu/faculty/mpsingh/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Robert St. Amant",
@@ -6625,6 +7006,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "06673b62a7d7ceb597e6607c883de1bbec0deae121bcbb0ad1b5b1c637276b7a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mfms.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "729ec49268e2f4fcef344e6e8f4c9439c0a108cbb93aed008c1c7351df33b2b5",
+     "name_quote": "Matthias F. (Matt) Stallmann",
+     "tie_quote": "endorsed, sponsored or provided by or on behalf of North Carolina State University Navigation Resources for Students",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mfms (sha d1b551b11319) links 'https://mfms.wordpress.ncsu.edu/' next to this person to https://mfms.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -6641,37 +7034,40 @@
    "people_page": "https://mfms.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/mfms",
-   "sha256": "06673b62a7d7ceb597e6607c883de1bbec0deae121bcbb0ad1b5b1c637276b7a",
+   "sha256": "729ec49268e2f4fcef344e6e8f4c9439c0a108cbb93aed008c1c7351df33b2b5",
    "evidence": {
     "url": "https://mfms.wordpress.ncsu.edu/",
-    "sha256": "06673b62a7d7ceb597e6607c883de1bbec0deae121bcbb0ad1b5b1c637276b7a",
+    "sha256": "729ec49268e2f4fcef344e6e8f4c9439c0a108cbb93aed008c1c7351df33b2b5",
     "quote": "Matt Stallmann's Home Page Skip to main content Matt Stallmann's Home Page"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://mfms.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:52:51+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/mfms"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://mfms.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:52:53+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/mfms/"
+     "at": "2026-12-13T20:40:01+00:00",
+     "sha256": "729ec49268e2f4fcef344e6e8f4c9439c0a108cbb93aed008c1c7351df33b2b5",
+     "name_quote": "Matthias F. (Matt) Stallmann",
+     "tie_quote": "endorsed, sponsored or provided by or on behalf of North Carolina State University Navigation Resources for Students",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mfms (sha d1b551b11319) links 'https://mfms.wordpress.ncsu.edu/' next to this person to https://mfms.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/mfms (sha d1b551b11319) links 'https://mfms.wordpress.ncsu.edu/' next to this person to https://mfms.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://mfms.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "matt stallmann s home page skip to main content matt stallmann s home page menu close"
   },
   {
@@ -6822,6 +7218,18 @@
      "result": "ok",
      "on": "https://kstolee.github.io/",
      "sha256": "21de0580a230ec1ddb1d02e4ea8fe02395db3e3f4cfedb0c262bb6a37e8cacd3"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://kstolee.github.io/",
+     "at": "2026-12-13T20:40:12+00:00",
+     "sha256": "f0bdef4ecd125da05e80416ab1e6feade83b33bfb78be276d70dfef93062dac9",
+     "name_quote": "Kathryn (Katie) T. Stolee",
+     "tie_quote": "Engineering and Education Follow 3228H Koch Hall NC State University Email Google Scholar ORCID Github",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/ktstolee (sha 7a0ea6b01cde) links 'https://kstolee.github.io/' next to this person to https://kstolee.github.io/."
     }
    ],
    "places_checked": [
@@ -6839,7 +7247,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://kstolee.github.io/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/ktstolee",
    "sha256": "f0bdef4ecd125da05e80416ab1e6feade83b33bfb78be276d70dfef93062dac9",
    "evidence": {
@@ -6850,26 +7258,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://kstolee.github.io/",
-     "at": "2026-12-13T04:53:06+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/ktstolee"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://kstolee.github.io/",
-     "at": "2026-12-13T04:53:11+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/ktstolee/"
+     "at": "2026-12-13T20:40:12+00:00",
+     "sha256": "f0bdef4ecd125da05e80416ab1e6feade83b33bfb78be276d70dfef93062dac9",
+     "name_quote": "Kathryn (Katie) T. Stolee",
+     "tie_quote": "Engineering and Education Follow 3228H Koch Hall NC State University Email Google Scholar ORCID Github",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/ktstolee (sha 7a0ea6b01cde) links 'https://kstolee.github.io/' next to this person to https://kstolee.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/ktstolee (sha 7a0ea6b01cde) links 'https://kstolee.github.io/' next to this person to https://kstolee.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://kstolee.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "kathryn katie t stolee phd kathryn katie t stolee phd you are using an outdated browser please u"
   },
   {
@@ -7082,6 +7493,18 @@
      "result": "ok",
      "on": "https://rvatsavai.github.io/",
      "sha256": "b9ef91ef49d43447d23cd1d2b53951dd2233417c6f9b02f2f7a675c62f9de01f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://rvatsavai.github.io/",
+     "at": "2026-12-13T20:40:24+00:00",
+     "sha256": "bc9baebec1172de7801eb84253d2c96ecee2807a066ea6bde220c616f3b992e2",
+     "name_quote": "Ranga Raju Vatsavai",
+     "tie_quote": "News Dr. Ranga Raju Vatsavai CFEP Professor, CS/NCSU Follow Raleigh, NC, USA NC State University ResearchGate",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rrvatsav/ (sha 3a1202d8e715) links 'https://rvatsavai.github.io/' next to this person to https://rvatsavai.github.io/."
     }
    ],
    "places_checked": [
@@ -7100,7 +7523,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://rvatsavai.github.io/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/rrvatsav/",
    "sha256": "bc9baebec1172de7801eb84253d2c96ecee2807a066ea6bde220c616f3b992e2",
    "evidence": {
@@ -7111,26 +7534,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://rvatsavai.github.io/",
-     "at": "2026-12-13T05:00:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rrvatsav/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://rvatsavai.github.io/",
-     "at": "2026-12-13T05:00:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/rrvatsav"
+     "at": "2026-12-13T20:40:24+00:00",
+     "sha256": "bc9baebec1172de7801eb84253d2c96ecee2807a066ea6bde220c616f3b992e2",
+     "name_quote": "Ranga Raju Vatsavai",
+     "tie_quote": "News Dr. Ranga Raju Vatsavai CFEP Professor, CS/NCSU Follow Raleigh, NC, USA NC State University ResearchGate",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/rrvatsav/ (sha 3a1202d8e715) links 'https://rvatsavai.github.io/' next to this person to https://rvatsavai.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/rrvatsav/ (sha 3a1202d8e715) links 'https://rvatsavai.github.io/' next to this person to https://rvatsavai.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://rvatsavai.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "raju vatsavai raju s homepage you are using an outdated browser please upgrade your b"
   },
   {
@@ -7323,6 +7749,18 @@
      "result": "ok",
      "on": "http://watson.csc.ncsu.edu/",
      "sha256": "1378195da04852a77b554aecec3dc9ad8d9fa3975dfde552620fd0e51ce960f7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://watson.csc.ncsu.edu/watson/aboutme.html",
+     "at": "2026-12-13T20:40:31+00:00",
+     "sha256": "855362f458f6e05724458cd4c315418f788dae9593ba32b2953ec9ac00f96210",
+     "name_quote": "Benjamin Watson",
+     "tie_quote": "an Associate Professor of Computer Science at North Carolina State University, where my students and I study how",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/bwatson (sha 8ad72bc49032) links 'http://watson.csc.ncsu.edu/' next to this person to http://watson.csc.ncsu.edu/; the page of that site naming the person is https://watson.csc.ncsu.edu/watson/aboutme.html."
     }
    ],
    "places_checked": [
@@ -7336,14 +7774,14 @@
    "checked_at": "2026-12-13T04:44:41+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "audited",
-   "url": "http://watson.csc.ncsu.edu/",
+   "url": "https://watson.csc.ncsu.edu/watson/aboutme.html",
    "kind": "lab_site",
    "people_page": "https://watson.csc.ncsu.edu/watson/students.html",
    "alumni_page": null,
    "pubs_page": "https://watson.csc.ncsu.edu/watson/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/bwatson",
-   "sha256": "c0aeea47485ee4121eeb0640275393a242a7ee286352f33f469bff1c2d110347",
+   "sha256": "855362f458f6e05724458cd4c315418f788dae9593ba32b2953ec9ac00f96210",
    "evidence": {
     "url": "http://watson.csc.ncsu.edu/",
     "sha256": "c0aeea47485ee4121eeb0640275393a242a7ee286352f33f469bff1c2d110347",
@@ -7352,27 +7790,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://watson.csc.ncsu.edu/",
-     "at": "2026-12-13T04:44:20+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/bwatson"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://watson.csc.ncsu.edu/",
-     "at": "2026-12-13T04:44:22+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/bwatson/"
+     "source": "web_search_reviewed",
+     "url": "https://watson.csc.ncsu.edu/watson/aboutme.html",
+     "at": "2026-12-13T20:40:31+00:00",
+     "sha256": "855362f458f6e05724458cd4c315418f788dae9593ba32b2953ec9ac00f96210",
+     "name_quote": "Benjamin Watson",
+     "tie_quote": "an Associate Professor of Computer Science at North Carolina State University, where my students and I study how",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/bwatson (sha 8ad72bc49032) links 'http://watson.csc.ncsu.edu/' next to this person to http://watson.csc.ncsu.edu/; the page of that site naming the person is https://watson.csc.ncsu.edu/watson/aboutme.html."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "benjamin watson news students teaching research pubs about me contact recent news more ne"
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/bwatson (sha 8ad72bc49032) links 'http://watson.csc.ncsu.edu/' next to this person to http://watson.csc.ncsu.edu/; the page of that site naming the person is https://watson.csc.ncsu.edu/watson/aboutme.html.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://watson.csc.ncsu.edu/watson/aboutme.html",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Laurie Williams",
@@ -7468,6 +7909,18 @@
      "result": "ok",
      "on": "https://lauriew.github.io/",
      "sha256": "c002712abfb215956a30bf7f61ba43d4ce7db9de1ae9e27fa19068867b776625"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://lauriew.github.io/",
+     "at": "2026-12-13T20:40:32+00:00",
+     "sha256": "b6ade00c2343aa8fa6032b44b1641132587ac7bcdc4c27c30f7f37221aab8655",
+     "name_quote": "Laurie Williams",
+     "tie_quote": "Science Department of the College of Engineering at North Carolina State University (NCSU). Laurie is the director of",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/lawilli3 (sha fe6c33d5cb85) links 'https://lauriew.github.io/' next to this person to https://lauriew.github.io/."
     }
    ],
    "places_checked": [
@@ -7486,7 +7939,7 @@
    "people_page": "https://lauriew.github.io/students/",
    "alumni_page": null,
    "pubs_page": "https://lauriew.github.io/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/lawilli3",
    "sha256": "b6ade00c2343aa8fa6032b44b1641132587ac7bcdc4c27c30f7f37221aab8655",
    "evidence": {
@@ -7497,26 +7950,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://lauriew.github.io/",
-     "at": "2026-12-13T04:15:41+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/lawilli3"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://lauriew.github.io/",
-     "at": "2026-12-13T04:15:47+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/lawilli3/"
+     "at": "2026-12-13T20:40:32+00:00",
+     "sha256": "b6ade00c2343aa8fa6032b44b1641132587ac7bcdc4c27c30f7f37221aab8655",
+     "name_quote": "Laurie Williams",
+     "tie_quote": "Science Department of the College of Engineering at North Carolina State University (NCSU). Laurie is the director of",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/lawilli3 (sha fe6c33d5cb85) links 'https://lauriew.github.io/' next to this person to https://lauriew.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/lawilli3 (sha fe6c33d5cb85) links 'https://lauriew.github.io/' next to this person to https://lauriew.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://lauriew.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "home dr laurie williams dr laurie williams biography research publications teaching students fu"
   },
   {
@@ -7952,8 +8408,8 @@
   {
    "pi": "Arnav Jhala",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:44:55+00:00",
    "checks": [
     {
@@ -8044,6 +8500,18 @@
      "result": "ok",
      "on": "http://go.ncsu.edu/arnav",
      "sha256": "232ed8c080b23ece3a08f83fa94f1a5f5ca849da29f6802d319f18f781050861"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://arnavlab.github.io/",
+     "at": "2026-12-13T20:40:35+00:00",
+     "sha256": "232ed8c080b23ece3a08f83fa94f1a5f5ca849da29f6802d319f18f781050861",
+     "name_quote": "Arnav Jhala",
+     "tie_quote": "Jhala Associate Professor of Computer Science, North Carolina State University Adjunct Associate Professor, Duke",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/ahjhala (sha 95fdfe1d853e) links 'http://go.ncsu.edu/arnav' next to this person to http://go.ncsu.edu/arnav; the page of that site naming the person is https://arnavlab.github.io/."
     }
    ],
    "places_checked": [
@@ -8057,12 +8525,12 @@
    "checked_at": "2026-12-13T04:44:55+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://go.ncsu.edu/arnav",
-   "kind": "lab_site",
+   "url": "https://arnavlab.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://arnavlab.github.io/#people",
    "alumni_page": null,
    "pubs_page": "https://arnavlab.github.io/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/ahjhala",
    "sha256": "232ed8c080b23ece3a08f83fa94f1a5f5ca849da29f6802d319f18f781050861",
    "evidence": {
@@ -8073,26 +8541,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://go.ncsu.edu/arnav",
-     "at": "2026-12-13T04:44:45+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/ahjhala"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://go.ncsu.edu/arnav",
-     "at": "2026-12-13T04:44:47+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/ahjhala/"
+     "source": "web_search_reviewed",
+     "url": "https://arnavlab.github.io/",
+     "at": "2026-12-13T20:40:35+00:00",
+     "sha256": "232ed8c080b23ece3a08f83fa94f1a5f5ca849da29f6802d319f18f781050861",
+     "name_quote": "Arnav Jhala",
+     "tie_quote": "Jhala Associate Professor of Computer Science, North Carolina State University Adjunct Associate Professor, Duke",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/ahjhala (sha 95fdfe1d853e) links 'http://go.ncsu.edu/arnav' next to this person to http://go.ncsu.edu/arnav; the page of that site naming the person is https://arnavlab.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/ahjhala (sha 95fdfe1d853e) links 'http://go.ncsu.edu/arnav' next to this person to http://go.ncsu.edu/arnav; the page of that site naming the person is https://arnavlab.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://arnavlab.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "arnav jhala computer science nc state university skip to content aj news research proj"
   },
   {
@@ -8256,10 +8727,10 @@
    "pubs_page": null,
    "found_via": "school_profile_link",
    "listed_on": "https://csc.ncsu.edu/people/ascafur",
-   "sha256": "f1d0257e2cfeb38c2a87e4a5981abb276cbeebd6c0c10d8a079185c31051d6fe",
+   "sha256": "bdefb2580d7406195db65152513189e4b2cbc00e308e442b44df92088f6093fe",
    "evidence": {
     "url": "https://sites.google.com/ncsu.edu/ascafuro/",
-    "sha256": "f1d0257e2cfeb38c2a87e4a5981abb276cbeebd6c0c10d8a079185c31051d6fe",
+    "sha256": "bdefb2580d7406195db65152513189e4b2cbc00e308e442b44df92088f6093fe",
     "quote": "Files Skip to main content Skip to navigation AS Alessandra Scafuro Google Scholar dblp Publications PriFHEte: Achieving Full-P"
    },
    "official_link_status": "recorded",
@@ -8983,6 +9454,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "ebc46d0a27d1fec439a6f9a519f6cfc4f7f4b01a60ae2bf6699e2e22ef934b57"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://yliu48.github.io/",
+     "at": "2026-12-13T20:40:44+00:00",
+     "sha256": "ebc46d0a27d1fec439a6f9a519f6cfc4f7f4b01a60ae2bf6699e2e22ef934b57",
+     "name_quote": "Yunan Liu",
+     "tie_quote": "Industrial and Systems Engineering Department at NC State University from 2011 to 2024. Currently, I am",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ise.ncsu.edu/people/yliu48 (sha e4099f6f83ec) links 'https://yliu48.github.io/' next to this person to https://yliu48.github.io/."
     }
    ],
    "places_checked": [
@@ -8999,7 +9482,7 @@
    "people_page": "https://yliu48.github.io/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ise.ncsu.edu/people/yliu48",
    "sha256": "ebc46d0a27d1fec439a6f9a519f6cfc4f7f4b01a60ae2bf6699e2e22ef934b57",
    "evidence": {
@@ -9010,26 +9493,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://yliu48.github.io/",
-     "at": "2026-12-13T04:47:03+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ise.ncsu.edu/people/yliu48"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://yliu48.github.io/",
-     "at": "2026-12-13T04:47:05+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ise.ncsu.edu/people/yliu48/"
+     "at": "2026-12-13T20:40:44+00:00",
+     "sha256": "ebc46d0a27d1fec439a6f9a519f6cfc4f7f4b01a60ae2bf6699e2e22ef934b57",
+     "name_quote": "Yunan Liu",
+     "tie_quote": "Industrial and Systems Engineering Department at NC State University from 2011 to 2024. Currently, I am",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ise.ncsu.edu/people/yliu48 (sha e4099f6f83ec) links 'https://yliu48.github.io/' next to this person to https://yliu48.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ise.ncsu.edu/people/yliu48 (sha e4099f6f83ec) links 'https://yliu48.github.io/' next to this person to https://yliu48.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://yliu48.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "welcome to yunan liu s homepage welcome education my name is yunan liu i am currently a principal"
   },
   {
@@ -9364,6 +9850,18 @@
      "result": "ok",
      "on": "http://www.dimelab.org",
      "sha256": "63a515052f891e4d87013a315ea729f23e323258b37a1db5d1a8197065506791"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.dimelab.org/team-members",
+     "at": "2026-12-13T20:40:49+00:00",
+     "sha256": "d442bd95786592469cff9cee8c8c5894e806f2d5b70cbc2f5f9ad59c8f152e0f",
+     "name_quote": "Binil Starly",
+     "tie_quote": "Industrial and Systems Engineering Department at North Carolina State University press to zoom Binil Starly is currently",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ise.ncsu.edu/people/bstarly (sha dd767b0ecdfa) links 'http://www.dimelab.org' next to this person to http://www.dimelab.org; the page of that site naming the person is https://www.dimelab.org/team-members."
     }
    ],
    "places_checked": [
@@ -9377,14 +9875,14 @@
    "checked_at": "2026-12-13T04:52:10+00:00",
    "students_page_status": "audited",
    "papers_page_status": "page_unparseable",
-   "url": "http://www.dimelab.org",
+   "url": "https://www.dimelab.org/team-members",
    "kind": "pi_homepage",
    "people_page": "http://www.dimelab.org",
    "alumni_page": null,
    "pubs_page": "https://www.dimelab.org/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ise.ncsu.edu/people/bstarly",
-   "sha256": "dcade34ad4fddb1529d6ffc0bb37d5e6e45be85cf24383b3e729c10f25dd0a51",
+   "sha256": "d442bd95786592469cff9cee8c8c5894e806f2d5b70cbc2f5f9ad59c8f152e0f",
    "evidence": {
     "url": "http://www.dimelab.org",
     "sha256": "dcade34ad4fddb1529d6ffc0bb37d5e6e45be85cf24383b3e729c10f25dd0a51",
@@ -9393,38 +9891,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://www.dimelab.org",
-     "at": "2026-12-13T04:52:00+00:00",
-     "result": "listed",
-     "anchor": "http://www.dimelab.org",
-     "on": "https://ise.ncsu.edu/people/bstarly",
-     "field": true
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.dimelab.org",
-     "at": "2026-12-13T04:52:00+00:00",
-     "result": "listed",
-     "anchor": "Data Intensive Manufacturing Laboratory",
-     "on": "https://ise.ncsu.edu/people/bstarly",
-     "field": true
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://www.dimelab.org",
-     "at": "2026-12-13T04:52:00+00:00",
-     "result": "listed",
-     "anchor": "http://www.dimelab.org",
-     "on": "https://ise.ncsu.edu/people/bstarly",
-     "field": true
+     "source": "web_search_reviewed",
+     "url": "https://www.dimelab.org/team-members",
+     "at": "2026-12-13T20:40:49+00:00",
+     "sha256": "d442bd95786592469cff9cee8c8c5894e806f2d5b70cbc2f5f9ad59c8f152e0f",
+     "name_quote": "Binil Starly",
+     "tie_quote": "Industrial and Systems Engineering Department at North Carolina State University press to zoom Binil Starly is currently",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ise.ncsu.edu/people/bstarly (sha dd767b0ecdfa) links 'http://www.dimelab.org' next to this person to http://www.dimelab.org; the page of that site naming the person is https://www.dimelab.org/team-members."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ise.ncsu.edu/people/bstarly (sha dd767b0ecdfa) links 'http://www.dimelab.org' next to this person to http://www.dimelab.org; the page of that site naming the person is https://www.dimelab.org/team-members.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.dimelab.org/team-members",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Reha Uzsoy",
@@ -10156,10 +10646,10 @@
    "pubs_page": "https://bradreaves.net/publication",
    "found_via": "school_profile_link",
    "listed_on": "https://csc.ncsu.edu/people/bgreaves",
-   "sha256": "e663b85acd6db8bb17fb17d87aa0d538502d07687499655f3e3213536a891d52",
+   "sha256": "92fd8c74b6e779248ba63cf5e6cd971adf9a65a79640a11868ccf0116e440995",
    "evidence": {
     "url": "https://bradreaves.net/",
-    "sha256": "e663b85acd6db8bb17fb17d87aa0d538502d07687499655f3e3213536a891d52",
+    "sha256": "92fd8c74b6e779248ba63cf5e6cd971adf9a65a79640a11868ccf0116e440995",
     "quote": "Brad Reaves Skip to main content Brad Reaves Brad Reaves About News Pub"
    },
    "official_link_status": "recorded",
@@ -10568,6 +11058,18 @@
      "result": "ok",
      "on": "https://www.jonstallrich.com",
      "sha256": "47090c4020d939417abb5234acd6bd251c864bcd71d2bd48d6b7221c6ab52901"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jonstallrich.com/",
+     "at": "2026-12-13T20:41:00+00:00",
+     "sha256": "eaa4cbe9129e02ca206adf7b8f67673026acc53db7085b1c4806e1bb896b0221",
+     "name_quote": "Jon Stallrich",
+     "tie_quote": "Connect Search Jon Stallrich – Associate Professor, NC State University Menu Skip to content Home News Bio",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://statistics.sciences.ncsu.edu/people/jwstalli/ (sha 3385123e699d) links 'https://www.jonstallrich.com' next to this person to https://www.jonstallrich.com; the page of that site naming the person is https://jonstallrich.com/."
     }
    ],
    "places_checked": [
@@ -10583,14 +11085,14 @@
    "checked_at": "2026-12-13T05:17:41+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://www.jonstallrich.com",
+   "url": "https://jonstallrich.com/",
    "kind": "pi_homepage",
    "people_page": "https://jonstallrich.com/lab/",
    "alumni_page": null,
    "pubs_page": "https://jonstallrich.com/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://statistics.sciences.ncsu.edu/people/jwstalli/",
-   "sha256": "042db8241c77097bf5c597a5244ec16aa52e50e178e30bd1bbc3790e2dcf753c",
+   "sha256": "eaa4cbe9129e02ca206adf7b8f67673026acc53db7085b1c4806e1bb896b0221",
    "evidence": {
     "url": "https://www.jonstallrich.com",
     "sha256": "042db8241c77097bf5c597a5244ec16aa52e50e178e30bd1bbc3790e2dcf753c",
@@ -10599,19 +11101,30 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "https://www.jonstallrich.com",
-     "at": "2026-12-13T05:14:46+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://statistics.sciences.ncsu.edu/people/jwstalli/"
+     "source": "web_search_reviewed",
+     "url": "https://jonstallrich.com/",
+     "at": "2026-12-13T20:41:00+00:00",
+     "sha256": "eaa4cbe9129e02ca206adf7b8f67673026acc53db7085b1c4806e1bb896b0221",
+     "name_quote": "Jon Stallrich",
+     "tie_quote": "Connect Search Jon Stallrich – Associate Professor, NC State University Menu Skip to content Home News Bio",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://statistics.sciences.ncsu.edu/people/jwstalli/ (sha 3385123e699d) links 'https://www.jonstallrich.com' next to this person to https://www.jonstallrich.com; the page of that site naming the person is https://jonstallrich.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": true,
-   "verification_quote": "jon stallrich associate professor nc state university email linkedin youtube search "
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://statistics.sciences.ncsu.edu/people/jwstalli/ (sha 3385123e699d) links 'https://www.jonstallrich.com' next to this person to https://www.jonstallrich.com; the page of that site naming the person is https://jonstallrich.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jonstallrich.com/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Aydin Aysu",
@@ -11524,6 +12037,18 @@
      "via": "school_profile_link",
      "sha256": "677011ceeaf604260a16e3ec142b9c5394a23ac5ea1f7bc5d0aaacf7fcb91017",
      "final_url": "https://jpwco.com/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jpwco.com/",
+     "at": "2026-12-13T20:41:07+00:00",
+     "sha256": "677011ceeaf604260a16e3ec142b9c5394a23ac5ea1f7bc5d0aaacf7fcb91017",
+     "name_quote": "John-Paul Ore",
+     "tie_quote": "assistant professor of computer science at the North Carolina State University I have a B.A. in Philosophy from the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jwore (sha 1f59ec3ed721) links 'http://jpwco.com/' next to this person to http://jpwco.com/; the page of that site naming the person is https://jpwco.com/."
     }
    ],
    "places_checked": [
@@ -11535,12 +12060,12 @@
    "checked_at": "2026-12-13T05:07:22+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "http://jpwco.com/",
+   "url": "https://jpwco.com/",
    "kind": "pi_homepage",
    "people_page": "http://jpwco.com/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/jwore",
    "sha256": "677011ceeaf604260a16e3ec142b9c5394a23ac5ea1f7bc5d0aaacf7fcb91017",
    "evidence": {
@@ -11551,26 +12076,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://jpwco.com/",
-     "at": "2026-12-13T05:07:16+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jwore"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://jpwco.com/",
-     "at": "2026-12-13T05:07:19+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jwore/"
+     "source": "web_search_reviewed",
+     "url": "https://jpwco.com/",
+     "at": "2026-12-13T20:41:07+00:00",
+     "sha256": "677011ceeaf604260a16e3ec142b9c5394a23ac5ea1f7bc5d0aaacf7fcb91017",
+     "name_quote": "John-Paul Ore",
+     "tie_quote": "assistant professor of computer science at the North Carolina State University I have a B.A. in Philosophy from the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jwore (sha 1f59ec3ed721) links 'http://jpwco.com/' next to this person to http://jpwco.com/; the page of that site naming the person is https://jpwco.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/jwore (sha 1f59ec3ed721) links 'http://jpwco.com/' next to this person to http://jpwco.com/; the page of that site naming the person is https://jpwco.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jpwco.com/",
+    "rejected_url": null
+   },
    "verification_quote": "john paul ore cv i work on robots because robots can help us overcome the world s vital ch"
   },
   {
@@ -11914,6 +12442,18 @@
      "result": "ok",
      "on": "https://minh-tang.github.io/",
      "sha256": "d08c8706a41efd3c8861cd83258c231ebfd4b2e7239401c401b657f792e3d25a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://minh-tang.github.io/",
+     "at": "2026-12-13T20:41:16+00:00",
+     "sha256": "d08c8706a41efd3c8861cd83258c231ebfd4b2e7239401c401b657f792e3d25a",
+     "name_quote": "Minh Tang",
+     "tie_quote": "Associate Professor Department of Statistics, North Carolina State University Interests Statistical inference on",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://statistics.sciences.ncsu.edu/people/mtang8/ (sha 0ae4efee5554) links 'https://minh-tang.github.io/' next to this person to https://minh-tang.github.io/."
     }
    ],
    "places_checked": [
@@ -11931,7 +12471,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://minh-tang.github.io/#publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://statistics.sciences.ncsu.edu/people/mtang8/",
    "sha256": "d08c8706a41efd3c8861cd83258c231ebfd4b2e7239401c401b657f792e3d25a",
    "evidence": {
@@ -11942,18 +12482,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://minh-tang.github.io/",
-     "at": "2026-12-13T05:06:48+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://statistics.sciences.ncsu.edu/people/mtang8/"
+     "at": "2026-12-13T20:41:16+00:00",
+     "sha256": "d08c8706a41efd3c8861cd83258c231ebfd4b2e7239401c401b657f792e3d25a",
+     "name_quote": "Minh Tang",
+     "tie_quote": "Associate Professor Department of Statistics, North Carolina State University Interests Statistical inference on",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://statistics.sciences.ncsu.edu/people/mtang8/ (sha 0ae4efee5554) links 'https://minh-tang.github.io/' next to this person to https://minh-tang.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://statistics.sciences.ncsu.edu/people/mtang8/ (sha 0ae4efee5554) links 'https://minh-tang.github.io/' next to this person to https://minh-tang.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://minh-tang.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "ations preprints teaching contact light dark automatic minh tang associate professor department of statistics north carolina state universit"
   },
   {
@@ -12688,6 +13239,18 @@
      "result": "ok",
      "on": "https://damorim.github.io/",
      "sha256": "516cd454386666a05ac16e38505f204f4adc3dc2c3d4b509710d96985533b32a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://damorim.github.io/",
+     "at": "2026-12-13T20:42:18+00:00",
+     "sha256": "ccb01b5ed5da90eaa4033b22b6ed2c995f2ad11c1d9d756cb12586bcd670fe6e",
+     "name_quote": "Marcelo d'Amorim",
+     "tie_quote": "d'Amorim Associate Professor Computer Science North Carolina State University Research My research interests are",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mdamori (sha 79a8a8929853) links 'https://damorim.github.io/' next to this person to https://damorim.github.io/."
     }
    ],
    "places_checked": [
@@ -12706,7 +13269,7 @@
    "people_page": "https://damorim.github.io/students.html",
    "alumni_page": null,
    "pubs_page": "https://damorim.github.io/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/mdamori",
    "sha256": "ccb01b5ed5da90eaa4033b22b6ed2c995f2ad11c1d9d756cb12586bcd670fe6e",
    "evidence": {
@@ -12717,26 +13280,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://damorim.github.io/",
-     "at": "2026-12-13T05:07:39+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/mdamori"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://damorim.github.io/",
-     "at": "2026-12-13T05:07:42+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/mdamori/"
+     "at": "2026-12-13T20:42:18+00:00",
+     "sha256": "ccb01b5ed5da90eaa4033b22b6ed2c995f2ad11c1d9d756cb12586bcd670fe6e",
+     "name_quote": "Marcelo d'Amorim",
+     "tie_quote": "d'Amorim Associate Professor Computer Science North Carolina State University Research My research interests are",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/mdamori (sha 79a8a8929853) links 'https://damorim.github.io/' next to this person to https://damorim.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/mdamori (sha 79a8a8929853) links 'https://damorim.github.io/' next to this person to https://damorim.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://damorim.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "marcelo d amorim nc state university home calendar contact cv funding publications service"
   },
   {
@@ -12825,6 +13391,18 @@
      "result": "ok",
      "on": "https://zguo32.wordpress.ncsu.edu/",
      "sha256": "94c3a99524435fb8fa1bbe45d21d01ded21dfd562191a8b3e8b74d1bed3c1c7f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zguo32.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:42:18+00:00",
+     "sha256": "2e1eb9d86c29764774891e1130aea7636de8ecf476a4d2db795a051928c0a317",
+     "name_quote": "Zhishan Guo",
+     "tie_quote": "Associate professor, Department of Computer Science, North Carolina State University Email: zguo32[at]ncsu[dot]edu Postal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/zguo32 (sha 72cdb0188ef0) links 'https://zguo32.wordpress.ncsu.edu/' next to this person to https://zguo32.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -12842,37 +13420,40 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://zguo32.wordpress.ncsu.edu/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/zguo32",
-   "sha256": "1b52ac57b86c0ae099295c34d53a820e56bf1f00b966d7da08d1ee2beea61699",
+   "sha256": "2e1eb9d86c29764774891e1130aea7636de8ecf476a4d2db795a051928c0a317",
    "evidence": {
     "url": "https://zguo32.wordpress.ncsu.edu/",
-    "sha256": "1b52ac57b86c0ae099295c34d53a820e56bf1f00b966d7da08d1ee2beea61699",
+    "sha256": "2e1eb9d86c29764774891e1130aea7636de8ecf476a4d2db795a051928c0a317",
     "quote": "Zhishan Guo – NC State University Skip to content Zhishan Guo Toggle na"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://zguo32.wordpress.ncsu.edu/",
-     "at": "2026-12-13T05:17:51+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/zguo32"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://zguo32.wordpress.ncsu.edu/",
-     "at": "2026-12-13T05:17:54+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/zguo32/"
+     "at": "2026-12-13T20:42:18+00:00",
+     "sha256": "2e1eb9d86c29764774891e1130aea7636de8ecf476a4d2db795a051928c0a317",
+     "name_quote": "Zhishan Guo",
+     "tie_quote": "Associate professor, Department of Computer Science, North Carolina State University Email: zguo32[at]ncsu[dot]edu Postal",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/zguo32 (sha 72cdb0188ef0) links 'https://zguo32.wordpress.ncsu.edu/' next to this person to https://zguo32.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/zguo32 (sha 72cdb0188ef0) links 'https://zguo32.wordpress.ncsu.edu/' next to this person to https://zguo32.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://zguo32.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "zhishan guo nc state university skip to content zhishan guo toggle navigation home rtis "
   },
   {
@@ -12953,6 +13534,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "fdd17bf063ca0c4d6e0f9060d729c09336cb2d68ba8d56adf43bb77e6b1c122e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jungeunkim.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:42:19+00:00",
+     "sha256": "349c148317564ab1431d4a95548a4d087b8eda9cb00c1f932187f9afb0f192c6",
+     "name_quote": "Jung-Eun Kim",
+     "tie_quote": "page Assistant Professor in Computer Science at NCSU Menu Close Home Jung-Eun Kim I am an assistant",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jkim227 (sha 9b322ece0b1d) links 'https://jungeunkim.wordpress.ncsu.edu/' next to this person to https://jungeunkim.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -12969,37 +13562,40 @@
    "people_page": "https://jungeunkim.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/jkim227",
-   "sha256": "fdd17bf063ca0c4d6e0f9060d729c09336cb2d68ba8d56adf43bb77e6b1c122e",
+   "sha256": "349c148317564ab1431d4a95548a4d087b8eda9cb00c1f932187f9afb0f192c6",
    "evidence": {
     "url": "https://jungeunkim.wordpress.ncsu.edu/",
-    "sha256": "fdd17bf063ca0c4d6e0f9060d729c09336cb2d68ba8d56adf43bb77e6b1c122e",
+    "sha256": "349c148317564ab1431d4a95548a4d087b8eda9cb00c1f932187f9afb0f192c6",
     "quote": "Jung-Eun Kim's page - Assistant Professor in Computer Science at NCSU Ju"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://jungeunkim.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:48:06+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jkim227"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://jungeunkim.wordpress.ncsu.edu/",
-     "at": "2026-12-13T04:48:09+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jkim227/"
+     "at": "2026-12-13T20:42:19+00:00",
+     "sha256": "349c148317564ab1431d4a95548a4d087b8eda9cb00c1f932187f9afb0f192c6",
+     "name_quote": "Jung-Eun Kim",
+     "tie_quote": "page Assistant Professor in Computer Science at NCSU Menu Close Home Jung-Eun Kim I am an assistant",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jkim227 (sha 9b322ece0b1d) links 'https://jungeunkim.wordpress.ncsu.edu/' next to this person to https://jungeunkim.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/jkim227 (sha 9b322ece0b1d) links 'https://jungeunkim.wordpress.ncsu.edu/' next to this person to https://jungeunkim.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://jungeunkim.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "jung eun kim s page assistant professor in computer science at ncsu jung eun kim s page a"
   },
   {
@@ -13120,6 +13716,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "925b8336307c312abf023eb007067ca7ab633dadcc18ba1e6662f95f8e91b2aa"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://skuttal.github.io/skk/",
+     "at": "2026-12-13T20:42:20+00:00",
+     "sha256": "2192b5a66b3c238b413e1886322c8211d394ac0c0c0872e45a6117be426eb58b",
+     "name_quote": "Sandeep Kaur Kuttal",
+     "tie_quote": "Sandeep Kaur Kuttal is an Associate Professor at North Carolina State University where she directs the Human Factors",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/skuttal (sha 819335f73787) links 'https://skuttal.github.io/skk/' next to this person to https://skuttal.github.io/skk/."
     }
    ],
    "places_checked": [
@@ -13132,40 +13740,45 @@
    "checked_at": "2026-12-13T05:08:02+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "https://ci.lib.ncsu.edu/citation/1464869",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
    "url": "https://skuttal.github.io/skk/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/skuttal",
    "sha256": "2192b5a66b3c238b413e1886322c8211d394ac0c0c0872e45a6117be426eb58b",
    "evidence": {
-    "url": "https://skuttal.github.io/skk/",
-    "sha256": "2192b5a66b3c238b413e1886322c8211d394ac0c0c0872e45a6117be426eb58b",
+    "url": "https://ci.lib.ncsu.edu/citation/1464869",
+    "sha256": "925b8336307c312abf023eb007067ca7ab633dadcc18ba1e6662f95f8e91b2aa",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://skuttal.github.io/skk/",
-     "at": "2026-12-13T05:07:56+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/skuttal"
+     "at": "2026-12-13T20:42:20+00:00",
+     "sha256": "2192b5a66b3c238b413e1886322c8211d394ac0c0c0872e45a6117be426eb58b",
+     "name_quote": "Sandeep Kaur Kuttal",
+     "tie_quote": "Sandeep Kaur Kuttal is an Associate Professor at North Carolina State University where she directs the Human Factors",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/skuttal (sha 819335f73787) links 'https://skuttal.github.io/skk/' next to this person to https://skuttal.github.io/skk/."
     }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/skuttal (sha 819335f73787) links 'https://skuttal.github.io/skk/' next to this person to https://skuttal.github.io/skk/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://skuttal.github.io/skk/",
+    "rejected_url": null
+   },
    "verification_quote": "sandeep kaur kuttal sandeep kaur kuttal about research people publications teaching service c"
   },
   {
@@ -13312,6 +13925,18 @@
      "result": "ok",
      "on": "http://fruitfly1026.github.io/",
      "sha256": "5a77993fb6fbb894dd01344928ba1336b9d33cddb62f47d64c4b265038fc100b"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://fruitfly1026.github.io/",
+     "at": "2026-12-13T20:42:22+00:00",
+     "sha256": "5a77993fb6fbb894dd01344928ba1336b9d33cddb62f47d64c4b265038fc100b",
+     "name_quote": "Jiajia Li",
+     "tie_quote": "Jiajia Li Computer Science NCSU TensorWorld Projects Awards Publication Software",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jli256 (sha e54575694d51) links 'http://fruitfly1026.github.io/' next to this person to http://fruitfly1026.github.io/; the page of that site naming the person is https://fruitfly1026.github.io/."
     }
    ],
    "places_checked": [
@@ -13326,12 +13951,12 @@
    "checked_at": "2026-12-13T05:18:25+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "http://fruitfly1026.github.io/",
+   "url": "https://fruitfly1026.github.io/",
    "kind": "pi_homepage",
    "people_page": "https://fruitfly1026.github.io/#people",
    "alumni_page": null,
    "pubs_page": "https://fruitfly1026.github.io/#publication",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/jli256",
    "sha256": "5a77993fb6fbb894dd01344928ba1336b9d33cddb62f47d64c4b265038fc100b",
    "evidence": {
@@ -13342,26 +13967,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://fruitfly1026.github.io/",
-     "at": "2026-12-13T05:18:05+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jli256"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "http://fruitfly1026.github.io/",
-     "at": "2026-12-13T05:18:07+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/jli256/"
+     "source": "web_search_reviewed",
+     "url": "https://fruitfly1026.github.io/",
+     "at": "2026-12-13T20:42:22+00:00",
+     "sha256": "5a77993fb6fbb894dd01344928ba1336b9d33cddb62f47d64c4b265038fc100b",
+     "name_quote": "Jiajia Li",
+     "tie_quote": "Jiajia Li Computer Science NCSU TensorWorld Projects Awards Publication Software",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/jli256 (sha e54575694d51) links 'http://fruitfly1026.github.io/' next to this person to http://fruitfly1026.github.io/; the page of that site naming the person is https://fruitfly1026.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/jli256 (sha e54575694d51) links 'http://fruitfly1026.github.io/' next to this person to http://fruitfly1026.github.io/; the page of that site naming the person is https://fruitfly1026.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://fruitfly1026.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "jiajia li jiajia li computer science ncsu tensorworld projects awards publication softw"
   },
   {
@@ -13863,6 +14491,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "67fd17d6973f1c8934736e05a4cedd459e0085370a8ef6bc43b0dd3014313e72"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/ncsu.edu/sharmathankachan",
+     "at": "2026-12-13T20:42:23+00:00",
+     "sha256": "e76343aba4d6e084f552c14fd742279429877122c7214a8e6792bddb22a3c407",
+     "name_quote": "Sharma Thankachan",
+     "tie_quote": "an Associate Professor of Computer Science at North Carolina State University since 2022. Prior to this, I was a",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/svalliy (sha 5086395c173f) links 'https://sites.google.com/ncsu.edu/sharmathankachan' next to this person to https://sites.google.com/ncsu.edu/sharmathankachan."
     }
    ],
    "places_checked": [
@@ -13879,37 +14519,40 @@
    "people_page": "https://sites.google.com/ncsu.edu/sharmathankachan",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/svalliy",
-   "sha256": "67fd17d6973f1c8934736e05a4cedd459e0085370a8ef6bc43b0dd3014313e72",
+   "sha256": "e76343aba4d6e084f552c14fd742279429877122c7214a8e6792bddb22a3c407",
    "evidence": {
     "url": "https://sites.google.com/ncsu.edu/sharmathankachan",
-    "sha256": "67fd17d6973f1c8934736e05a4cedd459e0085370a8ef6bc43b0dd3014313e72",
+    "sha256": "e76343aba4d6e084f552c14fd742279429877122c7214a8e6792bddb22a3c407",
     "quote": "Sharma Thankachan Search this site Embedded Files Skip to main content Skip t"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/ncsu.edu/sharmathankachan",
-     "at": "2026-12-13T05:08:06+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/svalliy"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/ncsu.edu/sharmathankachan",
-     "at": "2026-12-13T05:08:09+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/svalliy/"
+     "at": "2026-12-13T20:42:23+00:00",
+     "sha256": "e76343aba4d6e084f552c14fd742279429877122c7214a8e6792bddb22a3c407",
+     "name_quote": "Sharma Thankachan",
+     "tie_quote": "an Associate Professor of Computer Science at North Carolina State University since 2022. Prior to this, I was a",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/svalliy (sha 5086395c173f) links 'https://sites.google.com/ncsu.edu/sharmathankachan' next to this person to https://sites.google.com/ncsu.edu/sharmathankachan."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/svalliy (sha 5086395c173f) links 'https://sites.google.com/ncsu.edu/sharmathankachan' next to this person to https://sites.google.com/ncsu.edu/sharmathankachan.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/ncsu.edu/sharmathankachan",
+    "rejected_url": null
+   },
    "verification_quote": "sharma thankachan search this site embedded files skip to main content skip to navigati"
   },
   {
@@ -14022,6 +14665,18 @@
      "result": "ok",
      "on": "https://dongkuanx27.github.io/",
      "sha256": "088694ecc35a7fa098ae3e1491298743ea29a032e561e4a8f9373e18d032ef94"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dongkuanx27.github.io/",
+     "at": "2026-12-13T20:42:24+00:00",
+     "sha256": "6b4047e76fdeb09cc430beb1de724928c383907d4df394169326ac85dae5b780",
+     "name_quote": "Dongkuan (DK) Xu",
+     "tie_quote": "an Assistant Professor in Computer Science at NC State University, where I lead the Generative Intelligent",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/dxu27 (sha 5d38b1edce9f) links 'https://dongkuanx27.github.io/' next to this person to https://dongkuanx27.github.io/."
     }
    ],
    "places_checked": [
@@ -14039,7 +14694,7 @@
    "people_page": "https://dongkuanx27.github.io/",
    "alumni_page": null,
    "pubs_page": "https://dongkuanx27.github.io/page-pub.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/dxu27",
    "sha256": "6b4047e76fdeb09cc430beb1de724928c383907d4df394169326ac85dae5b780",
    "evidence": {
@@ -14050,26 +14705,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://dongkuanx27.github.io/",
-     "at": "2026-12-13T04:37:51+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/dxu27"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://dongkuanx27.github.io/",
-     "at": "2026-12-13T04:37:54+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/dxu27/"
+     "at": "2026-12-13T20:42:24+00:00",
+     "sha256": "6b4047e76fdeb09cc430beb1de724928c383907d4df394169326ac85dae5b780",
+     "name_quote": "Dongkuan (DK) Xu",
+     "tie_quote": "an Assistant Professor in Computer Science at NC State University, where I lead the Generative Intelligent",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/dxu27 (sha 5d38b1edce9f) links 'https://dongkuanx27.github.io/' next to this person to https://dongkuanx27.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/dxu27 (sha 5d38b1edce9f) links 'https://dongkuanx27.github.io/' next to this person to https://dongkuanx27.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://dongkuanx27.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "tml otherwise my analytics will track your page dongkuan dk xu dongkuan dk xu this website is no longer actively maintained for the latest u"
   },
   {
@@ -14150,6 +14808,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "4b276d03997fe846b8e41a671dbe3e45d5db2fc877acf23de9e427a5c88f3e04"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://mankiyoon.github.io/",
+     "at": "2026-12-13T20:42:24+00:00",
+     "sha256": "4b276d03997fe846b8e41a671dbe3e45d5db2fc877acf23de9e427a5c88f3e04",
+     "name_quote": "Man-Ki Yoon",
+     "tie_quote": "Man-Ki Yoon Assistant Professor at NC State Email: man-ki.yoon@ncsu.edu I am an Assistant",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/myoon2 (sha d1baef16ca06) links 'https://mankiyoon.github.io/' next to this person to https://mankiyoon.github.io/."
     }
    ],
    "places_checked": [
@@ -14166,7 +14836,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/myoon2",
    "sha256": "4b276d03997fe846b8e41a671dbe3e45d5db2fc877acf23de9e427a5c88f3e04",
    "evidence": {
@@ -14177,26 +14847,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://mankiyoon.github.io/",
-     "at": "2026-12-13T04:38:06+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/myoon2"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://mankiyoon.github.io/",
-     "at": "2026-12-13T04:38:08+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/myoon2/"
+     "at": "2026-12-13T20:42:24+00:00",
+     "sha256": "4b276d03997fe846b8e41a671dbe3e45d5db2fc877acf23de9e427a5c88f3e04",
+     "name_quote": "Man-Ki Yoon",
+     "tie_quote": "Man-Ki Yoon Assistant Professor at NC State Email: man-ki.yoon@ncsu.edu I am an Assistant",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/myoon2 (sha d1baef16ca06) links 'https://mankiyoon.github.io/' next to this person to https://mankiyoon.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/myoon2 (sha d1baef16ca06) links 'https://mankiyoon.github.io/' next to this person to https://mankiyoon.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://mankiyoon.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "man ki yoon assistant professor at nc state man ki yoon assistant professor at nc state"
   },
   {
@@ -14286,6 +14959,18 @@
      "result": "ok",
      "on": "https://samiraajorpaz.com",
      "sha256": "808ec4960829b43c5b46135e84b6e2196ded6938916858ccdd6dcb001354e91a"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://samiraajorpaz.com",
+     "at": "2026-12-13T20:42:25+00:00",
+     "sha256": "173714bdcb6f9756574751955649283af3b569171e70900170f076a0dd0feeeb",
+     "name_quote": "Samira Mirbagher Ajorpaz",
+     "tie_quote": "Engineering Faculty Member, Computer Science North Carolina State University smirbag@ncsu.edu I study how processors",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/smirbag/ (sha edd6806cd646) links 'https://samiraajorpaz.com' next to this person to https://samiraajorpaz.com."
     }
    ],
    "places_checked": [
@@ -14305,29 +14990,40 @@
    "people_page": "https://samiraajorpaz.com/students/",
    "alumni_page": null,
    "pubs_page": "https://samiraajorpaz.com/publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/smirbag/",
-   "sha256": "0e2fb2f8af598bf861b918dfda351d63432c2187c6377aded282865246644603",
+   "sha256": "173714bdcb6f9756574751955649283af3b569171e70900170f076a0dd0feeeb",
    "evidence": {
     "url": "https://samiraajorpaz.com",
-    "sha256": "0e2fb2f8af598bf861b918dfda351d63432c2187c6377aded282865246644603",
+    "sha256": "173714bdcb6f9756574751955649283af3b569171e70900170f076a0dd0feeeb",
     "quote": "Samira Mirbagher Ajorpaz | Computer Architecture, Security & AI Skip to content Sami"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://samiraajorpaz.com",
-     "at": "2026-12-13T05:18:31+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/smirbag/"
+     "at": "2026-12-13T20:42:25+00:00",
+     "sha256": "173714bdcb6f9756574751955649283af3b569171e70900170f076a0dd0feeeb",
+     "name_quote": "Samira Mirbagher Ajorpaz",
+     "tie_quote": "Engineering Faculty Member, Computer Science North Carolina State University smirbag@ncsu.edu I study how processors",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/smirbag/ (sha edd6806cd646) links 'https://samiraajorpaz.com' next to this person to https://samiraajorpaz.com."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/smirbag/ (sha edd6806cd646) links 'https://samiraajorpaz.com' next to this person to https://samiraajorpaz.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://samiraajorpaz.com",
+    "rejected_url": null
+   },
    "verification_quote": "samira mirbagher ajorpaz computer architecture security ai skip to content samira mirbagher ajorp"
   },
   {
@@ -14505,6 +15201,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "9de092834f42c030410cc9e1f97d7bded1e3b5034b43249e73ba21f580b62563"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://amitra2.wordpress.ncsu.edu/",
+     "at": "2026-12-13T20:44:54+00:00",
+     "sha256": "40e9b536159e8576066602aac21eef61cc16614b40f2180f3591dcfd363d9807",
+     "name_quote": "Aritra Mitra",
+     "tie_quote": "Department of Electrical and Computer Engineering North Carolina State University Previously, I was a Postdoctoral Researcher",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/amitra2/ (sha af8fc989ad09) links 'https://amitra2.wordpress.ncsu.edu/' next to this person to https://amitra2.wordpress.ncsu.edu/."
     }
    ],
    "places_checked": [
@@ -14521,29 +15229,40 @@
    "people_page": "https://amitra2.wordpress.ncsu.edu/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/amitra2/",
-   "sha256": "9de092834f42c030410cc9e1f97d7bded1e3b5034b43249e73ba21f580b62563",
+   "sha256": "40e9b536159e8576066602aac21eef61cc16614b40f2180f3591dcfd363d9807",
    "evidence": {
     "url": "https://amitra2.wordpress.ncsu.edu/",
-    "sha256": "9de092834f42c030410cc9e1f97d7bded1e3b5034b43249e73ba21f580b62563",
+    "sha256": "40e9b536159e8576066602aac21eef61cc16614b40f2180f3591dcfd363d9807",
     "quote": "Aritra Mitra Skip to main content Aritra Mitra Menu Close About Publicat"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://amitra2.wordpress.ncsu.edu/",
-     "at": "2026-12-13T05:08:27+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/amitra2/"
+     "at": "2026-12-13T20:44:54+00:00",
+     "sha256": "40e9b536159e8576066602aac21eef61cc16614b40f2180f3591dcfd363d9807",
+     "name_quote": "Aritra Mitra",
+     "tie_quote": "Department of Electrical and Computer Engineering North Carolina State University Previously, I was a Postdoctoral Researcher",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/amitra2/ (sha af8fc989ad09) links 'https://amitra2.wordpress.ncsu.edu/' next to this person to https://amitra2.wordpress.ncsu.edu/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/amitra2/ (sha af8fc989ad09) links 'https://amitra2.wordpress.ncsu.edu/' next to this person to https://amitra2.wordpress.ncsu.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://amitra2.wordpress.ncsu.edu/",
+    "rejected_url": null
+   },
    "verification_quote": "aritra mitra skip to main content aritra mitra menu close about publications research g"
   },
   {
@@ -14632,6 +15351,18 @@
      "result": "ok",
      "on": "https://wesleyklewerton.github.io/",
      "sha256": "7fd45b7e4918a5661a57f4cd1205bad231a661d0f02f1dd0c8f6f98af7a6cc65"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wesleyklewerton.github.io/",
+     "at": "2026-12-13T20:44:55+00:00",
+     "sha256": "7cbb6ae42ffd349445a5a62a2b818f3be9ee912b276e94a1185bd6322197a2bc",
+     "name_quote": "Wesley K. G. Assunção",
+     "tie_quote": "Professor with the Department of Computer Science at North Carolina State University. Co-editor of the In Practice track",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/wguezas (sha 9e915d256835) links 'https://wesleyklewerton.github.io/' next to this person to https://wesleyklewerton.github.io/."
     }
    ],
    "places_checked": [
@@ -14649,7 +15380,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://wesleyklewerton.github.io/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/wguezas",
    "sha256": "7cbb6ae42ffd349445a5a62a2b818f3be9ee912b276e94a1185bd6322197a2bc",
    "evidence": {
@@ -14660,26 +15391,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://wesleyklewerton.github.io/",
-     "at": "2026-12-13T05:18:48+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/wguezas"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://wesleyklewerton.github.io/",
-     "at": "2026-12-13T05:18:50+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/wguezas/"
+     "at": "2026-12-13T20:44:55+00:00",
+     "sha256": "7cbb6ae42ffd349445a5a62a2b818f3be9ee912b276e94a1185bd6322197a2bc",
+     "name_quote": "Wesley K. G. Assunção",
+     "tie_quote": "Professor with the Department of Computer Science at North Carolina State University. Co-editor of the In Practice track",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/wguezas (sha 9e915d256835) links 'https://wesleyklewerton.github.io/' next to this person to https://wesleyklewerton.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/wguezas (sha 9e915d256835) links 'https://wesleyklewerton.github.io/' next to this person to https://wesleyklewerton.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://wesleyklewerton.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "wesley k g assuncao wesley k g assuncao home cv publications visitors supervisions teaching"
   },
   {
@@ -14845,6 +15579,18 @@
      "result": "ok",
      "on": "https://wenwujie.github.io/",
      "sha256": "559c05ba29fb4db1909ab1c4c784eb0869e11a83cea1d48cb76f1fe6f10992c1"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wenwujie.github.io/",
+     "at": "2026-12-13T20:45:03+00:00",
+     "sha256": "f3a9088392b64cdd9d6b14ee72438c68b799d3e50186093143850997d26ef326",
+     "name_quote": "Wujie Wen",
+     "tie_quote": "Associate Professor Department of Computer Science North Carolina State University Engineering Building II (EB2) 890",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/wwen2 (sha 16720df325d5) links 'https://wenwujie.github.io/' next to this person to https://wenwujie.github.io/."
     }
    ],
    "places_checked": [
@@ -14863,7 +15609,7 @@
    "people_page": "https://wenwujie.github.io/students.html",
    "alumni_page": null,
    "pubs_page": "https://wenwujie.github.io/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/wwen2",
    "sha256": "f3a9088392b64cdd9d6b14ee72438c68b799d3e50186093143850997d26ef326",
    "evidence": {
@@ -14874,26 +15620,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://wenwujie.github.io/",
-     "at": "2026-12-13T05:23:33+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/wwen2"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://wenwujie.github.io/",
-     "at": "2026-12-13T05:23:35+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/wwen2/"
+     "at": "2026-12-13T20:45:03+00:00",
+     "sha256": "f3a9088392b64cdd9d6b14ee72438c68b799d3e50186093143850997d26ef326",
+     "name_quote": "Wujie Wen",
+     "tie_quote": "Associate Professor Department of Computer Science North Carolina State University Engineering Building II (EB2) 890",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/wwen2 (sha 16720df325d5) links 'https://wenwujie.github.io/' next to this person to https://wenwujie.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/wwen2 (sha 16720df325d5) links 'https://wenwujie.github.io/' next to this person to https://wenwujie.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://wenwujie.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "wujie wen wujie wen menu skip to content home publications research group teaching ser"
   },
   {
@@ -15006,6 +15755,18 @@
      "result": "ok",
      "on": "https://dwermke.com/",
      "sha256": "12e27a4dae7d1b64bd7dc0f9c04fbe51e782789a7d53ed3b7f0be71248fdf29c"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://dwermke.com/",
+     "at": "2026-12-13T20:45:04+00:00",
+     "sha256": "1815a80ba0f8e9d5c6950c05cf05b3b9ec6fced79c8c98c37899c8147e5b5d20",
+     "name_quote": "Dominik Wermke",
+     "tie_quote": "Dominik Wermke Assistant Professor at Affiliation North Carolina State University Email dwermke@ncsu.edu ORCID 0009-0008-2921-1254",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/dwermke (sha 450c17465ada) links 'https://dwermke.com/' next to this person to https://dwermke.com/."
     }
    ],
    "places_checked": [
@@ -15023,7 +15784,7 @@
    "people_page": "https://dwermke.com/",
    "alumni_page": null,
    "pubs_page": "https://dwermke.com/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/dwermke",
    "sha256": "1815a80ba0f8e9d5c6950c05cf05b3b9ec6fced79c8c98c37899c8147e5b5d20",
    "evidence": {
@@ -15034,26 +15795,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://dwermke.com/",
-     "at": "2026-12-13T05:09:34+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/dwermke"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://dwermke.com/",
-     "at": "2026-12-13T05:09:36+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/dwermke/"
+     "at": "2026-12-13T20:45:04+00:00",
+     "sha256": "1815a80ba0f8e9d5c6950c05cf05b3b9ec6fced79c8c98c37899c8147e5b5d20",
+     "name_quote": "Dominik Wermke",
+     "tie_quote": "Dominik Wermke Assistant Professor at Affiliation North Carolina State University Email dwermke@ncsu.edu ORCID 0009-0008-2921-1254",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/dwermke (sha 450c17465ada) links 'https://dwermke.com/' next to this person to https://dwermke.com/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/dwermke (sha 450c17465ada) links 'https://dwermke.com/' next to this person to https://dwermke.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://dwermke.com/",
+    "rejected_url": null
+   },
    "verification_quote": "dominik wermke skip to text content about publications teaching cv share this page unabl"
   },
   {
@@ -15150,6 +15914,18 @@
      "result": "ok",
      "on": "https://www.bowenxu.me/",
      "sha256": "1caee91e5a27e0a47238d4ecb9804fcd19698bed06b62d2f3eb5abe68dcf1a4f"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://www.bowenxu.me/",
+     "at": "2026-12-13T20:45:14+00:00",
+     "sha256": "9d57485714d8735c47b89c6bdb70c398a6ff89b8c43369397db1ce6f7bb3968c",
+     "name_quote": "Bowen Xu",
+     "tie_quote": "Professor SoftMax Lab Software Engineering Group at NCSU (WISER) Department of Computer Science College",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/bxu22 (sha 081151a94e89) links 'https://www.bowenxu.me/' next to this person to https://www.bowenxu.me/."
     }
    ],
    "places_checked": [
@@ -15168,7 +15944,7 @@
    "people_page": "https://www.bowenxu.me/students.html",
    "alumni_page": null,
    "pubs_page": "https://www.bowenxu.me/publications.html",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/bxu22",
    "sha256": "9d57485714d8735c47b89c6bdb70c398a6ff89b8c43369397db1ce6f7bb3968c",
    "evidence": {
@@ -15179,26 +15955,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://www.bowenxu.me/",
-     "at": "2026-12-13T04:54:35+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/bxu22"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://www.bowenxu.me/",
-     "at": "2026-12-13T04:54:38+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/bxu22/"
+     "at": "2026-12-13T20:45:14+00:00",
+     "sha256": "9d57485714d8735c47b89c6bdb70c398a6ff89b8c43369397db1ce6f7bb3968c",
+     "name_quote": "Bowen Xu",
+     "tie_quote": "Professor SoftMax Lab Software Engineering Group at NCSU (WISER) Department of Computer Science College",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/bxu22 (sha 081151a94e89) links 'https://www.bowenxu.me/' next to this person to https://www.bowenxu.me/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/bxu22 (sha 081151a94e89) links 'https://www.bowenxu.me/' next to this person to https://www.bowenxu.me/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://www.bowenxu.me/",
+    "rejected_url": null
+   },
    "verification_quote": "bowen xu skip to main content about publications tools teaching service talk students "
   },
   {
@@ -15287,6 +16066,18 @@
      "result": "ok",
      "on": "https://chenhanxu.github.io/",
      "sha256": "8e95b2f92dafa020fdc7048b96add2e41edaf19d6bafc86d3d3e5b781b39b273"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://chenhanxu.github.io/",
+     "at": "2026-12-13T20:45:15+00:00",
+     "sha256": "b9c2aa82cbdd64ed50ccd38ca55998a9c7a4db534ec694ef0ecf1cff2bda5dc5",
+     "name_quote": "Chenhan Xu",
+     "tie_quote": "Assistant Professor, Department of Computer Science North Carolina State University 1606 Research IV, 909 Capability Drive,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/cxu34 (sha 81f626b0e17f) links 'https://chenhanxu.github.io/' next to this person to https://chenhanxu.github.io/."
     }
    ],
    "places_checked": [
@@ -15304,7 +16095,7 @@
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "https://chenhanxu.github.io/publication/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/cxu34",
    "sha256": "b9c2aa82cbdd64ed50ccd38ca55998a9c7a4db534ec694ef0ecf1cff2bda5dc5",
    "evidence": {
@@ -15315,26 +16106,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://chenhanxu.github.io/",
-     "at": "2026-12-13T04:54:52+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/cxu34"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://chenhanxu.github.io/",
-     "at": "2026-12-13T04:54:55+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/cxu34/"
+     "at": "2026-12-13T20:45:15+00:00",
+     "sha256": "b9c2aa82cbdd64ed50ccd38ca55998a9c7a4db534ec694ef0ecf1cff2bda5dc5",
+     "name_quote": "Chenhan Xu",
+     "tie_quote": "Assistant Professor, Department of Computer Science North Carolina State University 1606 Research IV, 909 Capability Drive,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/cxu34 (sha 81f626b0e17f) links 'https://chenhanxu.github.io/' next to this person to https://chenhanxu.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/cxu34 (sha 81f626b0e17f) links 'https://chenhanxu.github.io/' next to this person to https://chenhanxu.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://chenhanxu.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "chenhan xu home news publication teaching sscs lab chenhan xu assistant professor depart"
   },
   {
@@ -15622,6 +16416,18 @@
      "result": "ok",
      "on": "https://kaixiong-zhou.github.io/",
      "sha256": "86afb055d51e948468e877fe72dc85ec3de5433bd7e2efc267d61f82474127c7"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://kaixiong-zhou.github.io/",
+     "at": "2026-12-13T20:45:16+00:00",
+     "sha256": "857eba7467dda210d6d9b7fd63fae2aa975261a75f0328272daf5045d3e4192e",
+     "name_quote": "Kaixiong Zhou",
+     "tie_quote": "Award SEEK Lab Kaixiong Zhou Assistant Professor, NCSU ECE\" Follow Raleigh, North Carolina Email LinkedIn",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/kzhou22/ (sha fa28530daeb7) links 'https://kaixiong-zhou.github.io/' next to this person to https://kaixiong-zhou.github.io/."
     }
    ],
    "places_checked": [
@@ -15639,7 +16445,7 @@
    "people_page": "https://kaixiong-zhou.github.io/",
    "alumni_page": null,
    "pubs_page": "https://kaixiong-zhou.github.io//publications/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://ece.ncsu.edu/people/kzhou22/",
    "sha256": "857eba7467dda210d6d9b7fd63fae2aa975261a75f0328272daf5045d3e4192e",
    "evidence": {
@@ -15650,18 +16456,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://kaixiong-zhou.github.io/",
-     "at": "2026-12-13T05:19:02+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://ece.ncsu.edu/people/kzhou22/"
+     "at": "2026-12-13T20:45:16+00:00",
+     "sha256": "857eba7467dda210d6d9b7fd63fae2aa975261a75f0328272daf5045d3e4192e",
+     "name_quote": "Kaixiong Zhou",
+     "tie_quote": "Award SEEK Lab Kaixiong Zhou Assistant Professor, NCSU ECE\" Follow Raleigh, North Carolina Email LinkedIn",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/kzhou22/ (sha fa28530daeb7) links 'https://kaixiong-zhou.github.io/' next to this person to https://kaixiong-zhou.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/kzhou22/ (sha fa28530daeb7) links 'https://kaixiong-zhou.github.io/' next to this person to https://kaixiong-zhou.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://kaixiong-zhou.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "about me kaixiong zhou you are using an outdated browser please upgrade your browser to improve yo"
   },
   {
@@ -15817,8 +16634,8 @@
   {
    "pi": "Vijay K Shah",
    "status": "none_found",
-   "reason_code": "host_blocked_by_robots",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ncsu.edu/faculty/: ok; school_profile https://ece.ncsu.edu/people/vkshah2/: ok; school_profile_link https://www.nextgwirelesslab.org/: listed; school_profile_link https://www.nextgwirelesslab.org/: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:48:18+00:00",
    "checks": [
     {
@@ -15890,6 +16707,18 @@
      "at": "2026-12-13T04:48:18+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nextgwirelesslab.org/",
+     "at": "2026-12-13T20:45:22+00:00",
+     "sha256": "7bc9393a052c35e0ba892993bca1c0efd32980dfbb32d76e76072c44f2172e74",
+     "name_quote": "Vijay K Shah",
+     "tie_quote": "NextG Wireless Lab NextG Wireless Lab (NextG Lab@NC State) is a leading research group specializing in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/vkshah2/ (sha b988e695a16d) links 'https://www.nextgwirelesslab.org/' next to this person to https://www.nextgwirelesslab.org/; the page of that site naming the person is https://nextgwirelesslab.org/."
     }
    ],
    "places_checked": [
@@ -15901,11 +16730,38 @@
    "checked_at": "2026-12-13T04:48:18+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "robots.txt disallows the only candidate site; no Wayback capture",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://nextgwirelesslab.org/",
+   "kind": "pi_homepage",
+   "sha256": "7bc9393a052c35e0ba892993bca1c0efd32980dfbb32d76e76072c44f2172e74",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://nextgwirelesslab.org/",
+     "at": "2026-12-13T20:45:22+00:00",
+     "sha256": "7bc9393a052c35e0ba892993bca1c0efd32980dfbb32d76e76072c44f2172e74",
+     "name_quote": "Vijay K Shah",
+     "tie_quote": "NextG Wireless Lab NextG Wireless Lab (NextG Lab@NC State) is a leading research group specializing in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://ece.ncsu.edu/people/vkshah2/ (sha b988e695a16d) links 'https://www.nextgwirelesslab.org/' next to this person to https://www.nextgwirelesslab.org/; the page of that site naming the person is https://nextgwirelesslab.org/."
+    }
+   ],
+   "verified": false,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://ece.ncsu.edu/people/vkshah2/ (sha b988e695a16d) links 'https://www.nextgwirelesslab.org/' next to this person to https://www.nextgwirelesslab.org/; the page of that site naming the person is https://nextgwirelesslab.org/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://nextgwirelesslab.org/",
+    "rejected_url": null
+   },
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Justin Bradley",
@@ -16246,6 +17102,18 @@
      "result": "ok",
      "on": "https://huining-li.github.io/",
      "sha256": "2f6ff5cfa347fd61865c13f03a7fac39710bc7f7a1d1d8c52f54e476236d696e"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://huining-li.github.io/",
+     "at": "2026-12-13T20:46:31+00:00",
+     "sha256": "946808364b613c3ccf04089589072bfc2ad54547e6684f4f28e3de79ace053b1",
+     "name_quote": "Huining Li",
+     "tie_quote": "Professor of Department of Computer Science in the North Carolina State University. I received my Ph.D. degree from the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/hli83/ (sha 6315ff722770) links 'https://huining-li.github.io/' next to this person to https://huining-li.github.io/."
     }
    ],
    "places_checked": [
@@ -16265,7 +17133,7 @@
    "people_page": "https://huining-li.github.io/lab/",
    "alumni_page": null,
    "pubs_page": "https://huining-li.github.io/publication/",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/hli83/",
    "sha256": "946808364b613c3ccf04089589072bfc2ad54547e6684f4f28e3de79ace053b1",
    "evidence": {
@@ -16276,26 +17144,29 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://huining-li.github.io/",
-     "at": "2026-12-13T04:56:14+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/hli83/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://huining-li.github.io/",
-     "at": "2026-12-13T04:56:17+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/hli83"
+     "at": "2026-12-13T20:46:31+00:00",
+     "sha256": "946808364b613c3ccf04089589072bfc2ad54547e6684f4f28e3de79ace053b1",
+     "name_quote": "Huining Li",
+     "tie_quote": "Professor of Department of Computer Science in the North Carolina State University. I received my Ph.D. degree from the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/hli83/ (sha 6315ff722770) links 'https://huining-li.github.io/' next to this person to https://huining-li.github.io/."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/hli83/ (sha 6315ff722770) links 'https://huining-li.github.io/' next to this person to https://huining-li.github.io/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://huining-li.github.io/",
+    "rejected_url": null
+   },
    "verification_quote": "huining li home news publication teaching services lab huining li assistant professor ra"
   },
   {
@@ -16383,6 +17254,18 @@
      "result": "ok",
      "on": "https://sites.google.com/ncsu.edu/draditimallavarapu",
      "sha256": "cbba4bca96dd389bcdaa863b87b36eab238def261cfaa640d95e46fefb74dc12"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.google.com/ncsu.edu/draditimallavarapu",
+     "at": "2026-12-13T20:46:31+00:00",
+     "sha256": "acc5dd2f430f700daeb5a9ee75fc361833cced907910fd07785de35a55af2700",
+     "name_quote": "Aditi Mallavarapu",
+     "tie_quote": "Mallavarapu Assistant Professor, Computer Science North Carolina State University I am an Assistant Professor in the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/amallav/ (sha 8b37d39b28af) links 'https://sites.google.com/ncsu.edu/draditimallavarapu' next to this person to https://sites.google.com/ncsu.edu/draditimallavarapu."
     }
    ],
    "places_checked": [
@@ -16401,37 +17284,40 @@
    "people_page": "https://sites.google.com/ncsu.edu/draditimallavarapu",
    "alumni_page": null,
    "pubs_page": "https://sites.google.com/ncsu.edu/draditimallavarapu/publications",
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/amallav/",
-   "sha256": "7cf3056d2cc2762c368430b1880a68aa9f1f17ee37d37f4199db6b84c15373dd",
+   "sha256": "acc5dd2f430f700daeb5a9ee75fc361833cced907910fd07785de35a55af2700",
    "evidence": {
     "url": "https://sites.google.com/ncsu.edu/draditimallavarapu",
-    "sha256": "7cf3056d2cc2762c368430b1880a68aa9f1f17ee37d37f4199db6b84c15373dd",
+    "sha256": "acc5dd2f430f700daeb5a9ee75fc361833cced907910fd07785de35a55af2700",
     "quote": "Dr. Aditi Mallavarapu Search this site Embedded Files Skip to main content Skip t"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://sites.google.com/ncsu.edu/draditimallavarapu",
-     "at": "2026-12-13T05:09:50+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/amallav/"
-    },
-    {
-     "source": "school_profile_link",
-     "url": "https://sites.google.com/ncsu.edu/draditimallavarapu",
-     "at": "2026-12-13T05:09:53+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/amallav"
+     "at": "2026-12-13T20:46:31+00:00",
+     "sha256": "acc5dd2f430f700daeb5a9ee75fc361833cced907910fd07785de35a55af2700",
+     "name_quote": "Aditi Mallavarapu",
+     "tie_quote": "Mallavarapu Assistant Professor, Computer Science North Carolina State University I am an Assistant Professor in the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/amallav/ (sha 8b37d39b28af) links 'https://sites.google.com/ncsu.edu/draditimallavarapu' next to this person to https://sites.google.com/ncsu.edu/draditimallavarapu."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/amallav/ (sha 8b37d39b28af) links 'https://sites.google.com/ncsu.edu/draditimallavarapu' next to this person to https://sites.google.com/ncsu.edu/draditimallavarapu.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/ncsu.edu/draditimallavarapu",
+    "rejected_url": null
+   },
    "verification_quote": "dr aditi mallavarapu search this site embedded files skip to main content skip to navigat"
   },
   {
@@ -16833,6 +17719,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "5e81f944ac01585e28850a0872509c051ed5a130839c9933149675a8cb0789de"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://georgiejin.com/",
+     "at": "2026-12-13T20:46:35+00:00",
+     "sha256": "cf72d2e09d63f94dfabacdf443658c9f3b65a23f60f9adba1a23c1d77001f4ee",
+     "name_quote": "Qiao (Georgie) Jin",
+     "tie_quote": "Assistant Professor Department of Computer Science NC State University Email Google Scholar CV (opens in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/qjin4/ (sha f1d45ed29ce9) links 'http://georgiejin.com' next to this person to http://georgiejin.com; the page of that site naming the person is https://georgiejin.com/."
     }
    ],
    "places_checked": [
@@ -16846,40 +17744,45 @@
    "checked_at": "2026-12-13T04:48:29+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "website",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "website_note": {
-    "replaced_url": "https://ci.lib.ncsu.edu/citation/1463330",
-    "replaced_sha256": null,
-    "replaced_kind": null,
-    "found_via": null,
-    "why": "no official link reaches this URL; the department profile links the personal page now selected (owner-delegated, reversible)",
-    "people_page": null,
-    "alumni_page": null,
-    "pubs_page": null
-   },
-   "url": "http://georgiejin.com",
+   "url": "https://georgiejin.com/",
    "kind": "pi_homepage",
-   "found_via": "school_profile_link",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
    "listed_on": "https://csc.ncsu.edu/people/qjin4/",
    "sha256": "cf72d2e09d63f94dfabacdf443658c9f3b65a23f60f9adba1a23c1d77001f4ee",
    "evidence": {
-    "url": "http://georgiejin.com",
-    "sha256": "cf72d2e09d63f94dfabacdf443658c9f3b65a23f60f9adba1a23c1d77001f4ee",
+    "url": "https://ci.lib.ncsu.edu/citation/1463330",
+    "sha256": "f7d98301b8c461bbc7109f7aa2e273a5d41c217233b54ecc8f5bfe1fc0896896",
     "quote": null
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
-     "url": "http://georgiejin.com",
-     "at": "2026-12-13T04:48:23+00:00",
-     "result": "listed",
-     "anchor": "Website",
-     "on": "https://csc.ncsu.edu/people/qjin4/"
+     "source": "web_search_reviewed",
+     "url": "https://georgiejin.com/",
+     "at": "2026-12-13T20:46:35+00:00",
+     "sha256": "cf72d2e09d63f94dfabacdf443658c9f3b65a23f60f9adba1a23c1d77001f4ee",
+     "name_quote": "Qiao (Georgie) Jin",
+     "tie_quote": "Assistant Professor Department of Computer Science NC State University Email Google Scholar CV (opens in",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The official page https://csc.ncsu.edu/people/qjin4/ (sha f1d45ed29ce9) links 'http://georgiejin.com' next to this person to http://georgiejin.com; the page of that site naming the person is https://georgiejin.com/."
     }
    ],
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The official page https://csc.ncsu.edu/people/qjin4/ (sha f1d45ed29ce9) links 'http://georgiejin.com' next to this person to http://georgiejin.com; the page of that site naming the person is https://georgiejin.com/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://georgiejin.com/",
+    "rejected_url": null
+   },
    "verification_quote": "qiao georgie jin skip to content qiao georgie jin home research teaching writing media eh lab"
   },
   {
