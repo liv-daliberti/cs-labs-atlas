@@ -69,7 +69,7 @@ def main():
                                 ongoingAsOf=evidence['observedAt'] if spec['end'] is None else None,
                                 labStart=None, labEnd=None, datePrecision=spec.get('precision','year'),
                                 endDatePrecision=spec.get('precision','year') if spec['end'] else None,
-                                evidence=[evidence], facultyPeriodStatus='supported_year' if spec.get('kind') == 'dated_official_news' else 'supported_span',
+                                evidence=[evidence], facultyPeriodStatus='supported_year' if spec.get('kind') in {'dated_official_news', 'dated_official_document'} else 'supported_span',
                                 labPeriodStatus='unresolved', boundaryYearUncertain=True, boundaryMonthUncertain=True,
                                 addedBy='codex-psu-s34-20261213', reviewed_on='2026-12-13', qualification=spec['why']))
     P.data_w('faculty-periods.json','psu').write_text(json.dumps(periods,indent=1,ensure_ascii=False)+'\n')
