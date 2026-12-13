@@ -2356,7 +2356,20 @@ def lab_profile_url(p):
             return None
         base = urlsplit(unwayback(ls[0]['url']))
         u = f'{base.scheme}://{base.netloc}{u}'
-    return u if re.search(r'/(people|faculty|profile|directory)/', u) else None
+    if re.search(r'/(people|faculty|profile|directory)/', u):
+        return u
+    # Some source-reviewed faculty directories link numeric CMS profile pages
+    # (Beihang: /info/1131/3256.htm). The census already recorded this exact
+    # person URL in lab.url. Read it as a profile only on the same official host
+    # as one of that PI's listings; this does not declare it a lab website.
+    target = urlsplit(u)
+    if (target.scheme in ('http', 'https') and not target.query and not target.fragment
+            and re.fullmatch(r'/info/\d+/\d+\.html?', target.path)):
+        for listing in p.get('listings') or []:
+            origin = urlsplit(unwayback(listing.get('url') or ''))
+            if origin.scheme in ('http', 'https') and origin.netloc == target.netloc:
+                return u
+    return None
 
 
 def profile_slug_hit(href, names):

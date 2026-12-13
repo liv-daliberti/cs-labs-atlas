@@ -41,3 +41,20 @@ def test_own_host_personal_link_is_a_site_but_a_publication_list_is_not():
     assert L.own_host_personal_link('http://www.cs.ox.ac.uk/people/samson.abramsky/home.html', 'Personal web pages with links', ph, ['abramsky'])
     assert not L.own_host_personal_link('https://www.cs.ox.ac.uk/people/publications/date/Samson.Abramsky.html', 'Personal web pages', ph, ['abramsky'])
     assert not L.own_host_personal_link('https://www.cs.ox.ac.uk/research/', 'Research group', ph, ['abramsky'])
+
+
+def test_numeric_cms_profile_uses_only_the_census_url_on_its_listing_host():
+    page = 'https://scse.example.edu/info/1131/3256.htm'
+    p = dict(lab=dict(url=page), listings=[dict(year=2026, url='https://scse.example.edu/szdw/qtjs.htm')])
+    assert L.lab_profile_url(p) == page
+    assert L.lab_profile_url(dict(p, lab=dict(url='https://other.example.edu/info/1131/3256.htm'))) is None
+    assert L.lab_profile_url(dict(p, listings=[])) is None
+    assert L.lab_profile_url(dict(p, lab=dict(url='https://scse.example.edu/info/1131/3256.htm?redirect=1'))) is None
+    assert L.lab_profile_url(dict(p, lab=dict(url='https://scse.example.edu/news/1131/3256.htm'))) is None
+    assert L.lab_profile_url(dict(p, lab=dict(url='https://scse.example.edu/info/1131/3256.htm#someone-else'))) is None
+
+
+def test_numeric_cms_profile_can_use_an_archived_listing_origin():
+    p = dict(lab=dict(url='https://scse.example.edu/info/1131/3256.htm'),
+             listings=[dict(year=2026, url='https://web.archive.org/web/20260301000000id_/https://scse.example.edu/szdw/qtjs.htm')])
+    assert L.lab_profile_url(p) == 'https://scse.example.edu/info/1131/3256.htm'
