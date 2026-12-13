@@ -1,4 +1,4 @@
-"""Export all retained labs, verified native links and broader source bibliographies."""
+"""Export all retained labs, provisional native links and source bibliographies."""
 import collections
 import csv
 import gzip
@@ -23,7 +23,7 @@ db=json.load(gzip.open(out/'dblp-persons.json.gz','rt'))['persons']
 rows={};native_count=collections.Counter(r['pi']for r in native)
 def add(name,row,basis,native=False):
     if not row.get('title')or not 2016<=int(row.get('year')or 0)<=2026:return
-    doi=ndoi(row.get('doi'));key=(name,doi or(norm_title(row['title']),int(row['year'])))
+    doi=ndoi(row.get('doi'));key=(name,doi,norm_title(row['title']),int(row['year']))
     url=row.get('paper_url')or('https://doi.org/'+doi if doi else row.get('landing')or row.get('oa')or row.get('dblp'))
     if not url:return
     record=rows.setdefault(key,dict(pi=name,year=int(row['year']),title=row['title'],doi=doi,paper_url=url,source_basis=[],native=False))
@@ -52,7 +52,7 @@ for pi in pis:
             add(name,row,'independently_bound_DBLP_person_bibliography')
 # Source-owned listed entries are distinct from native school-affiliation claims.
 owned_records=[]
-for file in ['owned-publications.csv','supplement-owned-publications.csv']:
+for file in ['owned-publications.csv','supplement-owned-publications.csv','chapter-gap-publications.csv']:
     if (out/file).exists():
         with(out/file).open()as stream:owned_records.extend(csv.DictReader(stream))
 for row in owned_records:
@@ -61,7 +61,7 @@ for row in owned_records:
     before=row['citation'].split('('+row['year']+')',1)[0]
     family=toks(row['pi'])[-1]
     if family not in toks(before):continue
-    add(row['pi'],row,'named_official_profile_authored_publication_candidate')
+    add(row['pi'],row,row.get('attribution_basis')or'named_official_profile_authored_publication_candidate')
     owned_titles[row['pi']].add(norm_title(row['title']));owned_dois[row['pi']].add(ndoi(row['paper_url']))
 source=out/'author-source-records.sqlite'
 if source.exists():
@@ -83,7 +83,12 @@ if source.exists():
             if (doi and doi in owned_dois[name])or(len(norm_title(title))>=30 and norm_title(title)in owned_titles[name]):names.add(name)
         for name in names:add(name,dict(title=title,year=work.get('publication_year'),doi=doi,oa=work['id'],landing=(work.get('primary_location')or{}).get('landing_page_url')),'retained_author_query_exact_ORCID_or_owned_publication')
     con.close()
-fields=['pi','year','title','doi','paper_url','native','source_basis']
+variants=collections.defaultdict(list)
+for row in rows.values():
+    if row['doi']:variants[(row['pi'],row['doi'])].append(row)
+for row in rows.values():
+    row['metadata_conflict']=bool(row['doi'] and len(variants[(row['pi'],row['doi'])])>1)
+fields=['pi','year','title','doi','paper_url','native','metadata_conflict','source_basis']
 with(out/'faculty-bibliography.csv').open('w',newline='')as stream:
     writer=csv.DictWriter(stream,fieldnames=fields);writer.writeheader()
     for row in sorted(rows.values(),key=lambda r:(r['pi'],-r['year'],r['title'])):writer.writerow(dict(row,source_basis='; '.join(row['source_basis'])))
@@ -91,15 +96,17 @@ with(out/'native-lab-papers.csv').open('w',newline='')as stream:
     writer=csv.DictWriter(stream,fieldnames=fields);writer.writeheader()
     for row in native:
         doi=ndoi(row.get('doi'))
-        writer.writerow(dict(pi=row['pi'],year=row['year'],title=row['title'],doi=doi,paper_url=('https://doi.org/'+doi)if doi else row.get('landing')or row.get('oa'),native=True,source_basis='native_school_lab_assignment'))
-index=['# TU Wien: papers linked to every retained lab','', f'The 2016–2026 source inventory retains all {len(pis)} original lab records. The current isolated package has {len(qualified_names)} source-qualified PIs; other original records remain visible with an eligibility research hold. Native counts are from that isolated package, pending canonical installation. The broader faculty bibliography spans affiliations and includes source-owned publication candidates; it does not certify school/date/edition eligibility or absolute completeness.','', '| Lab | PI eligibility | Native paper links | Broader bibliography records |','| --- | --- | ---: | ---: |']
+        writer.writerow(dict(pi=row['pi'],year=row['year'],title=row['title'],doi=doi,paper_url=('https://doi.org/'+doi)if doi else row.get('landing')or row.get('oa'),native=True,metadata_conflict=len(variants[(row['pi'],doi)])>1 if doi else False,source_basis='native_school_lab_assignment'))
+index=['# TU Wien: papers linked to every retained lab','', f'The 2016–2026 source inventory retains all {len(pis)} original lab records. The current isolated package has {len(qualified_names)} source-qualified PIs; other original records remain visible with an eligibility research hold. Native counts are provisional: the full-paper sample found metadata errors and the batch has not been accepted or canonically installed. The broader bibliography spans affiliations and includes source candidates. Title/year variants with the same DOI are retained and flagged for reconciliation, not counted as distinct verified papers. This inventory does not certify absolute completeness.','', '| Lab | PI eligibility | Provisional native links | Broader source records |','| --- | --- | ---: | ---: |']
 for pi in pis:
     name=pi['pi'];slug=re.sub(r'[^a-z0-9]+','-','-'.join(toks(name))).strip('-');mine=sorted([r for r in rows.values()if r['pi']==name],key=lambda r:(-r['year'],r['title']))
     eligibility='source-qualified' if name in qualified_names else 'research hold; original source record retained'
     content=['# '+name,'',f'PI eligibility: {eligibility}.',f"Native TU Wien lab–paper links: **{native_count[name]}**. Broader retained bibliography records: **{len(mine)}**.",'', 'Records below span affiliations. Entries without a native assignment remain broader bibliography or research candidates.','']
     if not mine:content+=['No qualifying 2016–2026 record was identified in the retained sources. The lab and unresolved research remain visible; this is not a claim that the person has no publications.','']
     for row in mine:
-        title=row['title'].replace('[','\\[').replace(']','\\]');label='native TU Wien assignment'if row['native']else'broader bibliography / candidate'
+        title=row['title'].replace('[','\\[').replace(']','\\]');label='provisional native assignment; metadata batch not accepted'if row['native']else'broader bibliography / candidate'
+        if row['metadata_conflict']:label+='; same-DOI title/year variants require reconciliation'
+        if any('attribution_inferred' in b for b in row['source_basis']):label+='; faculty attribution inferred from primary conference biography'
         content.append(f"- {row['year']}: [{title}](<{row['paper_url']}>) — {label}")
     (target/(slug+'.md')).write_text('\n'.join(content)+'\n')
     index.append(f"| [{name}](linked-labs/{slug}.md) | {eligibility} | {native_count[name]} | {len(mine)} |")

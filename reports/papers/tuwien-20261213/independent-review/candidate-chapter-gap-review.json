@@ -1,0 +1,63 @@
+{
+  "reviewed_by": "codex-tuwien-dates-independent-1213",
+  "reviewed_on": "2026-12-13",
+  "worker": "codex-tuwien-1213",
+  "kind": "independent_exact_serialized_chapter_review",
+  "verdict": "pass",
+  "failures": [],
+  "candidate": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/tuwien-papers-20261213/report/chapter-gap-candidate.json",
+    "sha256": "770a295e9514081b4378e73344bd665d162e6181edd1d416ddde6e96ba25ae2c"
+  },
+  "csv": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/tuwien-papers-20261213/report/chapter-gap-publications.csv",
+    "sha256": "4588263d223050101095091f3256535fe764d840a719abc001bd10c2d1b32b8d"
+  },
+  "source_packet": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/tuwien-papers-20261213/independent-dates/bibliography-gaps/bibliography-source-facts.json",
+    "sha256": "61998479ffdc483a0c5e332ab14d8bbf1a33cd2b41f202c459d16fa5eb20c908"
+  },
+  "records": [
+    {
+      "pi": "Peter Fleissner",
+      "year": 2018,
+      "title": "Nähern wir uns einer Gesellschaft ohne Geld ?",
+      "paper_url": "https://doi.org/10.1007/978-3-658-21706-8_12",
+      "source_sha256": "d069150e5869ab06b2563da702241bcc23910a8e3e6c6f790ed74a1ec3b86c29",
+      "verdict": "pass"
+    },
+    {
+      "pi": "Peter Fleissner",
+      "year": 2019,
+      "title": "Are We Approaching a Moneyless Society?",
+      "paper_url": "https://nach-dem-geld.de/wp-content/uploads/Society-after-Money.pdf#page=331",
+      "source_sha256": "a3ce1e3a02ed8d25fc9083d6301b18d955dc55370f040a633e7aecc4c85c9bff",
+      "verdict": "pass"
+    },
+    {
+      "pi": "Gerald Steinhardt",
+      "year": 2019,
+      "title": "Fake-News, Kompartimentierung der Öffentlichkeit und neue Formen der In-Dienst-Nahme der Subjekte. Zur Bedeutung der neuen Kommunikationsmedien in der Spätmoderne",
+      "paper_url": "https://doi.org/10.30820/9783837974775-321",
+      "source_sha256": "5c84de6bd0c2d1bb7556c990a70b4f575f3a07cafc1ce0c9059f073d27744e4a",
+      "verdict": "pass"
+    }
+  ],
+  "verified": {
+    "source_facts_embedded_exactly": true,
+    "all_original_hashes_rechecked": true,
+    "csv_rows_equal_json_rows": true,
+    "german_online2018_print2019_preserved_in_embedded_facts": true,
+    "english_original2019_physicalpage331_printedpage325": true,
+    "steinhardt2019_attribution_explicitly_inferred": true,
+    "source_access_holds_preserved": true,
+    "native_provider_or_PI_changes": false
+  },
+  "attribution_limits": [
+    "Fleissner German DOI deposit names Peter Fleissner. Retired TUW biography is in the source-owned English book, not in the retained German chapter body; exact attribution chain and blocked Springer body are preserved in the embedded facts.",
+    "English chapter itself credits Peter Karl Fleissner, preserved in embedded source facts; CSV uses the roster display name Peter Fleissner.",
+    "Steinhardt attribution remains a documented inference from the exact named primary conference biography, same congress, topic and publisher provenance. DOI deposit affiliations are empty; no final chapter-body author footer or provider binding is claimed.",
+    "German chapter online year2018 and print year2019, plus Steinhardt digital/print pagination conflict, remain separate. These are broader bibliography source leads and do not certify native paper eligibility."
+  ],
+  "scope": "Independent read-only review of root-authored JSON/CSV and retained source originals. Receipt only; no canonical/native/provider/PI writes."
+}
