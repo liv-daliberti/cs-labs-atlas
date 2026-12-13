@@ -137,8 +137,8 @@
   {
    "pi": "Laura Haas",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "profile_only_no_homepage",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Her official CICS profile (read 2026-12-04, sha 457307be3966) links only the DREAM Lab, which she does not lead (the DREAM people page lists her as a member), and no personal site; people.cs.umass.edu/~haas has no archived capture (Wayback check 2026-12-12) and a web search found no homepage of her own.",
    "audited_at": "2026-12-04T17:50:56+00:00",
    "checks": [
     {
@@ -220,18 +220,6 @@
      "result": "ok",
      "on": "https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.",
      "sha256": "9083370f587a20aa617af77fa5371bd736f2bec157cf42c9e7ae96821e282d75"
-    },
-    {
-     "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:28:56+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
-     "name_quote": "Laura Haas",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 457307be3966) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/."
     }
    ],
    "places_checked": [
@@ -245,52 +233,24 @@
    "checked_at": "2026-12-04T17:50:56+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
-   "people_page": "https://dream.cs.umass.edu/people/",
-   "alumni_page": null,
-   "pubs_page": "https://dream.cs.umass.edu/publications/",
-   "found_via": "web_search_reviewed",
-   "listed_on": "https://www.cics.umass.edu/about/directory/laura-haas",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
-   "evidence": {
-    "url": "https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.",
-    "sha256": "da8b4c5968ac8bb360712352900587ed83145f249a5e10666d7ef23aef8e2e57",
-    "quote": null
-   },
-   "official_link_status": "recorded",
-   "official_link_evidence": [
-    {
-     "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:28:56+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
-     "name_quote": "Laura Haas",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
-     "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 457307be3966) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/."
-    }
-   ],
-   "coverage": "website",
+   "coverage": "reason",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
-   "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 457307be3966) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
-   "review_prior": {
-    "coverage": "website",
-    "reason_code": "lab_site",
-    "url": "https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.",
-    "rejected_url": null
-   },
-   "verification_quote": "arch publications activities resources people faculty laura haas peter haas alexandra meliou marco serafini neha makhija yicong huang studen"
+   "rejected_url": "https://dream.cs.umass.edu/?_gl=1*uwqkhd*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU1NDk5Ny4zMy4xLjE3MjA1NTUzODYuMC4wLjA.",
+   "rejected_reason": "Her official CICS profile (read 2026-12-04, sha 457307be3966) links only the DREAM Lab, which she does not lead (the DREAM people page lists her as a member), and no personal site; people.cs.umass.edu/~haas has no archived capture (Wayback check 2026-12-12) and a web search found no homepage of her own.",
+   "reason_type": "search_no_eligible_site",
+   "review_sources": [
+    {
+     "url": null,
+     "sha256": "457307be3966190e6983124318a54e8e4f5642d49ad6fcaa894346b113e7641d",
+     "quote": "Laura Haas"
+    }
+   ]
   },
   {
    "pi": "Peter Haas",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T17:51:09+00:00",
    "checks": [
     {
@@ -414,15 +374,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T15:56:13+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
-     "name_quote": "Peter Haas",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://web.archive.org/web/20260606112300id_/https://people.cs.umass.edu/~phaas/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
+     "name_quote": "Peter J. Haas",
+     "tie_quote": "Adjunct Professor of Industrial Engineering, at UMass Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 7f9034a2b11e) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*ho5vpi*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzM0MDcuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/peter-haas (sha 7f9034a2b11e) links 'Website' to https://people.cs.umass.edu/~phaas/ (live fetch refused by that host's robots rules, so read from the archived copy of 2026-06-06). His own page; not the DREAM members page (he is a DREAM member, not its director)."
     }
    ],
    "places_checked": [
@@ -436,14 +396,14 @@
    "checked_at": "2026-12-04T17:51:09+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260606112300id_/https://people.cs.umass.edu/~phaas/",
+   "kind": "pi_homepage",
    "people_page": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
    "alumni_page": null,
    "pubs_page": "https://people.cs.umass.edu/~phaas/pubs.html",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/peter-haas",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
    "evidence": {
     "url": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
     "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
@@ -453,29 +413,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T15:56:13+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
-     "name_quote": "Peter Haas",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://web.archive.org/web/20260606112300id_/https://people.cs.umass.edu/~phaas/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "2c21f12666fed973c253ffb8688f356e72608d51ae5bba64d492637453752861",
+     "name_quote": "Peter J. Haas",
+     "tie_quote": "Adjunct Professor of Industrial Engineering, at UMass Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 7f9034a2b11e) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*ho5vpi*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzM0MDcuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/peter-haas (sha 7f9034a2b11e) links 'Website' to https://people.cs.umass.edu/~phaas/ (live fetch refused by that host's robots rules, so read from the archived copy of 2026-06-06). His own page; not the DREAM members page (he is a DREAM member, not its director)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 7f9034a2b11e) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/?_gl=1*ho5vpi*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzM0MDcuMC4wLjA.; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/peter-haas (sha 7f9034a2b11e) links 'Website' to https://people.cs.umass.edu/~phaas/ (live fetch refused by that host's robots rules, so read from the archived copy of 2026-06-06). His own page; not the DREAM members page (he is a DREAM member, not its director).",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://people.cs.umass.edu/~phaas/?_gl=1*pc2z95*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMDU3MzEzOC4zNC4xLjE3MjA1NzMxNjQuMC4wLjA.",
     "rejected_url": null
    },
-   "verification_quote": "arch publications activities resources people faculty laura haas peter haas alexandra meliou marco serafini neha makhija yicong huang studen"
+   "verification_quote": "home page of peter j haas homepage peter j haas manning college of information and computer sciences "
   },
   {
    "pi": "James Allan",
@@ -1352,15 +1312,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu/",
-     "at": "2026-12-09T16:28:46+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://laser.cs.umass.edu/people/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "49f6a89702fdba9a6e610e813212fe9cf20ad334e727e9a89c32cc34cef37362",
      "name_quote": "Yuriy Brun",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Lab Directors Juan Zhai Assistant Professor Madeline Endres Assistant Professor Yuriy Brun Professor",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 24dd3002186f) links 'Laboratory for Advanced Software Engineering Research' next to this person to https://laser.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/yuriy-brun (sha 24dd3002186f) links the LASER lab and his people.cs.umass.edu/~brun page (host robots refuse live fetch, no archived copy read). The LASER People page lists him under 'Lab Directors', so this is a group he leads."
     }
    ],
    "places_checked": [
@@ -1376,14 +1336,14 @@
    "checked_at": "2026-12-04T19:35:19+00:00",
    "students_page_status": "audited",
    "papers_page_status": "page_unparseable",
-   "url": "https://laser.cs.umass.edu/",
+   "url": "https://laser.cs.umass.edu/people/",
    "kind": "lab_site",
    "people_page": "https://laser.cs.umass.edu/people/",
    "alumni_page": null,
    "pubs_page": "https://laser.cs.umass.edu/publications/",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/yuriy-brun",
-   "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+   "sha256": "49f6a89702fdba9a6e610e813212fe9cf20ad334e727e9a89c32cc34cef37362",
    "evidence": {
     "url": "https://laser.cs.umass.edu/",
     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
@@ -1393,29 +1353,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu/",
-     "at": "2026-12-09T16:28:46+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://laser.cs.umass.edu/people/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "49f6a89702fdba9a6e610e813212fe9cf20ad334e727e9a89c32cc34cef37362",
      "name_quote": "Yuriy Brun",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Lab Directors Juan Zhai Assistant Professor Madeline Endres Assistant Professor Yuriy Brun Professor",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 24dd3002186f) links 'Laboratory for Advanced Software Engineering Research' next to this person to https://laser.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/yuriy-brun (sha 24dd3002186f) links the LASER lab and his people.cs.umass.edu/~brun page (host robots refuse live fetch, no archived copy read). The LASER People page lists him under 'Lab Directors', so this is a group he leads."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 24dd3002186f) links 'Laboratory for Advanced Software Engineering Research' next to this person to https://laser.cs.umass.edu/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/yuriy-brun (sha 24dd3002186f) links the LASER lab and his people.cs.umass.edu/~brun page (host robots refuse live fetch, no archived copy read). The LASER People page lists him under 'Lab Directors', so this is a group he leads.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://laser.cs.umass.edu/",
     "rejected_url": null
    },
-   "verification_quote": "imultaneously improving their quality madeline endres yuriy brun reagan keeney yesugen baatartogtokh gehao zhang juan zhai heather conboy an"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Mark D. Corner",
@@ -1677,8 +1637,8 @@
   {
    "pi": "Yanlei Diao",
    "status": "none_found",
-   "reason_code": "site_at_other_institution",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their own site is at Ecole Polytechnique (lix.polytechnique.fr/~yanlei.diao/), their primary post since 2015; it says they are also Professor of Computer Science at UMass Amherst, but no UMass Amherst site of theirs was found.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T21:18:05+00:00",
    "checks": [
     {
@@ -1716,12 +1676,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://www.lix.polytechnique.fr/~yanlei.diao/",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_site_at_other_institution",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "0b663052e039363f5e5d175578f996965359c889b3bfa1ba97fb747ef57961ce",
-     "quote": "She is also Professor of Computer Science at the University of Massachusetts Amherst"
+     "name_quote": "Yanlei Diao",
+     "tie_quote": "also Professor of Computer Science at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Her own site (Ecole Polytechnique) states she is also Professor of Computer Science at the University of Massachusetts Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
    ],
    "places_checked": [
@@ -1731,18 +1695,37 @@
    "checked_at": "2026-12-04T21:18:05+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their own site is at Ecole Polytechnique (lix.polytechnique.fr/~yanlei.diao/), their primary post since 2015; it says they are also Professor of Computer Science at UMass Amherst, but no UMass Amherst site of theirs was found.",
-   "review_sources": [
+   "url": "https://www.lix.polytechnique.fr/~yanlei.diao/",
+   "kind": "pi_homepage",
+   "sha256": "0b663052e039363f5e5d175578f996965359c889b3bfa1ba97fb747ef57961ce",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
      "url": "https://www.lix.polytechnique.fr/~yanlei.diao/",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "0b663052e039363f5e5d175578f996965359c889b3bfa1ba97fb747ef57961ce",
-     "quote": "She is also Professor of Computer Science at the University of Massachusetts Amherst"
+     "name_quote": "Yanlei Diao",
+     "tie_quote": "also Professor of Computer Science at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Her own site (Ecole Polytechnique) states she is also Professor of Computer Science at the University of Massachusetts Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own site (Ecole Polytechnique) states she is also Professor of Computer Science at the University of Massachusetts Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Justin Domke",
@@ -4264,8 +4247,8 @@
   {
    "pi": "Arya Mazumdar",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): They have left UMass Amherst: their own site (mazumdar.ucsd.edu) gives them as HDSI Endowed Chair Professor in AI at the University of California San Diego. The UMass listings that named them are older; no current UMass site of theirs exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:20:30+00:00",
    "checks": [
     {
@@ -4310,12 +4293,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://mazumdar.ucsd.edu",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
-     "quote": "Arya Mazumdar HDSI Endowed Chair Professor in AI University of California San Diego"
+     "name_quote": "Arya Mazumdar",
+     "tie_quote": "assistant, and then an associate professor of Computer Science at UMass",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His own site (mazumdar.ucsd.edu, now at UC San Diego) states he was assistant, then associate professor of Computer Science at UMass. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
    ],
    "places_checked": [
@@ -4325,24 +4312,43 @@
    "checked_at": "2026-12-04T19:20:30+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left UMass Amherst: their own site (mazumdar.ucsd.edu) gives them as HDSI Endowed Chair Professor in AI at the University of California San Diego. The UMass listings that named them are older; no current UMass site of theirs exists.",
-   "review_sources": [
+   "url": "https://mazumdar.ucsd.edu",
+   "kind": "pi_homepage",
+   "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
      "url": "https://mazumdar.ucsd.edu",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "5591de195bfd15b20f9c7ecc605f9f390814be9ff9711b1e34451227a280f2db",
-     "quote": "Arya Mazumdar HDSI Endowed Chair Professor in AI University of California San Diego"
+     "name_quote": "Arya Mazumdar",
+     "tie_quote": "assistant, and then an associate professor of Computer Science at UMass",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His own site (mazumdar.ucsd.edu, now at UC San Diego) states he was assistant, then associate professor of Computer Science at UMass. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His own site (mazumdar.ucsd.edu, now at UC San Diego) states he was assistant, then associate professor of Computer Science at UMass. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Andrew McCallum",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T17:52:44+00:00",
    "checks": [
     {
@@ -4530,15 +4536,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://nlp.cs.umass.edu/members/",
-     "at": "2026-12-09T16:31:08+00:00",
-     "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
+     "url": "https://web.archive.org/web/20261108011222id_/https://people.cs.umass.edu/~mccallum/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "39192f993f4df63356ddf5753e28f777d2d4490750433ac6ac837d051e7d778b",
      "name_quote": "Andrew McCallum",
-     "tie_quote": "UMass NLP Toggle navigation about faculty lab (current)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Computer Science Department University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 70f013cb7d38) links 'Natural Language Processing Group' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/andrew-mccallum (sha 70f013cb7d38) links 'Website' to https://people.cs.umass.edu/~mccallum/ (archived copy of 2026-11-08 read; host robots refuse live fetch). His own page; he also directs IESL (www.iesl.cs.umass.edu/people lists him as Director), linked from the same profile."
     }
    ],
    "places_checked": [
@@ -4554,14 +4560,14 @@
    "checked_at": "2026-12-04T17:52:44+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://nlp.cs.umass.edu/members/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20261108011222id_/https://people.cs.umass.edu/~mccallum/",
+   "kind": "pi_homepage",
    "people_page": "http://www.iesl.cs.umass.edu/people",
    "alumni_page": null,
    "pubs_page": "https://people.cs.umass.edu/~mccallum/pubs.html",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/andrew-mccallum",
-   "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
+   "sha256": "39192f993f4df63356ddf5753e28f777d2d4490750433ac6ac837d051e7d778b",
    "evidence": {
     "url": "https://people.cs.umass.edu/~mccallum/",
     "sha256": "39192f993f4df63356ddf5753e28f777d2d4490750433ac6ac837d051e7d778b",
@@ -4571,29 +4577,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://nlp.cs.umass.edu/members/",
-     "at": "2026-12-09T16:31:08+00:00",
-     "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
+     "url": "https://web.archive.org/web/20261108011222id_/https://people.cs.umass.edu/~mccallum/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "39192f993f4df63356ddf5753e28f777d2d4490750433ac6ac837d051e7d778b",
      "name_quote": "Andrew McCallum",
-     "tie_quote": "UMass NLP Toggle navigation about faculty lab (current)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Computer Science Department University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 70f013cb7d38) links 'Natural Language Processing Group' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/andrew-mccallum (sha 70f013cb7d38) links 'Website' to https://people.cs.umass.edu/~mccallum/ (archived copy of 2026-11-08 read; host robots refuse live fetch). His own page; he also directs IESL (www.iesl.cs.umass.edu/people lists him as Director), linked from the same profile."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 70f013cb7d38) links 'Natural Language Processing Group' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/andrew-mccallum (sha 70f013cb7d38) links 'Website' to https://people.cs.umass.edu/~mccallum/ (archived copy of 2026-11-08 read; host robots refuse live fetch). His own page; he also directs IESL (www.iesl.cs.umass.edu/people lists him as Director), linked from the same profile.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://people.cs.umass.edu/~mccallum/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "verification_quote": "andrew mccallum homepage professor andrew mccallum computer science department universi"
   },
   {
    "pi": "Andrew McGregor",
@@ -4775,8 +4781,8 @@
   {
    "pi": "Alexandra Meliou",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T18:21:43+00:00",
    "checks": [
     {
@@ -4870,15 +4876,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:22+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20261101224657id_/https://people.cs.umass.edu/~ameli/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
      "name_quote": "Alexandra Meliou",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha c99a8c2a79b7) links 'DREAM Lab' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/alexandra-meliou (sha c99a8c2a79b7) links \"Alexandra Meliou's home page\" to https://people.cs.umass.edu/~ameli/ (host robots refuse live fetch; archived copy of 2026-11-01 read). Her own page; replaces the shared DREAM people page."
     }
    ],
    "places_checked": [
@@ -4892,14 +4898,14 @@
    "checked_at": "2026-12-04T18:21:43+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20261101224657id_/https://people.cs.umass.edu/~ameli/",
+   "kind": "pi_homepage",
    "people_page": "https://people.cs.umass.edu/~ameli/",
    "alumni_page": null,
    "pubs_page": "https://people.cs.umass.edu/~ameli/#publications",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/alexandra-meliou",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
    "evidence": {
     "url": "https://people.cs.umass.edu/~ameli/",
     "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
@@ -4909,35 +4915,35 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:22+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20261101224657id_/https://people.cs.umass.edu/~ameli/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "d703f28795bd359bba4bb04c9c774ed38feeaf62b3e24c4ed59381269c71cf96",
      "name_quote": "Alexandra Meliou",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha c99a8c2a79b7) links 'DREAM Lab' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/alexandra-meliou (sha c99a8c2a79b7) links \"Alexandra Meliou's home page\" to https://people.cs.umass.edu/~ameli/ (host robots refuse live fetch; archived copy of 2026-11-01 read). Her own page; replaces the shared DREAM people page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha c99a8c2a79b7) links 'DREAM Lab' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/alexandra-meliou (sha c99a8c2a79b7) links \"Alexandra Meliou's home page\" to https://people.cs.umass.edu/~ameli/ (host robots refuse live fetch; archived copy of 2026-11-01 read). Her own page; replaces the shared DREAM people page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://people.cs.umass.edu/~ameli/",
     "rejected_url": null
    },
-   "verification_quote": "es resources people faculty laura haas peter haas alexandra meliou marco serafini neha makhija yicong huang students pracheta amaranath ridd"
+   "verification_quote": "alexandra meliou associate professor university of massachusetts amherst alexandra meliou "
   },
   {
    "pi": "Gerome Miklau",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T21:18:00+00:00",
    "checks": [
     {
@@ -5045,15 +5051,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:04:39+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20261206155806id_/http://people.cs.umass.edu/~miklau/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "1336c210ae57e374b5ff5a5aae5dddd21c8d7d5c38f19fe088a1254dfa4eca12",
      "name_quote": "Gerome Miklau",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Adjunct Professor of Computer Science at the University of Massachusetts, Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://web.archive.org/web/20240806012447id_/https://www.cics.umass.edu/faculty/directory/miklau_gerome (sha facf258b6c1f) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "His CICS profile (https://www.cics.umass.edu/faculty/directory/miklau_gerome, sha facf258b6c1f) links http://www.cs.umass.edu/~miklau/, which now serves from people.cs.umass.edu/~miklau/; the archived copy of 2026-12-06 is his own homepage. Replaces the shared DREAM people page."
     }
    ],
    "places_checked": [
@@ -5068,42 +5074,42 @@
    "checked_at": "2026-12-04T21:18:00+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "page_not_captured",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20261206155806id_/http://people.cs.umass.edu/~miklau/",
+   "kind": "pi_homepage",
    "people_page": null,
    "alumni_page": null,
    "pubs_page": "http://www.cs.umass.edu:80/~miklau/publications_byyear.html",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/faculty/directory/miklau_gerome",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "sha256": "1336c210ae57e374b5ff5a5aae5dddd21c8d7d5c38f19fe088a1254dfa4eca12",
    "evidence": {},
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:04:39+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20261206155806id_/http://people.cs.umass.edu/~miklau/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "1336c210ae57e374b5ff5a5aae5dddd21c8d7d5c38f19fe088a1254dfa4eca12",
      "name_quote": "Gerome Miklau",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Adjunct Professor of Computer Science at the University of Massachusetts, Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://web.archive.org/web/20240806012447id_/https://www.cics.umass.edu/faculty/directory/miklau_gerome (sha facf258b6c1f) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "His CICS profile (https://www.cics.umass.edu/faculty/directory/miklau_gerome, sha facf258b6c1f) links http://www.cs.umass.edu/~miklau/, which now serves from people.cs.umass.edu/~miklau/; the archived copy of 2026-12-06 is his own homepage. Replaces the shared DREAM people page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://web.archive.org/web/20240806012447id_/https://www.cics.umass.edu/faculty/directory/miklau_gerome (sha facf258b6c1f) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
+   "verification_reason": "His CICS profile (https://www.cics.umass.edu/faculty/directory/miklau_gerome, sha facf258b6c1f) links http://www.cs.umass.edu/~miklau/, which now serves from people.cs.umass.edu/~miklau/; the archived copy of 2026-12-06 is his own homepage. Replaces the shared DREAM people page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "http://www.cs.umass.edu/~miklau/",
     "rejected_url": null
    },
-   "verification_quote": " spring 2013 now at cisco systems affiliated faculty gerome miklau anna fariha yanlei diao dan sheldon james allan bruce croft deepak ganesa"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "J. Eliot Moss",
@@ -5239,8 +5245,8 @@
   {
    "pi": "Brendan O'Connor",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:40:02+00:00",
    "checks": [
     {
@@ -5342,15 +5348,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://nlp.cs.umass.edu/members/",
-     "at": "2026-12-09T16:19:12+00:00",
-     "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
-     "name_quote": "Brendan O'Connor",
-     "tie_quote": "UMass NLP Toggle navigation about faculty lab (current)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://brenocon.com/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "394a5bcddf3159a1c3cff942c082f54ed52534a17ee390fd6b65ab902d88f462",
+     "name_quote": "Brendan T. O'Connor",
+     "tie_quote": "associate professor in the College of Information and Computer Sciences at UMass Amherst",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha d96ed2a4f68f) links 'Natural Language Processing Group (UMass NLP)' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/brendan-oconnor (sha d96ed2a4f68f) links 'Website' to https://brenocon.com/ (live 2026-12-12). His own site; replaces the shared UMass NLP members page."
     }
    ],
    "places_checked": [
@@ -5364,14 +5370,14 @@
    "checked_at": "2026-12-04T20:40:01+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://nlp.cs.umass.edu/members/",
-   "kind": "lab_site",
+   "url": "https://brenocon.com/",
+   "kind": "pi_homepage",
    "people_page": "https://brenocon.com/",
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/brendan-oconnor",
-   "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
+   "sha256": "394a5bcddf3159a1c3cff942c082f54ed52534a17ee390fd6b65ab902d88f462",
    "evidence": {
     "url": "https://brenocon.com/",
     "sha256": "394a5bcddf3159a1c3cff942c082f54ed52534a17ee390fd6b65ab902d88f462",
@@ -5381,29 +5387,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://nlp.cs.umass.edu/members/",
-     "at": "2026-12-09T16:19:12+00:00",
-     "sha256": "f115de11fbe06adad5393013b3f7df9f8e4de9bec0f62ff170b083b113a1cb5e",
-     "name_quote": "Brendan O'Connor",
-     "tie_quote": "UMass NLP Toggle navigation about faculty lab (current)",
-     "reviewer": "claude-cohort-stage3-1204",
+     "url": "https://brenocon.com/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "394a5bcddf3159a1c3cff942c082f54ed52534a17ee390fd6b65ab902d88f462",
+     "name_quote": "Brendan T. O'Connor",
+     "tie_quote": "associate professor in the College of Information and Computer Sciences at UMass Amherst",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha d96ed2a4f68f) links 'Natural Language Processing Group (UMass NLP)' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/brendan-oconnor (sha d96ed2a4f68f) links 'Website' to https://brenocon.com/ (live 2026-12-12). His own site; replaces the shared UMass NLP members page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha d96ed2a4f68f) links 'Natural Language Processing Group (UMass NLP)' next to this person to https://nlp.cs.umass.edu/; the page of that site naming the person is https://nlp.cs.umass.edu/members/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/brendan-oconnor (sha d96ed2a4f68f) links 'Website' to https://brenocon.com/ (live 2026-12-12). His own site; replaces the shared UMass NLP members page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://brenocon.com/",
     "rejected_url": null
    },
-   "unverified_reason": "no stored capture of the page to check against"
+   "verification_quote": "brendan t o connor umass amherst computer science brendan t o connor associate professor col"
   },
   {
    "pi": "Tauhidur Rahman",
@@ -5477,8 +5483,8 @@
   {
    "pi": "Barna Saha",
    "status": "none_found",
-   "reason_code": "pi_left_school_site_moved",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): They have left UMass Amherst: their own site (barnasaha.net) gives them as a Professor of Computer Science at the University of California San Diego and says they were on the faculty of Computer Science at UMass Amherst before that. The UMass listings that named them are older; no current UMass site of theirs exists.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:36:46+00:00",
    "checks": [
     {
@@ -5516,12 +5522,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
+     "source": "web_search_reviewed",
      "url": "https://barnasaha.net",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_pi_left_school_site_moved",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "2db6892f9afa7c188cb5c6f02a4f00bd2e6e82cebdd6c87badb2d8f6bebe1858",
-     "quote": "Professor of Computer Science and Information Technologies, University of California San Diego"
+     "name_quote": "Barna Saha",
+     "tie_quote": "on the faculty of Computer Science at UMass Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Her own site (barnasaha.net, now at UC San Diego) states she was on the faculty of Computer Science at UMass Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
    ],
    "places_checked": [
@@ -5530,18 +5540,37 @@
    "checked_at": "2026-12-04T20:36:46+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "other_institution",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "They have left UMass Amherst: their own site (barnasaha.net) gives them as a Professor of Computer Science at the University of California San Diego and says they were on the faculty of Computer Science at UMass Amherst before that. The UMass listings that named them are older; no current UMass site of theirs exists.",
-   "review_sources": [
+   "url": "https://barnasaha.net",
+   "kind": "pi_homepage",
+   "sha256": "2db6892f9afa7c188cb5c6f02a4f00bd2e6e82cebdd6c87badb2d8f6bebe1858",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
+     "source": "web_search_reviewed",
      "url": "https://barnasaha.net",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "2db6892f9afa7c188cb5c6f02a4f00bd2e6e82cebdd6c87badb2d8f6bebe1858",
-     "quote": "Professor of Computer Science and Information Technologies, University of California San Diego"
+     "name_quote": "Barna Saha",
+     "tie_quote": "on the faculty of Computer Science at UMass Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "Her own site (barnasaha.net, now at UC San Diego) states she was on the faculty of Computer Science at UMass Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Her own site (barnasaha.net, now at UC San Diego) states she was on the faculty of Computer Science at UMass Amherst. A site of the person at another institution that names UMass Amherst counts under the website rule; replaces the earlier absence row.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Dan Sheldon",
@@ -6317,8 +6346,8 @@
   {
    "pi": "Philip Thomas",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:13:01+00:00",
    "checks": [
     {
@@ -6433,15 +6462,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://all.cs.umass.edu/",
-     "at": "2026-12-09T16:00:30+00:00",
-     "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+     "url": "https://web.archive.org/web/20260820230752id_/https://people.cs.umass.edu/~pthomas/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "6fc27b164d12d9c2227e095d206a1229d5a021df03060869f2e22ddb8cbb289c",
      "name_quote": "Philip S. Thomas",
-     "tie_quote": "Publications Join Autonomous Learning Laboratory College of Information and Computer Sciences University of Massachusetts The Autonomous Learning",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Director, Computational Minds and Agent Well-Being Laboratory",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 36e4db3819e8) links 'Autonomous Learning Laboratory (ALL)' next to this person to https://all.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/philip-thomas (sha 36e4db3819e8) links 'Website' to https://people.cs.umass.edu/~pthomas/ (archived copy of 2026-08-20 read). His own page, which also says he directs the CMAW lab. The ALL site lists him only as Faculty Affiliate, so it is not used for him."
     }
    ],
    "places_checked": [
@@ -6456,14 +6485,14 @@
    "checked_at": "2026-12-04T19:13:00+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://all.cs.umass.edu/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260820230752id_/https://people.cs.umass.edu/~pthomas/",
+   "kind": "pi_homepage",
    "people_page": "https://people.cs.umass.edu/~pthomas/",
    "alumni_page": null,
    "pubs_page": "https://people.cs.umass.edu/~pthomas/#publications",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/philip-thomas",
-   "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+   "sha256": "6fc27b164d12d9c2227e095d206a1229d5a021df03060869f2e22ddb8cbb289c",
    "evidence": {
     "url": "https://people.cs.umass.edu/~pthomas/",
     "sha256": "de066ffd19d36d0cd49fac5b869c7b589ebfbf79ec8bdf2b4ea5150c652bc576",
@@ -6473,29 +6502,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://all.cs.umass.edu/",
-     "at": "2026-12-09T16:00:30+00:00",
-     "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
+     "url": "https://web.archive.org/web/20260820230752id_/https://people.cs.umass.edu/~pthomas/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "6fc27b164d12d9c2227e095d206a1229d5a021df03060869f2e22ddb8cbb289c",
      "name_quote": "Philip S. Thomas",
-     "tie_quote": "Publications Join Autonomous Learning Laboratory College of Information and Computer Sciences University of Massachusetts The Autonomous Learning",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Director, Computational Minds and Agent Well-Being Laboratory",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 36e4db3819e8) links 'Autonomous Learning Laboratory (ALL)' next to this person to https://all.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/philip-thomas (sha 36e4db3819e8) links 'Website' to https://people.cs.umass.edu/~pthomas/ (archived copy of 2026-08-20 read). His own page, which also says he directs the CMAW lab. The ALL site lists him only as Faculty Affiliate, so it is not used for him."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 36e4db3819e8) links 'Autonomous Learning Laboratory (ALL)' next to this person to https://all.cs.umass.edu/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/philip-thomas (sha 36e4db3819e8) links 'Website' to https://people.cs.umass.edu/~pthomas/ (archived copy of 2026-08-20 read). His own page, which also says he directs the CMAW lab. The ALL site lists him only as Faculty Affiliate, so it is not used for him.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://people.cs.umass.edu/~pthomas/",
     "rejected_url": null
    },
-   "verification_quote": "lva director bsilva cs umass edu faculty affiliate philip s thomas faculty affiliate pthomas umass edu staff matt lustig grants and contract"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Don Towsley",
@@ -8364,8 +8393,8 @@
   {
    "pi": "Marco Serafini",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:50:31+00:00",
    "checks": [
     {
@@ -8492,15 +8521,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:29+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://marcoserafini.github.io/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "600323d0b00c2dbab6100128ec574743d572fa22e4c62ce21e1efceed71d8ba9",
      "name_quote": "Marco Serafini",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "teaching repositories Marco Serafini Data Systems @ UMass Office: LGRC A335 740 N Pleasant St Amherst,",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 1354cd3bf562) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/marco-serafini (sha 1354cd3bf562) links 'Website' to https://marcoserafini.github.io/ (live 2026-12-12). His own site; replaces the shared DREAM people page."
     }
    ],
    "places_checked": [
@@ -8514,47 +8543,46 @@
    "checked_at": "2026-12-04T20:50:30+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
+   "url": "https://marcoserafini.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://marcoserafini.github.io/",
    "alumni_page": null,
    "pubs_page": "https://marcoserafini.github.io/publications/",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/marco-serafini",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "sha256": "600323d0b00c2dbab6100128ec574743d572fa22e4c62ce21e1efceed71d8ba9",
    "evidence": {
     "url": "https://marcoserafini.github.io/",
-    "sha256": "dd5402d23adc079c532fdad15cf1472189cc957a476acd951dbaf5e00a93206c",
-    "quote": "Marco Serafini Toggle navigation about (current) publications projects ser",
-    "capture_url": "https://web.archive.org/web/20260812105213id_/https://marcoserafini.github.io/"
+    "sha256": "600323d0b00c2dbab6100128ec574743d572fa22e4c62ce21e1efceed71d8ba9",
+    "quote": "Marco Serafini Toggle navigation about (current) publications projects ser"
    },
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:29+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://marcoserafini.github.io/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "600323d0b00c2dbab6100128ec574743d572fa22e4c62ce21e1efceed71d8ba9",
      "name_quote": "Marco Serafini",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "teaching repositories Marco Serafini Data Systems @ UMass Office: LGRC A335 740 N Pleasant St Amherst,",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 1354cd3bf562) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/marco-serafini (sha 1354cd3bf562) links 'Website' to https://marcoserafini.github.io/ (live 2026-12-12). His own site; replaces the shared DREAM people page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 1354cd3bf562) links 'DREAM Lab (Data systems Research for Exploration, Analytics,' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/marco-serafini (sha 1354cd3bf562) links 'Website' to https://marcoserafini.github.io/ (live 2026-12-12). His own site; replaces the shared DREAM people page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://marcoserafini.github.io/",
     "rejected_url": null
    },
-   "verification_quote": "people faculty laura haas peter haas alexandra meliou marco serafini neha makhija yicong huang students pracheta amaranath riddho ridwanul h"
+   "verification_quote": "marco serafini toggle navigation about current publications projects service teaching "
   },
   {
    "pi": "Mohammad Hajiesmaili",
@@ -9238,14 +9266,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://all.cs.umass.edu/",
-     "at": "2026-12-09T15:54:40+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
      "name_quote": "Bruno Castro da Silva",
-     "tie_quote": "Publications Join Autonomous Learning Laboratory College of Information and Computer Sciences University of Massachusetts The Autonomous Learning",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "People Director Bruno Castro da Silva Director",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~bsilva/?_gl=1*hrhrrf*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjM2MjkyNC43Mi4xLjE3MjIzNjMwNTQuMC4wLjA. (sha 67ebf3c4c6f1) links 'Autonomous Learning Lab College of Information and Computer ' next to this person to https://all.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/bruno-castro-da-silva (sha 739ffd50edf2) links the Autonomous Learning Laboratory; its People section names him Director, so this is a group he leads."
     }
    ],
    "places_checked": [
@@ -9279,21 +9307,21 @@
     {
      "source": "web_search_reviewed",
      "url": "https://all.cs.umass.edu/",
-     "at": "2026-12-09T15:54:40+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "cfa6c17e971889edc7e47a64693c985eed5d38803c1b277f2d72685288be1d65",
      "name_quote": "Bruno Castro da Silva",
-     "tie_quote": "Publications Join Autonomous Learning Laboratory College of Information and Computer Sciences University of Massachusetts The Autonomous Learning",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "People Director Bruno Castro da Silva Director",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~bsilva/?_gl=1*hrhrrf*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjM2MjkyNC43Mi4xLjE3MjIzNjMwNTQuMC4wLjA. (sha 67ebf3c4c6f1) links 'Autonomous Learning Lab College of Information and Computer ' next to this person to https://all.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/bruno-castro-da-silva (sha 739ffd50edf2) links the Autonomous Learning Laboratory; its People section names him Director, so this is a group he leads."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://people.cs.umass.edu/~bsilva/?_gl=1*hrhrrf*_gcl_aw*R0NMLjE3MjAwMjc4MjAuQ2owS0NRanc3Wk8wQmhEWUFSSXNBRnR0a0NqV2U2V2dLUV9Ha1JhdXVXRzZXUnh0TVBtTHFiODBwTERjVVpFaFBIYWtQYzNhMUxmQ29kb2FBc2NuRUFMd193Y0I.*_gcl_au*MjEzNDI3Njg1LjE3MTgyMjQ0MDA.*_ga*Nzg3ODYxODg1LjE3MTgzNzY4MTg.*_ga_21RLS0L7EB*MTcyMjM2MjkyNC43Mi4xLjE3MjIzNjMwNTQuMC4wLjA. (sha 67ebf3c4c6f1) links 'Autonomous Learning Lab College of Information and Computer ' next to this person to https://all.cs.umass.edu/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/bruno-castro-da-silva (sha 739ffd50edf2) links the Autonomous Learning Laboratory; its People section names him Director, so this is a group he leads.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
@@ -9672,8 +9700,8 @@
   {
    "pi": "Hung Le",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T18:21:33+00:00",
    "checks": [
     {
@@ -9782,15 +9810,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://theory.cs.umass.edu/",
-     "at": "2026-12-09T16:19:09+00:00",
-     "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+     "url": "https://hunglvosu.github.io",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "6974e5fa82b70ca581ec8ca3dcf077f9b96d46a6b0acc9d44e15645994eb76d9",
      "name_quote": "Hung Le",
-     "tie_quote": "The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Services Miscellanea Hung Le Associate Professor College of Information & Computer Sciences University of Massachusetts Amherst hungle (at)",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 3a3aea62744d) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/hung-le (sha 3a3aea62744d) links 'Website' to https://hunglvosu.github.io (live 2026-12-12). His own site; replaces the shared theory-group page."
     }
    ],
    "places_checked": [
@@ -9806,14 +9834,14 @@
    "checked_at": "2026-12-04T18:21:33+00:00",
    "students_page_status": "audited",
    "papers_page_status": "audited",
-   "url": "https://theory.cs.umass.edu/",
-   "kind": "lab_site",
+   "url": "https://hunglvosu.github.io",
+   "kind": "pi_homepage",
    "people_page": "https://hunglvosu.github.io/Students",
    "alumni_page": null,
    "pubs_page": "https://hunglvosu.github.io/Publications",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/hung-le",
-   "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+   "sha256": "6974e5fa82b70ca581ec8ca3dcf077f9b96d46a6b0acc9d44e15645994eb76d9",
    "evidence": {
     "url": "https://hunglvosu.github.io",
     "sha256": "6974e5fa82b70ca581ec8ca3dcf077f9b96d46a6b0acc9d44e15645994eb76d9",
@@ -9823,29 +9851,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://theory.cs.umass.edu/",
-     "at": "2026-12-09T16:19:09+00:00",
-     "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+     "url": "https://hunglvosu.github.io",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "6974e5fa82b70ca581ec8ca3dcf077f9b96d46a6b0acc9d44e15645994eb76d9",
      "name_quote": "Hung Le",
-     "tie_quote": "The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Services Miscellanea Hung Le Associate Professor College of Information & Computer Sciences University of Massachusetts Amherst hungle (at)",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 3a3aea62744d) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/hung-le (sha 3a3aea62744d) links 'Website' to https://hunglvosu.github.io (live 2026-12-12). His own site; replaces the shared theory-group page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 3a3aea62744d) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/hung-le (sha 3a3aea62744d) links 'Website' to https://hunglvosu.github.io (live 2026-12-12). His own site; replaces the shared theory-group page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://hunglvosu.github.io",
     "rejected_url": null
    },
-   "verification_quote": "theory group home umass collegiate m the university of massachusetts amherst open umass global links menu v"
+   "verification_quote": "about me hung le home page you are using an outdated browser please upgrade your browser to im"
   },
   {
    "pi": "Laure Thompson",
@@ -12853,8 +12881,8 @@
   {
    "pi": "Juan Zhai",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T18:59:02+00:00",
    "checks": [
     {
@@ -12996,15 +13024,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu",
-     "at": "2026-12-09T16:31:19+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://web.archive.org/web/20260526031742id_/https://people.cs.umass.edu/~juanzhai/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "53948686b38f7f7c1d2d474cc04a8847f7ff10f80d2b8b9dcb3a1eeedc0b5b2d",
      "name_quote": "Juan Zhai",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "She co-directs the Laboratory for Advanced Software Engineering Research",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~juanzhai/ (sha b31295902d2c) links 'Laboratory for Advanced Software Engineering Research (LASER' next to this person to https://laser.cs.umass.edu."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/juan-zhai (sha a70ff64dcc23) links 'Website' to https://people.cs.umass.edu/~juanzhai/ (archived copy of 2026-05-26 read). Her own page, which says she co-directs LASER."
     }
    ],
    "places_checked": [
@@ -13021,14 +13049,14 @@
    "checked_at": "2026-12-04T18:59:02+00:00",
    "students_page_status": "audited",
    "papers_page_status": "page_unparseable",
-   "url": "https://laser.cs.umass.edu",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260526031742id_/https://people.cs.umass.edu/~juanzhai/",
+   "kind": "pi_homepage",
    "people_page": "https://groups.cs.umass.edu/laser/people/",
    "alumni_page": null,
    "pubs_page": "https://groups.cs.umass.edu/laser/publications/",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/juan-zhai",
-   "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+   "sha256": "53948686b38f7f7c1d2d474cc04a8847f7ff10f80d2b8b9dcb3a1eeedc0b5b2d",
    "evidence": {
     "url": "https://groups.cs.umass.edu/laser/",
     "sha256": "8f883d164fed701c7723ed76736ca1614178e1dacf649ad0a55543819f41adf4",
@@ -13039,35 +13067,35 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu",
-     "at": "2026-12-09T16:31:19+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://web.archive.org/web/20260526031742id_/https://people.cs.umass.edu/~juanzhai/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "53948686b38f7f7c1d2d474cc04a8847f7ff10f80d2b8b9dcb3a1eeedc0b5b2d",
      "name_quote": "Juan Zhai",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "She co-directs the Laboratory for Advanced Software Engineering Research",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~juanzhai/ (sha b31295902d2c) links 'Laboratory for Advanced Software Engineering Research (LASER' next to this person to https://laser.cs.umass.edu."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/juan-zhai (sha a70ff64dcc23) links 'Website' to https://people.cs.umass.edu/~juanzhai/ (archived copy of 2026-05-26 read). Her own page, which says she co-directs LASER."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://people.cs.umass.edu/~juanzhai/ (sha b31295902d2c) links 'Laboratory for Advanced Software Engineering Research (LASER' next to this person to https://laser.cs.umass.edu.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/juan-zhai (sha a70ff64dcc23) links 'Website' to https://people.cs.umass.edu/~juanzhai/ (archived copy of 2026-05-26 read). Her own page, which says she co-directs LASER.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://groups.cs.umass.edu/laser/",
     "rejected_url": null
    },
-   "verification_quote": "y brun reagan keeney yesugen baatartogtokh gehao zhang juan zhai heather conboy and zhanna kaufman spring 2025 impact laser research focuses"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Hedyeh Beyhaghi",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:27:17+00:00",
    "checks": [
     {
@@ -13198,15 +13226,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://theory.cs.umass.edu/",
-     "at": "2026-12-09T16:28:45+00:00",
-     "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+     "url": "https://hedyehbeyhaghi.github.io/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "31b5a92eb7e8711689f1cc0cea275d497d19ae04763512db77daf462412acd48",
      "name_quote": "Hedyeh Beyhaghi",
-     "tie_quote": "The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Hedyeh Beyhaghi College of Information and Computer Sciences University of Massachusetts Amherst Office: E367",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 167c9e0545d4) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "Her official CICS profile (https://www.cics.umass.edu/about/directory/hedyeh-beyhaghi, sha 167c9e0545d4) links 'Website' to https://people.cs.umass.edu/~hbeyhaghi/; the archived copy of 2026-01-08 (sha ebd8e6832933) is a meta-refresh forward to https://hedyehbeyhaghi.github.io/, fetched live 2026-12-12. Her own site; replaces the shared theory-group page."
     }
    ],
    "places_checked": [
@@ -13221,14 +13249,14 @@
    "checked_at": "2026-12-04T20:27:16+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://theory.cs.umass.edu/",
-   "kind": "lab_site",
+   "url": "https://hedyehbeyhaghi.github.io/",
+   "kind": "pi_homepage",
    "people_page": "https://theory.cs.umass.edu/#people",
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/hedyeh-beyhaghi",
-   "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+   "sha256": "31b5a92eb7e8711689f1cc0cea275d497d19ae04763512db77daf462412acd48",
    "evidence": {
     "url": "https://groups.cs.umass.edu/theory/",
     "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
@@ -13238,35 +13266,35 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://theory.cs.umass.edu/",
-     "at": "2026-12-09T16:28:45+00:00",
-     "sha256": "b7b7682ca8a5af776d6f73170d28bcbab704f31affa116215699fff0d01fceda",
+     "url": "https://hedyehbeyhaghi.github.io/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "31b5a92eb7e8711689f1cc0cea275d497d19ae04763512db77daf462412acd48",
      "name_quote": "Hedyeh Beyhaghi",
-     "tie_quote": "The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Hedyeh Beyhaghi College of Information and Computer Sciences University of Massachusetts Amherst Office: E367",
+     "reviewer": "claude-s3-1212",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page None (sha 167c9e0545d4) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/."
+     "reviewed_on": "2026-12-12",
+     "note": "Her official CICS profile (https://www.cics.umass.edu/about/directory/hedyeh-beyhaghi, sha 167c9e0545d4) links 'Website' to https://people.cs.umass.edu/~hbeyhaghi/; the archived copy of 2026-01-08 (sha ebd8e6832933) is a meta-refresh forward to https://hedyehbeyhaghi.github.io/, fetched live 2026-12-12. Her own site; replaces the shared theory-group page."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page None (sha 167c9e0545d4) links 'Theoretical Computer Science Group' next to this person to https://groups.cs.umass.edu/theory/; the page of that site naming the person is https://theory.cs.umass.edu/.",
+   "verification_reason": "Her official CICS profile (https://www.cics.umass.edu/about/directory/hedyeh-beyhaghi, sha 167c9e0545d4) links 'Website' to https://people.cs.umass.edu/~hbeyhaghi/; the archived copy of 2026-01-08 (sha ebd8e6832933) is a meta-refresh forward to https://hedyehbeyhaghi.github.io/, fetched live 2026-12-12. Her own site; replaces the shared theory-group page.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://groups.cs.umass.edu/theory/",
     "rejected_url": null
    },
-   "verification_quote": "plexity particularly boolean circuits automata logic hedyeh beyhaghi algorithmic game theory mechanism design machine learning theory algori"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Madeline Endres",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T20:27:28+00:00",
    "checks": [
     {
@@ -13405,15 +13433,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu",
-     "at": "2026-12-09T16:28:48+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://web.archive.org/web/20261114215815id_/https://people.cs.umass.edu/~mendres",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "abb0c038555036dc18624f7c7a1ea8c8dfc8f04ac67830dbc8fc22ad29c4e86c",
      "name_quote": "Madeline Endres",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "I am an Assistant Professor at the University of Massachusetts Amherst, where I co-direct the LASER Lab",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~mendres/ (sha abb0c0385550) links '—LASER Lab' next to this person to https://laser.cs.umass.edu."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/madeline-endres (sha 9d825893f2c9) links 'Homepage' to https://people.cs.umass.edu/~mendres (archived copy of 2026-11-14 read). Her own page, which says she co-directs LASER."
     }
    ],
    "places_checked": [
@@ -13429,14 +13457,14 @@
    "checked_at": "2026-12-04T20:27:28+00:00",
    "students_page_status": "audited",
    "papers_page_status": "page_unparseable",
-   "url": "https://laser.cs.umass.edu",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20261114215815id_/https://people.cs.umass.edu/~mendres",
+   "kind": "pi_homepage",
    "people_page": "https://laser.cs.umass.edu/people/",
    "alumni_page": null,
    "pubs_page": "https://laser.cs.umass.edu/publications/",
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/madeline-endres",
-   "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+   "sha256": "abb0c038555036dc18624f7c7a1ea8c8dfc8f04ac67830dbc8fc22ad29c4e86c",
    "evidence": {
     "url": "https://laser.cs.umass.edu/",
     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
@@ -13446,29 +13474,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://laser.cs.umass.edu",
-     "at": "2026-12-09T16:28:48+00:00",
-     "sha256": "ad32f022c853fa27e2e3b42e077e05f8b1b8b104f9edcfbfb145abb2cb435202",
+     "url": "https://web.archive.org/web/20261114215815id_/https://people.cs.umass.edu/~mendres",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "abb0c038555036dc18624f7c7a1ea8c8dfc8f04ac67830dbc8fc22ad29c4e86c",
      "name_quote": "Madeline Endres",
-     "tie_quote": "University of Massachusetts Amherst Search Google Appliance Enter the terms you wish",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "I am an Assistant Professor at the University of Massachusetts Amherst, where I co-direct the LASER Lab",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~mendres/ (sha abb0c0385550) links '—LASER Lab' next to this person to https://laser.cs.umass.edu."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/madeline-endres (sha 9d825893f2c9) links 'Homepage' to https://people.cs.umass.edu/~mendres (archived copy of 2026-11-14 read). Her own page, which says she co-directs LASER."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://people.cs.umass.edu/~mendres/ (sha abb0c0385550) links '—LASER Lab' next to this person to https://laser.cs.umass.edu.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/madeline-endres (sha 9d825893f2c9) links 'Homepage' to https://people.cs.umass.edu/~mendres (archived copy of 2026-11-14 read). Her own page, which says she co-directs LASER.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://laser.cs.umass.edu/",
     "rejected_url": null
    },
-   "verification_quote": "stems while simultaneously improving their quality madeline endres yuriy brun reagan keeney yesugen baatartogtokh gehao zhang juan zhai heat"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Katrin Erk",
@@ -13618,8 +13646,8 @@
   {
    "pi": "Neha Makhija",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "Captured lab/group website.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T17:51:16+00:00",
    "checks": [
     {
@@ -13704,15 +13732,15 @@
     },
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:20+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20260419181032id_/https://people.cs.umass.edu/~nehamakhija/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "181a26ab668536707a7fa842d3670bbcb6100d1c0cdd1849cff9702843d330bb",
      "name_quote": "Neha Makhija",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Assistant Professor at the University of Massachusetts, Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~nehamakhija/ (sha 89922721349b) links 'DREAM lab' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/neha-makhija (sha 86152f33976a) links 'Homepage' to https://people.cs.umass.edu/~nehamakhija/ (archived copy of 2026-04-19 read; host robots refuse live fetch). Her own page; she is a DREAM member, not its director."
     }
    ],
    "places_checked": [
@@ -13725,14 +13753,14 @@
    "checked_at": "2026-12-04T17:51:16+00:00",
    "students_page_status": "audited",
    "papers_page_status": "no_pubs_page",
-   "url": "https://dream.cs.umass.edu/people/",
-   "kind": "lab_site",
+   "url": "https://web.archive.org/web/20260419181032id_/https://people.cs.umass.edu/~nehamakhija/",
+   "kind": "pi_homepage",
    "people_page": "https://people.cs.umass.edu/~nehamakhija/",
    "alumni_page": null,
    "pubs_page": null,
    "found_via": "web_search_reviewed",
    "listed_on": "https://www.cics.umass.edu/about/directory/neha-makhija",
-   "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+   "sha256": "181a26ab668536707a7fa842d3670bbcb6100d1c0cdd1849cff9702843d330bb",
    "evidence": {
     "url": "https://people.cs.umass.edu/~nehamakhija/",
     "sha256": "89922721349b46dede505eb88fc2543419a4695e71deb8eb084a9fd0bc162572",
@@ -13742,29 +13770,29 @@
    "official_link_evidence": [
     {
      "source": "web_search_reviewed",
-     "url": "https://dream.cs.umass.edu/people/",
-     "at": "2026-12-09T16:00:20+00:00",
-     "sha256": "f5da71f957cd15a2fe3528ace088a37e45a456b7bb8d44c3a319eb81cde5b886",
+     "url": "https://web.archive.org/web/20260419181032id_/https://people.cs.umass.edu/~nehamakhija/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "181a26ab668536707a7fa842d3670bbcb6100d1c0cdd1849cff9702843d330bb",
      "name_quote": "Neha Makhija",
-     "tie_quote": "Research for Exploration, Analytics, and Modeling. Manning College of Information and Computer SciencesUniversity of Massachusetts",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "Assistant Professor at the University of Massachusetts, Amherst",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://people.cs.umass.edu/~nehamakhija/ (sha 89922721349b) links 'DREAM lab' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/."
+     "reviewed_on": "2026-12-12",
+     "note": "The official CICS profile https://www.cics.umass.edu/about/directory/neha-makhija (sha 86152f33976a) links 'Homepage' to https://people.cs.umass.edu/~nehamakhija/ (archived copy of 2026-04-19 read; host robots refuse live fetch). Her own page; she is a DREAM member, not its director."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "verified": true,
+   "verified": false,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://people.cs.umass.edu/~nehamakhija/ (sha 89922721349b) links 'DREAM lab' next to this person to https://dream.cs.umass.edu/; the page of that site naming the person is https://dream.cs.umass.edu/people/.",
+   "verification_reason": "The official CICS profile https://www.cics.umass.edu/about/directory/neha-makhija (sha 86152f33976a) links 'Homepage' to https://people.cs.umass.edu/~nehamakhija/ (archived copy of 2026-04-19 read; host robots refuse live fetch). Her own page; she is a DREAM member, not its director.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "pi_homepage_only_no_lab_site",
     "url": "https://people.cs.umass.edu/~nehamakhija/",
     "rejected_url": null
    },
-   "verification_quote": " laura haas peter haas alexandra meliou marco serafini neha makhija yicong huang students pracheta amaranath riddho ridwanul haque md ashraf"
+   "unverified_reason": "no stored capture of the page to check against"
   },
   {
    "pi": "Mingda Qiao",
@@ -13991,7 +14019,7 @@
    "pi": "C. Mani Krishna",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T18:58:03+00:00",
    "checks": [
     {
@@ -14021,7 +14049,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=2",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "77be59c5b80ebb5b171e2808b9f057cad0af4e7b2afcb0018d60d2880e7725cf",
      "quote": "Mani Krishna Professor, Electrical and Computer Engineering"
@@ -14029,7 +14057,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/mani-krishna",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "116c5ddc4f47ca9edf5aa27af921a72ad42eba5ea415857fa83159bebc24e6ce",
      "quote": "Mani Krishna He/Him Professor, Electrical and Computer Engineering Contact details Contact Email: krishna"
@@ -14046,7 +14074,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=2",
@@ -14956,8 +14984,8 @@
   {
    "pi": "Michael Zink",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website. An old ECE homepage address (www.ecs.umass.edu/ece/zink/) has only empty archived copies; no current site of theirs was found.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:46:51+00:00",
    "checks": [
     {
@@ -14985,20 +15013,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=21",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "697086be109be9cbb89af357a06eeacf46022d5c1d510baf7e3ab32fcecb97f7",
-     "quote": "Michael Zink Professor, Electrical and Computer Engineering Paros Professor of Geophysical Sensing Systems"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory/michael-zink",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "42a043c52636fde8d53496820f836a0631c697da0b0653796292262bab7403ef",
-     "quote": "Michael Zink He/Him Professor, Electrical and Computer Engineering Paros Professor of Geophysical Sensing"
+     "source": "web_search_reviewed",
+     "url": "https://www.mikezink.net/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "4d11ea5eb70b4b1992161162943ac6260de99d74434d54509dfa9e89724b35b9",
+     "name_quote": "Michael Zink",
+     "tie_quote": "Paros Professor of Geophysical Sensing Systems University of Massachusetts Amherst College of Engineering Department of Computer",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/michael-zink, sha 42a043c52636) links 'Website' to https://www.mikezink.net/ (live 2026-12-12). The old ECE address www.ecs.umass.edu/ece/zink/ is a meta-refresh forward to Home.html (Wayback 2018 copy), his earlier UMass homepage."
     }
    ],
    "places_checked": [
@@ -15008,29 +15032,43 @@
    "checked_at": "2026-12-04T19:46:51+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website. An old ECE homepage address (www.ecs.umass.edu/ece/zink/) has only empty archived copies; no current site of theirs was found.",
-   "review_sources": [
+   "url": "https://www.mikezink.net/",
+   "kind": "pi_homepage",
+   "sha256": "4d11ea5eb70b4b1992161162943ac6260de99d74434d54509dfa9e89724b35b9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=21",
-     "sha256": "697086be109be9cbb89af357a06eeacf46022d5c1d510baf7e3ab32fcecb97f7",
-     "quote": "Michael Zink Professor, Electrical and Computer Engineering Paros Professor of Geophysical Sensing Systems"
-    },
-    {
-     "url": "https://www.umass.edu/engineering/about/directory/michael-zink",
-     "sha256": "42a043c52636fde8d53496820f836a0631c697da0b0653796292262bab7403ef",
-     "quote": "Michael Zink He/Him Professor, Electrical and Computer Engineering Paros Professor of Geophysical Sensing"
+     "source": "web_search_reviewed",
+     "url": "https://www.mikezink.net/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "4d11ea5eb70b4b1992161162943ac6260de99d74434d54509dfa9e89724b35b9",
+     "name_quote": "Michael Zink",
+     "tie_quote": "Paros Professor of Geophysical Sensing Systems University of Massachusetts Amherst College of Engineering Department of Computer",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/michael-zink, sha 42a043c52636) links 'Website' to https://www.mikezink.net/ (live 2026-12-12). The old ECE address www.ecs.umass.edu/ece/zink/ is a meta-refresh forward to Home.html (Wayback 2018 copy), his earlier UMass homepage."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official engineering profile (https://www.umass.edu/engineering/about/directory/michael-zink, sha 42a043c52636) links 'Website' to https://www.mikezink.net/ (live 2026-12-12). The old ECE address www.ecs.umass.edu/ece/zink/ is a meta-refresh forward to Home.html (Wayback 2018 copy), his earlier UMass homepage.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Russell Tessier",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links only a CV document, no website. An old ECE homepage address (www.ecs.umass.edu/ece/tessier) has only empty archived copies; no current site of theirs was found.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:47:02+00:00",
    "checks": [
     {
@@ -15058,20 +15096,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=5",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "79367573b65d7d194ca4e7935f82248232105819c39336c881bdff90db2eb970",
-     "quote": "Russell Tessier Department Head, Electrical and Computer Engineering Professor, Electrical and Computer Engineering"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory/russell-tessier",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "c618afc4e7f1dc802272eaf113bc75f1e3d5337867430e388458139343042d10",
-     "quote": "Russell Tessier Department Head, Electrical and Computer Engineering Professor, Electrical and Computer Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261019234730id_/http://www.ecs.umass.edu/ece/tessier/rcg/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "78d9216bd83d06141036301ac15b69e832c49419e81bd531d18934c18b16c126",
+     "name_quote": "Russell Tessier",
+     "tie_quote": "Head of the UMass Reconfigurable Computing Group",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/russell-tessier, sha c618afc4e7f1) links http://www.ecs.umass.edu/ece/tessier; the archived capture (2024-09-07, sha 95587243bb46) is a meta-refresh forward to /tessier/rcg/, the Reconfigurable Computing Group page (copy of 2026-10-19), which says it is under his direction."
     }
    ],
    "places_checked": [
@@ -15081,29 +15115,43 @@
    "checked_at": "2026-12-04T19:47:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links only a CV document, no website. An old ECE homepage address (www.ecs.umass.edu/ece/tessier) has only empty archived copies; no current site of theirs was found.",
-   "review_sources": [
+   "url": "https://web.archive.org/web/20261019234730id_/http://www.ecs.umass.edu/ece/tessier/rcg/",
+   "kind": "pi_homepage",
+   "sha256": "78d9216bd83d06141036301ac15b69e832c49419e81bd531d18934c18b16c126",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=5",
-     "sha256": "79367573b65d7d194ca4e7935f82248232105819c39336c881bdff90db2eb970",
-     "quote": "Russell Tessier Department Head, Electrical and Computer Engineering Professor, Electrical and Computer Engineering"
-    },
-    {
-     "url": "https://www.umass.edu/engineering/about/directory/russell-tessier",
-     "sha256": "c618afc4e7f1dc802272eaf113bc75f1e3d5337867430e388458139343042d10",
-     "quote": "Russell Tessier Department Head, Electrical and Computer Engineering Professor, Electrical and Computer Engineering"
+     "source": "web_search_reviewed",
+     "url": "https://web.archive.org/web/20261019234730id_/http://www.ecs.umass.edu/ece/tessier/rcg/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "78d9216bd83d06141036301ac15b69e832c49419e81bd531d18934c18b16c126",
+     "name_quote": "Russell Tessier",
+     "tie_quote": "Head of the UMass Reconfigurable Computing Group",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/russell-tessier, sha c618afc4e7f1) links http://www.ecs.umass.edu/ece/tessier; the archived capture (2024-09-07, sha 95587243bb46) is a meta-refresh forward to /tessier/rcg/, the Reconfigurable Computing Group page (copy of 2026-10-19), which says it is under his direction."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official engineering profile (https://www.umass.edu/engineering/about/directory/russell-tessier, sha c618afc4e7f1) links http://www.ecs.umass.edu/ece/tessier; the archived capture (2024-09-07, sha 95587243bb46) is a meta-refresh forward to /tessier/rcg/, the Reconfigurable Computing Group page (copy of 2026-10-19), which says it is under his direction.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Sandip Kundu",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T19:53:18+00:00",
    "checks": [
     {
@@ -15133,7 +15181,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=3",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "991ce036c677fbf778424c81acbc55ee24c326fea344111be159f62b142c0036",
      "quote": "Sandip Kundu Professor, Electrical and Computer Engineering"
@@ -15141,7 +15189,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/sandip-kundu",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "a5ae30011a0c9d9cfa901f37ed6b95ee972e204492541bc71b17e0cdc7c89b36",
      "quote": "Sandip Kundu He/Him Professor, Electrical and Computer Engineering VLSI Circuit Design & Test, CAD for"
@@ -15158,7 +15206,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=3",
@@ -15344,7 +15392,7 @@
    "pi": "Wayne P. Burleson",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T20:52:04+00:00",
    "checks": [
     {
@@ -15383,7 +15431,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/wayne-burleson",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "7f75cdbe70acd5b20b741b3f3efe12cda2dd12b6d1bee0568a6b33fb7e814743",
      "quote": "Wayne Burleson He/Him Professor, Electrical and Computer Engineering Graduate Program Director, Electrical"
@@ -15391,7 +15439,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "702c3fe9cbe9588ab24df981839333512b2bc76097fe71b5be88a7693738c25a",
      "quote": "Wayne Burleson Professor, Electrical and Computer Engineering Graduate Program Director, Electrical and Computer"
@@ -15409,7 +15457,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory/wayne-burleson",
@@ -15427,7 +15475,7 @@
    "pi": "Weibo Gong",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T18:19:48+00:00",
    "checks": [
     {
@@ -15457,7 +15505,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=6",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4f3d2fba38a2ed441aa5b1644a8229031cddaf329b8cb26fc773e4d1ce05e8c1",
      "quote": "Weibo Gong Distinguished Professor, Electrical & Computer Engineering Adjunct Professor, Manning College"
@@ -15465,7 +15513,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/weibo-gong",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "1290d09310b2706e53c7958cac754f89392d790451198a37ba89458d2ce6be77",
      "quote": "Weibo Gong Distinguished Professor, Electrical & Computer Engineering Adjunct Professor, Manning College"
@@ -15482,7 +15530,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=6",
@@ -15581,8 +15629,8 @@
   {
    "pi": "Hossein Pishro-Nik",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-04T20:52:09+00:00",
    "checks": [
     {
@@ -15610,20 +15658,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6f5ec5ce2551c295e18c74a924b5d5df1713834df149bc811e76508bdd8fdb53",
-     "quote": "Hossein Pishro-Nik Professor, Electrical and Computer Engineering"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory/hossein-pishro-nik",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "d264a706b15d0dee7ea2af7edccc326a174f42c1effe19424ffce2767074d2a0",
-     "quote": "Hossein Pishro-Nik Professor, Electrical and Computer Engineering Information Theory, Generative AI and Large"
+     "source": "web_search_reviewed",
+     "url": "https://websites.umass.edu/pishro/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "f051ff03d802ff12a479e22115aa743b768d1c95cf66669444312f149731fff1",
+     "name_quote": "Hossein Pishro-Nik",
+     "tie_quote": "I am a Professor in the Department of Electrical and Computer Engineering at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/hossein-pishro-nik, sha d264a706b15d) links an 'Academic Page' at blogs.umass.edu/pishro, which forwards (blogs.umass.edu/pishro -> websites.umass.edu/pishro -> /pishro/) to a WordPress site now filled with his own About, Research and Publications pages (live 2026-12-12). Earlier recorded as a placeholder; it is not."
     }
    ],
    "places_checked": [
@@ -15632,29 +15676,43 @@
    "checked_at": "2026-12-04T20:52:04+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
-   "review_sources": [
+   "url": "https://websites.umass.edu/pishro/",
+   "kind": "lab_site",
+   "sha256": "f051ff03d802ff12a479e22115aa743b768d1c95cf66669444312f149731fff1",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
-     "sha256": "6f5ec5ce2551c295e18c74a924b5d5df1713834df149bc811e76508bdd8fdb53",
-     "quote": "Hossein Pishro-Nik Professor, Electrical and Computer Engineering"
-    },
-    {
-     "url": "https://www.umass.edu/engineering/about/directory/hossein-pishro-nik",
-     "sha256": "d264a706b15d0dee7ea2af7edccc326a174f42c1effe19424ffce2767074d2a0",
-     "quote": "Hossein Pishro-Nik Professor, Electrical and Computer Engineering Information Theory, Generative AI and Large"
+     "source": "web_search_reviewed",
+     "url": "https://websites.umass.edu/pishro/",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "f051ff03d802ff12a479e22115aa743b768d1c95cf66669444312f149731fff1",
+     "name_quote": "Hossein Pishro-Nik",
+     "tie_quote": "I am a Professor in the Department of Electrical and Computer Engineering at the University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/hossein-pishro-nik, sha d264a706b15d) links an 'Academic Page' at blogs.umass.edu/pishro, which forwards (blogs.umass.edu/pishro -> websites.umass.edu/pishro -> /pishro/) to a WordPress site now filled with his own About, Research and Publications pages (live 2026-12-12). Earlier recorded as a placeholder; it is not."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official engineering profile (https://www.umass.edu/engineering/about/directory/hossein-pishro-nik, sha d264a706b15d) links an 'Academic Page' at blogs.umass.edu/pishro, which forwards (blogs.umass.edu/pishro -> websites.umass.edu/pishro -> /pishro/) to a WordPress site now filled with his own About, Research and Publications pages (live 2026-12-12). Earlier recorded as a placeholder; it is not.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Lixin Gao",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T18:19:54+00:00",
    "checks": [
     {
@@ -15684,7 +15742,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=6",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "4f3d2fba38a2ed441aa5b1644a8229031cddaf329b8cb26fc773e4d1ce05e8c1",
      "quote": "Lixin Gao Distinguished Professor, Electrical and Computer Engineering Email: lgao [at] umass [dot]"
@@ -15692,7 +15750,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/lixin-gao",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "1f0be20284a8fc0948eaf8e7b5e214efe3650c0abf56dc1f679c1c38c2325132",
      "quote": "Lixin Gao She/Her Pronunciation: Lee-Shin Distinguished Professor, Electrical and Computer Engineering"
@@ -15708,7 +15766,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__profile_type_ref_target_id%5B411%5D=411&page=6",
@@ -15756,14 +15814,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.umass.edu/microwave-remote-sensing/about/about-mirsl",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "bd433c6f219e336e48290318e911def52e1341c015c43ed2771e5ce38efd2075",
      "name_quote": "Paul Siqueira",
-     "tie_quote": "The University of Massachusetts Amherst",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "co-directed by Professors Stephen Frasier and Paul Siqueira",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The Microwave Remote Sensing Laboratory (MIRSL) site on umass.edu, whose About page says that since 2006 it 'has been co-directed by Professors Stephen Frasier and Paul Siqueira'."
+     "reviewed_on": "2026-12-12",
+     "note": "The MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads; it is not a members page."
     }
    ],
    "places_checked": [
@@ -15784,19 +15842,19 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.umass.edu/microwave-remote-sensing/about/about-mirsl",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "bd433c6f219e336e48290318e911def52e1341c015c43ed2771e5ce38efd2075",
      "name_quote": "Paul Siqueira",
-     "tie_quote": "The University of Massachusetts Amherst",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "co-directed by Professors Stephen Frasier and Paul Siqueira",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The Microwave Remote Sensing Laboratory (MIRSL) site on umass.edu, whose About page says that since 2006 it 'has been co-directed by Professors Stephen Frasier and Paul Siqueira'."
+     "reviewed_on": "2026-12-12",
+     "note": "The MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads; it is not a members page."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The Microwave Remote Sensing Laboratory (MIRSL) site on umass.edu, whose About page says that since 2006 it 'has been co-directed by Professors Stephen Frasier and Paul Siqueira'.",
+   "verification_reason": "The MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads; it is not a members page.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "no_web_presence_found",
@@ -16303,8 +16361,8 @@
   {
    "pi": "Mario Parente",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-04T19:59:49+00:00",
    "checks": [
     {
@@ -16332,20 +16390,16 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "6f5ec5ce2551c295e18c74a924b5d5df1713834df149bc811e76508bdd8fdb53",
-     "quote": "Mario Parente Associate Professor, Electrical and Computer Engineering"
-    },
-    {
-     "source": "reviewed_absence_source",
-     "url": "https://www.umass.edu/engineering/about/directory/mario-parente",
-     "at": "2026-12-09T18:11:41+00:00",
-     "result": "reviewed_profile_only_no_homepage",
-     "sha256": "c7bdc532ffd78065c78bc5acfa3a071ff20ab25128459cba7812977b88de3e88",
-     "quote": "Mario Parente Associate Professor, Electrical and Computer Engineering Remote Sensing of planetary and terrestrial"
+     "source": "web_search_reviewed",
+     "url": "http://rhogroup.org/index.php/people",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "79bb10157747bb506615cc724f1cf77ddf99e9b70852a8f8838b72c77023f113",
+     "name_quote": "Mario Parente Director of the RHO group",
+     "tie_quote": "Mario Parente Director of the RHO group Associate Professor Department of Electrical and Computer Engineering University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/mario-parente, sha c7bdc532ffd7) links the lab http://rhogroup.org/index.php; its People page (live 2026-12-12) names him Director of the RHO group."
     }
    ],
    "places_checked": [
@@ -16354,23 +16408,37 @@
    "checked_at": "2026-12-04T19:59:45+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
-   "review_sources": [
+   "url": "http://rhogroup.org/index.php/people",
+   "kind": "pi_homepage",
+   "sha256": "79bb10157747bb506615cc724f1cf77ddf99e9b70852a8f8838b72c77023f113",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
-     "sha256": "6f5ec5ce2551c295e18c74a924b5d5df1713834df149bc811e76508bdd8fdb53",
-     "quote": "Mario Parente Associate Professor, Electrical and Computer Engineering"
-    },
-    {
-     "url": "https://www.umass.edu/engineering/about/directory/mario-parente",
-     "sha256": "c7bdc532ffd78065c78bc5acfa3a071ff20ab25128459cba7812977b88de3e88",
-     "quote": "Mario Parente Associate Professor, Electrical and Computer Engineering Remote Sensing of planetary and terrestrial"
+     "source": "web_search_reviewed",
+     "url": "http://rhogroup.org/index.php/people",
+     "at": "2026-12-13T03:09:45+00:00",
+     "sha256": "79bb10157747bb506615cc724f1cf77ddf99e9b70852a8f8838b72c77023f113",
+     "name_quote": "Mario Parente Director of the RHO group",
+     "tie_quote": "Mario Parente Director of the RHO group Associate Professor Department of Electrical and Computer Engineering University of Massachusetts Amherst",
+     "reviewer": "claude-s3-1212-websites",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-12",
+     "note": "His official engineering profile (https://www.umass.edu/engineering/about/directory/mario-parente, sha c7bdc532ffd7) links the lab http://rhogroup.org/index.php; its People page (live 2026-12-12) names him Director of the RHO group."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "His official engineering profile (https://www.umass.edu/engineering/about/directory/mario-parente, sha c7bdc532ffd7) links the lab http://rhogroup.org/index.php; its People page (live 2026-12-12) names him Director of the RHO group.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   }
   },
   {
    "pi": "Stephen J. Frasier",
@@ -16415,14 +16483,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.umass.edu/microwave-remote-sensing/about/about-mirsl",
-     "at": "2026-12-09T16:16:56+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "bd433c6f219e336e48290318e911def52e1341c015c43ed2771e5ce38efd2075",
      "name_quote": "Stephen Frasier",
-     "tie_quote": "Skip to main content The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "co-directed by Professors Stephen Frasier and Paul Siqueira",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://www.umass.edu/engineering/about/directory/stephen-frasier (sha 804b1c74715c) links 'Microwave Remote Sensing Laboratory (MIRSL)' next to this person to https://www.umass.edu/microwave-remote-sensing/homepage; the page of that site naming the person is https://www.umass.edu/microwave-remote-sensing/about/about-mirsl."
+     "reviewed_on": "2026-12-12",
+     "note": "His engineering profile (https://www.umass.edu/engineering/about/directory/stephen-frasier, sha 95e83a55b6c4) belongs to the same unit; the MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads."
     }
    ],
    "places_checked": [
@@ -16444,19 +16512,19 @@
     {
      "source": "web_search_reviewed",
      "url": "https://www.umass.edu/microwave-remote-sensing/about/about-mirsl",
-     "at": "2026-12-09T16:16:56+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "sha256": "bd433c6f219e336e48290318e911def52e1341c015c43ed2771e5ce38efd2075",
      "name_quote": "Stephen Frasier",
-     "tie_quote": "Skip to main content The University of Massachusetts Amherst Open UMass Global Links Menu Visit Apply Give",
-     "reviewer": "claude-cohort-stage3-1204",
+     "tie_quote": "co-directed by Professors Stephen Frasier and Paul Siqueira",
+     "reviewer": "claude-s3-1212-websites",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-09",
-     "note": "The official page https://www.umass.edu/engineering/about/directory/stephen-frasier (sha 804b1c74715c) links 'Microwave Remote Sensing Laboratory (MIRSL)' next to this person to https://www.umass.edu/microwave-remote-sensing/homepage; the page of that site naming the person is https://www.umass.edu/microwave-remote-sensing/about/about-mirsl."
+     "reviewed_on": "2026-12-12",
+     "note": "His engineering profile (https://www.umass.edu/engineering/about/directory/stephen-frasier, sha 95e83a55b6c4) belongs to the same unit; the MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads."
     }
    ],
    "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The official page https://www.umass.edu/engineering/about/directory/stephen-frasier (sha 804b1c74715c) links 'Microwave Remote Sensing Laboratory (MIRSL)' next to this person to https://www.umass.edu/microwave-remote-sensing/homepage; the page of that site naming the person is https://www.umass.edu/microwave-remote-sensing/about/about-mirsl.",
+   "verification_reason": "His engineering profile (https://www.umass.edu/engineering/about/directory/stephen-frasier, sha 95e83a55b6c4) belongs to the same unit; the MIRSL About page (live 2026-12-12) says the lab has been co-directed since 2006 by Professors Stephen Frasier and Paul Siqueira, so this is a group he co-leads.",
    "review_prior": {
     "coverage": "reason",
     "reason_code": "profile_only_no_homepage",
@@ -16854,7 +16922,7 @@
    "pi": "Eric Polizzi",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T21:42:03+00:00",
    "checks": [
     {
@@ -16884,7 +16952,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "6f5ec5ce2551c295e18c74a924b5d5df1713834df149bc811e76508bdd8fdb53",
      "quote": "Eric Polizzi Professor, Electrical and Computer Engineering Adjunct, Mathematics and Statistics Email:"
@@ -16892,7 +16960,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.umass.edu/engineering/about/directory/eric-polizzi",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "eb4270ea0800bd539300decce22a799033d06a23bfea1419f4bcb3dd0b9d9796",
      "quote": "Eric Polizzi Professor, Electrical and Computer Engineering Adjunct, Mathematics and Statistics Conduct"
@@ -16908,7 +16976,7 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.umass.edu/engineering/about/directory?s=&field_person__department_target_id%5B296%5D=296&page=4",
@@ -16926,7 +16994,7 @@
    "pi": "Senay Solak",
    "status": "none_found",
    "reason_code": "profile_only_no_homepage",
-   "reason": "reviewed (claude-cohort-stage3-1204, 2026-12-09): Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-12): Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "audited_at": "2026-12-04T20:11:45+00:00",
    "checks": [
     {
@@ -17001,7 +17069,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.isenberg.umass.edu/people/senay-solak",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "2d023e49dfe2e1c6edb67cf0bb99b08a110666b72aeb93079fe47e420efc669c",
      "quote": "Website CV SolakS07012026.pdf Download"
@@ -17009,7 +17077,7 @@
     {
      "source": "reviewed_absence_source",
      "url": "https://www.isenberg.umass.edu/people/senay-solak#main-content",
-     "at": "2026-12-09T18:11:41+00:00",
+     "at": "2026-12-13T03:09:45+00:00",
      "result": "reviewed_profile_only_no_homepage",
      "sha256": "b57be5780704d4a1b2114646cc4a101e59325137cd0fa15761deec59017205af",
      "quote": "Website CV SolakS07012026.pdf Download"
@@ -17029,7 +17097,7 @@
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own.",
+   "rejected_reason": "Their official UMass profile links no personal or lab website, and web searches found none of their own. Re-checked 2026-12-12: stored profile read raw (no forward, frame or personal link besides what is stated); old ECE address has no archived 200 capture.",
    "review_sources": [
     {
      "url": "https://www.isenberg.umass.edu/people/senay-solak",
