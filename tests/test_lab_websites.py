@@ -579,3 +579,17 @@ def test_archived_selected_url_requires_its_actual_capture_version(tmp_path, mon
     monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
     row = dict(pi='Ada Example', coverage='website', url=selected, sha256=digest)
     assert W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]['verified'] is verified
+
+
+@pytest.mark.parametrize('prior', [dict(coverage='reason', reason_code='profile_only_no_homepage'), dict(coverage='website', url='https://school.edu/ada', sha256='a' * 64)])
+def test_reviewed_pending_source_retracts_completion_without_asserting_absence(tmp_path, monkeypatch, prior):
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {('Ada Example', 'https://school.edu/ada'): dict(person='Ada Example', url='https://school.edu/ada', decision='pending', reviewer='independent', reason='Existing source needs an actual school tie')})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    row = dict(pi='Ada Example', **prior)
+    out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
+    assert out['coverage'] == out['status'] == 'pending'
+    assert not out.get('url') and not out.get('reason_code')
+    assert out['review_prior']['coverage'] == prior['coverage']
+    assert out['pending_url'] == 'https://school.edu/ada'

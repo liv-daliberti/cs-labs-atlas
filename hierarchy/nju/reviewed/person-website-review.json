@@ -362,23 +362,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-08",
    "at": "2026-12-08T19:27:33+00:00",
-   "person": "金志权",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://cs.nju.edu.cn/ca/18/c2645a51736/page.htm",
-     "sha256": "44f611385a035851e032106d6d12a04683fbb3ccf9995bedf9b63436f913570e",
-     "quote": "金志权 发布时间"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
    "person": "郑滔",
    "decision": "absence",
    "reason_code": "profile_only_no_homepage",
@@ -547,23 +530,6 @@
      "url": "https://web.archive.org/web/20240709085834id_/https://software.nju.edu.cn//qinliu/index.html",
      "sha256": "dbebecb47ad713a2b167d7c1643519df891986576dd98b99acc95ab4c49c6042",
      "quote": "刘钦.幻化成风 软件学院"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-08",
-   "at": "2026-12-08T19:27:33+00:00",
-   "person": "仝伟",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20241014055125id_/https://cs.nju.edu.cn/38/51/c2641a473169/page.htm",
-     "sha256": "77cbe9a215f2f74cd08826edf703cf9cefe261a64c9b3833f6e2aac1cca05b23",
-     "quote": "仝伟（博士） 发布时间"
     }
    ]
   },
@@ -3731,6 +3697,434 @@
    ],
    "independent_source_review": "codex-g3-nju-web-independent-1213",
    "source_binding": "Existing native faculty basis URL and SHA; captured homepage names the same existing native person and NJU. No current live-availability claim."
+  },
+  {
+   "person": "Chunrong Fang [NJU primary 2fc5fef6f22e]",
+   "url": "https://chunrong.github.io",
+   "decision": "website_found",
+   "sha256": "1d0b415812d11b0d072009814be6795d15421347b2f050b03d3d0becca460b99",
+   "at": "2026-12-08T12:47:21",
+   "name_quote": "Chunrong Fang",
+   "tie_quote": "Ph.D. Associate Professor Software Institute, Nanjing University, Nanjing 210093, China",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Keep exact qualified native key; do not merge the separately retained Chinese-keyed observations or create aliases.",
+   "note": "lists members: False; Named personal homepage; the retained page has teaching, publications, awards and services. Prospective student recruitment is not an actual member roster.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_chunrong-fang-nju-primary-2fc5fef6f22e"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://chunrong.github.io",
+     "sha256": "1d0b415812d11b0d072009814be6795d15421347b2f050b03d3d0becca460b99",
+     "quote": "Chunrong Fang"
+    },
+    {
+     "url": "https://chunrong.github.io",
+     "sha256": "1d0b415812d11b0d072009814be6795d15421347b2f050b03d3d0becca460b99",
+     "quote": "Ph.D. Associate Professor Software Institute, Nanjing University, Nanjing 210093, China"
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:47:21"
+  },
+  {
+   "person": "Wei Gao [NJU primary c805774676d3]",
+   "url": "http://www.lamda.nju.edu.cn/gaow/",
+   "decision": "website_found",
+   "sha256": "1077abcefda46e8b207dceff48c88b02b26738ac871d3a35841d50f998a7fcba",
+   "at": "2026-12-03T14:30:02",
+   "name_quote": "Wei Gao",
+   "tie_quote": "Currently I am a Professor of School of Artificial Intelligence in Nanjing University and a member of LAMDA Group, led by professor Zhi-Hua Zhou.",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Preserve exact http://www.lamda.nju.edu.cn/gaow/ document key and source hash; do not silently substitute https or the group root.",
+   "note": "lists members: False; The selected /gaow/ document is explicitly Wei Gao's own homepage, not the LAMDA affiliation root. Native site_kind returns lab_site because lamda.nju.edu.cn is a dedicated school host outside charter department hosts. The source membership clause does not make him LAMDA leader.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_wei-gao-nju-primary-c805774676d3"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "http://www.lamda.nju.edu.cn/gaow/",
+     "sha256": "1077abcefda46e8b207dceff48c88b02b26738ac871d3a35841d50f998a7fcba",
+     "quote": "Wei Gao"
+    },
+    {
+     "url": "http://www.lamda.nju.edu.cn/gaow/",
+     "sha256": "1077abcefda46e8b207dceff48c88b02b26738ac871d3a35841d50f998a7fcba",
+     "quote": "Currently I am a Professor of School of Artificial Intelligence in Nanjing University and a member of LAMDA Group, led by professor Zhi-Hua Zhou."
+    }
+   ],
+   "source_fetched_at": "2026-12-03T14:30:02"
+  },
+  {
+   "person": "Xiaofan Li [NJU primary 4c61fb84178c]",
+   "url": "https://phynman197.github.io/",
+   "decision": "website_found",
+   "sha256": "5bb16ce77f79b92d25ac68fcc6bbd70de630b370d4738899b32479ba8ed222b8",
+   "at": "2026-12-08T12:25:44",
+   "name_quote": "Dr. Xiaofan Li",
+   "tie_quote": "I am an Assistant Professor at Nanjing University (QS 90), China, and a DAAD AInet Fellow, Germany.",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. DAAD fellowship and prior NTU/Hannover positions are retained as qualifications; they are not the selected current affiliation or new identity anchors.",
+   "note": "lists members: True; The own Supervision section explicitly names current supervised PhD and master students; a GitHub-root URL has no native personal-path precedence, so native site_kind with actual members returns lab_site.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_xiaofan-li-nju-primary-4c61fb84178c"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://phynman197.github.io/",
+     "sha256": "5bb16ce77f79b92d25ac68fcc6bbd70de630b370d4738899b32479ba8ed222b8",
+     "quote": "Dr. Xiaofan Li"
+    },
+    {
+     "url": "https://phynman197.github.io/",
+     "sha256": "5bb16ce77f79b92d25ac68fcc6bbd70de630b370d4738899b32479ba8ed222b8",
+     "quote": "I am an Assistant Professor at Nanjing University (QS 90), China, and a DAAD AInet Fellow, Germany."
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:25:44"
+  },
+  {
+   "person": "Yu Wang [NJU primary 2acbbcbe1492]",
+   "url": "https://wangyu.haoning.wang/",
+   "decision": "website_found",
+   "sha256": "574f35e2d30effd7c77c86378a2d39c9fa0f462b4a09c3198bfa9c3c1068ebc7",
+   "at": "2026-12-08T12:50:41",
+   "name_quote": "Yu WANG",
+   "tie_quote": "I’m an assistant professor at the Software Engineering Group ( SEG ) at Nanjing University.",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. This is website-only evidence. Preserve source Assistant Professor rank, existing home hold, native IDs and periods; no promotion or academic-primary inference.",
+   "note": "lists members: False; Selected own named homepage. Recruiting PhD/master/undergraduate students and the SEG affiliation do not establish an actual own roster or ownership of the SEG root.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_yu-wang-nju-primary-2acbbcbe1492"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://wangyu.haoning.wang/",
+     "sha256": "574f35e2d30effd7c77c86378a2d39c9fa0f462b4a09c3198bfa9c3c1068ebc7",
+     "quote": "Yu WANG"
+    },
+    {
+     "url": "https://wangyu.haoning.wang/",
+     "sha256": "574f35e2d30effd7c77c86378a2d39c9fa0f462b4a09c3198bfa9c3c1068ebc7",
+     "quote": "I’m an assistant professor at the Software Engineering Group ( SEG ) at Nanjing University."
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:50:41"
+  },
+  {
+   "person": "傅玉祥",
+   "url": "https://yuxiangfunju.github.io/",
+   "decision": "website_found",
+   "sha256": "c28dec73bbbd33b131fe85004e18969b4b7a088388227d54a5fd16a6c230df2e",
+   "at": "2026-12-03T21:04:49",
+   "name_quote": "Yuxiang Fu 傅玉祥",
+   "tie_quote": "I am currently an Associate Professor (Research Fellow)、Doctoral Supervisor (博导) in School of Integrated Circuits (集成电路学院), Nanjing University.",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Keep Research Fellow, 准聘 and doctoral-supervisor qualifications literally; this does not author a home/period/rank decision.",
+   "note": "lists members: False; Named personal homepage with publication/education sections; the retained selected body contains no actual own member roster. Do not treat doctoral-supervisor title as a roster.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_name-9ae1571823e407e15afe924d"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://yuxiangfunju.github.io/",
+     "sha256": "c28dec73bbbd33b131fe85004e18969b4b7a088388227d54a5fd16a6c230df2e",
+     "quote": "Yuxiang Fu 傅玉祥"
+    },
+    {
+     "url": "https://yuxiangfunju.github.io/",
+     "sha256": "c28dec73bbbd33b131fe85004e18969b4b7a088388227d54a5fd16a6c230df2e",
+     "quote": "I am currently an Associate Professor (Research Fellow)、Doctoral Supervisor (博导) in School of Integrated Circuits (集成电路学院), Nanjing University."
+    }
+   ],
+   "source_fetched_at": "2026-12-03T21:04:49"
+  },
+  {
+   "person": "Chuyu Wang [NJU primary 305e82259bec]",
+   "url": "https://chuyunju.github.io",
+   "decision": "website_found",
+   "sha256": "1303165f51f1802ce500be11fed11bdba994f81e519384c03927da6c012e7556",
+   "at": "2026-12-08T12:47:22",
+   "name_quote": "Chuyu Wang 王楚豫",
+   "tie_quote": "I am currently a Tenure-track Assistant Professor (准聘助理教授 & 特聘研究员) and PhD Advisor (博士生导师) in School of Computer Science at Nanjing University .",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Retain tenure-track/准聘 and 特聘研究员 qualifications, native spelling/key and all historical context.",
+   "note": "lists members: False; Own named homepage; recruitment text is prospective. DISLAB appears as his PhD laboratory with named supervisors, not proof that he owns that group root.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_chuyu-wang-nju-primary-305e82259bec"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://chuyunju.github.io",
+     "sha256": "1303165f51f1802ce500be11fed11bdba994f81e519384c03927da6c012e7556",
+     "quote": "Chuyu Wang 王楚豫"
+    },
+    {
+     "url": "https://chuyunju.github.io",
+     "sha256": "1303165f51f1802ce500be11fed11bdba994f81e519384c03927da6c012e7556",
+     "quote": "I am currently a Tenure-track Assistant Professor (准聘助理教授 & 特聘研究员) and PhD Advisor (博士生导师) in School of Computer Science at Nanjing University ."
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:47:22"
+  },
+  {
+   "person": "Yunlong Mao [NJU primary c87e67177838]",
+   "url": "https://ylmao.github.io/",
+   "decision": "website_found",
+   "sha256": "e503927eb07cc6ae1f2b2613b2f62da368c81f8ed4e5c2bdb3058527e7aef79a",
+   "at": "2026-12-08T12:51:51",
+   "name_quote": "Yunlong Mao",
+   "tie_quote": "Yunlong Mao Associate Professor Nanjing University",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. COSEC membership and its leader Sheng Zhong remain source context, not ownership of the COSEC root or a primary academic unit.",
+   "note": "lists members: True; Selected own homepage literally links student.html as Students; the exact retained linked document independently rehashes and names current students/alumni. Native site_kind with the actual separate own roster returns lab_site.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_yunlong-mao-nju-primary-c87e67177838"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://ylmao.github.io/",
+     "sha256": "e503927eb07cc6ae1f2b2613b2f62da368c81f8ed4e5c2bdb3058527e7aef79a",
+     "quote": "Yunlong Mao"
+    },
+    {
+     "url": "https://ylmao.github.io/",
+     "sha256": "e503927eb07cc6ae1f2b2613b2f62da368c81f8ed4e5c2bdb3058527e7aef79a",
+     "quote": "Yunlong Mao Associate Professor Nanjing University"
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:51:51"
+  },
+  {
+   "person": "Ming Li [NJU primary ed963214054d]",
+   "url": "https://ai.nju.edu.cn/lim/",
+   "decision": "website_found",
+   "sha256": "f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d",
+   "at": "2026-12-03T14:29:45",
+   "name_quote": "Ming Li",
+   "tie_quote": "Ming Li Ph. D., Professor LAMDA , School of Artificial Intelligence , Nanjing University , China",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Keep native Ming Li key and exact selected ai.nju.edu.cn/lim/ source. Do not merge another Chinese/Latin observation or substitute the LAMDA group root.",
+   "note": "lists members: False; The selected /lim/ document is explicitly Ming Li's own homepage. Native site_kind returns lab_site for the short /lim/ path on charter department host ai.nju.edu.cn; no own-member roster or LAMDA leadership is inferred.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_ming-li-nju-primary-ed963214054d"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://ai.nju.edu.cn/lim/",
+     "sha256": "f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d",
+     "quote": "Ming Li"
+    },
+    {
+     "url": "https://ai.nju.edu.cn/lim/",
+     "sha256": "f67c04ab468e8a7320be0cd9ad72a84844bfca1408e987b9859f0f36eced884d",
+     "quote": "Ming Li Ph. D., Professor LAMDA , School of Artificial Intelligence , Nanjing University , China"
+    }
+   ],
+   "source_fetched_at": "2026-12-03T14:29:45"
+  },
+  {
+   "person": "Beibei Wang [NJU primary ff966236d7a3]",
+   "url": "https://wangningbei.github.io/",
+   "decision": "website_found",
+   "sha256": "4e118693dce5a0acfd64f136ef89052f97667b2af814839c40ca26f353e8b1e1",
+   "at": "2026-12-08T12:25:52",
+   "name_quote": "Beibei Wang",
+   "tie_quote": "I am currently a Professor at Nanjing University, Suzhou campus.",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Preserve co-supervised qualifiers and alumni/current labels as printed; this website recommendation does not admit or certify those memberships.",
+   "note": "lists members: True; The own Students section contains actual named current PhD/master students and alumni, beyond prospective 2027 recruitment. No personal-path precedence applies to the GitHub root, so native site_kind with actual members returns lab_site.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_beibei-wang-nju-primary-ff966236d7a3"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://wangningbei.github.io/",
+     "sha256": "4e118693dce5a0acfd64f136ef89052f97667b2af814839c40ca26f353e8b1e1",
+     "quote": "Beibei Wang"
+    },
+    {
+     "url": "https://wangningbei.github.io/",
+     "sha256": "4e118693dce5a0acfd64f136ef89052f97667b2af814839c40ca26f353e8b1e1",
+     "quote": "I am currently a Professor at Nanjing University, Suzhou campus."
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:25:52"
+  },
+  {
+   "person": "Chaodong Zheng [NJU primary 6346d904e4b8]",
+   "url": "https://chaodong.me/",
+   "decision": "website_found",
+   "sha256": "2a857700f3b2138493596c513bff5cf26098fa72045d84f0671a51d0d903c704",
+   "at": "2026-12-08T12:19:10",
+   "name_quote": "Chaodong ZHENG (郑朝栋)",
+   "tie_quote": "I'm currently an associate professor in the [Theory Group](http://tcs.nju.edu.cn) of the School of Computer Science, [Nanjing University](https://www.nju.edu.cn).",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Retain exact native key and literal bilingual source name without creating a new alias or merging another observation; past NUS/Freiburg appointments remain historical.",
+   "note": "lists members: False; Own named homepage. The retained document contains Markdown source rendered by its page script; quotations preserve literal Markdown. Prospective recruitment and the Theory Group affiliation are not an actual own roster or group-root ownership.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_chaodong-zheng-nju-primary-6346d904e4b8"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://chaodong.me/",
+     "sha256": "2a857700f3b2138493596c513bff5cf26098fa72045d84f0671a51d0d903c704",
+     "quote": "Chaodong ZHENG (郑朝栋)"
+    },
+    {
+     "url": "https://chaodong.me/",
+     "sha256": "2a857700f3b2138493596c513bff5cf26098fa72045d84f0671a51d0d903c704",
+     "quote": "I'm currently an associate professor in the [Theory Group](http://tcs.nju.edu.cn) of the School of Computer Science, [Nanjing University](https://www.nju.edu.cn)."
+    }
+   ],
+   "source_fetched_at": "2026-12-08T12:19:10"
+  },
+  {
+   "person": "Jiaqi Zheng [NJU primary 9d5f04d78e5f]",
+   "url": "https://jzheng369.github.io/index.html",
+   "decision": "website_found",
+   "sha256": "65ec044442bc12d0ea7f5c7be7bc61b2697bfce8dcdf689497028f2baa21b36b",
+   "at": "2026-12-12T10:15:48",
+   "name_quote": "Jiaqi Zheng",
+   "tie_quote": "Jiaqi Zheng Associate Professor, Ph.D. Advisor School of Computer Science Nanjing University",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Preserve this qualified native key independently of 郑嘉琦. Do not use this website recommendation to merge person IDs. Literal students.html is a bounded source-owned follow-up, not an absence finding.",
+   "note": "lists members: False; The captured selected document is an own personal homepage with prospective recruitment. It literally links an own Students destination, but no exact original for that destination was found in the three retained stores during this review. Selected-document kind is pi_homepage; member-destination content remains unverified and may change the kind when captured.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_jiaqi-zheng-nju-primary-9d5f04d78e5f"
+   ],
+   "prior_reviews": [],
+   "sources": [
+    {
+     "url": "https://jzheng369.github.io/index.html",
+     "sha256": "65ec044442bc12d0ea7f5c7be7bc61b2697bfce8dcdf689497028f2baa21b36b",
+     "quote": "Jiaqi Zheng"
+    },
+    {
+     "url": "https://jzheng369.github.io/index.html",
+     "sha256": "65ec044442bc12d0ea7f5c7be7bc61b2697bfce8dcdf689497028f2baa21b36b",
+     "quote": "Jiaqi Zheng Associate Professor, Ph.D. Advisor School of Computer Science Nanjing University"
+    }
+   ],
+   "source_fetched_at": "2026-12-12T10:15:48"
+  },
+  {
+   "person": "仝伟",
+   "url": "https://sites.google.com/view/weitong/",
+   "decision": "website_found",
+   "sha256": "2dc9adb9497c47e96ade18f3b602b7fac8fec27231486ff7ff7545b30b980ee7",
+   "at": "2026-12-04T21:13:03+00:00",
+   "name_quote": "Wei TONG 仝伟",
+   "tie_quote": "I am an Assistant Professor at the Software Institute, Nanjing University, and a member of the COSEC group led by Professor Sheng Zhong .",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Independent exact original-byte review: the selected own document names this existing native PI and states the quoted NJU appointment. Use the literal bilingual self-name and existing school-profile link only. COSEC leader Sheng Zhong is another person; no COSEC-root ownership, new aliases or provider identity is inferred.",
+   "note": "lists members: True; The own Students and Alumni sections name actual members, roles and years. The Google Sites /view/weitong/ path has no native personal-path precedence, so native site_kind with actual members returns lab_site.",
+   "independent_source_review": "codex-g3-cispa-independent-1213",
+   "native_person_ids": [
+    "nju_fac_name-0df5418c49bac95a7500c42f"
+   ],
+   "prior_reviews": [
+    {
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "at": "2026-12-08T19:27:33+00:00",
+     "person": "仝伟",
+     "decision": "absence",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
+     "url": "",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20241014055125id_/https://cs.nju.edu.cn/38/51/c2641a473169/page.htm",
+       "sha256": "77cbe9a215f2f74cd08826edf703cf9cefe261a64c9b3833f6e2aac1cca05b23",
+       "quote": "仝伟（博士） 发布时间"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sites.google.com/view/weitong/",
+     "sha256": "2dc9adb9497c47e96ade18f3b602b7fac8fec27231486ff7ff7545b30b980ee7",
+     "quote": "Wei TONG 仝伟"
+    },
+    {
+     "url": "https://sites.google.com/view/weitong/",
+     "sha256": "2dc9adb9497c47e96ade18f3b602b7fac8fec27231486ff7ff7545b30b980ee7",
+     "quote": "I am an Assistant Professor at the Software Institute, Nanjing University, and a member of the COSEC group led by Professor Sheng Zhong ."
+    }
+   ],
+   "source_fetched_at": "2026-12-04T21:13:03+00:00"
+  },
+  {
+   "person": "金志权",
+   "url": "https://web.archive.org/web/20170207185145id_/http://software.nju.edu.cn:80/zhiquanjin/",
+   "decision": "pending",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "The exact 2017 personal page names the existing native person but has no source-proven NJU appointment clause. Keep the actual archived URL including :80, preserve the named roster link, and leave the own-site/school tie unresolved; do not retain an absence conclusion.",
+   "sources": [
+    {
+     "url": "https://web.archive.org/web/20170207185145id_/http://software.nju.edu.cn:80/zhiquanjin/",
+     "sha256": "66917ecd97b70fe29e0a841dbdb31e71ad55d1cef790ff89af0dfaa8b0113cef",
+     "quote": "欢迎访问金志权个人主页"
+    }
+   ],
+   "prior_reviews": [
+    {
+     "reviewer": "claude-cohort-stage3-1204",
+     "reviewed_on": "2026-12-08",
+     "at": "2026-12-08T19:27:33+00:00",
+     "person": "金志权",
+     "decision": "absence",
+     "reason_code": "profile_only_no_homepage",
+     "reason": "Their official Nanjing University profile (stored) links no personal or group website, and a web search for the person and Nanjing University (2026-12-08) found none; the profile is their only page of their own.",
+     "url": "",
+     "sources": [
+      {
+       "url": "https://cs.nju.edu.cn/ca/18/c2645a51736/page.htm",
+       "sha256": "44f611385a035851e032106d6d12a04683fbb3ccf9995bedf9b63436f913570e",
+       "quote": "金志权 发布时间"
+      }
+     ]
+    }
+   ],
+   "native_person_ids": [
+    "nju_fac_name-3d72e0d9ebdf2f25c5c992ac"
+   ],
+   "independent_source_review": "codex-g3-cispa-independent-1213"
   }
  ]
 }

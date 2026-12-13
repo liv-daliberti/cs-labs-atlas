@@ -1112,6 +1112,17 @@ def verify_websites(school, doc, near=None):
                 cited = [dict(source='reviewed_absence_source', url=s_['url'], at=when, result='reviewed_' + (rv.get('reason_code') or 'absence'), sha256=s_.get('sha256'), quote=s_.get('quote'))
                          for s_ in ({'url': s} if isinstance(s, str) else s for s in rv.get('sources') or []) if isinstance(s_, dict) and s_.get('url') and when]   # ETH reviews cite bare urls
                 r['checks'] = [c for c in r.get('checks') or [] if c.get('source') != 'reviewed_absence_source'] + cited
+    for rv in review.values():
+        if rv.get('decision') != 'pending' or not (rv.get('reason') and rv.get('reviewer')):
+            continue
+        for r in doc['labs']:
+            if r['pi'] != rv['person']:
+                continue
+            prior = {k: r.get(k) for k in ('coverage', 'url', 'sha256', 'reason_code', 'reason', 'status')}
+            for k in ('url', 'sha256', 'reason_code', 'kind', 'verified', 'official_link_status', 'official_link_evidence', 'people_page', 'alumni_page', 'pubs_page'):
+                r.pop(k, None)
+            r.update(coverage='pending', status='pending', reason=rv['reason'], pending_url=rv['url'],
+                     reason_type='source_review_pending', review_sources=rv.get('sources') or [], review_prior=prior)
     rows = [r for r in rows if r.get('coverage') == 'website' and r.get('url')]
     for r in rows:
         def live_dest(c):   # the destination of a LIVE fetch (an archived capture's final URL is its Wayback address: never a move)
