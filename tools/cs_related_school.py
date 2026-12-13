@@ -998,6 +998,9 @@ def historical_appointment(key, entry):
         named_day = re.fullmatch(r'([A-Za-z]+)\.?\s+(\d{1,2}),\s+(\d{4})', literal) if isinstance(literal, str) else None
         if named_day and named_day[1].lower() in ENGLISH_MONTHS:
             normalized = f'{named_day[3]}-{ENGLISH_MONTHS[named_day[1].lower()]:02d}-{int(named_day[2]):02d}'
+        day_first = re.fullmatch(r'(\d{1,2})\s+([A-Za-z]+)\.?\s+(\d{4})', literal) if isinstance(literal, str) else None
+        if day_first and day_first[2].lower() in ENGLISH_MONTHS:
+            normalized = f'{day_first[3]}-{ENGLISH_MONTHS[day_first[2].lower()]:02d}-{int(day_first[1]):02d}'
         short_range = re.fullmatch(r'(\d{4})\s*[-–—]\s*(\d{2})', literal) if isinstance(literal, str) else None
         # An abbreviated end year needs its entire range, including this
         # appointment's start. Never expand an isolated number or a century.

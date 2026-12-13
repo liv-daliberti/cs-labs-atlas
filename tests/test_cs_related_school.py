@@ -178,6 +178,38 @@ def test_historical_day_precision_cannot_be_inferred_from_months(monkeypatch, tm
             period_text='July 2013 to August 2018: Assistant Professor at University of Cambridge.')
 
 
+@pytest.mark.parametrize('start_literal,end_literal', [('1 Sep 2004', '1 Sep 2020'),
+                                                       ('1 September 2004', '1 Sept. 2020')])
+def test_day_first_english_source_preserves_exact_closed_days(monkeypatch, tmp_path, start_literal, end_literal):
+    bounds = dict(start='2004-09-01', end='2020-09-01', start_quote=start_literal, end_quote=end_literal)
+    decision, additions = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text=f'{start_literal} - {end_literal}: Reader at University of Cambridge.')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2004-09-01', end='2020-09-01')
+    assert additions[0]['years_listed'] == []
+
+
+@pytest.mark.parametrize('end', ['2020-09-02', '2020-09-30'])
+def test_day_first_literal_cannot_authorize_a_different_or_month_end_day(monkeypatch, tmp_path, end):
+    bounds = dict(start='2004-09-01', end=end, start_quote='1 Sep 2004', end_quote='1 Sep 2020')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='1 Sep 2004 - 1 Sep 2020: Reader at University of Cambridge.')
+
+
+def test_day_first_date_can_follow_a_joined_dom_country_label(monkeypatch, tmp_path):
+    bounds = dict(start='2004-09-01', end='2020-09-01', start_quote='1 Sep 2004', end_quote='1 Sep 2020')
+    decision, _ = research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+        period_text='Reader at University of Cambridge, United Kingdom1 Sep 2004 - 1 Sep 2020')
+    assert decision['faculty_evidence'][0]['historical_appointment'] == dict(start='2004-09-01', end='2020-09-01')
+
+
+def test_day_first_date_cannot_match_the_suffix_of_another_day(monkeypatch, tmp_path):
+    bounds = dict(start='2004-09-01', end='2020-09-01', start_quote='1 Sep 2004', end_quote='1 Sep 2020')
+    with pytest.raises(SystemExit, match='bounds are absent'):
+        research_review(monkeypatch, tmp_path, own=False, rank='ladder', historical=bounds,
+            period_text='United Kingdom11 Sep 2004 - 1 Sep 2020: Reader at University of Cambridge.')
+
+
 @pytest.mark.parametrize('invalid', [None, 'participant', 'grant_month', 'overlap_year', 'no_faculty_overlap'])
 def test_independent_research_project_keeps_grant_and_faculty_periods_separate(monkeypatch, tmp_path, invalid):
     project = dict(project_identifier='R123',
