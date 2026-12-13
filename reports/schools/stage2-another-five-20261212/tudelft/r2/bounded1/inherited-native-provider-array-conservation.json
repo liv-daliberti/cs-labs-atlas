@@ -1,0 +1,4125 @@
+{
+ "school": "tudelft",
+ "comparison": "Original canonical fullnative provider arrays vs frozen author fullnative arrays; no Stage5 re-review or edits.",
+ "canonical_path": "/n/fs/resemble/homogenizing-science/schools/tudelft/derived/census-faculty.json",
+ "canonical_sha256": "2f7ecc5adf992f2b49c58617704ff9af3d6c63b10d0d507876ad51611e094ec0",
+ "private_path": "/n/fs/resemble/homogenizing-science/scratch/another5-delft-r2-author-1213/overlay/school-data/tudelft/derived/census-faculty.json",
+ "private_sha256": "8ddd389454ae7f8b07455ac58c2cf1b51096755f918cbdaa3c5c3c70e361d584",
+ "canonical_native": 254,
+ "private_native": 254,
+ "fields": [
+  "dblp",
+  "orcid",
+  "openalex"
+ ],
+ "differences": [],
+ "identity_bindings_input": "/n/fs/resemble/homogenizing-science/worktrees/another5-delft-r2-author-1213/hierarchy/tudelft/reviewed/identity-bindings-school.json",
+ "identity_bindings_sha256": "09567e292ac3f3770ab532b3938258bd7f0a5e866d3a7cbac49a25104287418a",
+ "inherited_input": {
+  "Fenia Aivaloglou": {
+   "dblp": [
+    "https://dblp.org/pid/69/2089"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-s2-audit-c-1211",
+    "reviewed_on": "2026-12-11",
+    "basis": "Exact original DBLP person record explicitly lists both the discovery name and the literal official roster name as aliases, with consistent school affiliation. No phonetic or name-similarity expansion. No rank or appointment upgrade.",
+    "primary_evidence": [
+     {
+      "url": "https://web.archive.org/web/20250408234627id_/https://www.wis.ewi.tudelft.nl/people",
+      "sha256": "bd6afa236fc13ad4651838aec0bce43ed65a948294c5bc0e97521b276402e662",
+      "quote": "Fenia Aivaloglou",
+      "observed": "20250408234627",
+      "observed_rank": "ladder",
+      "observed_titles": [
+       "Assistant Professor @ CEL"
+      ],
+      "source_person_link": null,
+      "source_edition": null
+     },
+     {
+      "url": "https://dblp.org/pid/69/2089",
+      "sha256": "c8724987123842d4da436f799c5036959f9dfd100e4d63fe16cafe680afa3023",
+      "hash_scope": "exact_www_record_including_opening_and_closing_www_tags",
+      "quote": "<www mdate=\"2025-11-27\" key=\"homepages/69/2089\">\n<author>Efthimia Aivaloglou</author>\n<author>Fenia Aivaloglou</author>\n<title>Home Page</title>\n<note type=\"affiliation\">TU Delft, The Netherlands</note>\n<url>https://aivaloglou.org/</url>\n<url>https://scholar.google.com/citations?user=8PDy_s4AAAAJ</url>\n<url>https://dl.acm.org/profile/81447602377</url>\n<url>https://orcid.org/0000-0002-6531-2166</url>\n<url>https://www.wikidata.org/entity/Q63739262</url>\n</www>",
+      "source": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+     }
+    ],
+    "retained_qualification": {
+     "is_pi": true,
+     "not_pi_reason": null,
+     "ranks_by_year": {
+      "2023": [
+       "ladder"
+      ],
+      "2024": [
+       "ladder"
+      ],
+      "2025": [
+       "ladder"
+      ]
+     }
+    },
+    "scope_limit": "Provider identity only. Existing source rank, emeritus, adjunct, other-rank and computing-scope decisions remain separate; no appointment interval is inferred.",
+    "explicit_provider_names_retained_for_audit": [
+     "Efthimia Aivaloglou"
+    ]
+   }
+  },
+  "Prof.dr.ir. R.L. Lagendijk": {
+   "dblp": [
+    "https://dblp.org/pid/l/InaldLagendijk"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-s2-audit-c-1211",
+    "reviewed_on": "2026-12-11",
+    "basis": "Official professor card links same institutional staff path as original DBLP personal URL (case-only path form). DBLP person names explicitly include Reginald L. Lagendijk and Inald Lagendijk. Bind existing professor census key; do not create a new PI from the separate unranked Inald observation.",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/eemcs/the-faculty/professors",
+      "sha256": "d6ab1ab28c7e95f741faab6f58bc7b971c3b8a2d38748578b4f89602973b1b4d",
+      "quote": "Prof.dr.ir. R.L. Lagendijk",
+      "observed": "2026-12-09T21:43:49",
+      "owned_homepage": "https://www.tudelft.nl/staff/r.l.lagendijk",
+      "source_ownership": "Exact staff path /staff/r.l.lagendijk appears in original DBLP URL; literal faculty card names R.L. Lagendijk. Full-name Inald observation remains disclosed separately."
+     },
+     {
+      "url": "https://web.archive.org/web/20230528041219id_/https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/cybersecurity/people",
+      "sha256": "8f04bb7846f88111c870e355a70073d532e1f2bdc64b25cf8b94ec8e92f688a0",
+      "quote": "Inald Lagendijk",
+      "observed": "20230528041219",
+      "observed_rank": "other",
+      "observed_titles": [],
+      "source_person_link": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/people/profdrir-rl-inald-lagendijk/",
+      "source_edition": null
+     },
+     {
+      "url": "https://dblp.org/pid/l/InaldLagendijk",
+      "sha256": "1e93ba9153c5b40420ab693ff3a5670536fe13c62c34e80c659a8912f3b9a327",
+      "hash_scope": "exact_www_record_including_opening_and_closing_www_tags",
+      "quote": "<www mdate=\"2024-02-07\" key=\"homepages/l/InaldLagendijk\">\n<author>Reginald L. Lagendijk</author>\n<author>Inald Lagendijk</author>\n<title>Home Page</title>\n<note type=\"affiliation\">Delft University of Technology, Netherlands</note>\n<url>https://www.tudelft.nl/staff/r.l.lagendijk</url>\n<url>https://scholar.google.com/citations?user=nFYok08AAAAJ</url>\n<url>https://orcid.org/0000-0002-2160-1249</url>\n</www>",
+      "source": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+     }
+    ],
+    "retained_qualification": {
+     "is_pi": true,
+     "not_pi_reason": null,
+     "ranks_by_year": {
+      "2018": [
+       "ladder"
+      ],
+      "2019": [
+       "ladder"
+      ],
+      "2020": [
+       "ladder"
+      ],
+      "2021": [
+       "ladder"
+      ],
+      "2022": [
+       "ladder"
+      ],
+      "2023": [
+       "ladder"
+      ],
+      "2024": [
+       "ladder"
+      ],
+      "2025": [
+       "ladder"
+      ],
+      "2026": [
+       "ladder"
+      ]
+     }
+    },
+    "scope_limit": "Provider identity only. Existing source rank, emeritus, adjunct, other-rank and computing-scope decisions remain separate; no appointment interval is inferred.",
+    "explicit_provider_names_retained_for_audit": [
+     "Inald Lagendijk",
+     "Reginald L. Lagendijk"
+    ]
+   }
+  },
+  "Rifca Peters": {
+   "dblp": [
+    "https://dblp.org/pid/186/7378"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-s2-audit-c-1211",
+    "reviewed_on": "2026-12-11",
+    "basis": "Exact original DBLP person record explicitly lists both the discovery name and the literal official roster name as aliases, with consistent school affiliation. No phonetic or name-similarity expansion. No rank or appointment upgrade.",
+    "primary_evidence": [
+     {
+      "url": "https://web.archive.org/web/20240227063553id_/https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members",
+      "sha256": "a738bf0d2a9f284ca47948d7af7835d8fe289672a9b8f985c4065dd5a6aa14b2",
+      "quote": "Rifca Peters",
+      "observed": "20240227063553",
+      "observed_rank": "other",
+      "observed_titles": [],
+      "source_person_link": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/people/current-group-members/rifca-peters",
+      "source_edition": null
+     },
+     {
+      "url": "https://dblp.org/pid/186/7378",
+      "sha256": "3328130831cd0cda0b76e5c1b5ba90ac45a6f507dd0959fab66d854a7ed3adda",
+      "hash_scope": "exact_www_record_including_opening_and_closing_www_tags",
+      "quote": "<www mdate=\"2024-06-19\" key=\"homepages/186/7378\">\n<author>Rifca Rijgersberg-Peters</author>\n<author>Rifca Peters</author>\n<title>Home Page</title>\n<note type=\"affiliation\">Delft University of Technology, The Netherlands</note>\n<url>https://ieeexplore.ieee.org/author/37086285269</url>\n<url>https://orcid.org/0000-0002-3735-5951</url>\n</www>",
+      "source": "/n/fs/resemble/homogenizing-science/external/dblp-dump/dblp-2026-09-01.xml.gz"
+     }
+    ],
+    "retained_qualification": {
+     "is_pi": false,
+     "not_pi_reason": "rank other without reviewed advising or own-group evidence",
+     "ranks_by_year": {
+      "2019": [
+       "other"
+      ],
+      "2020": [
+       "other"
+      ],
+      "2021": [
+       "other"
+      ],
+      "2022": [
+       "other"
+      ],
+      "2023": [
+       "other"
+      ],
+      "2024": [
+       "other"
+      ]
+     }
+    },
+    "scope_limit": "Provider identity only. Existing source rank, emeritus, adjunct, other-rank and computing-scope decisions remain separate; no appointment interval is inferred.",
+    "explicit_provider_names_retained_for_audit": [
+     "Rifca Rijgersberg-Peters"
+    ]
+   }
+  },
+  "Peter Palensky": {
+   "openalex": [
+    "https://openalex.org/A5022327673"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/p.palensky/",
+      "sha256": "e7efdbce75dc112481700d2dfd09aadc11264b8c18eb114558cfa3e67d6e858b",
+      "quote": "Prof.dr. P. (Peter) Palensky",
+      "observed": "2026-12-11T23:51:52"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Transferable graph learning for transmission congestion management via busbar splitting",
+       "url": "https://research.tudelft.nl/en/publications/045cd30b-b98a-43a6-a073-f3f1e86cc54b"
+      },
+      "work_id": "https://openalex.org/W4416621743",
+      "title": "Transferable graph learning for transmission congestion management via busbar splitting",
+      "doi": "https://doi.org/10.1016/j.epsr.2026.113760",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Peter Palensky",
+      "original_source": {
+       "year": 2026,
+       "page": 1,
+       "stored_sha256": "5d6f9f39e6d9d0260235d87554f39050d08065fb116af7872d165b255ed7bb27",
+       "decoded_sha256": "7cea762435fc5f2a8399c1aa46334ec98dc44b27a31cdbc82dfeb37bd92d12ec"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A graph neural network enhanced decision transformer for efficient optimization in dynamic smart charging environments",
+       "url": "https://research.tudelft.nl/en/publications/b2d5769b-ac77-4ece-9ea9-45bcfcee0347"
+      },
+      "work_id": "https://openalex.org/W7124460292",
+      "title": "A graph neural network enhanced decision transformer for efficient optimization in dynamic smart charging environments",
+      "doi": "https://doi.org/10.1016/j.egyai.2026.100679",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Peter Palensky",
+      "original_source": {
+       "year": 2026,
+       "page": 3,
+       "stored_sha256": "f0a5f5ce447edbcf2a51a6ffa061ed1ceaeb218c87cf95bd9dd4cefaaa6f6253",
+       "decoded_sha256": "f381d3b98afdc799806498858485c4fc8d73959cec02c838f2cf95dad564c5fe"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A market-rule-informed neural network for efficient imbalance electricity price forecasting",
+       "url": "https://research.tudelft.nl/en/publications/4a0b88b0-3b80-495f-a920-957c05d33918"
+      },
+      "work_id": "https://openalex.org/W7160940515",
+      "title": "A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting",
+      "doi": "https://doi.org/10.48550/arxiv.2605.09061",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Palensky, Peter",
+      "original_source": {
+       "year": 2026,
+       "page": 20,
+       "stored_sha256": "c5dd9b71cf9c003a9ecb9e103660d5d6652a6c42877676d6e45a1e97ae651297",
+       "decoded_sha256": "4b2366b41544f05fe2189437d0e29e0db75e786b4295cfff2f04d0b7394ff2be"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A market-rule-informed neural network for efficient imbalance electricity price forecasting",
+       "url": "https://research.tudelft.nl/en/publications/4a0b88b0-3b80-495f-a920-957c05d33918"
+      },
+      "work_id": "https://openalex.org/W7161092015",
+      "title": "A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Palensky, Peter",
+      "original_source": {
+       "year": 2026,
+       "page": 20,
+       "stored_sha256": "c5dd9b71cf9c003a9ecb9e103660d5d6652a6c42877676d6e45a1e97ae651297",
+       "decoded_sha256": "4b2366b41544f05fe2189437d0e29e0db75e786b4295cfff2f04d0b7394ff2be"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A data-driven approach for topology correction in low voltage distribution networks with photovoltaics",
+       "url": "https://research.tudelft.nl/en/publications/a31fa181-3d03-4103-b90d-bf5cb1149a71"
+      },
+      "work_id": "https://openalex.org/W7161972447",
+      "title": "A data-driven approach for topology correction in low voltage distribution networks with photovoltaics",
+      "doi": "https://doi.org/10.1016/j.segan.2026.102321",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Peter Palensky",
+      "original_source": {
+       "year": 2026,
+       "page": 21,
+       "stored_sha256": "5c2fd9ccad5c418e4da569ae717b6cf6cf9ae327a27d394768f62623d8c80a24",
+       "decoded_sha256": "d1364ee2eddfcf76e79ad34bb015f7aedde2f1b5dbbd32b6f401e95ec9d146c5"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A market-rule-informed neural network for efficient imbalance electricity price forecasting",
+       "url": "https://research.tudelft.nl/en/publications/4a0b88b0-3b80-495f-a920-957c05d33918"
+      },
+      "work_id": "https://openalex.org/W7170146747",
+      "title": "A market-rule-informed neural network for efficient imbalance electricity price forecasting",
+      "doi": "https://doi.org/10.1016/j.aei.2026.105083",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5022327673",
+       "display_name": "Peter Pálenský",
+       "orcid": "https://orcid.org/0000-0003-3183-4705"
+      },
+      "raw_author_name": "Peter Palensky",
+      "original_source": {
+       "year": 2026,
+       "page": 31,
+       "stored_sha256": "790b77ddd74c27ec47961c5277100f5603abf009882a6a2abb047bc9f7b4e72b",
+       "decoded_sha256": "6b466ade49035eaa94fecbc0e69ce3f903574e3031397d87f07d0132dc6b66fa"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Geert Leus": {
+   "openalex": [
+    "https://openalex.org/A5089101522"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/g.j.t.leus/",
+      "sha256": "0fd7a801dce6b80706bdc0cae6a04a29bddc2cca3885784159aea0d4b16a2cae",
+      "quote": "Prof.dr.ir. G.J.T. Leus",
+      "observed": "2026-12-11T23:51:57"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Line spectral estimation with unlimited sensing",
+       "url": "https://research.tudelft.nl/en/publications/4f621088-0d13-4c8a-8776-26879734af5f"
+      },
+      "work_id": "https://openalex.org/W4412584886",
+      "title": "Line spectral estimation with unlimited sensing",
+      "doi": "https://doi.org/10.1016/j.sigpro.2025.110205",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5089101522",
+       "display_name": "Geert J. T. Leus",
+       "orcid": "https://orcid.org/0000-0001-8288-867X"
+      },
+      "raw_author_name": "Geert Leus",
+      "original_source": {
+       "year": 2025,
+       "page": 21,
+       "stored_sha256": "61a2068c2d44973280638b7924fbcbe4b3d88015276590d6513c59b18eed44a1",
+       "decoded_sha256": "728e0639ed2ee1240e28948e017285d97e6e404cd9733c26af2cacdca7445471"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Editorial for the 45th anniversary special issue of signal processing",
+       "url": "https://research.tudelft.nl/en/publications/5ab7ce3d-185f-4e5e-bd1f-6a01529109a8"
+      },
+      "work_id": "https://openalex.org/W4414002801",
+      "title": "Editorial for the 45th anniversary special issue of signal processing",
+      "doi": "https://doi.org/10.1016/j.sigpro.2025.110278",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5089101522",
+       "display_name": "Geert J. T. Leus",
+       "orcid": "https://orcid.org/0000-0001-8288-867X"
+      },
+      "raw_author_name": "Geert Leus",
+      "original_source": {
+       "year": 2025,
+       "page": 25,
+       "stored_sha256": "e9c2eb3717482e0991466de6dd4351a6060bfdde4379bfe6ed1d6bfc8292f2cd",
+       "decoded_sha256": "9445b5019c039ae32c57deae1eee261cf92adb88f5aec478c03a0cd85ff1de74"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Build With Precision: Bottom-Up Inference of Linear Dags",
+       "url": "https://research.tudelft.nl/en/publications/56c170d3-db37-4e9e-91b7-603b298ea1dc"
+      },
+      "work_id": "https://openalex.org/W4417529550",
+      "title": "Build With Precision: Bottom-Up Inference of Linear Dags",
+      "doi": "https://doi.org/10.1109/icassp55912.2026.11462602",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5089101522",
+       "display_name": "Geert J. T. Leus",
+       "orcid": "https://orcid.org/0000-0001-8288-867X"
+      },
+      "raw_author_name": "Geert Leus",
+      "original_source": {
+       "year": 2026,
+       "page": 1,
+       "stored_sha256": "5d6f9f39e6d9d0260235d87554f39050d08065fb116af7872d165b255ed7bb27",
+       "decoded_sha256": "7cea762435fc5f2a8399c1aa46334ec98dc44b27a31cdbc82dfeb37bd92d12ec"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Greedy Sensor Selection for Nonlinear Models with Performance Guarantees",
+       "url": "https://research.tudelft.nl/en/publications/d3b37aff-d197-46ac-9d5d-0dc546ca3b8a"
+      },
+      "work_id": "https://openalex.org/W7128775968",
+      "title": "Greedy sensor selection for nonlinear models with performance guarantees",
+      "doi": "https://doi.org/10.1016/j.sigpro.2026.110553",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5089101522",
+       "display_name": "Geert J. T. Leus",
+       "orcid": "https://orcid.org/0000-0001-8288-867X"
+      },
+      "raw_author_name": "Geert Leus",
+      "original_source": {
+       "year": 2026,
+       "page": 6,
+       "stored_sha256": "f1cec3776338740cea3f0a1e71de6b2c48d37c552eedd6d7c9e92528200a1ca4",
+       "decoded_sha256": "ee9a44a8f918c6806c34365777cff2fdfd4e6920d33c533df27ebeda8e3c3726"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Wouter A. Serdijn": {
+   "openalex": [
+    "https://openalex.org/A5026290532"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/w.a.serdijn/",
+      "sha256": "3af0bb7fed341e9feaae1ae79d16360318a83739d8f64653e5c9d762ff808e00",
+      "quote": "Prof.dr.ir. W.A. (Wouter) Serdijn",
+      "observed": "2026-12-11T23:52:01"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A 40.68-MHz Fully-Integrated Voltage/Current-Mode Dual-Output PMU for Wireless Neural Implants",
+       "url": "https://research.tudelft.nl/en/publications/eb7f33a3-ad95-4990-9aa5-e6a576f03b1f"
+      },
+      "work_id": "https://openalex.org/W4412567512",
+      "title": "A 40.68-MHz Fully-Integrated Voltage/Current-Mode Dual-Output PMU for Wireless Neural Implants",
+      "doi": "https://doi.org/10.1109/tbcas.2025.3591228",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5026290532",
+       "display_name": "Wouter A. Serdijn",
+       "orcid": "https://orcid.org/0000-0003-4973-9677"
+      },
+      "raw_author_name": "Wouter A. Serdijn",
+      "original_source": {
+       "year": 2025,
+       "page": 21,
+       "stored_sha256": "61a2068c2d44973280638b7924fbcbe4b3d88015276590d6513c59b18eed44a1",
+       "decoded_sha256": "728e0639ed2ee1240e28948e017285d97e6e404cd9733c26af2cacdca7445471"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Analysis of power losses and the efficacy of power minimization strategies in multichannel electrical stimulation systems",
+       "url": "https://research.tudelft.nl/en/publications/f6376816-3730-4d30-b49e-24f11b4cf4e0"
+      },
+      "work_id": "https://openalex.org/W7127187088",
+      "title": "Analysis of power losses and the efficacy of power minimization strategies in multichannel electrical stimulation systems",
+      "doi": "https://doi.org/10.1088/1741-2552/ae409c",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5026290532",
+       "display_name": "Wouter A. Serdijn",
+       "orcid": "https://orcid.org/0000-0003-4973-9677"
+      },
+      "raw_author_name": "W A Serdijn",
+      "original_source": {
+       "year": 2026,
+       "page": 5,
+       "stored_sha256": "8c350956644bf48c84b20b27f5a216de8705517176c825b2d42d4e35b71b6849",
+       "decoded_sha256": "b9e61c64a2a29bef4c5747c6ede1f33016215e2167fa50de43bb70171657cda6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Adaptive gradient descent–based maximum power point tracking algorithm for low-power photovoltaic systems with complexity-aware performance analysis",
+       "url": "https://research.tudelft.nl/en/publications/426881dd-ba2c-4197-bcdb-564f1d86be2c"
+      },
+      "work_id": "https://openalex.org/W7204192491",
+      "title": "Adaptive gradient descent–based maximum power point tracking algorithm for low-power photovoltaic systems with complexity-aware performance analysis",
+      "doi": "https://doi.org/10.1038/s41598-026-66286-7",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5026290532",
+       "display_name": "Wouter A. Serdijn",
+       "orcid": "https://orcid.org/0000-0003-4973-9677"
+      },
+      "raw_author_name": "Wouter A. Serdijn",
+      "original_source": {
+       "year": 2026,
+       "page": 35,
+       "stored_sha256": "65a4ef795c9896de3bd288dccec19965c7d30e98384329cebfb81654453e0c93",
+       "decoded_sha256": "73e04d8058340fecee9910180b521897758796551ceef43a8c8ebf571702d89f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Alle-Jan van der Veen": {
+   "openalex": [
+    "https://openalex.org/A5011134257"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/a.j.vanderveen/",
+      "sha256": "726b853fde5d38704cb0c61871ab8d6571833f411a672aadf99c4ae41f51d604",
+      "quote": "Prof.dr.ir. A.J. van der Veen",
+      "observed": "2026-12-11T23:52:04"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A Singular-Value-Based Map to Highlight Abnormal Regions Associated With Atrial Fibrillation Using High-Resolution Electrograms and Multi-Lead ECG",
+       "url": "https://research.tudelft.nl/en/publications/94cc2ed0-fb65-4911-bdb0-2326c4382eb4"
+      },
+      "work_id": "https://openalex.org/W4400112104",
+      "title": "A Singular-Value-Based Map to Highlight Abnormal Regions Associated With Atrial Fibrillation Using High-Resolution Electrograms and Multi-Lead ECG",
+      "doi": "https://doi.org/10.1109/tbme.2024.3420412",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2024,
+       "page": 20,
+       "stored_sha256": "2dfc6db9f1ce155eebd4e69e9c15413d0aa122ccdf8f5fdcdd8e657a688ee93d",
+       "decoded_sha256": "6c25b7cd229ce1223d6a07270ae85a213b168a78fda6f5a286098e7a60b993db"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Speckle Denoising of Dynamic Contrast-enhanced Ultrasound using Low-rank Tensor Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/1c76435f-8451-44f2-88aa-895e47969c19"
+      },
+      "work_id": "https://openalex.org/W4408442251",
+      "title": "Speckle Denoising of Dynamic Contrast- Enhanced Ultrasound Using Low-Rank Tensor Decomposition",
+      "doi": "https://doi.org/10.1109/tmi.2025.3551660",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 7,
+       "stored_sha256": "d06493eda4442cb21f0c209391e711e217a9dd160f78281f517f5ef3c4d8d822",
+       "decoded_sha256": "d7851671f82706e593f52db6bbe49d4d8059f845e45f0a83a2e246adccdc6b26"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W4414079826",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.1109/ojsp.2025.3607278",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 26,
+       "stored_sha256": "733a4da5b94a03c75f6788b93aff75b397761899652e3f51fbc3b768e8969ba5",
+       "decoded_sha256": "4205b232376c6b0696f430eda35bef0aa6e3abaa2acf547099a30165aedfc19a"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W6926324493",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.24433/co.6530222.v5",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 38,
+       "stored_sha256": "a9d512ef530bcd07d3e7c6c554dd1b4da5cfea76d784ceda529f6bf26737b4c9",
+       "decoded_sha256": "5d80c536f08cd6b5102e5ece40f91d74aab18aae881207c1e66683e1258e16ad"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W6926732316",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.24433/co.6530222.v4",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan Van Der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 38,
+       "stored_sha256": "a9d512ef530bcd07d3e7c6c554dd1b4da5cfea76d784ceda529f6bf26737b4c9",
+       "decoded_sha256": "5d80c536f08cd6b5102e5ece40f91d74aab18aae881207c1e66683e1258e16ad"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Quasi-separable Systems",
+       "url": "https://research.tudelft.nl/en/publications/a4fba026-3ea1-420b-a4f6-73abf8e831e4"
+      },
+      "work_id": "https://openalex.org/W7131077872",
+      "title": "Quasi-separable Systems",
+      "doi": "https://doi.org/10.1007/978-3-0348-0692-3_52-2",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 45,
+       "stored_sha256": "380bec65e8c0552c5fd59ea98870c4e33493b619b3fd507e9395872ec615c791",
+       "decoded_sha256": "fa6fc1343efff7e0a910df24dcce3559346be52d5d826f2eaf91bccd8dd9f0bc"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Cooperative Gaussian process-based model predictive control for safe multi-agent navigation",
+       "url": "https://research.tudelft.nl/en/publications/d7621a50-0dd5-4a50-ab8b-d64252b1d0b4"
+      },
+      "work_id": "https://openalex.org/W7135010692",
+      "title": "Cooperative Gaussian process-based model predictive control for safe multi-agent navigation",
+      "doi": "https://doi.org/10.1186/s13634-026-01306-2",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2026,
+       "page": 10,
+       "stored_sha256": "d52eaf2696c7020e6ba25286f0cbc02914fc77fc012eeb5bb81d197b50616289",
+       "decoded_sha256": "93ff252edd1193bb613a9ac50c197839e3a7dfe52b849ce314b0d9ec866c8f2d"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Quasi-separable Systems",
+       "url": "https://research.tudelft.nl/en/publications/a4fba026-3ea1-420b-a4f6-73abf8e831e4"
+      },
+      "work_id": "https://openalex.org/W7202167540",
+      "title": "Quasi-separable Systems",
+      "doi": "https://doi.org/10.1007/978-3-032-16356-1_52",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2026,
+       "page": 33,
+       "stored_sha256": "0ef8a83bb777962bf295de361d2b6b93baa73592360f86a18e0ff48bc7170907",
+       "decoded_sha256": "5c0eaae81a5f74fb965dc97f548e8269ea21a1abb240e8b98352828c4f183d1c"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/29/6532"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/a.j.vanderveen/",
+      "sha256": "726b853fde5d38704cb0c61871ab8d6571833f411a672aadf99c4ae41f51d604",
+      "quote": "Prof.dr.ir. A.J. van der Veen",
+      "observed": "2026-12-11T23:52:04"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A Singular-Value-Based Map to Highlight Abnormal Regions Associated With Atrial Fibrillation Using High-Resolution Electrograms and Multi-Lead ECG",
+       "url": "https://research.tudelft.nl/en/publications/94cc2ed0-fb65-4911-bdb0-2326c4382eb4"
+      },
+      "work_id": "https://openalex.org/W4400112104",
+      "title": "A Singular-Value-Based Map to Highlight Abnormal Regions Associated With Atrial Fibrillation Using High-Resolution Electrograms and Multi-Lead ECG",
+      "doi": "https://doi.org/10.1109/tbme.2024.3420412",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2024,
+       "page": 20,
+       "stored_sha256": "2dfc6db9f1ce155eebd4e69e9c15413d0aa122ccdf8f5fdcdd8e657a688ee93d",
+       "decoded_sha256": "6c25b7cd229ce1223d6a07270ae85a213b168a78fda6f5a286098e7a60b993db"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Speckle Denoising of Dynamic Contrast-enhanced Ultrasound using Low-rank Tensor Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/1c76435f-8451-44f2-88aa-895e47969c19"
+      },
+      "work_id": "https://openalex.org/W4408442251",
+      "title": "Speckle Denoising of Dynamic Contrast- Enhanced Ultrasound Using Low-Rank Tensor Decomposition",
+      "doi": "https://doi.org/10.1109/tmi.2025.3551660",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 7,
+       "stored_sha256": "d06493eda4442cb21f0c209391e711e217a9dd160f78281f517f5ef3c4d8d822",
+       "decoded_sha256": "d7851671f82706e593f52db6bbe49d4d8059f845e45f0a83a2e246adccdc6b26"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W4414079826",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.1109/ojsp.2025.3607278",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 26,
+       "stored_sha256": "733a4da5b94a03c75f6788b93aff75b397761899652e3f51fbc3b768e8969ba5",
+       "decoded_sha256": "4205b232376c6b0696f430eda35bef0aa6e3abaa2acf547099a30165aedfc19a"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W6926324493",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.24433/co.6530222.v5",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 38,
+       "stored_sha256": "a9d512ef530bcd07d3e7c6c554dd1b4da5cfea76d784ceda529f6bf26737b4c9",
+       "decoded_sha256": "5d80c536f08cd6b5102e5ece40f91d74aab18aae881207c1e66683e1258e16ad"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+       "url": "https://research.tudelft.nl/en/publications/74849e43-45cb-4fa5-9fb5-c16fba18d023"
+      },
+      "work_id": "https://openalex.org/W6926732316",
+      "title": "Constrained Cramér-Rao Bound for Higher-Order Singular Value Decomposition",
+      "doi": "https://doi.org/10.24433/co.6530222.v4",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan Van Der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 38,
+       "stored_sha256": "a9d512ef530bcd07d3e7c6c554dd1b4da5cfea76d784ceda529f6bf26737b4c9",
+       "decoded_sha256": "5d80c536f08cd6b5102e5ece40f91d74aab18aae881207c1e66683e1258e16ad"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Quasi-separable Systems",
+       "url": "https://research.tudelft.nl/en/publications/a4fba026-3ea1-420b-a4f6-73abf8e831e4"
+      },
+      "work_id": "https://openalex.org/W7131077872",
+      "title": "Quasi-separable Systems",
+      "doi": "https://doi.org/10.1007/978-3-0348-0692-3_52-2",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2025,
+       "page": 45,
+       "stored_sha256": "380bec65e8c0552c5fd59ea98870c4e33493b619b3fd507e9395872ec615c791",
+       "decoded_sha256": "fa6fc1343efff7e0a910df24dcce3559346be52d5d826f2eaf91bccd8dd9f0bc"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Cooperative Gaussian process-based model predictive control for safe multi-agent navigation",
+       "url": "https://research.tudelft.nl/en/publications/d7621a50-0dd5-4a50-ab8b-d64252b1d0b4"
+      },
+      "work_id": "https://openalex.org/W7135010692",
+      "title": "Cooperative Gaussian process-based model predictive control for safe multi-agent navigation",
+      "doi": "https://doi.org/10.1186/s13634-026-01306-2",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2026,
+       "page": 10,
+       "stored_sha256": "d52eaf2696c7020e6ba25286f0cbc02914fc77fc012eeb5bb81d197b50616289",
+       "decoded_sha256": "93ff252edd1193bb613a9ac50c197839e3a7dfe52b849ce314b0d9ec866c8f2d"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Quasi-separable Systems",
+       "url": "https://research.tudelft.nl/en/publications/a4fba026-3ea1-420b-a4f6-73abf8e831e4"
+      },
+      "work_id": "https://openalex.org/W7202167540",
+      "title": "Quasi-separable Systems",
+      "doi": "https://doi.org/10.1007/978-3-032-16356-1_52",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5011134257",
+       "display_name": "Alle-Jan van der Veen",
+       "orcid": "https://orcid.org/0000-0003-4249-585X"
+      },
+      "raw_author_name": "Alle-Jan van der Veen",
+      "original_source": {
+       "year": 2026,
+       "page": 33,
+       "stored_sha256": "0ef8a83bb777962bf295de361d2b6b93baa73592360f86a18e0ff48bc7170907",
+       "decoded_sha256": "5c0eaae81a5f74fb965dc97f548e8269ea21a1abb240e8b98352828c4f183d1c"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/29/6532",
+      "sha256": "a875d838522e68b5fb723fb09123e8c04d65dfcee7c803880bde83543aa00eb1",
+      "verified_orcids": [
+       "0000-0003-4249-585X"
+      ]
+     }
+    ]
+   }
+  },
+  "Leo C. N. de Vreede": {
+   "openalex": [
+    "https://openalex.org/A5068855020"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/l.c.n.devreede/",
+      "sha256": "aaf68f1ca8785d56ed4ca365b5739959b685e6a9797c64521798383d38dcce8a",
+      "quote": "Prof.dr.ing. L.C.N. de Vreede",
+      "observed": "2026-12-11T23:52:06"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A 4×Two-Way mm-Wave Doherty CMOS PA",
+       "url": "https://research.tudelft.nl/en/publications/13d8ea6f-e9f5-4b6b-9007-c0a7a8ff9106"
+      },
+      "work_id": "https://openalex.org/W4411640172",
+      "title": "A 4×Two-Way mm-Wave Doherty CMOS PA",
+      "doi": "https://doi.org/10.1109/tmtt.2025.3569155",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5068855020",
+       "display_name": "Leo C. N. de Vreede",
+       "orcid": "https://orcid.org/0000-0002-5834-5461"
+      },
+      "raw_author_name": "Leonardus Cornelis Nicolaas de Vreede",
+      "original_source": {
+       "year": 2025,
+       "page": 18,
+       "stored_sha256": "37c3eada9869e5a451389068ff8467666b0227a6e92f32df05ffe1575a03b1af",
+       "decoded_sha256": "d146e005a81fd3865eaa43b155b464d4d9bf6b7dfa074d5f27e1d1333d301116"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Deep-Learning Based Hardware-Efficient Load Identification for Power Amplifiers",
+       "url": "https://research.tudelft.nl/en/publications/cdc0bf18-fe39-49f1-98c4-ce1043a228b1"
+      },
+      "work_id": "https://openalex.org/W7163891753",
+      "title": "Deep-Learning Based Hardware-Efficient Load Identification for Power Amplifiers",
+      "doi": "https://doi.org/10.1109/jsteap.2026.3700086",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5068855020",
+       "display_name": "Leo C. N. de Vreede",
+       "orcid": "https://orcid.org/0000-0002-5834-5461"
+      },
+      "raw_author_name": "Leo C. N. De Vreede",
+      "original_source": {
+       "year": 2026,
+       "page": 24,
+       "stored_sha256": "8f8fcb43245fa10a4d488fd4ed8bb92e9c627e6ac8e8536a1cd18207c983c7e0",
+       "decoded_sha256": "b114d2fc666c31557c55823993be9f8406561bd89c79756527c5d8e4f58c1db2"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Piet Van Mieghem": {
+   "openalex": [
+    "https://openalex.org/A5001877366"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/p.f.a.vanmieghem/",
+      "sha256": "846bdd32474aa6c87182b78098574fc15069fa32077ad2e586f20c3943e38092",
+      "quote": "Prof.dr.ir. P.F.A. Van Mieghem",
+      "observed": "2026-12-11T23:52:13"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+       "url": "https://research.tudelft.nl/en/publications/3e802500-ff9b-4e96-b6a8-1ff442633442"
+      },
+      "work_id": "https://openalex.org/W7127910683",
+      "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+      "doi": "https://doi.org/10.1103/dq2j-z8k6",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 5,
+       "stored_sha256": "8c350956644bf48c84b20b27f5a216de8705517176c825b2d42d4e35b71b6849",
+       "decoded_sha256": "b9e61c64a2a29bef4c5747c6ede1f33016215e2167fa50de43bb70171657cda6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+       "url": "https://research.tudelft.nl/en/publications/3e802500-ff9b-4e96-b6a8-1ff442633442"
+      },
+      "work_id": "https://openalex.org/W7128096191",
+      "title": "Geometric Organization and Inference of Shortest Path Nodes in Soft Random Geometric Graphs",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Van Mieghem, Piet",
+      "original_source": {
+       "year": 2026,
+       "page": 5,
+       "stored_sha256": "8c350956644bf48c84b20b27f5a216de8705517176c825b2d42d4e35b71b6849",
+       "decoded_sha256": "b9e61c64a2a29bef4c5747c6ede1f33016215e2167fa50de43bb70171657cda6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Eigenvectors and eigenvalues of the effective resistance matrix of a graph",
+       "url": "https://research.tudelft.nl/en/publications/67198b53-46ab-4282-bd69-1dbfebb74122"
+      },
+      "work_id": "https://openalex.org/W7165025421",
+      "title": "Eigenvectors and eigenvalues of the effective resistance matrix of a graph",
+      "doi": "https://doi.org/10.1080/03081087.2026.2679726",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 25,
+       "stored_sha256": "05632bf152e87dc38adac32bf9cdd9e7c5984730a312ceb106868fdb827f9292",
+       "decoded_sha256": "1a8bdb97073a1cce73efc0add511ebf39bb056ac33de6a745ea213a3c05515c7"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Classical mean-field epidemic theory upper-bounds real disease spread",
+       "url": "https://research.tudelft.nl/en/publications/67ac5d22-b609-4fea-a242-e618cfe8b6fd"
+      },
+      "work_id": "https://openalex.org/W7165618040",
+      "title": "Classical mean-field epidemic theory upper-bounds real disease spread",
+      "doi": "https://doi.org/10.1038/s42005-026-02723-3",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 26,
+       "stored_sha256": "69b502e37a0225aa80030b5db93fa844feb66fec92be87cedfbb9e0f1271fcba",
+       "decoded_sha256": "9b164c21357728349bdbd323b4ab3bbe846ccea5afff21c91b5414485dabf823"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Effective resistance matrices of weighted threshold graphs",
+       "url": "https://research.tudelft.nl/en/publications/545feb0b-2a7d-4529-a33d-d0b76b59d876"
+      },
+      "work_id": "https://openalex.org/W7170068718",
+      "title": "Effective resistance matrices of weighted threshold graphs",
+      "doi": "https://doi.org/10.13001/ela.2026.10107",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 31,
+       "stored_sha256": "790b77ddd74c27ec47961c5277100f5603abf009882a6a2abb047bc9f7b4e72b",
+       "decoded_sha256": "6b466ade49035eaa94fecbc0e69ce3f903574e3031397d87f07d0132dc6b66fa"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Non-Markovian dynamics and effective reproduction number in COVID-19: Evidence from Cyprus contact tracing data",
+       "url": "https://research.tudelft.nl/en/publications/eefe9d7f-bd6c-4e67-b095-6c9c3c9ff12f"
+      },
+      "work_id": "https://openalex.org/W7203902240",
+      "title": "Non-Markovian dynamics and effective reproduction number in COVID-19: Evidence from Cyprus contact tracing data",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1014578",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 35,
+       "stored_sha256": "65a4ef795c9896de3bd288dccec19965c7d30e98384329cebfb81654453e0c93",
+       "decoded_sha256": "73e04d8058340fecee9910180b521897758796551ceef43a8c8ebf571702d89f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/v/PietVanMieghem"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/p.f.a.vanmieghem/",
+      "sha256": "846bdd32474aa6c87182b78098574fc15069fa32077ad2e586f20c3943e38092",
+      "quote": "Prof.dr.ir. P.F.A. Van Mieghem",
+      "observed": "2026-12-11T23:52:13"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+       "url": "https://research.tudelft.nl/en/publications/3e802500-ff9b-4e96-b6a8-1ff442633442"
+      },
+      "work_id": "https://openalex.org/W7127910683",
+      "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+      "doi": "https://doi.org/10.1103/dq2j-z8k6",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 5,
+       "stored_sha256": "8c350956644bf48c84b20b27f5a216de8705517176c825b2d42d4e35b71b6849",
+       "decoded_sha256": "b9e61c64a2a29bef4c5747c6ede1f33016215e2167fa50de43bb70171657cda6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Geometric organization and inference of shortest path nodes in soft random geometric graphs",
+       "url": "https://research.tudelft.nl/en/publications/3e802500-ff9b-4e96-b6a8-1ff442633442"
+      },
+      "work_id": "https://openalex.org/W7128096191",
+      "title": "Geometric Organization and Inference of Shortest Path Nodes in Soft Random Geometric Graphs",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Van Mieghem, Piet",
+      "original_source": {
+       "year": 2026,
+       "page": 5,
+       "stored_sha256": "8c350956644bf48c84b20b27f5a216de8705517176c825b2d42d4e35b71b6849",
+       "decoded_sha256": "b9e61c64a2a29bef4c5747c6ede1f33016215e2167fa50de43bb70171657cda6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Eigenvectors and eigenvalues of the effective resistance matrix of a graph",
+       "url": "https://research.tudelft.nl/en/publications/67198b53-46ab-4282-bd69-1dbfebb74122"
+      },
+      "work_id": "https://openalex.org/W7165025421",
+      "title": "Eigenvectors and eigenvalues of the effective resistance matrix of a graph",
+      "doi": "https://doi.org/10.1080/03081087.2026.2679726",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 25,
+       "stored_sha256": "05632bf152e87dc38adac32bf9cdd9e7c5984730a312ceb106868fdb827f9292",
+       "decoded_sha256": "1a8bdb97073a1cce73efc0add511ebf39bb056ac33de6a745ea213a3c05515c7"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Classical mean-field epidemic theory upper-bounds real disease spread",
+       "url": "https://research.tudelft.nl/en/publications/67ac5d22-b609-4fea-a242-e618cfe8b6fd"
+      },
+      "work_id": "https://openalex.org/W7165618040",
+      "title": "Classical mean-field epidemic theory upper-bounds real disease spread",
+      "doi": "https://doi.org/10.1038/s42005-026-02723-3",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 26,
+       "stored_sha256": "69b502e37a0225aa80030b5db93fa844feb66fec92be87cedfbb9e0f1271fcba",
+       "decoded_sha256": "9b164c21357728349bdbd323b4ab3bbe846ccea5afff21c91b5414485dabf823"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Effective resistance matrices of weighted threshold graphs",
+       "url": "https://research.tudelft.nl/en/publications/545feb0b-2a7d-4529-a33d-d0b76b59d876"
+      },
+      "work_id": "https://openalex.org/W7170068718",
+      "title": "Effective resistance matrices of weighted threshold graphs",
+      "doi": "https://doi.org/10.13001/ela.2026.10107",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 31,
+       "stored_sha256": "790b77ddd74c27ec47961c5277100f5603abf009882a6a2abb047bc9f7b4e72b",
+       "decoded_sha256": "6b466ade49035eaa94fecbc0e69ce3f903574e3031397d87f07d0132dc6b66fa"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Non-Markovian dynamics and effective reproduction number in COVID-19: Evidence from Cyprus contact tracing data",
+       "url": "https://research.tudelft.nl/en/publications/eefe9d7f-bd6c-4e67-b095-6c9c3c9ff12f"
+      },
+      "work_id": "https://openalex.org/W7203902240",
+      "title": "Non-Markovian dynamics and effective reproduction number in COVID-19: Evidence from Cyprus contact tracing data",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1014578",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5001877366",
+       "display_name": "Piet Van Mieghem",
+       "orcid": "https://orcid.org/0000-0002-3786-7922"
+      },
+      "raw_author_name": "Piet Van Mieghem",
+      "original_source": {
+       "year": 2026,
+       "page": 35,
+       "stored_sha256": "65a4ef795c9896de3bd288dccec19965c7d30e98384329cebfb81654453e0c93",
+       "decoded_sha256": "73e04d8058340fecee9910180b521897758796551ceef43a8c8ebf571702d89f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/v/PietVanMieghem",
+      "sha256": "58520627863c8eb1eaf554a3057c3ae84b93559ab858a087706cbb244ebe5288",
+      "verified_orcids": [
+       "0000-0002-3786-7922"
+      ]
+     }
+    ]
+   }
+  },
+  "Barbara M. Terhal": {
+   "openalex": [
+    "https://openalex.org/A5058819109"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/people/profdr-bm-barbara-terhal",
+      "sha256": "582bcfb83a07cf6e1627a5b5bbbcd88df5c124d2c04738eaf1fb1cf0a26e9f9c",
+      "quote": "Prof.dr. B.M. (Barbara) Terhal",
+      "observed": "2026-12-11T23:52:24"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Lecture Notes on Quantum Electrical Circuits",
+       "url": "https://research.tudelft.nl/en/publications/808d24f4-d1dd-473c-89de-a6b4e27119f9"
+      },
+      "work_id": "https://openalex.org/W4390909815",
+      "title": "Lecture Notes on Quantum Electrical Circuits",
+      "doi": "https://doi.org/10.59490/tb.85",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2024,
+       "page": 1,
+       "stored_sha256": "278459b4447f06449d29fbc19656abd2d3ce29049e5d574e83823b9170ebebb3",
+       "decoded_sha256": "c8747fc8114632acf0bcf4c5986b909f3663b4b0a926c55fbe9dd4785ac3222f"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Neural network decoder for near-term surface-code experiments",
+       "url": "https://research.tudelft.nl/en/publications/422bec65-03eb-4822-845e-c574e19da456"
+      },
+      "work_id": "https://openalex.org/W4406171114",
+      "title": "Neural network decoder for near-term surface-code experiments",
+      "doi": "https://doi.org/10.1103/physrevresearch.7.013029",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 0,
+       "stored_sha256": "f815ffefadac8821e97270a01bbb02cefe7bf44139af4f8f28efa88bef6dca2e",
+       "decoded_sha256": "54f2baa6c1e14116d63a492a667d64458bd15b5383098224ee46c0e6c4dc7588"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Lowering Connectivity Requirements for Bivariate Bicycle Codes Using Morphing Circuits",
+       "url": "https://research.tudelft.nl/en/publications/7808fd5b-6ded-47a3-8b0b-fd700b72f5b6"
+      },
+      "work_id": "https://openalex.org/W4408126309",
+      "title": "Lowering Connectivity Requirements for Bivariate Bicycle Codes Using Morphing Circuits",
+      "doi": "https://doi.org/10.1103/physrevlett.134.090602",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 5,
+       "stored_sha256": "3bd4975076aa6b882f8a1b1ab16f835a31bfdf0f459a8e07f7fa120df9586f78",
+       "decoded_sha256": "f5d641bf1ffa9eae5aaf9795bbc8dc24affc24144d908e0d2d2bdc850aa1f2cb"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Complexity of Fermionic 2-SAT",
+       "url": "https://research.tudelft.nl/en/publications/33cb519d-e5c0-46d4-864d-73fc94f8b518"
+      },
+      "work_id": "https://openalex.org/W4415729156",
+      "title": "Complexity of Fermionic 2-SAT",
+      "doi": "https://doi.org/10.22331/q-2025-10-31-1900",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 31,
+       "stored_sha256": "03b82246b0e429b27084ee14fadf992b7e0c3bbe90b29c4f892c200d4ecb1a10",
+       "decoded_sha256": "d697acee6dbeaf485ef85f0e9a163685ac323d73049db6bdb2aadc8d926ddff6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding across Transversal Clifford Gates in the Surface Code",
+       "url": "https://research.tudelft.nl/en/publications/c9943ee7-31d0-45a5-9b5a-b1f14f49ad34"
+      },
+      "work_id": "https://openalex.org/W4417210057",
+      "title": "Decoding across Transversal Clifford Gates in the Surface Code",
+      "doi": "https://doi.org/10.1103/sk5y-25b1",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 36,
+       "stored_sha256": "e9dbfc2256365ad45374f0e72e9d17b3182d440be434300bd050b47c2f711232",
+       "decoded_sha256": "77a5d18f96f061e269be97863a803b02fc5140570dc6d968868b0a7b6a01dd80"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/23/2478"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/applied-mathematics/people/profdr-bm-barbara-terhal",
+      "sha256": "582bcfb83a07cf6e1627a5b5bbbcd88df5c124d2c04738eaf1fb1cf0a26e9f9c",
+      "quote": "Prof.dr. B.M. (Barbara) Terhal",
+      "observed": "2026-12-11T23:52:24"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Lecture Notes on Quantum Electrical Circuits",
+       "url": "https://research.tudelft.nl/en/publications/808d24f4-d1dd-473c-89de-a6b4e27119f9"
+      },
+      "work_id": "https://openalex.org/W4390909815",
+      "title": "Lecture Notes on Quantum Electrical Circuits",
+      "doi": "https://doi.org/10.59490/tb.85",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2024,
+       "page": 1,
+       "stored_sha256": "278459b4447f06449d29fbc19656abd2d3ce29049e5d574e83823b9170ebebb3",
+       "decoded_sha256": "c8747fc8114632acf0bcf4c5986b909f3663b4b0a926c55fbe9dd4785ac3222f"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Neural network decoder for near-term surface-code experiments",
+       "url": "https://research.tudelft.nl/en/publications/422bec65-03eb-4822-845e-c574e19da456"
+      },
+      "work_id": "https://openalex.org/W4406171114",
+      "title": "Neural network decoder for near-term surface-code experiments",
+      "doi": "https://doi.org/10.1103/physrevresearch.7.013029",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 0,
+       "stored_sha256": "f815ffefadac8821e97270a01bbb02cefe7bf44139af4f8f28efa88bef6dca2e",
+       "decoded_sha256": "54f2baa6c1e14116d63a492a667d64458bd15b5383098224ee46c0e6c4dc7588"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Lowering Connectivity Requirements for Bivariate Bicycle Codes Using Morphing Circuits",
+       "url": "https://research.tudelft.nl/en/publications/7808fd5b-6ded-47a3-8b0b-fd700b72f5b6"
+      },
+      "work_id": "https://openalex.org/W4408126309",
+      "title": "Lowering Connectivity Requirements for Bivariate Bicycle Codes Using Morphing Circuits",
+      "doi": "https://doi.org/10.1103/physrevlett.134.090602",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 5,
+       "stored_sha256": "3bd4975076aa6b882f8a1b1ab16f835a31bfdf0f459a8e07f7fa120df9586f78",
+       "decoded_sha256": "f5d641bf1ffa9eae5aaf9795bbc8dc24affc24144d908e0d2d2bdc850aa1f2cb"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Complexity of Fermionic 2-SAT",
+       "url": "https://research.tudelft.nl/en/publications/33cb519d-e5c0-46d4-864d-73fc94f8b518"
+      },
+      "work_id": "https://openalex.org/W4415729156",
+      "title": "Complexity of Fermionic 2-SAT",
+      "doi": "https://doi.org/10.22331/q-2025-10-31-1900",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 31,
+       "stored_sha256": "03b82246b0e429b27084ee14fadf992b7e0c3bbe90b29c4f892c200d4ecb1a10",
+       "decoded_sha256": "d697acee6dbeaf485ef85f0e9a163685ac323d73049db6bdb2aadc8d926ddff6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding across Transversal Clifford Gates in the Surface Code",
+       "url": "https://research.tudelft.nl/en/publications/c9943ee7-31d0-45a5-9b5a-b1f14f49ad34"
+      },
+      "work_id": "https://openalex.org/W4417210057",
+      "title": "Decoding across Transversal Clifford Gates in the Surface Code",
+      "doi": "https://doi.org/10.1103/sk5y-25b1",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5058819109",
+       "display_name": "Barbara M. Terhal",
+       "orcid": "https://orcid.org/0000-0003-0218-6614"
+      },
+      "raw_author_name": "Barbara M. Terhal",
+      "original_source": {
+       "year": 2025,
+       "page": 36,
+       "stored_sha256": "e9dbfc2256365ad45374f0e72e9d17b3182d440be434300bd050b47c2f711232",
+       "decoded_sha256": "77a5d18f96f061e269be97863a803b02fc5140570dc6d968868b0a7b6a01dd80"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/23/2478",
+      "sha256": "52bcd00afd964cffaee8f1526cefeafd66cb7ebc6651b3e90a697030c39d532c",
+      "verified_orcids": [
+       "0000-0003-0218-6614"
+      ]
+     }
+    ]
+   }
+  },
+  "Reginald L. Lagendijk": {
+   "openalex": [
+    "https://openalex.org/A5030656291"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/r.l.lagendijk/",
+      "sha256": "eb435f9ac3f0afe67f2858e132d319ffc0ac60691273e7f23645af2e45858d04",
+      "quote": "Prof.dr.ir. R.L. (Inald) Lagendijk",
+      "observed": "2026-12-11T23:52:31"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Decentralized Incentive-Compatible and Sybil-Proof Transaction Advertisement",
+       "url": "https://research.tudelft.nl/en/publications/f128febe-696b-44cc-98b9-7f5f152e619b"
+      },
+      "work_id": "https://openalex.org/W3005741133",
+      "title": "Decentralized Incentive-Compatible and Sybil-Proof Transaction Advertisement",
+      "doi": "https://doi.org/10.1007/978-3-030-37110-4_11",
+      "year": 2020,
+      "exact_author": {
+       "id": "https://openalex.org/A5030656291",
+       "display_name": "Reginald L. Lagendijk",
+       "orcid": "https://orcid.org/0000-0002-2160-1249"
+      },
+      "raw_author_name": "Reginald L. Lagendijk",
+      "original_source": {
+       "year": 2020,
+       "page": 4,
+       "stored_sha256": "4893e5fcf2c543e2da795c6f0e692e27366d2f60499c6ce052330335e6863c70",
+       "decoded_sha256": "cbb4ddbb7778294cc29fb7c539b13d4b29b606457a5c88bf714b91865ad1e09e"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Privacy-Preserving Bin-Packing With Differential Privacy",
+       "url": "https://research.tudelft.nl/en/publications/0c8f3e61-0335-437a-8595-ef72f696e7de"
+      },
+      "work_id": "https://openalex.org/W4213432779",
+      "title": "Privacy-Preserving Bin-Packing With Differential Privacy",
+      "doi": "https://doi.org/10.1109/ojsp.2022.3153231",
+      "year": 2022,
+      "exact_author": {
+       "id": "https://openalex.org/A5030656291",
+       "display_name": "Reginald L. Lagendijk",
+       "orcid": "https://orcid.org/0000-0002-2160-1249"
+      },
+      "raw_author_name": "Reginald L. Lagendijk",
+      "original_source": {
+       "year": 2022,
+       "page": 5,
+       "stored_sha256": "2d2b49a7ee7228ce4157c5b669c2794ad182661804da15bb03d27dbc3a0037cb",
+       "decoded_sha256": "d7e55b26ff9e4adc28240a305c2d0905174568a61dbf8d63f6bc2ef5fbeac1a7"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Meaningful human control: actionable properties for AI system development",
+       "url": "https://research.tudelft.nl/en/publications/0bf0252b-f49d-408a-b908-8903be8e86bc"
+      },
+      "work_id": "https://openalex.org/W4280654158",
+      "title": "Meaningful human control: actionable properties for AI system development",
+      "doi": "https://doi.org/10.1007/s43681-022-00167-3",
+      "year": 2022,
+      "exact_author": {
+       "id": "https://openalex.org/A5030656291",
+       "display_name": "Reginald L. Lagendijk",
+       "orcid": "https://orcid.org/0000-0002-2160-1249"
+      },
+      "raw_author_name": "Reginald L. Lagendijk",
+      "original_source": {
+       "year": 2022,
+       "page": 13,
+       "stored_sha256": "93e93fcf10adf7b7f2611c34fa9c216a9b2b8d90c57ee86a7eef6013cea8fbfa",
+       "decoded_sha256": "be09c6f9ebcb72a70670d34440803b1f3292944f61aa7d2c7201e04d20bc7ee5"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Trajectory Hiding and Sharing for Supply Chains with Differential Privacy",
+       "url": "https://research.tudelft.nl/en/publications/dfe34bf0-575f-403b-b949-5ce569c8b57e"
+      },
+      "work_id": "https://openalex.org/W4390700043",
+      "title": "Trajectory Hiding and Sharing for Supply Chains with Differential Privacy",
+      "doi": "https://doi.org/10.1007/978-3-031-51476-0_15",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5030656291",
+       "display_name": "Reginald L. Lagendijk",
+       "orcid": "https://orcid.org/0000-0002-2160-1249"
+      },
+      "raw_author_name": "Reginald L. Lagendijk",
+      "original_source": {
+       "year": 2024,
+       "page": 0,
+       "stored_sha256": "20c71027a26da1c9bbca497b1dec315f896e5db17ee40374f292bb2291322fde",
+       "decoded_sha256": "aa0324a373233cf8a5b3882052931ea0ef4de2ee855b155959504bf1fe1f70f0"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Marcel J. T. Reinders": {
+   "openalex": [
+    "https://openalex.org/A5052699801"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/m.j.t.reinders/",
+      "sha256": "43d25b38b45e228acb1fdaa0092564e168dcc57cda2df1e442fb0da5655c9680",
+      "quote": "Prof.dr.ir. M.J.T. Reinders",
+      "observed": "2026-12-11T23:52:36"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "All-atom protein sequence design using discrete diffusion models",
+       "url": "https://research.tudelft.nl/en/publications/6775b084-90a7-4462-a63e-b48bdb7624e0"
+      },
+      "work_id": "https://openalex.org/W4416868213",
+      "title": "All-atom protein sequence design using discrete diffusion models",
+      "doi": "https://doi.org/10.1186/s13321-025-01121-1",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel J.T. Reinders",
+      "original_source": {
+       "year": 2025,
+       "page": 35,
+       "stored_sha256": "90b4ed6653b49774d7eeb280e3b4c9cc68f3b9eaea1a15ddc947542a18084b2a",
+       "decoded_sha256": "19f2c18f109760660001fd6fc06124c6c56e34663066412f22c548d14cc91bae"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "All-atom protein sequence design using discrete diffusion models",
+       "url": "https://research.tudelft.nl/en/publications/6775b084-90a7-4462-a63e-b48bdb7624e0"
+      },
+      "work_id": "https://openalex.org/W7119132390",
+      "title": "All-atom protein sequence design using discrete diffusion models",
+      "doi": "https://doi.org/10.6084/m9.figshare.c.8231791",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, Marcel J. T.",
+      "original_source": {
+       "year": 2026,
+       "page": 2,
+       "stored_sha256": "7d0e7ee6313f7dd155d1afe6a3603b1d2a7580ccb7b700e2eaa613b8126ae657",
+       "decoded_sha256": "193ba423de6744a60299f504c4827fb4fa4f3142228086926de54f5a7c3bd0e0"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+       "url": "https://research.tudelft.nl/en/publications/8b2c5c82-e76e-4f9f-92e6-de656c2f7c6b"
+      },
+      "work_id": "https://openalex.org/W7132839813",
+      "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+      "doi": "https://doi.org/10.1186/s13059-026-04015-z",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel J. T. Reinders",
+      "original_source": {
+       "year": 2026,
+       "page": 9,
+       "stored_sha256": "d4749465ef64ce820dd3d7183703173f1c352cd0e5b4a137909254681f7b3c57",
+       "decoded_sha256": "669ede9f51408fc96542c8391c84c3c979ae6c8e20ad092db73fd497aad744f3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+       "url": "https://research.tudelft.nl/en/publications/8b2c5c82-e76e-4f9f-92e6-de656c2f7c6b"
+      },
+      "work_id": "https://openalex.org/W7152022961",
+      "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+      "doi": "https://doi.org/10.6084/m9.figshare.c.8406831",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, Marcel J. T.",
+      "original_source": {
+       "year": 2026,
+       "page": 16,
+       "stored_sha256": "0fe8f90a90b7999eef0e848593ea09a335bd8e914882602b289318184abd1a90",
+       "decoded_sha256": "471c6bd28d6ec96daa348f5340474de0d92f608043ef34a22142473c29a092f2"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+       "url": "https://research.tudelft.nl/en/publications/be84824b-4d88-42a5-97e4-35f622f4b041"
+      },
+      "work_id": "https://openalex.org/W7160519347",
+      "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+      "doi": "https://doi.org/10.3389/frai.2026.1815241",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel Reinders",
+      "original_source": {
+       "year": 2026,
+       "page": 19,
+       "stored_sha256": "05cd8bd4d481f0108cada03dcdb3ec973246a22eab5bc111aa5357a5e6b90106",
+       "decoded_sha256": "09a3cb2194b58ad697926aa412cced9a01e49af39d0585d181f4dee9ca8e3ed4"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+       "url": "https://research.tudelft.nl/en/publications/be84824b-4d88-42a5-97e4-35f622f4b041"
+      },
+      "work_id": "https://openalex.org/W7164833528",
+      "title": "Attrition and representativeness in development and validation of online symptom checkers-a case study on the Rheumatic? Questionnaire",
+      "doi": "https://doi.org/10.3389/frai.2026.1815241/full",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, M.",
+      "original_source": {
+       "year": 2026,
+       "page": 25,
+       "stored_sha256": "05632bf152e87dc38adac32bf9cdd9e7c5984730a312ceb106868fdb827f9292",
+       "decoded_sha256": "1a8bdb97073a1cce73efc0add511ebf39bb056ac33de6a745ea213a3c05515c7"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/66/1184"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/m.j.t.reinders/",
+      "sha256": "43d25b38b45e228acb1fdaa0092564e168dcc57cda2df1e442fb0da5655c9680",
+      "quote": "Prof.dr.ir. M.J.T. Reinders",
+      "observed": "2026-12-11T23:52:36"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "All-atom protein sequence design using discrete diffusion models",
+       "url": "https://research.tudelft.nl/en/publications/6775b084-90a7-4462-a63e-b48bdb7624e0"
+      },
+      "work_id": "https://openalex.org/W4416868213",
+      "title": "All-atom protein sequence design using discrete diffusion models",
+      "doi": "https://doi.org/10.1186/s13321-025-01121-1",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel J.T. Reinders",
+      "original_source": {
+       "year": 2025,
+       "page": 35,
+       "stored_sha256": "90b4ed6653b49774d7eeb280e3b4c9cc68f3b9eaea1a15ddc947542a18084b2a",
+       "decoded_sha256": "19f2c18f109760660001fd6fc06124c6c56e34663066412f22c548d14cc91bae"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "All-atom protein sequence design using discrete diffusion models",
+       "url": "https://research.tudelft.nl/en/publications/6775b084-90a7-4462-a63e-b48bdb7624e0"
+      },
+      "work_id": "https://openalex.org/W7119132390",
+      "title": "All-atom protein sequence design using discrete diffusion models",
+      "doi": "https://doi.org/10.6084/m9.figshare.c.8231791",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, Marcel J. T.",
+      "original_source": {
+       "year": 2026,
+       "page": 2,
+       "stored_sha256": "7d0e7ee6313f7dd155d1afe6a3603b1d2a7580ccb7b700e2eaa613b8126ae657",
+       "decoded_sha256": "193ba423de6744a60299f504c4827fb4fa4f3142228086926de54f5a7c3bd0e0"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+       "url": "https://research.tudelft.nl/en/publications/8b2c5c82-e76e-4f9f-92e6-de656c2f7c6b"
+      },
+      "work_id": "https://openalex.org/W7132839813",
+      "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+      "doi": "https://doi.org/10.1186/s13059-026-04015-z",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel J. T. Reinders",
+      "original_source": {
+       "year": 2026,
+       "page": 9,
+       "stored_sha256": "d4749465ef64ce820dd3d7183703173f1c352cd0e5b4a137909254681f7b3c57",
+       "decoded_sha256": "669ede9f51408fc96542c8391c84c3c979ae6c8e20ad092db73fd497aad744f3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+       "url": "https://research.tudelft.nl/en/publications/8b2c5c82-e76e-4f9f-92e6-de656c2f7c6b"
+      },
+      "work_id": "https://openalex.org/W7152022961",
+      "title": "Decoding exon inclusion in the human brain reveals more divergent splicing mechanisms in neurons than glia",
+      "doi": "https://doi.org/10.6084/m9.figshare.c.8406831",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, Marcel J. T.",
+      "original_source": {
+       "year": 2026,
+       "page": 16,
+       "stored_sha256": "0fe8f90a90b7999eef0e848593ea09a335bd8e914882602b289318184abd1a90",
+       "decoded_sha256": "471c6bd28d6ec96daa348f5340474de0d92f608043ef34a22142473c29a092f2"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+       "url": "https://research.tudelft.nl/en/publications/be84824b-4d88-42a5-97e4-35f622f4b041"
+      },
+      "work_id": "https://openalex.org/W7160519347",
+      "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+      "doi": "https://doi.org/10.3389/frai.2026.1815241",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Marcel Reinders",
+      "original_source": {
+       "year": 2026,
+       "page": 19,
+       "stored_sha256": "05cd8bd4d481f0108cada03dcdb3ec973246a22eab5bc111aa5357a5e6b90106",
+       "decoded_sha256": "09a3cb2194b58ad697926aa412cced9a01e49af39d0585d181f4dee9ca8e3ed4"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Attrition and representativeness in development and validation of online symptom checkers—a case study on the Rheumatic? Questionnaire",
+       "url": "https://research.tudelft.nl/en/publications/be84824b-4d88-42a5-97e4-35f622f4b041"
+      },
+      "work_id": "https://openalex.org/W7164833528",
+      "title": "Attrition and representativeness in development and validation of online symptom checkers-a case study on the Rheumatic? Questionnaire",
+      "doi": "https://doi.org/10.3389/frai.2026.1815241/full",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5052699801",
+       "display_name": "Marcel J. T. Reinders",
+       "orcid": "https://orcid.org/0000-0002-1148-1562"
+      },
+      "raw_author_name": "Reinders, M.",
+      "original_source": {
+       "year": 2026,
+       "page": 25,
+       "stored_sha256": "05632bf152e87dc38adac32bf9cdd9e7c5984730a312ceb106868fdb827f9292",
+       "decoded_sha256": "1a8bdb97073a1cce73efc0add511ebf39bb056ac33de6a745ea213a3c05515c7"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/66/1184",
+      "sha256": "2f9464472285477eb7de47de04d460c41bb9486cb58a965a8d07e365f83971e4",
+      "verified_orcids": [
+       "0000-0002-1148-1562"
+      ]
+     }
+    ]
+   }
+  },
+  "Georgios Smaragdakis": {
+   "openalex": [
+    "https://openalex.org/A5005247877"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/staff/g.smaragdakis/",
+      "sha256": "fc3f4adf685a702d9ed782a595546987735f3c40ed85102a1cc276a98edf5db9",
+      "quote": "Prof.dr. G. Smaragdakis PhD",
+      "observed": "2026-12-11T23:52:38"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A data-driven analysis of infostealer malware victims",
+       "url": "https://research.tudelft.nl/en/publications/3cb48f96-bb62-41cc-89c1-13d1df38982c"
+      },
+      "work_id": "https://openalex.org/W7214227785",
+      "title": "A Data-Driven Analysis of Infostealer Malware Victims",
+      "doi": "https://doi.org/10.5281/zenodo.22655143",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Smaragdakis, Georgios",
+      "original_source": {
+       "year": 2025,
+       "page": 46,
+       "stored_sha256": "4366fc8e1ccfc43c09591a058edc382866bd2cc4efd7f1c2603998f9974aa1eb",
+       "decoded_sha256": "479fb30beb206904696d0ec4e6175410b9300fb6f69c033b34856e8fe791fe31"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Policy-Based Conjunctive Scheme for Digital Forgetting of Co-Owned Data",
+       "url": "https://research.tudelft.nl/en/publications/02e3855f-36cd-4ead-a976-05eae78ac211"
+      },
+      "work_id": "https://openalex.org/W7155162244",
+      "title": "A Policy-Based Conjunctive Scheme for Digital Forgetting of Co-Owned Data",
+      "doi": "https://doi.org/10.1145/3811817",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 17,
+       "stored_sha256": "24736900f8944b398adb9ca7a1d65f940423d737da2016429f01e6956211c845",
+       "decoded_sha256": "eb7a5323be43af2a0e90ab23a7fc3b2a629b3c131b53fa48466663d543142883"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Detecting IPv4 Subnets in the Wild",
+       "url": "https://research.tudelft.nl/en/publications/4d692895-9851-47e9-9a85-52438071b3c4"
+      },
+      "work_id": "https://openalex.org/W7169774354",
+      "title": "Detecting IPv4 Subnets in the Wild",
+      "doi": "https://doi.org/10.1145/3822163.3827935",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 30,
+       "stored_sha256": "90839b4d6aca4fe14f7d7606b172cb74f2988f6c44aa12d005d2ed436902691c",
+       "decoded_sha256": "44445dfadd6e154522cc08fbe6b756f41fe32800230c74ebdaad15e9fe6103e5"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A data-driven analysis of infostealer malware victims",
+       "url": "https://research.tudelft.nl/en/publications/3cb48f96-bb62-41cc-89c1-13d1df38982c"
+      },
+      "work_id": "https://openalex.org/W7214200148",
+      "title": "A data-driven analysis of infostealer malware victims",
+      "doi": "https://doi.org/10.1016/j.cose.2026.105176",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 39,
+       "stored_sha256": "c42b1bc8a582eb523f7b56cb4abb8958acd8e503fef5ed79f11050e13759b6e6",
+       "decoded_sha256": "6d73ed8fc9b143902acf143601f781c673f3cb93bcf23b7a6c6181f0b1b0a38f"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Investigating Next.js React2Shell Exploitation",
+       "url": "https://research.tudelft.nl/en/publications/1de4daee-5cbe-4b88-b700-5f65d2d7a21e"
+      },
+      "work_id": "https://openalex.org/W7214669238",
+      "title": "Investigating Next.js React2Shell Exploitation",
+      "doi": "https://doi.org/10.1145/3777912.3839802",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 39,
+       "stored_sha256": "c42b1bc8a582eb523f7b56cb4abb8958acd8e503fef5ed79f11050e13759b6e6",
+       "decoded_sha256": "6d73ed8fc9b143902acf143601f781c673f3cb93bcf23b7a6c6181f0b1b0a38f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/88/6355"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/staff/g.smaragdakis/",
+      "sha256": "fc3f4adf685a702d9ed782a595546987735f3c40ed85102a1cc276a98edf5db9",
+      "quote": "Prof.dr. G. Smaragdakis PhD",
+      "observed": "2026-12-11T23:52:38"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A data-driven analysis of infostealer malware victims",
+       "url": "https://research.tudelft.nl/en/publications/3cb48f96-bb62-41cc-89c1-13d1df38982c"
+      },
+      "work_id": "https://openalex.org/W7214227785",
+      "title": "A Data-Driven Analysis of Infostealer Malware Victims",
+      "doi": "https://doi.org/10.5281/zenodo.22655143",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Smaragdakis, Georgios",
+      "original_source": {
+       "year": 2025,
+       "page": 46,
+       "stored_sha256": "4366fc8e1ccfc43c09591a058edc382866bd2cc4efd7f1c2603998f9974aa1eb",
+       "decoded_sha256": "479fb30beb206904696d0ec4e6175410b9300fb6f69c033b34856e8fe791fe31"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Policy-Based Conjunctive Scheme for Digital Forgetting of Co-Owned Data",
+       "url": "https://research.tudelft.nl/en/publications/02e3855f-36cd-4ead-a976-05eae78ac211"
+      },
+      "work_id": "https://openalex.org/W7155162244",
+      "title": "A Policy-Based Conjunctive Scheme for Digital Forgetting of Co-Owned Data",
+      "doi": "https://doi.org/10.1145/3811817",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 17,
+       "stored_sha256": "24736900f8944b398adb9ca7a1d65f940423d737da2016429f01e6956211c845",
+       "decoded_sha256": "eb7a5323be43af2a0e90ab23a7fc3b2a629b3c131b53fa48466663d543142883"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Detecting IPv4 Subnets in the Wild",
+       "url": "https://research.tudelft.nl/en/publications/4d692895-9851-47e9-9a85-52438071b3c4"
+      },
+      "work_id": "https://openalex.org/W7169774354",
+      "title": "Detecting IPv4 Subnets in the Wild",
+      "doi": "https://doi.org/10.1145/3822163.3827935",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 30,
+       "stored_sha256": "90839b4d6aca4fe14f7d7606b172cb74f2988f6c44aa12d005d2ed436902691c",
+       "decoded_sha256": "44445dfadd6e154522cc08fbe6b756f41fe32800230c74ebdaad15e9fe6103e5"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A data-driven analysis of infostealer malware victims",
+       "url": "https://research.tudelft.nl/en/publications/3cb48f96-bb62-41cc-89c1-13d1df38982c"
+      },
+      "work_id": "https://openalex.org/W7214200148",
+      "title": "A data-driven analysis of infostealer malware victims",
+      "doi": "https://doi.org/10.1016/j.cose.2026.105176",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 39,
+       "stored_sha256": "c42b1bc8a582eb523f7b56cb4abb8958acd8e503fef5ed79f11050e13759b6e6",
+       "decoded_sha256": "6d73ed8fc9b143902acf143601f781c673f3cb93bcf23b7a6c6181f0b1b0a38f"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Investigating Next.js React2Shell Exploitation",
+       "url": "https://research.tudelft.nl/en/publications/1de4daee-5cbe-4b88-b700-5f65d2d7a21e"
+      },
+      "work_id": "https://openalex.org/W7214669238",
+      "title": "Investigating Next.js React2Shell Exploitation",
+      "doi": "https://doi.org/10.1145/3777912.3839802",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005247877",
+       "display_name": "Georgios Smaragdakis",
+       "orcid": "https://orcid.org/0000-0002-4127-3617"
+      },
+      "raw_author_name": "Georgios Smaragdakis",
+      "original_source": {
+       "year": 2026,
+       "page": 39,
+       "stored_sha256": "c42b1bc8a582eb523f7b56cb4abb8958acd8e503fef5ed79f11050e13759b6e6",
+       "decoded_sha256": "6d73ed8fc9b143902acf143601f781c673f3cb93bcf23b7a6c6181f0b1b0a38f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/88/6355",
+      "sha256": "6eb54b838923b0e5efacedb2218f5ca9ed14183ee7c16110bde35b7875c7aaff",
+      "verified_orcids": [
+       "0000-0002-4127-3617"
+      ]
+     }
+    ]
+   }
+  },
+  "Arie van Deursen": {
+   "openalex": [
+    "https://openalex.org/A5090401584"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/staff/arie.vandeursen/",
+      "sha256": "163404996d9e9baedfae0b0f1274edf30db001dee36b8f960d3d1fc5aaf60d41",
+      "quote": "Prof.dr. A. van Deursen",
+      "observed": "2026-12-11T23:52:41"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W4287991948",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.4230/lipics.esem.2026.13",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 0,
+       "stored_sha256": "b9688e0b1fe37e19cf2b7fd85378f156b1030e45bab25a970ed11886aadc1f75",
+       "decoded_sha256": "3fbfe2f15545b1ed0d00ddb443788e96bbbc8365391db6ff523c5df9e492b617"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Counterfactual Training: Teaching Models Plausible and Actionable Explanations",
+       "url": "https://research.tudelft.nl/en/publications/bfbc95ad-02e1-4be4-9417-4c38fa156ad6"
+      },
+      "work_id": "https://openalex.org/W7125490238",
+      "title": "Counterfactual Training: Teaching Models Plausible and Actionable Explanations",
+      "doi": "https://doi.org/10.1109/satml68715.2026.00018",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "Arie Van Deursen",
+      "original_source": {
+       "year": 2026,
+       "page": 3,
+       "stored_sha256": "f0a5f5ce447edbcf2a51a6ffa061ed1ceaeb218c87cf95bd9dd4cefaaa6f6253",
+       "decoded_sha256": "f381d3b98afdc799806498858485c4fc8d73959cec02c838f2cf95dad564c5fe"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Automated Attention Pattern Discovery at Scale in Large Language Models",
+       "url": "https://research.tudelft.nl/en/publications/cbf3a32e-365b-4969-a3ee-6bf0c32bd4af"
+      },
+      "work_id": "https://openalex.org/W7151545533",
+      "title": "Automated Attention Pattern Discovery at Scale in Large Language Models",
+      "doi": "https://doi.org/10.48550/arxiv.2604.03764",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 15,
+       "stored_sha256": "c8854b1ebb76818d174e2fe4ec6b836af29f1b3580a83bf891ec7daa57846686",
+       "decoded_sha256": "a30a985bb6e58b2ab18d1e47da7151e0730c7cd48a7fea53f8ae75d021c1ee93"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7155212644",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": "https://doi.org/10.48550/arxiv.2604.19354",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 18,
+       "stored_sha256": "46c78a880d196a732929b34e492da5830eef3df78739bd2a412647af90920b5e",
+       "decoded_sha256": "cb04649fff6f7546b459eb8959d268fde31556b11a43a13533f62f6eed010025"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7155451781",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 18,
+       "stored_sha256": "46c78a880d196a732929b34e492da5830eef3df78739bd2a412647af90920b5e",
+       "decoded_sha256": "cb04649fff6f7546b459eb8959d268fde31556b11a43a13533f62f6eed010025"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7167415300",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": "https://doi.org/10.1145/3805760.3814926",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "Arie van Deursen",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W7213998001",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.48550/arxiv.2609.22912",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 38,
+       "stored_sha256": "5adef7948f13c53689e6b9a0afa388f3409c2d20788729f4029133f8c263e49a",
+       "decoded_sha256": "ee09b95f7d4a954cb4f1c7f29bbdcfd8ef4150fe3e19ee09ef20ab500667886d"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/d/ArievanDeursen"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/staff/arie.vandeursen/",
+      "sha256": "163404996d9e9baedfae0b0f1274edf30db001dee36b8f960d3d1fc5aaf60d41",
+      "quote": "Prof.dr. A. van Deursen",
+      "observed": "2026-12-11T23:52:41"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W4287991948",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.4230/lipics.esem.2026.13",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 0,
+       "stored_sha256": "b9688e0b1fe37e19cf2b7fd85378f156b1030e45bab25a970ed11886aadc1f75",
+       "decoded_sha256": "3fbfe2f15545b1ed0d00ddb443788e96bbbc8365391db6ff523c5df9e492b617"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Counterfactual Training: Teaching Models Plausible and Actionable Explanations",
+       "url": "https://research.tudelft.nl/en/publications/bfbc95ad-02e1-4be4-9417-4c38fa156ad6"
+      },
+      "work_id": "https://openalex.org/W7125490238",
+      "title": "Counterfactual Training: Teaching Models Plausible and Actionable Explanations",
+      "doi": "https://doi.org/10.1109/satml68715.2026.00018",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "Arie Van Deursen",
+      "original_source": {
+       "year": 2026,
+       "page": 3,
+       "stored_sha256": "f0a5f5ce447edbcf2a51a6ffa061ed1ceaeb218c87cf95bd9dd4cefaaa6f6253",
+       "decoded_sha256": "f381d3b98afdc799806498858485c4fc8d73959cec02c838f2cf95dad564c5fe"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Automated Attention Pattern Discovery at Scale in Large Language Models",
+       "url": "https://research.tudelft.nl/en/publications/cbf3a32e-365b-4969-a3ee-6bf0c32bd4af"
+      },
+      "work_id": "https://openalex.org/W7151545533",
+      "title": "Automated Attention Pattern Discovery at Scale in Large Language Models",
+      "doi": "https://doi.org/10.48550/arxiv.2604.03764",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 15,
+       "stored_sha256": "c8854b1ebb76818d174e2fe4ec6b836af29f1b3580a83bf891ec7daa57846686",
+       "decoded_sha256": "a30a985bb6e58b2ab18d1e47da7151e0730c7cd48a7fea53f8ae75d021c1ee93"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7155212644",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": "https://doi.org/10.48550/arxiv.2604.19354",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 18,
+       "stored_sha256": "46c78a880d196a732929b34e492da5830eef3df78739bd2a412647af90920b5e",
+       "decoded_sha256": "cb04649fff6f7546b459eb8959d268fde31556b11a43a13533f62f6eed010025"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7155451781",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 18,
+       "stored_sha256": "46c78a880d196a732929b34e492da5830eef3df78739bd2a412647af90920b5e",
+       "decoded_sha256": "cb04649fff6f7546b459eb8959d268fde31556b11a43a13533f62f6eed010025"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+       "url": "https://research.tudelft.nl/en/publications/003f0bfd-d273-4aae-9ea5-7eb16b335211"
+      },
+      "work_id": "https://openalex.org/W7167415300",
+      "title": "Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture the Flag Challenges",
+      "doi": "https://doi.org/10.1145/3805760.3814926",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "Arie van Deursen",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W7213998001",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.48550/arxiv.2609.22912",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5090401584",
+       "display_name": "Arie van Deursen",
+       "orcid": "https://orcid.org/0000-0003-4850-3312"
+      },
+      "raw_author_name": "van Deursen, Arie",
+      "original_source": {
+       "year": 2026,
+       "page": 38,
+       "stored_sha256": "5adef7948f13c53689e6b9a0afa388f3409c2d20788729f4029133f8c263e49a",
+       "decoded_sha256": "ee09b95f7d4a954cb4f1c7f29bbdcfd8ef4150fe3e19ee09ef20ab500667886d"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/d/ArievanDeursen",
+      "sha256": "e9c67be2d6be7da5fe253f2972b255a4a51ddf100e31aad7602c612bb07e7763",
+      "verified_orcids": [
+       "0000-0003-4850-3312"
+      ]
+     }
+    ]
+   }
+  },
+  "Diomidis Spinellis": {
+   "openalex": [
+    "https://openalex.org/A5021948425"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/d.spinellis/",
+      "sha256": "84dc330661a7b270740bab9dd2363afe65bc02529013e7873c75174b609f5675",
+      "quote": "Prof.dr.ir. D. (Diomidis) Spinellis PhD",
+      "observed": "2026-12-11T23:52:45"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W4287991948",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.4230/lipics.esem.2026.13",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5021948425",
+       "display_name": "Diomidis D. Spinellis",
+       "orcid": "https://orcid.org/0000-0003-4231-1897"
+      },
+      "raw_author_name": "Spinellis, Diomidis",
+      "original_source": {
+       "year": 2026,
+       "page": 0,
+       "stored_sha256": "b9688e0b1fe37e19cf2b7fd85378f156b1030e45bab25a970ed11886aadc1f75",
+       "decoded_sha256": "3fbfe2f15545b1ed0d00ddb443788e96bbbc8365391db6ff523c5df9e492b617"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+       "url": "https://research.tudelft.nl/en/publications/b3c754e9-eb81-438f-af38-97aecccac5b5"
+      },
+      "work_id": "https://openalex.org/W7147382268",
+      "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+      "doi": "https://doi.org/10.48550/arxiv.2603.29668",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5021948425",
+       "display_name": "Diomidis D. Spinellis",
+       "orcid": "https://orcid.org/0000-0003-4231-1897"
+      },
+      "raw_author_name": "Spinellis, Diomidis",
+      "original_source": {
+       "year": 2026,
+       "page": 14,
+       "stored_sha256": "cafc843ade0446a062648947874a00981eb5d3ea4ab5591ed61b0050e19dedce",
+       "decoded_sha256": "b39f46e6d2c481b2837d122ac57dff777d0fcb7daa7d6a12b9688af240807de2"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+       "url": "https://research.tudelft.nl/en/publications/b3c754e9-eb81-438f-af38-97aecccac5b5"
+      },
+      "work_id": "https://openalex.org/W7148178397",
+      "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+      "doi": null,
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5021948425",
+       "display_name": "Diomidis D. Spinellis",
+       "orcid": "https://orcid.org/0000-0003-4231-1897"
+      },
+      "raw_author_name": "Spinellis, Diomidis",
+      "original_source": {
+       "year": 2026,
+       "page": 14,
+       "stored_sha256": "cafc843ade0446a062648947874a00981eb5d3ea4ab5591ed61b0050e19dedce",
+       "decoded_sha256": "b39f46e6d2c481b2837d122ac57dff777d0fcb7daa7d6a12b9688af240807de2"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+       "url": "https://research.tudelft.nl/en/publications/b3c754e9-eb81-438f-af38-97aecccac5b5"
+      },
+      "work_id": "https://openalex.org/W7164051359",
+      "title": "An Empirical Comparison of Security and Privacy Characteristics of Android Messaging Apps",
+      "doi": "https://doi.org/10.1145/3748522.3779858",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5021948425",
+       "display_name": "Diomidis D. Spinellis",
+       "orcid": "https://orcid.org/0000-0003-4231-1897"
+      },
+      "raw_author_name": "Diomidis Spinellis",
+      "original_source": {
+       "year": 2026,
+       "page": 24,
+       "stored_sha256": "8f8fcb43245fa10a4d488fd4ed8bb92e9c627e6ac8e8536a1cd18207c983c7e0",
+       "decoded_sha256": "b114d2fc666c31557c55823993be9f8406561bd89c79756527c5d8e4f58c1db2"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+       "url": "https://research.tudelft.nl/en/publications/9d53afbd-0de0-4df1-ad9e-712f4f392088"
+      },
+      "work_id": "https://openalex.org/W7213998001",
+      "title": "Characterizing Feedback Statements in Machine Learning Jupyter Notebooks",
+      "doi": "https://doi.org/10.48550/arxiv.2609.22912",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5021948425",
+       "display_name": "Diomidis D. Spinellis",
+       "orcid": "https://orcid.org/0000-0003-4231-1897"
+      },
+      "raw_author_name": "Spinellis, Diomidis",
+      "original_source": {
+       "year": 2026,
+       "page": 38,
+       "stored_sha256": "5adef7948f13c53689e6b9a0afa388f3409c2d20788729f4029133f8c263e49a",
+       "decoded_sha256": "ee09b95f7d4a954cb4f1c7f29bbdcfd8ef4150fe3e19ee09ef20ab500667886d"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Stephanie Wehner": {
+   "openalex": [
+    "https://openalex.org/A5056296011"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/s.d.c.wehner/",
+      "sha256": "5b2d9af262ccc012936ca40bd152b91bef5ecf5a0a42f792728a24bd3b2383a2",
+      "quote": "Prof.dr. S.D.C. Wehner",
+      "observed": "2026-12-11T23:52:47"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Quantum strategies to overcome classical multiplexing limits",
+       "url": "https://research.tudelft.nl/en/publications/4109a79b-8401-4958-b4f7-3f02f10230b9"
+      },
+      "work_id": "https://openalex.org/W4414981845",
+      "title": "Quantum strategies to overcome classical multiplexing limits",
+      "doi": "https://doi.org/10.1103/dp67-q1xt",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie D. C. Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 0,
+       "stored_sha256": "b9688e0b1fe37e19cf2b7fd85378f156b1030e45bab25a970ed11886aadc1f75",
+       "decoded_sha256": "3fbfe2f15545b1ed0d00ddb443788e96bbbc8365391db6ff523c5df9e492b617"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Entanglement buffering with multiple quantum memories",
+       "url": "https://research.tudelft.nl/en/publications/234c3bf2-48c3-40bd-ab77-8ad5ef654e0a"
+      },
+      "work_id": "https://openalex.org/W7130707206",
+      "title": "Entanglement buffering with multiple quantum memories",
+      "doi": "https://doi.org/10.1038/s41534-025-01161-3",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 8,
+       "stored_sha256": "0e3f02d748b3477da00d7d3dafbb76a49aa8faa29672bdfd66c54db98e4fcfa3",
+       "decoded_sha256": "33d8dfc78f3571d9a3dbf88a11a464f0ac6341b07a978bcc2dd18369e79f6455"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Time/Utility Function for Scheduling Quantum Applications",
+       "url": "https://research.tudelft.nl/en/publications/fe6db5f5-2ed8-4ab5-9874-0bee5a906768"
+      },
+      "work_id": "https://openalex.org/W7160503646",
+      "title": "A Time/Utility Function for Scheduling Quantum Applications",
+      "doi": "https://doi.org/10.1109/qcnc69040.2026.00046",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 19,
+       "stored_sha256": "05cd8bd4d481f0108cada03dcdb3ec973246a22eab5bc111aa5357a5e6b90106",
+       "decoded_sha256": "09a3cb2194b58ad697926aa412cced9a01e49af39d0585d181f4dee9ca8e3ed4"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Entanglement improving coordination in distributed systems",
+       "url": "https://research.tudelft.nl/en/publications/a748132a-6037-4b31-85ec-be09bf612b53"
+      },
+      "work_id": "https://openalex.org/W7161026617",
+      "title": "Entanglement improving coordination in distributed systems",
+      "doi": "https://doi.org/10.1103/3328-dwtb",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 20,
+       "stored_sha256": "c5dd9b71cf9c003a9ecb9e103660d5d6652a6c42877676d6e45a1e97ae651297",
+       "decoded_sha256": "4b2366b41544f05fe2189437d0e29e0db75e786b4295cfff2f04d0b7394ff2be"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Multi-Level Compiler Pipeline for Qoala Quantum Internet Programs",
+       "url": "https://research.tudelft.nl/en/publications/11ee7c49-9708-42b9-8736-bb181bbfe333"
+      },
+      "work_id": "https://openalex.org/W7204477821",
+      "title": "A Multi-Level Compiler Pipeline for Qoala Quantum Internet Programs",
+      "doi": "https://doi.org/10.1109/qsw72780.2026.00012",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 35,
+       "stored_sha256": "65a4ef795c9896de3bd288dccec19965c7d30e98384329cebfb81654453e0c93",
+       "decoded_sha256": "73e04d8058340fecee9910180b521897758796551ceef43a8c8ebf571702d89f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/89/5916"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/s.d.c.wehner/",
+      "sha256": "5b2d9af262ccc012936ca40bd152b91bef5ecf5a0a42f792728a24bd3b2383a2",
+      "quote": "Prof.dr. S.D.C. Wehner",
+      "observed": "2026-12-11T23:52:47"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Quantum strategies to overcome classical multiplexing limits",
+       "url": "https://research.tudelft.nl/en/publications/4109a79b-8401-4958-b4f7-3f02f10230b9"
+      },
+      "work_id": "https://openalex.org/W4414981845",
+      "title": "Quantum strategies to overcome classical multiplexing limits",
+      "doi": "https://doi.org/10.1103/dp67-q1xt",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie D. C. Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 0,
+       "stored_sha256": "b9688e0b1fe37e19cf2b7fd85378f156b1030e45bab25a970ed11886aadc1f75",
+       "decoded_sha256": "3fbfe2f15545b1ed0d00ddb443788e96bbbc8365391db6ff523c5df9e492b617"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Entanglement buffering with multiple quantum memories",
+       "url": "https://research.tudelft.nl/en/publications/234c3bf2-48c3-40bd-ab77-8ad5ef654e0a"
+      },
+      "work_id": "https://openalex.org/W7130707206",
+      "title": "Entanglement buffering with multiple quantum memories",
+      "doi": "https://doi.org/10.1038/s41534-025-01161-3",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 8,
+       "stored_sha256": "0e3f02d748b3477da00d7d3dafbb76a49aa8faa29672bdfd66c54db98e4fcfa3",
+       "decoded_sha256": "33d8dfc78f3571d9a3dbf88a11a464f0ac6341b07a978bcc2dd18369e79f6455"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Time/Utility Function for Scheduling Quantum Applications",
+       "url": "https://research.tudelft.nl/en/publications/fe6db5f5-2ed8-4ab5-9874-0bee5a906768"
+      },
+      "work_id": "https://openalex.org/W7160503646",
+      "title": "A Time/Utility Function for Scheduling Quantum Applications",
+      "doi": "https://doi.org/10.1109/qcnc69040.2026.00046",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 19,
+       "stored_sha256": "05cd8bd4d481f0108cada03dcdb3ec973246a22eab5bc111aa5357a5e6b90106",
+       "decoded_sha256": "09a3cb2194b58ad697926aa412cced9a01e49af39d0585d181f4dee9ca8e3ed4"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Entanglement improving coordination in distributed systems",
+       "url": "https://research.tudelft.nl/en/publications/a748132a-6037-4b31-85ec-be09bf612b53"
+      },
+      "work_id": "https://openalex.org/W7161026617",
+      "title": "Entanglement improving coordination in distributed systems",
+      "doi": "https://doi.org/10.1103/3328-dwtb",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 20,
+       "stored_sha256": "c5dd9b71cf9c003a9ecb9e103660d5d6652a6c42877676d6e45a1e97ae651297",
+       "decoded_sha256": "4b2366b41544f05fe2189437d0e29e0db75e786b4295cfff2f04d0b7394ff2be"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A Multi-Level Compiler Pipeline for Qoala Quantum Internet Programs",
+       "url": "https://research.tudelft.nl/en/publications/11ee7c49-9708-42b9-8736-bb181bbfe333"
+      },
+      "work_id": "https://openalex.org/W7204477821",
+      "title": "A Multi-Level Compiler Pipeline for Qoala Quantum Internet Programs",
+      "doi": "https://doi.org/10.1109/qsw72780.2026.00012",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5056296011",
+       "display_name": "Stephanie Wehner",
+       "orcid": "https://orcid.org/0000-0002-8433-0730"
+      },
+      "raw_author_name": "Stephanie Wehner",
+      "original_source": {
+       "year": 2026,
+       "page": 35,
+       "stored_sha256": "65a4ef795c9896de3bd288dccec19965c7d30e98384329cebfb81654453e0c93",
+       "decoded_sha256": "73e04d8058340fecee9910180b521897758796551ceef43a8c8ebf571702d89f"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/89/5916",
+      "sha256": "5c6eea35a23ea1f37c347765507a1cc143367ab53653b7f6d0f3096ffcc516f4",
+      "verified_orcids": [
+       "0000-0002-8433-0730"
+      ]
+     }
+    ]
+   }
+  },
+  "Andy Zaidman": {
+   "openalex": [
+    "https://openalex.org/A5046237164"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/a.e.zaidman/",
+      "sha256": "1f0d19f6fae3728cb6c2c071264ce078ab3184b6cabb0d776d9207b891c1fe8d",
+      "quote": "Prof.dr. A.E. (Andy) Zaidman",
+      "observed": "2026-12-11T23:52:50"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Does One Ci-Ze Fit All? How Continuous Integration Performs in Different Contexts",
+       "url": "https://research.tudelft.nl/en/publications/66b2022d-7a24-420b-a315-72ec59ce4661"
+      },
+      "work_id": "https://openalex.org/W7167014814",
+      "title": "Does One Ci-Ze Fit All? How Continuous Integration Performs in Different Contexts",
+      "doi": "https://doi.org/10.1109/saner67736.2026.00060",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5046237164",
+       "display_name": "Andy Zaidman",
+       "orcid": "https://orcid.org/0000-0003-2413-3935"
+      },
+      "raw_author_name": "Andy Zaidman",
+      "original_source": {
+       "year": 2026,
+       "page": 27,
+       "stored_sha256": "6c25b58635708bd50b6f19ab66b10b38b1d6289183dff5f22219fc1112f8465d",
+       "decoded_sha256": "a5b9c6ce84ab1632720e7c3b265bbe5e3ec65f80817f4e0cc3bd7e40af4f2648"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Can LLMs Make Software Testing Greener? An Empirical Study on JUnit Test Energy Reengineering",
+       "url": "https://research.tudelft.nl/en/publications/01bab60c-5bfc-4b06-9a26-1e964d49f220"
+      },
+      "work_id": "https://openalex.org/W7169562851",
+      "title": "Can LLMs Make Software Testing Greener? An Empirical Study on JUnit Test Energy Reengineering",
+      "doi": "https://doi.org/10.1145/3803437.3805600",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5046237164",
+       "display_name": "Andy Zaidman",
+       "orcid": "https://orcid.org/0000-0003-2413-3935"
+      },
+      "raw_author_name": "Andy Zaidman",
+      "original_source": {
+       "year": 2026,
+       "page": 30,
+       "stored_sha256": "90839b4d6aca4fe14f7d7606b172cb74f2988f6c44aa12d005d2ed436902691c",
+       "decoded_sha256": "44445dfadd6e154522cc08fbe6b756f41fe32800230c74ebdaad15e9fe6103e5"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/68/6471"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/a.e.zaidman/",
+      "sha256": "1f0d19f6fae3728cb6c2c071264ce078ab3184b6cabb0d776d9207b891c1fe8d",
+      "quote": "Prof.dr. A.E. (Andy) Zaidman",
+      "observed": "2026-12-11T23:52:50"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Does One Ci-Ze Fit All? How Continuous Integration Performs in Different Contexts",
+       "url": "https://research.tudelft.nl/en/publications/66b2022d-7a24-420b-a315-72ec59ce4661"
+      },
+      "work_id": "https://openalex.org/W7167014814",
+      "title": "Does One Ci-Ze Fit All? How Continuous Integration Performs in Different Contexts",
+      "doi": "https://doi.org/10.1109/saner67736.2026.00060",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5046237164",
+       "display_name": "Andy Zaidman",
+       "orcid": "https://orcid.org/0000-0003-2413-3935"
+      },
+      "raw_author_name": "Andy Zaidman",
+      "original_source": {
+       "year": 2026,
+       "page": 27,
+       "stored_sha256": "6c25b58635708bd50b6f19ab66b10b38b1d6289183dff5f22219fc1112f8465d",
+       "decoded_sha256": "a5b9c6ce84ab1632720e7c3b265bbe5e3ec65f80817f4e0cc3bd7e40af4f2648"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Can LLMs Make Software Testing Greener? An Empirical Study on JUnit Test Energy Reengineering",
+       "url": "https://research.tudelft.nl/en/publications/01bab60c-5bfc-4b06-9a26-1e964d49f220"
+      },
+      "work_id": "https://openalex.org/W7169562851",
+      "title": "Can LLMs Make Software Testing Greener? An Empirical Study on JUnit Test Energy Reengineering",
+      "doi": "https://doi.org/10.1145/3803437.3805600",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5046237164",
+       "display_name": "Andy Zaidman",
+       "orcid": "https://orcid.org/0000-0003-2413-3935"
+      },
+      "raw_author_name": "Andy Zaidman",
+      "original_source": {
+       "year": 2026,
+       "page": 30,
+       "stored_sha256": "90839b4d6aca4fe14f7d7606b172cb74f2988f6c44aa12d005d2ed436902691c",
+       "decoded_sha256": "44445dfadd6e154522cc08fbe6b756f41fe32800230c74ebdaad15e9fe6103e5"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/68/6471",
+      "sha256": "9e60963a4c51fb7ea6c5e6f57e895e2afd00572d22e5d594fdb867a46a5559b8",
+      "verified_orcids": [
+       "0000-0003-2413-3935"
+      ]
+     }
+    ]
+   }
+  },
+  "Han La Poutré": {
+   "openalex": [
+    "https://openalex.org/A5064781958"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/j.a.lapoutre/",
+      "sha256": "ebc337cfd984885997ad11f24c3c780b303ad04203ed231d4c4006ef66347984",
+      "quote": "Prof.dr.ir. J.A. la Poutré",
+      "observed": "2026-12-11T23:35:55"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Fairness vsWelfare",
+       "url": "https://research.tudelft.nl/en/publications/56377cd2-dae2-410d-b337-990d6a960941"
+      },
+      "work_id": "https://openalex.org/W4283270337",
+      "title": "Fairness vs welfare",
+      "doi": "https://doi.org/10.1145/3538637.3538843",
+      "year": 2022,
+      "exact_author": {
+       "id": "https://openalex.org/A5064781958",
+       "display_name": "Han La Poutré",
+       "orcid": "https://orcid.org/0009-0005-6767-4688"
+      },
+      "raw_author_name": "Han La Poutré",
+      "original_source": {
+       "year": 2022,
+       "page": 16,
+       "stored_sha256": "bf69e5fa538d31be43503db84fa9ccfdb16e3de8f470e46576e8007e15136341",
+       "decoded_sha256": "82c6c54a8c3e968a0350a1bfe3250c481aaede631bd170d43bc226169619f4b0"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Fair Pricing for Time-Flexible Smart Energy Markets",
+       "url": "https://research.tudelft.nl/en/publications/d8574373-6d2b-49b6-873a-9b92248aa182"
+      },
+      "work_id": "https://openalex.org/W7124260252",
+      "title": "Fair Pricing for Time-Flexible Smart Energy Markets",
+      "doi": "https://doi.org/10.65109/ubni6551",
+      "year": 2023,
+      "exact_author": {
+       "id": "https://openalex.org/A5064781958",
+       "display_name": "Han La Poutré",
+       "orcid": "https://orcid.org/0009-0005-6767-4688"
+      },
+      "raw_author_name": "Han La Poutré",
+      "original_source": {
+       "year": 2023,
+       "page": 46,
+       "stored_sha256": "25aa73fb416de3060c78f9ffb5a3a3d4cb053dd036b442cac5f5de7d30b2d956",
+       "decoded_sha256": "c61ada7bdf572244adf464d68a88a69efe572e8fe47d37acdca06ec61542b06a"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Incentives for Accurate Energy Predictions: How to Reduce Epistemic Uncertainty",
+       "url": "https://research.tudelft.nl/en/publications/24b84ed7-cd94-4a7f-ad63-fdb95b29623d"
+      },
+      "work_id": "https://openalex.org/W4400446293",
+      "title": "Incentives for Accurate Energy Predictions: How to Reduce Epistemic Uncertainty",
+      "doi": "https://doi.org/10.1145/3632775.3661956",
+      "year": 2024,
+      "exact_author": {
+       "id": "https://openalex.org/A5064781958",
+       "display_name": "Han La Poutré",
+       "orcid": "https://orcid.org/0009-0005-6767-4688"
+      },
+      "raw_author_name": "Han La Poutré",
+      "original_source": {
+       "year": 2024,
+       "page": 21,
+       "stored_sha256": "19f9058ccf61cd043f3781f006a147fa4d1dddb9219b0176b98f5a7285f87ddb",
+       "decoded_sha256": "179fcead65d024c221e93bb80bccea2c876679a5f057e232b2fc92bc194a8a31"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Game-Theoretical Modeling of Sequential Topology Attacks in Radially Operated Distribution Networks",
+       "url": "https://research.tudelft.nl/en/publications/45987a1e-9afd-4abe-989f-b6a336bfc71d"
+      },
+      "work_id": "https://openalex.org/W4414957118",
+      "title": "Game-Theoretical Modeling of Sequential Topology Attacks in Radially Operated Distribution Networks",
+      "doi": "https://doi.org/10.1109/powertech59965.2025.11180498",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5064781958",
+       "display_name": "Han La Poutré",
+       "orcid": "https://orcid.org/0009-0005-6767-4688"
+      },
+      "raw_author_name": "Han La Poutré",
+      "original_source": {
+       "year": 2025,
+       "page": 29,
+       "stored_sha256": "065cb11564cdea4b605c82aac18ca3cba03839a2ec8e7c3a4b3c1dee852a3d3f",
+       "decoded_sha256": "80962d5782c3abc9ff059082f026803e1dee312a4541366e47285fda224393e9"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Kofi A. A. Makinwa": {
+   "openalex": [
+    "https://openalex.org/A5029302924"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/k.a.a.makinwa/",
+      "sha256": "98100a77eb97ae8fd6fdadff4d385ee3ef5fd019c7f599bd3d7ac0441e9b1127",
+      "quote": "Prof.dr. K.A.A. Makinwa",
+      "observed": "2026-12-11T23:36:01"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A Fill-In Technique for Robust IMD Suppression in Chopper Amplifiers",
+       "url": "https://research.tudelft.nl/en/publications/fc0cebf3-01a6-4f77-8b29-0e376bb73d6a"
+      },
+      "work_id": "https://openalex.org/W3198313030",
+      "title": "A Fill-In Technique for Robust IMD Suppression in Chopper Amplifiers",
+      "doi": "https://doi.org/10.1007/978-3-032-21245-0_9",
+      "year": 2021,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi A. A. Makinwa",
+      "original_source": {
+       "year": 2021,
+       "page": 23,
+       "stored_sha256": "8436e8e240b62c6d2e1fd15b87f3fea2a9f12dc57042851938aae988abd94937",
+       "decoded_sha256": "0796dc214669fa657df3222ee5dae4ea35576bfc6c68fb878a429309b7ea4c83"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Aging-Robust 32MHz RC Frequency Reference With 0.4ppm Allan Deviation and ±1550ppm Inaccuracy From -40°C to 125°C After a 1-Point Trim",
+       "url": "https://research.tudelft.nl/en/publications/f69e6e4f-1b36-4cc5-bb86-4b68353f71ee"
+      },
+      "work_id": "https://openalex.org/W7125931016",
+      "title": "An Aging-Robust 32MHz RC Frequency Reference with 0.4ppm Allan Deviation and ±1550ppm Inaccuracy from -40°C to 125°C after a 1-Point Trim",
+      "doi": "https://doi.org/10.1109/a-sscc67472.2025.11349560",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi. A. A. Makinwa",
+      "original_source": {
+       "year": 2025,
+       "page": 45,
+       "stored_sha256": "380bec65e8c0552c5fd59ea98870c4e33493b619b3fd507e9395872ec615c791",
+       "decoded_sha256": "fa6fc1343efff7e0a910df24dcce3559346be52d5d826f2eaf91bccd8dd9f0bc"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Aging-Robust 32MHz RC Frequency Reference With 0.4ppm Allan Deviation and ±1550ppm Inaccuracy From -40°C to 125°C After a 1-Point Trim",
+       "url": "https://research.tudelft.nl/en/publications/f69e6e4f-1b36-4cc5-bb86-4b68353f71ee"
+      },
+      "work_id": "https://openalex.org/W7128788355",
+      "title": "An Aging-Robust 32-MHz RC Frequency Reference With 0.4-ppm Allan Deviation and ±1550-ppm Inaccuracy From −40 °C to 125 °C After a 1-Point Trim",
+      "doi": "https://doi.org/10.1109/lssc.2026.3664504",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi. A. A. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 6,
+       "stored_sha256": "f1cec3776338740cea3f0a1e71de6b2c48d37c552eedd6d7c9e92528200a1ca4",
+       "decoded_sha256": "ee9a44a8f918c6806c34365777cff2fdfd4e6920d33c533df27ebeda8e3c3726"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A 75nW BJT-Based Temperature Sensor with ±0.1°C Inaccuracy from -40°C to 85°C",
+       "url": "https://research.tudelft.nl/en/publications/9dc5cf51-623d-4a3f-89aa-622073efb1d5"
+      },
+      "work_id": "https://openalex.org/W7167231829",
+      "title": "A 75nW BJT-Based Temperature Sensor with ±0.1°C Inaccuracy from −40°C to 85°C",
+      "doi": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577631",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi A. A. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A MEMS-Based Throughflow Multimodal Sensor Interface IC for Real-Time Fluid Parameter Monitoring",
+       "url": "https://research.tudelft.nl/en/publications/445993f8-40af-4fe6-a30c-2283794a6df4"
+      },
+      "work_id": "https://openalex.org/W7167287490",
+      "title": "A MEMS-Based Throughflow Multimodal Sensor Interface IC for Real-Time Fluid Parameter Monitoring",
+      "doi": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577341",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "K. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   },
+   "dblp": [
+    "https://dblp.org/pid/25/1606"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "owned_primary_publications_to_actual_authorship_ORCID_to_exact_original_DBLP_www",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/k.a.a.makinwa/",
+      "sha256": "98100a77eb97ae8fd6fdadff4d385ee3ef5fd019c7f599bd3d7ac0441e9b1127",
+      "quote": "Prof.dr. K.A.A. Makinwa",
+      "observed": "2026-12-11T23:36:01"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "A Fill-In Technique for Robust IMD Suppression in Chopper Amplifiers",
+       "url": "https://research.tudelft.nl/en/publications/fc0cebf3-01a6-4f77-8b29-0e376bb73d6a"
+      },
+      "work_id": "https://openalex.org/W3198313030",
+      "title": "A Fill-In Technique for Robust IMD Suppression in Chopper Amplifiers",
+      "doi": "https://doi.org/10.1007/978-3-032-21245-0_9",
+      "year": 2021,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi A. A. Makinwa",
+      "original_source": {
+       "year": 2021,
+       "page": 23,
+       "stored_sha256": "8436e8e240b62c6d2e1fd15b87f3fea2a9f12dc57042851938aae988abd94937",
+       "decoded_sha256": "0796dc214669fa657df3222ee5dae4ea35576bfc6c68fb878a429309b7ea4c83"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Aging-Robust 32MHz RC Frequency Reference With 0.4ppm Allan Deviation and ±1550ppm Inaccuracy From -40°C to 125°C After a 1-Point Trim",
+       "url": "https://research.tudelft.nl/en/publications/f69e6e4f-1b36-4cc5-bb86-4b68353f71ee"
+      },
+      "work_id": "https://openalex.org/W7125931016",
+      "title": "An Aging-Robust 32MHz RC Frequency Reference with 0.4ppm Allan Deviation and ±1550ppm Inaccuracy from -40°C to 125°C after a 1-Point Trim",
+      "doi": "https://doi.org/10.1109/a-sscc67472.2025.11349560",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi. A. A. Makinwa",
+      "original_source": {
+       "year": 2025,
+       "page": 45,
+       "stored_sha256": "380bec65e8c0552c5fd59ea98870c4e33493b619b3fd507e9395872ec615c791",
+       "decoded_sha256": "fa6fc1343efff7e0a910df24dcce3559346be52d5d826f2eaf91bccd8dd9f0bc"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "An Aging-Robust 32MHz RC Frequency Reference With 0.4ppm Allan Deviation and ±1550ppm Inaccuracy From -40°C to 125°C After a 1-Point Trim",
+       "url": "https://research.tudelft.nl/en/publications/f69e6e4f-1b36-4cc5-bb86-4b68353f71ee"
+      },
+      "work_id": "https://openalex.org/W7128788355",
+      "title": "An Aging-Robust 32-MHz RC Frequency Reference With 0.4-ppm Allan Deviation and ±1550-ppm Inaccuracy From −40 °C to 125 °C After a 1-Point Trim",
+      "doi": "https://doi.org/10.1109/lssc.2026.3664504",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi. A. A. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 6,
+       "stored_sha256": "f1cec3776338740cea3f0a1e71de6b2c48d37c552eedd6d7c9e92528200a1ca4",
+       "decoded_sha256": "ee9a44a8f918c6806c34365777cff2fdfd4e6920d33c533df27ebeda8e3c3726"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A 75nW BJT-Based Temperature Sensor with ±0.1°C Inaccuracy from -40°C to 85°C",
+       "url": "https://research.tudelft.nl/en/publications/9dc5cf51-623d-4a3f-89aa-622073efb1d5"
+      },
+      "work_id": "https://openalex.org/W7167231829",
+      "title": "A 75nW BJT-Based Temperature Sensor with ±0.1°C Inaccuracy from −40°C to 85°C",
+      "doi": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577631",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "Kofi A. A. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A MEMS-Based Throughflow Multimodal Sensor Interface IC for Real-Time Fluid Parameter Monitoring",
+       "url": "https://research.tudelft.nl/en/publications/445993f8-40af-4fe6-a30c-2283794a6df4"
+      },
+      "work_id": "https://openalex.org/W7167287490",
+      "title": "A MEMS-Based Throughflow Multimodal Sensor Interface IC for Real-Time Fluid Parameter Monitoring",
+      "doi": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577341",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5029302924",
+       "display_name": "Kofi A. A. Makinwa",
+       "orcid": "https://orcid.org/0000-0002-2992-5467"
+      },
+      "raw_author_name": "K. Makinwa",
+      "original_source": {
+       "year": 2026,
+       "page": 28,
+       "stored_sha256": "c65426458094ee6d3df45a2a5a515b3cee0df6c06d1556bb5ae4a019b4676d49",
+       "decoded_sha256": "a2f2b6c8b21be88af2841237d1ea0735af416f55cc6459603fdb5ab1f7d20bb3"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred.",
+    "original_provider_evidence": [
+     {
+      "url": "https://dblp.org/pid/25/1606",
+      "sha256": "9bf9c97fb830e7a52d3c4c63977e46d7087f5bd2359147e2d8c72fe7a1878489",
+      "verified_orcids": [
+       "0000-0002-2992-5467"
+      ]
+     }
+    ]
+   }
+  },
+  "Robert E. Kooij": {
+   "openalex": [
+    "https://openalex.org/A5084761980"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/r.e.kooij/",
+      "sha256": "499911e1f1f37ee9ee71626e2e91533871363dae93344b03d8e6e90500679a14",
+      "quote": "Prof.dr.ir. R.E. Kooij",
+      "observed": "2026-12-11T23:37:18"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "On the Non-Submodularity of the Problem of Adding Links to Minimize the Effective Graph Resistance",
+       "url": "https://research.tudelft.nl/en/publications/9e5440d5-15b5-4dce-8a4c-f3f5f818cd23"
+      },
+      "work_id": "https://openalex.org/W4406188331",
+      "title": "On the non-submodularity of the problem of adding links to minimize the effective graph resistance",
+      "doi": "https://doi.org/10.48550/arxiv.2501.03363",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5084761980",
+       "display_name": "Robert E. Kooij",
+       "orcid": "https://orcid.org/0000-0001-8654-1550"
+      },
+      "raw_author_name": "Kooij, Robert E.",
+      "original_source": {
+       "year": 2025,
+       "page": 0,
+       "stored_sha256": "f815ffefadac8821e97270a01bbb02cefe7bf44139af4f8f28efa88bef6dca2e",
+       "decoded_sha256": "54f2baa6c1e14116d63a492a667d64458bd15b5383098224ee46c0e6c4dc7588"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "Further Exploration of an Upper Bound for Kemeny’s Constant",
+       "url": "https://research.tudelft.nl/en/publications/29b346ca-51b4-440c-8042-733db627a567"
+      },
+      "work_id": "https://openalex.org/W4409167164",
+      "title": "Further Exploration of an Upper Bound for Kemeny’s Constant",
+      "doi": "https://doi.org/10.3390/e27040384",
+      "year": 2025,
+      "exact_author": {
+       "id": "https://openalex.org/A5084761980",
+       "display_name": "Robert E. Kooij",
+       "orcid": "https://orcid.org/0000-0001-8654-1550"
+      },
+      "raw_author_name": "Robert E. Kooij",
+      "original_source": {
+       "year": 2025,
+       "page": 9,
+       "stored_sha256": "2861b075dae027db6b62dfb464bfb8a95d4b415e31e55144b3dd8f5d569b1d47",
+       "decoded_sha256": "ea64ea5b2d59cae5ccfce4747e32cea4fb68065b492c835d7cf977bf82649ea6"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "On the Non-Submodularity of the Problem of Adding Links to Minimize the Effective Graph Resistance",
+       "url": "https://research.tudelft.nl/en/publications/9e5440d5-15b5-4dce-8a4c-f3f5f818cd23"
+      },
+      "work_id": "https://openalex.org/W7140044751",
+      "title": "On the Non-Submodularity of the Problem of Adding Links to Minimize the Effective Graph Resistance",
+      "doi": "https://doi.org/10.7155/jgaa.v30i1.3192",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5084761980",
+       "display_name": "Robert E. Kooij",
+       "orcid": "https://orcid.org/0000-0001-8654-1550"
+      },
+      "raw_author_name": "Robert E. Kooij",
+      "original_source": {
+       "year": 2026,
+       "page": 12,
+       "stored_sha256": "fb8c49a18fddff4c58a21bc9627bd25abe1452df337c040d4d870f5dd50b13fa",
+       "decoded_sha256": "68142fc61af9110b6d052b63b5341f486ca695a334438b6e0b4446b2c6f6548e"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Said Hamdioui": {
+   "openalex": [
+    "https://openalex.org/A5005739146"
+   ],
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_distinct_publications_replayed_to_exact_original_authorships",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering/staff/said-hamdioui",
+      "sha256": "6d941f1220aad8a7567fb64afe3f4372f0778c24b0abc9c97bfc04b88d655dd7",
+      "quote": "Said Hamdioui is Chair Professor of Dependable and Emerging Computer Technologies and Head of the Computer Engineering Laboratory (CE-Lab) at Delft University of Technology (TU Delft, the Netherlands)",
+      "observed": "2026-12-12T00:56:51"
+     }
+    ],
+    "owned_publication_authorship_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "Analysis and Mitigation of IR Drop in Memristor-based AI Hardware Accelerators",
+       "url": "https://research.tudelft.nl/en/publications/31c61c84-c266-4527-848d-05a193468e9b"
+      },
+      "work_id": "https://openalex.org/W7163586685",
+      "title": "Analysis and Mitigation of IR Drop in Memristor-based AI Hardware Accelerators",
+      "doi": "https://doi.org/10.23919/date69613.2026.11539412",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005739146",
+       "display_name": "Said Hamdioui",
+       "orcid": "https://orcid.org/0000-0002-8961-0387"
+      },
+      "raw_author_name": "Said Hamdioui",
+      "original_source": {
+       "year": 2026,
+       "page": 23,
+       "stored_sha256": "de13cada635683fbee0bef001120d0d769bcf1f08b3d94c015ec33af1d0247c8",
+       "decoded_sha256": "01dd5d3c04e06ebdf758a1bf9ac2922e136bc3a71e107d28b7ee4d4ab6685230"
+      }
+     },
+     {
+      "primary_owned_publication": {
+       "title": "A CIM-based Gaussian Random Number Generator for Edge Devices as Security Primitive",
+       "url": "https://research.tudelft.nl/en/publications/588b6f66-3dee-4f75-bfa7-4e80360c74e5"
+      },
+      "work_id": "https://openalex.org/W7167905988",
+      "title": "A CIM-based Gaussian Random Number Generator for Edge Devices as Security Primitive",
+      "doi": "https://doi.org/10.1109/ets69887.2026.11591888",
+      "year": 2026,
+      "exact_author": {
+       "id": "https://openalex.org/A5005739146",
+       "display_name": "Said Hamdioui",
+       "orcid": "https://orcid.org/0000-0002-8961-0387"
+      },
+      "raw_author_name": "Said Hamdioui",
+      "original_source": {
+       "year": 2026,
+       "page": 29,
+       "stored_sha256": "7e825d14161f3b8372ccec7b3c258128aba9828a2021d326ccaefc7da9a8528b",
+       "decoded_sha256": "3d036070751bb7d78ebff3c32062258cfb5f5590fea9dbe06c38acb5b45c9ced"
+      }
+     }
+    ],
+    "scope": "The exact source-owned author IDs only; no initials-only or common-name binding, no employment continuity inferred."
+   }
+  },
+  "Edoardo Charbon": {
+   "dblp": [
+    "https://dblp.org/pid/c/ECharbon"
+   ],
+   "openalex": [
+    "https://openalex.org/A5026782847"
+   ],
+   "periods": [
+    {
+     "start": "2008",
+     "end": "2016",
+     "datePrecision": "year",
+     "evidence": [
+      {
+       "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+       "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
+       "quote": "From 2008 to 2016 he was full professor and chair at the Delft University of Technology",
+       "observed": "2026-12-12T01:02:13"
+      }
+     ],
+     "kind": "faculty_appointment",
+     "reviewed_by": "codex-stage2-worker-b-20261212"
+    }
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "exact_original_DBLP_owned_profile_actual_http_to_https_redirect_and_English_link_then_original_authorship_ORCID",
+    "primary_evidence": [
+     {
+      "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+      "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
+      "quote": "From 2008 to 2016 he was full professor and chair at the Delft University of Technology",
+      "observed": "2026-12-12T01:02:13"
+     }
+    ],
+    "provider_original_evidence": {
+     "url": "https://dblp.org/pid/c/ECharbon",
+     "sha256": "eb017d177dea8daa8340827fec785c650a0ef5f8d8f39bb02a97903723d7837f",
+     "owned_url": "http://people.epfl.ch/edoardo.charbon",
+     "orcid": "0000-0002-0620-3365"
+    },
+    "original_openalex_authorship_proofs": [
+     {
+      "work_id": "https://openalex.org/W2281536201",
+      "page_year": 2016,
+      "page_index": 2,
+      "decoded_page_sha256": "576db006f0d2a7a623fdfaf7f0c47951ccdee709f43f728d38e4b2809f73ccdd",
+      "stored_page_sha256": "e6ec015a7da17210783ed56cb286d7fd7682bde844cf9b0c743ff598f96a5ce6",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2291178455",
+      "page_year": 2016,
+      "page_index": 3,
+      "decoded_page_sha256": "790a4c75ffa5b57ca9202f0c6d6fabbfd0447bc61f87d112969d151a5d6a2a71",
+      "stored_page_sha256": "2f5d0fe5428af33a4bc2450ffd654b445ec8ada5996abbe70ee818faea44098a",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2293968594",
+      "page_year": 2016,
+      "page_index": 3,
+      "decoded_page_sha256": "790a4c75ffa5b57ca9202f0c6d6fabbfd0447bc61f87d112969d151a5d6a2a71",
+      "stored_page_sha256": "2f5d0fe5428af33a4bc2450ffd654b445ec8ada5996abbe70ee818faea44098a",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2323845869",
+      "page_year": 2016,
+      "page_index": 4,
+      "decoded_page_sha256": "2b7b70f0fd16b6d3106cb1df1f3d9cd46dd3d8937b78d2b4ab4bff837bd06422",
+      "stored_page_sha256": "56b87a5203f026539422b36d5e8bb78290bde715459b9c09a2ef7e3854b5d543",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2344455081",
+      "page_year": 2016,
+      "page_index": 6,
+      "decoded_page_sha256": "0aba5be828e44171ef291e47d0e4f62230426c3791b14ecb437dc2a56bf8adf2",
+      "stored_page_sha256": "fc8a7befa1fa3072f5fea5f9851becf1e52c1bea6bf366a8e67a1e8a38e1122b",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     }
+    ],
+    "scope": "Exact owned identity and source-stated historical2008–2016 facultyperiod only; no2026Delftappointment claim."
+   },
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "exact_original_DBLP_owned_profile_actual_http_to_https_redirect_and_English_link_then_original_authorship_ORCID",
+    "primary_evidence": [
+     {
+      "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+      "sha256": "f41cf19ab8b15646060f21099b05d550de62e88e717a61f79596f3dd876a8146",
+      "quote": "From 2008 to 2016 he was full professor and chair at the Delft University of Technology",
+      "observed": "2026-12-12T01:02:13"
+     }
+    ],
+    "provider_original_evidence": {
+     "url": "https://dblp.org/pid/c/ECharbon",
+     "sha256": "eb017d177dea8daa8340827fec785c650a0ef5f8d8f39bb02a97903723d7837f",
+     "owned_url": "http://people.epfl.ch/edoardo.charbon",
+     "orcid": "0000-0002-0620-3365"
+    },
+    "original_openalex_authorship_proofs": [
+     {
+      "work_id": "https://openalex.org/W2281536201",
+      "page_year": 2016,
+      "page_index": 2,
+      "decoded_page_sha256": "576db006f0d2a7a623fdfaf7f0c47951ccdee709f43f728d38e4b2809f73ccdd",
+      "stored_page_sha256": "e6ec015a7da17210783ed56cb286d7fd7682bde844cf9b0c743ff598f96a5ce6",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2291178455",
+      "page_year": 2016,
+      "page_index": 3,
+      "decoded_page_sha256": "790a4c75ffa5b57ca9202f0c6d6fabbfd0447bc61f87d112969d151a5d6a2a71",
+      "stored_page_sha256": "2f5d0fe5428af33a4bc2450ffd654b445ec8ada5996abbe70ee818faea44098a",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2293968594",
+      "page_year": 2016,
+      "page_index": 3,
+      "decoded_page_sha256": "790a4c75ffa5b57ca9202f0c6d6fabbfd0447bc61f87d112969d151a5d6a2a71",
+      "stored_page_sha256": "2f5d0fe5428af33a4bc2450ffd654b445ec8ada5996abbe70ee818faea44098a",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2323845869",
+      "page_year": 2016,
+      "page_index": 4,
+      "decoded_page_sha256": "2b7b70f0fd16b6d3106cb1df1f3d9cd46dd3d8937b78d2b4ab4bff837bd06422",
+      "stored_page_sha256": "56b87a5203f026539422b36d5e8bb78290bde715459b9c09a2ef7e3854b5d543",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2344455081",
+      "page_year": 2016,
+      "page_index": 6,
+      "decoded_page_sha256": "0aba5be828e44171ef291e47d0e4f62230426c3791b14ecb437dc2a56bf8adf2",
+      "stored_page_sha256": "fc8a7befa1fa3072f5fea5f9851becf1e52c1bea6bf366a8e67a1e8a38e1122b",
+      "exact_author": {
+       "display_name": "Edoardo Charbon A",
+       "id": "https://openalex.org/A5026782847",
+       "orcid": "https://orcid.org/0000-0002-0620-3365",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-0620-3365"
+       ]
+      }
+     }
+    ],
+    "scope": "Exact owned identity and source-stated historical2008–2016 facultyperiod only; no2026Delftappointment claim."
+   }
+  },
+  "Rini van Solingen": {
+   "dblp": [
+    "https://dblp.org/pid/60/6308"
+   ],
+   "openalex": [
+    "https://openalex.org/A5047402900"
+   ],
+   "dblp_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_exact_original_DBLP_publications_whose_author_string_belongs_to_exact_www_and_raw_OA_authorship",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/d.m.vansolingen/",
+      "sha256": "480d23315592be5ac3102856f0ae7850ac7e26ca4089d4633c08858ba713f2da",
+      "quote": "Prof.dr.ir. D.M. van Solingen",
+      "observed": "2026-12-11T23:52:43"
+     }
+    ],
+    "original_www_evidence": {
+     "url": "https://dblp.org/pid/60/6308",
+     "sha256": "734f4a4f629516e46ac0e27040efa1e0da50ae35dfc6b0587ac402c0da9aa3fd",
+     "literal_author": "Rini van Solingen"
+    },
+    "owned_publication_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "An exploratory study on the effects of perceived value and stakeholder satisfaction on software projects",
+       "url": "https://research.tudelft.nl/en/publications/ac1375d7-2280-46f1-8638-7ec635ee4b3a"
+      },
+      "raw_openalex_work_id": "https://openalex.org/W2408617530",
+      "original_oa_page": {
+       "year": 2016,
+       "page": 8,
+       "stored_sha256": "b907cbface44964328b94df2a32077cf1a92b770566ce08c4d783d884c99f543",
+       "decoded_sha256": "a693b1a1b909e3959399f382f276678cacbaf3ac30d3e8f8bf78acc79d748a02"
+      },
+      "exact_oa_author": {
+       "display_name": "Rini van Solingen",
+       "id": "https://openalex.org/A5047402900",
+       "orcid": "https://orcid.org/0000-0002-5850-1313",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5850-1313"
+       ]
+      },
+      "original_dblp_publication_key": "conf/ease/HuijgensDS16",
+      "original_dblp_publication_sha256": "a39af69dc92f4f9f8c06ac379e1842af2a3660a11c2fb5123d8220404813702b",
+      "original_dblp_author_string": "Rini van Solingen",
+      "original_dblp_dois": [
+       "10.1145/2915970.2915987"
+      ]
+     },
+     {
+      "primary_owned_publication": {
+       "title": "The effects of perceived value and stakeholder satisfaction on software project impact",
+       "url": "https://research.tudelft.nl/en/publications/41369284-f0ea-4057-adf3-26826893cf85"
+      },
+      "raw_openalex_work_id": "https://openalex.org/W2610584737",
+      "original_oa_page": {
+       "year": 2017,
+       "page": 7,
+       "stored_sha256": "5d7ec510185aeec0982c205d3dbfad18e8cb10410d9d6b3cde7911df0dea9cdb",
+       "decoded_sha256": "ea4af2a7a8c4f594224e30648c9c464c7ede38cda8c356806a5040190bfa8216"
+      },
+      "exact_oa_author": {
+       "display_name": "Rini van Solingen",
+       "id": "https://openalex.org/A5047402900",
+       "orcid": "https://orcid.org/0000-0002-5850-1313",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5850-1313"
+       ]
+      },
+      "original_dblp_publication_key": "journals/infsof/HuijgensDS17",
+      "original_dblp_publication_sha256": "b602cb4241437301710e6c2eada56f6b851dc6e86779fb25849f523bf9247aaa",
+      "original_dblp_author_string": "Rini van Solingen",
+      "original_dblp_dois": [
+       "10.1016/j.infsof.2017.04.008"
+      ]
+     }
+    ],
+    "scope": "Two distinct publicationDOIs and original unique DBLP author string, independently corroborated by exact raw OA bylines; no initial-only binding or inventedORCID on the originalwww."
+   },
+   "openalex_identity_review": {
+    "decision": "owned_person_identifier",
+    "reviewed_by": "codex-stage2-worker-b-20261212",
+    "reviewed_on": "2026-12-12",
+    "route": "official_person_profile_owns_two_exact_original_DBLP_publications_whose_author_string_belongs_to_exact_www_and_raw_OA_authorship",
+    "primary_evidence": [
+     {
+      "url": "https://www.tudelft.nl/staff/d.m.vansolingen/",
+      "sha256": "480d23315592be5ac3102856f0ae7850ac7e26ca4089d4633c08858ba713f2da",
+      "quote": "Prof.dr.ir. D.M. van Solingen",
+      "observed": "2026-12-11T23:52:43"
+     }
+    ],
+    "original_www_evidence": {
+     "url": "https://dblp.org/pid/60/6308",
+     "sha256": "734f4a4f629516e46ac0e27040efa1e0da50ae35dfc6b0587ac402c0da9aa3fd",
+     "literal_author": "Rini van Solingen"
+    },
+    "owned_publication_proofs": [
+     {
+      "primary_owned_publication": {
+       "title": "An exploratory study on the effects of perceived value and stakeholder satisfaction on software projects",
+       "url": "https://research.tudelft.nl/en/publications/ac1375d7-2280-46f1-8638-7ec635ee4b3a"
+      },
+      "raw_openalex_work_id": "https://openalex.org/W2408617530",
+      "original_oa_page": {
+       "year": 2016,
+       "page": 8,
+       "stored_sha256": "b907cbface44964328b94df2a32077cf1a92b770566ce08c4d783d884c99f543",
+       "decoded_sha256": "a693b1a1b909e3959399f382f276678cacbaf3ac30d3e8f8bf78acc79d748a02"
+      },
+      "exact_oa_author": {
+       "display_name": "Rini van Solingen",
+       "id": "https://openalex.org/A5047402900",
+       "orcid": "https://orcid.org/0000-0002-5850-1313",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5850-1313"
+       ]
+      },
+      "original_dblp_publication_key": "conf/ease/HuijgensDS16",
+      "original_dblp_publication_sha256": "a39af69dc92f4f9f8c06ac379e1842af2a3660a11c2fb5123d8220404813702b",
+      "original_dblp_author_string": "Rini van Solingen",
+      "original_dblp_dois": [
+       "10.1145/2915970.2915987"
+      ]
+     },
+     {
+      "primary_owned_publication": {
+       "title": "The effects of perceived value and stakeholder satisfaction on software project impact",
+       "url": "https://research.tudelft.nl/en/publications/41369284-f0ea-4057-adf3-26826893cf85"
+      },
+      "raw_openalex_work_id": "https://openalex.org/W2610584737",
+      "original_oa_page": {
+       "year": 2017,
+       "page": 7,
+       "stored_sha256": "5d7ec510185aeec0982c205d3dbfad18e8cb10410d9d6b3cde7911df0dea9cdb",
+       "decoded_sha256": "ea4af2a7a8c4f594224e30648c9c464c7ede38cda8c356806a5040190bfa8216"
+      },
+      "exact_oa_author": {
+       "display_name": "Rini van Solingen",
+       "id": "https://openalex.org/A5047402900",
+       "orcid": "https://orcid.org/0000-0002-5850-1313",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5850-1313"
+       ]
+      },
+      "original_dblp_publication_key": "journals/infsof/HuijgensDS17",
+      "original_dblp_publication_sha256": "b602cb4241437301710e6c2eada56f6b851dc6e86779fb25849f523bf9247aaa",
+      "original_dblp_author_string": "Rini van Solingen",
+      "original_dblp_dois": [
+       "10.1016/j.infsof.2017.04.008"
+      ]
+     }
+    ],
+    "scope": "Two distinct publicationDOIs and original unique DBLP author string, independently corroborated by exact raw OA bylines; no initial-only binding or inventedORCID on the originalwww."
+   }
+  }
+ }
+}

@@ -398,9 +398,9 @@ path = "stores/tudelft"
 
 [[hosts]]
 host = "www.tudelft.nl"
-use = "live"
-purpose = "TU Delft central and EEMCS pages: departments, professors, research groups"
-probe = "https://www.tudelft.nl/en/eemcs/the-faculty/departments"
+use = "wayback-only"
+purpose = "TU Delft central host: actual HTTP403 access refusal on2026-12-13 at the exact oldnewsprobe; retain prior genuine captures and no new live requests. This is an actual access refusal, not a claimed WAFchallenge."
+probe = "https://www.tudelft.nl/en/2020/lr/aiman-lab-human-ai-teams/"
 
 [[hosts]]
 host = "microelectronics.tudelft.nl"
@@ -410,9 +410,9 @@ probe = "http://microelectronics.tudelft.nl/"
 
 [[hosts]]
 host = "repository.tudelft.nl"
-use = "wayback-only"
-purpose = "TU Delft Repository (doctoral theses; Crawl-delay 20 in a second User-agent * group); robots.txt answers 200 but the home page timed out at 30, 90 and 120 s on 2026-12-09, so Wayback only until a live probe succeeds"
-probe = "https://repository.tudelft.nl/"
+use = "live"
+purpose = "TU Delft Repository; robots.txt allows /file/ at20second Crawl-delay. The conditional2026-12-09home-timeout hold ended with genuine original authored-paper HTTP200 on2026-12-13: File_290bb50e-55f1-471b-8e08-971fa84a58f7 SHA2883d3628d857249d7ba472f058365e566cca3f1f8c92cfa528ee7caf3859f1b. Failed individual paths stay held, and www.tudelft.nl actual403 is separate and never retried."
+probe = "https://repository.tudelft.nl/file/File_290bb50e-55f1-471b-8e08-971fa84a58f7"
 
 [[hosts]]
 host = "research.tudelft.nl"
@@ -450,3 +450,75 @@ host = "graphics.tudelft.nl"
 use = "wayback-only"
 purpose = "TU Delft Computer Graphics and Visualisation group site (INSY section, 2016-2021 people page); Wayback only"
 probe = "http://graphics.tudelft.nl/people"
+
+[[affiliated_units]]
+code = "SERG"
+name = "Software Engineering Research Group"
+url = "https://se.ewi.tudelft.nl/people/"
+listings = []
+
+[[affiliated_units]]
+code = "MICRO"
+name = "Department of Microelectronics"
+url = "http://ei.ewi.tudelft.nl/People/bio.php?id=128"
+listings = []
+
+[[affiliated_units]]
+code = "DSC"
+name = "Delft Center for Systems and Control"
+url = "https://www.tudelft.nl/en/staff/m.mazo/"
+listings = []
+
+[[affiliated_units]]
+code = "CE"
+name = "Computer Engineering Laboratory"
+url = "https://www.tudelft.nl/en/eemcs/the-faculty/departments/quantum-computer-engineering/sections/computer-engineering"
+listings = []
+
+[[affiliated_units]]
+code = "TUDELFT"
+name = "TU Delft individually source-proved faculty"
+url = "https://www.tudelft.nl/"
+listings = []
+
+[[affiliated_units]]
+code = "COR"
+name = "Cognitive Robotics (individual faculty source)"
+url = "https://www.tudelft.nl/staff/y.vardar/"
+listings = []
+
+[[affiliated_units]]
+code = "AE"
+name = "Faculty of Aerospace Engineering (individual authored biography)"
+url = "https://repository.tudelft.nl/file/File_290bb50e-55f1-471b-8e08-971fa84a58f7"
+listings = []
+
+[[affiliated_units]]
+code = "HCD"
+name = "Human-Centred Design (individual faculty source)"
+url = "https://christina-schneegass.com/"
+listings = []
+
+[[affiliated_units]]
+code = "KID"
+name = "Knowledge and Intelligence Design Group (individual faculty source)"
+url = "https://vermahimanshu.com/"
+listings = []
+
+[[affiliated_units]]
+code = "TPT"
+name = "Traffic operations and control (individual authored biographies)"
+url = "https://repository.tudelft.nl/file/File_83e86906-ef06-49ea-9994-6bd8bc565464"
+listings = []
+
+[[affiliated_units]]
+code = "SDE"
+name = "Sustainable Design Engineering (individual faculty source)"
+url = "http://www.tilmanification.com/"
+listings = []
+
+[[affiliated_units]]
+code = "BME"
+name = "Support Biomechanical Engineering (individual professor source)"
+url = "https://www.tudelft.nl/staff/h.e.j.veeger/?no_cache=1"
+listings = []

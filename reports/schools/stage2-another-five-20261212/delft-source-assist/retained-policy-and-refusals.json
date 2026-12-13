@@ -1,0 +1,905 @@
+{
+ "robots": [
+  {
+   "host": "www.tudelft.nl",
+   "fetched_at": "2026-12-09T21:43:40",
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\nDisallow: /typo3/\nDisallow: /typo3_src/\nDisallow: /t3lib/\nDisallow: /*?id=\nDisallow: /*?q=\nDisallow: /*&q=\nDisallow: /*?*lookup\nSitemap: https://www.tudelft.nl/sitemap.xml\n"
+  },
+  {
+   "host": "repository.tudelft.nl",
+   "fetched_at": "2026-12-09T21:46:25",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /admin/\nDisallow: /assets/\nDisallow: /islandora/\nDisallow: /search/\nAllow: /\n\n# You can add crawl delay to limit the rate at which bots access your site\nUser-agent: *\nCrawl-delay: 20\n\n# Block specific bots if needed\nUser-agent: BadBot\nDisallow: /\n\n# Sitemap location\nSitemap: https://repository.tudelft.nl/sitemap.xml\n\n\n##############################\n# Section for misbehaving bots\n# The following directives to block specific robots were borrowed from Wikipedia's robots.txt\n##############################\n\n# advertising-related bots:\nUser-agent: Mediapartners-Google*\nDisallow: /\n\n# Crawlers that are kind enough to obey, but which we'd rather not have\n# unless they're feeding search engines.\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\n# Some bots are known to be trouble, particularly those designed to copy\n# entire sites. Please obey robots.txt.\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\n# Misbehaving: requests much too fast:\nUser-agent: fast\nDisallow: /\n\n#\n# If your DSpace is going down because of someone using recursive wget,\n# you can activate the following rule.\n#\n# If your own faculty is bringing down your dspace with recursive wget,\n# you can advise them to use the --wait option to set the delay between hits.\n#\n#User-agent: wget\n#Disallow: /\n\n#\n# The 'grub' distributed client has been *very* poorly behaved.\n#\nUser-agent: grub-client\nDisallow: /\n\n#\n# Doesn't follow robots.txt anyway, but...\n#\nUser-agent: k2spider\nDisallow: /\n\n#\n# Hits many times per second, not acceptable\n# http://www.nameprotect.com/botinfo.html\nUser-agent: NPBot\nDisallow: /\n\n# A capture bot, downloads gazillions of pages with no public benefit\n# http://www.webreaper.net/\nUser-agent: WebReaper\nDisallow: /\n\n"
+  },
+  {
+   "host": "research.tudelft.nl",
+   "fetched_at": "2026-12-09T21:47:25",
+   "status": 403,
+   "body": ""
+  },
+  {
+   "host": "ens.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T17:01:40",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='ens.ewi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ens.ewi.tudelft.nl', port=443) at 0x7f384581f320>, 'Connection to ens.ewi.tudelft.nl timed out. (connect timeout=30"
+  },
+  {
+   "host": "pl.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T17:01:40",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "se.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T17:02:41",
+   "status": 200,
+   "body": "Sitemap: https://se.ewi.tudelft.nl/sitemap.xml\n"
+  },
+  {
+   "host": "alg.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T17:53:12",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='alg.ewi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='alg.ewi.tudelft.nl', port=443) at 0x7fa65cc172c0>, 'Connection to alg.ewi.tudelft.nl timed out. (connect timeout=30"
+  },
+  {
+   "host": "www.alg.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T18:54:28",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.alg.ewi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alg.ewi.tudelft.nl', port=443) at 0x7f9ea5a42bd0>, 'Connection to www.alg.ewi.tudelft.nl timed out. (connec"
+  },
+  {
+   "host": "wis.ewi.tudelft.nl",
+   "fetched_at": "2026-12-10T18:55:28",
+   "status": -1,
+   "body": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'wis.ewi.tudelft.nl\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \\'wis.ewi.tudelf"
+  },
+  {
+   "host": "graphics.tudelft.nl",
+   "fetched_at": "2026-12-10T18:58:29",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='graphics.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='graphics.tudelft.nl', port=443) at 0x7f9ea5a79e20>, 'Connection to graphics.tudelft.nl timed out. (connect timeout"
+  },
+  {
+   "host": "homepage.tudelft.nl",
+   "fetched_at": "2026-12-11T23:22:54",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'homepage.tudelft.nl\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'homepage.tudelft.nl\\', port=443): Failed to resolve \\'homepage.tudelft.nl\\' ([Errno -2] Name or service not kn"
+  },
+  {
+   "host": "www.nas.ewi.tudelft.nl",
+   "fetched_at": "2026-12-11T23:22:57",
+   "status": 200,
+   "body": "# If the Joomla site is installed within a folder\n# eg www.example.com/joomla/ then the robots.txt file\n# MUST be moved to the site root\n# eg www.example.com/robots.txt\n# AND the joomla folder name MUST be prefixed to all of the\n# paths.\n# eg the Disallow rule for the /administrator/ folder MUST\n# be changed to read\n# Disallow: /joomla/administrator/\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/orig.html\n#\n# For syntax checking, see:\n# http://tool.motoricerca.info/robots-checker.phtml\n\nUser-agent: *\nDisallow: /administrator/\nDisallow: /bin/\nDisallow: /cache/\nDisallow: /cli/\nDisallow: /components/\nDisallow: /includes/\nDisallow: /installation/\nDisallow: /language/\nDisallow: /layouts/\nDisallow: /libraries/\nDisallow: /logs/\nDisallow: /modules/\nDisallow: /plugins/\nDisallow: /tmp/\n"
+  },
+  {
+   "host": "mmc.tudelft.nl",
+   "fetched_at": "2026-12-11T23:22:58",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "nielsvanoort.weblog.tudelft.nl",
+   "fetched_at": "2026-12-11T23:23:02",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nDisallow: /simplesaml/\nDisallow: /kalender/action~posterboard/\nDisallow: /kalender/action~agenda/\nDisallow: /kalender/action~oneday/\nDisallow: /kalender/action~month/\nDisallow: /kalender/action~week/\nDisallow: /kalender/action~stream/\nDisallow: /kalender/action~undefined/\nDisallow: /kalender/action~http:/\nDisallow: /kalender/action~default/\nDisallow: /kalender/action~poster/\nDisallow: /kalender/action~*/\nDisallow: /*controller=ai1ec_exporter_controller*\nDisallow: /*/action~*/\nDisallow: /calendar/action~posterboard/\nDisallow: /calendar/action~agenda/\nDisallow: /calendar/action~oneday/\nDisallow: /calendar/action~month/\nDisallow: /calendar/action~week/\nDisallow: /calendar/action~stream/\nDisallow: /calendar/action~undefined/\nDisallow: /calendar/action~http:/\nDisallow: /calendar/action~default/\nDisallow: /calendar/action~poster/\nDisallow: /calendar/action~*/\nDisallow: /blogs/action~posterboard/\nDisallow: /blogs/action~agenda/\nDisallow: /blogs/action~oneday/\nDisallow: /blogs/action~month/\nDisallow: /blogs/action~week/\nDisallow: /blogs/action~stream/\nDisallow: /blogs/action~undefined/\nDisallow: /blogs/action~http:/\nDisallow: /blogs/action~default/\nDisallow: /blogs/action~poster/\nDisallow: /blogs/action~*/\nDisallow: /wp-signup.php*\ncrawl-delay: 5\nUser-agent: SemrushBot\nUser-agent: SemrushBot-BA\nUser-agent: dotbot\nUser-agent: rogerbot\nDisallow: /"
+  },
+  {
+   "host": "www.dcsc.tudelft.nl",
+   "fetched_at": "2026-12-11T23:23:03",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "prlab.tudelft.nl",
+   "fetched_at": "2026-12-11T23:23:03",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "microelectronics.tudelft.nl",
+   "fetched_at": "2026-12-11T23:38:55",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='microelectronics.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\""
+  },
+  {
+   "host": "people.epfl.ch",
+   "fetched_at": "2026-12-12T00:54:54",
+   "status": 200,
+   "body": "# See https://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n"
+  },
+  {
+   "host": "burcuku.github.io",
+   "fetched_at": "2026-12-12T02:06:50",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "proks.ch",
+   "fetched_at": "2026-12-12T02:06:51",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.mmazojr.net",
+   "fetched_at": "2026-12-12T02:06:53",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "ce.et.tudelft.nl",
+   "fetched_at": "2026-12-12T02:09:55",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='ce.et.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ce.et.tudelft.nl', port=443) at 0x7f712b7cff20>, 'Connection to ce.et.tudelft.nl timed out. (connect timeout=30)'))\")"
+  },
+  {
+   "host": "ei.ewi.tudelft.nl",
+   "fetched_at": "2026-12-12T02:09:55",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "http://www.wis.ewi.tudelft.nl",
+   "fetched_at": "2026-12-12T02:36:23",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://3me.tudelft.nl",
+   "fetched_at": "2026-12-12T02:46:24",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://bioelectronics.tudelft.nl",
+   "fetched_at": "2026-12-12T02:46:26",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://casperbp.net",
+   "fetched_at": "2026-12-12T02:46:28",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://ce.et.tudelft.nl",
+   "fetched_at": "2026-12-12T03:01:31",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='ce.et.tudelft.nl', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='ce.et.tudelft.nl', port=80) at 0x7f42ed323f80>, 'Connection to ce.et.tudelft.nl timed out. (connect timeout=30)'))\"))"
+  },
+  {
+   "host": "http://ciem.uia.no",
+   "fetched_at": "2026-12-12T03:02:32",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPConnectionPool(host=\\'ciem.uia.no\\', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPConnection(host=\\'ciem.uia.no\\', port=80): Failed to resolve \\'ciem.uia.no\\' ([Errno -2] Name or service not known)\"))'))"
+  },
+  {
+   "host": "http://cobalt.et.tudelft.nl",
+   "fetched_at": "2026-12-12T03:05:33",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='cobalt.et.tudelft.nl', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='cobalt.et.tudelft.nl', port=80) at 0x7f42ed36a9f0>, 'Connection to cobalt.et.tudelft.nl timed out. (connect timeout="
+  },
+  {
+   "host": "http://cs.lr.tudelft.nl",
+   "fetched_at": "2026-12-12T03:05:35",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://dragosdatcu.eu",
+   "fetched_at": "2026-12-12T03:05:37",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "http://ecs.victoria.ac.nz",
+   "fetched_at": "2026-12-12T03:05:41",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://eelcovisser.org",
+   "fetched_at": "2026-12-12T03:05:43",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://ei.ewi.tudelft.nl",
+   "fetched_at": "2026-12-12T03:05:46",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "http://eo-water.radi.ac.cn",
+   "fetched_at": "2026-12-12T03:07:51",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPConnectionPool(host=\\'eo-water.radi.ac.cn\\', port=80): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPConnection(host=\\'eo-water.radi.ac.cn\\', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))'))"
+  },
+  {
+   "host": "http://erdweg.org",
+   "fetched_at": "2026-12-12T03:07:53",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://esa-telerobotics.net",
+   "fetched_at": "2026-12-12T03:07:55",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://giordanogiulia.altervista.org",
+   "fetched_at": "2026-12-12T03:07:58",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://homepage.tudelft.nl",
+   "fetched_at": "2026-12-12T03:13:59",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPConnectionPool(host=\\'homepage.tudelft.nl\\', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPConnection(host=\\'homepage.tudelft.nl\\', port=80): Failed to resolve \\'homepage.tudelft.nl\\' ([Errno -2] Name or service not known)"
+  },
+  {
+   "host": "http://homepages.cwi.nl",
+   "fetched_at": "2026-12-12T03:14:49",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://ict.usc.edu",
+   "fetched_at": "2026-12-12T03:14:52",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n\nSitemap: https://ict.usc.edu/sitemap_index.xml"
+  },
+  {
+   "host": "http://ii.tudelft.nl",
+   "fetched_at": "2026-12-12T03:18:11",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='ii.tudelft.nl', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='ii.tudelft.nl', port=80) at 0x7f42ed004dd0>, 'Connection to ii.tudelft.nl timed out. (connect timeout=30)'))\"))"
+  },
+  {
+   "host": "http://insy.ewi.tudelft.nl",
+   "fetched_at": "2026-12-12T03:18:13",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://intelligent-vehicles.org",
+   "fetched_at": "2026-12-12T03:18:15",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://intelligent-vehicles.org/wp-sitemap.xml\n"
+  },
+  {
+   "host": "http://isni.org",
+   "fetched_at": "2026-12-12T03:18:19",
+   "status": 403,
+   "body": ""
+  },
+  {
+   "host": "http://jvgemert.github.io",
+   "fetched_at": "2026-12-12T03:18:21",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://kom.aau.dk",
+   "fetched_at": "2026-12-12T03:18:24",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://mmc.tudelft.nl",
+   "fetched_at": "2026-12-12T03:19:21",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "http://mmi.tudelft.nl",
+   "fetched_at": "2026-12-12T03:28:23",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='mmi.tudelft.nl', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='mmi.tudelft.nl', port=80) at 0x7f42ecee8080>, 'Connection to mmi.tudelft.nl timed out. (connect timeout=30)'))\"))"
+  },
+  {
+   "host": "koenhindriks.eu",
+   "fetched_at": "2026-12-12T17:45:04",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "robbertkrebbers.nl",
+   "fetched_at": "2026-12-12T17:45:06",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "ecs.victoria.ac.nz",
+   "fetched_at": "2026-12-12T17:45:08",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.gavrila.net",
+   "fetched_at": "2026-12-12T17:46:10",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.gavrila.net', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))\"))"
+  },
+  {
+   "host": "researcher.ibm.com",
+   "fetched_at": "2026-12-12T17:46:11",
+   "status": 307,
+   "body": ""
+  },
+  {
+   "host": "lydiaychen.com",
+   "fetched_at": "2026-12-12T17:46:11",
+   "status": 200,
+   "body": "Sitemap: https://lydiaychen.com/sitemap.xml\n"
+  },
+  {
+   "host": "www.cmuportugal.org",
+   "fetched_at": "2026-12-12T17:46:16",
+   "status": 200,
+   "body": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://cmuportugal.org/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
+  },
+  {
+   "host": "www.spinellis.gr",
+   "fetched_at": "2026-12-12T17:46:18",
+   "status": 200,
+   "body": "User-agent: *\r\nDisallow: /cgi-bin\r\n"
+  },
+  {
+   "host": "github.com",
+   "fetched_at": "2026-12-12T17:46:19",
+   "status": 200,
+   "body": "# If you would like to crawl GitHub contact us via https://support.github.com?tags=dotcom-robots\n# We also provide an extensive API: https://docs.github.com\nSitemap: https://github.com/sitemap_marketing.xml\n\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nCrawl-delay: 1\nAllow: /*?tab=achievements&achievement=*\nAllow: /marketplace/*?tab=readme$\nAllow: /marketplace/*?tab=transparency$\nAllow: /enterprise/contact?*\nAllow: /enterprise/contact/data-residency?*\nAllow: /features/codespaces?*\nAllow: /features/copilot/plans?*\nAllow: /security/advanced-security/demo?*\nAllow: /security/contact-sales?*\nAllow: /security/plans?*\nAllow: /topics/*?q=*\nAllow: /topics/*?*&q=*\nAllow: /orgs/*/repositories?q=*\nAllow: /orgs/*/repositories?*&q=*\nAllow: /open-source/github-secure-open-source-fund/projects$\nAllow: /open-source/github-secure-open-source-fund/projects?*\nDisallow: /account-login\nDisallow: /copilot/\nDisallow: /copilot/c/\nDisallow: /ekansa/Open-Context-Data\nDisallow: /ekansa/opencontext-*\nDisallow: /Explodingstuff/\nDisallow: /gist/\nDisallow: /search/advanced\nDisallow: /search$\nDisallow: /*/*/pulse_committer_data.json$\nDisallow: /*/*/pulse_committer_data.json?*\nDisallow: /*/archive/\nDisallow: /*/blame/\nDisallow: /*/cache/\nDisallow: /*/raw/\nDisallow: /*/tree/\nDisallow: */tarball/\nDisallow: */zipball/\nDisallow: /.git/\nDisallow: */.git/\nDisallow: /*.git$\nDisallow: /*.atom$\nDisallow: /*report-abuse?report=*\nDisallow: /*/*/commits/\nDisallow: /marketplace/*/*?tab=readme$\nDisallow: /marketplace/*/*?tab=transparency$\nDisallow: /marketplace/*?*?tab=readme$\nDisallow: /marketplace/*?*?tab=transparency$\nDisallow: /marketplace/actions?tab=readme$\nDisallow: /marketplace/actions?tab=transparency$\nDisallow: /marketplace/free-trials?tab=readme$\nDisallow: /marketplace/free-trials?tab=transparency$\nDisallow: /marketplace/manage?tab=readme$\nDisallow: /marketplace/manage?tab=transparency$\nDisallow: /marketplace/models?tab=readme$\nDisallow: /marketplace/models?tab=transparency$\nDisallow: /marketplace/new?tab=readme$\nDisallow: /marketplace/new?tab=transparency$\nDisallow: /marketplace/publishers?tab=readme$\nDisallow: /marketplace/publishers?tab=transparency$\nDisallow: /marketplace/recently-added?tab=readme$\nDisallow: /marketplace/recently-added?tab=transparency$\nDisallow: /topics/*/*?q=*\nDisallow: /topics/*/*?*&q=*\nDisallow: /topics/*?*?q=*\nDisallow: /topics/*?*?*&q=*\nDisallow: /orgs/*/*/repositories?q=*\nDisallow: /orgs/*/*/repositories?*&q=*\nDisallow: /orgs/*?*/repositories?q=*\nDisallow: /orgs/*?*/repositories?*&q=*\nDisallow: /topics/*?source=*&q=*\nDisallow: /topics/*?*&source=*&q=*\nDisallow: /topics/*?q=*&source=*\nDisallow: /topics/*?*&q=*&source=*\nDisallow: /topics/*?ref_cta=*&q=*\nDisallow: /topics/*?*&ref_cta=*&q=*\nDisallow: /topics/*?q=*&ref_cta=*\nDisallow: /topics/*?*&q=*&ref_cta=*\nDisallow: /topics/*?plan=*&q=*\nDisallow: /topics/*?*&plan=*&q=*\nDisallow: /topics/*?q=*&plan=*\nDisallow: /topics/*?*&q=*&plan=*\nDisallow: /topics/*?return_to=*&q=*\nDisallow: /topics/*?*&return_to=*&q=*\nDisallow: /topics/*?q=*&return_to=*\nDisallow: /topics/*?*&q=*&return_to=*\nDisallow: /topics/*?ref_loc=*&q=*\nDisallow: /topics/*?*&ref_loc=*&q=*\nDisallow: /topics/*?q=*&ref_loc=*\nDisallow: /topics/*?*&q=*&ref_loc=*\nDisallow: /topics/*?setup_organization=*&q=*\nDisallow: /topics/*?*&setup_organization=*&q=*\nDisallow: /topics/*?q=*&setup_organization=*\nDisallow: /topics/*?*&q=*&setup_organization=*\nDisallow: /topics/*?source_repo=*&q=*\nDisallow: /topics/*?*&source_repo=*&q=*\nDisallow: /topics/*?q=*&source_repo=*\nDisallow: /topics/*?*&q=*&source_repo=*\nDisallow: /topics/*?ref_page=*&q=*\nDisallow: /topics/*?*&ref_page=*&q=*\nDisallow: /topics/*?q=*&ref_page=*\nDisallow: /topics/*?*&q=*&ref_page=*\nDisallow: /topics/*?referrer=*&q=*\nDisallow: /topics/*?*&referrer=*&q=*\nDisallow: /topics/*?q=*&referrer=*\nDisallow: /topics/*?*&q=*&referrer=*\nDisallow: /topics/*?report=*&q=*\nDisallow: /topics/*?*&report=*&q=*\nDisallow: /topics/*?q=*&report=*\nDisallow: /topics/*?*&q=*&report=*\nDisallow: /topics/*?author=*&q=*\nDisallow: /topics/*?*&author=*&q=*\nDisallow: /topics/*?q=*&author=*\nDisallow: /topics/*?*&q=*&author=*\nDisallow: /topics/*?since=*&q=*\nDisallow: /topics/*?*&since=*&q=*\nDisallow: /topics/*?q=*&since=*\nDisallow: /topics/*?*&q=*&since=*\nDisallow: /topics/*?until=*&q=*\nDisallow: /topics/*?*&until=*&q=*\nDisallow: /topics/*?q=*&until=*\nDisallow: /topics/*?*&q=*&until=*\nDisallow: /topics/*?tab=*&q=*\nDisallow: /topics/*?*&tab=*&q=*\nDisallow: /topics/*?q=*&tab=*\nDisallow: /topics/*?*&q=*&tab=*\nDisallow: /orgs/*/repositories?source=*&q=*\nDisallow: /orgs/*/repositories?*&source=*&q=*\nDisallow: /orgs/*/repositories?q=*&source=*\nDisallow: /orgs/*/repositories?*&q=*&source=*\nDisallow: /orgs/*/repositories?ref_cta=*&q=*\nDisallow: /orgs/*/repositories?*&ref_cta=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_cta=*\nDisallow: /orgs/*/repositories?*&q=*&ref_cta=*\nDisallow: /orgs/*/repositories?plan=*&q=*\nDisallow: /orgs/*/repositories?*&plan=*&q=*\nDisallow: /orgs/*/repositories?q=*&plan=*\nDisallow: /orgs/*/repositories?*&q=*&plan=*\nDisallow: /orgs/*/repositories?return_to=*&q=*\nDisallow: /orgs/*/repositories?*&return_to=*&q=*\nDisallow: /orgs/*/repositories?q=*&return_to=*\nDisallow: /orgs/*/repositories?*&q=*&return_to=*\nDisallow: /orgs/*/repositories?ref_loc=*&q=*\nDisallow: /orgs/*/repositories?*&ref_loc=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_loc=*\nDisallow: /orgs/*/repositories?*&q=*&ref_loc=*\nDisallow: /orgs/*/repositories?setup_organization=*&q=*\nDisallow: /orgs/*/repositories?*&setup_organization=*&q=*\nDisallow: /orgs/*/repositories?q=*&setup_organization=*\nDisallow: /orgs/*/repositories?*&q=*&setup_organization=*\nDisallow: /orgs/*/repositories?source_repo=*&q=*\nDisallow: /orgs/*/repositories?*&source_repo=*&q=*\nDisallow: /orgs/*/repositories?q=*&source_repo=*\nDisallow: /orgs/*/repositories?*&q=*&source_repo=*\nDisallow: /orgs/*/repositories?ref_page=*&q=*\nDisallow: /orgs/*/repositories?*&ref_page=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_page=*\nDisallow: /orgs/*/repositories?*&q=*&ref_page=*\nDisallow: /orgs/*/repositories?referrer=*&q=*\nDisallow: /orgs/*/repositories?*&referrer=*&q=*\nDisallow: /orgs/*/repositories?q=*&referrer=*\nDisallow: /orgs/*/repositories?*&q=*&referrer=*\nDisallow: /orgs/*/repositories?report=*&q=*\nDisallow: /orgs/*/repositories?*&report=*&q=*\nDisallow: /orgs/*/repositories?q=*&report=*\nDisallow: /orgs/*/repositories?*&q=*&report=*\nDisallow: /orgs/*/repositories?author=*&q=*\nDisallow: /orgs/*/repositories?*&author=*&q=*\nDisallow: /orgs/*/repositories?q=*&author=*\nDisallow: /orgs/*/repositories?*&q=*&author=*\nDisallow: /orgs/*/repositories?since=*&q=*\nDisallow: /orgs/*/repositories?*&since=*&q=*\nDisallow: /orgs/*/repositories?q=*&since=*\nDisallow: /orgs/*/repositories?*&q=*&since=*\nDisallow: /orgs/*/repositories?until=*&q=*\nDisallow: /orgs/*/repositories?*&until=*&q=*\nDisallow: /orgs/*/repositories?q=*&until=*\nDisallow: /orgs/*/repositories?*&q=*&until=*\nDisallow: /orgs/*/repositories?tab=*&q=*\nDisallow: /orgs/*/repositories?*&tab=*&q=*\nDisallow: /orgs/*/repositories?q=*&tab=*\nDisallow: /orgs/*/repositories?*&q=*&tab=*\nDisallow: /biztools$\nDisallow: /biztools?*\nDisallow: /biztools/*\nDisallow: /businesses$\nDisallow: /businesses?*\nDisallow: /businesses/*\nDisallow: /enterprises$\nDisallow: /enterprises?*\nDisallow: /enterprises/*\nDisallow: /organizations$\nDisallow: /organizations?*\nDisallow: /organizations/*\nDisallow: /settings$\nDisallow: /settings?*\nDisallow: /settings/*\nDisallow: /stafftools$\nDisallow: /stafftools?*\nDisallow: /stafftools/*\nDisallow: /users/*/billing$\nDisallow: /users/*/billing?*\nDisallow: /users/*/billing/*\nDisallow: /writing$\nDisallow: /writing?*\nDisallow: /writing/*\nDisallow: /*/*/branches$\nDisallow: /*/*/branches?*\nDisallow: /*/*/branches/*\nDisallow: /*/*/comments$\nDisallow: /*/*/comments?*\nDisallow: /*/*/comments/*\nDisallow: /*/*/compare$\nDisallow: /*/*/compare?*\nDisallow: /*/*/compare/*\nDisallow: /*/*/contributors$\nDisallow: /*/*/contributors?*\nDisallow: /*/*/contributors/*\nDisallow: /*/*/contributors_list$\nDisallow: /*/*/contributors_list?*\nDisallow: /*/*/contributors_list/*\nDisallow: /*/*/contributors-list$\nDisallow: /*/*/contributors-list?*\nDisallow: /*/*/contributors-list/*\nDisallow: /*/*/download$\nDisallow: /*/*/download?*\nDisallow: /*/*/download/*\nDisallow: /*/*/forks$\nDisallow: /*/*/forks?*\nDisallow: /*/*/forks/*\nDisallow: /*/*/graphs$\nDisallow: /*/*/graphs?*\nDisallow: /*/*/graphs/*\nDisallow: /*/*/issues/new$\nDisallow: /*/*/issues/new?*\nDisallow: /*/*/issues/new/*\nDisallow: /*/*/issues/search$\nDisallow: /*/*/issues/search?*\nDisallow: /*/*/issues/search/*\nDisallow: /*/*/milestones/new$\nDisallow: /*/*/milestones/new?*\nDisallow: /*/*/milestones/new/*\nDisallow: /*/*/network$\nDisallow: /*/*/network?*\nDisallow: /*/*/network/*\nDisallow: /*/*/projects$\nDisallow: /*/*/projects?*\nDisallow: /*/*/projects/*\nDisallow: /*/*/pulse$\nDisallow: /*/*/pulse?*\nDisallow: /*/*/pulse/*\nDisallow: /*/*/pulse-new$\nDisallow: /*/*/pulse-new?*\nDisallow: /*/*/pulse-new/*\nDisallow: /*/*/pulse_committer_data$\nDisallow: /*/*/pulse_committer_data?*\nDisallow: /*/*/pulse_committer_data/*\nDisallow: /*/*/pulse_diffstat_summary$\nDisallow: /*/*/pulse_diffstat_summary?*\nDisallow: /*/*/pulse_diffstat_summary/*\nDisallow: /*/*/revisions$\nDisallow: /*/*/revisions?*\nDisallow: /*/*/revisions/*\nDisallow: /*/*/stargazers$\nDisallow: /*/*/stargazers?*\nDisallow: /*/*/stargazers/*\nDisallow: /*/*/tags$\nDisallow: /*/*/tags?*\nDisallow: /*/*/tags/*\nDisallow: /*/*/watchers$\nDisallow: /*/*/watchers?*\nDisallow: /*/*/watchers/*\nDisallow: /*?source=*\nDisallow: /*&source=*\nDisallow: /*?ref_cta=*\nDisallow: /*&ref_cta=*\nDisallow: /*?plan=*\nDisallow: /*&plan=*\nDisallow: /*?return_to=*\nDisallow: /*&return_to=*\nDisallow: /*?ref_loc=*\nDisallow: /*&ref_loc=*\nDisallow: /*?setup_organization=*\nDisallow: /*&setup_organization=*\nDisallow: /*?source_repo=*\nDisallow: /*&source_repo=*\nDisallow: /*?ref_page=*\nDisallow: /*&ref_page=*\nDisallow: /*?referrer=*\nDisallow: /*&referrer=*\nDisallow: /*?report=*\nDisallow: /*&report=*\nDisallow: /*?author=*\nDisallow: /*&author=*\nDisallow: /*?since=*\nDisallow: /*&since=*\nDisallow: /*?until=*\nDisallow: /*&until=*\nDisallow: /*?tab=*\nDisallow: /*&tab=*\nDisallow: /*?q=*\nDisallow: /*&q=*\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nAllow: /open-source/github-secure-open-source-fund/projects$\nAllow: /open-source/github-secure-open-source-fund/projects?*\nDisallow: /account-login\nDisallow: /copilot/\nDisallow: /copilot/c/\nDisallow: /ekansa/Open-Context-Data\nDisallow: /ekansa/opencontext-*\nDisallow: /Explodingstuff/\nDisallow: /gist/\nDisallow: /search/advanced\nDisallow: /search$\nDisallow: /*/*/pulse_committer_data.json$\nDisallow: /*/*/pulse_committer_data.json?*\nDisallow: /*/archive/\nDisallow: /*/blame/\nDisallow: /*/cache/\nDisallow: /*/raw/\nDisallow: /*/tree/\nDisallow: */tarball/\nDisallow: */zipball/\nDisallow: /.git/\nDisallow: */.git/\nDisallow: /*.git$\nDisallow: /*.atom$\nDisallow: /*report-abuse?report=*\nDisallow: /*/*/commits/\nDisallow: /marketplace/*/*?tab=readme$\nDisallow: /marketplace/*/*?tab=transparency$\nDisallow: /marketplace/*?*?tab=readme$\nDisallow: /marketplace/*?*?tab=transparency$\nDisallow: /marketplace/actions?tab=readme$\nDisallow: /marketplace/actions?tab=transparency$\nDisallow: /marketplace/free-trials?tab=readme$\nDisallow: /marketplace/free-trials?tab=transparency$\nDisallow: /marketplace/manage?tab=readme$\nDisallow: /marketplace/manage?tab=transparency$\nDisallow: /marketplace/models?tab=readme$\nDisallow: /marketplace/models?tab=transparency$\nDisallow: /marketplace/new?tab=readme$\nDisallow: /marketplace/new?tab=transparency$\nDisallow: /marketplace/publishers?tab=readme$\nDisallow: /marketplace/publishers?tab=transparency$\nDisallow: /marketplace/recently-added?tab=readme$\nDisallow: /marketplace/recently-added?tab=transparency$\nDisallow: /topics/*/*?q=*\nDisallow: /topics/*/*?*&q=*\nDisallow: /topics/*?*?q=*\nDisallow: /topics/*?*?*&q=*\nDisallow: /orgs/*/*/repositories?q=*\nDisallow: /orgs/*/*/repositories?*&q=*\nDisallow: /orgs/*?*/repositories?q=*\nDisallow: /orgs/*?*/repositories?*&q=*\nDisallow: /topics/*?source=*&q=*\nDisallow: /topics/*?*&source=*&q=*\nDisallow: /topics/*?q=*&source=*\nDisallow: /topics/*?*&q=*&source=*\nDisallow: /topics/*?ref_cta=*&q=*\nDisallow: /topics/*?*&ref_cta=*&q=*\nDisallow: /topics/*?q=*&ref_cta=*\nDisallow: /topics/*?*&q=*&ref_cta=*\nDisallow: /topics/*?plan=*&q=*\nDisallow: /topics/*?*&plan=*&q=*\nDisallow: /topics/*?q=*&plan=*\nDisallow: /topics/*?*&q=*&plan=*\nDisallow: /topics/*?return_to=*&q=*\nDisallow: /topics/*?*&return_to=*&q=*\nDisallow: /topics/*?q=*&return_to=*\nDisallow: /topics/*?*&q=*&return_to=*\nDisallow: /topics/*?ref_loc=*&q=*\nDisallow: /topics/*?*&ref_loc=*&q=*\nDisallow: /topics/*?q=*&ref_loc=*\nDisallow: /topics/*?*&q=*&ref_loc=*\nDisallow: /topics/*?setup_organization=*&q=*\nDisallow: /topics/*?*&setup_organization=*&q=*\nDisallow: /topics/*?q=*&setup_organization=*\nDisallow: /topics/*?*&q=*&setup_organization=*\nDisallow: /topics/*?source_repo=*&q=*\nDisallow: /topics/*?*&source_repo=*&q=*\nDisallow: /topics/*?q=*&source_repo=*\nDisallow: /topics/*?*&q=*&source_repo=*\nDisallow: /topics/*?ref_page=*&q=*\nDisallow: /topics/*?*&ref_page=*&q=*\nDisallow: /topics/*?q=*&ref_page=*\nDisallow: /topics/*?*&q=*&ref_page=*\nDisallow: /topics/*?referrer=*&q=*\nDisallow: /topics/*?*&referrer=*&q=*\nDisallow: /topics/*?q=*&referrer=*\nDisallow: /topics/*?*&q=*&referrer=*\nDisallow: /topics/*?report=*&q=*\nDisallow: /topics/*?*&report=*&q=*\nDisallow: /topics/*?q=*&report=*\nDisallow: /topics/*?*&q=*&report=*\nDisallow: /topics/*?author=*&q=*\nDisallow: /topics/*?*&author=*&q=*\nDisallow: /topics/*?q=*&author=*\nDisallow: /topics/*?*&q=*&author=*\nDisallow: /topics/*?since=*&q=*\nDisallow: /topics/*?*&since=*&q=*\nDisallow: /topics/*?q=*&since=*\nDisallow: /topics/*?*&q=*&since=*\nDisallow: /topics/*?until=*&q=*\nDisallow: /topics/*?*&until=*&q=*\nDisallow: /topics/*?q=*&until=*\nDisallow: /topics/*?*&q=*&until=*\nDisallow: /topics/*?tab=*&q=*\nDisallow: /topics/*?*&tab=*&q=*\nDisallow: /topics/*?q=*&tab=*\nDisallow: /topics/*?*&q=*&tab=*\nDisallow: /orgs/*/repositories?source=*&q=*\nDisallow: /orgs/*/repositories?*&source=*&q=*\nDisallow: /orgs/*/repositories?q=*&source=*\nDisallow: /orgs/*/repositories?*&q=*&source=*\nDisallow: /orgs/*/repositories?ref_cta=*&q=*\nDisallow: /orgs/*/repositories?*&ref_cta=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_cta=*\nDisallow: /orgs/*/repositories?*&q=*&ref_cta=*\nDisallow: /orgs/*/repositories?plan=*&q=*\nDisallow: /orgs/*/repositories?*&plan=*&q=*\nDisallow: /orgs/*/repositories?q=*&plan=*\nDisallow: /orgs/*/repositories?*&q=*&plan=*\nDisallow: /orgs/*/repositories?return_to=*&q=*\nDisallow: /orgs/*/repositories?*&return_to=*&q=*\nDisallow: /orgs/*/repositories?q=*&return_to=*\nDisallow: /orgs/*/repositories?*&q=*&return_to=*\nDisallow: /orgs/*/repositories?ref_loc=*&q=*\nDisallow: /orgs/*/repositories?*&ref_loc=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_loc=*\nDisallow: /orgs/*/repositories?*&q=*&ref_loc=*\nDisallow: /orgs/*/repositories?setup_organization=*&q=*\nDisallow: /orgs/*/repositories?*&setup_organization=*&q=*\nDisallow: /orgs/*/repositories?q=*&setup_organization=*\nDisallow: /orgs/*/repositories?*&q=*&setup_organization=*\nDisallow: /orgs/*/repositories?source_repo=*&q=*\nDisallow: /orgs/*/repositories?*&source_repo=*&q=*\nDisallow: /orgs/*/repositories?q=*&source_repo=*\nDisallow: /orgs/*/repositories?*&q=*&source_repo=*\nDisallow: /orgs/*/repositories?ref_page=*&q=*\nDisallow: /orgs/*/repositories?*&ref_page=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_page=*\nDisallow: /orgs/*/repositories?*&q=*&ref_page=*\nDisallow: /orgs/*/repositories?referrer=*&q=*\nDisallow: /orgs/*/repositories?*&referrer=*&q=*\nDisallow: /orgs/*/repositories?q=*&referrer=*\nDisallow: /orgs/*/repositories?*&q=*&referrer=*\nDisallow: /orgs/*/repositories?report=*&q=*\nDisallow: /orgs/*/repositories?*&report=*&q=*\nDisallow: /orgs/*/repositories?q=*&report=*\nDisallow: /orgs/*/repositories?*&q=*&report=*\nDisallow: /orgs/*/repositories?author=*&q=*\nDisallow: /orgs/*/repositories?*&author=*&q=*\nDisallow: /orgs/*/repositories?q=*&author=*\nDisallow: /orgs/*/repositories?*&q=*&author=*\nDisallow: /orgs/*/repositories?since=*&q=*\nDisallow: /orgs/*/repositories?*&since=*&q=*\nDisallow: /orgs/*/repositories?q=*&since=*\nDisallow: /orgs/*/repositories?*&q=*&since=*\nDisallow: /orgs/*/repositories?until=*&q=*\nDisallow: /orgs/*/repositories?*&until=*&q=*\nDisallow: /orgs/*/repositories?q=*&until=*\nDisallow: /orgs/*/repositories?*&q=*&until=*\nDisallow: /orgs/*/repositories?tab=*&q=*\nDisallow: /orgs/*/repositories?*&tab=*&q=*\nDisallow: /orgs/*/repositories?q=*&tab=*\nDisallow: /orgs/*/repositories?*&q=*&tab=*\nDisallow: /biztools$\nDisallow: /biztools?*\nDisallow: /biztools/*\nDisallow: /businesses$\nDisallow: /businesses?*\nDisallow: /businesses/*\nDisallow: /enterprises$\nDisallow: /enterprises?*\nDisallow: /enterprises/*\nDisallow: /organizations$\nDisallow: /organizations?*\nDisallow: /organizations/*\nDisallow: /settings$\nDisallow: /settings?*\nDisallow: /settings/*\nDisallow: /stafftools$\nDisallow: /stafftools?*\nDisallow: /stafftools/*\nDisallow: /users/*/billing$\nDisallow: /users/*/billing?*\nDisallow: /users/*/billing/*\nDisallow: /writing$\nDisallow: /writing?*\nDisallow: /writing/*\nDisallow: /*/*/branches$\nDisallow: /*/*/branches?*\nDisallow: /*/*/branches/*\nDisallow: /*/*/comments$\nDisallow: /*/*/comments?*\nDisallow: /*/*/comments/*\nDisallow: /*/*/compare$\nDisallow: /*/*/compare?*\nDisallow: /*/*/compare/*\nDisallow: /*/*/contributors$\nDisallow: /*/*/contributors?*\nDisallow: /*/*/contributors/*\nDisallow: /*/*/contributors_list$\nDisallow: /*/*/contributors_list?*\nDisallow: /*/*/contributors_list/*\nDisallow: /*/*/contributors-list$\nDisallow: /*/*/contributors-list?*\nDisallow: /*/*/contributors-list/*\nDisallow: /*/*/download$\nDisallow: /*/*/download?*\nDisallow: /*/*/download/*\nDisallow: /*/*/forks$\nDisallow: /*/*/forks?*\nDisallow: /*/*/forks/*\nDisallow: /*/*/graphs$\nDisallow: /*/*/graphs?*\nDisallow: /*/*/graphs/*\nDisallow: /*/*/issues/new$\nDisallow: /*/*/issues/new?*\nDisallow: /*/*/issues/new/*\nDisallow: /*/*/issues/search$\nDisallow: /*/*/issues/search?*\nDisallow: /*/*/issues/search/*\nDisallow: /*/*/milestones/new$\nDisallow: /*/*/milestones/new?*\nDisallow: /*/*/milestones/new/*\nDisallow: /*/*/network$\nDisallow: /*/*/network?*\nDisallow: /*/*/network/*\nDisallow: /*/*/projects$\nDisallow: /*/*/projects?*\nDisallow: /*/*/projects/*\nDisallow: /*/*/pulse$\nDisallow: /*/*/pulse?*\nDisallow: /*/*/pulse/*\nDisallow: /*/*/pulse-new$\nDisallow: /*/*/pulse-new?*\nDisallow: /*/*/pulse-new/*\nDisallow: /*/*/pulse_committer_data$\nDisallow: /*/*/pulse_committer_data?*\nDisallow: /*/*/pulse_committer_data/*\nDisallow: /*/*/pulse_diffstat_summary$\nDisallow: /*/*/pulse_diffstat_summary?*\nDisallow: /*/*/pulse_diffstat_summary/*\nDisallow: /*/*/revisions$\nDisallow: /*/*/revisions?*\nDisallow: /*/*/revisions/*\nDisallow: /*/*/stargazers$\nDisallow: /*/*/stargazers?*\nDisallow: /*/*/stargazers/*\nDisallow: /*/*/tags$\nDisallow: /*/*/tags?*\nDisallow: /*/*/tags/*\nDisallow: /*/*/watchers$\nDisallow: /*/*/watchers?*\nDisallow: /*/*/watchers/*\nDisallow: /*?source=*\nDisallow: /*&source=*\nDisallow: /*?ref_cta=*\nDisallow: /*&ref_cta=*\nDisallow: /*?plan=*\nDisallow: /*&plan=*\nDisallow: /*?return_to=*\nDisallow: /*&return_to=*\nDisallow: /*?ref_loc=*\nDisallow: /*&ref_loc=*\nDisallow: /*?setup_organization=*\nDisallow: /*&setup_organization=*\nDisallow: /*?source_repo=*\nDisallow: /*&source_repo=*\nDisallow: /*?ref_page=*\nDisallow: /*&ref_page=*\nDisallow: /*?referrer=*\nDisallow: /*&referrer=*\nDisallow: /*?report=*\nDisallow: /*&report=*\nDisallow: /*?author=*\nDisallow: /*&author=*\nDisallow: /*?since=*\nDisallow: /*&since=*\nDisallow: /*?until=*\nDisallow: /*&until=*\nDisallow: /*?tab=*\nDisallow: /*&tab=*\nDisallow: /*?q=*\nDisallow: /*&q=*\n\nUser-agent: bingbot\nUser-agent: adidxbot\nUser-agent: BingPreview\nDisallow: /ekansa/Open-Context-Data\nDisallow: /ekansa/opencontext-*\nDisallow: /account-login\nDisallow: */tarball/\nDisallow: */zipball/\nDisallow: /Explodingstuff/\nDisallow: /copilot/\nDisallow: /copilot/c/\n\nUser-agent: baidu\ncrawl-delay: 1\n\nUser-agent: *\nAllow: /*?tab=achievements&achievement=*\nAllow: /marketplace/*?tab=readme$\nAllow: /marketplace/*?tab=transparency$\nAllow: /enterprise/contact?*\nAllow: /enterprise/contact/data-residency?*\nAllow: /features/codespaces?*\nAllow: /features/copilot/plans?*\nAllow: /security/advanced-security/demo?*\nAllow: /security/contact-sales?*\nAllow: /security/plans?*\nAllow: /topics/*?q=*\nAllow: /topics/*?*&q=*\nAllow: /orgs/*/repositories?q=*\nAllow: /orgs/*/repositories?*&q=*\nAllow: /open-source/github-secure-open-source-fund/projects$\nAllow: /open-source/github-secure-open-source-fund/projects?*\nDisallow: /account-login\nDisallow: /copilot/\nDisallow: /copilot/c/\nDisallow: /ekansa/Open-Context-Data\nDisallow: /ekansa/opencontext-*\nDisallow: /Explodingstuff/\nDisallow: /gist/\nDisallow: /search/advanced\nDisallow: /search$\nDisallow: /*/*/pulse_committer_data.json$\nDisallow: /*/*/pulse_committer_data.json?*\nDisallow: /*/archive/\nDisallow: /*/blame/\nDisallow: /*/cache/\nDisallow: /*/raw/\nDisallow: /*/tree/\nDisallow: */tarball/\nDisallow: */zipball/\nDisallow: /.git/\nDisallow: */.git/\nDisallow: /*.git$\nDisallow: /*.atom$\nDisallow: /*report-abuse?report=*\nDisallow: /*/*/commits/\nDisallow: /marketplace/*/*?tab=readme$\nDisallow: /marketplace/*/*?tab=transparency$\nDisallow: /marketplace/*?*?tab=readme$\nDisallow: /marketplace/*?*?tab=transparency$\nDisallow: /marketplace/actions?tab=readme$\nDisallow: /marketplace/actions?tab=transparency$\nDisallow: /marketplace/free-trials?tab=readme$\nDisallow: /marketplace/free-trials?tab=transparency$\nDisallow: /marketplace/manage?tab=readme$\nDisallow: /marketplace/manage?tab=transparency$\nDisallow: /marketplace/models?tab=readme$\nDisallow: /marketplace/models?tab=transparency$\nDisallow: /marketplace/new?tab=readme$\nDisallow: /marketplace/new?tab=transparency$\nDisallow: /marketplace/publishers?tab=readme$\nDisallow: /marketplace/publishers?tab=transparency$\nDisallow: /marketplace/recently-added?tab=readme$\nDisallow: /marketplace/recently-added?tab=transparency$\nDisallow: /topics/*/*?q=*\nDisallow: /topics/*/*?*&q=*\nDisallow: /topics/*?*?q=*\nDisallow: /topics/*?*?*&q=*\nDisallow: /orgs/*/*/repositories?q=*\nDisallow: /orgs/*/*/repositories?*&q=*\nDisallow: /orgs/*?*/repositories?q=*\nDisallow: /orgs/*?*/repositories?*&q=*\nDisallow: /topics/*?source=*&q=*\nDisallow: /topics/*?*&source=*&q=*\nDisallow: /topics/*?q=*&source=*\nDisallow: /topics/*?*&q=*&source=*\nDisallow: /topics/*?ref_cta=*&q=*\nDisallow: /topics/*?*&ref_cta=*&q=*\nDisallow: /topics/*?q=*&ref_cta=*\nDisallow: /topics/*?*&q=*&ref_cta=*\nDisallow: /topics/*?plan=*&q=*\nDisallow: /topics/*?*&plan=*&q=*\nDisallow: /topics/*?q=*&plan=*\nDisallow: /topics/*?*&q=*&plan=*\nDisallow: /topics/*?return_to=*&q=*\nDisallow: /topics/*?*&return_to=*&q=*\nDisallow: /topics/*?q=*&return_to=*\nDisallow: /topics/*?*&q=*&return_to=*\nDisallow: /topics/*?ref_loc=*&q=*\nDisallow: /topics/*?*&ref_loc=*&q=*\nDisallow: /topics/*?q=*&ref_loc=*\nDisallow: /topics/*?*&q=*&ref_loc=*\nDisallow: /topics/*?setup_organization=*&q=*\nDisallow: /topics/*?*&setup_organization=*&q=*\nDisallow: /topics/*?q=*&setup_organization=*\nDisallow: /topics/*?*&q=*&setup_organization=*\nDisallow: /topics/*?source_repo=*&q=*\nDisallow: /topics/*?*&source_repo=*&q=*\nDisallow: /topics/*?q=*&source_repo=*\nDisallow: /topics/*?*&q=*&source_repo=*\nDisallow: /topics/*?ref_page=*&q=*\nDisallow: /topics/*?*&ref_page=*&q=*\nDisallow: /topics/*?q=*&ref_page=*\nDisallow: /topics/*?*&q=*&ref_page=*\nDisallow: /topics/*?referrer=*&q=*\nDisallow: /topics/*?*&referrer=*&q=*\nDisallow: /topics/*?q=*&referrer=*\nDisallow: /topics/*?*&q=*&referrer=*\nDisallow: /topics/*?report=*&q=*\nDisallow: /topics/*?*&report=*&q=*\nDisallow: /topics/*?q=*&report=*\nDisallow: /topics/*?*&q=*&report=*\nDisallow: /topics/*?author=*&q=*\nDisallow: /topics/*?*&author=*&q=*\nDisallow: /topics/*?q=*&author=*\nDisallow: /topics/*?*&q=*&author=*\nDisallow: /topics/*?since=*&q=*\nDisallow: /topics/*?*&since=*&q=*\nDisallow: /topics/*?q=*&since=*\nDisallow: /topics/*?*&q=*&since=*\nDisallow: /topics/*?until=*&q=*\nDisallow: /topics/*?*&until=*&q=*\nDisallow: /topics/*?q=*&until=*\nDisallow: /topics/*?*&q=*&until=*\nDisallow: /topics/*?tab=*&q=*\nDisallow: /topics/*?*&tab=*&q=*\nDisallow: /topics/*?q=*&tab=*\nDisallow: /topics/*?*&q=*&tab=*\nDisallow: /orgs/*/repositories?source=*&q=*\nDisallow: /orgs/*/repositories?*&source=*&q=*\nDisallow: /orgs/*/repositories?q=*&source=*\nDisallow: /orgs/*/repositories?*&q=*&source=*\nDisallow: /orgs/*/repositories?ref_cta=*&q=*\nDisallow: /orgs/*/repositories?*&ref_cta=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_cta=*\nDisallow: /orgs/*/repositories?*&q=*&ref_cta=*\nDisallow: /orgs/*/repositories?plan=*&q=*\nDisallow: /orgs/*/repositories?*&plan=*&q=*\nDisallow: /orgs/*/repositories?q=*&plan=*\nDisallow: /orgs/*/repositories?*&q=*&plan=*\nDisallow: /orgs/*/repositories?return_to=*&q=*\nDisallow: /orgs/*/repositories?*&return_to=*&q=*\nDisallow: /orgs/*/repositories?q=*&return_to=*\nDisallow: /orgs/*/repositories?*&q=*&return_to=*\nDisallow: /orgs/*/repositories?ref_loc=*&q=*\nDisallow: /orgs/*/repositories?*&ref_loc=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_loc=*\nDisallow: /orgs/*/repositories?*&q=*&ref_loc=*\nDisallow: /orgs/*/repositories?setup_organization=*&q=*\nDisallow: /orgs/*/repositories?*&setup_organization=*&q=*\nDisallow: /orgs/*/repositories?q=*&setup_organization=*\nDisallow: /orgs/*/repositories?*&q=*&setup_organization=*\nDisallow: /orgs/*/repositories?source_repo=*&q=*\nDisallow: /orgs/*/repositories?*&source_repo=*&q=*\nDisallow: /orgs/*/repositories?q=*&source_repo=*\nDisallow: /orgs/*/repositories?*&q=*&source_repo=*\nDisallow: /orgs/*/repositories?ref_page=*&q=*\nDisallow: /orgs/*/repositories?*&ref_page=*&q=*\nDisallow: /orgs/*/repositories?q=*&ref_page=*\nDisallow: /orgs/*/repositories?*&q=*&ref_page=*\nDisallow: /orgs/*/repositories?referrer=*&q=*\nDisallow: /orgs/*/repositories?*&referrer=*&q=*\nDisallow: /orgs/*/repositories?q=*&referrer=*\nDisallow: /orgs/*/repositories?*&q=*&referrer=*\nDisallow: /orgs/*/repositories?report=*&q=*\nDisallow: /orgs/*/repositories?*&report=*&q=*\nDisallow: /orgs/*/repositories?q=*&report=*\nDisallow: /orgs/*/repositories?*&q=*&report=*\nDisallow: /orgs/*/repositories?author=*&q=*\nDisallow: /orgs/*/repositories?*&author=*&q=*\nDisallow: /orgs/*/repositories?q=*&author=*\nDisallow: /orgs/*/repositories?*&q=*&author=*\nDisallow: /orgs/*/repositories?since=*&q=*\nDisallow: /orgs/*/repositories?*&since=*&q=*\nDisallow: /orgs/*/repositories?q=*&since=*\nDisallow: /orgs/*/repositories?*&q=*&since=*\nDisallow: /orgs/*/repositories?until=*&q=*\nDisallow: /orgs/*/repositories?*&until=*&q=*\nDisallow: /orgs/*/repositories?q=*&until=*\nDisallow: /orgs/*/repositories?*&q=*&until=*\nDisallow: /orgs/*/repositories?tab=*&q=*\nDisallow: /orgs/*/repositories?*&tab=*&q=*\nDisallow: /orgs/*/repositories?q=*&tab=*\nDisallow: /orgs/*/repositories?*&q=*&tab=*\nDisallow: /biztools$\nDisallow: /biztools?*\nDisallow: /biztools/*\nDisallow: /businesses$\nDisallow: /businesses?*\nDisallow: /businesses/*\nDisallow: /enterprises$\nDisallow: /enterprises?*\nDisallow: /enterprises/*\nDisallow: /organizations$\nDisallow: /organizations?*\nDisallow: /organizations/*\nDisallow: /settings$\nDisallow: /settings?*\nDisallow: /settings/*\nDisallow: /stafftools$\nDisallow: /stafftools?*\nDisallow: /stafftools/*\nDisallow: /users/*/billing$\nDisallow: /users/*/billing?*\nDisallow: /users/*/billing/*\nDisallow: /writing$\nDisallow: /writing?*\nDisallow: /writing/*\nDisallow: /*/*/branches$\nDisallow: /*/*/branches?*\nDisallow: /*/*/branches/*\nDisallow: /*/*/comments$\nDisallow: /*/*/comments?*\nDisallow: /*/*/comments/*\nDisallow: /*/*/compare$\nDisallow: /*/*/compare?*\nDisallow: /*/*/compare/*\nDisallow: /*/*/contributors$\nDisallow: /*/*/contributors?*\nDisallow: /*/*/contributors/*\nDisallow: /*/*/contributors_list$\nDisallow: /*/*/contributors_list?*\nDisallow: /*/*/contributors_list/*\nDisallow: /*/*/contributors-list$\nDisallow: /*/*/contributors-list?*\nDisallow: /*/*/contributors-list/*\nDisallow: /*/*/download$\nDisallow: /*/*/download?*\nDisallow: /*/*/download/*\nDisallow: /*/*/forks$\nDisallow: /*/*/forks?*\nDisallow: /*/*/forks/*\nDisallow: /*/*/graphs$\nDisallow: /*/*/graphs?*\nDisallow: /*/*/graphs/*\nDisallow: /*/*/issues/new$\nDisallow: /*/*/issues/new?*\nDisallow: /*/*/issues/new/*\nDisallow: /*/*/issues/search$\nDisallow: /*/*/issues/search?*\nDisallow: /*/*/issues/search/*\nDisallow: /*/*/milestones/new$\nDisallow: /*/*/milestones/new?*\nDisallow: /*/*/milestones/new/*\nDisallow: /*/*/network$\nDisallow: /*/*/network?*\nDisallow: /*/*/network/*\nDisallow: /*/*/projects$\nDisallow: /*/*/projects?*\nDisallow: /*/*/projects/*\nDisallow: /*/*/pulse$\nDisallow: /*/*/pulse?*\nDisallow: /*/*/pulse/*\nDisallow: /*/*/pulse-new$\nDisallow: /*/*/pulse-new?*\nDisallow: /*/*/pulse-new/*\nDisallow: /*/*/pulse_committer_data$\nDisallow: /*/*/pulse_committer_data?*\nDisallow: /*/*/pulse_committer_data/*\nDisallow: /*/*/pulse_diffstat_summary$\nDisallow: /*/*/pulse_diffstat_summary?*\nDisallow: /*/*/pulse_diffstat_summary/*\nDisallow: /*/*/revisions$\nDisallow: /*/*/revisions?*\nDisallow: /*/*/revisions/*\nDisallow: /*/*/stargazers$\nDisallow: /*/*/stargazers?*\nDisallow: /*/*/stargazers/*\nDisallow: /*/*/tags$\nDisallow: /*/*/tags?*\nDisallow: /*/*/tags/*\nDisallow: /*/*/watchers$\nDisallow: /*/*/watchers?*\nDisallow: /*/*/watchers/*\nDisallow: /*?source=*\nDisallow: /*&source=*\nDisallow: /*?ref_cta=*\nDisallow: /*&ref_cta=*\nDisallow: /*?plan=*\nDisallow: /*&plan=*\nDisallow: /*?return_to=*\nDisallow: /*&return_to=*\nDisallow: /*?ref_loc=*\nDisallow: /*&ref_loc=*\nDisallow: /*?setup_organization=*\nDisallow: /*&setup_organization=*\nDisallow: /*?source_repo=*\nDisallow: /*&source_repo=*\nDisallow: /*?ref_page=*\nDisallow: /*&ref_page=*\nDisallow: /*?referrer=*\nDisallow: /*&referrer=*\nDisallow: /*?report=*\nDisallow: /*&report=*\nDisallow: /*?author=*\nDisallow: /*&author=*\nDisallow: /*?since=*\nDisallow: /*&since=*\nDisallow: /*?until=*\nDisallow: /*&until=*\nDisallow: /*?tab=*\nDisallow: /*&tab=*\nDisallow: /*?q=*\nDisallow: /*&q=*\n"
+  },
+  {
+   "host": "aivaloglou.org",
+   "fetched_at": "2026-12-12T17:46:20",
+   "status": 200,
+   "body": "# If you are regularly crawling WordPress.com sites, please use our firehose to receive real-time push updates instead.\n# Please see https://developer.wordpress.com/docs/firehose/ for more details.\n\nSitemap: https://aivaloglou.org/sitemap.xml\nSitemap: https://aivaloglou.org/news-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /wp-signup.php\nDisallow: /press-this.php\nDisallow: /remote-login.php\nDisallow: /activate/\nDisallow: /cgi-bin/\nDisallow: /mshots/v1/\nDisallow: /next/\nDisallow: /public.api/\n\n# This file was generated on Sat, 31 Jan 2026 19:09:15 +0000\n"
+  },
+  {
+   "host": "www.gdmc.nl",
+   "fetched_at": "2026-12-12T17:49:21",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.gdmc.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdmc.nl', port=443) at 0x7fdb12d1fef0>, 'Connection to www.gdmc.nl timed out. (connect timeout=30)'))\"))"
+  },
+  {
+   "host": "homepages.cwi.nl",
+   "fetched_at": "2026-12-12T17:49:22",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.bogdanst.com",
+   "fetched_at": "2026-12-12T17:49:24",
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\n\nSitemap: https://bogdanst.com/sitemap.xml\n"
+  },
+  {
+   "host": "www.wise.informatik.tu-darmstadt.de",
+   "fetched_at": "2026-12-12T17:50:25",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.wise.informatik.tu-darmstadt.de\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.wise.informatik.tu-darmstadt.de\\', port=443): Failed to resolve \\'www.wise.informatik.tu-d"
+  },
+  {
+   "host": "www.dauwels.com",
+   "fetched_at": "2026-12-12T17:51:27",
+   "status": 500,
+   "body": ""
+  },
+  {
+   "host": "xdevroey.be",
+   "fetched_at": "2026-12-12T17:51:28",
+   "status": 200,
+   "body": "User-agent: *\n\nSitemap: http://xdevroey.be/sitemap.xml\n"
+  },
+  {
+   "host": "www.swinburne.edu.au",
+   "fetched_at": "2026-12-13T02:20:41",
+   "status": 200,
+   "body": "Sitemap: https://www.swinburne.edu.au/sitemap.xml\r\nUser-agent: *\r\nDisallow: /app/ifs-course-docs/files\r\nDisallow: /app/web-course-planners/home/*?\r\nDisallow: /chancellery/\r\nDisallow: /cwis/\r\nDisallow: /events.rss.xml\r\nDisallow: /events/departments/health-arts-design/2016/03/health-sciences-welcome-event-for-new-hdr-students.php\r\nDisallow: /form/web-scholarship-reapply/\r\nDisallow: /form/glob-delegation-feedback/\r\nDisallow: /fset/STEMed/research/projects/documents/\r\nDisallow: /images/\r\nDisallow: /*?siid\r\nDisallow: /*?seid\r\nDisallow: /*?c=noread\r\nDisallow: /library/about/opening-hours/wantirna/?page\r\nDisallow: /library/about/opening-hours/croydon/?page\r\nDisallow: /library/about/opening-hours/hawthorn-library-latelab/?page\r\nDisallow: /library/about/opening-hours/hawthorn/?page\r\nDisallow: /library/about/opening-hours/croydon-library-latelab/*?\r\nDisallow: /library/about/opening-hours/wantirna-library-latelab/*?\r\nDisallow: /lss/bi/\r\nDisallow: /research/human-psychopharmacology/publications/\r\nDisallow: /lss/new-faculties/\r\nDisallow: /news/news-rooms/\r\nDisallow: /research/our-research/access-our-research/find-a-researcher-or-supervisor/funnelback-index-page/\r\nDisallow: /resources/email/\r\nDisallow: /search\r\nDisallow: /student-administration/calendar/*?\r\nDisallow: /student-administration/forms/index.php\r\nDisallow: /student-administration/forms/alphabetical-list.php\r\nDisallow: /study/options/connect/drop-in-to-hawthorn/\r\nDisallow: /student/documents/\r\nDisallow: /student-administration/calendar/summary.html\r\nDisallow: /student-administration/docs/student/\r\nDisallow: /student-administration/forms/forms/nojavascript.html\r\nDisallow: /te1234st/\r\nDisallow: /timetable/OHS%20Risk%20Assessment%20for%20Events%20v1.0%20.pdf"
+  },
+  {
+   "host": "studiolab.ide.tudelft.nl",
+   "fetched_at": "2026-12-13T02:23:42",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='studiolab.ide.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='studiolab.ide.tudelft.nl', port=443) at 0x7f5548a3bc80>, 'Connection to studiolab.ide.tudelft.nl timed out. ("
+  },
+  {
+   "host": "www.alansaid.com",
+   "fetched_at": "2026-12-13T02:23:43",
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\n\nSitemap: https://alansaid.com/sitemap.xml\n"
+  },
+  {
+   "host": "www.academia-net.org",
+   "fetched_at": "2026-12-13T02:28:53",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.academia-net.org\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.academia-net.org\\', port=443): Failed to resolve \\'www.academia-net.org\\' ([Errno -3] Temporary failure i"
+  },
+  {
+   "host": "www.tbm.tudelft.nl",
+   "fetched_at": "2026-12-13T02:31:02",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.tbm.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))"
+  },
+  {
+   "host": "research.vu.nl",
+   "fetched_at": "2026-12-13T02:31:02",
+   "status": 403,
+   "body": ""
+  },
+  {
+   "host": "chemistry.berkeley.edu",
+   "fetched_at": "2026-12-13T02:31:02",
+   "status": 200,
+   "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\nCrawl-delay: 10\n# CSS, JS, Images\nAllow: /misc/*.css$\nAllow: /misc/*.css?\nAllow: /misc/*.js$\nAllow: /misc/*.js?\nAllow: /misc/*.gif\nAllow: /misc/*.jpg\nAllow: /misc/*.jpeg\nAllow: /misc/*.png\nAllow: /modules/*.css$\nAllow: /modules/*.css?\nAllow: /modules/*.js$\nAllow: /modules/*.js?\nAllow: /modules/*.gif\nAllow: /modules/*.jpg\nAllow: /modules/*.jpeg\nAllow: /modules/*.png\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /themes/*.css$\nAllow: /themes/*.css?\nAllow: /themes/*.js$\nAllow: /themes/*.js?\nAllow: /themes/*.gif\nAllow: /themes/*.jpg\nAllow: /themes/*.jpeg\nAllow: /themes/*.png\n# Directories\nDisallow: /includes/\nDisallow: /misc/\nDisallow: /modules/\nDisallow: /profiles/\nDisallow: /scripts/\nDisallow: /themes/\n# Files\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /INSTALL.mysql.txt\nDisallow: /INSTALL.pgsql.txt\nDisallow: /INSTALL.sqlite.txt\nDisallow: /install.php\nDisallow: /INSTALL.txt\nDisallow: /LICENSE.txt\nDisallow: /MAINTAINERS.txt\nDisallow: /update.php\nDisallow: /UPGRADE.txt\nDisallow: /xmlrpc.php\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /search?\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n# Paths (no clean URLs)\nDisallow: /index.php/search?\nDisallow: /?q=admin/\nDisallow: /?q=comment/reply/\nDisallow: /?q=filter/tips/\nDisallow: /?q=node/add/\nDisallow: /?q=search/\nDisallow: /?q=user/password/\nDisallow: /?q=user/register/\nDisallow: /?q=user/login/\nDisallow: /?q=user/logout/\n"
+  },
+  {
+   "host": "vcresearch.berkeley.edu",
+   "fetched_at": "2026-12-13T02:31:03",
+   "status": 200,
+   "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\nCrawl-delay: 10\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /search?\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n\n# Adding rule so search crawlers stop indexing dynamically generated search pages.\nDisallow: /faculty-expertise?kw=*\nDisallow: /faculty-expertise\n\n# Block known suspicious LLM scrapers and unauthorized AI crawlers.\n# Well-behaved AI crawlers (GPTBot, Google-Extended, ClaudeBot) are\n# allowed — they respect robots.txt and support AI discoverability.\n# See /llms.txt for a structured site overview for AI assistants.\n\n# CCBot (Common Crawl derivative used for unauthorized AI training)\nUser-agent: CCBot\nDisallow: /\n\n# Bytespider (TikTok/ByteDance aggressive scraper)\nUser-agent: Bytespider\nDisallow: /\n\n# PetalBot (Huawei Petal Search — aggressive crawling patterns)\nUser-agent: PetalBot\nDisallow: /\n\n# Sogou web spider (Chinese search — aggressive, low value)\nUser-agent: Sogou web spider\nDisallow: /\n\n# SemrushBot (SEO tool crawler — high volume, low value for discovery)\nUser-agent: SemrushBot\nDisallow: /\n\n# AhrefsBot (SEO tool crawler — high volume, low value for discovery)\nUser-agent: AhrefsBot\nDisallow: /\n\n# MJ12bot (Majestic SEO — aggressive crawler)\nUser-agent: MJ12bot\nDisallow: /\n\n# DotBot (Moz SEO crawler — high volume)\nUser-agent: DotBot\nDisallow: /\n\n# Amazonbot (Amazon's web crawler)\nUser-agent: Amazonbot\nDisallow: /\n\n# Meta-ExternalAgent (Meta AI training crawler)\nUser-agent: Meta-ExternalAgent\nDisallow: /"
+  },
+  {
+   "host": "www.st.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T02:34:04",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.st.ewi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.st.ewi.tudelft.nl', port=443) at 0x7f10eaed7cb0>, 'Connection to www.st.ewi.tudelft.nl timed out. (connect t"
+  },
+  {
+   "host": "www.inet.tu-berlin.de",
+   "fetched_at": "2026-12-13T02:35:04",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.inet.tu-berlin.de\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.inet.tu-berlin.de\\', port=443): Failed to resolve \\'www.inet.tu-berlin.de\\' ([Errno -2] Name or service "
+  },
+  {
+   "host": "esa-telerobotics.net",
+   "fetched_at": "2026-12-13T02:36:06",
+   "status": 502,
+   "body": ""
+  },
+  {
+   "host": "www.see.leeds.ac.uk",
+   "fetched_at": "2026-12-13T02:38:01",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.see.leeds.ac.uk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))\"))"
+  },
+  {
+   "host": "apanichella.github.io",
+   "fetched_at": "2026-12-13T02:38:02",
+   "status": 200,
+   "body": "User-agent: *\n\nSitemap: https://apanichella.github.io/sitemap.xml\n"
+  },
+  {
+   "host": "www.rug.nl",
+   "fetched_at": "2026-12-13T02:38:03",
+   "status": 200,
+   "body": "User-agent: MagnetmeBot\nDisallow: / \n\nUser-agent: *\nDisallow: /sciencelinx/blackholegame/index.html/robots.txt\nDisallow: /_shared/\nDisallow: /webvernieuwing/\nDisallow: /forms/\nDisallow: /*browseandselect\nDisallow: /*browseAndSelect\nDisallow: /*!find\nDisallow: /*!mailTo\nDisallow: /*!languagepreference\nDisallow: /*!content\nDisallow: /*!getAnalytics\nDisallow: /*!rss\nDisallow: /*!sso\nDisallow: /*/old-research\nDisallow: /society-business/centre-for-information-technology/organisation/pictogram/archief/\nDisallow: /*?*pageSize=\nDisallow: /*?*ordering=\nDisallow: /*?*nofollow=true\nDisallow: /*/concepts/\nDisallow: /*.rss\nDisallow: /*.xps\nDisallow: /*hfid=\n\nSitemap: https://www.rug.nl/sitemaps/publicSitemapIndex.xml\n"
+  },
+  {
+   "host": "anuragbishnoi.wordpress.com",
+   "fetched_at": "2026-12-13T02:38:03",
+   "status": 200,
+   "body": "# If you are regularly crawling WordPress.com sites, please use our firehose to receive real-time push updates instead.\n# Please see https://developer.wordpress.com/docs/firehose/ for more details.\n\nSitemap: https://anuragbishnoi.wordpress.com/sitemap.xml\nSitemap: https://anuragbishnoi.wordpress.com/news-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /wp-signup.php\nDisallow: /press-this.php\nDisallow: /remote-login.php\nDisallow: /activate/\nDisallow: /cgi-bin/\nDisallow: /mshots/v1/\nDisallow: /next/\nDisallow: /public.api/\n\n# This file was generated on Sat, 26 Sep 2026 04:24:46 +0000\n"
+  },
+  {
+   "host": "visielab.uantwerpen.be",
+   "fetched_at": "2026-12-13T02:38:04",
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\n\nSitemap: https://visielab.uantwerpen.be/sitemap.xml\n\n"
+  },
+  {
+   "host": "arnoldvermeeren.wordpress.com",
+   "fetched_at": "2026-12-13T02:38:06",
+   "status": 200,
+   "body": "Sitemap: https://arnoldvermeeren.wordpress.com/sitemap.xml\nSitemap: https://arnoldvermeeren.wordpress.com/news-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /wp-signup.php\nDisallow: /press-this.php\nDisallow: /remote-login.php\nDisallow: /activate/\nDisallow: /cgi-bin/\nDisallow: /mshots/v1/\nDisallow: /next/\nDisallow: /public.api/\n\n# This file was generated on Sat, 05 Dec 2026 09:49:10 +0000\n"
+  },
+  {
+   "host": "pure.tudelft.nl",
+   "fetched_at": "2026-12-13T02:38:07",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "attila94.github.io",
+   "fetched_at": "2026-12-13T02:38:08",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.deschutter.info",
+   "fetched_at": "2026-12-13T02:38:08",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.citg.tudelft.nl",
+   "fetched_at": "2026-12-13T02:38:09",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "ciem.uia.no",
+   "fetched_at": "2026-12-13T02:39:09",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'ciem.uia.no\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'ciem.uia.no\\', port=443): Failed to resolve \\'ciem.uia.no\\' ([Errno -2] Name or service not known)\"))'))"
+  },
+  {
+   "host": "bogdanghit.github.io",
+   "fetched_at": "2026-12-13T02:39:10",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "liu.se",
+   "fetched_at": "2026-12-13T02:39:11",
+   "status": 200,
+   "body": "# Robots.txt for https://liu.se/\n\nUser-agent: *\n\nDisallow: /temp/\nDisallow: /temporary/\nDisallow: /test/\nDisallow: /sok\nDisallow: /en/search\n\nSitemap: https://liu.se/sitemap\n"
+  },
+  {
+   "host": "cgroenland.wordpress.com",
+   "fetched_at": "2026-12-13T02:39:13",
+   "status": 200,
+   "body": "# If you are regularly crawling WordPress.com sites, please use our firehose to receive real-time push updates instead.\n# Please see https://developer.wordpress.com/docs/firehose/ for more details.\n\nSitemap: https://cgroenland.wordpress.com/sitemap.xml\nSitemap: https://cgroenland.wordpress.com/news-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /wp-signup.php\nDisallow: /press-this.php\nDisallow: /remote-login.php\nDisallow: /activate/\nDisallow: /cgi-bin/\nDisallow: /mshots/v1/\nDisallow: /next/\nDisallow: /public.api/\n\n# This file was generated on Fri, 31 Jul 2026 17:49:31 +0000\n"
+  },
+  {
+   "host": "www.ce.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T02:42:14",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.ce.ewi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ce.ewi.tudelft.nl', port=443) at 0x7f8fa4daee40>, 'Connection to www.ce.ewi.tudelft.nl timed out. (connect t"
+  },
+  {
+   "host": "www.imng.uni-stuttgart.de",
+   "fetched_at": "2026-12-13T02:42:15",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "casperbp.net",
+   "fetched_at": "2026-12-13T02:42:18",
+   "status": 200,
+   "body": "User-agent: *\nDisallow:\n"
+  },
+  {
+   "host": "mewangcl.github.io",
+   "fetched_at": "2026-12-13T02:42:19",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.mae.cuhk.edu.hk",
+   "fetched_at": "2026-12-13T02:43:24",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.mae.cuhk.edu.hk', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))\"))"
+  },
+  {
+   "host": "christina-schneegass.com",
+   "fetched_at": "2026-12-13T02:43:24",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "users.uniwa.gr",
+   "fetched_at": "2026-12-13T02:43:26",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "intelligent-vehicles.org",
+   "fetched_at": "2026-12-13T02:43:29",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://intelligent-vehicles.org/wp-sitemap.xml\n"
+  },
+  {
+   "host": "www.sebastianfeld.de",
+   "fetched_at": "2026-12-13T02:26:48",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.davidelkouss.com",
+   "fetched_at": "2026-12-13T02:27:50",
+   "status": -1,
+   "body": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+  },
+  {
+   "host": "leovaniersel.wordpress.com",
+   "fetched_at": "2026-12-13T02:27:50",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /\n\n# This file was generated on Wed, 21 Oct 2026 18:08:10 +0000\n"
+  },
+  {
+   "host": "sites.google.com",
+   "fetched_at": "2026-12-13T03:00:46",
+   "status": 200,
+   "body": "User-Agent: *\nDisallow: /feeds\nAllow: /*/_/rsrc/\nAllow: /_/atari/*\nDisallow: /*/_/\n\n"
+  },
+  {
+   "host": "ta.twi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:03:51",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='ta.twi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ta.twi.tudelft.nl', port=443) at 0x7fbed4867fb0>, 'Connection to ta.twi.tudelft.nl timed out. (connect timeout=30)')"
+  },
+  {
+   "host": "www.lr.tudelft.nl",
+   "fetched_at": "2026-12-13T03:03:52",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "online-learning.tudelft.nl",
+   "fetched_at": "2026-12-13T03:03:53",
+   "status": 200,
+   "body": "User-agent: *\r\nDisallow: /index.php/\r\nDisallow: /*?\r\nDisallow: /checkout/\r\nDisallow: /app/\r\nDisallow: /lib/\r\nDisallow: /*.php$\r\nDisallow: /pkginfo/\r\nDisallow: /report/\r\nDisallow: /var/\r\nDisallow: /catalog/\r\nDisallow: /customer/\r\nDisallow: /sendfriend/\r\nDisallow: /review/\r\nDisallow: /*SID=\r\nDisallow: *?*ae-combine_typefilter\r\nDisallow: *?*vrijveld\r\nDisallow: *?*vrijveldms0faculty\r\nDisallow: *?*ae-vrijveldpacing\r\nDisallow: *?*Geosciences\r\nDisallow: /*?*Student_Affairs\r\n\r\n\r\nSitemap: https://learningforlife.tudelft.nl/sitemap_index.xml\n"
+  },
+  {
+   "host": "chessprogramming.wikispaces.com",
+   "fetched_at": "2026-12-13T03:04:53",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'chessprogramming.wikispaces.com\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'chessprogramming.wikispaces.com\\', port=443): Failed to resolve \\'chessprogramming.wikispaces.com\\"
+  },
+  {
+   "host": "www.wis.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:04:54",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.dmax.scot",
+   "fetched_at": "2026-12-13T03:05:55",
+   "status": -1,
+   "body": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.dmax.scot', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))\"))"
+  },
+  {
+   "host": "www.pds.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:06:55",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.pds.ewi.tudelft.nl\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.pds.ewi.tudelft.nl\\', port=443): Failed to resolve \\'www.pds.ewi.tudelft.nl\\' ([Errno -2] Name or servi"
+  },
+  {
+   "host": "diamhomes.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:06:56",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "eelcovisser.org",
+   "fetched_at": "2026-12-13T03:06:56",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.io.tudelft.nl",
+   "fetched_at": "2026-12-13T03:06:58",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.erwinwalraven.nl",
+   "fetched_at": "2026-12-13T03:06:58",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.felienne.nl",
+   "fetched_at": "2026-12-13T03:06:59",
+   "status": 200,
+   "body": "User-agent: *\nSitemap: https://www.felienne.nl/sitemap.xml\nDisallow: /ghost/\nDisallow: /email/\nDisallow: /members/api/comments/counts/\nDisallow: /r/\nDisallow: /webmentions/receive/\nDisallow: /.ghost/analytics/api/\n"
+  },
+  {
+   "host": "www.felienne.com",
+   "fetched_at": "2026-12-13T03:07:01",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.felienne.com/wp-sitemap.xml\n"
+  },
+  {
+   "host": "www.universiteitleiden.nl",
+   "fetched_at": "2026-12-13T03:07:04",
+   "status": 200,
+   "body": "\n\n<pre>\nUser-agent: *\nDisallow: /print\nDisallow: /zoeken?*\nDisallow: /*/zoeken?*\nDisallow: /search?*\nDisallow: /*/search?*\nDisallow: /nieuws?*\nDisallow: /*/nieuws?*\nDisallow: /news?*\nDisallow: /*/news?*\nDisallow: /in-de-media?*\nDisallow: /*/in-de-media?*\nDisallow: /in-the-media?*\nDisallow: /*/in-the-media?*\nDisallow: /agenda?*\nDisallow: /*/agenda?*\nDisallow: /events?*\nDisallow: /*/events?*\nDisallow: /faciliteiten?*\nDisallow: /*/faciliteiten?*\nDisallow: /facilities?*\nDisallow: /*/facilities?*\nDisallow: /locaties?*\nDisallow: /*/locaties?*\nDisallow: /locations?*\nDisallow: /*/locations?*\nDisallow: /locaties/adressen?*\nDisallow: /*/locaties/adressen?*\nDisallow: /locations/addresses?*\nDisallow: /*/locations/addresses?*\nDisallow: /locaties/kaart?*\nDisallow: /*/locaties/kaart?*\nDisallow: /locations/map?*\nDisallow: /*/locations/map?*\nDisallow: /mededelingen?*\nDisallow: /*/mededelingen?*\nDisallow: /announcements?*\nDisallow: /*/announcements?*\nDisallow: /cursussen?*\nDisallow: /*/cursussen?*\nDisallow: /courses?*\nDisallow: /*/courses?*\nDisallow: /beurzen?*\nDisallow: /*/beurzen?*\nDisallow: /scholarships?*\nDisallow: /*/scholarships?*\n\nDisallow: /wetenschappers/overzicht?*\nDisallow: /en/academic-staff/overview?*\nDisallow: /onderzoek/onderzoeksprojecten?*\nDisallow: /en/research/research-projects?*\nDisallow: /onderzoek/onderzoeksfaciliteiten?*\nDisallow: /en/research/research-facilities?*\nDisallow: /onderzoek/onderzoeksoutput?*\nDisallow: /en/research/research-output?*\n\nDisallow: /onderzoeksfinanciering?*\nDisallow: /*/onderzoeksfinanciering?*\nDisallow: /research-funding?*\nDisallow: /*/research-funding?*\nDisallow: /summer-winter-schools*?*\nDisallow: /*/summer-winter-schools*?*\n\nDisallow: /reglementen?*\nDisallow: /*/reglementen?*\nDisallow: /regulations?*\nDisallow: /*/regulations?*\nDisallow: /visitatierapporten?*\nDisallow: /*/visitatierapporten?*\nDisallow: /assessment-reports?*\nDisallow: /*/assessment-reports?*\n\nDisallow: /subject-guides?*\nDisallow: /*/subject-guides?*\n\nDisallow: /onderwijs/opleidingen?*\nDisallow: /onderwijs/opleidingen/professionals?*\nDisallow: /onderwijs/opleidingen/cpl?*\nDisallow: /onderwijs/minoren?*\nDisallow: /onderwijs/bachelors/studiekeuze/voorlichtingsvideos?*\nDisallow: /onderwijs/masters/master-talks/opleidingsvideos?*\nDisallow: /en/education/study-programmes?*\nDisallow: /en/education/study-programmes/professionals?*\nDisallow: /en/education/study-programmes/cpl?*\nDisallow: /en/education/study-programmes/summer-schools?*\nDisallow: /en/education/minors?*\nDisallow: /en/education/meet-us-in-your-country*?*\nDisallow: /en/education/bachelors/studychoice/information-videos?*\nDisallow: /en/education/masters/master-talks/programme-videos?*\n\nDisallow: /overview?*\nDisallow: /*/overview?*\n\nSitemap: https://www.universiteitleiden.nl/sitemap.xml\n</pre>\n"
+  },
+  {
+   "host": "www.3me.tudelft.nl",
+   "fetched_at": "2026-12-13T03:07:05",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.doc.ic.ac.uk",
+   "fetched_at": "2026-12-13T03:07:06",
+   "status": 200,
+   "body": "#\n# Tell web spider and other robots not to bother looking in the\n# following directories, as they contain nothing of interest.\n#\n# Note: this does not actually stop anyone looking in these directories,\n# it is only a guide.\n#\n\nUser-agent: *\nDisallow: /templates/\nDisallow: /template_resources/\nDisallow: /people/search/\n"
+  },
+  {
+   "host": "spinroot.com",
+   "fetched_at": "2026-12-13T03:07:07",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /cobra/downloads/\nDisallow: /lectures/\nDisallow: /course/contents/\nDisallow: /course/yes/\nDisallow: /spin/Doc/approved/\nDisallow: /spin/Doc/Book91_PDF/\nDisallow: /gh/\nDisallow: /ahs/\nDisallow: /jpl2020/\nDisallow: /codescrub.com/book/\nDisallow: /edsger-studio.com/Shop/pdf/\nDisallow: /edsger-studio.com/Home/pdf/\nDisallow: /edsger-studio.com/CS/\n"
+  },
+  {
+   "host": "isni.org",
+   "fetched_at": "2026-12-13T03:07:09",
+   "status": 200,
+   "body": "#\t/robots.txt file for Live\r\n\r\nUser-agent: *\r\nDisallow: /admin/\r\nDisallow: /config/\r\nDisallow: /include/\r\nDisallow: /lib/\r\nDisallow: /search-database/\r\nDisallow: /account.php\r\nDisallow: /availability.check.php\r\nDisallow: /bookshelf.download.php\r\nDisallow: /bookshelf.php\r\nDisallow: /review_form.php\r\nDisallow: /foxypage.php\r\nDisallow: /macro.php\r\nDisallow: /phpinfo.php\r\nDisallow: /site-minifier.php\r\nDisallow: /snip.php\r\nDisallow: /violationReportForCSP.php\r\nDisallow: /web.config.php\r\nDisallow: /isni/*\r\nDisallow: /*/about\r\nDisallow: /search?\r\n\r\nCrawl-delay: 30\r\nCrawl-Delay: 30\r\n\r\nUser-agent: Googlebot\r\nDisallow: /isni/*\r\nDisallow: /*/about\r\nDisallow: /search?\r\n\r\nUser-agent: bingbot\r\nDisallow: /isni/*\r\nDisallow: /*/about\r\nDisallow: page/articles/news/*\r\nDisallow: /page/articles/news/*\r\nDisallow: page/news/*\r\nDisallow: /page/news/*\r\nDisallow: page/articles/events/*\r\nDisallow: /page/articles/events/*\r\nDisallow: page/events/*\r\nDisallow: /page/events/*\r\nDisallow: /search?\r\n\r\nSitemap: https://isni.org/sitemap_001.xml"
+  },
+  {
+   "host": "viaf.org",
+   "fetched_at": "2026-12-13T03:07:10",
+   "status": 200,
+   "body": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/1uvganf781g4c.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/0f8on46y94yws.js\"/><script src=\"/_next/static/chunks/1uer-8_c5sd2o.js\" async=\"\"></script><script src=\"/_next/static/chunks/0ykhi6pk49so-.js\" async=\"\"></script><script src=\"/_next/static/chunks/1fkaya2t7r343.js\" async=\"\"></script><script src=\"/_next/static/chunks/turbopack-2c3mg3r-05n1w.js\" async=\"\"></script><script src=\"/_next/static/chunks/2qwluf67rb-_p.js\" async=\"\"></script><script src=\"/_next/static/chunks/1pyux7syt7pdq.js\" async=\"\"></script><script src=\"/_next/static/chunks/1xzd7ud49y7nk.js\" async=\"\"></script><script src=\"/_next/static/chunks/1zjoqhzysnl4-.js\" async=\"\"></script><script src=\"/_next/static/chunks/3zyznbeat2lnu.js\" async=\"\"></script><script src=\"/_next/static/chunks/0xpq_hf9t6-j5.js\" async=\"\"></script><script src=\"/_next/static/chunks/38mi09-cmqgnx.js\" async=\"\"></script><script src=\"/_next/static/chunks/1edmvciy7fhvn.js\" async=\"\"></script><script src=\"/_next/static/chunks/0hya68zqm9iim.js\" async=\"\"></script><script src=\"/_next/static/chunks/2mb_wykq1qet_.js\" async=\"\"></script><script src=\"/_next/static/chunks/0r5jmc-5ozvp4.js\" async=\"\"></script><script src=\"/_next/static/chunks/0x0exuzvnxm7t.js\" async=\"\"></script><script src=\"/_next/static/chunks/0wm-p1toxgjqc.js\" async=\"\"></script><script src=\"/_next/static/chunks/2hge7r-swe_c7.js\" async=\"\"></script><script src=\"/_next/static/chunks/00-ucbmye4qp3.js\" async=\"\"></script><script src=\"/_next/static/chunks/2t-1d01c5vde1.js\" async=\"\"></script><script src=\"/_next/static/chunks/2-4-902b2t_f5.js\" async=\"\"></script><script src=\"/_next/static/chunks/0absu9ratpoul.js\" async=\"\"></script><script src=\"/_next/static/chunks/29_20x1vgzjn7.js\" async=\"\"></script><title>VIAF</title><meta name=\"description\" content=\"The VIAF® (Virtual International Authority File) combines multiple name authority files into a single OCLC-hosted name authority service.\"/><link rel=\"icon\" href=\"/favicon.ico?favicon.0th1q07i_l3qm.ico\" sizes=\"48x48\" type=\"image/x-icon\"/><meta name=\"next-size-adjust\" content=\"\"/><meta name=\"robots\" content=\"noindex\"/><script src=\"/_next/static/chunks/0cz1d0mv5g_q7.js\" noModule=\"\"></script></head><body class=\"_2HyNMa_variable tUxLBG_variable antialiased bg-white\"><div hidden=\"\"><!--$--><!--/$--></div><noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-WQ95RR2\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript><!--$!--><template data-dgst=\"NEXT_HTTP_ERROR_FALLBACK;404\"></template><!--/$--><script id=\"_R_\">(globalThis[\"TURBOPACK\"] || (globalThis[\"TURBOPACK\"] = [])).push({\"otherChunks\":[\"static/chunks/0f8on46y94yws.js\",\"static/chunks/1uer-8_c5sd2o.js\",\"static/chunks/0ykhi6pk49so-.js\",\"static/chunks/1fkaya2t7r343.js\"],\"runtimeModuleIds\":[494553]});</script><script src=\"/_next/static/chunks/0f8on46y94yws.js\" async=\"\"></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n2:\\\"/_next/static/chunks/2qwluf67rb-_p.js\\\"\\n3:\\\"/_next/static/chunks/1pyux7syt7pdq.js\\\"\\n4:\\\"/_next/static/chunks/1xzd7ud49y7nk.js\\\"\\n5:I[630035,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\"]\\n6:I[94199,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\"]\\n7:I[560352,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\"]\\n9:\\\"$Sreact.suspense\\\"\\na:I[96923,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"Providers\\\"]\\nb:I[339756,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\"]\\nc:I[837457,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\"]\\n11:I[347257,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"ClientPageRoot\\\"]\\n12:\\\"/_next/static/chunks/1zjoqhzysnl4-.js\\\"\\n13:\\\"/_next/static/chunks/3zyznbeat2lnu.js\\\"\\n14:\\\"/_next/static/chunks/0xpq_hf9t6-j5.js\\\"\\n15:\\\"/_next/static/chunks/38mi09-cmqgnx.js\\\"\\n16:\\\"/_next/static/chunks/1edmvciy7fhvn.js\\\"\\n17:\\\"/_next/static/chunks/0hya68zqm9iim.js\\\"\\n18:\\\"/_next/static/chunks/2mb_wykq1qet_.js\\\"\\n19:\\\"/_next/static/chunks/0r5jmc-5ozvp4.js\\\"\\n1a:\\\"/_next/static/chunks/0x0exuzvnxm7t.js\\\"\\n1b:\\\"/_next/static/chunks/0wm-p1toxgjqc.js\\\"\\n1c:\\\"/_next/static/chunks/2hge7r-swe_c7.js\\\"\\n1d:\\\"/_next/static/chunks/00-ucbmye4qp3.js\\\"\\n1e:I[211233,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\",\\\"$12\\\",\\\"$13\\\",\\\"$14\\\",\\\"$15\\\",\\\"$16\\\",\\\"$17\\\",\\\"$18\\\",\\\"$19\\\",\\\"$1a\\\",\\\"$1b\\\",\\\"$1c\\\",\\\"$1d\\\"],\\\"default\\\"]\\n1f:I[897367,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"OutletBoundary\\\"]\\n21:\\\"ViewportBoundary\\\"\\n22:I[897367,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"$21\\\"]\\n24:\\\"MetadataBoundary\\\"\\n25:I[897367,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"$24\\\"]\\n27:I[168027,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"default\\\",1]\\n:HL[\\\"/_next/static/chunks/1uvganf781g4c.css\\\",\\\"style\\\"]\\n:HL[\\\"/_next/static/media/GeistMonoVF-s.p.1lv5tp2fpjxdz.woff\\\",\\\"font\\\",{\\\"crossOrigin\\\":\\\"\\\",\\\"type\\\":\\\"font/woff\\\"}]\\n:HL[\\\"/_next/static/media/GeistVF-s.p.0e569l9b0bre8.woff\\\",\\\"font\\\",{\\\"crossOrigin\\\":\\\"\\\",\\\"type\\\":\\\"font/woff\\\"}]\\n8:[\\\"$\\\",\\\"iframe\\\",null,{\\\"src\\\":\\\"https://www.googletagmanager.com/ns.html?id=GTM-WQ95RR2\\\",\\\"height\\\":\\\"0\\\",\\\"width\\\":\\\"0\\\",\\\"style\\\":{\\\"display\\\":\\\"none\\\",\\\"visibility\\\":\\\"hidden\\\"}}]\\n10:[[\\\"children\\\",{\\\"s\\\":\\\"__PAGE__\\\",\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[\\\"$\\\",\\\"$L11\\\",null,{\\\"Component\\\":\\\"$1e\\\",\\\"serverProvidedParams\\\":{\\\"searchParams\\\":{},\\\"params\\\":{\\\"locale\\\":\\\"robots.txt\\\"},\\\"promises\\\":null}}],[[\\\"$\\\",\\\"script\\\",\\\"script-0\\\",{\\\"src\\\":\\\"/_next/static/chunks/00-ucbmye4qp3.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}]],[\\\"$\\\",\\\"$L1f\\\",null,{\\\"children\\\":[\\\"$\\\",\\\"$9\\\",null,{\\\"name\\\":\\\"Next.MetadataOutlet\\\",\\\"children\\\":\\\"$@20\\\"}]}]]}],\\\"p\\\":false,\\\"v\\\":null}}]]\\ne:[[\\\"children\\\",{\\\"s\\\":{\\\"n\\\":\\\"locale\\\",\\\"t\\\":\\\"d\\\",\\\"k\\\":\\\"robots.txt\\\",\\\"s\\\":[\\\"api\\\",\\\"fonts\\\"]},\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"script\\\",\\\"script-0\\\",{\\\"src\\\":\\\"/_next/static/chunks/1zjoqhzysnl4-.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-1\\\",{\\\"src\\\":\\\"/_next/static/chunks/3zyznbeat2lnu.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-2\\\",{\\\"src\\\":\\\"/_next/static/chunks/0xpq_hf9t6-j5.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-3\\\",{\\\"src\\\":\\\"/_next/static/chunks/38mi09-cmqgnx.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-4\\\",{\\\"src\\\":\\\"/_next/static/chunks/1edmvciy7fhvn.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-5\\\",{\\\"src\\\":\\\"/_next/static/chunks/0hya68zqm9iim.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-6\\\",{\\\"src\\\":\\\"/_next/static/chunks/2mb_wykq1qet_.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-7\\\",{\\\"src\\\":\\\"/_next/static/chunks/0r5jmc-5ozvp4.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-8\\\",{\\\"src\\\":\\\"/_next/static/chunks/0x0exuzvnxm7t.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-9\\\",{\\\"src\\\":\\\"/_next/static/chunks/0wm-p1toxgjqc.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-10\\\",{\\\"src\\\":\\\"/_next/static/chunks/2hge7r-swe_c7.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}]],\\\"$Lf\\\"]}],\\\"p\\\":false,\\\"v\\\":null},\\\"c\\\":\\\"$Q10\\\"}]]\\n\"])</script><script>self.__next_f.push([1,\"0:{\\\"P\\\":null,\\\"c\\\":[\\\"\\\",\\\"robots.txt\\\"],\\\"q\\\":\\\"\\\",\\\"i\\\":false,\\\"t\\\":{\\\"t\\\":{\\\"s\\\":\\\"\\\",\\\"h\\\":16,\\\"d\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"c\\\",{\\\"children\\\":[[[\\\"$\\\",\\\"link\\\",\\\"0\\\",{\\\"rel\\\":\\\"stylesheet\\\",\\\"href\\\":\\\"/_next/static/chunks/1uvganf781g4c.css\\\",\\\"precedence\\\":\\\"next\\\",\\\"crossOrigin\\\":\\\"$undefined\\\",\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-0\\\",{\\\"src\\\":\\\"/_next/static/chunks/2qwluf67rb-_p.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-1\\\",{\\\"src\\\":\\\"/_next/static/chunks/1pyux7syt7pdq.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}],[\\\"$\\\",\\\"script\\\",\\\"script-2\\\",{\\\"src\\\":\\\"/_next/static/chunks/1xzd7ud49y7nk.js\\\",\\\"async\\\":true,\\\"nonce\\\":\\\"$undefined\\\"}]],[\\\"$\\\",\\\"html\\\",null,{\\\"lang\\\":\\\"en\\\",\\\"children\\\":[[\\\"$\\\",\\\"head\\\",null,{\\\"children\\\":[[\\\"$\\\",\\\"$L5\\\",null,{}],[\\\"$\\\",\\\"$L6\\\",null,{\\\"env\\\":\\\"prod\\\"}],[\\\"$\\\",\\\"$L7\\\",null,{}]]}],[\\\"$\\\",\\\"body\\\",null,{\\\"className\\\":\\\"_2HyNMa_variable tUxLBG_variable antialiased bg-white\\\",\\\"children\\\":[[\\\"$\\\",\\\"noscript\\\",null,{\\\"children\\\":\\\"$8\\\"}],[\\\"$\\\",\\\"$9\\\",null,{\\\"children\\\":[\\\"$\\\",\\\"$La\\\",null,{\\\"env\\\":\\\"prod\\\",\\\"children\\\":[\\\"$\\\",\\\"$Lb\\\",null,{\\\"parallelRouterKey\\\":\\\"children\\\",\\\"error\\\":\\\"$undefined\\\",\\\"errorStyles\\\":\\\"$undefined\\\",\\\"errorScripts\\\":\\\"$undefined\\\",\\\"template\\\":[\\\"$\\\",\\\"$Lc\\\",null,{}],\\\"templateStyles\\\":\\\"$undefined\\\",\\\"templateScripts\\\":\\\"$undefined\\\",\\\"notFound\\\":[\\\"$Ld\\\",[]],\\\"forbidden\\\":\\\"$undefined\\\",\\\"unauthorized\\\":\\\"$undefined\\\"}]}]}]]}]]}]]}],\\\"p\\\":false,\\\"v\\\":null},\\\"c\\\":\\\"$Qe\\\"},\\\"h\\\":{\\\"r\\\":[\\\"$\\\",\\\"$1\\\",\\\"h\\\",{\\\"children\\\":[null,[\\\"$\\\",\\\"$L22\\\",null,{\\\"children\\\":\\\"$L23\\\"}],[\\\"$\\\",\\\"$L25\\\",null,{\\\"children\\\":[[\\\"$\\\",\\\"div\\\",null,{\\\"hidden\\\":true,\\\"children\\\":[\\\"$\\\",\\\"$9\\\",null,{\\\"name\\\":\\\"Next.Metadata\\\",\\\"children\\\":\\\"$L26\\\"}]}],null]}],[\\\"$\\\",\\\"meta\\\",null,{\\\"name\\\":\\\"next-size-adjust\\\",\\\"content\\\":\\\"\\\"}]]}],\\\"p\\\":false,\\\"v\\\":null}},\\\"m\\\":\\\"$undefined\\\",\\\"G\\\":[\\\"$27\\\",[[\\\"$\\\",\\\"link\\\",\\\"0\\\",{\\\"rel\\\":\\\"stylesheet\\\",\\\"href\\\":\\\"/_next/static/chunks/1uvganf781g4c.css\\\",\\\"precedence\\\":\\\"next\\\",\\\"crossOrigin\\\":\\\"$undefined\\\",\\\"nonce\\\":\\\"$undefined\\\"}]]],\\\"S\\\":false,\\\"r\\\":\\\"$undefined\\\",\\\"s\\\":\\\"$undefined\\\",\\\"a\\\":\\\"$undefined\\\",\\\"l\\\":\\\"$undefined\\\",\\\"p\\\":\\\"$undefined\\\",\\\"d\\\":\\\"$undefined\\\",\\\"b\\\":\\\"7ojxoqxLYR7Ae31Sr9Rnn\\\"}\\n\"])</script><script>self.__next_f.push([1,\"f:E{\\\"digest\\\":\\\"NEXT_HTTP_ERROR_FALLBACK;404\\\"}\\n\"])</script><script>self.__next_f.push([1,\"23:[[\\\"$\\\",\\\"meta\\\",\\\"0\\\",{\\\"charSet\\\":\\\"utf-8\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"1\\\",{\\\"name\\\":\\\"viewport\\\",\\\"content\\\":\\\"width=device-width, initial-scale=1\\\"}]]\\n\"])</script><script>self.__next_f.push([1,\"28:I[27201,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\"],\\\"IconMark\\\"]\\n20:null\\n26:[[\\\"$\\\",\\\"title\\\",\\\"0\\\",{\\\"children\\\":\\\"VIAF\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"1\\\",{\\\"name\\\":\\\"description\\\",\\\"content\\\":\\\"The VIAF® (Virtual International Authority File) combines multiple name authority files into a single OCLC-hosted name authority service.\\\"}],[\\\"$\\\",\\\"link\\\",\\\"2\\\",{\\\"rel\\\":\\\"icon\\\",\\\"href\\\":\\\"/favicon.ico?favicon.0th1q07i_l3qm.ico\\\",\\\"sizes\\\":\\\"48x48\\\",\\\"type\\\":\\\"image/x-icon\\\"}],[\\\"$\\\",\\\"$L28\\\",\\\"3\\\",{}]]\\n\"])</script><script>self.__next_f.push([1,\"29:I[175696,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\",\\\"$12\\\",\\\"$13\\\",\\\"$14\\\",\\\"$15\\\",\\\"$16\\\",\\\"$17\\\",\\\"$18\\\",\\\"$19\\\",\\\"$1a\\\",\\\"$1b\\\",\\\"$1c\\\"],\\\"default\\\"]\\n\"])</script><script>self.__next_f.push([1,\"d:[\\\"$\\\",\\\"$L29\\\",null,{\\\"formats\\\":\\\"$undefined\\\",\\\"locale\\\":\\\"en\\\",\\\"messages\\\":{\\\"common\\\":{\\\"CurrentLanguage\\\":\\\"en\\\",\\\"CookiesUsedHere\\\":\\\"VIAF.org Cookie List\\\",\\\"CookieTitle\\\":\\\"Cookies used on the VIAF.org website\\\",\\\"PreferredForms\\\":\\\"Preferred Forms\\\",\\\"RawUNIMARC\\\":\\\"Raw UNIMARC record\\\",\\\"UNIMARCRecord\\\":\\\"UNIMARC record\\\",\\\"MARC21Record\\\":\\\"MARC-21 record\\\",\\\"RDFRecord\\\":\\\"RDF record\\\",\\\"VIAFXMLRecord\\\":\\\"VIAF Cluster in XML\\\",\\\"VIAFClusterRecord\\\":\\\"VIAF Cluster\\\",\\\"VIAFProcessedRecord\\\":\\\"VIAF Processed\\\",\\\"LastUpdated\\\":\\\"Last updated\\\",\\\"RecordViews\\\":\\\"Record Views\\\",\\\"RecordViewDownloadFailed\\\":\\\"This record view couldn't be downloaded. Try again later.\\\",\\\"AbandonedClusterMsg\\\":\\\"This VIAF Cluster has been deleted. It is no longer part of VIAF.\\\",\\\"VIAFID\\\":\\\"VIAF ID\\\",\\\"Permalink\\\":\\\"Permalink\\\",\\\"SelectedCovers\\\":\\\"Selected Cover\\\",\\\"CountriesOfPublication\\\":\\\"Countries and Regions of Publication\\\",\\\"PublicationStatistics\\\":\\\"Publication Statistics\\\",\\\"SelectedTitles\\\":\\\"Selected Titles\\\",\\\"SelectedCoauthors\\\":\\\"Selected Co-authors\\\",\\\"AlternateNameForms\\\":\\\"4xx's: Alternate Name Forms\\\",\\\"TitleLinks\\\":\\\"Uniform Title Links\\\",\\\"RelatedNames\\\":\\\"5xx's: Related Names\\\",\\\"SelectedPublishers\\\":\\\"Selected Publishers\\\",\\\"HistoryOfVIAFid\\\":\\\"History of VIAF ID\\\",\\\"RecordID\\\":\\\"Record ID\\\",\\\"About\\\":\\\"About\\\",\\\"RecordAction\\\":\\\"Action\\\",\\\"RecordTime\\\":\\\"Time\\\",\\\"UNIMARC\\\":\\\"UNIMARC\\\",\\\"UNIMARCLabel\\\":\\\"Label\\\",\\\"MARC21\\\":\\\"MARC-21\\\",\\\"MARCLeader\\\":\\\"Leader\\\",\\\"ViewCountriesBelow\\\":\\\"View the list below for more details\\\",\\\"MapView\\\":\\\"Map View\\\",\\\"MapLow\\\":\\\"Low\\\",\\\"MapHigh\\\":\\\"High\\\",\\\"MapNote1\\\":\\\"The flags indicate which authority file had at least some publications from the country or region\\\",\\\"World\\\":\\\"World\\\",\\\"Europe\\\":\\\"Europe\\\",\\\"Asia\\\":\\\"Asia\\\",\\\"ViewCountriesList\\\":\\\"View List\\\",\\\"HideCountriesList\\\":\\\"Hide List\\\",\\\"PublicationHistory\\\":\\\"Publication History\\\",\\\"Identifiers\\\":\\\"Identifiers\\\",\\\"uniqueISBNs\\\":\\\"unique ISBN's\\\",\\\"MatchedBirthDeath\\\":\\\"Matched on birth/death dates\\\",\\\"MatchedAnd\\\":\\\"and\\\",\\\"PersonalInfo\\\":\\\"Personal Information\\\",\\\"Gender\\\":\\\"Gender\\\",\\\"Female\\\":\\\"Female\\\",\\\"Male\\\":\\\"Male\\\",\\\"Transgender\\\":\\\"Transgender\\\",\\\"Language\\\":\\\"Language\\\",\\\"Nationality\\\":\\\"Nationality or associated country\\\",\\\"FieldOfActivity\\\":\\\"Field of Activity\\\",\\\"Occupation\\\":\\\"Occupation\\\",\\\"YearOfBirth\\\":\\\"Year of birth\\\",\\\"YearOfDeath\\\":\\\"Year of death\\\",\\\"ParenTest\\\":\\\"(test)\\\",\\\"Wikipedia\\\":\\\"Wikipedia\\\",\\\"IMAGINE\\\":\\\"IMAGINE Thesaurus\\\",\\\"GeoNames\\\":\\\"GeoNames\\\",\\\"ISNI\\\":\\\"ISNI\\\",\\\"ORCID\\\":\\\"ORCID\\\",\\\"ExternalLinks\\\":\\\"External Links\\\",\\\"AuthoritySourceRecord\\\":\\\"Authority/Source Record\\\",\\\"ProcessedRecord\\\":\\\"Internal VIAF Processed Record\\\",\\\"Undifferentiated\\\":\\\"(undifferentiated)\\\",\\\"Sparse\\\":\\\"(sparse)\\\",\\\"AlternateRepresentation\\\":\\\"Alternate Representation\\\",\\\"MajorPublicationsInWorldCat\\\":\\\"Major publications in OCLC WorldCat\\\",\\\"FOAFPage\\\":\\\"FOAF page\\\",\\\"FOAFPersonDescribing\\\":\\\"FOAF Person describing\\\",\\\"AtomLinkFor\\\":\\\"Atom link for\\\",\\\"DescriptionCreated\\\":\\\"Description created\\\",\\\"DescriptionModified\\\":\\\"Description modified\\\",\\\"SKOSScheme\\\":\\\"SKOS Scheme\\\",\\\"SKOSAlternateLabel\\\":\\\"SKOS alternate label\\\",\\\"SKOSChangeNote\\\":\\\"SKOS Change note\\\",\\\"COLON\\\":\\\":\\\",\\\"TestLabel\\\":\\\"test\\\",\\\"Biblioteksstyrelse\\\":\\\"Danish Agency for Culture\\\",\\\"FAST\\\":\\\"FAST Subjects\\\",\\\"ISNIsource\\\":\\\"International Standard Name Identifier\\\",\\\"IsraelMuseum\\\":\\\"Israel Museum\\\",\\\"JPGRI\\\":\\\"Getty Research Institute\\\",\\\"ARBABN\\\":\\\"National Library of Argentina\\\",\\\"BAV\\\":\\\"Vatican Library\\\",\\\"BCN\\\":\\\"Biblioteca del Congreso Nacional de Chile\\\",\\\"BIBSYS\\\":\\\"BIBSYS\\\",\\\"BL\\\":\\\"British Library\\\",\\\"BLBNB\\\":\\\"National Library of Brazil\\\",\\\"BNC\\\":\\\"National Library of Catalonia\\\",\\\"BNCHL\\\":\\\"National Library of Chile\\\",\\\"BNE\\\":\\\"National Library of Spain\\\",\\\"BNF\\\":\\\"National Library of France\\\",\\\"BNL\\\":\\\"National Library of Luxembourg\\\",\\\"BNM\\\":\\\"National Library of Mexico\\\",\\\"B2Q\\\":\\\"National Library and Archives of Québec\\\",\\\"CAOONL\\\":\\\"Library and Archives Canada\\\",\\\"CYT\\\":\\\"National Central Library, Taiwan\\\",\\\"DBC\\\":\\\"DBC (Danish Bibliographic Center)\\\",\\\"DNB\\\":\\\"German National Library\\\",\\\"EGAXA\\\":\\\"Library of Alexandria, Egypt\\\",\\\"ERRR\\\":\\\"National Library of Estonia\\\",\\\"GRATEVE\\\":\\\"National Library of Greece\\\",\\\"ICCU\\\":\\\"Central Institute for the Union Catalogue of the Italian libraries\\\",\\\"IZUM\\\":\\\"IZUM Institute of Information Science, Slovenia)\\\",\\\"JPG\\\":\\\"Union List of Artist Names [Getty Research Institute]\\\",\\\"KRNLK\\\":\\\"National Library of Korea\\\",\\\"LC\\\":\\\"Library of Congress/NACO\\\",\\\"LLGC\\\":\\\"National Library of Wales\\\",\\\"LIH\\\":\\\"National Library of Lithuania\\\",\\\"LNB\\\":\\\"National Library of Latvia\\\",\\\"LNL\\\":\\\"Lebanese National Library\\\",\\\"MRBNR\\\":\\\"National Library of Morocco\\\",\\\"NAL\\\":\\\"National Agricultural Library (U.S.)\\\",\\\"NDL\\\":\\\"National Diet Library, Japan\\\",\\\"NII\\\":\\\"NII (Japan)\\\",\\\"NKC\\\":\\\"National Library of the Czech Republic\\\",\\\"NLA\\\":\\\"National Library of Australia\\\",\\\"NLI\\\":\\\"National Library of Israel\\\",\\\"NLB\\\":\\\"National Library Board, Singapore\\\",\\\"J9U\\\":\\\"National Library of Israel\\\",\\\"NLM\\\":\\\"National Library of Medicine (U.S.)\\\",\\\"NLNZ\\\":\\\"National Library of New Zealand\\\",\\\"PLWABN\\\":\\\"National Library of Poland\\\",\\\"NLR\\\":\\\"National Library of Russia\\\",\\\"NLS\\\":\\\"National Library of Scotland\\\",\\\"NLSA\\\":\\\"National Library of South Africa\\\",\\\"NSK\\\":\\\"National and University Library in Zagreb\\\",\\\"NSZL\\\":\\\"National Széchényi Library, Hungary\\\",\\\"NTA\\\":\\\"National Library of the Netherlands\\\",\\\"NUKAT\\\":\\\"NUKAT Center of Warsaw University Library\\\",\\\"N6I\\\":\\\"National Library of Ireland\\\",\\\"PERSEUS\\\":\\\"Perseus\\\",\\\"PTBNP\\\":\\\"National Library of Portugal\\\",\\\"RERO\\\":\\\"RERO - Library Network of Western Switzerland\\\",\\\"NYNYRILM\\\":\\\"Repertoire International de Litterature Musicale\\\",\\\"DE633\\\":\\\"International Inventory of Musical Sources (RISM)\\\",\\\"SELIBR\\\":\\\"National Library of Sweden\\\",\\\"SIMACOB\\\":\\\"NUK/COBISS.SI, Slovenia\\\",\\\"SKMASNL\\\":\\\"Slovak National Library\\\",\\\"SRP\\\":\\\"Syriac Reference Portal\\\",\\\"SUDOC\\\":\\\"Sudoc [ABES], France\\\",\\\"SZ\\\":\\\"Swiss National Library\\\",\\\"UAE\\\":\\\"United Arab Emirates University\\\",\\\"UIY\\\":\\\"National and University Library of Iceland (NULI)\\\",\\\"VLACC\\\":\\\"Flemish Public Libraries\\\",\\\"WKP\\\":\\\"Wikidata\\\",\\\"W2Z\\\":\\\"National Library of Norway\\\",\\\"XA\\\":\\\"xA Extended Authorities\\\",\\\"XR\\\":\\\"xR Extended Relationships\\\",\\\"VIAFPart\\\":\\\"Virtual International Authority File\\\",\\\"VIAFFull\\\":\\\"VIAF: The Virtual International Authority File\\\",\\\"VIAFIntroHead\\\":\\\"The VIAF\\u0026#x00AE; (Virtual International Authority File) combines multiple name authority files into a single OCLC-hosted name authority service. The goal of the service is to lower the cost and increase the utility of library authority files by matching and linking widely-used authority files and making that information available on the Web. \\\",\\\"LearnMore\\\":\\\"Learn more\\\",\\\"VIAFParticipating\\\":\\\"VIAF Contributors\\\",\\\"AlsoLoad\\\":\\\"VIAF Contributors \\u0026#x2014; Test\\\",\\\"SearchNote\\\":\\\"Search Note\\\",\\\"SearchBoxExplanation\\\":\\\"The search box at the top of this page searches a merged view of VIAF derived from the name authority and related bibliographic data of the participating libraries.\\\",\\\"MoreInfo\\\":\\\"More information can be found at http://viaf.org/viaf/\\\",\\\"MoreRecords\\\":\\\"More records\\\",\\\"VIAFResults\\\":\\\"VIAF Results\\\",\\\"SendComment\\\":\\\"Send us a comment.\\\",\\\"AboutVIAF\\\":\\\"About VIAF\\\",\\\"Search\\\":\\\"Search\\\",\\\"NoHeadingsFoundFor\\\":\\\"No headings found for\\\",\\\"TruncationTooLarge1\\\":\\\"Truncation generated more than\\\",\\\"TruncationTooLarge2\\\":\\\"terms\\\",\\\"FoundIn\\\":\\\"in\\\",\\\"HeadingFoundFor\\\":\\\"heading found for\\\",\\\"HeadingsFoundFor\\\":\\\"headings found for\\\",\\\"Personal\\\":\\\"Personal\\\",\\\"Corporate\\\":\\\"Corporate\\\",\\\"Geographic\\\":\\\"Geographic\\\",\\\"Family\\\":\\\"Family\\\",\\\"UniformTitleWork\\\":\\\"Work\\\",\\\"UniformTitleAuthor\\\":\\\"Author\\\",\\\"ExpressionsLabel\\\":\\\"Expressions\\\",\\\"WorksLabel\\\":\\\"Works\\\",\\\"WorkLabel\\\":\\\"Works:\\\",\\\"UniformTitleExpression\\\":\\\"Expression\\\",\\\"Sources\\\":\\\"Sources\\\",\\\"Title\\\":\\\"Title\\\",\\\"UnknownNameType\\\":\\\"Unknown Name Type\\\",\\\"HostedBy\\\":\\\"Hosted by OCLC\\\",\\\"PrivacyPolicy\\\":\\\"Privacy policy\\\",\\\"AboutDataset\\\":\\\"About the dataset\\\",\\\"Name\\\":\\\"Name\\\",\\\"Heading\\\":\\\"Heading\\\",\\\"NameType\\\":\\\"Type\\\",\\\"AuthorityFile\\\":\\\"Authority File\\\",\\\"SampleTitle\\\":\\\"Sample Title\\\",\\\"Links\\\":\\\"Links\\\",\\\"RecordFor\\\":\\\"Record for\\\",\\\"preferredSource\\\":\\\"LC\\\",\\\"SearchTerms\\\":\\\"Search Terms:\\\",\\\"SelectField\\\":\\\"Select Field\\\",\\\"SelectIndex\\\":\\\"Select Index\\\",\\\"PublicationsInThe\\\":\\\"publications in the\\\",\\\"VIAFClusterRecords\\\":\\\"VIAF cluster records:\\\",\\\"VIAFClusterMsg\\\":\\\"VIAF cluster\\\",\\\"VIAFDBInfo\\\":\\\"\\\"},\\\"contributor-names\\\":{\\\"LC\\\":{\\\"name\\\":\\\"Library of Congress/NACO\\\",\\\"children\\\":{\\\"c0\\\":\\\"National Library of Mexico\\\",\\\"c1\\\":\\\"British Library\\\",\\\"c2\\\":\\\"Library and Archives Canada\\\",\\\"c3\\\":\\\"National Agricultural Library (U.S.)\\\",\\\"c4\\\":\\\"National Library of Medicine (U.S.)\\\",\\\"c5\\\":\\\"National Library of New Zealand\\\",\\\"c6\\\":\\\"National Library of Scotland\\\",\\\"c7\\\":\\\"National Library of South Africa\\\",\\\"c8\\\":\\\"National Library of Wales\\\"}},\\\"DNB\\\":{\\\"name\\\":\\\"German National Library\\\"},\\\"BNF\\\":{\\\"name\\\":\\\"National Library of France\\\"},\\\"SELIBR\\\":{\\\"name\\\":\\\"National Library of Sweden\\\"},\\\"NLA\\\":{\\\"name\\\":\\\"National Library of Australia\\\"},\\\"BNE\\\":{\\\"name\\\":\\\"National Library of Spain\\\"},\\\"PTBNP\\\":{\\\"name\\\":\\\"National Library of Portugal\\\"},\\\"BLBNB\\\":{\\\"name\\\":\\\"National Library of Brazil\\\"},\\\"ICCU\\\":{\\\"name\\\":\\\"Central Institute for the Union Catalogue of the Italian libraries\\\"},\\\"NKC\\\":{\\\"name\\\":\\\"National Library of the Czech Republic\\\"},\\\"J9U\\\":{\\\"name\\\":\\\"National Library of Israel\\\",\\\"children\\\":{\\\"c0\\\":\\\"Israel Museum\\\"}},\\\"EGAXA\\\":{\\\"name\\\":\\\"Library of Alexandria, Egypt\\\"},\\\"BAV\\\":{\\\"name\\\":\\\"Vatican Library\\\"},\\\"SZ\\\":{\\\"name\\\":\\\"Swiss National Library\\\"},\\\"CAOONL\\\":{\\\"name\\\":\\\"Library and Archives Canada\\\"},\\\"JPG\\\":{\\\"name\\\":\\\"Union List of Artist Names [Getty Research Institute]\\\"},\\\"NUKAT\\\":{\\\"name\\\":\\\"NUKAT Center of Warsaw University Library\\\"},\\\"NSZL\\\":{\\\"name\\\":\\\"National Széchényi Library, Hungary\\\"},\\\"RERO\\\":{\\\"name\\\":\\\"RERO - Library Network of Western Switzerland\\\"},\\\"SUDOC\\\":{\\\"name\\\":\\\"Sudoc [ABES], France\\\"},\\\"VLACC\\\":{\\\"name\\\":\\\"Flemish Public Libraries\\\"},\\\"NLR\\\":{\\\"name\\\":\\\"National Library of Russia\\\"},\\\"NTA\\\":{\\\"name\\\":\\\"National Library of the Netherlands\\\"},\\\"BIBSYS\\\":{\\\"name\\\":\\\"BIBSYS\\\"},\\\"GRATEVE\\\":{\\\"name\\\":\\\"National Library of Greece\\\"},\\\"ARBABN\\\":{\\\"name\\\":\\\"National Library of Argentina\\\"},\\\"W2Z\\\":{\\\"name\\\":\\\"National Library of Norway\\\"},\\\"DBC\\\":{\\\"name\\\":\\\"DBC (Danish Bibliographic Center)\\\",\\\"children\\\":{\\\"c0\\\":\\\"Danish Agency for Culture\\\"}},\\\"NDL\\\":{\\\"name\\\":\\\"National Diet Library, Japan\\\"},\\\"NII\\\":{\\\"name\\\":\\\"NII (Japan)\\\"},\\\"NLB\\\":{\\\"name\\\":\\\"National Library Board, Singapore\\\"},\\\"LNB\\\":{\\\"name\\\":\\\"National Library of Latvia\\\"},\\\"PLWABN\\\":{\\\"name\\\":\\\"National Library of Poland\\\"},\\\"BNC\\\":{\\\"name\\\":\\\"National Library of Catalonia\\\"},\\\"LNL\\\":{\\\"name\\\":\\\"Lebanese National Library\\\"},\\\"PERSEUS\\\":{\\\"name\\\":\\\"Perseus\\\"},\\\"SRP\\\":{\\\"name\\\":\\\"Syriac Reference Portal\\\"},\\\"WKP\\\":{\\\"name\\\":\\\"Wikidata\\\"},\\\"ISNI\\\":{\\\"name\\\":\\\"ISNI\\\"},\\\"N6I\\\":{\\\"name\\\":\\\"National Library of Ireland\\\"},\\\"NSK\\\":{\\\"name\\\":\\\"National and University Library in Zagreb\\\"},\\\"CYT\\\":{\\\"name\\\":\\\"National Central Library, Taiwan\\\"},\\\"B2Q\\\":{\\\"name\\\":\\\"National Library and Archives of Québec\\\"},\\\"KRNLK\\\":{\\\"name\\\":\\\"National Library of Korea\\\"},\\\"BNL\\\":{\\\"name\\\":\\\"National Library of Luxembourg\\\"},\\\"BNCHL\\\":{\\\"name\\\":\\\"National Library of Chile\\\"},\\\"MRBNR\\\":{\\\"name\\\":\\\"National Library of Morocco\\\"},\\\"XA\\\":{\\\"name\\\":\\\"xA Extended Authorities\\\"},\\\"XR\\\":{\\\"name\\\":\\\"xR Extended Relationships\\\"},\\\"FAST\\\":{\\\"name\\\":\\\"FAST Subjects\\\"},\\\"ERRR\\\":{\\\"name\\\":\\\"National Library of Estonia\\\"},\\\"UIY\\\":{\\\"name\\\":\\\"National and University Library of Iceland (NULI)\\\"},\\\"NYNYRILM\\\":{\\\"name\\\":\\\"Repertoire International de Litterature Musicale\\\"},\\\"DE633\\\":{\\\"name\\\":\\\"International Inventory of Musical Sources (RISM)\\\"},\\\"SIMACOB\\\":{\\\"name\\\":\\\"NUK/COBISS.SI, Slovenia\\\"},\\\"LIH\\\":{\\\"name\\\":\\\"National Library of Lithuania\\\"},\\\"SKMASNL\\\":{\\\"name\\\":\\\"Slovak National Library\\\"},\\\"UAE\\\":{\\\"name\\\":\\\"United Arab Emirates University\\\"},\\\"NLI\\\":{\\\"name\\\":\\\"National Library of Israel\\\"}},\\\"indexes\\\":{\\\"VIAF\\\":\\\"All VIAF\\\",\\\"ARBABN\\\":\\\"Argentina\\\",\\\"NLA\\\":\\\"Australia\\\",\\\"BNC BNE\\\":\\\"Hisp\\u0026#x00E1;nica\\\",\\\"NLB\\\":\\\"Singapore\\\",\\\"BNF\\\":\\\"France (BnF)\\\",\\\"CAOONL\\\":\\\"Canada\\\",\\\"BNCHL\\\":\\\"Chile\\\",\\\"CYT\\\":\\\"Taiwan\\\",\\\"NKC\\\":\\\"Czech\\\",\\\"EGAXA\\\":\\\"Egypt\\\",\\\"FAST\\\":\\\"FAST\\\",\\\"DNB\\\":\\\"Germany\\\",\\\"BNL\\\":\\\"Luxembourg\\\",\\\"N6I\\\":\\\"Ireland\\\",\\\"B2Q\\\":\\\"Québec\\\",\\\"JPG\\\":\\\"Getty (ULAN)\\\",\\\"NSZL\\\":\\\"Hungary\\\",\\\"NSK\\\":\\\"Croatia\\\",\\\"J9U\\\":\\\"Israel\\\",\\\"ISNI\\\":\\\"ISNI\\\",\\\"ICCU\\\":\\\"Italy\\\",\\\"LIH\\\":\\\"Lithuania\\\",\\\"LNB\\\":\\\"Latvia\\\",\\\"LNL\\\":\\\"Lebanon\\\",\\\"LC\\\":\\\"LC (NACO)\\\",\\\"NTA\\\":\\\"Netherlands\\\",\\\"SIMACOB\\\":\\\"Slovenia\\\",\\\"SKMASNL\\\":\\\"Slovakia\\\",\\\"SRP\\\":\\\"Syriac\\\",\\\"BIBSYS\\\":\\\"Norway (BIBSYS)\\\",\\\"W2Z\\\":\\\"Norway (National Library)\\\",\\\"UIY\\\":\\\"Iceland\\\",\\\"DBC\\\":\\\"Denmark (DBC)\\\",\\\"GRATEVE\\\":\\\"Greece\\\",\\\"NDL\\\":\\\"Japan (NDL)\\\",\\\"BNC\\\":\\\"Catalunya\\\",\\\"MRBNR\\\":\\\"Morocco\\\",\\\"PERSEUS\\\":\\\"Perseus\\\",\\\"NUKAT\\\":\\\"Poland (NUKAT)\\\",\\\"PTBNP\\\":\\\"Portugal\\\",\\\"BLBNB\\\":\\\"Brazil\\\",\\\"BNE\\\":\\\"Spain\\\",\\\"NYNYRILM\\\":\\\"RILM\\\",\\\"DE633\\\":\\\"RISM\\\",\\\"SELIBR\\\":\\\"Sweden\\\",\\\"RERO\\\":\\\"Swiss (RERO)\\\",\\\"NLR\\\":\\\"Russia\\\",\\\"KRNLK\\\":\\\"Korea\\\",\\\"SZ\\\":\\\"Swiss (National Library)\\\",\\\"BAV\\\":\\\"Vatican\\\",\\\"NII\\\":\\\"Japan (NII)\\\",\\\"VLACC\\\":\\\"Belgium (Flemish)\\\",\\\"SUDOC\\\":\\\"France (Sudoc)\\\",\\\"PLWABN\\\":\\\"Poland (National Library)\\\",\\\"WKP\\\":\\\"Wikipedia\\\",\\\"XA\\\":\\\"xA\\\",\\\"XR\\\":\\\"xR\\\",\\\"BCN\\\":\\\"BCN (Chile)\\\",\\\"ERRR\\\":\\\"Estonia\\\",\\\"UAE\\\":\\\"United Arab Emirates\\\"},\\\"fields\\\":{\\\"All Fields\\\":\\\"cql.any all\\\",\\\"All Headings\\\":\\\"local.names all\\\",\\\"Corporate Names\\\":\\\"local.corporateNames all\\\",\\\"Geographic Names\\\":\\\"local.geographicNames all\\\",\\\"Personal Names\\\":\\\"local.personalNames all\\\",\\\"Works\\\":\\\"local.uniformTitleWorks all\\\",\\\"Expressions\\\":\\\"local.uniformTitleExpressions all\\\",\\\"Preferred Headings\\\":\\\"local.mainHeadingEl all\\\",\\\"Exact Heading\\\":\\\"local.names exact\\\",\\\"Bibliographic Titles\\\":\\\"local.title all\\\"}},\\\"now\\\":\\\"$undefined\\\",\\\"timeZone\\\":\\\"UTC\\\",\\\"children\\\":\\\"$L2a\\\"}]\\n\"])</script><script>self.__next_f.push([1,\"2b:\\\"/_next/static/chunks/2t-1d01c5vde1.js\\\"\\n2c:\\\"/_next/static/chunks/2-4-902b2t_f5.js\\\"\\n2d:\\\"/_next/static/chunks/0absu9ratpoul.js\\\"\\n2e:\\\"/_next/static/chunks/29_20x1vgzjn7.js\\\"\\n2f:I[226680,[\\\"$2\\\",\\\"$3\\\",\\\"$4\\\",\\\"$2b\\\",\\\"$2c\\\",\\\"$13\\\",\\\"$2d\\\",\\\"$1a\\\",\\\"$17\\\",\\\"$2e\\\",\\\"$1b\\\",\\\"$15\\\"],\\\"default\\\"]\\n2a:[\\\"$\\\",\\\"$L2f\\\",null,{\\\"showLogin\\\":false}]\\n\"])</script></body></html>"
+  },
+  {
+   "host": "openlibrary.org",
+   "fetched_at": "2026-12-13T03:07:11",
+   "status": 200,
+   "body": "\nUser-agent: *\nDisallow: /api\nDisallow: /edit\nDisallow: /account\nDisallow: /merges\nDisallow: /search\nDisallow: /search/publishers\nDisallow: /search/authors\nDisallow: /search/inside\nDisallow: /search/subjects\nDisallow: /search/lists\nDisallow: /advancedsearch\nDisallow: /publishers\nDisallow: /books/add\nDisallow: /qrcode\nDisallow: /partials\nDisallow: */borrow*\nDisallow: /*.rdf$\n\nSitemap: https://openlibrary.org/static/sitemaps/siteindex.xml.gz\n\nUser-agent: Baiduspider\nCrawl-delay: 10\n\nUser-agent: Googlebot\nDisallow: /*.rdf$\nCrawl-delay: 10\n\nUser-agent: AhrefsBot\nCrawl-delay: 10\n\nUser-agent: meta-externalagent\nCrawl-delay: 10\n\nUser-agent: anthropic-ai\nCrawl-delay: 10\n\nUser-agent: ClaudeBot\nCrawl-delay: 10\n\nUser-agent: openai\nCrawl-delay: 10\n\nUser-agent: ChatGPT\nCrawl-delay: 10\n\nUser-agent: bingbot\nCrawl-delay: 10\n\nUser-agent: Yandex\nCrawl-delay: 10\n\nUser-agent: *bot\nCrawl-delay: 10\n"
+  },
+  {
+   "host": "www.comp.lancs.ac.uk",
+   "fetched_at": "2026-12-13T03:08:12",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.comp.lancs.ac.uk\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.comp.lancs.ac.uk\\', port=443): Failed to resolve \\'www.comp.lancs.ac.uk\\' ([Errno -2] Name or service not"
+  },
+  {
+   "host": "giordanogiulia.altervista.org",
+   "fetched_at": "2026-12-13T03:08:13",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.uu.nl",
+   "fetched_at": "2026-12-13T03:08:14",
+   "status": 200,
+   "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.avif\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /core/*.webp\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.avif\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\nAllow: /profiles/*.webp\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /search?\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/search?\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n\nDisallow: /zoeken*\nDisallow: /en/search*\nDisallow: /*?*\n"
+  },
+  {
+   "host": "www.appliedlogictudelft.nl",
+   "fetched_at": "2026-12-13T03:08:15",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "www.bene-guido.eu",
+   "fetched_at": "2026-12-13T03:10:24",
+   "status": -1,
+   "body": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.bene-guido.eu\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \\'www.bene-guido."
+  },
+  {
+   "host": "www.cs.bilkent.edu.tr",
+   "fetched_at": "2026-12-13T03:10:26",
+   "status": 200,
+   "body": "User-agent: *\r\nDisallow: /~ccelik/\r\n"
+  },
+  {
+   "host": "radar.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:10:27",
+   "status": 200,
+   "body": "# What is kept out is not content: the Dashboard, the login and the internal search.\n# /api/ and /api-sync/ are NOT blocked on purpose: the pages are drawn from them, a crawler that cannot read them sees an empty page.\nUser-agent: *\nDisallow: /dashboard\nDisallow: /login\nDisallow: /search\n\nSitemap: https://icdws2.ewi.tudelft.nl/sitemap.xml\n"
+  },
+  {
+   "host": "vermahimanshu.com",
+   "fetched_at": "2026-12-13T03:10:29",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://vermahimanshu.com/wp-sitemap.xml\n"
+  },
+  {
+   "host": "www.ewi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:10:31",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "jvgemert.github.io",
+   "fetched_at": "2026-12-13T03:10:31",
+   "status": 200,
+   "body": "User-agent: *\nDisallow:\n\nSitemap: https://jvgemert.github.io/sitemap.xml\n"
+  },
+  {
+   "host": "mmi.tudelft.nl",
+   "fetched_at": "2026-12-13T03:13:33",
+   "status": -1,
+   "body": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='mmi.tudelft.nl', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='mmi.tudelft.nl', port=443) at 0x7fbed489ae10>, 'Connection to mmi.tudelft.nl timed out. (connect timeout=30)'))\"))"
+  },
+  {
+   "host": "www.gestaltrevision.be",
+   "fetched_at": "2026-12-13T03:13:35",
+   "status": 200,
+   "body": "User-agent: *\nDisallow:\n"
+  },
+  {
+   "host": "kom.aau.dk",
+   "fetched_at": "2026-12-13T03:13:36",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "vbn.aau.dk",
+   "fetched_at": "2026-12-13T03:13:36",
+   "status": 403,
+   "body": ""
+  },
+  {
+   "host": "www.jessekrijthe.com",
+   "fetched_at": "2026-12-13T03:13:37",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.ece.ualberta.ca",
+   "fetched_at": "2026-12-13T03:13:38",
+   "status": 200,
+   "body": "User-agent: *\nDisallow: /admin/\nDisallow: /cgi-bin/\nDisallow: /checkout/\nDisallow: /ece-wiki/\nDisallow: /support/\nDisallow: /esupport/\nDisallow: /webalizer/\nDisallow: /webmail/\nDisallow: /webmailold/\nDisallow: /civil/\nDisallow: /conf_room_ece/\nDisallow: /courses/\nDisallow: /course_schedule_ece/\nDisallow: /ece/\nDisallow: /gallery2/\nDisallow: /ugrd_matrix_ece/\nDisallow: /squealed/\nDisallow: /GradTA/\nDisallow: /horde/\nDisallow: /html/\nDisallow: /tracking_docs/\nDisallow: *.gif\nDisallow: *.jpg\nDisallow: *.mp*\nDisallow: *.avi\n"
+  },
+  {
+   "host": "www.ualberta.ca",
+   "fetched_at": "2026-12-13T03:13:39",
+   "status": 403,
+   "body": ""
+  },
+  {
+   "host": "eo-water.radi.ac.cn",
+   "fetched_at": "2026-12-13T03:14:45",
+   "status": -1,
+   "body": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'eo-water.radi.ac.cn\\', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host=\\'eo-water.radi.ac.cn\\', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))'))"
+  },
+  {
+   "host": "cs.lr.tudelft.nl",
+   "fetched_at": "2026-12-13T03:14:45",
+   "status": 301,
+   "body": ""
+  },
+  {
+   "host": "jhejderup.github.io",
+   "fetched_at": "2026-12-13T03:14:46",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "www.uni-due.de",
+   "fetched_at": "2026-12-13T03:14:47",
+   "status": 200,
+   "body": "# robots.txt file\n# Bans all robots from listed directories\n\n\nUser-agent: bingbot\nCrawl-delay: 10\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Bytespider\nCrawl-delay: 10\n\nUser-agent: DataForSeoBot\nCrawl-delay: 10\n\nUser-agent: Yeti\nCrawl-delay: 10\n"
+  },
+  {
+   "host": "joao.neto.pt",
+   "fetched_at": "2026-12-13T03:14:48",
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\n\nSitemap: https://joao.neto.pt/sitemap-index.xml\n"
+  },
+  {
+   "host": "www.inesc-id.pt",
+   "fetched_at": "2026-12-13T03:14:49",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "fenix.tecnico.ulisboa.pt",
+   "fetched_at": "2026-12-13T03:14:52",
+   "status": 404,
+   "body": ""
+  },
+  {
+   "host": "juanmduran.net",
+   "fetched_at": "2026-12-13T03:14:54",
+   "status": 200,
+   "body": "User-Agent: *\nDisallow: /\n"
+  },
+  {
+   "host": "tudelft.academia.edu",
+   "fetched_at": "2026-12-13T03:14:54",
+   "status": 200,
+   "body": "# If you run a search engine and would like to index Academia.edu, please email support@academia.edu.\n\nUser-agent: Googlebot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: APIs-Google\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Mediapartners-Google\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: msnbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: bingbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: BingPreview\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: MicrosoftPreview\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Slurp\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: DuckDuckbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: baiduspider\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: seznambot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: naverbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: teoma\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Yandex\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: ScoutJet\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: GurujiBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Exabot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Solbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: FAST\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: VoilaBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: daumoa\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: ArchitextSpider\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Twitterbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: SocSciBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: ia_archiver\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: coccoc\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Browsershots\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: SiteArc\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Cliqzbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: proximic\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: OnCrawlBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Botify\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Googlebot-Image\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Googlebot-Video\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Googlebot-News\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Google-InspectionTool\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Gemini-Deep-Research\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: ChatGPT-User\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: PerplexityBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Perplexity‑User\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Claude-User\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: DuckAssistBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: facebookexternalhit\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: LinkedInBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Bluesky\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Discordbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: TelegramBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Slackbot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Applebot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: YouBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: MistralAI-User\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: Kagibot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\nUser-agent: TavilyBot\nDisallow: /ads.txt\nDisallow: /upgrade-browser\nDisallow: /cdn-cgi/\nDisallow: /attachments/*/download_file*\nDisallow: /Jobs/Search\nDisallow: /people/search\nDisallow: /ac_search\nDisallow: /users/search\nDisallow: /ac_universities\nDisallow: /ac_university_departments\nDisallow: /document_viewer/build_vu_embeds/\nDisallow: /works/*/edit\n\nDisallow: /keypass/\nDisallow: /published_today_preview\nDisallow: /t/\nDisallow: /resource/work/\nDisallow: /Messages/\nDisallow: /attachments/\nDisallow: /community/\nDisallow: /confirm_mention/\nDisallow: /confirm_unsubscribe/\nDisallow: /courses/\nDisallow: /mentions/\nDisallow: /v0/*\nDisallow: /papers/*\n\nDisallow: /*post_login_redirect_url=\nDisallow: /*auto=download\nDisallow: /*show_translation=\nDisallow: /*subdomain=\nDisallow: /*hb-sb-sw=\nDisallow: /*hb-g-sw=\nDisallow: /*uc-sb-sw=\nDisallow: /*uc-g-sw=\nDisallow: /*f_ri=\nDisallow: /*ri_id=\nDisallow: /*from_sitemaps=true\nDisallow: /*?s=\nDisallow: /*&s=\n\nAllow: /v0/users/*/following\nAllow: /v0/users/*/coauthors\nAllow: /v0/google_drive/notify_change\n\nAllow: /\n\n\nUser-agent: Googlebot\nDisallow: /record_hit\n\nUser-agent: bingbot\nDisallow: /record_hit\n\nUser-agent: OAI-SearchBot\nDisallow: /record_hit\n\nUser-agent: ChatGPT-User\nDisallow: /record_hit\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\nDisallow: /record_hit\nAllow: /2\nAllow: /4\nAllow: /6\nAllow: /9\nAllow: /Documents/in/\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: *\nDisallow: /\n\n\nSitemap: https://www.academia.edu/sitemapindex-us-swp.xml\nSitemap: https://www.academia.edu/sitemapindex-figures.xml\nSitemap: https://www.academia.edu/sitemapindex-claims.xml\n"
+  }
+ ],
+ "blocked": [
+  {
+   "host": "www.tudelft.nl",
+   "at": "2026-12-13T02:39:03",
+   "why": "HTTP 403 access refusal at https://www.tudelft.nl/en/2020/lr/aiman-lab-human-ai-teams/"
+  }
+ ]
+}
