@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-12-12T16:51:44.389411+00:00",
-  "generated_at_eastern": "2026-12-12T18:46:19.912536-05:00",
-  "main_commit": "29d3a5d749fbc2b1e1618686b07a19b0349d7d78",
+  "generated_at_eastern": "2026-12-13T02:12:15.534324-05:00",
+  "main_commit": "98b4427c136dad4b6fedda8860150ce8ddfc7854",
   "release": "2026-11-07",
   "definition_students": "PIs with at least one student-role row under R-STU-34, independently recounted from students.json. Postdocs, staff and untyped non-student members excluded.",
   "definition_completion": "Stage3 inventory resolved: unique per-PI unwaived findings attributed with pi_states.Names.of; excluded PIs resolved, school-wide findings remain in gates.",
@@ -78139,11 +78139,8 @@
   },
   "refresh_scope": {
     "remeasured_schools": [
-      "cuhksz",
-      "sysu",
-      "fudan",
-      "ucl",
-      "umn"
+      "hust",
+      "korea"
     ],
     "all_configured_schools": [
       "princeton",
@@ -78252,9 +78249,9 @@
       "ucl",
       "umn"
     ],
-    "note": "Only the five newly built schools were remeasured. All other native and code observations retain their prior evidence and times."
+    "note": "Only the two newly built schools were remeasured. All other native and code observations retain their prior evidence and times."
   },
-  "generated_at_utc": "2026-12-12T23:46:19.912536+00:00",
+  "generated_at_utc": "2026-12-13T07:12:15.534324+00:00",
   "stage01_summary": {
     "first100": {
       "schools": 100,
@@ -78263,7 +78260,7 @@
       "stage0_failing": [],
       "stage1_failing": [],
       "historical_complete": 44,
-      "incomplete_department_years": 581
+      "incomplete_department_years": 578
     },
     "all_configured": {
       "schools": 105,
@@ -78272,26 +78269,23 @@
       "stage0_failing": [],
       "stage1_failing": [],
       "historical_complete": 48,
-      "incomplete_department_years": 600
+      "incomplete_department_years": 597
     }
   },
   "partial_native_refresh": {
     "schools": [
-      "cuhksz",
-      "sysu",
-      "fudan",
-      "ucl",
-      "umn"
+      "hust",
+      "korea"
     ],
     "retain_stage11_observations": true,
-    "downstream_note": "Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the five newly measured inventories.",
-    "at_utc": "2026-12-12T23:46:19.912536+00:00",
-    "code_commit": "29d3a5d749fbc2b1e1618686b07a19b0349d7d78",
-    "note": "Newly measured: cuhksz, sysu, fudan, ucl, umn. Other scientific and code observations retain their recorded evidence and times."
+    "downstream_note": "Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the two newly measured inventories.",
+    "at_utc": "2026-12-13T07:12:15.534324+00:00",
+    "code_commit": "98b4427c136dad4b6fedda8860150ce8ddfc7854",
+    "note": "Newly measured: hust, korea. Other scientific and code observations retain their recorded evidence and times."
   },
   "measurement_reviewed_snapshot": {
-    "receipt": "/n/fs/resemble/homogenizing-science/scratch/eighth-five-measured-1212/frozen-reviewed-receipt.json",
-    "sha256": "994cc8357d514cb6360d42f0df263a660041b2183556f7e2eb792a45d7b9aef0"
+    "receipt": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/frozen-reviewed-receipt.json",
+    "sha256": "880dfb171c42e8d167161ae515372c83abe55c8cd7f22c4c694effc4f3f9a861"
   },
   "preceding_concurrent_report_metadata": {
     "main_commit": "98b4427c136dad4b6fedda8860150ce8ddfc7854",
@@ -78303,5 +78297,9 @@
       ],
       "note": "Other scientific observations retain their recorded measurement times and source snapshots."
     }
+  },
+  "previous_measurement_reviewed_snapshot": {
+    "receipt": "/n/fs/resemble/homogenizing-science/scratch/eighth-five-measured-1212/frozen-reviewed-receipt.json",
+    "sha256": "994cc8357d514cb6360d42f0df263a660041b2183556f7e2eb792a45d7b9aef0"
   }
 }

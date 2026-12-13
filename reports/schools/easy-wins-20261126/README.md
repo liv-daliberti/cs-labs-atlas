@@ -2,9 +2,11 @@
 
 [All-school table](table.md) · [CSV](table.csv) · [Machine-readable snapshot](snapshot-ranked.json) · [Validation](validation.json)
 
-**Measured coverage: 103/105 schools; 2 remain unmeasured.** The latest expansion builds and measures CUHK Shenzhen, Sun Yat-sen, Fudan, UCL and Minnesota. Census review remains open where shown; the new CUHK Shenzhen and Sun Yat-sen packages are small initial censuses from the retained roster evidence. The current admitted PI populations have no person-specific census blockers. Existing observations for the other schools retain their earlier evidence and timestamps. [Latest expansion evidence](EIGHTH-FIVE-MEASURED-EVIDENCE-20261212.json) records package validation and preservation checks.
+**Measured coverage: 105/105 schools; none remain unmeasured.** The final expansion measures source-backed private native candidates for HUST (174 PIs) and Korea University (11 PIs). These are measured populations, not completed censuses or research releases: census, identity, student and paper review remains open where shown. HUST uses the owner-approved listing-continuity trial; Korea retains 55 historical handbook assertions as non-admitted source records. Canonical school inputs and packages were not promoted. The other 103 schools retain their observations and individual timestamps. [Final expansion evidence](FINAL-TWO-MEASURED-EVIDENCE-20261213.json) records the packages, source hashes and validation.
 
-The preceding expansion added Rice, Beihang, POSTECH, TU Darmstadt and Delft. [Earlier expansion evidence](SEVENTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+The preceding expansion added CUHK Shenzhen, Sun Yat-sen, Fudan, UCL and Minnesota. [Earlier expansion evidence](EIGHTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added Rice, Beihang, POSTECH, TU Darmstadt and Delft. [Earlier expansion evidence](SEVENTH-FIVE-MEASURED-EVIDENCE-20261212.json).
 
 An earlier expansion added Duke, Ohio State, UNC Chapel Hill, Hong Kong Polytechnic and UC Davis. [Earlier expansion evidence](SIXTH-FIVE-MEASURED-EVIDENCE-20261212.json).
 

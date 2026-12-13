@@ -1,0 +1,166 @@
+{
+  "valid": true,
+  "measured_before": 103,
+  "measured_after": 105,
+  "unmeasured_before": 2,
+  "unmeasured_after": 0,
+  "tracked_schools": 105,
+  "added_schools": [
+    {
+      "school": "hust",
+      "pis": 174,
+      "pis_with_students": 0,
+      "pis_with_papers": 0,
+      "unique_papers": 0,
+      "measured_at_utc": "2026-12-13T07:12:14.885443+00:00",
+      "native_build_receipt": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/input-snapshot-v2/schools/hust/derived/.incremental-build.json",
+      "source_sha256": {
+        "pis.json": "b7b120d8350bce961fe38e239e9d09ada9f8eab5bd78b826db3ad66ab0f68ec9",
+        "students.json": "dd9fa9353e5a6953263a3726bb85b21c8568a24d8215967aef920c7df3883a7f",
+        "report.json": "003ebf05f3d90aa568b318c58e6bada5894040fddb2328a48bfdc747b3023d51",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "0d0260fd3c53291348af86bb6e5e96b99c9e82a342a5311190a1ac7f3e5ecb93",
+        "home-departments-school.json": "eea9e17547df06117c76dc3bff488cad3815af95263abed280288def39ad63d1"
+      },
+      "gates": {
+        "0": "pass",
+        "1": "pass",
+        "2": "fail",
+        "3": "fail",
+        "4": "fail",
+        "5": "fail",
+        "6": "fail",
+        "7": "fail",
+        "8": "fail",
+        "9": "fail"
+      }
+    },
+    {
+      "school": "korea",
+      "pis": 11,
+      "pis_with_students": 0,
+      "pis_with_papers": 0,
+      "unique_papers": 0,
+      "measured_at_utc": "2026-12-13T07:12:10.730158+00:00",
+      "native_build_receipt": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/input-snapshot-v2/schools/korea/derived/.incremental-build.json",
+      "source_sha256": {
+        "pis.json": "e3b491de0a200bb75d32b38b6f3d921da8d09d30313bd11e3bc9d7b3b33fae04",
+        "students.json": "e1ac6d9b360bc15017008ff01616a3843cda3e0c8163ac6535727843b6bc5471",
+        "report.json": "1f679f52fb90cb846f4e5e7227efb35c5c2858e96442bef10414ed430ded07cb",
+        "lab_papers.jsonl.gz": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "census-faculty.json": "68f23bbadff7b0165eeb302d391f4925f446f38d2d0759e3f29cae93b74ea948",
+        "home-departments-school.json": "4abbe71712034f85f7291e25d80aece82a03a445ec640455fd404cbf8fa5c84c"
+      },
+      "gates": {
+        "0": "pass",
+        "1": "pass",
+        "2": "fail",
+        "3": "fail",
+        "4": "pass",
+        "5": "fail",
+        "6": "fail",
+        "7": "fail",
+        "8": "fail",
+        "9": "fail"
+      }
+    }
+  ],
+  "existing_observations_preserved": true,
+  "source_gates_0_and_1_pass": true,
+  "admitted_pi_census_clean": true,
+  "provisional_census_schools": [
+    "hust",
+    "korea"
+  ],
+  "gate_evaluations": 20,
+  "gate_evaluation_errors": 0,
+  "schema_validation": "Two new private candidate packages validated; no schema violations.",
+  "build_job": "32861101",
+  "build_jobs": {
+    "hust": "32861101_0",
+    "korea": "32861101_1"
+  },
+  "frozen_reviewed_receipt": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/frozen-reviewed-receipt.json",
+  "private_candidate_seal": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/candidate-seal.json",
+  "producer_states": {
+    "all_required_completed": true,
+    "at_utc": "2026-12-13T07:13:26.008515+00:00",
+    "required_jobs": {
+      "32859323_0": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32859552_0": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32859596": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32859624_0": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32861093_0": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32861101_0": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32861101_1": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      },
+      "32861113": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      }
+    }
+  },
+  "private_candidates": true,
+  "school_census_review_still_open": true,
+  "measurement_code": "98b4427c136dad4b6fedda8860150ce8ddfc7854",
+  "report_recipe_code": "6caa2aa833e55d7c5785b383af30c15eff9e5e11",
+  "script_sha256": {
+    "preflight_native.py": "a7485b195c0ca749f0d833be06d80b0a1012fe533f1939671b5d67f391209bdf",
+    "measure_five.py": "0c08e78432d4fb9c15a206daad9eb9896f6bc4171fd463f943891c7cf31ec63e",
+    "validate_expansion.py": "2d1c1fc95a1fff7e4896962dec1be22dfe8d41c3b6fefda4f7d5c26514154ca0",
+    "install_final.py": "c1f61ea1e2ea26a4850f089e51cc4639d96e7867b3c7beb1267b3a602471a7e4",
+    "resume_render.py": "a4fbc87cb704661fb9149cdd41e56ef765640e22592449681e81d9e8bbecd53d",
+    "recipe/render.py": "738c293868d1c4d79cfdc4eba2cd1170eb5fe4a7293fad645b01a27700834186",
+    "frozen-build.slurm": "32bd508b4b014d7fab7bab55ca24f52a94ba36ea47e6c88ae25a9a4552af4359",
+    "frozen-measure.slurm": "895102637abc5fd2a63887ae719fe847f1b65653c868f41ce91fd243650ed60c",
+    "frozen-reviewed-receipt.json": "880dfb171c42e8d167161ae515372c83abe55c8cd7f22c4c694effc4f3f9a861",
+    "original-frozen-reviewed-receipt.json": "bbff4ee7141018a0ef61e426c54d1b9918307825c3529946fd2915fc7ba48b0b",
+    "seal_private_candidates.py": "da764309e6e96fb7bddf0634e62c393c96f663a379877442be5742a19e044bab",
+    "candidate-seal.json": "e3f934134f13e982bfb24b5f19cd8b4555668a8c7b76b7487f9a4fb6669ae23e",
+    "hust_approved_private_trial.py": "72e0ad39ca123d8745ddaaead7f61b89a93ddd0e36e76e06ce995c0047a7ffd8",
+    "hust-private-trial.json": "95183217a838ca605318b4f1e43eab0f71970f35c46a67884a432994f50f0b03",
+    "hust-source-review-summary.json": "6ff44a3a9f9fac31f53f057c238e88664e925b4035bcfb7a1df7fd80f006e49f",
+    "korea_verified_role_batch.py": "0861671d4200c0a67cfe87068a1c6240193f72a867ec3deaa5e66b524a9c9b7f",
+    "korea-verified-role-batch.json": "606833d7608edf35a5ba8f00fa69b07ca6ad9a88cedb4b8fc44899911cb1897a",
+    "korea-handbook-source-holds.json": "bf8a473c11246b24f836e09ff47a09ad0768d327954a01818ad5f4ebebf88482",
+    "producer-states.json": "977a85a769df4f155ffaa91d6680338d11e855a8aae347ec51cd9edd51eaed7f",
+    "jobs.json": "91d3bd6aba58a607f4d700c6db491d590c09c14eb7a84f5ab5c10f0f667e9d9e",
+    "certify_producers.py": "65cf46b0e1e18eed68c1ec22292dce3924a8176e04498ad28d69b85efbcdc0e5"
+  },
+  "baseline": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/before",
+  "checkpoints": "/n/fs/resemble/homogenizing-science/scratch/final-two-measured-1212/result/all-school-results",
+  "artifact_sha256": {
+    "snapshot.json": "d0c8e7874477838f91c8dbd710bd28f307a13fb1c7a5a921852c95cd89e2eee1",
+    "onboarding-snapshot.json": "e5470b40119bd19729d23cd119974d8feff7ac56fed4e86bdc166018a5adb6eb",
+    "snapshot-ranked.json": "0ffa11ebbc88ab1fd565e482dbaaea829862c3bb269d8c83f9790c1cd624dcb0",
+    "table.md": "c8af4500f51165563d07943a459fd6a70d848611a248cf64f0bf682c973b97b7",
+    "table.csv": "a264f0d6e94ff44ae35adf48d6e827bad9212706fa994db285b2d0e362f621a4",
+    "table.txt": "6dc8ee1c38b7b5a0573912326175754077ab5e8bb6ddd015dd025cad2b696d14",
+    "validation.json": "c06f4e043c4138f908a23331b8ea544657b135cd1dbbf3ea6a8ebb32befbc88d",
+    "README.md": "d696c3cfba9a5988b26807c2447ce236b3bfdf61cd9ee4eb15817de457a74fc0"
+  },
+  "installed_at_utc": "2026-12-13T07:13:30.793885+00:00",
+  "measurement_job": "32861113",
+  "measurement_job_state": "COMPLETED 0:0",
+  "scientific_note": "All 105 schools have measured native packages. This does not certify census completeness, independent audits, bibliography identities or release readiness. The final two are sealed private candidates with original-source-backed admissions and no person-specific census blockers. Open gates and zero observed coverage stay visible; no failed source/audit evidence is waived."
+}

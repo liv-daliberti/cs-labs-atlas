@@ -1,5 +1,5 @@
 {
-  "rows": 103,
+  "rows": 105,
   "ranked_by_current_score": true,
   "prior_scores_and_ranks_unused": true,
   "all_pis_counted": true,
@@ -45,6 +45,13 @@
       ]
     },
     "cityu": {
+      "score": 6.0,
+      "maximum": 86.0,
+      "unknown": [
+        "census_review"
+      ]
+    },
+    "korea": {
       "score": 6.0,
       "maximum": 86.0,
       "unknown": [
@@ -143,6 +150,13 @@
       ]
     },
     "gmu": {
+      "score": 4.0,
+      "maximum": 84.0,
+      "unknown": [
+        "census_review"
+      ]
+    },
+    "hust": {
       "score": 4.0,
       "maximum": 84.0,
       "unknown": [
@@ -264,45 +278,30 @@
   },
   "gate_errors": {},
   "live_native_freshness_scope": [
-    "cuhksz",
-    "fudan",
-    "sysu",
-    "ucl",
-    "umn"
-  ],
-  "newly_measured_schools": [
-    "cuhksz",
-    "fudan",
-    "sysu",
-    "ucl",
-    "umn"
-  ],
-  "other_school_measurements_retained": true,
-  "copy_recounted_schools": [
-    "cuhksz",
-    "fudan",
-    "sysu",
-    "ucl",
-    "umn"
-  ],
-  "stage11_observations_retained": true,
-  "stage01_checkpoint_retained": null,
-  "measurement_note": "Newly measured: cuhksz, sysu, fudan, ucl, umn. Other scientific and code observations retain their recorded evidence and times. Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the five newly measured inventories.",
-  "tracked_rows": 105,
-  "measured_rows": 103,
-  "onboarding_rows": 65,
-  "onboarding_measured_rows": 63,
-  "onboarding_unknown_denominators": [
     "hust",
     "korea"
   ],
-  "all_tracked_schools_have_native_packages": false,
+  "newly_measured_schools": [
+    "hust",
+    "korea"
+  ],
+  "other_school_measurements_retained": true,
+  "copy_recounted_schools": [
+    "hust",
+    "korea"
+  ],
+  "stage11_observations_retained": true,
+  "stage01_checkpoint_retained": null,
+  "measurement_note": "Newly measured: hust, korea. Other scientific and code observations retain their recorded evidence and times. Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the two newly measured inventories.",
+  "tracked_rows": 105,
+  "measured_rows": 105,
+  "onboarding_rows": 65,
+  "onboarding_measured_rows": 65,
+  "onboarding_unknown_denominators": [],
+  "all_tracked_schools_have_native_packages": true,
   "stage11_recounted_schools": [
-    "cuhksz",
-    "fudan",
-    "sysu",
-    "ucl",
-    "umn"
+    "hust",
+    "korea"
   ],
   "stage11_observations_retained_for": [
     "asu",
@@ -320,21 +319,21 @@
     "cornell",
     "cuboulder",
     "cuhk",
+    "cuhksz",
     "duke",
     "edinburgh",
     "epfl",
     "ethz",
+    "fudan",
     "gatech",
     "gmu",
     "harvard",
     "hit",
     "hku",
     "hkust",
-    "hust",
     "imperial",
     "jhu",
     "kaist",
-    "korea",
     "mbzuai",
     "michigan",
     "mit",
@@ -366,6 +365,7 @@
     "stanford",
     "stonybrook",
     "sydney",
+    "sysu",
     "tamu",
     "tau",
     "technion",
@@ -380,6 +380,7 @@
     "ucf",
     "uchicago",
     "uci",
+    "ucl",
     "ucla",
     "ucr",
     "ucsb",
@@ -390,6 +391,7 @@
     "uiuc",
     "umass",
     "umd",
+    "umn",
     "unc",
     "upenn",
     "usc",

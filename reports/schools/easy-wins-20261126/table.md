@@ -1,12 +1,12 @@
 # All-school progress refresh
 
-Partial native refresh 2026-12-12T23:46:19.912536+00:00: cuhksz, sysu, fudan, ucl, umn. Newly measured: cuhksz, sysu, fudan, ucl, umn. Other scientific and code observations retain their recorded evidence and times. Measurement code: `29d3a5d749fbc2b1e1618686b07a19b0349d7d78`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 65 additional schools, checked 2026-12-12T11:59:28.849229-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
+Partial native refresh 2026-12-13T07:12:15.534324+00:00: hust, korea. Newly measured: hust, korea. Other scientific and code observations retain their recorded evidence and times. Measurement code: `98b4427c136dad4b6fedda8860150ce8ddfc7854`. Live means provisionally visible on https://etai.works (verified baseline `interim-all-20261129T224150Z`; all schools retained in this refresh). Formal research-release inclusion is recorded separately in snapshot-ranked.json. Tracking also includes 65 additional schools, checked 2026-12-12T11:59:28.849229-05:00; available native packages use the same measurements and ranking as the original 40; schools awaiting a usable package follow them with unknown denominators.
 
-Original first 100 schools: **stage 0 100/100; stage 1 100/100; full historical roster coverage 44/100 schools**. There are **581 incomplete department-years**. Stage 1 tests roster-source presence; its pass does not certify complete historical coverage. Open and partial years remain visible separately for each school. This refresh includes every configured school; additional schools are outside the original-100 subtotal.
+Original first 100 schools: **stage 0 100/100; stage 1 100/100; full historical roster coverage 44/100 schools**. There are **578 incomplete department-years**. Stage 1 tests roster-source presence; its pass does not certify complete historical coverage. Open and partial years remain visible separately for each school. This refresh includes every configured school; additional schools are outside the original-100 subtotal.
 
 Remaining stage 0 failures (original 100): none. Remaining stage 1 failures (original 100): none.
 
-Across **all 105 configured schools**: **stage 0 105/105; stage 1 105/105; 600 incomplete department-years**. Historical totals include both open and partial years.
+Across **all 105 configured schools**: **stage 0 105/105; stage 1 105/105; 597 incomplete department-years**. Historical totals include both open and partial years.
 
 Stage 11 tracks code discovery for every unique paper, with per-lab detail in each school’s `reports/STAGE-11.md`. Code searched counts evidenced found, not-found and not-applicable outcomes; blocked searches and unreviewed candidate links remain open. Code found counts papers with a confirmed repository or code archive on GitHub or another host. These columns have their own measurement times in snapshot-ranked.json and do not change the stages 0–9 score. Unmeasured/stale means refresh with `atlas paper-code status SCHOOL --write`. See [the collection process](../../../docs/PAPER-CODE.md).
 
@@ -83,40 +83,40 @@ Stage 11 tracks code discovery for every unique paper, with per-lab detail in ea
 | 69 | North Carolina State University | 6.1 | 217 | 0.0% | 0.0% | 0% (1/217) | 0% | — | 0–2 | 3 (272), 4 (11), 5 (408), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
 | 70 | CISPA Helmholtz Center for Information Security | 6.0 | 82 | 0.0% | 0.0% | 0% (0/82) | 0% | — | 0–2 | 3 (84), 4 (2), 5 (165), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 2 |
 | 71 | City University of Hong Kong | 6.0* | 77 | 0.0% | 0.0% | 0% (0/77) | 0% | — | 0–1, 4 | 2 (755), 3 (79), 5 (155), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 72 | Singapore Management University | 6.0 | 78 | 0.0% | 0.0% | 0% (0/78) | 0% | — | 0–2 | 3 (83), 4 (19), 5 (153), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 8 |
-| 73 | Sun Yat-sen University | 6.0* | 4 | 0.0% | 0.0% | 0% (0/4) | 0% | — | 0–1, 4 | 2 (1), 3 (6), 5 (9), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 20 / 2 |
-| 74 | Technische Universität Darmstadt | 6.0* | 1 | 0.0% | 0.0% | 0% (0/1) | 0% | — | 0–1, 4 | 2 (349), 3 (3), 5 (3), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
-| 75 | Texas A&M University | 6.0 | 300 | 0.0% | 0.0% | 0% (0/300) | 0% | — | 0–2 | 3 (316), 4 (119), 5 (542), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 76 | The Chinese University of Hong Kong, Shenzhen | 6.0* | 2 | 0.0% | 0.0% | 0% (0/2) | 0% | — | 0–1, 4 | 2 (4), 3 (4), 5 (5), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 20 / 2 |
-| 77 | The Ohio State University | 6.0* | 12 | 0.0% | 0.0% | 0% (0/12) | 0% | — | 0–1, 4 | 2 (1), 3 (14), 5 (25), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 3 |
-| 78 | University College London | 6.0* | 151 | 0.0% | 0.0% | 0% (0/151) | 0% | — | 0–1, 4 | 2 (32), 3 (156), 5 (294), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 79 | University of California, Davis | 6.0* | 64 | 0.0% | 0.0% | 0% (0/64) | 0% | — | 0–1, 4 | 2 (45), 3 (66), 5 (128), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 80 | Duke University | 4.5* | 80 | 0.0% | 2.5% | 0% (0/80) | 0% | — | 0–1 | 2 (268), 3 (82), 4 (1), 5 (159), 6 (7), 7 (2), 8 (2), 9 (2) | 0/258 | 0/258 | pass | pass | 0 / 0 |
-| 81 | Yale University | 4.4* | 107 | 0.0% | 1.9% | 0% (0/107) | 0% | — | 0–1 | 2 (226), 3 (112), 4 (19), 5 (196), 6 (7), 7 (2), 8 (2), 9 (1) | 0/133 | 0/133 | pass | pass | 0 / 0 |
-| 82 | University of California, Santa Cruz | 4.1* | 145 | 0.0% | 0.7% | 0% (0/145) | 0% | — | 0–1 | 2 (115), 3 (148), 4 (1), 5 (285), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1 | 0/1 | pass | pass | 0 / 0 |
-| 83 | Arizona State University | 4.0* | 139 | 0.0% | 0.0% | 0% (0/139) | 0% | — | 0–1 | 2 (356), 3 (141), 4 (14), 5 (279), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 4 |
-| 84 | Boston University | 4.0* | 120 | 0.0% | 0.0% | 0% (0/120) | 0% | — | 0–1 | 2 (177), 3 (124), 4 (5), 5 (240), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
-| 85 | Delft University of Technology | 4.0* | 107 | 0.0% | 0.0% | 0% (0/107) | 0% | — | 0–1 | 2 (23), 3 (111), 4 (19), 5 (215), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 19 / 0 |
-| 86 | Fudan University | 4.0* | 231 | 0.0% | 0.0% | 0% (0/231) | 0% | — | 0–1 | 2 (1), 3 (290), 4 (3), 5 (358), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 87 | George Mason University | 4.0* | 164 | 0.0% | 0.0% | 0% (0/164) | 0% | — | 0–1 | 2 (176), 3 (171), 4 (1), 5 (321), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 88 | Imperial College London | 4.0* | 119 | 0.0% | 0.0% | 0% (0/119) | 0% | — | 0–1 | 2 (549), 3 (121), 4 (7), 5 (229), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 89 | Monash University | 4.0* | 167 | 0.0% | 0.0% | 0% (0/167) | 0% | — | 0–1 | 2 (211), 3 (169), 4 (43), 5 (335), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 0 |
-| 90 | Renmin University of China | 4.0* | 116 | 0.0% | 0.0% | 0% (0/116) | 0% | — | 0–1 | 2 (327), 3 (119), 4 (18), 5 (233), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 0 |
-| 91 | Rice University | 4.0* | 65 | 0.0% | 0.0% | 0% (0/65) | 0% | — | 0–1 | 2 (139), 3 (68), 4 (4), 5 (131), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 92 | Simon Fraser University | 4.0* | 84 | 0.0% | 0.0% | 0% (0/84) | 0% | — | 0–1 | 2 (186), 3 (86), 4 (1), 5 (169), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 93 | The Hong Kong Polytechnic University | 4.0* | 103 | 0.0% | 0.0% | 0% (0/103) | 0% | — | 0–1 | 2 (182), 3 (105), 4 (3), 5 (207), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 94 | The University of British Columbia | 4.0* | 102 | 0.0% | 0.0% | 0% (0/102) | 0% | — | 0–1 | 2 (276), 3 (204), 4 (2), 5 (205), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 3 / 0 |
-| 95 | The University of Hong Kong | 4.0* | 84 | 0.0% | 0.0% | 0% (0/84) | 0% | — | 0–1 | 2 (492), 3 (86), 4 (1), 5 (169), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 0 |
-| 96 | The University of North Carolina at Chapel Hill | 4.0* | 93 | 0.0% | 0.0% | 0% (0/93) | 0% | — | 0–1 | 2 (21), 3 (180), 4 (1), 5 (187), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 0 |
-| 97 | The University of Sydney | 4.0* | 83 | 0.0% | 0.0% | 0% (0/83) | 0% | — | 0–1 | 2 (362), 3 (86), 4 (22), 5 (165), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 3 / 0 |
-| 98 | University at Buffalo, The State University of New York | 4.0* | 102 | 0.0% | 0.0% | 0% (0/102) | 0% | — | 0–1 | 2 (174), 3 (105), 4 (1), 5 (205), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
-| 99 | University of California, Santa Barbara | 4.0* | 101 | 0.0% | 0.0% | 0% (0/101) | 0% | — | 0–1 | 2 (209), 3 (103), 4 (18), 5 (189), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 100 | University of Central Florida | 4.0* | 150 | 0.0% | 0.0% | 0% (0/150) | 0% | — | 0–1 | 2 (1), 3 (152), 4 (21), 5 (291), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 101 | University of Colorado Boulder | 4.0* | 119 | 0.0% | 0.0% | 0% (0/119) | 0% | — | 0–1 | 2 (52), 3 (123), 4 (56), 5 (239), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 1 |
-| 102 | University of Illinois Chicago | 4.0* | 100 | 0.0% | 0.0% | 0% (0/100) | 0% | — | 0–1 | 2 (140), 3 (102), 4 (19), 5 (191), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| 103 | University of Minnesota Twin Cities | 4.0* | 79 | 0.0% | 0.0% | 0% (0/79) | 0% | — | 0–1 | 2 (55), 3 (81), 4 (1), 5 (155), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
-| — | Huazhong University of Science and Technology | 4.0* | — | — | — | — | — | — | 0–1 | 2 (2); 3–9 not run | unmeasured | unmeasured | pass | pass | 9 / 0 |
-| — | Korea University | 4.0* | — | — | — | — | — | — | 0–1 | 2 (297); 3–9 not run | unmeasured | unmeasured | pass | pass | 33 / 0 |
+| 72 | Korea University | 6.0* | 11 | 0.0% | 0.0% | 0% (0/11) | 0% | — | 0–1, 4 | 2 (297), 3 (23), 5 (23), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 29 / 1 |
+| 73 | Singapore Management University | 6.0 | 78 | 0.0% | 0.0% | 0% (0/78) | 0% | — | 0–2 | 3 (83), 4 (19), 5 (153), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 8 |
+| 74 | Sun Yat-sen University | 6.0* | 4 | 0.0% | 0.0% | 0% (0/4) | 0% | — | 0–1, 4 | 2 (1), 3 (6), 5 (9), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 20 / 2 |
+| 75 | Technische Universität Darmstadt | 6.0* | 1 | 0.0% | 0.0% | 0% (0/1) | 0% | — | 0–1, 4 | 2 (349), 3 (3), 5 (3), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
+| 76 | Texas A&M University | 6.0 | 300 | 0.0% | 0.0% | 0% (0/300) | 0% | — | 0–2 | 3 (316), 4 (119), 5 (542), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 77 | The Chinese University of Hong Kong, Shenzhen | 6.0* | 2 | 0.0% | 0.0% | 0% (0/2) | 0% | — | 0–1, 4 | 2 (4), 3 (4), 5 (5), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 20 / 2 |
+| 78 | The Ohio State University | 6.0* | 12 | 0.0% | 0.0% | 0% (0/12) | 0% | — | 0–1, 4 | 2 (1), 3 (14), 5 (25), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 3 |
+| 79 | University College London | 6.0* | 151 | 0.0% | 0.0% | 0% (0/151) | 0% | — | 0–1, 4 | 2 (32), 3 (156), 5 (294), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 80 | University of California, Davis | 6.0* | 64 | 0.0% | 0.0% | 0% (0/64) | 0% | — | 0–1, 4 | 2 (45), 3 (66), 5 (128), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 81 | Duke University | 4.5* | 80 | 0.0% | 2.5% | 0% (0/80) | 0% | — | 0–1 | 2 (268), 3 (82), 4 (1), 5 (159), 6 (7), 7 (2), 8 (2), 9 (2) | 0/258 | 0/258 | pass | pass | 0 / 0 |
+| 82 | Yale University | 4.4* | 107 | 0.0% | 1.9% | 0% (0/107) | 0% | — | 0–1 | 2 (226), 3 (112), 4 (19), 5 (196), 6 (7), 7 (2), 8 (2), 9 (1) | 0/133 | 0/133 | pass | pass | 0 / 0 |
+| 83 | University of California, Santa Cruz | 4.1* | 145 | 0.0% | 0.7% | 0% (0/145) | 0% | — | 0–1 | 2 (115), 3 (148), 4 (1), 5 (285), 6 (7), 7 (2), 8 (2), 9 (1) | 0/1 | 0/1 | pass | pass | 0 / 0 |
+| 84 | Arizona State University | 4.0* | 139 | 0.0% | 0.0% | 0% (0/139) | 0% | — | 0–1 | 2 (356), 3 (141), 4 (14), 5 (279), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 4 |
+| 85 | Boston University | 4.0* | 120 | 0.0% | 0.0% | 0% (0/120) | 0% | — | 0–1 | 2 (177), 3 (124), 4 (5), 5 (240), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
+| 86 | Delft University of Technology | 4.0* | 107 | 0.0% | 0.0% | 0% (0/107) | 0% | — | 0–1 | 2 (23), 3 (111), 4 (19), 5 (215), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 19 / 0 |
+| 87 | Fudan University | 4.0* | 231 | 0.0% | 0.0% | 0% (0/231) | 0% | — | 0–1 | 2 (1), 3 (290), 4 (3), 5 (358), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 88 | George Mason University | 4.0* | 164 | 0.0% | 0.0% | 0% (0/164) | 0% | — | 0–1 | 2 (176), 3 (171), 4 (1), 5 (321), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 89 | Huazhong University of Science and Technology | 4.0* | 174 | 0.0% | 0.0% | 0% (0/174) | 0% | — | 0–1 | 2 (2), 3 (176), 4 (41), 5 (349), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 9 / 0 |
+| 90 | Imperial College London | 4.0* | 119 | 0.0% | 0.0% | 0% (0/119) | 0% | — | 0–1 | 2 (549), 3 (121), 4 (7), 5 (229), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 91 | Monash University | 4.0* | 167 | 0.0% | 0.0% | 0% (0/167) | 0% | — | 0–1 | 2 (211), 3 (169), 4 (43), 5 (335), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 0 |
+| 92 | Renmin University of China | 4.0* | 116 | 0.0% | 0.0% | 0% (0/116) | 0% | — | 0–1 | 2 (327), 3 (119), 4 (18), 5 (233), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 8 / 0 |
+| 93 | Rice University | 4.0* | 65 | 0.0% | 0.0% | 0% (0/65) | 0% | — | 0–1 | 2 (139), 3 (68), 4 (4), 5 (131), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 94 | Simon Fraser University | 4.0* | 84 | 0.0% | 0.0% | 0% (0/84) | 0% | — | 0–1 | 2 (186), 3 (86), 4 (1), 5 (169), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 95 | The Hong Kong Polytechnic University | 4.0* | 103 | 0.0% | 0.0% | 0% (0/103) | 0% | — | 0–1 | 2 (182), 3 (105), 4 (3), 5 (207), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 96 | The University of British Columbia | 4.0* | 102 | 0.0% | 0.0% | 0% (0/102) | 0% | — | 0–1 | 2 (276), 3 (204), 4 (2), 5 (205), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 3 / 0 |
+| 97 | The University of Hong Kong | 4.0* | 84 | 0.0% | 0.0% | 0% (0/84) | 0% | — | 0–1 | 2 (492), 3 (86), 4 (1), 5 (169), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 0 |
+| 98 | The University of North Carolina at Chapel Hill | 4.0* | 93 | 0.0% | 0.0% | 0% (0/93) | 0% | — | 0–1 | 2 (21), 3 (180), 4 (1), 5 (187), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 2 / 0 |
+| 99 | The University of Sydney | 4.0* | 83 | 0.0% | 0.0% | 0% (0/83) | 0% | — | 0–1 | 2 (362), 3 (86), 4 (22), 5 (165), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 3 / 0 |
+| 100 | University at Buffalo, The State University of New York | 4.0* | 102 | 0.0% | 0.0% | 0% (0/102) | 0% | — | 0–1 | 2 (174), 3 (105), 4 (1), 5 (205), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 1 / 0 |
+| 101 | University of California, Santa Barbara | 4.0* | 101 | 0.0% | 0.0% | 0% (0/101) | 0% | — | 0–1 | 2 (209), 3 (103), 4 (18), 5 (189), 6 (7), 7 (2), 8 (2), 9 (2) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 102 | University of Central Florida | 4.0* | 150 | 0.0% | 0.0% | 0% (0/150) | 0% | — | 0–1 | 2 (1), 3 (152), 4 (21), 5 (291), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 103 | University of Colorado Boulder | 4.0* | 119 | 0.0% | 0.0% | 0% (0/119) | 0% | — | 0–1 | 2 (52), 3 (123), 4 (56), 5 (239), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 1 |
+| 104 | University of Illinois Chicago | 4.0* | 100 | 0.0% | 0.0% | 0% (0/100) | 0% | — | 0–1 | 2 (140), 3 (102), 4 (19), 5 (191), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
+| 105 | University of Minnesota Twin Cities | 4.0* | 79 | 0.0% | 0.0% | 0% (0/79) | 0% | — | 0–1 | 2 (55), 3 (81), 4 (1), 5 (155), 6 (7), 7 (2), 8 (2), 9 (1) | 0/0 | 0/0 | pass | pass | 0 / 0 |
 
 Score = 30 × student share + 20 × paper share + 20 × resolved home/website share + 20 × resolved gate share + 10 × local-copy share. Shares are fractions from zero to one; gates are stages 0–9.
 
@@ -130,4 +130,4 @@ Onboarding schools with native packages are measured and ranked using the same f
 
 CAS and Nanjing counts are admitted source records with unresolved source co-reference; they do not certify distinct people. Their scores remain provisional.
 
-Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the five newly measured inventories.
+Earlier scientific observations retain their individual measurement dates. Stage 11 observations are preserved except for the two newly measured inventories.
