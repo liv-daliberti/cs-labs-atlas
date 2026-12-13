@@ -1,8 +1,24 @@
-# Current all-school progress — December 11, 2026
+# Current all-school progress — December 12, 2026
 
 [All-school table](table.md) · [CSV](table.csv) · [Machine-readable snapshot](snapshot-ranked.json) · [Validation](validation.json)
 
-**Original first 100: stage 0 99/100; stage 1 94/100; full historical roster coverage 40/100, with 875 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 104 and 97 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261211.json) binds the measurements, source hashes and generated artifacts.
+**Measured coverage: 103/105 schools; 2 remain unmeasured.** The latest expansion builds and measures CUHK Shenzhen, Sun Yat-sen, Fudan, UCL and Minnesota. Census review remains open where shown; the new CUHK Shenzhen and Sun Yat-sen packages are small initial censuses from the retained roster evidence. The current admitted PI populations have no person-specific census blockers. Existing observations for the other schools retain their earlier evidence and timestamps. [Latest expansion evidence](EIGHTH-FIVE-MEASURED-EVIDENCE-20261212.json) records package validation and preservation checks.
+
+The preceding expansion added Rice, Beihang, POSTECH, TU Darmstadt and Delft. [Earlier expansion evidence](SEVENTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added Duke, Ohio State, UNC Chapel Hill, Hong Kong Polytechnic and UC Davis. [Earlier expansion evidence](SIXTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added Texas A&M, MBZUAI, Imperial, UC Santa Barbara and CityU Hong Kong. [Earlier expansion evidence](FIFTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added Buffalo, Colorado Boulder, Hong Kong, Renmin and Monash. [Earlier expansion evidence](FOURTH-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added Yale, UIC, UCF, Sydney and UBC. [Earlier expansion evidence](THIRD-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added ASU, Boston University, George Mason, Simon Fraser and UC Santa Cruz. [Earlier expansion evidence](NEXT-FIVE-MEASURED-EVIDENCE-20261212.json).
+
+An earlier expansion added NC State, TU Wien, Brown, CISPA and Singapore Management University. [Earlier expansion evidence](MEASURED-EXPANSION-EVIDENCE-20261212.json).
+
+**Original first 100: stage 0 100/100; stage 1 100/100; full historical roster coverage 44/100, with 584 incomplete department-years.** Across all 105 configured schools, stages 0 and 1 pass for 105 and 105 respectively. [Refresh evidence](ALL-SCHOOL-REFRESH-EVIDENCE-20261212.json) binds the measurements, source hashes and generated artifacts.
 
 The table now covers every configured school, with a separate, fixed original-100 subtotal for the overnight stage 0/1 work. Each school shows stage 0 and stage 1 explicitly, alongside **open / partial historical roster years**. Stage 1 tests whether each department has a roster source; a passing gate does not mean its historical roster coverage is complete. Open and partial department-years receive no historical-completeness credit.
 
@@ -15,6 +31,8 @@ Copy recounts use the exact current paper inventory and native quality/identity 
 The Live column retains the independently observed provisional website baseline in `website-publication.json`. It is not a fresh deployment check or research-release approval. Scientific scores and website publication remain separate observations.
 
 `atlas submit reports/schools/easy-wins-20261126/refresh.slurm` runs the all-school recipe on a compute node, pinned to the submitted revision. `refresh_all.py` uses three worker processes and per-school checkpoints, then `render.py` regenerates the table and CSV. `--resume` reuses only checkpoints from the same revision whose recorded native/source inputs still agree. `first100-cohort.json` fixes the comparison cohort. `onboarding-snapshot.json` now records every additional school outside the original 40, preserving the original cohort's reviewed notes.
+
+The December 12 full recount used pinned generator commit `6caa2aa833e55d7c5785b383af30c15eff9e5e11` on `agent/table-refresh-1212`. That branch clears superseded partial-refresh labels and recounts Stage 11 from existing reviewed evidence into the report snapshot. The generator fixes remain on that branch; they have not been merged into main. The previous uncommitted report and full per-school checkpoints are preserved in `scratch/table-refresh-1212/` under the project root.
 
 ## Historical completed November 26 batch
 
