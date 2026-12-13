@@ -1,0 +1,64 @@
+import json,re,collections
+from pathlib import Path
+b=Path(__file__).parent;data=json.loads((b/'full402-with-original-alias-discovery.json').read_text());rows=data['rows'];assert len(rows)==402
+ordinary={'Assistant Professor','Associate Professor','Professor','Chair Professor'}
+def strip(s):return re.sub(r'^(?:(?:Ir\.?|Sr|Cr|Prof\.|Dr\.?|Mr)\s+)+','',s)
+judgments={
+'FU Mingwang':'Personally attributed numerical modelling and simulation are computing methods in manufacturing research; no novel algorithm is required.',
+'XU Xin':'Human-computer interaction and IT service/consumer innovation are explicit computing research objects.',
+'NGAI Wai Ying, Eric':'Personally attributed decision-support systems and social computing are computing systems/practices as research objects.',
+'CHAI Yang':'The individually attributed emerging-memory research is proposed as a computing-storage hardware object, distinct from generic materials/electronics. Author must retain hold if storage/computer interpretation is not supported by additional personal context.',
+'CHUNG Chin-shin, Edward':'Intelligent/cooperative transport systems and Bluetooth data are personally attributed computing research objects and methods.',
+'LAU Chung Ying, Francis':'Mobile/wireless/satellite communications are personally attributed network-system research. Possible existing Francis C.M.Lau requires actual source-person reconciliation; do not create a duplicate or infer full middle names.',
+'CHOY Sze Tsan, Clifford':'Explicit mixed reality, HCI, embedded systems and software engineering make computing the research object/method.',
+'MOK Kam-wah, Daniel':'Computational techniques in chemistry explicitly make computing a research method, despite the application discipline.',
+'MA Yuan':'Human-machine interfaces and haptics development are proposed computing-interaction hardware objects. Preserve actual mechanical/tribological emphasis; do not generalize all materials research to computing.',
+'WANG Jia, Stephen':'Tangible Interaction Design is an explicitly attributed computing-interface research object.',
+'XU Bingang':'Personally attributed computer vision and artificial intelligence directly establish computing scope.',
+'LUN Pak Kong, Daniel':'Wavelet theories/applications, signal/image enhancement and object tracking directly attribute computational methods.',
+'TAN Jeanne':'Interactive textiles are proposed as computing-interaction artifacts and wearable systems; generic textiles alone would not qualify. A specific interactive-computing connection may need own-project follow-up before final admission.',
+'LEUNG Hung Fat, Frank':'Explicit computational intelligence and intelligent control are personally attributed computing methods.',
+'SHI Wenzhong, John':'GISci and spatial-data uncertainty modelling/quality control concern geospatial information and its computational methods.',
+'LI Mengying':'Explicit remote-sensing/machine-learning integrated adaptive technologies establish personally attributed computing methods.',
+'XU Zhenglong':'Computational electrochemistry explicitly makes computing a research method.',
+'ZHENG Guangping':'Computational materials science explicitly establishes a computing research method.',
+'NIU Jianlei':'Personally attributed HVAC/building-system modelling and simulation are computing methods, separate from merely using building equipment.',
+'WANG Shengwei':'Dynamic simulation, system diagnosis and optimal control are personally attributed computing methods for building systems.',
+'NI Meng':'Personally attributed numerical heat/mass-transfer research supplies a specific numerical-computation method.',
+'XIAO Fu, Linda':'Explicit big-data analytics and AI for smart buildings directly establish computing methods/objects.',
+'JIANG Liming':'Explicit computational simulation of modern structures supplies personally attributed computing-method evidence.',
+'SIU Ming-fung, Francis':'Personally attributed operations simulation/optimisation and project scheduling are computational research methods.',
+'WANG Jinghua':'Explicit numerical modelling of oceanic hazards supplies a personally attributed computing method.',
+'YOU Ruoyu':'Explicit computational fluid dynamics supplies a personally attributed computing method.',
+'ZHUGE Cheng-xiang, Tony':'Activity-based travel-demand/spatial modelling and smart-city systems are proposed geospatial computational research methods/objects, not general city policy.',
+'FAN Hongqin':'Construction information management and decision-support systems explicitly make computing systems a research object.',
+'HSU Shu-chien, Mark':'Construction/environmental informatics explicitly establish computing-related information-system research.',
+'LAI Wai-lok, Wallace':'Personally attributed advanced signal processing is an explicit computing method.',
+'PUN Cheng Shuk-ching, Lilian':'Intelligent transport systems, cartographic visualisation and spatial analysis are personally attributed geospatial computing objects/methods.',
+'JoonOh SEO':'Explicit computer-vision ergonomic assessment and construction simulation make computing the research method.',
+'LAM Hing keung, William':'Personally attributed transport simulation/network modelling are computational methods. Reconcile possible existing William Lam physically before any new card.',
+'LI Zhi-lin':'Digital cartography, GIS spatial-data modelling and image feature extraction explicitly establish computing methods/objects.',
+'Asif Sohail USMANI':'Development of computational tools for realistic structural/fire simulation is explicit computing-method research.',
+'MAK Cheuk Ming':'Personally attributed CFD applications in buildings denote computational-fluid-dynamics research, not merely generic acoustics.',
+'Tarek ZAYED':'Explicit simulation and IT-based modelling are personally attributed computing research methods.',
+'LAM Chuen, Thomas':'Bioinformatics explicitly makes computational biological-information analysis a research object/method.',
+'ZHAO Qi':'Personally attributed hybrid finite-discrete-element method is a concrete numerical computational method, separate from the CT equipment label.',
+'HUI Pui Hung, Bryant':'Personally attributed online-behaviour research treats a computing-mediated practice as its object; no algorithm-development requirement.',
+'MAN Wai Kwong, David':'Personally attributed cognitive rehabilitation using virtual reality is an explicit computing-system research object/method.',
+'CHOI Kup Sze, Thomas':'Computing applications, virtual rehabilitation and health informatics are explicitly personally attributed; this includes the signed R3 missing-faculty failure.',
+'FAN Di':'Research on adoption of information technology in fashion business treats a computing system/practice as its object, not a new-algorithm claim.'}
+proposals=[];qualified=[];allrows=[]
+for r in rows:
+ name=strip(r['literal_name']);entry=dict(r,person_name_literal=name,role_snapshot_date='2022-06-30',snapshot_date_quote='As of 30 June 2022, a total of 402 senior researchers',source_edition='PAIR ANNUAL REPORT 2021/22',no_current2026_or_continuous_appointment_inference=True)
+ matches=r['all_frozen_original_names_alias_discovery_matches'];why=judgments.get(name)
+ if matches:entry['root_disposition']='EXISTING_EXACT_NAME_OR_ALIAS_DISCOVERY; preserve existing physical ID and all original objects; actual source-person judgment remains author responsibility.'
+ elif r['actual_column_role']in ordinary and why:
+  entry.update(root_disposition='UNAPPLIED_ORDINARY_SOURCE_ONLY_PROPOSAL',source_author_computing_judgment=why,global_provider_arrays=dict(dblp=[],openalex=[],orcid=[]),actual_home_department='unresolved_from_this_research_institute_table',research_institute_membership_is_not_a_person_lab=True,coverage_status='needs_followup',student_count=None,publication_coverage=None);proposals.append(entry)
+ elif r['actual_column_role']not in ordinary and re.search(r'comput|artificial|machine learning|deep learning|data|mining|informatics|blockchain|robot|embedded|simulation|signal|intelligen|visual|spatial|neural|pre-trained|optimisation|optimization',r['literal_research_scope'],re.I):
+  entry.update(root_disposition='QUALIFIED_ROLE_OR_NONFACULTY_SCOPE_LEAD_ONLY',source_author_judgment='Computing research may be explicit, but this exact qualified role has no named independent group/advising/project-PI responsibility in its table row. No ordinary-ladder upgrade or automatic PI admission. Actual later ordinary/independent appointment, if sourced, remains a separate role point.');qualified.append(entry)
+ else:entry['root_disposition']='SOURCE_POSITIVE_ROLE_WITH_COMPUTING_OR_PI_SCOPE_UNRESOLVED; this row alone is not adopted as complete computing eligibility and is never faculty absence.'
+ allrows.append(entry)
+missing=set(judgments)-{strip(r['literal_name'])for r in rows};assert not missing,missing
+result=dict(school='polyu',source_author='codex-stage2-five-20261212',scope='UNAPPLIED source-only proposals from independently read complete finite402row PAIR faculty tables; no operative or negative-audit edits',source=dict(url='https://www.polyu.edu.hk/pair/-/media/department/pair/publication/pair-annual-reoport/pair-annual-report-202122.pdf',sha256='9ca2ff95295913f09449bc400d9d6f0546af159535fe150f3497417181dc90a5',source_database='/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/polyu-author/r2/overlay/school-data/polyu/raw/school-captures.sqlite',source_table='live',status=200,raw_original_rehashed=True,physical_pages=list(range(30,42)),printed_pages=list(range(56,80)),actual_snapshot_date='2022-06-30',literal_date_quote='As of 30 June 2022, a total of 402 senior researchers',following_physical42_is_management_section=True),counts=dict(actual_table_rows=402,declared_researcher_count=402,unapplied_ordinary_proposals=len(proposals),qualified_computing_leads=len(qualified)),proposals=proposals,qualified_leads=qualified,all402_source_row_dispositions=allrows,limits=['Name/alias discovery is not provider or physical identity certification; C must reconcile existing Latin-name variants (FrancisLau/WilliamLam/TracyMok/etc.) before adding any card.','No inferred home department; institute/centre membership is not an individual lab.','Computing OBJECT or METHOD; no novel algorithm, named student or full bibliography requirement. No new global provider arrays.','Every proposed role uses only actual30June2022 source snapshot, preserved separately from current qualified labels. Qualified roles need their own independent research responsibility proof.'])
+(b/'unapplied402-table-source-proposals.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('WHOLE_TABLE402',result['counts'])
+for r in proposals:print(r['index'],r['person_name_literal'],r['actual_column_role'])

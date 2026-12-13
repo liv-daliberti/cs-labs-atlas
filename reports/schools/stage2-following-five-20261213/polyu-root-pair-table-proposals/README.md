@@ -1,0 +1,7 @@
+# Unapplied complete PAIR faculty-table proposals
+
+Root independently read the complete retained PAIR2021/22faculty-table section: physical30–41 / printed56–79, both halves of all12spreads. Its literal snapshot is **30 June 2022**, covering402researchers. Extraction was checked against all402rows, including14initially missed honorary-prefix/no-prefix names; followingphysical42beginsPAIRManagement. The genuine200PDF original and frozen361person collection were rehashed; exact locators are in the proposal packet.
+
+There are43 UNAPPLIED ordinary-faculty computing proposals and19qualified-role computing leads, plus all402factual aligned rows/dispositions. These are source-author proposals for C's wholeR4repair, not operative admissions or negative-audit judgments. C must reconcile actual existing Latin-name variants/aliases before creating physical people and independently assess ambiguous memory/haptic/interactive-textile/object scope. Current qualified labels, home departments, continuous appointments, student/publication coverage and provider bindings are not inferred. All proposed new global provider arrays are empty.
+
+English day-first literaldate reader support is in source-author A's general code commits55744c1e2 and3fe4ee56a with128focusedtestspassing. The source snapshot remains2022-06-30 at actualdayprecision; do not coarsen or borrow2026capturedate. A authored noPolyUscience and remains available for freshR4negative review after C's corrected class freeze.

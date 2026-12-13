@@ -1,0 +1,31 @@
+import re,json,unicodedata
+from pathlib import Path
+b=Path(__file__).parent
+left=(b/'left-faces-layout.txt').read_text().split('\f');right=(b/'right-faces-layout.txt').read_text().split('\f')
+role=None;unit=None;rows=[];current=None
+roles=['Research Assistant Professor','Assistant Professor','Associate Professor','Chair Professor','Professor','Postdoctoral Fellow','Research Associate','Research Professor']
+for pi in range(12):
+ for side,face in [('left',left[pi]),('right',right[pi])]:
+  ni=ci=None;current=None
+  for line in face.splitlines():
+   if re.search(r'^\s*(?:.*Research Institute|.*Research Centre)\b',line):unit=line.strip();current=None
+   if 'Academic Position'in line and 'Research Interest'in line and'Name'in line:
+    ni=line.index('Name');ci=line.index('Research Interest');current=None;continue
+   if ni is None:continue
+   rank=line[:ni].strip();name=line[ni:ci].strip();scope=line[ci:].strip()
+   if rank in roles:role=rank
+   if re.match(r'^(?:(?:Ir|Ir\.|Sr|Cr|Prof\.|Dr|Dr\.|Mr)\s+)+',name)or(pi==11 and side=='left'and name and scope and re.match(r'^[A-Z][A-Za-z ,.-]+$',name)):
+    current=dict(index=len(rows),physical_page=30+pi,printed_page=56+2*pi+(side=='right'),side=side,report_research_unit=unit,actual_column_role=role,literal_name=name,literal_research_scope=scope,literal_layout_row=line)
+    rows.append(current)
+   elif current and scope and not line.strip().startswith('*'):
+    current['literal_research_scope']+=' '+scope;current['literal_layout_row']+='\n'+line
+def norm(s):
+ s=re.sub(r'\b(?:Ir|Sr|Cr|Prof|Dr|Mr)\.?\s+','',s);return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
+def toks(s):return sorted(re.findall('[a-z0-9]+',unicodedata.normalize('NFKD',re.sub(r'\b(?:Ir|Sr|Cr|Prof|Dr|Mr)\.?\s+','',s)).encode('ascii','ignore').decode().lower()))
+people=json.loads((b/'frozen361-people.json').read_text())
+for r in rows:
+ r['frozen361_name_discovery_matches']=[dict(id=p['id'],name=p['name'])for p in people if norm(r['literal_name'])==norm(p['name'])or toks(r['literal_name'])==toks(p['name'])]
+(b/'literal-table-rows.json').write_text(json.dumps(dict(scope='Factual column extraction and name-discovery only; no automated eligibility/identity conclusions',rows=rows),ensure_ascii=False,indent=1)+'\n')
+print('LITERAL_ROWS',len(rows))
+for r in rows:
+ if r['physical_page']<34:print(r['index'],r['printed_page'],r['actual_column_role'],r['literal_name'],'EXISTS'if r['frozen361_name_discovery_matches']else'UNMATCHED',r['literal_research_scope'])
