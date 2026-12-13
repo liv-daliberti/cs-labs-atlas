@@ -284,7 +284,7 @@ def main():
     for r in rows:
         if r['doi']:
             title_dois[(r['pi'], norm_title(r['title']), r['year'])].add(r['doi'])
-    rank = {'native_package': 0, 'existing_identifier': 1, 'dblp_bibliography_match': 2,
+    rank = {'native_package': 0, 'existing_identifier': 1, 'owned_orcid_matched_dblp_profile': 1, 'dblp_bibliography_match': 2,
             'tuwien_linked_dblp_profile': 3, 'proposed_openalex_identity': 4, 'name_match_needs_review': 5, 'unique_dblp_name_needs_review': 6}
     for r in sorted(rows, key=lambda r: rank[r['identity_status']]):
         ds = title_dois[(r['pi'], norm_title(r['title']), r['year'])]
