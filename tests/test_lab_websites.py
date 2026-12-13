@@ -546,3 +546,14 @@ def test_verification_requires_original_digest_and_selected_document(tmp_path, m
     assert out['url'] == url and out['sha256'] == digest
     with sqlite3.connect(db) as con:
         assert con.execute('select * from captures').fetchall() == before
+
+
+def test_capture_bound_review_does_not_verify_a_changed_snapshot(tmp_path, monkeypatch):
+    row = dict(pi='Ada Example', coverage='website', url='https://lab.example/', sha256='b' * 64)
+    monkeypatch.setattr(W, 'capture_stores', lambda school: [])
+    monkeypatch.setattr(W, 'wayback_captures', lambda school: {})
+    monkeypatch.setattr(W, 'website_review', lambda school, near=None: {('Ada Example', row['url']): dict(decision='verified', sha256='a' * 64, reason='Reviewed original only')})
+    monkeypatch.setattr(W.P, 'data', lambda *args: tmp_path / 'absent.json')
+    out = W.verify_websites('unknown-fixture', dict(labs=[row]))['labs'][0]
+    assert out['verified'] is False
+    assert out['sha256'] == 'b' * 64

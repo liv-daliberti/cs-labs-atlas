@@ -2,18 +2,6 @@
  "school": "uci",
  "rows": [
   {
-   "person": "Donald J. Patterson",
-   "url": "https://www.djp3.net/",
-   "decision": "website_found",
-   "reviewer": "claude-fixer-small6-1205",
-   "reviewed_on": "2026-12-05",
-   "at": "2026-12-04T23:38:06+00:00",
-   "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
-   "name_quote": "Donald J. Patterson",
-   "tie_quote": "teach an online Master’s course in the UC Irvine MHCID program",
-   "reason": "Found by web search; the personal site names him and describes his UC Irvine teaching. No fetchable official UCI page links it (his ics.uci.edu profile hosts disallow ClaudeBot in robots.txt), so the official link is not independently shown."
-  },
-  {
    "person": "A. Lee Swindlehurst",
    "reviewer": "claude-uci-websites-part1",
    "reviewed_on": "2026-12-05",
@@ -3457,6 +3445,56 @@
    "name_quote": "Crista Lopes",
    "tie_quote": "Group Contact Mondego Research Group 2400 ISEB, UC Irvine (Maps) Website: mondego.ics.uci.edu",
    "reason": "Found by web search; no official page we can read links it. The page itself names the person and UC Irvine."
+  },
+  {
+   "person": "Donald J. Patterson",
+   "url": "https://www.djp3.net/",
+   "decision": "verified",
+   "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+   "reviewer": "codex-eighth-five-measured-20261212",
+   "reviewed_on": "2026-12-13",
+   "reason": "Actual selected neutral-domain personal/blog root, literal name and dated UC Irvine teaching tie. Ownership verification passes; school scope is historical. Preserve April10,2018 UCI article and 2015/2018 Westmont history rather than asserting current UCI professorship. Capture ownership only; UCI teaching is explicitly dated April10,2018, Westmont employment statement is an older dated post. No 2026 UCI lab/employment or sole-current-employer claim is proved.",
+   "sources": [
+    {
+     "url": "https://www.djp3.net/",
+     "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+     "quote": "Donald J. Patterson",
+     "literal_whitespace_normalized_quote_verified": true
+    },
+    {
+     "url": "https://www.djp3.net/",
+     "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+     "quote": "I’m very excited to teach an online Master’s course in the UC Irvine MHCID program for a second year in a row.",
+     "literal_whitespace_normalized_quote_verified": true
+    },
+    {
+     "url": "https://www.djp3.net/",
+     "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+     "quote": "I joined Westmont College as a tenure-track professor in the Department of Math and Computer Science in August of 2015 and was promoted to Full Professor on May 9, 2018",
+     "literal_whitespace_normalized_quote_verified": true
+    }
+   ],
+   "native_person_ids": [
+    "uci_fac_donald-j-patterson"
+   ],
+   "independent_source_review": "codex-g3-unverified-original-ownership-independent-1213",
+   "source_fetched_at": "2026-12-04T18:36:17",
+   "capture_timestamp": null,
+   "selection_unchanged": true,
+   "prior_reviews": [
+    {
+     "person": "Donald J. Patterson",
+     "url": "https://www.djp3.net/",
+     "decision": "website_found",
+     "reviewer": "claude-fixer-small6-1205",
+     "reviewed_on": "2026-12-05",
+     "at": "2026-12-04T23:38:06+00:00",
+     "sha256": "a0d631a6a53ed2a892bc8e257843b1c550f87e79d5a88e48a708202e466719b5",
+     "name_quote": "Donald J. Patterson",
+     "tie_quote": "teach an online Master’s course in the UC Irvine MHCID program",
+     "reason": "Found by web search; the personal site names him and describes his UC Irvine teaching. No fetchable official UCI page links it (his ics.uci.edu profile hosts disallow ClaudeBot in robots.txt), so the official link is not independently shown."
+    }
+   ]
   }
  ]
 }

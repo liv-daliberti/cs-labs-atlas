@@ -1070,12 +1070,12 @@ def verify_websites(school, doc, near=None):
                     view = verified_capture_view(row[-1], sha)
                     if view is not None:
                         text[sha] = view
-                        bound_urls.setdefault(sha, set()).update(capture_document_link(u) for u in row[:-1] if u)
+                        bound_urls.setdefault(sha, set()).update(link for u in row[:-1] if u for link in (normalized_link(u), capture_document_link(u)))
     for url, (sha, _at, body) in wayback_captures(school).items():
         view = verified_capture_view(body, sha)
         if view is not None:
             text.setdefault(sha, view)
-            bound_urls.setdefault(sha, set()).add(capture_document_link(url))
+            bound_urls.setdefault(sha, set()).update((normalized_link(url), capture_document_link(url)))
     review = website_review(school, near)
     wbcaps = wayback_captures(school)
     found = [rv for rv in review.values() if rv.get('decision') == 'website_found' and rv.get('reviewer') and rv.get('sha256') and rv.get('name_quote') and rv.get('tie_quote')]
@@ -1148,7 +1148,7 @@ def verify_websites(school, doc, near=None):
     for r in rows:
         body = text.get(r.get('sha256')) if normalized_link(r['url']) in bound_urls.get(r.get('sha256'), set()) else None
         rv = review.get((r['pi'], r['url']))
-        if rv and rv['decision'] == 'verified':
+        if rv and rv['decision'] == 'verified' and (not rv.get('sha256') or rv['sha256'] == r.get('sha256')):
             r['verified'], r['verified_by'], r['verification_reason'] = True, 'hand_review', rv['reason']
             r.pop('unverified_reason', None)
             continue
