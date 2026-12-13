@@ -23,6 +23,10 @@ last_packet = root / 'independent-stage3/source-supplement-v3/sealed'
 grosu = json.loads((last_packet / 'grosu-unit-source-facts.json').read_text())
 extra_rows['Radu Grosu']['sources'].append(dict(grosu['actual_unit_source'], text=grosu['full_visible_text'],
                                              raw_sha_verified=grosu['original_sha_verified'], meta_refresh=[]))
+last_packet = root / 'independent-stage3/source-supplement-v4/sealed'
+frames = json.loads((last_packet / 'frame-source-facts.json').read_text())
+for row in frames['rows']:
+    extra_rows[row['pi']]['sources'].extend(row['sources'])
 with sqlite3.connect((last_packet / 'captures-tuwien.sqlite').as_uri() + '?mode=ro', uri=True) as src, \
         sqlite3.connect(P.data_w('labpage-captures.sqlite', 'tuwien')) as dst:
     src.backup(dst)
@@ -35,6 +39,7 @@ prefer = {'Emanuel Sallinger': 'https://kg.dbai.tuwien.ac.at/',
           'Jürgen Cito': 'https://ipa-lab.github.io/',
           'Jessica Cauchard': 'https://media.tuwien.ac.at/'}
 explicit = {
+    'Hannes Werthner': 'https://ec.tuwien.ac.at/werthner/info.htm',
     'Radu Grosu': 'https://informatics.tuwien.ac.at/orgs/e191-01/',
     'Christian Breiteneder': 'https://informatics.tuwien.ac.at/orgs/e193-03/',
     'Eduard Gröller': 'https://www.cg.tuwien.ac.at/staff/EduardGr%C3%B6ller',
