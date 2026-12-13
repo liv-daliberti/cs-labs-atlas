@@ -1,0 +1,78 @@
+"""Separate accepted primary source locators from typed original provider XML."""
+import hashlib
+import json
+import re
+from urllib.parse import urlsplit
+
+import atlas_paths as P
+
+
+def collect(repo, school):
+    primary = set()
+    provider = set()
+
+    def walk(value):
+        if isinstance(value, dict):
+            url = value.get('url') or value.get('source_url')
+            digest = value.get('sha256') or value.get('source_sha256') or value.get('dom_sha256')
+            if url and digest and len(digest) == 64:
+                xml = value.get('xml') or value.get('original_xml') or (value.get('quote') if isinstance(value.get('quote'), str) and value['quote'].startswith('<www ') else None)
+                parsed = urlsplit(url)
+                if parsed.hostname == 'dblp.org' and parsed.path.startswith('/pid/') and xml and xml.startswith('<www '):
+                    assert hashlib.sha256(xml.encode()).hexdigest() == digest
+                    key = re.search(r'\bkey="([^"]+)"', xml).group(1)
+                    assert key == 'homepages/' + parsed.path.removeprefix('/pid/').rstrip('/')
+                    provider.add((url, digest))
+                else:
+                    primary.add((url, digest))
+            for field, child in value.items():
+                if field not in ['record', 'provider_identity', 'original_author_credits', 'provider_proposals_not_adopted']:
+                    walk(child)
+        elif isinstance(value, list):
+            for child in value:
+                walk(child)
+
+    for name in ['cs-related-hand.json', 'census-additions.json']:
+        walk(json.loads(P.reviewed_path(name, school, code=repo).read_text()))
+    review = json.loads(P.reviewed_path('cs-related-review.json', school, code=repo).read_text())
+    for row in review['decisions']:
+        if row.get('decision') in ['accepted', 'census_alias']:
+            for field in ['faculty_evidence', 'identity_evidence', 'cs_basis']:
+                walk(row.get(field))
+            if school == 'sfu':
+                # SFU's source-local identity review keeps actual owned
+                # originals separate from typed WWW/API/PUB metadata.
+                proof = row.get('identity_review') or {}
+                for field in ['primary_original', 'personally_owned_primary']:
+                    walk(proof.get(field))
+                bibliography = proof.get('exact_owned_bibliography') or {}
+                walk(bibliography.get('primary_owned_bibliography'))
+                edge = proof.get('actual_literal_frame_edge') or {}
+                if edge:
+                    walk(dict(url=edge['resolved_child_uri'],
+                              sha256=edge['child_sha256']))
+    primary -= {(item['url'], item['sha256']) for item in catalog_originals(repo, school)}
+    return primary, [dict(url=url, sha256=digest, kind='retained_reviewed_original_WWW_XML_reference_not_HTTP_role_capture', fragment_checksum_and_PID_key_verified=True) for url, digest in sorted(provider)]
+
+
+def catalog_originals(repo, school):
+    """Validate already downloaded originals without inventing an HTTP status."""
+    if school != 'ucl':
+        return []
+    import sqlite3
+    from pathlib import Path
+    manifest = Path(repo) / 'reports/schools/old-ucl-r4-20261213/r4-final-typed-catalog-originals-manifest.json'
+    result = []
+    for source in json.loads(manifest.read_text()):
+        assert source['source_kind'] == 'retained_catalog_pdf'
+        assert source['no_HTTP200_synthesized'] is True
+        with sqlite3.connect(Path(source['source_database']).resolve().as_uri() + '?mode=ro', uri=True) as db:
+            row = db.execute('select status,sha256,download_url,downloaded_at from works where id=?',
+                             (source['source_work_id'],)).fetchone()
+        assert row == ('downloaded', source['sha256'], source['url'], source['observed']), source['url']
+        for field in ['source_file', 'immutable_private_original_file']:
+            raw = Path(source[field]).read_bytes()
+            assert raw.startswith(b'%PDF-') and hashlib.sha256(raw).hexdigest() == source['sha256']
+        result.append(dict(source, catalog_row_and_both_original_file_hashes_reverified=True))
+    assert len(result) == 3
+    return result
