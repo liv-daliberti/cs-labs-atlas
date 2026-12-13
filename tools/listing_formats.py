@@ -5919,7 +5919,7 @@ def tau_researcher_tiles(h):
     for tile in soup.select('.tau-overlay-image-desc'):
         for br in tile.find_all('br'):
             br.replace_with('\n')
-        lines = [' '.join(line.split()) for line in tile.get_text(' ', strip=True).splitlines() if line.strip()]
+        lines = [' '.join(line.split()) for line in tile.get_text(' ').splitlines() if line.strip()]
         if not lines:
             continue
         printed = ' '.join(lines)
