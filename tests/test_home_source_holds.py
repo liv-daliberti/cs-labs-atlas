@@ -45,3 +45,13 @@ def test_unresolved_home_requires_real_source_evidence_and_a_reason(field, value
     decision[field] = value
     with pytest.raises(SystemExit):
         H.apply_reviewed_homes(rows(), {'Ada Example': decision}, lambda x: x)
+
+
+def test_home_view_deduplication_keeps_distinct_original_evidence_and_names():
+    original = rows()[0]
+    other_source = dict(original, evidence=dict(EVIDENCE, sha256='b' * 64))
+    other_native_name = dict(original, name='Ada Example [different native profile]')
+    inputs = [original, copy.deepcopy(original), other_source, other_native_name]
+    before = copy.deepcopy(inputs)
+    assert H.unique_home_rows(inputs) == [original, other_source, other_native_name]
+    assert inputs == before

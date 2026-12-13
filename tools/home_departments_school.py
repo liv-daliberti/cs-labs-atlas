@@ -304,6 +304,20 @@ def courtesy_home_ok(home_unit, norm, known, enforce):
     return bool(home_unit) and (not enforce or norm(home_unit) in known)
 
 
+def unique_home_rows(rows):
+    """Remove identical generated rows while preserving source observations.
+
+    Distinct evidence, units or native names remain separate for review.
+    """
+    out, seen = [], set()
+    for row in rows:
+        fingerprint = json.dumps(row, sort_keys=True, ensure_ascii=False)
+        if fingerprint not in seen:
+            out.append(row)
+            seen.add(fingerprint)
+    return out
+
+
 def main(key, write_shared=False):
     cfg = S.get(key)
     from listing_rows import rank_of
@@ -460,6 +474,7 @@ def main(key, write_shared=False):
     # loop emits it. This supplies a home only; it cannot admit another PI.
     seed_reviewed_native_homes(out, existing_pis, reviewed, key)
     apply_reviewed_homes(out, reviewed, norm)
+    out = unique_home_rows(out)
     n = collections.Counter(row['status'] for row in out)
     n.update('home:' + str(row['home_department']) for row in out)
     P.data_w('home-departments-school.json', key).write_text(json.dumps(out, indent=1, ensure_ascii=False))
