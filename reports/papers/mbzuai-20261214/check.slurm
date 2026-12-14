@@ -18,3 +18,6 @@ export CS_ATLAS_SCHOOLS_TREE="$MBZUAI_PRIVATE_ROOT/school-data"
 export CS_ATLAS_LISTINGS="$MBZUAI_PRIVATE_ROOT/listings"
 export MBZUAI_REQUIRE_TARGET_GATES=1
 "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/measure_trial.py"
+if [[ -n "${MBZUAI_EXPORT_DIR:-}" ]]; then
+  "$CS_ATLAS_PY" -u "$CS_ATLAS_SNAPSHOT/reports/papers/mbzuai-20261214/export_bibliography.py"
+fi

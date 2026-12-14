@@ -65,6 +65,12 @@ for name, credits in publication_lists.items():
     for credit in credits:
         add(name, credit['title'], credit.get('year'), credit.get('doi'), credit['paper_url'],
             'source_owned_citation_school_affiliation_not_asserted', credit['url'])
+supplement = json.loads(Path(__file__).with_name('owned-bibliography-supplement.json').read_text())
+assert supplement['school'] == 'mbzuai' and supplement['scope'] == 'bibliography_only_no_native_admission'
+for credit in supplement['citations']:
+    assert credit['pi'] in bindings and credit['evidence']['url'] and credit['evidence']['sha256']
+    add(credit['pi'], credit['title'], credit['year'], credit.get('doi'), credit['paper_url'],
+        'independently_reviewed_owned_citation_school_affiliation_not_asserted', credit['evidence']['url'])
 # Retained author-query metadata supplements the frozen DBLP source. Exact
 # reviewed ORCID plus compatible full name, or an already source-bound DOI/
 # sufficiently specific title, supports a bibliography candidate. It does not
@@ -161,5 +167,6 @@ summary = dict(original_frames=len(original), canonical_pis=len(pis), citation_r
                frames_with_source_records=sum(bool(by_pi[alias.get(p['pi'], p['pi'])]) for p in original),
                provisional_native_links=len(native), provisional_native_labs=len(counts),
                source_research_open=[p['pi'] for p in pis if not by_pi[p['pi']]])
+assert summary['frames_with_source_records'] == 109 and not summary['source_research_open'], 'Every original lab needs an attributable source bibliography.'
 (target / 'bibliography-export-summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n')
 print(json.dumps(summary), flush=True)

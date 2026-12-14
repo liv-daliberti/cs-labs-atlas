@@ -102,10 +102,15 @@ assert all(row in students_now.get(pi, []) for pi, rows in students_before.items
 result = dict(private=P.overlay_main() is not None, pis=len(pis), paper_links=len(papers), unique_works=len({r.get('work') or r.get('oa') for r in papers}),
               labs_with_native_links=len({r['pi'] for r in papers}), original_rows_conserved=len(original_papers),
               website_originals_reverified=verified, website_counts=W.counts(doc), gates={str(s): evaluate('mbzuai', s) for s in [2, 3, 4, 5]})
-result['paper_population_sha256'] = hashlib.sha256('\n'.join(sorted(json.dumps(r, sort_keys=True, ensure_ascii=False) for r in papers)).encode()).hexdigest()
+canonical_rows = sorted(json.dumps(r, sort_keys=True, separators=(',', ':'), ensure_ascii=False) for r in papers)
+result['paper_population_sha256'] = hashlib.sha256(('\n'.join(canonical_rows) + '\n').encode()).hexdigest()
+result['paper_population_normalization'] = 'Full canonical JSON rows; compact separators; lexical row order; UTF8 LF including final LF; nested list order preserved.'
+audit_manifest = out.parent.parent / 'mbzuai-independent-dates-20261214/paper-audit-r1/freeze-manifest.json'
+if audit_manifest.exists():
+    assert result['paper_population_sha256'] == json.loads(audit_manifest.read_text())['full_population_sha256'], 'Independent paper-audit population changed.'
 if not result['private']:
-    approved_private = json.loads((out / 'coherent-trial-summary.json').read_text())
-    assert result['paper_population_sha256'] == approved_private['paper_population_sha256'], 'Canonical rebuild must conserve the complete reviewed private paper population.'
+    frozen_private = json.loads((out / 'coherent-trial-summary.json').read_text())
+    assert result['paper_population_sha256'] == frozen_private['paper_population_sha256'], 'Canonical rebuild must conserve the complete frozen private paper population.'
 prefix = os.environ.get('MBZUAI_RESULT_PREFIX', 'coherent-trial')
 (out / (prefix + '-summary.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'mbzuai', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
