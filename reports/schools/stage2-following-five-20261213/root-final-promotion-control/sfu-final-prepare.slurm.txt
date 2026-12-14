@@ -1,0 +1,24 @@
+#!/bin/bash
+#SBATCH --job-name=sfu-stage2-final-prepare
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node806,node808
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=12G
+#SBATCH --time=00:35:00
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-final-prepare-%j.log
+set -euo pipefail
+export TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+export SNAPSHOT_REPO=/n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export TASK_REPO="$SNAPSHOT_REPO"
+test "$(git -C "$TASK_REPO" rev-parse HEAD)" = "$CS_ATLAS_SNAPSHOT_COMMIT"
+export NEXT5_SCHOOL=sfu
+export ANOTHER5_SOURCE_OVERLAY=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-point-author/author-overlay-32884555
+export PYTHONPATH="$CS_ATLAS_TOOLS"
+cd "$TASK_REPO"
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/final_prepare.py
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/complete_private_sources.py
+export NEXT5_SCHOOLS=sfu
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/input_guards.py

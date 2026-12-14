@@ -1,0 +1,59 @@
+"""Read-only original-canonical Buffalo R4 guard. Writes only the requested scratch report."""
+import argparse,collections,copy,gzip,hashlib,json
+from pathlib import Path
+import atlas_paths as P
+
+def read(p):
+ return json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text())
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def enc(x):return json.dumps(x,sort_keys=True,ensure_ascii=False,separators=(',',':'))
+def guard(repo,source):
+ ep=repo/'reports/schools/stage2-following-five-20261213';f=read(ep/'buffalo-legacy25-points/private-validation.json');proof=read(ep/'buffalo-r3/canonical-native-preimages-and-approved27.json');final=read(ep/'buffalo-r4-bounded/canonical-native-exact-final-guard.json')
+ def sp(n):
+  p=Path(f['files'][n]['path']);assert p.is_relative_to(source);return p
+ original={x['collection_person_id']:x for x in proof['exact_full_original_native_objects']};old={x['collection_person_id']:x for x in read(P.data('census-faculty.json','buffalo'))['faculty']};new={x['collection_person_id']:x for x in read(sp('census-faculty.json'))['faculty']};assert old==original and len(old)==204 and sum(x['is_pi']for x in old.values())==102;assert set(old)==set(new)and sum(x['is_pi']for x in new.values())==144
+ expected={v['collection_person_id']:dict(is_pi=True,pi_basis=v['approved_pi_basis'],not_pi_reason=None)for v in proof['exact_approved_positive_correction_map'].values()};assert len(expected)==27
+ r3=read(ep/'independent-buffalo-r3-negative/three-native-corrections-independently-approved-unapplied.json');r4=read(ep/'independent-buffalo-r4-positive/eleven-native-corrections-independently-reviewed.json');extra=r3['results']+r4['reviews'];assert len(extra)==14
+ for r in extra:
+  cid=r['collection_person_id'];assert cid not in expected and not old[cid]['is_pi'];assert r.get('verdict')=='pass'or r.get('judgment')=='PASS';expected[cid]=r['approved_exact_native_field_values'];assert all(new[cid].get(k)==v for k,v in expected[cid].items())
+ gan=read(ep/'independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json')['native_correction'];assert gan['judgment'].lower().startswith('pass');expected[gan['collection_person_id']]=gan['approved_exact_native_field_values'];assert len(expected)==42
+ reason={x['collection_person_id']:x for x in final['reason_only_changes']};assert len(reason)==21 and not set(reason)&set(expected);positive=[]
+ for cid,b in old.items():
+  a=new[cid];changed=[k for k in sorted(set(a)|set(b))if a.get(k)!=b.get(k)or(k in a)!=(k in b)];assert set(changed)<={'is_pi','pi_basis','not_pi_reason'}
+  if cid in expected:
+   assert not b['is_pi']and a['is_pi']and all(a.get(k)==v for k,v in expected[cid].items());positive.append(dict(collection_person_id=cid,name=b['name'],exact_original_full_object=b,exact_final_full_object=a,approved_exact_three_field_values=expected[cid],changed_fields=changed))
+  elif cid in reason:assert b==reason[cid]['exact_original_native_object']and a==reason[cid]['exact_final_native_object']and changed==['not_pi_reason']
+  else:assert a==b
+ oldcol=read(P.data('collection.json.gz','buffalo'));newcol=read(sp('collection.json.gz'));people={x['id']:x for x in newcol['people']};assert len(oldcol['people'])==204 and len(people)==231 and all(people[x['id']]==x for x in oldcol['people'])
+ for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,oldcol.get(k,[])))-collections.Counter(map(enc,newcol.get(k,[]))))
+ assert all(newcol.get('works',{}).get(k)==v for k,v in oldcol.get('works',{}).items());oldc=read(P.data('cs-related-candidates.json','buffalo'));newc=read(sp('cs-related-candidates.json'));assert len(oldc)==223 and len(newc)==250 and not(collections.Counter(map(enc,oldc))-collections.Counter(map(enc,newc)))
+ assert read(P.data('rows.json','buffalo'))==read(sp('rows.json'));assert len(read(sp('rows.json')))==2532
+ adds=read(sp('census-additions.json'));assert len(adds)==27 and all(not a.get(k)for a in adds[25:]for k in ['dblp','openalex','orcid'])
+ sam=adds[25];assert sam['name']=='Samuel Abramovich'and sam['source_role_observation_point']is None and sam['ordinary_role_effective_date']is None and sam['research_responsibility_interval']==dict(start='2021-10',end='2024-09',meaning='Funding responsibility as stated; not an ordinary faculty appointment interval')
+
+ # Preserve the previous230 physical objects and249 candidates as well as canonical preimages.
+ r4=read(ep/'buffalo-r4/private-validation.json');r4col=read(r4['files']['collection.json.gz']['path']);assert len(r4col['people'])==230 and all(people[x['id']]==x for x in r4col['people'])
+ for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,r4col.get(k,[])))-collections.Counter(map(enc,newcol.get(k,[]))))
+ assert all(newcol.get('works',{}).get(k)==v for k,v in r4col.get('works',{}).items());r4c=read(r4['files']['cs-related-candidates.json']['path']);assert len(r4c)==249 and not(collections.Counter(map(enc,r4c))-collections.Counter(map(enc,newc)))
+ # The only exceptions to full old26 addition preservation are exact independently approved positive date metadata paths.
+ oldadds=copy.deepcopy(read(r4['files']['census-additions.json']['path']));assert len(oldadds)==26;mp=read(ep/'independent-buffalo-legacy-point-map/legacy25-source-bound-observation-exception-map.json');exceptions=[]
+ for case in mp['cases']:
+  for change in case['approved_paired_bound_field_paths']:
+   ts=change['json_pointer'].split('/')[1:]
+   if ts[0]!='census-additions.json':continue
+   v=oldadds
+   for t in ts[1:-1]:v=v[int(t)]if isinstance(v,list)else v[t]
+   assert v[ts[-1]]==change['old_value'];del v[ts[-1]];v['dated_role_observation']=copy.deepcopy(case['dated_role_observation']);exceptions.append(change['json_pointer'])
+  for change in case['source_mode_normalizations']:
+   ts=change['json_pointer'].split('/')[1:]
+   if ts[0]!='census-additions.json':continue
+   v=oldadds
+   for t in ts[1:-1]:v=v[int(t)]if isinstance(v,list)else v[t]
+   assert v[ts[-1]]==change['old_value'];v[ts[-1]]=change['new_value'];exceptions.append(change['json_pointer'])
+ assert adds[:26]==oldadds
+ ion=adds[-1];assert ion['name']=='Ciprian Ionita'and ion['years_listed']==[2018]and not any(ion.get(k)for k in ['dblp','orcid','openalex']);assert 'historical_appointment'not in ion['sources'][0]and ion['sources'][0]['dated_role_observation']['date']=='2018';assert sha(sp('excluded-unresolved-audit.json'))=='2ec848390dc6c4b05f470d836d57df08442c4f248ef0414ac2ff1e0c9184f5fb'
+ files={n:dict(canonical=str(P.data(n,'buffalo')),canonical_sha256=sha(P.data(n,'buffalo')),private=str(sp(n)),private_sha256=sha(sp(n)))for n in ['census-faculty.json','collection.json.gz','rows.json','cs-related-candidates.json','listings.json','units-done.json','census-report.md']}
+ return dict(status='READ_ONLY_FINAL_CONSERVATION_PASS_NOT_CANONICAL_PROMOTION',source_input_commit='1f65e4f98',source_overlay=str(source),canonical_native_full_preimages_equal_original=True,original_native_count=204,original_native_PI_count=102,final_native_count=204,final_native_PI_count=144,exact_native_positives=42,exact_inherited_reason_only_changes=21,exact_wholly_unchanged_native_objects=141,only_native_changed_fields=['is_pi','pi_basis','not_pi_reason'],positive_changes=positive,reason_only_changes=list(reason.values()),old204canonical_full_collection_objects_and_relations_and_works_exact=True,old230_R4_full_collection_objects_and_relations_and_works_exact=True,collection_before=204,collection_before_final_bounded=230,collection_after=231,old223canonical_candidate_full_objects_exact=True,old249_R4_candidate_full_objects_exact=True,candidates_before=223,candidates_before_final_bounded=249,candidates_after=250,raw_before=2532,raw_after=2532,all_raw_rows_exact=True,new_global_provider_arrays=0,Samuel_current2026_rank_not_asserted=True,Ionita_2018_publication_point_not_employment_interval=True,old26_additions_fullobjects_exact_except_B_approved_positive_date_metadata=True,exact_addition_metadata_exception_paths=exceptions,independent_map_sha256=sha(ep/'independent-buffalo-legacy-point-map/legacy25-source-bound-observation-exception-map.json'),original186_default50_audit_signature_sha256=sha(sp('excluded-unresolved-audit.json')),files=files,canonical_mutations=False,independent_legacy_metadata_recheck_separate=True)
+
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--repo',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();r=guard(a.repo,a.source);a.out.write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\n');print(r['status'],204,144,42,21,141,231,250,2532,sha(a.out))
