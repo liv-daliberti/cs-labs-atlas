@@ -1,0 +1,33 @@
+{
+  "reviewed_by": "codex-mbzuai-s3-independent-1214",
+  "reviewed_at": "2026-12-14T15:22:51.181190+00:00",
+  "previous_sealed_manifest_sha256": "6fcaa4d623ab1873ca1862840bcba6cd8d90742e29a3084208973db1cd63ea1a",
+  "school_domains": [
+    "mbzuai.ac.ae"
+  ],
+  "department_hosts": [
+    "chengy12.github.io",
+    "mbzuai.ac.ae",
+    "web.archive.org"
+  ],
+  "rows": 78,
+  "underlying_full_context_vs_V1_differences": 0,
+  "archive_wrapper_vs_original_differences": [
+    {
+      "pi": "Dezhen Song",
+      "recorded_selected_url": "https://web.archive.org/web/20250618085547id_/https://people.engr.tamu.edu/dzsong/index.html",
+      "classification_url": "https://people.engr.tamu.edu/dzsong/index.html",
+      "recorded_url_output": "lab_site",
+      "underlying_original_output": "pi_homepage"
+    },
+    {
+      "pi": "Salem Lahlou",
+      "recorded_selected_url": "https://web.archive.org/web/20241207220728id_/https://saleml.github.io/",
+      "classification_url": "https://saleml.github.io/",
+      "recorded_url_output": "lab_site",
+      "underlying_original_output": "pi_homepage"
+    }
+  ],
+  "source_rule": "LAB-PAGES.md: Classify an archived source underlying site and recognize URL-encoded personal paths; retain recorded source URL and bytes.",
+  "interpretation": "The outer web.archive.org host is in current department-host context; its /web/ path triggers the short department-host path rule. This is archive-wrapper classification, not the source site kind. Pass the actual underlying original URL to unchanged site_kind; keep selected archive URL, original bytes and SHA unchanged. No source fact kind changed, no global function override."
+}

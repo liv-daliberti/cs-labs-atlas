@@ -1,0 +1,92 @@
+{
+  "reviewer": "codex-mbzuai-periods-1214",
+  "reviewed_on_utc": "2026-12-14T15:59:31.691598+00:00",
+  "kind": "independent_exact_qualified_research_role_serialization_review",
+  "verdict": "PASS",
+  "candidate_hashes": {
+    "faculty-periods.json": "6a8d5f72f22e3117caec89ebb46d55bc9c2c0c66b65ed2190da9c3d4f1d5437c",
+    "census-overrides-school.json": "01cac03961b00df798dba2227d879068c46b585f92cbb937aef5451cba262cda",
+    "pi-basis-evidence.json": "a67271cd85210eaaf5930cd34773a2bb326f6ee1dbf68f7054835c3e2ec84562",
+    "census-additions.json": "8f1065789aef541782544b30599b5cc9227e3334067ee5be940e61d5b6f1b048"
+  },
+  "observed_branch_head": "1f148a5b678bc4d647ca2035640d9aacac2d2ffa",
+  "candidate_bytes_match_observed_HEAD": {
+    "faculty-periods.json": false,
+    "census-overrides-school.json": false
+  },
+  "frozen_input_directory": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-dates-20261214/candidate-research-roles-v1-frozen",
+  "prior20_source_review": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-dates-20261214/candidate-period-source-review-v1.json",
+    "sha256": "768cd40988c9deb032c3bdb9e964de778e80d21cbb1d69c87d77c09763734690",
+    "all20complete_serialized_records_unchanged": true
+  },
+  "source_advice_sha256": "7bc11fc6acf7fa034c82eac2f1b6adae39d115d1ecbbace72f8de74108502f8f",
+  "checks": {
+    "all21periodIDs_unique_non_null": true,
+    "new_periods": 1,
+    "new_period_name": "Haonan Li",
+    "exact_new_role": "Senior Research Scientist",
+    "new_period_rank": "research",
+    "exact_start": "2025-06",
+    "exact_ongoing_asof": "2026-11",
+    "original_role_and_teamlead_in_same_CV_DOM_entry": true,
+    "earlier_postdoc_excluded_from_period_evidence": true,
+    "existing_PI_bases_and_additions_unchanged": true,
+    "all_prior_override_home_history_fields_unchanged": true,
+    "Guangyi_no_interval_authored": true,
+    "Guangyi_literal_named_role_source_original_verified": true,
+    "Guangyi_actual_observation_preserved": true,
+    "Guangyi_only_native_year": 2026,
+    "Guangyi_native_listing_rank": "research",
+    "Guangyi_prior_sources_preserved_after_merge": true,
+    "PI_eligibility_and_ranks_unchanged": true
+  },
+  "Haonan_native_date_predicates": [
+    {
+      "date": "2023",
+      "result": "outside"
+    },
+    {
+      "date": "2024",
+      "result": "outside"
+    },
+    {
+      "date": "2025-05-31",
+      "result": "outside"
+    },
+    {
+      "date": "2025-06",
+      "result": "boundary_unresolved"
+    },
+    {
+      "date": "2025",
+      "result": "boundary_unresolved"
+    },
+    {
+      "date": "2025-07-01",
+      "result": "supported"
+    },
+    {
+      "date": "2026-10",
+      "result": "supported"
+    }
+  ],
+  "Guangyi_native_listing": {
+    "url": "https://chengy12.github.io/",
+    "sha256": "b65c02975249e21e6dcb15d3a439644147fb7255dcebc2439764351030df691f",
+    "quote": "Guangyi Chen Research Scientist, MBZUAI & CMU",
+    "kind": "dated_owned_research_role_observation",
+    "year": 2026,
+    "rank": "research",
+    "emeritus": false,
+    "visiting": false
+  },
+  "limits": [
+    "June2025andbare2025date remain boundary_unresolved. Full paper admission and any first-month/year evidence still need the ordinary primary-source role/date review; this receipt does not certify all coarse dated works.",
+    "Guangyi current2026observation is neither an employment start nor evidence for earlier years.",
+    "The original20professorperiodapproval is preserved; qualified/seasonal/future held contexts remain separate. No Stage7paperaccuracy or release acceptance is claimed."
+  ],
+  "canonical_writes": false,
+  "eligibility_decisions_authored": false,
+  "new_network_requests": false
+}

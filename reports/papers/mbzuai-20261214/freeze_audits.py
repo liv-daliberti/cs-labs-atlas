@@ -12,7 +12,7 @@ out = Path(os.environ['MBZUAI_REPORT'])
 summary = json.loads((out / 'coherent-trial-summary.json').read_text())
 assert summary['pis'] == 109 and summary['paper_links'] > 0
 assert P.CODE.resolve() == Path(os.environ['MBZUAI_PRIVATE_ROOT']).resolve()
-assert not A.findings('mbzuai', 'homes'), 'Review any actual home population change; never silently redraw.'
+assert not A.findings('mbzuai', 'homes')[0], 'Review any actual home population change; never silently redraw.'
 for cls in ['websites', 'identity']:
     frozen = out / (cls + '-final-draw')
     assert not frozen.exists(), 'Preserve every actual draw and verdict.'
