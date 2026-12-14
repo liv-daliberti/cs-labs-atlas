@@ -1,10 +1,10 @@
 #!/bin/bash
 #SBATCH --job-name=sfu-point-recheck
 #SBATCH --partition=all
-#SBATCH --exclude=node302,node014,node805,node808
+#SBATCH --exclude=node302,node014,node805,node806,node808
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=12G
-#SBATCH --time=00:15:00
+#SBATCH --time=00:30:00
 #SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-point-author/point-validation-%j.log
 set -euo pipefail
 export TMPDIR=/dev/shm

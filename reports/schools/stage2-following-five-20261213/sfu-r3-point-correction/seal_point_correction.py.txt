@@ -1,7 +1,7 @@
 import json,os,subprocess,sys
 from pathlib import Path
 import overlay_root as O
-repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;overlay=out/'author-overlay-32883000';O.build('sfu',overlay,worktree=repo,private=True)
+repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;overlay=out/('author-overlay-'+os.environ['SLURM_JOB_ID']);print('PRIVATE_OVERLAY_BEGIN',flush=True);O.build('sfu',overlay,worktree=repo,private=True);print('PRIVATE_OVERLAY_READY',flush=True)
 env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),SFU_R3_SCRATCH=str(out))
 code=r'''
 import collections,copy,gzip,hashlib,json,os,shutil,sqlite3,zlib
@@ -37,7 +37,9 @@ with sqlite3.connect(dbpath)as dst:
      for r in src.execute('select * from '+policy):dst.execute('insert or ignore into '+policy+'('+','.join(pc)+')values('+','.join('?'for c in pc)+')',[r[c]if c in r.keys()else None for c in pc])
     except sqlite3.OperationalError:pass
 assert sha(immutable)==before_sha
+print('PRIMARY_UNION_READY',flush=True)
 for name,source in [('school-captures.sqlite',dbpath),('listings-captures.sqlite',base/'listings-captures.sqlite')]:
+ print('COPY_SOURCE_STORE',name,flush=True)
  p=dest(name)
  if p.exists():p.unlink()
  with sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(p)as b:a.backup(b)
