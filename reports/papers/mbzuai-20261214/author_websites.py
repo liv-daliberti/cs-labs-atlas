@@ -43,9 +43,18 @@ def archive_active(row):
 for fact in selected:
     name, source = fact['pi'], fact['source']
     row = rows[name]
+    if row['url'] != source['url'] and 'web.archive.org/web/' in row['url']:
+        archived = row['url']
+        assert W.normalized_link(W.capture_document_link(archived)) == W.normalized_link(source['url'])
+        archive_active(row)
+        row.update(url=source['url'], source_capture_url=archived,
+                   evidence=dict(url=archived, original_url=source['url'], sha256=source['sha256']),
+                   classification_scope='Underlying original site; archive wrapper is the retained source carrier, never a department short path.')
+        row.setdefault('checks', []).append(dict(source='candidate_site', url=source['url'], capture_url=archived,
+                                                at=source['fetched_at'], result='ok_wayback', sha256=source['sha256']))
     parts = fact['qualified_own_title_heading_parts']
-    kind = W.site_kind(row['url'], ' | '.join(parts), W.school_domains('mbzuai'), W.dept_hosts('mbzuai'), lists_members=fact['lists_members'])
-    assert kind == fact['actual_site_kind_classifier_output']
+    kind = W.site_kind(source['url'], ' | '.join(parts), W.school_domains('mbzuai'), W.dept_hosts('mbzuai'), lists_members=fact['lists_members'])
+    assert kind == fact['actual_site_kind_classifier_output'], (name, kind, fact['actual_site_kind_classifier_output'])
     note = ('Source-qualified own headings and own named roster only; lists members: ' + str(fact['lists_members'])
             + '; group heading: ' + ' | '.join(parts))
     kind_review = dict(sha256=row['sha256'], reviewer='codex-mbzuai-1214', note=note,
