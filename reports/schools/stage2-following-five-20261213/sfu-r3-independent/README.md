@@ -1,0 +1,3 @@
+Independent SFU185/defaultabbd95233ba5/actual50negative audit:50PASS,0FAIL. All185fingerprints and actual50 remain exact. Actual438rawprimaryversions,30WWW originals,2591fullnamespace publication originals,450exact API author slots on164originalpages rechecked. No source/exclusion edits, global anchors, redraws or network requests.
+
+Promotion still requires the separately reported bounded positive representation correction/recheck:15new source observation points must not become employment start/end periods; seven new source-level historical_appointment pairs also misstate those points as endpoints. Old45 additions and protected native/R2 histories must remain untouched. The negative sample/fingerprints can remain frozen.
