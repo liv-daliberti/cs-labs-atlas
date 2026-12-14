@@ -1,0 +1,7 @@
+code snapshot: commit 2909268b04f48bff093da112b322435b9c136b80 (submit) at /dev/shm/atlas-code-od2961-32883000; data stays at /n/fs/resemble/homogenizing-science/code
+Traceback (most recent call last):
+  File "<string>", line 13, in <module>
+  File "<string>", line 8, in dest
+  File "/dev/shm/atlas-code-od2961-32883000/tools/atlas_paths.py", line 534, in data
+    raise KeyError(f'{name!r} is not in atlas_paths.DATA_FILES')
+KeyError: "'excluded-converted-ledger.json' is not in atlas_paths.DATA_FILES"
