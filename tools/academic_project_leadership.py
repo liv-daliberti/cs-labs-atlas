@@ -110,9 +110,11 @@ def validate_article(entry, article, cover):
             or proof['article_title'] != 'Pro und Kontra aus dem Rauschen'
             or not re.search(r'Das Projekt [„“"]' + re.escape(project) + r'[“"] am ' + re.escape(UNIT), article)
             or flat(proof['research_quote']) != 'Die dafür nötigen Algorithmen entwickelt das Team des Fachgebiets.'
-            or flat(proof['joint_role_quote']) !=
-                f'Dr. {person}, der das Projekt zusammen mit Dr. {other} leitet.'
-            or flat(entry.get('quote', '')) != f'Dr. {person},'):
+            or flat(proof['joint_role_quote']) not in {
+                f'Dr. {person}, der das Projekt zusammen mit Dr. {other} leitet.',
+                f'Dr. {other}, der das Projekt zusammen mit Dr. {person} leitet.'}
+            or flat(entry.get('quote', '')) not in {f'Dr. {person},', person}
+            or flat(entry['quote']) not in article):
         fail('needs literal named academic project, same research team and explicit joint leadership')
     dated_role(entry, original_texts=[cover])
     return copy.deepcopy(proof)

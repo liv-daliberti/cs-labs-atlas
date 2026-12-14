@@ -213,3 +213,83 @@ def test_native_census_flag_does_not_bypass_actual_project_proof(monkeypatch, tm
     monkeypatch.setattr(C.W, 'con', lambda key: connection)
     with pytest.raises(SystemExit, match='academic project leadership'):
         B.main('tudarmstadt')
+
+
+def co_leader_entry():
+    source = entry()
+    source.update(name='Johannes Daxenberger', pi='Johannes Daxenberger', quote='Johannes Daxenberger')
+    proof = source['academic_project_leadership']
+    proof['person_as_printed'], proof['co_leader_as_printed'] = 'Johannes Daxenberger', 'Christian Stab'
+    return source
+
+
+def test_same_joint_sentence_binds_both_named_leaders_without_role_rewrite():
+    source = co_leader_entry()
+    assert A.validate_article(source, WITNESS['exact_bounded_article_text'],
+                              WITNESS['exact_cover_text']) == source['academic_project_leadership']
+    assert source['appointment_rank'] == 'other' and source['role'] == A.ROLE
+    assert source['academic_project_leadership']['joint_role_quote'] == entry()['academic_project_leadership']['joint_role_quote']
+
+
+@pytest.mark.parametrize('change', ['photo_only', 'wrong_counterpart', 'wrong_subject', 'wrong_quote', 'non_joint'])
+def test_symmetry_cannot_admit_an_unnamed_leader_or_photo_only_participant(change):
+    source = co_leader_entry()
+    proof = source['academic_project_leadership']
+    if change == 'photo_only':
+        source.update(name='Tristan Miller', pi='Tristan Miller', quote='Tristan Miller')
+        proof['person_as_printed'] = 'Tristan Miller'
+    elif change == 'wrong_counterpart':
+        proof['co_leader_as_printed'] = 'Johannes Buchmann'
+    elif change == 'wrong_subject':
+        source.update(name='Christian Stab', pi='Christian Stab')
+    elif change == 'wrong_quote':
+        source['quote'] = 'Dr. Christian Stab,'
+    else:
+        proof['joint'] = False
+    with pytest.raises(SystemExit, match='academic project leadership'):
+        A.validate_article(source, WITNESS['exact_bounded_article_text'], WITNESS['exact_cover_text'])
+
+
+@pytest.mark.nfs
+def test_actual_co_leader_original_and_native_PI_source_match(monkeypatch):
+    _, _, connection = original_database()
+    source = co_leader_entry()
+    assert A.validate('tudarmstadt', source, connection) == source['academic_project_leadership']
+    monkeypatch.setattr(C.W, 'con', lambda key: connection)
+    monkeypatch.setattr(C, 'read', lambda path, default=None: [source] if path.name == 'pi-basis-evidence.json' else default)
+    basis = C.reviewed_pi_basis('tudarmstadt')['johannes daxenberger'][0]
+    faculty = C.hand_evidence('tudarmstadt', connection, entries=[source])['johannes daxenberger'][0]
+    assert C._group_role_match(faculty, basis)
+    assert faculty['appointment_rank'] == 'other'
+
+
+@pytest.mark.nfs
+def test_actual_co_leader_source_only_native_classification_uses_project_methods(monkeypatch, tmp_path):
+    _, _, connection = original_database()
+    source = co_leader_entry()
+    # A source-only discovery uses the actual computational project's methods;
+    # it borrows no Stab publication count or bibliographic identity.
+    cfg = copy.deepcopy(C.S.get('tudarmstadt'))
+    cfg.setdefault('cs_related', {})['object_method_accepts'] = {
+        source['name']: 'Joint leadership of ArgumenText: neural argument detection algorithms in the actual2018 report article.'}
+    files = {'cs-related-candidates.json': [dict(name=source['name'], aliases=[],
+        source='official_profile_ladder', unit=source['unit'], source_url=source['url'], source_sha256=source['sha256'])],
+        'dblp-affiliated.json': {'persons': []}, 'census-faculty.json': {'faculty': []},
+        'cs-related-hand.json': [source], 'pi-basis-evidence.json': [source]}
+    for name, value in files.items():
+        (tmp_path / name).write_text(json.dumps(value))
+    monkeypatch.setattr(C.P, 'data', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.P, 'data_w', lambda name, key=None: tmp_path / name)
+    monkeypatch.setattr(C.W, 'con', lambda key: connection)
+    monkeypatch.setattr(C.S, 'get', lambda key: cfg)
+    monkeypatch.setattr(C, 'units_current', lambda key: True)
+    monkeypatch.setattr(C, 'unit_pages', lambda key: [])
+    monkeypatch.setattr(C.CO, 'section', lambda key: {})
+    monkeypatch.setattr(C, 'oa_stats', lambda key: None)
+    C.review('tudarmstadt')
+    decision = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions'][0]
+    addition = json.loads((tmp_path / 'census-additions.json').read_text())[0]
+    assert decision['decision'] == 'accepted' and decision['cs_basis']['dblp'] == []
+    assert addition['dblp'] == [] and addition['rank'] == 'other' and addition['lab_units'] == []
+    assert addition['pi_basis']['kind'] == 'academic_project_leadership'
+    assert addition['pi_basis']['academic_project_leadership']['person_as_printed'] == source['name']
