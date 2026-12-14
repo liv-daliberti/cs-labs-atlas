@@ -1546,7 +1546,12 @@ def _group_role_match(faculty, basis):
             and faculty.get('appointment_rank') == basis['appointment_rank']
             and (basis['appointment_rank'] != 'other'
                  or bool(faculty.get('qualified_academic_professorship'))
-                 and faculty['qualified_academic_professorship'] == basis.get('qualified_academic_professorship')))
+                 and faculty['qualified_academic_professorship'] == basis.get('qualified_academic_professorship')
+                 or bool(faculty.get('research_group_leadership'))
+                 and faculty['research_group_leadership'] == basis.get('research_group_leadership')
+                 and bool(faculty.get('structured_role_observation'))
+                 and all(faculty.get(k) == basis.get(k) for k in (
+                     'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))))
 
 
 def candidate_identity(candidate):

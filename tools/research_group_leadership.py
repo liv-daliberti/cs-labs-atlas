@@ -16,6 +16,10 @@ ROLES = frozenset(('Research Group Leader', 'Group Head'))
 # This actual unit's research context was independently read with the original
 # Group Head record. A "lab" or "research" substring cannot admit administration.
 GROUP_HEAD_RESEARCH_UNITS = frozenset(('Multimedia Communications Lab',))
+INTERVAL_FIELDS = frozenset(('start', 'end', 'valid_from', 'valid_to', 'periods',
+    'employment_interval', 'historical_appointment', 'employment_start', 'employment_end',
+    'start_date', 'end_date', 'faculty_period', 'faculty_periods',
+    'appointment_start', 'appointment_end'))
 
 
 def validate(key, entry, connection):
@@ -31,7 +35,7 @@ def validate(key, entry, connection):
             or proof.get('format') != FORMAT or entry.get('ladder') is not False
             or entry.get('appointment_rank') != 'other'
             or entry.get('qualified_academic_professorship') is not None
-            or any(field in entry for field in ('periods', 'employment_interval'))
+            or any(field in entry for field in INTERVAL_FIELDS)
             or entry.get('years_listed') not in (None, []) or entry.get('source_year') is not None):
         fail('needs its exact supported source proof and original rank other')
     name = entry.get('name')

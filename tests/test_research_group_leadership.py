@@ -189,3 +189,86 @@ def test_original_receipt_cannot_be_substituted(charter, damage):
         connection.execute('update live set status=403')
     with pytest.raises(SystemExit, match='research group leadership'):
         L.validate('tudarmstadt', entry, connection)
+
+
+@pytest.mark.parametrize('number', [0, 1])
+@pytest.mark.parametrize('mode', ['start', 'end'])
+@pytest.mark.parametrize('field', sorted(L.INTERVAL_FIELDS))
+def test_neither_original_point_format_can_supply_interval_bounds(charter, number, mode, field):
+    entry, document = original_case(number)
+    point = entry['structured_role_observation']
+    record = document['affiliationGroups']['EMPLOYMENT'][
+        int(point['record_pointer'].split('/')[3])]['defaultAffiliation']
+    date = record[mode + 'Date']
+    point.update(format='orcid_self_entered_employment_' + mode, date_field=mode + 'Date',
+                 date_components={key: date[key] for key in ('year', 'month', 'day')})
+    point['date'] = date['year'] + ('-' + date['month'].zfill(2) if date['month'] else '')
+    point['date'] += '-' + date['day'].zfill(2) if date['day'] else ''
+    point['precision'] = 'day' if date['day'] else 'month' if date['month'] else 'year'
+    entry['source_role_observation_point'] = point['date']
+    connection = database([(entry, document)], exact_original=True)
+    assert L.validate('tudarmstadt', entry, connection) == entry['research_group_leadership']
+    entry[field] = {'start': '2018', 'end': '2025'} if field == 'historical_appointment' else '2018'
+    with pytest.raises(SystemExit, match='research group leadership'):
+        L.validate('tudarmstadt', entry, connection)
+
+
+@pytest.mark.parametrize('number', [0, 1])
+@pytest.mark.parametrize('field', ['unit', 'ladder', 'appointment_rank', 'research_group_leadership',
+    'source_name', 'source_orcid', 'date', 'url', 'sha256', 'json_pointer', 'quote', 'observed'])
+def test_group_match_binds_same_validated_person_source_point(charter, monkeypatch, number, field):
+    entry, document = original_case(number)
+    connection = database([(entry, document)], exact_original=True)
+    faculty = C.hand_evidence('tudarmstadt', connection, entries=[entry])[
+        ' '.join(C.toks(entry['name']))][0]
+    assert C._group_role_match(faculty, entry)
+    crossed = copy.deepcopy(faculty)
+    if field in ('source_name', 'source_orcid', 'date'):
+        crossed['structured_role_observation'][field] = 'Different person or point'
+    elif field == 'research_group_leadership':
+        crossed.pop(field)
+    else:
+        crossed[field] = True if field == 'ladder' else 'different source or role'
+    assert not C._group_role_match(crossed, entry)
+
+
+@pytest.mark.parametrize('number', [0, 1])
+@pytest.mark.parametrize('with_basis', [True, False])
+def test_native_classification_uses_exact_original_leadership(charter, monkeypatch, tmp_path, number, with_basis):
+    entry, document = original_case(number)
+    connection = database([(entry, document)], exact_original=True)
+    author = 'https://openalex.org/' + ('A5035795457' if number == 0 else 'A5013517565')
+    files = {
+        'cs-related-candidates.json': [dict(name=entry['name'], aliases=[], source='openalex_rule', openalex=[author])],
+        'dblp-affiliated.json': {'persons': []}, 'census-faculty.json': {'faculty': []},
+        'cs-related-hand.json': [entry], 'pi-basis-evidence.json': [entry] if with_basis else [],
+    }
+    for filename, value in files.items():
+        (tmp_path / filename).write_text(json.dumps(value))
+    monkeypatch.setattr(C.P, 'data', lambda filename, key=None: tmp_path / filename)
+    monkeypatch.setattr(C.P, 'data_w', lambda filename, key=None: tmp_path / filename)
+    monkeypatch.setattr(C.W, 'con', lambda key: connection)
+    monkeypatch.setattr(C, 'units_current', lambda key: True)
+    monkeypatch.setattr(C, 'unit_pages', lambda key: [])
+    monkeypatch.setattr(C.CO, 'section', lambda key: {})
+    monkeypatch.setattr(C, 'oa_stats', lambda key: {'present': True})
+    # The exact original computing projections are replayed separately. This
+    # test isolates whether native classification uses the validated PI basis.
+    monkeypatch.setattr(C, 'share_test', lambda *args: dict(result='computing',
+        ids=[author], school_works=20, dblp_indexed=10, share=0.5))
+    C.review('tudarmstadt')
+    decision = json.loads((tmp_path / 'cs-related-review.json').read_text())['decisions'][0]
+    additions = json.loads((tmp_path / 'census-additions.json').read_text())
+    assert decision['decision'] == ('accepted' if with_basis else 'research_or_other_rank')
+    assert decision['faculty_evidence'][0]['appointment_rank'] == 'other'
+    # The classifier records only the explicit point's year, never a bridged
+    # employment span or the 2026 retrieval year.
+    assert decision['years_listed'] == [2025]
+    if with_basis:
+        assert len(additions) == 1 and additions[0]['is_pi'] is True
+        assert additions[0]['rank'] == 'other' and additions[0]['years_listed'] == [2025]
+        assert additions[0]['pi_basis']['kind'] == 'own_group'
+        assert additions[0]['pi_basis']['structured_role_observation'] == entry['structured_role_observation']
+        assert additions[0]['sources'][0]['observed'] == entry['source_role_observation_point'].replace('-', '')
+    else:
+        assert additions == []
