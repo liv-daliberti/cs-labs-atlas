@@ -420,28 +420,6 @@
    "reviewer": "claude-cohort-stage3-1204",
    "reviewed_on": "2026-12-07",
    "at": "2026-12-08T03:27:57+00:00",
-   "person": "Susu Xu",
-   "decision": "absence",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "The person's archived Civil Engineering and Computer Science pages link only each other, no own site. Two possible homepage addresses were tried on 2026-12-07: sites.google.com/view/susuxu asks for a sign-in and has no archived copy, and susu-xu.github.io does not exist. The page at the later employer (Johns Hopkins) could not be read: the helper does not allow it. Web searches for the person's homepage or group (2026-12-07) found no own site that names Stony Brook.",
-   "url": "",
-   "sources": [
-    {
-     "url": "https://web.archive.org/web/20230607193114id_/https://www.stonybrook.edu/commcms/civileng/people/_core_faculty/xu_susu.php",
-     "sha256": "c6ef0f31319ce3340370a707a41ffc919a9425b8fb9a624fea80a31b48af9b98",
-     "quote": "Assistant Professor, Department of Civil Engineering, Stony Brook University, 2021"
-    },
-    {
-     "url": "https://web.archive.org/web/20251109071807id_/https://www.cs.stonybrook.edu/people/faculty/susuxu",
-     "sha256": "b23c9652f23d1596aef3f0e339f54f276040f2d7973cb16935325c4d8409966e",
-     "quote": "Susu Xu Assistant Professor Department of Civil Engineering"
-    }
-   ]
-  },
-  {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-07",
-   "at": "2026-12-08T03:27:57+00:00",
    "person": "YoungMin Kwon",
    "decision": "absence",
    "reason_code": "site_at_other_institution",
@@ -1615,23 +1593,6 @@
    "reason": "Independent ownership review (retain): IRIS lab site he leads; the official SB Radiology profile gives his full name as Jerome Zhengrong Liang, links this lab site and PubMed 'Liang, Zhengrong'. Page uses the Jerome Z. form (stored sha is the lab People page)."
   },
   {
-   "person": "Ken A. Dill",
-   "reviewer": "claude-s3-ownership-reviewer-stonybrook-1214",
-   "reviewed_on": "2026-12-14",
-   "at": "2026-12-14T23:05:03+00:00",
-   "decision": "absence",
-   "url": "http://dillgroup.stonybrook.edu",
-   "reason_code": "no_second_official_source",
-   "reason": "Group site shows only 'The Dill Research Group' with an unrendered members template and no person name; the only official listing found (Laufer Center faculty page) links his group as dillgroup.org, a different host that cannot be read here, so no official source ties dillgroup.stonybrook.edu to Ken Dill.",
-   "sources": [
-    {
-     "url": "https://laufercenter.org/faculty",
-     "sha256": "53de8cdcf1cb5cb43e1a2096f04534f940f113adac5b3d07f7b192376aed9da8",
-     "quote": "Core Faculty Ivet Bahar Director"
-    }
-   ]
-  },
-  {
    "person": "Pelagia-Irene Gouma",
    "reviewer": "claude-s3-ownership-reviewer-stonybrook-1214",
    "reviewed_on": "2026-12-14",
@@ -1679,6 +1640,38 @@
      "url": "http://ai.stonybrook.edu/people/faculty/ChristianLuhmann",
      "sha256": "1a9ce32795c220073c3721e1e350223c9cde3526a890017555e1a2923d3b1bce",
      "quote": "christian.luhmann@stonybrook.edu"
+    }
+   ]
+  },
+  {
+   "person": "Ken A. Dill",
+   "reviewer": "claude-s3-reviewer-stonybrook-websites-r3",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-14T23:35:25+00:00",
+   "decision": "website_found",
+   "url": "https://dillgroup.org/",
+   "sha256": "330fb9df9a4336e9b04107998f2db6c91975fbee501791f4d6698888db30993a",
+   "name_quote": "The Dill Research Group",
+   "tie_quote": "Laufer Center for Physical and Quantitative Biology. Stony Brook University",
+   "reason": "Independent ownership review (retain): Fixed in place after websites audit r3: the site of the research group he leads (dillgroup.org; dillgroup.stonybrook.edu serves the same page) names Stony Brook University and the Laufer Center; its member list is an unrendered template, so his name is not printed. The official Laufer Center faculty page links 'Ken A. Dill' to http://www.dillgroup.org (kit --links), binding the site to the registered person."
+  },
+  {
+   "person": "Susu Xu",
+   "reviewer": "claude-s3-reviewer-stonybrook-websites-r3",
+   "reviewed_on": "2026-12-14",
+   "at": "2026-12-14T23:35:25+00:00",
+   "decision": "absence",
+   "url": "http://susu-xu.com/",
+   "reason_code": "host_access_blocked",
+   "reason": "Websites audit r3 (2026-12-14) found an own site, http://susu-xu.com/, through a web search whose snippet describes her former joint Civil Engineering / Computer Science post at Stony Brook. The page could not be read here: the kit refused it (2026-12-14; the host answers with an nginx error page) and one Wayback read for 2020-2024 timed out, so no stored page establishes it.",
+   "sources": [
+    {
+     "url": "http://susu-xu.com/",
+     "result": "kit_refused_host_error_2026-12-14"
+    },
+    {
+     "url": "https://web.archive.org/web/2024*/susu-xu.com",
+     "result": "wayback_timeout_2026-12-14"
     }
    ]
   }
