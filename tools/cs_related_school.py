@@ -1135,12 +1135,12 @@ def dated_listing(entry, pdf):
 
 def faculty_observed(entry):
     """Date of the faculty assertion, distinct from retrieval of an old document."""
-    dated = entry.get('dated_listing') or entry.get('dated_roster')
+    dated = entry.get('dated_listing') or entry.get('dated_roster') or entry.get('dated_role_observation')
     return dated['date'].replace('-', '') if dated else entry.get('observed') or ''
 
 
 def dated_source_fields(entry):
-    field = 'dated_listing' if entry.get('dated_listing') else 'dated_roster' if entry.get('dated_roster') else None
+    field = next((name for name in ('dated_listing', 'dated_roster', 'dated_role_observation') if entry.get(name)), None)
     return {field: entry[field], 'retrieved_at': entry['observed']} if field else {}
 
 
@@ -1372,6 +1372,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         if not any(' '.join(t.split()).find(' '.join(e['quote'].split())) >= 0 for t in texts if t):
             raise SystemExit(f"{label}: the quote of {e['name']} is not in the stored page {e['sha256'][:12]} (re-run `profile`)")
         historical = historical_appointment(key, e)
+        from role_observations import validate as role_observation
+        role_point = role_observation(e)
         dated = None
         if e.get('dated_listing') is not None:
             raw = (pdf_by_sha.get(e['sha256']) or {}).get(e['url'])
@@ -1394,7 +1396,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'appointment_rank': e['appointment_rank']} if e.get('appointment_rank') else {}),
                                                                    **({'dated_listing': dated} if dated else {}),
                                                                    **({'dated_roster': roster} if roster else {}),
-                                                                   **({'historical_appointment': historical} if historical else {})))
+                                                                   **({'historical_appointment': historical} if historical else {}),
+                                                                   **({'dated_role_observation': role_point} if role_point else {})))
     return out
 
 
