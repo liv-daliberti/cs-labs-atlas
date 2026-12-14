@@ -14,7 +14,23 @@ inputs = Path(os.environ['MBZUAI_INPUTS_ROOT'])
 for name, digest in json.loads((inputs / 'MANIFEST.json').read_text()).items():
     assert hashlib.sha256((inputs / name).read_bytes()).hexdigest() == digest, name
 snapshot = Path(os.environ['CS_ATLAS_SNAPSHOT'])
+site_names = {'lab-websites.json', 'person-website-review.json'}
+retain_sites = os.environ.get('MBZUAI_RETAIN_PRIVATE_SITE_CANDIDATES') == '1'
+if retain_sites:
+    # The afterok predecessor authors this actual source batch. Freeze its
+    # exact bytes before any native build; independent review follows the build.
+    assert (out / 'rendered-source-candidate-summary.json').exists()
+    frozen_sites = out / 'trial-site-inputs-v1'
+    assert not frozen_sites.exists(), 'Never replace a frozen source population.'
+    frozen_sites.mkdir()
+    for name in sorted(site_names):
+        source = P.data(name, 'mbzuai')
+        assert source.resolve().is_relative_to(private)
+        shutil.copy2(source, frozen_sites / name)
+    (frozen_sites / 'MANIFEST.json').write_text(json.dumps({p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in frozen_sites.iterdir()}, indent=2) + '\n')
 for src in (snapshot / P.reviewed_rel('mbzuai', '')).glob('*.json'):
+    if retain_sites and src.name in site_names:
+        continue
     dst = P.school_part('mbzuai', 'reviewed') / src.name
     assert not dst.is_symlink() and dst.resolve().is_relative_to(private)
     shutil.copy2(src, dst)
