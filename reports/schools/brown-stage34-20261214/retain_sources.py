@@ -14,8 +14,7 @@ def main():
     root = P.SCRATCH / 'brown-s34-20261214'
     meta = json.loads((root / 'private' / '.overlay.json').read_text())
     assert meta['school'] == 'brown'
-    source_db = Path(json.loads((root / 'reviewed-preimage.json').read_text())['private_path'])
-    # The private DB's exact path is recorded by the producer; use the overlay's school-data directory via atlas_paths in a child receipt.
+    # Resolve the private DB from the path receipt written through atlas_paths.
     source_db = Path((root / 'private-source-db.txt').read_text().strip())
     target_db = P.data('school-captures.sqlite', 'brown')
     src = sqlite3.connect(source_db.as_uri() + '?mode=ro', uri=True)

@@ -1,7 +1,6 @@
 """Replay original HTML, PDF and API bytes before accepting eight Brown appointment-year facts."""
 import hashlib
 import json
-import re
 import sqlite3
 import zlib
 from pathlib import Path
