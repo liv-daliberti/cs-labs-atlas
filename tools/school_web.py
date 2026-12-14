@@ -56,6 +56,10 @@ _blocked = set()
 
 
 APACHE_PERMISSION_403 = re.compile(rb"(?is)<title>\s*403 Forbidden\s*</title>.{0,400}?(?:don't|do not) have permission to access (?:this resource|/\S* on this server).{0,300}?<address>\s*Apache")
+APACHE_PERMISSION_MINIMAL = re.compile(
+    rb'''(?is)\s*<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2\.0//EN">\s*<html><head>\s*'''
+    rb'''<title>403 Forbidden</title>\s*</head><body>\s*<h1>Forbidden</h1>\s*'''
+    rb'''<p>You (?:don't|do not) have permission to access /\S*\s+on this server\.</p>\s*</body></html>\s*''')
 
 
 CMS_PATH_403_TITLE = re.compile(rb'(?is)<title>[^<]{0,80}(?:access denied|403|forbidden|permissions? issue)[^<]{0,160}</title>')
@@ -80,7 +84,7 @@ def apache_path_denial(status, body):
     """A plain Apache directory-permission 403 ('You don't have permission to access /~sam/ on this server'): the server denies that path,
     not automated clients. It is a per-path denial (the page is recorded, never retried), not a host block (cs.toronto.edu, 2026-11-10).
     Any other 403 (a WAF or bot refusal) still closes the host."""
-    return status == 403 and bool(APACHE_PERMISSION_403.search(body or b''))
+    return status == 403 and bool(APACHE_PERMISSION_403.search(body or b'') or APACHE_PERMISSION_MINIMAL.fullmatch(body or b''))
 
 
 def db_path(key):

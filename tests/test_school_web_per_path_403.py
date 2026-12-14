@@ -4,6 +4,9 @@ import school_web as W
 
 APACHE = (b'<!DOCTYPE HTML><html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n'
           b"<p>You don't have permission to access this resource.</p>\n<hr>\n<address>Apache/2.4.66 (Ubuntu) Server at www.cs.toronto.edu Port 443</address></body></html>")
+MINIMAL = (b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">\n<html><head>\n'
+           b'<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n'
+           b"<p>You don't have permission to access /shuochao/\non this server.</p>\n</body></html>\n")
 
 
 def test_apache_permission_403_is_a_per_path_denial():
@@ -16,6 +19,15 @@ def test_other_refusals_are_not_per_path():
     assert not W.apache_path_denial(403, b'<title>403 Forbidden</title><p>Access denied by Cloudflare</p>')
     assert not W.apache_path_denial(429, APACHE)
     assert not W.apache_path_denial(200, APACHE)
+
+
+def test_exact_minimal_apache_template_is_path_specific_without_banner():
+    assert W.apache_path_denial(403, MINIMAL)
+    assert W.path_denial(403, MINIMAL)
+    assert not W.apache_path_denial(429, MINIMAL)
+    assert not W.apache_path_denial(200, MINIMAL)
+    assert not W.apache_path_denial(403, MINIMAL.replace(b'</body>', b'Blocked by WAF</body>'))
+    assert not W.apache_path_denial(403, MINIMAL.replace(b'<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">', b''))
 
 
 def test_school_hosts_ignores_a_rejudged_per_path_block(tmp_path, monkeypatch):
