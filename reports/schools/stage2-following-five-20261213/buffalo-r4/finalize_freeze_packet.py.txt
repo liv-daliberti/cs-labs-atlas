@@ -1,0 +1,33 @@
+import collections,gzip,hashlib,json
+from pathlib import Path
+import atlas_paths as P
+import excluded_audit as E
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213');out=Path(__file__).parent;ep=repo/'reports/schools/stage2-following-five-20261213/buffalo-r4'
+rd=lambda f:json.load(gzip.open(f,'rt'))if str(f).endswith('.gz')else json.loads(Path(f).read_text());put=lambda p,d:Path(p).write_text(json.dumps(d,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+v=rd(out/'private-validation.json');assert v['native_PI_flags']==143 and v['population']==186 and v['sample']==50
+old=rd(repo/'reports/schools/stage2-following-five-20261213/buffalo-r3/canonical-native-preimages-and-approved27.json');original={x['collection_person_id']:x for x in old['exact_full_original_native_objects']};native={x['collection_person_id']:x for x in rd(v['files']['census-faculty.json']['path'])['faculty']};approved=rd(out/'approved-native-corrections.json');changes=[];positive=[];reason_only=[]
+for cid,a in original.items():
+ b=native[cid];fields=[k for k in sorted(set(a)|set(b))if a.get(k)!=b.get(k)or(k in a)!=(k in b)]
+ assert not(set(fields)-{'is_pi','pi_basis','not_pi_reason'}),(a['name'],fields)
+ if fields:
+  item=dict(name=a['name'],collection_person_id=cid,changed_fields=fields,exact_original_native_object=a,exact_final_native_object=b);changes.append(item)
+  if a['is_pi']!=b['is_pi']:
+   assert not a['is_pi']and b['is_pi'];expected=approved.get(cid,{}).get('values',{}).get('pi_basis')or old['exact_approved_positive_correction_map'][a['name']]['approved_pi_basis'];assert b['pi_basis']==expected;positive.append(item)
+  else:
+   assert not a['is_pi']and fields==['not_pi_reason'];prior=rd(out/'baseline/census-faculty.json')['faculty'];prior=next(x for x in prior if x['collection_person_id']==cid);assert b==prior;reason_only.append(item)
+assert len(original)==204 and sum(x['is_pi']for x in native.values())==143 and len(positive)==41
+put(ep/'canonical-native-exact-final-guard.json',dict(original_native_count=204,original_native_PI_count=102,final_native_PI_count=143,exact_wholly_unchanged_objects=204-len(changes),source_approved_PI_corrections=len(positive),inherited_false_to_false_reason_only_transcriptions=len(reason_only),protected_nonPI_fields_unchanged=True,positive_changes=positive,reason_only_changes=reason_only,reason_transcription_origin='Inherited exact qualified unresolved reasons; R4 only applies14 independently approved precise three-field positive corrections.'))
+a=rd(P.reviewed_path('excluded-unresolved-audit.json','buffalo',code=repo));assert a['seed']==v['seed']and len(a['sample'])==50 and not a.get('reviewer');matrix_path=out.parent/'buffalo-r3-author/whole201-r3-source-matrix.json.gz';matrix=rd(matrix_path);by={(x['source'],x.get('source_id'),x['name']):x for x in matrix['all201_original_unresolved_cases']};rows=E.excluded_rows(rd(P.reviewed_path('cs-related-review.json','buffalo',code=repo))['decisions']);assert len(rows)==186
+selected=[];all186=[]
+for key,d in rows.items():
+ c=by[d['source'],d.get('source_id'),d['name']];item=dict(key=key,original201_key=c['key'],frozen_R4_decision=d,**{k:c[k]for k in ['name','source','source_id','name_forms_for_retrieval_only','original_context','actual_named_role_retrievals']});all186.append(item)
+ if key in a['sample']:selected.append(item)
+assert len(selected)==50
+nativepath=out.parent/'buffalo-r3-whole75-facts/all204-native335-source75-literal-contexts.json.gz';old192=ep/'prior-signed-failed192-audit.json';assert sha(old192)=='fb2383d80b4b7b0b8edb7a6a7cd5985ace20dc5ea81d8efa1f261f0ff6156dba'
+packet=dict(kind='MECHANICAL_ORIGINAL_SOURCE_CONTEXT_NOT_AN_INDEPENDENT_VERDICT',school='buffalo',freeze_seed=a['seed'],frozen_population=a['population'],sample_keys=a['sample'],selected50_original_source_contexts=selected,all186_original_source_contexts=all186,all201_contexts_path=str(matrix_path),all201_contexts_sha256=sha(matrix_path),native204_335source_75literal_person_contexts=dict(path=str(nativepath),sha256=sha(nativepath)),all_primary_versions_path=str(out.parent/'buffalo-r3-author/whole-r3-primary-bank.json.gz'),all_primary_versions_sha256=sha(out.parent/'buffalo-r3-author/whole-r3-primary-bank.json.gz'),sealed_originals=v['sealed_originals'],original_WWW_API_and_publication_packets='Each case retains original namespaced header XML, raw author position/page locator, publication keys and owned URL. Person identity and appointment/scope need independent replay. Source-author dispositions are not a negative audit.',prior_failed192_signed_audit=dict(path=str(old192),sha256=sha(old192)),frozen_private_validation=v)
+p=out/'fresh186-default50-original-evidence-contexts.json.gz'
+with gzip.open(p,'wt')as f:json.dump(packet,f,ensure_ascii=False)
+h=dict(author='codex-buffalo-r4-resume-20261213',source_input_commit=v['code_commit'],sample=50,population=186,seed=a['seed'],unsigned=True,independent_reviewer_required=True,private_packet=dict(path=str(p),sha256=sha(p)),source_matrix=dict(path=str(matrix_path),sha256=sha(matrix_path)),native_source_packet=dict(path=str(nativepath),sha256=sha(nativepath)),private_validation=v,canonical_native_guard=dict(path=str(ep/'canonical-native-exact-final-guard.json'),sha256=sha(ep/'canonical-native-exact-final-guard.json')),source_coverage_limit='Student counts and publication coverage remain unmeasured. Missing/policy-held sources are unknown, not absence or zero. Samuel ordinary role/date is undated and current2026 unresolved; only explicitly dated2021–2024 individual research responsibility admitted.',prior_signed_failed201_history='Original201/a2d1f1172ad2/3FAIL47UNJUDGED preserved in original signed audit and commit history.',prior_signed_failed192_history=dict(path=str(old192),sha256=sha(old192),population=192,seed='9f30fc3d8845',fail=3,unjudged=47))
+put(ep/'fresh-review-handoff.json',h)
+for name in ['finalize_freeze_packet.py','author_whole192.py','add_samuel.py','validate_and_freeze.py','validate.slurm']:(ep/(name+'.txt')).write_bytes((out/name).read_bytes())
+print('FRESH_R4_PACKET',p,sha(p));print('CANONICAL_GUARD',204,143,len(positive),len(reason_only),204-len(changes));print('PRIVATE',v['job'],v['overlay'],186,a['seed'],50)

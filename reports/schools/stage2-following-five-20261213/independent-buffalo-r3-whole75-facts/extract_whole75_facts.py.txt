@@ -1,0 +1,88 @@
+import collections,gzip,hashlib,json,pathlib,re,sqlite3,unicodedata,zlib
+from bs4 import BeautifulSoup,Tag
+W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r3-fresh-independent-1213');S=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-whole75-facts');R=W/'reports/schools/stage2-following-five-20261213/independent-buffalo-r3-whole75-facts';R.mkdir(parents=True,exist_ok=True)
+P=S.parent/'buffalo-r3-negative-independent/independently-replayed-R3-192-fifty-contexts.json.gz';D=json.load(gzip.open(P,'rt'));sha=lambda x:hashlib.sha256(x).hexdigest();write=lambda p,x:p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n');slots={x['name']:pathlib.Path(x['path'])for x in D['guarded_artifacts']};N=json.load(open(slots['census-faculty.json']));ns=N['faculty'];false=[x for x in ns if x['is_pi'] is False];assert len(ns)==204 and len(false)==75
+# The source-bank population and old native flags are only selectors for factual retrieval.
+# No eligibility flags, scientific decisions, repairs or audit verdicts are emitted.
+def namepatterns(n):
+ forms=list(dict.fromkeys([n['name'],n.get('structure_name')]+n.get('aliases',[])));out=[]
+ for form in forms:
+  if not form:continue
+  toks=re.findall(r'\w+',form,flags=re.UNICODE)
+  if len(toks)>=2:out.append((form,re.compile(r'(?<!\w)'+r'[\s.,()\-]*'.join(re.escape(t)for t in toks)+r'(?!\w)',re.I)))
+ return out
+patterns={n['collection_person_id']:namepatterns(n)for n in false};prim=D['primary_sources'];db=D['source_sealed_DB']['path'];c=sqlite3.connect('file:'+db+'?mode=ro',uri=True);c.row_factory=sqlite3.Row
+cases={n['collection_person_id']:{'native_name':n['name'],'CID':n['collection_person_id'],'frozen_native_full_object':n,'native_flag_is_retrieval_selector_not_reviewer_judgment':True,'literal_name_forms_for_discovery_only':[a for a,_ in patterns[n['collection_person_id']]],'actual_structural_person_entries':[],'unassigned_literal_body_hits':[],'native_provenance_routes_with_actual_version_status':[]}for n in false};versionindex=[]
+for s in prim:
+ row=c.execute('select * from '+s['source_table']+' where sha256=? and '+('url'if s['source_table']=='live'else'capture_url')+'=?',(s['sha256'],s['actual_stored_URL'])).fetchone();assert row,(s['url'],s['sha256']);row=dict(row);raw=zlib.decompress(row['raw_zlib']);assert sha(raw)==s['sha256'];body=raw
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ locator={k:s[k]for k in ['url','actual_stored_URL','sha256','decoded_body_sha256','source_database','source_table','observed_at','status','content_kind']};locator['date_scope']='Source capture/receipt date only, not appointment start or continuous employment.'
+ versionindex.append(locator)
+ cards=[]
+ if s['content_kind']=='HTML':
+  soup=BeautifulSoup(body,'html.parser')
+  for el in soup(['script','style','noscript']):el.decompose()
+  used=set()
+  for el in soup.select('div.profileinfo-teaser,div.staffdirectory,.people_list ul'):
+   if id(el)in used:continue
+   used.add(id(el));els=[el];kind='profileinfo-teaser'if 'profileinfo-teaser'in el.get('class',[])else'legacy_staff_directory'if'staffdirectory'in el.get('class',[])else'legacy_people_list_person_UL'
+   if kind=='legacy_staff_directory':
+    for sib in el.next_siblings:
+     if not isinstance(sib,Tag):continue
+     if 'staffdirectory'in sib.get('class',[]):break
+     if sib.name in ['h1','h2','h3']:break
+     if sib.get_text(' ',strip=True):els.append(sib)
+   text=' '.join(e.get_text(' ',strip=True)for e in els).strip()
+   if not text:continue
+   heading=el.select_one('.profileinfo-teaser-name,.staff_name')
+   if heading is None and kind=='legacy_people_list_person_UL':heading=el.find('li')
+   anchors=[{'literal_text':a.get_text(' ',strip=True),'literal_href':a['href']}for e in els for a in e.select('a[href]')]
+   cards.append({'structure':kind,'actual_subject_header':heading.get_text(' ',strip=True)if heading else None,'actual_entire_entry_text':text,'literal_entry_links':anchors,'preceding_source_headings':[h.get_text(' ',strip=True)for h in el.find_all_previous(['h1','h2'],limit=3)],'attribution_limit':'Literal source entry; reviewer makes no independent identity, scope, PI or admission decision.'})
+  # Also preserve literal full-source heading and contact facts for body-hit discovery.
+  sourceheads=[{'tag':h.name,'literal_text':h.get_text(' ',strip=True)}for h in soup.select('h1,h2')]
+ else:sourceheads=[]
+ for cid,patterns1 in patterns.items():
+  case=cases[cid];ownedtexts=[];seen=set()
+  for card in cards:
+   hits=[form for form,p in patterns1 if p.search(card['actual_entire_entry_text'])]
+   if not hits:continue
+   k=card['actual_entire_entry_text']
+   if k in seen:continue
+   seen.add(k);case['actual_structural_person_entries'].append(dict(source=locator,matched_literal_forms=hits,**card));ownedtexts.append(k)
+  # Generic person URLs, publications, shared-group sources and PDFs retain bounded exact
+  # body contexts as unassigned discovery only. A coauthor/recruit/member mention is not
+  # relabelled a personal faculty profile or given another person's title.
+  text=s['actual_complete_text'];hits=[]
+  for form,p in patterns1:
+   for m in p.finditer(text):hits.append((m.start(),m.end(),form))
+  selected=[]
+  for lo,hi,form in sorted(hits):
+   if any(abs(lo-v[0])<350 for v in selected):continue
+   snippet=text[max(0,lo-250):min(len(text),hi+1250)]
+   # Structural roster rows already carry their entire actual subject card and local scope;
+   # preserve extra body hits only for non-roster sources, never giant repeated navigation.
+   if cards:continue
+   selected.append((lo,hi,form));before=text[:lo];physicalpage=before.count('\f')+1 if s['content_kind']=='PDF'else None
+   case['unassigned_literal_body_hits'].append({'source':locator,'matched_literal_form':form,'physical_PDF_page':physicalpage,'actual_character_position':lo,'exact_surrounding_text':snippet,'literal_source_headings':sourceheads[:8],'source_subject_not_inferred_from_name_hit':True,'attribution_limit':'Discovery context only. Header, byline, role and person ownership require the scientific author’s actual source read; no faculty or provider identity is asserted.'})
+  # Join each verbatim native provenance URL/hash to all matching actual sealed versions.
+  for prov in case['frozen_native_full_object'].get('sources',[]):
+   if prov.get('sha256')==s['sha256'] and (prov.get('url')==s['url']or prov.get('capture_url')==s['url']):
+    case['native_provenance_routes_with_actual_version_status'].append({'native_provenance_verbatim':prov,'actual_source':locator,'actual_named_person_entries_in_this_version':sum(x['source']['url']==s['url']and x['source']['sha256']==s['sha256']for x in case['actual_structural_person_entries']),'native_quote_rank_and_date_are_retrieval_only_until_actual_body_read':True})
+c.close()
+for case in cases.values():
+ observed={(x['native_provenance_verbatim'].get('url'),x['native_provenance_verbatim'].get('sha256'))for x in case['native_provenance_routes_with_actual_version_status']}
+ case['native_source_routes_outside_this_finite335_primary_bank']=[{'native_provenance_verbatim':p,'source_access_scope':'Not matched by exact URL/hash in this finite335 source bank; this is not an access attempt, a source absence or an eligibility decision.'}for p in case['frozen_native_full_object'].get('sources',[])if(p.get('url'),p.get('sha256'))not in observed]
+ case['actual_structural_person_entries'].sort(key=lambda x:(x['source']['observed_at']or'',x['source']['url']))
+packet={'school':'buffalo','kind':'FACTUAL ONLY all204 frozen native preimages plus all335 actually rehashed source versions and literal contexts for75 frozenfalse selectors','source_freeze':'b7ed328ef6e81e6f90a3ab374d471925407f0f47','negative_judgment_freeze':'4965054ce81557372eb493fc336d559333e68ba9','native_full_objects_verbatim':ns,'source_versions_full_actual_text_and_links':prim,'false75_literal_contexts':list(cases.values()),'source_version_index':versionindex,'limits':['No eligibility recommendation, native flag correction, provider identity merge, scope disposition or additional negative verdict.','All source versions retained at actual capture dates. Native ranks_by_year, labels and supplied provenance quotes are retrieval metadata until actual personal entry read.','Names in references, students, shared groups and lists remain unassigned contexts, never role borrowing.','A bounded packet match does not claim whole-unit or real-world absence; no zero rosters or full paper coverage.'],'network_requests':0}
+out=S/'all204-native335-source75-literal-contexts.json.gz'
+with open(out,'wb')as f:
+ with gzip.GzipFile(filename='',fileobj=f,mode='wb',mtime=0)as gz:gz.write(json.dumps(packet,ensure_ascii=False).encode())
+summary={'school':'buffalo','kind':'factual source extraction only; no scientific recommendations or input mutations','reviewer_factual_collector':'codex-buffalo-r3-fresh-independent-20261213','frozen_native_objects':204,'frozen_false_selectors':75,'actual_raw_primary_versions_reopened_and_rehashed':len(prim),'actual_structural_person_entries':sum(len(x['actual_structural_person_entries'])for x in cases.values()),'unassigned_body_hit_contexts':sum(len(x['unassigned_literal_body_hits'])for x in cases.values()),'whole_packet':{'path':str(out),'sha256':sha(out.read_bytes())},'raw_source_DB':D['source_sealed_DB'],'prior_independent_replay_packet':{'path':str(P),'sha256':sha(P.read_bytes())},'all_source_versions_retained':True,'source_capture_dates_not_employment_dates':True,'native_science_mutations':False,'network_requests':0}
+write(R/'whole75-factual-source-extraction-manifest.json',summary)
+# Compact public index contains literal source-card evidence plus body-hit locators;
+# full body windows,204 preimages and335 complete texts stay in the immutable private packet.
+public=[]
+for case in cases.values():
+ public.append({'native_name':case['native_name'],'CID':case['CID'],'native_state_is_retrieval_selector_only':True,'actual_structural_person_entries':case['actual_structural_person_entries'],'unassigned_body_hit_locators':[{'source':x['source'],'matched_literal_form':x['matched_literal_form'],'physical_PDF_page':x['physical_PDF_page'],'actual_character_position':x['actual_character_position'],'source_subject_not_inferred_from_name_hit':True}for x in case['unassigned_literal_body_hits']],'native_source_routes_outside_finite335_bank_count':len(case['native_source_routes_outside_this_finite335_primary_bank']),'scientific_adjudication':None})
+write(R/'all75-literal-person-role-source-index.json',{'school':'buffalo','kind':'literal source facts; no PI/eligibility/provider decisions','cases':public,'packet':summary['whole_packet'],'limits':packet['limits']})
+(R/'extract_whole75_facts.py.txt').write_text(pathlib.Path(__file__).read_text());print(json.dumps(summary,indent=2),flush=True)

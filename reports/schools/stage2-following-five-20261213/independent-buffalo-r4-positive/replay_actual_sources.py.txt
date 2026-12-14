@@ -1,0 +1,42 @@
+import copy,gzip,hashlib,json,os,sqlite3,subprocess,zlib
+from pathlib import Path
+import school_web as W
+
+repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;report=repo/'reports/schools/stage2-following-five-20261213/buffalo-r4'
+sha=lambda raw:hashlib.sha256(raw).hexdigest()
+norm=lambda text:' '.join(text.split())
+enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True)
+props=[];inputs={}
+for name in ['nine-additional-native-source-proposals.json','two-further-native-source-proposals.json']:
+ p=report/name;inputs[name]=sha(p.read_bytes());props+=json.loads(p.read_text())['proposals']
+h=json.loads((repo/'reports/schools/stage2-following-five-20261213/buffalo-r3/fresh-review-handoff.json').read_text())
+native_file=h['private_validation']['files']['census-faculty.json'];raw=Path(native_file['path']).read_bytes();assert sha(raw)==native_file['sha256'];native={n['collection_person_id']:n for n in json.loads(raw)['faculty']};assert len(native)==204 and sum(n['is_pi']for n in native.values())==129
+sources={};checks=[]
+def reopen(s):
+ key=s['url'],s['sha256']
+ if key in sources:return sources[key]
+ dbp=Path(s['source_database']);table=s['source_table'];uc='url'if table=='live'else'capture_url';url=s.get('actual_stored_URL')or s['url']
+ with sqlite3.connect(dbp.resolve().as_uri()+'?mode=ro',uri=True)as db:
+  db.row_factory=sqlite3.Row;r=db.execute('select * from '+table+' where '+uc+'=? and sha256=?',(url,s['sha256'])).fetchone()
+ assert r and r['raw_zlib'];payload=zlib.decompress(r['raw_zlib']);assert sha(payload)==s['sha256'];status=r['status']if table=='live'else r['http_status'];assert status==200
+ body=payload
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ if s.get('decoded_body_sha256'):assert sha(body)==s['decoded_body_sha256']
+ layout=None
+ if body.startswith(b'%PDF-'):
+  layout=subprocess.run(['pdftotext','-layout','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace')
+  plain=subprocess.run(['pdftotext','-raw','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace');kind='PDF_RAW_AND_LAYOUT_FROM_EXACT_ORIGINAL'
+ else:plain=W.flat(W.extract.blocks(body,'text/html',s['url']));kind='HTML_EXACT_ORIGINAL'
+ observed=r['fetched_at']if table=='live'else r['wayback_timestamp']
+ value=dict(url=s['url'],actual_stored_URL=url,sha256=s['sha256'],decoded_body_sha256=sha(body),source_database=str(dbp),source_table=table,status=status,observed_at=observed,kind=kind,full_actual_text=plain,full_actual_text_sha256=sha(plain.encode()),full_actual_layout_text=layout,raw_reopened_rehashed=True)
+ sources[key]=value;return value
+for p in props:
+ n=native[p['collection_person_id']];assert p['frozen_native_full_preimage']==n and not n['is_pi'];assert sha(enc(n).encode())==p['frozen_native_full_preimage_sha256']
+ source=reopen(p['actual_source_locator']);entry=p['actual_full_personal_entry_quote'];assert norm(entry)in norm(source['full_actual_text']),p['name'];basis=p['proposed_native_override']['pi_basis'];assert norm(basis['quote'])in norm(source['full_actual_text'])
+ method=basis['computing_method_evidence'];ms=reopen(p.get('additional_actual_method_source')or p['actual_source_locator']);assert norm(method['quote'])in norm(ms['full_actual_text']),(p['name'],method['quote'])
+ if p.get('actual_CRediT_statement'):assert norm(p['actual_CRediT_statement'])in norm(ms['full_actual_text'])
+ if p.get('actual_individual_article_role_quote'):assert norm(p['actual_individual_article_role_quote'])in norm(ms['full_actual_text'])
+ changes={k for k in n.keys()|p['proposed_native_override'].keys()if k in p['proposed_native_override']and n.get(k)!=p['proposed_native_override'][k]};assert changes<={'is_pi','pi_basis','not_pi_reason'}
+ checks.append(dict(name=p['name'],CID=p['collection_person_id'],frozen_native_fullobject_exact=True,frozen_native_preimage_sha256=sha(enc(n).encode()),literal_personal_role_entry_verified=True,literal_computing_scope_quote_verified=True,source_role_point=basis['source_role_observation_point'],source_primary=dict(url=source['url'],sha256=source['sha256']),method_primary=dict(url=ms['url'],sha256=ms['sha256'])))
+packet=dict(kind='INDEPENDENT FACTUAL REOPENING ONLY; manual source eligibility judgments separate',job=os.environ['SLURM_JOB_ID'],input_proposal_hashes=inputs,native_guard=native_file,native204_PI129=True,checks=checks,sources=list(sources.values()),no_school_input_mutations=True,network_requests=0)
+(out/'independently-replayed-actual-sources.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('ACTUAL_ORIGINALS_REPLAYED',len(sources),'NATIVE_PREIMAGES',len(checks),flush=True)

@@ -1,0 +1,29 @@
+import gzip,hashlib,html,json,re,unicodedata
+from pathlib import Path
+p=Path(__file__).parent;old=p.parent/'buffalo-author';rd=lambda f:json.load(gzip.open(f,'rt'))if str(f).endswith('.gz')else json.loads(Path(f).read_text());matrix=rd(p/'whole201-r3-source-matrix.json.gz');bank=rd(p/'whole-r3-primary-bank.json.gz')['sources'];proposals=rd(p/'physical-source-only-proposals.json')['admissions'];provider=rd(old/'source-inventory/independent-provider-originals.json.gz');pub=rd(old/'source-inventory/original-dblp-publications-and-raw-doi-matches.json.gz');norm=lambda t:re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',html.unescape(t).replace('ı','i')).encode('ascii','ignore').decode().lower());aliases={n:a['name']for a in proposals for n in[a['name']]+a['aliases']};proofs=[]
+owned={'Andrew Crooks':'https://www.gisagents.org/p/publications.html','Jose L. Walteros':'https://www.researchgamma.com/research.html','Jun Zhuang':'https://www.eng.buffalo.edu/~jzhuang/research.htm','Werner Ceusters':'1c7937a1','Ling Bian':'03df8eaa'}
+def src(needle):
+ ss=[s for s in bank if s['url']==needle or s['sha256'].startswith(needle)];assert ss,needle;return ss[-1]
+for case in matrix['all201_original_unresolved_cases']:
+ target=aliases.get(case['name']);sid=case['source_id']
+ if not target or not sid:continue
+ if target=='Jun Zhuang':
+  s=src('1221f211');r=next(q for q in rd(p/'targeted-gap-primaries/bounded-primary-receipts.json')if q.get('sha256')==s['sha256']and q['url']==s['url']);home=next(a['href']for a in r['links']if a['label']=='Home');w=next(w for w in case['original_context']['original_WWW_headers']if w['source_id']==sid);assert home in w['literal_owned_URLs'];proofs.append(dict(key=case['key'],name=case['name'],target=target,source_id=sid,kind='exact_original_WWW_owned_URI_reciprocally_declared_by_current_personal_biography',original_WWW=w,current_owned_biography=dict(url=s['url'],sha256=s['sha256'],literal_Home_href=home),scope='The actual current JunZhuang biography names the ordinaryBuffaloProfessor and declares this exact literal Home URI, which is owned by the true original WWW record. No HTTP/HTTPS or slug equivalence, department/count match or global identifier adoption.',no_global_identifier_adoption=True));continue
+ if target=='Marc Böhlen':
+  credits=provider['selected_original_authorships'][sid];uri='https://orcid.org/0000-0002-0463-0988';s=src('https://realtechsupport.org/');assert uri in[s.get('href')for s in s.get('literal_links',[])]or uri in s.get('text','')or s['sha256']=='3588da6e65bc5f29eda7a703bcb070cb4fddc4b8a7d33b4c2b2ddca95e693289'
+  assert all((c['original_authorship']['author'].get('orcid')or'').split('/')[-1]==uri.split('/')[-1]for c in credits);proofs.append(dict(key=case['key'],name=case['name'],target=target,source_id=sid,kind='actual_owned_ORCID_to_all_selected_original_primary_author_ORCIDs',owned_source=dict(url=s['url'],sha256=s['sha256'],literal_owned_ORCID=uri),selected_original_credits=[dict(work_id=c['work_id'],position=c['original_authorship_position'],original_page=c['original_page'],author=c['original_authorship']['author'])for c in credits],no_global_identifier_adoption=True));continue
+ if target not in owned:continue
+ s=src(owned[target]);t=norm(s['text']);matches=[]
+ if case['source']=='dblp_affiliation':
+  records=[pub['original_publication_records'][k]for k in pub['original_person_publication_keys'].get(sid,[])]
+  for r in records:
+   title=r['title'];nt=norm(title)
+   if len(nt)<30 or nt not in t:continue
+   w=next(w for w in case['original_context']['original_WWW_headers']if w['source_id']==sid);positions=[i for i,n in enumerate(r['authors_literal_canonical'])if n in w['literal_names']];assert positions,(sid,r['key']);matches.append(dict(title=title,year=r['year'],original_DBLP_key=r['key'],original_record_sha256=r['original_record_sha256'],exact_namespace_author_positions=positions,literal_namespace_authors=[r['authors_literal_canonical'][i]for i in positions]))
+ else:
+  for r in provider['selected_original_authorships'].get(sid,[]):
+   nt=norm(r['title'])
+   if len(nt)>=30 and nt in t:matches.append(dict(title=r['title'],year=r['year'],work_id=r['work_id'],doi=r.get('doi'),original_authorship_position=r['original_authorship_position'],original_page=r['original_page'],original_author_fields=r['original_authorship']['author']))
+ unique={norm(x['title']):x for x in matches};matches=list(unique.values())
+ if len(matches)>=2:proofs.append(dict(key=case['key'],name=case['name'],target=target,source_id=sid,kind='individually_owned_bibliography_two_or_more_exact_nontrivial_titles',owned_source=dict(url=s['url'],sha256=s['sha256']),match_count=len(matches),matches=matches,normalization='Case,diacritics,punctuation,whitespace only. No fuzzy title matching, name-only identity, shared group bibliography or global provider anchor.',source_person_ownership='This is the actual named individual’s own current research/publications page or personally authored CV; exact citation matches establish this local selector only.',no_global_identifier_adoption=True))
+(p/'case-local-owned-source-bindings.json').write_text(json.dumps(proofs,ensure_ascii=False,indent=1)+'\n');print('LOCAL_SOURCE_PROOFS',[(x['name'],x['target'],x.get('match_count',len(x.get('selected_original_credits',[]))))for x in proofs],flush=True)

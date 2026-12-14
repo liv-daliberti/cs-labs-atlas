@@ -1,0 +1,78 @@
+import collections,copy,gzip,hashlib,html,json,pathlib,re,sqlite3,subprocess,tempfile,zlib
+from bs4 import BeautifulSoup
+W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r3-fresh-independent-1213');S=pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-negative-independent');A=S.parent/'buffalo-r3-author';B=S.parent/'buffalo-author'
+H=json.load(open(W/'reports/schools/stage2-following-five-20261213/buffalo-r3/fresh-review-handoff.json'));V=H['private_validation'];sha=lambda x:hashlib.sha256(x).hexdigest();read=lambda p:json.load(gzip.open(p,'rt')) if str(p).endswith('.gz')else json.load(open(p))
+for x in [H['private_packet'],H['source_matrix'],V['sealed_originals']]:assert sha(pathlib.Path(x['path']).read_bytes())==x['sha256']
+guards=[]
+for n,x in V['files'].items():
+ assert sha(pathlib.Path(x['path']).read_bytes())==x['sha256'],n;guards.append(dict(name=n,**x,independently_rehashed=True))
+slots={n:pathlib.Path(x['path'])for n,x in V['files'].items()};packet=read(H['private_packet']['path']);audit=read(slots['excluded-unresolved-audit.json']);assert audit['population']==packet['frozen_population'] and audit['sample']==packet['sample_keys'] and audit['seed']=='9f30fc3d8845' and len(audit['population'])==192 and len(audit['sample'])==50 and audit['reviewer'] is None and not audit['verdicts']
+for k in ['all201_contexts','all_primary_versions']: assert sha(pathlib.Path(packet[k+'_path']).read_bytes())==packet[k+'_sha256']
+N=read(slots['census-faculty.json']);C=read(slots['collection.json.gz']);old=read(A/'baseline/collection.json.gz');oldpeople={p['id']:p for p in old['people']};newpeople={p['id']:p for p in C['people']};assert len(oldpeople)==213 and len(newpeople)==229 and all(newpeople.get(k)==v for k,v in oldpeople.items());assert all(C[k]==v for k,v in old.items()if k not in ['people','source']);assert read(slots['rows.json'])==read(A/'baseline/rows.json');oc=read(A/'baseline/cs-related-candidates.json');nc=read(slots['cs-related-candidates.json']);oc=oc.get('candidates',oc)if isinstance(oc,dict)else oc;nc=nc.get('candidates',nc)if isinstance(nc,dict)else nc;assert len(oc)==232 and len(nc)==248 and all(x in nc for x in oc)
+canon=read(W/'reports/schools/stage2-following-five-20261213/buffalo-r3/canonical-native-preimages-and-approved27.json');oldN={x['collection_person_id']:x for x in canon['exact_full_original_native_objects']};newN={x['collection_person_id']:x for x in N['faculty']};approved=canon['exact_approved_positive_correction_map'];assert set(oldN)==set(newN) and len(newN)==204 and sum(bool(x['is_pi'])for x in newN.values())==129
+ndiff=[]
+for cid,o in oldN.items():
+ n=newN[cid];changes=[k for k in set(o)|set(n)if o.get(k)!=n.get(k)];assert set(changes)<=set(['is_pi','pi_basis','not_pi_reason']),(cid,changes)
+ if changes:
+  if not o['is_pi'] and n['is_pi']:
+   ap=approved[n['name']];assert n['pi_basis']==ap['approved_pi_basis'] and n['is_pi']==ap['approved_is_pi']
+  else:assert o['is_pi'] is n['is_pi'] is False and changes==['not_pi_reason'],(cid,changes)
+  ndiff.append(dict(CID=cid,name=n['name'],fields=changes,old_is_pi=o['is_pi'],new_is_pi=n['is_pi']))
+assert len(ndiff)==54 and sum(x['new_is_pi']for x in ndiff)==27
+# Read every actual original retained primary body from the final immutable source seal.
+conn=sqlite3.connect('file:'+V['sealed_originals']['path']+'?mode=ro',uri=True);conn.row_factory=sqlite3.Row;prim=[]
+for s in read(packet['all_primary_versions_path'])['sources']:
+ rows=[]
+ for table,urlcol in [('live','url'),('captures','capture_url')]:
+  for rr in conn.execute('select * from '+table+' where sha256=?',(s['sha256'],)):
+   rr=dict(rr)
+   if rr[urlcol]==s['url'] or rr[urlcol].split('#')[0]==s['url'].split('#')[0]:rows.append((table,urlcol,rr))
+ assert rows,(s['url'],s['sha256']);table,uc,r=rows[0];raw=zlib.decompress(r['raw_zlib']);assert sha(raw)==s['sha256'];body=raw
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ info={'url':s['url'],'actual_stored_URL':r[uc],'sha256':sha(raw),'decoded_body_sha256':sha(body),'source_database':V['sealed_originals']['path'],'source_table':table,'observed_at':r.get('wayback_timestamp')or r.get('fetched_at'),'status':r.get('status',r.get('http_status')),'raw_bytes_independently_reopened':True}
+ if body.lstrip().startswith(b'%PDF'):
+  with tempfile.TemporaryDirectory(dir='/dev/shm')as td:
+   p=pathlib.Path(td)/'source.pdf';p.write_bytes(body);tx=subprocess.check_output(['pdftotext','-layout',str(p),'-'],stderr=subprocess.DEVNULL).decode(errors='replace')
+  info.update(content_kind='PDF',actual_complete_text=tx,actual_main_text=tx,literal_links=[])
+ else:
+  soup=BeautifulSoup(body,'html.parser')
+  for node in soup(['script','style','noscript']):node.decompose()
+  main=soup.select_one('main,[role="main"],#content-start,.page-content__main,#main-content,.main_content,#content')or soup.body or soup
+  info.update(content_kind='HTML',actual_complete_text=soup.get_text(' ',strip=True),actual_main_text=main.get_text(' ',strip=True),literal_headings=[{'tag':e.name,'text':e.get_text(' ',strip=True)}for e in main.select('h1,h2,h3,h4')],literal_links=[{'text':e.get_text(' ',strip=True),'literal_href':e.get('href')}for e in soup.select('a[href]')])
+ prim.append(info)
+conn.close();print('PRIMARY_RAW_READ',len(prim),flush=True)
+provider=read(B/'source-inventory/independent-provider-originals.json.gz');pubpacket=read(B/'source-inventory/original-dblp-publications-and-raw-doi-matches.json.gz');headers=dict(provider['original_WWW_headers']);headers.update(provider['global_WWW_headers_matching_explicit_raw_ORCID']);pubs=pubpacket['original_publication_records']
+for h in headers.values():assert sha(h['original_XML'].encode())==h['sha256']
+for p in pubs.values():assert sha(p['original_record_XML'].encode())==p['original_record_sha256']
+# Replay every original API page, retaining actual native authorship objects at the exact sampled author positions.
+needs=collections.defaultdict(list)
+for c in packet['selected50_original_source_contexts']:
+ for a in c['original_context']['original_raw_authorships']:
+  page=a['original_page'];needs[(page['year'],page['page'])].append((c['key'],a))
+api=sqlite3.connect('file:'+str(B/'saved-originals/originals/openalex-sweep.sqlite')+'?mode=ro',uri=True);pagechecks=[];actual=collections.defaultdict(list)
+for year,page,at,blob in api.execute('select year,page,fetched_at,body from pages order by year,page'):
+ body=blob
+ try:body=zlib.decompress(body)
+ except zlib.error:pass
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ doc=json.loads(body);works=doc.get('results',[])if isinstance(doc,dict)else doc;byid={w['id']:w for w in works};loc=dict(database=str(B/'saved-originals/originals/openalex-sweep.sqlite'),year=year,page=page,fetched_at=at,stored_blob_sha256=sha(blob),decoded_page_sha256=sha(body));pagechecks.append(loc)
+ for key,a in needs.get((year,page),[]):
+  assert loc['stored_blob_sha256']==a['original_page']['stored_blob_sha256'] and loc['decoded_page_sha256']==a['original_page']['decoded_page_sha256'];w=byid[a['work_id']];position=a['original_authorship_position'];au=w['authorships'][position];assert au['author']['id']==a['original_authorship']['author']['id'] and au['raw_author_name']==a['original_authorship']['raw_author_name']
+  actual[key].append(dict(work_id=w['id'],title=w.get('title'),year=w.get('publication_year'),doi=w.get('doi'),exact_original_authorship_position=position,actual_original_authorship=au,actual_original_page=loc))
+api.close()
+contexts=[]
+for c in packet['selected50_original_source_contexts']:
+ o=c['original_context'];hs=o['original_WWW_headers'];ks=set(o['original_publication_keys']);selectedpubs=[]
+ for h in hs:
+  assert sha(h['original_XML'].encode())==h['sha256'];ks.update(pubpacket['original_person_publication_keys'].get(h['source_id'],[]))
+ for k in sorted(ks):
+  p=pubs[k];selectedpubs.append(p)
+ uris=[u for h in hs for u in h['literal_owned_URLs']];forms=c['name_forms_for_retrieval_only'];refshas={x.get('sha256')for x in o['primary_discovery_matches']+c['actual_named_role_retrievals']}
+ primary=[dict(url=p['url'],sha256=p['sha256'])for p in prim if p['sha256']in refshas or p['url']in uris]
+ contexts.append(dict(audit_key=c['key'],original201_key=c['original201_key'],name=c['name'],source_id=c['source_id'],source=c['source'],fingerprint=audit['population'][c['key']],actual_original_WWW_headers=hs,actual_original_API_authorships=actual[c['key']],actual_original_namespace_publications=selectedpubs,literal_owned_URLs=uris,actual_policy_access_receipts=o['bounded_frontier_receipts'],original_candidate=o['original_candidate'],primary_discovery_refs=primary,discovery_only_names=forms))
+out={'school':'buffalo','freeze':'b7ed328ef','audit':audit,'guarded_artifacts':guards,'protected_native_differences':ndiff,'original213collection_fullobjects_and_relations_exact':True,'original232candidateobjects_exact':True,'original2532rawrows_exact':True,'case_originals':contexts,'primary_sources':prim,'actual_original_API_pages':pagechecks,'original_WWW_count_rehashed':len(headers),'original_publication_count_rehashed':len(pubs),'source_sealed_DB':V['sealed_originals']}
+p=S/'independently-replayed-R3-192-fifty-contexts.json.gz'
+with open(p,'wb')as f:
+ with gzip.GzipFile(filename='',mode='wb',fileobj=f,mtime=0)as gz:gz.write(json.dumps(out,ensure_ascii=False).encode())
+summary={'school':'buffalo','independent_reviewer':'codex-buffalo-r3-fresh-independent-20261213','author_freeze':'b7ed328ef','population':192,'seed':'9f30fc3d8845','sample':50,'guarded_artifacts':len(guards),'primary_raw_originals_reopened':len(prim),'original_WWW_rehashed':len(headers),'original_PUB_XML_rehashed':len(pubs),'original_API_pages_replayed':len(pagechecks),'sample_actual_API_positions':sum(len(c['actual_original_API_authorships'])for c in contexts),'sample_namespace_PUB_records':sum(len(c['actual_original_namespace_publications'])for c in contexts),'protected_native_changes':len(ndiff),'protected_native_positive_changes':sum(x['new_is_pi']for x in ndiff),'protected_other_native_fields_exact':True,'native_IDs':204,'native_PI':129,'old_collection_fullobjects_and_relations_exact':213,'current_collection_people':229,'original232candidateobjects_exact':True,'original2532rawrows_exact':True,'output':str(p),'sha256':sha(p.read_bytes()),'network_requests':0,'no_verdicts_automated':True}
+(S/'independent-R3-source-replay-summary.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps(summary,indent=2),flush=True)

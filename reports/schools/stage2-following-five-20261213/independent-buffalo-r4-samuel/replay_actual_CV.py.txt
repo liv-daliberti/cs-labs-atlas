@@ -1,0 +1,13 @@
+import hashlib,json,os,sqlite3,subprocess,zlib
+from pathlib import Path
+sha=lambda b:hashlib.sha256(b).hexdigest();norm=lambda s:' '.join(s.split())
+p=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213/reports/schools/stage2-following-five-20261213/buffalo-r4/samuel-abramovich-source-only-proposal.json');data=json.loads(p.read_text());s=data['role_source'];loc=s['source_locations'][0]
+with sqlite3.connect(Path(loc['database']).resolve().as_uri()+'?mode=ro',uri=True) as db:
+ db.row_factory=sqlite3.Row;r=db.execute('SELECT * FROM live WHERE url=? AND sha256=?',(loc['url'],loc['sha256'])).fetchone()
+assert r and r['status']==200;raw=zlib.decompress(r['raw_zlib']);assert sha(raw)==s['sha256'];assert raw.startswith(b'%PDF-')
+text=subprocess.run(['pdftotext','-raw','-','-'],input=raw,capture_output=True,check=True).stdout.decode('utf8','replace')
+layout=subprocess.run(['pdftotext','-layout','-','-'],input=raw,capture_output=True,check=True).stdout.decode('utf8','replace')
+assert norm(data['role_quote']) in norm(text);assert norm(data['computing_quote']) in norm(text)
+grant='Principal Investigator, NSF Broadening Participation in Computing, $293,110, Funded Oct 2021 - Sep 2024.';assert norm(grant)in norm(text)
+packet=dict(job=os.environ['SLURM_JOB_ID'],proposal_path=str(p),proposal_sha256=sha(p.read_bytes()),source_locator=loc,actual_original_sha256=sha(raw),status=r['status'],fetched_at=r['fetched_at'],full_actual_text=text,full_actual_layout_text=layout,role_quote_verified=True,computing_quote_verified=True,dated_independent_PI_grant_quote=grant,dated_independent_PI_grant_quote_verified=True,network_requests=0,no_scientific_input_mutations=True)
+(Path(__file__).parent/'independent-actual-CV-replay.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('RAW_CV_REHASHED',sha(raw),flush=True)

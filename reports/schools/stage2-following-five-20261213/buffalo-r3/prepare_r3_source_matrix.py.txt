@@ -1,0 +1,54 @@
+import copy,gzip,hashlib,json,re,sqlite3,subprocess,unicodedata,zlib
+from pathlib import Path
+import sys
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213');sys.path.insert(0,str(repo/'tools'));import school_web as W,excluded_audit as E
+old=Path(__file__).parent;out=old.parent/'buffalo-r3-author';out.mkdir(exist_ok=True);rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');ctx=rd(old/'whole223-original-source-contexts.json.gz');ptr=rd(old/'latest-expanded-replay-pointer.json');expanded=rd(ptr['packet']);failed=rd(repo/'reports/schools/stage2-following-five-20261213/independent-buffalo201/three-source-proven-failures-and-unjudged.json');v=rd(old/'private-validation.json');review=rd(repo/'hierarchy/buffalo/reviewed/cs-related-review.json')
+base=out/'baseline';base.mkdir(exist_ok=True)
+for name,slot in v['files'].items():
+ if name.endswith('.sqlite'):continue
+ p=Path(slot['path']);assert hashlib.sha256(p.read_bytes()).hexdigest()==slot['sha256'],name
+ if not(base/name).exists():(base/name).write_bytes(p.read_bytes())
+for f in ['cs-related-review.json','census-additions.json','census-overrides-school.json','cs-related-hand.json']:
+ p=repo/'hierarchy/buffalo/reviewed'/f
+ if not(base/f).exists():(base/f).write_bytes(p.read_bytes())
+(base/'signed-failed201-audit.json').write_bytes((repo/'hierarchy/buffalo/reviewed/excluded-unresolved-audit.json').read_bytes());put(out/'inherited-author-freeze.json',v)
+sources=[]
+for s in ctx['primary_sources']:
+ n=copy.deepcopy(s);n['source_locations']=n.pop('original_locations');sources.append(n)
+for s in expanded['sources']:
+ n=copy.deepcopy(s);n['source_locations']=[dict(database=n.pop('source_db'),table=n['source_table'],url=n['url'],sha256=n['sha256'])];sources.append(n)
+for proof in failed['proofs']:
+ for s in proof['primary_sources']:
+  if any(x['url']==s['url']and x['sha256']==s['sha256']for x in sources):continue
+  with sqlite3.connect(Path(s['database']).resolve().as_uri()+'?mode=ro',uri=True)as c:
+   raw=c.execute('select raw_zlib from '+s['table']+' where '+('url'if s['table']=='live'else'capture_url')+'=? and sha256=?',(s['url'],s['sha256'])).fetchone();assert raw;body=zlib.decompress(raw[0]);assert hashlib.sha256(body).hexdigest()==s['sha256']
+  if body.startswith(b'%PDF-'):text=subprocess.run(['pdftotext','-raw','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf8','replace')
+  else:text=W.flat(W.extract.blocks(body,'text/html',s['url']))
+  sources.append(dict(url=s['url'],sha256=s['sha256'],text=text,observed=s['observed'],source_locations=[s],raw_original_reopened_and_rehashed=True))
+by={}
+for s in sources:
+ key=(s['url'],s['sha256'])
+ if key not in by:by[key]=s
+ else:by[key]['source_locations']+=s['source_locations']
+sources=list(by.values());fold=lambda t:unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().lower();flat=lambda t:' '.join(t.split());matrix=[];prepared=[(s,flat(s['text']),fold(flat(s['text'])))for s in sources]
+for key,d in E.excluded_rows(review['decisions']).items():
+ original=next((x for x in ctx['source_items']if x['name']==d['name']and(x['source_id']==d.get('source_id')or not x['source_id']and not d.get('source_id'))),None)
+ forms=list(dict.fromkeys([d['name']]+d.get('aliases',[])+[n for w in(original or{}).get('original_WWW_headers',[])for n in w.get('literal_names',[])]));baseforms=list(forms)
+ for name in baseforms:
+  parts=[w for w in re.findall(r'[^\W\d_]+',name,flags=re.UNICODE)if len(w)>1]
+  if len(parts)>2:forms.append(parts[0]+' '+parts[-1])
+ forms=list(dict.fromkeys(forms));hits=[]
+ for s,t,f in prepared:
+  matches=[]
+  for name in forms:
+   if len(name)<6:continue
+   rx=r'(?<![a-z0-9])'+re.escape(fold(name))+r'(?![a-z0-9])'
+   for m in re.finditer(rx,f):
+    nearby=t[max(0,m.start()-160):m.end()+360];score=bool(re.search(r'(?i)professor|faculty|director|research associate|postdoc|student|alumn|emerit|retir',nearby))
+    if score:matches.append(nearby)
+  if matches:hits.append(dict(url=s['url'],sha256=s['sha256'],snippets=list(dict.fromkeys(matches))[:3]))
+ matrix.append(dict(key=key,name=d['name'],source=d['source'],source_id=d.get('source_id'),name_forms_for_retrieval_only=forms,previous_decision=d,original_context=original,actual_named_role_retrievals=hits))
+packet=dict(kind='R3_SOURCE_AUTHOR_CONTEXT_NOT_INDEPENDENT_AUDIT',all201_original_unresolved_cases=matrix,sources=sources,source_frontier='Existing sealed928URLfrontier only; no repeated broad collection',inherited_signed_failed201_report=str(repo/'reports/schools/stage2-following-five-20261213/independent-buffalo201/three-source-proven-failures-and-unjudged.json'))
+with gzip.open(out/'whole201-r3-source-matrix.json.gz','wt')as f:json.dump(packet,f,ensure_ascii=False)
+put(out/'whole201-r3-source-index.json',[dict(index=i,key=x['key'],name=x['name'],source=x['source'],role_retrieval_sources=len(x['actual_named_role_retrievals']))for i,x in enumerate(matrix)])
+print('R3_CONTEXT',len(matrix),'PRIMARY_VERSIONS',len(sources),'BASELINE_NATIVE',len(rd(base/'census-faculty.json')['faculty']),'COLLECTION',len(rd(base/'collection.json.gz')['people']))
