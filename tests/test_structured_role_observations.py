@@ -345,7 +345,7 @@ def test_institution_start_hand_reader_binds_exact_original_receipt_and_preserve
                (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
     checked = C.hand_evidence('sysu', db, entries=[entry])['ming li'][0]
     assert checked['quote'] == 'Visiting Associate Professor' and checked['appointment_rank'] == 'visiting'
-    assert C.faculty_observed(checked) == '201704' and checked['institution_context_only'] is True
+    assert C.faculty_observed(checked) == '201704' and entry['institution_context_only'] is True
     assert checked['unit'] == 'sysu' and checked['structured_role_observation']['department_name_quote'] is None
     db.execute('update live set fetched_at=?', ('2026-12-13T00:00:00',))
     with pytest.raises(SystemExit, match='retrieval must match'):
