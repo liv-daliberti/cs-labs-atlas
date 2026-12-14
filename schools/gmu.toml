@@ -34,6 +34,16 @@ source = "json"
 domains = ["gmu.edu"]
 email_domains = ["gmu.edu", "masonlive.gmu.edu"]
 wayback_only_suffixes = []
+profile_pages = [
+  '^cs\.gmu\.edu/(?:directory/detail/\d+|profiles/[^/]+)/?$',
+  '^(?:ece|ist|statistics|cec|computing|bioengineering|mechanical)\.gmu\.edu/profiles/[^/]+/?$',
+  '^ece\.gmu\.edu/people/full-time-faculty/[^/]+/?$',
+  '^science\.gmu\.edu/directory/[^/]+/?$',
+  '^business\.gmu\.edu/(?:profiles/[^/]+|facultyandresearch/faculty/profile/\d+/\d+)/?$',
+  '^idia\.gmu\.edu/faculty-directory/[^/]+/?$',
+  '^(?:psychology|humanfactors)\.gmu\.edu/people/[^/]+/?$',
+  '^cehd\.gmu\.edu/people/faculty/[^/]+/?$',
+]
 excluded_hosts = ["mason.ac.kr", "gwu.edu", "gwmail.gwu.edu", "gmuf.org", "virginiamason.org", "inova.org"]
 
 [affiliation]
