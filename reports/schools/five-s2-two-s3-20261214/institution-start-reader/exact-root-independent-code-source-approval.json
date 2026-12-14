@@ -1,0 +1,73 @@
+{
+ "status": "PASS_EXACT_INSTITUTION_ONLY_START_CODE_AND_LITERAL_NULL_DEPARTMENT_SOURCE_CASE_ONLY",
+ "reviewer": "codex-five-s2-two-s3-20261214",
+ "reviewer_agent": "/root",
+ "author": "codex-next-hcs-stage2-20261214",
+ "component_commits": [
+  "ca2e843c7",
+  "5e9f1c07bae88fef11b266aa7068acd1306e0a19"
+ ],
+ "approval_received_via": "Independent parent collaboration message on2026-12-14",
+ "exact_independent_review_message": "Independent root review approves exact institution-only-start code ca2e843c7+5e9f1c07b: read full production diff and all test changes; independently reopened/rehashed original Yunfei record /EMPLOYMENT/2: PUBLIC selfsource0000-0001-7231-4816, literalAssistantProfessor, explicitnull department, SunYat-sen, start2024-07/no day, blankend. Correct one month point, no invented unit/interval or changed qualification; all mode guards retained. Approval code/source-case only, no SYSU afterobjects/audit/G2 activation implied.",
+ "code_artifact_sha256": {
+  "tools/structured_role_observations.py": "a89a2d6d54bc46734c9d191f3c3d8ed78792a13157140d6b3557dc06a918226b",
+  "tests/test_structured_role_observations.py": "b944f512f07afe53f4f090cd3ec6746feba52d1aadffc85cbff73a7a587d33d9"
+ },
+ "actual_source_probe": {
+  "path": "/n/fs/resemble/homogenizing-science/scratch/five-s2-two-s3-20261214/hcs/institution-start-actual-Yunfei-probe.json",
+  "sha256": "9ea1d3d4c58fdbf905c5743170ee9c20ea54056931d7393ec9c823af1fb5c67d",
+  "source": {
+   "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-next-five-20261214/root/sysu-author/orcid-source-full/actual-primary-originals.sqlite",
+   "table": "live",
+   "url": "https://orcid.org/0000-0001-7231-4816/affiliationGroups.json",
+   "sha256": "5f41e3a2fd2918b8bdcd8906caebfdb6436b73af0343c23ddbdb97bb68bd662a",
+   "status": 200,
+   "retrieved_at": "2026-12-14T06:24:40",
+   "local_original": "/n/fs/resemble/homogenizing-science/scratch/five-s2-two-s3-20261214/hcs/sysu/known-role-native-scope-repair-32901398/actual-originals/5f41e3a2fd2918b8bdcd8906caebfdb6436b73af0343c23ddbdb97bb68bd662a"
+  },
+  "exact_hand": {
+   "name": "Yunfei Yang",
+   "unit": "sysu",
+   "role": "Assistant Professor",
+   "quote": "Assistant Professor",
+   "ladder": true,
+   "appointment_rank": "ladder",
+   "institution_context_only": true,
+   "url": "https://orcid.org/0000-0001-7231-4816/affiliationGroups.json",
+   "sha256": "5f41e3a2fd2918b8bdcd8906caebfdb6436b73af0343c23ddbdb97bb68bd662a",
+   "observed": "2026-12-14T06:24:40",
+   "json_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+   "structured_role_observation": {
+    "format": "orcid_self_entered_institution_employment_start",
+    "record_pointer": "/affiliationGroups/EMPLOYMENT/2/defaultAffiliation",
+    "source_orcid": "0000-0001-7231-4816",
+    "source_name": "Yunfei Yang",
+    "school_name_quote": "Sun Yat-sen University",
+    "department_name_quote": null,
+    "date_field": "startDate",
+    "date": "2024-07",
+    "precision": "month",
+    "date_components": {
+     "year": "2024",
+     "month": "07",
+     "day": ""
+    }
+   }
+  }
+ },
+ "validation": {
+  "focused_slurm_job": "32901521",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "scope": "18 relevant source reader and identity modules",
+  "all_tests_passed": true,
+  "skipped": 2,
+  "lint": "pass"
+ },
+ "limits": [
+  "Independent reviewer is root; this author only transcribes exact approval into immutable receipt.",
+  "No school generated aftermap, exclusion audit, source-class activation, or G2 approval.",
+  "Explicit original null department only; source nonnull departments cannot be erased, inferred, or silently remapped.",
+  "Blank end supplies no continued employment or interval; source start month is retained at original precision."
+ ]
+}
