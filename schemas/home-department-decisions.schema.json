@@ -1,141 +1,231 @@
 {
- "$schema": "https://json-schema.org/draft/2020-12/schema",
- "title": "School-local home-department decisions",
- "description": "Source-backed home-only reviews, overlaid without changing a PI's identity, eligibility or appointment periods.",
- "x-file": "hierarchy/<school>/home-department-decisions.json",
- "x-kind": "reviewed",
- "x-writer": "source review",
- "x-readers": [
-  "tools/census_overrides.py",
-  "tools/home_departments_school.py"
- ],
- "x-rules": [
-  "R-HOME-01",
-  "R-HOME-02"
- ],
- "type": "object",
- "additionalProperties": {
-  "type": "object",
-  "additionalProperties": false,
-  "required": [
-   "home_department",
-   "home_department_evidence",
-   "why_home_department"
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "School-local home-department decisions",
+  "description": "Source-backed home-only reviews, overlaid without changing a PI's identity, eligibility or appointment periods.",
+  "x-file": "hierarchy/<school>/home-department-decisions.json",
+  "x-kind": "reviewed",
+  "x-writer": "source review",
+  "x-readers": [
+    "tools/census_overrides.py",
+    "tools/home_departments_school.py"
   ],
-  "properties": {
-   "home_department": {
-    "type": "string",
-    "minLength": 1,
-    "description": "The academic home, or reporting unit when primary_unresolved is present."
-   },
-   "home_department_evidence": {
-    "type": "array",
-    "minItems": 1,
-    "items": {
-     "type": "object",
-     "required": [
-      "url",
-      "sha256",
-      "quote"
-     ],
-     "properties": {
-      "url": {
-       "type": "string",
-       "minLength": 1
-      },
-      "sha256": {
-       "type": "string",
-       "pattern": "^[0-9a-f]{64}$"
-      },
-      "quote": {
-       "type": "string",
-       "minLength": 1
-      },
-      "observed": {
-       "type": "string"
-      },
-      "kind": {
-       "type": "string"
-      },
-      "subject_name": {
-       "type": "string",
-       "minLength": 1,
-       "description": "Verbatim subject name supported by an existing accepted identity alias or unique native DBLP homepage; never a guessed transliteration."
-      },
-      "subject_binding": {
-       "type": "object",
-       "additionalProperties": false,
-       "required": [
-        "kind",
-        "person_id",
-        "decision_name"
-       ],
-       "properties": {
-        "kind": {
-         "enum": [
-          "dblp_homepage",
-          "accepted_reviewed_alias"
-         ]
-        },
-        "person_id": {
-         "type": "string",
-         "minLength": 1
-        },
-        "decision_name": {
-         "type": "string",
-         "minLength": 1
-        },
-        "homepage": {
-         "type": "string",
-         "minLength": 1
-        }
-       },
-       "description": "Identity proof: a unique homepage in the existing native DBLP person record, or an explicitly accepted cjk_name with the exact accepted review receipt. Faculty-role evidence is never an identity binding."
-      }
-     }
-    }
-   },
-   "why_home_department": {
-    "type": "string",
-    "minLength": 1
-   },
-   "primary_stated": {
-    "type": "boolean",
-    "description": "True only when the official source expressly distinguishes the primary appointment."
-   },
-   "primary_unresolved": {
-    "type": "array",
-    "items": {
-     "type": "string"
-    }
-   },
-   "also_home_departments": {
-    "type": "array",
-    "items": {
-     "type": "string"
-    }
-   },
-   "no_academic_department": {
-    "type": "boolean",
-    "description": "A documented research-unit home with no evidenced academic department (owner decision D-0044)."
-   },
-   "home_selection_basis": {
-    "enum": [
-     "first_listed_site",
-     "first_listed_publication"
+  "x-rules": [
+    "R-HOME-01",
+    "R-HOME-02"
+  ],
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "home_department",
+      "home_department_evidence",
+      "why_home_department"
     ],
-    "description": "Owner D-0048: select the first unit on an owned site or authored publication; this does not assert a formally stated primary."
-   },
-   "superseded_home_department": {
-    "type": "string",
-    "minLength": 1,
-    "description": "Previously recorded unit explicitly superseded by this researched home review; retained as history, not an additional current appointment."
-   },
-   "why_superseded_home_department": {
-    "type": "string",
-    "minLength": 1,
-    "description": "Researched reason the prior unit was superseded. The existing home reader requires this together with superseded_home_department."
-   }
+    "properties": {
+      "home_department": {
+        "type": "string",
+        "minLength": 1,
+        "description": "The academic home, or reporting unit when primary_unresolved is present."
+      },
+      "home_department_evidence": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "url",
+            "sha256",
+            "quote"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 1
+            },
+            "observed": {
+              "type": "string"
+            },
+            "kind": {
+              "type": "string"
+            },
+            "subject_name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Verbatim subject name supported by an existing accepted identity alias or unique native DBLP homepage; never a guessed transliteration."
+            },
+            "subject_binding": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "person_id",
+                "decision_name"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "dblp_homepage",
+                    "accepted_reviewed_alias"
+                  ]
+                },
+                "person_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "decision_name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "homepage": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "description": "Identity proof: a unique homepage in the existing native DBLP person record, or an explicitly accepted cjk_name with the exact accepted review receipt. Faculty-role evidence is never an identity binding."
+            }
+          }
+        }
+      },
+      "why_home_department": {
+        "type": "string",
+        "minLength": 1
+      },
+      "primary_stated": {
+        "type": "boolean",
+        "description": "True only when the official source expressly distinguishes the primary appointment."
+      },
+      "primary_unresolved": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "also_home_departments": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "no_academic_department": {
+        "type": "boolean",
+        "description": "A documented research-unit home with no evidenced academic department (owner decision D-0044)."
+      },
+      "home_selection_basis": {
+        "enum": [
+          "first_listed_site",
+          "first_listed_publication"
+        ],
+        "description": "Owner D-0048: select the first unit on an owned site or authored publication; this does not assert a formally stated primary."
+      },
+      "superseded_home_department": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Previously recorded unit explicitly superseded by this researched home review; retained as history, not an additional current appointment."
+      },
+      "why_superseded_home_department": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Researched reason the prior unit was superseded. The existing home reader requires this together with superseded_home_department."
+      },
+      "superseded_also_home_departments": {
+        "type": "array",
+        "description": "Source-backed removal of an inferred secondary unit; the reader preserves actual primary and explicitly retained joint appointments.",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "home_department",
+            "why",
+            "evidence"
+          ],
+          "properties": {
+            "home_department": {
+              "type": "string",
+              "minLength": 1
+            },
+            "why": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "url",
+                  "sha256",
+                  "quote"
+                ],
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "quote": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "observed": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "subject_name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Verbatim subject name supported by an existing accepted identity alias or unique native DBLP homepage; never a guessed transliteration."
+                  },
+                  "subject_binding": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "person_id",
+                      "decision_name"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "dblp_homepage",
+                          "accepted_reviewed_alias"
+                        ]
+                      },
+                      "person_id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "decision_name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "homepage": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "description": "Identity proof: a unique homepage in the existing native DBLP person record, or an explicitly accepted cjk_name with the exact accepted review receipt. Faculty-role evidence is never an identity binding."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
   }
- }
 }

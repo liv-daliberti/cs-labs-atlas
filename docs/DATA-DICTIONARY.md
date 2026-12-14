@@ -2019,6 +2019,23 @@ Source-backed home-only reviews, overlaid without changing a PI's identity, elig
 | `<key>.home_selection_basis` | any | no | Owner D-0048: select the first unit on an owned site or authored publication; this does not assert a formally stated primary. | one of `first_listed_site`, `first_listed_publication` |  |
 | `<key>.superseded_home_department` | string | no | Previously recorded unit explicitly superseded by this researched home review; retained as history, not an additional current appointment. | non-empty |  |
 | `<key>.why_superseded_home_department` | string | no | Researched reason the prior unit was superseded. The existing home reader requires this together with superseded_home_department. | non-empty |  |
+| `<key>.superseded_also_home_departments` | array of object | no | Source-backed removal of an inferred secondary unit; the reader preserves actual primary and explicitly retained joint appointments. |  |  |
+| `<key>.superseded_also_home_departments[]` | object | — |  | no other keys |  |
+| `<key>.superseded_also_home_departments[].home_department` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].why` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence` | array of object | yes |  | at least 1 item(s) |  |
+| `<key>.superseded_also_home_departments[].evidence[]` | object | — |  |  |  |
+| `<key>.superseded_also_home_departments[].evidence[].url` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence[].sha256` | string | yes |  | pattern `^[0-9a-f]{64}$` |  |
+| `<key>.superseded_also_home_departments[].evidence[].quote` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence[].observed` | string | no |  |  |  |
+| `<key>.superseded_also_home_departments[].evidence[].kind` | string | no |  |  |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_name` | string | no | Verbatim subject name supported by an existing accepted identity alias or unique native DBLP homepage; never a guessed transliteration. | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_binding` | object | no | Identity proof: a unique homepage in the existing native DBLP person record, or an explicitly accepted cjk_name with the exact accepted review receipt. Faculty-role evidence is never an identity binding. | no other keys |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_binding.kind` | any | yes |  | one of `dblp_homepage`, `accepted_reviewed_alias` |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_binding.person_id` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_binding.decision_name` | string | yes |  | non-empty |  |
+| `<key>.superseded_also_home_departments[].evidence[].subject_binding.homepage` | string | no |  | non-empty |  |
 
 ## `hierarchy/<school>/labpage-additions.json`
 
