@@ -1,0 +1,68 @@
+import os,subprocess,sys
+from pathlib import Path
+import overlay_root as O
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/polyu-r4-fresh-independent-1213');out=Path(__file__).parent;overlay=out/('bounded-overlay-'+os.environ['SLURM_JOB_ID']);O.build('polyu',overlay,worktree=repo,private=True)
+env=dict(os.environ,REVIEWER_REPO=str(repo),RECHECK_SCRATCH=str(out),CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3,subprocess,zlib
+from pathlib import Path
+import atlas_paths as P,cs_related_school as CS,excluded_audit as E,stage_gate as G
+repo=Path(os.environ['REVIEWER_REPO']);out=Path(os.environ['RECHECK_SCRATCH']);author=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-polyu-author-1213');ep=repo/'reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative';ap=author/'reports/schools/stage2-following-five-20261213/polyu-author';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True);put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');h=rd(ap/'r4-bounded/FINAL-BOUNDED-AUTHOR-HANDOFF.json');b=rd(ap/'r4/FINAL-AUTHOR-HANDOFF.json');assert subprocess.run(['git','merge-base','--is-ancestor','efe83143a','HEAD'],cwd=author).returncode==0;assert not subprocess.check_output(['git','diff','--name-only','efe83143a..HEAD','--','hierarchy/polyu/reviewed'],cwd=author,text=True).strip();assert not subprocess.check_output(['git','status','--porcelain'],cwd=author,text=True).strip()
+checks=[]
+for n,a in h['artifacts'].items():assert sha(a['path'])==a['sha256'],n;checks.append(dict(name=n,**a,independently_rehashed=True))
+for n,a in b['artifacts'].items():assert sha(a['path'])==a['sha256'],n
+old={n:rd(v['path'])for n,v in b['artifacts'].items()if n.endswith('.json')};new={n:rd(v['path'])for n,v in h['artifacts'].items()if n.endswith('.json')};assert new['census-faculty.json']['faculty']==old['census-faculty.json']['faculty'];nf=new['census-faculty.json']['faculty'];assert len(nf)==175 and sum(x['is_pi']for x in nf)==96
+for n in ['rows.json','cs-related-candidates.json','listings.json','units-done.json']:assert old[n]==new[n],n
+assert len(new['rows.json'])==1186 and len(new['cs-related-candidates.json'])==1112
+oc=rd(b['artifacts']['collection.json.gz']['path']);nc=rd(h['artifacts']['collection.json.gz']['path']);np={x['id']:x for x in nc['people']};assert len(oc['people'])==422 and len(np)==423 and all(np.get(x['id'])==x for x in oc['people'])
+for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,oc.get(k,[])))-collections.Counter(map(enc,nc.get(k,[])))),k
+assert all(nc.get('works',{}).get(k)==v for k,v in oc.get('works',{}).items())
+orig_audit=rd(ep/'signed-original572-fifty-before-bounded-repair.json');assert new['excluded-unresolved-audit.json']==orig_audit and sha(h['artifacts']['excluded-unresolved-audit.json']['path'])=='648e4a9a21cf07bd3d4545a9cd8562a70a23cdbbc86b5be16b45d02340824eac';assert len(orig_audit['population'])==572 and len(orig_audit['sample'])==50 and orig_audit['seed']=='1e72272406bc';rows=E.excluded_rows(new['cs-related-review.json']['decisions']);assert len(rows)==571 and all(orig_audit['population'].get(k)==E.fingerprint(v)for k,v in rows.items());gone=set(orig_audit['population'])-set(rows);assert len(gone)==1;failed=[x for x in orig_audit['verdicts']if x['verdict']=='fail'];assert len(failed)==1 and gone=={failed[0]['name']}
+# Replay all227 explicitly enumerated changes against exact old/new values. No unenumerated positive edits are allowed.
+expected=copy.deepcopy(old);diff=rd(ap/'r4-bounded/bounded-source-and-new-point-field-diff.json');assert len(diff)==227;counts=collections.Counter();proofs=[]
+for d in diff:
+ ts=d['path'].split('/');fn=ts.pop(0);counts[fn]+=1
+ if ts[0]=='source_id':
+  sid='/'.join(ts[1:]);a=next(x for x in expected[fn]['decisions']if x.get('source_id')==sid);z=next(x for x in new[fn]['decisions']if x.get('source_id')==sid);assert a==d['before']and z==d['after'];assert a['name']=='CAO Rui' and a['decision']=='excluded_unresolved'and z['decision']=='accepted';expected[fn]['decisions'][expected[fn]['decisions'].index(a)]=copy.deepcopy(z);continue
+ v=expected[fn]
+ for t in ts[:-1]:v=v[int(t)]if isinstance(v,list)else v[t]
+ key=int(ts[-1])if isinstance(v,list)else ts[-1];assert v[key]==d['before'],d['path']
+ if fn=='census-overrides-school.json':
+  assert ts[-2:]==['periods','0']and d['after']is None and len(v)==1;root=expected[fn][ts[0]];assert root['periods']==[d['before']];del root['periods'];continue
+ a=copy.deepcopy(d['before']);z=copy.deepcopy(d['after']);hist=a.pop('historical_appointment');p=z.pop('dated_role_observation');assert hist['start']==hist['end']==p['date']and hist['start_quote']==hist['end_quote']==p['date_quote'];assert p['date']=='2022-06-30'and p['date_quote']=='30 June 2022'and p['kind']=='institutional_snapshot'and p['precision']=='day';assert p['date_quote']in a['quote'];
+ if a.get('kind','').startswith('historical_appointment:'):a['kind']=a['kind'].replace('historical_appointment:','dated_role_observation:',1)
+ assert a==z,d['path'];proofs.append(dict(path=d['path'],point=p));v[key]=copy.deepcopy(d['after'])
+assert dict(counts)=={'census-additions.json':74,'cs-related-hand.json':42,'cs-related-review.json':44,'census-overrides-school.json':67}
+mp=rd(ep/'old70-source-observation-period-removals-independently-approved.json');assert len(mp['results'])==70
+for d in mp['results']:
+ k=d['override_key'];assert expected['census-overrides-school.json'][k]==d['exact_frozen_full_override_preimage'];expected['census-overrides-school.json'][k]=d['exact_approved_full_override_after']
+# The single Cao physical card/hand and PI proof are the only new objects.
+ca=new['census-additions.json'][-1];ch=new['cs-related-hand.json'][-1];cp=new['pi-basis-evidence.json'][-1];assert ca['name']=='CAO Rui'and ca['aliases']==['Rui Cao']and ca['rank']=='research'and ca['title_as_listed']=='Research Assistant Professor'and ca['is_pi']is True and ca['years_listed']==[2023] and ca['departments']==['Department of Land Surveying and Geo-Informatics (LSGI)'];assert all(ca.get(k)==[]for k in ['dblp','orcid','openalex']);assert ca['pi_basis']==cp and ca['collection_person_id']in np
+for fn,obj in [('census-additions.json',ca),('cs-related-hand.json',ch),('pi-basis-evidence.json',cp)]:expected[fn].append(copy.deepcopy(obj));assert expected[fn]==new[fn],fn
+expected['cs-related-review.json']['counts']['excluded_unresolved']-=1;expected['cs-related-review.json']['counts']['accepted']+=1
+for fn in ['cs-related-review.json','census-overrides-school.json']:assert expected[fn]==new[fn],fn
+print('ALL_FROZEN_OBJECTS_571_FINGERPRINTS_227_DIFFS_70_MAP_AND_CAO_CARD_PASS',flush=True)
+assert old['census-additions.json'][:205]==new['census-additions.json'][:205]and old['cs-related-hand.json'][:1969]==new['cs-related-hand.json'][:1969]
+# Independently reopen every one of509 raw primary versions; the actual source-bank DBs are unchanged.
+packetpath=ap/'r4/whole-class-r4-original-source-packet.json.gz';assert sha(packetpath)=='5b7fa76e2ffa9498d19eb9d91dc6c93d83a3740e94b3a139cb541f0765078115';packet=rd(packetpath);dbs={};cao_raw=None
+for s in packet['all_primary_sources']:
+ loc=s.get('source_original')or dict(database=s['source_database'],table=s['source_table'],url=s['url'],sha256=s['sha256']);db=loc.get('database')or loc.get('source_database');t=loc.get('table')or loc.get('source_table');c=dbs.setdefault(db,sqlite3.connect(Path(db).as_uri()+'?mode=ro',uri=True));col='url'if t=='live'else'capture_url';row=c.execute(f'select raw_zlib from {t} where {col}=? and sha256=?',(loc['url'],loc['sha256'])).fetchone();assert row;raw=zlib.decompress(row[0]);assert hashlib.sha256(raw).hexdigest()==loc['sha256'];
+ if loc['sha256']=='83a4e9337762973314c14e0a919f1f643f56b3002530ec89a96573a8feca9b5f':cao_raw=raw
+assert len(packet['all_primary_sources'])==509 and cao_raw is not None;print('ALL509_PRIMARY_RAW_VERSIONS_REHASHED',flush=True)
+norm=lambda s:' '.join(s.split());bio=norm(subprocess.run(['pdftotext','-f','101','-l','101','-x','294','-y','0','-W','301','-H','842','-','-'],input=cao_raw,capture_output=True,check=True).stdout.decode());fore=norm(subprocess.run(['pdftotext','-f','5','-l','5','-','-'],input=cao_raw,capture_output=True,check=True).stdout.decode())
+own_cao=bio.split('Dr CAO Rui',1)[1];assert 'Research Assistant Professor'in own_cao and ch['role_quote']in own_cao
+for obj in [ch,cp,ca['sources'][0]]:
+ assert obj['quote'].startswith('Dr CAO Rui 曹瑞 博士 Teaching Areas ')and ('Teaching Areas'+norm(obj['quote']).split('Teaching Areas',1)[1])in own_cao and obj['source_role_observation_point']=='2023'and obj['role']=='Research Assistant Professor'and obj['ladder']is False and obj['observed']=='2026-12-13T07:23:17';p=obj['dated_role_observation'];assert p['date']=='2023'and p['precision']=='year'and p['date_quote']=='2023'and p['kind']=='publication'and p['date_evidence_page']==5 and norm(p['date_evidence_quote'])in fore;assert 'historical_appointment'not in obj
+assert 'March 2023'in fore and 'He has led and participated in several research grants as roles of PI and Co-I'in ch['quote']and 'Geospatial Artificial Intelligence (GeoAI)'in ch['quote'];assert cp['kind']=='own_group';print('CAO_ACTUAL_BIO101_AND_SEPARATE_FOREWORD5_POINT_PROOF_PASS',flush=True)
+# Make a wholly private verification overlay containing the exact frozen files, then run the strict readers and gates.
+def dest(n):
+ p=E.ledger_path('polyu')if n=='excluded-converted-ledger.json'else P.data(n,'polyu');assert p.is_relative_to(Path(os.environ['CS_ATLAS_CODE']));p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+for n,a in h['artifacts'].items():shutil.copy2(a['path'],dest(n))
+print('PRIVATE15_FILES_COPIED',flush=True)
+assert CS.units_current('polyu');CS.hand_evidence('polyu');CS.reviewed_pi_basis('polyu');errors,counts=E.findings('polyu',new['cs-related-review.json']['decisions']);assert not errors,errors;gates={str(i):G.evaluate('polyu',i)for i in range(3)};assert all(x['gate']=='pass'for x in gates.values()),gates
+report=dict(reviewer='codex-polyu-r4-negative-fresh-20261213',source_author_frozen_commit='efe83143a',source_input_commit=h['source_input_commit'],job=os.environ['SLURM_JOB_ID'],code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],overlay=os.environ['CS_ATLAS_CODE'],decision='PASS_BOUNDED_SOURCE_AND_POSITIVE_METADATA_RECHECK',original_population=572,seed='1e72272406bc',original_sample=orig_audit['sample'],initial49PASS1FAIL_preserved=True,only_original_failed_CAO_Rui_corrected=True,all_other571_keys_and_fingerprints_exact=True,old175native96PI_fullobjects_exact=True,old422fullphysical_objects_relations_and_works_exact=True,old205additions_and1969hand_exact=True,all1112candidates1186raw_exact=True,exact227_new_R4_field_diffs_verified=True,exact70_independently_approved_old_override_fullbeforeafter_verified=True,new_point_fields=len(proofs),actual_primary_versions_reopened=509,Cao_actual_physical_page101_qualified_role_computing_and_explicit_PI_replayed=True,Cao_heading_and_contiguous_teaching_research_bio_excerpts_verified_with_intervening_contact_header_separately=True,Cao_same_original_foreword_physical5_March2023_separate_publication_witness_replayed=True,Cao_2023_observation_not_employment_endpoints_or_current2026=True,all_global_provider_arrays_empty=True,all15_frozen_artifacts_rehashed=checks,gates=gates,no_redraw=True,no_source_science_authored_by_reviewer=True,no_canonical_writes=True)
+put(ep/'bounded-independent-recheck.json',report);put(out/'bounded-independent-recheck.json',report);print('INDEPENDENT_POLYU_BOUNDED_RECHECK_PASS',len(rows),len(nc['people']),len(proofs),flush=True)
+'''
+raise SystemExit(subprocess.run([sys.executable,'-u','-c',code],env=env).returncode)

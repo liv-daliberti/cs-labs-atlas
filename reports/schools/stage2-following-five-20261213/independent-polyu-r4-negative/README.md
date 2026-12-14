@@ -1,6 +1,6 @@
-**Result:** PolyU original572/default1e72272406bc/actual50 independent review:49PASS1FAIL(CAORui),0UNJUDGED.
-**Landed:** Not landed; report/audit only.
-**Numbers:**509actualprimaryversions,843WWW,43567distinctPUBXML,493rawAPIpages/9090exactauthorpositions independently replayed;15frozenartifacts rehashed.
+**Result:** PolyU original572/default1e72272406bc/actual50 final independent review:49PASS plus1originalFAIL independently fixed; private gates0–2PASS.
+**Landed:** Not landed; audit/report only. Source freezeefe83143a.
+**Numbers:**509actualprimaryversions and15artifacts rehashed;175native/96PI,423physical,268additions,1112candidates,1186raw;571unaffected exclusions exact.
 **Owner decisions:** None.
-**Caveats:** Bound only CAORui source record and independently recheck on unchanged original50; no redraw/native/global-provider changes. Other571fingerprints remain protected. Separate positive-only PAIR pointencoding correction is required by root and is not an additional negative failure.
-**Files:** initial-review-receipt.json;fifty-case-independent-source-verdicts.json;cao-rui-source-positive-correction-approval-unapplied.json;signed-original572-fifty-before-bounded-repair.json.
+**Caveats:** No redraw. Cao retains qualified ResearchAssistantProfessor and2023publication observation; March2023foreword is separate from his biography and is not an employment endpoint. New globalprovider arrays empty.
+**Files:** FINAL-INDEPENDENT-BOUNDED-SIGNATURE.json; bounded-independent-recheck.json; independent-final-signed-gates.json; signed-original572-fifty-before-bounded-repair.json.
