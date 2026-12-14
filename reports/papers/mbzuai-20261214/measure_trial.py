@@ -1,0 +1,94 @@
+"""Verify actual native identities, original site evidence and source conservation."""
+import gzip
+import hashlib
+import json
+import os
+import sqlite3
+import subprocess
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from bs4 import BeautifulSoup
+import atlas_paths as P
+import lab_websites as W
+from person_fetch import names_person
+from stage_audit import _fp
+from stage_gate import evaluate
+
+out = Path(os.environ['MBZUAI_REPORT'])
+pis = json.loads(P.data('pis.json', 'mbzuai').read_text())
+original_pis = json.loads((out / 'before-pis.json').read_text())
+assert len(pis) == 109 and {p['pi'] for p in pis} == {p['pi'] for p in original_pis}
+bindings = json.loads(P.data('identity-bindings-school.json', 'mbzuai').read_text())
+by_name = {p['pi']: p for p in pis}
+for pi in pis:
+    assert set(pi.get('dblp', [])) <= set(bindings[pi['pi']]['dblp']), (pi['pi'], 'unexpected global DBLP expansion')
+    assert set(pi.get('orcid', [])) <= set(bindings[pi['pi']]['orcid']), (pi['pi'], 'unexpected ORCID inheritance')
+
+
+def capture(url, sha):
+    found = []
+    for db in W.capture_stores('mbzuai'):
+        with sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True) as con:
+            for original, final, archived, content in con.execute('select url,final_url,capture_url,content from captures where sha256=? and status=200', (sha,)):
+                body = W.verified_capture_view(content, sha)
+                links = {link for u in [original, final, archived] if u for link in [W.normalized_link(u), W.capture_document_link(u)]}
+                if body is not None and W.normalized_link(url) in links:
+                    found.append(body)
+    assert found, (url, sha, 'no hash-valid original URL binding')
+    return found[0]
+
+
+register = P.data('lab-websites.json', 'mbzuai')
+doc = json.loads(register.read_text())
+before = {r['pi']: _fp(dict(url=r.get('url'), sha256=r.get('sha256'), reason=r.get('reason'), coverage=r.get('coverage'))) for r in doc['labs']}
+verified = []
+for row in doc['labs']:
+    if row.get('coverage') != 'website':
+        continue
+    body = capture(row['url'], row['sha256'])
+    aliases = by_name[row['pi']].get('names', []) + bindings[row['pi']].get('aliases', [])
+    rendered = row.get('rendered_source_review')
+    if rendered:
+        assert row['pi'] == 'Mohammad Yaqub'
+        assert rendered['method'] == 'captured_http_first_party_module_and_offline_firefox_public_UI'
+        facts = Path(rendered['source_facts_path'])
+        assert hashlib.sha256(facts.read_bytes()).hexdigest() == rendered['source_facts_sha256']
+        for source in rendered['http_originals']:
+            capture(source['url'], source['sha256'])
+        owner = rendered['owner_source']
+        module = capture(owner['url'], owner['sha256'])
+        assert owner['quote'].encode() in module and b'Mohamed bin Zayed University of Artificial Intelligence' in module
+        assert urlsplit(owner['url']).path.encode() in body
+        team = next(d for d in rendered['derived_documents'] if d['public_url'].endswith('/team'))
+        dom, visible = Path(team['dom_path']), Path(team['visible_path'])
+        assert hashlib.sha256(dom.read_bytes()).hexdigest() == team['dom_sha256']
+        assert hashlib.sha256(visible.read_bytes()).hexdigest() == team['visible_sha256']
+        assert names_person(dom.read_bytes(), row['pi'], aliases)[0]
+        assert 'Mohamed bin Zayed University of Artificial Intelligence' in BeautifulSoup(dom.read_bytes(), 'html.parser').get_text(' ', strip=True)
+        method = 'original HTTP/resource graph plus separately hashed actual public UI'
+    else:
+        assert names_person(body, row['pi'], aliases)[0], (row['pi'], 'named original owner')
+        method = 'named original HTTP body'
+    verified.append(dict(pi=row['pi'], url=row['url'], sha256=row['sha256'], verification_method=method))
+doc = W.verify_websites('mbzuai', doc)
+assert before == {r['pi']: _fp(dict(url=r.get('url'), sha256=r.get('sha256'), reason=r.get('reason'), coverage=r.get('coverage'))) for r in doc['labs']}
+assert not W.gate(doc, by_name), W.gate(doc, by_name)
+register.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+with gzip.open(P.data('lab_papers.jsonl.gz', 'mbzuai'), 'rt') as stream:
+    papers = [json.loads(line) for line in stream if line.strip()]
+with gzip.open(out / 'before-lab_papers.jsonl.gz', 'rt') as stream:
+    original_papers = [json.loads(line) for line in stream if line.strip()]
+assert all(row in papers for row in original_papers)
+students_before = json.loads((out / 'before-students.json').read_text())
+students_now = json.loads(P.data('students.json', 'mbzuai').read_text())
+assert all(row in students_now.get(pi, []) for pi, rows in students_before.items() for row in rows)
+result = dict(private=P.overlay_main() is not None, pis=len(pis), paper_links=len(papers), unique_works=len({r.get('work') or r.get('oa') for r in papers}),
+              labs_with_native_links=len({r['pi'] for r in papers}), original_rows_conserved=len(original_papers),
+              website_originals_reverified=verified, website_counts=W.counts(doc), gates={str(s): evaluate('mbzuai', s) for s in [2, 3, 4, 5]})
+prefix = os.environ.get('MBZUAI_RESULT_PREFIX', 'coherent-trial')
+(out / (prefix + '-summary.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'mbzuai', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
+if not result['private']:
+    assert all(result['gates'][str(s)]['gate'] == 'pass' and result['gates'][str(s)]['open'] == 0 for s in [2, 3, 4])
+print(json.dumps({k: result[k] for k in ['private', 'pis', 'paper_links', 'unique_works', 'labs_with_native_links', 'website_counts']}), flush=True)
