@@ -58,7 +58,7 @@ for row in facts['rows']:
     official_links = {link_key(u) for s in official for u in s['links'] if link_key(u)}
     own = [s for s in sources if s['named'] and (s in official or link_key(s['source']['url']) in official_links
            or 'mbzuai' in s['soup'].get_text(' ', strip=True).lower())]
-    profiles = []
+    profiles, per_work_leads = [], []
     for pid, person in persons.items():
         if person.get('disambiguation') or not any(name_match(form, re.sub(r'\s+\d{4}$', '', n), strict=True) for form in forms for n in person['names']):
             continue
@@ -72,13 +72,13 @@ for row in facts['rows']:
                 basis = 'literal_named_owned_dblp_link' if direct else 'exact_owned_homepage_on_original_dblp_profile'
                 evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'],
                                      quote=direct or same_home, quote_kind='literal_href' if direct else 'exact_url_binding',
-                                     name_quote_parts=source['source']['heading_quotes'], linked_url=direct or same_home))
+                                     source_heading_inventory=source['source']['heading_quotes'], linked_url=direct or same_home))
         for source in official:
             match = next((u for u in person.get('urls', []) if link_key(u) in {link_key(x) for x in source['links'] if link_key(x)}), None)
             if match:
                 basis = basis or 'exact_named_official_homepage_bridge_to_dblp_original'
                 evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'], quote=match,
-                                     quote_kind='literal_href', name_quote_parts=source['source']['heading_quotes']))
+                                     quote_kind='literal_href', source_heading_inventory=source['source']['heading_quotes']))
         if not evidence:
             for pub in person['pubs']:
                 title = norm_title(pub['title'])
@@ -88,7 +88,9 @@ for row in facts['rows']:
                 if source and title not in {p['normalized_title'] for p in title_matches}:
                     title_matches.append(dict(title=pub['title'], normalized_title=title,
                                               url=source['source']['url'], sha256=source['source']['sha256']))
-            if len(title_matches) >= 2:
+            if title_matches:
+                per_work_leads.append(dict(pid=pid, matches=title_matches, scope='Owned work leads only; no global author-profile binding.'))
+            if len(title_matches) >= 2 and (person.get('urls') or person.get('affiliations')):
                 basis = 'multiple_distinct_owned_publication_titles'
                 evidence.extend(dict(url=p['url'], sha256=p['sha256'], quote=p['title'],
                                      quote_kind='normalized_title_concordance_not_verbatim') for p in title_matches[:4])
@@ -103,7 +105,7 @@ for row in facts['rows']:
             evidence.append(dict(url=pid, sha256=original['sha256'], name_quote_parts=person['names'],
                                  affiliation_quote_parts=person.get('affiliations', []), quote_kind='literal_dblp_profile_fields'))
             profiles.append(dict(pid=pid, basis=basis, evidence=evidence, distinct_owned_title_matches=len(title_matches)))
-    decisions.append(dict(pi=name, positive_profiles=profiles, named_owned_sources=len(own)))
+    decisions.append(dict(pi=name, positive_profiles=profiles, per_work_leads=per_work_leads, named_owned_sources=len(own)))
     if len(profiles) != 1:
         pending.append(dict(pi=name, reason='no_source_binding' if not profiles else 'multiple_source_positive_profiles',
                             profiles=[p['pid'] for p in profiles], named_owned_sources=len(own)))
