@@ -37,6 +37,7 @@ for case in legacy:
  for row in case.get('approved_paired_bound_field_paths',[]):
   owner,key=parent(row['json_pointer']);assert key=='historical_appointment'and owner[key]==row['old_value'];replace(owner,case['name'],case['dated_role_observation'],row['json_pointer'])
 extra=oldmap['additional_native_positive_narration_exception'];owner,key=parent(extra['path']);assert key=='historical_appointment'and owner[key]==extra['old_value'];assert data['cs-related-review.json']['decisions'][30]['decision']=='accepted';replace(owner,extra['name'],oldmap['additional_native_hand_only_exception']['dated_role_observation'],extra['path'])
+john=rd(repo/'reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/john-c-nesbit-positive-alias-narration-exception-approval.json');owner,key=parent(john['json_pointer']);assert owner==john['exact_positive_node_preimage']and owner[key]==john['old_value'];replace(owner,john['existing_physical_name'],john['approved_dated_role_observation'],john['json_pointer'])
 newnames={c['name']for c in newmap['cases']}
 def walk(value,person,path):
  if isinstance(value,dict):
@@ -81,7 +82,7 @@ for name in files:
 for i,d in enumerate(data['cs-related-review.json']['decisions']):
  if d['decision']!='excluded_unresolved':check_point_bounds(d,'cs-related-review.json/decisions/'+str(i))
 assert not remaining,remaining
-assert len(journal)==133,len(journal)
+assert len(journal)==134,len(journal)
 for name,value in data.items():put(P.reviewed_path(name,'sfu',code=repo),value)
 put(report/'exact-positive-point-application.json',dict(author='codex-stage2-five-20261212',status='AUTHOR_CORRECTION_REQUIRES_INDEPENDENT_BOUNDED_RECHECK',old13_explicit_exception_map=str(ind/'legacy13-source-bound-observation-exception-map.json'),old13_map_sha256=hashlib.sha256((ind/'legacy13-source-bound-observation-exception-map.json').read_bytes()).hexdigest(),native_Stephen_PI_basis_verbatim=True,old45_differences_exactly_thirteen_approved_persons=changed_old,all185_negative_fingerprints_and_original_sample_verbatim=True,negative_fingerprints=original_pop,source_mode_normalizations_explicitly_reported=True,changes=journal,employment_intervals_inferred=False))
 print('SFU_POINT_AUTHOR',len(journal),'old_person_exceptions',len(changed_old),'negative185unchanged',flush=True)
