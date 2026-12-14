@@ -1,5 +1,6 @@
 """Install pinned inputs and retained bibliography metadata into a private trial."""
 import gzip
+import hashlib
 import json
 import os
 import shutil
@@ -10,6 +11,8 @@ import atlas_paths as P
 private = Path(os.environ['CISPA_PRIVATE_ROOT']).resolve()
 out = Path(os.environ['CISPA_REPORT'])
 inputs = Path(os.environ['CISPA_INPUTS_ROOT'])
+for name, digest in json.loads((inputs / 'MANIFEST.json').read_text()).items():
+    assert hashlib.sha256((inputs / name).read_bytes()).hexdigest() == digest, name
 snapshot = Path(os.environ['CS_ATLAS_SNAPSHOT'])
 for src in (snapshot / P.reviewed_rel('cispa', '')).glob('*.json'):
     dst = P.school_part('cispa', 'reviewed') / src.name
