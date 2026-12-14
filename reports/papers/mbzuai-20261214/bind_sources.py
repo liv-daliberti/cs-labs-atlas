@@ -71,14 +71,19 @@ for row in facts['rows']:
             if direct or same_home:
                 basis = 'literal_named_owned_dblp_link' if direct else 'exact_owned_homepage_on_original_dblp_profile'
                 evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'],
-                                     quote=direct or same_home, quote_kind='literal_href' if direct else 'exact_url_binding',
-                                     source_heading_inventory=source['source']['heading_quotes'], linked_url=direct or same_home))
+                                     quote=direct or source['source']['url'], quote_kind='literal_href' if direct else 'observed_original_source_url',
+                                     source_heading_inventory=source['source']['heading_quotes'], linked_url=direct or same_home,
+                                     matched_dblp_url=same_home,
+                                     normalization_policy='HTTP/HTTPS carrier and terminal slash only; host, path and query otherwise unchanged.'))
         for source in official:
             match = next((u for u in person.get('urls', []) if link_key(u) in {link_key(x) for x in source['links'] if link_key(x)}), None)
             if match:
                 basis = basis or 'exact_named_official_homepage_bridge_to_dblp_original'
-                evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'], quote=match,
-                                     quote_kind='literal_href', source_heading_inventory=source['source']['heading_quotes']))
+                actual_href = next(u for u in source['links'] if link_key(u) == link_key(match))
+                evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'], quote=actual_href,
+                                     quote_kind='literal_href', matched_dblp_url=match,
+                                     normalization_policy='HTTP/HTTPS carrier and terminal slash only; host, path and query otherwise unchanged.',
+                                     source_heading_inventory=source['source']['heading_quotes']))
         if not evidence:
             for pub in person['pubs']:
                 title = norm_title(pub['title'])
@@ -116,6 +121,9 @@ for row in facts['rows']:
     orcids = person.get('orcid', []) if len(person.get('orcid', [])) == 1 else []
     bindings[name] = dict(dblp=[chosen['pid']], orcid=orcids, aliases=aliases.get(name, {}).get('aliases', []),
                           reviewed_by='codex-mbzuai-1214', reviewed_on='2026-12-14',
+                          dblp_orcid_review=dict(allowed=orcids,
+                                                 why='Inherit only individually reviewed identifiers from this exact selected-person original; multiple auxiliary identifiers remain held.',
+                                                 evidence=[dict(orcid=o, url=chosen['pid'], sha256=originals[chosen['pid']]['sha256'], quote=o) for o in orcids]),
                           dblp_identity_review=dict(decision=chosen['basis'], evidence=chosen['evidence'],
                                                     held_auxiliary_orcids=person.get('orcid', []) if not orcids else [],
                                                     why='Named original identifiers, exact owned URL bridges, school-qualified originals or distinct credited titles establish global identity. MBZUAI affiliation and dates require separate evidence.'))
