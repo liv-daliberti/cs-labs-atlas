@@ -977,7 +977,7 @@ def attach_stored_captures(school, doc):
 
 LAB_WORDS = re.compile(r'\b(lab|labs|laboratory|group|research group|team|centre|center|institute|institut|chair|professorship|lehrstuhl|seminar)\b', re.I)
 PERSONAL_PATH = re.compile(r'/(?:~|people/(?!index\.|$)[^/]|person/|persons/|personal/|profile|staff/|bio\b)', re.I)   # /people/ alone is a group's members page; /people/<slug> is a person's page
-GENERIC_HOST_LABELS = {'www', 'people', 'pages', 'web', 'sites', 'home', 'en', 'de'}
+GENERIC_HOST_LABELS = {'www', 'people', 'pages', 'web', 'sites', 'home', 'faculty', 'voices', 'en', 'de'}
 
 
 def site_kind(url, text='', domains=(), dept_hosts=(), lists_members=False):
