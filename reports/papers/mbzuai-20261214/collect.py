@@ -82,6 +82,7 @@ def collect_dblp():
     def targets(school):
         pids, names = old_targets(school)
         names.update(D.base(n) for v in ALIASES.values() for n in v['aliases'])
+        pids.update(pid for v in ALIASES.values() for pid in v.get('pids', []))
         return pids, names
     D.source_targets = targets
     signature = OUT / 'dblp-targets.sha256'
