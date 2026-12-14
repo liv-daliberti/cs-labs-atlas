@@ -84,6 +84,35 @@ def test_role_point_cannot_hide_employment_bounds_in_an_unrecognized_field():
         R.validate(value)
 
 
+def test_publication_point_can_use_a_separate_page_of_the_exact_same_original():
+    value = entry('2023', '2023')
+    value['quote'] = 'Faculty Example Research Assistant Professor.'
+    value['dated_role_observation'].update(kind='publication', date_evidence_quote='Published March 2023',
+                                          date_evidence_page=1)
+    original = 'Published March 2023\fFaculty Example Research Assistant Professor.'
+    assert R.validate(value, original_texts=[original])['date'] == '2023'
+
+
+def test_date_witness_cannot_be_borrowed_from_a_different_document_or_page():
+    value = entry('2023', '2023')
+    value['dated_role_observation'].update(kind='publication', date_evidence_quote='Published March 2023',
+                                          date_evidence_page=2)
+    with pytest.raises(SystemExit, match='absent'):
+        R.validate(value, original_texts=['Published March 2023\fFaculty biography.'])
+    value['dated_role_observation']['date_evidence_page'] = 1
+    with pytest.raises(SystemExit, match='absent'):
+        R.validate(value, original_texts=['Different source, published 2022.'])
+    with pytest.raises(SystemExit, match='same-source original'):
+        R.validate(value)
+
+
+def test_explicit_employment_start_cannot_borrow_another_persons_same_document_date():
+    value = entry('2023', '2023')
+    value['dated_role_observation'].update(kind='explicit_role_start', date_evidence_quote='Another person joined in 2023')
+    with pytest.raises(SystemExit, match='own role quote'):
+        R.validate(value, original_texts=['Another person joined in 2023'])
+
+
 def hand_source(text):
     raw = ('<html><body><p>' + text + '</p></body></html>').encode()
     sha = hashlib.sha256(raw).hexdigest()

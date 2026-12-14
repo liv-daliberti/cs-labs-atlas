@@ -23,11 +23,12 @@ def _literal_date(text):
     return None
 
 
-def validate(entry):
+def validate(entry, *, original_texts=None):
     """Check a reviewed publication/snapshot/start witness without an interval.
 
     The ordinary hand reader separately verifies the entire role quote against
-    original bytes. Its date witness must occur literally in that same quote.
+    original bytes. Publication/snapshot dates can be elsewhere in that same
+    hash-verified document; an explicit employment-start witness stays local.
     Source authors still judge whether that dated source asserts this role.
     """
     proof = entry.get('dated_role_observation')
@@ -37,7 +38,8 @@ def validate(entry):
     def fail(reason):
         raise SystemExit(f"{entry.get('name', 'faculty')}: dated role observation {reason}")
 
-    if (not isinstance(proof, dict) or set(proof) - {'date', 'date_quote', 'kind', 'precision'}
+    if (not isinstance(proof, dict) or set(proof) - {
+            'date', 'date_quote', 'kind', 'precision', 'date_evidence_quote', 'date_evidence_page'}
             or entry.get('historical_appointment')
             or entry.get('dated_listing') or entry.get('dated_roster')
             or any(k in proof for k in ('start', 'end', 'start_quote', 'end_quote'))):
@@ -61,6 +63,23 @@ def validate(entry):
     if entry.get('source_role_observation_point', point) != point:
         fail('conflicts with its recorded role point')
     quote = ' '.join((entry.get('quote') or '').split())
+    separate = proof.get('date_evidence_quote')
+    page = proof.get('date_evidence_page')
+    if separate is not None:
+        if proof['kind'] == 'explicit_role_start':
+            fail('an employment-start witness must stay in this person\'s own role quote')
+        if not isinstance(separate, str) or not separate.strip() or not original_texts:
+            fail('a separate date witness needs the verified same-source original')
+        if page is not None and (type(page) is not int or page < 1):
+            fail('date page must be a positive physical page number')
+        quote = ' '.join(separate.split())
+        texts = original_texts
+        if page is not None:
+            texts = [text.split('\f')[page - 1] for text in texts if len(text.split('\f')) >= page]
+        if not any(quote in ' '.join(text.split()) for text in texts):
+            fail('separate date witness is absent from that original source/page')
+    elif page is not None:
+        fail('a date page needs its literal date witness')
     literal = ' '.join(literal.split())
     # A real raised PDF footnote is separated by the hand reader's explicitly
     # selected glyph mode; an ordinary fifth year digit is never accepted.

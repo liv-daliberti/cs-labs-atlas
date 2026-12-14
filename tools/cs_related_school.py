@@ -1373,7 +1373,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
             raise SystemExit(f"{label}: the quote of {e['name']} is not in the stored page {e['sha256'][:12]} (re-run `profile`)")
         historical = historical_appointment(key, e)
         from role_observations import validate as role_observation
-        role_point = role_observation(e)
+        role_point = role_observation(e, original_texts=texts)
         dated = None
         if e.get('dated_listing') is not None:
             raw = (pdf_by_sha.get(e['sha256']) or {}).get(e['url'])
