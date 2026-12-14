@@ -1925,7 +1925,13 @@ def discover_lab(kit, school, p, ctx, full=True, history=False, first_stop=True)
                 base = link_base(r, lu)
                 for href, txt in site_links(kit, r, base):
                     if txt and len(txt) < 60 and any(kit.names.match_one(txt, n) for n in names_) and not social(href):
-                        profiles.append(unwayback(href))
+                        target = unwayback(href)
+                        if website_candidate(target, dom):
+                            add('department_listing_link', target, 'listed', anchor=txt[:80], on=lu,
+                                sha256=r.get('sha256'), capture_url=r.get('capture_url'))
+                            cand(target, 'department_listing_link')
+                        else:
+                            profiles.append(target)
                     elif profile_slug_hit(href, names_) and not social(href):
                         # R-LAB-01 (2026-11-05): a directory card whose link text is 'Learn more about <name>' (ECE) matches no name, but its path ends in the PI's name slug
                         profiles.append(unwayback(href))

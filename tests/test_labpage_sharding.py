@@ -264,3 +264,28 @@ def test_a_registered_blog_section_gives_way_to_the_profile_linked_site_root(new
     row['listings'] = [dict(url='https://www.newu.edu/people/wilson', year=2024)]
     rec = L.discover_lab(FakeKit(pages), newu, row, ctx, first_stop=True)
     assert rec['chosen']['lab_site'].rstrip('/') == 'https://wilsonlab.github.io', rec['chosen']
+
+
+def test_named_directory_link_to_personal_homepage_is_discovered_without_a_second_profile(newu, monkeypatch):
+    monkeypatch.setitem(L.SCHOOLS, 'newu', dict(L.SCHOOLS['newu'], domain='newu\\.edu'))
+    roster = 'https://cs.newu.edu/faculty/'
+    home = 'https://people.cs.newu.edu/~aw/'
+    pages = {roster: b'<html><a href="https://people.cs.newu.edu/~aw/">Ashia Wilson</a></html>', home: PAGE}
+    row = pi_row()
+    row['listings'] = [dict(url=roster, year=2026)]
+    rec = L.discover_lab(FakeKit(pages), newu, row, ctx_for(), first_stop=True)
+    assert rec['chosen']['lab_site'] == home
+    assert any(c['source'] == 'department_listing_link' and c['url'] == home
+               and c['on'] == roster and c['sha256'] == 'a' * 64 for c in rec['checks'])
+
+
+def test_named_directory_profile_link_still_requires_a_separate_homepage(newu, monkeypatch):
+    monkeypatch.setitem(L.SCHOOLS, 'newu', dict(L.SCHOOLS['newu'], domain='newu\\.edu'))
+    roster = 'https://cs.newu.edu/faculty/'
+    profile = 'https://cs.newu.edu/people/wilson'
+    pages = {roster: b'<html><a href="https://cs.newu.edu/people/wilson">Ashia Wilson</a></html>', profile: PAGE}
+    row = pi_row()
+    row['listings'] = [dict(url=roster, year=2026)]
+    rec = L.discover_lab(FakeKit(pages), newu, row, ctx_for(), first_stop=True)
+    assert rec['chosen']['lab_site'] is None
+    assert any(c['source'] == 'school_profile' and c['url'] == profile for c in rec['checks'])
