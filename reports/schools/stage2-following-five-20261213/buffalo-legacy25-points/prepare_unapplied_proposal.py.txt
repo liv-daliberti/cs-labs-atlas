@@ -1,0 +1,25 @@
+import copy,hashlib,json
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E,role_observations as R
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213');out=Path(__file__).parent;ep=repo/'reports/schools/stage2-following-five-20261213/buffalo-legacy25-points';ep.mkdir(exist_ok=True);rd=lambda p:json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();files={n:P.reviewed_path(n,'buffalo',code=repo)for n in ['census-additions.json','cs-related-hand.json','census-overrides-school.json','cs-related-review.json']};data={n:rd(p)for n,p in files.items()};old25=data['census-additions.json'][:25];names={x['name']for x in old25};hand=data['cs-related-hand.json'];witness={(e['url'],e['sha256'],e['historical_appointment']['start']):e for e in hand if e['name']in names and e.get('historical_appointment')};assert len(witness)==14;changes=[]
+def proposed(n,pointer,e,person):
+ h=e.get('historical_appointment');assert h and h['start']==h['end'];w=witness[e['url'],e['sha256'],h['start']];literal=w['historical_appointment'].get('start_quote',h['start']);proof=dict(date=h['start'],date_quote=literal,kind='publication');after={k:copy.deepcopy(v)for k,v in e.items()if k!='historical_appointment'};after['dated_role_observation']=proof
+ if n=='census-additions.json'and'/sources/'in pointer and str(after.get('kind','')).startswith('historical_appointment:'):after['kind']='dated_role_observation:'+after['kind'].split(':',1)[1]
+ R.validate(dict(after,name=person));changes.append(dict(file=n,json_pointer=pointer,person_name=person,exact_before=copy.deepcopy(e),proposed_after=after,proposal_only_not_independently_approved=True,proposed_literal_date_witness=proof,source=dict(url=e['url'],sha256=e['sha256'],observed=e.get('observed')),source_kind_requires_independent_actual_context_review=True))
+for i,a in enumerate(old25):
+ for j,s in enumerate(a.get('sources')or[]):
+  if s.get('historical_appointment'):proposed('census-additions.json',f'/{i}/sources/{j}',s,a['name'])
+ if(a.get('pi_basis')or{}).get('historical_appointment'):proposed('census-additions.json',f'/{i}/pi_basis',a['pi_basis'],a['name'])
+for i,e in enumerate(hand):
+ if e['name']in names and e.get('historical_appointment'):proposed('cs-related-hand.json',f'/{i}',e,e['name'])
+for name in names:
+ before=data['census-overrides-school.json'].get(name)or{};periods=before.get('periods')or[]
+ if periods:
+  assert len(periods)==1 and periods[0]['start']==periods[0]['end'];after={k:copy.deepcopy(v)for k,v in before.items()if k!='periods'};changes.append(dict(file='census-overrides-school.json',json_pointer='/'+name.replace('~','~0').replace('/','~1'),person_name=name,exact_before=copy.deepcopy(before),proposed_after=after,proposal_only_not_independently_approved=True,proposed_operation='Remove only the artificial source-observation period wrapper; preserve parent key and all other fields.'))
+for i,d in enumerate(data['cs-related-review.json']['decisions']):
+ if d['decision']not in ['accepted','census_alias']:continue
+ for j,e in enumerate(d.get('faculty_evidence')or[]):
+  if e.get('name')in names and e.get('historical_appointment'):proposed('cs-related-review.json',f'/decisions/{i}/faculty_evidence/{j}',e,e['name'])
+assert len(changes)==85;rows=E.excluded_rows(data['cs-related-review.json']['decisions']);assert len(rows)==184;ap=P.reviewed_path('excluded-unresolved-audit.json','buffalo',code=repo);a=rd(ap);assert a['seed']=='fb0139c8000c'and len(a['population'])==186 and len(a['sample'])==50 and a['reviewer'];assert sha(ap)=='2ec848390dc6c4b05f470d836d57df08442c4f248ef0414ac2ff1e0c9184f5fb'
+put(ep/'proposed-metadata-field-map-unapplied.json',dict(kind='SOURCE AUTHOR PROPOSAL ONLY; NO SCIENTIFIC INPUT MUTATION',author='codex-buffalo-legacy25-metadata-author-20261214',source_science_freeze='47f0e98e2',independent_original50_signature='ccc8c0c0a',source_branch_with_signature='ac2115f9b',input_hashes={n:sha(p)for n,p in files.items()},original_signed_audit_sha256=sha(ap),current184_negative_fingerprint_map={k:E.fingerprint(d)for k,d in rows.items()},proposed_operation_count=85,counts=dict(addition_entry_metadata=28,hand_entry_metadata=14,override_singleton_period_removals=25,positive_review_evidence_metadata=18),changes=changes,limits='No application before the independent reviewer signs exact before/after field exceptions and judges actual source-date kind. Do not touch184negative contexts/fingerprints, original186/default50/signature, native204/144 objects, PI eligibility, ranks, role dates, IDs/global arrays, collection people/relations, raw rows or coverage counts. Negative historical snapshot dictionaries are immutable nonoperative audit context.'))
+(ep/'prepare_unapplied_proposal.py.txt').write_bytes(Path(__file__).read_bytes());print('UNAPPLIED_METADATA_PROPOSAL',85,sha(ep/'proposed-metadata-field-map-unapplied.json'))

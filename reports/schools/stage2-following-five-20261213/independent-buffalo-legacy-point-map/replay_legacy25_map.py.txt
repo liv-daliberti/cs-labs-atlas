@@ -1,0 +1,53 @@
+import collections,gzip,hashlib,json,os,pathlib,sqlite3,subprocess,tempfile,zlib
+import cs_related_school as CS,excluded_audit as E
+from bs4 import BeautifulSoup
+W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213');B=pathlib.Path(__file__).parent;root=B.parent;read=lambda p:json.loads(pathlib.Path(p).read_text());sha=lambda b:hashlib.sha256(b).hexdigest();norm=lambda s:' '.join(s.split());ip=root/'buffalo-r4-bounded-author/legacy25-point-encoding-inventory-unapplied.json';assert sha(ip.read_bytes())=='22dacea13de40df846a8e2405f387f32addd3ef5dd24bc4b0fdfc2140208c5e6';I=read(ip);H=read(W/'reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-review-handoff.json');dbpath=pathlib.Path(H['private_validation']['sealed_originals']['path']);assert sha(dbpath.read_bytes())=='8b6deb5e6917989a1326fcd8d270a7f47154a20b7d91211b9ab447313c354af2'
+files={n:read(W/'hierarchy/buffalo/reviewed'/n)for n in ['census-additions.json','cs-related-hand.json','census-overrides-school.json','cs-related-review.json']}
+for name,digest in I['protected_file_hashes'].items():assert sha((W/'hierarchy/buffalo/reviewed'/name).read_bytes())==digest
+periods={r['name']:r for r in I['override_periods']};hand={r['name']:r for r in I['hand_fields']};cases=[];negative_copies=[];texts={};sealed=[]
+def at(pointer):
+ tokens=pointer.strip('/').split('/');owner=files[tokens[0]]
+ for t in tokens[1:]:owner=owner[int(t)]if isinstance(owner,list)else owner[t]
+ return owner
+def source(node):
+ key=node['url'],node['sha256']
+ if key in texts:return texts[key]
+ r=db.execute('select raw_zlib,status from live where url=? and sha256=?',key).fetchone()or db.execute('select raw_zlib,http_status as status from captures where capture_url=? and sha256=?',key).fetchone();assert r and r['status']==200,key;raw=zlib.decompress(r['raw_zlib']);assert sha(raw)==key[1]
+ if raw.startswith(b'%PDF'):
+  result=subprocess.run(['pdftotext','-raw','-','-'],input=raw,capture_output=True,check=True);ts=[result.stdout.decode('utf8','replace')]
+  ts.append(CS.pdf_superscript_text(raw))
+ else:ts=[BeautifulSoup(raw,'html.parser').get_text(' ',strip=True),CS.W.flat(CS.W.extract.blocks(raw,'text/html',key[0]))]
+ texts[key]=[norm(t)for t in ts];sealed.append(dict(url=key[0],sha256=key[1],status=200,actual_raw_reopened=True));return texts[key]
+with sqlite3.connect(dbpath.as_uri()+'?mode=ro',uri=True)as db:
+ db.row_factory=sqlite3.Row
+ for index,addition in enumerate(files['census-additions.json'][:25]):
+  name=addition['name'];assert name in periods;per=periods[name];oldperiod=at(per['json_pointer']);assert oldperiod==per['exact_value'] and oldperiod['start']==oldperiod['end'];p=oldperiod['start'];ev=oldperiod['evidence'][0];ts=source(ev);assert any(norm(ev['quote'])in t for t in ts),(name,'period role quote');case=dict(name=name,original_addition_index=index,physical_CID=addition['collection_person_id'],rank_preserved=addition['rank'],years_preserved=addition['years_listed'],current_qualified_observation_preserved=addition.get('current_qualified_observation'),approved_point_period_removals=[dict(json_pointer=per['json_pointer'],old_value=oldperiod,approved_operation='Remove only this artificial singleton observation-period override; retain role/date evidence in positive sources. No employment interval established.')],approved_paired_bound_field_paths=[],source_mode_normalizations=[],actual_source=dict(url=ev['url'],sha256=ev['sha256'],observed=ev.get('observed'),role_quote=ev['quote'],actual_bytes_and_role_quote_verified=True),scope='Metadata representation only. No PI/native/global-ID/research-scope/negative/sample changes.')
+  if name in hand:
+   hr=hand[name];hn=at(hr['json_pointer'].rsplit('/',1)[0]);h=hr['exact_value'];literal=h['start_quote'];point=h['start'];kind='explicit_role_start'if name=='Le Wang'else'institutional_snapshot'if name=='Tarunraj Singh'else'publication';proof=dict(date=point,date_quote=literal,precision={4:'year',7:'month',10:'day'}[len(point)],kind=kind);actual=source(hn);assert any(norm(hn['quote'])in t for t in actual),(name,'hand role quote');assert any(norm(literal)in t for t in actual),(name,'date witness');case['dated_role_observation']=proof;case['actual_source'].update(role_quote=hn['quote'],date_quote=literal,actual_bytes_and_literal_date_verified=True)
+   for row in I['addition_fields']+I['hand_fields']:
+    if row['name']!=name:continue
+    pointer=row['json_pointer'];node=at(pointer.rsplit('/',1)[0]);assert node['historical_appointment']==row['exact_value'];case['approved_paired_bound_field_paths'].append(dict(json_pointer=pointer,old_value=row['exact_value'],approved_operation='Replace this artificial paired bound with this exact typed source-role observation; retain every existing role quote, timestamp and qualifier.'))
+    if str(node.get('kind','')).startswith('historical_appointment:'):case['source_mode_normalizations'].append(dict(json_pointer=pointer.rsplit('/',1)[0]+'/kind',old_value=node['kind'],new_value='unit_listing:'+node['kind'].split(':',1)[1]))
+   # Corresponding positive evidence is explicitly covered; immutable negative copies are excluded.
+   for j,decision in enumerate(files['cs-related-review.json']['decisions']):
+    if decision.get('census_name',decision.get('name'))!=name:continue
+    def walk(v,path):
+     if isinstance(v,dict):
+      if 'historical_appointment'in v:
+       row=dict(json_pointer='/cs-related-review.json/decisions/'+str(j)+path+'/historical_appointment',old_value=v['historical_appointment'])
+       if decision['decision']=='excluded_unresolved':negative_copies.append(dict(name=name,**row,protected_negative_name=decision['name'],protected_fingerprint=E.fingerprint(decision),operation='DO NOT EDIT: retained signed exclusion history; active physical evidence is separate.'))
+       else:
+        assert v['historical_appointment']['start']==v['historical_appointment']['end']==point;assert any(norm(v['quote'])in t for t in source(v)),(name,'positive role quote');case['approved_paired_bound_field_paths'].append(dict(**row,approved_operation='Same independently verified positive source-role/date narration only; no decision or eligibility change.'))
+      for k,c in v.items():walk(c,path+'/'+k)
+     elif isinstance(v,list):
+      for n,c in enumerate(v):walk(c,path+'/'+str(n))
+    walk(decision,'')
+   if name=='Le Wang':case['literal_start_witness_preserved']='2016 - present Professor is an actual role start; do not invent a2016 end or extend current rank beyond source.'
+   if name=='Minghui Zheng':case['date_semantics']='Jan8,2024 is the literal ASME newsletter publication date. The biography says currently Buffalo Associate Professor; this is not an employment-end witness. Current Texas A&M is separately preserved. No explicit_role_end is required for this exact source point.'
+   if name=='Tarunraj Singh':case['date_semantics']='2021 refers to the explicitly labelled DSCD2021 award/biographical section in the retained meeting compilation, not the overall2022 compilation publication date.'
+  else:case['dated_role_observation']=None;case['date_semantics']='Current personally owned role observation recorded at actual retrieval point; remove only the artificial interval, retain existing source_role_observation_point and capture provenance. Do not invent a literal publication date.'
+  cases.append(case)
+assert len(cases)==25 and sum(len(c['approved_paired_bound_field_paths'])for c in cases)==60 and sum(len(c['source_mode_normalizations'])for c in cases)==14 and len(negative_copies)==6
+review=files['cs-related-review.json'];pop={k:E.fingerprint(v)for k,v in E.excluded_rows(review['decisions']).items()};assert len(pop)==184
+result=dict(status='INDEPENDENT_EXACT_SOURCE_BOUND_METADATA_EXCEPTION_MAP_REQUIRES_AUTHOR_APPLICATION_AND_FINAL_RECHECK',reviewer='codex-fresh-reviewer-20261213',job=os.environ['SLURM_JOB_ID'],source_freeze='47f0e98e2',independent_signed_audit_commit='ccc8c0c0a',inventory_sha256=sha(ip.read_bytes()),protected_file_hashes=I['protected_file_hashes'],exception_count=25,paired_fields_approved=60,paired_fields_breakdown=dict(additions=28,hand=14,positive_faculty_evidence=18),source_kind_normalizations=14,artificial_singleton_period_removals=25,cases=cases,protected_negative_copies_not_approved_for_change=negative_copies,current184_negative_fingerprints=pop,actual_source_originals=sealed,requirements=['Source author applies only exact positive metadata operations; no native204/fullobject/PIbasis changes.','Original186/defaultfb0139c8000c/actual50 signed48PASS2FAILfixed audit remains byte-exact.','All184 exclusion fingerprints remain exact, including six historical nested source-admission copies.','New Samuel and Ionita physical additions and all old collection physical fullobjects/relations/candidates/raw protected.','A coherent frozen source handoff and fresh independent bounded recheck are required after application.'],no_scientific_or_exclusion_inputs_authored_by_reviewer=True,canonical_mutations=False,network_requests=0)
+(B/'legacy25-source-bound-observation-exception-map.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('BUFFALO LEGACY EXACT MAP RAW REPLAY READY',25,60,14,25,'protected negatives',6,flush=True)

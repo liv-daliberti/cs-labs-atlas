@@ -1,0 +1,35 @@
+import copy,gzip,hashlib,json,shutil
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E,role_observations as R
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213');out=Path(__file__).parent;ep=repo/'reports/schools/stage2-following-five-20261213/buffalo-legacy25-points';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+report='reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-map/legacy25-source-bound-observation-exception-map.json';ap=rd(repo/report);assert ap['status'].startswith('INDEPENDENT_EXACT_SOURCE_BOUND_METADATA_EXCEPTION_MAP')and ap['reviewer']!='codex-buffalo-legacy25-metadata-author-20261214';assert ap['exception_count']==25 and ap['paired_fields_approved']==60 and ap['source_kind_normalizations']==14 and ap['artificial_singleton_period_removals']==25
+files={n:P.reviewed_path(n,'buffalo',code=repo)for n in ['census-additions.json','cs-related-hand.json','census-overrides-school.json','cs-related-review.json']};before={n:rd(p)for n,p in files.items()};after=copy.deepcopy(before)
+for n,h in ap['protected_file_hashes'].items():assert sha(files[n])==h,n
+for n,p in files.items():
+ b=out/'baseline'/n;b.parent.mkdir(exist_ok=True)
+ if not b.exists():shutil.copy2(p,b)
+ else:assert b.read_bytes()==p.read_bytes()
+apath=P.reviewed_path('excluded-unresolved-audit.json','buffalo',code=repo);audit_bytes=apath.read_bytes();assert hashlib.sha256(audit_bytes).hexdigest()=='2ec848390dc6c4b05f470d836d57df08442c4f248ef0414ac2ff1e0c9184f5fb';oldrows=E.excluded_rows(before['cs-related-review.json']['decisions']);assert {k:E.fingerprint(d)for k,d in oldrows.items()}==ap['current184_negative_fingerprints']
+def parts(pointer):return[t.replace('~1','/').replace('~0','~')for t in pointer.split('/')[1:]]
+def parent(data,pointer):
+ ts=parts(pointer);n=ts.pop(0);assert n in data;v=data[n]
+ for t in ts[:-1]:v=v[int(t)]if isinstance(v,list)else v[t]
+ return n,v,int(ts[-1])if isinstance(v,list)else ts[-1]
+def get(data,pointer):
+ _,v,k=parent(data,pointer);return v[k]
+changes=[]
+for case in ap['cases']:
+ name=case['name'];proof=case['dated_role_observation']
+ for op in case['approved_paired_bound_field_paths']:
+  ptr=op['json_pointer'];assert get(after,ptr)==op['old_value'];n,v,k=parent(after,ptr);assert k=='historical_appointment'and isinstance(v,dict);old=copy.deepcopy(v);del v[k];assert not v.get('dated_role_observation');v['dated_role_observation']=copy.deepcopy(proof);assert proof and R.validate(dict(v,name=name))==proof;assert all(v.get(f)==old.get(f)for f in old if f!='historical_appointment');changes.append(dict(operation='paired_field_to_exact_typed_observation',json_pointer=ptr,person=name,before=old,after=copy.deepcopy(v)))
+ for op in case['source_mode_normalizations']:
+  ptr=op['json_pointer'];assert get(after,ptr)==op['old_value'];n,v,k=parent(after,ptr);assert n=='census-additions.json'and k=='kind'and op['new_value'].startswith('unit_listing:')and op['old_value'].startswith('historical_appointment:');v[k]=op['new_value'];changes.append(dict(operation='source_mode_normalization',json_pointer=ptr,before=op['old_value'],after=op['new_value']))
+ for op in case['approved_point_period_removals']:
+  ptr=op['json_pointer'];assert get(after,ptr)==op['old_value'];n,v,k=parent(after,ptr);assert n=='census-overrides-school.json'and isinstance(v,list)and len(v)==1 and k==0;old=copy.deepcopy(v[0]);assert old['start']==old['end'];v.pop(0);ownerptr='/'.join(ptr.split('/')[:-2]);owner=get(after,ownerptr);assert owner['periods']==[];del owner['periods'];changes.append(dict(operation='remove_exact_artificial_observation_period',json_pointer=ptr,before=old,after=None))
+assert len(changes)==99
+for keep in ap['protected_negative_copies_not_approved_for_change']:assert get(before,keep['json_pointer'])==keep['old_value']and get(after,keep['json_pointer'])==keep['old_value']
+now=E.excluded_rows(after['cs-related-review.json']['decisions']);assert len(now)==184 and {k:E.fingerprint(d)for k,d in now.items()}==ap['current184_negative_fingerprints'];assert before['census-additions.json'][25:]==after['census-additions.json'][25:];assert all(x['is_pi']==y['is_pi']and x['rank']==y['rank']and x['name']==y['name']and x.get('aliases')==y.get('aliases')and x.get('collection_person_id')==y.get('collection_person_id')and all(x.get(k)==y.get(k)for k in ['dblp','orcid','openalex','departments','years_listed'])for x,y in zip(before['census-additions.json'],after['census-additions.json']))
+for n,v in after.items():put(files[n],v)
+assert apath.read_bytes()==audit_bytes
+put(ep/'approved-map-application.json',dict(author='codex-buffalo-legacy25-metadata-author-20261214',independent_map=report,independent_map_sha256=sha(repo/report),science_before='47f0e98e2',independent_signed_audit_commit='ccc8c0c0a',signed_audit_sha256=hashlib.sha256(audit_bytes).hexdigest(),operation_count=99,paired_bound_fields_replaced=60,source_mode_normalizations=14,artificial_period_removals=25,exact_source_approved_changes=changes,other184_negative_fingerprints_verbatim=True,six_negative_historical_copies_verbatim=True,Samuel_and_Ionita_full_addition_objects_verbatim=True,no_PI_eligibility_rank_role_ID_or_coverage_changes=True,no_redraw=True,independent_post_application_recheck_required=True))
+(ep/'apply_approved_map.py.txt').write_bytes(Path(__file__).read_bytes());print('APPLIED_ONLY_SOURCE_APPROVED_METADATA',60,14,25,'negative184 exact','signed audit exact')
