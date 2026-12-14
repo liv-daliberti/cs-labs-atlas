@@ -1,0 +1,37 @@
+{
+  "status": "AUTHOR_CODE_HANDOFF_PENDING_INDEPENDENT_CODE_APPROVAL_AND_NORMAL_FULLSUITE",
+  "logical_patch_commit": "50e01237d1f9a78ec965ddbb1c31146effb82e4a",
+  "scope": [
+    "tools/research_group_leadership.py",
+    "tools/cs_related_school.py",
+    "tests/test_research_group_leadership.py",
+    "tests/fixtures/tudarmstadt-research-leadership/kundel.json",
+    "tests/fixtures/tudarmstadt-research-leadership/loukrezis.json",
+    "tests/fixtures/tudarmstadt-research-leadership/witnesses.json"
+  ],
+  "file_sha256": {
+    "tools/research_group_leadership.py": "e2e3df66eba0d5610eed44851ed3dde03ef7ab16859d3ce582622b8c22c3bf8d",
+    "tools/cs_related_school.py": "c1780f642504278fcb82ca391c3731bbd569417049240f4545ac1f5eb3e0b89b",
+    "tests/test_research_group_leadership.py": "17e0111f469469f6ca8816d8580f82eb45d7a0aeb2259f6e757899b69dfea760",
+    "tests/fixtures/tudarmstadt-research-leadership/kundel.json": "4f5c297241053ffe2a56333ba5ea5cbadb30839388af0f5b69e0a4a1566bf63a",
+    "tests/fixtures/tudarmstadt-research-leadership/loukrezis.json": "2e7f7484dc5f7516e7353b4cb4c194e6550d36acea00fd8154bbe36cb29a0606",
+    "tests/fixtures/tudarmstadt-research-leadership/witnesses.json": "0d1e28f5991ebae0783c0f618c723e8e2f4d20cab744808c86b6a25adfe30b91"
+  },
+  "actual_two_source_fact_approval": "/n/fs/resemble/homogenizing-science/scratch/five-s2-two-s3-20261214/ubc-tud/tudarmstadt/root-independent-two-leadership-source-fact-approval.json",
+  "source_fact_approval_sha256": "3676816f08cea8995f6e63f52379f4fbff826631d46dbe0b24422541a2f35480",
+  "final_focused_tests": {
+    "command": "python -m pytest -q tests/test_research_group_leadership.py",
+    "passed": 31,
+    "actual_original_HTTP_JSON_source_replays": 2,
+    "native_PI_reader_integration": true,
+    "coherently_rehashed_source_mutations": true,
+    "rank_other_and_temporal_limits_preserved": true
+  },
+  "related_validation": "128 source/structured-role/qualified-professorship tests passed before final3temporalguard cases; final31focused pass after all changes.",
+  "no_global_rank_other_bypass": true,
+  "group_head_context": "Only exact independently source-reviewed Multimedia Communications Lab value; not a lab/research substring.",
+  "no_professorship_or_home_or_interval_or_calendar_inferred": true,
+  "no_source_or_canonical_or_audit_population_changes_by_code_patch": true,
+  "private_six_aftermap_job": "32903008",
+  "exact_generated_afterobjects_still_need_independent_review": true
+}
