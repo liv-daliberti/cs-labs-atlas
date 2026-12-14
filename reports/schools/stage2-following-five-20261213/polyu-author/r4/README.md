@@ -1,0 +1,9 @@
+PolyU R4 source author repair, awaiting private validation and a fresh unsigned default50.
+
+All582oldnegative source selectors were reworked with the full retained original provider contexts, all174current individual profiles, all402literal aligned PAIR snapshot rows, and the completed literalWWW/profile-owned/CV frontier.61new source-only physical faculty cards and one existing-native-physical source context are admitted. The existing175native fullobjects/96PI flags,361collection fullobjects and every relation,205oldaddition rows,1050oldcandidate fullobjects and1186rawrows are protected. New top-level provider arrays are empty. Haoyang Li reuses native CIDpolyu_fac_li-haoyang; his separate qualified source context does not rewrite the native falsePI flag.
+
+PAIR is a dated institutional source container only. Its exact30June2022 points establish no current2026/continuous appointment, home department, personal lab, student count or publication coverage. New PAIR homes remain unresolved. Francis Chung-Ying Lau remains an explicit person-identity hold, separate from existing Chung-Ming Francis Lau.
+
+The full509primary original versions were rehashed against actual stored status200 payloads; typed access/refusal controls and WWW/PUB/raw-author originals remain separate. Old571/514/582failed histories remain preserved. Source authors supply no independent negative verdicts.
+
+Final private32881281/code76031b19b freeze:572unresolved/default1e72272406bc/actual50unsigned. Collection422;1112candidates;267additionrows;417required primary source versions present with zero missing. Gates0–1PASS; gate2only awaits independent reviewer. All protected native/fullobject/relationship/rawrow/candidate/addition conservation checks pass. The unsigned572/de2aba79d679 provisional draw is retained as schema-preflight-failed provenance; no sample judgments/verdicts were made. Final draw follows zero non-audit structural findings.

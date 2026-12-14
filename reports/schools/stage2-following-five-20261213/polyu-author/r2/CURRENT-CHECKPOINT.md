@@ -1,0 +1,11 @@
+# PolyU whole-class source author checkpoint
+
+The author inputs and actual default-seed fifty are frozen:514 exclusions, seed e7b32f7d12eb,50 unsigned. Private32866209 passes gates0/1; gate2 requires only the independent reviewer. This is not a Stage2 pass. The original signed571/seed39c2d486386b failed draw (4 failures,46 unjudged) remains immutable in failed571-history. The immutable original partial failure remains alongside this new draw.
+
+The whole affected571 class was screened against complete original WWW/bibliography/raw-authorship inputs, preserved official cards, new actual primary faculty contexts and the publisher-dated July2021 FAST book.64 new physical faculty cards and57 exact source-specific provider repairs are authored;514 exclusions remain. Four exact research-faculty identities have explicit independent-responsibility holds, never rank-only non-PI or absence conclusions.7 research-qualified PI admissions retain original ranks and personally owned recruitment, named supervision/group or exact independent project responsibility; no missing grant dates or student degree facts are filled.
+
+All812 original candidates, all71 original addition rows, all175 source-qualified native objects, all227 prior collection objects and all1186 source rows are conserved. The source-qualified native baseline includes41 genuinely parsed2019 source observations (hash79cc4918a87b3d1b90e9f9578ea3d1e655b0ff7af5f151d81ede4208f6a23d77), which older canonical outputs had omitted. Canonical175 IDs/ranks/PI flags/provider fields remain exact. New top-level provider arrays remain empty; inherited unreviewed global proposals stay archived and non-operative.
+
+Historical Lam bounds are2003 through2023-01 only. Yao is a2021 authored-chapter faculty point. The FAST book is independently datedJuly2021 by its exact publisher catalog anchor, despite2020 in its URL; four ordinary faculty cards are2021 points only. Current2026 sources do not backfill earlier appointments. New ITC context is an individual July2021 faculty-card context, not a complete departmental roster or founding/continuity claim.
+
+All network jobs are terminal. Saved robots/refusals, including www4.comp403 and research.polyu robots403, remain operative; unsuccessful literal routes and unvisited contexts remain unknown. No canonical writes or pushes were made.

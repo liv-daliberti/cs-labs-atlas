@@ -1,0 +1,52 @@
+import json,gzip,hashlib,sqlite3,zlib,re,subprocess,html,collections,datetime
+from pathlib import Path
+from urllib.parse import urlsplit,unquote
+from bs4 import BeautifulSoup
+import excluded_audit as E
+W=Path('/n/fs/resemble/homogenizing-science/worktrees/polyu-r3-fresh-independent-1213');R=W/'reports/schools/stage2-following-five-20261213/polyu-author/r3';D=Path(__file__).parent;f=R/'whole-class-final-original-source-packet.json.gz';sha=lambda b:hashlib.sha256(b).hexdigest();assert sha(f.read_bytes())=='729d4c79f644458389c98cd3c06ecd745d465ca5ca1fcb54d97edeca11598252';p=json.load(gzip.open(f,'rt'));v=json.load(open(R/'FINAL-AUTHOR-HANDOFF.json'));a=json.load(open(W/'hierarchy/polyu/reviewed/excluded-unresolved-audit.json'));science=json.load(open(W/'hierarchy/polyu/reviewed/cs-related-review.json'));rows=E.excluded_rows(science['decisions']);assert len(rows)==582 and a['population']=={k:E.fingerprint(x)for k,x in rows.items()} and a['seed']=='93997725bb46'and len(a['sample'])==50 and not a['reviewer']and not a['verdicts'];assert a==p['actual_fresh_unsigned_default50'];slots=[]
+for key,r in v['artifacts'].items():
+ assert sha(Path(r['path']).read_bytes())==r['sha256'],key;slots.append(dict(name=key,**r,actual_file_rehashed=True))
+provider=p['original_provider_WWW_and_raw_authorships'];bibs=p['original_full_personal_bibliographies'];sources=[];conns={}
+for i,s in enumerate(p['primary_sources'],1):
+ loc=s['source_original'];db=loc['database'];t=loc['table'];c=conns.setdefault(db,sqlite3.connect('file:'+db+'?mode=ro',uri=True));col='url'if t=='live'else'capture_url';row=c.execute(f'select raw_zlib from {t} where {col}=? and sha256=?',(loc['url'],loc['sha256'])).fetchone();assert row,(loc);raw=zlib.decompress(row[0]);assert sha(raw)==loc['sha256'];body=gzip.decompress(raw)if raw.startswith(b'\x1f\x8b')else raw
+ if body.startswith(b'%PDF'):
+  text=subprocess.run(['pdftotext','-layout','-','-'],input=body,capture_output=True,check=True,timeout=90).stdout.decode('utf8','replace');blocks=[' '.join(x.split())for x in re.split(r'\n\s*\n',text)if x.strip()];links=[];heads=[];name=None;roleheader=[]
+ else:
+  soup=BeautifulSoup(body,'html.parser');main=soup.find('main')or soup.body or soup
+  for tag in main(['script','style','noscript']):tag.decompose()
+  text=' '.join(main.get_text(' ',strip=True).split());heads=[dict(tag=h.name,text=h.get_text(' ',strip=True))for h in main.find_all(['h1','h2','h3','h4'])];h=main.select_one('.ppl-detail-blk__name');name=h.get_text(' ',strip=True)if h else None;top=main.select_one('.ppl-detail-blk__top');roleheader=[' '.join(top.get_text(' ',strip=True).split())]if top else []
+  blocks=list(dict.fromkeys(' '.join(x.get_text(' ',strip=True).split())for x in main.find_all(['h1','h2','h3','h4','p','li','tr'])if not x.find(['p','li','tr'])and x.get_text(' ',strip=True)));links=[dict(href=x['href'],label=x.get_text(' ',strip=True))for x in main.select('a[href]')]
+ sources.append(dict(url=loc['url'],sha256=loc['sha256'],source_database=db,source_table=t,observed=s.get('observed'),actual_raw_payload_rehashed=True,actual_personal_main_text=text,actual_blocks=blocks,literal_headings=heads,literal_personal_subject_header=name,literal_personal_role_header=roleheader,literal_links=links,literal_ORCID_links=[x for x in links if 'orcid.org/'in x['href'].lower()],literal_mailto_links=[x for x in links if x['href'].lower().startswith('mailto:')]))
+ if i%100==0:print('PRIMARY',i,len(p['primary_sources']),flush=True)
+headers={}
+for sid,r in provider['original_www_records'].items():assert sha(r['original_xml'].encode())==r['sha256'];headers[sid]=r
+pubchecks={};personpub={};pubpositions=0
+for sid,ps in bibs['persons'].items():
+ personpub[sid]=[]
+ for r in ps:
+  assert sha(r['original_XML'].encode())==r['original_record_sha256'];pubchecks[r['original_record_sha256']]=dict(key=r['key'],sha256=r['original_record_sha256']);personpub[sid].append(r);pubpositions+=1
+pagecache={};rawpages=[];credits=0
+for sid,rs in provider['selected_oa_authorships'].items():
+ for r in rs:
+  loc=r['original_page'];k=loc['database'],loc['year'],loc['page']
+  if k not in pagecache:
+   c=conns.setdefault(k[0],sqlite3.connect('file:'+k[0]+'?mode=ro',uri=True));blob=c.execute('select body from pages where year=? and page=?',k[1:]).fetchone()[0];assert sha(blob)==loc['stored_blob_sha256'];body=zlib.decompress(blob);assert sha(body)==loc['decoded_page_sha256'];doc=json.loads(body);pagecache[k]={x['id']:x for x in doc};rawpages.append(loc)
+  work=pagecache[k][r['work_id']];assert work['authorships'][r['authorship_position_in_original']]==r['original_authorship'];assert work['title']==r['title']and work['publication_year']==r['year']and work.get('doi')==r['doi'];credits+=1
+print('PROVIDER',len(headers),len(pubchecks),pubpositions,len(pagecache),credits,flush=True)
+def route(u):
+ x=urlsplit(unquote(u));return x.netloc.lower(),x.path.rstrip('/')or'/',x.query
+cases=[]
+for key in a['sample']:
+ row=rows[key];sid=row.get('source_id');www=headers.get(sid);oa=provider['selected_oa_authorships'].get(sid,[]);ownurls=(www or{}).get('owned_urls',[]);record=row.get('source_record',{});ownurls=ownurls+([record['source_url']]if record.get('source_url')else[]);ownorcids=set(re.findall(r'\d{4}-\d{4}-\d{4}-[\dX]{4}',(www or{}).get('original_xml','')));ownorcids.update(r['original_authorship']['author'].get('orcid','').split('/')[-1]for r in oa if r['original_authorship']['author'].get('orcid'))
+ refs=[]
+ for s in sources:
+  basis=[]
+  if any(route(u)==route(s['url'])for u in ownurls):basis.append('original_owned_URI_or_original_source_record_URI_discovery')
+  if any(o in l['href']for o in ownorcids for l in s['literal_ORCID_links']):basis.append('literal_personal_ORCID_same_string_discovery')
+  if s['literal_personal_subject_header']and row['name'].lower()in s['literal_personal_subject_header'].lower():basis.append('literal_personal_header_name_discovery_only')
+  if basis:refs.append(dict(url=s['url'],sha256=s['sha256'],discovery_bases=basis))
+ cases.append(dict(audit_key=key,fingerprint=a['population'][key],selector_name=row['name'],source_id=sid,source_record=record,actual_original_WWW=www,actual_original_PUB_namespace_records=personpub.get(sid,[]),actual_original_API_credits=oa,primary_context_discovery_refs=refs,all_discovery_refs_not_automatic_identity_adoption=True))
+full=D/'independently-replayed-source-contexts.json.gz';output=dict(scope='Independent actual source replay only, no automated verdicts.',author_freeze='8cd2e95c2615ac62920f63d1743c9916e4c9303c',source_packet_SHA=sha(f.read_bytes()),audit=a,case_originals=cases,primary_sources=sources,WWW_originals=headers,raw_API_original_page_checks=rawpages,distinct_original_publication_hash_checks=list(pubchecks.values()),protected_artifact_hash_checks=slots)
+with gzip.open(full,'wt')as o:json.dump(output,o,ensure_ascii=False)
+summary=dict(actual_primary_versions_reopened=len(sources),actual_WWW_original_XML_rehashed=len(headers),distinct_original_PUB_XML_rehashed=len(pubchecks),person_publication_positions_rehashed=pubpositions,actual_raw_API_pages_reopened=len(pagecache),exact_original_raw_API_author_positions_replayed=credits,sampled_exact_WWW=sum(bool(c['actual_original_WWW'])for c in cases),sampled_namespace_positions=sum(len(c['actual_original_PUB_namespace_records'])for c in cases),sampled_raw_API_positions=sum(len(c['actual_original_API_credits'])for c in cases),frozen_artifacts_rehashed=len(slots),private_full_packet=dict(path=str(full),sha256=sha(full.read_bytes())),no_new_network=True,no_automated_verdicts=True)
+(D/'independent-source-replay-summary.json').write_text(json.dumps(summary,indent=2)+'\n');print('COMPLETE',json.dumps(summary),flush=True)

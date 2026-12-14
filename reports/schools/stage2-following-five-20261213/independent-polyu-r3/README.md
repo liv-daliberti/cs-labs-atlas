@@ -1,0 +1,3 @@
+PolyU R3 independent negative review:3FAIL(SUNQinghe;KunWang exactISEsource-record;Kup-SzeChoi),47UNJUDGED,0PASS. Preserve original582/default93997725bb46/actual50 and earlier failed514/571 history. Separate author whole-class rework/newdefaultdraw required. No native/science repairs by reviewer.
+
+Full419primary/843WWW/43,567distinctPUB/53,558personpublicationpositions/493rawAPIpages/9,090originalauthorpositions independently replayed;12frozenartifact hashes checked. Five exact literal own research routes independently collected/rehashed under ordinary source policy, for424primaryversions total. Exact additional originals remain in privateSQLite paths; all full original source contexts are SHA-sealed in the private packet named by the replay summary.

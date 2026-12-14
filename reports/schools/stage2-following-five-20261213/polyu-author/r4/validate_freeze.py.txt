@@ -1,0 +1,77 @@
+import gzip,json,os,shutil,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'polyu-r4-source-1213';overlay=out/'overlay';O.build('polyu',overlay,worktree=repo,private=True)
+for src in(repo/'hierarchy/polyu/reviewed').glob('*.json'):
+ dst=overlay/'hierarchy/polyu/reviewed'/src.name
+ if dst.is_symlink():dst.unlink()
+ shutil.copyfile(src,dst)
+env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,sqlite3,shutil,zlib
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as S,excluded_audit as E,stage_gate as G,school_config as SC
+out=P.SCRATCH/'polyu-r4-source-1213';repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/polyu-author/r4';pre=out/'reviewed-preimages';prior=P.SCRATCH/'polyu-r3-source-1213b/overlay';rd=lambda p:json.load(gzip.open(p,'rt'))if str(p).endswith('.gz')else json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest();base=rd(out/'protected-r3-data-baseline.json.gz');summary=rd(out/'r4-author-summary.json');source_receipts=rd(ep/'all-primary-raw-source-replays.json')
+def dest(name):
+ p=P.data(name,'polyu');assert str(p).startswith(str(out/'overlay')),p;p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+put(dest('rows.json'),base['rows.json']);put(dest('cs-related-candidates.json'),rd(out/'r4-candidates.json'));put(dest('units-done.json'),rd(prior/'school-data/polyu/derived/units-done.json'))
+for name,rel in [('school-captures.sqlite','raw/school-captures.sqlite'),('listings-captures.sqlite','listings/raw/captures.sqlite')]:
+ src=prior/'school-data/polyu'/rel;target=dest(name)
+ if target.exists():target.unlink()
+ with sqlite3.connect(src.as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(target)as b:a.backup(b)
+dbpath=P.data('school-captures.sqlite','polyu');db=sqlite3.connect(dbpath);db.row_factory=sqlite3.Row;imports=[]
+for s in source_receipts:
+ table=s['source_table'];u=s['url'];h=s['sha256']
+ with sqlite3.connect(Path(s['source_database']).as_uri()+'?mode=ro',uri=True)as source:
+  source.row_factory=sqlite3.Row;r=source.execute('select *from '+table+' where '+('url'if table=='live'else'capture_url')+'=? and sha256=?',(u,h)).fetchone()
+ assert r and r['status'if table=='live'else'http_status']==200 and hashlib.sha256(zlib.decompress(r['raw_zlib'])).hexdigest()==h
+ old=db.execute('select *from live where url=?',(u,)).fetchone();existing=db.execute('select 1 from live where url=? and sha256=?',(u,h)).fetchone()or db.execute('select 1 from captures where capture_url=? and sha256=?',(u,h)).fetchone()
+ if not existing:
+  if table=='captures':
+   cols=[x[1]for x in db.execute('pragma table_info(captures)')];keys=[k for k in cols if k in r.keys()];db.execute('insert into captures('+','.join(keys)+')values('+','.join('?'for _ in keys)+')',[r[k]for k in keys])
+  else:
+   if old:
+    cap=db.execute('select sha256 from captures where capture_url=?',(u,)).fetchone();assert not cap or cap[0]==old['sha256'],('THIRD_LITERAL_VERSION',u)
+    if not cap:
+     values=dict(capture_url=u,page_url=u,department='retained_actual_live_original',wayback_timestamp='',final_url=u,http_status=old['status'],fetched_at=old['fetched_at'],sha256=old['sha256'],nbytes=len(zlib.decompress(old['raw_zlib'])),content_type=old['content_type'],raw_zlib=old['raw_zlib'],text=old['text'],note='Actual earlier live response retained at exact literal URL/hash, never a fabricated archive capture.');cols=[x[1]for x in db.execute('pragma table_info(captures)')];keys=[k for k in values if k in cols];db.execute('insert into captures('+','.join(keys)+')values('+','.join('?'for _ in keys)+')',[values[k]for k in keys])
+   cols=[x[1]for x in db.execute('pragma table_info(live)')];db.execute('insert or replace into live('+','.join(cols)+')values('+','.join('?'for _ in cols)+')',[r[c]if c in r.keys()else None for c in cols])
+ imports.append(dict(s,private_source_database=str(dbpath),prior_same_literal_URL_hash=old['sha256']if old else None,all_old_versions_preserved=True))
+db.commit();db.close();put(ep/'private-source-imports.json',imports)
+units=rd(P.data('units-done.json','polyu'))
+for u in SC.get('polyu').get('affiliated_units')or[]:
+ if u['code']not in units['units']:
+  assert not u.get('listings');units['units'][u['code']]=dict(listings=[],captures=0,shell_years=[],source_only_faculty_role=True,actual_source=u['url'],coverage_status='unknown_no_complete_historical_roster_assertion',unit_scope='institutional_dated_snapshot_not_home_department'if u['code']=='PAIR'else'existing_unit')
+put(dest('units-done.json'),units);assert S.units_current('polyu');hand=S.hand_evidence('polyu');pi=S.reviewed_pi_basis('polyu');C.main('polyu');native=rd(P.data('census-faculty.json','polyu'))['faculty'];assert native==base['census-faculty.json']['faculty']and len(native)==175 and sum(p['is_pi']for p in native)==96
+cands=rd(P.data('cs-related-candidates.json','polyu'));assert cands[:1050]==base['cs-related-candidates.json'];assert len(cands)==1050+summary['new_source_profile_candidates'];assert rd(P.data('rows.json','polyu'))==base['rows.json'];adds=rd(P.data('census-additions.json','polyu'));assert adds[:205]==rd(pre/'census-additions.json')and all(not a.get(k)for a in adds[205:]for k in ['dblp','orcid','openalex']);oldcol=base['collection.json.gz'];built=rd(P.data('collection.json.gz','polyu'));oldids={p['id']for p in oldcol['people']};extra=[p for p in built['people']if p['id']not in oldids];assert len(extra)==summary['new_physical_cards'],(len(extra),summary);col=copy.deepcopy(oldcol);col['people']+=extra;assert len(col['people'])==361+summary['new_physical_cards'];colpath=dest('collection.json.gz');colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert col['people'][:361]==oldcol['people']and all(col.get(k)==oldcol.get(k)for k in col if k!='people')
+gates={str(i):G.evaluate('polyu',i)for i in range(2)};assert all(g['gate']=='pass'for g in gates.values()),gates
+review=rd(E.review_path('polyu'));ledger=rd(pre/'excluded-converted-ledger.json');day='2026-12-13'
+for d in review['decisions']:
+ if d['decision']=='excluded_unresolved':d.setdefault('converted_on',day);ledger[E._row_key(d)]=dict(content=E._content(d),converted_on=d['converted_on'])
+put(E.review_path('polyu'),review);put(E.ledger_path('polyu'),ledger);preflight=G.evaluate('polyu',2);non_audit=[item for item in preflight['items']if not item.startswith('excluded_unresolved audit')];assert not non_audit,non_audit;pop={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert len(pop)>50;default=hashlib.sha256(json.dumps(pop,sort_keys=True).encode()).hexdigest()[:12];audit=rd(E.audit_path('polyu'));assert audit==rd(pre/'excluded-unresolved-audit.json')and len(audit['population'])==582;assert(ep/'original582-signed-three-failure-audit.json').read_bytes()==(pre/'excluded-unresolved-audit.json').read_bytes();fresh=E.draw('polyu','codex-polyu-r4-resume-20261213',n=50,seed=default,redraw=True);assert fresh['reviewer']is None and not fresh['verdicts']and len(fresh['sample'])==50
+for src,target in [(E.review_path('polyu'),repo/'hierarchy/polyu/reviewed/cs-related-review.json'),(E.ledger_path('polyu'),repo/'hierarchy/polyu/reviewed/excluded-converted-ledger.json'),(E.audit_path('polyu'),repo/'hierarchy/polyu/reviewed/excluded-unresolved-audit.json')]:shutil.copyfile(src,target)
+gates={str(i):G.evaluate('polyu',i)for i in range(3)};assert gates['0']['gate']==gates['1']['gate']=='pass';assert gates['2']['items']==['excluded_unresolved audit: no independent reviewer recorded'],gates
+uses=collections.defaultdict(list)
+def walk(x,context):
+ if isinstance(x,dict):
+  if 'status'in x and x['status']!=200:return  # Typed access/refusal receipts remain evidence of access only.
+  for a,b in [('url','sha256'),('source_url','source_sha256'),('profile_url','profile_sha256')]:
+   u,h=x.get(a),x.get(b)
+   if isinstance(u,str)and isinstance(h,str)and len(h)==64:uses[u,h].append(dict(context=context,name=x.get('name')or x.get('pi'),quote=x.get('quote')))
+  for k,v in x.items():walk(v,context+'/'+str(k))
+ elif isinstance(x,list):
+  for i,v in enumerate(x):walk(v,context+'/'+str(i))
+for f in ['cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','pi-basis-evidence.json']:walk(rd(repo/'hierarchy/polyu/reviewed'/f),f)
+manifest=[];missing=[]
+with sqlite3.connect(dbpath.as_uri()+'?mode=ro',uri=True)as db:
+ for(u,h),where in sorted(uses.items()):
+  row=db.execute('select status,raw_zlib from live where url=? and sha256=?',(u,h)).fetchone();table='live'
+  if not row:row=db.execute('select http_status,raw_zlib from captures where capture_url=? and sha256=?',(u,h)).fetchone();table='captures'
+  if not row:missing.append(dict(url=u,sha256=h,uses=where));continue
+  assert row[0]==200 and hashlib.sha256(zlib.decompress(row[1])).hexdigest()==h
+  manifest.append(dict(url=u,sha256=h,status=200,source_database=str(dbpath),source_table=table,raw_bytes_rehashed=True,uses=where))
+assert not missing,missing;put(ep/'required-primary-manifest.json',dict(primary_source_count=len(manifest),primary_sources=manifest,missing=missing,all_original_source_versions_preserved=True))
+artifacts={name:dict(path=str(P.data(name,'polyu')),sha256=sha(P.data(name,'polyu')))for name in ['census-faculty.json','collection.json.gz','rows.json','listings.json','cs-related-candidates.json','units-done.json','cs-related-review.json','census-additions.json','cs-related-hand.json','census-overrides-school.json','pi-basis-evidence.json','excluded-unresolved-audit.json']};packet=ep/'whole-class-r4-original-source-packet.json.gz';result=dict(author='codex-polyu-r4-resume-20261213',job=os.environ['SLURM_JOB_ID'],code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],overlay=os.environ['CS_ATLAS_CODE'],whole_original582_class_reworked=True,original_failed514_571_582_histories_preserved=True,population=len(pop),seed=default,sample=50,unsigned=True,original175_native_fullobjects_and96PIflags_verbatim=True,native=175,native_PI=96,original361_collection_fullobjects_and_all_relations_verbatim=True,collection_people=len(col['people']),all1186_rawrows_verbatim=True,all1050_original_candidate_fullobjects_verbatim=True,candidate_records=len(cands),all205_old_addition_rows_verbatim=True,addition_rows=len(adds),new_physical_cards=summary['new_physical_cards'],all_new_top_level_provider_arrays_empty=True,no_canonical_writes=True,source_manifest_missing=missing,primary_sources=len(manifest),raw_primary_versions=summary['raw_primary_versions'],gates=gates,artifacts=artifacts,whole_source_packet=str(packet.relative_to(repo)),whole_source_packet_sha256=sha(packet),no_author_negative_verdicts=True,reviewer_instruction='Fresh independent reviewer must read this exact default50 using original full personal primary/role/field/PI/date/identity and provider WWW/PUB/raw-author contexts. Stop at third FAIL and retain remaining UNJUDGED. OBJECT OR METHOD, no novel algorithm or named student threshold. PAIR role point30June2022 only; institutional membership is not a home department or lab. Physical source-only cards and provider identity holds are separate. Do not redraw.');put(ep/'FINAL-AUTHOR-HANDOFF.json',result);put(out/'FINAL-AUTHOR-HANDOFF.json',result);put(ep/'frozen-audit.json',fresh);print('POLYU_R4_FROZEN',len(pop),default,50,len(col['people']),len(cands),len(manifest),flush=True)
+'''
+subprocess.run([sys.executable,'-u','-c',code],env=env,check=True)

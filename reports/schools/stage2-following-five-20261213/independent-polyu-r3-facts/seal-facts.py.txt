@@ -1,0 +1,78 @@
+import json,gzip,re,hashlib,shutil,datetime
+from pathlib import Path
+from urllib.parse import quote,unquote
+D=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/polyu-r3-45-facts')
+R=Path('/n/fs/resemble/homogenizing-science/worktrees/polyu-r2-fresh-independent-1213/reports/schools/stage2-following-five-20261213/independent-polyu-r3-facts');R.mkdir(parents=True,exist_ok=True)
+p=json.load(gzip.open(D/'all-rehashed-primary-contexts.json.gz','rt'));ss={(x['url'],x['sha256']):x for x in p['sources']};byurl={unquote(x['url']):x for x in p['sources']}
+false={'Bin Zhou':'Actual page subject Zhibin Zhou; selector substring discovery only, no personal binding asserted.','Hui Li':'Actual page subject Sylvia Xihui Liu; selector substring discovery only, no personal binding asserted.','Liang Wang':'Actual page subject Hailiang Wang; selector substring discovery only, no personal binding asserted.','Zhu Li':'Actual page subject ZHU Ling; selector substring discovery only, no personal binding asserted.'}
+strong=re.compile(r'comput|\bAI\b|artificial intelligence|machine learning|deep learning|\bHCI\b|human.computer|algorithm|simulat|\bmodel\w*\b|software|virtual reality|augmented reality|robot|digital|interact|optim[izs]|neural|data analy|informatic|information system|mixed reality|generative|reinforcement',re.I)
+responsibility=re.compile(r'principal investigator|\bPI\b|co.PI|recruit|research (?:group|team|laborator)|in.charge|\bdirector\b|\bhead\b|leads?\b|founder|supervis',re.I)
+manual={
+'carman-km-lee/':[7,8,9,10,11,13], 'wang-hailiang/':[9,23,24], 'min-xu/':[7,9,10,14],
+'ym-tang/':[8,9,11,12], 'yungpo-tsang/':[7,16,18], 'liqiao-xia/':[9,12,14,16], 'zaixin-song/':[7,8,12,15],
+'liu-sylvia/':[11], 'zhibin-zhou/':[8,10,11,12,13], 'ling-zhu/':[],
+'Edwin%20CHENG.pdf':[10], 'Anthony%20PANG.pdf':[1,7]}
+def excerpt(text,limit=1350):
+ if len(text)<=limit:return dict(quote=text,whole_block=True)
+ # Exact contiguous excerpt containing a concrete requested term, with literal context on both sides.
+ hits=list(strong.finditer(text)); target=next((m for m in hits if re.search(r'algorithm|machine learning|deep learning|software|comput',m.group(),re.I)),hits[0] if hits else None)
+ start=max(0,(target.start() if target else 0)-280);end=min(len(text),start+limit)
+ return dict(quote=text[start:end],whole_block=False,character_start=start,character_end=end,full_block_retained_in_private_packet=True)
+def blockquote(s,i,neighbors=False):
+ d=dict(block_index=i,**excerpt(s['blocks'][i]));
+ if neighbors:
+  d['surrounding_blocks']=[dict(block_index=j,**excerpt(s['blocks'][j],450)) for j in [i-1,i+1] if 0<=j<len(s['blocks'])]
+ return d
+
+def sourcefact(s):
+ blocks=s['blocks']; wanted=next((v for k,v in manual.items() if k in s['url']),None)
+ if wanted is None:
+  matches=s['method_lexeme_blocks']; personal=[x for x in matches if re.search(r'research|expertise|develop|designs|investigat|interest|methodolog',x['text'],re.I) and len(x['text'])>35]
+  wanted=[x['block_index'] for x in (personal[:3] if personal else matches[:3])]
+  # Keep one concrete work title as literal bibliography context in addition to bios/expertise.
+  concrete=next((x for x in matches if re.search(r'\b(?:201[6-9]|202[0-6])\b',x['text']) and len(x['text'])>80 and x['block_index'] not in wanted),None)
+  if concrete:wanted.append(concrete['block_index'])
+ wanted=[i for i in wanted if i<len(blocks)]
+ resp=[x['block_index'] for x in s['responsibility_lexeme_blocks'] if responsibility.search(x['text']) and len(x['text'])>50]
+ # No source-specific eligibility inference: retain every literal responsibility paragraph, including dated old projects and future announced projects.
+ literal_links=[x for x in s['links'] if re.search(r'orcid|mailto:|scholar|research|laborator|\blab\b|curriculum|website|homepage|personal|project|group|\.pdf',x['href']+' '+x['label'],re.I)]
+ out={k:s[k] for k in ['url','sha256','observed','status','source_database','source_table','source_group','content_type','actual_subject_header','header_context']}
+ out.update(source_date_context='Observed timestamp is one source point only. Dates in quoted biography/projects/publications remain literal source assertions and do not establish a continuous role interval.',literal_personal_header_contact_ORCID_links=s['literal_contact_and_ORCID_links'],literal_personal_page_links=literal_links,
+  object_method_or_other_requested_word_contexts=[blockquote(s,i,True) for i in wanted],
+  literal_responsibility_contexts=[blockquote(s,i) for i in resp],
+  complete_main_text_and_all_blocks_in_private_packet=True)
+ if 'pdf' in s['content_type'].lower() or '.pdf' in s['url'].lower():
+  first=' '.join(blocks[:3]);out['literal_header_email_strings']=sorted(set(re.findall(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}',first)));out['literal_header_ORCID_strings']=sorted(set(re.findall(r'\d{4}-\d{4}-\d{4}-[\dX]{4}',first)))
+ return out
+relevant={};selectors=[]
+for m in p['selectors']:
+ person=dict(m);person['identity_notice']=false.get(m['selector_name'],'Discovery selector/page relationship supplied by author join; this factual report does not adjudicate personal/provider identity.')
+ own=[];documents=[];multi=[]
+ for ref in m['discovery_refs']:
+  s=ss[ref['url'],ref['sha256']]
+  if s['source_group'] in ['three-unit-rosters','two-qualified-unit-rosters'] or re.search(r'/people/academic-staff/(?:\?|$)',s['url']):
+   multi.append(dict(url=s['url'],sha256=s['sha256'],notice='Whole-unit roster; contains multiple physical subjects. First page header is not assigned to this selector.'));continue
+  own.append(dict(url=s['url'],sha256=s['sha256'],actual_subject_header=s['actual_subject_header']));relevant[s['url'],s['sha256']]=s
+  if s['source_group'] in ['literal-unit-individual-profiles','six-institutional-primary']:
+   for l in s['literal_owned_document_links']:
+    cv=byurl.get(unquote(l['href']))
+    if cv:
+     documents.append(dict(owning_page=s['url'],literal_owned_href=l['href'],captured_url=cv['url'],sha256=cv['sha256'],literal_link_label=l['label']));relevant[cv['url'],cv['sha256']]=cv
+ person.update(personal_page_or_document_refs=own,literal_profile_owned_document_refs=documents,multi_person_roster_discovery_only=multi);selectors.append(person)
+extras=[]
+for ref in p['other_profile_lexeme_contexts']:
+ s=ss[ref['url'],ref['sha256']];relevant[s['url'],s['sha256']]=s
+ extras.append(dict(actual_subject_header=s['actual_subject_header'],url=s['url'],sha256=s['sha256'],notice='Actual profile not referenced by supplied 45 discovery sets. Requested-word contexts may be research, expertise, teaching, qualifications or bibliography; no provider identity or computing-scope/PI conclusion is asserted.'))
+# All ten owned PDFs retained as independent source facts, even when not linked to a supplied selector.
+for s in p['sources']:
+ if s['source_group']=='literal-unit-owned-CVs':relevant[s['url'],s['sha256']]=s
+packetpath=D/'all-rehashed-primary-contexts.json.gz'
+out=dict(schema='literal-source-facts-only/v1',scope=p['scope'],author='codex-polyu-r2-fresh-independent-20261213',created_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),no_native_or_review_science_mutations=True,
+ counts=dict(original_join_members=514,selectors_with_hits=45,independently_rehashed_distinct_primary_sources=len(p['source_checks']),all_unit_individual_profiles=171,additional_actual_profile_requested_word_contexts=len(extras),owned_CVs=10),
+ methodology='Every one of 192 sealed URL/hash payloads was reopened from immutable SQLite, zlib decoded and SHA-256 checked; HTML main bodies and PDF text parsed afresh. Exact quotes below remain literal page content. Header/role/contact extraction uses personal page main area. Multi-person rosters are separate. Four false-prefix actual subjects are explicit. No network and no provider aggregate endorsements. Main-text lexical discovery is intentionally broader than scientific scope; sections such as teaching/education/publication are not converted into personal research or PI conclusions.',
+ private_full_packet=dict(path=str(packetpath),sha256=hashlib.sha256(packetpath.read_bytes()).hexdigest(),format='gzip JSON; all 192 source checks, full main texts, blocks, links and all requested-word/responsibility matches'),
+ selectors=selectors,additional_profile_literal_contexts=extras,source_facts=[sourcefact(s)for s in relevant.values()],all192_payload_checks=p['source_checks'])
+(R/'forty-five-selector-literal-primary-facts.json').write_text(json.dumps(out,ensure_ascii=False,indent=1)+'\n')
+shutil.copyfile(D/'extract_facts.py',R/'extract-facts.py.txt');shutil.copyfile(D/'seal_facts.py',R/'seal-facts.py.txt')
+(R/'README.md').write_text('Factual source extraction only. No admissions, exclusions, PI judgments, provider bindings or repairs.\n\n45 supplied selector hit sets; 192 distinct immutable primary payloads independently reopened and rehashed; all 171 literal profile frontier bodies and 10 owned PDFs included in the private packet. The compact report retains 78 additional actual profile requested-word discovery contexts, including teaching, qualification and bibliography contexts, without calling them computing faculty or new identities.\n\nFour false-prefix contexts explicitly identify the actual physical page subjects: Bin Zhou → Zhibin Zhou; Hui Li → Sylvia Xihui Liu; Liang Wang → Hailiang Wang; Zhu Li → ZHU Ling. Dong Yang discovery also includes distinct Lidong Yang and YANG Dong physical pages; neither relationship is adjudicated here.\n\nCurrent source observations are points; dated text remains literal biography/project/publication context. All raw original bytes remain outside Git in the immutable source-boundary SQLite files named by each locator. Full freshly parsed main texts and paragraph neighborhoods are in the SHA-sealed private gzip packet. No new network. Prior signed PolyU audit remains unchanged.\n')
+print('REPORT',R,'source_facts',len(relevant),'BYTES',(R/'forty-five-selector-literal-primary-facts.json').stat().st_size,'PRIVATE_SHA',out['private_full_packet']['sha256'])

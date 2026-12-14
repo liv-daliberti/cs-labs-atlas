@@ -1,0 +1,53 @@
+import json,gzip,sqlite3,zlib,hashlib,subprocess,re
+from pathlib import Path
+from bs4 import BeautifulSoup
+B=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213')
+D=B/'polyu-r3-45-facts'; D.mkdir(exist_ok=True)
+join=json.load(open(B/'polyu-author/r3/whole514-three-unit-new-primary-discovery.json'))
+rs=json.load(gzip.open(B/'polyu-r2-independent/factual-source-boundary/all-factual-primary-response-receipts.json.gz','rt'))
+pattern=re.compile(r'comput|\bAI\b|artificial intelligence|machine learning|deep learning|\bHCI\b|human.computer|algorithm|simulat|\bmodel\w*\b|software|virtual reality|augmented reality|robot|digital|interact|optim[izs]|neural|data analy|informatic|information system|mixed reality|generative|reinforcement',re.I)
+responsibility=re.compile(r'principal investigator|\bPI\b|co.PI|recruit|Ph\.?D|postdoc|research (?:group|team|laborator)|in.charge|\bdirector\b|\bhead\b|leads?\b|founder|supervis',re.I)
+def norm(s): return ' '.join(s.split())
+sources={}; checks=[]
+for e in rs:
+ r=e['receipt']; key=(r['url'],r['sha256'])
+ if key in sources:continue
+ c=sqlite3.connect('file:'+r['source_database']+'?mode=ro',uri=True)
+ row=c.execute('select fetched_at,status,sha256,raw_zlib,content_type from live where url=?',(r['url'],)).fetchone();c.close()
+ at,status,digest,blob,ct=row; raw=zlib.decompress(blob); actual=hashlib.sha256(raw).hexdigest(); assert actual==digest==r['sha256']
+ if raw.startswith(b'%PDF'):
+  text=subprocess.run(['pdftotext','-layout','-','-'],input=raw,capture_output=True,check=True).stdout.decode('utf8','replace')
+  blocks=[norm(p) for p in re.split(r'\n\s*\n',text) if norm(p)]; head=blocks[:3]; subject='PDF literal owner/header: '+norm(text[:600]); links=[]
+ else:
+  soup=BeautifulSoup(raw,'html.parser');main=soup.find('main') or soup
+  for t in main(['script','style']):t.decompose()
+  h=main.select_one('.ppl-detail-blk__name'); subject=h.get_text(' ',strip=True) if h else None
+  top=main.select_one('.ppl-detail-blk__top');head=[norm(top.get_text(' ',strip=True))] if top else []
+  # Leaf blocks retain actual paragraph/list/table context without repeated ancestors.
+  tags=main.find_all(['h1','h2','h3','h4','p','li','tr'])
+  blocks=[]
+  for t in tags:
+   if t.find(['p','li','tr']):continue
+   st=norm(t.get_text(' ',strip=True))
+   if st and st not in blocks:blocks.append(st)
+  if not blocks:blocks=[norm(main.get_text(' ',strip=True))]
+  text=main.get_text('\n',strip=True)
+  links=[dict(href=a['href'],label=norm(a.get_text(' ',strip=True))) for a in main.select('a[href]')]
+ sources[key]=dict(url=r['url'],sha256=digest,observed=at,status=status,source_database=r['source_database'],source_table='live',source_group=e['group'],content_type=ct,actual_subject_header=subject,header_context=head,blocks=blocks,full_personal_main_text=text,links=links,
+  literal_contact_and_ORCID_links=[l for l in links if re.search(r'orcid\.org|^mailto:',l['href'],re.I)],
+  literal_owned_document_links=[l for l in links if re.search(r'\.pdf(?:[?#]|$)',l['href'],re.I)],
+  method_lexeme_blocks=[dict(block_index=i,text=t) for i,t in enumerate(blocks) if pattern.search(t)],
+  responsibility_lexeme_blocks=[dict(block_index=i,text=t) for i,t in enumerate(blocks) if responsibility.search(t)])
+ checks.append(dict(url=r['url'],sha256=digest,source_database=r['source_database'],rehashed=True,status=status))
+matched=[m for m in join['members'] if m['primary_discovery_hits']]
+persons=[];hiturls=set()
+for i,m in enumerate(matched):
+ refs=[]
+ for hit in m['primary_discovery_hits']:
+  key=hit['url'],hit['sha256']; assert key in sources,key
+  hiturls.add(hit['url']);refs.append(dict(url=key[0],sha256=key[1],actual_subject_header=sources[key]['actual_subject_header']))
+ persons.append(dict(selector_index=i,selector_name=m['name'],selector_source_id=m['source_id'],selector_original_ORCIDs_as_supplied=m['original_source_person_ORCIDs'],discovery_refs=refs))
+other=[dict(url=s['url'],sha256=s['sha256'],actual_subject_header=s['actual_subject_header']) for s in sources.values() if s['source_group']=='literal-unit-individual-profiles' and s['url'] not in hiturls and s['actual_subject_header'] and s['method_lexeme_blocks']]
+packet=dict(scope='Factual extraction only: selector/page links supplied for discovery. No eligibility, PI, provider-identity, admission, exclusion or repair decisions. Role observations are dated source points; bibliography remains literal page content.',source_checks=checks,selectors=persons,other_profile_lexeme_contexts=other,sources=list(sources.values()))
+with gzip.open(D/'all-rehashed-primary-contexts.json.gz','wt') as f:json.dump(packet,f,ensure_ascii=False)
+print('SOURCES',len(sources),'SELECTORS',len(persons),'OTHER_LEXEME_PROFILES',len(other));print('GROUPS',sorted(set(s['source_group'] for s in sources.values())))

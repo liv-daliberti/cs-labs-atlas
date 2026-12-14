@@ -1,0 +1,20 @@
+import collections,gzip,hashlib,json,re,sys
+from pathlib import Path
+import excluded_audit as E
+R=Path('/n/fs/resemble/homogenizing-science/worktrees/polyu-r2-fresh-independent-1213');O=Path(__file__).parent;P=R/'reports/schools/stage2-following-five-20261213/polyu-author/r2';rd=lambda x:json.loads(x.read_text());a=rd(P/'frozen-audit.json');review=rd(R/'hierarchy/polyu/reviewed/cs-related-review.json');rows=E.excluded_rows(review['decisions']);assert len(rows)==514 and a['population']=={k:E.fingerprint(v)for k,v in rows.items()};assert a['seed']=='e7b32f7d12eb'and E.pick(a['population'],50,a['seed'],'polyu')==a['sample']and not a['reviewer']and not a['verdicts'];v=json.load(gzip.open(P/'whole-class-provider-originals.json.gz','rt'));src=json.load(gzip.open(P/'whole-class-current-primary-originals.json.gz','rt'))['sources'];pub=json.load(gzip.open(P/'whole-source-original-bibliographies.json.gz','rt'));items=[]
+for i,key in enumerate(a['sample']):
+ row=rows[key];sid=row['source_id'];w=v['original_www_records'].get(sid);credits=v['selected_oa_authorships'].get(sid)or v['original_pid_orcid_authorship_bridges'].get(sid)or[];names={row['name'],*((row.get('source_record')or{}).get('aliases')or[])};names.update(w['names']if w else[]);owned=set(w['owned_urls']if w else[]);orc={c['original_authorship']['author'].get('orcid')for c in credits}-{None,''};pats=[re.compile(r'(?<!\w)'+re.escape(re.sub(r'\s+\d{4}$','',n)).replace(r'\ ',r'\s+')+r'(?!\w)',re.I)for n in names];hits=[]
+ if w:assert hashlib.sha256(w['original_xml'].encode()).hexdigest()==w['sha256']
+ for s in src:
+  txt=s.get('text','');occ=[]
+  for pat in pats:
+   m=pat.search(txt)
+   if m:occ.append(txt[max(0,m.start()-100):m.end()+1000])
+  edges=[l for l in s['links']if l['href']in owned or l['href']in orc];exact=s['url']in owned
+  if occ or edges or exact:hits.append(dict(url=s['url'],sha256=s['sha256'],observed=s.get('observed'),original_database=s['original_database'],original_table=s['original_table'],exact_original_owned_URI=exact,exact_owned_link_edges=edges,contexts=occ[:2],owned_text=txt if exact else None))
+ ps=pub['persons'].get(sid,[])
+ for p in ps:assert hashlib.sha256(p['original_XML'].encode()).hexdigest()==p['original_record_sha256']
+ items.append(dict(index=i,audit_key=key,fingerprint=E.fingerprint(row),source_id=sid,frozen_row=row,true_original_WWW=w,original_authorships=credits,exact_owned_original_publications=ps,actual_primary_discovery_hits=hits,raw_primary_ORCIDs=sorted(orc)))
+out=dict(scope='Fresh independent context extraction only; no verdicts, primary name matches are discovery not identity proof',population=514,seed=a['seed'],sample=a['sample'],items=items)
+with gzip.open(O/'frozen50-original-contexts.json.gz','wt')as f:json.dump(out,f,ensure_ascii=False)
+print('VERIFIED frozen514/defaulte7b32f7d12eb/50; actual original WWW and all selected publication XML hashes independently recomputed; no decisions')

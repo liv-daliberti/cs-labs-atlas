@@ -1,0 +1,1 @@
+Exact inherited unreviewed global bibliography proposals, archived as non-operative provenance. All physical faculty roles and source dates are retained in the Stage2 inputs. No fresh Stage5 identifier approval is claimed.
