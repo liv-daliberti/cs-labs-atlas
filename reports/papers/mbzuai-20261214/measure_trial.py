@@ -69,6 +69,20 @@ for row in doc['labs']:
         row.pop('reason_type', None)  # the prior pending decision remains in source history
         row.pop('pending_url', None)
         method = 'original HTTP/resource graph plus separately hashed actual public UI'
+    elif row['pi'] == 'Chaoyang Song':
+        # The owned page states the full name in family-name-first order.
+        # Its own literal ORCID link bridges that order to the independently
+        # reviewed identity; this grants no global name-only binding.
+        assert row['sha256'] == 'b65f8a56f0819376738f1e3115e5dd441695ae249cafcaa4c95eca8545c33978'
+        assert W.normalized_link(row['url']) == W.normalized_link('https://bionicdl.ancorasir.com/')
+        soup = BeautifulSoup(body, 'html.parser')
+        assert 'led by Prof. Song Chaoyang' in soup.get_text(' ', strip=True)
+        assert names_person(body, 'Song Chaoyang')[0]
+        orcid = '0000-0002-0166-8112'
+        assert orcid in {o.rstrip('/').rsplit('/', 1)[-1] for o in bindings[row['pi']]['orcid']}
+        assert any(a['href'].rstrip('/') == 'https://orcid.org/' + orcid and orcid in a.get_text(' ', strip=True)
+                   for a in soup.find_all('a', href=True))
+        method = 'named original HTTP body: source-stated Song Chaoyang order with exact reviewed own ORCID href'
     else:
         assert names_person(body, row['pi'], aliases)[0], (row['pi'], 'named original owner')
         method = 'named original HTTP body'
