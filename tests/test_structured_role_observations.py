@@ -38,6 +38,99 @@ def test_ended_role_is_one_month_precision_point_and_keeps_raw_objects():
     assert 'historical_appointment' not in C.dated_source_fields(entry)
 
 
+def start_example():
+    entry, document = example()
+    entry['structured_role_observation'].update(format='orcid_self_entered_employment_start',
+        date_field='startDate', date='2017-04', precision='month',
+        date_components=dict(year='2017', month='04', day=''))
+    return entry, document
+
+
+@pytest.mark.parametrize('components,date,precision', [
+    (dict(year='2020', month='09', day='01'), '2020-09-01', 'day'),
+    (dict(year='2020', month='09', day=''), '2020-09', 'month'),
+    (dict(year='2020', month='', day=''), '2020', 'year'),
+])
+def test_explicit_start_is_one_exact_point_without_extending_missing_end(components, date, precision):
+    entry, document = start_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['startDate'] = copy.deepcopy(components)
+    record['endDate'] = dict(year='', month='', day='')
+    entry['structured_role_observation'].update(date=date, precision=precision, date_components=components)
+    before = copy.deepcopy((entry, document))
+    assert R.validate(entry, 'sysu', document=document) == entry['structured_role_observation']
+    assert (entry, document) == before
+    assert C.faculty_observed(entry) == date.replace('-', '')
+    assert set(C.dated_source_fields(entry)) == {'structured_role_observation', 'retrieved_at'}
+
+
+@pytest.mark.parametrize('change', ['date_field', 'end_components', 'format', 'person', 'unit',
+    'source', 'role', 'calendar', 'precision', 'future', 'before_window', 'missing_record'])
+def test_start_point_cannot_borrow_a_different_role_person_unit_date_or_precision(change):
+    entry, document = start_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    proof = entry['structured_role_observation']
+    if change == 'date_field':
+        proof['date_field'] = 'endDate'
+    elif change == 'end_components':
+        proof.update(date_components=copy.deepcopy(record['endDate']), date='2018-02')
+    elif change == 'format':
+        proof['format'] = 'orcid_self_entered_employment_end'
+    elif change == 'person':
+        record['sourceName'] = 'Another Person'
+    elif change == 'unit':
+        entry['unit'] = 'CSE'
+    elif change == 'source':
+        record['source'] = '0000-0002-1111-1111'
+    elif change == 'role':
+        entry['role'] = entry['quote'] = 'Professor'
+    elif change == 'calendar':
+        record['startDate'] = proof['date_components'] = dict(year='2020', month='02', day='30')
+        proof.update(date='2020-02-30', precision='day')
+    elif change == 'precision':
+        proof.update(date='2017-04-01', precision='day')
+    elif change == 'future':
+        proof['date_components']['year'] = record['startDate']['year'] = '2027'
+        proof['date'] = '2027-04'
+    elif change == 'before_window':
+        proof['date_components']['year'] = record['startDate']['year'] = '2015'
+        proof['date'] = '2015-04'
+    elif change == 'missing_record':
+        del record['startDate']
+    with pytest.raises(SystemExit):
+        R.validate(entry, 'sysu', document=document)
+
+
+@pytest.mark.parametrize('field', ['start', 'end', 'valid_from', 'valid_to', 'periods',
+    'employment_start', 'employment_end', 'start_date', 'end_date', 'faculty_period',
+    'faculty_periods', 'appointment_start', 'appointment_end'])
+def test_even_empty_employment_bound_fields_cannot_turn_start_point_into_an_interval(field):
+    entry, document = start_example()
+    entry[field] = [] if field.endswith('s') else ''
+    with pytest.raises(SystemExit, match='cannot supply employment bounds'):
+        R.validate(entry, 'sysu', document=document)
+
+
+def test_start_hand_reader_binds_exact_original_receipt_and_retains_qualified_role():
+    entry, document = start_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['roleTitle']['value'] = 'Visiting Associate Professor'
+    entry.update(quote='Visiting Associate Professor', role='Visiting Associate Professor',
+                 ladder=False, appointment_rank='visiting')
+    raw = json.dumps(document).encode()
+    entry['sha256'] = hashlib.sha256(raw).hexdigest()
+    db = sqlite3.connect(':memory:')
+    db.execute('create table captures (sha256 text,text text)')
+    db.execute('create table live (url text,status integer,sha256 text,raw_zlib blob,fetched_at text)')
+    db.execute('insert into live values(?,?,?,?,?)', (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
+    checked = C.hand_evidence('sysu', db, entries=[entry])['ming li'][0]
+    assert checked['quote'] == 'Visiting Associate Professor' and checked['appointment_rank'] == 'visiting'
+    assert C.faculty_observed(checked) == '201704'
+    db.execute('update live set fetched_at=?', ('2026-12-13T00:00:00',))
+    with pytest.raises(SystemExit, match='retrieval must match'):
+        C.hand_evidence('sysu', db, entries=[entry])
+
+
 def test_structured_observation_never_removes_a_role_qualification():
     entry, document = example()
     role = 'Visiting Associate Professor'

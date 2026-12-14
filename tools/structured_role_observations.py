@@ -23,10 +23,16 @@ def validate(entry, school, *, document):
               'department_name_quote', 'date_field', 'date', 'precision', 'date_components'}
     if (not isinstance(proof, dict) or set(proof) != fields
             or proof.get('format') not in {'orcid_self_entered_employment_end',
+                                          'orcid_self_entered_employment_start',
                                           'orcid_self_entered_institution_employment_end'}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
+    if proof['format'] == 'orcid_self_entered_employment_start' and any(
+            field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
+                'employment_start', 'employment_end', 'start_date', 'end_date',
+                'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
+        fail('a start observation cannot supply employment bounds or an interval')
     pointer = proof.get('record_pointer')
     match = re.fullmatch(r'/affiliationGroups/EMPLOYMENT/(0|[1-9]\d*)/defaultAffiliation', pointer or '')
     if not match or pointer != entry.get('json_pointer'):
@@ -84,15 +90,16 @@ def validate(entry, school, *, document):
     elif (not isinstance(department, str) or not department.strip() or department != value('departmentName')
           or unit is None or normalize(department) != normalize(unit.get('name') or '')):
         fail('needs the exact named charter unit in the same employment object')
-    if proof.get('date_field') != 'endDate':
-        fail('only an explicit ended role is supported; no interval or other date field')
+    expected_field = 'startDate' if proof['format'] == 'orcid_self_entered_employment_start' else 'endDate'
+    if proof.get('date_field') != expected_field:
+        fail('the explicit observation format must select its same original role date field')
     components = proof.get('date_components')
-    source_date = record.get('endDate')
+    source_date = record.get(expected_field)
     if (not isinstance(components, dict) or set(components) != {'year', 'month', 'day'}
             or not isinstance(source_date, dict)
             or any(not isinstance(components[field], str) or source_date.get(field) != components[field]
                    for field in ('year', 'month', 'day'))):
-        fail('date components must be exact fields of this same employment endDate')
+        fail('date components must be exact fields of this same employment ' + expected_field)
     year, month, day = (components[field] for field in ('year', 'month', 'day'))
     if (not re.fullmatch(r'\d{4}', year) or (month and not re.fullmatch(r'\d{1,2}', month))
             or (day and not re.fullmatch(r'\d{1,2}', day)) or (day and not month)):
