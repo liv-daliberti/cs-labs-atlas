@@ -45,7 +45,7 @@ for fact in selected:
     row = rows[name]
     if row['url'] != source['url'] and 'web.archive.org/web/' in row['url']:
         archived = row['url']
-        assert W.normalized_link(W.capture_document_link(archived)) == W.normalized_link(source['url'])
+        assert W.capture_document_link(archived) == W.normalized_link(source['url'])
         archive_active(row)
         row.update(url=source['url'], source_capture_url=archived,
                    evidence=dict(url=archived, original_url=source['url'], sha256=source['sha256']),
@@ -97,6 +97,8 @@ archive_active(row)
 row.update(coverage='reason', status='none_found', reason_code='site_at_other_institution', reason_type='search_scope',
            reason='The retained owned page describes the current Wuhan role and the MBZUAI assistant-professor role as previous. It does not establish an eligible current MBZUAI lab page; no departure date or absence of other sites is inferred.',
            source_scope_evidence=dict(url=source['url'], sha256=source['sha256'], quote_parts=['Wuhan', 'MBZUAI']))
+row['checks'] = [dict(source='owned_source_scope_review', url=source['url'], sha256=source['sha256'], at=source['fetched_at'],
+                      result='current_Wuhan_and_prior_MBZUAI_roles_read_no_departure_date_inferred')]
 for field in ['url', 'sha256', 'kind', 'reviewed_kind', 'people_page', 'pubs_page', 'alumni_page', 'access_evidence']:
     row.pop(field, None)
 
@@ -109,10 +111,15 @@ for name in ['Shangsong Liang', 'Abdulmotaleb El Saddik', 'Eran Segal', 'Arnak D
         evidence = dict(kind='actual_captured_login_wall', url=source['url'], sha256=source['sha256'], status=200,
                         quote='Google Drive: Sign-in', at=source['fetched_at'])
         reason = 'The retained candidate body is an HTTP200 Google Drive sign-in page, not a named scholarly page. This establishes a content-access wall only; ownership, institution, website absence and other archive availability remain unasserted.'
+        checks = [dict(source='candidate_site', url=source['url'], sha256=source['sha256'], at=source['fetched_at'],
+                       status=200, result='captured_HTTP200_login_wall')]
     elif name == 'Arnak Dalalyan':
         evidence = dict(kind='retained_robots_permission_records', receipts=fact['actual_policy_receipts'],
                         parked_archive=fact['actual_parked_archive'])
         reason = 'The cited candidate-host robots checks failed TLS and granted no usable permission. A retained archive exists but is a parked-domain page. Neither site death nor absence of qualifying historical archives is established.'
+        checks = [dict(source='candidate_prefetch_policy', url='https://' + r['host'] + '/robots.txt',
+                       at=r['fetched_at'], result='robots_permission_unavailable_TLS_error',
+                       target_body_requested=False, collector_status=r['status'], error=r['body']) for r in fact['actual_policy_receipts']]
     else:
         receipt = fact['actual_policy_receipt']
         evidence = dict(kind='retained_robots_permission_record', url='https://' + receipt['host'] + '/robots.txt',
@@ -123,9 +130,13 @@ for name in ['Shangsong Liang', 'Abdulmotaleb El Saddik', 'Eran Segal', 'Arnak D
         reason = ('The retained robots permission check belongs to the cited robots document, not a candidate-page response. It did not grant permission for the target body. '
                   + ('The separate Weizmann archive has no MBZUAI tie. ' if name == 'Eran Segal' else 'The metaverse target is a prior discovery lead; no literal link from the cited faculty-profile original is claimed. ')
                   + 'Only these bounded observations are asserted; other archive availability and website absence remain unknown.')
+        checks = [dict(source='candidate_prefetch_policy', url=evidence['url'], at=receipt['fetched_at'],
+                       result='robots_permission_unavailable', status=receipt['status'],
+                       status_applies_to='robots document only', target_body_requested=False)]
     row.update(coverage='reason', status='none_found', reason_code='host_access_blocked', reason_type='access_blocked',
-               reason=reason, access_evidence=evidence)
-    for field in ['url', 'sha256', 'kind', 'reviewed_kind', 'review_note']:
+               reason=reason, access_evidence=evidence, checks=checks)
+    for field in ['url', 'sha256', 'kind', 'reviewed_kind', 'review_note', 'found_via', 'listed_on',
+                  'official_link_status', 'official_link_evidence', 'unverified_reason', 'evidence_gaps']:
         row.pop(field, None)
 
 # Actual 200 JS shells are not a host refusal or proof of website absence.
