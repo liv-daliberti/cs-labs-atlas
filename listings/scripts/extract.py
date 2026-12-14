@@ -34,6 +34,11 @@ class P(html.parser.HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
+        # HTML permits </head> to be omitted before <body>. Do not discard
+        # an active nested script/style/template/svg frame while repairing it.
+        if tag == "body" and self.skipstack == ["head"]:
+            self.skipstack.pop()
+            self.skip -= 1
         if tag in SKIP:
             if tag not in VOID:
                 self.skip += 1
