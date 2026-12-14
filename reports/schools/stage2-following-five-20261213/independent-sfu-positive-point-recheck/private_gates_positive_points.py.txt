@@ -1,0 +1,23 @@
+import hashlib,json,os,pathlib,shutil,subprocess,sys
+B=pathlib.Path(__file__).parent;W=pathlib.Path(os.environ['TASK_REPO']);h=json.loads(pathlib.Path(os.environ['FINAL_SFU_VALIDATION_PATH']).read_text());proof=json.loads((B/'independent-sfu-positive-point-replay.json').read_text());assert proof['author_job']==h['job'];src=pathlib.Path(h['overlay']);dst=B/('independent-private-gates-'+os.environ['SLURM_JOB_ID']);shutil.copytree(src,dst,symlinks=True)
+for root,dirs,files in os.walk(dst,followlinks=False):
+ for n in dirs+files:
+  p=pathlib.Path(root)/n
+  if p.is_symlink():
+   target=os.readlink(p)
+   if target.startswith(str(src)+'/'):p.unlink();p.symlink_to(str(dst)+target[len(str(src)):])
+code_root=pathlib.Path(os.environ['CS_ATLAS_TOOLS']).parent
+for name in ['tools','atlas_cli','bin','schools','tests','vendor','docs','accuracy']:
+ p=dst/name
+ if p.is_symlink():p.unlink();p.symlink_to(code_root/name)
+env=dict(os.environ,CS_ATLAS_CODE=str(dst),CS_ATLAS_HIERARCHY=str(dst/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(dst/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(dst/'schools'),CS_ATLAS_DATA_LAYOUT='school',PYTHONPATH=str(code_root/'tools'),INDEPENDENT_POINT_OVERLAY=str(dst),INDEPENDENT_POINT_REPORT=str(B),TASK_REPO=str(W))
+code=r"""
+import hashlib,json,os,pathlib
+import atlas_paths as P,excluded_audit as E,stage_gate as G
+B=pathlib.Path(os.environ['INDEPENDENT_POINT_REPORT']);W=pathlib.Path(os.environ['TASK_REPO']);dst=pathlib.Path(os.environ['INDEPENDENT_POINT_OVERLAY']);h=json.loads(pathlib.Path(os.environ['FINAL_SFU_VALIDATION_PATH']).read_text());r=json.load(open(E.review_path('sfu')));bad,counts=E.findings('sfu',r['decisions']);assert not bad,bad;assert counts['excluded_unresolved']==185 and counts['audit_sample']==50 and counts['audit_failed']==0;gates={str(i):G.evaluate('sfu',i)for i in range(3)};assert all(g['gate']=='pass'and not g['items']for g in gates.values()),gates;guards=[]
+for name,f in h['files'].items():
+ source=pathlib.Path(f['path']);assert hashlib.sha256(source.read_bytes()).hexdigest()==f['sha256'];p=pathlib.Path(P.reviewed_path(name,'sfu'))if name=='excluded-converted-ledger.json'else pathlib.Path(P.data(name,'sfu'));assert str(p).startswith(str(dst));assert hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256'];guards.append(dict(name=name,path=str(p),sha256=f['sha256']))
+result=dict(reviewer='codex-fresh-reviewer-20261213',job=os.environ['SLURM_JOB_ID'],author_job=h['job'],source_input=h['code_commit'],private_overlay=str(dst),gates=gates,audit_counts=counts,original185_default_abbd95233ba5_actual50_signed50PASS0FAIL_unchanged=True,all_author_frozen_hashes_rehashed_and_private_outputs_byte_exact=True,guarded_files=guards,reviewer_changed_no_source_exclusions_or_audit=True,canonical_mutations=False,network_requests=0)
+(B/'independent-sfu-positive-point-private-gates.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('INDEPENDENT SFU BOUNDED POSITIVE DATE RECHECK PRIVATE GATES0/1/2PASS; ORIGINAL NEGATIVE50 SIGNATURE EXACT',flush=True)
+"""
+raise SystemExit(subprocess.run([sys.executable,'-u','-c',code],env=env).returncode)

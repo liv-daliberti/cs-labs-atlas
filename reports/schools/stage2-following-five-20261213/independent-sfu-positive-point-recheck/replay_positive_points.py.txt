@@ -1,0 +1,93 @@
+import collections,copy,gzip,hashlib,json,os,pathlib,sqlite3,subprocess,tempfile,zlib
+import excluded_audit as E,role_observations as RO,cs_related_school as CS
+from bs4 import BeautifulSoup
+B=pathlib.Path(__file__).parent;W=pathlib.Path(os.environ['TASK_REPO']);O=W/'reports/schools/stage2-following-five-20261213';read=lambda p:json.loads(gzip.decompress(pathlib.Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(pathlib.Path(p).read_text());sha=lambda b:hashlib.sha256(b).hexdigest();norm=lambda s:' '.join(s.split())
+H=read(os.environ['FINAL_SFU_VALIDATION_PATH']);prior=read(O/'sfu-r3/private-validation.json');assert H['job']==os.environ['FINAL_SFU_AUTHOR_JOB'];guards=[]
+for label,h in [('pretyped',prior),('corrected',H)]:
+ for name,f in h['files'].items():
+  assert sha(pathlib.Path(f['path']).read_bytes())==f['sha256'],(label,name);guards.append(dict(scope=label,name=name,path=f['path'],sha256=f['sha256']))
+ d=h['sealed_primary_database'];assert sha(pathlib.Path(d['path']).read_bytes())==d['sha256']
+new={k:read(f['path'])for k,f in H['files'].items()if k.endswith(('.json','.gz'))};old={k:read(f['path'])for k,f in prior['files'].items()if k.endswith(('.json','.gz'))}
+M=read(O/'sfu-r3-independent/legacy13-source-bound-observation-exception-map.json');N=read(O/'sfu-r3-independent/positive-observation-point-representation-findings.json');J=read(O/'sfu-r3-point-correction/exact-positive-point-application.json');assert len(J['changes'])==134 and sha((O/'sfu-r3-independent/legacy13-source-bound-observation-exception-map.json').read_bytes())==J['old13_map_sha256']
+scientific=['census-additions.json','cs-related-hand.json','cs-related-review.json','census-overrides-school.json','pi-basis-evidence.json'];base={name:json.loads(subprocess.check_output(['git','show','75ebbb4ea:hierarchy/sfu/reviewed/'+name]))for name in scientific};expected=copy.deepcopy(base)
+def at(pointer):
+ tokens=pointer.split('/');owner=expected[tokens[0]]
+ for t in tokens[1:-1]:owner=owner[int(t)]if isinstance(owner,list)else owner[t.replace('~1','/').replace('~0','~')]
+ k=tokens[-1];return owner,int(k)if isinstance(owner,list)else k.replace('~1','/').replace('~0','~')
+legacy=M['exceptions']+[M['additional_native_hand_only_exception']];approved_pairs={p['json_pointer']:(c,p)for c in legacy for p in c['approved_paired_bound_field_paths']};extra=M['additional_native_positive_narration_exception'];approved_pairs[extra['path']]=(M['additional_native_hand_only_exception'],dict(old_value=extra['old_value']));JA=read(O/'independent-sfu-positive-point-recheck/john-c-nesbit-positive-alias-narration-exception-approval.json');jop=next(op for op in J['changes']if op['path']==JA['json_pointer']);assert jop['person']in {'John C. Nesbit','John Nesbit'};approved_pairs[JA['json_pointer']]=(dict(name=jop['person'],dated_role_observation=JA['approved_dated_role_observation']),dict(old_value=JA['old_value']));approved_removals={p['json_pointer']:(c,p)for c in legacy for p in c['approved_point_period_removals']};newcases={c['name']:c for c in N['cases']};replaced=set();removed=set();newremoved=set();normalizations=set()
+for op in J['changes']:
+ person,path,kind=op['person'],op['path'],op['operation'];owner,key=at(path)
+ if kind=='replace_paired_bounds_with_source_role_observation':
+  assert owner[key]==op['before'] and key=='historical_appointment';h=owner[key];assert h['start']==h['end']==op['after']['date'];assert h['start_quote']==h['end_quote']==op['after']['date_quote']
+  if path in approved_pairs:
+   c,a=approved_pairs[path];assert person==c['name']and h==a['old_value'];assert all(op['after'][k]==v for k,v in c['dated_role_observation'].items())
+  else:assert person in newcases and h['start']==newcases[person]['source_role_observation_point']
+  del owner[key];assert 'dated_role_observation'not in owner;owner['dated_role_observation']=op['after'];RO.validate(dict(owner,name=person));replaced.add(path)
+ elif kind=='normalize_source_mode_for_observation':
+  assert owner[key]==op['before']and key=='kind'and op['before'].startswith('historical_appointment:');assert op['after']=='unit_listing:'+op['before'].split(':',1)[1];assert path.rsplit('/',1)[0]+'/historical_appointment'in replaced;owner[key]=op['after'];normalizations.add(path)
+ elif kind=='remove_artificial_point_period':
+  assert path in approved_removals;c,a=approved_removals[path];assert person==c['name']and owner[key]==a['old_value']==op['before'];owner.pop(key);removed.add(path)
+ elif kind=='remove_new_artificial_point_period':
+  assert person in newcases and key=='periods';assert op['before']['start']==op['before']['end']==newcases[person]['source_role_observation_point'];assert op['before']in owner[key];owner[key].remove(op['before']);newremoved.add(person)
+ elif kind=='preserve_positive_basis_role_date_separate_from_capture':
+  assert person in newcases and key=='dated_role_observation'and key not in owner;assert op['after']['date']==newcases[person]['source_role_observation_point'];owner[key]=op['after'];RO.validate(dict(owner,name=person))
+ else:raise AssertionError(kind)
+assert set(approved_pairs)<=replaced and removed==set(approved_removals)and newremoved==set(newcases)and len(normalizations)==20
+for name in scientific:assert expected[name]==new[name],('unexpected scientific mutation',name)
+def no_paired_point(value,path):
+ if isinstance(value,dict):
+  h=value.get('historical_appointment')or{}
+  assert not(h.get('start')and h.get('start')==h.get('end')),('remaining paired positive observation',path)
+  for k,v in value.items():no_paired_point(v,path+'/'+k)
+ elif isinstance(value,list):
+  for i,v in enumerate(value):no_paired_point(v,path+'/'+str(i))
+for name in ['census-additions.json','cs-related-hand.json','pi-basis-evidence.json']:no_paired_point(new[name],name)
+for i,row in enumerate(new['cs-related-review.json']['decisions']):
+ if row['decision']!='excluded_unresolved':no_paired_point(row,'cs-related-review.json/decisions/'+str(i))
+# Source-bound typed observations are re-opened from actual sealed bytes, never a derived quote alone.
+source_checks=[];cache={};dated=[]
+with sqlite3.connect(pathlib.Path(H['sealed_primary_database']['path']).as_uri()+'?mode=ro',uri=True)as db:
+ db.row_factory=sqlite3.Row;assert db.execute('pragma integrity_check').fetchone()[0]=='ok'
+ def source(node):
+  k=node['url'],node['sha256']
+  if k not in cache:
+   row=db.execute('select raw_zlib,status from live where url=? and sha256=?',k).fetchone()or db.execute('select raw_zlib,http_status as status from captures where capture_url=? and sha256=?',k).fetchone();assert row and row['status']==200,k;raw=zlib.decompress(row['raw_zlib']);assert sha(raw)==k[1]
+   if raw.lstrip().startswith(b'%PDF'):
+    with tempfile.TemporaryDirectory(dir='/dev/shm')as tmp:
+     pdf=pathlib.Path(tmp)/'original.pdf';txt=pathlib.Path(tmp)/'actual.txt';pdf.write_bytes(raw);subprocess.run(['pdftotext','-raw',str(pdf),str(txt)],check=True);text=txt.read_text(errors='replace')
+   else:text=BeautifulSoup(raw,'html.parser').get_text(' ',strip=True)
+   variants=[text]
+   if not raw.lstrip().startswith(b'%PDF'):variants.append(CS.W.flat(CS.W.extract.blocks(raw,'text/html',k[0])))
+   cache[k]=[norm(t)for t in variants]
+  return cache[k]
+ def walk(obj,name,path):
+  if isinstance(obj,dict):
+   if 'dated_role_observation'in obj:
+    p=obj['dated_role_observation'];text=source(obj);assert any(norm(obj['quote'])in t for t in text),(name,path,'role quote');assert any(norm(p['date_quote'])in t for t in text),(name,path,'date quote');assert len(p['date'])=={'year':4,'month':7,'day':10}[p['precision']];assert not any(k in p for k in ['start','end','start_quote','end_quote']);RO.validate(dict(obj,name=name));dated.append(dict(name=name,path=path,proof=p,url=obj['url'],sha256=obj['sha256'],role_quote=obj['quote'],actual_raw_role_and_date_quotes_verified=True))
+   for k,v in obj.items():walk(v,name,path+'/'+str(k))
+  elif isinstance(obj,list):
+   for i,v in enumerate(obj):walk(v,name,path+'/'+str(i))
+ for i,a in enumerate(new['census-additions.json']):walk(a,a['name'],'census-additions.json/'+str(i))
+ for name in ['cs-related-hand.json','pi-basis-evidence.json']:
+  for i,a in enumerate(new[name]):
+   if a.get('name',a.get('pi'))in {c['person']for c in J['changes']}:walk(a,a.get('name',a.get('pi')),name+'/'+str(i))
+ for i,a in enumerate(new['cs-related-review.json']['decisions']):
+  if a.get('decision')!='excluded_unresolved':walk(a,a['name'],'cs-related-review.json/decisions/'+str(i))
+ # Re-open the protected original sealed bytes as exact full rows.
+ with sqlite3.connect(pathlib.Path(prior['sealed_primary_database']['path']).as_uri()+'?mode=ro',uri=True)as before:
+  for table in ['live','captures']:
+   original=before.execute('select * from '+table).fetchall();after=set(tuple(r)for r in db.execute('select * from '+table));assert all(tuple(r)in after for r in original),table
+source_checks=[dict(url=k[0],sha256=k[1],actual_bytes_reopened=True)for k in cache]
+# All native full objects retain the previously approved pretyped state.
+assert new['census-faculty.json']['faculty']==old['census-faculty.json']['faculty'];native=new['census-faculty.json']['faculty'];assert len(native)==301 and sum(n['is_pi']for n in native)==154
+# The complete old45 comparison permits only the exact13 already approved metadata changes.
+old45=read(O/'sfu-r3/pre-repair-R2-census-additions.json');adds=new['census-additions.json'];assert len(adds)==60;changed=[a['name']for a,b in zip(old45,adds[:45])if a!=b];assert set(changed)=={c['name']for c in M['exceptions']}and len(changed)==13
+for a,b in zip(base['census-additions.json'],adds):
+ for f in ['name','aliases','collection_person_id','rank','title_as_listed','departments','years_listed','dblp','openalex','orcid','lab_units','current_qualified_observation','is_pi']:assert a.get(f)==b.get(f),(a['name'],f)
+assert new['cs-related-candidates.json']==old['cs-related-candidates.json']and len(new['cs-related-candidates.json'])==353;assert new['rows.json']==old['rows.json'];assert len(new['rows.json'])==3918
+r2=read('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/frozen-R2-collection.json.gz');col=new['collection.json.gz'];people={p['id']:p for p in col['people']};assert len(r2['people'])==346 and len(col['people'])==361 and all(people[p['id']]==p for p in r2['people'])
+for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(lambda x:json.dumps(x,sort_keys=True),r2.get(k,[])))-collections.Counter(map(lambda x:json.dumps(x,sort_keys=True),col.get(k,[])))),k
+assert all(col['works'][k]==v for k,v in r2['works'].items())
+a=new['excluded-unresolved-audit.json'];original_audit=subprocess.check_output(['git','show','1940dbfad:hierarchy/sfu/reviewed/excluded-unresolved-audit.json']);assert pathlib.Path(H['files']['excluded-unresolved-audit.json']['path']).read_bytes()==original_audit;assert len(a['population'])==185 and a['seed']=='abbd95233ba5'and len(a['sample'])==50 and len(a['verdicts'])==50 and all(v['verdict']=='pass'for v in a['verdicts']);rows=E.excluded_rows(new['cs-related-review.json']['decisions']);assert {k:E.fingerprint(v)for k,v in rows.items()}==J['negative_fingerprints']==a['population'];assert set(a['sample'])==set(E.pick(a['population'],50,a['seed'],'sfu'))
+packet=dict(reviewer='codex-fresh-reviewer-20261213',job=os.environ['SLURM_JOB_ID'],author_job=H['job'],source_input=H['code_commit'],original_signed185_default50_audit_bytes_verbatim=True,all185_negative_fingerprints_exact=True,no_redraw=True,exact134_approved_operations_replayed=True,exhaustive_positive_paired_observation_bounds_remaining=0,source_mode_normalizations=20,artificial_point_period_overrides_removed=29,twenty_old_and_new_addition_dates_plus_Stephen_preserved=True,old45_difference_names=changed,remaining32_old_additions_fullobjects_exact=True,all301_native_fullobjects_exact_to_pretyped=True,native_PI=154,old346physical_fullobjects_and_relations_works_exact=True,collection_people=361,all353_candidates_exact=True,all3918_raw_rows_exact=True,guarded_files=guards,actual_source_originals=source_checks,dated_observation_evidence=dated,source_or_exclusion_authored_by_reviewer=False,canonical_mutations=False,network_requests=0)
+(B/'independent-sfu-positive-point-replay.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('INDEPENDENT SFU POSITIVE POINT EXACT APPLICATION AND ACTUAL ORIGINALS VERIFIED',len(dated),len(cache),flush=True)

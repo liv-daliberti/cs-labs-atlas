@@ -1,0 +1,20 @@
+#!/bin/bash
+#SBATCH --job-name=sfu-final-positive-point
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node808,node806
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=8G
+#SBATCH --time=00:10:00
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-positive-point-independent/replay-%j.log
+set -euo pipefail
+export TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+export SNAPSHOT_REPO=/n/fs/resemble/homogenizing-science/worktrees/sfu-positive-point-fresh-1214
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export TASK_REPO="$SNAPSHOT_REPO"
+export FINAL_SFU_AUTHOR_JOB=32884555
+export FINAL_SFU_VALIDATION_PATH=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-positive-point-independent/author-final-validation-32884555-observed.json
+export PYTHONPATH="$CS_ATLAS_TOOLS"
+cd "$TASK_REPO"
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-positive-point-independent/replay_positive_points.py
