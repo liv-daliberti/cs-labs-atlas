@@ -2,18 +2,24 @@
  "Liansheng Larry Tang": {
   "periods": [
    {
-    "start": "2013",
+    "start": "2007",
     "end": "2019",
     "datePrecision": "year",
+    "qualification": "The same owned career source explicitly places the subsequent UCF appointment in2019–2022 and2022onward. The GMU end is year precision, not an invented month.",
     "evidence": [
      {
       "url": "https://sites.google.com/view/larrytang/",
-      "sha256": "f6e0460b1ceb8532ad1e57b03d8c252d9b7462c40409632eb87538d7928ce316",
-      "quote": "2013-2019 Associate Professor, Department of Statistics, George Mason University, Fairfax, VA"
+      "sha256": "bac7fcc5c092743b1242e873e3952f0a0d6e6f5d813e3b102cc8a15e32a603a8",
+      "quote": "2013-2019 Associate Professor, Department of Statistics, George Mason University, Fairfax, VA 2007--2013 Assistant Professor, Department of Statistics, George Mason University, Fairfax, VA",
+      "observed": "2026-12-14",
+      "kind": "faculty_end_moved",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
      }
     ]
    }
-  ]
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The same owned career source explicitly places the subsequent UCF appointment in2019–2022 and2022onward. The GMU end is year precision, not an invented month.",
+  "reviewed_by": "codex-gmu-20261214"
  },
  "Jonathan Katz": {
   "home_department": "Computer Science",
@@ -1157,7 +1163,31 @@
    }
   ],
   "why_periods": "Individually reviewed literal faculty appointment sequence in the retained live owned CV. Prior postdoctoral/graduate work, visiting roles and other universities are kept separate; no publication-year interpolation supplies these dates.",
-  "reviewed_by": "codex-gmu-20261214"
+  "reviewed_by": "codex-gmu-20261214",
+  "not_papers": [
+   {
+    "oa": "https://openalex.org/W4320351533",
+    "doi": "https://doi.org/10.5281/zenodo.7631388",
+    "why": "R-PAP-39: repository auxiliary-materials record, not a separate research paper. Its literal title is Materials for From Organizations to Individuals: Psychoactive Substance Use By Professional Programmers; the retained primary metadata points to Data Management Plan.pdf, and the actual reviewed alternate file is the University of Michigan consent form. The provider conference-paper genre is not sufficient to turn auxiliary material into another paper. The parent research paper remains separately eligible.",
+    "evidence": [
+     {
+      "url": "https://api.openalex.org/works/W4320351533",
+      "sha256": "136659040583fa30f087e6ffddc4e332e49e1a6405b8aad001be7c785c34657f",
+      "hash_kind": "canonical_json_record",
+      "quote": "Materials for From Organizations to Individuals: Psychoactive Substance Use By Professional Programmers",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/pi-works.sqlite"
+     },
+     {
+      "url": "https://zenodo.org/records/7631389/files/Consent%20Form.pdf",
+      "sha256": "9a1133825675f42a69dd6e3ea8d8588b58a371a9892a723f721c6b98d208cb9e",
+      "quote": "University of Michigan Consent To Be Part Of A Research Study NAME OF STUDY AND RESEARCHERS Title of Project: Study title: An Investigation into the impacts of drug use on software working environments Principal Investigator: Madeline Endres, PhD Student, University of Michigan Faculty Advisor: Westley Weimer, Professor of Computer Science, University of Michigan Other Investigators: Brittany Johnson, Professor of Computer Science, George Mason University; Kaia Newman, University of Michigan HUM#: HUM00213745 GENERAL INFORMATION You are invited to participate in a research study about your experiences with and options about drug use (both recreational and medical) and its impacts on software workplaces. You are eligible to participate in this study if you are at least 18, are (or have been) a professional programmer, and have significant ",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/store/staged/copy-identity-review-20261214.json"
+     }
+    ],
+    "reviewed_by": "codex-gmu-20261214",
+    "reviewed_on": "2026-12-14"
+   }
+  ]
  },
  "Fang-Yi Yu": {
   "periods": [
@@ -1284,6 +1314,241 @@
    }
   ],
   "why_periods": "Current official individual faculty biography explicitly states the GMU faculty start and current professor role. This is not interpolation from roster years, degrees or publication dates.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Edward Huang": {
+  "periods": [
+   {
+    "start": "2012",
+    "end": null,
+    "datePrecision": "year",
+    "qualification": "The retained CV is an older live faculty CV with 2017 achievements and the GMU appointment explicitly open. The current individual official ISE faculty profile separately identifies the same associate professor and email. The later rank does not infer a departure or restart.",
+    "evidence": [
+     {
+      "url": "https://c4i.gmu.edu/wp-content/uploads/CV-EdwardHuang-1.pdf",
+      "sha256": "8f405f4a2bc0d66fb4e75f1b7113738e03e3018a9f877228bc413b163d1bee71",
+      "quote": "Work Experience 2012 - Assistant Professor of Systems Engineering & Operations Research, Volgenau School of Engineering, George Mason University",
+      "observed": "2026-12-14",
+      "kind": "faculty_range",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed exact original faculty-role clauses; no roster/publication-year interpolation. The retained CV is an older live faculty CV with 2017 achievements and the GMU appointment explicitly open. The current individual official ISE faculty profile separately identifies the same associate professor and email. The later rank does not infer a departure or restart.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "David W. S. Wong": {
+  "periods": [
+   {
+    "start": "2002",
+    "end": null,
+    "datePrecision": "year",
+    "qualification": "The owned page explicitly marks the GMU professorship as open from2008 after the2002–2008 GMU faculty role. It also lists a2013–2015 Hong Kong professorship; both statements are retained, without inferring a GMU departure or an exact rank-transition month. The current official GMU profile links this owned page.",
+    "evidence": [
+     {
+      "url": "http://geospatial.gmu.edu/wong/",
+      "sha256": "c743a3541c094f358523310859fec1a22a426b42899949b46f3a70221df6dbd1",
+      "quote": "2008 - Professor, Geography & GeoInformation Science, George Mason University 2013 - 2015 Professor, Department of Geography, University of Hong Kong 2002 - 2008 Associate Professor, Professor and Chair, Earth Systems and GeoInformation Sciences, George Mason University",
+      "observed": "2026-12-14",
+      "kind": "faculty_range",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed exact original faculty-role clauses; no roster/publication-year interpolation. The owned page explicitly marks the GMU professorship as open from2008 after the2002–2008 GMU faculty role. It also lists a2013–2015 Hong Kong professorship; both statements are retained, without inferring a GMU departure or an exact rank-transition month. The current official GMU profile links this owned page.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Jonathan Warrell": {
+  "source_role_corrections": {
+   "why": "The exact2021 official card is a future arrival announcement, not proof of2021 faculty service. Preserve the observed census source and person, but exclude this observation from date eligibility; later independent faculty listings remain applicable.",
+   "reviewed_by": "codex-gmu-20261214",
+   "independently_reviewed_by": "/root/gmu_home_review",
+   "observations": [
+    {
+     "url": "https://web.archive.org/web/20211025232253id_/https://cs.gmu.edu/directory/",
+     "sha256": "e82fd8d179a3627e5141db87c910b0ef788364c5da81f9f50fddb29d22e01b64",
+     "quote": "Jonathan Warrell Assistant Professor Office Arriving Spring 2022",
+     "observed": "20211025232253",
+     "disposition": "not_appointment_proof",
+     "why": "Explicitly announced future Spring2022 arrival; not2021 appointment proof. Neither an actual arrival date nor a continuous interval is invented."
+    }
+   ]
+  }
+ },
+ "Maryam Parsa": {
+  "home_department": "Electrical and Computer Engineering",
+  "also_home_departments": [
+   "Civil, Environmental and Infrastructure Engineering"
+  ],
+  "home_department_evidence": [
+   {
+    "url": "https://ece.gmu.edu/people/faculty?page=2",
+    "sha256": "778a4fe77b40c4b237488eee193fd9cba30e20a1c039100a9e3af224984b70bf",
+    "quote": "Maryam Parsa Tenure-Track Assistant Professor, Department of Electrical and Computer Engineering; CEIE Affiliate Faculty",
+    "observed": "2026-12-13T10:11:14"
+   }
+  ],
+  "why_home_department": "The exact official ECE roster explicitly names the ECE tenure-track assistant professorship and CEIE Affiliate Faculty. ECE remains the home; the real CEIE secondary is retained. Original independently re-read by /root/gmu_home_review."
+ },
+ "Kevin Lybarger": {
+  "periods": [
+   {
+    "start": "2022",
+    "end": null,
+    "datePrecision": "year",
+    "qualification": "The CS affiliate role is separately stated from2023; the2020–2022 Washington postdoctoral role is not faculty service at GMU.",
+    "evidence": [
+     {
+      "url": "https://www.lybargerlanguagelab.org/assets/docs/kevin-lybarger-cv.pdf",
+      "sha256": "1ec225373128befe62cfc095c821c99cc632df42e1c074e37f023a9234bb0bd1",
+      "quote": "Academic Positions & Affiliations George Mason University, Fairfax, VA • Assistant Professor — IST 2022-present",
+      "observed": "2026-12-14",
+      "kind": "faculty_start",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The CS affiliate role is separately stated from2023; the2020–2022 Washington postdoctoral role is not faculty service at GMU.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Zhi Tian": {
+  "periods": [
+   {
+    "start": "2015-01",
+    "end": null,
+    "datePrecision": "month",
+    "qualification": "The prior Michigan Tech faculty/NSF positions and GMU graduate study are separate.",
+    "evidence": [
+     {
+      "url": "https://people-ece.vse.gmu.edu/~ztian1/zt_home.htm",
+      "sha256": "0f4c0c37cbd3ca91dea9348d916e56a833a6fcf2756818326d2c34a523c941b8",
+      "quote": "In January 2015, I joined the ECE Department of George Mason University , as a Professor.",
+      "observed": "2026-12-14",
+      "kind": "faculty_start",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The prior Michigan Tech faculty/NSF positions and GMU graduate study are separate.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Chaowei Phil Yang": {
+  "periods": [
+   {
+    "start": "2003",
+    "end": null,
+    "datePrecision": "year",
+    "qualification": "The dated owned CV’s open professor role is corroborated by the retained current official GMU science individual profile; no rank transition is treated as departure.",
+    "evidence": [
+     {
+      "url": "http://cpgis.gmu.edu/homepage/",
+      "sha256": "3dac5099f66d56a3bac2489c739a383d8fe6f21096d3b367d527bc22875efed7",
+      "quote": "Chaowei Phil Yang received his Ph.D. from Peking University in 2000 and was recruited as a tenure track Assistant Professor of Geographic Information Science in 2003 by George Mason University. He was promoted as Associate Professor with tenure in 2009 and granted Full Professorship in 2014.",
+      "observed": "2026-12-14",
+      "kind": "faculty_start",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The dated owned CV’s open professor role is corroborated by the retained current official GMU science individual profile; no rank transition is treated as departure.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Cing-Dao Kan": {
+  "periods": [
+   {
+    "start": "2013-05",
+    "end": null,
+    "datePrecision": "month",
+    "qualification": "The prior1990–2013 George Washington University work is not GMU service.",
+    "evidence": [
+     {
+      "url": "https://www.ccsa.gmu.edu/people/cdkan/",
+      "sha256": "d6bdf9cdf986973cafc685cab841e569afa7e88eb2cea530bc853401c9f37469",
+      "quote": "He joined George Mason University in May 2013 as Professor of Computational Solid Mechanics in the College of Science.",
+      "observed": "2026-12-14",
+      "kind": "faculty_start",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The prior1990–2013 George Washington University work is not GMU service.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Anthony Stefanidis": {
+  "periods": [
+   {
+    "start": "2007",
+    "end": "2020",
+    "datePrecision": "year",
+    "qualification": "The person’s own dated career clause explicitly supplies the GMU span and move year. It is retained even though a separate W&M catalog lists an earlier administrative entry; no exact month or rewritten source is invented.",
+    "evidence": [
+     {
+      "url": "https://anthonystefanidis.com/",
+      "sha256": "a4603c74d56ac27bb4ab293c7e791cf92f1fb9c9db72cc433eebade1a5938a98",
+      "quote": "Prior to joining the College of William & Mary in 2020, he held tenured positions at George Mason University (2007-2020),",
+      "observed": "2026-12-14",
+      "kind": "faculty_end_moved",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed literal original faculty-career statement. The person’s own dated career clause explicitly supplies the GMU span and move year. It is retained even though a separate W&M catalog lists an earlier administrative entry; no exact month or rewritten source is invented.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Andreas Züfle": {
+  "periods": [
+   {
+    "start": "2016-01",
+    "end": "2022",
+    "datePrecision": "year",
+    "qualification": "The own-site-linked CV prints Updated09/16/2022 and explicitly closes the GMU role in2022, with Emory from09/2022. End precision is year only; no August departure is invented. The January2016 start is independently explicit in the retained2020 official faculty CV.",
+    "evidence": [
+     {
+      "url": "https://drive.usercontent.google.com/download?id=1nByWNYtAygxI8z_HJ_d_VJXMz2tWX3D0&export=download",
+      "sha256": "552e60700da098690a90b2ee0cc00de60bb6b58d0cffa5ef7ba499a4d615ee52",
+      "quote": "2021 – 2022  Associate Professor, Tenured. George Mason University, College of Science, Dept. of Geography and Geoinformation Science. 2016 – 2021  Assistant Professor, Tenure Track. George Mason University, College of Science, Dept. of Geography and Geoinformation Science.",
+      "observed": "2026-12-14",
+      "kind": "faculty_end_moved",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     },
+     {
+      "url": "https://science.gmu.edu/media/curriculum-vita-andreas-zueflepdf",
+      "sha256": "3ac2ebe0ffe823efdc9040d34852f46129301a0fc9c4a0c4551a4edc4da22dcd",
+      "quote": "Andreas Züﬂe, Ph.D. Curriculum Vita (Updated 08/23/2020)\n azufle@gmu.edu\nEmployment History\nJan. 2016 – present  Assistant Professor. Department of Geography and Geoinforma-\ntion Science, College of Science, George Mason University."
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed current owned CV and its exact appointment clauses. The own-site-linked CV prints Updated09/16/2022 and explicitly closes the GMU role in2022, with Emory from09/2022. End precision is year only; no August departure is invented. The January2016 start is independently explicit in the retained2020 official faculty CV.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Hoda Bidkhori": {
+  "periods": [
+   {
+    "start": "2022-08",
+    "end": null,
+    "datePrecision": "month",
+    "qualification": "The downloaded original CV labels itself Last updated in Jan2024 and states the GMU role as open; the current official science profile independently names the same GMU associate professor. Neither the later rank nor the explicitly separate Pitt adjunct role restarts/ends the GMU period.",
+    "evidence": [
+     {
+      "url": "https://drive.usercontent.google.com/download?id=1BO8NG5WnfzbyJNrcPl1HEO-CT5qb8L8W&export=download",
+      "sha256": "597e5317aabe3ec593969193e960c7d9fe570fa845ad9a7bd66f5b02757c4325",
+      "quote": "George Mason University 8/2022 – present Assistant Professor Department of Computational and Data Sciences",
+      "observed": "2026-12-14",
+      "kind": "faculty_start",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually reviewed current owned CV and its exact appointment clauses. The downloaded original CV labels itself Last updated in Jan2024 and states the GMU role as open; the current official science profile independently names the same GMU associate professor. Neither the later rank nor the explicitly separate Pitt adjunct role restarts/ends the GMU period.",
   "reviewed_by": "codex-gmu-20261214"
  }
 }
