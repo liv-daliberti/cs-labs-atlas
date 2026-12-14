@@ -1,0 +1,113 @@
+{
+  "school": "rice",
+  "status": "committed_source_class_frozen_fresh_independent50_required",
+  "source_packet_commit": "1b63eca19d0526b0b514e2b27d061aa9a8b09d8d",
+  "native_code_commit": "a8e3bca56a477d4f04203e16d04eead0efb6ba74",
+  "native_job": "32852424",
+  "source_seal": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/authored-source-seal-r6.json",
+    "sha256": "efbb926f166331afe0e8039db914ab95873a85c295a36fa0281f0728fba45512"
+  },
+  "frozen_sources": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/frozen-full-class-r6",
+  "fixed_audit": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/overlay/school-data/rice/reviewed/excluded-unresolved-audit.json",
+    "frozen_path": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/frozen-full-class-r6/reviewed/excluded-unresolved-audit.json",
+    "sha256": "db932940b4a4541a3e89c7f53d48a7b33d7584092c66ab36ac1c3bc0a8f05577",
+    "seed": "0107b1dad93b",
+    "population": 102,
+    "n": 50,
+    "reviewer": null,
+    "verdicts": 0
+  },
+  "fixed_queue": {
+    "path": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/fresh-independent-review-queue-r6.json",
+    "sha256": "c24dd87b77eb9b70c1daacd218b3f9f21b9bef7d54186b0bd7c98e6f843f08b2"
+  },
+  "gates": {
+    "0": {
+      "stage": 0,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "hosts": 10,
+      "snapshot_works": 81732
+    },
+    "1": {
+      "stage": 1,
+      "gate": "pass",
+      "open": 0,
+      "items": [],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [],
+      "departments": 1,
+      "reviewed_gap_years": 6,
+      "roster_coverage": {
+        "COMP": {
+          "partial_or_uncovered": [],
+          "has_roster_source": true
+        }
+      },
+      "roster_years_open": 0,
+      "roster_years_partial": 0
+    },
+    "2": {
+      "stage": 2,
+      "gate": "fail",
+      "open": 1,
+      "items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "waiver": null,
+      "waived_items": [],
+      "unwaived_items": [
+        "excluded_unresolved audit: no independent reviewer recorded"
+      ],
+      "candidates": 138,
+      "excluded_unresolved": 102,
+      "accepted": 35,
+      "census_alias": 1,
+      "excluded_unresolved_by_reason": {
+        "no_source_covers_window": 97,
+        "nonladder_pi_basis_unresolved": 3,
+        "identity_collision": 2
+      },
+      "audit_sample": 50,
+      "audit_failed": 0,
+      "audit_seed": "0107b1dad93b",
+      "unresolved_roster_source_groups": 0,
+      "unresolved_roster_source_observations": 0
+    }
+  },
+  "conservation": {
+    "core_people": 112,
+    "additions": 35,
+    "collection_people": 147,
+    "core_PIs": 65,
+    "combined_PIs": 100,
+    "candidates": 138,
+    "accepted": 35,
+    "alias": 1,
+    "excluded": 102
+  },
+  "preserved_original_failed_round": {
+    "seal": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-finalize-75/authored-input-seal.json",
+    "seal_sha256": "cd57096ecdb7ca3d8ae19c96d9f57fafce9a91c0a49f0b22bbb7f0abb042ff7c",
+    "audit": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/preserved-failed-review/completed-independent-audit-original-failed-round.json",
+    "audit_sha256": "96788890632c940757b3b92a6d1ddfc26c8e1ea6b2f7c9ae25cbfb51fb4d82b0",
+    "signed_receipt": "/n/fs/resemble/homogenizing-science/scratch/all-schools-stage2-1211/rice-fixed-two-75/preserved-failed-review/signed-independent-review-receipt.json",
+    "signed_receipt_sha256": "6426821b678cd3b2d28badf053aa400af2f07f33f03a7b8184129b960b431f76",
+    "verdicts": "48 pass; 2 fail; 0 unjudged"
+  },
+  "authors_ineligible_for_final_audit": [
+    "codex-rice-finalize-1212",
+    "codex-rice-class-review-75-1212",
+    "codex-stage2-takeover-1212"
+  ],
+  "prior_reviewer_not_fresh": "codex-tau-finalize-75",
+  "network_requests": 0,
+  "canonical_mutations": false
+}
