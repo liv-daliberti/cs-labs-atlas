@@ -1,0 +1,25 @@
+import hashlib,json,os,shutil,sqlite3,subprocess,sys
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+repo=Path(os.environ['TASK_REPO']);out=P.SCRATCH/'stage2-following-five-20261213/root'/('merged-preflight-'+os.environ['SLURM_JOB_ID']);out.mkdir(parents=True,exist_ok=False)
+roots={'sfu':P.SCRATCH/'stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275','buffalo':P.SCRATCH/'stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029','polyu':P.SCRATCH/'polyu-r4-source-1213/overlay'}
+results={}
+for key,source in roots.items():
+ overlay=out/key;O.build(key,overlay,worktree=repo,private=True)
+ def path(root,name):
+  rel=P.data(name,key).relative_to(P.school_dir(key));return O.out_part(root,key,rel.parts[0],'school').joinpath(*rel.parts[1:])
+ copied=[]
+ for name in ['rows.json','census-faculty.json','census-report.md','collection.json.gz','listings.json','cs-related-candidates.json','units-done.json','hosts.json','school-captures.sqlite','listings-captures.sqlite']:
+  src=path(source,name);dst=path(overlay,name)
+  if not src.exists():continue
+  dst.parent.mkdir(parents=True,exist_ok=True)
+  if dst.is_symlink():dst.unlink()
+  if name.endswith('.sqlite'):
+   if dst.exists():dst.unlink()
+   with sqlite3.connect(src.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(dst)as b:a.backup(b)
+  else:shutil.copy2(src,dst)
+  copied.append(dict(slot=name,source=str(src),private=str(dst)))
+ env=dict(os.environ,CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'),PREFLIGHT_SCHOOL=key,PREFLIGHT_OUTPUT=str(out/(key+'-gates.json')))
+ code="import json,os;from pathlib import Path;import stage_gate as G,cs_related_school as C;key=os.environ['PREFLIGHT_SCHOOL'];C.hand_evidence(key);C.reviewed_pi_basis(key);r={str(i):G.evaluate(key,i)for i in range(3)};Path(os.environ['PREFLIGHT_OUTPUT']).write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\\n');assert all(r[str(i)]['gate']=='pass'for i in [0,1]);bad=[v for v in r['2']['items']if not v.startswith('excluded_unresolved audit')];assert not bad,bad;print(key,{k:(v['gate'],v['open'])for k,v in r.items()},flush=True)"
+ run=subprocess.run([sys.executable,'-u','-c',code],env=env);results[key]=dict(exit=run.returncode,overlay=str(overlay),copied=copied,gates=json.loads((out/(key+'-gates.json')).read_text())if(out/(key+'-gates.json')).exists()else None)
+(out/'merged-source-results.json').write_text(json.dumps(dict(commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],job=os.environ['SLURM_JOB_ID'],schools=results,canonical_mutations=False,negative_independent_review_not_completed_by_this_preflight=True),ensure_ascii=False,indent=1)+'\n');assert all(r['exit']==0 for r in results.values()),{k:r['exit']for k,r in results.items()}
