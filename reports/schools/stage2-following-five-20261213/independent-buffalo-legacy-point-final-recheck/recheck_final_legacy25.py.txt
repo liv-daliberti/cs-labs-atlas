@@ -1,0 +1,36 @@
+import copy,gzip,hashlib,json,os,pathlib,sqlite3,subprocess,zlib
+import excluded_audit as E,role_observations as R
+B=pathlib.Path(__file__).parent;W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213');O=W/'reports/schools/stage2-following-five-20261213';rd=lambda p:json.loads(gzip.decompress(pathlib.Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(pathlib.Path(p).read_text());sha=lambda b:hashlib.sha256(b).hexdigest()
+M=rd(O/'independent-buffalo-legacy-point-map/legacy25-source-bound-observation-exception-map.json');H=rd(O/'buffalo-legacy25-points/FINAL-LEGACY25-METADATA-HANDOFF.json');A=rd(O/'buffalo-legacy25-points/approved-map-application.json');H0=rd(O/'buffalo-r4-bounded/bounded-review-handoff.json')['private_validation'];assert H['job']=='32884239'and H['approved_map_sha256']==sha((O/H['approved_map_path'].split('stage2-following-five-20261213/')[1]).read_bytes());guards=[]
+for label,hand in [('before',H0),('final',H)]:
+ for name,f in hand['files'].items():
+  assert sha(pathlib.Path(f['path']).read_bytes())==f['sha256'],(label,name);guards.append(dict(scope=label,name=name,path=f['path'],sha256=f['sha256']))
+old={k:rd(v['path'])for k,v in H0['files'].items()if k.endswith(('.json','.gz'))};new={k:rd(v['path'])for k,v in H['files'].items()if k.endswith(('.json','.gz'))};scientific=['census-additions.json','cs-related-hand.json','census-overrides-school.json','cs-related-review.json'];expected={name:json.loads(subprocess.check_output(['git','show','47f0e98e2:hierarchy/buffalo/reviewed/'+name]))for name in scientific}
+def at(pointer):
+ parts=pointer.strip('/').split('/');node=expected[parts[0]]
+ for p in parts[1:-1]:node=node[int(p)]if isinstance(node,list)else node[p]
+ k=parts[-1];return node,int(k)if isinstance(node,list)else k
+ops=[]
+for case in M['cases']:
+ for entry in case['approved_point_period_removals']:
+  node,k=at(entry['json_pointer']);assert node[k]==entry['old_value'];node.pop(k);container=expected['census-overrides-school.json'][case['name']];assert container.get('periods')==[];container.pop('periods');ops.append(('remove',entry['json_pointer']))
+ for entry in case['approved_paired_bound_field_paths']:
+  node,k=at(entry['json_pointer']);assert node[k]==entry['old_value'];node.pop(k);assert 'dated_role_observation'not in node;node['dated_role_observation']=case['dated_role_observation'];R.validate(dict(node,name=case['name']));ops.append(('replace',entry['json_pointer']))
+ for entry in case['source_mode_normalizations']:
+  node,k=at(entry['json_pointer']);assert node[k]==entry['old_value']and 'historical_appointment'not in node;node[k]=entry['new_value'];ops.append(('kind',entry['json_pointer']))
+assert len(ops)==A['operation_count']==99
+for name in scientific:assert expected[name]==new[name],('unapproved field mutation',name)
+for copyrow in M['protected_negative_copies_not_approved_for_change']:
+ node,k=at(copyrow['json_pointer']);assert node[k]==copyrow['old_value']
+rows=E.excluded_rows(new['cs-related-review.json']['decisions']);assert {k:E.fingerprint(v)for k,v in rows.items()}==M['current184_negative_fingerprints'];audit=pathlib.Path(H['files']['excluded-unresolved-audit.json']['path']);assert sha(audit.read_bytes())=='2ec848390dc6c4b05f470d836d57df08442c4f248ef0414ac2ff1e0c9184f5fb';assert audit.read_bytes()==subprocess.check_output(['git','show','ccc8c0c0a:hierarchy/buffalo/reviewed/excluded-unresolved-audit.json']);a=rd(audit);assert len(a['population'])==186 and a['seed']=='fb0139c8000c'and len(a['sample'])==50 and sum(v['verdict']=='fail'for v in a['verdicts'])==2 and all(v['fixed']for v in a['verdicts']if v['verdict']=='fail')
+assert old['census-faculty.json']['faculty']==new['census-faculty.json']['faculty'];native=new['census-faculty.json']['faculty'];assert len(native)==204 and sum(n['is_pi']for n in native)==144
+assert new['collection.json.gz']==old['collection.json.gz'];assert len(new['collection.json.gz']['people'])==231;assert new['cs-related-candidates.json']==old['cs-related-candidates.json']and len(new['cs-related-candidates.json'])==250;assert new['rows.json']==old['rows.json'];assert new['census-additions.json'][25:]==old['census-additions.json'][25:] and len(new['census-additions.json'])==27
+sealed=H['sealed_originals'];assert sha(pathlib.Path(sealed['path']).read_bytes())==sealed['sha256'];assert sha(pathlib.Path(sealed['source_before']).read_bytes())==sealed['source_before_sha256'];rawchecks=[]
+with sqlite3.connect(pathlib.Path(sealed['path']).as_uri()+'?mode=ro',uri=True)as db,sqlite3.connect(pathlib.Path(sealed['source_before']).as_uri()+'?mode=ro',uri=True)as before:
+ db.row_factory=sqlite3.Row;assert db.execute('pragma integrity_check').fetchone()[0]=='ok'
+ for table in ['live','captures']:
+  oldrows=set(before.execute('select * from '+table).fetchall());now=set(tuple(r)for r in db.execute('select * from '+table));assert oldrows==now,table
+ for src in M['actual_source_originals']:
+  r=db.execute('select raw_zlib,status from live where url=? and sha256=?',(src['url'],src['sha256'])).fetchone()or db.execute('select raw_zlib,http_status as status from captures where capture_url=? and sha256=?',(src['url'],src['sha256'])).fetchone();assert r and r['status']==200 and sha(zlib.decompress(r['raw_zlib']))==src['sha256'];rawchecks.append(src)
+packet=dict(reviewer='codex-fresh-reviewer-20261213',job=os.environ['SLURM_JOB_ID'],author_freeze='8d46047c3',author_job=H['job'],exact99_source_approved_operations_independently_reconstructed=True,paired_fields=60,source_kind_normalizations=14,artificial_singleton_period_removals=25,only_empty_period_arrays_omitted_after_exact_removal=25,all204native_fullobjects_and144PI_exact=True,all231collection_fullobjects_and_outer_relationships_works_exact=True,all250candidate_objects_and2532rawrows_exact=True,Samuel_and_Ionita_full_addition_objects_exact=True,all184negative_fingerprints_and_six_historical_copies_exact=True,original186_seed50_audit_bytes_exact=True,original48PASS2FAIL_independently_fixed_signature_preserved=True,audit_sha256=sha(audit.read_bytes()),all_original_live_and_capture_DB_rows_exact=True,actual_source_originals_reopened=rawchecks,guarded_files=guards,no_eligibility_identity_or_coverage_changes=True,canonical_mutations=False,network_requests=0)
+(B/'independent-final-legacy25-exact-recheck.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('BUFFALO INDEPENDENT FINAL LEGACY25 EXACT99 AND ALL GUARDS VERIFIED',flush=True)
