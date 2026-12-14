@@ -1,0 +1,12 @@
+import json,os,datetime,hashlib,subprocess
+from pathlib import Path
+import atlas_paths as P,school_config as S,stage_gate as G
+out=P.SCRATCH/'stage2-following-five-20261213/root/all-school-stage2'
+r={};errors={}
+for k in S.keys():
+ try:r[k]={str(i):G.evaluate(k,i)for i in range(3)}
+ except Exception as e:errors[k]=repr(e)
+passed=[k for k,v in r.items()if all(g['gate']=='pass'for g in v.values())]
+failed={k:{s:dict(gate=g['gate'],open=g['open'],items=g['items'])for s,g in v.items()if g['gate']!='pass'}for k,v in r.items()if k not in passed}
+report=dict(at=datetime.datetime.now(datetime.timezone.utc).isoformat(),job=os.environ['SLURM_JOB_ID'],snapshot_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],scope='Read-only actual canonical gates0/1/2 for all105configured schools; current live inputs, no recorded status/table edits; uncommitted source inputs require provenance verification before completion certification',configured=len(S.keys()),passed=passed,failed=failed,errors=errors,gates=r)
+p=out/('canonical-baseline-'+os.environ['SLURM_JOB_ID']+'.json');p.write_text(json.dumps(report,ensure_ascii=False,indent=1)+'\n');print('CANONICAL_ALL',len(S.keys()),'PASS',len(passed),'FAIL',len(failed),'ERRORS',errors,flush=True);print('REMAINING',json.dumps(failed,ensure_ascii=False),flush=True)
