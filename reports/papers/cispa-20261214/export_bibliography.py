@@ -5,11 +5,14 @@ import gzip
 import json
 import os
 import re
+import sqlite3
 import unicodedata
+import zlib
 from pathlib import Path
 import atlas_paths as P
 from pihier.common import ndoi, norm_title
 from pihier.papers import not_a_paper
+from oa_identity_candidates import name_match
 
 out = Path(os.environ['CISPA_REPORT'])
 target = Path(os.environ['CISPA_EXPORT_DIR'])
@@ -54,6 +57,41 @@ for row in native:
     add(row['pi'], row['title'], row.get('year'), doi,
         'https://doi.org/' + doi if doi else row.get('paper_url') or row.get('oa') or row.get('work'),
         'provisional_native_school_link', row.get('oa') or row.get('work'), row.get('work') or row.get('oa'))
+# Retained author-query metadata supplements the frozen DBLP source. Exact
+# reviewed ORCID plus compatible full name, or an already source-bound DOI/
+# sufficiently specific title, supports a bibliography candidate. It does not
+# admit a post-snapshot record into the school package.
+cache = out / 'author-source-records.sqlite'
+if cache.exists():
+    by_orcid, by_doi, by_title = collections.defaultdict(set), collections.defaultdict(set), collections.defaultdict(set)
+    for pi in pis:
+        for orcid in bindings[pi['pi']].get('orcid', []):
+            by_orcid[orcid.rsplit('/', 1)[-1]].add(pi['pi'])
+    for row in rows.values():
+        if row['doi']:
+            by_doi[row['doi']].add(row['pi'])
+        if len(norm_title(row['title'])) >= 30:
+            by_title[norm_title(row['title'])].add(row['pi'])
+    registry = {p['pi']: p for p in pis}
+    with sqlite3.connect(cache.resolve().as_uri() + '?mode=ro', uri=True) as con:
+        for (body,) in con.execute('select body from records'):
+            work = json.loads(zlib.decompress(body))
+            title = work.get('title') or work.get('display_name') or ''
+            if not_a_paper(dict(work, title=title)):
+                continue
+            names = set(by_doi.get(ndoi(work.get('doi')), set())) | set(by_title.get(norm_title(title), set()))
+            for a in work.get('authorships', []):
+                author = a.get('author') or {}
+                orcid = (author.get('orcid') or '').rsplit('/', 1)[-1]
+                raw_name = a.get('raw_author_name') or author.get('display_name') or ''
+                for name in by_orcid.get(orcid, set()):
+                    forms = registry[name].get('names', []) + bindings[name].get('aliases', []) + [name]
+                    if any(name_match(form, raw_name, strict=True) for form in forms):
+                        names.add(name)
+            for name in names:
+                doi = ndoi(work.get('doi'))
+                add(name, title, work.get('publication_year'), doi, 'https://doi.org/' + doi if doi else work['id'],
+                    'retained_author_query_exact_ORCID_or_source_bound_work_candidate', work['id'])
 variants = collections.defaultdict(set)
 for key, row in rows.items():
     if row['doi']:

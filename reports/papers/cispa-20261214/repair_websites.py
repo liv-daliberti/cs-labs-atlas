@@ -7,6 +7,7 @@ import os
 import re
 import sqlite3
 from pathlib import Path
+from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 import atlas_paths as P
 import lab_websites as W
@@ -56,8 +57,11 @@ for name, url in choices.items():
     tie = re.search(r'CISPA', text)
     assert tie, (name, 'school tie')
     tie_quote = text[max(0, tie.start() - 70):tie.end() + 140]
-    kind = 'lab_site' if '/research/groups/' in url else 'pi_homepage'
-    note = 'Group heading with Head of Group and Members.' if kind == 'lab_site' else 'Named personal homepage and PI biography; the original remains available for independent kind review.'
+    soup = BeautifulSoup(W.capture_body_view(base64.b64decode(originals[source['sha256']])), 'html.parser')
+    headings = ([soup.title.get_text(' ', strip=True)] if soup.title else []) + [h.get_text(' ', strip=True) for h in soup.select('h1,h2,h3,h4')]
+    heading_text = ' | '.join(headings)
+    kind = W.site_kind(url, heading_text, W.school_domains('cispa'), W.dept_hosts('cispa'))
+    note = 'Captured title/headings; group heading: ' + heading_text
     reviews.append(dict(person=name, url=url, decision='website_found', sha256=source['sha256'], name_quote=name_quote,
                         tie_quote=tie_quote, at=source['fetched_at'], reviewer='codex-cispa-1214', reviewed_on='2026-12-14',
                         reason='Actual owned original names the PI and explicitly states the CISPA tie.',
@@ -65,6 +69,19 @@ for name, url in choices.items():
     check = dict(source='web_search_reviewed', url=url, at=source['fetched_at'], sha256=source['sha256'],
                  name_quote=name_quote, tie_quote=tie_quote, reviewer='codex-cispa-1214', result='primary_owned_page_read')
     r = rows[name]
+    r['upstream_checks'] = r.get('checks', [])
+    r['upstream_check_scope'] = 'Historical discovery-tool return codes; not certification of every target transport response.'
+    r['checks'] = []
+    previous = {k: r[k] for k in ['url', 'sha256', 'evidence', 'people_page', 'pubs_page', 'alumni_page',
+                                  'students_page_status', 'papers_page_status', 'reviewed_kind', 'access_evidence'] if k in r}
+    if previous:
+        r.setdefault('upstream_selection_history', []).append(previous)
+    for field in ['people_page', 'pubs_page', 'alumni_page', 'reviewed_kind', 'access_evidence']:
+        r.pop(field, None)
+    r.update(evidence=dict(url=source['actual_document_url'], sha256=source['sha256'], quote=name_quote,
+                           original_url=url, source_fetched_at=source['fetched_at']),
+             students_page_status='pending_review', papers_page_status='pending_review',
+             source_heading_quote_parts=headings)
     r.setdefault('checks', []).extend([check, dict(source='candidate_site', url=url, at=source['fetched_at'], result='ok', sha256=source['sha256'], capture_url=source.get('capture_url'))])
     r.update(url=url, sha256=source['sha256'], coverage='website', status='found', kind=kind,
              reason_code='lab_site' if kind == 'lab_site' else 'pi_homepage_only_no_lab_site',
@@ -73,10 +90,13 @@ for name, url in choices.items():
     for field in ['reason_type', 'review_note', 'evidence_gaps', 'blocked_source_url', 'unverified_reason']:
         r.pop(field, None)
 
-for name in ['Wolfgang Paul', 'Bernt Schiele', 'Philipp Slusallek', 'Karl Wüst', 'Priyanka Golia', 'Tatjana Chavdarova', 'Adam Edward Kortylewski']:
+for name in ['Wolfgang Paul', 'Bernt Schiele', 'Philipp Slusallek', 'Karl Wüst', 'Priyanka Golia', 'Tatjana Chavdarova', 'Adam Edward Kortylewski', 'Franziska Boenisch']:
     source = next(s for s in fact_rows[name]['sources'] if s['source_kind_observation'] == 'own_site_source_observation')
     text = text_of(source)
     r = rows[name]
+    r['upstream_checks'] = r.get('checks', [])
+    r['upstream_check_scope'] = 'Historical discovery-tool return codes; active outcome is the newly read named page.'
+    r['checks'] = []
     r.update(coverage='reason', status='none_found', reason_code='site_at_other_institution', reason_type='search_scope',
              reason='The captured named page identifies the PI with another current academic or research institution. The separately sourced historical CISPA role remains valid. This records the captured page scope, not a current CISPA lab page or an unstated departure date.',
              reason_scope='Current captured page and historical CISPA role are separate observations; historical homepage availability is not asserted.',
@@ -84,6 +104,8 @@ for name in ['Wolfgang Paul', 'Bernt Schiele', 'Philipp Slusallek', 'Karl Wüst'
     r.setdefault('checks', []).append(dict(source='current_academic_page_source_review', url=source['url'],
                                            at=source['fetched_at'], sha256=source['sha256'], result='other_academic_unit_read', quote=text[:280]))
     r.pop('review_note', None)
+    if r.get('access_evidence'):
+        r['upstream_access_evidence'] = r.pop('access_evidence')
 
 source = next(s for s in fact_rows['Stefan Nürnberger']['sources'] if 'expo2025.pnptc.events' in s['url'])
 quote = 'Before founding Veecle, Stefan had a professor position for Automotive Security at the Helmholtz Research Centre for Information Security'
@@ -115,6 +137,39 @@ r.update(coverage='reason', status='none_found', reason_code='host_access_blocke
          reason_scope='Exact recorded candidate-host policy outcome only.')
 r.setdefault('checks', []).append(dict(source='candidate_site', url=receipt['url'], at=receipt['at'], result='robots_unknown', error=receipt['error']))
 r.pop('review_note', None)
+
+with sqlite3.connect((packet / 'captures-cispa.sqlite').as_uri() + '?mode=ro', uri=True) as con:
+    refusal = con.execute("select url,sha256,fetched_at,content from captures where url=? and status=403 and sha256=?",
+        ('https://cispa.de/en/research/groups/meng', 'bedddb6fea96e98dbdbb8757c96ba41974484c02bc1182e1cfbf3244c6dbfa45')).fetchone()
+    assert refusal and W.verified_capture_view(refusal[3], refusal[1]) is not None
+for name, r in rows.items():
+    if r.get('reason_type') != 'access_blocked':
+        continue
+    target = r['blocked_source_url']
+    r['upstream_checks'] = r.get('checks', [])
+    r['upstream_access_evidence'] = r.pop('access_evidence', [])
+    if (urlsplit(target).hostname or '').removeprefix('www.') == 'cispa.de':
+        active = dict(source='shared_host_refusal_policy', url=refusal[0], sha256=refusal[1], at=refusal[2],
+                      result='prior_host_http_403_target_not_requested', blocked_candidate_url=target,
+                      target_body_requested=False, status_applies_to=refusal[0])
+        reason = 'The retained HTTP403 is from the cited shared-host group URL. The later candidate request was not performed under that host stop; it did not itself return a recorded403. Archived profile/discovery originals and bounded archive outcomes remain separate. No site or archive absence is asserted.'
+    elif name == 'Rahaf Aljundi':
+        event = next(x for x in facts['live_probe_receipts'] if x['person'] == name and x.get('error') == 'robots-unknown')
+        active = dict(source='candidate_prefetch_policy', url=target, at=event['at'],
+                      result='robots_permission_unknown_target_not_requested', target_body_requested=False)
+        reason = 'The recorded prefetch policy check found robots permission unavailable for the candidate host. No candidate-body request or response is certified, and no ownership, website absence or archive absence is asserted.'
+    else:
+        target_facts = next(t for t in fact_rows[name]['candidate_target_observations'] if t['url'] == target)
+        robot = max(target_facts['robots_receipts'], key=lambda x: x.get('fetched_at') or '')
+        assert robot['allowed'] is False, (name, 'latest retained permission does not block')
+        active = {k: robot.get(k) for k in ['url', 'sha256', 'status', 'error']}
+        active.update(source='robots_permission_policy', at=robot['fetched_at'],
+                      result='permission_refused_or_unavailable_target_not_requested',
+                      blocked_candidate_url=target, target_body_requested=False,
+                      status_applies_to=robot['robots_url'], allowed=False)
+        reason = 'The recorded HTTP status belongs to the cited robots document, not the candidate homepage. The retained policy reader could not grant permission, so the target body was not fetched in that check. Earlier source/archive observations remain history; no website or archive absence is asserted.'
+    r.update(checks=[active], access_evidence=[active], reason=reason,
+             reason_scope='Actual cited host/robots policy event and an unperformed target request are explicitly distinguished.')
 
 private = Path(os.environ['CISPA_PRIVATE_ROOT']).resolve()
 dst = P.data_w('labpage-audit-captures.sqlite', 'cispa')
