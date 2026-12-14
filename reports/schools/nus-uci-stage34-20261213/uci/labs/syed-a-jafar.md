@@ -1,0 +1,109 @@
+# Syed A. Jafar
+
+103 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Non-signaling Assisted Capacity of a Classical Channel with Causal CSIT](https://arxiv.org/abs/2602.11568) — arXiv (Cornell University)
+- 2026: [Optimal Average Success Probabilities of Binary $(n,n-1)$ and $(n,n-2)$ Quantum Random Access Codes via a Proof of the Corresponding Conjectured Bound](https://arxiv.org/abs/2607.10414) — arXiv (Cornell University)
+- 2026: [Quantum Entanglement Assistance Improves the Capacity and Activates the Zero-Error Capacity of Classical Channels with Causal CSIT](http://arxiv.org/abs/2603.20416) — arXiv (Cornell University)
+- 2026: [Rate-Splitting and Successive Interference Cancellation in K -User Interference Channel: A Generalized Degrees of Freedom Perspective](https://doi.org/10.1109/tcomm.2026.3692109) — IEEE Transactions on Communications
+- 2026: [Scalar Precoding for Topological Interference Management With Heterogeneous Erasures](https://doi.org/10.1109/tcomm.2026.3681704) — IEEE Transactions on Communications
+- 2026: [Virtual Signaling of CSIT via Non-Signaling Assistance](https://doi.org/10.1109/tit.2026.3722092) — IEEE Transactions on Information Theory
+- 2026: [Wireless Linear Computation Broadcast](https://doi.org/10.1109/tcomm.2026.3742805) — IEEE Transactions on Communications
+- 2025: [Blind Interference Alignment for MapReduce: Exploiting Side-Information With Reconfigurable Antennas](https://doi.org/10.1109/tit.2025.3541808) — IEEE Transactions on Information Theory
+- 2025: [Can Non-Signaling Assistance Increase the Degrees of Freedom of a Wireless Network?](https://doi.org/10.1109/isit63088.2025.11195469) — IEEE International Symposium on Information Theory (ISIT)
+- 2025: [Capacity of Summation Over a Symmetric Quantum Erasure MAC With Partially Replicated Inputs](https://doi.org/10.1109/tit.2025.3570229) — IEEE Transactions on Information Theory
+- 2025: [Enhancing K -User Interference Alignment for Discrete Constellations via Learning](https://doi.org/10.1109/jsac.2025.3559122) — IEEE Journal on Selected Areas in Communications
+- 2025: [On the Capacity of Vector Linear Computation Over a Noiseless Quantum Multiple-Access Channel With Entangled Transmitters](https://doi.org/10.1109/tqe.2025.3620628) — IEEE Transactions on Quantum Engineering
+- 2025: [On the Utility of Quantum Entanglement for Joint Communication and Instantaneous Detection](https://doi.org/10.1109/tcomm.2025.3573393) — IEEE Transactions on Communications
+- 2025: [Quantum X-Secure T-Private Information Retrieval From MDS Coded Storage With Unresponsive and Byzantine Servers](https://doi.org/10.1109/jsait.2025.3554625) — IEEE Journal on Selected Areas in Information Theory
+- 2024: [A Coding Scheme for Straggler Resilient Quantum X-Secure T-Private Information Retrieval](https://doi.org/10.1109/icc51166.2024.10622594) — International Conference on Communications
+- 2024: [Beyond TIN: GDoF of K-User Interference Channel With Successive Interference Cancellation and Power Control](https://doi.org/10.1109/tcomm.2024.3409198) — IEEE Transactions on Communications
+- 2024: [Communication Efficiency of Summation over a Quantum Erasure MAC with Replicated Inputs](http://dx.doi.org/10.1109/icc51166.2024.10622555) — International Conference on Communications
+- 2024: [N-Sum Box: An Abstraction for Linear Computation Over Many-to-One Quantum Networks](https://doi.org/10.1109/tit.2024.3514921) — IEEE Transactions on Information Theory
+- 2024: [On the Generic Capacity of K-User Symmetric Linear Computation Broadcast](https://doi.org/10.1109/tit.2024.3382257) — IEEE Transactions on Information Theory
+- 2024: [The Capacity of 3 User Linear Computation Broadcast](https://doi.org/10.1109/tit.2024.3392685) — IEEE Transactions on Information Theory
+- 2024: [The Capacity of Classical Summation Over a Quantum MAC With Arbitrarily Distributed Inputs and Entanglements](https://doi.org/10.1109/tit.2024.3397917) — IEEE Transactions on Information Theory
+- 2024: [The Inverted 3-Sum Box: General Formulation and Quantum Information Theoretic Optimality](https://escholarship.org/uc/item/46q137s2) — eScholarship (California Digital Library)
+- 2023: [Blind Interference Alignment for MapReduce: Jointly Exploiting Side-information and Reconfigurable Antennas](http://dx.doi.org/10.1109/ieeeconf59524.2023.10477052) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [On Single Server Private Information Retrieval With Private Coded Side Information](https://doi.org/10.1109/tit.2023.3253078) — IEEE Transactions on Information Theory
+- 2023: [On the Capacity of Secure K-User Product Computation Over a Quantum MAC](https://doi.org/10.1109/lcomm.2023.3311368) — IEEE Communications Letters
+- 2023: [Quantum Cross Subspace Alignment Codes via the N-sum Box Abstraction](https://doi.org/10.1109/ieeeconf59524.2023.10477050) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Robust Sum-GDoF of Symmetric 2 × 2 × 2 Weak Interference Channel With Heterogeneous Hops](http://dx.doi.org/10.1109/jsac.2023.3240780) — IEEE Journal on Selected Areas in Communications
+- 2023: [The Capacity of 4-Star-Graph PIR](https://doi.org/10.1109/isit54713.2023.10206729) — IEEE International Symposium on Information Theory (ISIT)
+- 2023: [The Capacity of Classical Summation over a Quantum MAC with Arbitrarily Replicated Inputs](http://dx.doi.org/10.1109/globecom54140.2023.10437242) — Globecom
+- 2023: [The Extremal GDoF Gain of Optimal Versus Binary Power Control in K User Interference Networks is Θ (√K)](https://doi.org/10.1109/twc.2023.3249165) — IEEE Transactions on Wireless Communications
+- 2023: [The Generic Capacity of K User Symmetric Linear Computation Broadcast](http://dx.doi.org/10.1109/icc45041.2023.10278932) — International Conference on Communications
+- 2022: [Capacity of 2-User Linear Computation Broadcast With Partially Informed Server](https://doi.org/10.1109/lcomm.2022.3188948) — IEEE Communications Letters
+- 2022: [Capacity of 3-user Linear Computation Broadcast over F q with 1D Demand and Side-Information](https://doi.org/10.1109/isit50566.2022.9834733) — IEEE International Symposium on Information Theory (ISIT)
+- 2022: [Communication-efficient Clock Synchronization](https://doi.org/10.1109/icc45855.2022.9838677) — International Conference on Communications
+- 2022: [Flexible Distributed Matrix Multiplication](https://doi.org/10.1109/tit.2022.3204488) — IEEE Transactions on Information Theory
+- 2022: [Privacy in Retrieval, Computing, and Learning](https://doi.org/10.1109/jsac.2022.3142570) — IEEE Journal on Selected Areas in Communications
+- 2022: [Private Retrieval, Computing, and Learning: Recent Progress and Future Challenges](https://doi.org/10.1109/jsac.2022.3142358) — IEEE Journal on Selected Areas in Communications
+- 2022: [Sum-GDoF of Symmetric Multi-Hop Interference Channel Under Finite Precision CSIT Using Aligned-Images Sum-Set Inequalities](https://doi.org/10.1109/tit.2022.3160799) — IEEE Transactions on Information Theory
+- 2022: [X-Secure T-Private Federated Submodel Learning With Elastic Dropout Resilience](https://doi.org/10.1109/tit.2022.3165400) — IEEE Transactions on Information Theory
+- 2021: [Canonical Conditions for K/2 Degrees of Freedom](https://doi.org/10.1109/tit.2021.3127236) — IEEE Transactions on Information Theory
+- 2021: [Cross Subspace Alignment Codes for Coded Distributed Batch Computation](https://doi.org/10.1109/tit.2021.3064827) — IEEE Transactions on Information Theory
+- 2021: [Distributed Interference Alignment for K-user Interference Channels via Deep Learning](https://doi.org/10.1109/isit45174.2021.9517735) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [Double Blind T-Private Information Retrieval](https://doi.org/10.1109/jsait.2021.3053481) — IEEE Journal on Selected Areas in Information Theory
+- 2021: [Exploring Aligned-Images Bounds: Robust Secure GDoF of 3-to-1 Interference Channel](https://doi.org/10.1109/icc42927.2021.9500935) — International Conference on Communications
+- 2021: [Flexible Constructions for Distributed Matrix Multiplication](https://doi.org/10.1109/isit45174.2021.9517963) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [GCSA Codes With Noise Alignment for Secure Coded Multi-Party Batch Matrix Multiplication](https://doi.org/10.1109/jsait.2021.3052934) — IEEE Journal on Selected Areas in Information Theory
+- 2021: [Multilevel Topological Interference Management: A TIM-TIN Perspective](https://doi.org/10.1109/tcomm.2021.3102623) — IEEE Transactions on Communications
+- 2021: [On the Capacity of Secure Distributed Batch Matrix Multiplication](https://doi.org/10.1109/tit.2021.3112952) — IEEE Transactions on Information Theory
+- 2021: [On the Synergistic Benefits of Reconfigurable Antennas and Partial Channel Knowledge for the MIMO Interference Channel](https://doi.org/10.1109/tcomm.2021.3119690) — IEEE Transactions on Communications
+- 2021: [Price of Precision in Coded Distributed Matrix Multiplication: A Dimensional Analysis](https://doi.org/10.1109/itw48936.2021.9611384) — IEEE Information Theory Workshop (ITW)
+- 2021: [Robust Optimality of Secure TIN](https://doi.org/10.1109/twc.2021.3118019) — IEEE Transactions on Wireless Communications
+- 2021: [Secure GDoF of the Z-Channel With Finite Precision CSIT: How Robust are Structured Codes?](https://doi.org/10.1109/tit.2021.3137151) — IEEE Transactions on Information Theory
+- 2021: [X-Secure T-Private Federated Submodel Learning](https://doi.org/10.1109/icc42927.2021.9500855) — International Conference on Communications
+- 2020: [Degrees of Freedom Region of the (M, N₁, N₂) MIMO Broadcast Channel With Partial CSIT: An Application of Sum-Set Inequalities Based on Aligned Image Sets](https://doi.org/10.1109/tit.2020.3009614) — IEEE Transactions on Information Theory
+- 2020: [DoF Region of the Decentralized MIMO Broadcast Channel—How many informed antennas do we need?](https://doi.org/10.1109/isit44484.2020.9174481) — IEEE International Symposium on Information Theory (ISIT)
+- 2020: [Generalized Cross Subspace Alignment Codes for Coded Distributed Batch Matrix Multiplication](https://doi.org/10.1109/icc40277.2020.9149322) — International Conference on Communications
+- 2020: [On the Asymptotic Capacity of X-Secure T-Private Information Retrieval With Graph-Based Replicated Storage](https://doi.org/10.1109/tit.2020.3011053) — IEEE Transactions on Information Theory
+- 2020: [On the Capacity of Locally Decodable Codes](https://doi.org/10.1109/tit.2020.3014973) — IEEE Transactions on Information Theory
+- 2020: [Sum-GDoF of 2-User Interference Channel With Limited Cooperation Under Finite Precision CSIT](https://doi.org/10.1109/tit.2020.2993965) — IEEE Transactions on Information Theory
+- 2020: [The Asymptotic Capacity of Private Search](https://doi.org/10.1109/tit.2020.2977082) — IEEE Transactions on Information Theory
+- 2020: [The Capacity of T-Private Information Retrieval With Private Side Information](https://doi.org/10.1109/tit.2020.2977919) — IEEE Transactions on Information Theory
+- 2020: [Toward an Extremal Network Theory—Robust GDoF Gain of Transmitter Cooperation Over TIN](https://doi.org/10.1109/tit.2020.2965525) — IEEE Transactions on Information Theory
+- 2020: [X-Secure T-Private Information Retrieval From MDS Coded Storage With Byzantine and Unresponsive Servers](https://doi.org/10.1109/tit.2020.3013152) — IEEE Transactions on Information Theory
+- 2019: [Cross Subspace Alignment and the Asymptotic Capacity of $X$ -Secure $T$ -Private Information Retrieval](https://doi.org/10.1109/tit.2019.2916079) — IEEE Transactions on Information Theory
+- 2019: [Degrees of Freedom Region of the (M, N 1 , N 2 ) MIMO Broadcast Channel with Partial CSIT: An Application of Sum-set Inequalities](https://doi.org/10.1109/isit.2019.8849793) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [GDoF of Interference Channel with Limited Cooperation under Finite Precision CSIT](https://doi.org/10.1109/globecom38437.2019.9013882) — Globecom
+- 2019: [On the Capacity of Computation Broadcast](https://doi.org/10.1109/tit.2019.2959760) — IEEE Transactions on Information Theory
+- 2019: [On the MIMO Interference Channel with Reconfigurable Antennas and Partial CSIT](https://doi.org/10.1109/spawc.2019.8815430) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2019: [Optimality of Simple Layered Superposition Coding in the 3 User MISO BC With Finite Precision CSIT](https://doi.org/10.1109/tit.2019.2927007) — IEEE Transactions on Information Theory
+- 2019: [The Capacity of Linear Computation Broadcast](https://doi.org/10.1109/icc.2019.8761676) — International Conference on Communications
+- 2019: [Towards an Extremal Network Theory – Robust GDoF Gain of Transmitter Cooperation over TIN](https://doi.org/10.1109/isit.2019.8849374) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [$K$ -User Symmetric $M\times N$ MIMO Interference Channel Under Finite Precision CSIT: A GDoF Perspective](https://doi.org/10.1109/tit.2018.2854749) — IEEE Transactions on Information Theory
+- 2018: [Aligned Image Sets and the Generalized Degrees of Freedom of Symmetric MIMO Interference Channel With Partial CSIT](https://doi.org/10.1109/tit.2018.2873126) — IEEE Transactions on Information Theory
+- 2018: [CSIT Thresholds for Collapse of Degrees of Freedom in Wireless Networks](https://doi.org/10.1109/icc.2018.8422291) — International Conference on Communications
+- 2018: [Multiround Private Information Retrieval: Capacity and Storage Overhead](https://doi.org/10.1109/tit.2018.2789426) — IEEE Transactions on Information Theory
+- 2018: [Network Coherence Time Matters—Aligned Image Sets and the Degrees of Freedom of Interference Networks With Finite Precision CSIT and Perfect CSIR](https://doi.org/10.1109/tit.2018.2837880) — IEEE Transactions on Information Theory
+- 2018: [TDMA is Optimal for All-Unicast DoF Region of TIM if and only if Topology is Chordal Bipartite](https://doi.org/10.1109/tit.2018.2795019) — IEEE Transactions on Information Theory
+- 2018: [The Capacity of Private Computation](https://doi.org/10.1109/tit.2018.2888494) — IEEE Transactions on Information Theory
+- 2018: [The Capacity of Symmetric Private Information Retrieval](https://doi.org/10.1109/tit.2018.2848977) — IEEE Transactions on Information Theory
+- 2017: [Aligned Image Sets and the GDoF of Symmetric MIMO Interference Channel with Partial CSIT](https://doi.org/10.1109/glocom.2017.8254161) — Globecom
+- 2017: [Cognitive Blind Interference Alignment for Macro-Femto Networks](https://doi.org/10.1109/tsp.2017.2721912) — IEEE Transactions on Signal Processing
+- 2017: [DoF region of the MIMO interference channel with partial CSIT](https://doi.org/10.1109/spawc.2017.8227667) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2017: [Generalized Degrees of Freedom of the Symmetric $K$ User Interference Channel Under Finite Precision CSIT](https://doi.org/10.1109/tit.2017.2736560) — IEEE Transactions on Information Theory
+- 2017: [Network Coherence Time Matters - Interference Networks with Finite Precision CSIT and Perfect CSIR](https://doi.org/10.1109/glocom.2017.8254163) — Globecom
+- 2017: [Optimal Download Cost of Private Information Retrieval for Arbitrary Message Length](https://doi.org/10.1109/tifs.2017.2725225) — IEEE Transactions on Information Forensics and Security
+- 2017: [Power Control by GDoF Duality of Treating Interference as Noise](https://doi.org/10.1109/lcomm.2017.2774259) — IEEE Communications Letters
+- 2017: [Private Information Retrieval from MDS Coded Data With Colluding Servers: Settling a Conjecture by Freij-Hollanti et al.](https://doi.org/10.1109/tit.2017.2779454) — IEEE Transactions on Information Theory
+- 2017: [Replication-Based Outer Bounds: On the Optimality of “Half the Cake” for Rank-Deficient MIMO Interference Networks](https://doi.org/10.1109/tit.2017.2728559) — IEEE Transactions on Information Theory
+- 2017: [Sum-Set Inequalities From Aligned Image Sets: Instruments for Robust GDoF Bounds](https://doi.org/10.1109/isit.2017.8006615) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [The Capacity of Private Information Retrieval](https://doi.org/10.1109/tit.2017.2689028) — IEEE Transactions on Information Theory
+- 2017: [The Capacity of Private Information Retrieval with Disjoint Colluding Sets](https://doi.org/10.1109/glocom.2017.8254170) — Globecom
+- 2017: [The Capacity of Robust Private Information Retrieval With Colluding Databases](https://doi.org/10.1109/tit.2017.2777490) — IEEE Transactions on Information Theory
+- 2016: [Aligned Image Sets Under Channel Uncertainty: Settling Conjectures on the Collapse of Degrees of Freedom Under Finite Precision CSIT](https://doi.org/10.1109/tit.2016.2586918) — IEEE Transactions on Information Theory
+- 2016: [Blind interference alignment for private information retrieval](https://doi.org/10.1109/isit.2016.7541361) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Elevated multiplexing and signal space partitioning in the 2 User MIMO IC with partial CSIT](https://doi.org/10.1109/spawc.2016.7536890) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2016: [GDoF of the MISO BC: Bridging the gap between finite precision CSIT and perfect CSIT](https://doi.org/10.1109/isit.2016.7541508) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Generalized DoF of the symmetric K-user interference channel under finite precision CSIT](https://doi.org/10.1109/isit.2016.7541510) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Genie Chains: Exploring Outer Bounds on the Degrees of Freedom of MIMO Interference Networks](https://doi.org/10.1109/tit.2016.2599515) — IEEE Transactions on Information Theory
+- 2016: [On the Optimality of Treating Interference as Noise for -User Parallel Gaussian Interference Networks](https://doi.org/10.1109/tit.2016.2536671) — IEEE Transactions on Information Theory
+- 2016: [On the Optimality of Treating Interference as Noise: Compound Interference Networks](https://doi.org/10.1109/tit.2016.2582818) — IEEE Transactions on Information Theory
+- 2016: [On the optimality of zero-forcing and treating interference as noise for K-user MIMO interference channels](https://doi.org/10.1109/isit.2016.7541775) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [The capacity of private information retrieval with colluding databases](https://doi.org/10.1109/globalsip.2016.7905981) — IEEE Global Conference on Signal and Information Processing
+- 2016: [Transmitter Cooperation Under Finite Precision CSIT: A GDoF Perspective](https://doi.org/10.1109/tit.2016.2619899) — IEEE Transactions on Information Theory

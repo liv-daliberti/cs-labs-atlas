@@ -1,0 +1,90 @@
+# Payam Heydari
+
+84 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [An Antenna-to-Bits F-Band 120-Gbps CMOS RF-64QAM Receiver](https://doi.org/10.1109/jssc.2025.3648748) — IEEE Journal of Solid-State Circuits
+- 2026: [Real-time brain-computer interface control of walking exoskeleton with bilateral sensory feedback](https://doi.org/10.1016/j.brs.2026.103065) — Brain stimulation
+- 2025: [A Bits-to-Antenna F-Band 120-Gb/s CMOS RF-64QAM Transmitter for FutureG Wireless Links](https://doi.org/10.1109/jssc.2024.3523842) — IEEE Journal of Solid-State Circuits
+- 2025: [A CMOS 49–63-GHz Phase-Locked Stepped-Chirp FMCW Radar Transceiver](https://doi.org/10.1109/jssc.2025.3556649) — IEEE Journal of Solid-State Circuits
+- 2025: [A CMOS Antenna-to-Bits 230-mW 120-Gbps F-band Receiver with Analog-Domain 64QAM Detection and Extraction](https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075138) — venue unavailable
+- 2025: [Early Assessment of Artificial Lower Extremity Sensory Response Times and Proprioceptive Acuity via Sensory Cortex Electrical Stimulation](https://doi.org/10.1109/ner61569.2025.11589089) — International IEEE/EMBS Conference on Neural Engineering
+- 2025: [Innovations for 6G and Beyond: MM-Wave Wideband Digital Beamforming Transceiver Arrays for Integrated Sensing and Communication](https://doi.org/10.1109/bcicts63111.2025.11210887) — IEEE BiCMOS and Compound Semiconductor Integrated Circuits and Technology Symposium (BCICTS)
+- 2025: [Minimizing Bit-Error-Rate by Optimizing Power Amplifier’s Output Power in Wireless Links](https://doi.org/10.1109/iscas56072.2025.11043581) — IEEE International Symposium on Circuits and Systems proceedings
+- 2024: [A CMOS BD-BCI: Neural Recorder With Two-Step Time-Domain Quantizer and Multipolar Stimulator With Dual-Mode Charge Balancing](https://doi.org/10.1109/tbcas.2024.3391190) — IEEE Transactions on Biomedical Circuits and Systems
+- 2024: [A CMOS Fully Integrated 120-Gbps RF-64QAM F-band Transmitter with an On-Chip Antenna for 6G Wireless Communication](https://doi.org/10.1109/rfic61187.2024.10600049) — Digest of papers - IEEE Radio Frequency Integrated Circuits Symposium
+- 2024: [A Power-Efficient, F-Band, 6.5-dB NF, Staggered-Tuned, Inverter-Based CMOS LNA for 6G Receivers](https://doi.org/10.1109/ims40175.2024.10600407) — IEEE MTT-S International Microwave Symposium digest
+- 2024: [Early feasibility of an embedded bi-directional brain-computer interface for ambulation](https://doi.org/10.1109/embc53108.2024.10782271) — venue unavailable
+- 2024: [Simulation-Informed Power Budget Estimate of a Fully-Implantable Brain–Computer Interface](https://doi.org/10.1007/s10439-024-03528-7) — Annals of Biomedical Engineering
+- 2023: [A 49-63 GHz Phase-locked FMCW Radar Transceiver for High Resolution Applications](https://doi.org/10.1109/esscirc59616.2023.10268798) — Proceedings of ESSCIRC
+- 2023: [A CMOS BD-BCI Incorporating Stimulation with Dual-Mode Charge Balancing and Time-Domain Pipelined Recording](https://doi.org/10.1109/cicc57935.2023.10121211) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2023: [A Comparative Study of RF-QAM and Conventional Transmitter Architectures](http://dx.doi.org/10.1109/iscas46773.2023.10182203) — IEEE International Symposium on Circuits and Systems proceedings
+- 2023: [A Current-Adjusting Auto-Zeroing Technique for DC-Offset and Flicker-Noise Cancellation](https://doi.org/10.1109/tvlsi.2023.3311794) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2023: [A Study of Out-of-Band Emission in Digital Transmitters Due to PLL Phase Noise, Circuit Non-Linearity, and Bandwidth Limitation](https://doi.org/10.1109/ojcas.2023.3328871) — IEEE Open Journal of Circuits and Systems
+- 2023: [A Study of a Millimeter-Wave Transmitter Architecture Realizing QAM Directly in RF Domain](https://doi.org/10.1109/tcsi.2023.3255109) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2023: [An Isolated Frequency Compensation Technique for Ultra-Low-Power Low-Noise Two-Stage OTAs](https://doi.org/10.1109/tcsii.2023.3298890) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2023: [Benchtop and bedside validation of a low-cost programmable cortical stimulator in a testbed for bi-directional brain-computer-interface research](https://doi.org/10.3389/fnins.2022.1075971) — Frontiers in Neuroscience
+- 2023: [Broadband Antenna Design for Terahertz Communication Systems](https://doi.org/10.1109/access.2023.3250270) — IEEE Access
+- 2023: [Evolution of Broadband Amplifier Design: From Single-Stage to Distributed Topology](https://doi.org/10.1109/mmm.2023.3284729) — IEEE Microwave Magazine
+- 2023: [Power Budget of a Skull Unit in a Fully-Implantable Brain-Computer Interface: Bio-Heat Model](https://doi.org/10.1109/tnsre.2023.3323916) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2023: [Suppression of cortical electrostimulation artifacts using pre-whitening and null projection](https://doi.org/10.1088/1741-2552/acf68b) — Journal of Neural Engineering
+- 2022: [A Study of BER and EVM Degradation in Digital Modulation Schemes Due to PLL Jitter and Communication-Link Noise](https://doi.org/10.1109/tcsi.2022.3172707) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2022: [A Sub-Terahertz Wideband Stacked-Patch Antenna on a Flexible Printed Circuit for 6G Applications](https://doi.org/10.1109/tap.2022.3185497) — IEEE Transactions on Antennas and Propagation
+- 2022: [Artifact propagation in subdural cortical electrostimulation: Characterization and modeling](https://doi.org/10.3389/fnins.2022.1021097) — Frontiers in Neuroscience
+- 2021: [A 40V Voltage-Compliance 12.75mA Maximum-Current Multipolar Neural Stimulator Using Time-Based Charge Balancing Technique Achieving 2mV Precision](https://doi.org/10.1109/cicc51472.2021.9431428) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2021: [A CMOS Dual-Mode Brain-Computer Interface Chipset With 2-mV Precision Time-Based Charge Balancing and Stimulation-Side Artifact Suppression](https://doi.org/10.1109/jssc.2021.3108578) — IEEE Journal of Solid-State Circuits
+- 2021: [A Comprehensive Analysis of Charge-Pump-Based Multi-Stage Multi-Output DC-DC Converters](https://doi.org/10.1109/iscas51556.2021.9401129) — IEEE International Symposium on Circuits and Systems proceedings
+- 2021: [A Fully-Integrated 1µW/Channel Dual-Mode Neural Data Acquisition System for Implantable Brain-Machine Interfaces](https://doi.org/10.1109/embc46164.2021.9630058) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [A GSG-Excited Ultra-Wideband 103–147 GHz Stacked Patch Antenna on Flexible Printed Circuit](https://doi.org/10.1109/aps/ursi47566.2021.9703720) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2021: [A Teacher for All Seasons: How Behzad Razavi has Educated the Microelectronics Community](https://doi.org/10.1109/mssc.2021.3072809) — IEEE Solid-State Circuits Magazine
+- 2021: [An LO Leakage Suppression Technique for Blocker-Tolerant Wideband Receivers With High-Q Selectivity at RF Input](https://doi.org/10.1109/jssc.2020.3046248) — IEEE Journal of Solid-State Circuits
+- 2021: [CMOS Power-Amplifier Design Perspectives for 6G Wireless Communications](https://doi.org/10.1109/mwscas47672.2021.9531862) — Conference proceedings
+- 2021: [Energy Efficient 100+ GHz Transceivers Enabling Beyond-5G Wireless Communications](https://doi.org/10.1109/mwc.001.2000213) — IEEE Wireless Communications
+- 2021: [Noise Analysis of Passive Sampling Mixers Using Auto- and Cross-Correlation Functions](https://doi.org/10.1109/iscas51556.2021.9401595) — IEEE International Symposium on Circuits and Systems proceedings
+- 2021: [Terahertz Integrated Circuits and Systems for High-Speed Wireless Communications: Challenges and Design Perspectives](https://doi.org/10.1109/ojsscs.2021.3110748) — IEEE Open Journal of the Solid-State Circuits Society
+- 2021: [Transceivers for 6G Wireless Communications: Challenges and Design Solutions](https://doi.org/10.1109/cicc51472.2021.9431450) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2020: [A Prototype of a Fully-Implantable Charge-Balanced Artificial Sensory Stimulator for Bi-directional Brain-Computer-Interface (BD-BCI)](https://doi.org/10.1109/embc44109.2020.9176718) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [A Study of Multi-Phase Injection on Accelerating Crystal Oscillator Start-Up](https://doi.org/10.1109/tcsii.2020.2978097) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2020: [An Analysis of CMRR Degradation in Multi-Channel Biosignal Recording Systems](https://doi.org/10.1109/tcsii.2020.3011180) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2020: [An mm-Wave Scalable PLL-Coupled Array for Phased-Array Applications in 65-nm CMOS](https://doi.org/10.1109/tmtt.2020.3039517) — IEEE Transactions on Microwave Theory and Techniques
+- 2020: [Millimeter-Wave Radars-on-Chip Enabling Next-Generation Cyberphysical Infrastructures](https://doi.org/10.1109/mcom.001.2000544) — IEEE Communications Magazine
+- 2020: [Optimal artifact suppression in simultaneous electrocorticography stimulation and recording for bi-directional brain-computer interface applications](https://doi.org/10.1088/1741-2552/ab82ac) — Journal of Neural Engineering
+- 2020: [Pre-whitening and Null Projection as an Artifact Suppression Method for Electrocorticography Stimulation in Bi-Directional Brain Computer Interfaces](https://doi.org/10.1109/embc44109.2020.9175760) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Silicon-based THz frequency synthesizers with wide locking range](https://doi.org/10.1049/pbcs064e_ch4) — Institution of Engineering and Technology eBooks
+- 2020: [Thermal Analysis of a Skull Implant in Brain-Computer Interfaces](https://doi.org/10.1109/embc44109.2020.9175483) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2019: [28.7 A Wideband Blocker-Tolerant Receiver with High-Q RF-Input Selectivity and <-80dBm LO Leakage](https://doi.org/10.1109/isscc.2019.8662499) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2019: [A 100-120GHz 20Gbps Bits-to-RF 16QAM Transmitter Using 1-bit Digital-to-Analog Interface](https://doi.org/10.1109/cicc.2019.8780121) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2019: [A 115–135-GHz 8PSK Receiver Using Multi-Phase RF-Correlation-Based Direct-Demodulation Method](https://doi.org/10.1109/jssc.2019.2920117) — IEEE Journal of Solid-State Circuits
+- 2019: [A CMOS MedRadio Transceiver With Supply-Modulated Power Saving Technique for an Implantable Brain–Machine Interface System](https://doi.org/10.1109/jssc.2019.2899521) — IEEE Journal of Solid-State Circuits
+- 2019: [A CMOS Two-Element 170-GHz Fundamental-Frequency Transmitter With Direct RF-8PSK Modulation](https://doi.org/10.1109/jssc.2019.2945263) — IEEE Journal of Solid-State Circuits
+- 2019: [A Millimeter-Wave Partially Overlapped Beamforming-MIMO Receiver: Theory, Design, and Implementation](https://doi.org/10.1109/tmtt.2019.2899322) — IEEE Transactions on Microwave Theory and Techniques
+- 2019: [A Single-Channel RF-to-Bits 36Gbps 8PSK RX with Direct Demodulation in RF Domain](https://doi.org/10.1109/cicc.2019.8780339) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2019: [A benchtop system to assess the feasibility of a fully independent and implantable brain-machine interface](https://doi.org/10.1088/1741-2552/ab4b0c) — Journal of Neural Engineering
+- 2019: [An Energy-Efficient CMOS Dual-Mode Array Architecture for High-Density ECoG-Based Brain-Machine Interfaces](https://doi.org/10.1109/tbcas.2019.2963302) — IEEE Transactions on Biomedical Circuits and Systems
+- 2019: [Analysis and Design of High-Order QAM Direct-Modulation Transmitter for High-Speed Point-to-Point mm-Wave Wireless Links](https://doi.org/10.1109/jssc.2019.2931610) — IEEE Journal of Solid-State Circuits
+- 2019: [Dipole Cancellation as an Artifact Suppression Technique in Simultaneous Electrocorticography Stimulation and Recording](https://doi.org/10.1109/ner.2019.8716961) — International IEEE/EMBS Conference on Neural Engineering
+- 2019: [Study and Design of a Fast Start-Up Crystal Oscillator Using Precise Dithered Injection and Active Inductance](https://doi.org/10.1109/jssc.2019.2920084) — IEEE Journal of Solid-State Circuits
+- 2018: [A 53–61GHz Low-Power PLL With Harmonic Positive Feedback VCO in 65nm CMOS](https://doi.org/10.1109/iscas.2018.8350915) — IEEE International Symposium on Circuits and Systems proceedings
+- 2018: [A 64–67GHz partially-overlapped phase-amplitude-controlled 4-element beamforming-MIMO receiver](https://doi.org/10.1109/cicc.2018.8357051) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2018: [A CMOS V-Band PLL With a Harmonic Positive Feedback VCO Leveraging Operation in Triode Region for Phase-Noise Improvement](https://doi.org/10.1109/tcsi.2018.2872394) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2018: [A CMOS inductorless MedRadio OOK transceiver with a 42 μW event-driven supply-modulated RX and a 14% efficiency TX for medical implants](https://doi.org/10.1109/cicc.2018.8357034) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2018: [Characterization of Stimulation Artifact Behavior in Simultaneous Electrocorticography Grid Stimulation and Recording](https://doi.org/10.1109/embc.2018.8513216) — venue unavailable
+- 2018: [Millimeter-wave frequency generation and synthesis in Silicon](https://doi.org/10.1109/cicc.2018.8357108) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2018: [On Analog QAM Demodulation for Millimeter-Wave Communications](https://doi.org/10.1109/tcsii.2018.2852687) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2018: [Subspace-Based Suppression of Cortical Stimulation Artifacts](https://doi.org/10.1109/embc.2018.8512809) — venue unavailable
+- 2017: [19.1 A fundamental-frequency 114GHz circular-polarized radiating element with 14dBm EIRP, −99.3dBc/Hz phase-noise at 1MHz offset and 3.7% peak efficiency](https://doi.org/10.1109/isscc.2017.7870391) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2017: [A Silicon-Based Low-Power Broadband Transimpedance Amplifier](https://doi.org/10.1109/tcsi.2017.2733521) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [A Study of Operating Condition and Design Methods to Achieve the Upper Limit of Power Gain in Amplifiers at Near- $f_{max}$ Frequencies](https://doi.org/10.1109/tcsi.2016.2607231) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [A high-power multi-port 0.46THz radiation source in nano-scale silicon technology using fundamental-frequency oscillation beyond f MAX of transistors](https://doi.org/10.1145/3109453.3122843) — ACM International Conference on Nanoscale Computing and Communication (NANOCOM)
+- 2017: [Analysis and Design of a Millimeter-Wave Cavity-Backed Circularly Polarized Radiator Based on Fundamental Theory of Multi-Port Oscillators](https://doi.org/10.1109/jssc.2017.2753823) — IEEE Journal of Solid-State Circuits
+- 2017: [Analysis and Design of a Wideband, Balun-Based, Differential Power Splitter at mm-Wave](https://doi.org/10.1109/tcsii.2017.2766141) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2017: [CMOS Ultralow Power Brain Signal Acquisition Front-Ends: Design and Human Testing](https://doi.org/10.1109/tbcas.2017.2723607) — IEEE Transactions on Biomedical Circuits and Systems
+- 2017: [Electrocorticographic Encoding of Human Gait in the Leg Primary Motor Cortex](https://doi.org/10.1093/cercor/bhx155) — Cerebral Cortex
+- 2017: [Neutralization Techniques for High-Frequency Amplifiers: An Overview](https://doi.org/10.1109/mssc.2017.2745858) — IEEE Solid-State Circuits Magazine
+- 2017: [Performance Assessment of a Custom, Portable, and Low-Cost Brain–Computer Interface Platform](https://doi.org/10.1109/tbme.2017.2667579) — IEEE Transactions on Biomedical Engineering
+- 2017: [Session 17 overview: TX and RX building blocks](https://doi.org/10.1109/isscc.2017.7870375) — Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+- 2016: [A Low-Cost, Fully Programmable, Battery Powered Direct Cortical Electrical Stimulator1](https://doi.org/10.1115/1.4033732) — Journal of Medical Devices
+- 2016: [A small, portable, battery-powered brain-computer interface system for motor rehabilitation](https://doi.org/10.1109/embc.2016.7591306) — venue unavailable
+- 2016: [Feasibility of an ultra-low power digital signal processor platform as a basis for a fully implantable brain-computer interface system](https://doi.org/10.1109/embc.2016.7591725) — venue unavailable
+- 2016: [Invited - Integrated millimeter-wave/terahertz sensor systems for near-field IoT](https://doi.org/10.1145/2897937.2907985) — Proceedings - ACM IEEE Design Automation Conference

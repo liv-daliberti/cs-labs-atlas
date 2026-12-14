@@ -1,0 +1,221 @@
+# Amir M. Rahmani
+
+215 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Randomized Controlled Trial Evaluating a Community-Based, Family Network Heart Health Intervention - the SERVE OC Trial: Design, Rationale and Baseline Findings](https://doi.org/10.64898/2026.08.31.26361871) — medRxiv
+- 2026: [AP-GRPO: Anchor-Gated Phonetic Alignment with Policy Optimization for Pathological Speech Reconstruction](https://arxiv.org/abs/2606.15540) — arXiv (Cornell University)
+- 2026: [Can the Environment Speak for Itself? $T^{2}$-GRPO: A Turn-Trajectory Group Relative Policy Optimization for Caregiver Agents](https://arxiv.org/abs/2606.08875) — arXiv (Cornell University)
+- 2026: [Clinician Data Needs for Uncontrolled Comorbidities of Metabolic Syndrome: Insights on Assumption Testing](https://doi.org/10.1145/3806831) — ACM Transactions on Computing for Healthcare
+- 2026: [DemMA: Dementia Multi-Turn Dialogue Agent with Expert-Guided Reasoning and Action Simulation](https://doi.org/10.18653/v1/2026.findings-acl.605) — venue unavailable
+- 2026: [Do Implicit Personalization and Explicit Styles Conflict? PsPLUG: A Lightweight Plug-in for Balancing Personalization and Style in Customized LLMs](https://arxiv.org/abs/2601.06362) — arXiv (Cornell University)
+- 2026: [Empathy Through Multimodality in Conversational Interfaces](https://doi.org/10.1016/j.procs.2026.08.390) — Procedia Computer Science
+- 2026: [Enhancing Performance and User Engagement in Everyday Stress Monitoring: A Context-Aware Active Reinforcement Learning Approach](https://doi.org/10.1145/3837063) — ACM Transactions on Computing for Healthcare
+- 2026: [Evaluating Causal Discovery Algorithms for Path-Specific Fairness and Utility in Healthcare](http://arxiv.org/abs/2603.15926) — arXiv (Cornell University)
+- 2026: [Event-Aligned Analysis of Multi-Rater Pain Assessments Using Continuous Wearable Physiology](https://arxiv.org/abs/2606.23705) — arXiv (Cornell University)
+- 2026: [Explainable Prediction from Mobile Sensing Data through LLM-guided Concept Integration](https://arxiv.org/abs/2609.11995) — arXiv (Cornell University)
+- 2026: [FairDiffuseVQVAE: Sampling-Time Fairness in Tabular Diffusion via Conditional Refinement of Vector-Quantized Latents](https://arxiv.org/abs/2607.28945) — arXiv (Cornell University)
+- 2026: [From Sounds to Scenes: A Benchmark for Evaluating Context-Aware Auditory Scene Understanding in Large Audio Language Models](https://arxiv.org/abs/2606.25391) — arXiv (Cornell University)
+- 2026: [GoT-CD: Graph-of-Thoughts Causal Discovery and the Fragility of Post-hoc Path-Specific Fairness Audits](https://arxiv.org/abs/2608.02877) — arXiv (Cornell University)
+- 2026: [MedSpeak: A Knowledge Graph-Aided ASR Error Correction Framework for Spoken Medical QA](https://doi.org/10.1109/icassp55912.2026.11464058) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Membership inference attacks expose participation privacy in ECG foundation encoders](https://doi.org/10.1016/j.smhl.2026.100680) — Smart Health
+- 2026: [Memisis: Orchestrating and Evaluating Synthetic Data for Tabular Health Datasets](https://arxiv.org/abs/2605.17758) — arXiv (Cornell University)
+- 2026: [Multimodal-to-Semantics Large Language Model Framework for Loneliness Assessment](https://doi.org/10.1109/smartcomp-companion70724.2026.00020) — venue unavailable
+- 2026: [PSyGenTAB: A Privacy-Preserving Framework for Synthetic Clinical Tabular Data Generation via Constrained Optimization](https://arxiv.org/abs/2606.18518) — arXiv (Cornell University)
+- 2026: [Personalized Digital Health Modeling with Adaptive Support Users](https://arxiv.org/abs/2605.02004) — arXiv (Cornell University)
+- 2026: [Query-Conditioned Graph Retrieval for Contextualized LLM Reasoning in Personalized Wearable Data](https://arxiv.org/abs/2605.18763) — arXiv (Cornell University)
+- 2026: [Remote Glucose Monitoring Engagement and Glycemic Control in Type 2 Diabetes and Prediabetes: Retrospective Cohort Study](https://doi.org/10.2196/95679) — JMIR Formative Research
+- 2026: [Remote Longitudinal Tracking of Sleep, Depression, and Cognition Across Early Adolescence: Protocol for a Longitudinal Observational Study](https://doi.org/10.2196/86345) — JMIR Research Protocols
+- 2026: [T2D-Bench: Evidence-Gated Evaluation of LLM Outputs for Type 2 Diabetes Using a Multi-Layer Clinical-Lifestyle Knowledge Graph](https://arxiv.org/abs/2606.24145) — arXiv (Cornell University)
+- 2026: [When Clean Signals Are Not Enough: Detecting Structural Ambiguity for Safe Wearable Stress Classification](https://arxiv.org/abs/2608.18397) — arXiv (Cornell University)
+- 2025: [AGILE: A Multi-Task Contrastive Learning Framework with Adversarial Gradient Iterative Learning for Bio-Signal Anonymization](https://doi.org/10.1109/bsn66969.2025.11337507) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2025: [An LLM-Powered Agent for Physiological Data Analysis: A Case Study on PPG-based Heart Rate Estimation](https://doi.org/10.1109/embc58623.2025.11254428) — venue unavailable
+- 2025: [CDF-RAG: Causal Dynamic Feedback for Adaptive Retrieval-Augmented Generation](http://arxiv.org/abs/2504.12560) — arXiv (Cornell University)
+- 2025: [Circadian rhythm of heart rate and heart rate variability in pregnancy](https://doi.org/10.1038/s44294-025-00107-6) — npj Women s Health
+- 2025: [Conversational health agents: a personalized large language model-powered agent framework](https://doi.org/10.1093/jamiaopen/ooaf067) — JAMIA Open
+- 2025: [Detection of Depressive Symptoms in College Students Using Multimodal Passive Sensing Data and Light Gradient Boosting Machine: Longitudinal Pilot Study](https://doi.org/10.2196/67964) — JMIR Formative Research
+- 2025: [Domain-Specific Constitutional AI: Enhancing Safety in LLM-Powered Mental Health Chatbots](https://doi.org/10.1109/bsn66969.2025.11337405) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2025: [Evaluation of LLMs accuracy and consistency in the registered dietitian exam through prompt engineering and knowledge retrieval](https://doi.org/10.1038/s41598-024-85003-w) — Scientific Reports
+- 2025: [Exploiting Approximation for Run-time Resource Management of Embedded HMPs](https://doi.org/10.1145/3723357) — ACM Transactions on Embedded Computing Systems
+- 2025: [FairCauseSyn: Towards Causally Fair LLM-augmented Synthetic Data Generation](https://doi.org/10.1109/embc58623.2025.11252705) — venue unavailable
+- 2025: [Feasibility, Acceptability, and Preliminary Outcomes of a Mobile Adaptation of a Relational Savoring Intervention to Prevent Loneliness in College Students: Mixed Methods Pilot Study](https://doi.org/10.2196/70528) — JMIR Formative Research
+- 2025: [FoodAgent: A Multi-Modal Mixture of Experts Reasoning Agent for Divide-and-Conquer Food Nutrition Estimation](https://doi.org/10.1109/bsn66969.2025.11337519) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2025: [HealthQ: Unveiling questioning capabilities of LLM chains in healthcare conversations](https://doi.org/10.1016/j.smhl.2025.100570) — Smart Health
+- 2025: [Identifying daily-living features related to loneliness: A causal machine learning approach](https://doi.org/10.1371/journal.pone.0336287) — PLoS ONE
+- 2025: [Invited Paper: Mindful AI for Pervasive Health and Wellbeing (PHW)](https://doi.org/10.1109/iccad66269.2025.11240961) — venue unavailable
+- 2025: [Linkage Attacks Expose Identity Risks in Public ECG Data Sharing](https://doi.org/10.1109/embc58623.2025.11253028) — venue unavailable
+- 2025: [Loneliness and well-being in finnish immigrants: A multimodal dataset from wearables and passive data collection](https://doi.org/10.1016/j.dib.2025.112331) — Data in Brief
+- 2025: [MIMIC-Sepsis: A Curated Benchmark for Modeling and Learning from Sepsis Trajectories in the ICU](https://doi.org/10.1109/bhi67747.2025.11269536) — IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)
+- 2025: [MedCoT-RAG: Causal Chain-of-Thought RAG for Medical Question Answering](https://doi.org/10.1109/bsn66969.2025.11337389) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2025: [Multimodal Sleep Stage and Sleep Apnea Classification Using Vision Transformer: A Multitask Explainable Learning Approach](https://doi.org/10.1109/embc58623.2025.11252880) — venue unavailable
+- 2025: [Multitask learning approach for PPG applications: Case studies on signal quality assessment and physiological parameters estimation](https://doi.org/10.1016/j.compbiomed.2025.109798) — Computers in Biology and Medicine
+- 2025: [Personalized Causal Graph Reasoning for LLMs: An Implementation for Dietary Recommendations](https://doi.org/10.1109/jbhi.2025.3624144) — IEEE Journal of Biomedical and Health Informatics
+- 2025: [REACT: REinforcement Learning-Based Adaptive ECG Anonymization and Privacy Threat Mitigation*](https://doi.org/10.1109/coins65080.2025.11125728) — IEEE International Conference on Omni-layer Intelligent Systems (COINS)
+- 2025: [Reducing interdataset covariate shift in sleep EEG of traumatic brain injured humans and mice using Transfer Euclidean Alignment](https://doi.org/10.1016/j.bspc.2025.107948) — Biomedical Signal Processing and Control
+- 2025: [Respiration Rate Estimation via Smartwatch-based Photoplethysmography and Accelerometer Data: A Transfer Learning Approach](https://doi.org/10.1145/3712280) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2025: [Skewed Memorization in Large Language Models: Quantification and Decomposition](http://arxiv.org/abs/2502.01187) — arXiv (Cornell University)
+- 2024: [AB002. Perspectives of Japanese elders and their healthcare providers on use of wearable technology to monitor their health at home: a qualitative exploration](https://doi.org/10.21037/jphe-2023-apru-ab002) — Journal of Public Health and Emergency
+- 2024: [ALCM: Autonomous LLM-Augmented Causal Discovery Framework](http://arxiv.org/abs/2405.01744) — arXiv (Cornell University)
+- 2024: [Accuracy and Consistency of LLMs in the Registered Dietitian Exam: The Impact of Prompt Engineering and Knowledge Retrieval](http://arxiv.org/abs/2408.02964) — arXiv (Cornell University)
+- 2024: [Adaptive Constraint Relaxation in Personalized Nutrition Recommendations: An LLM-Driven Knowledge Graph Retrieval Approach.](https://pubmed.ncbi.nlm.nih.gov/41726530) — PubMed
+- 2024: [Attention-Based Explainable AI for Wearable Multivariate Data: A Case Study on Affect Status Prediction](https://doi.org/10.1109/bsn63547.2024.10780702) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2024: [Building Trust in Mental Health Chatbots: Safety Metrics and LLM-Based Evaluation Tools](http://arxiv.org/abs/2408.04650) — arXiv (Cornell University)
+- 2024: [ChatDiet: Empowering personalized nutrition-oriented food recommender chatbots through an LLM-augmented framework](https://doi.org/10.1016/j.smhl.2024.100465) — Smart Health
+- 2024: [Clinical outcomes in comorbid COVID-19 and TB cases](http://dx.doi.org/10.5588/ijtld.23.0525) — The International Journal of Tuberculosis and Lung Disease
+- 2024: [Community health workers supporting diverse family caregivers of persons with dementia: Preliminary qualitative results from a randomized home-based study](https://doi.org/10.1177/14713012241302367) — Dementia
+- 2024: [Context-Aware Stress Monitoring Using Wearable and Mobile Technologies in Everyday Settings](https://doi.org/10.2139/ssrn.4683936) — SSRN Electronic Journal
+- 2024: [Controlling the Latent Space of GANs through Reinforcement Learning: A Case Study on Task-based Image-to-Image Translation](https://doi.org/10.1145/3605098.3636158) — ACM/SIGAPP Symposium on Applied Computing (SAC)
+- 2024: [Differential Private Federated Transfer Learning for Mental Health Monitoring in Everyday Settings: A Case Study on Stress Detection](https://doi.org/10.1109/embc53108.2024.10782516) — venue unavailable
+- 2024: [EA^2: Energy Efficient Adaptive Active Learning for Smart Wearables](https://doi.org/10.1145/3665314.3670840) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2024: [ECG Unveiled: Analysis of Client Re-Identification Risks in Real-World ECG Datasets](https://doi.org/10.1109/bsn63547.2024.10780752) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2024: [Effectiveness of supporting lifestyle change in pregnant mothers with obesity through the wearable internet-of-things (SLIM) -intervention on self-efficacy in weight management in pregnant women: A quasi-experimental trial](https://doi.org/10.1016/j.midw.2024.104235) — Midwifery
+- 2024: [Establishing the Foundations of Emotional Intelligence in Care Companion Robots to Mitigate Agitation Among High-Risk Patients With Dementia: Protocol for an Empathetic Patient-Robot Interaction Study](https://doi.org/10.2196/55761) — JMIR Research Protocols
+- 2024: [Feasibility of continuous smart health monitoring in pregnant population: A mixed-method approach](https://doi.org/10.1371/journal.pdig.0000517) — PLOS Digital Health
+- 2024: [Finnish Immigrants’ Affective Attitude Towards the IMPMS for Loneliness Detection: A Descriptive Qualitative Study](https://doi.org/10.3233/shti240137) — Studies in health technology and informatics
+- 2024: [Food Recommendation as Language Processing (F-RLP): A Personalized and Contextual Paradigm](https://doi.org/10.1109/embc53108.2024.10782762) — venue unavailable
+- 2024: [Foundation metrics for evaluating effectiveness of healthcare conversations powered by generative AI](https://doi.org/10.1038/s41746-024-01074-z) — npj Digital Medicine
+- 2024: [Graph-Augmented LLMs for Personalized Health Insights: A Case Study in Sleep Analysis](https://doi.org/10.1109/bsn63547.2024.10780466) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2024: [ISCA: Intelligent Sense-Compute Adaptive Co-Optimization of Multimodal Machine Learning Kernels for Resilient mHealth Services on Wearables](https://doi.org/10.1109/mdat.2024.3469828) — IEEE Design and Test
+- 2024: [Impact of Physical Activity on Quality of Life During Pregnancy: A Causal ML Approach](https://doi.org/10.1109/embc53108.2024.10782584) — venue unavailable
+- 2024: [Improved sleep stage predictions by deep learning of photoplethysmogram and respiration patterns](https://doi.org/10.1016/j.compbiomed.2024.108679) — Computers in Biology and Medicine
+- 2024: [Integrating wearable sensor data and self-reported diaries for personalized affect forecasting](https://doi.org/10.1016/j.smhl.2024.100464) — Smart Health
+- 2024: [Knowledge-Infused LLM-Powered Conversational Health Agent: A Case Study for Diabetes Patients](https://doi.org/10.1109/embc53108.2024.10781547) — venue unavailable
+- 2024: [Multimodal Pain Recognition in Postoperative Patients: Machine Learning Approach](https://doi.org/10.2196/67969) — JMIR Formative Research
+- 2024: [Objective monitoring of loneliness levels using smart devices: A multi-device approach for mental health applications](https://doi.org/10.1371/journal.pone.0298949) — PLoS ONE
+- 2024: [Optimizing Warfarin Dosing Using Contextual Bandit: An Offline Policy Learning and Evaluation Method](https://doi.org/10.1109/embc53108.2024.10782277) — venue unavailable
+- 2024: [PERFECT: Personalized Exercise Recommendation Framework and architECTure](https://doi.org/10.1145/3696425) — ACM Transactions on Computing for Healthcare
+- 2024: [Perspectives of Japanese elders and their healthcare providers on use of wearable technology to monitor their health at home: A qualitative exploration](https://doi.org/10.1016/j.ijnurstu.2024.104691) — International Journal of Nursing Studies
+- 2024: [Physiological and emotional assessment of college students using wearable and mobile devices during the 2020 COVID-19 lockdown: An intensive, longitudinal dataset](https://doi.org/10.1016/j.dib.2024.110228) — Data in Brief
+- 2024: [Predicting Sleep Quality in Family Caregivers of Dementia Patients From Diverse Populations Using Wearable Sensor Data](https://doi.org/10.1097/cin.0000000000001192) — CIN Computers Informatics Nursing
+- 2024: [Preterm birth risk stratification through longitudinal heart rate and HRV monitoring in daily life](https://doi.org/10.1038/s41598-024-70773-0) — Scientific Reports
+- 2024: [SEAL: Sensing Efficient Active Learning on Wearables through Context-awareness](https://doi.org/10.23919/date58400.2024.10546533) — venue unavailable
+- 2024: [Smart pain relief: Harnessing conservative Q learning for personalized and dynamic pain management](https://doi.org/10.1016/j.smhl.2024.100519) — Smart Health
+- 2024: [The Effect of COVID-19 Public Health Measures on Mental Health in California](https://doi.org/10.1080/01612840.2024.2418563) — Issues in Mental Health Nursing
+- 2024: [The effect of SARS-COV-2 variant on non-respiratory features and mortality among vaccinated and non-fully vaccinated patients](https://doi.org/10.1016/j.vaccine.2024.02.036) — Vaccine
+- 2024: [Wearable Internet‐of‐Thing Technology to Measure Sleep of Diverse Caregivers: Preliminary Results from a Randomized Controlled Trial](https://doi.org/10.1002/alz.092479) — Alzheimer s & Dementia
+- 2024: [Work-in-Progress: Context and Noise Aware Resilience for Autonomous Driving Applications](https://doi.org/10.1109/codes-isss60120.2024.00010) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2023: [A Deep Learning–based PPG Quality Assessment Approach for Heart Rate and Heart Rate Variability](https://doi.org/10.1145/3616019) — ACM Transactions on Computing for Healthcare
+- 2023: [Active Reinforcement Learning for Personalized Stress Monitoring in Everyday Settings](https://doi.org/10.1145/3580252.3586979) — ACM/IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)
+- 2023: [An energy-efficient semi-supervised approach for on-device photoplethysmogram signal quality assessment](https://doi.org/10.1016/j.smhl.2023.100390) — Smart Health
+- 2023: [Can Sleep Quality Attributes be Predicted from Physical Activity in Everyday Settings?](https://doi.org/10.1109/embc40787.2023.10340421) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2023: [Comparing prenatal and postpartum stress among women with previous adverse pregnancy outcomes and normal obstetric histories: A longitudinal cohort study](https://doi.org/10.1016/j.srhc.2023.100820) — Sexual & Reproductive Healthcare
+- 2023: [Conversational Health Agents: A Personalized LLM-Powered Agent Framework](http://arxiv.org/abs/2310.02374) — arXiv (Cornell University)
+- 2023: [DynaFuse: Dynamic Fusion for Resource Efficient Multimodal Machine Learning Inference](https://doi.org/10.1109/les.2023.3298738) — IEEE Embedded Systems Letters
+- 2023: [Edge-Centric Optimization of Multi-modal ML-Driven eHealth Applications](https://doi.org/10.1007/978-3-031-40677-5_5) — Springer eBooks
+- 2023: [End-to-End PPG Processing Pipeline for Wearables: From Quality Assessment and Motion Artifacts Removal to HR/HRV Feature Extraction](https://doi.org/10.1109/bibm58861.2023.10385998) — IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+- 2023: [Error Resilience Evaluation of Approximate Storage in the Motion Compensation of VVC Decoders](https://doi.org/10.1109/lascas56464.2023.10108314) — IEEE Latin America Symposium on Circuits and Systems (LASCAS)
+- 2023: [Estimating the Impact of Pre-Exposure Prophylaxis (PrEP) on Mortality in COVID-19 Patients: A Causal Inference Approach](https://doi.org/10.1101/2023.03.16.23287365) — medRxiv
+- 2023: [Evaluating the Impact of an App-Delivered Mindfulness Meditation Program to Reduce Stress and Anxiety During Pregnancy: Pilot Longitudinal Study](https://doi.org/10.2196/53933) — JMIR Pediatrics and Parenting
+- 2023: [Exploring Access as a Process of Adaptation in a Self-Monitoring Perinatal eHealth System: Mixed Methods Study From a Sociomaterial Perspective](https://doi.org/10.2196/44385) — JMIR Formative Research
+- 2023: [Heart Rate Variability and Pregnancy Complications: Systematic Review](https://doi.org/10.2196/44430) — Interactive Journal of Medical Research
+- 2023: [Impact of COVID-19 Pandemic on Sleep Including HRV and Physical Activity as Mediators: A Causal ML Approach](http://dx.doi.org/10.1109/bsn58485.2023.10331423) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2023: [Improvements in Heart Rate Variability among Dementia Family Caregivers Receiving a Home‐Visit Based Intervention: Preliminary Results from a Randomized Controlled Trial](https://doi.org/10.1002/alz.077110) — Alzheimer s & Dementia
+- 2023: [Loneliness Forecasting Using Multi-modal Wearable and Mobile Sensing in Everyday Settings](https://doi.org/10.1109/bsn58485.2023.10331561) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2023: [Maternal Social Loneliness Detection Using Passive Sensing Through Continuous Monitoring in Everyday Settings: Longitudinal Study](https://doi.org/10.2196/47950) — JMIR Formative Research
+- 2023: [PHAS: An End-to-End, Open-Source, and Portable Healthcare Analytics Stack](https://doi.org/10.1016/j.procs.2023.03.065) — Procedia Computer Science
+- 2023: [Personalized Graph Attention Network for Multivariate Time-series Change Analysis: A Case Study on Long-term Maternal Monitoring](http://dx.doi.org/10.1145/3555776.3577675) — ACM/SIGAPP Symposium on Applied Computing (SAC)
+- 2023: [Personalized and adaptive neural networks for pain detection from multi-modal physiological features](https://doi.org/10.1016/j.eswa.2023.121082) — Expert Systems with Applications
+- 2023: [Phenotyping the autonomic nervous system in pregnancy using remote sensors: potential for complication prediction](https://doi.org/10.3389/fphys.2023.1293946) — Frontiers in Physiology
+- 2023: [Reducing Intraspecies and Interspecies Covariate Shift in Traumatic Brain Injury EEG of Humans and Mice Using Transfer Euclidean Alignment](http://arxiv.org/abs/2310.02398) — arXiv (Cornell University)
+- 2023: [Robust CNN-based Respiration Rate Estimation for Smartwatch PPG and IMU](https://doi.org/10.1145/3632047.3632062) — International Conference on Bioinformatics Research and Applications (ICBRA)
+- 2023: [Supporting lifestyle change in obese pregnant mothers through the wearable internet-of-things (SLIM) -intervention for overweight pregnant women: Study protocol for a quasi-experimental trial](https://doi.org/10.1371/journal.pone.0279696) — PLoS ONE
+- 2023: [The effect of SARS-CoV-2 variant on respiratory features and mortality](https://doi.org/10.1038/s41598-023-31761-y) — Scientific Reports
+- 2023: [Towards Deep Personal Lifestyle Models Using Multimodal N-of-1 Data](https://doi.org/10.1007/978-3-031-27077-2_46) — Lecture notes in computer science
+- 2023: [Using Causal Inference to Estimate the Effect of Pre-Exposure Prophylaxis (PrEP) for HIV Prevention on COVID-19 Mortality](http://dx.doi.org/10.1109/embc40787.2023.10340453) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2023: [ZotCare: a flexible, personalizable, and affordable mhealth service provider](https://doi.org/10.3389/fdgth.2023.1253087) — Frontiers in Digital Health
+- 2022: [2017 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)](https://www.utupub.fi/handle/10024/169733) — UTUPub (University of Turku)
+- 2022: [2018 19th International Symposium on Quality Electronic Design (ISQED)](https://www.utupub.fi/handle/10024/162037) — UTUPub (University of Turku)
+- 2022: [2018 IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8648673) — UTUPub (University of Turku)
+- 2022: [2020 33rd International Conference on VLSI Design and 2020 19th International Conference on Embedded Systems (VLSID)](https://www.utupub.fi/handle/10024/159980) — UTUPub (University of Turku)
+- 2022: [A Descriptive Comparative Pilot Study: Association Between Use of a Self-monitoring Device and Sleep and Stress Outcomes in Pregnancy](https://doi.org/10.1097/cin.0000000000000958) — CIN Computers Informatics Nursing
+- 2022: [A Micro-Level Analysis of Physiological Responses to COVID-19: Continuous Monitoring of Pregnant Women in California](https://doi.org/10.3389/fpubh.2022.808763) — Frontiers in Public Health
+- 2022: [A comprehensive accuracy assessment of Samsung smartwatch heart rate and heart rate variability](https://doi.org/10.1371/journal.pone.0268361) — PLoS ONE
+- 2022: [A distinct symptom pattern emerges for COVID-19 long-haul: a nationwide study](https://doi.org/10.1038/s41598-022-20214-7) — Scientific Reports
+- 2022: [A novel conceptual model of trauma‐informed care for patients with post‐acute sequelae of SARS‐CoV ‐2 illness ( PASC )](https://doi.org/10.1111/jan.15426) — Journal of Advanced Nursing
+- 2022: [AMSER: Adaptive Multimodal Sensing for Energy Efficient and Resilient eHealth Systems](https://doi.org/10.23919/date54114.2022.9774590) — Design, Automation, and Test in Europe
+- 2022: [An Accurate Non-accelerometer-based PPG Motion Artifact Removal Technique using CycleGAN](https://doi.org/10.1145/3563949) — ACM Transactions on Computing for Healthcare
+- 2022: [COVID Symptoms, Symptom Clusters, and Predictors for Becoming a Long-Hauler Looking for Clarity in the Haze of the Pandemic](https://doi.org/10.1177/10547738221125632) — Clinical Nursing Research
+- 2022: [Comparison of Oura Smart Ring Against ActiGraph Accelerometer for Measurement of Physical Activity and Sedentary Time in a Free-Living Context](https://doi.org/10.1097/cin.0000000000000885) — CIN Computers Informatics Nursing
+- 2022: [Confidence-Enhanced Early Warning Score Based on Fuzzy Logic](https://openalex.org/W2971302419) — venue unavailable
+- 2022: [Culturally and linguistically appropriate home visit intervention for underserved dementia family caregivers: Preliminary results from a randomized controlled trial](https://doi.org/10.1002/alz.058927) — Alzheimer s & Dementia
+- 2022: [Digital Health–Enabled Community-Centered Care: Scalable Model to Empower Future Community Health Workers Using Human-in-the-Loop Artificial Intelligence](https://doi.org/10.2196/29535) — JMIR Formative Research
+- 2022: [ECG Biosignal Deidentification Using Conditional Generative Adversarial Networks](https://doi.org/10.1109/embc48229.2022.9872015) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Efficient Personalized Learning for Wearable Health Applications using HyperDimensional Computing](http://arxiv.org/abs/2208.01095) — arXiv (Cornell University)
+- 2022: [Flexible and Personalized Learning for Wearable Health Applications using HyperDimensional Computing](https://doi.org/10.1145/3526241.3530373) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [GLSVLSI '19: Proceedings of the 2019 on Great Lakes Symposium on VLSI](https://www.utupub.fi/handle/10024/167850) — UTUPub (University of Turku)
+- 2022: [Hybrid Learning for Orchestrating Deep Learning Inference in Multi-user Edge-cloud Networks](https://doi.org/10.1109/isqed54688.2022.9806291) — International Symposium on Quality Electronic Design (ISQED)
+- 2022: [Hyperdimensional Hybrid Learning on End-Edge-Cloud Networks](https://doi.org/10.1109/iccd56317.2022.00100) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [IEEE GLOBECOM 2018](https://www.utupub.fi/handle/10024/169558) — UTUPub (University of Turku)
+- 2022: [Label Alignment Improves EEG-based Machine Learning-based Classification of Traumatic Brain Injury](https://doi.org/10.1109/embc48229.2022.9871268) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Machine Learning Approach for Preterm Birth Prediction Using Health Records: Systematic Review](https://doi.org/10.2196/33875) — JMIR Medical Informatics
+- 2022: [Mobile Health Technology: From Daily Care and Pandemics to their Energy Consumption and Environmental Impact](https://doi.org/10.1007/s11036-022-01959-x) — Mobile Networks and Applications
+- 2022: [Novel Blood Pressure Waveform Reconstruction from Photoplethysmography using Cycle Generative Adversarial Networks](https://doi.org/10.1109/embc48229.2022.9871962) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Objective Prediction of Next-Day’s Affect Using Multimodal Physiological and Behavioral Data: Algorithm Development and Validation Study](https://doi.org/10.2196/39425) — JMIR Formative Research
+- 2022: [Online Learning for Orchestration of Inference in Multi-user End-edge-cloud Networks](https://doi.org/10.1145/3520129) — ACM Transactions on Embedded Computing Systems
+- 2022: [PPG Signal Reconstruction Using Deep Convolutional Generative Adversarial Network](https://doi.org/10.1109/embc48229.2022.9871678) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Personal Pain Sensitivity Prediction from Ultra-short-term Resting Heart Rate Variability](https://doi.org/10.1109/embc48229.2022.9871427) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Personal mental health navigator: Harnessing the power of data, personal models, and health cybernetics to promote psychological well-being](https://doi.org/10.3389/fdgth.2022.933587) — Frontiers in Digital Health
+- 2022: [Predicting maternal social loneliness by passive sensing with wearable devices](https://doi.org/10.1101/2022.10.10.22280910) — medRxiv
+- 2022: [Pregnant in a Pandemic: Connecting Perceptions of Uplifts and Hassles to Mental Health](https://doi.org/10.1177/13591053221120115) — Journal of Health Psychology
+- 2022: [Prenatal Cortisol Levels Estimation Using Heart Rate and Heart Rate Variability: A Weak Supervised Learning Based Approach](https://doi.org/10.1109/embc48229.2022.9871718) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Prenatal stress assessment using heart rate variability and salivary cortisol: A machine learning-based approach](https://doi.org/10.1371/journal.pone.0274298) — PLoS ONE
+- 2022: [Reinforcement Learning For Sepsis Treatment: A Continuous Action Space Solution](https://proceedings.mlr.press/v182/huang22a/huang22a.pdf) — venue unavailable
+- 2022: [Robust PPG Peak Detection Using Dilated Convolutional Neural Networks](https://doi.org/10.3390/s22166054) — Sensors
+- 2022: [Sleep Patterns and Affect Dynamics Among College Students During the COVID-19 Pandemic: Intensive Longitudinal Study](https://doi.org/10.2196/33964) — JMIR Formative Research
+- 2022: [The Effect of SARS-COV-2 Variant on Respiratory Features and Mortality Among Vaccinated and Non-Fully Vaccinated Patients](https://doi.org/10.1101/2022.07.21.22277907) — medRxiv
+- 2022: [The Utilization of Heart Rate Variability for Autonomic Nervous System Assessment in Healthy Pregnant Women: Systematic Review](https://doi.org/10.2196/36791) — JMIR Bioinformatics and Biotechnology
+- 2022: [The other COVID ‐19 survivors: Timing, duration, and health impact of post‐acute sequelae of SARS‐CoV ‐2 infection](https://doi.org/10.1111/jocn.16541) — Journal of Clinical Nursing
+- 2022: [Trends in Heart Rate and Heart Rate Variability During Pregnancy and the 3-Month Postpartum Period: Continuous Monitoring in a Free-living Context](https://doi.org/10.2196/33458) — JMIR mhealth and uhealth
+- 2022: [World Food Atlas for Food Navigation](https://doi.org/10.1145/3552484.3555748) — venue unavailable
+- 2021: [A Technology-Based Pregnancy Health and Wellness Intervention (Two Happy Hearts): Case Study](https://doi.org/10.2196/30991) — JMIR Formative Research
+- 2021: [Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis](https://doi.org/10.2196/27487) — Journal of Medical Internet Research
+- 2021: [An End-to-End and Accurate PPG-based Respiratory Rate Estimation Approach Using Cycle Generative Adversarial Networks](https://doi.org/10.1109/embc46164.2021.9629984) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Assessing the Mental Health of Emerging Adults Through a Mental Health App: Protocol for a Prospective Pilot Study](https://doi.org/10.2196/25775) — JMIR Research Protocols
+- 2021: [Concurrent Application Bias Scheduling for Energy Efficiency of Heterogeneous Multi-Core Platforms](https://doi.org/10.1109/tc.2021.3061558) — IEEE Transactions on Computers
+- 2021: [Data Collection and Labeling of Real-Time IoT-Enabled Bio-Signals in Everyday Settings for Mental Health Improvement](https://doi.org/10.1145/3462203.3475918) — venue unavailable
+- 2021: [Detection of COVID-19 Using Heart Rate and Blood Pressure: Lessons Learned from Patients with ARDS](https://doi.org/10.1109/embc46164.2021.9629794) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Energy-Performance Co-Management of Mixed-Sensitivity Workloads on Heterogeneous Multi-core Systems](https://doi.org/10.1145/3394885.3431516) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [Exercise and Stress in At-Risk Women during Pregnancy and Postpartum](https://doi.org/10.1097/nmc.0000000000000722) — MCN The American Journal of Maternal/Child Nursing
+- 2021: [Exploring computation offloading in IoT systems](https://doi.org/10.1016/j.is.2021.101860) — Information Systems
+- 2021: [Identifying target behaviors for weight management interventions for women who are overweight during pregnancy and the postpartum period: a qualitative study informed by the Behaviour Change Wheel](https://doi.org/10.1186/s12884-021-03689-6) — BMC Pregnancy and Childbirth
+- 2021: [Intelligent Management of Mobile Systems Through Computational Self-Awareness](https://doi.org/10.4018/978-1-7998-7156-9.ch004) — Advances in systems analysis, software engineering, and high performance computing book series
+- 2021: [Investigation of Machine Learning and Deep Learning Approaches for Detection of Mild Traumatic Brain Injury from Human Sleep Electroencephalogram](https://doi.org/10.1109/embc46164.2021.9630423) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Lightweight Photoplethysmography Quality Assessment for Real-time IoT-based Health Monitoring using Unsupervised Anomaly Detection](https://doi.org/10.1016/j.procs.2021.03.025) — Procedia Computer Science
+- 2021: [Long-Term IoT-Based Maternal Monitoring: System Design and Evaluation](https://doi.org/10.3390/s21072281) — Sensors
+- 2021: [Objective Pain Assessment Using Wrist-based PPG Signals: A Respiratory Rate Based Method](https://doi.org/10.1109/embc46164.2021.9630002) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Pain Assessment Tool With Electrodermal Activity for Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25258) — JMIR mhealth and uhealth
+- 2021: [Pain Recognition With Electrocardiographic Features in Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25079) — Journal of Medical Internet Research
+- 2021: [Personalized Stress Monitoring using Wearable Sensors in Everyday Settings](https://doi.org/10.1109/embc46164.2021.9630224) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Pregnant women’s daily patterns of well-being before and during the COVID-19 pandemic in Finland: Longitudinal monitoring through smartwatch technology](https://doi.org/10.1371/journal.pone.0246494) — PLoS ONE
+- 2021: [SEAMS](https://doi.org/10.1145/3466875) — ACM Transactions on Embedded Computing Systems
+- 2021: [Sleep Patterns and Affect Dynamics Among College Students during COVID-19 Pandemic (Preprint)](https://doi.org/10.2196/preprints.33964) — venue unavailable
+- 2021: [The Causality Inference of Public Interest in Restaurants and Bars on Daily COVID-19 Cases in the United States: Google Trends Analysis](https://doi.org/10.2196/22880) — JMIR Public Health and Surveillance
+- 2021: [Towards Smart and Efficient Health Monitoring Using Edge-enabled Situational-awareness](https://doi.org/10.1109/aicas51828.2021.9458477) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2021: [UBAR](https://doi.org/10.1145/3441644) — ACM Transactions on Embedded Computing Systems
+- 2021: [Using Multimodal Assessments to Capture Personalized Contexts of College Student Well-being in 2020: Case Study](https://doi.org/10.2196/26186) — JMIR Formative Research
+- 2021: [pyEDA: An Open-Source Python Toolkit for Pre-processing and Feature Extraction of Electrodermal Activity](https://doi.org/10.1016/j.procs.2021.03.021) — Procedia Computer Science
+- 2020: [A novel method for victim block selection for NAND flash-based solid state drives based on scoring](https://doi.org/10.1007/s11227-020-03250-w) — The Journal of Supercomputing
+- 2020: [An Efficient and Robust Deep Learning Method with 1-D Octave Convolution to Extract Fetal Electrocardiogram](https://doi.org/10.3390/s20133757) — Sensors
+- 2020: [CAST: Content-Aware STT-MRAM Cache Write Management for Different Levels of Approximation](https://doi.org/10.1109/tcad.2020.2986320) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Classification of Electroencephalogram in a Mouse Model of Traumatic Brain Injury Using Machine Learning Approaches](https://doi.org/10.1109/embc44109.2020.9175915) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Configurable DSI partitioned approximate multiplier](https://doi.org/10.1016/j.future.2020.09.008) — Future Generation Computer Systems
+- 2020: [Context-Aware Sensing via Dynamic Programming for Edge-Assisted Wearable Systems](https://doi.org/10.1145/3351286) — ACM Transactions on Computing for Healthcare
+- 2020: [Continuous 7-Month Internet of Things–Based Monitoring of Health Parameters of Pregnant and Postpartum Women: Prospective Observational Feasibility Study](https://doi.org/10.2196/12417) — JMIR Formative Research
+- 2020: [Developing a pain intensity prediction model using facial expression: A feasibility study with electromyography](https://doi.org/10.1371/journal.pone.0235545) — PLoS ONE
+- 2020: [Dynamic iFogSim: A Framework for Full-Stack Simulation of Dynamic Resource Management in IoT Systems](https://doi.org/10.1109/coins49042.2020.9191663) — venue unavailable
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things](https://doi.org/10.1145/3407091) — ACM Transactions on Internet of Things
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things: A Case Study on PPG-Based Early Warning Score](https://www.utupub.fi/handle/10024/172665) — UTUPub (University of Turku)
+- 2020: [Emergent Control of MPSoC Operation by a Hierarchical Supervisor / Reinforcement Learning Approach](https://doi.org/10.23919/date48585.2020.9116574) — Design, Automation, and Test in Europe
+- 2020: [Exploiting Memory Resilience for Emerging Technologies: An Energy-Aware Resilience Exemplar for STT-RAM Memories](https://doi.org/10.1007/978-3-030-52017-5_21) — Embedded systems
+- 2020: [GSR Analysis for Stress: Development and Validation of an Open Source Tool for Noisy Naturalistic GSR Data](http://arxiv.org/abs/2005.01834) — arXiv (Cornell University)
+- 2020: [HCI and mHealth Wearable Tech: A Multidisciplinary Research Challenge](https://doi.org/10.1145/3334480.3375223) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Homecare Robotic Systems for Healthcare 4.0: Visions and Enabling Technologies](https://doi.org/10.1109/jbhi.2020.2990529) — IEEE Journal of Biomedical and Health Informatics
+- 2020: [Investigation of Machine Learning Approaches for Traumatic Brain Injury Classification via EEG Assessment in Mice](https://doi.org/10.3390/s20072027) — Sensors
+- 2020: [Objective stress monitoring based on wearable sensors in everyday settings](https://doi.org/10.1080/03091902.2020.1759707) — Journal of Medical Engineering & Technology
+- 2020: [Prospective Study Evaluating a Pain Assessment Tool in a Postoperative Environment: Protocol for Algorithm Testing and Enhancement](https://doi.org/10.2196/17783) — JMIR Research Protocols
+- 2020: [RoSA: A Framework for Modeling Self-Awareness in Cyber-Physical Systems](https://doi.org/10.1109/access.2020.3012824) — IEEE Access
+- 2020: [Robust ECG R-peak detection using LSTM](https://doi.org/10.1145/3341105.3373945) — ACM Symposium on Applied Computing
+- 2020: [Self-adaptive Memory Approximation: A Formal Control Theory Approach](https://zenodo.org/record/3519444) — Zenodo (CERN European Organization for Nuclear Research)
+- 2020: [Sleep Tracking of a Commercially Available Smart Ring and Smartwatch Against Medical-Grade Actigraphy in Everyday Settings: Instrument Validation Study](https://doi.org/10.2196/20465) — JMIR mhealth and uhealth
+- 2020: [User-centric Resource Management for Embedded Multi-core Processors](https://doi.org/10.1109/vlsid49098.2020.00025) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)

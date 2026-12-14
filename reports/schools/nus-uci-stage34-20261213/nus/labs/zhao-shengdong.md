@@ -1,0 +1,72 @@
+# ZHAO Shengdong
+
+66 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2023: [AdaptReview: Towards Effective Video Review Using Text Summaries and Concept Maps](https://doi.org/10.1007/978-3-031-42283-6_25) — Lecture notes in computer science
+- 2023: [Balancing Accuracy and Speed in Gaze-Touch Grid Menu Selection in AR via Mapping Sub-Menus to a Hand-Held Device](https://doi.org/10.3390/s23239587) — Sensors
+- 2023: [Can Icons Outperform Text? Understanding the Role of Pictograms in OHMD Notifications](https://doi.org/10.1145/3544548.3580891) — CHI Conference on Human Factors in Computing Systems
+- 2023: [GlassMessaging](https://doi.org/10.1145/3610931) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2023: [GlassMessaging: Supporting Messaging Needs During Daily Activities Using OST-HMDs](https://doi.org/10.1145/3607822.3618016) — ACM Symposium on Spatial User Interaction (SUI)
+- 2023: [Heads-Up Computing Moving Beyond the Device-Centered Paradigm](https://doi.org/10.1145/3571722) — Communications of the ACM
+- 2023: [Mindful Moments: Exploring On-the-go Mindfulness Practice On Smart-glasses](https://doi.org/10.1145/3563657.3596030) — ACM Designing Interactive Systems Conference (DIS)
+- 2023: [Not All Spacings are Created Equal: The Effect of Text Spacings in On-the-go Reading Using Optical See-Through Head-Mounted Displays](https://doi.org/10.1145/3544548.3581430) — CHI Conference on Human Factors in Computing Systems
+- 2023: [NotiFade: Minimizing OHMD Notification Distractions Using Fading](https://doi.org/10.1145/3544549.3585784) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2023: [ParaGlassMenu: Towards Social-Friendly Subtle Interactions in Conversations](https://doi.org/10.1145/3544548.3581065) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Supporting Artefact Awareness in Partially-Replicated Workspaces](http://dx.doi.org/10.1109/ismar-adjunct60411.2023.00019) — IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)
+- 2023: [VidAdapter](https://doi.org/10.1145/3610928) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [A web-based clinical pedagogy program to promote professional development for nurse preceptors: A quasi-experimental study](https://doi.org/10.1016/j.nepr.2022.103288) — Nurse Education in Practice
+- 2022: [BackTracer: Improving ray-casting 3D target acquisition by backtracking the interaction history](https://doi.org/10.1016/j.ijhcs.2023.103045) — International Journal of Human-Computer Studies
+- 2022: [Does Dynamically Drawn Text Improve Learning? Investigating the Effect of Text Presentation Styles in Video Learning](https://doi.org/10.1145/3491102.3517499) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Investigating the Effects of Mapping Gaze-selected Sub-menus to a Cellphone Touchscreen on Target Selection in AR](https://doi.org/10.36227/techrxiv.20407626) — venue unavailable
+- 2022: [Kine-Appendage: Enhancing Freehand VR Interaction Through Transformations of Virtual Appendages](https://doi.org/10.1109/tvcg.2022.3230746) — IEEE Transactions on Visualization and Computer Graphics
+- 2022: [Paracentral and near-peripheral visualizations: Towards attention-maintaining secondary information presentation on OHMDs during in-person social interactions](https://doi.org/10.1145/3491102.3502127) — CHI Conference on Human Factors in Computing Systems
+- 2022: [SSpoon](https://doi.org/10.1145/3550312) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [Visual Behaviors and Mobile Information Acquisition](http://arxiv.org/abs/2202.02748) — arXiv (Cornell University)
+- 2021: [Affective Colormap Design for Accurate Visual Comprehension in Industrial Tomography](https://doi.org/10.3390/s21144766) — Sensors
+- 2021: [Exploring Head-based Mode-Switching in Virtual Reality](https://doi.org/10.1109/ismar52148.2021.00026) — IEEE International Symposium on Mixed and Augmented Reality (ISMAR)
+- 2021: [LSVP](https://doi.org/10.1145/3448118) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2021: [Moment-to-Moment Continuous Attention Fluctuation Monitoring through Consumer-Grade EEG Device](https://doi.org/10.3390/s21103419) — Sensors
+- 2021: [Ubiquitous Interactions for Heads-Up Computing: Understanding Users’ Preferences for Subtle Interaction Techniques in Everyday Settings](https://doi.org/10.1145/3447526.3472035) — International Conference on Mobile Human-Computer Interaction (MobileHCI)
+- 2020: [A Clinical Teaching Blended Learning Program to Enhance Registered Nurse Preceptors’ Teaching Competencies: Pretest and Posttest Study](https://doi.org/10.2196/18604) — Journal of Medical Internet Research
+- 2020: [Commanding and Re-Dictation](https://doi.org/10.1145/3390889) — ACM Transactions on Computer-Human Interaction
+- 2020: [Considering Wake Gestures for Smart Assistant Use](https://doi.org/10.1145/3334480.3383089) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [EYEditor](https://doi.org/10.1145/3313831.3376173) — CHI Conference on Human Factors in Computing Systems
+- 2020: [From Lost to Found](https://doi.org/10.1145/3415194) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Learn with Haptics: Improving Vocabulary Recall with Free-form Digital Annotation on Touchscreen Mobiles](https://doi.org/10.1145/3313831.3376272) — CHI Conference on Human Factors in Computing Systems
+- 2020: [LiveSnippets: Voice-based Live Authoring of Multimedia Articles about Experiences](https://doi.org/10.1145/3379503.3403556) — International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI)
+- 2020: [Virtually-Extended Proprioception: Providing Spatial Reference in VR through an Appended Virtual Limb](https://doi.org/10.1145/3313831.3376557) — CHI Conference on Human Factors in Computing Systems
+- 2019: [A web-based clinical pedagogy program to enhance registered nurse preceptors' teaching competencies – An innovative process of development and pilot program evaluation](https://doi.org/10.1016/j.nedt.2019.104215) — Nurse Education Today
+- 2019: [Enhancing Augmented VR Interaction via Egocentric Scene Analysis](https://doi.org/10.1145/3351263) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2019: [Gallery D.C.: Design Search and Knowledge Discovery through Auto-created GUI Component Gallery](https://doi.org/10.1145/3359282) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [Investigating Feedback for Two-Handed Exploration of Digital Maps Without Vision](https://doi.org/10.1007/978-3-030-29381-9_19) — Lecture notes in computer science
+- 2019: [ScaffoMapping: Assisting Concept Mapping for Video Learners](https://doi.org/10.1007/978-3-030-29384-0_20) — Lecture notes in computer science
+- 2018: [AVEID](https://doi.org/10.1145/3172944.3173010) — ACM International Conference on Intelligent User Interfaces (IUI)
+- 2018: [Assessing the Utility of the System Usability Scale for Evaluating Voice-based User Interfaces](https://doi.org/10.1145/3202667.3204844) — International Symposium of Chinese CHI (Chinese CHI)
+- 2018: [EDITalk](https://doi.org/10.1145/3173574.3173977) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Harvesting Caregiving Knowledge](https://doi.org/10.1145/3173574.3173653) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Korero: Facilitating Complex Referencing of Visual Materials in Asynchronous Discussion Interface](https://koasas.kaist.ac.kr/handle/10203/247032) — Conference on Computer Supported Cooperative Work
+- 2018: [Movespace](https://doi.org/10.1145/3206505.3206527) — International Conference on Advanced Visual Interfaces (AVI)
+- 2018: [Teach Me Fast](https://doi.org/10.1145/3202667.3202696) — International Symposium of Chinese CHI (Chinese CHI)
+- 2017: [BlindType](https://doi.org/10.1145/3090083) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2017: [Follow-My-Lead](https://doi.org/10.1145/3025453.3025976) — CHI Conference on Human Factors in Computing Systems
+- 2017: [FusePrint](https://doi.org/10.1145/3027063.3050430) — venue unavailable
+- 2017: [Korero](https://doi.org/10.1145/3134669) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [NexP: A Beginner Friendly Toolkit for Designing and Conducting Controlled Experiments](https://doi.org/10.1007/978-3-319-67687-6_10) — Lecture notes in computer science
+- 2017: [ReTool](https://doi.org/10.1145/3025453.3025969) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Trade-off between Automation and Accuracy in Mobile Photo Recognition Food Logging](https://doi.org/10.1145/3080631.3080640) — International Symposium of Chinese CHI (Chinese CHI)
+- 2017: [VITA](https://doi.org/10.1145/3025453.3025776) — CHI Conference on Human Factors in Computing Systems
+- 2017: [XPose: Reinventing User Interaction with Flying Cameras](https://doi.org/10.15607/rss.2017.xiii.006) — venue unavailable
+- 2016: [5-Step Approach to Designing Controlled Experiments](https://doi.org/10.1145/2909132.2926086) — International Working Conference on Advanced Visual Interfaces (AVI)
+- 2016: [A Dummy's Guide to your Next EXPeriment](https://doi.org/10.1145/2851581.2856675) — venue unavailable
+- 2016: [Design Considerations for Volunteer Support in Dementia Care](https://doi.org/10.1145/2996267.2996273) — venue unavailable
+- 2016: [HaptiColor](https://doi.org/10.1145/2858036.2858220) — CHI Conference on Human Factors in Computing Systems
+- 2016: [HyNote](https://doi.org/10.1145/2909132.2909277) — International Working Conference on Advanced Visual Interfaces (AVI)
+- 2016: [Investigating Expressive Tactile Interaction Design in Artistic Graphical Representations](https://doi.org/10.1145/2957756) — ACM Transactions on Computer-Human Interaction
+- 2016: [Positioning Glass](https://doi.org/10.1145/2948708.2948713) — International Symposium of Chinese CHI (Chinese CHI)
+- 2016: [Ringteraction](https://doi.org/10.1145/2851581.2892371) — venue unavailable
+- 2016: [Supporting the comparison of alternative stories](https://doi.org/10.1145/3010915.3010963) — Australian Conference on Computer-Human Interaction (OzCHI)
+- 2016: [Towards Leaning Aware Interaction with Multitouch Tabletops](https://doi.org/10.1145/2971485.2971553) — Nordic Conference on Human-Computer Interaction
+- 2016: [Ubitile](https://doi.org/10.1145/2971485.2996721) — Nordic Conference on Human-Computer Interaction
+- 2016: [Using Crowdsourcing for Scientific Analysis of Industrial Tomographic Images](https://doi.org/10.1145/2897370) — ACM Transactions on Intelligent Systems and Technology

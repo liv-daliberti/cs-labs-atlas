@@ -1,0 +1,88 @@
+# Jeffrey L. Krichmar
+
+82 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Delayed Gratification in a Robotic Model of Cuttlefish Behavior](https://doi.org/10.1007/978-3-032-39953-3_13) — Lecture notes in computer science
+- 2026: [Full Feature Spiking Neural Network Simulation on Micro-Controllers for Neuromorphic Applications at the Edge](https://arxiv.org/abs/2604.16474) — arXiv (Cornell University)
+- 2026: [SYNCOFLY: An Interactive Platform for Collective Rhythm Synchronization](https://doi.org/10.1007/978-3-032-39953-3_10) — Lecture notes in computer science
+- 2026: [Tactile Discrimination in a Soft Octopus-Inspired Robot](https://doi.org/10.1007/978-3-032-39953-3_27) — Lecture notes in computer science
+- 2025: [A Multi-Threading Kernel for Enabling Neuromorphic Edge Applications](http://arxiv.org/abs/2510.17745) — arXiv (Cornell University)
+- 2025: [Adaptive, Goal-Oriented Navigation Using a Model of Directionally-Polarized Place Cells](https://doi.org/10.1177/10597123251364749) — Adaptive Behavior
+- 2025: [An integrated toolbox for creating neuromorphic edge applications](https://doi.org/10.1088/2634-4386/adad0f) — Neuromorphic Computing and Engineering
+- 2025: [Episodic-like memory in a simulation of cuttlefish behavior](https://doi.org/10.1038/s41598-025-31950-x) — Scientific Reports
+- 2025: [From Animals to Animats: The Tradition Continues](https://doi.org/10.1177/10597123251378311) — Adaptive Behavior
+- 2025: [Neural Mechanisms Linking Global Maps to First-Person Perspectives](https://doi.org/10.1101/2025.03.03.641106) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [A Rapid Adapting and Continual Learning Spiking Neural Network Path Planning Algorithm for Mobile Robots](https://doi.org/10.1109/lra.2024.3457371) — IEEE Robotics and Automation Letters
+- 2024: [A sparse quantized hopfield network for online-continual memory](https://doi.org/10.1038/s41467-024-46976-4) — Nature Communications
+- 2024: [Benefit of Varying Navigation Strategies in Robot Teams](https://doi.org/10.1007/978-3-031-71533-4_5) — Lecture notes in computer science
+- 2024: [CuttleBot: Emulating Cuttlefish Behavior and Intelligence in a Novel Robot Design](https://doi.org/10.1007/978-3-031-71533-4_7) — Lecture notes in computer science
+- 2024: [Integrated Information in Genetically Evolved Braitenberg Vehicles](https://doi.org/10.1007/978-3-031-71533-4_18) — Lecture notes in computer science
+- 2024: [Navigation and Cognitive Load in Telepresence Robots](http://dx.doi.org/10.1109/icdl61372.2024.10644592) — IEEE International Conference on Development and Learning (ICDL)
+- 2024: [Understanding and Improving Optimization in Predictive Coding Networks](https://doi.org/10.1609/aaai.v38i10.28954) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Vector-Based Navigation Inspired by Directional Place Cells](https://doi.org/10.1007/978-3-031-71533-4_3) — Lecture notes in computer science
+- 2023: [Achieving efficient interpretability of reinforcement learning via policy distillation and selective input gradient regularization](https://doi.org/10.1016/j.neunet.2023.01.025) — Neural Networks
+- 2023: [Evaluation of the Toyota Human Support Robot (HSR) for Social Interaction and Learning](https://doi.org/10.18848/1832-3669/cgp/v19i01/21-52) — The International Journal of Technology Knowledge and Society
+- 2023: [Experience-Dependent Axonal Plasticity in Large-Scale Spiking Neural Network Simulations](http://dx.doi.org/10.1109/ijcnn54540.2023.10191241) — venue unavailable
+- 2023: [NeuSB: A Scalable Interconnect Architecture for Spiking Neuromorphic Hardware](https://doi.org/10.1109/tetc.2023.3238708) — IEEE Transactions on Emerging Topics in Computing
+- 2023: [Selective Memory Replay Improves Exploration in a Spiking Wavefront Planner](http://dx.doi.org/10.1109/ijcnn54540.2023.10191940) — venue unavailable
+- 2023: [What can computer vision learn from visual neuroscience? Introduction to the special issue](http://dx.doi.org/10.1007/s00422-023-00977-6) — Biological Cybernetics
+- 2022: [Adapting to Environment Changes Through Neuromodulation of Reinforcement Learning](https://doi.org/10.1007/978-3-031-16770-6_10) — Lecture notes in computer science
+- 2022: [Biological underpinnings for lifelong learning machines](https://doi.org/10.1038/s42256-022-00452-0) — Nature Machine Intelligence
+- 2022: [CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation](https://doi.org/10.1109/ijcnn55064.2022.9892644) — 2022 International Joint Conference on Neural Networks (IJCNN)
+- 2022: [Cortical Motion Perception Emerges from Dimensionality Reduction with Evolved Spike-Timing-Dependent Plasticity Rules](https://doi.org/10.1523/jneurosci.0384-22.2022) — Journal of Neuroscience
+- 2022: [Design Principles for Neurorobotics](https://doi.org/10.3389/fnbot.2022.882518) — Frontiers in Neurorobotics
+- 2022: [Flexible Path Planning in a Spiking Model of Replay and Vicarious Trial and Error](https://doi.org/10.1007/978-3-031-16770-6_15) — Lecture notes in computer science
+- 2022: [Linking global top-down views to first-person views in the brain](https://doi.org/10.1073/pnas.2202024119) — Proceedings of the National Academy of Sciences
+- 2022: [Robust Resting-State Dynamics in a Large-Scale Spiking Neural Network Model of Area CA3 in the Mouse Hippocampus](https://doi.org/10.1007/s12559-021-09954-2) — Cognitive Computation
+- 2022: [The Benefits of Autonomous Navigation in Telepresence Robots and its Effect on Cognitive Load](https://doi.org/10.31234/osf.io/28tys) — venue unavailable
+- 2021: [Deep Reinforcement Learning With Modulated Hebbian Plus Q-Network Architecture](https://doi.org/10.1109/tnnls.2021.3110281) — IEEE Transactions on Neural Networks and Learning Systems
+- 2021: [Differential Spatial Representations in Hippocampal CA1 and Subiculum Emerge in Evolved Spiking Neural Networks](https://doi.org/10.1109/ijcnn52387.2021.9534139) — venue unavailable
+- 2021: [Domain Adaptation In Reinforcement Learning Via Latent Unified State Representation](https://doi.org/10.1609/aaai.v35i12.17251) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Dynamic Reliability Management in Neuromorphic Computing](https://doi.org/10.1145/3462330) — ACM Journal on Emerging Technologies in Computing Systems
+- 2021: [Edelman's Steps Toward a Conscious Artifact](http://arxiv.org/abs/2105.10461) — arXiv (Cornell University)
+- 2021: [Endurance-Aware Mapping of Spiking Neural Networks to Neuromorphic Hardware](https://doi.org/10.1109/tpds.2021.3065591) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [Flexible Path Planning Through Vicarious Trial and Error](https://doi.org/10.1101/2021.09.08.459317) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Gerald Edelman’s Steps Toward a Conscious Artifact](https://doi.org/10.1142/s2705078521500144) — Journal of Artificial Intelligence and Consciousness
+- 2021: [Importance of Path Planning Variability: A Simulation Study](https://doi.org/10.1111/tops.12568) — Topics in Cognitive Science
+- 2021: [NeuroXplorer 1.0: An Extensible Framework for Architectural Exploration with Spiking Neural Networks](https://doi.org/10.1145/3477145.3477156) — International Conference on Neuromorphic Systems (ICONS)
+- 2021: [Neuroevolution of a recurrent neural network for spatial and working memory in a simulated robotic environment](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2102/2102.12638v1.pdf) — venue unavailable
+- 2020: [A Neurobiological Schema Model for Contextual Awareness in Robotics](https://doi.org/10.1109/ijcnn48605.2020.9206858) — venue unavailable
+- 2020: [Enabling Resource-Aware Mapping of Spiking Neural Networks via Spatial Decomposition](https://doi.org/10.1109/les.2020.3025873) — IEEE Embedded Systems Letters
+- 2020: [Neurobiologically Inspired Self-Monitoring Systems](https://doi.org/10.1109/jproc.2020.2979233) — Proceedings of the IEEE
+- 2020: [Neuromodulated Patience for Robot and Self-Driving Vehicle Navigation](https://doi.org/10.1109/ijcnn48605.2020.9206642) — venue unavailable
+- 2020: [Neuromodulated attention and goal-driven perception in uncertain domains](https://doi.org/10.1016/j.neunet.2020.01.031) — Neural Networks
+- 2020: [Neurorobots as a Means Toward Neuroethology and Explainable AI](https://doi.org/10.3389/fnbot.2020.570308) — Frontiers in Neurorobotics
+- 2020: [PyCARL: A PyNN Interface for Hardware-Software Co-Simulation of Spiking Neural Network](https://doi.org/10.1109/ijcnn48605.2020.9207142) — venue unavailable
+- 2020: [Sparse Representations for Object- and Ego-Motion Estimations in Dynamic Scenes](https://doi.org/10.1109/tnnls.2020.3006467) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Terrain Classification with a Reservoir-Based Network of Spiking Neurons](https://doi.org/10.1109/iscas45731.2020.9180740) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [A Framework to Explore Workload-Specific Performance and Lifetime Trade-offs in Neuromorphic Computing](https://doi.org/10.1109/lca.2019.2951507) — IEEE Computer Architecture Letters
+- 2019: [A Neurobiologically Inspired Plan Towards Cognitive Machines.](http://ceur-ws.org/Vol-2287/paper8.pdf) — National Conference on Artificial Intelligence
+- 2019: [A neural model of schemas and memory encoding](https://doi.org/10.1007/s00422-019-00808-7) — Biological Cybernetics
+- 2019: [Advantage of prediction and mental imagery for goal‐directed behaviour in agents and robots](https://doi.org/10.1049/ccs.2018.0002) — Cognitive Computation and Systems
+- 2019: [Attention-Based Structural-Plasticity](http://arxiv.org/abs/1903.06070) — arXiv (Cornell University)
+- 2019: [Making BREAD: Biomimetic Strategies for Artificial Intelligence Now and in the Future](https://doi.org/10.3389/fnins.2019.00666) — Frontiers in Neuroscience
+- 2019: [Mapping Spiking Neural Networks to Neuromorphic Hardware](https://doi.org/10.1109/tvlsi.2019.2951493) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2019: [Merging information in the entorhinal cortex: what can we learn from robotics experiments and modeling?](https://doi.org/10.1242/jeb.186932) — Journal of Experimental Biology
+- 2019: [Modeling Uncertainty-Seeking Behavior Mediated by Cholinergic Influence on Dopamine](https://doi.org/10.1016/j.neunet.2020.01.032) — Neural Networks
+- 2019: [Neural correlates of sparse coding and dimensionality reduction](https://doi.org/10.1371/journal.pcbi.1006908) — PLoS Computational Biology
+- 2019: [Neuromodulated Goal-Driven Perception in Uncertain Domains](http://arxiv.org/abs/1903.00068) — arXiv (Cornell University)
+- 2018: [A Recurrent Neural Network Based Model of Predictive Smooth Pursuit Eye Movement in Primates](https://doi.org/10.1109/ijcnn.2018.8489652) — venue unavailable
+- 2018: [A Tactile Robot for Developmental Disorder Therapy](https://doi.org/10.1145/3183654.3183657) — venue unavailable
+- 2018: [CARLsim 4: An Open Source Library for Large Scale, Biologically Detailed Spiking Neural Network Simulation using Heterogeneous Clusters](https://doi.org/10.1109/ijcnn.2018.8489326) — venue unavailable
+- 2018: [Conjunctive coding in an evolved spiking model of retrosplenial cortex.](https://doi.org/10.1037/bne0000236) — Behavioral Neuroscience
+- 2018: [Evolving Simple Models of Diverse Intrinsic Dynamics in Hippocampal Neuron Types](https://doi.org/10.3389/fninf.2018.00008) — Frontiers in Neuroinformatics
+- 2018: [Neural and Synaptic Array Transceiver: A Brain-Inspired Computing Framework for Embedded Learning](https://doi.org/10.3389/fnins.2018.00583) — Frontiers in Neuroscience
+- 2018: [Neurorobotics—A Thriving Community and a Promising Pathway Toward Intelligent Cognitive Robots](https://doi.org/10.3389/fnbot.2018.00042) — Frontiers in Neurorobotics
+- 2018: [Unsupervised heart-rate estimation in wearables with Liquid states and a probabilistic readout](https://doi.org/10.1016/j.neunet.2017.12.015) — Neural Networks
+- 2017: [A Computational Model for Spatial Navigation Based on Reference Frames in the Hippocampus, Retrosplenial Cortex, and Posterior Parietal Cortex](https://doi.org/10.3389/fnbot.2017.00004) — Frontiers in Neurorobotics
+- 2017: [A complete neuromorphic solution to outdoor navigation and path planning](https://doi.org/10.1109/iscas.2017.8050981) — IEEE International Symposium on Circuits and Systems proceedings
+- 2017: [A self-driving robot using deep convolutional neural networks on neuromorphic hardware](https://doi.org/10.1109/ijcnn.2017.7965912) — venue unavailable
+- 2017: [Adaptive Robot Path Planning Using a Spiking Neuron Algorithm With Axonal Delays](https://doi.org/10.1109/tcds.2017.2655539) — IEEE Transactions on Cognitive and Developmental Systems
+- 2017: [Investigation of autistic traits through strategic decision-making in games with adaptive agents](https://doi.org/10.1038/s41598-017-05933-6) — Scientific Reports
+- 2017: [Neuromodulatory Systems and Their Interactions: A Review of Models, Theories, and Experiments](https://doi.org/10.3389/fncir.2017.00108) — Frontiers in Neural Circuits
+- 2016: [3D Visual Response Properties of MSTd Emerge from an Efficient, Sparse Population Code](https://doi.org/10.1523/jneurosci.0396-16.2016) — Journal of Neuroscience
+- 2016: [An Evolutionary Framework for Replicating Neurophysiological Data with Spiking Neural Networks](https://doi.org/10.1007/978-3-319-45823-6_50) — Lecture notes in computer science
+- 2016: [Investigation of Biases and Compensatory Strategies Using a Probabilistic Variant of the Wisconsin Card Sorting Test](https://doi.org/10.3389/fpsyg.2016.00017) — Frontiers in Psychology
+- 2016: [Path planning using a spiking neuron algorithm with axonal delays](https://doi.org/10.1109/cec.2016.7743926) — IEEE Congress on Evolutionary Computation (CEC)

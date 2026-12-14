@@ -1,0 +1,95 @@
+# Kuldeep S. MEEL
+
+89 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Engineering an Exact Pseudo-Boolean Model Counter](http://dx.doi.org/10.1609/aaai.v38i8.28660) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [The Cardinality of Identifying Code Sets for Soccer Ball Graph with Application to Remote Sensing](http://arxiv.org/abs/2407.14120) — arXiv (Cornell University)
+- 2023: [A Fast and Accurate ASP Counting Based Network Reliability Estimator](https://doi.org/10.29007/kc6q) — EPiC series in computing
+- 2023: [Approximate Model Counting: Is SAT Oracle More Powerful Than NP Oracle?](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2023.123) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2023: [Constraint Optimization over Semirings](http://dx.doi.org/10.1609/aaai.v37i4.25522) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Engineering an Efficient Approximate DNF-Counter](https://doi.org/10.24963/ijcai.2023/226) — International Joint Conference on Artificial Intelligence
+- 2023: [Explaining SAT Solving Using Causal Reasoning](http://arxiv.org/abs/2306.06294) — arXiv (Cornell University)
+- 2023: [Fast Converging Anytime Model Counting](http://dx.doi.org/10.1609/aaai.v37i4.25517) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Hashing-based approximate counting of minimal unsatisfiable subsets](https://doi.org/10.1007/s10703-023-00419-w) — Formal Methods in System Design
+- 2023: [Model Counting Meets Distinct Elements](https://doi.org/10.1145/3607824) — Communications of the ACM
+- 2023: [Model Counting Meets F 0 Estimation](https://doi.org/10.1145/3603496) — ACM Transactions on Database Systems
+- 2023: [On Approximating Total Variation Distance](https://doi.org/10.24963/ijcai.2023/387) — International Joint Conference on Artificial Intelligence
+- 2023: [Probabilistic Query Evaluation: The Combined FPRAS Landscape](https://doi.org/10.1145/3584372.3588677) — ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)
+- 2023: [Rounding Meets Approximate Model Counting](https://doi.org/10.1007/978-3-031-37703-7_7) — Lecture notes in computer science
+- 2023: [Scalable Probabilistic Routes](http://dx.doi.org/10.29007/5t69) — EPiC series in computing
+- 2023: [Solving the Identifying Code Set Problem with Grouped Independent Support](http://dx.doi.org/10.24963/ijcai.2023/219) — International Joint Conference on Artificial Intelligence
+- 2023: [Support Size Estimation: The Power of Conditioning](http://arxiv.org/abs/2211.11967) — arXiv (Cornell University)
+- 2023: [Synthesis with Explicit Dependencies](https://doi.org/10.23919/date56975.2023.10137282) — Design, Automation, and Test in Europe
+- 2023: [“How Biased are Your Features?”: Computing Fairness Influence Functions with Global Sensitivity Analysis](https://doi.org/10.1145/3593013.3593983) — ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+- 2022: [A Scalable Shannon Entropy Estimator](https://doi.org/10.1007/978-3-031-13185-1_18) — Lecture notes in computer science
+- 2022: [A scalable t-wise coverage estimator](https://doi.org/10.1145/3510003.3510218) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2022: [Algorithmic Fairness Verification with Graphical Models](https://doi.org/10.1609/aaai.v36i9.21187) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [ApproxASP – a Scalable Approximate Answer Set Counter](https://doi.org/10.1609/aaai.v36i5.20518) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Arjun](https://doi.org/10.1145/3508352.3549406) — venue unavailable
+- 2022: [Arjun: An Efficient Independent Support Computation Technique and its Applications to Counting and Sampling](http://arxiv.org/abs/2110.09026) — arXiv (Cornell University)
+- 2022: [CCDD: A Tractable Representation for Model Counting and Uniform Sampling](http://arxiv.org/abs/2202.10025) — arXiv (Cornell University)
+- 2022: [Constraint-Driven Explanations for Black-Box ML Models](https://doi.org/10.1609/aaai.v36i8.20805) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Containing COVID: “To Trace or Not to Trace?” - That Is Not the Question!](https://doi.org/10.20944/preprints202204.0020.v1) — Preprints.org
+- 2022: [Counting, Sampling, and Synthesis: The Quest for Scalability](https://doi.org/10.24963/ijcai.2022/817) — International Joint Conference on Artificial Intelligence
+- 2022: [Distinct Elements in Streams: An Algorithm for the (Text) Book](http://arxiv.org/abs/2301.10191) — arXiv (Cornell University)
+- 2022: [Efficient Learning of Interpretable Classification Rules](https://doi.org/10.1613/jair.1.13482) — Journal of Artificial Intelligence Research
+- 2022: [Estimation of the Size of Union of Delphic Sets: Achieving Independence from Stream Size](https://doi.org/10.1145/3517804.3526222) — ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)
+- 2022: [Model Counting Meets Distinct Elements in a Data Stream](https://doi.org/10.1145/3542700.3542721) — ACM SIGMOD Record
+- 2022: [On Almost-Uniform Generation of SAT Solutions: The power of 3-wise independent hashing](https://doi.org/10.1145/3531130.3533338) — Proceedings - Symposium on Logic in Computer Science
+- 2022: [On Quantitative Testing of Samplers](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2022.36) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2022: [Projected Model Counting: Beyond Independent Support](https://doi.org/10.1007/978-3-031-19992-9_11) — Lecture notes in computer science
+- 2021: [Counting Maximal Satisfiable Subsets](https://doi.org/10.1609/aaai.v35i5.16481) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Counting Minimal Unsatisfiable Subsets](https://doi.org/10.1007/978-3-030-81688-9_15) — Lecture notes in computer science
+- 2021: [Engineering an Efficient Boolean Functional Synthesis Engine](https://doi.org/10.1109/iccad51958.2021.9643583) — venue unavailable
+- 2021: [Engineering an Efficient PB-XOR Solver](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2021.58) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2021: [Estimating the Size of Union of Sets in Streaming Models](https://doi.org/10.1145/3452021.3458333) — ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)
+- 2021: [Gaussian Elimination Meets Maximum Satisfiability](https://doi.org/10.24963/kr.2021/55) — venue unavailable
+- 2021: [Justicia: A Stochastic SAT Approach to Formally Verify Fairness](https://doi.org/10.1609/aaai.v35i9.16925) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Leveraging GPUs for Effective Clause Sharing in Parallel SAT Solving](https://doi.org/10.1007/978-3-030-80223-3_32) — Lecture notes in computer science
+- 2021: [MC2021 Submission: Narsimha](https://doi.org/10.5281/zenodo.4882738) — Zenodo (CERN European Organization for Nuclear Research)
+- 2021: [On the Usefulness of Linear Modular Arithmetic in Constraint Programming](https://doi.org/10.1007/978-3-030-78230-6_16) — Lecture notes in computer science
+- 2021: [Partition Function Estimation: A Quantitative Study](https://doi.org/10.24963/ijcai.2021/587) — venue unavailable
+- 2021: [Predicting Forest Fire Using Remote Sensing Data And Machine Learning](https://doi.org/10.1609/aaai.v35i17.17758) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Program Synthesis as Dependency Quantified Formula Modulo Theory](https://doi.org/10.24963/ijcai.2021/261) — venue unavailable
+- 2021: [Scalable Quantitative Verification for Deep Neural Networks](https://doi.org/10.1109/icse43902.2021.00039) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2021: [Symmetric Component Caching for Model Counting on Combinatorial Instances](https://doi.org/10.1609/aaai.v35i5.16511) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Testing Probabilistic Circuits](http://arxiv.org/abs/2112.04941) — arXiv (Cornell University)
+- 2021: [The Power of Literal Equivalence in Model Counting](https://doi.org/10.1609/aaai.v35i5.16503) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [A MaxSAT-Based Framework for Group Testing](https://doi.org/10.1609/aaai.v34i06.6574) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [A Study of Symmetry Breaking Predicates and Model Counting](https://doi.org/10.1007/978-3-030-45190-5_7) — Lecture notes in computer science
+- 2020: [Approximate Counting of Minimal Unsatisfiable Subsets](https://doi.org/10.1007/978-3-030-53288-8_21) — Lecture notes in computer science
+- 2020: [Baital: an adaptive weighted sampling approach for improved t-wise coverage](https://doi.org/10.1145/3368089.3409744) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2020: [Classification Rules in Relaxed Logical Form1](https://doi.org/10.3233/faia200382) — Frontiers in artificial intelligence and applications
+- 2020: [Designing New Phase Selection Heuristics](https://doi.org/10.1007/978-3-030-51825-7_6) — Lecture notes in computer science
+- 2020: [Efficient Distance Approximation for Structured High-Dimensional Distributions via Learning](http://arxiv.org/abs/2002.05378) — arXiv (Cornell University)
+- 2020: [Induction Models on $\mathbb{N}$](https://doi.org/10.29007/kvp3) — EPiC series in computing
+- 2020: [Manthan: A Data-Driven Approach for Boolean Function Synthesis](https://doi.org/10.1007/978-3-030-53291-8_31) — Lecture notes in computer science
+- 2020: [On Testing of Samplers](http://arxiv.org/abs/2010.12918) — arXiv (Cornell University)
+- 2020: [On the Sparsity of XORs in Approximate Model Counting](https://doi.org/10.1007/978-3-030-51825-7_18) — Lecture notes in computer science
+- 2020: [Phase Transition Behavior in Knowledge Compilation](https://doi.org/10.1007/978-3-030-58475-7_21) — Lecture notes in computer science
+- 2020: [Sparse Hashing for Scalable Approximate Model Counting](https://doi.org/10.1145/3373718.3394809) — Proceedings - Symposium on Logic in Computer Science
+- 2020: [Sparse Hashing for Scalable Approximate Model Counting: Theory and Practice](http://arxiv.org/abs/2004.14692) — arXiv (Cornell University)
+- 2020: [Taming Discrete Integration via the Boon of Dimensionality](http://arxiv.org/abs/2010.10724) — arXiv (Cornell University)
+- 2020: [Tinted, Detached, and Lazy CNF-XOR Solving and Its Applications to Counting and Sampling](https://doi.org/10.1007/978-3-030-53288-8_22) — Lecture notes in computer science
+- 2019: [$$\mathsf {CrystalBall}$$ : Gazing in the Black Box of SAT Solving](https://doi.org/10.1007/978-3-030-24258-9_26) — Lecture notes in computer science
+- 2019: [$$\mathsf {WAPS}$$ : Weighted and Projected Sampling](https://doi.org/10.1007/978-3-030-17462-0_4) — Lecture notes in computer science
+- 2019: [Assessing Heuristic Machine Learning Explanations with Model Counting](https://doi.org/10.1007/978-3-030-24258-9_19) — Lecture notes in computer science
+- 2019: [BIRD: Engineering an Efficient CNF-XOR SAT Solver and Its Applications to Approximate Model Counting](https://doi.org/10.1609/aaai.v33i01.33011592) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Bosphorus: Bridging ANF and CNF Solvers](https://doi.org/10.23919/date.2019.8715061) — Design, Automation, and Test in Europe
+- 2019: [CrystalBall: Gazing in the Black Box of SAT Solving.](https://dblp.uni-trier.de/db/conf/sat/sat2019.html#SoosKM19) — Theory and Applications of Satisfiability Testing
+- 2019: [Dual Hashing-Based Algorithms for Discrete Integration](https://doi.org/10.1007/978-3-030-30048-7_10) — Lecture notes in computer science
+- 2019: [Embedding Symbolic Knowledge into Deep Networks](http://arxiv.org/abs/1909.01161) — arXiv (Cornell University)
+- 2019: [GANAK: A Scalable Probabilistic Exact Model Counter](https://doi.org/10.24963/ijcai.2019/163) — International Joint Conference on Artificial Intelligence
+- 2019: [IMLI](https://doi.org/10.1145/3306618.3314283) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2019: [Not All FPRASs are Equal: Demystifying FPRASs for DNF-Counting (Extended Abstract)](https://doi.org/10.24963/ijcai.2019/865) — International Joint Conference on Artificial Intelligence
+- 2019: [On Testing of Uniform Samplers](https://doi.org/10.1609/aaai.v33i01.33017777) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [On the Hardness of Probabilistic Inference Relaxations](https://doi.org/10.1609/aaai.v33i01.33017785) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Phase Transition Behavior of Cardinality and XOR Constraints](https://doi.org/10.24963/ijcai.2019/162) — International Joint Conference on Artificial Intelligence
+- 2019: [Principled network reliability approximation: A counting-based approach](https://doi.org/10.1016/j.ress.2019.04.025) — Reliability Engineering & System Safety
+- 2019: [Quantitative Verification of Neural Networks and Its Security Applications](https://doi.org/10.1145/3319535.3354245) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [WAPS: Weighted and Projected Sampling.](https://dblp.uni-trier.de/db/conf/tacas/tacas2019-1.html#GuptaSRM19) — Tools and Algorithms for Construction and Analysis of Systems
+- 2018: [Knowledge Compilation meets Uniform Sampling](https://doi.org/10.29007/h4p9) — EPiC series in computing
+- 2018: [MLIC: A MaxSAT-Based Framework for Learning Interpretable Classification Rules](https://doi.org/10.1007/978-3-319-98334-9_21) — Lecture notes in computer science
+- 2018: [Not all FPRASs are equal: demystifying FPRASs for DNF-counting](https://doi.org/10.1007/s10601-018-9301-x) — Constraints

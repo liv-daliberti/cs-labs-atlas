@@ -1,0 +1,86 @@
+# Sabee Y. Molloi
+
+80 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AI-Derived LA Volume Index, LA/RA and LA/LV Volume Ratios From Coronary Artery Calcium Scans Predict Long-Term Atrial Fibrillation and Stroke](https://doi.org/10.1161/strokeaha.125.053401) — Stroke
+- 2026: [AI-quantified Myosteatosis at CAC CT for Prediction of Atrial Fibrillation and Heart Failure: The Multi-Ethnic Study of Atherosclerosis](https://doi.org/10.1148/ryct.250214) — Radiology Cardiothoracic Imaging
+- 2026: [Accurate iodine quantification and residual error reduction with principal component analysis multimaterial decomposition using spectral CT](https://doi.org/10.1002/mp.70407) — Medical Physics
+- 2026: [Artificial Intelligence–derived Measurements of Myosteatosis from Coronary Artery Calcium CT Scans to Predict COPD: The Multi-Ethnic Study of Atherosclerosis](https://doi.org/10.1148/ryct.250205) — Radiology Cardiothoracic Imaging
+- 2026: [Assessment of the aortic root and ascending aorta in swine using CTA](https://doi.org/10.5830/cvja-2026-003) — Cardiovascular journal of South Africa/Cardiovascular journal of Southern Africa
+- 2026: [Association of Low-Attenuation Noncalcified Plaque Shape and Degree of Intraplaque Embeddedness Using Atherosclerotic Imaging–enabled Quantitative CT with Acute Coronary Syndrome](https://doi.org/10.1148/ryct.250117) — Radiology Cardiothoracic Imaging
+- 2026: [Association of lipoprotein(a) with cardiovascular outcomes and breast arterial calcification in postmenopausal women](https://doi.org/10.1186/s12944-026-03039-5) — Lipids in Health and Disease
+- 2026: [Comparing incidence of heart failure in individuals with enlarged cardiac chambers versus diabetes](https://doi.org/10.1016/j.ajpc.2026.101656) — American Journal of Preventive Cardiology
+- 2026: [Patient-Specific Timing for Pulmonary CT Angiography: Human Validation of a Physiologically Derived Post-Trigger Delay Model](https://doi.org/10.3390/diagnostics16183033) — Diagnostics
+- 2026: [Patient-specific timing acquisition for coronary CT angiography: A retrospective patient validation study](https://doi.org/10.1016/j.ejro.2026.100773) — European Journal of Radiology Open
+- 2025: [AI-CVD: Artificial Intelligence-enabled Opportunistic Screening Of Coronary Artery Calcium Computed Tomography Scans For Predicting CVD Events And All-cause Mortality: The Multi-ethnic Study Of Atherosclerosis (MESA)](https://doi.org/10.1016/j.jcct.2025.05.158) — Journal of cardiovascular computed tomography
+- 2025: [AI-enabled opportunistic measurement of liver steatosis in coronary artery calcium scans predicts cardiovascular events and all-cause mortality: an AI-CVD study within the Multi-Ethnic Study of Atherosclerosis (MESA)](https://doi.org/10.1136/bmjdrc-2024-004760) — BMJ Open Diabetes Research & Care
+- 2025: [Accelerating Euclidean Distance Transforms: A Fast and Flexible Approach With Multi-Vendor GPU, Multi-Threading, and Multi-Language Support](https://doi.org/10.1109/access.2025.3548563) — IEEE Access
+- 2025: [Automated cardiac chamber segmentation using non-contrast CT images](https://doi.org/10.1117/12.3047463) — SPIE Medical Imaging: Computer-Aided Diagnosis
+- 2025: [Automated extraction of breast arterial calcification using deep convolutional GAN for enhanced cardiovascular risk assessment](https://doi.org/10.1117/12.3047395) — venue unavailable
+- 2025: [Early Detection of Coronary Artery Disease Using Low-Dose Ct Perfusion: An Experimental Western Diet Study](https://doi.org/10.2139/ssrn.5342986) — SSRN Electronic Journal
+- 2025: [Early detection of coronary artery disease using low-dose CT perfusion: An experimental western fat diet study](https://doi.org/10.1016/j.ijcard.2025.133793) — International Journal of Cardiology
+- 2025: [Multi-material decomposition using photon-counting CT: iodine and residual error measurements](https://doi.org/10.1117/12.3047442) — SPIE Medical Imaging: Physics of Medical Imaging
+- 2025: [Pulmonary regional blood flow: validation of low-dose two-volume dynamic CT perfusion imaging in a swine model](https://doi.org/10.1186/s41747-025-00556-3) — European Radiology Experimental
+- 2025: [Quantification of Breast Arterial Calcification in Mammograms Using a UNet-Based Deep Learning for Detecting Cardiovascular Disease](https://doi.org/10.1016/j.acra.2025.05.036) — Academic Radiology
+- 2025: [Quantification of water and lipid composition of perivascular adipose tissue using coronary CT angiography: a simulation study](https://doi.org/10.1007/s10554-025-03390-1) — The International Journal of Cardiovascular Imaging
+- 2025: [Validation and implementation of a deep learning-based automated approach for myocardial segmentation in clinical CT perfusion measurement](https://doi.org/10.1117/12.3047092) — SPIE Medical Imaging: Physics of Medical Imaging
+- 2024: [Artificial intelligence applied to coronary artery calcium scans (AI-CAC) significantly improves cardiovascular events prediction](https://doi.org/10.1038/s41746-024-01308-0) — npj Digital Medicine
+- 2024: [Coronary artery calcium quantification technique using dual energy material decomposition: a simulation study](http://dx.doi.org/10.1007/s10554-024-03124-9) — The International Journal of Cardiovascular Imaging
+- 2024: [Quantifying lower extremity blood flow using low-dose CT perfusion: validation in a swine model](https://doi.org/10.1093/radadv/umae029) — Radiology Advances
+- 2024: [Reproducibility of a semiautomatic lobar lung tissue assignment technique on noncontrast CT scans: a study on swine animal model](https://doi.org/10.1186/s41747-024-00453-1) — European Radiology Experimental
+- 2024: [Reproducibility of a single-volume dynamic CT myocardial blood flow measurement technique: validation in a swine model](https://doi.org/10.1186/s41747-024-00498-2) — European Radiology Experimental
+- 2023: [A patient-specific timing protocol for improved CT pulmonary angiography](https://doi.org/10.1016/j.redii.2023.100036) — Research in Diagnostic and Interventional Imaging
+- 2023: [Breast arterial calcification is associated with incident atrial fibrillation among older but not younger post-menopausal women](https://doi.org/10.1093/ehjopen/oead017) — European Heart Journal Open
+- 2023: [CT Evaluation of the Tracheobronchial Tree in Swine](http://dx.doi.org/10.30802/aalas-cm-22-000101) — Comparative Medicine
+- 2023: [Coronary artery calcium mass measurement based on integrated intensity and volume fraction techniques](https://doi.org/10.1117/1.jmi.10.4.043502) — Journal of medical imaging
+- 2023: [Dynamic Contrast-enhanced CT Lymphangiography to Quantify Thoracic Duct Lymphatic Flow](https://doi.org/10.1148/radiol.230959) — Radiology
+- 2023: [Integrated intensity‐based technique for coronary artery calcium mass measurement: A phantom study](https://doi.org/10.1002/mp.16326) — Medical Physics
+- 2023: [Low-dose quantitative CT myocardial flow measurement using a single volume scan: phantom and animal validation](https://doi.org/10.1117/1.jmi.10.5.056002) — Journal of medical imaging
+- 2023: [Quantitative Breast Imaging with Low-Dose Spectral Mammography](https://doi.org/10.1007/978-3-031-26062-9_6) — Springer eBooks
+- 2023: [Quantitative Breast Lesion Characterization with Spectral Mammography: A Feasibility Study](https://doi.org/10.1007/978-3-031-26062-9_5) — Springer eBooks
+- 2023: [Validation of an automated technique for quantification of pulmonary perfusion territories using computed tomography angiography](https://doi.org/10.21037/qims-22-791) — Quantitative Imaging in Medicine and Surgery
+- 2022: [439 Vessel-Specific Quantitative Flow Measurement With A Low-Dose Comprehensive Cardiac CT Technique Versus 82Rb PET - Preliminary Validation In Human Subjects](https://doi.org/10.1016/j.jcct.2022.06.044) — Journal of cardiovascular computed tomography
+- 2022: [498 Quantification Of Calcium Mass For Cases With Near Zero Coronary Artery Calcium Score](https://doi.org/10.1016/j.jcct.2022.06.109) — Journal of cardiovascular computed tomography
+- 2022: [Breast Arterial Calcification: a Novel Cardiovascular Risk Enhancer Among Postmenopausal Women](https://doi.org/10.1161/circimaging.121.013526) — Circulation Cardiovascular Imaging
+- 2022: [Contrast media timing optimization for coronary CT angiography: a retrospective validation study in swine](https://doi.org/10.1007/s00330-022-09161-z) — European Radiology
+- 2022: [Contrast timing optimization of a two-volume dynamic CT pulmonary perfusion technique](https://doi.org/10.1038/s41598-022-12016-8) — Scientific Reports
+- 2022: [Dynamic CT myocardial perfusion without image registration](https://doi.org/10.1038/s41598-022-16573-w) — Scientific Reports
+- 2022: [High-sensitivity troponin I is associated with cardiovascular outcomes but not with breast arterial calcification among postmenopausal women](https://doi.org/10.1016/j.ijcrp.2022.200157) — International Journal of Cardiology Cardiovascular Risk and Prevention
+- 2021: [Absolute cerebral blood flow: Assessment with a novel low-radiation-dose dynamic CT perfusion technique in a swine model](https://doi.org/10.1016/j.neurad.2021.09.003) — Journal of Neuroradiology
+- 2021: [Breast Arterial Calcification and Cardiovascular Risk Among Postmenopausal Women](https://doi.org/10.2139/ssrn.3844807) — SSRN Electronic Journal
+- 2021: [Combining perfusion and angiography with a low-dose cardiac CT technique: a preliminary investigation in a swine model](https://doi.org/10.1007/s10554-020-02130-x) — International journal of cardiac imaging
+- 2021: [Motion-Immune Dynamic CT Myocardial Perfusion](https://doi.org/10.1016/j.jcct.2021.06.221) — Journal of cardiovascular computed tomography
+- 2021: [Quantification of airway dimensions using a high‐resolution CT scanner: A phantom study](https://doi.org/10.1002/mp.15103) — Medical Physics
+- 2021: [Timing Optimization Of Coronary CT Angiography Acquisition](https://doi.org/10.1016/j.jcct.2021.06.195) — Journal of cardiovascular computed tomography
+- 2021: [Two-Volume Dynamic CT Pulmonary Perfusion: Contrast Timing Optimization](https://doi.org/10.21203/rs.3.rs-158655/v1) — venue unavailable
+- 2020: [Dynamic pulmonary CT perfusion using first-pass analysis technique with only two volume scans: Validation in a swine model](https://doi.org/10.1371/journal.pone.0228110) — PLoS ONE
+- 2020: [Vessel-specific coronary perfusion territories using a CT angiogram with a minimum cost path technique and its direct comparison to the American Heart Association 17-segment model](https://doi.org/10.1007/s00330-020-06697-w) — European Radiology
+- 2019: [Initial evaluation of three-dimensionally printed patient-specific coronary phantoms for CT-FFR software validation](https://doi.org/10.1117/1.jmi.6.2.021603) — Journal of medical imaging
+- 2019: [Kidney function, proteinuria and breast arterial calcification in women without clinical cardiovascular disease: The MINERVA study](https://doi.org/10.1371/journal.pone.0210973) — PLoS ONE
+- 2019: [Low-Radiation-Dose Stress Myocardial Perfusion Measurement Using First-Pass Analysis Dynamic Computed Tomography](https://doi.org/10.1097/rli.0000000000000613) — Investigative Radiology
+- 2019: [MON-515 Lack Of Association Between Bone Mineral Density And Breast Arterial Calcification: The Minerva Study](https://doi.org/10.1210/js.2019-mon-515) — Journal of the Endocrine Society
+- 2019: [No Association Between Bone Mineral Density and Breast Arterial Calcification Among Postmenopausal Women](https://doi.org/10.1210/jendso/bvz026) — Journal of the Endocrine Society
+- 2019: [Timing optimization of low-dose first-pass analysis dynamic CT myocardial perfusion measurement: validation in a swine model](https://doi.org/10.1186/s41747-019-0093-6) — European Radiology Experimental
+- 2018: [A phantom based evaluation of vessel lumen area quantification for coronary CT angiography](https://doi.org/10.1007/s10554-018-1452-8) — International journal of cardiac imaging
+- 2018: [Association of Breast Arterial Calcification Presence and Gradation with the Ankle-Brachial Index among Postmenopausal Women.](https://pubmed.ncbi.nlm.nih.gov/30800271) — PubMed
+- 2018: [CT investigation of patient-specific phantoms with coronary artery disease](https://doi.org/10.1117/12.2292918) — SPIE Medical Imaging: Physics of Medical Imaging
+- 2018: [Contrast-to-Noise Ratio Optimization in Coronary Computed Tomography Angiography: Validation in a Swine Model](https://doi.org/10.1016/j.acra.2018.06.026) — Academic Radiology
+- 2018: [Quantification of vessel-specific coronary perfusion territories using minimum-cost path assignment and computed tomography angiography: Validation in a swine model](https://doi.org/10.1016/j.jcct.2018.06.006) — Journal of cardiovascular computed tomography
+- 2017: [Breast-density measurement using photon-counting spectral mammography](https://doi.org/10.1002/mp.12279) — Medical Physics
+- 2017: [Calibration phantoms for accurate water and lipid density quantification using dual energy mammography](https://doi.org/10.1088/1361-6560/aa6f31) — Physics in Medicine and Biology
+- 2017: [Comprehensive Assessment of Coronary Artery Disease by Using First-Pass Analysis Dynamic CT Perfusion: Validation in a Swine Model](https://doi.org/10.1148/radiol.2017162821) — Radiology
+- 2017: [Detecting Cardiovascular Disease from Mammograms With Deep Learning](https://doi.org/10.1109/tmi.2017.2655486) — IEEE Transactions on Medical Imaging
+- 2017: [MultIethNic Study of BrEast ARterial Calcium Gradation and CardioVAscular Disease: cohort recruitment and baseline characteristics](https://doi.org/10.1016/j.annepidem.2017.11.007) — Annals of Epidemiology
+- 2017: [Quantitative contrast‐enhanced spectral mammography based on photon‐counting detectors: A feasibility study](https://doi.org/10.1002/mp.12296) — Medical Physics
+- 2016: [Accurate quantification of vessel cross-sectional area using CT angiography: a simulation study](https://doi.org/10.1007/s10554-016-1007-9) — International journal of cardiac imaging
+- 2016: [Functional Assessment of Coronary Artery Disease Using Whole-Heart Dynamic Computed Tomographic Perfusion](https://doi.org/10.1161/circimaging.116.005325) — Circulation Cardiovascular Imaging
+- 2016: [Quantification of breast lesion compositions using low‐dose spectral mammography: A feasibility study](https://doi.org/10.1118/1.4962481) — Medical Physics
+- 2016: [TH-AB-207A-11: Anatomical and Functional Assessment of Coronary Artery Disease Using Low-Dose Whole-Organ Dynamic Computed Tomography](https://doi.org/10.1118/1.4958087) — Medical Physics
+- 2016: [TH‐CD‐206‐07: Determination of Patient‐Specific Myocardial Mass at Risk Using Computed Tomography Angiography](https://doi.org/10.1118/1.4958188) — Medical Physics
+- 2016: [TICMR: Total Image Constrained Material Reconstruction via Nonlocal Total Variation Regularization for Spectral CT](https://doi.org/10.1109/tmi.2016.2587661) — IEEE Transactions on Medical Imaging
+- 2016: [WE-FG-207A-00: Advances in Dedicated Breast CT](https://doi.org/10.1118/1.4957925) — Medical Physics
+- 2016: [WE‐DE‐207B‐01: Optimization for Contrast‐Enhanced Spectral Mammography Based On Photon‐Counting Detectors](https://doi.org/10.1118/1.4957861) — Medical Physics
+- 2016: [WE‐DE‐207B‐04: Quantitative Contrast‐Enhanced Spectral Mammography Based On Photon‐Counting Detectors: A Feasibility Study](https://doi.org/10.1118/1.4957864) — Medical Physics
+- 2016: [WE‐FG‐207B‐06: Plaque Composition Measurement with Dual Energy Computed Tomography](https://doi.org/10.1118/1.4957951) — Medical Physics

@@ -1,0 +1,92 @@
+# WONG Lim Soon
+
+86 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Comprehensive evaluation of LLM capabilities for interpretation and analysis of genome-scale metabolic models in metabolic engineering](https://doi.org/10.64898/2026.06.03.730004) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Enhancing protein structure prediction: evaluating the role of amino acid physicochemical features in homology search](https://doi.org/10.1093/bib/bbag040) — Briefings in Bioinformatics
+- 2026: [Rethinking bioinformatics expertise in the era of artificial intelligence](https://doi.org/10.1038/s41746-026-02777-1) — npj Digital Medicine
+- 2026: [Skiver: Reference-free quality control of metagenomic sequencing datasets using ( k, v )-mer sketches](https://doi.org/10.64898/2026.02.12.705514) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [A deep-learning model for quantifying circulating tumour DNA from the density distribution of DNA-fragment lengths](https://doi.org/10.1038/s41551-025-01370-3) — Nature Biomedical Engineering
+- 2025: [Comprehensive benchmarking of methods for mutation calling in circulating tumor DNA](https://doi.org/10.1038/s41467-025-67842-x) — Nature Communications
+- 2025: [DRLiPS: a novel method for prediction of druggable RNA-small molecule binding pockets using machine learning](https://doi.org/10.1093/nar/gkaf239) — Nucleic Acids Research
+- 2025: [Efficient trace reconstruction in DNA storage systems using bidirectional beam search](https://doi.org/10.1016/j.isci.2025.113791) — iScience
+- 2025: [Establishing the Asia & Pacific Bioinformatics Joint Congress: a historic milestone in regional bioinformatics collaboration](https://doi.org/10.1093/bib/bbaf678) — Briefings in Bioinformatics
+- 2025: [GCfix: a fast and accurate fragment length-specific method for correcting GC bias in cell-free DNA](https://doi.org/10.1093/bioinformatics/btaf293) — Bioinformatics
+- 2025: [Proliferative CD8 T-cells : A Novel Immune Microenvironmental Determinant of Outcomes in Multiple Myeloma](https://doi.org/10.21203/rs.3.rs-6929982/v1) — Research Square
+- 2025: [Protrec2: tissue-specific network-based missing protein recovery method](https://doi.org/10.1093/bib/bbaf692) — Briefings in Bioinformatics
+- 2024: [A comparative analysis of ENCODE and Cistrome in the context of TF binding signal](https://doi.org/10.1186/s12864-024-10668-6) — BMC Genomics
+- 2024: [A machine-learning exploration of the exposome from preconception in early childhood atopic eczema, rhinitis and wheeze development](https://doi.org/10.1016/j.envres.2024.118523) — Environmental Research
+- 2024: [An Intensional Expressiveness Gap of Comprehension Syntax](https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.Tannen.11) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2024: [Benchmarking recent computational tools for DNA-binding protein identification](https://doi.org/10.1093/bib/bbae634) — Briefings in Bioinformatics
+- 2024: [Computational Approaches in Molecular Interaction Analysis](https://doi.org/10.1142/14157) — WORLD SCIENTIFIC eBooks
+- 2024: [How much can ChatGPT really help computational biologists in programming?](https://doi.org/10.1142/s021972002471001x) — Journal of Bioinformatics and Computational Biology
+- 2024: [Ten quick tips for ensuring machine learning model validity](https://doi.org/10.1371/journal.pcbi.1012402) — PLoS Computational Biology
+- 2024: [π-HuB: the proteomic navigator of the human body](https://doi.org/10.1038/s41586-024-08280-5) — Nature
+- 2023: [Class-specific correction and classification of NIR spectra of edible oils](https://doi.org/10.1016/j.chemolab.2023.104977) — Chemometrics and Intelligent Laboratory Systems
+- 2023: [Evaluating network-based missing protein prediction using p-values, Bayes Factors, and probabilities](https://doi.org/10.1142/s0219720023500051) — Journal of Bioinformatics and Computational Biology
+- 2023: [Fragle: Universal ctDNA quantification using deep learning of fragmentomic profiles](https://doi.org/10.1101/2023.07.28.550922) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [How missing value imputation is confounded with batch effects and what you can do about it](https://doi.org/10.1016/j.drudis.2023.103661) — Drug Discovery Today
+- 2023: [HydRA: Deep-learning models for predicting RNA-binding capacity from protein interaction association context and protein sequence](https://doi.org/10.1016/j.molcel.2023.06.019) — Molecular Cell
+- 2023: [Obstacles to effective model deployment in healthcare](https://doi.org/10.1142/s0219720023710014) — Journal of Bioinformatics and Computational Biology
+- 2023: [ProInfer: An interpretable protein inference tool leveraging on biological networks](https://doi.org/10.1371/journal.pcbi.1010961) — PLoS Computational Biology
+- 2023: [ProJect: a powerful mixed-model missing value imputation method](https://doi.org/10.1093/bib/bbad233) — Briefings in Bioinformatics
+- 2023: [The Rashomon Effect and the No-Free-Lunch Theorem (or Why Many Models Could Be Wrong)](https://doi.org/10.2139/ssrn.4373892) — SSRN Electronic Journal
+- 2022: [Accounting for treatment during the development or validation of prediction models](https://doi.org/10.1142/s0219720022710019) — Journal of Bioinformatics and Computational Biology
+- 2022: [Are batch effects still relevant in the age of big data?](https://doi.org/10.1016/j.tibtech.2022.02.005) — Trends in biotechnology
+- 2022: [Density-based detection of cell transition states to construct disparate and bifurcating trajectories](https://doi.org/10.1093/nar/gkac785) — Nucleic Acids Research
+- 2022: [EnsembleFam: towards more accurate protein family prediction in the twilight zone](https://doi.org/10.1186/s12859-022-04626-w) — BMC Bioinformatics
+- 2022: [Iterating on multiple collections in synchrony](https://doi.org/10.1017/s0956796822000041) — Journal of Functional Programming
+- 2022: [Proteomic datasets of HeLa and SiHa cell lines acquired by DDA-PASEF and diaPASEF](https://doi.org/10.1016/j.dib.2022.107919) — Data in Brief
+- 2022: [Resolving missing protein problems using functional class scoring](https://doi.org/10.1038/s41598-022-15314-3) — Scientific Reports
+- 2022: [What can scatterplots teach us about doing data science better?](https://doi.org/10.1007/s41060-022-00362-9) — International Journal of Data Science and Analytics
+- 2021: [How doppelgänger effects in biomedical data confound machine learning](https://doi.org/10.1016/j.drudis.2021.10.017) — Drug Discovery Today
+- 2021: [Identifying collateral and synthetic lethal vulnerabilities within the DNA-damage response](https://doi.org/10.1186/s12859-021-04168-7) — BMC Bioinformatics
+- 2021: [PROTREC: A probability-based approach for recovering missing proteins based on biological networks](https://doi.org/10.1016/j.jprot.2021.104392) — Journal of Proteomics
+- 2020: [Allowing mutations in maximal matches boosts genome compression performance](https://doi.org/10.1093/bioinformatics/btaa572) — Bioinformatics
+- 2020: [Avoid Oversimplifications in Machine Learning: Going beyond the Class-Prediction Accuracy](https://doi.org/10.1016/j.patter.2020.100025) — Patterns
+- 2020: [Extensions of the External Validation for Checking Learned Model Interpretability and Generalizability](https://doi.org/10.1016/j.patter.2020.100129) — Patterns
+- 2020: [Genetic source completeness of HIV-1 circulating recombinant forms (CRFs) predicted by multi-label learning](https://doi.org/10.1093/bioinformatics/btaa887) — Bioinformatics
+- 2020: [How to do quantile normalization correctly for gene expression data analyses](https://doi.org/10.1038/s41598-020-72664-6) — Scientific Reports
+- 2020: [NAUTICA: classifying transcription factor interactions by positional and protein-protein interaction information](https://doi.org/10.1186/s13062-020-00268-1) — Biology Direct
+- 2020: [PDR: a new genome assembly evaluation metric based on genetics concerns](https://doi.org/10.1093/bioinformatics/btaa704) — Bioinformatics
+- 2020: [The Birth of Bio-Data Science: Trends, Expectations, and Applications](https://doi.org/10.1016/j.gpb.2020.01.002) — Genomics Proteomics & Bioinformatics
+- 2020: [What can Venn diagrams teach us about doing data science better?](https://doi.org/10.1007/s41060-020-00230-4) — International Journal of Data Science and Analytics
+- 2019: [Driving Neurogenesis in Neural Stem Cells with High Sensitivity Optogenetics](https://doi.org/10.1007/s12017-019-08573-3) — NeuroMolecular Medicine
+- 2019: [Proteomic investigation of intra-tumor heterogeneity using network-based contextualization — A case study on prostate cancer](https://doi.org/10.1016/j.jprot.2019.103446) — Journal of Proteomics
+- 2019: [kmcEx: memory-frugal and retrieval-efficient encoding of counted k-mers](https://doi.org/10.1093/bioinformatics/btz299) — Bioinformatics
+- 2018: [Big data and a bewildered lay analyst](https://doi.org/10.1016/j.spl.2018.02.033) — Statistics & Probability Letters
+- 2018: [Dealing with Confounders in Omics Analysis](https://doi.org/10.1016/j.tibtech.2018.01.013) — Trends in biotechnology
+- 2018: [Discovering pan-correlation patterns from time course data sets by efficient mining algorithms](https://doi.org/10.1007/s00607-018-0606-9) — Computing
+- 2018: [Effective Response Metric: a novel tool to predict relapse in childhood acute lymphoblastic leukaemia using time‐series gene expression profiling](https://doi.org/10.1111/bjh.15252) — British Journal of Haematology
+- 2018: [Implementing a Transcription Factor Interaction Prediction System Using the GenoMetric Query Language](https://doi.org/10.1007/978-1-4939-8561-6_6) — Methods in molecular biology
+- 2018: [Introduction to Selected Papers from GIW2018](https://doi.org/10.1142/s0219720018020055) — Journal of Bioinformatics and Computational Biology
+- 2018: [Protein complex prediction by date hub removal](https://doi.org/10.1016/j.compbiolchem.2018.03.012) — Computational Biology and Chemistry
+- 2018: [SPSNet: subpopulation-sensitive network-based analysis of heterogeneous gene expression data](https://doi.org/10.1186/s12918-018-0538-1) — BMC Systems Biology
+- 2018: [TICA: Transcriptional Interaction and Coregulation Analyzer](https://doi.org/10.1016/j.gpb.2018.05.004) — Genomics Proteomics & Bioinformatics
+- 2018: [Turning straw into gold: building robustness into gene signature inference](https://doi.org/10.1016/j.drudis.2018.08.002) — Drug Discovery Today
+- 2018: [Why breast cancer signatures are no better than random signatures explained](https://doi.org/10.1016/j.drudis.2018.05.036) — Drug Discovery Today
+- 2017: [Advanced bioinformatics methods for practical applications in proteomics](https://doi.org/10.1093/bib/bbx128) — Briefings in Bioinformatics
+- 2017: [Can Peripheral Blood-Derived Gene Expressions Characterize Individuals at Ultra-high Risk for Psychosis?](https://doi.org/10.1162/cpsy_a_00007) — Computational Psychiatry
+- 2017: [Class‐paired Fuzzy SubNETs: A paired variant of the rank‐based network analysis family for feature selection based on protein complexes](https://doi.org/10.1002/pmic.201700093) — PROTEOMICS
+- 2017: [Computational Prediction of Protein Complexes from Protein Interaction Networks](https://doi.org/10.1145/3064650) — venue unavailable
+- 2017: [High-speed and high-ratio referential genome compression](https://doi.org/10.1093/bioinformatics/btx412) — Bioinformatics
+- 2017: [MapReduce for accurate error correction of next-generation sequencing data](https://doi.org/10.1093/bioinformatics/btx089) — Bioinformatics
+- 2017: [NetProt: Complex-based Feature Selection](https://doi.org/10.1021/acs.jproteome.7b00363) — Journal of Proteome Research
+- 2017: [OrthoGNC: A Software for Accurate Identification of Orthologs Based on Gene Neighborhood Conservation](https://doi.org/10.1016/j.gpb.2017.07.002) — Genomics Proteomics & Bioinformatics
+- 2017: [Protein complex-based analysis is resistant to the obfuscating consequences of batch effects --- a case study in clinical proteomics](https://doi.org/10.1186/s12864-017-3490-3) — BMC Genomics
+- 2017: [Redhyte: a self-diagnosing, self-correcting, and helpful hypothesis analysis platform](https://doi.org/10.1080/24751839.2017.1347419) — Journal of Information and Telecommunication
+- 2017: [Transcriptome Analysis Reveals Neuroprotective aspects of Human Reactive Astrocytes induced by Interleukin 1β](https://doi.org/10.1038/s41598-017-13174-w) — Scientific Reports
+- 2017: [Transcriptome and functional analysis reveals hybrid vigor for oil biosynthesis in oil palm](https://doi.org/10.1038/s41598-017-00438-8) — Scientific Reports
+- 2017: [Understanding missing proteins: a functional perspective](https://doi.org/10.1016/j.drudis.2017.11.011) — Drug Discovery Today
+- 2017: [Why Batch Effects Matter in Omics Data, and How to Avoid Them](https://doi.org/10.1016/j.tibtech.2017.02.012) — Trends in biotechnology
+- 2016: [Advancing Clinical Proteomics via Analysis Based on Biological Complexes: A Tale of Five Paradigms](https://doi.org/10.1021/acs.jproteome.6b00402) — Journal of Proteome Research
+- 2016: [Design principles for clinical network-based proteomics](https://doi.org/10.1016/j.drudis.2016.05.013) — Drug Discovery Today
+- 2016: [Draft genome sequence of an eliteDurapalm and whole-genome patterns of DNA variation in oil palm](https://doi.org/10.1093/dnares/dsw036) — DNA Research
+- 2016: [Efficient Mining of Pan-Correlation Patterns from Time Course Data](https://doi.org/10.1007/978-3-319-49586-6_16) — Lecture notes in computer science
+- 2016: [Evaluating feature-selection stability in next-generation proteomics](https://doi.org/10.1142/s0219720016500293) — Journal of Bioinformatics and Computational Biology
+- 2016: [GFS: fuzzy preprocessing for effective gene expression analysis](https://doi.org/10.1186/s12859-016-1327-8) — BMC Bioinformatics
+- 2016: [Integrating Networks and Proteomics: Moving Forward](https://doi.org/10.1016/j.tibtech.2016.05.015) — Trends in biotechnology
+- 2016: [Redhyte: Towards a Self-diagnosing, Self-correcting, and Helpful Analytic Platform](https://doi.org/10.1007/978-3-662-49390-8_1) — Lecture notes in computer science
+- 2016: [Spectra-first feature analysis in clinical proteomics — A case study in renal cancer](https://doi.org/10.1142/s0219720016440042) — Journal of Bioinformatics and Computational Biology

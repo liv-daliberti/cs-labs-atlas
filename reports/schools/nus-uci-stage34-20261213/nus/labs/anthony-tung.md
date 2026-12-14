@@ -1,0 +1,72 @@
+# Anthony TUNG
+
+66 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Asking the Right Questions: Ontology-Grounded Interpretable Embeddings for Biomedical Text](https://arxiv.org/abs/2603.01690) — arXiv (Cornell University)
+- 2026: [Balancing Relevance and Diversity in k-Maximum Inner Product Search](https://doi.org/10.1007/s00778-026-00982-8) — The VLDB Journal
+- 2026: [Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection](https://arxiv.org/abs/2604.19005) — arXiv (Cornell University)
+- 2026: [Directional Time Series Editing via Retrieval-Guided Jacobian-Vector Inference](https://doi.org/10.1145/3770855.3817865) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [DynTD: Dynamic Temporal Differential Multimodal Emotion Filtering Model for Emotion-Cause Pair Extraction in Conversations](https://doi.org/10.1109/taffc.2026.3730436) — IEEE Transactions on Affective Computing
+- 2026: [EvoTS-Agent: A Self-Evolving LLM Agent for Financial Time Series Change Point Detection](https://arxiv.org/abs/2608.17933) — arXiv (Cornell University)
+- 2026: [IDRBench: Benchmarking the Interactive Capabilities of Deep Research Agents](https://arxiv.org/abs/2601.06676) — arXiv (Cornell University)
+- 2026: [ImputePilot: A Graphical Model Selection Toolkit for Time Series Imputation](https://doi.org/10.14778/3827998.3828111) — Proceedings of the VLDB Endowment
+- 2026: [MOSAIC: Modular Orchestration for Structured Agentic Intelligence and Composition](https://arxiv.org/abs/2606.00708) — arXiv (Cornell University)
+- 2026: [RFOD: Random Forest-Based Outlier Detection for Mixed-Type Tabular Data](https://doi.org/10.1109/icde65706.2026.00165) — Proceedings - International Conference on Data Engineering
+- 2025: [A General Framework for Producing Interpretable Semantic Text Embeddings](http://arxiv.org/abs/2410.03435) — arXiv (Cornell University)
+- 2025: [CMS-VAE: A Strategy-aware Variational AutoEncoder for High-Fidelity Crypto Market Simulation](https://doi.org/10.1145/3768292.3771253) — ACM International Conference on AI in Finance (ICAIF)
+- 2025: [Don’t Reinvent the Wheel: Efficient Instruction-Following Text Embedding based on Guided Space Transformation](https://doi.org/10.18653/v1/2025.acl-long.1196) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Knowledge-aware recommendation system based on cohesive and collaborative enhanced contrastive learning](https://doi.org/10.1007/s11280-025-01396-2) — World Wide Web
+- 2025: [MPCG: Multi-Round Persona-Conditioned Generation for Modeling the Evolution of Misinformation with LLMs](https://doi.org/10.18653/v1/2025.emnlp-main.1727) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [PRISM: A Framework for Producing Interpretable Political Bias Embeddings with Political-Aware Cross-Encoder](https://doi.org/10.18653/v1/2025.acl-long.1344) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Structured Agentic Workflows for Financial Time-Series Modeling with LLMs and Reflective Feedback](http://arxiv.org/abs/2508.13915) — arXiv (Cornell University)
+- 2025: [Structured Agentic Workflows for Financial Time-Series Modelling with LLMs and Reflective Feedback](https://doi.org/10.1145/3768292.3771251) — ACM International Conference on AI in Finance (ICAIF)
+- 2025: [The Missing Parts: Augmenting Fact Verification with Half Truth Detection](https://doi.org/10.18653/v1/2025.emnlp-main.1724) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Uncovering the Bigger Picture: Comprehensive Event Understanding Via Diverse News Retrieval](https://doi.org/10.18653/v1/2025.emnlp-main.1722) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Contextualized Speech Recognition: Rethinking Second-Pass Rescoring with Generative Large Language Models](https://doi.org/10.24963/ijcai.2024/716) — venue unavailable
+- 2024: [DiversiNews: Enriching News Consumption with Relevant Yet Diverse News Articles Retrieval](https://doi.org/10.14778/3685800.3685854) — Proceedings of the VLDB Endowment
+- 2024: [Diversity-Aware $k$-Maximum Inner Product Search Revisited](http://arxiv.org/abs/2402.13858) — arXiv (Cornell University)
+- 2024: [EADS: An Early Anomaly Detection System for Sensor-Based Multivariate Time Series](https://doi.org/10.1109/icde60146.2024.00421) — Proceedings - International Conference on Data Engineering
+- 2024: [FedCare: towards interactive diagnosis of federated learning systems](https://doi.org/10.1007/s11704-024-3735-7) — Frontiers of Computer Science
+- 2024: [From Zero to Hero: Detecting Leaked Data through Synthetic Data Injection and Model Querying](http://dx.doi.org/10.14778/3659437.3659446) — Proceedings of the VLDB Endowment
+- 2024: [Managing Metaverse Data Tsunami: Actionable Insights](https://doi.org/10.1109/tkde.2024.3354960) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Misinformation, Disinformation, and Generative AI: Implications for Perception and Policy](https://doi.org/10.1145/3689372) — Digital Government Research and Practice
+- 2024: [TSGAssist: An Interactive Assistant Harnessing LLMs and RAG for Time Series Generation Recommendations and Benchmarking](https://doi.org/10.14778/3685800.3685862) — Proceedings of the VLDB Endowment
+- 2024: [Towards Controllable Time Series Generation](http://arxiv.org/abs/2403.03698) — arXiv (Cornell University)
+- 2023: [A New Sparse Data Clustering Method Based On Frequent Items](https://doi.org/10.1145/3588685) — Proceedings of the ACM on Management of Data
+- 2023: [A Stitch in Time Saves Nine: Enabling Early Anomaly Detection with Correlation Analysis](https://doi.org/10.1109/icde55515.2023.00143) — Proceedings - International Conference on Data Engineering
+- 2023: [Lightweight-Yet-Efficient: Revitalizing Ball-Tree for Point-to-Hyperplane Nearest Neighbor Search](https://doi.org/10.1109/icde55515.2023.00040) — Proceedings - International Conference on Data Engineering
+- 2023: [Personal Data for Personal Use: Vision or Reality?](https://doi.org/10.1145/3555041.3589378) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2023: [SAH: Shifting-Aware Asymmetric Hashing for Reverse k Maximum Inner Product Search](https://doi.org/10.1609/aaai.v37i4.25550) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [SQuAD-SRC: A Dataset for Multi-Accent Spoken Reading Comprehension](https://doi.org/10.24963/ijcai.2023/578) — International Joint Conference on Artificial Intelligence
+- 2023: [TSGBench: Time Series Generation Benchmark](https://doi.org/10.14778/3632093.3632097) — Proceedings of the VLDB Endowment
+- 2023: [The Metaverse Data Deluge: What Can We Do About It?](https://doi.org/10.1109/icde55515.2023.00296) — Proceedings - International Conference on Data Engineering
+- 2022: [DIOT: Detecting Implicit Obstacles from Trajectories](https://doi.org/10.1007/978-3-031-00123-9_18) — Lecture notes in computer science
+- 2022: [Superclass-aware network for few-shot learning](https://doi.org/10.1016/j.cviu.2021.103349) — Computer Vision and Image Understanding
+- 2021: [ChartNavigator: An Interactive Pattern Identification and Annotation Framework for Charts](https://doi.org/10.1109/tkde.2021.3094236) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Context-aware Outstanding Fact Mining from Knowledge Graphs](https://doi.org/10.1145/3447548.3467272) — venue unavailable
+- 2021: [Do Multi-Hop Question Answering Systems Know How to Answer the Single-Hop Sub-Questions?](https://doi.org/10.18653/v1/2021.eacl-main.283) — venue unavailable
+- 2021: [Modeling Spatial Nonstationarity via Deformable Convolutions for Deep Traffic Flow Prediction](https://doi.org/10.1109/tkde.2021.3112977) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [NewsLink: Empowering Intuitive News Search with Knowledge Graphs](https://doi.org/10.1109/icde51399.2021.00081) — Proceedings - International Conference on Data Engineering
+- 2021: [Point-to-Hyperplane Nearest Neighbor Search Beyond the Unit Hypersphere](https://doi.org/10.1145/3448016.3457240) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Fast and parameter-light rare behavior detection in maritime trajectories](https://doi.org/10.1016/j.ipm.2020.102268) — Information Processing & Management
+- 2020: [Locality-Sensitive Hashing Scheme based on Longest Circular Co-Substring](https://doi.org/10.1145/3318464.3389778) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Who You Are Decides How You Tell](https://doi.org/10.1145/3394171.3413589) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [An Efficient Parallel Keyword Search Engine on Knowledge Graphs](https://doi.org/10.1109/icde.2019.00038) — Proceedings - International Conference on Data Engineering
+- 2019: [Detecting adverse drug reactions in discharge summaries of electronic medical records using Readpeer](https://doi.org/10.1016/j.ijmedinf.2019.04.017) — International Journal of Medical Informatics
+- 2019: [Sublinear Time Nearest Neighbor Search over Generalized Weighted Space](http://proceedings.mlr.press/v97/lei19a/lei19a.pdf) — International Conference on Machine Learning
+- 2019: [kBrowse](https://doi.org/10.1145/3357384.3357846) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2018: [A Generic Inverted Index Framework for Similarity Search on the GPU](https://doi.org/10.1109/icde.2018.00085) — Proceedings - International Conference on Data Engineering
+- 2018: [Accurate and Fast Asymmetric Locality-Sensitive Hashing Scheme for Maximum Inner Product Search](https://doi.org/10.1145/3219819.3219971) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2018: [An Optimized Iterative Semantic Compression Algorithm And Parallel Processing for Large Scale Data](https://doi.org/10.3837/tiis.2018.06.018) — KSII Transactions on Internet and Information Systems
+- 2018: [DIM: a distributed air index based on MapReduce for spatial query processing in road networks](https://doi.org/10.1186/s13638-018-1287-y) — EURASIP Journal on Wireless Communications and Networking
+- 2018: [Finding Diverse Neighbors in High Dimensional Space](https://doi.org/10.1109/icde.2018.00086) — Proceedings - International Conference on Data Engineering
+- 2018: [ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots](https://doi.org/10.1109/tvcg.2018.2875702) — IEEE Transactions on Visualization and Computer Graphics
+- 2017: [ARShop](https://doi.org/10.14778/3137765.3137790) — Proceedings of the VLDB Endowment
+- 2017: [EasySVM: A visual analysis approach for open-box support vector machines](https://doi.org/10.1007/s41095-017-0077-5) — Computational Visual Media
+- 2017: [LDSScanner: Exploratory Analysis of Low-Dimensional Structures in High-Dimensional Datasets](https://doi.org/10.1109/tvcg.2017.2744098) — IEEE Transactions on Visualization and Computer Graphics
+- 2017: [Mining frequent subgraphs from tremendous amount of small graphs using MapReduce](https://doi.org/10.1007/s10115-017-1104-7) — Knowledge and Information Systems
+- 2017: [QALink](https://doi.org/10.1145/3132847.3132934) — venue unavailable
+- 2016: [Cohort query processing](https://doi.org/10.14778/3015270.3015271) — Proceedings of the VLDB Endowment
+- 2016: [LazyLSH](https://doi.org/10.1145/2882903.2882930) — Proceedings - ACM-SIGMOD International Conference on Management of Data

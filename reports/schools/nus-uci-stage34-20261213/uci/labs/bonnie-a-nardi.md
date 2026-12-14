@@ -1,0 +1,70 @@
+# Bonnie A. Nardi
+
+64 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [Learning, development, and theory in motion: Revisiting cultural-historical perspectives in uncertain times](https://doi.org/10.1080/10749039.2026.2662868) — Mind Culture and Activity
+- 2025: [Post-Growth HCI: Some Reflections and a Call to Action](https://doi.org/10.1145/3722235) — interactions
+- 2025: [Q is for qualitative and how (not) to draw too small a boundary around qualitative research in HCI](https://doi.org/10.1080/07370024.2025.2596752) — Human-Computer Interaction
+- 2024: [MCA editorial - vol 31 issue 3-4](https://doi.org/10.1080/10749039.2025.2573278) — Mind Culture and Activity
+- 2024: [Post-growth HCI: Co-Envisioning HCI Beyond Economic Growth](https://doi.org/10.1145/3613905.3636292) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Regenerating CHAT through learners’ voices and collectivism](https://doi.org/10.1080/10749039.2025.2553567) — Mind Culture and Activity
+- 2023: [Being Creative Within (or Outside) the Box: Bridging Occupational Identity Gaps](https://doi.org/10.1177/08933189231167385) — Management Communication Quarterly
+- 2023: [Creative spaces in and beyond education](http://dx.doi.org/10.1080/10749039.2024.2344540) — Mind Culture and Activity
+- 2023: [Post-growth Human–Computer Interaction](https://doi.org/10.1145/3624981) — ACM Transactions on Computer-Human Interaction
+- 2022: [A breadth of approaches to mind, culture and activity](https://doi.org/10.1080/10749039.2022.2102194) — Mind Culture and Activity
+- 2022: [Citational justice and the politics of knowledge production](https://doi.org/10.1145/3556549) — interactions
+- 2022: [No to war](https://doi.org/10.1080/10749039.2022.2059513) — Mind Culture and Activity
+- 2022: [Returning ecological wealth to nonhuman species through design: the case for ecosystemas](https://doi.org/10.5751/es-13324-270234) — Ecology and Society
+- 2021: ["There Should Be More Than One Voice in A Healthy Society": Infrastructural Violence and Totalitarian Computing in China](https://doi.org/10.1145/3476070) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Ecosystemas: Representing Ecosystem Impacts in Design](https://doi.org/10.1145/3411763.3450382) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [Moving forward with activity theory in a digital world](https://doi.org/10.1080/10749039.2021.1914662) — Mind Culture and Activity
+- 2021: [Our commitment at this time of continuing struggle against oppression and structural inequalities](https://doi.org/10.1080/10749039.2021.1888301) — Mind Culture and Activity
+- 2021: [Scholarship and research in crisis contexts](https://doi.org/10.1080/10749039.2021.1991379) — Mind Culture and Activity
+- 2020: [An Activity Centered Approach to Nonvisual Computer Interaction](https://doi.org/10.1145/3374211) — ACM Transactions on Computer-Human Interaction
+- 2020: [Be Water: Technologies in the Leaderless Anti-ELAB Movement in Hong Kong](https://doi.org/10.1145/3313831.3376634) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Closing a challenging year, strengthening relevant scholarship in cultural studies of mind and activity](https://doi.org/10.1080/10749039.2020.1846749) — Mind Culture and Activity
+- 2020: [Genetic analyses in sociocultural research across disciplines and practices](https://doi.org/10.1080/10749039.2020.1729810) — Mind Culture and Activity
+- 2020: [Humanity’s leading activity: survival, of the humanity of our species](https://doi.org/10.1080/10749039.2020.1762654) — Mind Culture and Activity
+- 2020: [Long-term and current concerns in CHAT scholarship, and a dedication to Gordon Wells](https://doi.org/10.1080/10749039.2020.1809678) — Mind Culture and Activity
+- 2019: [Acknowledging changes and the challenges ahead](https://doi.org/10.1080/10749039.2019.1701682) — Mind Culture and Activity
+- 2019: [All the Tea in China](https://doi.org/10.1145/3325480.3326569) — venue unavailable
+- 2019: [Design in the Age of Climate Change](https://doi.org/10.1016/j.sheji.2019.01.001) — She ji
+- 2019: [Keynes's grandchildren and Marx's gig workers: Why human labour still matters](https://doi.org/10.1111/ilr.12146) — International Labour Review
+- 2019: [Los nietos de Keynes y los trabajadores de Marx en las plataformas digitales. Por qué el trabajo humano todavía es importante](https://doi.org/10.1111/ilrs.12140) — Revista Internacional del Trabajo
+- 2019: [Petits‐enfants de Keynes, tâcherons de Marx: pourquoi le travail humain conserve toute son importance](https://doi.org/10.1111/ilrf.12137) — Revue internationale du Travail
+- 2019: [Towards Safe Spaces Online: A Study of Indian Matrimonial Websites](https://doi.org/10.1007/978-3-030-29387-1_4) — Lecture notes in computer science
+- 2019: [Turn to the Self in Human-Computer Interaction](https://doi.org/10.1145/3290605.3300711) — CHI Conference on Human Factors in Computing Systems
+- 2019: [We Did It Right, But It Was Still Wrong](https://doi.org/10.1145/3290607.3310434) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [A critical approach to human helping in information systems: Heteromation in the Brazilian correspondent banking system](https://doi.org/10.1016/j.infoandorg.2018.08.002) — Information and Organization
+- 2018: [Complex Mediation in the Formation of Political Opinions](https://doi.org/10.1145/3173574.3174210) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Computing within limits](https://doi.org/10.1145/3183582) — Communications of the ACM
+- 2018: [Emotion and Affect Across Varied Contexts and Genres](https://doi.org/10.1080/10749039.2018.1546874) — Mind Culture and Activity
+- 2018: [From Form to Content](https://doi.org/10.14506/ca33.3.02) — Cultural Anthropology
+- 2018: [L’hétéromation](https://doi.org/10.3917/mult.070.0112) — Multitudes
+- 2018: [Responding to Riverbank Erosion in Bangladesh](https://doi.org/10.1145/3209811.3209823) — ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS)
+- 2018: [The Politics of Titling](https://doi.org/10.1145/3170427.3188409) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [Why I Haven't Learned to Stop Worrying and Love the Bomb or Anthropological Observations on the Political Economy of Digital Technology](https://doi.org/10.1111/gena.12036) — General Anthropology
+- 2017: ["Something We Loved That Was Taken Away": Community and Neoliberalism in World of Warcraft](https://doi.org/10.24251/hicss.2017.247) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2017: [A Confucian Look at Internet Censorship in China](https://doi.org/10.1007/978-3-319-67744-6_25) — Lecture notes in computer science
+- 2017: [A Grand Challenge for HCI: Food + Sustainability](https://eprints.lancs.ac.uk/id/eprint/88695/1/FoodCHI_Interactions_Article_2017_Submission_Document_FINAL.pdf) — Lancaster EPrints (Lancaster University)
+- 2017: [A Study of Hashtag Activism for Raising Awareness about Riverbank Erosion in Bangladesh](https://doi.org/10.1145/3080556.3080557) — venue unavailable
+- 2017: [A grand challenge for HCI](https://doi.org/10.1145/3137095) — interactions
+- 2017: [Chat Speed OP PogChamp](https://doi.org/10.1145/3027063.3052765) — venue unavailable
+- 2017: [Managing Disruptive Behavior through Non-Hierarchical Governance](https://doi.org/10.1145/3134697) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Political Realities of Digital Communication](https://doi.org/10.1145/3080556.3080565) — venue unavailable
+- 2016: ["It Was More Than Just the Game, It Was the Community": Social Affordances in Online Games](https://doi.org/10.1109/hicss.2016.471) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2016: [A report from an online course on global disruption and information technology](https://doi.org/10.1145/2926676.2926689) — venue unavailable
+- 2016: [Algorithmic Authority](https://doi.org/10.1145/2851581.2886426) — venue unavailable
+- 2016: [Computational Agroecology](https://doi.org/10.1145/2851581.2892577) — venue unavailable
+- 2016: [Designing for the future: but which one?](https://openalex.org/W2214895889) — venue unavailable
+- 2016: [Expanding the Design Horizon for Self-Driving Vehicles: Distributing Benefits and Burdens](https://doi.org/10.1109/mts.2016.2593199) — IEEE Technology and Society Magazine
+- 2016: [Framing Activity-Based Narrative in Serious Games Play-Grounds Through Objective and Motive](https://doi.org/10.1007/978-3-319-45841-0_19) — Lecture notes in computer science
+- 2016: [Introduction](https://doi.org/10.1145/3002190) — interactions
+- 2016: [Making HCI theory work: an analysis of the use of activity theory in HCI research](https://doi.org/10.1080/0144929x.2016.1175507) — Behaviour and Information Technology
+- 2016: [Multiplex Appropriation in Complex Systems Implementation: The Case of Brazil’s Correspondent Banking System1](https://doi.org/10.25300/misq/2016/40.2.10) — MIS Quarterly
+- 2016: [Rethinking civic computing in China](https://doi.org/10.5210/fm.v21i7.6655) — First Monday
+- 2016: [Social Inequality and HCI](https://doi.org/10.1145/2858036.2858343) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Teaching global disruption and information technology online](https://doi.org/10.1145/3003818) — interactions
+- 2016: [Use of information and communication technology among street drifters in Los Angeles](https://doi.org/10.5210/fm.v21i9.6813) — First Monday

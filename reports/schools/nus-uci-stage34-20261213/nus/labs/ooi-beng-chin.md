@@ -1,0 +1,138 @@
+# OOI Beng Chin
+
+132 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Catching Every Ripple: Enhanced Anomaly Awareness via Dynamic Concept Adaptation](https://doi.org/10.1109/tpami.2026.3682661) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [From Schema to Signal: Retrieval-Augmented Modeling for Relational Data Analytics](https://arxiv.org/abs/2605.14464) — arXiv (Cornell University)
+- 2025: [Characterizing Cryptocurrency-Themed Malicious Browser Extensions](https://doi.org/10.1145/3715673) — Communications of the ACM
+- 2025: [Deep learning models for lumbar spinal stenosis on MRI: model comparison and clinical benchmarking](https://doi.org/10.1007/s00586-025-09443-2) — European Spine Journal
+- 2025: [Detecting Data Deviations in Electronic Health Records](https://doi.org/10.52202/085713-1741) — neural information processing systems
+- 2025: [Distribution-Aware Online Learning for Urban Spatiotemporal Forecasting on Streaming Data](https://doi.org/10.24963/ijcai.2025/372) — International Joint Conference on Artificial Intelligence
+- 2025: [Enhancing Reporting Efficiency and Accuracy for Degenerative Cervical Spine MRI with Deep Learning](https://doi.org/10.1016/j.rcro.2024.100170) — The Royal College of Radiologists Open
+- 2025: [Exploring the Potential of a Deep Learning Model for Early CT Detection of High-Grade Metastatic Epidural Spinal Cord Compression and Its Impact on Treatment Delays](https://doi.org/10.3390/cancers17132180) — Cancers
+- 2025: [EyecareGPT: Boosting Comprehensive Ophthalmology Understanding with Tailored Dataset, Benchmark and Model](https://doi.org/10.1145/3746027.3755229) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [GCON: Differentially Private Graph Convolutional Network via Objective Perturbation](https://doi.org/10.1109/icde65448.2025.00189) — Proceedings - International Conference on Data Engineering
+- 2025: [HAKES : Scalable Vector Database for Embedding Search Service](https://doi.org/10.14778/3746405.3746427) — Proceedings of the VLDB Endowment
+- 2025: [HealthGPT: A Medical Large Vision-Language Model for Unifying Comprehension and Generation via Heterogeneous Knowledge Adaptation](http://arxiv.org/abs/2502.09838) — arXiv (Cornell University)
+- 2025: [In-Context Adaptation to Concept Drift for Learned Database Operations](http://arxiv.org/abs/2505.04404) — arXiv (Cornell University)
+- 2025: [Orbital CT deep learning models in thyroid eye disease rival medical specialists’ performance in optic neuropathy prediction in a quaternary referral center and revealed impact of the bony walls](https://doi.org/10.1080/01676830.2025.2521868) — Orbit
+- 2025: [Passive Inference Attacks on Split Learning via Adversarial Regularization](https://doi.org/10.14722/ndss.2025.230030) — Network and Distributed System Security Symposium
+- 2025: [SeSeMI: Secure Serverless Model Inference on Sensitive Data](https://doi.org/10.1109/icde65448.2025.00167) — Proceedings - International Conference on Data Engineering
+- 2025: [Transformer-Based Deep Learning for Multiplanar Cervical Spine MRI Interpretation: Comparison with Spine Surgeons and Radiologists](https://doi.org/10.3390/ai6120308) — AI
+- 2025: [Using deep learning to enhance reporting efficiency and accuracy in degenerative cervical spine MRI](https://doi.org/10.1016/j.spinee.2025.03.009) — The Spine Journal
+- 2024: [Characterizing the Performance and Cost of Blockchains on the Cloud and at the Edge](https://doi.org/10.1145/3666013) — Distributed Ledger Technologies Research and Practice
+- 2024: [CohortNet: Empowering Cohort Discovery for Interpretable Healthcare Analytics](https://doi.org/10.14778/3675034.3675041) — Proceedings of the VLDB Endowment
+- 2024: [CtxPipe: Context-aware Data Preparation Pipeline Construction for Machine Learning](https://doi.org/10.1145/3698831) — Proceedings of the ACM on Management of Data
+- 2024: [Database Native Model Selection: Harnessing Deep Neural Networks in Database Systems](https://doi.org/10.14778/3641204.3641212) — Proceedings of the VLDB Endowment
+- 2024: [Deep learning model for automated diagnosis of degenerative cervical spondylosis and altered spinal cord signal on MRI](https://doi.org/10.1016/j.spinee.2024.09.015) — The Spine Journal
+- 2024: [Development of a dental diet-tracking mobile app for improved caries-related dietary behaviours: Key features and pilot evaluation of quality](https://doi.org/10.1177/20552076241228433) — Digital Health
+- 2024: [Distribution-aware Online Continual Learning for Urban Spatio-Temporal Forecasting](http://arxiv.org/abs/2411.15893) — arXiv (Cornell University)
+- 2024: [Do LLMs Understand Visual Anomalies? Uncovering LLM's Capabilities in Zero-shot Anomaly Detection](https://doi.org/10.1145/3664647.3681190) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Exploring Privacy and Fairness Risks in Sharing Diffusion Models: An Adversarial Perspective](https://doi.org/10.1109/tifs.2024.3453555) — IEEE Transactions on Information Forensics and Security
+- 2024: [FC: Adaptive Atomic Commit via Failure Detection](http://dx.doi.org/10.1109/icde60146.2024.00162) — Proceedings - International Conference on Data Engineering
+- 2024: [Managing Metaverse Data Tsunami: Actionable Insights](https://doi.org/10.1109/tkde.2024.3354960) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [NeurDB: On the Design and Implementation of an AI-powered Autonomous Database](http://arxiv.org/abs/2408.03013) — arXiv (Cornell University)
+- 2024: [NeurDB: an AI-powered autonomous data system](https://doi.org/10.1007/s11432-024-4125-9) — Science China Information Sciences
+- 2024: [On Data Distribution Leakage in Cross-Silo Federated Learning](https://doi.org/10.1109/tkde.2023.3349323) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Powering In-Database Dynamic Model Slicing for Structured Data Analytics](https://doi.org/10.14778/3704965.3704985) — Proceedings of the VLDB Endowment
+- 2024: [Protecting Label Distribution in Cross-Silo Federated Learning](https://doi.org/10.1109/sp54263.2024.00113) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2024: [SecuDB: An In-Enclave Privacy-Preserving and Tamper-Resistant Relational Database](https://doi.org/10.14778/3685800.3685815) — Proceedings of the VLDB Endowment
+- 2024: [Secure and Verifiable Data Collaboration with Low-Cost Zero-Knowledge Proofs](https://doi.org/10.14778/3665844.3665860) — Proceedings of the VLDB Endowment
+- 2024: [VecAug: Unveiling Camouflaged Frauds with Cohort Augmentation for Enhanced Detection](https://doi.org/10.1145/3637528.3671527) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Application of Machine Learning for Differentiating Bone Malignancy on Imaging: A Systematic Review](https://doi.org/10.3390/cancers15061837) — Cancers
+- 2023: [Application of artificial intelligence in the assessment of thyroid eye disease (TED) - a scoping review](https://doi.org/10.3389/fendo.2023.1300196) — Frontiers in Endocrinology
+- 2023: [DUET: A Tuning-Free Device-Cloud Collaborative Parameters Generation Framework for Efficient Device Model Generalization](https://doi.org/10.1145/3543507.3583451) — ACM Web Conference (WWW)
+- 2023: [Deep Co-Training for Cross-Modality Medical Image Segmentation](https://doi.org/10.3233/faia230633) — Frontiers in artificial intelligence and applications
+- 2023: [Deep learning assessment compared to radiologist reporting for metastatic spinal cord compression on CT](https://doi.org/10.3389/fonc.2023.1151073) — Frontiers in Oncology
+- 2023: [Enabling Secure and Efficient Data Analytics Pipeline Evolution with Trusted Execution Environment](https://doi.org/10.14778/3603581.3603589) — Proceedings of the VLDB Endowment
+- 2023: [FLAC: A Robust Failure-Aware Atomic Commit Protocol for Distributed Transactions](http://arxiv.org/abs/2302.04500) — arXiv (Cornell University)
+- 2023: [Falcon: A Privacy-Preserving and Interpretable Vertical Federated Learning System](https://doi.org/10.14778/3603581.3603588) — Proceedings of the VLDB Endowment
+- 2023: [From Plate to Prevention: A Dietary Nutrient-aided Platform for Health Promotion in Singapore](http://arxiv.org/abs/2301.03829) — arXiv (Cornell University)
+- 2023: [GlassDB: An Efficient Verifiable Ledger Database System Through Transparency](https://doi.org/10.14778/3583140.3583152) — Proceedings of the VLDB Endowment
+- 2023: [Incentive-Aware Decentralized Data Collaboration](https://doi.org/10.1145/3589303) — Proceedings of the ACM on Management of Data
+- 2023: [Interoperability in Blockchain: A Survey](https://doi.org/10.1109/tkde.2023.3275220) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [METER: A Dynamic Concept Adaptation Framework for Online Anomaly Detection](https://doi.org/10.14778/3636218.3636233) — Proceedings of the VLDB Endowment
+- 2023: [MINT: Detecting Fraudulent Behaviors from Time-Series Relational Data](https://doi.org/10.14778/3611540.3611551) — Proceedings of the VLDB Endowment
+- 2023: [Regularized Pairwise Relationship based Analytics for Structured Data](https://doi.org/10.1145/3588936) — Proceedings of the ACM on Management of Data
+- 2023: [Robust and Transferable Log-based Anomaly Detection](https://doi.org/10.1145/3588918) — Proceedings of the ACM on Management of Data
+- 2023: [The Metaverse Data Deluge: What Can We Do About It?](https://doi.org/10.1109/icde55515.2023.00296) — Proceedings - International Conference on Data Engineering
+- 2023: [Toward Cohort Intelligence: A Universal Cohort Representation Learning Framework for Electronic Health Record Analysis](http://arxiv.org/abs/2304.04468) — arXiv (Cornell University)
+- 2023: [VeDB: A Software and Hardware Enabled Trusted Relational Database](https://doi.org/10.1145/3589774) — Proceedings of the ACM on Management of Data
+- 2023: [VeriBench: Analyzing the Performance of Database Systems with Verifiability](https://doi.org/10.14778/3598581.3598588) — Proceedings of the VLDB Endowment
+- 2023: [VeriTxn: Verifiable Transactions for Cloud-Native Databases with Storage Disaggregation](https://doi.org/10.1145/3626764) — Proceedings of the ACM on Management of Data
+- 2022: [A Fusion-Denoising Attack on InstaHide with Data Augmentation](https://doi.org/10.1609/aaai.v36i2.20084) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Application of Artificial Intelligence Methods for Imaging of Spinal Metastasis](https://doi.org/10.3390/cancers14164025) — Cancers
+- 2022: [Blockchain Goes Green? Part II: Characterizing the Performance and Cost of Blockchains on the Cloud and at the Edge](http://arxiv.org/abs/2205.06941) — arXiv (Cornell University)
+- 2022: [BoostMIS: Boosting Medical Image Semi-supervised Learning with Adaptive Pseudo Labeling and Informative Active Annotation](https://doi.org/10.1109/cvpr52688.2022.02001) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Deep Learning Model for Classifying Metastatic Epidural Spinal Cord Compression on MRI](https://doi.org/10.3389/fonc.2022.849447) — Frontiers in Oncology
+- 2022: [Deep Learning Model for Grading Metastatic Epidural Spinal Cord Compression on Staging CT](https://doi.org/10.3390/cancers14133219) — Cancers
+- 2022: [Diagnostic Accuracy of CT for Metastatic Epidural Spinal Cord Compression](https://doi.org/10.3390/cancers14174231) — Cancers
+- 2022: [DyHealth](https://doi.org/10.14778/3554821.3554835) — Proceedings of the VLDB Endowment
+- 2022: [ELDA: Learning Explicit Dual-Interactions for Healthcare Analytics](https://doi.org/10.1109/icde53745.2022.00034) — Proceedings - International Conference on Data Engineering
+- 2022: [Hybrid blockchain database systems](https://doi.org/10.14778/3510397.3510406) — Proceedings of the VLDB Endowment
+- 2022: [Improved Productivity Using Deep Learning–assisted Reporting for Lumbar Spine MRI](https://doi.org/10.1148/radiol.220076) — Radiology
+- 2022: [LedgerView: Access-Control Views on Hyperledger Fabric](https://doi.org/10.1145/3514221.3526046) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2022: [Serverless Data Science - Are We There Yet? A Case Study of Model Serving](https://doi.org/10.1145/3514221.3517905) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2022: [Skellam Mixture Mechanism: a Novel Approach to Federated Learning with Differential Privacy](http://arxiv.org/abs/2212.04371) — arXiv (Cornell University)
+- 2022: [Skellam mixture mechanism](https://doi.org/10.14778/3551793.3551798) — Proceedings of the VLDB Endowment
+- 2022: [eDental: Managing Your Dental Care in Diet Diaries](https://doi.org/10.1145/3511808.3557215) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [Adaptive Knowledge Driven Regularization for Deep Neural Networks](https://doi.org/10.1609/aaai.v35i10.17067) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [AlphaEvolve: A Learning Framework to Discover Novel Alphas in Quantitative Investment](https://doi.org/10.1145/3448016.3457324) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Blockchains vs. Distributed Databases](https://doi.org/10.1145/3448016.3452789) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Communication-efficient Decentralized Machine Learning over Heterogeneous Networks](https://doi.org/10.1109/icde51399.2021.00040) — Proceedings - International Conference on Data Engineering
+- 2021: [Deep Learning Model for Automated Detection and Classification of Central Canal, Lateral Recess, and Neural Foraminal Stenosis at Lumbar Spine MRI](https://doi.org/10.1148/radiol.2021204289) — Radiology
+- 2021: [Deep learning pipeline for automated detection and classification of central canal, lateral recess and neural foraminal stenosis on lumbar spine MRI](https://doi.org/10.1016/j.bas.2021.100240) — Brain and Spine
+- 2021: [LDA-Reg: Knowledge Driven Regularization Using External Corpora](https://doi.org/10.1109/tkde.2021.3069861) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [LineageChain: a fine-grained, secure and efficient data provenance system for blockchains](https://doi.org/10.1007/s00778-020-00646-1) — The VLDB Journal
+- 2021: [MLCask: Efficient Management of Component Evolution in Collaborative Data Analytics Pipelines](https://doi.org/10.1109/icde51399.2021.00146) — Proceedings - International Conference on Data Engineering
+- 2021: [PACE: Learning Effective Task Decomposition for Human-in-the-loop Healthcare Delivery](https://doi.org/10.1145/3448016.3457281) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [SINGA-Easy: An Easy-to-Use Framework for MultiModal Analysis](https://doi.org/10.1145/3474085.3475176) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Semi-Supervised Unpaired Multi-Modal Learning for Label-Efficient Medical Image Segmentation](https://doi.org/10.1007/978-3-030-87196-3_37) — Lecture notes in computer science
+- 2021: [Serverless Model Serving for Data Science.](http://export.arxiv.org/pdf/2103.02958) — arXiv (Cornell University)
+- 2020: [A Transactional Perspective on Execute-order-validate Blockchains](https://doi.org/10.1145/3318464.3389693) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Analysis of Indexing Structures for Immutable Data](https://doi.org/10.1145/3318464.3389773) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Cool, a COhort OnLine analytical processing system](https://doi.org/10.1109/icde48307.2020.00056) — Proceedings - International Conference on Data Engineering
+- 2020: [Detecting Implementation Bugs in Graph Convolutional Network based Node Classifiers](https://doi.org/10.1109/issre5003.2020.00037) — IEEE International Symposium on Software Reliability Engineering (ISSRE)
+- 2020: [ForkBase: Immutable, Tamper-evident Storage Substrate for Branchable Applications](https://doi.org/10.1109/icde48307.2020.00153) — Proceedings - International Conference on Data Engineering
+- 2020: [Inaugural Issue Editorial](https://doi.org/10.1145/3368254) — ACM/IMS Transactions on Data Science
+- 2020: [Revealing Every Story of Data in Blockchain Systems](https://doi.org/10.1145/3422648.3422665) — ACM SIGMOD Record
+- 2020: [TRACER: A Framework for Facilitating Accurate and Interpretable Analytics for High Stakes Applications](https://doi.org/10.1145/3318464.3389720) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [The Disruptions of 5G on Data-Driven Technologies and Applications](https://doi.org/10.1109/tkde.2020.2967670) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [5G: Agent for Further Digital Disruptive Transformations](http://arxiv.org/abs/1909.10152) — arXiv (Cornell University)
+- 2019: [A Blueprint for Interoperable Blockchains](http://arxiv.org/abs/1910.00985) — arXiv (Cornell University)
+- 2019: [Blockchain Goes Green? An Analysis of Blockchain on Low-Power Nodes](http://arxiv.org/abs/1905.06520) — arXiv (Cornell University)
+- 2019: [Blockchains vs. Distributed Databases: Dichotomy and Fusion](http://arxiv.org/abs/1910.01310) — arXiv (Cornell University)
+- 2019: [Fine-grained, secure and efficient data provenance on blockchain systems](https://doi.org/10.14778/3329772.3329775) — Proceedings of the VLDB Endowment
+- 2019: [Model slicing for supporting complex analytics with elastic inference cost and resource constraints](https://doi.org/10.14778/3364324.3364325) — Proceedings of the VLDB Endowment
+- 2019: [Towards Scaling Blockchain Systems via Sharding](https://doi.org/10.1145/3299869.3319889) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [An Optimized Iterative Semantic Compression Algorithm And Parallel Processing for Large Scale Data](https://doi.org/10.3837/tiis.2018.06.018) — KSII Transactions on Internet and Information Systems
+- 2018: [Cohort Analysis with Ease](https://doi.org/10.1145/3183713.3193540) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [Cuckoo Feature Hashing: Dynamic Weight Sharing for Sparse Analytics](https://doi.org/10.24963/ijcai.2018/295) — International Joint Conference on Artificial Intelligence
+- 2018: [DIM: a distributed air index based on MapReduce for spatial query processing in road networks](https://doi.org/10.1186/s13638-018-1287-y) — EURASIP Journal on Wireless Communications and Networking
+- 2018: [Effective temporal dependence discovery in time series data](https://doi.org/10.14778/3204028.3204033) — Proceedings of the VLDB Endowment
+- 2018: [Efficient distributed memory management with RDMA and caching](https://doi.org/10.14778/3236187.3236209) — Proceedings of the VLDB Endowment
+- 2018: [Fine-grained Concept Linking using Neural Networks in Healthcare](https://doi.org/10.1145/3183713.3196907) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [Forkbase](https://doi.org/10.14778/3231751.3231762) — Proceedings of the VLDB Endowment
+- 2018: [Medical Concept Embedding with Time-Aware Attention](https://doi.org/10.24963/ijcai.2018/554) — International Joint Conference on Artificial Intelligence
+- 2018: [MemepiC: Towards a Unified In-Memory Big Data Management System](https://doi.org/10.1109/tbdata.2017.2789286) — IEEE Transactions on Big Data
+- 2018: [Rafiki](https://doi.org/10.14778/3282495.3282499) — Proceedings of the VLDB Endowment
+- 2018: [Scaling distributed transaction processing and recovery based on dependency logging](https://doi.org/10.1007/s00778-018-0500-2) — The VLDB Journal
+- 2018: [Untangling Blockchain: A Data Processing View of Blockchain Systems](https://doi.org/10.1109/tkde.2017.2781227) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [BLOCKBENCH](https://doi.org/10.1145/3035918.3064033) — venue unavailable
+- 2017: [Big Healthcare Data Analytics: Challenges and Applications](https://doi.org/10.1007/978-3-319-58280-1_2) — Scalable computing and communications
+- 2017: [Capturing Feature-Level Irregularity in Disease Progression Modeling](https://doi.org/10.1145/3132847.3132944) — venue unavailable
+- 2017: [Parallelizing Skip Lists for In-Memory Multi-Core Database Systems](https://doi.org/10.1109/icde.2017.54) — Proceedings - International Conference on Data Engineering
+- 2017: [Privacy-Preserving Computation with Trusted Computing via Scramble-then-Compute](https://doi.org/10.1515/popets-2017-0026) — Proceedings on Privacy Enhancing Technologies
+- 2017: [Resolving the Bias in Electronic Medical Records](https://doi.org/10.1145/3097983.3098149) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
+- 2016: [Adaptive Logging](https://doi.org/10.1145/2882903.2915208) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2016: [Cohort query processing](https://doi.org/10.14778/3015270.3015271) — Proceedings of the VLDB Endowment
+- 2016: [CrowdOp: Query optimization for declarative crowdsourcing systems](https://doi.org/10.1109/icde.2016.7498417) — Proceedings - International Conference on Data Engineering
+- 2016: [Database Meets Deep Learning](https://doi.org/10.1145/3003665.3003669) — ACM SIGMOD Record
+- 2016: [Deep Learning at Scale and at Ease](https://doi.org/10.1145/2996464) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2016: [Exploiting Single-Threaded Model in Multi-Core In-Memory Systems](https://doi.org/10.1109/tkde.2016.2578319) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Fast and adaptive indexing of multi-dimensional observational data](https://doi.org/10.14778/3007328.3007334) — Proceedings of the VLDB Endowment
+- 2016: [PI : a Parallel in-memory skip list based Index](http://arxiv.org/abs/1601.00159) — arXiv (Cornell University)
+- 2016: [Towards a Non-2PC Transaction Management in Distributed Database Systems](https://doi.org/10.1145/2882903.2882923) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2016: [UniAD](https://doi.org/10.1145/3009957) — ACM Transactions on Database Systems

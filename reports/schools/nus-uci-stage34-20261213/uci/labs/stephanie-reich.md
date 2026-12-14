@@ -1,0 +1,66 @@
+# Stephanie Reich
+
+60 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Bidirectional relationships of parenting stress, media use for behavior management, and children’s behavior problems from 9 to 30 months.](https://doi.org/10.1037/dev0002164) — Developmental Psychology
+- 2026: [From Persuasive Design to Persuasive Change in Young Children’s Digital Media Use](https://doi.org/10.1542/peds.2026-075892) — PEDIATRICS
+- 2025: [A Qualitative Study of U.S. Latino Fathers’ Perceptions of Parenting Motivations](https://doi.org/10.1007/s10826-025-03238-1) — Journal of Child and Family Studies
+- 2025: [Mothers’ and fathers’ emotion socialization: Longitudinal relations with toddlers’ social competence](https://doi.org/10.1016/j.infbeh.2025.102034) — Infant Behavior and Development
+- 2025: [Towards Developmentally Informed School Climate Research](https://doi.org/10.1007/s40688-025-00565-4) — Contemporary School Psychology
+- 2024: [Children’s sensemaking of algorithms and data flows across YouTube and social media](https://doi.org/10.1108/ils-12-2023-0201) — Information and Learning Sciences
+- 2024: [Contributions of mothers' and fathers' shared book reading with infants at 9 months to language skills at 18 months in ethnically and socioeconomically diverse families](https://doi.org/10.1002/icd.2516) — Infant and Child Development
+- 2024: [Four hours with dad, but 10 minutes with mom: variations in young children's media use and limits based on parent gender and child temperament](https://doi.org/10.3389/fdpys.2024.1420406) — Frontiers in Developmental Psychology
+- 2024: [Gendered cultural tightropes: bicultural Latinas navigating and negotiating familismo in American doctoral programmes](https://doi.org/10.1080/09540253.2024.2357813) — Gender and Education
+- 2024: [Introduction to the Section on Parenting in the Digital Age](https://doi.org/10.1007/978-3-031-69362-5_51) — Springer eBooks
+- 2024: [Media and Parenting: Current Findings and Future Directions](https://doi.org/10.1007/978-3-031-69362-5_52) — Springer eBooks
+- 2024: [Number Input in Mothers and Fathers of 9-Month-Olds](http://dx.doi.org/10.1080/15248372.2024.2303760) — Journal of Cognition and Development
+- 2023: [Applying a family stress model to understand U.S. families’ patterns of stress, media use, and child behavior during the COVID-19 pandemic](https://doi.org/10.1080/17482798.2023.2187853) — Journal of Children and Media
+- 2023: [Consideration of Developmental Stage and the Debate on the Effects of Screens Use—Not All Things Are Created Equal](https://doi.org/10.1001/jamapediatrics.2023.3670) — Archives of Pediatrics and Adolescent Medicine
+- 2023: [Elevating Student Voices and Addressing Their Needs: Using Youth Participatory Action Research to Improve School Climate During the COVID-19 Pandemic](https://doi.org/10.1177/07435584231215448) — Journal of Adolescent Research
+- 2023: [How New Mothers’ and Fathers’ Allocation of Tasks Relate to Their Coparenting Relationship](https://doi.org/10.1177/0192513x231211460) — Journal of Family Issues
+- 2023: [Mother-child and father-child “serve and return” interactions at 9 months: Associations with children’s language skills at 18 and 24 months](https://doi.org/10.1016/j.infbeh.2023.101894) — Infant Behavior and Development
+- 2023: [Parental Monitoring of Early Adolescent Social Technology Use in the US: A Mixed-Method Study](https://doi.org/10.1007/s10826-023-02734-6) — Journal of Child and Family Studies
+- 2023: [The Effect of Digital Mental Health Literacy Interventions on Mental Health: Systematic Review and Meta-Analysis](https://doi.org/10.2196/51268) — Journal of Medical Internet Research
+- 2023: [The mismatch of virtual instruction practices with young adolescents’ developmental needs](https://doi.org/10.1080/00940771.2022.2163219) — Middle School Journal
+- 2022: [Head Start programme participation and BMI change: Roles of family partnership and age of entry](https://doi.org/10.1177/00178969221081805) — Health Education Journal
+- 2022: [Pregnant in a Pandemic: Connecting Perceptions of Uplifts and Hassles to Mental Health](https://doi.org/10.1177/13591053221120115) — Journal of Health Psychology
+- 2022: [Risks and Protective Factors of Hispanic Families and Their Young Children during the COVID-19 Pandemic](https://doi.org/10.3390/children9060792) — Children
+- 2022: [Teaching Preschoolers Theory of Mind Skills With Mobile Games](https://doi.org/10.3389/feduc.2022.872888) — Frontiers in Education
+- 2022: [The couch as a classroom: exploring the school environment of low-income Latine adolescents during the COVID-19 pandemic](https://doi.org/10.1108/jme-06-2022-0066) — Journal for Multicultural Education
+- 2022: [“What about special ed?“: Barriers and enablers for teaching with technology in special education](https://doi.org/10.1016/j.compedu.2022.104665) — Computers & Education
+- 2021: [A Randomized Control Trial of Using Baby Books to Reduce New Mothers’ Feelings of Stress and Depression](https://doi.org/10.1007/s10995-021-03200-9) — Maternal and Child Health Journal
+- 2021: [Applying a Developmental Lens to Educational Game Designs for Preschoolers](https://doi.org/10.4018/978-1-6684-3710-0.ch022) — IGI Global eBooks
+- 2021: [Brief Report–Modeling Media Use: How Parents’ and Other Adults’ Posting Behaviors Relate to Young Adolescents’ Posting Behaviors](https://doi.org/10.3389/fhumd.2021.595924) — Frontiers in Human Dynamics
+- 2021: [Caregivers’ Experiences During the COVID-19 Pandemic and Their Children’s Behavior](https://doi.org/10.1177/0192513x211055511) — Journal of Family Issues
+- 2021: [Challenging parenting behavior in ethnically diverse two-parent families in the United States: Association with infants’ social competence and behavior problems](https://doi.org/10.1016/j.ecresq.2021.08.006) — Early Childhood Research Quarterly
+- 2021: [Digital distraction or accessible aid? Parental media use during feedings and parent-infant attachment, dysfunction, and relationship quality](https://doi.org/10.1016/j.chb.2021.107051) — Computers in Human Behavior
+- 2021: [Family Functioning in the Time of COVID-19 Among Economically Vulnerable Families: Risks and Protective Factors](https://doi.org/10.3389/fpsyg.2021.730447) — Frontiers in Psychology
+- 2021: [Motives for Texting During Early Adolescence](https://doi.org/10.3389/fhumd.2021.602368) — Frontiers in Human Dynamics
+- 2021: [Personalized Stress Monitoring using Wearable Sensors in Everyday Settings](https://doi.org/10.1109/embc46164.2021.9630224) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [The Protective Effects of Maternal and Paternal Factors on Children’s Social Development](https://doi.org/10.1007/s42844-021-00041-x) — Adversity and Resilience Science
+- 2020: [Best friends, bad food, and bullying: How students’ school perceptions relate to sense of school belonging](https://doi.org/10.1002/jcop.22471) — Journal of Community Psychology
+- 2020: [Coping With Stress Through Texting: An Experimental Study](https://doi.org/10.1016/j.jadohealth.2020.07.004) — Journal of Adolescent Health
+- 2020: [Head Start family services: Family characteristics as predictors of service use by Latinx families](https://doi.org/10.1016/j.childyouth.2020.105376) — Children and Youth Services Review
+- 2020: [Parents’ Beliefs About the Benefits and Detriments of Mobile Screen Technologies for Their Young Children’s Learning: A Focus on Diverse Latine Mothers and Fathers](https://doi.org/10.3389/fpsyg.2020.570712) — Frontiers in Psychology
+- 2020: [Press, swipe and read: Do interactive features facilitate engagement and learning with e‐Books ?](https://doi.org/10.1111/jcal.12480) — Journal of Computer Assisted Learning
+- 2020: [Review of feedback in edutainment games for preschoolers in the USA](https://doi.org/10.1080/17482798.2020.1815227) — Journal of Children and Media
+- 2020: [The Observed Quality of Caregiver-Child Interactions With and Without a Mobile Screen Device](https://doi.org/10.1016/j.acap.2020.07.012) — Academic Pediatrics
+- 2019: [Digital or Print? A Comparison of Preschoolers’ Comprehension, Vocabulary, and Engagement From a Print Book and an e-Book](https://doi.org/10.1177/2332858419878389) — AERA Open
+- 2019: [Disparities in Caregivers’ Experiences at the Dentist With Their Young Child](https://doi.org/10.1016/j.acap.2019.03.006) — Academic Pediatrics
+- 2019: [Pregnancy posting: exploring characteristics of social media posts around pregnancy and user engagement](https://doi.org/10.21037/mhealth.2019.09.09) — mHealth
+- 2019: [Psychometric Validation and Reorganization of the Desired Results Developmental Profile](https://doi.org/10.1177/0734282919859804) — Journal of Psychoeducational Assessment
+- 2019: [The Added Challenge of Digital Reading](https://doi.org/10.1145/3311927.3323121) — venue unavailable
+- 2018: [Are educational preschool apps designed to teach? An analysis of the app market](https://doi.org/10.1080/17439884.2018.1498355) — Learning Media and Technology
+- 2018: [Disparities in the Quality of Pediatric Dental Care: New Research and Needed Changes](https://doi.org/10.1002/sop2.2) — Child Policy Nexus
+- 2018: [More friends, more interactions? The association between network size and interactions on Facebook](https://doi.org/10.5210/fm.v22i5.8195) — First Monday
+- 2018: [“It's Just a Lot of Work”: Adolescents’ Self‐Presentation Norms and Practices on Facebook and Instagram](https://doi.org/10.1111/jora.12376) — Journal of Research on Adolescence
+- 2017: [Are the Qualities of Adolescents’ Offline Friendships Present in Digital Interactions?](https://doi.org/10.1007/s40894-017-0059-y) — Adolescent Research Review
+- 2017: [Constructing Difference: Lego® Set Narratives Promote Stereotypic Gender Roles and Play](https://doi.org/10.1007/s11199-017-0868-2) — Sex Roles
+- 2017: [How teachers integrate a math computer game: Professional development use, teaching practices, and student achievement](https://doi.org/10.1111/jcal.12209) — Journal of Computer Assisted Learning
+- 2017: [Parenting and Digital Media](https://doi.org/10.1542/peds.2016-1758n) — PEDIATRICS
+- 2016: [MOTHERS’ PERCEPTIONS OF NEIGHBORHOOD DISORDER ARE ASSOCIATED WITH CHILDREN'S HOME ENVIRONMENT QUALITY](https://doi.org/10.1002/jcop.21796) — Journal of Community Psychology
+- 2016: [Positive feelings during pregnancy, early feeding practices, and infant health](https://doi.org/10.1111/ped.13209) — Pediatrics International
+- 2016: [Sleep Debt in Student Life](https://doi.org/10.1145/2858036.2858437) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Tablet-Based eBooks for Young Children: What Does the Research Say?](https://doi.org/10.1097/dbp.0000000000000335) — Journal of Developmental & Behavioral Pediatrics

@@ -1,0 +1,104 @@
+# Fadi J. Kurdahi
+
+98 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [ConfLayers: Adaptive Confidence-based Layer Skipping for Self-Speculative Decoding](https://arxiv.org/abs/2604.14612) — arXiv (Cornell University)
+- 2026: [Kolmogorov–Arnold Networks for Autonomous Driving: A Hardware-in-the-Loop Comparison with Conventional Deep Neural Networks](https://doi.org/10.23919/date69613.2026.11539505) — venue unavailable
+- 2026: [Mixed-Precision Quantization for Language Models: Techniques and Prospects](https://doi.org/10.1145/3848510) — ACM Computing Surveys
+- 2025: [GDS2SEM: Diffusion-based Layout-to-SEM Post-Fabrication Emulation for IC Validation](https://doi.org/10.1109/iscas56072.2025.11043512) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [SoftmAP: Software-Hardware Co-Design for Integer-Only Softmax on Associative Processors](https://doi.org/10.23919/date64628.2025.10992862) — venue unavailable
+- 2024: [A Review of State-of-the-art Mixed-Precision Neural Network Frameworks](https://doi.org/10.1109/tpami.2024.3394390) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [A nanoelectromechanical energy-reversible switch: theoretical study and verification by experiment of its applicability to adiabatic computing](https://doi.org/10.1007/s10825-024-02214-0) — Journal of Computational Electronics
+- 2024: [FPonAP: Implementation of Floating Point Operations on Associative Processors](https://doi.org/10.1109/les.2024.3446912) — IEEE Embedded Systems Letters
+- 2024: [HDRLPIM: A Simulator for Hyper-Dimensional Reinforcement Learning Based on Processing In-Memory](https://doi.org/10.1145/3695875) — ACM Journal on Emerging Technologies in Computing Systems
+- 2024: [Mitigating the Impact of ReRAM I-V Nonlinearity and IR Drop via Fast Offline Network Training](https://doi.org/10.1109/tcad.2024.3459855) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [Neural architecture search for in-memory computing-based deep learning accelerators](https://doi.org/10.1038/s44287-024-00052-7) — Nature Reviews Electrical Engineering
+- 2024: [Passive Wireless Body Joint‐Monitoring Networks with Textile‐Integrated, Strongly Coupled Magnetic Resonators](https://doi.org/10.1002/aelm.202400450) — Advanced Electronic Materials
+- 2024: [Sub-0.3 volt amorphous metal WNx based NEMS switch with 8 trillion cycles](https://doi.org/10.3389/fmats.2023.1337925) — Frontiers in Materials
+- 2024: [Unraveling Sensor Correlations in Multi-Sensor Wearable Devices for Smart Anomaly Detection](https://doi.org/10.1109/dcas61159.2024.10539883) — IEEE Dallas Circuits and Systems Conference (DCAS)
+- 2023: [Amphibious epidermal area networks for uninterrupted wireless data and power transfer](https://doi.org/10.1038/s41467-023-43344-6) — Nature Communications
+- 2023: [CAPTIVE: Constrained Adversarial Perturbations to Thwart IC Reverse Engineering](https://doi.org/10.3390/info14120656) — Information
+- 2023: [DT2CAM: A Decision Tree to Content Addressable Memory Framework](https://doi.org/10.1109/tetc.2023.3261748) — IEEE Transactions on Emerging Topics in Computing
+- 2023: [Efficient noise mitigation technique for quantum computing](https://doi.org/10.1038/s41598-023-30510-5) — Scientific Reports
+- 2023: [FPGA Implementation of Associative Processors](https://doi.org/10.1109/tcsii.2023.3261702) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2023: [Hardware Implementation and Evaluation of an Information Processing Factory](http://dx.doi.org/10.1109/vlsi-soc57769.2023.10321939) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2023: [Information Processing Factory 2.0 - Self-awareness for Autonomous Collaborative Systems](https://doi.org/10.23919/date56975.2023.10137006) — Design, Automation, and Test in Europe
+- 2023: [Laser-Induced Graphene-Based Smart Textiles for Wireless Cross-Body Metrics](https://doi.org/10.1021/acsanm.3c03582) — ACS Applied Nano Materials
+- 2023: [Resistive Neural Hardware Accelerators](https://doi.org/10.1109/jproc.2023.3268092) — Proceedings of the IEEE
+- 2023: [SAFER: Safety Assurances for Emergent Behavior](http://dx.doi.org/10.1109/mdat.2023.3324887) — IEEE Design and Test
+- 2022: [Accurate Prediction of ReRAM Crossbar Performance Under I-V Nonlinearity and IR Drop](https://doi.org/10.1109/iccd56317.2022.00013) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [An Accurate Non-accelerometer-based PPG Motion Artifact Removal Technique using CycleGAN](https://doi.org/10.1145/3563949) — ACM Transactions on Computing for Healthcare
+- 2022: [Breast cancer detection by analyzing the volatile organic compound (VOC) signature in human urine](https://doi.org/10.1038/s41598-022-17795-8) — Scientific Reports
+- 2022: [In-Memory Associative Processors: Tutorial, Potential, and Challenges](https://doi.org/10.1109/tcsii.2022.3170468) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2022: [Mixed-Precision Neural Networks: A Survey](http://arxiv.org/abs/2208.06064) — arXiv (Cornell University)
+- 2022: [Offline Training-Based Mitigation of IR Drop for ReRAM-Based Deep Neural Network Accelerators](https://doi.org/10.1109/tcad.2022.3177002) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [Training-Free Stuck-At Fault Mitigation for ReRAM-Based Deep Learning Accelerators](https://doi.org/10.1109/tcad.2022.3222288) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [CFFNN: Cross Feature Fusion Neural Network for Collaborative Filtering](https://doi.org/10.1109/tkde.2020.3048788) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Cost- and Dataset-free Stuck-at Fault Mitigation for ReRAM-based Deep Learning Accelerators](https://doi.org/10.23919/date51398.2021.9474226) — Design, Automation, and Test in Europe
+- 2021: [Fast and Low-Cost Mitigation of ReRAM Variability for Deep Learning Applications](https://doi.org/10.1109/iccd53106.2021.00051) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2021: [Textile-integrated metamaterials for near-field multibody area networks](https://doi.org/10.1038/s41928-021-00663-0) — Nature Electronics
+- 2020: [A New Storage-Less Hardware Compression Technique for Convolution Neural Networks Using Constant Multiplication.](https://uphf.hal.science/hal-03389472) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2020: [Biometric Identity Based on Intra-Body Communication Channel Characteristics and Machine Learning](https://doi.org/10.3390/s20051421) — Sensors
+- 2020: [Design And Implementation Of A Program Outcome Assessment Process For An Abet Accredited Computer Engineering Program](https://doi.org/10.18260/1-2--1932) — ASEE Annual Conference & Exposition
+- 2020: [Design Exploration of Sensing Techniques in 2T-2R Resistive Ternary CAMs](https://doi.org/10.1109/tcsii.2020.3017477) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2020: [Error-triggered Three-Factor Learning Dynamics for Crossbar Arrays](https://doi.org/10.1109/aicas48895.2020.9073998) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2020: [IR-QNN Framework: An IR Drop-Aware Offline Training of Quantized Crossbar Arrays](https://doi.org/10.1109/access.2020.3044652) — IEEE Access
+- 2020: [Learning to Predict IR Drop with Effective Training for ReRAM-based Neural Network Hardware](https://doi.org/10.1109/dac18072.2020.9218735) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [NEWERTRACK: ML-Based Accurate Tracking of In-Mouth Nutrient Sensors Position Using Spectrum-Wide Information](https://doi.org/10.1109/tcad.2020.3013074) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [On-Chip Error-Triggered Learning of Multi-Layer Memristive Spiking Neural Networks](https://doi.org/10.1109/jetcas.2020.3040248) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2020: [Predicting Failures in Embedded Systems Using Long Short-Term Inference](https://doi.org/10.1109/les.2020.3007361) — IEEE Embedded Systems Letters
+- 2020: [R2AD: Randomization and Reconstructor-based Adversarial Defense on Deep Neural Network](https://doi.org/10.1145/3380446.3430628) — ACM/IEEE Workshop on Machine Learning for CAD (MLCAD)
+- 2020: [Spiking neural networks for inference and learning: a memristor-based design perspective](https://doi.org/10.1016/b978-0-08-102782-0.00019-8) — Elsevier eBooks
+- 2020: [The Self-Aware Information Processing Factory Paradigm for Mixed-Critical Multiprocessing](https://doi.org/10.1109/tetc.2020.3011663) — IEEE Transactions on Emerging Topics in Computing
+- 2019: [Activated Current Sensing Circuit for Resistive Neuromorphic Networks](https://doi.org/10.1109/newcas44328.2019.8961245) — IEEE International New Circuits and Systems Conference (NEWCAS)
+- 2019: [An Ultra-Area-Efficient 1024-Point In-Memory FFT Processor](https://doi.org/10.3390/mi10080509) — Micromachines
+- 2019: [Are CNNs Reliable Enough for Critical Applications? An Exploratory Study](https://doi.org/10.1109/mdat.2019.2952336) — IEEE Design and Test
+- 2019: [Effect of Asymmetric Nonlinearity Dynamics in RRAMs on Spiking Neural Network Performance](https://doi.org/10.1109/ieeeconf44664.2019.9049043) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Efficient Tracing Methodology Using Automata Processor](https://doi.org/10.1145/3358200) — ACM Transactions on Embedded Computing Systems
+- 2019: [Feasibility Study of Plant Health Monitoring](https://doi.org/10.1109/iscas.2019.8702569) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [IBCFAP: Intra-Body Communications Five-Layers Arm Phantom Model](https://doi.org/10.1109/access.2019.2925865) — IEEE Access
+- 2019: [Mask Technique for Fast and Efficient Training of Binary Resistive Crossbar Arrays](https://doi.org/10.1109/tnano.2019.2927493) — IEEE Transactions on Nanotechnology
+- 2019: [Non-Stationary Polar Codes for Resistive Memories](https://doi.org/10.1109/globecom38437.2019.9014026) — Globecom
+- 2019: [On Resistive Memories: One Step Row Readout Technique and Sensing Circuitry](http://arxiv.org/abs/1903.01512) — arXiv (Cornell University)
+- 2019: [Optimizing FIR Filter Mapping on the Morphosys Reconfigurable System](http://arxiv.org/abs/1904.03765) — arXiv (Cornell University)
+- 2019: [RRAM Endurance and Retention: Challenges, Opportunities and Implications on Reliable Design](https://doi.org/10.1109/icecs46596.2019.8964707) — IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+- 2019: [Sensitivity of Galvanic Intra-Body Communication Channel to System Parameters](https://doi.org/10.1007/978-3-030-34833-5_13) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2019: [Supercapacitor discharge under constant resistance, constant current and constant power loads](https://doi.org/10.1016/j.jpowsour.2019.226829) — Journal of Power Sources
+- 2019: [Testing Topology Adaptive Irrigation IoT with Circuits](https://doi.org/10.1109/iscas.2019.8702559) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [The information processing factory](https://doi.org/10.1145/3349567.3357391) — venue unavailable
+- 2018: [A Hybrid Approximate Computing Approach for Associative In-Memory Processors](https://doi.org/10.1109/jetcas.2018.2852701) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2018: [A Two-Dimensional Associative Processor](https://doi.org/10.1109/tvlsi.2018.2827262) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Circuit Inspired Modeling Method for Irrigation](https://doi.org/10.1109/dsd.2018.00064) — Euromicro Conference on Digital System Design (DSD)
+- 2018: [Design methodologies for enabling self-awareness in autonomous systems](https://doi.org/10.23919/date.2018.8342259) — Design, Automation, and Test in Europe
+- 2018: [Extracting the Cole-Cole Model Parameters of Tissue-mimicking Materials](https://doi.org/10.1109/biocas.2018.8584724) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2018: [Hybrid pyramid-DWT-SVD dual data hiding technique for videos ownership protection](https://doi.org/10.1007/s11042-018-6723-9) — Multimedia Tools and Applications
+- 2018: [Independent Component Analysis Using RRAMs](https://doi.org/10.1109/tnano.2018.2880734) — IEEE Transactions on Nanotechnology
+- 2018: [Low-Power Resistive Associative Processor Implementation Through the Multi-Compare](https://doi.org/10.1109/icecs.2018.8617925) — IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+- 2018: [Minimal Disturbed Bits in Writing Resistive Crossbar Memories](https://doi.org/10.1145/3232195.3232207) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2018: [Overcoming Crossbar Nonidealities in Binary Neural Networks Through Learning](https://doi.org/10.1145/3232195.3232226) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2018: [Physical Multi-Layer Phantoms for Intra-Body Communications](https://doi.org/10.1109/access.2018.2849709) — IEEE Access
+- 2018: [Platform-Centric Self-Awareness as a Key Enabler for Controlling Changes in CPS](https://doi.org/10.1109/jproc.2018.2858023) — Proceedings of the IEEE
+- 2018: [Power Performance Tradeoffs Using Adaptive Bit Width Adjustments on Resistive Associative Processors](https://doi.org/10.1109/tcsi.2018.2850885) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2018: [Power optimization techniques for associative processors](https://doi.org/10.1016/j.sysarc.2018.08.006) — Journal of Systems Architecture
+- 2018: [Rapid in-memory matrix multiplication using associative processor](https://doi.org/10.23919/date.2018.8342152) — Design, Automation, and Test in Europe
+- 2017: [3D mesh robust watermarking technique for ownership protection](https://doi.org/10.1109/acssc.2017.8335170) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [Approximate Memristive In-memory Computing](https://doi.org/10.1145/3126526) — ACM Transactions on Embedded Computing Systems
+- 2017: [Design and analysis of 2T-2M Ternary content addressable memories](https://doi.org/10.1109/mwscas.2017.8053201) — Conference proceedings
+- 2017: [Low Latency Approximate Adder for Highly Correlated Input Streams](https://doi.org/10.1109/iccd.2017.26) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2017: [Microarchitecture-Level SoC Design](https://doi.org/10.1007/978-94-017-7267-9_28) — Springer eBooks
+- 2017: [Modeling and Analysis of Passive Switching Crossbar Arrays](https://doi.org/10.1109/tcsi.2017.2714101) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [On one step row readout technique of selector-less resistive arrays](https://doi.org/10.1109/mwscas.2017.8052863) — Conference proceedings
+- 2017: [Reliability Enhancement of Low-Power Sequential Circuits Using Reconfigurable Pulsed Latches](https://doi.org/10.1109/tcsi.2017.2680433) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Work-in-progress: efficient pulsed-latch implementation for multiport register files](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8094842) — venue unavailable
+- 2016: [A System-Level Exploration of Power Delivery Architectures for Near-Threshold Manycores Considering Performance Constraints](https://doi.org/10.1109/isvlsi.2016.65) — IEEE Computer Society Annual Symposium on VLSI
+- 2016: [AS8‐static random access memory (SRAM): asymmetric SRAM architecture for soft error hardening enhancement](https://doi.org/10.1049/iet-cds.2015.0318) — IET Circuits Devices & Systems
+- 2016: [Lattice-based Boolean diagrams](https://doi.org/10.1109/aspdac.2016.7428056) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2016: [Poster Abstract: Unifying Modeling Substrate for Irrigation Cyber-Physical Systems](https://openalex.org/W2401148984) — venue unavailable
+- 2016: [Process variations-aware resistive associative processor design](https://doi.org/10.1109/iccd.2016.7753260) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2016: [Rectangular stable power-aware mobile projection on planar surfaces](https://doi.org/10.1145/3013971.3013989) — venue unavailable
+- 2016: [Resizable Data Composer (RDC) Cache: A Near-Threshold Cache Tolerating Process Variation via Architectural Fault Tolerance](https://openalex.org/W2466287349) — venue unavailable
+- 2016: [Resource Aggregation for Collaborative Video from Multiple Projector enabled Mobile Devices](https://doi.org/10.1145/2993452.2993561) — venue unavailable
+- 2016: [Topaz: Mining High-Level Safety Properties from Logic Simulation Traces](https://doi.org/10.3850/9783981537079_0529) — Design, Automation, and Test in Europe
+- 2016: [Unifying modeling substrate for irrigation cyber-physical systems: poster abstract](https://dl.acm.org/doi/10.5555/2984464.2984495) — venue unavailable

@@ -1,0 +1,282 @@
+# Pierre F. Baldi
+
+276 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adapting vision-language models for neutrino event classification in high-energy physics](https://doi.org/10.1038/s42005-026-02688-3) — Communications Physics
+- 2026: [Charge readout electronics for the DUNE horizontal drift far detector: design and performance in ProtoDUNE-HD](https://doi.org/10.1088/1748-0221/21/08/p08018) — Journal of Instrumentation
+- 2026: [Chronic intermittent hypoxia reshapes circadian metabolic architecture in a model of sleep apnea](https://doi.org/10.1126/sciadv.aeb3756) — Science Advances
+- 2026: [CircadiOmics: bioinformatics platform for circadian rhythms](https://doi.org/10.1093/bioinformatics/btag716) — Bioinformatics
+- 2026: [Circadian reprogramming by timed sodium intake reveals transcriptional pathways of daily salt handling in the colon](https://doi.org/10.1126/sciadv.ady9244) — Science Advances
+- 2026: [Data-Augmented Game Starts for Accelerating Self-Play Exploration in Imperfect Information Games](https://arxiv.org/abs/2605.14379) — arXiv (Cornell University)
+- 2026: [Fast, flexible, and accurate track fitting with machine learning](https://doi.org/10.1016/j.cpc.2026.110203) — Computer Physics Communications
+- 2026: [From Topology to Time: Predicting Circadian Gene Oscillation via Deep Graph Networks](https://doi.org/10.1007/978-3-032-38407-2_16) — Lecture notes in computer science
+- 2026: [Measurement of exclusive π + -argon interactions using ProtoDUNE-SP](https://doi.org/10.1103/nm5s-4cnw) — Physical review. D/Physical review. D.
+- 2026: [Prong Segmentation using Point Set Transformers in Multiple View Neutrino Detectors](https://doi.org/10.2172/3376671) — venue unavailable
+- 2026: [The Liver Clock Tunes Transcriptional Rhythms in Skeletal Muscle to Regulate Mitochondrial Function](https://doi.org/10.1177/07487304251386926) — Journal of Biological Rhythms
+- 2026: [The Pathfinding Benchmark (Extended Abstract)](https://doi.org/10.1609/socs.v19i1.43103) — Proceedings of the International Symposium on Combinatorial Search
+- 2026: [The illusion of interpretability in biologically informed neural networks](https://doi.org/10.64898/2026.05.07.723544) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [The nBAF complex subunit CREST/SS18L1 regulates hippocampal memory processes via tyrosine 397 and histone acetyltransferase CBP](https://doi.org/10.1016/j.celrep.2026.117158) — Cell Reports
+- 2025: [A theory of synaptic neural balance: From local to global order](https://doi.org/10.1016/j.artint.2025.104360) — Artificial Intelligence
+- 2025: [Antenna Near-Field Reconstruction from Far-Field Data Using Convolutional Neural Networks](https://doi.org/10.1109/iceaa65662.2025.11306002) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2025: [Chemically Informed Deep Learning for Interpretable Radical Reaction Prediction](https://doi.org/10.1021/acs.jcim.4c01901) — Journal of Chemical Information and Modeling
+- 2025: [Cilia in the brain display region-dependent oscillations of length and orientation](https://doi.org/10.1371/journal.pbio.3003197) — PLoS Biology
+- 2025: [Domain Knowledge Inclusive Monotonic Neural Network Guides Patient-Specific Induction of General Anesthesia Dosing](https://doi.org/10.1213/xaa.0000000000002034) — A&A Practice
+- 2025: [Evaluating the Intelligence of large language models: A comparative study using verbal and visual IQ tests](https://doi.org/10.1016/j.chbah.2025.100170) — Computers in Human Behavior Artificial Humans
+- 2025: [Full event particle-level unfolding with variable-length latent variational diffusion](https://doi.org/10.21468/scipostphys.18.4.117) — SciPost Physics
+- 2025: [Improving Deep Learning Speed and Performance Through Synaptic Neural Balance](https://doi.org/10.1609/aaai.v39i15.33683) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Joint neutrino oscillation analysis from the T2K and NOvA experiments](https://doi.org/10.1038/s41586-025-09599-3) — Nature
+- 2025: [Maternal circadian rhythms during pregnancy dictate metabolic plasticity in offspring](https://doi.org/10.1016/j.cmet.2024.12.002) — Cell Metabolism
+- 2025: [Mechanism-Aware Deep Learning for Polar Reaction Prediction](https://doi.org/10.1021/jacs.5c16838) — Journal of the American Chemical Society
+- 2025: [Memorization: A Close Look at Books](https://doi.org/10.18653/v1/2025.l2m2-1.13) — venue unavailable
+- 2025: [Monte Carlo method for constructing confidence intervals with unconstrained and constrained nuisance parameters in the NOvA experiment](https://doi.org/10.1088/1748-0221/20/02/t02001) — Journal of Instrumentation
+- 2025: [On the imperative of including 24-h and longitudinal multidimensional physiological phenotyping in rodent models of sleep apnea](https://doi.org/10.1016/j.sleep.2025.01.017) — Sleep Medicine
+- 2025: [Optimization of Antenna Array Configurations Using Deep Learning](https://doi.org/10.1109/ojap.2025.3578887) — IEEE Open Journal of Antennas and Propagation
+- 2025: [Optimization of Sparse Phased Arrays Using Deep Learning](https://doi.org/10.1109/ijcnn64981.2025.11229198) — venue unavailable
+- 2025: [Particle hit clustering and identification using point set transformers in liquid argon time projection chambers](https://doi.org/10.1088/1748-0221/20/07/p07030) — Journal of Instrumentation
+- 2025: [Realizable Continuous-Space Shields for Safe Reinforcement Learning](http://arxiv.org/abs/2410.02038) — arXiv (Cornell University)
+- 2025: [Reconstruction of boosted and resolved multi-Higgs-boson events with symmetry-preserving attention networks](https://doi.org/10.1007/jhep11(2025)119) — Journal of High Energy Physics
+- 2025: [Sparse Phased Array Optimization Using Deep Learning](https://doi.org/10.1109/apwc65665.2025.11190407) — IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications (APWC)
+- 2025: [Spatial and temporal evaluations of the liquid argon purity in ProtoDUNE-SP](https://doi.org/10.1088/1748-0221/20/09/p09008) — Journal of Instrumentation
+- 2025: [Succinate Modulation as a Biochemical Correlate of Metabolic and Neurobehavioral Changes Associated With Intermittent Fasting in Obesity](https://doi.org/10.1111/apha.70143) — Acta Physiologica
+- 2025: [Succinate Modulation as a Novel Mechanism Underlying the Effects of Intermittent Fasting on Brain Function and Metabolism in Diet-Induced Obesity](https://doi.org/10.1101/2025.05.16.654006) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Supernova pointing capabilities of DUNE](https://doi.org/10.1103/physrevd.111.092006) — Physical review. D/Physical review. D.
+- 2025: [Unraveling the molecular magic: AI explains the formation of the most stretchable hydrogel](https://doi.org/10.1039/d5re00389j) — Reaction Chemistry & Engineering
+- 2024: [AttentionStitch: How Attention Solves the Speech Editing Problem](http://arxiv.org/abs/2403.04804) — arXiv (Cornell University)
+- 2024: [Build an international AI ‘telescope’ to curb the power of big tech companies](https://doi.org/10.1038/d41586-024-03436-9) — Nature
+- 2024: [Circadian cilia transcriptome in mouse brain across physiological and pathological states](https://doi.org/10.1186/s13041-024-01143-0) — Molecular Brain
+- 2024: [Clinical Knowledge and Reasoning Abilities of AI Large Language Models in Anesthesiology: A Comparative Study on the American Board of Anesthesiology Examination](https://doi.org/10.1213/ane.0000000000006892) — Anesthesia & Analgesia
+- 2024: [Deep Learning Over-Parameterization: the Shallow Fallacy](https://proceedings.mlr.press/v233/baldi24a/baldi24a.pdf) — venue unavailable
+- 2024: [Doping liquid argon with xenon in ProtoDUNE Single-Phase: effects on scintillation light](https://doi.org/10.1088/1748-0221/19/08/p08005) — Journal of Instrumentation
+- 2024: [Expanding neutrino oscillation parameter measurements in NOvA using a Bayesian approach](https://doi.org/10.1103/physrevd.110.012005) — Physical review. D/Physical review. D.
+- 2024: [Fast multi-geometry calorimeter simulation with conditional self-attention variational autoencoders](http://arxiv.org/abs/2411.05996) — arXiv (Cornell University)
+- 2024: [FastStitch: Speech editing by hitch-hiking a pre-trained FastSpeech2 model](https://proceedings.mlr.press/v233/alexos24a/alexos24a.pdf) — venue unavailable
+- 2024: [First measurement of the total inelastic cross section of positively charged kaons on argon at energies between 5.0 and 7.5 GeV](https://doi.org/10.1103/physrevd.110.092011) — Physical review. D/Physical review. D.
+- 2024: [Make the Pertinent Salient: Task-Relevant Reconstruction for Visual Control with Distractions](http://arxiv.org/abs/2410.09972) — arXiv (Cornell University)
+- 2024: [PMechDB: A Public Database of Elementary Polar Reaction Steps](https://doi.org/10.1021/acs.jcim.3c01810) — Journal of Chemical Information and Modeling
+- 2024: [Performance of a Modular Ton-Scale Pixel-Readout Liquid Argon Time Projection Chamber](https://doi.org/10.3390/instruments8030041) — Instruments
+- 2024: [Precision Polishing of Ablator Capsules via in situ Process Monitoring and Machine Learning–Based Optimization](https://doi.org/10.1080/15361055.2024.2385224) — Fusion Science & Technology
+- 2024: [Reconstruction of unstable heavy particles using deep symmetry-preserving attention networks](https://doi.org/10.1038/s42005-024-01627-4) — Communications Physics
+- 2024: [Search for C P -Violating Neutrino Nonstandard Interactions with the NOvA Experiment](https://doi.org/10.1103/physrevlett.133.201802) — Physical Review Letters
+- 2024: [Selective Perception: Learning Concise State Descriptions for Language Model Actors](https://doi.org/10.18653/v1/2024.naacl-short.29) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Specific exercise patterns generate an epigenetic molecular memory window that drives long-term memory formation and identifies ACVR1C as a bidirectional regulator of memory in mice](https://doi.org/10.1038/s41467-024-47996-w) — Nature Communications
+- 2024: [Unraveling the Molecular Magic: AI Insights on the Formation of Extraordinarily Stretchable Hydrogels](http://arxiv.org/abs/2403.05129) — arXiv (Cornell University)
+- 2023: [AI and Veterinary Medicine: Performance of Large Language Models on the North American Licensing Examination](https://doi.org/10.1109/snams60348.2023.10375414) — International Conference on Social Networks Analysis, Management and Security (SNAMS)
+- 2023: [AI for Interpretable Chemistry: Predicting Radical Mechanistic Pathways via Contrastive Learning](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2311/2311.01118v1.pdf) — venue unavailable
+- 2023: [Brain histone beta-hydroxybutyrylation couples metabolism with gene expression](https://doi.org/10.1007/s00018-022-04673-9) — Cellular and Molecular Life Sciences
+- 2023: [Cell-specific vulnerability to metabolic failure: the crucial role of parvalbumin expressing neurons in creatine transporter deficiency](https://doi.org/10.1186/s40478-023-01533-w) — Acta Neuropathologica Communications
+- 2023: [Clinical Knowledge and Reasoning Abilities of AI Large Language Models in Anesthesiology: A Comparative Study on the ABA Exam](https://doi.org/10.1101/2023.05.10.23289805) — medRxiv
+- 2023: [Clinical Knowledge and Reasoning Abilities of AI Large Language Models in Pharmacy: A Comparative Study on the NAPLEX Exam](https://doi.org/10.1101/2023.06.07.544055) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Clinical Knowledge and Reasoning Abilities of Large Language Models in Pharmacy: A Comparative Study on the NAPLEX Exam](https://doi.org/10.1109/snams60348.2023.10375395) — International Conference on Social Networks Analysis, Management and Security (SNAMS)
+- 2023: [Combining Allograft Adipose and Fascia Matrix as an Off-the-Shelf Scaffold for Adipose Tissue Engineering Stimulates Angiogenic Responses and Activates a Proregenerative Macrophage Profile in a Rodent Model](https://doi.org/10.1097/sap.0000000000003587) — Annals of Plastic Surgery
+- 2023: [Deducing neutron star equation of state from telescope spectra with machine-learning-derived likelihoods](https://doi.org/10.1088/1475-7516/2023/12/022) — Journal of Cosmology and Astroparticle Physics
+- 2023: [Deducing neutron star equation of state parameters directly from telescope spectra with uncertainty-aware machine learning](https://doi.org/10.1088/1475-7516/2023/02/016) — Journal of Cosmology and Astroparticle Physics
+- 2023: [Deducing the EOS of dense neutron star matter with machine learning](https://doi.org/10.1002/asna.20230009) — Astronomische Nachrichten
+- 2023: [Deep Learning Assisted Imaging Methods to Facilitate Access to Ophthalmic Telepathology](https://doi.org/10.1016/j.xops.2023.100450) — Ophthalmology Science
+- 2023: [Deep learning models of the discrete component of the Galactic interstellar γ -ray emission](https://doi.org/10.1103/physrevd.107.063018) — Physical review. D/Physical review. D.
+- 2023: [Deep-learning based event reconstruction for shallow in-ice UHE neutrino detectors](http://dx.doi.org/10.22323/1.424.0019) — International Workshop on Acoustic and Radio EeV Neutrino Detection Activities (ARENA)
+- 2023: [Developing new analysis tools for near surface radio-based neutrino detectors](https://doi.org/10.1088/1475-7516/2023/10/060) — Journal of Cosmology and Astroparticle Physics
+- 2023: [End-To-End Latent Variational Diffusion Models for Inverse Problems in High Energy Physics](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2305/2305.10399v1.pdf) — venue unavailable
+- 2023: [Evaluating the Performance of Large Language Models for Spanish Language in Undergraduate Admissions Exams](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2312/2312.16845v1.pdf) — venue unavailable
+- 2023: [Generalizing to new geometries with Geometry-Aware Autoregressive Models (GAAMs) for fast calorimeter simulation](https://doi.org/10.1088/1748-0221/18/11/p11003) — Journal of Instrumentation
+- 2023: [Impact of cross-section uncertainties on supernova neutrino spectral parameter fitting in the Deep Underground Neutrino Experiment](https://doi.org/10.1103/physrevd.107.112012) — Physical review. D/Physical review. D.
+- 2023: [Improved modeling of the discrete component of the Galactic interstellar γ -ray emission and implications for the Fermi –LAT Galactic Center excess](https://doi.org/10.1103/physrevd.107.123032) — Physical review. D/Physical review. D.
+- 2023: [Interpretable Joint Event-Particle Reconstruction for Neutrino Physics at NOvA with Sparse CNNs and Transformers](http://arxiv.org/abs/2303.06201) — arXiv (Cornell University)
+- 2023: [Language Models can Solve Computer Tasks](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2303/2303.17491v1.pdf) — venue unavailable
+- 2023: [Liver and muscle circadian clocks cooperate to support glucose tolerance in mice](https://doi.org/10.1016/j.celrep.2023.112588) — Cell Reports
+- 2023: [MOVER: Medical Informatics Operating Room Vitals and Events Repository](https://doi.org/10.1101/2023.03.03.23286777) — medRxiv
+- 2023: [Machine Learning-Enhanced Prediction of Surface Smoothness for Inertial Confinement Fusion Target Polishing Using Limited Data](http://arxiv.org/abs/2312.10553) — arXiv (Cornell University)
+- 2023: [Measurement of the double-differential muon-neutrino charged-current inclusive cross section in the NOvA near detector](https://doi.org/10.1103/physrevd.107.052011) — Physical review. D/Physical review. D.
+- 2023: [Measurement of the ν e -Nucleus Charged-Current Double-Differential Cross Section at ⟨ E ν ⟩ = 2.4 GeV Using NOvA](https://doi.org/10.1103/physrevlett.130.051802) — Physical Review Letters
+- 2023: [Measurement of ν μ charged-current inclusive π 0 production in the NOvA near detector](https://doi.org/10.1103/physrevd.107.112008) — Physical review. D/Physical review. D.
+- 2023: [Medical Informatics Operating Room Vitals and Events Repository (MOVER): a public-access operating room database](https://doi.org/10.1093/jamiaopen/ooad084) — JAMIA Open
+- 2023: [Performance of Large Language Models on Pharmacy Exam: A Comparative Assessment Using the NAPLEX](http://dx.doi.org/10.1101/2023.12.06.570434) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [RMechDB: A Public Database of Elementary Radical Reaction Steps](https://doi.org/10.1021/acs.jcim.2c01359) — Journal of Chemical Information and Modeling
+- 2023: [Reanalysis of primate brain circadian transcriptomics reveals connectivity-related oscillations](https://doi.org/10.1016/j.isci.2023.107810) — iScience
+- 2023: [Reconstruction of interactions in the ProtoDUNE-SP detector with Pandora](https://doi.org/10.1140/epjc/s10052-023-11733-2) — The European Physical Journal C
+- 2023: [Selective Perception: Optimizing State Descriptions with Reinforcement Learning for Language Model Actors](http://arxiv.org/abs/2307.11922) — arXiv (Cornell University)
+- 2023: [Spatiotemporal Mapping of Brain Cilia Reveals Region-Specific Oscillation of Length and Orientation](http://dx.doi.org/10.1101/2023.06.28.546950) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [The quarks of attention: Structure and capacity of neural attention building blocks](https://doi.org/10.1016/j.artint.2023.103901) — Artificial Intelligence
+- 2023: [Vitreoretinal Surgical Instrument Tracking in Three Dimensions Using Deep Learning](https://doi.org/10.1167/tvst.12.1.20) — Translational Vision Science & Technology
+- 2022: [An atlas of posttranslational modifications on RNA binding proteins](https://doi.org/10.1093/nar/gkac243) — Nucleic Acids Research
+- 2022: [Atlas of exercise metabolism reveals time-dependent signatures of metabolic homeostasis](https://doi.org/10.1016/j.cmet.2021.12.016) — Cell Metabolism
+- 2022: [CircadiOmics: circadian omic web portal](https://doi.org/10.1093/nar/gkac419) — Nucleic Acids Research
+- 2022: [DUNE Offline Computing Conceptual Design Report](https://doi.org/10.2172/1895403) — venue unavailable
+- 2022: [Deep Learning from Four Vectors](https://doi.org/10.1142/9789811234026_0003) — WORLD SCIENTIFIC eBooks
+- 2022: [Deep learning to enable color vision in the dark](https://doi.org/10.1371/journal.pone.0265185) — PLoS ONE
+- 2022: [Deep-learning-based reconstruction of the neutrino direction and energy for in-ice radio detectors](https://doi.org/10.1016/j.astropartphys.2022.102781) — Astroparticle Physics
+- 2022: [Design, construction and operation of the ProtoDUNE-SP Liquid Argon TPC](https://doi.org/10.1088/1748-0221/17/01/p01005) — Journal of Instrumentation
+- 2022: [Feasible Adversarial Robust Reinforcement Learning for Underspecified Environments](http://arxiv.org/abs/2207.09597) — arXiv (Cornell University)
+- 2022: [Hippocampal ensembles represent sequential relationships among an extended sequence of nonspatial events](https://doi.org/10.1038/s41467-022-28057-6) — Nature Communications
+- 2022: [How to GAN Higher Jet Resolution](https://doi.org/10.21468/scipostphys.13.3.064) — SciPost Physics
+- 2022: [Improved measurement of neutrino oscillation parameters by the NOvA experiment](https://doi.org/10.1103/physrevd.106.032004) — Physical review. D/Physical review. D.
+- 2022: [Low exposure long-baseline neutrino oscillation sensitivity of the DUNE experiment](https://doi.org/10.1103/physrevd.105.072006) — Physical review. D/Physical review. D.
+- 2022: [Permutationless many-jet event reconstruction with symmetry preserving attention networks](https://doi.org/10.1103/physrevd.105.112008) — Physical review. D/Physical review. D.
+- 2022: [Quantum Mechanics and Machine Learning Synergies: Graph Attention Neural Networks to Predict Chemical Reactivity](https://doi.org/10.1021/acs.jcim.1c01400) — Journal of Chemical Information and Modeling
+- 2022: [Real-time reconstruction of high energy, ultrafast laser pulses using deep learning](https://doi.org/10.1038/s41598-022-09041-y) — Scientific Reports
+- 2022: [Resolving extreme jet substructure](https://doi.org/10.1007/jhep08(2022)046) — Journal of High Energy Physics
+- 2022: [Rxn Hypergraph: a Hypergraph Attention Model for Chemical Reaction Representation](http://arxiv.org/abs/2201.01196) — arXiv (Cornell University)
+- 2022: [SPANet: Generalized permutationless set assignment for particle physics using symmetry preserving attention](https://doi.org/10.21468/scipostphys.12.5.178) — SciPost Physics
+- 2022: [SSpro/ACCpro 6: almost perfect prediction of protein secondary structure and relative solvent accessibility using profiles, deep learning and structural similarity](https://doi.org/10.1093/bioinformatics/btac019) — Bioinformatics
+- 2022: [Scintillation light detection in the 6-m drift-length ProtoDUNE Dual Phase liquid argon TPC](https://doi.org/10.1140/epjc/s10052-022-10549-w) — The European Physical Journal C
+- 2022: [Self-Play PSRO: Toward Optimal Populations in Two-Player Zero-Sum Games](http://arxiv.org/abs/2207.06541) — arXiv (Cornell University)
+- 2022: [Separation of track- and shower-like energy deposits in ProtoDUNE-SP using a convolutional neural network](https://doi.org/10.1140/epjc/s10052-022-10791-2) — The European Physical Journal C
+- 2022: [The Quarks of Attention](http://arxiv.org/abs/2202.08371) — arXiv (Cornell University)
+- 2022: [The central clock suffices to drive the majority of circulatory metabolic rhythms](https://doi.org/10.1126/sciadv.abo2896) — Science Advances
+- 2022: [The hidden link between circadian entropy and mental health disorders](https://doi.org/10.1038/s41398-022-02028-3) — Translational Psychiatry
+- 2022: [Triboelectric backgrounds to radio-based polar ultra-high energy neutrino (UHEN) experiments](https://doi.org/10.1016/j.astropartphys.2022.102790) — Astroparticle Physics
+- 2022: [Tryptophan metabolism is a physiological integrator regulating circadian rhythms](https://doi.org/10.1016/j.molmet.2022.101556) — Molecular Metabolism
+- 2022: [Weakly Supervised Polyp Segmentation in Colonoscopy Images Using Deep Neural Networks](https://doi.org/10.3390/jimaging8050121) — Journal of Imaging
+- 2021: [A theory of capacity and sparse neural encoding](https://doi.org/10.1016/j.neunet.2021.05.005) — Neural Networks
+- 2021: [Accurate Identification of the Trabecular Meshwork under Gonioscopic View in Real Time Using Deep Learning](https://doi.org/10.1016/j.ogla.2021.11.003) — Ophthalmology Glaucoma
+- 2021: [Age-Related Neurometabolomic Signature of Mouse Brain](https://doi.org/10.1021/acschemneuro.1c00259) — ACS Chemical Neuroscience
+- 2021: [An end-to-end CNN with attentional mechanism applied to raw EEG in a BCI classification task](https://doi.org/10.1088/1741-2552/ac1ade) — Journal of Neural Engineering
+- 2021: [Assessing the Potential of Deep Learning for Emulating Cloud Superparameterization in Climate Models With Real‐Geography Boundary Conditions](https://escholarship.org/uc/item/8sd8r710) — eScholarship (California Digital Library)
+- 2021: [CFR-DO: A Double Oracle Algorithm for Extensive-Form Games](https://indylab.org/pub/pdf/McAleer2021CFRDO.pdf) — National Conference on Artificial Intelligence
+- 2021: [Call for a Public Open Database of All Chemical Reactions](https://doi.org/10.1021/acs.jcim.1c01140) — Journal of Chemical Information and Modeling
+- 2021: [Cocaine induces paradigm-specific changes to the transcriptome within the ventral tegmental area](https://doi.org/10.1038/s41386-021-01031-4) — Neuropsychopharmacology
+- 2021: [D-REX: Static Detection of Relevant Runtime Exceptions with Location Aware Transformer](https://doi.org/10.1109/scam52516.2021.00032) — IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM)
+- 2021: [Deep Bucket Elimination](https://doi.org/10.24963/ijcai.2021/582) — venue unavailable
+- 2021: [Deep Learning in Science](https://doi.org/10.1017/9781108955652) — Cambridge University Press eBooks
+- 2021: [Deep Learning–Assisted Multiphoton Microscopy to Reduce Light Exposure and Expedite Imaging in Tissues With High and Low Light Sensitivity](https://doi.org/10.1167/tvst.10.12.30) — Translational Vision Science & Technology
+- 2021: [Deep learning reconstruction of the neutrino energy with a shallow Askaryan detector](https://doi.org/10.22323/1.395.1051) — International Cosmic Ray Conference
+- 2021: [Detecting pulmonary Coccidioidomycosis with deep convolutional neural networks](https://doi.org/10.1016/j.mlwa.2021.100040) — Machine Learning with Applications
+- 2021: [Development and validation of an interpretable neural network for prediction of postoperative in-hospital mortality](https://doi.org/10.1038/s41746-020-00377-1) — npj Digital Medicine
+- 2021: [Dynamic Changes of Brain Cilia Transcriptomes across the Human Lifespan](https://doi.org/10.3390/ijms221910387) — International Journal of Molecular Sciences
+- 2021: [Enforcing Analytic Constraints in Neural Networks Emulating Physical Systems](https://doi.org/10.1103/physrevlett.126.098302) — Physical Review Letters
+- 2021: [Extended search for supernovalike neutrinos in NOvA coincident with LIGO/Virgo detections](https://doi.org/10.1103/physrevd.104.063024) — Physical review. D/Physical review. D.
+- 2021: [Improving Social Welfare While Preserving Autonomy via a Pareto Mediator](http://arxiv.org/abs/2106.03927) — arXiv (Cornell University)
+- 2021: [Integration of feeding behavior by the liver circadian clock reveals network dependency of metabolic rhythms](https://doi.org/10.1126/sciadv.abi7828) — Science Advances
+- 2021: [Intergenerational trauma transmission is associated with brain metabotranscriptome remodeling and mitochondrial dysfunction](https://doi.org/10.1038/s42003-021-02255-2) — Communications Biology
+- 2021: [Large‐scale analysis reveals spatiotemporal circadian patterns of cilia transcriptomes in the primate brain](https://doi.org/10.1002/jnr.24919) — Journal of Neuroscience Research
+- 2021: [Learning to identify electrons](https://doi.org/10.1103/physrevd.103.116028) — Physical review. D/Physical review. D.
+- 2021: [Learning to isolate muons](https://doi.org/10.1007/jhep10(2021)200) — Journal of High Energy Physics
+- 2021: [Methyl Cation Affinities of Canonical Organic Functional Groups](https://doi.org/10.1021/acs.joc.0c02327) — The Journal of Organic Chemistry
+- 2021: [Patterns of cilia gene dysregulations in major psychiatric disorders](https://doi.org/10.1016/j.pnpbp.2021.110255) — Progress in Neuro-Psychopharmacology and Biological Psychiatry
+- 2021: [Real-time reconstruction of intense, ultrafast laser pulses using deep learning](http://arxiv.org/abs/2104.08372) — arXiv (Cornell University)
+- 2021: [Reproducible Hyperparameter Optimization](https://doi.org/10.1080/10618600.2021.1950004) — Journal of Computational and Graphical Statistics
+- 2021: [SPLASH: Learnable activation functions for improving accuracy and adversarial robustness](https://doi.org/10.1016/j.neunet.2021.02.023) — Neural Networks
+- 2021: [Safety of Quark/Gluon Jet Classification](http://arxiv.org/abs/2103.09103) — arXiv (Cornell University)
+- 2021: [Search for Active-Sterile Antineutrino Mixing Using Neutral-Current Interactions with the NOvA Experiment](https://doi.org/10.1103/physrevlett.127.201801) — Physical Review Letters
+- 2021: [Search for slow magnetic monopoles with the NOvA detector on the surface](https://doi.org/10.1103/physrevd.103.012007) — Physical review. D/Physical review. D.
+- 2021: [Searching for solar KDAR with DUNE](https://research-information.bris.ac.uk/en/publications/b354d005-cfeb-4b54-82ac-f9b878a09a2a) — Bristol Research (University of Bristol)
+- 2021: [Seasonal variation of multiple-muon cosmic ray air showers observed in the NOvA detector on the surface](https://doi.org/10.1103/physrevd.104.012014) — Physical review. D/Physical review. D.
+- 2021: [Sparse autoregressive models for scalable generation of sparse images in particle physics](https://doi.org/10.1103/physrevd.103.036012) — Physical review. D/Physical review. D.
+- 2021: [TAROGE-M: Radio Observatory on Antarctic High Mountain for Detecting Near-Horizon Ultra-High Energy Air Showers](https://doi.org/10.22323/1.395.1173) — International Cosmic Ray Conference
+- 2021: [Tourbillon: a Physically Plausible Neural Architecture](http://arxiv.org/abs/2107.06424) — arXiv (Cornell University)
+- 2021: [Transcriptome Profiling of Dysregulated GPCRs Reveals Overlapping Patterns across Psychiatric Disorders and Age-Disease Interactions](https://doi.org/10.3390/cells10112967) — Cells
+- 2021: [XDO: A Double Oracle Algorithm for Extensive-Form Games](http://arxiv.org/abs/2103.06426) — arXiv (Cornell University)
+- 2020: [A Fortran-Keras Deep Learning Bridge for Scientific Computing](https://doi.org/10.1155/2020/8888811) — Scientific Programming
+- 2020: [A non-pharmacological therapeutic approach in the gut triggers distal metabolic rewiring capable of ameliorating diet-induced dysfunctions encompassed by metabolic syndrome](https://doi.org/10.1038/s41598-020-69469-y) — Scientific Reports
+- 2020: [Characterizing the Skin and Gut Microbiome of Alopecia Areata Patients](https://doi.org/10.25251/skin.4.1.4) — SKIN The Journal of Cutaneous Medicine
+- 2020: [Classifying shoulder implants in X-ray images using deep learning](https://doi.org/10.1016/j.csbj.2020.04.005) — Computational and Structural Biotechnology Journal
+- 2020: [Cocaine-mediated circadian reprogramming in the striatum through dopamine D2R and PPARγ activation](https://doi.org/10.1038/s41467-020-18200-6) — Nature Communications
+- 2020: [Combining Deep Learning With Optical Coherence Tomography Imaging to Determine Scalp Hair and Follicle Counts](https://doi.org/10.1002/lsm.23324) — Lasers in Surgery and Medicine
+- 2020: [Continuous Representation of Molecules Using Graph Variational Autoencoder](http://arxiv.org/abs/2004.08152) — arXiv (Cornell University)
+- 2020: [Deep Learning Analysis of Vibrational Spectra of Bacterial Lysate for Rapid Antimicrobial Susceptibility Testing](https://doi.org/10.1021/acsnano.0c05693) — ACS Nano
+- 2020: [Deep Semi-Supervised Learning Improves Universal Peptide Identification of Shotgun Proteomics Data](https://doi.org/10.1101/2020.11.12.380881) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [Deep Underground Neutrino Experiment (DUNE), Far Detector Technical Design Report, Volume II: DUNE Physics](https://doi.org/10.2172/1599307) — venue unavailable
+- 2020: [Deep underground neutrino experiment (DUNE) far detector technical design report](https://www.scholars.northwestern.edu/en/publications/deep-underground-neutrino-experiment-dune-far-detector-technical--3) — venue unavailable
+- 2020: [Deep-Learning-Based Kinematic Reconstruction for DUNE](http://arxiv.org/abs/2012.06181) — arXiv (Cornell University)
+- 2020: [Development and validation of a deep neural network model to predict postoperative mortality, acute kidney injury, and reintubation using a single feature set](https://doi.org/10.1038/s41746-020-0248-0) — npj Digital Medicine
+- 2020: [Efficient neutrino oscillation parameter inference using Gaussian processes](https://doi.org/10.1103/physrevd.101.012001) — Physical review. D/Physical review. D.
+- 2020: [FKBP10 Regulates Protein Translation to Sustain Lung Cancer Growth](https://doi.org/10.1016/j.celrep.2020.02.082) — Cell Reports
+- 2020: [Fold recognition by scoring protein maps using the congruence coefficient](https://doi.org/10.1093/bioinformatics/btaa833) — Bioinformatics
+- 2020: [Learning in the machine: To share or not to share?](https://doi.org/10.1016/j.neunet.2020.03.016) — Neural Networks
+- 2020: [Measurement of neutrino-induced neutral-current coherent π0 production in the NOvA near detector](https://doi.org/10.1103/physrevd.102.012004) — Physical review. D/Physical review. D.
+- 2020: [Metabolomic and transcriptomic signatures of prenatal excessive methionine support nature rather than nurture in schizophrenia pathogenesis](https://doi.org/10.1038/s42003-020-01124-8) — Communications Biology
+- 2020: [Methyl Anion Affinities of the Canonical Organic Functional Groups](https://doi.org/10.1021/acs.joc.9b03187) — The Journal of Organic Chemistry
+- 2020: [MiR‐29 coordinates age‐dependent plasticity brakes in the adult visual cortex](https://doi.org/10.15252/embr.202050431) — EMBO Reports
+- 2020: [Neutrino interaction classification with a convolutional neural network in the DUNE far detector](https://doi.org/10.1103/physrevd.102.092003) — Physical review. D/Physical review. D.
+- 2020: [Pipeline PSRO: A Scalable Approach for Finding Approximate Nash Equilibria in Large Games](http://arxiv.org/abs/2006.08555) — arXiv (Cornell University)
+- 2020: [Prospects for beyond the Standard Model physics searches at the Deep Underground Neutrino Experiment](https://eprints.whiterose.ac.uk/165097/8/Abi2021_Article_ProspectsForBeyondTheStandardM.pdf) — White Rose Research Online (University of Leeds, The University of Sheffield, University of York)
+- 2020: [Protein profiles: Biases and protocols](https://doi.org/10.1016/j.csbj.2020.08.015) — Computational and Structural Biotechnology Journal
+- 2020: [Quantity vs. Quality: On Hyperparameter Optimization for Deep Reinforcement Learning](http://arxiv.org/abs/2007.14604) — arXiv (Cornell University)
+- 2020: [Reshaping circadian metabolism in the suprachiasmatic nucleus and prefrontal cortex by nutritional challenge](https://doi.org/10.1073/pnas.2016589117) — Proceedings of the National Academy of Sciences
+- 2020: [S-adenosyl- l -homocysteine hydrolase links methionine metabolism to the circadian clock and chromatin remodeling](https://doi.org/10.1126/sciadv.abc5629) — Science Advances
+- 2020: [Search for multimessenger signals in NOvA coincident with LIGO/Virgo detections](https://doi.org/10.1103/physrevd.101.112006) — Physical review. D/Physical review. D.
+- 2020: [Sherpa: Robust hyperparameter optimization for machine learning](https://doi.org/10.1016/j.softx.2020.100591) — SoftwareX
+- 2020: [Structure, self-assembly, and properties of a truncated reflectin variant](https://doi.org/10.1073/pnas.2009044117) — Proceedings of the National Academy of Sciences
+- 2020: [The circadian dynamics of the hippocampal transcriptome and proteome is altered in experimental temporal lobe epilepsy](https://doi.org/10.1126/sciadv.aat5979) — Science Advances
+- 2020: [Training and Validation of Deep Neural Networks for the Prediction of 90-Day Post-Liver Transplant Mortality Using UNOS Registry Data](https://doi.org/10.1016/j.transproceed.2019.10.019) — Transplantation Proceedings
+- 2020: [Volume I. Introduction to DUNE](https://doi.org/10.1088/1748-0221/15/08/t08008) — Journal of Instrumentation
+- 2020: [Volume III. DUNE far detector technical coordination](https://doi.org/10.1088/1748-0221/15/08/t08009) — Journal of Instrumentation
+- 2020: [Volume IV. The DUNE far detector single-phase technology](https://doi.org/10.1088/1748-0221/15/08/t08010) — Journal of Instrumentation
+- 2019: [An automated machine learning-based model predicts postoperative mortality using readily-extractable preoperative electronic health record data](https://doi.org/10.1016/j.bja.2019.07.030) — British Journal of Anaesthesia
+- 2019: [Bayesian Causality](https://doi.org/10.1080/00031305.2019.1647876) — The American Statistician
+- 2019: [Curiosity-Driven Multi-Criteria Hindsight Experience Replay](http://arxiv.org/abs/1906.03710) — arXiv (Cornell University)
+- 2019: [Defining the Independence of the Liver Circadian Clock](https://doi.org/10.1016/j.cell.2019.04.025) — Cell
+- 2019: [Distinct metabolic adaptation of liver circadian pathways to acute and chronic patterns of alcohol intake](https://doi.org/10.1073/pnas.1911189116) — Proceedings of the National Academy of Sciences
+- 2019: [Efficient Neutrino Oscillation Parameter Inference with Gaussian Process](https://doi.org/10.1609/aaai.v33i01.33019967) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [First measurement of neutrino oscillation parameters using neutrinos and antineutrinos by NOvA](https://doi.org/10.1103/physrevlett.123.151803) — Physical Review Letters
+- 2019: [Functional Conservation of LncRNA JPX Despite Sequence and Structural Divergence](https://doi.org/10.1016/j.jmb.2019.09.002) — Journal of Molecular Biology
+- 2019: [Gap Junction Channels of Innexins and Connexins: Relations and Computational Perspectives](https://doi.org/10.3390/ijms20102476) — International Journal of Molecular Sciences
+- 2019: [Hippocampal ensembles represent sequential relationships among discrete nonspatial events](https://doi.org/10.1101/840199) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Hippocampal gene expression patterns linked to late-life physical activity oppose age and AD-related transcriptional decline](https://doi.org/10.1016/j.neurobiolaging.2019.02.012) — Neurobiology of Aging
+- 2019: [Improved energy reconstruction in NOvA with regression convolutional neural networks](https://doi.org/10.1103/physrevd.99.012011) — Physical review. D/Physical review. D.
+- 2019: [Learning in the Machine: Random Backpropagation and the Deep Learning Channel (Extended Abstract)](https://doi.org/10.24963/ijcai.2019/885) — International Joint Conference on Artificial Intelligence
+- 2019: [Light Entrains Diurnal Changes in Insulin Sensitivity of Skeletal Muscle via Ventromedial Hypothalamic Neurons](https://doi.org/10.1016/j.celrep.2019.04.093) — Cell Reports
+- 2019: [Local features determine Ty3 targeting frequency at RNA polymerase III transcription start sites](https://doi.org/10.1101/gr.240861.118) — Genome Research
+- 2019: [Machine learning of physiological waveforms and electronic health record data to predict, diagnose and treat haemodynamic instability in surgical patients: protocol for a retrospective study](https://doi.org/10.1136/bmjopen-2019-031988) — BMJ Open
+- 2019: [Mitochondrial Akt Signaling Modulated Reprogramming of Somatic Cells](https://doi.org/10.1038/s41598-019-46359-6) — Scientific Reports
+- 2019: [Modeling Dynamic Functional Connectivity with Latent Factor Gaussian Processes](https://pubmed.ncbi.nlm.nih.gov/33041607) — PubMed
+- 2019: [Neural network gradient Hamiltonian Monte Carlo](https://doi.org/10.1007/s00180-018-00861-z) — Computational Statistics
+- 2019: [Observation of seasonal variation of atmospheric multiple-muon events in the NOvA Near Detector](https://doi.org/10.1103/physrevd.99.122004) — Physical review. D/Physical review. D.
+- 2019: [On neuronal capacity*](https://doi.org/10.1088/1742-5468/ab3285) — Journal of Statistical Mechanics Theory and Experiment
+- 2019: [Population-wide analysis of differences in disease progression patterns in men and women](https://doi.org/10.1038/s41467-019-08475-9) — Nature Communications
+- 2019: [Solving the Rubik’s cube with deep reinforcement learning and search](https://doi.org/10.1038/s42256-019-0070-z) — Nature Machine Intelligence
+- 2019: [The DNA modification N6-methyl-2’-deoxyadenosine (m6dA) drives activity-induced gene expression and is required for fear extinction](https://doi.org/10.1038/s41593-019-0339-x) — Nature Neuroscience
+- 2019: [The capacity of feedforward neural networks](https://doi.org/10.1016/j.neunet.2019.04.009) — Neural Networks
+- 2019: [Time of Exercise Specifies the Impact on Muscle Metabolic Pathways and Systemic Energy Homeostasis](https://doi.org/10.1016/j.cmet.2019.03.013) — Cell Metabolism
+- 2019: [Towards Automating Precision Studies of Clone Detectors](https://doi.org/10.1109/icse.2019.00023) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2018: [Atlas of Circadian Metabolism Reveals System-wide Coordination and Communication between Clocks](https://doi.org/10.1016/j.cell.2018.08.042) — Cell
+- 2018: [Deep Learning Localizes and Identifies Polyps in Real Time With 96% Accuracy in Screening Colonoscopy](https://doi.org/10.1053/j.gastro.2018.06.037) — Gastroenterology
+- 2018: [Deep Learning for Drug Discovery and Cancer Research: Automated Analysis of Vascularization Images](https://doi.org/10.1109/tcbb.2018.2841396) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2018: [Deep Learning in Biomedical Data Science](https://doi.org/10.1146/annurev-biodatasci-080917-013343) — Annual Review of Biomedical Data Science
+- 2018: [Deep Learning in the Natural Sciences: Applications to Physics](https://doi.org/10.1007/978-3-319-99492-5_12) — Lecture notes in computer science
+- 2018: [Deep-Learning Convolutional Neural Networks Accurately Classify Genetic Mutations in Gliomas](https://doi.org/10.3174/ajnr.a5667) — American Journal of Neuroradiology
+- 2018: [Development and Validation of a Deep Neural Network Model for Prediction of Postoperative In-hospital Mortality](https://doi.org/10.1097/aln.0000000000002186) — Anesthesiology
+- 2018: [Epigenetic regulation of the circadian gene Per1 contributes to age-related changes in hippocampal memory](https://doi.org/10.1038/s41467-018-05868-0) — Nature Communications
+- 2018: [Epigenetic regulation of the circadian gene Per1 in the hippocampus mediates age-related changes in memory and synaptic plasticity](https://doi.org/10.1101/301135) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2018: [Fasting Imparts a Switch to Alternative Daily Pathways in Liver and Muscle](https://doi.org/10.1016/j.celrep.2018.11.077) — Cell Reports
+- 2018: [From Reinforcement Learning to Deep Reinforcement Learning: An Overview](https://doi.org/10.1007/978-3-319-99492-5_13) — Lecture notes in computer science
+- 2018: [Genome Architecture Mediates Transcriptional Control of Human Myogenic Reprogramming](https://doi.org/10.1016/j.isci.2018.08.002) — iScience
+- 2018: [Highly Accurate Machine Fault Diagnosis Using Deep Transfer Learning](https://doi.org/10.1109/tii.2018.2864759) — IEEE Transactions on Industrial Informatics
+- 2018: [Inner and Outer Recursive Neural Networks for Chemoinformatics Applications](https://doi.org/10.1021/acs.jcim.7b00384) — Journal of Chemical Information and Modeling
+- 2018: [Learning in the machine: Random backpropagation and the deep learning channel](https://doi.org/10.1016/j.artint.2018.03.003) — Artificial Intelligence
+- 2018: [Learning in the machine: Recirculation is random backpropagation](https://doi.org/10.1016/j.neunet.2018.09.006) — Neural Networks
+- 2018: [Longitudinal Monitoring of Biofilm Formation via Robust Surface-Enhanced Raman Scattering Quantification of Pseudomonas aeruginosa-Produced Metabolites](https://doi.org/10.1021/acsami.7b18592) — ACS Applied Materials & Interfaces
+- 2018: [Oreo: detection of clones in the twilight zone](https://doi.org/10.1145/3236024.3236026) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2018: [Solving the Rubik's Cube Without Human Knowledge](http://arxiv.org/abs/1805.07470) — arXiv (Cornell University)
+- 2018: [Solving the Rubik's Cube with Approximate Policy Iteration](https://openreview.net/pdf?id=Hyfn2jCcKm) — International Conference on Learning Representations
+- 2017: [A multi-resolution approach for spinal metastasis detection using deep Siamese neural networks](https://doi.org/10.1016/j.compbiomed.2017.03.024) — Computers in Biology and Medicine
+- 2017: [Adenoma Detection Through Deep Learning: 2017 Presidential Poster Award](https://doi.org/10.14309/00000434-201710001-00247) — The American Journal of Gastroenterology
+- 2017: [ClusterCAD: a computational platform for type I modular polyketide synthase design](https://doi.org/10.1093/nar/gkx893) — Nucleic Acids Research
+- 2017: [Decorrelated jet substructure tagging using adversarial neural networks](https://doi.org/10.1103/physrevd.96.074034) — Physical review. D/Physical review. D.
+- 2017: [Deep learning for chemical reaction prediction](https://doi.org/10.1039/c7me00107j) — Molecular Systems Design & Engineering
+- 2017: [Detecting Cardiovascular Disease from Mammograms With Deep Learning](https://doi.org/10.1109/tmi.2017.2655486) — IEEE Transactions on Medical Imaging
+- 2017: [Distinct Circadian Signatures in Liver and Gut Clocks Revealed by Ketogenic Diet](https://doi.org/10.1016/j.cmet.2017.08.015) — Cell Metabolism
+- 2017: [Efficient antihydrogen detection in antimatter physics by deep learning](https://doi.org/10.1088/2399-6528/aa83fa) — Journal of Physics Communications
+- 2017: [Genome Architecture Leads a Bifurcation in Cell Identity](https://doi.org/10.1101/151555) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [Guidelines for Genome-Scale Analysis of Biological Rhythms](https://doi.org/10.1177/0748730417728663) — Journal of Biological Rhythms
+- 2017: [Learning in the machine: The symmetries of the deep learning channel](https://doi.org/10.1016/j.neunet.2017.08.008) — Neural Networks
+- 2017: [Mir-132/212 is required for maturation of binocular matching of orientation preference and depth perception](https://doi.org/10.1038/ncomms15488) — Nature Communications
+- 2017: [MotifMap-RNA: a genome-wide map of RBP binding sites](https://doi.org/10.1093/bioinformatics/btx087) — Bioinformatics
+- 2017: [Mutation of neuron-specific chromatin remodeling subunit BAF53b: rescue of plasticity and memory by manipulating actin remodeling](https://doi.org/10.1101/lm.044602.116) — Learning & Memory
+- 2017: [SIRT6 Suppresses Cancer Stem-like Capacity in Tumors with PI3K Activation Independently of Its Deacetylase Activity](https://doi.org/10.1016/j.celrep.2017.01.065) — Cell Reports
+- 2017: [Su1642 Automated Polyp Detection Using Deep Learning: Leveling the Field](https://doi.org/10.1016/j.gie.2017.03.871) — Gastrointestinal Endoscopy
+- 2017: [The inner and outer approaches to the design of recursive neural architectures](https://doi.org/10.1007/s10618-017-0531-0) — Data Mining and Knowledge Discovery
+- 2016: [A theory of local learning, the learning channel, and the optimality of backpropagation](https://doi.org/10.1016/j.neunet.2016.07.006) — Neural Networks
+- 2016: [Gut microbiota directs PPARγ‐driven reprogramming of the liver circadian clock by nutritional challenge](https://doi.org/10.15252/embr.201642463) — EMBO Reports
+- 2016: [ISMB 2016 Proceedings](https://doi.org/10.1093/bioinformatics/btw326) — Bioinformatics
+- 2016: [Jet flavor classification in high-energy physics with deep neural networks](https://doi.org/10.1103/physrevd.94.112002) — Physical review. D/Physical review. D.
+- 2016: [Jet substructure classification in high-energy physics with deep neural networks](https://doi.org/10.1103/physrevd.93.094034) — Physical review. D/Physical review. D.
+- 2016: [Lung Adenocarcinoma Distally Rewires Hepatic Circadian Homeostasis](https://doi.org/10.1016/j.cell.2016.04.039) — Cell
+- 2016: [Metabolic changes associated with methionine stress sensitivity in MDA-MB-468 breast cancer cells](https://doi.org/10.1186/s40170-016-0148-6) — Cancer & Metabolism
+- 2016: [Revealing Fundamental Physics from the Daya Bay Neutrino Experiment Using Deep Neural Networks](https://doi.org/10.1109/icmla.2016.0160) — IEEE International Conference on Machine Learning and Applications (ICMLA)
+- 2016: [Sequence Assembly of Yarrowia lipolytica Strain W29/CLIB89 Shows Transposable Element Diversity](https://doi.org/10.1371/journal.pone.0162363) — PLoS ONE
+- 2016: [Synergies Between Quantum Mechanics and Machine Learning in Reaction Prediction](https://doi.org/10.1021/acs.jcim.6b00351) — Journal of Chemical Information and Modeling
+- 2016: [The accumulation of N6-methyl-2’-deoxyadenosine in DNA drives activity-induced gene expression and is required for the extinction of conditioned fear](https://doi.org/10.1101/059972) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2016: [VIRALpro: a tool to identify viral capsid and tail sequences](https://doi.org/10.1093/bioinformatics/btv727) — Bioinformatics
+- 2016: [What time is it? Deep learning approaches for circadian rhythms](https://doi.org/10.1093/bioinformatics/btw243) — Bioinformatics

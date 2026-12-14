@@ -1,0 +1,308 @@
+# HE Bingsheng
+
+302 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: ['They've Stolen My GPL-Licensed Model!': Toward Standardized and Transparent Model Licensing](https://doi.org/10.1145/3774904.3792968) — ACM Web Conference (WWW)
+- 2026: [ABFlow: Alert Bursting Flow Query in Streaming Temporal Flow Networks](https://doi.org/10.1145/3786619) — Proceedings of the ACM on Management of Data
+- 2026: [ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference](https://arxiv.org/abs/2610.08444) — arXiv (Cornell University)
+- 2026: [Approaching Shannon Bound with Lossless LLM Weight Compression](https://doi.org/10.1109/isca66397.2026.00024) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [Arena: Efficiently Training Large Models via Dynamic Scheduling and Adaptive Parallelism Co-Design](https://doi.org/10.1145/3767295.3803571) — European Conference on Computer Systems
+- 2026: [Articulate Intuition or Genuine Analysis? Benchmarking Epistemic Reliability in LLM-as-a-Judge Peer Reviews](https://arxiv.org/abs/2607.10511) — arXiv (Cornell University)
+- 2026: [Automating Database-Native Function Code Synthesis with LLMs](https://doi.org/10.1145/3802018) — Proceedings of the ACM on Management of Data
+- 2026: [Bat: Efficient Generative Recommender Serving with Bipartite Attention](https://doi.org/10.1145/3779212.3790131) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2026: [CEDAR: Compressed-Object Parallel Retrieval for Scalable AI Systems](https://doi.org/10.1145/3816891.3834853) — Proceedings - International Workshops on Parallel Processing
+- 2026: [ComStar: Compression-Aware Stream Query for Heterogeneous Hybrid Architecture](https://doi.org/10.1109/tpds.2026.3662253) — IEEE Transactions on Parallel and Distributed Systems
+- 2026: [CrossAlpha: An Annual-Report Benchmark for Cross-Market Factor Research (with LLM Agents)](https://arxiv.org/abs/2605.29286) — arXiv (Cornell University)
+- 2026: [DBCooker : A Database Kernel-Specialized Coding Agent Harness](https://doi.org/10.14778/3827998.3828136) — Proceedings of the VLDB Endowment
+- 2026: [DGP: A Dual-Granularity Prompting Framework for Fraud Detection with Graph-Enhanced LLMs](https://doi.org/10.1609/aaai.v40i18.38541) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Dissecting How Die Scaling Breaks GPU Fine-grained Scheduling](https://arxiv.org/abs/2609.24270) — arXiv (Cornell University)
+- 2026: [Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation](https://doi.org/10.18653/v1/2026.findings-acl.13) — venue unavailable
+- 2026: [ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving](https://arxiv.org/abs/2610.08373) — arXiv (Cornell University)
+- 2026: [Echoless Label-Based Pre-computation for Memory-Efficient Heterogeneous Graph Learning](https://doi.org/10.1609/aaai.v40i17.38507) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Efficient Densest Flow Queries in Transaction Flow Networks](https://doi.org/10.1109/tkde.2026.3669778) — IEEE Transactions on Knowledge and Data Engineering
+- 2026: [EmoTrack: Clinical-Semantic Modeling for Text-Based Depression Severity Estimation](https://arxiv.org/abs/2605.22286) — arXiv (Cornell University)
+- 2026: [FWeb3: A Practical Incentive-Aware Federated Learning Framework](http://arxiv.org/abs/2603.00666) — arXiv (Cornell University)
+- 2026: [FaaSBoard: Efficient Graph Processing with a Disaggregated Architecture on Serverless Services](https://doi.org/10.1145/3802054) — Proceedings of the ACM on Management of Data
+- 2026: [FeatInsight: An Online ML Feature Management System on 4Paradigm Sage-Studio Platform](https://doi.org/10.1145/3788853.3801616) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2026: [Flare: Anomaly Diagnostics for Divergent LLM Training in GPU Clusters of Thousand-Plus Scale](http://arxiv.org/abs/2502.05413) — arXiv (Cornell University)
+- 2026: [From Prompts to Trees: Effective LLM-Guided Tree Generation for Few-Shot Tabular Classification](https://arxiv.org/abs/2610.10227) — arXiv (Cornell University)
+- 2026: [Geometric Partition for Billion-Scale Approximate Nearest Neighbor Search](https://doi.org/10.1109/tkde.2026.3667997) — IEEE Transactions on Knowledge and Data Engineering
+- 2026: [Hardware-accelerated Aggregation: Unification and Specialization](https://arxiv.org/abs/2606.10030) — arXiv (Cornell University)
+- 2026: [Incremental GNN Embedding Computation on Streaming Graphs](https://doi.org/10.1109/icde65706.2026.00176) — Proceedings - International Conference on Data Engineering
+- 2026: [InfiniLoRA: Disaggregated Multi-LoRA Serving for Large Language Models](https://doi.org/10.1145/3816891.3834848) — Proceedings - International Workshops on Parallel Processing
+- 2026: [Is Agentic AI Ready for Real-World Hardware Engineering? A Deep Dive with Phoenix-bench](https://arxiv.org/abs/2605.15226) — arXiv (Cornell University)
+- 2026: [LongCounsel-8: A Benchmark Suite for Longitudinal Depression Tracking from Multi-Session Counseling Dialogues](https://arxiv.org/abs/2609.03507) — arXiv (Cornell University)
+- 2026: [MGI: A Communication Framework for Data Processing in Massive GPU Infrastructures](https://doi.org/10.14778/3819518.3819549) — Proceedings of the VLDB Endowment
+- 2026: [MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion benchmark](http://arxiv.org/abs/2601.03708) — arXiv (Cornell University)
+- 2026: [MemForest: An Efficient Agent Memory System with Hierarchical Temporal Indexing](https://arxiv.org/abs/2605.23986) — arXiv (Cornell University)
+- 2026: [NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification](https://doi.org/10.1609/aaai.v40i17.38506) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [ORDER: Optimal Routing with Path Indexing in Exchange Graph \[Data-Intensive & Data Science Application\]](https://doi.org/10.1145/3802097) — Proceedings of the ACM on Management of Data
+- 2026: [PaperDebugger: A Plugin-Based Multi-Agent System for In-Editor Academic Writing, Review, and Editing](https://doi.org/10.1145/3774905.3793122) — ACM Web Conference (WWW)
+- 2026: [ParetoES: Hardware-Accelerated Sparse Embedding Similarity via Pareto-Optimal Pruning](https://doi.org/10.1109/isca66397.2026.00131) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [Qute: Towards Quantum-Native Database](http://arxiv.org/abs/2602.14699) — arXiv (Cornell University)
+- 2026: [Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation](https://arxiv.org/abs/2605.13501) — arXiv (Cornell University)
+- 2026: [RidgeWalker: Perfectly Pipelined Graph Random Walks on FPGAs](https://doi.org/10.1109/hpca68181.2026.11408601) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2026: [Robust Multimodal Recommendation via Graph Retrieval-Enhanced Modality Completion](https://doi.org/10.1145/3805712.3809607) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2026: [StreamFP: Fingerprint-guided Data Selection for Efficient Stream Learning](https://doi.org/10.1145/3774904.3792584) — ACM Web Conference (WWW)
+- 2026: [TRADER: Real-time Arbitrage Detection via Negative Cycles on Dynamic Graphs](https://doi.org/10.1109/icde65706.2026.00141) — Proceedings - International Conference on Data Engineering
+- 2026: [Towards High-Goodput LLM Serving with Prefill-decode Multiplexing](https://doi.org/10.1145/3779212.3790236) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2026: [Trading Strategy Optimization via Textual Gradient](https://arxiv.org/abs/2610.03128) — arXiv (Cornell University)
+- 2026: [WikiDBGraph: A Data Management Benchmark Suite for Collaborative Learning Over Database Silos](https://doi.org/10.1109/icde65706.2026.00178) — Proceedings - International Conference on Data Engineering
+- 2026: [XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration](https://doi.org/10.18653/v1/2026.acl-long.47) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA](https://doi.org/10.1109/isca66397.2026.00177) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2025: [A Survey of Imbalanced Learning on Graphs: Problems, Techniques, and Future Directions](https://doi.org/10.1109/tkde.2025.3549299) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [A comprehensive taxonomy of prompt engineering techniques for large language models](https://doi.org/10.1007/s11704-025-50058-z) — Frontiers of Computer Science
+- 2025: [AccelES: Accelerating Top-K SpMV for Embedding Similarity via Low-bit Pruning](https://doi.org/10.1109/hpca61900.2025.00077) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2025: [Accelerating D-Core Maintenance over Dynamic Directed Graphs](https://doi.org/10.1109/icde65448.2025.00058) — Proceedings - International Conference on Data Engineering
+- 2025: [Aggregate to Adapt: Node-Centric Aggregation for Multi-Source-Free Graph Domain Adaptation](https://doi.org/10.1145/3696410.3714605) — venue unavailable
+- 2025: [An Efficient Memoization Engine for Concurrent Graph Query Processing](https://doi.org/10.1109/icde65448.2025.00081) — Proceedings - International Conference on Data Engineering
+- 2025: [BLITZ: A Flexible and Efficient Graph Mining System](https://doi.org/10.1109/tkde.2025.3624574) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts](https://arxiv.org/abs/2508.06361) — arXiv (Cornell University)
+- 2025: [Blurred Encoding for Trajectory Representation Learning](https://doi.org/10.1145/3711896.3736861) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Breaking the Edge: Enabling Efficient Neural Network Inference on Integrated Edge Devices](https://doi.org/10.1109/tcc.2025.3559346) — IEEE Transactions on Cloud Computing
+- 2025: [Bursting Flow Query on Large Temporal Flow Networks](https://doi.org/10.1145/3709737) — Proceedings of the ACM on Management of Data
+- 2025: [Clementi: Efficient Load Balancing and Communication Overlap for Multi-FPGA Graph Processing](https://doi.org/10.1145/3725275) — Proceedings of the ACM on Management of Data
+- 2025: [Community Detection in Heterogeneous Information Networks Without Materialization](https://doi.org/10.1145/3725276) — Proceedings of the ACM on Management of Data
+- 2025: [Configurable DSP-Based CAM Architecture for Data-Intensive Applications on FPGAs](https://doi.org/10.1109/dac63849.2025.11132888) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [Dupin: A Parallel Framework for Densest Subgraph Discovery in Fraud Detection on Massive Graphs](https://doi.org/10.1145/3725287) — Proceedings of the ACM on Management of Data
+- 2025: [Efficient Graph Data Access for Out-of-Memory GPU Streaming Graph Processing](https://doi.org/10.14778/3749646.3749659) — Proceedings of the VLDB Endowment
+- 2025: [Efficient KV Cache Spillover Management on Memory-Constrained GPU for LLM Inference](https://doi.org/10.1109/tpds.2025.3626974) — IEEE Transactions on Parallel and Distributed Systems
+- 2025: [Evaluating Small Language Models for News Summarization: Implications and Factors Influencing Performance](https://doi.org/10.18653/v1/2025.naacl-long.253) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Feather-SQL: A Lightweight NL2SQL Framework with Dual-Model Collaboration Paradigm for Small Language Models](https://doi.org/10.18653/v1/2025.findings-ijcnlp.130) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2025: [Federated Data-Efficient Instruction Tuning for Large Language Models](https://doi.org/10.18653/v1/2025.findings-acl.803) — venue unavailable
+- 2025: [Helios: Efficient Distributed Dynamic Graph Sampling for Online GNN Inference](https://doi.org/10.1145/3710848.3710854) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2025: [HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management](https://doi.org/10.1145/3725843.3756124) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2025: [LLM DNA: Tracing Model Evolution via Functional Representations](https://arxiv.org/abs/2509.24496) — arXiv (Cornell University)
+- 2025: [LLM-based Human Simulations Have Not Yet Been Reliable](https://arxiv.org/abs/2501.08579) — arXiv (Cornell University)
+- 2025: [LogQuant: Log-Distributed 2-Bit Quantization of KV Cache with Superior Accuracy Preservation](https://arxiv.org/abs/2503.19950) — arXiv (Cornell University)
+- 2025: [ML-Asset Management: Curation, Discovery, and Utilization](https://doi.org/10.14778/3750601.3750701) — Proceedings of the VLDB Endowment
+- 2025: [Modality-Independent Graph Neural Networks with Global Transformers for Multimodal Recommendation](https://doi.org/10.1609/aaai.v39i11.33283) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Model-based Large Language Model Customization as Service](https://doi.org/10.18653/v1/2025.emnlp-main.248) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Multi-Label Node Classification with Label Influence Propagation](https://arxiv.org/abs/2607.00671) — arXiv (Cornell University)
+- 2025: [N ode I mport : Imbalanced Node Classification with Node Importance Assessment](https://doi.org/10.1145/3690624.3709215) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [OHMiner: An Overlap-centric System for Efficient Hypergraph Pattern Mining](https://doi.org/10.1145/3689031.3717474) — venue unavailable
+- 2025: [OpenMLDB: A Real-Time Relational Data Feature Computation System for Online ML](https://doi.org/10.1145/3722212.3724446) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2025: [QoS Awareness and Improved Throughput of Point Cloud Services With Dynamic Workloads](https://doi.org/10.1109/tc.2025.3648132) — IEEE Transactions on Computers
+- 2025: [RICH: Real-Time Identification of Negative Cycles for High-Efficiency Arbitrage](https://doi.org/10.14778/3749646.3749678) — Proceedings of the VLDB Endowment
+- 2025: [Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion](https://arxiv.org/abs/2509.21054) — arXiv (Cornell University)
+- 2025: [Revisiting the Design of In-Memory Dynamic Graph Storage](https://doi.org/10.1145/3709720) — Proceedings of the ACM on Management of Data
+- 2025: [SSD: Self-Supervised Distillation for Heterophilic Graph Representation Learning](https://doi.org/10.1109/tkde.2025.3621758) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [ScalaGBM: Memory Efficient GBDT Training for High-Dimensional Data on GPU](https://doi.org/10.1145/3690624.3709271) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Scalable and Load-Balanced Full-Graph GNN Training on Multiple GPUs](https://doi.org/10.1109/tkde.2025.3558641) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [TempGraph: An Efficient Chain-driven Temporal Graph Computing Framework on the GPU](https://doi.org/10.1145/3676642.3736116) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [Towards Unsupervised Open-Set Graph Domain Adaptation via Dual Reprogramming](https://doi.org/10.52202/085713-1776) — neural information processing systems
+- 2025: [Vertical Federated Learning in Practice: The Good, the Bad, and the Ugly](http://arxiv.org/abs/2502.08160) — arXiv (Cornell University)
+- 2025: [Vista: Vector Indexing and Search for Large-Scale Imbalanced Datasets](https://doi.org/10.1109/icde65448.2025.00047) — Proceedings - International Conference on Data Engineering
+- 2024: [A Reflective LLM-based Agent to Guide Zero-shot Cryptocurrency Trading](http://arxiv.org/pdf/2407.09546) — RePEc: Research Papers in Economics
+- 2024: [A Survey on Concurrent Processing of Graph Analytical Queries: Systems and Algorithms](http://dx.doi.org/10.1109/tkde.2024.3393936) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [AI-powered Fraud Detection in Decentralized Finance: A Project Life Cycle Perspective](https://doi.org/10.1145/3705296) — ACM Computing Surveys
+- 2024: [BuffGraph: Enhancing Class-Imbalanced Node Classification via Buffer Nodes](http://arxiv.org/abs/2402.13114) — arXiv (Cornell University)
+- 2024: [Collaborate to Adapt: Source-Free Graph Domain Adaptation via Bi-directional Adaptation](https://doi.org/10.1145/3589334.3645507) — ACM Web Conference (WWW)
+- 2024: [CryptoTrade: A Reflective LLM-based Agent to Guide Zero-shot Cryptocurrency Trading](https://doi.org/10.18653/v1/2024.emnlp-main.63) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [EX-Graph: A Pioneering Dataset Bridging Ethereum and X](http://arxiv.org/abs/2310.01015) — arXiv (Cornell University)
+- 2024: [Effective and Efficient Federated Tree Learning on Hybrid Data](http://arxiv.org/abs/2310.11865) — arXiv (Cornell University)
+- 2024: [Efficient Heterogeneous Graph Learning via Random Projection](https://doi.org/10.1109/tkde.2024.3434956) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Enabling Adaptive Sampling for Intra-Window Join: Simultaneously Optimizing Quantity and Quality](https://doi.org/10.1145/3677134) — Proceedings of the ACM on Management of Data
+- 2024: [Exploiting Label Skews in Federated Learning with Model Concatenation](https://doi.org/10.1609/aaai.v38i10.29063) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Exploring LLM Cryptocurrency Trading Through Fact-Subjectivity Aware Reasoning](http://arxiv.org/abs/2410.12464) — arXiv (Cornell University)
+- 2024: [FaaSGraph: Enabling Scalable, Efficient, and Cost-Effective Graph Processing with Serverless Computing](https://doi.org/10.1145/3620665.3640361) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2024: [FlowWalker: A Memory-Efficient and High-Performance GPU-Based Dynamic Graph Random Walk Framework](https://doi.org/10.14778/3659437.3659438) — Proceedings of the VLDB Endowment
+- 2024: [GPU-based butterfly counting](https://doi.org/10.1007/s00778-024-00861-0) — The VLDB Journal
+- 2024: [LLM-PBE: Assessing Data Privacy in Large Language Models](https://doi.org/10.14778/3681954.3681994) — Proceedings of the VLDB Endowment
+- 2024: [ModelGo: A Practical Tool for Machine Learning License Analysis](https://doi.org/10.1145/3589334.3645520) — ACM Web Conference (WWW)
+- 2024: [OEBench: Investigating Open Environment Challenges in Real-World Relational Data Streams](http://dx.doi.org/10.14778/3648160.3648170) — Proceedings of the VLDB Endowment
+- 2024: [OFL-W3: A One-Shot Federated Learning System on Web 3.0](https://doi.org/10.14778/3685800.3685900) — Proceedings of the VLDB Endowment
+- 2024: [Optimizing the Number of Clusters for Billion-Scale Quantization-Based Nearest Neighbor Search](https://doi.org/10.1109/tkde.2024.3408815) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Partitioning Message Passing for Graph Fraud Detection](http://arxiv.org/abs/2412.00020) — arXiv (Cornell University)
+- 2024: [Practical Hybrid Gradient Compression for Federated Learning Systems](https://doi.org/10.24963/ijcai.2024/458) — venue unavailable
+- 2024: [RAHP: A Redundancy-aware Accelerator for High-performance Hypergraph Neural Network](https://doi.org/10.1109/micro61859.2024.00094) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [RUSH: Real-Time Burst Subgraph Detection in Dynamic Graphs](https://doi.org/10.14778/3681954.3682028) — Proceedings of the VLDB Endowment
+- 2024: [Spade+: A Generic Real-Time Fraud Detection Framework on Dynamic Graphs](https://doi.org/10.1109/tkde.2024.3394155) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Spade: A Real-Time Fraud Detection Framework](https://doi.org/10.14778/3685800.3685848) — Proceedings of the VLDB Endowment
+- 2024: [StreamFP: Learnable Fingerprint-guided Data Selection for Efficient Stream Learning](http://arxiv.org/abs/2406.07590) — arXiv (Cornell University)
+- 2024: [VertiBench: Advancing Feature Distribution Diversity in Vertical Federated Learning Benchmarks](http://arxiv.org/abs/2307.02040) — arXiv (Cornell University)
+- 2024: [uBlade: Efficient Batch Processing for Uncertainty Graph Queries](https://doi.org/10.1145/3654982) — Proceedings of the ACM on Management of Data
+- 2023: [A Design Space Exploration and Evaluation for Main-Memory Hash Joins in Storage Class Memory](https://doi.org/10.14778/3583140.3583144) — Proceedings of the VLDB Endowment
+- 2023: [A High-Performance Index for Real-Time Matrix Retrieval (Extended Abstract)](http://dx.doi.org/10.1109/icde55515.2023.00305) — Proceedings - International Conference on Data Engineering
+- 2023: [A Survey on Spark Ecosystem: Big Data Processing Infrastructure, Machine Learning, and Applications (Extended abstract)](https://doi.org/10.1109/icde55515.2023.00316) — Proceedings - International Conference on Data Engineering
+- 2023: [BERT4ETH: A Pre-trained Transformer for Ethereum Fraud Detection](https://doi.org/10.1145/3543507.3583345) — ACM Web Conference (WWW)
+- 2023: [Communication-Efficient Generalized Neuron Matching for Federated Learning](https://doi.org/10.1145/3605573.3605726) — Proceedings of the International Conference on Parallel Processing
+- 2023: [DeltaBoost: Gradient Boosting Decision Trees with Efficient Machine Unlearning](https://doi.org/10.1145/3589313) — Proceedings of the ACM on Management of Data
+- 2023: [EdgeNN: Efficient Neural Network Inference for CPU-GPU Integrated Edge Devices](https://doi.org/10.1109/icde55515.2023.00096) — Proceedings - International Conference on Data Engineering
+- 2023: [FEBench: A Benchmark for Real-Time Relational Data Feature Extraction](https://doi.org/10.14778/3611540.3611550) — Proceedings of the VLDB Endowment
+- 2023: [FusionAI: Decentralized Training and Deploying LLMs with Massive Consumer-Level GPUs](http://arxiv.org/abs/2309.01172) — arXiv (Cornell University)
+- 2023: [GraphTune: An Efficient Dependency-Aware Substrate to Alleviate Irregularity in Concurrent Graph Processing](https://doi.org/10.1145/3600091) — ACM Transactions on Architecture and Code Optimization
+- 2023: [HongTu: Scalable Full-Graph GNN Training on Multiple GPUs](https://doi.org/10.1145/3626733) — Proceedings of the ACM on Management of Data
+- 2023: [Introduction to distributed and parallel processing of big spatiotemporal data](https://doi.org/10.1016/j.future.2023.09.026) — Future Generation Computer Systems
+- 2023: [Large-Scale Graph Label Propagation on GPUs](https://doi.org/10.1109/tkde.2023.3336329) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Leveraging Data Density and Sparsity for Efficient SVM Training on GPUs](https://doi.org/10.1109/icdm58522.2023.00079) — Proceedings
+- 2023: [LightRW: FPGA Accelerated Graph Dynamic Random Walks](https://doi.org/10.1145/3588944) — Proceedings of the ACM on Management of Data
+- 2023: [NIOT: A Novel Inference Optimization of Transformers on Modern CPUs](https://doi.org/10.1109/tpds.2023.3269530) — IEEE Transactions on Parallel and Distributed Systems
+- 2023: [OpenEmbedding: A Distributed Parameter Server for Deep Learning Recommendation Models using Persistent Memory](https://doi.org/10.1109/icde55515.2023.00228) — Proceedings - International Conference on Data Engineering
+- 2023: [Parallel Colorful h -Star Core Maintenance in Dynamic Graphs](https://doi.org/10.14778/3603581.3603593) — Proceedings of the VLDB Endowment
+- 2023: [RACE: An Efficient Redundancy-aware Accelerator for Dynamic Graph Neural Network](https://doi.org/10.1145/3617685) — ACM Transactions on Architecture and Code Optimization
+- 2023: [Real Time Index and Search Across Large Quantities of GNN Experts for Low Latency Online Learning](https://doi.org/10.1145/3580305.3599893) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Sequence-Based Target Coin Prediction for Cryptocurrency Pump-and-Dump](https://doi.org/10.1145/3588686) — Proceedings of the ACM on Management of Data
+- 2022: [A Simulation Platform for Multi-tenant Machine Learning Services on Thousands of GPUs](http://arxiv.org/abs/2201.03175) — arXiv (Cornell University)
+- 2022: [A System for Time Series Feature Extraction in Federated Learning](https://doi.org/10.1145/3511808.3557176) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [Adaptive Partitioning for Large-Scale Graph Analytics in Geo-Distributed Data Centers](https://doi.org/10.1109/icde53745.2022.00256) — Proceedings - International Conference on Data Engineering
+- 2022: [An In-Depth Study of Continuous Subgraph Matching (Complete Version)](http://arxiv.org/abs/2203.06913) — arXiv (Cornell University)
+- 2022: [An in-depth study of continuous subgraph matching](https://doi.org/10.14778/3523210.3523218) — Proceedings of the VLDB Endowment
+- 2022: [Dynamic Graph Segmentation for Deep Graph Neural Networks](https://doi.org/10.1145/3534678.3539111) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Efficient load-balanced butterfly counting on GPU](https://doi.org/10.14778/3551793.3551806) — Proceedings of the VLDB Endowment
+- 2022: [Federated Learning on Non-IID Data Silos: An Experimental Study](https://doi.org/10.1109/icde53745.2022.00077) — Proceedings - International Conference on Data Engineering
+- 2022: [HARL: Hierarchical Adaptive Reinforcement Learning Based Auto Scheduler for Neural Networks](https://doi.org/10.1145/3545008.3545020) — Proceedings of the International Conference on Parallel Processing
+- 2022: [Hardware-software co-exploration with racetrack memory based in-memory computing for CNN inference in embedded systems](https://doi.org/10.1016/j.sysarc.2022.102507) — Journal of Systems Architecture
+- 2022: [Leveraging Code Snippets to Detect Variations in the Performance of HPC Systems](https://doi.org/10.1109/tpds.2022.3158742) — IEEE Transactions on Parallel and Distributed Systems
+- 2022: [Payment behavior prediction on shared parking lots with TR-GCN](https://doi.org/10.1007/s00778-021-00722-0) — The VLDB Journal
+- 2022: [Practical Vertical Federated Learning With Unsupervised Representation Learning](https://doi.org/10.1109/tbdata.2022.3180117) — IEEE Transactions on Big Data
+- 2022: [RapidFlow](https://doi.org/10.14778/3551793.3551803) — Proceedings of the VLDB Endowment
+- 2022: [ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines](https://doi.org/10.1109/micro56248.2022.00092) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [Spade](https://doi.org/10.14778/3570690.3570696) — Proceedings of the VLDB Endowment
+- 2022: [Spade: A Real-Time Fraud Detection Framework on Evolving Graphs (Complete Version)](http://arxiv.org/abs/2211.06977) — arXiv (Cornell University)
+- 2022: [TDGraph](https://doi.org/10.1145/3470496.3527409) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2022: [The OARF Benchmark Suite: Characterization and Implications for Federated Learning Systems](https://doi.org/10.1145/3510540) — ACM Transactions on Intelligent Systems and Technology
+- 2022: [The Serverless Computing Survey: A Technical Primer for Design Architecture](https://doi.org/10.1145/3508360) — ACM Computing Surveys
+- 2022: [ThunderGP: Resource-Efficient Graph Processing Framework on FPGAs with HLS](https://doi.org/10.1145/3517141) — ACM Transactions on Reconfigurable Technology and Systems
+- 2021: [A Structure-Aware Storage Optimization for Out-of-Core Concurrent Graph Processing](https://doi.org/10.1109/tc.2021.3098976) — IEEE Transactions on Computers
+- 2021: [A Survey on Federated Learning Systems: Vision, Hype and Reality for Data Privacy and Protection](https://doi.org/10.1109/tkde.2021.3124599) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Cache-Efficient Fork-Processing Patterns on Large Graphs](https://doi.org/10.1145/3448016.3457253) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Challenges and Opportunities of Building Fast GBDT Systems](https://doi.org/10.24963/ijcai.2021/632) — venue unavailable
+- 2021: [DBL: Efficient Reachability Queries on Dynamic Graphs](https://doi.org/10.1007/978-3-030-73197-7_52) — Lecture notes in computer science
+- 2021: [DBL: Efficient Reachability Queries on Dynamic Graphs (Complete Version)](http://arxiv.org/abs/2101.09441) — arXiv (Cornell University)
+- 2021: [DepGraph: A Dependency-Driven Accelerator for Efficient Iterative Graph Processing](https://doi.org/10.1109/hpca51647.2021.00039) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2021: [Efficient Decomposition Selection for Multi-class Classification](https://doi.org/10.1109/tkde.2021.3130239) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Efficient Deep Learning Pipelines for Accurate Cost Estimations Over Large Scale Query Workload](https://doi.org/10.1145/3448016.3457546) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Enhancing SVMs with Problem Context Aware Pipeline](https://doi.org/10.1145/3447548.3467291) — venue unavailable
+- 2021: [Exploiting Record Similarity for Practical Vertical Federated Learning.](http://export.arxiv.org/pdf/2106.06312) — arXiv (Cornell University)
+- 2021: [Fine-Grained Multi-Query Stream Processing on Integrated Architectures](https://doi.org/10.1109/tpds.2021.3066407) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [From Community Search to Community Understanding](https://doi.org/10.1145/3459637.3481973) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [GPU-Accelerated Graph Label Propagation for Real-Time Fraud Detection](https://doi.org/10.1145/3448016.3452774) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Gengar: An RDMA-based Distributed Hybrid Memory Pool](https://doi.org/10.1109/icdcs51616.2021.00018) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2021: [HGP4CNN: an efficient parallelization framework for training convolutional neural networks on modern GPUs](https://doi.org/10.1007/s11227-021-03746-z) — The Journal of Supercomputing
+- 2021: [LCCG](https://doi.org/10.1145/3458817.3480854) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2021: [LargeGraph](https://doi.org/10.1145/3477603) — ACM Transactions on Architecture and Code Optimization
+- 2021: [MG-Join: A Scalable Join for Massively Parallel Multi-GPU Architectures](https://doi.org/10.1145/3448016.3457254) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Model-Agnostic Round-Optimal Federated Learning via Knowledge Transfer](https://arxiv.org/pdf/2010.01017) — arXiv (Cornell University)
+- 2021: [Model-Contrastive Federated Learning](https://doi.org/10.1109/cvpr46437.2021.01057) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Optimizing in-memory database engine for AI-powered on-line decision augmentation using persistent memory](https://doi.org/10.14778/3446095.3446102) — Proceedings of the VLDB Endowment
+- 2021: [Parallel and Distributed Structured SVM Training](https://doi.org/10.1109/tpds.2021.3101155) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [Parallelizing Intra-Window Join on Multicores](https://doi.org/10.1145/3448016.3452793) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [PathEnum: Towards Real-Time Hop-Constrained s-t Path Enumeration](https://doi.org/10.1145/3448016.3457290) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Periodic Weather-Aware LSTM With Event Mechanism for Parking Behavior Prediction](https://doi.org/10.1109/tkde.2021.3070202) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Practical One-Shot Federated Learning for Cross-Silo Setting](https://doi.org/10.24963/ijcai.2021/205) — venue unavailable
+- 2021: [Privacy-preserving workflow scheduling in geo-distributed data centers](https://doi.org/10.1016/j.future.2021.12.004) — Future Generation Computer Systems
+- 2021: [Skew-Oblivious Data Routing for Data Intensive Applications on FPGAs with HLS](https://doi.org/10.1109/dac18074.2021.9586184) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Taming System Dynamics on Resource Optimization for Data Processing Workflows: A Probabilistic Approach](https://doi.org/10.1109/tpds.2021.3091400) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [ThundeRiNG](https://doi.org/10.1145/3447818.3461664) — ACM International Conference on Supercomputing (ICS)
+- 2021: [ThunderGP](https://doi.org/10.1145/3431920.3439290) — venue unavailable
+- 2021: [ThunderRW](https://doi.org/10.14778/3476249.3476257) — Proceedings of the VLDB Endowment
+- 2021: [ThunderRW: An In-Memory Graph Random Walk Engine (Complete Version)](http://arxiv.org/abs/2107.11983) — arXiv (Cornell University)
+- 2021: [TransMask: A Compact and Fast Speech Separation Model Based on Transformer](https://doi.org/10.1109/icassp39728.2021.9413670) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [VColor*: a practical approach for coloring large graphs](https://doi.org/10.1007/s11704-020-9205-y) — Frontiers of Computer Science
+- 2021: [YuenyeungSpTRSV: A Thread-Level and Warp-Level Fusion Synchronization-Free Sparse Triangular Solve](https://doi.org/10.1109/tpds.2021.3066635) — IEEE Transactions on Parallel and Distributed Systems
+- 2020: [A High-Performance Index for Real-Time Matrix Retrieval](https://doi.org/10.1109/tkde.2020.3025925) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [A Survey on Spark Ecosystem: Big Data Processing Infrastructure, Machine Learning, and Applications](https://doi.org/10.1109/tkde.2020.2975652) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Accelerating Generative Neural Networks on Unmodified Deep Learning Processors - A Software Approach](https://doi.org/10.1109/tc.2020.3001033) — IEEE Transactions on Computers
+- 2020: [Accelerating exact constrained shortest paths on GPUs](https://doi.org/10.14778/3436905.3436914) — Proceedings of the VLDB Endowment
+- 2020: [AsynGraph](https://doi.org/10.1145/3416495) — ACM Transactions on Architecture and Code Optimization
+- 2020: [ByteSeries](https://doi.org/10.1145/3419111.3421289) — ACM Symposium on Cloud Computing (SoCC)
+- 2020: [CapelliniSpTRSV: A Thread-Level Synchronization-Free Sparse Triangular Solve on GPUs](https://doi.org/10.1145/3404397.3404400) — Proceedings of the International Conference on Parallel Processing
+- 2020: [Energy Efficient In-memory Integer Multiplication Based on Racetrack Memory](https://doi.org/10.1109/icdcs47774.2020.00186) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2020: [FineStream: Fine-Grained Window-Based Stream Processing on CPU-GPU Integrated Architectures.](https://www.usenix.org/system/files/atc20-zhang-feng.pdf) — USENIX Annual Technical Conference
+- 2020: [G 3](https://doi.org/10.14778/3415478.3415482) — Proceedings of the VLDB Endowment
+- 2020: [GPU-Accelerated Subgraph Enumeration on Partitioned Graphs](https://doi.org/10.1145/3318464.3389699) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [GradSA: Gradient Sparsification and Accumulation for Communication-Efficient Distributed Deep Learning](https://doi.org/10.1007/978-3-030-64243-3_6) — Lecture notes in computer science
+- 2020: [Hardware-Conscious Stream Processing](https://doi.org/10.1145/3385658.3385662) — ACM SIGMOD Record
+- 2020: [Improving execution efficiency of just-in-time compilation based query processing on GPUs](https://doi.org/10.14778/3425879.3425890) — Proceedings of the VLDB Endowment
+- 2020: [Is FPGA Useful for Hash Joins](https://scholarbank.nus.edu.sg/handle/10635/173882) — National University of Singapore
+- 2020: [Maxson: Reduce Duplicate Parsing Overhead on Raw Data](https://doi.org/10.1109/icde48307.2020.00144) — Proceedings - International Conference on Data Engineering
+- 2020: [Object-Level Memory Allocation and Migration in Hybrid Memory Systems](https://doi.org/10.1109/tc.2020.2973134) — IEEE Transactions on Computers
+- 2020: [PA-Tree: Polled-Mode Asynchronous B+ Tree for NVMe](https://doi.org/10.1109/icde48307.2020.00054) — Proceedings - International Conference on Data Engineering
+- 2020: [PewLSTM: Periodic LSTM with Weather-Aware Gating Mechanism for Parking Behavior Prediction](https://doi.org/10.24963/ijcai.2020/610) — International Joint Conference on Artificial Intelligence
+- 2020: [Poet](https://doi.org/10.1145/3397536.3422230) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2020: [Practical Federated Gradient Boosting Decision Trees](https://doi.org/10.1609/aaai.v34i04.5895) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Privacy-Preserving Gradient Boosting Decision Trees](https://doi.org/10.1609/aaai.v34i01.5422) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [RapidMatch](https://doi.org/10.14778/3425879.3425888) — Proceedings of the VLDB Endowment
+- 2020: [Revisiting hash join on graphics processors: a decade later](https://doi.org/10.1007/s10619-019-07280-z) — Distributed and Parallel Databases
+- 2020: [ThunderGBM: Fast GBDTs and random forests on GPUs](https://admin.research-repository.uwa.edu.au/en/publications/73dadae5-1db7-4380-91d2-aad2a7d0766c) — UWA Profiles and Research Repository (University of Western Australia)
+- 2020: [Towards Concurrent Stateful Stream Processing on Multicore Processors](https://doi.org/10.1109/icde48307.2020.00136) — Proceedings - International Conference on Data Engineering
+- 2020: [iMLBench: A Machine Learning Benchmark Suite for CPU-GPU Integrated Architectures](https://doi.org/10.1109/tpds.2020.3046870) — IEEE Transactions on Parallel and Distributed Systems
+- 2019: [A Survey on Graph Processing Accelerators: Challenges and Opportunities](https://doi.org/10.1007/s11390-019-1914-z) — Journal of Computer Science and Technology
+- 2019: [Adaptive Kernel Value Caching for SVM Training](https://doi.org/10.1109/tnnls.2019.2944562) — IEEE Transactions on Neural Networks and Learning Systems
+- 2019: [Aucher: Multi-modal Queries on Live Audio Streams in Real-Time](https://doi.org/10.1109/icde.2019.00214) — Proceedings - International Conference on Data Engineering
+- 2019: [Automatic Irregularity-Aware Fine-Grained Workload Partitioning on Integrated Architectures](https://doi.org/10.1109/tkde.2019.2940184) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [BriskStream](https://doi.org/10.1145/3299869.3300067) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [BriskStream: Scaling Data Stream Processing on Shared-Memory Multicore Architectures](http://arxiv.org/abs/1904.03604) — arXiv (Cornell University)
+- 2019: [CGraph](https://doi.org/10.1145/3319406) — ACM Transactions on Storage
+- 2019: [Cost-Aware Partitioning for Efficient Large Graph Processing in Geo-Distributed Datacenters](https://doi.org/10.1109/tpds.2019.2955494) — IEEE Transactions on Parallel and Distributed Systems
+- 2019: [Deploying Hash Tables on Die-Stacked High Bandwidth Memory](https://doi.org/10.1145/3357384.3358015) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [DiGraph](https://doi.org/10.1145/3297858.3304029) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2019: [Efficient Multi-Class Probabilistic SVMs on GPUs](https://doi.org/10.1109/icde.2019.00254) — Proceedings - International Conference on Data Engineering
+- 2019: [Exploiting GPUs for Efficient Gradient Boosting Decision Tree Training](https://doi.org/10.1109/tpds.2019.2920131) — IEEE Transactions on Parallel and Distributed Systems
+- 2019: [GraphM](https://doi.org/10.1145/3295500.3356143) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2019: [Incorporating Probabilistic Optimizations for Resource Provisioning of Data Processing Workflows](https://doi.org/10.1145/3337821.3337847) — Proceedings of the International Conference on Parallel Processing
+- 2019: [OBFS: OpenCL Based BFS Optimizations on Software Programmable FPGAs](https://doi.org/10.1109/icfpt47387.2019.00056) — International Conference on Field-Programmable Technology (FPT)
+- 2019: [On-The-Fly Parallel Data Shuffling for Graph Processing on OpenCL-Based FPGAs](https://doi.org/10.1109/fpl.2019.00020) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2019: [Performance Modeling and Directives Optimization for High-Level Synthesis on FPGA](https://doi.org/10.1109/tcad.2019.2912916) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [Privacy Regulation Aware Process Mapping in Geo-Distributed Cloud Data Centers](https://doi.org/10.1109/tpds.2019.2896894) — IEEE Transactions on Parallel and Distributed Systems
+- 2019: [Supporting Superpages and Lightweight Page Migration in Hybrid Memory Systems](https://doi.org/10.1145/3310133) — ACM Transactions on Architecture and Code Optimization
+- 2019: [TraV: An Interactive Exploration System for Massive Trajectory Data](https://doi.org/10.1109/bigmm.2019.000-4) — IEEE International Conference on Multimedia Big Data
+- 2019: [Understanding and Optimizing Conjunctive Predicates Under Memory-Efficient Storage Layouts](https://doi.org/10.1109/tkde.2019.2958672) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [gMig: Efficient vGPU Live Migration with Overlapped Software-Based Dirty Page Verification](https://doi.org/10.1109/tpds.2019.2947521) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [A Stack-Centric Processing Model For Iterative Processing](https://doi.org/10.1109/tbdata.2018.2841363) — IEEE Transactions on Big Data
+- 2018: [An efficient graph accelerator with parallel data conflict management](https://doi.org/10.1145/3243176.3243201) — International Conference on Parallel Architectures and Compilation Techniques
+- 2018: [CGraph : a correlations-aware approach for efficient concurrent iterative graph processing](http://wrap.warwick.ac.uk/102609/7/WRAP-CGraph-correlations-aware-approach-efficient-concurrent-iterative-graph-processing-He-2018.pdf) — Warwick Research Archive Portal (University of Warwick)
+- 2018: [Efficient Gradient Boosted Decision Tree Training on GPUs](https://doi.org/10.1109/ipdps.2018.00033) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2018: [Efficient Support Vector Machine Training Algorithm on GPUs](https://doi.org/10.1609/aaai.v32i1.12163) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Energy-Efficient Speculative Execution using Advanced Reservation for Heterogeneous Clusters](https://doi.org/10.1145/3225058.3225084) — Proceedings of the International Conference on Parallel Processing
+- 2018: [FCN-engine](https://doi.org/10.1145/3240765.3240810) — venue unavailable
+- 2018: [G-NET: Effective GPU sharing in NFV Systems](https://scholarbank.nus.edu.sg/handle/10635/173892) — National University of Singapore
+- 2018: [GLP4NN](https://doi.org/10.1145/3225058.3225077) — Proceedings of the International Conference on Parallel Processing
+- 2018: [Hebe: An Order-Oblivious and High-Performance Execution Scheme for Conjunctive Predicates](https://doi.org/10.1109/icde.2018.00125) — Proceedings - International Conference on Data Engineering
+- 2018: [Layer-Centric Memory Reuse and Data Migration for Extreme-Scale Deep Learning on Many-Core Architectures](https://doi.org/10.1145/3243904) — ACM Transactions on Architecture and Code Optimization
+- 2018: [Long-Term Multi-Resource Fairness for Pay-as-you Use Computing Systems](https://doi.org/10.1109/tpds.2017.2788880) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [Query Processing on OpenCL-Based FPGAs: Challenges and Opportunities](https://doi.org/10.1109/padsw.2018.8644616) — IEEE International Conference on Parallel and Distributed Systems (ICPADS)
+- 2018: [RTSI: An Index Structure for Multi-Modal Real-Time Search on Live Audio Streaming Services](https://doi.org/10.1109/icde.2018.00168) — Proceedings - International Conference on Data Engineering
+- 2018: [Scalable GPU Virtualization with Dynamic Sharing of Graphics Memory Space](https://doi.org/10.1109/tpds.2018.2789883) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [Towards concurrency race debugging](https://doi.org/10.1145/3243176.3243206) — International Conference on Parallel Architectures and Compilation Techniques
+- 2018: [gMig](https://doi.org/10.1145/3186411.3186414) — ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)
+- 2018: [vS ensor](https://doi.org/10.1145/3178487.3178497) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2017: [A Study of Main-Memory Hash Joins on Many-core Processor](https://doi.org/10.1145/3132847.3132916) — venue unavailable
+- 2017: [A distributed in-memory key-value store system on heterogeneous CPU–GPU cluster](https://doi.org/10.1007/s00778-017-0479-0) — The VLDB Journal
+- 2017: [A novel two-stage modular multiplier based on racetrack memory for asymmetric cryptography](http://ieeexplore.ieee.org/document/8203789/) — International Conference on Computer Aided Design
+- 2017: [Accelerating dynamic graph analytics on GPUs](https://doi.org/10.14778/3151113.3151122) — Proceedings of the VLDB Endowment
+- 2017: [AdaStorm: Resource Efficient Storm with Adaptive Configuration](https://doi.org/10.1109/icde.2017.178) — Proceedings - International Conference on Data Engineering
+- 2017: [COMBA: A comprehensive model-based analysis framework for high level synthesis of real applications](https://doi.org/10.1109/iccad.2017.8203809) — venue unavailable
+- 2017: [DIDO: Dynamic Pipelines for In-Memory Key-Value Stores on Coupled CPU-GPU Architectures](https://doi.org/10.1109/icde.2017.120) — Proceedings - International Conference on Data Engineering
+- 2017: [Dynamic Module Partitioning for Library Based Placement on Heterogeneous FPGAs](https://doi.org/10.1109/fccm.2017.61) — IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+- 2017: [Dynamic Partitioning for Library based Placement on Heterogeneous FPGAs (Abstract Only)](https://doi.org/10.1145/3020078.3021803) — ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA)
+- 2017: [Efficient Disk-Based Directed Graph Processing: A Strongly Connected Component Approach](https://doi.org/10.1109/tpds.2017.2776115) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [Efficient process mapping in geo-distributed cloud data centers](https://doi.org/10.1145/3126908.3126913) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2017: [FinePar: Irregularity-aware fine-grained workload partitioning on integrated architectures](https://doi.org/10.1109/cgo.2017.7863726) — IEEE/ACM International Symposium on Code Generation and Optimization (CGO)
+- 2017: [Frog: Asynchronous Graph Processing on GPU with Hybrid Coloring Model](https://doi.org/10.1109/tkde.2017.2745562) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [Hardware/software cooperative caching for hybrid DRAM/NVM memory architectures](https://doi.org/10.1145/3079079.3079089) — International Conference on Supercomputing
+- 2017: [JouleMR: Towards Cost-Effective and Green-Aware Data Processing Frameworks](https://doi.org/10.1109/tbdata.2017.2655037) — IEEE Transactions on Big Data
+- 2017: [Many-core needs fine-grained scheduling: A case study of query processing on Intel Xeon Phi processors](https://doi.org/10.1016/j.jpdc.2017.09.005) — Journal of Parallel and Distributed Computing
+- 2017: [Multi-Query Optimization for Complex Event Processing in SAP ESP](https://doi.org/10.1109/icde.2017.166) — Proceedings - International Conference on Data Engineering
+- 2017: [Multi-objective Optimizations in Geo-Distributed Data Analytics Systems](https://doi.org/10.1109/icpads.2017.00074) — IEEE International Conference on Parallel and Distributed Systems (ICPADS)
+- 2017: [Multikernel Data Partitioning With Channel on OpenCL-Based FPGAs](https://doi.org/10.1109/tvlsi.2017.2653818) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2017: [On Achieving Efficient Data Transfer for Graph Processing in Geo-Distributed Datacenters](https://doi.org/10.1109/icdcs.2017.98) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Revisiting the Design of Data Stream Processing Systems on Multi-Core Processors](https://doi.org/10.1109/icde.2017.119) — Proceedings - International Conference on Data Engineering
+- 2017: [Towards Declarative and Data-Centric Virtual Machine Image Management in IaaS Clouds](https://doi.org/10.1109/tcc.2017.2728066) — IEEE Transactions on Cloud Computing
+- 2016: [A Declarative Optimization Engine for Resource Provisioning of Scientific Workflows in Geo-Distributed Clouds](https://doi.org/10.1109/tpds.2016.2599529) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [A Taxonomy and Survey of Scientific Computing in the Cloud](https://inria.hal.science/hal-01346745v1/document) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2016: [A Variation-Aware Adaptive Fuzzy Control System for Thermal Management of Microprocessors](https://doi.org/10.1109/tvlsi.2016.2596338) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2016: [An Adaptive Efficiency-Fairness Meta-Scheduler for Data-Intensive Computing](https://doi.org/10.1109/tsc.2016.2635133) — IEEE Transactions on Services Computing
+- 2016: [Analysis of Minimum Interaction Time for Continuous Distributed Interactive Computing](https://doi.org/10.1109/tpds.2016.2585140) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [Building an Efficient Put-Intensive Key-Value Store with Skip-Tree](https://doi.org/10.1109/tpds.2016.2609912) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [Elastic Multi-resource Fairness: Balancing Fairness and Efficiency in Coupled CPU-GPU Architectures](https://doi.org/10.1109/sc.2016.74) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2016: [Fairness-Efficiency Allocation of CPU-GPU Heterogeneous Resources](https://doi.org/10.1109/tsc.2016.2597141) — IEEE Transactions on Services Computing
+- 2016: [GPL](https://doi.org/10.1145/2882903.2915224) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2016: [Network Performance Aware Optimizations on IaaS Clouds](https://doi.org/10.1109/tc.2016.2609387) — IEEE Transactions on Computers
+- 2016: [QoS-Aware Resource Allocation for Video Transcoding in Clouds](https://doi.org/10.1109/tcsvt.2016.2589621) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2016: [Relational query processing on OpenCL-based FPGAs](https://doi.org/10.1109/fpl.2016.7577329) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2016: [Understanding Co-Running Behaviors on Integrated CPU/GPU Architectures](https://doi.org/10.1109/tpds.2016.2586074) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [eScience and Big Data Workflows in Clouds](https://doi.org/10.1016/b978-0-12-805394-2.00018-0) — Big Data

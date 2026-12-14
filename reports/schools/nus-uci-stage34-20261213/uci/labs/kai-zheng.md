@@ -1,0 +1,149 @@
+# Kai Zheng
+
+143 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A scoping review of studies on secure messaging through patient portals: persistent challenges and potential solutions](https://doi.org/10.1038/s44401-026-00091-2) — npj Health Systems
+- 2026: [Ambient AI Documentation in Mixed-Language Encounters: A Heuristic Evaluation of Reenacted Mandarin–English and Spanish–English Clinical Conversations](https://doi.org/10.64898/2026.05.19.26353603) — medRxiv
+- 2026: [Clinicians’ rationale for editing ambient AI–drafted clinical notes: persistent challenges and implications for improvement](https://doi.org/10.1093/jamia/ocag059) — Journal of the American Medical Informatics Association
+- 2026: [Consumer-to-Clinical Language Shifts in Ambient AI Draft Notes and Clinician-Finalized Documentation: A Multi-level Analysis](http://arxiv.org/abs/2603.18327) — arXiv (Cornell University)
+- 2026: [Development of the authentication and authorization processes for the iAgree portal, a platform for patient-controlled data sharing across health systems](https://doi.org/10.1093/jamiaopen/ooag111) — JAMIA Open
+- 2026: [EngageTriBoost: Predictive Modeling of User Engagement in Digital Mental Health Intervention Using Explainable Machine Learning](https://doi.org/10.1109/ichi69079.2026.00121) — IEEE International Conference on Healthcare Informatics (ICHI)
+- 2026: [Examine Clinicians' Modification of Hedging Language in Ambient AI Documentation: A Comparative Study of AI Drafts and Final Notes](https://arxiv.org/abs/2606.00018) — arXiv (Cornell University)
+- 2026: [From Conversation to Chart: An Analysis of Clinician Edits to Ambient AI Draft Notes](https://doi.org/10.64898/2026.01.05.26343471) — medRxiv
+- 2026: [Impact of Adverse Childhood Experiences (ACEs) on Mental Health Help-Seeking Among Asian American Adults: Findings from the 2021 California Health Interview Survey](https://doi.org/10.1007/s10903-026-01874-3) — Journal of Immigrant and Minority Health
+- 2026: [Implementing digital mental health tools in the public behavioral health systems: a multi-city/county evaluation of California’s Help@Hand project](https://doi.org/10.1186/s43058-026-01053-3) — Implementation Science Communications
+- 2026: [Large Language Model–Based Chatbots and Agentic AI for Mental Health Counseling: Systematic Review of Methodologies, Evaluation Frameworks, and Ethical Safeguards](https://doi.org/10.2196/80348) — JMIR AI
+- 2026: [Preparing a technologically savvy public health workforce: an academic-industry partnership](https://doi.org/10.3389/fpubh.2026.1869077) — Frontiers in Public Health
+- 2026: [Resource-Conscious Modeling for Next-Day Discharge Prediction Using Clinical Notes](https://doi.org/10.3233/shti260335) — Studies in health technology and informatics
+- 2026: [Structured-to-Narrative Representation Framework for Next-Day Discharge Prediction Using Structured EHR Data and Clinical Language Models](https://doi.org/10.21203/rs.3.rs-10624154/v1) — Research Square
+- 2026: [The Golden Opportunity or the Cutting Room Floor? Quantifying and Characterizing the Loss and Addition of Social Determinants of Health during Clinician Editing of Ambient AI Documentation](https://doi.org/10.64898/2026.04.20.26351322) — medRxiv
+- 2026: [Towards Trustworthy and Deployable Multimodal Artificial Intelligence for Discharge Planning](https://doi.org/10.1109/ichi69079.2026.00143) — IEEE International Conference on Healthcare Informatics (ICHI)
+- 2026: [Understanding Clinician Edits to Ambient AI Draft Notes: A Feasibility Analysis Using Large Language Models](https://doi.org/10.64898/2026.02.27.26347290) — medRxiv
+- 2026: [Understanding Stigmatizing Language in Clinical Documentation: A Paired Comparison of Ambient AI Drafts and Clinician Finalized Notes](https://arxiv.org/abs/2606.00019) — arXiv (Cornell University)
+- 2026: [We Need Granular Sharing of De-Identified Data—But Will Patients Engage? Investigating Health System Leaders' and Patients' Perspectives on A Patient-Controlled Data-Sharing Platform CSCW043](https://doi.org/10.1145/3788079) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [What do clinicians edit in ambient AI-drafted clinical documentation? A qualitative content analysis](https://doi.org/10.1093/jamia/ocag073) — Journal of the American Medical Informatics Association
+- 2025: [A Deep Counterfactual Framework for High-Flow Nasal Cannula and Non-Invasive Ventilation Recommendations for Acute Respiratory Failure](https://doi.org/10.1109/bhi67747.2025.11269554) — IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI ...)
+- 2025: [A systematic review of early evidence on generative AI for drafting responses to patient messages](https://doi.org/10.1038/s44401-025-00032-5) — npj Health Systems
+- 2025: [Adult Digital Mental Health Tool Use From 2019-2022: Findings from the California Health Interview Survey](https://doi.org/10.1007/s11126-025-10225-8) — Psychiatric Quarterly
+- 2025: [Ambient Listening in Clinical Practice: Evaluating EPIC Signal Data Before and After Implementation and Its Impact on Physician Workload](https://doi.org/10.3233/shti250921) — Studies in health technology and informatics
+- 2025: [Barriers to Digital Mental Health Services Among College Students](https://doi.org/10.3233/shti251041) — Studies in health technology and informatics
+- 2025: [Characteristics Associated With the Use of the Mindfulness Meditation App Headspace in a Large Public Health Deployment: Cross-Sectional Survey Study](https://doi.org/10.2196/73457) — JMIR Formative Research
+- 2025: [Clinical Information Extraction From Notes of Veterans With Lymphoid Malignancies: Natural Language Processing Study](https://doi.org/10.2196/63908) — JMIR Medical Informatics
+- 2025: [Clinical Workflow in the Digital and Artificial Intelligence Era](https://doi.org/10.1007/978-3-031-82971-0_1) — Cognitive informatics in biomedicine and healthcare
+- 2025: [Clinical Workflow: The Past, Present, and Future](https://doi.org/10.1007/978-3-031-82971-0_22) — Cognitive informatics in biomedicine and healthcare
+- 2025: [Closing the digital divide for hemodialysis patients: implementing technology training and support in a digital patient activation intervention](https://doi.org/10.1093/jamia/ocaf226) — Journal of the American Medical Informatics Association
+- 2025: [Comparing high-flow nasal cannula and non-invasive ventilation in critical care: insights from deep counterfactual inference](https://doi.org/10.1038/s44401-025-00049-w) — npj Health Systems
+- 2025: [Computational Use of Patient–Provider Secure Messaging Data to Achieve Better Clinical Efficiency and Quality of Communication: A Systematic Review](https://doi.org/10.1101/2025.05.19.25327936) — medRxiv
+- 2025: [Environment scan of generative AI infrastructure for clinical and translational science](https://doi.org/10.1038/s44401-024-00009-w) — npj Health Systems
+- 2025: [Evaluating ambient artificial intelligence documentation: effects on work efficiency, documentation burden, and patient-centered care](https://doi.org/10.1093/jamia/ocaf180) — Journal of the American Medical Informatics Association
+- 2025: [Examining the Relationship Between Health IT and Ambulatory Care Workflow Redesign](https://doi.org/10.1007/978-3-031-82971-0_17) — Cognitive informatics in biomedicine and healthcare
+- 2025: [From theory to practice – assessing translation of physical fitness research in the emergency department through machine learning and natural language processing](https://doi.org/10.1017/cts.2025.10051) — Journal of Clinical and Translational Science
+- 2025: [Implementing and Evaluating the Clinical Outcomes of an Asthma Management Mobile Application](https://doi.org/10.1089/respcare.12312) — Respiratory Care
+- 2025: [Influenza-Associated Hospitalization Rates by Underlying Conditions, 2016–2017 to 2019–2020: A Retrospective Cohort Study](https://doi.org/10.1093/infdis/jiaf164) — The Journal of Infectious Diseases
+- 2025: [Mitigation and Physical Activity Behaviors Among School‐Aged Children During the SARS ‐ CoV ‐2 Pandemic](https://doi.org/10.1111/josh.70023) — Journal of School Health
+- 2025: [Mortality and antibiotic timing in deep learning-derived surviving sepsis campaign risk groups: a multicenter study](https://doi.org/10.1186/s13054-025-05493-6) — Critical Care
+- 2025: [Peer Perspectives on Challenges Encountered During a Multi-Site Digital Mental Health Intervention Project](https://doi.org/10.1007/s10488-025-01441-2) — Administration and Policy in Mental Health and Mental Health Services Research
+- 2025: [Racial Disparities in Comorbidity Patterns of Early-Onset Liver Cancer: A Machine Learning Analysis](https://doi.org/10.1177/10732748251363687) — Cancer Control
+- 2025: [SurgeryLSTM: a time-aware neural model for accurate and explainable length of stay prediction after spine surgery](https://doi.org/10.1093/jamiaopen/ooaf079) — JAMIA Open
+- 2025: [Telehealth engagement and treatment strategies for adults living with alcohol use disorder: A sequential multiple assignment randomized trial protocol](https://doi.org/10.1016/j.cct.2025.108003) — Contemporary Clinical Trials
+- 2025: [Understanding risk and protective factors associated with opioid misuse among at-risk adolescents and young adults in the emergency department](https://doi.org/10.1016/j.drugalcdep.2025.112814) — Drug and Alcohol Dependence
+- 2025: [Unintended Adverse Consequences of Health IT Implementation: Workflow Issues and Their Cascading Effects](https://doi.org/10.1007/978-3-031-82971-0_4) — Cognitive informatics in biomedicine and healthcare
+- 2025: [User Needs Assessment of ASTHMAXcel Voice: A Novel Mobile Health App for Asthma Management](https://doi.org/10.3233/shti250870) — Studies in health technology and informatics
+- 2024: [ASTHMAXcel PRO patient satisfaction and usability field testing](https://doi.org/10.1080/02770903.2024.2304615) — Journal of Asthma
+- 2024: [An Interactive Web Application for School-Based Physical Fitness Testing in California: Geospatial Analysis and Custom Mapping](https://pubmed.ncbi.nlm.nih.gov/40417571) — PubMed
+- 2024: [Computational Ethnography: Automated and Unobtrusive Means for Collecting Data In Situ for Human–Computer Interaction Evaluation Studies](https://doi.org/10.1007/978-3-031-69947-4_6) — Cognitive informatics in biomedicine and healthcare
+- 2024: [Evaluation of a pilot implementation of a digital cognitive behavioral therapy platform for isolated older adults in county mental health services](https://doi.org/10.1177/26334895241288571) — Implementation Research and Practice
+- 2024: [Individual and organizational outcomes of engaging peers in the cocreation of digital mental health interventions.](https://doi.org/10.1037/ser0000889) — Psychological Services
+- 2024: [Investigating the effects of housing instability on depression, anxiety, and mental health treatment in childhood and adolescence](https://pubmed.ncbi.nlm.nih.gov/40417547) — PubMed
+- 2024: [Multimodal Pain Recognition in Postoperative Patients: Machine Learning Approach](https://doi.org/10.2196/67969) — JMIR Formative Research
+- 2024: [Using Large Language Models for sentiment analysis of health-related social media data: empirical evaluation and practical tips](https://doi.org/10.1101/2024.03.19.24304544) — medRxiv
+- 2024: [Variability in the Integration of Peers in a Multi-site Digital Mental Health Innovation Project](https://doi.org/10.1007/s10488-023-01331-5) — Administration and Policy in Mental Health and Mental Health Services Research
+- 2024: [When AI Writes Back: Ethical Considerations by Physicians on AI-Drafted Patient Message Replies.](https://pubmed.ncbi.nlm.nih.gov/41726446) — PubMed
+- 2023: [A latent profile analysis of at-risk first-year undergraduate students](https://doi.org/10.1080/07448481.2023.2252909) — Journal of American College Health
+- 2023: [Assessing ChatGPT for Text Summarization, Simplification and Extraction Tasks](https://doi.org/10.1109/ichi57859.2023.00136) — IEEE International Conference on Healthcare Informatics (ICHI)
+- 2023: [Conducting Patient and Clinician Participatory Design Sessions to Create a User-Centered Mobile Application for Adults with Asthma](https://doi.org/10.9734/cjast/2023/v42i464294) — Current Journal of Applied Science and Technology
+- 2023: [Developing a Semantically Based Query Recommendation for an Electronic Medical Record Search Engine: Query Log Analysis and Design Implications](https://doi.org/10.2196/45376) — JMIR Formative Research
+- 2023: [Enhancing the Cardiovascular Safety of Hemodialysis Care Using Multimodal Provider Education and Patient Activation Interventions: Protocol for a Cluster Randomized Controlled Trial](https://doi.org/10.2196/46187) — JMIR Research Protocols
+- 2023: [Facilitators of and Barriers to Integrating Digital Mental Health Into County Mental Health Services: Qualitative Interview Analyses](https://doi.org/10.2196/45718) — JMIR Formative Research
+- 2023: [Patient and Epidemiological Factors Associated With Influenza Testing in Hospitalized Adults With Acute Respiratory Illnesses, 2016–2017 to 2019–2020](https://doi.org/10.1093/ofid/ofad162) — Open Forum Infectious Diseases
+- 2023: [Perspectives on Privacy in the Post-Roe Era: A Mixed-Methods of Machine Learning and Qualitative Analyses of Tweets](https://pubmed.ncbi.nlm.nih.gov/38222378) — PubMed
+- 2023: [Real-World Adoption of Mental Health Support Among Adolescents: Cross-Sectional Analysis of the California Health Interview Survey](https://doi.org/10.1093/jpepsy/jsad082) — Journal of Pediatric Psychology
+- 2023: [Representation Learning and Spectral Clustering for the Development and External Validation of Dynamic Sepsis Phenotypes: Observational Cohort Study](https://doi.org/10.2196/45614) — Journal of Medical Internet Research
+- 2023: [Using machine learning to develop a clinical prediction model for SSRI-associated bleeding: a feasibility study](https://doi.org/10.1186/s12911-023-02206-3) — BMC Medical Informatics and Decision Making
+- 2023: [“Mm-hm,” “Uh-uh”: are non-lexical conversational sounds deal breakers for the ambient clinical documentation technology?](https://doi.org/10.1093/jamia/ocad001) — Journal of the American Medical Informatics Association
+- 2022: ["What is Your Envisioned Future?": Toward Human-AI Enrichment in Data Work of Asthma Care](https://doi.org/10.1145/3555157) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Automatic speech recognition performance for digital scribes: a performance comparison between general-purpose and specialized models tuned for patient-clinician conversations.](https://pubmed.ncbi.nlm.nih.gov/37128439) — PubMed
+- 2022: [Comparative Safety and Effectiveness of Biologic Therapy for Crohn’s Disease: A CA-IBD Cohort Study](https://doi.org/10.1016/j.cgh.2022.10.029) — Clinical Gastroenterology and Hepatology
+- 2022: [Design, Implementation, and Usability of the Electronic Medical Record Search Engine (EMERSE) Tool.](https://pubmed.ncbi.nlm.nih.gov/37128440) — PubMed
+- 2022: [Digital Tools Designed to Obtain the History of Present Illness From Patients: Scoping Review](https://doi.org/10.2196/36074) — Journal of Medical Internet Research
+- 2022: [Effect of Obesity on Risk of Hospitalization, Surgery, and Serious Infection in Biologic-Treated Patients With Inflammatory Bowel Diseases: A CA-IBD Cohort Study](https://doi.org/10.14309/ajg.0000000000001855) — The American Journal of Gastroenterology
+- 2022: [Effectiveness and Safety of Biologic Therapy in Hispanic Vs Non-Hispanic Patients With Inflammatory Bowel Diseases: A CA-IBD Cohort Study](https://doi.org/10.1016/j.cgh.2022.05.008) — Clinical Gastroenterology and Hepatology
+- 2022: [Ethnic and Racial Inequities in Cancer Screening During the COVID-19 Pandemic: a multi-site observational study in the United States](https://doi.org/10.53876/001c.37412) — International Journal of Cancer Care and Delivery
+- 2022: [Investigating the Interoperable Health App Ecosystem at the Start of the 21st Century Cures Act.](https://pubmed.ncbi.nlm.nih.gov/37128391) — PubMed
+- 2022: [Principles for Designing and Developing a Workflow Monitoring Tool to Enable and Enhance Clinical Workflow Automation](https://doi.org/10.1055/s-0041-1741480) — Applied Clinical Informatics
+- 2022: [Public Opinions toward COVID-19 Vaccine Mandates: A Machine Learning-based Analysis of U.S. Tweets.](https://pubmed.ncbi.nlm.nih.gov/37128441) — PubMed
+- 2022: [Relative Risks of COVID-19–Associated Hospitalizations and Clinical Outcomes by Age and Race/Ethnicity—March 2020–March 2021](https://doi.org/10.1093/ofid/ofac376) — Open Forum Infectious Diseases
+- 2022: [Suicidality and Alcohol Use as Predictors of Future Suicidal Behavior in College Students](https://doi.org/10.1093/alcalc/agac037) — Alcohol and Alcoholism
+- 2022: [Suicide risk profiles and barriers to professional help-seeking among college students with elevated risk for suicide](https://doi.org/10.1016/j.jpsychires.2022.06.028) — Journal of Psychiatric Research
+- 2022: [The role of gender, race, and ethnicity in psoriasis patients with COVID-19 infection: A cross-sectional study](https://doi.org/10.1097/jw9.0000000000000012) — International Journal of Women’s Dermatology
+- 2022: [They May Not Work! An evaluation of eleven sentiment analysis tools on seven social media datasets](https://doi.org/10.1016/j.jbi.2022.104142) — Journal of Biomedical Informatics
+- 2022: [Understanding the Role of Support in Digital Mental Health Programs With Older Adults: Users’ Perspective and Mixed Methods Study](https://doi.org/10.2196/43192) — JMIR Formative Research
+- 2022: [Unpacking the Use of Laboratory Test Results in an Online Health Community throughout the Medical Care Trajectory](https://doi.org/10.1145/3555086) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [A year in review: A cross‐sectional study of alopecia areata and risk of COVID‐19 infection, hospitalization, and mortality from March 2020 – February 2021](https://doi.org/10.1111/ijd.15970) — International Journal of Dermatology
+- 2021: [Alcohol intake in relation to suicidal ideation and behavior among university students](https://doi.org/10.1080/07448481.2021.1950160) — Journal of American College Health
+- 2021: [An interview study with medical scribes on how their work may alleviate clinician burnout through delegated health IT tasks](https://doi.org/10.1093/jamia/ocaa345) — Journal of the American Medical Informatics Association
+- 2021: [Barriers to and Facilitators of User Engagement With Digital Mental Health Interventions: Systematic Review](https://doi.org/10.2196/24387) — Journal of Medical Internet Research
+- 2021: [Beyond self-reflection: introducing the concept of rumination in personal informatics](https://doi.org/10.1007/s00779-021-01573-w) — Personal and Ubiquitous Computing
+- 2021: [Curating the Digital Mental Health Landscape With a Guide to Behavioral Health Apps: A County-Driven Resource](https://doi.org/10.1176/appi.ps.202000803) — Psychiatric Services
+- 2021: [Development of the systematic observation of COVID-19 mitigation (SOCOM): Assessing face covering and distancing in schools](https://doi.org/10.1017/cts.2021.786) — Journal of Clinical and Translational Science
+- 2021: [Engagement With Personalized Feedback for Emotional Distress Among College Students at Elevated Suicide Risk](https://doi.org/10.1016/j.beth.2021.10.001) — Behavior Therapy
+- 2021: [Feeling better on hemodialysis: user-centered design requirements for promoting patient involvement in the prevention of treatment complications](https://doi.org/10.1093/jamia/ocab033) — Journal of the American Medical Informatics Association
+- 2021: [Health information technology and clinician burnout: Current understanding, emerging solutions, and future directions](https://doi.org/10.1093/jamia/ocab058) — Journal of the American Medical Informatics Association
+- 2021: [Mental illness, problem, disorder, distress: Does terminology matter when measuring stigma?](https://doi.org/10.1037/sah0000329) — Stigma and Health
+- 2021: [Optimizing scalable, technology-supported behavioral interventions to prevent opioid misuse among adolescents and young adults in the emergency department: A randomized controlled trial protocol](https://doi.org/10.1016/j.cct.2021.106523) — Contemporary Clinical Trials
+- 2021: [Pain Assessment Tool With Electrodermal Activity for Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25258) — JMIR mhealth and uhealth
+- 2021: [Pain Recognition With Electrocardiographic Features in Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25079) — Journal of Medical Internet Research
+- 2021: [Personalized Risk Prediction for 30‐Day Readmissions With Venous Thromboembolism Using Machine Learning](https://doi.org/10.1111/jnu.12637) — Journal of Nursing Scholarship
+- 2021: [Physician documentation matters. Using natural language processing to predict mortality in sepsis](https://doi.org/10.1016/j.ibmed.2021.100028) — Intelligence-Based Medicine
+- 2021: [Privacy paradox in mHealth applications: An integrated elaboration likelihood model incorporating privacy calculus and privacy fatigue](https://doi.org/10.1016/j.tele.2021.101601) — Telematics and Informatics
+- 2021: [Privacy-protecting, reliable response data discovery using COVID-19 patient observations](https://doi.org/10.1093/jamia/ocab054) — Journal of the American Medical Informatics Association
+- 2021: [Rise in Use of Digital Mental Health Tools and Technologies in the United States During the COVID-19 Pandemic: Survey Study](https://doi.org/10.2196/26994) — Journal of Medical Internet Research
+- 2021: [SARS-CoV-2 infection in patients with thyroid disease: a cross-sectional study](https://doi.org/10.21037/aot-21-8) — Annals of Thyroid
+- 2021: [Understanding Mental Health App Use Among Community College Students: Web-Based Survey Study](https://doi.org/10.2196/27745) — Journal of Medical Internet Research
+- 2021: [Usability Evaluation of a Tablet-Based Intervention to Prevent Intradialytic Hypotension in Dialysis Patients During In-Clinic Dialysis: Mixed Methods Study](https://doi.org/10.2196/26012) — JMIR Human Factors
+- 2021: [Why do people oppose mask wearing? A comprehensive analysis of U.S. tweets during the COVID-19 pandemic](https://doi.org/10.1093/jamia/ocab047) — Journal of the American Medical Informatics Association
+- 2020: [Analyzing Description, User Understanding and Expectations of AI in Mobile Health Applications](https://pubmed.ncbi.nlm.nih.gov/33936493) — PubMed
+- 2020: [Associations of Stay-at-Home Order and Face-Masking Recommendation with Trends in Daily New Cases and Deaths of Laboratory-Confirmed COVID-19 in the United States](https://doi.org/10.14218/erhm.2020.00045) — Exploratory Research and Hypothesis in Medicine
+- 2020: [Burden and Cost of Caring for US Veterans With CKD: Initial Findings From the VA Renal Information System (VA-REINS)](https://doi.org/10.1053/j.ajkd.2020.07.013) — American Journal of Kidney Diseases
+- 2020: [Cramping, crashing, cannulating, and clotting: a qualitative study of patients’ definitions of a “bad run” on hemodialysis](https://doi.org/10.1186/s12882-020-01726-8) — BMC Nephrology
+- 2020: [Developing a standardized protocol for computational sentiment analysis research using health-related social media data](https://doi.org/10.1093/jamia/ocaa298) — Journal of the American Medical Informatics Association
+- 2020: [Electronic Medical Record Search Engine (EMERSE): An Information Retrieval Tool for Supporting Cancer Research](https://doi.org/10.1200/cci.19.00134) — JCO Clinical Cancer Informatics
+- 2020: [How does medical scribes’ work inform development of speech-based clinical documentation technologies? A systematic review](https://doi.org/10.1093/jamia/ocaa020) — Journal of the American Medical Informatics Association
+- 2020: [Physician champions’ perspectives and practices on electronic health records implementation: challenges and strategies](https://doi.org/10.1093/jamiaopen/ooz051) — JAMIA Open
+- 2020: [Prospective Study Evaluating a Pain Assessment Tool in a Postoperative Environment: Protocol for Algorithm Testing and Enhancement](https://doi.org/10.2196/17783) — JMIR Research Protocols
+- 2020: [Sociodemographic differences in barriers to mental health care among college students at elevated suicide risk](https://doi.org/10.1016/j.jad.2020.03.115) — Journal of Affective Disorders
+- 2020: [Studying Workflow and Workarounds in Electronic Health Record–Supported Work to Improve Health System Performance](https://doi.org/10.7326/m19-0871) — Annals of Internal Medicine
+- 2020: [Variation in Suicide Risk among Subgroups of Sexual and Gender Minority College Students](https://doi.org/10.1111/sltb.12637) — Suicide and Life-Threatening Behavior
+- 2020: [What Do Patients Care About? Mining Fine-grained Patient Concerns from Online Physician Reviews Through Computer-Assisted Multi-level Qualitative Analysis.](https://pubmed.ncbi.nlm.nih.gov/33936428) — PubMed
+- 2019: [A qualitative study on user acceptance of a home-based stroke telerehabilitation system](https://doi.org/10.1080/10749357.2019.1683792) — Topics in Stroke Rehabilitation
+- 2019: [Black college students at elevated risk for suicide: Barriers to mental health service utilization](https://doi.org/10.1080/07448481.2019.1674316) — Journal of American College Health
+- 2019: [Characterizing Frequent Flyers of an Emergency Department Using Cluster Analysis](https://doi.org/10.3233/shti190203) — Studies in health technology and informatics
+- 2019: [Clinical Workflow in the Health IT Era](https://doi.org/10.1007/978-3-030-16916-9_1) — Health informatics
+- 2019: [Cognitive Informatics](https://doi.org/10.1007/978-3-030-16916-9) — Health informatics
+- 2019: [Development of a Checklist for the Prevention of Intradialytic Hypotension in Hemodialysis Care](https://doi.org/10.1145/3290605.3300872) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Do Recovery Apps Even Exist?: Why College Women with Eating Disorders Use (But Not Recommend) Diet and Fitness Apps Over Recovery Apps](https://doi.org/10.1007/978-3-030-15742-5_69) — Lecture notes in computer science
+- 2019: [Evaluating a handheld decision support device in pediatric intensive care settings](https://doi.org/10.1093/jamiaopen/ooy055) — JAMIA Open
+- 2019: [Home-based technologies for stroke rehabilitation: A systematic review](https://openalex.org/W2904366688) — venue unavailable
+- 2019: [How Do General-Purpose Sentiment Analyzers Perform when Applied to Health-Related Online Social Media Data?](https://doi.org/10.3233/shti190418) — Studies in health technology and informatics
+- 2019: [How Do Healthcare Professionals Personalize Their Software? A Pilot Exploration Based on an Electronic Health Records Search Engine](https://doi.org/10.3233/shti190459) — Studies in health technology and informatics
+- 2019: [How the presentation of patient information and decision-support advisories influences opioid prescribing behavior: A simulation study](https://doi.org/10.1093/jamia/ocz213) — Journal of the American Medical Informatics Association
+- 2019: [Improving the design of California’s prescription drug monitoring program](https://doi.org/10.1093/jamiaopen/ooy064) — JAMIA Open
+- 2019: [Medication safety alert fatigue may be reduced via interaction design and clinical role tailoring: a systematic review](https://doi.org/10.1093/jamia/ocz095) — Journal of the American Medical Informatics Association
+- 2019: [Migrating from One Comprehensive Commercial EHR to Another: Perceptions of Front-line Clinicians and Staff.](https://pubmed.ncbi.nlm.nih.gov/32308872) — PubMed
+- 2019: [Patient Perspectives About Decisions to Share Medical Data and Biospecimens for Research](https://doi.org/10.1001/jamanetworkopen.2019.9550) — JAMA Network Open
+- 2019: [Suicide risk among gender and sexual minority college students: The roles of victimization, discrimination, connectedness, and identity affirmation](https://doi.org/10.1016/j.jpsychires.2019.11.013) — Journal of Psychiatric Research
+- 2019: [The CTSA External Reviewer Exchange Consortium (CEREC): Engagement and efficacy](https://doi.org/10.1017/cts.2019.411) — Journal of Clinical and Translational Science
+- 2019: [The Strength of the Weakest Supervision: Topic Classification Using Class Labels](https://aclanthology.org/N19-3004.pdf) — venue unavailable
+- 2019: [Understanding U.S. Adults’ Zika Virus Risk Perceptions and Mitigation Behaviors to Improve Technology-Supported Risk Communication](https://doi.org/10.3233/shti190691) — Studies in health technology and informatics

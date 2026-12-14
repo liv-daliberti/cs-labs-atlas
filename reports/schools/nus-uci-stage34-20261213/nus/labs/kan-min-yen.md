@@ -1,0 +1,140 @@
+# KAN Min-Yen
+
+134 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AnalysisBank: An Expert Analysis Pattern Library for Financial Report Generation](https://arxiv.org/abs/2609.00818) — arXiv (Cornell University)
+- 2026: [Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes](https://arxiv.org/abs/2606.02215) — arXiv (Cornell University)
+- 2026: [Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation](https://doi.org/10.18653/v1/2026.acl-long.233) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [ComicVQA: A Benchmark for Visual Reasoning in Multimodal LLMs](https://doi.org/10.18653/v1/2026.findings-acl.1268) — venue unavailable
+- 2026: [CommunityFact: A Dynamic, Multilingual, Multi-domain Benchmark for Misinformation Detection in the Wild](https://arxiv.org/abs/2605.30241) — arXiv (Cornell University)
+- 2026: [Conversing with the Past: Immersive Access to Cultural Digital Archives with LLMs and Spatial Interfaces](https://doi.org/10.1145/3742414.3794770) — ACM International Conference on Intelligent User Interfaces (IUI)
+- 2026: [GitSearch: Enhancing Community Notes Generation with Gap-Informed Targeted Search](http://arxiv.org/abs/2602.08945) — arXiv (Cornell University)
+- 2026: [Improving Conversational Recommendation with Contextual Adaptation of External Recommenders and LLM-Based Reranking](https://doi.org/10.1007/978-3-032-21300-6_13) — Lecture notes in computer science
+- 2026: [The Deliberative Illusion: Diagnosing Factual Attrition and Stance Homogenization in Multi-Agent LLM Deliberation](https://arxiv.org/abs/2606.03032) — arXiv (Cornell University)
+- 2026: [What’s Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews](https://doi.org/10.18653/v1/2026.acl-long.293) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration](https://arxiv.org/abs/2609.12482) — arXiv (Cornell University)
+- 2026: [When Does Mixing Help? Analyzing Query Embedding Interpolation in Multilingual Dense Retrieval](https://doi.org/10.18653/v1/2026.acl-long.1455) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [When Models Edit Too Much: On the Fidelity of Minimal Code Edits](https://arxiv.org/abs/2609.04061) — arXiv (Cornell University)
+- 2025: [A Comparative Analysis of Contextual Representation Flow in State-Space and Transformer Architectures](http://arxiv.org/abs/2510.06640) — arXiv (Cornell University)
+- 2025: [Aligning Large Language Models with Human Opinions through Persona Selection and Value--Belief--Norm Reasoning](http://arxiv.org/abs/2311.08385) — arXiv (Cornell University)
+- 2025: [Beyond In-Context Learning: Aligning Long-form Generation of Large Language Models via Task-Inherent Attribute Guidelines](https://doi.org/10.18653/v1/2025.findings-acl.176) — venue unavailable
+- 2025: [ChatCRS: Incorporating External Knowledge and Goal Guidance for LLM-based Conversational Recommender Systems](https://doi.org/10.18653/v1/2025.findings-naacl.17) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [Discursive Circuits: How Do Language Models Understand Discourse Relations?](https://doi.org/10.18653/v1/2025.emnlp-main.1657) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [DnA-Eval: Enhancing Large Language Model Evaluation through Decomposition and Aggregation](http://arxiv.org/abs/2405.15329) — arXiv (Cornell University)
+- 2025: [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](https://doi.org/10.1145/3769733.3769747) — ACM SIGIR Forum
+- 2025: [Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning](https://doi.org/10.1145/3746252.3760970) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2025: [KAHAN: Knowledge-Augmented Hierarchical Analysis and Narration for Financial Data Narration](https://doi.org/10.18653/v1/2025.findings-emnlp.1405) — venue unavailable
+- 2025: [LLMs Are Biased Towards Output Formats! Systematically Evaluating and Mitigating Output Format Bias of LLMs](https://doi.org/10.18653/v1/2025.naacl-long.15) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Manager: Aggregating Insights From Unimodal Experts in Two-Tower VLMs and MLLMs](https://doi.org/10.1109/tcsvt.2025.3578266) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2025: [MuSLR: Multimodal Symbolic Logical Reasoning](https://doi.org/10.52202/085713-1727) — neural information processing systems
+- 2025: [Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models](https://arxiv.org/abs/2505.15489) — arXiv (Cornell University)
+- 2025: [SkyLadder: Better and Faster Pretraining via Context Window Scheduling](https://doi.org/10.52202/085713-4227) — neural information processing systems
+- 2025: [TART: An Open-Source Tool-Augmented Framework for Explainable Table-based Reasoning](https://doi.org/10.18653/v1/2025.findings-naacl.244) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [What Makes a Good Natural Language Prompt?](https://doi.org/10.18653/v1/2025.acl-long.292) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Adapter-Based Selective Knowledge Distillation for Federated Multi-Domain Meeting Summarization](http://dx.doi.org/10.1109/taslp.2024.3414313) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2024: [Beyond Memorization: The Challenge of Random Memory Access in Language Models](http://dx.doi.org/10.18653/v1/2024.acl-long.185) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [CCSBench: Evaluating Compositional Controllability in LLMs for Scientific Document Summarization](http://arxiv.org/abs/2410.12601) — arXiv (Cornell University)
+- 2024: [COrAL: Order-Agnostic Language Modeling for Efficient Iterative Refinement](http://arxiv.org/abs/2410.09675) — arXiv (Cornell University)
+- 2024: [DataTales: A Benchmark for Real-World Intelligent Data Narration](http://dx.doi.org/10.18653/v1/2024.emnlp-main.601) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Discrete Semantic Tokenization for Deep CTR Prediction](https://doi.org/10.1145/3589335.3651558) — ACM Web Conference (WWW)
+- 2024: [Discursive Socratic Questioning: Evaluating the Faithfulness of Language Models’ Understanding of Discourse Relations](http://dx.doi.org/10.18653/v1/2024.acl-long.341) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Exploring Multi-Grained Concept Annotations for Multimodal Large Language Models](http://arxiv.org/abs/2412.05939) — arXiv (Cornell University)
+- 2024: [ISQA: Informative Factuality Feedback for Scientific Summarization](http://arxiv.org/abs/2404.13246) — arXiv (Cornell University)
+- 2024: [Incorporating External Knowledge and Goal Guidance for LLM-based Conversational Recommender Systems](http://arxiv.org/abs/2405.01868) — arXiv (Cornell University)
+- 2024: [KeYric: Unsupervised Keywords Extraction and Expansion from Music for Coherent Lyrics Generation](https://doi.org/10.1145/3699717) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Lightweight Modality Adaptation to Sequential Recommendation via Correlation Supervision](https://doi.org/10.1007/978-3-031-56027-9_8) — Lecture notes in computer science
+- 2024: [MVP-Bench: Can Large Vision-Language Models Conduct Multi-level Visual Perception Like Humans?](https://doi.org/10.18653/v1/2024.findings-emnlp.789) — venue unavailable
+- 2024: [Misinformation, Disinformation, and Generative AI: Implications for Perception and Policy](https://doi.org/10.1145/3689372) — Digital Government Research and Practice
+- 2024: [Monte Carlo Tree Search Boosts Reasoning via Iterative Preference Learning](http://arxiv.org/abs/2405.00451) — arXiv (Cornell University)
+- 2024: [Multi-expert Prompting Improves Reliability, Safety and Usefulness of Large Language Models](https://doi.org/10.18653/v1/2024.emnlp-main.1135) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Reasoning Robustness of LLMs to Adversarial Typographical Errors](http://dx.doi.org/10.18653/v1/2024.emnlp-main.584) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Self-Adaptive Sampling for Accurate Video Question Answering on Image Text Models](https://doi.org/10.18653/v1/2024.findings-naacl.162) — Findings of the Association for Computational Linguistics: NAACL
+- 2024: [The Devil is in the Neurons: Interpreting and Mitigating Social Biases in Pre-trained Language Models](http://arxiv.org/abs/2406.10130) — arXiv (Cornell University)
+- 2024: [UNO-DST: Leveraging Unlabelled Data in Zero-Shot Dialogue State Tracking](http://dx.doi.org/10.18653/v1/2024.findings-naacl.187) — Findings of the Association for Computational Linguistics: NAACL
+- 2024: [User Behavior Enriched Temporal Knowledge Graphs for Sequential Recommendation](https://doi.org/10.1145/3616855.3635762) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2024: [V-DPO: Mitigating Hallucination in Large Vision Language Models via Vision-Guided Direct Preference Optimization](https://doi.org/10.18653/v1/2024.findings-emnlp.775) — venue unavailable
+- 2023: [A Conversation is Worth A Thousand Recommendations: A Survey of Holistic Conversational Recommender Systems](http://arxiv.org/abs/2309.07682) — arXiv (Cornell University)
+- 2023: [Adaptive Multi-Modalities Fusion in Sequential Recommendation Systems](https://doi.org/10.1145/3583780.3614775) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Attacking Open-domain Question Answering by Injecting Misinformation](https://doi.org/10.18653/v1/2023.ijcnlp-main.35) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2023: [Automatic Feature Fairness in Recommendation via Adversaries](https://doi.org/10.1145/3624918.3625318) — Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region (SIGIR-AP)
+- 2023: [CoAnnotating: Uncertainty-Guided Work Allocation between Human and Large Language Models for Data Annotation](https://doi.org/10.18653/v1/2023.emnlp-main.92) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [CocoSciSum: A Scientific Summarization Toolkit with Compositional Controllability](https://doi.org/10.18653/v1/2023.emnlp-demo.47) — Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)
+- 2023: [Doolittle: Benchmarks and Corpora for Academic Writing Formalization](http://dx.doi.org/10.18653/v1/2023.emnlp-main.809) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [ECHo: A Visio-Linguistic Dataset for Event Causality Inference via Human-Centric Reasoning](http://dx.doi.org/10.18653/v1/2023.findings-emnlp.268) — venue unavailable
+- 2023: [Fact-Checking Complex Claims with Program-Guided Reasoning](https://doi.org/10.18653/v1/2023.acl-long.386) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [FollowupQG: Towards information-seeking follow-up question generation](https://doi.org/10.18653/v1/2023.ijcnlp-main.17) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2023: [Improving Recommendation Systems with User Personality Inferred from Product Reviews](http://arxiv.org/abs/2303.05039) — arXiv (Cornell University)
+- 2023: [Investigating Zero- and Few-shot Generalization in Fact Verification](https://doi.org/10.18653/v1/2023.ijcnlp-main.34) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2023: [On the Risk of Misinformation Pollution with Large Language Models](https://doi.org/10.18653/v1/2023.findings-emnlp.97) — venue unavailable
+- 2023: [Prompter: Zero-shot Adaptive Prefixes for Dialogue State Tracking Domain Adaptation](https://doi.org/10.18653/v1/2023.acl-long.252) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [QACheck: A Demonstration System for Question-Guided Multi-Hop Fact-Checking](https://doi.org/10.18653/v1/2023.emnlp-demo.23) — Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)
+- 2023: [SCITAB: A Challenging Benchmark for Compositional Reasoning and Claim Verification on Scientific Tables](https://doi.org/10.18653/v1/2023.emnlp-main.483) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Scientific document processing: challenges for modern learning methods](https://doi.org/10.1007/s00799-023-00352-7) — International Journal on Digital Libraries
+- 2023: [Self-Adaptive Sampling for Efficient Video Question-Answering on Image--Text Models](http://arxiv.org/abs/2307.04192) — arXiv (Cornell University)
+- 2023: [Songs Across Borders: Singable and Controllable Neural Lyric Translation](https://doi.org/10.18653/v1/2023.acl-long.27) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [The ACL OCL Corpus: Advancing Open Science in Computational Linguistics](https://doi.org/10.18653/v1/2023.emnlp-main.640) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [TraVLR: Now You See It, Now You Don’t! A Bimodal Dataset for Evaluating Visio-Linguistic Reasoning](http://dx.doi.org/10.18653/v1/2023.eacl-main.242) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2023: [UDAPTER - Efficient Domain Adaptation Using Adapters](https://doi.org/10.18653/v1/2023.eacl-main.165) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2022: [Comparative Snippet Generation](https://doi.org/10.18653/v1/2022.ecnlp-1.7) — venue unavailable
+- 2022: [CorefDiffs: Co-referential and Differential Knowledge Flow in Document Grounded Conversations](http://arxiv.org/abs/2210.02223) — arXiv (Cornell University)
+- 2022: [FANG](https://doi.org/10.1145/3517214) — Communications of the ACM
+- 2022: [GL-CLeF: A Global–Local Contrastive Learning Framework for Cross-lingual Spoken Language Understanding](https://doi.org/10.18653/v1/2022.acl-long.191) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Interpreting the Robustness of Neural NLP Models to Textual Perturbations](https://doi.org/10.18653/v1/2022.findings-acl.315) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [MM-Align: Learning Optimal Transport-based Alignment Dynamics for Fast and Accurate Inference on Missing Modality Sequences](https://doi.org/10.18653/v1/2022.emnlp-main.717) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [N-Shot Learning for Augmenting Task-Oriented Dialogue State Tracking](https://doi.org/10.18653/v1/2022.findings-acl.131) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [So Different Yet So Alike! Constrained Unsupervised Text Style Transfer](https://doi.org/10.18653/v1/2022.acl-long.32) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Towards Knowledge-Intensive Text-to-SQL Semantic Parsing with Formulaic Knowledge](https://doi.org/10.18653/v1/2022.emnlp-main.350) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [AI-Lyricist](https://doi.org/10.1145/3474085.3475502) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [DADgraph: A Discourse-aware Dialogue Graph Neural Network for Multiparty Dialogue Machine Reading Comprehension](https://doi.org/10.1109/ijcnn52387.2021.9533364) — venue unavailable
+- 2021: [Domain Divergences: A Survey and Empirical Analysis](https://doi.org/10.18653/v1/2021.naacl-main.147) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [On the radar: Predicting near-future surges in skills’ hiring demand to provide early warning to educators](https://doi.org/10.1016/j.caeai.2021.100043) — Computers and Education Artificial Intelligence
+- 2021: [Reliability Testing for Natural Language Processing Systems](https://doi.org/10.18653/v1/2021.acl-long.321) — venue unavailable
+- 2021: [Unsupervised Multi-hop Question Answering by Question Generation](https://doi.org/10.18653/v1/2021.naacl-main.469) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Velocidapter: Task-oriented Dialogue Comprehension Modeling Pairing Synthetic Text Generation with Domain Adaptation](http://dx.doi.org/10.18653/v1/2021.sigdial-1.14) — Annual Meeting of the Special Interest Group on Discourse and Dialogue
+- 2021: [Zero-shot Fact Verification by Claim Generation](https://doi.org/10.18653/v1/2021.acl-short.61) — venue unavailable
+- 2020: [A Hybrid Approach for Detecting Prerequisite Relations in Multi-Modal Food Recipes](https://doi.org/10.1109/tmm.2020.3042706) — IEEE Transactions on Multimedia
+- 2020: [Estimation-Action-Reflection: Towards Deep Interaction Between Conversational and Recommender Systems](https://doi.org/10.1145/3336191.3371769) — venue unavailable
+- 2020: [Expertise Style Transfer: A New Task Towards Better Communication between Experts and Laymen](https://doi.org/10.18653/v1/2020.acl-main.100) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Exploring Question-Specific Rewards for Generating Deep Questions](https://doi.org/10.18653/v1/2020.coling-main.228) — International Conference on Computational Linguistics
+- 2020: [It’s Morphin’ Time! Combating Linguistic Discrimination with Inflectional Perturbations](https://doi.org/10.18653/v1/2020.acl-main.263) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Molweni: A Challenge Multiparty Dialogues-based Machine Reading Comprehension Dataset with Discourse Structure](https://doi.org/10.18653/v1/2020.coling-main.238) — International Conference on Computational Linguistics
+- 2020: [Multi-modal Cooking Workflow Construction for Food Recipes](https://doi.org/10.1145/3394171.3413765) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Neural side effect discovery from user credibility and experience-assessed online health discussions](https://doi.org/10.1186/s13326-020-00221-1) — Journal of Biomedical Semantics
+- 2020: [Re-examining the Role of Schema Linking in Text-to-SQL](https://doi.org/10.18653/v1/2020.emnlp-main.564) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Retrieving Skills from Job Descriptions: A Language Model Based Extreme Multi-label Classification Framework](https://doi.org/10.18653/v1/2020.coling-main.513) — International Conference on Computational Linguistics
+- 2020: [SciWING– A Software Toolkit for Scientific Document Processing](https://doi.org/10.18653/v1/2020.sdp-1.13) — Workshop on Scholarly Document Processing (SDP)
+- 2020: [Semantic Graphs for Generating Deep Questions](https://doi.org/10.18653/v1/2020.acl-main.135) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [ServiceMarq](https://doi.org/10.1145/3395027.3419596) — ACM Symposium on Document Engineering (DocEng)
+- 2019: [ChairVisE: An Analytic Lens for Conference Submission Data](https://doi.org/10.1109/jcdl.2019.00103) — ACM/IEEE Joint Conference on Digital Libraries
+- 2019: [Glocal: Incorporating Global Information in Local Convolution for Keyphrase Extraction](https://scholarbank.nus.edu.sg/handle/10635/157124) — venue unavailable
+- 2019: [Neural Multi-task Learning for Citation Function and Provenance](https://doi.org/10.1109/jcdl.2019.00122) — ACM/IEEE Joint Conference on Digital Libraries
+- 2019: [Overview and Results: CL-SciSumm Shared Task 2019](http://arxiv.org/abs/1907.09854) — arXiv (Cornell University)
+- 2019: [Recent Advances in Neural Question Generation](http://arxiv.org/abs/1905.08949) — arXiv (Cornell University)
+- 2019: [Resource Mention Extraction for MOOC Discussion Forums](https://doi.org/10.1109/access.2019.2924250) — IEEE Access
+- 2019: [Sentiment Aware Neural Machine Translation](https://doi.org/10.18653/v1/d19-5227) — Workshop on Asian Translation (WAT)
+- 2019: [What does BERT Learn from Multiple-Choice Reading Comprehension Datasets?](http://arxiv.org/abs/1910.12391) — arXiv (Cornell University)
+- 2019: [When to reply? Context Sensitive Models to Predict Instructor Interventions in MOOC Forums](http://arxiv.org/abs/1905.10851) — arXiv (Cornell University)
+- 2018: [Cold Start Thread Recommendation as Extreme Multi-label Classification](https://doi.org/10.1145/3184558.3191659) — venue unavailable
+- 2018: [Countering Position Bias in Instructor Interventions in MOOC Discussion Forums](https://doi.org/10.18653/v1/w18-3720) — venue unavailable
+- 2018: [Identifying Emergent Research Trends by Key Authors and Phrases](https://scholarbank.nus.edu.sg/handle/10635/172417) — National University of Singapore
+- 2018: [Linguistic Properties Matter for Implicit Discourse Relation Recognition: Combining Semantic Interaction, Topic Continuity and Attribution](https://doi.org/10.1609/aaai.v32i1.11933) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [Neural ParsCit: a deep learning-based reference string parser](https://doi.org/10.1007/s00799-018-0242-1) — International Journal on Digital Libraries
+- 2018: [Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures](https://doi.org/10.18653/v1/p18-1133) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2018: [The ACL Anthology: Current State and Future Directions](https://doi.org/10.18653/v1/w18-2504) — venue unavailable
+- 2018: [The MUIR Framework: Cross-Linking MOOC Resources to Enhance Discussion Forums](https://doi.org/10.1007/978-3-030-00066-0_18) — Lecture notes in computer science
+- 2018: [Treatment Side Effect Prediction from Online User-generated Content](https://doi.org/10.18653/v1/w18-5602) — International Workshop on Health Text Mining and Information Analysis (LOUHI)
+- 2017: [Exploring characteristics of highly cited authors according to citation location and content](https://doi.org/10.1002/asi.23834) — Journal of the Association for Information Science and Technology
+- 2017: [Health Forum Thread Recommendation Using an Interest Aware Topic Model](https://doi.org/10.1145/3132847.3132946) — venue unavailable
+- 2017: [Insights from CL-SciSumm 2016: the faceted scientific document summarization Shared Task](https://doi.org/10.1007/s00799-017-0221-y) — International Journal on Digital Libraries
+- 2017: [Modeling Temporal Progression of Emotional Status in Mental Health Forum: A Recurrent Neural Net Approach](https://doi.org/10.18653/v1/w17-5217) — Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis (WASSA)
+- 2017: [SWIM: A Simple Word Interaction Model for Implicit Discourse Relation Recognition](https://doi.org/10.24963/ijcai.2017/562) — International Joint Conference on Artificial Intelligence
+- 2017: [Using Discourse Signals for Robust Instructor Intervention Prediction](https://doi.org/10.1609/aaai.v31i1.11015) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [WING-NUS at SemEval-2017 Task 10: Keyphrase Extraction and Classification as Joint Sequence Labeling](https://doi.org/10.18653/v1/s17-2170) — International Workshop on Semantic Evaluation (SemEval)
+- 2016: [A Comparison of Word Embeddings for English and Cross-Lingual Chinese Word Sense Disambiguation](http://arxiv.org/abs/1611.02956) — arXiv (Cornell University)
+- 2016: [BiRank: Towards Ranking on Bipartite Graphs](https://doi.org/10.1109/tkde.2016.2611584) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Context-aware Image Tweet Modelling and Recommendation](https://doi.org/10.1145/2964284.2964291) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Fast Matrix Factorization for Online Recommendation with Implicit Feedback](https://doi.org/10.1145/2911451.2911489) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2016: [Linking Organizational Social Network Profiles](https://doi.org/10.1145/2911451.2914698) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2016: [Scrutinizing Mobile App Recommendation: Identifying Important App-Related Indicators](https://doi.org/10.1007/978-3-319-48051-0_15) — Lecture notes in computer science

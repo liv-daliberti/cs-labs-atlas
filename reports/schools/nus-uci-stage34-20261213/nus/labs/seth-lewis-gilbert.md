@@ -1,0 +1,76 @@
+# Seth Lewis GILBERT
+
+70 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Brief Announcement: Communication Efficient Byzantine Agreement with Predictions](https://doi.org/10.1145/3796701.3815919) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2026: [Liquid democracy under vote correlation: On the fallacies of averaging and the excluded middle](https://arxiv.org/abs/2608.16738) — arXiv (Cornell University)
+- 2026: [Predictions Can Only Help! Communication Efficient Byzantine Agreement with Predictions](https://arxiv.org/abs/2605.12935) — arXiv (Cornell University)
+- 2025: [A Survey on Adversarial Contention Resolution](https://doi.org/10.1145/3733594) — ACM Computing Surveys
+- 2025: [Byzantine Agreement with Predictions](https://doi.org/10.1145/3732772.3733518) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2025: [Contention resolution with message deadlines](https://doi.org/10.1007/s00446-025-00490-y) — Distributed Computing
+- 2025: [Jamming-Resistant Backoff with Polylogarithmic Sending and Listening Cost](https://doi.org/10.1137/24m1670743) — SIAM Journal on Computing
+- 2025: [Partial Synchrony for Free: New Upper Bounds for Byzantine Agreement](https://doi.org/10.1137/1.9781611978322.144) — Society for Industrial and Applied Mathematics eBooks
+- 2025: [Repeated Agreement is Cheap! On Weak Accountability and Multishot Byzantine Agreement](https://doi.org/10.1145/3732772.3733520) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2025: [Robust overlays meet blockchains: On handling high churn and catastrophic failures](https://doi.org/10.1016/j.tcs.2025.115415) — Theoretical Computer Science
+- 2025: [When is liquid democracy possible?](https://doi.org/10.1145/3732772.3733544) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2025: [When is liquid democracy possible?: On the manipulation of variance](https://research-explorer.ista.ac.at/record/20053) — Institute of Science and Technology Austria
+- 2024: [All Byzantine Agreement Problems Are Expensive](https://doi.org/10.1145/3662158.3662780) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2024: [Compositional Verification of Composite Byzantine Protocols](https://doi.org/10.1145/3658644.3690355) — venue unavailable
+- 2024: [Concurrent Data Structures Made Easy](https://doi.org/10.1145/3689775) — Proceedings of the ACM on Programming Languages
+- 2024: [DARE to Agree: Byzantine Agreement With Optimal Resilience and Adaptive Communication](https://doi.org/10.1145/3662158.3662792) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2024: [Distributed Branching Random Walks and Their Applications](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2024.36) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2024: [Efficient Signature-Free Validated Agreement](http://arxiv.org/abs/2403.08374) — arXiv (Cornell University)
+- 2024: [Fully Energy-Efficient Randomized Backoff: Slow Feedback Loops Yield Fast Contention Resolution](https://doi.org/10.1145/3662158.3662807) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2024: [Smoothed Analysis of Information Spreading in Dynamic Networks](https://doi.org/10.1145/3661831) — Journal of the ACM
+- 2023: [As easy as ABC: Optimal (A)ccountable (B)yzantine (C)onsensus is easy!](https://doi.org/10.1016/j.jpdc.2023.104743) — Journal of Parallel and Distributed Computing
+- 2023: [Byzantine consensus is $$\Theta (n^2)$$: the Dolev-Reischuk bound is tight even in partial synchrony!](https://doi.org/10.1007/s00446-023-00458-w) — Distributed Computing
+- 2023: [Every Bit Counts in Consensus](http://arxiv.org/abs/2306.00431) — arXiv (Cornell University)
+- 2023: [On the Validity of Consensus](https://doi.org/10.1145/3583668.3594567) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2023: [Robust Overlays Meet Blockchains](https://doi.org/10.1007/978-3-031-44274-2_15) — Lecture notes in computer science
+- 2023: [Strong Byzantine Agreement with Adaptive Word Complexity](http://arxiv.org/abs/2308.03524) — arXiv (Cornell University)
+- 2022: [Byzantine Consensus Is Θ(n²): The Dolev-Reischuk Bound Is Tight Even in Partial Synchrony!](http://arxiv.org/abs/2208.09262) — arXiv (Cornell University)
+- 2022: [Consensus Byzantin Responsable Optimal](https://hal.science/hal-03654735) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2022: [Contention Resolution for Coded Radio Networks](https://doi.org/10.1145/3490148.3538573) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2022: [Crime and Punishment in Distributed Byzantine Decision Tasks](https://doi.org/10.1109/icdcs54860.2022.00013) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2022: [Crimes et Châtiments dans les Systèmes Distribués](https://hal.science/hal-03654732) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2022: [Leader Election in Well-Connected Graphs](https://doi.org/10.1007/s00453-022-01068-x) — Algorithmica
+- 2022: [OverChain: Building a robust overlay with a blockchain](http://arxiv.org/abs/2201.12809) — arXiv (Cornell University)
+- 2021: [Contention Resolution with Predictions](https://doi.org/10.1145/3465084.3467911) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2021: [Latency, capacity, and distributed minimum spanning trees](https://doi.org/10.1016/j.jcss.2021.11.006) — Journal of Computer and System Sciences
+- 2021: [On the Complexity of Load Balancing in Dynamic Networks](https://doi.org/10.1145/3409964.3461808) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2021: [Polygraph: Accountable Byzantine Agreement](https://doi.org/10.1109/icdcs51616.2021.00046) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2020: [Brief Announcement: Polygraph: Accountable Byzantine Agreement](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2020.45) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2020: [Constant-Length Labelling Schemes for Faster Deterministic Radio Broadcast](https://doi.org/10.1145/3350755.3400238) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2020: [DConstructor: Efficient and Robust Network Construction with Polylogarithmic Overhead](https://doi.org/10.1145/3382734.3405716) — venue unavailable
+- 2020: [How Fast Can You Update Your MST?](https://doi.org/10.1145/3350755.3400240) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2020: [How fast can you update your MST? (Dynamic algorithms for cluster computing)](http://arxiv.org/abs/2002.06762) — arXiv (Cornell University)
+- 2020: [LIPIcs, Vol. 153, OPODIS 2019, Complete Volume](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.OPODIS.2019) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2020: [Latency, Capacity, and Distributed Minimum Spanning Tree](https://doi.org/10.1109/icdcs47774.2020.00055) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Confidential gossip](https://doi.org/10.1007/s00446-019-00367-x) — Distributed Computing
+- 2019: [Latency, Capacity, and Distributed MST](http://arxiv.org/abs/1902.08979) — arXiv (Cornell University)
+- 2019: [On Bioelectric Algorithms](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.19) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2019: [On simple back-off in unreliable radio networks](https://doi.org/10.1016/j.tcs.2019.08.027) — Theoretical Computer Science
+- 2019: [Parallel Finger Search Structures](http://arxiv.org/abs/1908.02741) — arXiv (Cornell University)
+- 2019: [Periodic Bandits and Wireless Network Selection](http://arxiv.org/abs/1904.12355) — arXiv (Cornell University)
+- 2019: [Slow Links, Fast Links, and the Cost of Gossip](https://doi.org/10.1109/tpds.2019.2905568) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [Brief Announcement: On Simple Back-Off in Unreliable Radio Networks](https://hdl.handle.net/1721.1/137761.2) — DSpace@MIT (Massachusetts Institute of Technology)
+- 2018: [Contention resolution on a fading channel](https://doi.org/10.1007/s00446-018-0323-9) — Distributed Computing
+- 2018: [On Bioelectric Algorithms: A Novel Application of Theoretical Computer Science to Core Problems in Developmental Biology](http://arxiv.org/abs/1809.10046) — arXiv (Cornell University)
+- 2018: [Parallel Working-Set Search Structures](https://doi.org/10.1145/3210377.3210390) — venue unavailable
+- 2018: [Scaling Exponential Backoff](https://doi.org/10.1145/3276769) — Journal of the ACM
+- 2018: [Shrewd Selection Speeds Surfing: Use Smart EXP3!](https://doi.org/10.1109/icdcs.2018.00028) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2018: [The Power to Schedule a Parallel Program](https://doi.org/10.1109/ipdps.2018.00028) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2017: [Brief Announcement](https://doi.org/10.1145/3087801.3087846) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2017: [Communication Primitives in Cognitive Radio Networks](https://doi.org/10.1145/3087801.3087805) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2017: [Cost-Oblivious Storage Reallocation](https://doi.org/10.1145/3070693) — ACM Transactions on Algorithms
+- 2017: [File maintenance: when in doubt, change the layout!](https://dblp.uni-trier.de/db/conf/soda/soda2017.html#BenderFGKM17) — Symposium on Discrete Algorithms
+- 2017: [Informed Bandwidth Adaptation in Wi-Fi Networks using Ping-Pair](https://doi.org/10.1145/3143361.3143390) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2017: [Load balancing with bounded convergence in dynamic networks](https://doi.org/10.1109/infocom.2017.8057000) — venue unavailable
+- 2017: [Smoothed analysis of dynamic networks](https://doi.org/10.1007/s00446-017-0300-8) — Distributed Computing
+- 2017: [Symmetry Breaking with Noisy Processes](https://doi.org/10.1145/3087801.3087814) — ACM Symposium on Principles of Distributed Computing (PODC)
+- 2016: [A Secure Sharding Protocol For Open Blockchains](https://doi.org/10.1145/2976749.2978389) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [On Differentially Private Online Collaborative Recommendation Systems](https://doi.org/10.1007/978-3-319-30840-1_14) — Lecture notes in computer science
+- 2016: [PSync: Visible light-based time synchronization for Internet of Things (IoT)](https://doi.org/10.1109/infocom.2016.7524358) — venue unavailable
+- 2016: [Who are you? Secure identities in single hop ad hoc networks](https://doi.org/10.1007/s00446-016-0280-0) — Distributed Computing

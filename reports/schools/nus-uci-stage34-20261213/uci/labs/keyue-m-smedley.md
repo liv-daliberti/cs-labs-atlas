@@ -1,0 +1,72 @@
+# Keyue M. Smedley
+
+66 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A Family of Quasi-Parallel DC–DC Converter With Three-Port Resonant Switched-Capacitor Circuit](https://doi.org/10.1109/tpel.2025.3605488) — IEEE Transactions on Power Electronics
+- 2025: [A Reconfigurable Multiresonant Switched-Capacitor Converter for 48 V Data Center Application](https://doi.org/10.1109/tpel.2025.3594690) — IEEE Transactions on Power Electronics
+- 2025: [A Switched-Capacitor-Based Reconfigurable DC–DC Converter for Nanosatellite Power System](https://doi.org/10.1109/tpel.2025.3574558) — IEEE Transactions on Power Electronics
+- 2025: [Piecewise pulse‐width modulation for neutral‐point current reduction in NPC inverter](https://doi.org/10.1049/pel2.70000) — IET Power Electronics
+- 2025: [Regenerative Snubber for Tapped-Inductor and Transformer Isolated Converters](https://doi.org/10.1109/pedg62294.2025.11060174) — IEEE International Symposium on Power Electronics for Distributed Generation Systems (PEDG)
+- 2024: [Analysis and Design of Total Harmonic Distortion Performance in Grid‐Tied Single‐Phase Voltage Source Inverters Through Closed‐Loop Modeling](https://doi.org/10.1002/cta.4314) — International Journal of Circuit Theory and Applications
+- 2024: [Performance Limits of Resonant Switched-Capacitor Converter With Voltage Regulation](https://doi.org/10.1109/tpel.2024.3463962) — IEEE Transactions on Power Electronics
+- 2024: [Single Event Effects Testing for Integrated GaN Power Devices](https://doi.org/10.1109/redw61286.2024.10759221) — IEEE Radiation Effects Data Workshop (REDW)
+- 2023: [A Family of Multilevel Class-DE Resonant Converters With Full-Range Regulation](https://doi.org/10.1109/tie.2023.3257370) — IEEE Transactions on Industrial Electronics
+- 2023: [Power System Recovery from Momentary Cessation with Transient Stability Improvement](https://doi.org/10.1109/tpwrs.2023.3341725) — IEEE Transactions on Power Systems
+- 2023: [Reliability Improvement by Fault-Tolerant Operation of NPC Inverter for Motor Driving](https://doi.org/10.1109/tpel.2023.3265642) — IEEE Transactions on Power Electronics
+- 2022: [A Bipolar Hybrid Circuit Breaker for Low-Voltage DC Circuits](https://doi.org/10.1109/tia.2022.3206260) — IEEE Transactions on Industry Applications
+- 2022: [Full-Range Regulation Method for Half-Bridge Series Resonant Converter](https://doi.org/10.1109/tie.2022.3163549) — IEEE Transactions on Industrial Electronics
+- 2022: [General Full-Range Regulation Method for Resonant Switched-Capacitor Converters](https://doi.org/10.1109/peac56338.2022.9959494) — IEEE International Power Electronics and Application Conference and Exposition (PEAC)
+- 2022: [Inverse Polarity Resonant Switched-Capacitor Converter with ZVS Operation and Full-range Regulation](https://doi.org/10.1109/peac56338.2022.9959282) — IEEE International Power Electronics and Application Conference and Exposition (PEAC)
+- 2021: [A new postfault operation method for three-level neutral-point-clamped inverters](https://doi.org/10.1109/isiea51897.2021.9510008) — IEEE Symposium on Industrial Electronics & Applications (ISIEA)
+- 2021: [Analysis and Design of Half-bridge Dickson Resonant Switched-Capacitor Converters With “Indirect” Resonant Core](https://doi.org/10.1109/tia.2021.3091552) — IEEE Transactions on Industry Applications
+- 2021: [Analysis and Design of a Nonisolated High Step-Down Converter With Coupled Inductor and ZVS Operation](https://doi.org/10.1109/tie.2021.3114721) — IEEE Transactions on Industrial Electronics
+- 2021: [Evaluation of Asymmetrically Modulated DC/DC Converters With Different Transformer Configurations](https://doi.org/10.1109/isiea51897.2021.9509998) — IEEE Symposium on Industrial Electronics & Applications (ISIEA)
+- 2021: [Full-Range Regulation Method for Half-Bridge Series Resonant Converters](https://doi.org/10.1109/igessc53124.2021.9618686) — IEEE Green Energy and Smart Systems Conference (IGESSC)
+- 2021: [Multilevel Class-DE Resonant Converter with Full-Range Regulation](https://doi.org/10.1109/powerafrica52236.2021.9543120) — IEEE PES/IAS PowerAfrica Conference (PowerAfrica)
+- 2021: [Seven Switching Techniques for the Ladder Resonant Switched-Capacitor Converters With Full-Range Voltage Regulation](https://doi.org/10.1109/tie.2021.3106010) — IEEE Transactions on Industrial Electronics
+- 2020: [Comparison Study of Control Methods for Resonant Switched-Capacitor Converters](https://doi.org/10.1109/powerafrica49420.2020.9219882) — IEEE PES/IAS PowerAfrica Conference (PowerAfrica)
+- 2020: [High Step-Up DC–DC Converter With Zero Voltage Switching and Low Input Current Ripple](https://doi.org/10.1109/tpel.2020.2968613) — IEEE Transactions on Power Electronics
+- 2020: [Multilevel Step-Down Resonant Switched-Capacitor Converters With Full-Range Regulation](https://doi.org/10.1109/tie.2020.3022494) — IEEE Transactions on Industrial Electronics
+- 2020: [Secure High DER Penetration Power Distribution via Autonomously Coordinated Volt/VAR Control](https://doi.org/10.1109/tpwrd.2020.2965107) — IEEE Transactions on Power Delivery
+- 2020: [Secure Power Distribution Against Reactive Power Control Malfunction in DER Units](https://doi.org/10.1109/tpwrd.2020.3011376) — IEEE Transactions on Power Delivery
+- 2020: [Step-up Ladder Resonant Switched-Capacitor Converter with Full-Range Regulation](https://doi.org/10.1109/powerafrica49420.2020.9219842) — IEEE PES/IAS PowerAfrica Conference (PowerAfrica)
+- 2019: [A Cuk Dual Resonance Core Based Dickson Resonant Switched-Capacitor Converter with Wide Conversion Ratio Range](https://doi.org/10.1109/apec.2019.8722242) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2019: [A Dickson Resonant Switched-capacitor Converter with "Indirect" Resonant Core and Continuous Conversion Ratio](https://doi.org/10.1109/apec.2019.8721994) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2019: [A Family of Dual Resonant Switched-Capacitor Converter With Passive Regenerative Snubber](https://doi.org/10.1109/tpel.2019.2945796) — IEEE Transactions on Power Electronics
+- 2019: [A Family of Interleaved High Step-Up Converters With Diode–Capacitor Technique](https://doi.org/10.1109/jestpe.2019.2907691) — IEEE Journal of Emerging and Selected Topics in Power Electronics
+- 2019: [A Family of Step-Up Series–Parallel Dual Resonant Switched-Capacitor Converters With Wide Regulation Range](https://doi.org/10.1109/tpel.2019.2930686) — IEEE Transactions on Power Electronics
+- 2019: [A Step-up Series-parallel Resonant Switched-capacitor Converter with Extended Line Regulation Range](https://doi.org/10.1109/apec.2019.8721790) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2019: [Analysis and Design of a Single-Switch High Step-Up Coupled-Inductor Boost Converter](https://doi.org/10.1109/tpel.2019.2915348) — IEEE Transactions on Power Electronics
+- 2019: [Multi-Resonance-Core-Based Dickson Resonant Switched-Capacitor Converters With Wide Regulation](https://doi.org/10.1109/tpel.2019.2921783) — IEEE Transactions on Power Electronics
+- 2019: [Multiphase Interleaved High Step-Up Converters](https://doi.org/10.1109/apec.2019.8722024) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2019: [Volt/VAR Control with DERs, LTCs, and Switched Capacitors: Case Study with a Commercial Distribution System](https://doi.org/10.1109/isgt-asia.2019.8881145) — IEEE Innovative Smart Grid Technologies-Asia
+- 2018: [A Family of Step-Up Resonant Switched-Capacitor Converter With a Continuously Adjustable Conversion Ratio](https://doi.org/10.1109/tpel.2018.2812198) — IEEE Transactions on Power Electronics
+- 2018: [A Family of an Automatic Interleaved Dickson Switched-Capacitor Converter and Its ZVS Resonant Configuration](https://doi.org/10.1109/tie.2018.2829682) — IEEE Transactions on Industrial Electronics
+- 2018: [Crosswind Kite Power with Tower](https://doi.org/10.1007/978-981-10-1947-0_18) — Green energy and technology
+- 2018: [Family of isolated bidirectional resonant converters with duty‐cycle control and automatic power flow transition](https://doi.org/10.1049/iet-pel.2017.0758) — IET Power Electronics
+- 2018: [Interleaved High Step-Up Converter Integrating Coupled Inductor and Switched Capacitor for Distributed Generation Systems](https://doi.org/10.1109/tpel.2018.2878409) — IEEE Transactions on Power Electronics
+- 2018: [Interleaved High Step-Up Converter With Coupled Inductors](https://doi.org/10.1109/tpel.2018.2874189) — IEEE Transactions on Power Electronics
+- 2018: [Multicopter-Based Launching and Landing of Lift Power Kites](https://doi.org/10.1007/978-981-10-1947-0_19) — Green energy and technology
+- 2018: [Nonisolated High Step-Down Converter With ZVS and Low Current Ripples](https://doi.org/10.1109/tie.2018.2833047) — IEEE Transactions on Industrial Electronics
+- 2017: [A Control Map for a Bidirectional PWM Plus Phase-Shift-Modulated Push–Pull DC–DC Converter](https://doi.org/10.1109/tie.2017.2703674) — IEEE Transactions on Industrial Electronics
+- 2017: [A Family of Resonant Two-Switch Boosting Switched-Capacitor Converter With ZVS Operation and a Wide Line Regulation Range](https://doi.org/10.1109/tpel.2017.2669841) — IEEE Transactions on Power Electronics
+- 2017: [A family of resonant two-switch boosting switched-capacitor converter with ZVS operation and a wide voltage-gain range](https://doi.org/10.1109/apec.2017.7930930) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2017: [A hybrid bidirectional DC-DC converter for dual-voltage automotive systems](https://doi.org/10.1109/apec.2017.7930717) — IEEE Applied Power Electronics Conference and Exposition (APEC)
+- 2017: [Analysis and Design of a Family of Two-Level PWM Plus Phase-Shift-Modulated DC–DC Converters](https://doi.org/10.1109/tie.2017.2772177) — IEEE Transactions on Industrial Electronics
+- 2017: [Analysis and Design of the Ladder Resonant Switched-Capacitor Converters for Regulated Output Voltage Applications](https://doi.org/10.1109/tie.2017.2694356) — IEEE Transactions on Industrial Electronics
+- 2017: [Decoupled PWM Plus Phase-Shift Control for a Dual-Half-Bridge Bidirectional DC–DC Converter](https://doi.org/10.1109/tpel.2017.2758398) — IEEE Transactions on Power Electronics
+- 2017: [Dynamic Capacitor Ampere-Second Balance Transient Calculation Modeling Method for Switched-Capacitor Converters](https://doi.org/10.1109/tpel.2017.2779543) — IEEE Transactions on Power Electronics
+- 2017: [Dynamic Modeling and Analysis of Constant On Time Variable Frequency One-Cycle Control for Switched-Capacitor Converters](https://doi.org/10.1109/tcsi.2016.2618893) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Hybrid Bidirectional DC–DC Converter With Low Component Counts](https://doi.org/10.1109/tia.2017.2785760) — IEEE Transactions on Industry Applications
+- 2017: [Modeling and Analysis of Variable Frequency One-Cycle Control on High-Power Switched-Capacitor Converters](https://doi.org/10.1109/tpel.2017.2737469) — IEEE Transactions on Power Electronics
+- 2017: [Multicopter With Series Connected Propeller Drives](https://doi.org/10.1109/tcst.2017.2679071) — IEEE Transactions on Control Systems Technology
+- 2016: ["Virtual"-power-hardware-in-the-loop simulations for crosswind kite power with ground generation](https://doi.org/10.1109/acc.2016.7525561) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [A New Single-Switch Isolated High-Gain Hybrid Boosting Converter](https://doi.org/10.1109/tie.2016.2554542) — IEEE Transactions on Industrial Electronics
+- 2016: [Analysis and modelling of a bidirectional push-pull converter with PWM plus phase-shift control](https://doi.org/10.1109/iecon.2016.7793452) — Proceedings of the Annual Conference of the IEEE Industrial Electronics Society
+- 2016: [Analysis of a distributed maximum power point tracking tracker with low input voltage ripple and flexible gain range](https://doi.org/10.1049/iet-pel.2015.0645) — IET Power Electronics
+- 2016: [Bridgeless buck-boost PFC rectifier with a bidirectional switch](https://doi.org/10.1109/ipemc.2016.7512732) — venue unavailable
+- 2016: [Comparative Analysis of Steady-State Models for a Switched Capacitor Converter](https://doi.org/10.1109/tpel.2016.2548489) — IEEE Transactions on Power Electronics
+- 2016: [Constant on-time variable frequency one-cycle control for switched-capacitor converter](https://doi.org/10.1109/itec.2016.7520201) — IEEE Transportation Electrification Conference and Expo
+- 2016: [Supervisory Nearly Constant Frequency Hysteresis Current Control for Active Power Filter Applications in Stationary Reference Frame](https://doi.org/10.1109/jpets.2015.2501423) — IEEE Power and Energy Technology Systems Journal

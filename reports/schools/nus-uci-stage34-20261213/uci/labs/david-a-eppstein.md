@@ -1,0 +1,133 @@
+# David A. Eppstein
+
+127 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Bicriteria Polygon Aggregation with Arbitrary Shapes](https://arxiv.org/abs/2507.11212) — arXiv (Cornell University)
+- 2026: [Hamiltonovi cikli v subdividiranih dvojnikih](http://hdl.handle.net/20.500.12556/RUP-23695) — Repository of the University of Primorsk (University of Primorska)
+- 2026: [Layer-Respecting Linear Graph Layouts](https://arxiv.org/abs/2607.06968) — arXiv (Cornell University)
+- 2026: [Minimum-Weight Steiner Triangulation of Convex Polygons Requires Interior Steiner Points](https://arxiv.org/abs/2606.25302) — arXiv (Cornell University)
+- 2026: [On the expansion of Hanoi graphs](https://doi.org/10.46298/dmtcs.16770) — Discrete Mathematics & Theoretical Computer Science
+- 2026: [Tangent Spheres and Integer Distances](https://arxiv.org/abs/2606.18569) — arXiv (Cornell University)
+- 2026: [Visualizing Treewidth](https://doi.org/10.7155/jgaa.v30i2.3273) — Journal of Graph Algorithms and Applications
+- 2025: [Bandwidth vs BFS Width in Matrix Reordering, Graph Reconstruction, and Graph Drawing](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2025.69) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Better Late than Never: the Complexity of Arrangements of Polyhedra](http://arxiv.org/abs/2506.03960) — arXiv (Cornell University)
+- 2025: [Computational Complexities of Folding](https://doi.org/10.2197/ipsjjip.33.954) — Journal of Information Processing
+- 2025: [Computational Geometry with Probabilistically Noisy Primitive Operations](http://arxiv.org/abs/2501.07707) — arXiv (Cornell University)
+- 2025: [Entropy-Bounded Computational Geometry Made Easier and Sensitive to Sortedness](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2508/2508.20489v1.pdf) — venue unavailable
+- 2025: [Geodesic Paths Passing Through All Faces on A Polyhedron](https://doi.org/10.1007/978-3-032-00281-5_12) — Lecture notes in computer science
+- 2025: [Noncrossing Longest Paths and Cycles](https://doi.org/10.1007/s00373-025-02985-8) — Graphs and Combinatorics
+- 2025: [On the Complexity of Embedding in Graph Products](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2303/2303.17028v1.pdf) — venue unavailable
+- 2025: [Stabbing Faces by a Convex Curve](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2025.29) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [String Graph Obstacles of High Girth and of Bounded Degree](http://arxiv.org/abs/2201.08498) — arXiv (Cornell University)
+- 2025: [Zip-Tries: Simple Dynamic Data Structures for Strings](https://doi.org/10.1137/1.9781611978759.10) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [Drawing Planar Graphs and 1-Planar Graphs Using Cubic Bézier Curves with Bounded Curvature](http://arxiv.org/abs/2410.12083) — arXiv (Cornell University)
+- 2024: [Maintaining Light Spanners via Minimal Updates](http://arxiv.org/abs/2403.03290) — arXiv (Cornell University)
+- 2024: [Non-Euclidean Erdős-Anning Theorems](https://jocg.org/index.php/jocg/article/view/5850) — Journal of computational geometry
+- 2024: [Non-crossing Hamiltonian Paths and Cycles in Output-Polynomial Time](http://dx.doi.org/10.1007/s00453-024-01255-y) — Algorithmica
+- 2024: [Product Structure Extension of the Alon–Seymour–Thomas Theorem](https://doi.org/10.1137/23m1591773) — SIAM Journal on Discrete Mathematics
+- 2024: [The Widths of Strict Outerconfluent Graphs](https://doi.org/10.46298/dmtcs.12862) — Discrete Mathematics & Theoretical Computer Science
+- 2024: [{Princ-wiki-a Mathematica}: Wikipedia Editing and Mathematics](https://doi.org/10.1090/noti3096) — Notices of the American Mathematical Society
+- 2023: [A Parameterized Algorithm for Flat Folding](http://arxiv.org/abs/2306.11939) — arXiv (Cornell University)
+- 2023: [Angles of arc-polygons and Lombardi drawings of cacti](https://doi.org/10.1016/j.comgeo.2023.101982) — Computational Geometry
+- 2023: [Geometric Graphs with Unbounded Flip-Width](http://arxiv.org/abs/2306.12611) — arXiv (Cornell University)
+- 2023: [Improved Mixing for the Convex Polygon Triangulation Flip Walk](http://arxiv.org/abs/2207.09972) — arXiv (Cornell University)
+- 2023: [Lower Bounds for Non-adaptive Shortest Path Relaxation](https://doi.org/10.1007/978-3-031-38906-1_27) — Lecture notes in computer science
+- 2023: [Manipulating Weights to Improve Stress-Graph Drawings of 3-Connected Planar Graphs](https://doi.org/10.1007/978-3-031-49275-4_10) — Lecture notes in computer science
+- 2023: [Multifold Tiles of Polyominoes and Convex Lattice Polygons](http://hdl.handle.net/2013/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/368669) — Dépôt institutionnel de l'Université libre de Bruxelles (Université Libre de Bruxelles)
+- 2023: [On the Biplanarity of Blowups](https://doi.org/10.1007/978-3-031-49272-3_1) — Lecture notes in computer science
+- 2023: [Orthogonal Dissection into Few Rectangles](https://doi.org/10.1007/s00454-023-00614-w) — Discrete & Computational Geometry
+- 2023: [Quasipolynomiality of the Smallest Missing Induced Subgraph](http://dx.doi.org/10.7155/jgaa.00625) — Journal of Graph Algorithms and Applications
+- 2023: [Rapid Mixing for the Hardcore Glauber Dynamics and Other Markov Chains in Bounded-Treewidth Graphs](http://arxiv.org/abs/2111.03898) — arXiv (Cornell University)
+- 2023: [The Complexity of Iterated Reversible Computation](https://doi.org/10.46298/theoretics.23.10) — TheoretiCS
+- 2023: [Three-Dimensional Graph Products with Unbounded Stack-Number](https://doi.org/10.1007/s00454-022-00478-6) — Discrete & Computational Geometry
+- 2022: [A Stronger Lower Bound on Parametric Minimum Spanning Trees](https://doi.org/10.1007/s00453-022-01024-9) — Algorithmica
+- 2022: [Brief Announcement: Distributed Lightweight Spanner Construction for Unit Ball Graphs in Doubling Metrics](https://doi.org/10.1145/3490148.3538553) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2022: [Distributed Construction of Lightweight Spanners for Unit Ball Graphs](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.21) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2022: [Finding Relevant Points for Nearest-Neighbor Classification](https://doi.org/10.1137/1.9781611977066.6) — Society for Industrial and Applied Mathematics eBooks
+- 2022: [Geometric dominating sets - a minimum version of the No-Three-In-Line Problem](https://doi.org/10.1016/j.comgeo.2022.101913) — Computational Geometry
+- 2022: [Locked and Unlocked Smooth Embeddings of Surfaces](http://arxiv.org/abs/2206.12989) — arXiv (Cornell University)
+- 2022: [Reflections in an octagonal mirror maze](http://arxiv.org/abs/2206.11413) — arXiv (Cornell University)
+- 2021: [C-Planarity Testing of Embedded Clustered Graphs with Bounded Dual Carving-Width](https://doi.org/10.1007/s00453-021-00839-2) — Algorithmica
+- 2021: [Egyptian Fractions with Denominators from Sequences Closed Under Doubling](http://arxiv.org/abs/2109.12217) — arXiv (Cornell University)
+- 2021: [Limitations on Realistic Hyperbolic Graph Drawing](https://doi.org/10.1007/978-3-030-92931-2_25) — Lecture notes in computer science
+- 2021: [NC Algorithms for Computing a Perfect Matching and a Maximum Flow in One-Crossing-Minor-Free Graphs](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1802/1802.00084v1.pdf) — venue unavailable
+- 2021: [On Polyhedral Realization with Isosceles Triangles](https://doi.org/10.1007/s00373-021-02314-9) — Graphs and Combinatorics
+- 2021: [On the Edge Crossings of the Greedy Spanner](http://arxiv.org/abs/2002.05854) — arXiv (Cornell University)
+- 2021: [On the treewidth of Hanoi graphs](https://doi.org/10.1016/j.tcs.2021.12.014) — Theoretical Computer Science
+- 2021: [Optimal Spanners for Unit Ball Graphs in Doubling Metrics](http://arxiv.org/abs/2106.15234) — arXiv (Cornell University)
+- 2021: [Parameterized Complexity of Finding Subgraphs with Hereditary Properties on Hereditary Graph Classes](https://doi.org/10.1007/978-3-030-86593-1_15) — Lecture notes in computer science
+- 2021: [Stack-Number is Not Bounded by Queue-Number](https://doi.org/10.1007/s00493-021-4585-7) — COMBINATORICA
+- 2021: [The Graphs of Stably Matchable Pairs](https://doi.org/10.1007/978-3-030-86838-3_27) — Lecture notes in computer science
+- 2021: [Ununfoldable polyhedra with 6 vertices or 6 faces](https://doi.org/10.1016/j.comgeo.2021.101857) — Computational Geometry
+- 2020: [Acutely Triangulated, Stacked, and Very Ununfoldable Polyhedra](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2007/2007.14525v1.pdf) — venue unavailable
+- 2020: [Approximate greedy clustering and distance selection for graph metrics](https://openalex.org/W1905702564) — venue unavailable
+- 2020: [Counting Polygon Triangulations is Hard](https://doi.org/10.1007/s00454-020-00251-7) — Discrete & Computational Geometry
+- 2020: [Dynamic Products of Ranks](http://arxiv.org/abs/2007.08123) — arXiv (Cornell University)
+- 2020: [Existence and Hardness of Conveyor Belts](https://doi.org/10.37236/9782) — The Electronic Journal of Combinatorics
+- 2020: [Low-Stretch Spanning Trees of Graphs with Bounded Width](http://arxiv.org/abs/2004.08375) — arXiv (Cornell University)
+- 2020: [Minor-Closed Graph Classes with Bounded Layered Pathwidth](https://doi.org/10.1137/18m122162x) — SIAM Journal on Discrete Mathematics
+- 2020: [New Results in Sona Drawing: Hardness and TSP Separation](http://arxiv.org/abs/2007.15784) — arXiv (Cornell University)
+- 2020: [Parameterized Leaf Power Recognition via Embedding into Graph Products](https://doi.org/10.1007/s00453-020-00720-8) — Algorithmica
+- 2020: [Simplifying Activity-On-Edge Graphs](http://arxiv.org/abs/2002.01610) — arXiv (Cornell University)
+- 2020: [Some Polycubes Have No Edge Zipper Unfolding](http://arxiv.org/abs/1907.08433) — arXiv (Cornell University)
+- 2020: [Treetopes and Their Graphs](https://doi.org/10.1007/s00454-020-00177-0) — Discrete & Computational Geometry
+- 2019: [Bipartite and Series-Parallel Graphs Without Planar Lombardi Drawings](https://doaj.org/article/6f976a8bcd6347ae85413cc71ff36a41) — DOAJ (DOAJ: Directory of Open Access Journals)
+- 2019: [Cubic Planar Graphs That Cannot Be Drawn On Few Lines](https://jocg.org/index.php/jocg/article/view/3250) — Journal of computational geometry
+- 2019: [Euclidean TSP, Motorcycle Graphs, and Other New Applications of Nearest-Neighbor Chains](http://arxiv.org/abs/1902.06875) — arXiv (Cornell University)
+- 2019: [Face flips in origami tessellations](https://jocg.org/index.php/jocg/article/view/3105) — Journal of computational geometry
+- 2019: [Homotopy Height, Grid-Major Height and Graph-Drawing Height](https://doi.org/10.1007/978-3-030-35802-0_36) — Lecture notes in computer science
+- 2019: [NC Algorithms for Computing a Perfect Matching, the Number of Perfect Matchings, and a Maximum Flow in One-Crossing-Minor-Free Graphs](https://doi.org/10.1145/3323165.3323206) — venue unavailable
+- 2019: [New applications of nearest-neighbor chains: Euclidean TSP and motorcycle graphs](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2019.51) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2019: [Reconfiguration of satisfying assignments and subset sums: Easy to find, hard to connect](https://doi.org/10.1016/j.tcs.2019.05.028) — Theoretical Computer Science
+- 2019: [Reconfiguring Undirected Paths](https://doi.org/10.1007/978-3-030-24766-9_26) — Lecture notes in computer science
+- 2019: [Tracking Paths in Planar Graphs](http://arxiv.org/abs/1908.05445) — arXiv (Cornell University)
+- 2018: [Edge Bounds and Degeneracy of Triangle-Free Penny Graphs and Squaregraphs](https://doi.org/10.7155/jgaa.00463) — Journal of Graph Algorithms and Applications
+- 2018: [Faster Evaluation of Subtraction Games](http://arxiv.org/abs/1804.06515) — arXiv (Cornell University)
+- 2018: [Flat foldings of plane graphs with prescribed angles and edge lengths](https://openalex.org/W2788434477) — venue unavailable
+- 2018: [Folding Polyominoes into (Poly)Cubes](https://doi.org/10.1142/s0218195918500048) — International Journal of Computational Geometry & Applications
+- 2018: [Forbidden Configurations in Discrete Geometry](https://doi.org/10.1017/9781108539180) — Cambridge University Press eBooks
+- 2018: [Geometric Fingerprint Recognition via Oriented Point-Set Pattern Matching](http://arxiv.org/abs/1808.00561) — arXiv (Cornell University)
+- 2018: [Grid Peeling and the Affine Curve-Shortening Flow](https://doi.org/10.1080/10586458.2018.1466379) — Experimental Mathematics
+- 2018: [Making Change in 2048](http://arxiv.org/abs/1804.07396) — arXiv (Cornell University)
+- 2018: [Maximum Plane Trees in Multipartite Geometric Graphs](https://doi.org/10.1007/s00453-018-0482-x) — Algorithmica
+- 2018: [Optimally Sorting Evolving Data](http://arxiv.org/abs/1805.03350) — arXiv (Cornell University)
+- 2018: [Planar and poly-arc Lombardi drawings](https://openalex.org/W2890636645) — venue unavailable
+- 2018: [Quadratic Time Algorithms Appear to be Optimal for Sorting Evolving Data](http://arxiv.org/abs/1805.05443) — arXiv (Cornell University)
+- 2018: [Reactive Proximity Data Structures for Graphs](https://doi.org/10.1007/978-3-319-77404-6_56) — Lecture notes in computer science
+- 2018: [Realization and Connectivity of the Graphs of Origami Flat Foldings](https://doi.org/10.1007/978-3-030-04414-5_38) — Lecture notes in computer science
+- 2018: [Stable-Matching Voronoi Diagrams: Combinatorial Complexity and Algorithms](https://jocg.org/index.php/jocg/article/view/3092) — Journal of computational geometry
+- 2018: [Subexponential-Time and FPT Algorithms for Embedded Flat Clustered Planarity](https://doi.org/10.1007/978-3-030-00256-5_10) — Lecture notes in computer science
+- 2018: [The Effect of Planarization on Width](https://doi.org/10.1007/978-3-319-73915-1_43) — Lecture notes in computer science
+- 2018: [The Parameterized Complexity of Finding Point Sets with Hereditary Properties](http://arxiv.org/abs/1808.02162) — arXiv (Cornell University)
+- 2018: [Track Layouts, Layered Path Decompositions, and Leveled Planarity](https://doi.org/10.1007/s00453-018-0487-5) — Algorithmica
+- 2018: [Triangle-Free Penny Graphs: Degeneracy, Choosability, and Edge Count](https://doi.org/10.1007/978-3-319-73915-1_39) — Lecture notes in computer science
+- 2017: [$K$-Best Solutions of MSO Problems on Tree-Decomposable Graphs](http://arxiv.org/abs/1703.02784) — arXiv (Cornell University)
+- 2017: [2-3 Cuckoo Filters for Faster Triangle Listing and Set Intersection](https://doi.org/10.1145/3034786.3056115) — ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)
+- 2017: [Algorithms for Stable Matching and Clustering in a Grid](https://doi.org/10.1007/978-3-319-59108-7_10) — Lecture notes in computer science
+- 2017: [Brief Announcement](https://doi.org/10.1145/3087556.3087599) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2017: [Crossing Patterns in Nonplanar Road Networks](https://doi.org/10.1145/3139958.3139999) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2017: [Defining Equitable Geographic Districts in Road Networks via Stable Matching](https://doi.org/10.1145/3139958.3140015) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2017: [From Discrepancy to Majority](https://doi.org/10.1007/s00453-017-0303-7) — Algorithmica
+- 2017: [On the Planar Split Thickness of Graphs](https://doi.org/10.1007/s00453-017-0328-y) — Algorithmica
+- 2017: [Rooted Cycle Bases](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1504/1504.04931v1.pdf) — venue unavailable
+- 2017: [Spanning Trees in Multipartite Geometric Graphs](https://doi.org/10.1007/s00453-017-0375-4) — Algorithmica
+- 2017: [Square-Contact Representations of Partial 2-Trees and Triconnected Simply-Nested Graphs](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1710/1710.00426v1.pdf) — venue unavailable
+- 2017: [Structure of Graphs with Locally Restricted Crossings](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1506/1506.04380v1.pdf) — venue unavailable
+- 2017: [The Parametric Closure Problem](https://doi.org/10.1145/3147212) — ACM Transactions on Algorithms
+- 2016: [Adjacency-preserving spatial treemaps](https://openalex.org/W2759976928) — venue unavailable
+- 2016: [All-Pairs Minimum Cuts in Near-Linear Time for Surface-Embedded Graphs](https://openalex.org/W1540982129) — venue unavailable
+- 2016: [Convex-Arc Drawings of Pseudolines](http://arxiv.org/abs/1601.06865) — arXiv (Cornell University)
+- 2016: [Covering many points with a small-area box](https://jocg.org/index.php/jocg/article/view/3074) — Journal of computational geometry
+- 2016: [Cuckoo Filter: Simplification and Analysis](http://arxiv.org/abs/1604.06067) — arXiv (Cornell University)
+- 2016: [Distance-sensitive planar point location](https://doi.org/10.1016/j.comgeo.2016.02.001) — Computational Geometry
+- 2016: [Folding a paper strip to minimize thickness](https://openalex.org/W2762553061) — venue unavailable
+- 2016: [Maximizing the Sum of Radii of Disjoint Balls or Disks](http://jocg.org/index.php/jocg/article/view/286) — Journal of computational geometry
+- 2016: [Models and Algorithms for Graph Watermarking](https://doi.org/10.1007/978-3-319-45871-7_18) — Lecture notes in computer science
+- 2016: [Rigid origami vertices: conditions and forcing sets](https://openalex.org/W763430730) — venue unavailable
+- 2016: [Scheduling Autonomous Vehicle Platoons Through an Unregulated Intersection](https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2016.5) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2016: [Simple Recognition of Halin Graphs and Their Generalizations](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1502/1502.05334v1.pdf) — venue unavailable
+- 2016: [Strict confluent drawing](https://openalex.org/W2571441785) — venue unavailable
+- 2016: [Track Layout Is Hard](https://doi.org/10.1007/978-3-319-50106-2_38) — Lecture notes in computer science
+- 2016: [k-Best Enumeration](https://openalex.org/W4239574223) — venue unavailable

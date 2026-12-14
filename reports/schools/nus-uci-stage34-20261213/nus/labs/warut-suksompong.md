@@ -1,0 +1,72 @@
+# Warut SUKSOMPONG
+
+66 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Comparing the Fairness of Recursively Balanced Picking Sequences](https://doi.org/10.65109/wizk2813) — venue unavailable
+- 2026: [Fair Allocation of Indivisible Goods with Variable Groups](https://doi.org/10.1609/aaai.v40i20.38742) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Fractional Assignment with $\ell_1$ Preferences](https://arxiv.org/abs/2609.18299) — arXiv (Cornell University)
+- 2026: [Individual Fairness in Budget Aggregation](https://arxiv.org/abs/2608.01228) — arXiv (Cornell University)
+- 2026: [On the Fairness of Additive Welfarist Rules](https://doi.org/10.1145/3793253) — ACM Transactions on Economics and Computation
+- 2026: [Optimizing the Envy Cycle Elimination Algorithm](https://arxiv.org/abs/2606.02233) — arXiv (Cornell University)
+- 2026: [Reconfiguration in Fair Division Revisited](https://arxiv.org/abs/2609.15358) — arXiv (Cornell University)
+- 2026: [Reconfiguring Proportional Committees](https://doi.org/10.1609/aaai.v40i20.38727) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Reforming an Unfair Allocation by Exchanging Goods](https://doi.org/10.1007/s00453-026-01401-8) — Algorithmica
+- 2026: [Voting in Divisible Settings: A Survey](https://doi.org/10.1609/aaai.v40i46.41336) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Asymptotic Fair Division: Chores Are Easier Than Goods](https://doi.org/10.1137/25m180161x) — SIAM Journal on Discrete Mathematics
+- 2025: [Asymptotic analysis of weighted fair division](https://doi.org/10.1016/j.tcs.2025.115533) — Theoretical Computer Science
+- 2025: [Complexity of round-robin allocation with potentially noisy queries](https://doi.org/10.1016/j.ic.2025.105332) — Information and Computation
+- 2025: [Differentially private fair division](https://doi.org/10.1016/j.artint.2025.104385) — Artificial Intelligence
+- 2025: [Discrepancy Beyond Additive Functions with Applications to Fair Division](http://arxiv.org/abs/2509.09252) — arXiv (Cornell University)
+- 2025: [Discrete Budget Aggregation: Truthfulness and Proportionality](https://doi.org/10.24963/ijcai.2025/450) — International Joint Conference on Artificial Intelligence
+- 2025: [Dividing a Graphical Cake](https://doi.org/10.1137/22m1500502) — SIAM Journal on Discrete Mathematics
+- 2025: [On multi-level apportionment](https://doi.org/10.1007/s11238-025-10106-3) — Theory and Decision
+- 2025: [Optimal Budget Aggregation with Star-Shaped Preference Domains](https://doi.org/10.1287/moor.2024.0723) — Mathematics of Operations Research
+- 2025: [Ordinal maximin guarantees for group fair division](https://doi.org/10.1016/j.tcs.2025.115151) — Theoretical Computer Science
+- 2025: [The Proportional Veto Principle for Approval Ballots](https://doi.org/10.24963/ijcai.2025/434) — International Joint Conference on Artificial Intelligence
+- 2025: [Weighted envy-freeness for submodular valuations](https://doi.org/10.1007/s00355-025-01599-6) — Social Choice and Welfare
+- 2024: [Approval-based voting with mixed goods](https://doi.org/10.1007/s00355-024-01511-8) — Social Choice and Welfare
+- 2024: [Approximate envy-freeness in graphical cake cutting](https://doi.org/10.1016/j.dam.2024.05.029) — Discrete Applied Mathematics
+- 2024: [Envy-free house allocation with minimum subsidy](https://doi.org/10.1016/j.orl.2024.107103) — Operations Research Letters
+- 2024: [Expanding the Reach of Social Choice Theory](https://doi.org/10.24963/ijcai.2024/984) — venue unavailable
+- 2024: [Fair division with two-sided preferences](https://doi.org/10.1016/j.geb.2024.07.008) — Games and Economic Behavior
+- 2024: [Fast & Fair: A Collaborative Platform for Fair Division Applications](http://dx.doi.org/10.1609/aaai.v38i21.30568) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Optimal Budget Aggregation with Single-Peaked Preferences](https://doi.org/10.1145/3670865.3673512) — ACM Conference on Economics and Computation (EC)
+- 2024: [Reachability of Fair Allocations via Sequential Exchanges](http://dx.doi.org/10.1609/aaai.v38i9.28836) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Weighted fair division of indivisible items: A review](https://doi.org/10.1016/j.ipl.2024.106519) — Information Processing Letters
+- 2024: [Welfare Loss in Connected Resource Allocation](https://doi.org/10.24963/ijcai.2024/294) — venue unavailable
+- 2023: [Cutting a Cake Fairly for Groups Revisited](https://doi.org/10.1080/00029890.2022.2153566) — American Mathematical Monthly
+- 2023: [Extending the characterization of maximum Nash welfare](https://doi.org/10.1016/j.econlet.2023.111030) — Economics Letters
+- 2023: [Fairness Concepts for Indivisible Items with Externalities](https://doi.org/10.1609/aaai.v37i5.25680) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Fixing knockout tournaments with seeds](https://doi.org/10.1016/j.dam.2023.06.012) — Discrete Applied Mathematics
+- 2023: [Incentives in social decision schemes with pairwise comparison preferences](https://doi.org/10.1016/j.geb.2023.08.009) — Games and Economic Behavior
+- 2023: [Justifying groups in multiwinner approval voting](https://doi.org/10.1016/j.tcs.2023.114039) — Theoretical Computer Science
+- 2023: [Keep your distance: Land division with separation](https://doi.org/10.1016/j.comgeo.2023.102006) — Computational Geometry
+- 2023: [On maximum bipartite matching with separation](https://doi.org/10.1016/j.ipl.2023.106388) — Information Processing Letters
+- 2023: [Settling the Score: Portioning with Cardinal Preferences](https://doi.org/10.3233/faia230324) — Frontiers in artificial intelligence and applications
+- 2023: [Topological Distance Games](http://dx.doi.org/10.1609/aaai.v37i5.25689) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Weighted fair division with matroid-rank valuations: Monotonicity and strategyproofness](https://doi.org/10.1016/j.mathsocsci.2023.09.004) — Mathematical Social Sciences
+- 2022: [A characterization of maximum Nash welfare for indivisible goods](https://doi.org/10.1016/j.econlet.2022.110956) — Economics Letters
+- 2022: [Almost envy-freeness for groups: Improved bounds via discrepancy theory](https://doi.org/10.1016/j.tcs.2022.07.022) — Theoretical Computer Science
+- 2022: [Generalized kings and single-elimination winners in random tournaments](https://doi.org/10.1007/s10458-022-09557-7) — Autonomous Agents and Multi-Agent Systems
+- 2022: [Mind the gap: Cake cutting with separation](https://doi.org/10.1016/j.artint.2022.103783) — Artificial Intelligence
+- 2022: [On maximum weighted Nash welfare for binary valuations](https://doi.org/10.1016/j.mathsocsci.2022.03.004) — Mathematical Social Sciences
+- 2022: [The Price of Connectivity in Fair Division](https://doi.org/10.1137/20m1388310) — SIAM Journal on Discrete Mathematics
+- 2022: [The Price of Justified Representation](http://dx.doi.org/10.1145/3676953) — ACM Transactions on Economics and Computation
+- 2022: [Truthful Cake Sharing](https://doi.org/10.1007/s00355-023-01503-0) — Social Choice and Welfare
+- 2022: [Weighted Fairness Notions for Indivisible Items Revisited](https://doi.org/10.1145/3665799) — ACM Transactions on Economics and Computation
+- 2021: [Constraints in fair division](https://doi.org/10.1145/3505156.3505162) — ACM SIGecom Exchanges
+- 2021: [Funding public projects: A case for the Nash product rule](https://doi.org/10.1016/j.jmateco.2021.102585) — Journal of Mathematical Economics
+- 2021: [Graphical Cake Cutting via Maximin Share](https://doi.org/10.24963/ijcai.2021/23) — venue unavailable
+- 2021: [How to Cut a Cake Fairly: A Generalization to Groups](https://doi.org/10.1080/00029890.2021.1835338) — American Mathematical Monthly
+- 2021: [Margin of Victory in Tournaments: Structural and Experimental Results](https://doi.org/10.1609/aaai.v35i6.16660) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Margin of victory for tournament solutions](https://doi.org/10.1016/j.artint.2021.103600) — Artificial Intelligence
+- 2021: [On the complexity of fair house allocation](https://doi.org/10.1016/j.orl.2021.06.006) — Operations Research Letters
+- 2021: [Picking sequences and monotonicity in weighted fair division](https://doi.org/10.1016/j.artint.2021.103578) — Artificial Intelligence
+- 2021: [Schelling games on graphs](https://doi.org/10.1016/j.artint.2021.103576) — Artificial Intelligence
+- 2021: [The Price of Fairness for Indivisible Goods](https://doi.org/10.1007/s00224-021-10039-8) — Theory of Computing Systems
+- 2021: [Tournaments in Computational Social Choice: Recent Developments](https://doi.org/10.24963/ijcai.2021/626) — venue unavailable
+- 2021: [Welfare Guarantees in Schelling Segregation](https://doi.org/10.1609/aaai.v35i6.16661) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Consensus Halving for Sets of Items](https://doi.org/10.1007/978-3-030-64946-3_27) — Lecture notes in computer science
+- 2020: [Weighted Envy-Freeness in Indivisible Item Allocation](https://doi.org/10.1145/3457166) — ACM Transactions on Economics and Computation

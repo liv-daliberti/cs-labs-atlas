@@ -1,0 +1,61 @@
+# André W. Van der Hoek
+
+55 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: ["Game Changer" or "Overenthusiastic Drunk Acquaintance"? Generative AI Use by Blind and Low Vision Software Professionals in the Workplace](https://doi.org/10.1145/3744916.3773172) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [A Systematic Literature Review of Climate Econometrics Research](https://doi.org/10.2139/ssrn.6178246) — SSRN Electronic Journal
+- 2026: [ChatGPT: Friend or Foe When Comprehending and Changing Unfamiliar Code](https://eprints.soton.ac.uk/id/eprint/515111/1/2605.10702v1.pdf) — ePrints Soton (University of Southampton)
+- 2026: [Exploring Creativity in Human-Human-LLM Collaborative Software Design](https://doi.org/10.48550/arxiv.2604.24373) — arXiv (Cornell University)
+- 2026: [Grasping AI Reliance in Program Comprehension and Coding through the AIRELI Persona Taxonomy](https://doi.org/10.1145/3794763.3794804) — IEEE/ACM International Conference on Program Comprehension (ICPC)
+- 2026: [Grasping AI Reliance in Program Comprehension through the AIRELI Persona Taxonomy](https://eprints.soton.ac.uk/id/eprint/510998/1/AIRELI_ICPC_sub_.pdf) — ePrints Soton (University of Southampton)
+- 2026: [Students prefer personalized, AI-generated educational videos over non-personalized, human-recorded videos](https://doi.org/10.1038/s41598-026-52798-9) — Scientific Reports
+- 2026: [Teamwork in Software Engineering Education: Exploring Team Dynamics and Challenges Across Course Projects](https://doi.org/10.1145/3786580.3786968) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [The Role of LLMs in Collaborative Software Design](https://doi.org/10.1145/3803437.3806702) — venue unavailable
+- 2026: [Toward Collecting Evidence of Design Work in Software Maintenance Meetings: Preliminary Results](https://doi.org/10.1145/3786152.3788597) — venue unavailable
+- 2026: [Using Generative AI in Software Design Education](https://doi.org/10.1145/3786152.3788589) — venue unavailable
+- 2025: ['It's a spectrum': Exploring Autonomy, Competence, and Relatedness in Software Development Processes and Tools](https://doi.org/10.1145/3706598.3713250) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Creative Problem-Solving: A Study With Blind and Low Vision Software Professionals](https://doi.org/10.1109/chase66643.2025.00014) — venue unavailable
+- 2025: [Creative Problem-Solving: A Study with Blind and Low Vision Software Professionals (Interview Protocol and Codebook)](https://doi.org/10.5281/zenodo.14740059) — Zenodo (CERN European Organization for Nuclear Research)
+- 2025: [Decoding Student Rating Behaviors: A Comparative Study of Frequent Self and Peer Assessments in Team Projects](https://doi.org/10.1145/3696630.3727248) — venue unavailable
+- 2025: [Disparities in the impact of drought on agriculture across countries](https://doi.org/10.1038/s41598-025-94166-z) — Scientific Reports
+- 2025: [Exploring GenAI in Software Development: Insights from a Case Study in a Large Brazilian Company](https://doi.org/10.1109/icse-seip66354.2025.00035) — IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2025: [The Dilemma of Building Do-It-Yourself (DIY) Solutions For Workplace Accessibility](https://doi.org/10.1145/3706598.3713302) — CHI Conference on Human Factors in Computing Systems
+- 2025: [The climate econometrics toolkit](https://doi.org/10.1016/j.ecoinf.2025.103504) — Ecological Informatics
+- 2025: [Towards a Feasible Evaluation Function for Search-Based Merge Conflict Resolution](https://doi.org/10.1145/3748256) — ACM Transactions on Software Engineering and Methodology
+- 2025: [Visualizing Frequent Peer Assessment Results to Uncover Problems in Team Dynamics](https://doi.org/10.1109/cseet66350.2025.00045) — venue unavailable
+- 2025: [Visualizing Team Progress and Contributions in Student Projects with Teamcast](https://doi.org/10.1109/cseet66350.2025.00047) — venue unavailable
+- 2024: ["Do You Want Me to Participate or Not?": Investigating the Accessibility of Software Development Meetings for Blind and Low Vision Professionals](https://doi.org/10.1145/3613904.3642130) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Characterizing Software Maintenance Meetings: Information Shared, Discussion Outcomes, and Information Captured](https://doi.org/10.1145/3597503.3623330) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2024: [Co-Creation in Fully Remote Software Teams](https://doi.org/10.1145/3597503.3623297) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2024: [Construction and Analysis of Collaborative Educational Networks based on Student Concept Maps](https://doi.org/10.1145/3637313) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Creativity, Generative AI, and Software Development: A Research Agenda](http://arxiv.org/abs/2406.01966) — arXiv (Cornell University)
+- 2024: [Early Results from a Study of GenAI Adoption in a Large Brazilian Company: The Case of Globo](https://doi.org/10.1007/978-3-031-55642-5_13) — Springer eBooks
+- 2024: [How code composition strategies affect merge conflict resolution?](https://doi.org/10.5753/jserd.2024.3638) — Journal of Software Engineering Research and Development
+- 2024: [On meetings involving remote software teams: A systematic literature review](https://doi.org/10.1016/j.infsof.2024.107541) — Information and Software Technology
+- 2024: [The Impact of Generative AI on Creativity in Software Development: A Research Agenda](https://doi.org/10.1145/3708523) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Understanding the Career Mobility of Blind and Low Vision Software Professionals](https://doi.org/10.1145/3641822.3641872) — venue unavailable
+- 2023: [Exploring a Research Agenda for Design Knowledge Capture in Meetings](http://dx.doi.org/10.1109/chase58964.2023.00013) — venue unavailable
+- 2023: [Let's Go to the Whiteboard (Again): Perceptions From Software Architects on Whiteboard Architecture Meetings](https://doi.org/10.1109/tse.2023.3314410) — IEEE Transactions on Software Engineering
+- 2023: [Mental Wellbeing at Work: Perspectives of Software Engineers](https://doi.org/10.1145/3544548.3581528) — CHI Conference on Human Factors in Computing Systems
+- 2023: [The Daily Smirk: A Preliminary Prototype for Continuous Peer Assessment of Team-based Projects](https://doi.org/10.1109/cseet58097.2023.00014) — venue unavailable
+- 2022: [Collaboration Tools for Developers](https://doi.org/10.1109/ms.2021.3132137) — IEEE Software
+- 2022: [Improving Wikidata with Student-Generated Concept Maps](https://doi.org/10.1609/icwsm.v16i1.19285) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2022: [Merge Nature: a tool to support research about merge conflicts](https://doi.org/10.5753/vem.2022.226216) — venue unavailable
+- 2022: [Reading to Write Code: An Experience Report of a Reverse Engineering and Modeling Course](https://doi.org/10.1109/icse-seet55299.2022.9794257) — IEEE/ACM International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)
+- 2022: [Team Creativity in a Hybrid Software Development World: Eight Approaches](https://doi.org/10.1109/ms.2022.3229353) — IEEE Software
+- 2022: [Towards Merge Conflict Resolution by Combining Existing Lines of Code](https://doi.org/10.1145/3555228.3555229) — venue unavailable
+- 2021: [The Design of a Study Concerning the Capture of Important Design Bits at the Whiteboard](https://doi.org/10.1109/models-c53483.2021.00062) — ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C)
+- 2020: [Linecept](https://doi.org/10.1145/3387940.3392228) — venue unavailable
+- 2019: [A Chatbot for Conflict Detection and Resolution](https://doi.org/10.1109/botse.2019.00016) — venue unavailable
+- 2019: [Collecting Design Knowledge through Voice Notes](https://doi.org/10.1109/chase.2019.00015) — IEEE/ACM International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE)
+- 2018: [Beyond coding: toward software development expertise](https://doi.org/10.1145/3265889) — XRDS Crossroads The ACM Magazine for Students
+- 2018: [Collaborative Modeling in Software Engineering](https://doi.org/10.1109/ms.2018.4321244) — IEEE Software
+- 2018: [Microtask Programming](https://doi.org/10.1109/tse.2018.2823327) — IEEE Transactions on Software Engineering
+- 2018: [On the Nature of Merge Conflicts: A Study of 2,731 Open Source Java Projects Hosted by GitHub](https://doi.org/10.1109/tse.2018.2871083) — IEEE Transactions on Software Engineering
+- 2018: [Relationship between geographical location and evaluation of developer contributions in github](https://doi.org/10.1145/3239235.3240504) — Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement
+- 2017: [Understanding the impact of support for iteration on code search](https://doi.org/10.1145/3106237.3106293) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2016: [Crowdsourcing in Software Engineering: Models, Motivations, and Challenges](https://openalex.org/W2200382673) — venue unavailable
+- 2016: [Exploring Microtask Crowdsourcing as a Means of Fault Localization](http://arxiv.org/abs/1612.03015) — arXiv (Cornell University)
+- 2016: [Toward microtask crowdsourcing software design work](https://doi.org/10.1145/2897659.2897664) — venue unavailable

@@ -1,0 +1,67 @@
+# Joachim S. Vandekerckhove
+
+61 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Comment on Shiffrin et al. (2026): Illusions of Replication, Illusions of Truth](https://doi.org/10.1007/s42113-026-00276-w) — Computational Brain & Behavior
+- 2026: [Twelve quick tips for AI-assisted coding in science](https://doi.org/10.1371/journal.pcbi.1014428) — PLoS Computational Biology
+- 2025: [An EZ Bayesian hierarchical drift diffusion model for response time and accuracy](https://doi.org/10.3758/s13423-025-02729-y) — Psychonomic Bulletin & Review
+- 2025: [An Expert Guide to Planning Experimental Tasks For Evidence-Accumulation Modeling](https://doi.org/10.1177/25152459251336127) — Advances in Methods and Practices in Psychological Science
+- 2025: [Computational Phenotyping of Cognitive Decline With Retest Learning](https://doi.org/10.1093/geronb/gbaf030) — The Journals of Gerontology Series B
+- 2025: [Current Methodological Approaches for Studying the Association Between Love and Psychological Well-Being in Daily Life](https://doi.org/10.1007/978-3-031-76665-7_75-1) — Springer eBooks
+- 2025: [Dialogues about the practice of science](https://doi.org/10.1073/pnas.2423782122) — Proceedings of the National Academy of Sciences
+- 2025: [Experimental Measurements of Cyber Resilience](https://doi.org/10.1007/978-3-031-90109-6_9) — Risk, systems and decisions
+- 2025: [How can we make sound replication decisions?](https://doi.org/10.1073/pnas.2401236121) — Proceedings of the National Academy of Sciences
+- 2025: [How much we express love predicts how much we feel loved in daily life](https://doi.org/10.1371/journal.pone.0323326) — PLoS ONE
+- 2025: [Optimizing the Color Shapes Task for Ambulatory Assessment and Drift Diffusion Modeling: A Factorial Experiment](https://doi.org/10.2196/66300) — JMIR Formative Research
+- 2025: [Partially Observable Predictor Models for Identifying Cognitive Markers](https://doi.org/10.1007/s42113-025-00238-8) — Computational Brain & Behavior
+- 2025: [Who benefits from mobile health interventions? A dynamical systems analysis of psychological well‐being in early adults](https://doi.org/10.1111/aphw.70037) — Applied Psychology Health and Well-Being
+- 2024: [A tutorial on fitting joint models of M/EEG and behavior to understand cognition](https://doi.org/10.3758/s13428-023-02331-x) — Behavior Research Methods
+- 2024: [Commensurability engineering is first and foremost a theoretical exercise](https://doi.org/10.1017/s0140525x23002224) — Behavioral and Brain Sciences
+- 2024: [Deep latent variable joint cognitive modeling of neural signals and human behavior](https://doi.org/10.1016/j.neuroimage.2024.120559) — NeuroImage
+- 2024: [Quantitative Measurement of Cyber Resilience: Modeling and Experimentation](https://doi.org/10.1145/3703159) — ACM Transactions on Cyber-Physical Systems
+- 2024: [The HDI + ROPE decision rule is logically incoherent but we can fix it.](https://doi.org/10.1037/met0000660) — Psychological Methods
+- 2024: [Where’s Waldo, Ohio? Using Cognitive Models to Improve the Aggregation of Spatial Knowledge](https://doi.org/10.1007/s42113-024-00200-0) — Computational Brain & Behavior
+- 2023: [Bayesian Graphical Modeling with the Circular Drift Diffusion Model](https://doi.org/10.1007/s42113-023-00191-4) — Computational Brain & Behavior
+- 2023: [On Cronbach’s merger: Why experiments may not be suitable for measuring individual differences](https://doi.org/10.31234/osf.io/8ktn6) — venue unavailable
+- 2023: [Parsing memory and nonmemory contributions to age-related declines in mnemonic discrimination performance: a hierarchical Bayesian diffusion decision modeling approach](https://doi.org/10.1101/lm.053838.123) — Learning & Memory
+- 2023: [Piecewise Linear and Stochastic Models for the Analysis of Cyber Resilience](https://doi.org/10.1109/ciss56502.2023.10089725) — Conference on Information Sciences and Systems
+- 2023: [Quantifying Evidence for—and against—Granger Causality with Bayes Factors](https://doi.org/10.1080/00273171.2023.2214890) — Multivariate Behavioral Research
+- 2022: [An Experimentation Infrastructure for Quantitative Measurements of Cyber Resilience](http://dx.doi.org/10.1109/milcom55135.2022.10017529) — IEEE Military Communications Conference (MILCOM)
+- 2022: [CoGraph: Mapping the Structure of the Cognitive Sciences, Neurosciences, & AI](https://doi.org/10.32470/ccn.2022.1286-0) — Conference on Cognitive Computational Neuroscience (CCN)
+- 2022: [Decision SincNet: Neurocognitive models of decision making that predict cognitive processes from neural signals](https://doi.org/10.1109/ijcnn55064.2022.9892272) — 2022 International Joint Conference on Neural Networks (IJCNN)
+- 2022: [Estimates of cognitive processes in decision making from neural signals by an interpretable neural network model](https://doi.org/10.32470/ccn.2022.1305-0) — Conference on Cognitive Computational Neuroscience (CCN)
+- 2022: [Mathematical Modeling of Cyber Resilience](https://doi.org/10.1109/milcom55135.2022.10017731) — IEEE Military Communications Conference (MILCOM)
+- 2021: [A pre-registered, multi-lab non-replication of the action-sentence compatibility effect (ACE)](https://doi.org/10.3758/s13423-021-01927-8) — Psychonomic Bulletin & Review
+- 2021: [Cortico-Brainstem Mechanisms of Biased Perceptual Decision-Making in the Context of Pain](https://doi.org/10.1016/j.jpain.2021.11.006) — Journal of Pain
+- 2021: [Extraordinary claims, extraordinary evidence? A discussion](https://doi.org/10.3758/s13420-021-00474-5) — Learning & Behavior
+- 2021: [The case for formal methodology in scientific reform](https://doi.org/10.1098/rsos.200805) — Royal Society Open Science
+- 2020: [A cognitive modeling analysis of risk in sequential choice tasks](https://doi.org/10.1017/s1930297500007956) — Judgment and Decision Making
+- 2020: [A joint process model of consensus and longitudinal dynamics](https://doi.org/10.1016/j.jmp.2020.102386) — Journal of Mathematical Psychology
+- 2020: [Cultural Consensus Theory for the evaluation of patients’ mental health scores in forensic psychiatric hospitals](https://doi.org/10.1016/j.jmp.2020.102383) — Journal of Mathematical Psychology
+- 2020: [Discussion points for Bayesian inference](https://doi.org/10.1038/s41562-019-0807-z) — Nature Human Behaviour
+- 2020: [Is It Worthy to Take Account of the “Guessing” in the Performance of the Raven Test? Calling for the Principle of Parsimony for Test Validation](https://doi.org/10.1177/0734282920930923) — Journal of Psychoeducational Assessment
+- 2020: [Timing of Readiness Potentials Reflect a Decision-making Process in the Human Brain](https://doi.org/10.1007/s42113-020-00097-5) — Computational Brain & Behavior
+- 2019: [Five Bayesian Intuitions for the Stopping Rule Principle](https://doi.org/10.31234/osf.io/5ntkd) — venue unavailable
+- 2019: [Psychological well-being and personality traits are associated with experiencing love in everyday life](https://doi.org/10.1016/j.paid.2019.109620) — Personality and Individual Differences
+- 2019: [Robust Diversity in Cognitive Science](https://doi.org/10.1007/s42113-019-00066-7) — Computational Brain & Behavior
+- 2019: [Robust Modeling in Cognitive Science](https://doi.org/10.1007/s42113-019-00029-y) — Computational Brain & Behavior
+- 2019: [The latency of a visual evoked potential tracks the onset of decision making](https://doi.org/10.1016/j.neuroimage.2019.04.052) — NeuroImage
+- 2018: [A quantum probability account of individual differences in causal reasoning](https://doi.org/10.1016/j.jmp.2018.09.003) — Journal of Mathematical Psychology
+- 2018: [Bayesian Inference and Testing Any Hypothesis You Can Specify](https://doi.org/10.1177/2515245918773087) — Advances in Methods and Practices in Psychological Science
+- 2018: [Bayesian inference for psychology, part IV: parameter estimation and Bayes factors](https://doi.org/10.3758/s13423-017-1420-7) — Psychonomic Bulletin & Review
+- 2018: [Individual Differences in Cortical Processing Speed Predict Cognitive Abilities: a Model-Based Cognitive Neuroscience Account](https://doi.org/10.1007/s42113-018-0021-5) — Computational Brain & Behavior
+- 2018: [Metastudies for robust tests of theory](https://doi.org/10.1073/pnas.1708285114) — Proceedings of the National Academy of Sciences
+- 2018: [The Quality of Response Time Data Inference: A Blinded, Collaborative Assessment of the Validity of Cognitive Models](https://doi.org/10.3758/s13423-017-1417-2) — Psychonomic Bulletin & Review
+- 2017: [A test of the diffusion model explanation for the worst performance rule using preregistration and blinding](https://doi.org/10.3758/s13414-017-1304-y) — Attention Perception & Psychophysics
+- 2017: [Bayesian inference for psychology, part III: Parameter estimation in nonstandard models](https://doi.org/10.3758/s13423-017-1394-5) — Psychonomic Bulletin & Review
+- 2017: [Introduction to Bayesian Inference for Psychology](https://doi.org/10.3758/s13423-017-1262-3) — Psychonomic Bulletin & Review
+- 2017: [Modeling when people quit: Bayesian censored geometric models with hierarchical and latent-mixture extensions](https://doi.org/10.3758/s13428-017-0879-5) — Behavior Research Methods
+- 2017: [What does it mean to feel loved: Cultural consensus and individual differences in felt love](https://doi.org/10.1177/0265407517724600) — Journal of Social and Personal Relationships
+- 2016: [A Bayesian Perspective on the Reproducibility Project: Psychology](https://doi.org/10.1371/journal.pone.0149794) — PLoS ONE
+- 2016: [Bayesian Data Analysis with the Bivariate Hierarchical Ornstein-Uhlenbeck Process Model](https://doi.org/10.1080/00273171.2015.1110512) — Multivariate Behavioral Research
+- 2016: [Do People Agree on What Makes One Feel Loved? A Cognitive Psychometric Approach to the Consensus on Felt Love](https://doi.org/10.1371/journal.pone.0152803) — PLoS ONE
+- 2016: [How attention influences perceptual decision making: Single-trial EEG correlates of drift-diffusion model parameters](https://doi.org/10.1016/j.jmp.2016.03.003) — Journal of Mathematical Psychology
+- 2016: [Poor stimulus discriminability as a common neuropsychological deficit between ADHD and reading ability in young children: a moderated mediation model](https://doi.org/10.1017/s0033291716002531) — Psychological Medicine
+- 2016: [The EZ diffusion model provides a powerful test of simple empirical effects](https://doi.org/10.3758/s13423-016-1081-y) — Psychonomic Bulletin & Review

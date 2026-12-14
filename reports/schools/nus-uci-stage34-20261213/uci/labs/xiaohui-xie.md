@@ -1,0 +1,113 @@
+# Xiaohui Xie
+
+107 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Automated Shoulder Radiograph Quality Review to Support Efficient Workflow in the Emergency Department: The SQUIRE Deep Learning Ensemble](https://doi.org/10.1007/s10278-026-01903-5) — Journal of Imaging Informatics in Medicine
+- 2026: [Bayesian BiLO: Bilevel Local Operator Learning for Efficient Uncertainty Quantification of Bayesian PDE Inverse Problems with Low-Rank Adaptation](https://doi.org/10.64898/2026.01.11.698927) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Bayesian bilevel operator learning with low-rank adaptation for efficient uncertainty quantification of PDE inverse problems](https://doi.org/10.1038/s41467-026-77768-7) — Nature Communications
+- 2026: [Benchmarking Deep Learning for Future Liver Remnant Segmentation in Colorectal Liver Metastasis](https://doi.org/10.1109/isbi61048.2026.11515981) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2026: [BiLO: Bilevel Local Operator Learning for PDE Inverse Problems](https://doi.org/10.1016/j.jcp.2026.114679) — Journal of Computational Physics
+- 2026: [CoMA: Compositional Human Motion Generation with Multi-modal Agents](https://doi.org/10.1609/aaai.v40i11.37878) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [GaussianSelector: Lightweight Human-Guided Object Selection in 3D Gaussian Splatting with Graph Optimization](https://arxiv.org/abs/2608.01492) — arXiv (Cornell University)
+- 2026: [Muon Under Gradient Noise and the Limits of Orthogonalization Near Optima](https://arxiv.org/abs/2609.32861) — arXiv (Cornell University)
+- 2026: [OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting During Parameter-Efficient Fine-Tuning](https://doi.org/10.1609/aaai.v40i40.40703) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation](https://doi.org/10.1145/3799902.3811180) — ACM SIGGRAPH Conference Papers (SIGGRAPH)
+- 2026: [Radial Marchenko-Pastur laws: projection characterizations and rigidity](https://arxiv.org/abs/2609.08328) — arXiv (Cornell University)
+- 2026: [Rotation Equivariant Convolutions in Deformable Registration of Brain MRI](https://doi.org/10.1109/isbi61048.2026.11515644) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2026: [Satellite-based detection of heavy-duty trucks: distribution and health impacts in southern California](https://doi.org/10.1016/j.trip.2026.102150) — Transportation Research Interdisciplinary Perspectives
+- 2025: [Community-Driven Contrastive Learning: Enhancing Global Representation in Graph Neural Networks](https://doi.org/10.1109/tai.2025.3638338) — IEEE Transactions on Artificial Intelligence
+- 2025: [Efficient inference, training, and fine-tuning of protein language models](https://doi.org/10.1016/j.isci.2025.113495) — iScience
+- 2025: [GeoDiff: Geometry-Guided Diffusion for Metric Depth Estimation](https://doi.org/10.1109/iccvw69036.2025.00660) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [Light Field Diffusion for Single-View Novel View Synthesis](https://doi.org/10.1109/access.2025.3563313) — IEEE Access
+- 2025: [Ouroboros: Single-Step Diffusion Models for Cycle-Consistent Forward and Inverse Rendering](https://doi.org/10.1109/iccv51701.2025.00967) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis](https://doi.org/10.52202/085713-5820) — neural information processing systems
+- 2025: [XOCT: Enhancing OCT to OCTA Translation via Cross-Dimensional Supervised Multi-scale Feature Learning](https://doi.org/10.1007/978-3-032-04965-0_65) — Lecture notes in computer science
+- 2024: [A Deep-Learning Approach to Detect and Classify Heavy-Duty Trucks in Satellite Images](https://doi.org/10.1109/tits.2024.3431452) — IEEE Transactions on Intelligent Transportation Systems
+- 2024: [Automated Detection of Tricuspid Regurgitation Using Multiple Instance Learning on Doppler Echocardiograms](https://doi.org/10.5281/zenodo.15289072) — Zenodo (CERN European Organization for Nuclear Research)
+- 2024: [CVTHead: One-shot Controllable Head Avatar with Vertex-feature Transformer](https://doi.org/10.1109/wacv57701.2024.00602) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [External Validation of Deep Learning Models for Classifying Etiology of Retinal Hemorrhage Using Diverse Fundus Photography Datasets](https://doi.org/10.3390/bioengineering12010020) — Bioengineering
+- 2024: [HRBP: Hardware-friendly Regrouping towards Block-based Pruning for Sparse CNN Training](https://proceedings.mlr.press/v234/ma24a/ma24a.pdf) — venue unavailable
+- 2024: [Hybrid Neural Diffeomorphic Flow for Shape Representation and Generation via Triplane](https://doi.org/10.1109/wacv57701.2024.00753) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [Identifying dysregulated regions in amyotrophic lateral sclerosis through chromatin accessibility outliers](https://doi.org/10.1016/j.xhgg.2024.100318) — Human Genetics and Genomics Advances
+- 2024: [Integrating Efficient Optimal Transport and Functional Maps for Unsupervised Shape Correspondence Learning](https://doi.org/10.1109/cvpr52733.2024.02188) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [LidaRF: Delving into Lidar for Neural Radiance Field on Street Scenes](https://doi.org/10.1109/cvpr52733.2024.01850) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [MaskINT: Video Editing via Interpolative Non-autoregressive Masked Transformers](http://dx.doi.org/10.1109/cvpr52733.2024.00707) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Medical image registration via neural fields](https://doi.org/10.1016/j.media.2024.103249) — Medical Image Analysis
+- 2024: [On-the-Fly Guidance Training for Medical Image Registration](https://doi.org/10.1007/978-3-031-72069-7_65) — Lecture notes in computer science
+- 2024: [Self-Sampling Meta SAM: Enhancing Few-shot Medical Image Segmentation with Meta-Learning](https://doi.org/10.1109/wacv57701.2024.00774) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2023: [Adaptive Image Registration: A Hybrid Approach Integrating Deep Learning and Optimization Functions for Enhanced Precision](http://arxiv.org/abs/2311.15497) — arXiv (Cornell University)
+- 2023: [Diffeomorphic Image Registration with Neural Velocity Field](https://doi.org/10.1109/wacv56688.2023.00191) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2023: [Localized Region Contrast for Enhancing Self-supervised Learning in Medical Image Segmentation](https://doi.org/10.1007/978-3-031-43895-0_44) — Lecture notes in computer science
+- 2023: [MedGen3D: A Deep Generative Framework for Paired 3D Image and Mask Generation](https://doi.org/10.1007/978-3-031-43907-0_72) — Lecture notes in computer science
+- 2023: [Peeling the Onion: Hierarchical Reduction of Data Redundancy for Efficient Vision Transformer Training](https://doi.org/10.1609/aaai.v37i7.26008) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Representation Recovering for Self-Supervised Pre-training on Medical Images](https://doi.org/10.1109/wacv56688.2023.00271) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [AFTer-UNet: Axial Fusion Transformer UNet for Medical Image Segmentation](https://doi.org/10.1109/wacv51458.2022.00333) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [Deep learning assisted mechanotyping of individual cells through repeated deformations and relaxations in undulating channels](https://doi.org/10.1063/5.0077432) — Biomicrofluidics
+- 2022: [EI-CLIP: Entity-aware Interventional Contrastive Learning for E-commerce Cross-modal Retrieval](https://doi.org/10.1109/cvpr52688.2022.01752) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Identity-Aware Hand Mesh Estimation and Personalization from RGB Images](https://doi.org/10.1007/978-3-031-20065-6_31) — Lecture notes in computer science
+- 2022: [Integrated analysis of multimodal single-cell data with structural similarity](https://doi.org/10.1093/nar/gkac781) — Nucleic Acids Research
+- 2022: [PPT: Token-Pruned Pose Transformer for Monocular and Multi-view Human Pose Estimation](https://doi.org/10.1007/978-3-031-20065-6_25) — Lecture notes in computer science
+- 2022: [Topology-Preserving Shape Reconstruction and Registration via Neural Diffeomorphic Flow](https://doi.org/10.1109/cvpr52688.2022.02018) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [A deep learning-based auto-segmentation system for organs-at-risk on whole-body computed tomography images for radiation therapy](https://doi.org/10.1016/j.radonc.2021.04.019) — Radiotherapy and Oncology
+- 2021: [Learning Sample-Specific Policies for Sequential Image Augmentation](https://doi.org/10.1145/3474085.3475602) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Lineage tracing and analog recording in mammalian cells by single-site DNA writing](https://doi.org/10.1038/s41589-021-00769-8) — Nature Chemical Biology
+- 2021: [MVHM: A Large-Scale Multi-View Hand Mesh Benchmark for Accurate 3D Hand Pose Estimation](https://doi.org/10.1109/wacv48630.2021.00088) — IEEE Winter Conference on Applications of Computer Vision
+- 2021: [PD-Net: Quantitative Motor Function Evaluation for Parkinson's Disease via Automated Hand Gesture Analysis](https://doi.org/10.1145/3447548.3467130) — venue unavailable
+- 2021: [Recurrent Mask Refinement for Few-Shot Medical Image Segmentation](https://doi.org/10.1109/iccv48922.2021.00389) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [SAILER: scalable and accurate invariant representation learning for single-cell ATAC-seq processing and integration](https://doi.org/10.1093/bioinformatics/btab303) — Bioinformatics
+- 2021: [Spatial Context-Aware Self-Attention Model For Multi-Organ Segmentation](https://doi.org/10.1109/wacv48630.2021.00098) — IEEE Winter Conference on Applications of Computer Vision
+- 2021: [Temporal-Aware Self-Supervised Learning for 3D Hand Pose and Mesh Estimation in Videos](https://doi.org/10.1109/wacv48630.2021.00109) — IEEE Winter Conference on Applications of Computer Vision
+- 2021: [Test-Time Training for Deformable Multi-Scale Image Registration](https://doi.org/10.1109/icra48506.2021.9561808) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [TransFusion: Cross-view Fusion with Transformer for 3D Human Pose Estimation](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.09554v1.pdf) — venue unavailable
+- 2021: [UFold: fast and accurate RNA secondary structure prediction with deep learning](https://doi.org/10.1093/nar/gkab1074) — Nucleic Acids Research
+- 2021: [Undistillable: Making A Nasty Teacher That CANNOT teach students](http://arxiv.org/abs/2105.07381) — arXiv (Cornell University)
+- 2021: [Using machine learning to examine street green space types at a high spatial resolution: Application in Los Angeles County on socioeconomic disparities in exposure](https://doi.org/10.1016/j.scitotenv.2021.147653) — The Science of The Total Environment
+- 2020: [Attentionanatomy: A Unified Framework for Whole-Body Organs at Risk Segmentation Using Multiple Partially Annotated Datasets](https://doi.org/10.1109/isbi45749.2020.9098588) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2020: [DGGAN: Depth-image Guided Generative Adversarial Networks for Disentangling RGB and Depth Images in 3D Hand Pose Estimation](https://doi.org/10.1109/wacv45572.2020.9093380) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Development and external validation of a prognostic tool for COVID-19 critical disease](https://doi.org/10.1371/journal.pone.0242953) — PLoS ONE
+- 2020: [Identifying viruses from metagenomic data using deep learning](https://doi.org/10.1007/s40484-019-0187-4) — Quantitative Biology
+- 2020: [Nonparametric Structure Regularization Machine for 2D Hand Pose Estimation](https://doi.org/10.1109/wacv45572.2020.9093271) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Phenotyping of Phagocytosing Neutrophil Populations using Deformability Cytometry](https://doi.org/10.1016/j.bpj.2019.11.960) — Biophysical Journal
+- 2020: [Predicting transcription factor binding in single cells through deep learning](https://doi.org/10.1126/sciadv.aba9031) — Science Advances
+- 2020: [Rotation-invariant Mixed Graphical Model Network for 2D Hand Pose Estimation](https://doi.org/10.1109/wacv45572.2020.9093638) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [SIA-GCN: A Spatial Information Aware Graph Neural Network with 2D Convolutions for Hand Pose Estimation](https://doi.org/10.5244/c.34.18) — British Machine Vision Conference (BMVC)
+- 2020: [SynergyNet: A Fusion Framework for Multiple Sclerosis Brain MRI Segmentation with Local Refinement](https://doi.org/10.1109/isbi45749.2020.9098610) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2020: [The disproportionate rise in COVID-19 cases among Hispanic/Latinx in disadvantaged communities of Orange County, California: A socioeconomic case-series](https://doi.org/10.1101/2020.05.04.20090878) — medRxiv
+- 2019: [A Combined Deep Learning-Gradient Boosting Machine Framework for Fluid Intelligence Prediction](https://doi.org/10.1007/978-3-030-31901-4_1) — Lecture notes in computer science
+- 2019: [Adaptive Graphical Model Network for 2D Handpose Estimation](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1909/1909.08205v1.pdf) — venue unavailable
+- 2019: [An End-to-End Framework for Integrated Pulmonary Nodule Detection and False Positive Reduction](https://doi.org/10.1109/isbi.2019.8759244) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2019: [Automatic Pulmonary Lobe Segmentation Using Deep Learning](https://doi.org/10.1109/isbi.2019.8759468) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2019: [Clinically applicable deep learning framework for organs at risk delineation in CT images](https://doi.org/10.1038/s42256-019-0099-z) — Nature Machine Intelligence
+- 2019: [DNA writing at a single genomic site enables lineage tracing and analog recording in mammalian cells](https://doi.org/10.1101/639120) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [FactorNet: A deep learning framework for predicting cell type specific transcription factor binding from nucleotide-resolution sequential data](https://doi.org/10.1016/j.ymeth.2019.03.020) — Methods
+- 2019: [Network2Vec: Learning Node Representation Based on Space Mapping in Networks](https://doi.org/10.1109/icdmw.2019.00109) — IEEE ... International Conference on Data Mining workshops
+- 2019: [Neural Multi-Scale Self-Supervised Registration for Echocardiogram Dense Tracking](https://doi.org/10.1101/674630) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [NoduleNet: Decoupled False Positive Reduction for Pulmonary Nodule Detection and Segmentation](https://doi.org/10.1007/978-3-030-32226-7_30) — Lecture notes in computer science
+- 2019: [Sequential Embedding Induced Text Clustering, a Non-parametric Bayesian Approach](https://doi.org/10.1007/978-3-030-16142-2_6) — Lecture notes in computer science
+- 2019: [Stratification of amyotrophic lateral sclerosis patients: a crowdsourcing approach](https://doi.org/10.1038/s41598-018-36873-4) — Scientific Reports
+- 2019: [VTNFP: An Image-Based Virtual Try-On Network With Body and Clothing Feature Preservation](https://doi.org/10.1109/iccv.2019.01061) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2018: [Adversarial deep structured nets for mass segmentation from mammograms](https://doi.org/10.1109/isbi.2018.8363704) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2018: [AnatomyNet: Deep 3D Squeeze-and-excitation U-Nets for fast and fully automated whole-volume anatomical segmentation](https://doi.org/10.1101/392969) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2018: [AnatomyNet: Deep learning for fast and fully automated whole‐volume segmentation of head and neck anatomy](https://doi.org/10.1002/mp.13300) — Medical Physics
+- 2018: [Automated pulmonary nodule detection using 3D deep convolutional neural networks](https://doi.org/10.1109/isbi.2018.8363630) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2018: [Deep Learning Framework for Multi-class Breast Cancer Histology Image Classification](https://doi.org/10.1007/978-3-319-93000-8_104) — Lecture notes in computer science
+- 2018: [DeepEM: Deep 3D ConvNets with EM for Weakly Supervised Pulmonary Nodule Detection](https://doi.org/10.1007/978-3-030-00934-2_90) — Lecture notes in computer science
+- 2018: [DeepLung: Deep 3D Dual Path Nets for Automated Pulmonary Nodule Detection and Classification](https://doi.org/10.1109/wacv.2018.00079) — IEEE Winter Conference on Applications of Computer Vision
+- 2018: [Parallel clustering of single cell transcriptomic data with split-merge sampling on Dirichlet process mixtures](https://doi.org/10.1093/bioinformatics/bty702) — Bioinformatics
+- 2018: [Structured Triplet Learning with POS-Tag Guided Attention for Visual Question Answering](https://doi.org/10.1109/wacv.2018.00209) — IEEE Winter Conference on Applications of Computer Vision
+- 2017: [Deep Multi-instance Networks with Sparse Label Assignment for Whole Mammogram Classification](https://doi.org/10.1007/978-3-319-66179-7_69) — Lecture notes in computer science
+- 2017: [DeepLung: 3D Deep Convolutional Nets for Automated Pulmonary Nodule Detection and Classification](https://doi.org/10.1101/189928) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [Foxh1 Occupies cis-Regulatory Modules Prior to Dynamic Transcription Factor Interactions Controlling the Mesendoderm Gene Program](https://doi.org/10.1016/j.devcel.2017.02.017) — Developmental Cell
+- 2017: [HLA class I binding prediction via convolutional neural networks](https://doi.org/10.1093/bioinformatics/btx264) — Bioinformatics
+- 2017: [Molecular Mechanisms for CFIm-Mediated Regulation of mRNA Alternative Polyadenylation](https://doi.org/10.1016/j.molcel.2017.11.031) — Molecular Cell
+- 2017: [The effect of Nipped-B-like (Nipbl) haploinsufficiency on genome-wide cohesin binding and target gene expression: modeling Cornelia de Lange syndrome](https://doi.org/10.1186/s13148-017-0391-x) — Clinical Epigenetics
+- 2017: [Understanding Sequence Conservation With Deep Learning](https://doi.org/10.1145/3107411.3107425) — ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB)
+- 2016: [Adversarial Deep Structural Networks for Mammographic Mass Segmentation](https://doi.org/10.1101/095786) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2016: [Co-Occurrence Feature Learning for Skeleton Based Action Recognition Using Regularized Deep LSTM Networks](https://doi.org/10.1609/aaai.v30i1.10451) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [DanQ: a hybrid convolutional and recurrent deep neural network for quantifying the function of DNA sequences](https://doi.org/10.1093/nar/gkw226) — Nucleic Acids Research
+- 2016: [Developmentally regulated long non-coding RNAs in Xenopus tropicalis](https://doi.org/10.1016/j.ydbio.2016.06.016) — Developmental Biology
+- 2016: [Gene expression inference with deep learning](https://doi.org/10.1093/bioinformatics/btw074) — Bioinformatics
+- 2016: [Hobbes3: Dynamic generation of variable-length signatures for efficient approximate subsequence mappings](https://doi.org/10.1109/icde.2016.7498238) — Proceedings - International Conference on Data Engineering
+- 2016: [Poly(A) code analyses reveal key determinants for tissue-specific mRNA alternative polyadenylation](https://doi.org/10.1261/rna.055681.115) — RNA

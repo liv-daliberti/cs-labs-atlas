@@ -1,0 +1,62 @@
+# Yanning Shen
+
+56 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A concise mathematical description of signal transformations across the hippocampal apical CA3 to CA1 dendritic response](https://doi.org/10.3389/fncir.2025.1545031) — Frontiers in Neural Circuits
+- 2026: [CAD-VAE: Leveraging Correlation-Aware Latents for Comprehensive Fair Disentanglement](https://doi.org/10.1609/aaai.v40i10.37717) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Debias Once for All: A Data-Centric Strategy for Fair Machine Learning](https://doi.org/10.1145/3773966.3778010) — venue unavailable
+- 2026: [Deploying AI for Signal Processing Education: Selected challenges and intriguing opportunities \[Special Issue on Artificial Intelligence for Education: A Signal Processing Perspective\]](https://doi.org/10.1109/msp.2025.3600846) — IEEE Signal Processing Magazine
+- 2026: [Topology identification and inference over graphs](https://doi.org/10.1016/bs.host.2026.02.009) — Handbook of statistics
+- 2025: [Beyond Node Condensation: Learning Tiny Graphs via Joint Graph Condensation](https://doi.org/10.1145/3701716.3715566) — venue unavailable
+- 2025: [DGExplainer: Explaining Dynamic Graph Neural Networks via Relevance Back-propagation](https://doi.org/10.24963/ijcai.2025/349) — International Joint Conference on Artificial Intelligence
+- 2025: [Enabling Group Fairness in Machine Unlearning via Distribution Correction](https://doi.org/10.1145/3746252.3761299) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2025: [Enhanced Multi-model Online Conformal Prediction](https://doi.org/10.1109/ieeeconf67917.2025.11443806) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2025: [Gradient Inversion Attack on Graph Neural Networks](http://arxiv.org/abs/2411.19440) — arXiv (Cornell University)
+- 2025: [Is Noise Conditioning Necessary? A Unified Theory of Unconditional Graph Diffusion Models](https://doi.org/10.52202/085713-1378) — neural information processing systems
+- 2024: [Budgeted Online Model Selection and Fine-Tuning via Federated Learning](http://arxiv.org/abs/2401.10478) — arXiv (Cornell University)
+- 2024: [FERERO: A Flexible Framework for Preference-Guided Multi-Objective Learning](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2412/2412.01773v1.pdf) — venue unavailable
+- 2024: [FairGAT: Fairness-Aware Graph Attention Networks](https://doi.org/10.1145/3645096) — ACM Transactions on Knowledge Discovery from Data
+- 2024: [FairViT: Fair Vision Transformer via Adaptive Masking](https://doi.org/10.1007/978-3-031-73650-6_26) — Lecture notes in computer science
+- 2024: [FairWire: Fair Graph Generation](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2402/2402.04383v1.pdf) — venue unavailable
+- 2024: [Fairness-Aware Optimal Graph Filter Design](https://doi.org/10.1109/jstsp.2024.3350508) — IEEE Journal of Selected Topics in Signal Processing
+- 2024: [Filtering as Rewiring for Bias Mitigation on Graphs](https://doi.org/10.1109/sam60225.2024.10636593) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2024: [Long-Term Fairness for Real-Time Decision Making: A Constrained Online Optimization Approach](https://doi.org/10.1109/tnnls.2024.3476038) — IEEE Transactions on Neural Networks and Learning Systems
+- 2024: [Multi-model Ensemble Conformal Prediction in Dynamic Environments](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2411/2411.03678v1.pdf) — venue unavailable
+- 2024: [Personalized Federated Learning with Mixture of Models for Adaptive Prediction and Model Fine-Tuning](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2410/2410.21547v1.pdf) — venue unavailable
+- 2024: [TinyData: Joint Dataset Condensation with Dimensionality Reduction](https://doi.org/10.23919/eusipco63174.2024.10715024) — European Signal Processing Conference (EUSIPCO)
+- 2024: [TinyGraph: Joint Feature and Node Condensation for Graph Neural Networks](http://arxiv.org/abs/2407.08064) — arXiv (Cornell University)
+- 2023: [Analysis of relative error in perturbation Monte Carlo simulations of radiative transport](https://doi.org/10.1117/1.jbo.28.6.065001) — Journal of Biomedical Optics
+- 2023: [Change Point Detection Approach for Online Control of Unknown Time Varying Dynamical Systems](http://dx.doi.org/10.1109/cdc49753.2023.10383838) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2023: [Demystifying and Mitigating Bias for Node Representation Learning](https://doi.org/10.1109/tnnls.2023.3265370) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [Dynamic Fair Node Representation Learning](http://dx.doi.org/10.1109/icassp49357.2023.10094834) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Fairness in Graph Machine Learning: Recent Advances and Future Prospectives](https://doi.org/10.1145/3580305.3599555) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Fairness-Aware Dimensionality Reduction](https://doi.org/10.23919/eusipco58844.2023.10289717) — European Signal Processing Conference (EUSIPCO)
+- 2023: [Fairness-Aware Graph Filter Design](http://dx.doi.org/10.1109/ieeeconf59524.2023.10477040) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Graph-Aided Online Multi-Kernel Learning](http://arxiv.org/abs/2102.04690) — arXiv (Cornell University)
+- 2023: [Model Extraction Attacks Against Reinforcement Learning Based Controllers](http://dx.doi.org/10.1109/cdc49753.2023.10383661) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2023: [Online Learning With Uncertain Feedback Graphs](https://doi.org/10.1109/tnnls.2023.3235734) — IEEE Transactions on Neural Networks and Learning Systems
+- 2022: [Explaining Dynamic Graph Neural Networks via Relevance Back-propagation](http://arxiv.org/abs/2207.11175) — arXiv (Cornell University)
+- 2022: [Fair Contrastive Learning on Graphs](https://doi.org/10.1109/tsipn.2022.3174953) — IEEE Transactions on Signal and Information Processing over Networks
+- 2022: [Fair Node Representation Learning via Adaptive Data Augmentation](http://arxiv.org/abs/2201.08549) — arXiv (Cornell University)
+- 2022: [FairNorm: Fair and Fast Graph Neural Network Training](http://arxiv.org/abs/2205.09977) — arXiv (Cornell University)
+- 2022: [Fairness-Aware Selective Sampling on Attributed Graphs](https://doi.org/10.1109/icassp43922.2022.9746661) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Fairness-aware Adaptive Network Link Prediction](https://doi.org/10.23919/eusipco55093.2022.9909546) — European Signal Processing Conference (EUSIPCO)
+- 2022: [Fairness-aware Graph Attention Networks](http://dx.doi.org/10.1109/ieeeconf56349.2022.10052007) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2022: [Fairness-aware User Classification in Power Grids](https://doi.org/10.23919/eusipco55093.2022.9909885) — European Signal Processing Conference (EUSIPCO)
+- 2022: [Graph-Assisted Communication-Efficient Ensemble Federated Learning](https://doi.org/10.23919/eusipco55093.2022.9909826) — European Signal Processing Conference (EUSIPCO)
+- 2022: [Multiple Kernel Representation Learning on Networks](https://doi.org/10.1109/tkde.2022.3172048) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [Online Learning with Probabilistic Feedback](https://doi.org/10.1109/icassp43922.2022.9746797) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Online Multi-Agent Forecasting With Interpretable Collaborative Graph Neural Networks](https://doi.org/10.1109/tnnls.2022.3152251) — IEEE Transactions on Neural Networks and Learning Systems
+- 2022: [Personalized Online Federated Learning with Multiple Kernels](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2311/2311.05108v1.pdf) — venue unavailable
+- 2022: [Signal Transformations and New Timing Rules of Hippocampal CA3 to CA1 Synapses](https://doi.org/10.1101/2022.05.26.493588) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Distributed and Quantized Online Multi-Kernel Learning](https://doi.org/10.1109/tsp.2021.3115357) — IEEE Transactions on Signal Processing
+- 2021: [Fairness-Aware Node Representation Learning](http://arxiv.org/abs/2106.05391) — arXiv (Cornell University)
+- 2021: [Online Multi-Hop Information Based Kernel Learning Over Graphs](https://doi.org/10.1109/icassp39728.2021.9414086) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Differentially Private Nonlinear Canonical Correlation Analysis](https://doi.org/10.1109/sam48682.2020.9104302) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2020: [Ensemble Gaussian Processes with Spectral Features for Online Interactive Learning with Scalability.](http://proceedings.mlr.press/v108/lu20d/lu20d.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2020: [Graph-aided Online Learning with Expert Advice](https://doi.org/10.1109/ieeeconf51394.2020.9443490) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [Graph-based Learning under Perturbations via Total Least-Squares](https://doi.org/10.1109/tsp.2020.2982833) — IEEE Transactions on Signal Processing
+- 2020: [Online Multi-Kernel Learning with Graph-Structured Feedback](http://proceedings.mlr.press/v119/ghari20a/ghari20a.pdf) — International Conference on Machine Learning
+- 2020: [Topology Identification of Directed Graphs via Joint Diagonalization of Correlation Matrices](https://doi.org/10.1109/tsipn.2020.2984131) — IEEE Transactions on Signal and Information Processing over Networks

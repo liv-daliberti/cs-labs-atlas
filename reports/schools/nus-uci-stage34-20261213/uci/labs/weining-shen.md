@@ -1,0 +1,78 @@
+# Weining Shen
+
+72 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Bayesian approach for selecting relevant external data (BASE): Application to a study of long-term outcomes in a hemophilia gene therapy trial (HOPE-B)](https://doi.org/10.1214/26-aoas2181) — The Annals of Applied Statistics
+- 2026: [A partially collapsed Gibbs sampling algorithm for regression with misreported response](https://doi.org/10.1214/26-aoas2146) — The Annals of Applied Statistics
+- 2026: [Bayesian Clinical Trial Design for Distributional Outcomes with Noncompliance](https://doi.org/10.3390/e28091040) — Entropy
+- 2026: [Multidimensional Heterogeneity Learning for Field Goal Attempt Analysis of NBA Players](https://doi.org/10.1007/978-3-032-15165-0_10) — Communications in computer and information science
+- 2026: [Navigating Cognitive Maps: Statistical Analysis of 3D Path Data in Minecraft](https://doi.org/10.1017/psy.2025.10069) — Psychometrika
+- 2026: [Remote Longitudinal Tracking of Sleep, Depression, and Cognition Across Early Adolescence: Protocol for a Longitudinal Observational Study](https://doi.org/10.2196/86345) — JMIR Research Protocols
+- 2026: [Representing Sex in Cardiovascular Models: Calibrating Reference Parameters from Healthy Cohorts](https://doi.org/10.64898/2026.09.17.752488) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [SportD: How do VLMs physically strategize?](https://arxiv.org/abs/2607.14616) — arXiv (Cornell University)
+- 2026: [Statistical analysis of NBA defensive responses to hot-hand streaks](https://doi.org/10.1177/22150218261458601) — Journal of Sports Analytics
+- 2025: [An evaluation of the hot-hand hypothesis in the NBA when accounting for shot difficulty](https://doi.org/10.1177/17479541251374788) — International Journal of Sports Science & Coaching
+- 2025: [DeepSport: A Multimodal Large Language Model for Comprehensive Sports Video Reasoning via Agentic Reinforcement Learning](http://arxiv.org/abs/2511.12908) — arXiv (Cornell University)
+- 2025: [FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models](https://doi.org/10.18653/v1/2025.naacl-long.318) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [From images to detection: Machine learning for blood pattern classification](https://doi.org/10.1016/j.forsciint.2025.112558) — Forensic Science International
+- 2025: [Impact of Incretin Mimetics on Thyroid Cancer Among Patients with Type 2 Diabetes: A Retrospective Cohort Time-to-Event Analysis](https://doi.org/10.3390/pharma4020009) — Pharmacoepidemiology
+- 2025: [Insulin Glargine Utilization and Spending Before and After the First Biosimilar Insulin Glargine: A Real-World Data Study](https://doi.org/10.1007/s11606-025-09917-5) — Journal of General Internal Medicine
+- 2025: [Prediction Interval Transfer Learning for Linear Regression Using an Empirical Bayes Approach](https://doi.org/10.1002/sta4.70036) — Stat
+- 2025: [SPORTU: A Comprehensive Sports Understanding Benchmark for Multimodal Large Language Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2410/2410.08474v1.pdf) — venue unavailable
+- 2025: [Spatiotemporal Besov Priors for Bayesian Inverse Problems](https://doi.org/10.1080/01621459.2025.2560688) — Journal of the American Statistical Association
+- 2025: [SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports](http://arxiv.org/abs/2511.06499) — arXiv (Cornell University)
+- 2025: [Sports Intelligence: Assessing the Sports Understanding Capabilities of Language Models Through Question Answering from Text to Video](https://doi.org/10.3390/electronics14030461) — Electronics
+- 2025: [Trends in Pharmacological Treatment of Patients With New Onset Type 2 Diabetes: Usage Patterns in an Evolving Guideline Landscape](https://doi.org/10.1111/1753-0407.70108) — Journal of Diabetes
+- 2024: [Approximate inferences for Bayesian hierarchical generalised linear regression models](https://doi.org/10.1111/anzs.12412) — Australian & New Zealand Journal of Statistics
+- 2024: [Clustering computer mouse tracking data with informed hierarchical shrinkage partition priors](https://doi.org/10.1093/biomtc/ujae124) — Biometrics
+- 2024: [Clustering spatial functional data using a geographically weighted Dirichlet process](https://doi.org/10.1002/cjs.11803) — Canadian Journal of Statistics
+- 2024: [Language and Multimodal Models in Sports: A Survey of Datasets and Applications](http://arxiv.org/abs/2406.12252) — arXiv (Cornell University)
+- 2024: [Likelihood-free Gibbs Sequential Monte Carlo Sampling](https://doi.org/10.5705/ss.202023.0332) — Statistica Sinica
+- 2024: [Risk-aware restricted outcome learning for individualized treatment regimes of schizophrenia](https://doi.org/10.1214/23-aoas1836) — The Annals of Applied Statistics
+- 2024: [SportQA: A Benchmark for Sports Understanding in Large Language Models](https://doi.org/10.18653/v1/2024.naacl-long.283) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Survival impact of post-operative immunotherapy in resected stage III cutaneous melanomas in the checkpoint era](https://doi.org/10.1016/j.esmoop.2023.102193) — ESMO Open
+- 2023: [A Bayesian nonparametric approach for handling item and examinee heterogeneity in assessment data](https://doi.org/10.1111/bmsp.12322) — British Journal of Mathematical and Statistical Psychology
+- 2023: [Advanced Volleyball Stats for All Levels: Automatic Setting Tactic Detection and Classification with a Single Camera](http://dx.doi.org/10.1109/icdmw60847.2023.00179) — IEEE ... International Conference on Data Mining workshops
+- 2023: [Changes in beat-to-beat blood pressure and pulse rate variability following stroke](https://doi.org/10.1038/s41598-023-45479-4) — Scientific Reports
+- 2023: [Empirical Priors and Posterior Concentration in a Piecewise Polynomial Sequence Model](https://doi.org/10.5705/ss.202022.0335) — Statistica Sinica
+- 2023: [Genomic Alterations and Tumor Mutation Burden in Merkel Cell Carcinoma](https://doi.org/10.1001/jamanetworkopen.2022.49674) — JAMA Network Open
+- 2023: [Simultaneous Denoising and Heterogeneity Learning for Time Series Data](https://doi.org/10.1007/s12561-023-09384-8) — Statistics in Biosciences
+- 2023: [Structure recovery and trend estimation for dynamic network analysis](https://doi.org/10.1002/sta4.593) — Stat
+- 2022: [A Joint Analysis for Field Goal Attempts and Percentages of Professional Basketball Players: Bayesian Nonparametric Resource](https://doi.org/10.6339/22-jds1062) — Journal of Data Science
+- 2022: [Analysis of Professional Basketball Field Goal Attempts via a Bayesian Matrix Clustering Approach](https://doi.org/10.1080/10618600.2022.2085727) — Journal of Computational and Graphical Statistics
+- 2022: [Covariance Estimation for Matrix-valued Data](https://doi.org/10.1080/01621459.2022.2068419) — Journal of the American Statistical Association
+- 2022: [Covariate dependent Beta-GOS process](https://doi.org/10.1016/j.csda.2022.107662) — Computational Statistics & Data Analysis
+- 2022: [Ethanol Consumption Induces Nonspecific Inflammation and Functional Defects in Alveolar Macrophages](https://doi.org/10.1165/rcmb.2021-0346oc) — American Journal of Respiratory Cell and Molecular Biology
+- 2022: [Finite Mixtures of ERGMs for Modeling Ensembles of Networks](https://doi.org/10.1214/21-ba1298) — Bayesian Analysis
+- 2022: [Graph signal denoising using t -shrinkage priors](https://doi.org/10.1016/j.jspi.2021.12.012) — Journal of Statistical Planning and Inference
+- 2022: [Identifying Latent Groups in Spatial Panel Data Using a Markov Random Field Constrained Product Partition Model](https://doi.org/10.5705/ss.202021.0247) — Statistica Sinica
+- 2022: [Maternal Western-style diet remodels the transcriptional landscape of fetal hematopoietic stem and progenitor cells in rhesus macaques](https://doi.org/10.1016/j.stemcr.2022.10.003) — Stem Cell Reports
+- 2022: [Multidimensional heterogeneity learning for count value tensor data with applications to field goal attempt analysis of NBA players](http://arxiv.org/abs/2205.09918) — arXiv (Cornell University)
+- 2022: [Nonparametric tests for treatment effect heterogeneity in observational studies](https://doi.org/10.1002/cjs.11728) — Canadian Journal of Statistics
+- 2022: [Normal Approximation for Bayesian Mixed Effects Binomial Regression Models](https://doi.org/10.1214/22-ba1312) — Bayesian Analysis
+- 2022: [Precision education: A Bayesian nonparametric approach for handling item and examinee heterogeneity in assessment data](http://arxiv.org/abs/2211.11888) — arXiv (Cornell University)
+- 2022: [Sensitivity Analysis for the Adjusted Mann-Whitney Test with Observational Studies](https://doi.org/10.1353/obs.2022.0002) — Observational Studies
+- 2022: [Weighted AutoEncoding recommender system](https://doi.org/10.1002/sam.11571) — Statistical Analysis and Data Mining The ASA Data Science Journal
+- 2021: [A Deep Graph Neural Networks Architecture Design: From Global Pyramid-like Shrinkage Skeleton to Local Link Rewiring](https://arxiv.org/pdf/2012.08717) — arXiv (Cornell University)
+- 2021: [Addressing patient heterogeneity in disease predictive model development](https://doi.org/10.1111/biom.13514) — Biometrics
+- 2021: [Bayesian phase II clinical trial design with noncompliance](https://doi.org/10.1002/sim.9041) — Statistics in Medicine
+- 2021: [Differential dynamics of peripheral immune responses to acute SARS-CoV-2 infection in older adults](https://doi.org/10.1038/s43587-021-00127-2) — Nature Aging
+- 2021: [Longitudinal analyses reveal age-specific immune correlates of COVID-19 severity](https://doi.org/10.1101/2021.01.25.21250189) — medRxiv
+- 2021: [Maternal Western-Style Diet Impairs Bone Marrow Development and Drives a Hyperinflammatory Phenotype in Hematopoietic Stem and Progenitor Cells in Fetal Rhesus Macaques](https://doi.org/10.1101/2021.04.26.441556) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Obesity Correlates With Pronounced Aberrant Innate Immune Responses in Hospitalized Aged COVID-19 Patients](https://doi.org/10.3389/fimmu.2021.760288) — Frontiers in Immunology
+- 2021: [Profiling of extracellular vesicle‐bound miRNA to identify candidate biomarkers of chronic alcohol drinking in nonhuman primates](https://doi.org/10.1111/acer.14760) — Alcoholism Clinical and Experimental Research
+- 2021: [Random Forest Adjustment for Approximate Bayesian Computation](https://doi.org/10.1080/10618600.2021.1981341) — Journal of Computational and Graphical Statistics
+- 2020: [Generalized probabilistic principal component analysis of correlated data](http://arxiv.org/abs/1808.10868) — arXiv (Cornell University)
+- 2020: [Nonparametric matrix response regression with application to brain imaging data analysis](https://doi.org/10.1111/biom.13362) — Biometrics
+- 2020: [Regularized matrix data clustering and its application to image analysis](https://doi.org/10.1111/biom.13354) — Biometrics
+- 2019: [Estimating Brain Connectivity Using Copula Gaussian Graphical Models](https://doi.org/10.1109/isbi.2019.8759538) — IEEE International Symposium on Biomedical Imaging (ISBI)
+- 2019: [Lin28a Regulates Pathological Cardiac Hypertrophic Growth Through Pck2-Mediated Enhancement of Anabolic Synthesis](https://doi.org/10.1161/circulationaha.118.037803) — Circulation
+- 2019: [Matrix Linear Discriminant Analysis](https://doi.org/10.1080/00401706.2019.1610069) — Technometrics
+- 2019: [Modeling Local Field Potentials with Regularized Matrix Data Clustering](https://doi.org/10.1109/ner.2019.8717132) — International IEEE/EMBS Conference on Neural Engineering
+- 2019: [Single-Cell Transcriptomic Analyses of Cell Fate Transitions during Human Cardiac Reprogramming](https://doi.org/10.1016/j.stem.2019.05.020) — Cell stem cell
+- 2019: [The expressivity and training of deep neural networks: Toward the edge of chaos?](https://doi.org/10.1016/j.neucom.2019.12.044) — Neurocomputing
+- 2018: [Elliptical modeling and pattern analysis for perturbation models and classification](https://doi.org/10.1007/s41060-018-0117-y) — International Journal of Data Science and Analytics
+- 2018: [Outlier Detection and Robust Estimation in Nonparametric Regression](http://proceedings.mlr.press/v84/kong18a/kong18a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2018: [Regression analysis of longitudinal data with outcome‐dependent sampling and informative censoring](https://doi.org/10.1111/sjos.12373) — Scandinavian Journal of Statistics

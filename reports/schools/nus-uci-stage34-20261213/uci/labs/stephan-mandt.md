@@ -1,0 +1,94 @@
+# Stephan Mandt
+
+88 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Benchmark Suite for Verifying Neural Anomaly Detectors in Distillation Processes](https://doi.org/10.1007/978-3-032-25305-7_20) — Communications in computer and information science
+- 2026: [A Scale-Adaptive Framework for Joint Spatiotemporal Super-Resolution with Diffusion Models](https://arxiv.org/abs/2604.21903) — arXiv (Cornell University)
+- 2026: [A Tale of Two Temperatures: Simple, Efficient, and Diverse Sampling from Diffusion Language Models](https://arxiv.org/abs/2604.09921) — arXiv (Cornell University)
+- 2026: [Advances in Diffusion-Based Generative Compression](https://doi.org/10.1109/mbits.2026.3725614) — IEEE BITS the Information Theory Magazine
+- 2026: [Final technical report for DE-SC0022255: Discovering Physically Meaningful Structures from Climate Extreme Data](https://doi.org/10.2172/3017519) — venue unavailable
+- 2026: [Handbook of Bayesian Deep Learning](https://inria.hal.science/hal-05734505) — HAL - CNAM
+- 2026: [Structure is Supervision: Multiview Masked Autoencoders for Radiology](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2511/2511.22294v1.pdf) — venue unavailable
+- 2026: [Style Transfer for High-Fidelity Time Series Augmentation](https://doi.org/10.1007/978-3-032-19102-1_18) — Communications in computer and information science
+- 2026: [Thermodynamically consistent machine learning model for excess Gibbs energy](https://doi.org/10.1038/s41467-026-71430-y) — Nature Communications
+- 2025: [AstroCompress: A benchmark dataset for multi-purpose compression of astronomical data](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.08306v1.pdf) — venue unavailable
+- 2025: [Control-Augmented Autoregressive Diffusion for Data Assimilation](https://arxiv.org/abs/2510.06637) — arXiv (Cornell University)
+- 2025: [Formally Exploring Time-Series Anomaly Detection Evaluation Metrics](http://arxiv.org/abs/2510.17562) — arXiv (Cornell University)
+- 2025: [Generative AI and Foundation Models](https://doi.org/10.1093/oxfordhb/9780198940272.013.0002) — Oxford University Press eBooks
+- 2025: [Generative Uncertainty in Diffusion Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2502/2502.20946v1.pdf) — venue unavailable
+- 2025: [GeoDiff: Geometry-Guided Diffusion for Metric Depth Estimation](https://doi.org/10.1109/iccvw69036.2025.00660) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [JANET: Joint Adaptive predictioN-region Estimation for Time-series](https://doi.org/10.1007/s10994-025-06812-2) — Machine Learning
+- 2025: [NoBOOM: Chemical Process Datasets for Industrial Anomaly Detection](https://doi.org/10.52202/085713-3499) — neural information processing systems
+- 2025: [One Diffusion to Generate Them All](https://doi.org/10.1109/cvpr52734.2025.00255) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Parallel Token Prediction for Language Models](http://arxiv.org/abs/2512.21323) — arXiv (Cornell University)
+- 2025: [Progressive Compression with Universally Quantized Diffusion Models](http://arxiv.org/abs/2412.10935) — arXiv (Cornell University)
+- 2025: [Transformers for Mixed-type Event Sequences](https://doi.org/10.52202/085713-3833) — neural information processing systems
+- 2025: [UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis](https://doi.org/10.52202/085713-5820) — neural information processing systems
+- 2025: [Variational Control for Guidance in Diffusion Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2502/2502.03686v1.pdf) — venue unavailable
+- 2024: [Advancing thermodynamic group-contribution methods by machine learning: UNIFAC 2.0](https://doi.org/10.1016/j.cej.2024.158667) — Chemical Engineering Journal
+- 2024: [Early-Exit Neural Networks with Nested Prediction Sets](http://arxiv.org/abs/2311.05931) — arXiv (Cornell University)
+- 2024: [Efficient Integrators for Diffusion Generative Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.07894v1.pdf) — venue unavailable
+- 2024: [Fast samplers for Inverse Problems in Iterative Refinement models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2405/2405.17673v1.pdf) — venue unavailable
+- 2024: [HANNA: hard-constraint neural network for consistent activity coefficient prediction](https://doi.org/10.1039/d4sc05115g) — Chemical Science
+- 2024: [Neural NeRF Compression](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2406/2406.08943v1.pdf) — venue unavailable
+- 2024: [Position: Bayesian Deep Learning is Needed in the Age of Large-Scale AI](http://arxiv.org/abs/2402.00809) — arXiv (Cornell University)
+- 2024: [Precipitation Downscaling with Spatiotemporal Video Diffusion](https://proceedings.neurips.cc/paper_files/paper/2024/file/669b0bb64ff9eff7a81a7858a54fe7a0-Paper-Conference.pdf) — venue unavailable
+- 2024: [Self-Supervised Anomaly Detection With Neural Transformations](https://doi.org/10.1109/tpami.2024.3519543) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Towards Fast Stochastic Sampling in Diffusion Generative Models](http://arxiv.org/abs/2402.07211) — arXiv (Cornell University)
+- 2024: [Understanding Pathologies of Deep Heteroskedastic Regression](http://arxiv.org/abs/2306.16717) — arXiv (Cornell University)
+- 2024: [Understanding precipitation changes through unsupervised machine learning](https://doi.org/10.1017/eds.2024.1) — Environmental Data Science
+- 2024: [Unity by Diversity: Improved Representation Learning for Multimodal VAEs](https://proceedings.neurips.cc/paper_files/paper/2024/file/87726969ce38e9a676ca1fd4459ba77d-Paper-Conference.pdf) — venue unavailable
+- 2023: [A Complete Recipe for Diffusion Generative Models](https://doi.org/10.1109/iccv51070.2023.00393) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [An Introduction to Neural Data Compression](https://doi.org/10.1561/0600000107) — Foundations and Trends® in Computer Graphics and Vision
+- 2023: [Comparing storm resolving models and climates via unsupervised machine learning](https://doi.org/10.1038/s41598-023-49455-w) — Scientific Reports
+- 2023: [Computationally-Efficient Neural Image Compression with Shallow Decoders](https://doi.org/10.1109/iccv51070.2023.00055) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Deep Anomaly Detection on Tennessee Eastman Process Data](https://doi.org/10.1002/cite.202200238) — Chemie Ingenieur Technik
+- 2023: [Deep Anomaly Detection under Labeling Budget Constraints](http://arxiv.org/abs/2302.07832) — arXiv (Cornell University)
+- 2023: [Diffusion Probabilistic Modeling for Video Generation](https://doi.org/10.3390/e25101469) — Entropy
+- 2023: [Estimating the Rate-Distortion Function by Wasserstein Gradient Descent](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.18908v1.pdf) — venue unavailable
+- 2023: [Immorlano et al., 2023. Transferring climate change knowledge - Code and Data](https://zenodo.org/record/8392956) — Zenodo (CERN European Organization for Nuclear Research)
+- 2023: [Inference for mark-censored temporal point processes](https://proceedings.mlr.press/v216/boyd23a/boyd23a.pdf) — venue unavailable
+- 2023: [Insights From Generative Modeling for Neural Video Compression](https://doi.org/10.1109/tpami.2023.3260684) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Lossy Image Compression with Conditional Diffusion Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.06950v1.pdf) — venue unavailable
+- 2023: [Probabilistic Querying of Continuous-Time Event Sequences](http://arxiv.org/abs/2211.08499) — arXiv (Cornell University)
+- 2023: [Zero-Shot Anomaly Detection via Batch Normalization](https://proceedings.neurips.cc/paper_files/paper/2023/file/8078e8c3055303a884ffae2d3ea00338-Paper-Conference.pdf) — venue unavailable
+- 2022: [Latent Outlier Exposure for Anomaly Detection with Contaminated Data](https://proceedings.mlr.press/v162/qiu22b/qiu22b.pdf) — venue unavailable
+- 2022: [Learning to simulate high energy particle collisions from unlabeled data](https://doi.org/10.1038/s41598-022-10966-7) — Scientific Reports
+- 2022: [Lossless Compression with Probabilistic Circuits](http://arxiv.org/abs/2111.11632) — arXiv (Cornell University)
+- 2022: [Making thermodynamic models of mixtures predictive by machine learning: matrix completion of pair interactions](https://doi.org/10.1039/d1sc07210b) — Chemical Science
+- 2022: [Predictive Querying for Autoregressive Neural Sequence Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.06464v1.pdf) — venue unavailable
+- 2022: [Raising the Bar in Graph-level Anomaly Detection](https://doi.org/10.24963/ijcai.2022/305) — International Joint Conference on Artificial Intelligence
+- 2022: [Structured Stochastic Gradient MCMC](http://arxiv.org/abs/2107.09028) — arXiv (Cornell University)
+- 2022: [Supervised Compression for Resource-Constrained Edge Computing Systems](https://doi.org/10.1109/wacv51458.2022.00100) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [Towards Empirical Sandwich Bounds on the Rate-Distortion Function](http://arxiv.org/abs/2111.12166) — arXiv (Cornell University)
+- 2022: [Understanding Extreme Precipitation Changes through Unsupervised Machine Learning](http://arxiv.org/abs/2211.01613) — arXiv (Cornell University)
+- 2021: [Analyzing High-Resolution Clouds and Convection using Multi-Channel VAEs](http://arxiv.org/abs/2112.01221) — arXiv (Cornell University)
+- 2021: [Detecting and Adapting to Irregular Distribution Shifts in Bayesian Online Learning](http://arxiv.org/abs/2012.08101) — arXiv (Cornell University)
+- 2021: [History Marginalization Improves Forecasting in Variational Recurrent Neural Networks](https://doi.org/10.3390/e23121563) — Entropy
+- 2021: [Improving sequential latent variable models with autoregressive flows](https://doi.org/10.1007/s10994-021-06092-6) — Machine Learning
+- 2021: [Lower Bounding Rate-Distortion From Samples](https://openreview.net/pdf?id=0CqQp8_6GH8) — International Conference on Learning Representations
+- 2021: [Neural Transformation Learning for Deep Anomaly Detection Beyond Images](http://arxiv.org/abs/2103.16440) — arXiv (Cornell University)
+- 2021: [SCALE SPACE FLOW WITH AUTOREGRESSIVE PRIORS](https://openreview.net/pdf?id=JhxlEWaFmK) — International Conference on Learning Representations
+- 2021: [Scalable Gaussian Process Variational Autoencoders](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2010/2010.13472v1.pdf) — venue unavailable
+- 2020: [Extreme Classification via Adversarial Softmax Approximation](http://arxiv.org/abs/2002.06298) — arXiv (Cornell University)
+- 2020: [GP-VAE: Deep Probabilistic Time Series Imputation](http://arxiv.org/abs/1907.04155) — arXiv (Cornell University)
+- 2020: [Generative Modeling of Atmospheric Convection](https://doi.org/10.1145/3429309.3429324) — venue unavailable
+- 2020: [How Good is the Bayes Posterior in Deep Neural Networks Really?](http://arxiv.org/abs/2002.02405) — arXiv (Cornell University)
+- 2020: [Hybridizing physical and data-driven prediction methods for physicochemical properties](https://doi.org/10.1039/d0cc05258b) — Chemical Communications
+- 2020: [Improving Inference for Neural Image Compression](http://arxiv.org/abs/2006.04240) — arXiv (Cornell University)
+- 2020: [Machine Learning in Thermodynamics: Prediction of Activity Coefficients by Matrix Completion](https://doi.org/10.1021/acs.jpclett.9b03657) — The Journal of Physical Chemistry Letters
+- 2020: [The k-tied Normal Distribution: A Compact Parameterization of Gaussian Mean Field Posteriors in Bayesian Neural Networks](http://arxiv.org/abs/2002.02655) — arXiv (Cornell University)
+- 2020: [User-Dependent Neural Sequence Models for Continuous-Time Event Data](http://arxiv.org/abs/2011.03231) — arXiv (Cornell University)
+- 2020: [Variable-Bitrate Neural Compression via Bayesian Arithmetic Coding](https://arxiv.org/abs/2002.08158) — arXiv (Cornell University)
+- 2020: [Variational Bayesian Quantization](https://proceedings.mlr.press/v119/yang20a/yang20a.pdf) — venue unavailable
+- 2020: [Variational Dynamic Mixtures](http://arxiv.org/abs/2010.10403) — arXiv (Cornell University)
+- 2019: [A Quantum Field Theory of Representation Learning](http://arxiv.org/abs/1907.02163) — arXiv (Cornell University)
+- 2019: [Advances in Variational Inference](https://openalex.org/W2962851448) — venue unavailable
+- 2019: [Augmenting and Tuning Knowledge Graph Embeddings](http://arxiv.org/abs/1907.01068) — arXiv (Cornell University)
+- 2019: [Autoregressive Text Generation Beyond Feedback Loops](https://doi.org/10.18653/v1/d19-1338) — venue unavailable
+- 2019: [Deep Generative Video Compression](http://arxiv.org/abs/1810.02845) — arXiv (Cornell University)
+- 2019: [Image Anomaly Detection with Generative Adversarial Networks](https://doi.org/10.1007/978-3-030-10925-7_1) — Lecture notes in computer science
+- 2019: [Mobile Robotic Painting of Texture](https://doi.org/10.1109/icra.2019.8793947) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Tightening bounds for variational inference by revisiting perturbation theory*](https://doi.org/10.1088/1742-5468/ab43d3) — Journal of Statistical Mechanics Theory and Experiment

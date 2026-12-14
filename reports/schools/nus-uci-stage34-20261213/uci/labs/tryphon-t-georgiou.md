@@ -1,0 +1,81 @@
+# Tryphon T. Georgiou
+
+75 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Ballantine-Type Factorization of Diffeomorphisms](https://arxiv.org/abs/2609.06180) — arXiv (Cornell University)
+- 2026: [A Lasso‐Alternative to Dijkstra's Algorithm for Identifying Short Paths in Networks](https://doi.org/10.1002/net.70035) — Networks
+- 2026: [Analytic continuation of time in Brownian motion. Stochastic distributions approach](https://doi.org/10.1016/j.jmaa.2026.130438) — Journal of Mathematical Analysis and Applications
+- 2026: [Chronic hypertension impairs lymphatic drainage in deep cervical lymph nodes](https://doi.org/10.1172/jci.insight.206714) — JCI Insight
+- 2026: [Control of the State Transition Matrix via Factorization Into Positive Definite Factors](https://doi.org/10.1109/lcsys.2026.3715083) — IEEE Control Systems Letters
+- 2026: [Curvature on Graphs With Negative Edge Weights](https://doi.org/10.1109/tnse.2026.3682565) — IEEE Transactions on Network Science and Engineering
+- 2026: [Diffusion MRI experimental design optimization for microstructure imaging](https://doi.org/10.1038/s42003-026-10256-2) — Communications Biology
+- 2026: [Isospectral Steering](https://arxiv.org/abs/2604.23895) — arXiv (Cornell University)
+- 2026: [On the Isospectral Nature of Minimum-Shear Covariance Control](https://doi.org/10.1109/lcsys.2026.3706320) — IEEE Control Systems Letters
+- 2026: [The Holonomy of Optimal Mass Transport: The Smooth Case](https://arxiv.org/abs/2608.15585) — arXiv (Cornell University)
+- 2025: [Automated algorithm design for convex optimization problems with linear equality constraints](https://doi.org/10.1109/cdc57313.2025.11312607) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2025: [Collective Steering in Finite Time: Controllability on $\text{GL}^+(n,\mathbb {R})$](https://doi.org/10.1109/tac.2025.3574186) — IEEE Transactions on Automatic Control
+- 2025: [Collective Steering: Tracer-Informed Dynamics](https://doi.org/10.1109/cdc57313.2025.11312474) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2025: [Control of the State-transition via State-Feedback](https://doi.org/10.1109/cdc57313.2025.11313016) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2025: [Data Assimilation for Sign-indefinite Priors: A generalization of Sinkhorn’s algorithm](https://doi.org/10.1016/j.automatica.2025.112283) — Automatica
+- 2025: [Frequency-Domain Synthesis of Implicit Algorithms](https://doi.org/10.23919/acc63710.2025.11107849) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2025: [Inferring Evanescent Stochastic Dynamics from Marginal Distributions](https://doi.org/10.1007/s11424-025-4440-9) — Journal of Systems Science and Complexity
+- 2025: [Long-term susceptible fractions in networked epidemic models and their relation to the basic reproduction number](https://doi.org/10.1038/s41598-025-22158-0) — Scientific Reports
+- 2025: [Maximum entropy inference of reaction–diffusion models](https://doi.org/10.1063/5.0256659) — The Journal of Chemical Physics
+- 2025: [Optimal Survival Strategies for Diffusive Flows: A Schrödinger Bridge Approach to Unbalanced Transport](https://doi.org/10.1137/25m176581x) — SIAM Review
+- 2025: [Particle approximations of Wigner distributions for n arbitrary observables](https://doi.org/10.1103/physrevresearch.7.013102) — Physical Review Research
+- 2025: [Quantum Schrödinger bridges: Large deviations and time-symmetric ensembles](https://doi.org/10.1103/k35b-rkct) — Physical Review A
+- 2025: [Regulation of a continuously monitored quantum harmonic oscillator with inefficient detectors](https://doi.org/10.1109/cdc57313.2025.11312174) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2025: [The Holonomy of Optimal Mass Transport: The Gaussian-Linear Case](https://doi.org/10.1109/tac.2025.3598675) — IEEE Transactions on Automatic Control
+- 2024: [An Excursion Onto Schrödinger’s Bridges: Stochastic Flows With Spatio-Temporal Marginals](https://doi.org/10.1109/lcsys.2024.3409107) — IEEE Control Systems Letters
+- 2024: [Experimental Design Optimization for Brain Microstructure Imaging via Automatic Differentiation](https://doi.org/10.1101/2024.12.09.627646) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Frequency-Domain Analysis of Distributed Optimization: Fundamental Convergence Rate and Optimal Algorithm Synthesis](https://doi.org/10.1109/tac.2024.3413854) — IEEE Transactions on Automatic Control
+- 2024: [Inferring potential landscapes: A Schrödinger bridge approach to maximum caliber](https://doi.org/10.1103/physrevresearch.6.033070) — Physical Review Research
+- 2024: [Maximization of Gain/Phase Margins by PID Control](https://doi.org/10.1109/tac.2024.3417717) — IEEE Transactions on Automatic Control
+- 2024: [Minimal Entropy Production in the Presence of Anisotropic Fluctuations](https://doi.org/10.1109/tac.2024.3436748) — IEEE Transactions on Automatic Control
+- 2024: [Network Learning with Directional Sign Patterns](https://doi.org/10.1109/cdc56724.2024.10886518) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [On Decomposition and Convergence of Distributed Optimization Algorithms](http://dx.doi.org/10.23919/acc60939.2024.10644799) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2024: [Optimal transport through a toll station](https://doi.org/10.1017/s0956792524000317) — European Journal of Applied Mathematics
+- 2024: [Refined bounds on energy harvesting from anisotropic fluctuations](https://doi.org/10.1103/physreve.109.064155) — Physical review. E
+- 2024: [Schrödinger's Control and Estimation Paradigm With Spatio-Temporal Distributions on Graphs](https://doi.org/10.1109/tac.2024.3485537) — IEEE Transactions on Automatic Control
+- 2024: [Wasserstein speed limits for Langevin systems](https://doi.org/10.1103/physrevresearch.6.033308) — Physical Review Research
+- 2023: [A Matching Principle for Power Transfer in Stochastic Thermodynamics](https://doi.org/10.1109/lcsys.2023.3285544) — IEEE Control Systems Letters
+- 2023: [Computational Optimal Transport and Filtering on Riemannian Manifolds](https://doi.org/10.1109/lcsys.2023.3331834) — IEEE Control Systems Letters
+- 2023: [Implementation-oriented filtered PID control: Optimization of robustness margins](https://doi.org/10.1016/j.automatica.2023.110974) — Automatica
+- 2023: [Minimal Wasserstein Surfaces](http://arxiv.org/abs/2306.14363) — arXiv (Cornell University)
+- 2023: [Minimal entropy production in anisotropic temperature fields](http://dx.doi.org/10.23919/acc55779.2023.10156443) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2023: [Monge–Kantorovich optimal transport through constrictions and flow-rate constraints](https://doi.org/10.1016/j.automatica.2023.111448) — Automatica
+- 2023: [Stochastic thermodynamic engines under time-varying temperature profile](https://doi.org/10.1016/j.automatica.2023.111361) — Automatica
+- 2022: [Data-Driven Approximation of the Perron-Frobenius Operator Using the Wasserstein Metric](https://doi.org/10.1016/j.ifacol.2022.11.076) — IFAC-PapersOnLine
+- 2022: [Geometry of Finite-Time Thermodynamic Cycles With Anisotropic Thermal Fluctuations](https://doi.org/10.1109/lcsys.2022.3184912) — IEEE Control Systems Letters
+- 2022: [Implementation-Oriented Filtered PID Control: Robustness Margins](http://dx.doi.org/10.1109/cdc51059.2022.9993402) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2022: [Inertialess gyrating engines](https://doi.org/10.1093/pnasnexus/pgac251) — PNAS Nexus
+- 2022: [Macroscopic Network Circulation for Planar Graphs](https://doi.org/10.1109/tcns.2022.3175127) — IEEE Transactions on Control of Network Systems
+- 2022: [Optimal transport through a toll](http://arxiv.org/abs/2208.03587) — arXiv (Cornell University)
+- 2022: [Optimality vs Stability Trade-off in Ensemble Kalman Filters](https://doi.org/10.1016/j.ifacol.2022.11.075) — IFAC-PapersOnLine
+- 2022: [The Most Likely Evolution of Diffusing and Vanishing Particles: Schrödinger Bridges with Unbalanced Marginals](https://doi.org/10.1137/21m1447672) — SIAM Journal on Control and Optimization
+- 2022: [Thermodynamic engine powered by anisotropic fluctuations](https://doi.org/10.1103/physrevresearch.4.023218) — Physical Review Research
+- 2021: [Controlling Uncertainty](https://doi.org/10.1109/mcs.2021.3076542) — IEEE Control Systems
+- 2021: [Energy harvesting from anisotropic fluctuations](https://doi.org/10.1103/physreve.104.044101) — Physical review. E
+- 2021: [Fast and Asymptotic Steering to a Steady State for Networks Flows](https://doi.org/10.1007/978-3-030-80209-7_92) — Lecture notes in computer science
+- 2021: [Maximal Gain and Phase Margins Attainable by PID Control](https://doi.org/10.1109/cdc45484.2021.9683241) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [On a Fejér–Riesz factorization of generalized trigonometric polynomials](https://doi.org/10.4310/cis.2021.v21.n3.a3) — Communications in Information and Systems
+- 2021: [On the Relation Between Information and Power in Stochastic Thermodynamic Engines](https://doi.org/10.1109/lcsys.2021.3078716) — IEEE Control Systems Letters
+- 2021: [Regression analysis of distributional data through Multi-Marginal Optimal transport](http://arxiv.org/abs/2106.15031) — arXiv (Cornell University)
+- 2021: [Stochastic Control Liaisons: Richard Sinkhorn Meets Gaspard Monge on a Schrödinger Bridge](https://doi.org/10.1137/20m1339982) — SIAM Review
+- 2021: [The Challenge of Small Data: Dynamic Mode Decomposition, Redux](https://doi.org/10.1109/cdc45484.2021.9683686) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2021: [Underdamped stochastic thermodynamic engines in contact with a heat bath with arbitrary temperature profile](https://doi.org/10.1103/physreve.103.062103) — Physical review. E
+- 2020: [Fractional SIR epidemiological models](https://doi.org/10.1038/s41598-020-77849-7) — Scientific Reports
+- 2020: [Harvesting energy from a periodic heat bath](https://doi.org/10.1109/cdc42340.2020.9304271) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2020: [Maximal power output of a stochastic thermodynamic engine](https://doi.org/10.1016/j.automatica.2020.109366) — Automatica
+- 2020: [Optimal Transport in Systems and Control](https://doi.org/10.1146/annurev-control-070220-100858) — Annual Review of Control Robotics and Autonomous Systems
+- 2020: [Principles of lossless adjustable one-ports](https://arxiv.org/abs/1905.06504) — arXiv (Cornell University)
+- 2020: [Proximal Algorithms for Large-Scale Statistical Modeling and Sensor/Actuator Selection](https://openalex.org/W2810138448) — venue unavailable
+- 2020: [Regularized Transport Between Singular Covariance Matrices](https://doi.org/10.1109/tac.2020.3017714) — IEEE Transactions on Automatic Control
+- 2020: [Relaxed Schrödinger Bridges and Robust Network Routing](https://openalex.org/W2967047830) — venue unavailable
+- 2020: [Rotated Spectral Principal Component Analysis (rsPCA) for Identifying Dynamical Modes of Variability in Climate Systems](https://doi.org/10.1175/jcli-d-20-0266.1) — Journal of Climate
+- 2020: [Stability Theory of Stochastic Models in Opinion Dynamics](https://openalex.org/W2897272099) — venue unavailable
+- 2020: [Statistical Learning in Wasserstein Space](https://doi.org/10.1109/lcsys.2020.3006965) — IEEE Control Systems Letters
+- 2020: [Stochastic Control and Nonequilibrium Thermodynamics: Fundamental Limits](https://openalex.org/W2972177787) — venue unavailable
+- 2020: [Stochastic Dynamical Modeling of Turbulent Flows](https://openalex.org/W2969447191) — venue unavailable

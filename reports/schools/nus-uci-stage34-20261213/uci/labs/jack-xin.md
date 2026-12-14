@@ -1,0 +1,94 @@
+# Jack Xin
+
+88 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [An Efficient Particle-Field Algorithm with Neural Interpolation Based on a Parabolic-Hyperbolic Chemotaxis System in 3D](https://doi.org/10.4208/nmtma.oa-2025-0127) — Numerical Mathematics Theory Methods and Applications
+- 2026: [Does Yakhot’s Growth Law for Turbulent Burning Velocity Hold?](https://doi.org/10.1007/s00205-026-02238-9) — Archive for Rational Mechanics and Analysis
+- 2026: [Filter Then Attend: Improving Attention-Based Time Series Forecasting with Spectral Filtering](https://doi.org/10.1109/icassp55912.2026.11462613) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [A Computational Study on a Parabolic-Hyperbolic Chemotaxis System for Modeling Angiogenesis by a Stochastic Interacting Particle Field Method](https://doi.org/10.1007/978-3-031-90606-0_6) — Lecture notes in networks and systems
+- 2025: [A Convergent Interacting Particle Method for Computing KPP Front Speeds in Random Flows](https://doi.org/10.1137/23m1604564) — SIAM/ASA Journal on Uncertainty Quantification
+- 2025: [A Novel Stochastic Interacting Particle-Field Algorithm for 3D Parabolic-Parabolic Keller-Segel Chemotaxis System](https://doi.org/10.1007/s10915-025-02816-1) — Journal of Scientific Computing
+- 2025: [A fast stochastic interacting particle-field method for 3D parabolic parabolic Chemotaxis systems: numerical algorithms and error analysis](https://arxiv.org/abs/2512.03452) — arXiv (Cornell University)
+- 2025: [AFIDAF: Alternating Fourier and Image Domain Adaptive Filters as an Efficient Alternative to Attention in ViTs](https://doi.org/10.1007/978-3-031-77392-1_2) — Lecture notes in computer science
+- 2025: [COMQ: A Backpropagation-Free Algorithm for Post-Training Quantization](https://doi.org/10.1109/access.2025.3576737) — IEEE Access
+- 2025: [Computing Large Deviation Rate Functions of Entropy Production for Diffusion Processes by an Interacting Particle Method](https://doi.org/10.1137/24m1720172) — SIAM Journal on Scientific Computing
+- 2025: [CrossLag: Predicting Major Dengue Outbreaks with a Domain Knowledge Informed Transformer](http://arxiv.org/abs/2510.03566) — arXiv (Cornell University)
+- 2025: [FWin Transformer for Dengue Prediction Under Climate and Ocean Influence](https://doi.org/10.1007/978-3-031-82484-5_12) — Lecture notes in computer science
+- 2025: [Fourier-mixed window attention for efficient and robust long sequence time-series forecasting](https://doi.org/10.3389/fams.2025.1600136) — Frontiers in Applied Mathematics and Statistics
+- 2024: [A DeepParticle method for learning and generating aggregation patterns in multi-dimensional Keller–Segel chemotaxis systems](https://doi.org/10.1016/j.physd.2024.134082) — Physica D Nonlinear Phenomena
+- 2024: [A Proximal Algorithm for Network Slimming](https://doi.org/10.1007/978-3-031-53966-4_6) — Lecture notes in computer science
+- 2024: [A Stochastic Interacting Particle-Field Algorithm for a Haptotaxis Advection-Diffusion System Modeling Cancer Cell Invasion](http://arxiv.org/abs/2407.05626) — arXiv (Cornell University)
+- 2024: [A structure-preserving scheme for computing effective diffusivity and anomalous diffusion phenomena of random flows](http://arxiv.org/abs/2405.19003) — arXiv (Cornell University)
+- 2024: [An Efficient Smoothing and Thresholding Image Segmentation Framework with Weighted Anisotropic-Isotropic Total Variation](https://doi.org/10.1007/s42967-023-00339-w) — Communications on Applied Mathematics and Computation
+- 2024: [An Image Segmentation Model with Transformed Total Variation](http://dx.doi.org/10.23919/eusipco63174.2024.10715177) — European Signal Processing Conference (EUSIPCO)
+- 2024: [An augmented subspace based adaptive proper orthogonal decomposition method for time dependent partial differential equations](https://doi.org/10.1016/j.jcp.2024.113231) — Journal of Computational Physics
+- 2024: [Bifurcation of homogenization and nonhomogenization of the curvature G-equation with shear flows](https://doi.org/10.1007/s00208-024-02983-w) — Mathematische Annalen
+- 2024: [Existence of an Effective Burning Velocity in a Cellular Flow for the Curvature G-Equation Proved Using a Game Analysis](https://doi.org/10.1007/s12220-023-01523-3) — Journal of Geometric Analysis
+- 2024: [Lagrangian, game theoretic, and PDE methods for averaging G-equations in turbulent combustion: existence and beyond](http://dx.doi.org/10.1090/bull/1838) — Bulletin of the American Mathematical Society
+- 2023: [Convergence of Hyperbolic Neural Networks Under Riemannian Stochastic Gradient Descent](https://doi.org/10.1007/s42967-023-00302-9) — Communications on Applied Mathematics and Computation
+- 2023: [Difference of anisotropic and isotropic TV for segmentation under blur and Poisson noise](https://doi.org/10.3389/fcomp.2023.1131317) — Frontiers in Computer Science
+- 2023: [Feature Affinity Assisted Knowledge Distillation and Quantization of Deep Neural Networks on Label-Free Data](https://doi.org/10.1109/access.2023.3297890) — IEEE Access
+- 2023: [Weighted Anisotropic–Isotropic Total Variation for Poisson Denoising](https://doi.org/10.1109/icip49359.2023.10222230) — Proceedings - International Conference on Image Processing
+- 2022: [A Semi-Lagrangian Computation of Front Speeds of G-equation in ABC and Kolmogorov Flows with Estimation via Ballistic Orbits](https://doi.org/10.1137/20m1387699) — Multiscale Modeling and Simulation
+- 2022: [An Integrated Approach to Produce Robust Deep Neural Network Models with High Efficiency](https://doi.org/10.1007/978-3-030-95470-3_34) — Lecture notes in computer science
+- 2022: [An Integrated Recurrent Neural Network and Regression Model with Spatial and Climatic Couplings for Vector-borne Disease Dynamics](https://doi.org/10.5220/0010762700003122) — International Conference on Pattern Recognition Applications and Methods
+- 2022: [Channel Pruning in Quantization-aware Training: an Adaptive Projection-gradient Descent-shrinkage-splitting Method](http://dx.doi.org/10.1109/ai4i54798.2022.00015) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2022: [Computing effective diffusivities in 3D time-dependent chaotic flows with a convergent Lagrangian numerical method](https://doi.org/10.1051/m2an/2022049) — ESAIM Mathematical Modelling and Numerical Analysis
+- 2022: [DeepParticle: Learning invariant measure by a deep neural network minimizing Wasserstein distance on data generated from an interacting particle method](https://doi.org/10.1016/j.jcp.2022.111309) — Journal of Computational Physics
+- 2022: [Enhancing Zero-Shot Many to Many Voice Conversion via Self-Attention VAE with Structurally Regularized Layers](https://doi.org/10.1109/ai4i54798.2022.00022) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2022: [Enhancing Zero-Shot Many to Many Voice Conversion with Self-Attention VAE](http://arxiv.org/abs/2203.16037) — arXiv (Cornell University)
+- 2022: [Glassoformer: A Query-Sparse Transformer for Post-Fault Power Grid Voltage Prediction](https://doi.org/10.1109/icassp43922.2022.9747394) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Post-Fault Power Grid Voltage Prediction via 1D-CNN with Spatial Coupling](http://dx.doi.org/10.1109/ai4i54798.2022.00016) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2022: [Proximal Implicit ODE Solvers for Accelerating Learning Neural ODEs](http://arxiv.org/abs/2204.08621) — arXiv (Cornell University)
+- 2022: [RARTS: An Efficient First-Order Relaxed Architecture Search Method](https://doi.org/10.1109/access.2022.3185095) — IEEE Access
+- 2022: [Recurrence of optimum for training weight and activation quantized networks](https://doi.org/10.1016/j.acha.2022.07.006) — Applied and Computational Harmonic Analysis
+- 2022: [Searching Intrinsic Dimensions of Vision Transformers](http://arxiv.org/abs/2204.07722) — arXiv (Cornell University)
+- 2021: [A Spatial-temporal Graph based Hybrid Infectious Disease Model with Application to COVID-19](https://doi.org/10.5220/0010349003570364) — International Conference on Pattern Recognition Applications and Methods
+- 2021: [A Weighted Difference of Anisotropic and Isotropic Total Variation for Relaxed Mumford--Shah Color and Multiphase Image Segmentation](https://doi.org/10.1137/20m1337041) — SIAM Journal on Imaging Sciences
+- 2021: [Convergence analysis of a Lagrangian numerical scheme in computing effective diffusivity of 3D time-dependent flows](http://arxiv.org/abs/2106.00953) — arXiv (Cornell University)
+- 2021: [Improving Efficient Semantic Segmentation Networks by Enhancing Multi-scale Feature Representation via Resolution Path Based Knowledge Distillation and Pixel Shuffle](https://doi.org/10.1007/978-3-030-90436-4_26) — Lecture notes in computer science
+- 2021: [Improving Network Slimming With Nonconvex Regularization](https://doi.org/10.1109/access.2021.3105366) — IEEE Access
+- 2021: [Learning quantized neural nets by coarse gradient method for nonlinear classification](https://doi.org/10.1007/s40687-021-00281-4) — Research in the Mathematical Sciences
+- 2021: [Lorentzian peak sharpening and sparse blind source separation for NMR spectroscopy](https://doi.org/10.1007/s11760-021-02002-4) — Signal Image and Video Processing
+- 2021: [Network Compression via Cooperative Architecture Search and Distillation](https://doi.org/10.1109/ai4i51902.2021.00018) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2021: [Structured Sparsity of Convolutional Neural Networks via Nonconvex Sparse Group Regularization](https://doi.org/10.3389/fams.2020.529564) — Frontiers in Applied Mathematics and Statistics
+- 2020: [A Recurrent Neural Network and Differential Equation based Spatiotemporal Infectious Disease Model with Application to COVID-19](https://doi.org/10.5220/0010130000870097) — International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management
+- 2020: [An Integrated Approach to Produce Robust Models with High Efficiency](http://arxiv.org/abs/2008.13305) — arXiv (Cornell University)
+- 2020: [AutoShuffleNet: Learning Permutation Matrices via an Exact Lipschitz Continuous Penalty in Deep Convolutional Neural Networks](https://doi.org/10.1145/3394486.3403103) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Convergence of a Relaxed Variable Splitting Coarse Gradient Descent Method for Learning Sparse Weight Binarized Activation Neural Network](https://doi.org/10.3389/fams.2020.00013) — Frontiers in Applied Mathematics and Statistics
+- 2020: [Convergence of a Relaxed Variable Splitting Method for Learning Sparse Neural Networks via $$\ell _1, \ell _0$$, and Transformed-$$\ell _1$$ Penalties](https://doi.org/10.1007/978-3-030-55180-3_27) — Advances in intelligent systems and computing
+- 2020: [Enhanced diffusivity in perturbed senile reinforced random walk models](https://doi.org/10.3233/asy-201611) — Asymptotic Analysis
+- 2020: [Global convergence and geometric characterization of slow to fast weight evolution in neural network training for classifying linearly non-separable data](https://doi.org/10.3934/ipi.2020077) — Inverse Problems and Imaging
+- 2020: [Nonconvex Regularization for Network Slimming: Compressing CNNs Even More](https://doi.org/10.1007/978-3-030-64556-4_4) — Lecture notes in computer science
+- 2020: [RARTS: a Relaxed Architecture Search Method](https://arxiv.org/pdf/2008.03901.pdf) — arXiv (Cornell University)
+- 2020: [Spectral analysis and computation for homogenization of advection diffusion processes in steady flows](https://doi.org/10.1063/1.5127457) — Journal of Mathematical Physics
+- 2020: [Two-Grid Based Adaptive Proper Orthogonal Decomposition Method for Time Dependent Partial Differential Equations](https://doi.org/10.1007/s10915-020-01288-9) — Journal of Scientific Computing
+- 2019: [A Study on Graph-Structured Recurrent Neural Networks and Sparsification with Application to Epidemic Forecasting](https://doi.org/10.1007/978-3-030-21803-4_73) — Advances in intelligent systems and computing
+- 2019: [Blended coarse gradient descent for full quantization of deep neural networks](https://doi.org/10.1007/s40687-018-0177-6) — Research in the Mathematical Sciences
+- 2019: [Channel Pruning for Deep Neural Networks Via a Relaxed Groupwise Splitting Method](https://doi.org/10.1109/ai4i46381.2019.00032) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2019: [Computing Residual Diffusivity by Adaptive Basis Learning via Super-Resolution Deep Neural Networks](https://doi.org/10.1007/978-3-030-38364-0_25) — Advances in intelligent systems and computing
+- 2019: [Convergence of a Relaxed Variable Splitting Coarse Gradient Descent Method for Learning Sparse Weight Binarized Activation Neural Networks](http://arxiv.org/abs/1901.09731) — arXiv (Cornell University)
+- 2019: [Convergence of stochastic structure-preserving schemes for computing effective diffusivity in random flows](http://arxiv.org/abs/1906.08927) — arXiv (Cornell University)
+- 2019: [Deep Learning for Real-Time Crime Forecasting and Its Ternarization](https://doi.org/10.1007/s11401-019-0168-y) — Chinese Annals of Mathematics Series B
+- 2019: [Learning Sparse Neural Networks via $$\ell _0$$ and T $$\ell _1$$ by a Relaxed Variable Splitting Method with Application to Multi-scale Curve Classification](https://doi.org/10.1007/978-3-030-21803-4_80) — Advances in intelligent systems and computing
+- 2019: [Short Paper: A Multistage Backward Differentiable Method for Constructing Light Convolutional Neural Networks](https://doi.org/10.1109/ai4i46381.2019.00029) — International Conference on Artificial Intelligence for Industries (AI4I)
+- 2019: [Understanding Straight-Through Estimator in Training Activation Quantized Neural Nets](http://arxiv.org/abs/1903.05662) — arXiv (Cornell University)
+- 2019: [𝓁 0 Regularized Structured Sparsity Convolutional Neural Networks.](https://arxiv.org/pdf/1912.07868.pdf) — arXiv (Cornell University)
+- 2018: [BinaryRelax: A Relaxation Approach for Training Deep Neural Networks with Quantized Weights](https://doi.org/10.1137/18m1166134) — SIAM Journal on Imaging Sciences
+- 2018: [Linear Feature Transform and Enhancement of Classification on Deep Neural Network](https://doi.org/10.1007/s10915-018-0666-1) — Journal of Scientific Computing
+- 2018: [Minimization of transformed $$L_1$$ L 1 penalty: theory, difference of convex function algorithm, and robust application in compressed sensing](https://doi.org/10.1007/s10107-018-1236-x) — Mathematical Programming
+- 2018: [Quantization and Training of Low Bit-Width Convolutional Neural Networks for Object Detection](https://doi.org/10.4208/jcm.1803-m2017-0301) — Journal of Computational Mathematics
+- 2018: [Residual diffusivity in elephant random walk models with stops](https://doi.org/10.4310/cms.2018.v16.n7.a12) — Communications in Mathematical Sciences
+- 2017: [Computational modeling of spectral data fitting with nonlinear distortions](https://doi.org/10.1007/s11760-016-1006-2) — Signal Image and Video Processing
+- 2017: [Computing Residual Diffusivity by Adaptive Basis Learning via Spectral Method](https://doi.org/10.4208/nmtma.2017.s08) — Numerical Mathematics Theory Methods and Applications
+- 2017: [Curvature Effect in Shear Flow: Slowdown of Turbulent Flame Speeds with Markstein Number](https://doi.org/10.1007/s00220-017-3060-1) — Communications in Mathematical Physics
+- 2017: [Minimization of transformed $l_1$ penalty: Closed form representation and iterative thresholding algorithms](https://doi.org/10.4310/cms.2017.v15.n2.a9) — Communications in Mathematical Sciences
+- 2017: [Spectral analysis and computation of effective diffusivities in space-time periodic incompressible flows](https://doi.org/10.4310/amsa.2017.v2.n1.a1) — Annals of Mathematical Sciences and Applications
+- 2017: [Three $$l_1$$ Based Nonconvex Methods in Constructing Sparse Mean Reverting Portfolios](https://doi.org/10.1007/s10915-017-0578-5) — Journal of Scientific Computing
+- 2017: [Transformed Schatten-1 iterative thresholding algorithms for low rank matrix completion](https://doi.org/10.4310/cms.2017.v15.n3.a12) — Communications in Mathematical Sciences
+- 2017: [ℓ1-minimization method for link flow correction](https://doi.org/10.1016/j.trb.2017.08.006) — Transportation Research Part B Methodological
+- 2016: [A weighted difference of anisotropic and isotropic total variation for relaxed Mumford-Shah image segmentation](https://doi.org/10.1109/icip.2016.7533174) — Proceedings - International Conference on Image Processing
+- 2016: [Ballistic Orbits and Front Speed Enhancement for ABC Flows](https://doi.org/10.1137/16m1059059) — SIAM Journal on Applied Dynamical Systems
+- 2016: [Point Source Super-resolution Via Non-convex $$L_1$$ Based Methods](https://doi.org/10.1007/s10915-016-0169-x) — Journal of Scientific Computing

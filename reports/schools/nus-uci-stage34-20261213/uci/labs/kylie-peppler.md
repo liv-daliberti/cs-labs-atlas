@@ -1,0 +1,90 @@
+# Kylie Peppler
+
+84 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AmIWrite: Exploring Scalable One-on-One Handwriting-Based Tutoring for Mathematical Problem-Solving with an LLM-Powered AI Tutor](https://doi.org/10.1145/3772318.3790935) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Community-Based AI Learning: Redistributing Artificial Intelligence's Epistemic Authority in Education](https://doi.org/10.1145/3796496.3811760) — venue unavailable
+- 2026: [Design Implications for Teacher-Configurable Generative AI Writing Tools: A Participatory Design Study with StoryBot](https://doi.org/10.1080/10447318.2026.2739766) — International Journal of Human-Computer Interaction
+- 2026: [Emergent Technology, Emergent Critique: Students and Teachers Developing Critical AI Literacy Through Participatory Design Around Generative AI](https://doi.org/10.1145/3773077.3812170) — ACM Interaction Design and Children Conference (IDC)
+- 2026: [Transdisciplinary Practices in Higher Education](https://doi.org/10.1007/s10755-026-09925-1) — Innovative Higher Education
+- 2026: [Youth Critical Engagements with Machine Learning: Insights from a Future Archetypes Workshop](https://doi.org/10.1145/3829807.3829902) — Nordic Conference on Human-Computer Interaction
+- 2025: ["Hi Kids, Let's Talk About How Snakes Hunt": Understanding the Process of Children's Instructional Video Creation through a Workshop Study](https://doi.org/10.1145/3713043.3728859) — Interaction Design and Children
+- 2025: [Adopting Backward Design into a Constructionist Curriculum Design for IoT Skill Development in High Schoolers](https://doi.org/10.1145/3706599.3720210) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [BOARD # 289: NSF-Supported DUE: Introducing Robotics through a Weaving-Based Undergraduate Curriculum: Towards Breaking STEM Stereotypes](https://doi.org/10.18260/1-2--55653) — ASEE Annual Conference & Exposition
+- 2025: [Beyond the Binary: Leaning on Materials-to-Queer-with in the “Doing of Mathematics”](https://doi.org/10.22318/icls2025.525574) — Proceedings.
+- 2025: [Child-AI Co-Creation: A Review of the Current Research Landscape and a Proposal for Six Design Considerations](https://doi.org/10.1145/3713043.3731506) — Interaction Design and Children
+- 2025: [Crafting Computational Thinking with Rope Weaving](https://doi.org/10.22318/cscl2025.684727) — Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference
+- 2025: [Design Future(s) Collective: New Directions for Educational Design Research](https://doi.org/10.22318/icls2025.253440) — Proceedings.
+- 2025: [Design implications of Generative AI tools for School aged Children for Narrative Writing](https://doi.org/10.5281/zenodo.15277267) — Zenodo (CERN European Organization for Nuclear Research)
+- 2025: [Designing Looms as Kits for Collaborative Assembly](https://doi.org/10.1145/3746059.3747765) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2025: [Humanizing AI for Education: Conversations with the JLS 2026 Special Issue Contributors](https://doi.org/10.22318/icls2025.373481) — Proceedings.
+- 2025: [NSF DUE: Everyday engineering: Leveraging craft to deepen engineering design and spatial visualization](https://doi.org/10.18260/1-2--57006) — ASEE Annual Conference & Exposition
+- 2025: [Reflective AI-Partnerships: How Middle Schoolers Balance Creativity and AI Collaboration](https://doi.org/10.22318/cscl2025.485037) — Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference
+- 2025: [Shifting Toward a Connected Perspective in an Out-of-School STEM Program](https://doi.org/10.22318/icls2025.783172) — Proceedings.
+- 2025: [The Role of Arts in Strengthening Learner’s Identity and Community Relationships](https://doi.org/10.22318/icls2025.665173) — Proceedings.
+- 2025: [Weaving Collaboration: Promoting Effective Interdisciplinary Learning with a Robotic Loom](https://doi.org/10.22318/cscl2025.746649) — Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference
+- 2024: [An Artist/Researcher Model for Participatory Action Research in Transdisciplinary Learning Contexts](http://dx.doi.org/10.35240/vue.113) — VUE (Voices in Urban Education)
+- 2024: [ClassMeta: Designing Interactive Virtual Classmate to Promote VR Classroom Participation](https://doi.org/10.1145/3613904.3642947) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Co-Creating Space in Virtual Culinary Afterschool: Insights from Materials and Practices](http://dx.doi.org/10.22318/icls2024.282357) — Proceedings.
+- 2024: [Co-Design a Logic Model for Inclusive AI-Powered Learning Application with Primary School Teachers](http://dx.doi.org/10.22318/cscl2024.869864) — Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference
+- 2024: [Deepening children’s STEM learning through making and creative writing](https://doi.org/10.1016/j.ijcci.2024.100651) — International Journal of Child-Computer Interaction
+- 2024: [Exploring Impacts of Arts Education through Inductive Application of Rhetorical Structure Theory](http://dx.doi.org/10.22318/icls2024.423185) — Proceedings.
+- 2024: [Exploring Impacts of Arts Participation through Automated Inductive Annotation](http://dx.doi.org/10.22318/icls2024.482491) — Proceedings.
+- 2024: [Friendship as a Transformative Process: Cultivating Interest-Driven Connections, Community, and Perspective in the Arts](http://dx.doi.org/10.22318/icls2024.109031) — Proceedings.
+- 2024: [Observing Empathy in Informal Engineering Activities with Girls Ages 7-14 (RTP, Diversity)](https://doi.org/10.18260/1-2--37531) — ASEE Annual Conference & Exposition
+- 2024: [Qualitative Eliciting of Tacit Knowledge in Machinists](http://dx.doi.org/10.22318/icls2024.810296) — Proceedings.
+- 2024: [Seeking Languagelessness: Maker Literacies Mindsets to Disrupt Normative Practices](https://doi.org/10.1002/rrq.533) — Reading Research Quarterly
+- 2024: [Teachers, Parents, and Students' perspectives on Integrating Generative AI into Elementary Literacy Education](https://doi.org/10.1145/3613904.3642438) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Tools and materials as non-neutral actors in STEAM education](https://doi.org/10.1080/10508406.2024.2380694) — Journal of the Learning Sciences
+- 2023: [Community Cultural Wealth in Latinofuturism: Leveraging Speculative Fiction for STEM + Arts Asset-Based Pedagogies](http://dx.doi.org/10.22318/icls2023.650521) — Proceedings.
+- 2023: [Expansive Lenses to Examine Interventions (of) Moving Across Contexts](http://dx.doi.org/10.22318/icls2023.868056) — Proceedings.
+- 2023: [Exploring Algorithm Building Through Designing and Making Kinetic Sculpture](http://dx.doi.org/10.22318/icls2023.180060) — Proceedings.
+- 2023: [How Connected Arts Learning Can Expand Our View of the Impacts of Arts Education](http://dx.doi.org/10.59656/a-ya7407.002) — venue unavailable
+- 2023: [How Connected Arts Learning Can Expand Our View of the Impacts of Arts Education Research Brief](http://doi.org/10.59656/a-ya7407.001) — venue unavailable
+- 2023: [LearnIoTVR: An End-to-End Virtual Reality Environment Providing Authentic Learning Experiences for Internet of Things](https://doi.org/10.1145/3544548.3581396) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Learning at Work: Visual Learning Analytics to Upskill Aerospace Engineers in Advanced Manufacturing](http://dx.doi.org/10.22318/icls2023.562882) — Proceedings.
+- 2023: [Lights up! Assessing standards-based performance skills in drama education](https://doi.org/10.1016/j.stueduc.2023.101259) — Studies In Educational Evaluation
+- 2023: [Making Connections to and From Out-of-School Experiences](https://doi.org/10.3102/0091732x231211271) — Review of Research in Education
+- 2023: [Navigating Tensions: Dominant Traditions and Culturally Sustaining Practices in Music Learning](http://dx.doi.org/10.22318/icls2023.109795) — Proceedings.
+- 2023: [Out-of-School Time: Divergent Learning, Divergent Opportunities](http://dx.doi.org/10.22318/icls2023.708113) — Proceedings.
+- 2023: [Paper Circuits vs. Breadboards: Materializing Learners’ Powerful Ideas Around Circuitry and Layout Design](https://doi.org/10.1007/s10956-023-10029-0) — Journal of Science Education and Technology
+- 2023: [Relational Connective Tissue: The Role Relationships Play in Freedom of Movement Across Culinary Learning](http://dx.doi.org/10.22318/icls2023.404372) — Proceedings.
+- 2023: [SPEERLoom: An Open-Source Loom Kit for Interdisciplinary Engagement in Math, Engineering, and Textiles](https://doi.org/10.1145/3586183.3606724) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2023: [Studying Interdisciplinary Collaboration as a Core Skill](http://dx.doi.org/10.22318/cscl2023.153494) — Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference
+- 2023: [The Future of Maker Education](https://doi.org/10.22318/icls2023.337879) — Proceedings.
+- 2023: [The Interdependence of Identity, Belonging, and Learning: Emerging Evidence From an Out-Of-School Arts Life-Course Study](http://dx.doi.org/10.22318/icls2023.106126) — Proceedings.
+- 2023: [Theorizing Mathematical Unitizing Through Fiber Crafts](http://dx.doi.org/10.22318/icls2023.233464) — Proceedings.
+- 2023: [To Quilt Is to Math: Investigating the Breadth and Depth of Mathematics in Fiber Crafts](https://doi.org/10.22318/icls2023.829130) — Proceedings.
+- 2023: [Tools Dictate the Divide: Entrenched Gendered Practices in the Making of Kinetic Sculptures](http://dx.doi.org/10.22318/icls2023.403257) — Proceedings.
+- 2023: [“Let’s Go; We’re Writing a Song”: Co-Creating Auditory and Placial Space in an Afterschool Music Program](http://dx.doi.org/10.22318/icls2023.545050) — Proceedings.
+- 2023: [“We hear everyday, ‘this isn’t me.’” Navigating tensions and opportunities to translate interests toward entrepreneurial making](https://doi.org/10.3389/feduc.2022.1033742) — Frontiers in Education
+- 2023: [“Where is the Z-Axis?”: Negotiating Understanding of Servo Rotation Through Gestures and Tools](http://dx.doi.org/10.22318/icls2023.462996) — Proceedings.
+- 2022: [Connected Arts Learning: Cultivating Equity Through Connected and Creative Educational Experiences](https://doi.org/10.3102/0091732x221084322) — Review of Research in Education
+- 2022: [Connected portfolios: open assessment practices for maker communities](https://doi.org/10.1108/ils-03-2022-0029) — Information and Learning Sciences
+- 2022: [Craftland is Mathland: Mathematical insight and the generative role of fiber crafts in maker education](https://doi.org/10.3389/feduc.2022.1029175) — Frontiers in Education
+- 2022: [Iot Maker: Creating High-Level Electro-Mechanical Devices Through Live Programming for Youth](https://doi.org/10.2139/ssrn.4007989) — SSRN Electronic Journal
+- 2022: [Observing Empathy in Informal Engineering Activities with Girls Ages 7–14](https://doi.org/10.7771/2157-9288.1354) — Journal of Pre-College Engineering Education Research (J-PEER)
+- 2022: [Towards Modeling of Virtual Reality Welding Simulators to Promote Accessible and Scalable Training](https://doi.org/10.1145/3491102.3517696) — CHI Conference on Human Factors in Computing Systems
+- 2021: [#Quiltsforpulse: connected and shared socio-political activism through craftivism](https://doi.org/10.1080/17439884.2021.1961147) — Learning Media and Technology
+- 2021: [Artifact-oriented learning: a theoretical review of the impact of the arts on learning](https://doi.org/10.1080/10632913.2021.1925609) — Arts Education Policy Review
+- 2021: [Cultivating data visualization literacy in museums](https://doi.org/10.1108/ils-04-2020-0132) — Information and Learning Sciences
+- 2021: [Designing for others: the roles of narrative and empathy in supporting girls’ engineering engagement](https://doi.org/10.1108/ils-07-2021-0061) — Information and Learning Sciences
+- 2021: [RobotAR: An Augmented Reality Compatible Teleconsulting Robotics Toolkit for Augmented Makerspace Experiences](https://doi.org/10.1145/3411764.3445726) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Sustainability and Scalability of CSCL Innovations](https://doi.org/10.1007/978-3-030-65291-3_7) — Springer eBooks
+- 2021: [The trouble with STEAM and why we use it anyway](https://doi.org/10.1002/sce.21605) — Science Education
+- 2021: [Towards modeling of human skilling for electrical circuitry using augmented reality applications](https://doi.org/10.1186/s41239-021-00268-9) — International Journal of Educational Technology in Higher Education
+- 2021: [‘Way more relevant and a little less theoretical’: how teaching artists designed for online learning in a pandemic](https://doi.org/10.1080/17439884.2021.2012801) — Learning Media and Technology
+- 2020: [Comparing first- and third-person perspectives in early elementary learning of honeybee systems](https://doi.org/10.1007/s11251-020-09511-8) — Instructional Science
+- 2020: [Consensual assessment in the new domain of e-textiles: Comparing insights from expert, quasi-expert, and novice judges.](https://doi.org/10.1037/aca0000370) — Psychology of Aesthetics Creativity and the Arts
+- 2020: [Key principles for workforce upskilling via online learning: a learning analytics study of a professional course in additive manufacturing](http://arxiv.org/abs/2008.06610) — arXiv (Cornell University)
+- 2020: [Making at Home: Interest-Driven Practices and Supportive Relationships in Minoritized Homes](https://doi.org/10.3390/educsci10050143) — Education Sciences
+- 2020: [Meta-AR-App: An Authoring Platform for Collaborative Augmented Reality in STEM Classrooms](https://doi.org/10.1145/3313831.3376146) — CHI Conference on Human Factors in Computing Systems
+- 2020: [StoryMakAR: Bringing Stories to Life With An Augmented Reality & Physical Prototyping Toolkit for Youth](https://doi.org/10.1145/3313831.3376790) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Make-A-Vis: Come Build a Data Visualization from the Ground Up](https://astc.confex.com/astc/2019/webprogram/Session9220.html) — venue unavailable
+- 2019: [Posthumanist perspectives on learning](https://eprints.whiterose.ac.uk/208643/) — White Rose Research Online (University of Leeds, The University of Sheffield, University of York)
+- 2019: [Purposeful Pursuits: Leveraging the Epistemic Practices of the Arts and Sciences](https://doi.org/10.1007/978-3-030-25101-7_3) — Environmental discourses in science education
+- 2019: [Recognition in makerspaces: Supporting opportunities for women to “make” a STEM career](https://doi.org/10.1016/j.chb.2019.05.013) — Computers in Human Behavior
+- 2019: [Studying Computational Thinking Practices Through Collaborative Design Activities with Scratch](https://dblp.uni-trier.de/db/conf/cscl/cscl2019.html#HuangP19) — Computer Supported Collaborative Learning
+- 2019: [Utilizing the Consensual Assessment Technique to Compare Creativity in Drama Spaces](https://doi.org/10.1515/ctra-2019-0001) — Creativity Theories – Research – Applications

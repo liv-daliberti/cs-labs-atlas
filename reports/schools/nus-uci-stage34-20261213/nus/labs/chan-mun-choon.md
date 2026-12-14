@@ -1,0 +1,96 @@
+# CHAN Mun Choon
+
+90 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [5GInsight: Fine-Grained Anomaly Detection for Disaggregated 5G Network Deployments](https://doi.org/10.1109/pimrc69400.2026.11711974) — IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)
+- 2026: [Double Down on Defense: Strengthening Deep Perceptual Hashes against Evasion Attacks without Retraining](https://arxiv.org/abs/2608.03101) — arXiv (Cornell University)
+- 2026: [Handling Network Faults in Distributed AI Training: Failover is Now an Option](https://doi.org/10.1145/3767295.3769322) — European Conference on Computer Systems
+- 2026: [How to Hardware Accelerate Your 5G CU](https://doi.org/10.1109/infocom59046.2026.11571332) — venue unavailable
+- 2026: [Poster: Discovering Unanticipated Semantic Leakage from Intermediate Representations](https://doi.org/10.1145/3812835.3814855) — Annual International Conference on Mobile Systems, Applications, and Services Companion (MobiSys Companion)
+- 2026: [ProtO-RU: An O-RAN Split-7.2 Radio Unit using SDRs](https://doi.org/10.1109/pimrc69400.2026.11711945) — IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)
+- 2026: [Symphony: Taming Step Misalignments in the Network for Ring-based Collective Operations](https://arxiv.org/abs/2604.16880) — arXiv (Cornell University)
+- 2026: [Weaver: A System for AI-RAN Compute Sharing with Foundation Model Training](https://arxiv.org/abs/2609.35276) — arXiv (Cornell University)
+- 2026: [What Do Neighbors Know? Open-World Semantic Inference Attack on Intermediate Representations](https://doi.org/10.1145/3812836.3815162) — venue unavailable
+- 2025: [Age-of-Information Minimization for Data Aggregation in Energy-Harvesting IoTs](https://doi.org/10.1109/dac63849.2025.11132401) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [CAMPrints: Leveraging the "Fingerprints" of Digital Cameras to Combat Image Theft](https://doi.org/10.1145/3711875.3729158) — International Conference on Mobile Systems, Applications, and Services
+- 2025: [Demo: Towards Seamless 5G vRAN Software Updates](https://doi.org/10.1145/3680207.3765595) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2025: [How to Update Your 5G vRAN](https://doi.org/10.1145/3680207.3723464) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2025: [Revisiting CPU Performance Scaling for Energy-Efficient Packet Processing Applications](https://doi.org/10.1145/3679240.3734588) — venue unavailable
+- 2025: [UniKey: Enabling Surface-Based Typing with Commodity Smartwatches via Cross-Modal Learning](https://doi.org/10.1145/3746059.3747611) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2024: [EGAL: Enhancing LoRa Network Lifetime with Load Balancing](https://doi.org/10.1109/secon64284.2024.10934864) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2024: [Enhancing LoRa Reception with Generative Models: Channel-Aware Denoising of LoRaPHY Signals](https://doi.org/10.1145/3666025.3699354) — ACM Conference on Embedded Networked Sensor Systems (SenSys)
+- 2024: [JUNCTION: A Scalable Multi-Access Solution Using Programmable Switches](https://doi.org/10.1109/secon64284.2024.10934954) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2024: [PADrone: Pre-flight Abnormalities Detection on Drone via Deep RF Sensing](https://doi.org/10.1145/3706121) — ACM Transactions on Internet of Things
+- 2024: [Towards Continuous Latency Monitoring through Open RAN Interfaces](https://doi.org/10.1145/3694810.3700159) — venue unavailable
+- 2023: [DySO: Enhancing application offload efficiency on programmable switches](https://doi.org/10.1016/j.comnet.2023.109607) — Computer Networks
+- 2023: [Masking Corruption Packet Losses in Datacenter Networks with Link-local Retransmission](https://doi.org/10.1145/3603269.3604853) — ACM SIGCOMM Conference (SIGCOMM)
+- 2023: [Network Load Balancing with In-network Reordering Support for RDMA](https://doi.org/10.1145/3603269.3604849) — ACM SIGCOMM Conference (SIGCOMM)
+- 2023: [P4EAD: Securing the In-band Control Channels on Commodity Programmable Switches](https://doi.org/10.1145/3630047.3630242) — venue unavailable
+- 2023: [Poster: Towards Accelerating the 5G Centralized Unit with Programmable Switches](https://doi.org/10.1145/3603269.3610839) — ACM SIGCOMM Conference (SIGCOMM)
+- 2023: [RollBack: A New Time-Agnostic Replay Attack Against the Automotive Remote Keyless Entry Systems](https://doi.org/10.1145/3627827) — ACM Transactions on Cyber-Physical Systems
+- 2023: [SenseCollect: Sensor Assisted Data Collection in Urban Traffic-Affected IoT-Setup](http://dx.doi.org/10.36227/techrxiv.24131082.v1) — venue unavailable
+- 2023: [Testing Masks and Air Filters With Your Smartphones](http://dx.doi.org/10.1145/3625687.3625807) — ACM Conference on Embedded Networked Sensor Systems (SenSys)
+- 2023: [TimeCast: Real-Time Many-to-Many Data-Sharing in Low-Power Wireless Distributed Systems](https://doi.org/10.1109/jsyst.2023.3292892) — IEEE Systems Journal
+- 2022: [APEX: Characterizing Attack Behaviors from Network Anomalies](https://doi.org/10.1109/ipccc55026.2022.9894328) — IEEE International Performance, Computing, and Communications Conference
+- 2022: [Detecting counterfeit liquid food products in a sealed bottle using a smartphone camera](https://doi.org/10.1145/3498361.3539776) — International Conference on Mobile Systems, Applications, and Services
+- 2022: [LinkGuardian: Mitigating the impact of packet corruption loss with link-local retransmission](https://doi.org/10.1145/3542637.3542643) — Asia-Pacific Workshop on Networking (APNet)
+- 2022: [Load balancing for a user-level virtualized 5G cloud-RAN](https://doi.org/10.1145/3556548.3559627) — venue unavailable
+- 2022: [Low-Power Distinct Sum for Wireless Sensor Networks](https://doi.org/10.1109/dcoss54816.2022.00022) — International Conference on Distributed Computing in Sensor Systems (DCOSS)
+- 2022: [Markov Chain Monte Carlo-Based Machine Unlearning](https://doi.org/10.1145/3488932.3517406) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2022: [On utilizing smartphone cameras to detect counterfeit liquid food products](https://doi.org/10.1145/3498361.3538779) — International Conference on Mobile Systems, Applications, and Services
+- 2022: [Revisiting Application Offloads on Programmable Switches](https://doi.org/10.23919/ifipnetworking55013.2022.9829799) — IFIP Networking Conference (IFIP Networking)
+- 2022: [TickTock: Detecting Microphone Status in Laptops Leveraging Electromagnetic Leakage of Clock Signals](https://doi.org/10.1145/3548606.3560698) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Time-Constrained Ensemble Sensing With Heterogeneous IoT Devices in Intelligent Transportation Systems](https://doi.org/10.1109/tits.2022.3170028) — IEEE Transactions on Intelligent Transportation Systems
+- 2021: [A Stealthy Location Identification Attack Exploiting Carrier Aggregation in Cellular Networks](https://www.usenix.org/system/files/sec21-lakshmanan.pdf) — USENIX Security Symposium
+- 2021: [Debugging Transient Faults in Data Centers using Synchronized Network-wide Packet Histories](https://dblp.uni-trier.de/db/conf/nsdi/nsdi2021.html#KannanBJC21) — Networked Systems Design and Implementation
+- 2021: [FSA](https://doi.org/10.1145/3447993.3483247) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2021: [Mitigating Adversities in Urban IoT-setup: A Sensor Assisted Approach](https://doi.org/10.1109/comsnets51098.2021.9352840) — International Conference on Communication Systems & Networks (COMSNETS)
+- 2021: [Towards a Framework for One-sided RDMA Multicast](https://doi.org/10.1145/3493425.3502766) — venue unavailable
+- 2020: [Building Robust Phishing Detection System: an Empirical Analysis](https://doi.org/10.14722/madweb.2020.23007) — venue unavailable
+- 2020: [Collaborative Machine Learning with Incentive-Aware Model Rewards](http://arxiv.org/abs/2010.12797) — arXiv (Cornell University)
+- 2020: [FCM-sketch](https://doi.org/10.1145/3386367.3432729) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2020: [IsoRAN: Isolation and Scaling for 5G RANvia User-Level Data Plane Virtualization](http://arxiv.org/abs/2003.01841) — arXiv (Cornell University)
+- 2020: [MagB: Repurposing the Magnetometer for Fine-Grained Localization of IoT Devices](https://doi.org/10.1109/infocom41043.2020.9155353) — venue unavailable
+- 2020: [On programmable networking evolution](https://doi.org/10.1007/s40012-020-00272-w) — CSI Transactions on ICT
+- 2020: [Poster: IsoRAN: Isolation and Scaling for 5G RAN via User-Level Data Plane Virtualization](https://arxiv.org/pdf/2003.01841) — arXiv (Cornell University)
+- 2020: [Slicing 5G fronthaul networks using programmable switches](https://doi.org/10.1145/3386367.3431668) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2020: [Start of Frame Delimiters (SFDs) for Simultaneous Intra-Group One-to-All Dissemination](https://doi.org/10.1109/lcn48667.2020.9314842) — Conference on Local Computer Networks
+- 2019: [GEE: A Gradient-based Explainable Variational Autoencoder for Network Anomaly Detection](https://doi.org/10.1109/cns.2019.8802833) — IEEE Conference on Communications and Network Security
+- 2019: [InDP: In-Network Data Processing for Wireless Sensor Networks](https://doi.org/10.1109/sahcn.2019.8824851) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2019: [Indriya2: A Heterogeneous Wireless Sensor Network (WSN) Testbed](https://doi.org/10.1007/978-3-030-12971-2_1) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2019: [Precise Time-synchronization in the Data-Plane using Programmable Switching ASICs](https://doi.org/10.1145/3314148.3314353) — venue unavailable
+- 2019: [SQR: In-network Packet Loss Recovery from Link Failures for Highly Reliable Datacenter Networks](https://doi.org/10.1109/icnp.2019.8888055) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2019: [Scratchpad-Memory Management for Multi-Threaded Applications on Many-Core Architectures](https://doi.org/10.1145/3301308) — ACM Transactions on Embedded Computing Systems
+- 2019: [TimerTasks](https://doi.org/10.1145/3342280.3342310) — ACM SIGCOMM Conference Posters and Demos
+- 2018: [BFound](https://doi.org/10.1145/3286978.3287025) — EAI International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous)
+- 2018: [BurstRadar](https://doi.org/10.1145/3265723.3265731) — Asia-Pacific Workshop on Systems
+- 2018: [CrowdProbe](https://doi.org/10.1145/3264925) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2018: [EleTrack: Ultra-Low-Power Retrofitted Monitoring for Elevators](https://dblp.uni-trier.de/db/conf/ewsn/ewsn2018.html#MohammadJC18) — International Conference on Embedded Wireless Systems and Networks
+- 2018: [EvaLoc](https://doi.org/10.1145/3286978.3286999) — EAI International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous)
+- 2018: [PR3: Power Efficient and Low Latency Baseband Processing for LTE Femtocells](https://doi.org/10.1109/infocom.2018.8486276) — venue unavailable
+- 2017: [Analysis and Design of Low-Duty Protocol for Smartphone Neighbor Discovery](https://doi.org/10.1109/tmc.2017.2693369) — IEEE Transactions on Mobile Computing
+- 2017: [Competition: Tackling Cross-technology Interference using Spatial and Channel Diversity for Robust Data Collection](https://dblp.uni-trier.de/db/conf/ewsn/ewsn2017.html#MohammadGC17) — International Conference on Embedded Wireless Systems and Networks
+- 2017: [Design and application of a many-to-one communication protocol](https://doi.org/10.1109/infocom.2017.8057190) — venue unavailable
+- 2017: [Efficient Many-to-Many Data Sharing Using Synchronous Transmission and TDMA](https://doi.org/10.1109/dcoss.2017.11) — International Conference on Distributed Computing in Sensor Systems (DCOSS)
+- 2017: [Enabling SDN Experimentation in Network Testbeds](https://doi.org/10.1145/3040992.3040996) — venue unavailable
+- 2017: [Improving Performance of Synchronous Transmission-Based Protocols Using Capture Effect over Multichannels](https://doi.org/10.1145/3043790) — ACM Transactions on Sensor Networks
+- 2017: [MPiLoc: Self-Calibrating Multi-Floor Indoor Localization Exploiting Participatory Sensing](https://doi.org/10.1109/tmc.2017.2698453) — IEEE Transactions on Mobile Computing
+- 2017: [Raptor: Scalable rule placement over multiple path in software defined networks](https://doi.org/10.23919/ifipnetworking.2017.8264843) — IFIP Networking Conference (IFIP Networking)
+- 2016: [A Benchmark for Low-power Wireless Networking](https://doi.org/10.1145/2994551.2996692) — venue unavailable
+- 2016: [Accuracy-aware wireless indoor localization: Feasibility and applications](https://doi.org/10.1016/j.jnca.2015.12.008) — Journal of Network and Computer Applications
+- 2016: [Collaborative cellular tail energy reduction](https://doi.org/10.1145/2833312.2833451) — International Conference on Distributed Computing and Networking (ICDCN)
+- 2016: [Collaborative cellular tail energy reduction: Feasibility and fairness](https://doi.org/10.1016/j.pmcj.2016.09.011) — Pervasive and Mobile Computing
+- 2016: [Demonstration Abstract: Enabling Robust Data Collection in Unplanned Cross-Technology Interference of Urban Environments](https://doi.org/10.1109/ipsn.2016.7460668) — ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN)
+- 2016: [Efficient and privacy-preserving access to sensor data for Internet of Things (IoT) based services](https://doi.org/10.1109/comsnets.2016.7439941) — venue unavailable
+- 2016: [Enabling robust data collection in unplanned cross-technology interference of urban environments: demonstration abstract](https://dl.acm.org/doi/10.5555/2959355.2959384) — Information Processing in Sensor Networks
+- 2016: [From mapping to indoor semantic queries: Enabling zero-effort indoor environmental sensing](https://doi.org/10.1016/j.jnca.2016.11.021) — Journal of Network and Computer Applications
+- 2016: [JurCast: Joint user and rate allocation for video multicast over multiple APs](https://doi.org/10.1109/infocom.2016.7524569) — venue unavailable
+- 2016: [Oppcast: Exploiting Spatial and Channel Diversity for Robust Data Collection in Urban Environments](https://doi.org/10.1109/ipsn.2016.7460681) — ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN)
+- 2016: [PSync: Visible light-based time synchronization for Internet of Things (IoT)](https://doi.org/10.1109/infocom.2016.7524358) — venue unavailable
+- 2016: [Pallas: Self-Bootstrapping Fine-Grained Passive Indoor Localization Using WiFi Monitors](https://doi.org/10.1109/tmc.2016.2550452) — IEEE Transactions on Mobile Computing
+- 2016: [Poster](https://doi.org/10.1145/2938559.2948777) — Annual International Conference on Mobile Systems, Applications, and Services Companion (MobiSys Companion)
+- 2016: [Poster abstract: Long-term observation with passive Wi-Fi scanning](https://doi.org/10.1109/icnp.2016.7784472) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2016: [SocialProbe](https://doi.org/10.1145/2994374.2994387) — International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous)
+- 2016: [Throughput Estimation for Short Lived TCP Cubic Flows](https://doi.org/10.1145/2994374.2994391) — International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous)

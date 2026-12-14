@@ -1,0 +1,121 @@
+# Yunan Chen
+
+115 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Care Workers' Risk Work: How Nannies Manage Invisible Threats in Employers' Homes](https://doi.org/10.1145/3772318.3791901) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Designing for Upstream Work: Learnings from Co-Design for Preventative Solutions with Urban Fire Departments](https://doi.org/10.1145/3772318.3791677) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Development of the authentication and authorization processes for the iAgree portal, a platform for patient-controlled data sharing across health systems](https://doi.org/10.1093/jamiaopen/ooag111) — JAMIA Open
+- 2026: [Examining the Influence of Social Network Factors on Weight Loss Among Latina and Non-Hispanic White Breast Cancer Survivors: Observational Cohort Study](https://doi.org/10.2196/77823) — JMIR Formative Research
+- 2026: [Exploring patient motivations and preferences for medical data sharing with researchers: a simulation study using the iAgree platform](https://doi.org/10.1093/jamia/ocag060) — Journal of the American Medical Informatics Association
+- 2026: [Family dynamics on data tracking and sharing with child-oriented wearables](https://doi.org/10.1016/j.ijcci.2026.100848) — International Journal of Child-Computer Interaction
+- 2026: [From Efficiency to Meaning: Adolescents’ Envisioned Role of AI in Health Management](https://doi.org/10.1145/3772318.3790498) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Hiding in Plain Sight: Understanding the Everyday Practices and Challenges of Car Dwellers](https://doi.org/10.1145/3772318.3791658) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Sharing Women’s Health Experiences Influenced by Genetic Factors: Practices, Challenges, and Opportunities](https://doi.org/10.1145/3772318.3790514) — CHI Conference on Human Factors in Computing Systems
+- 2026: [We Need Granular Sharing of De-Identified Data—But Will Patients Engage? Investigating Health System Leaders' and Patients' Perspectives on A Patient-Controlled Data-Sharing Platform CSCW043](https://doi.org/10.1145/3788079) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: ['How Did We Miss It?': Examining the Infrastructural Work of Practitioners Supporting Housing Insecure and Foster Youth Students](https://doi.org/10.1145/3757449) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: ['I've talked to ChatGPT about my issues last night.': Examining Mental Health Conversations with Large Language Models through Reddit Analysis](https://doi.org/10.1145/3757537) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [A House Divided: How U.S. Politics Could Shape Contact-Tracing Adoption in Future Pandemics](https://doi.org/10.1145/3706598.3713645) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Constructing Healthy Data. Data work in healthcare.](https://doi.org/10.17705/3sjis/037.17) — Scandinavian Journal of Information Systems
+- 2025: [Mapping Risk Work and Designing Technologies to Support it in CSCW Research](https://doi.org/10.1145/3715070.3748299) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2025: [Navigating the Gig Economy as a Caregiver: Understanding the Dual Nature of Nanny Work](https://doi.org/10.1145/3757634) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Towards Clinically Useful AI: From Radiology Practices in Global South and North to Visions of AI Support](https://doi.org/10.1145/3715115) — ACM Transactions on Computer-Human Interaction
+- 2025: [Understanding Adolescents' Perceptions of Benefits and Risks in Health AI Technologies through Design Fiction](https://doi.org/10.1145/3706598.3713244) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Unintended Adverse Consequences of Health IT Implementation: Workflow Issues and Their Cascading Effects](https://doi.org/10.1007/978-3-031-82971-0_4) — Cognitive informatics in biomedicine and healthcare
+- 2025: [User Needs Assessment of ASTHMAXcel Voice: A Novel Mobile Health App for Asthma Management](https://doi.org/10.3233/shti250870) — Studies in health technology and informatics
+- 2024: [Creating Safe Places: Understanding the Lived Experiences of Families Managing Cystic Fibrosis in Young Children](https://doi.org/10.1145/3613904.3642334) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Examining the Social Aspects of Pregnancy Tracking Applications](https://doi.org/10.1145/3637328) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Human Factors and Design for Supporting Healthcare Teams](https://doi.org/10.1007/978-3-031-69947-4_11) — Cognitive informatics in biomedicine and healthcare
+- 2024: [Investigating the effects of housing instability on depression, anxiety, and mental health treatment in childhood and adolescence](https://pubmed.ncbi.nlm.nih.gov/40417547) — PubMed
+- 2024: [The Hidden Burden: Encountering and Managing (Unintended) Stigma in Children with Serious Illnesses](https://doi.org/10.1145/3641021) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Transitioning Together: Collaborative Work in Adolescent Chronic Illness Management](https://doi.org/10.1145/3686956) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Unpacking the Lived Experience of Collaborative Pregnancy Tracking](https://doi.org/10.1145/3613904.3642652) — CHI Conference on Human Factors in Computing Systems
+- 2024: [What Factors Affect People's Opinions Toward COVID-19 and Contact Tracing Apps in the United States](https://doi.org/10.4018/ijhisi.353901) — International Journal of Healthcare Information Systems and Informatics
+- 2023: [Co-designing for the Co-Use of Child-Owned Wearables](https://doi.org/10.1145/3585088.3593868) — ACM Interaction Design and Children Conference (IDC)
+- 2023: [Data-Driven Technology for Children’s Health and Wellbeing: A Systematic Review](https://doi.org/10.1561/1100000090) — Foundations and Trends® in Human–Computer Interaction
+- 2023: [Mobile Apps for Children's Health and Wellbeing: Design Features and Future Opportunities](https://pubmed.ncbi.nlm.nih.gov/38222362) — PubMed
+- 2023: [Perspectives on Privacy in the Post-Roe Era: A Mixed-Methods of Machine Learning and Qualitative Analyses of Tweets](https://pubmed.ncbi.nlm.nih.gov/38222378) — PubMed
+- 2023: [Powered by AI](https://doi.org/10.1145/3631414) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2023: [Self-Expression and Sharing around Chronic Illness on TikTok](https://pubmed.ncbi.nlm.nih.gov/38222376) — PubMed
+- 2023: [The Political Division toward COVID-19, Vaccines, Contact Tracing Apps, and A Future Pandemic Scenario in the United States: A Survey Result from A National Representative Sample](http://dx.doi.org/10.1101/2023.07.20.23292950) — medRxiv
+- 2022: ["I Prefer an Everyday Style and Dislike Big Food Fighters": Integrating Foodshow into Everyday Life](https://doi.org/10.24251/hicss.2022.411) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2022: ["What is Your Envisioned Future?": Toward Human-AI Enrichment in Data Work of Asthma Care](https://doi.org/10.1145/3555157) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [A Privacy Paradox? Impact of Privacy Concerns on Willingness to Disclose COVID-19 Health Status in the United States](https://doi.org/10.1145/3500868.3559471) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2022: [Investigating Data Work Across Domains](https://doi.org/10.1145/3491101.3503724) — CHI Conference on Human Factors in Computing Systems Extended Abstracts
+- 2022: [Understanding Cultural Influence on Perspectives Around Contact Tracing Strategies](https://doi.org/10.1145/3555569) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Unpacking Intention and Behavior: Explaining Contact Tracing App Adoption and Hesitancy in the United States](https://doi.org/10.1145/3491102.3501963) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Unpacking the Use of Laboratory Test Results in an Online Health Community throughout the Medical Care Trajectory](https://doi.org/10.1145/3555086) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [A Model of Socially Sustained Self-Tracking for Food and Diet](https://doi.org/10.1145/3479595) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Beyond self-reflection: introducing the concept of rumination in personal informatics](https://doi.org/10.1007/s00779-021-01573-w) — Personal and Ubiquitous Computing
+- 2021: [Comparing Perspectives Around Human and Technology Support for Contact Tracing](https://doi.org/10.1145/3411764.3445669) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Deciding If and How to Use a COVID-19 Contact Tracing App: Influences of Social Factors on Individual Use in Japan](https://doi.org/10.1145/3479868) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Goals, life events, and transitions: examining fertility apps for holistic health tracking](https://doi.org/10.1093/jamiaopen/ooab013) — JAMIA Open
+- 2021: [Health Data in Fertility Care: An Ecological Perspective](https://doi.org/10.1145/3411764.3445189) — CHI Conference on Human Factors in Computing Systems
+- 2021: [How Cultural Norms Influence Persuasive Design: A Study on Chinese Food Journaling Apps](https://doi.org/10.1145/3461778.3462142) — Designing Interactive Systems Conference
+- 2021: [Making Sense of Risk Information amidst Uncertainty: Individuals’ Perceived Risks Associated with the COVID-19 Pandemic](https://doi.org/10.1145/3411764.3445051) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Making Sense of Risk Information amidst Uncertainty: The Dimensions of Individuals’ Perceived Risks Associated with the COVID-19 Pandemic](https://myeonglee.com/publications/making-sense-risk-information-amidst-uncertainty-dimensions-individuals%E2%80%99-perceived) — Human Factors in Computing Systems
+- 2021: [The Lived Experience of Child-Owned Wearables: Comparing Children's and Parents’ Perspectives on Activity Tracking](https://doi.org/10.1145/3411764.3445376) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Towards Supporting Data-Driven Practices in Stroke Telerehabilitation Technology](https://doi.org/10.1145/3449099) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Using Data to Approach the Unknown](https://doi.org/10.1145/3432926) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Why do people oppose mask wearing? A comprehensive analysis of U.S. tweets during the COVID-19 pandemic](https://doi.org/10.1093/jamia/ocab047) — Journal of the American Medical Informatics Association
+- 2020: [A scoping review of qualitative research in JAMIA: past contributions and opportunities for future work](https://doi.org/10.1093/jamia/ocaa179) — Journal of the American Medical Informatics Association
+- 2020: [Analyzing Description, User Understanding and Expectations of AI in Mobile Health Applications](https://pubmed.ncbi.nlm.nih.gov/33936493) — PubMed
+- 2020: [Developing a standardized protocol for computational sentiment analysis research using health-related social media data](https://doi.org/10.1093/jamia/ocaa298) — Journal of the American Medical Informatics Association
+- 2020: [Getting the Healthcare We Want: The Use of Online "Ask the Doctor" Platforms in Practice](https://doi.org/10.1145/3313831.3376699) — CHI Conference on Human Factors in Computing Systems
+- 2020: [How does medical scribes’ work inform development of speech-based clinical documentation technologies? A systematic review](https://doi.org/10.1093/jamia/ocaa020) — Journal of the American Medical Informatics Association
+- 2020: [Identifying Self-Management Support Needs for Pregnant Women With Opioid Misuse in Online Health Communities: Mixed Methods Analysis of Web Posts](https://doi.org/10.2196/18296) — Journal of Medical Internet Research
+- 2020: [Mapping and Taking Stock of the Personal Informatics Literature](https://doi.org/10.1145/3432231) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [Participatory decision-making for cancer care in a high-risk sample of low income Mexican-American breast cancer survivors: The role of acculturation](https://doi.org/10.5430/ijh.v6n2p35) — International Journal of Healthcare
+- 2020: [Patient-Generated Health Data: Dimensions, Challenges, and Open Questions](https://openalex.org/W4285722314) — venue unavailable
+- 2020: [Physician champions’ perspectives and practices on electronic health records implementation: challenges and strategies](https://doi.org/10.1093/jamiaopen/ooz051) — JAMIA Open
+- 2020: [Raising the Responsible Child](https://doi.org/10.1145/3415228) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Right Information, Right Time, Right Place: Physical Alignment and Misalignment in Healthcare Practice](https://doi.org/10.1145/3313831.3376818) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Supporting Caring among Intergenerational Family Members through Family Fitness Tracking](https://doi.org/10.1145/3421937.3422018) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2020: [What Do Patients Care About? Mining Fine-grained Patient Concerns from Online Physician Reviews Through Computer-Assisted Multi-level Qualitative Analysis.](https://pubmed.ncbi.nlm.nih.gov/33936428) — PubMed
+- 2019: [A qualitative study on user acceptance of a home-based stroke telerehabilitation system](https://doi.org/10.1080/10749357.2019.1683792) — Topics in Stroke Rehabilitation
+- 2019: [Boundary Negotiation for Patient-Provider Communication via WeChat in China](https://doi.org/10.1145/3359259) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [Do Recovery Apps Even Exist?: Why College Women with Eating Disorders Use (But Not Recommend) Diet and Fitness Apps Over Recovery Apps](https://doi.org/10.1007/978-3-030-15742-5_69) — Lecture notes in computer science
+- 2019: [How Do Healthcare Professionals Personalize Their Software? A Pilot Exploration Based on an Electronic Health Records Search Engine](https://doi.org/10.3233/shti190459) — Studies in health technology and informatics
+- 2019: [Making Healthcare Infrastructure Work](https://doi.org/10.1145/3290605.3300688) — CHI Conference on Human Factors in Computing Systems
+- 2019: [MatHealthXB](https://doi.org/10.1145/3290607.3311755) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2019: [Older Adults with Dementia in an Online Forum](https://doi.org/10.1145/3311957.3359477) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2019: [Reading Face, Reading Health](https://doi.org/10.1145/3290605.3300435) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Seniors and Self-tracking Technology](https://doi.org/10.1007/978-3-030-06076-3_5) — Human-computer interaction series
+- 2019: [The emergence of new data work occupations in healthcare: The case of medical scribes](https://doi.org/10.1016/j.ijmedinf.2019.01.001) — International Journal of Medical Informatics
+- 2019: [Turn to the Self in Human-Computer Interaction](https://doi.org/10.1145/3290605.3300711) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Understanding U.S. Adults’ Zika Virus Risk Perceptions and Mitigation Behaviors to Improve Technology-Supported Risk Communication](https://doi.org/10.3233/shti190691) — Studies in health technology and informatics
+- 2019: [Unpacking the Infrastructuring Work of Patients and Caregivers around the World](https://doi.org/10.1145/3290607.3299021) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [Data Work in Healthcare](https://doi.org/10.1145/3272973.3273017) — venue unavailable
+- 2018: [Engaging with Health Data](https://doi.org/10.1145/3274309) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [Home-based technologies for stroke rehabilitation: A systematic review](https://doi.org/10.1016/j.ijmedinf.2018.12.001) — International Journal of Medical Informatics
+- 2018: [Multidimensional Risk Communication](https://doi.org/10.1145/3173574.3173788) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Navigating the Healthcare Service "Black Box"](https://doi.org/10.1145/3274330) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [New to a Country](https://doi.org/10.1145/3240925.3240969) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2018: [Professional Medical Advice at your Fingertips](https://doi.org/10.1145/3274385) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [Self-Tracking Para Fertilidade: Apoio Colaborativo para um problema altamente personalizado](https://doi.org/10.5753/ihc.2018.4230) — venue unavailable
+- 2018: [The Impact of Computing Device Design on Patient-Centered Communication: An Experimental Study](https://doi.org/10.24251/hicss.2018.370) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2018: [The Use of General Health Apps Among Users with Specific Conditions: Why College Women with Disordered Eating Adopt Food Diary Apps.](https://pubmed.ncbi.nlm.nih.gov/30815166) — PubMed
+- 2018: [When SNS Privacy Settings Become Granular](https://doi.org/10.1145/3274377) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Awareness and handoffs in home care: coordination among informal caregivers](https://doi.org/10.1080/0144929x.2017.1405073) — Behaviour and Information Technology
+- 2017: [Conspiracy Talk on Social Media](https://doi.org/10.1145/3134696) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Creative Information Use Among Young Adults](https://doi.org/10.1145/3059454.3059473) — ACM SIGCHI Conference on Creativity and Cognition (C&C)
+- 2017: [Design Considerations for Social Fitness Applications](https://doi.org/10.1145/2998181.2998350) — venue unavailable
+- 2017: [HCI and Health](https://doi.org/10.1145/3027063.3049287) — venue unavailable
+- 2017: [Health information technology](https://doi.org/10.1145/3064003) — interactions
+- 2017: [Investigating Support Seeking from Peers for Pregnancy in Online Health Communities](https://doi.org/10.1145/3134685) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Keystrokes, Mouse Clicks, and Gazing at the Computer: How Physician Interaction with the EHR Affects Patient Participation](https://doi.org/10.1007/s11606-017-4228-2) — Journal of General Internal Medicine
+- 2017: [Managing Uncertainty](https://doi.org/10.1145/3025453.3025891) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Mobile apps for mood tracking: an analysis of features and user reviews.](https://pubmed.ncbi.nlm.nih.gov/29854114) — PubMed
+- 2017: [Patient Strategies as Active Adaptation](https://doi.org/10.1145/3025453.3025978) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Physician activity during outpatient visits and subjective workload](https://doi.org/10.1016/j.jbi.2017.03.011) — Journal of Biomedical Informatics
+- 2017: [Quantifying the Body and Caring for the Mind](https://doi.org/10.1145/3025453.3025869) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Routine self-tracking of health: reasons, facilitating factors, and the potential impact on health management practices.](https://pubmed.ncbi.nlm.nih.gov/29854136) — PubMed
+- 2017: [Self-Tracking for Fertility Care](https://doi.org/10.1145/3134671) — Proceedings of the ACM on Human-Computer Interaction
+- 2017: [Thinking Together: Modeling Clinical Decision-Support as a Sociotechnical System.](https://pubmed.ncbi.nlm.nih.gov/29854164) — PubMed
+- 2017: [Understanding the Patterns of Health Information Dissemination on Social Media during the Zika Outbreak.](https://pubmed.ncbi.nlm.nih.gov/29854148) — PubMed
+- 2017: [When Fitness Meets Social Networks](https://doi.org/10.1145/3025453.3025654) — CHI Conference on Human Factors in Computing Systems
+- 2017: [“I don’t bother with the phone!”: Feeling Closer to Physician using Secure Messaging](https://doi.org/10.24251/hicss.2017.461) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2016: [Interactive systems for patient-centered care to enhance patient engagement](https://doi.org/10.1093/jamia/ocv198) — Journal of the American Medical Informatics Association
+- 2016: [Strategizing EHR use to achieve patient-centered care in exam rooms: a qualitative study on primary care providers](https://openalex.org/W2180790083) — venue unavailable
+- 2016: [Turning to Peers: Integrating Understanding of the Self, the Condition, and Others’ Experiences in Making Sense of Complex Chronic Conditions](https://doi.org/10.1007/s10606-016-9260-y) — Computer Supported Cooperative Work (CSCW)

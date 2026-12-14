@@ -1,0 +1,85 @@
+# Mark Steyvers
+
+79 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [From 'May' to 'Is': Certainty Distortion in Language Model Rewriting](https://arxiv.org/abs/2606.07951) — arXiv (Cornell University)
+- 2026: [How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles](https://doi.org/10.1145/3834580.3838741) — venue unavailable
+- 2026: [Human–AI collaboration: trade-offs between performance and preferences](https://doi.org/10.1186/s41235-026-00713-1) — Cognitive Research Principles and Implications
+- 2026: [Metacognition in LLMs: Foundations, Progress, and Opportunities](https://arxiv.org/abs/2607.11881) — arXiv (Cornell University)
+- 2026: [Modeling the joint impact of human and AI metacognitive sensitivity on human–AI collaboration](https://doi.org/10.1016/j.jmp.2026.102988) — Journal of Mathematical Psychology
+- 2026: [Strategic Shaping of Human Prosociality: A Latent-State POMDP Framework](https://doi.org/10.1109/lra.2026.3668141) — IEEE Robotics and Automation Letters
+- 2026: [The Impact of AI Usage and Informativeness on Skill Development in Logical Reasoning](https://doi.org/10.3233/faia260500) — Frontiers in artificial intelligence and applications
+- 2025: [A Cognitive Framework for Timely AI Communication](https://escholarship.org/uc/item/8082r6kc) — eScholarship (California Digital Library)
+- 2025: [A Cognitive Model of Cued Trials Task-Switching Performance](https://doi.org/10.31234/osf.io/y7e58_v1) — venue unavailable
+- 2025: [An Expert Guide to Planning Experimental Tasks For Evidence-Accumulation Modeling](https://doi.org/10.1177/25152459251336127) — Advances in Methods and Practices in Psychological Science
+- 2025: [Bayesian Inference for Correlated Human Experts and Classifiers](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.05636v1.pdf) — venue unavailable
+- 2025: [Does Observing Helping Robots Promote Prosociality? Challenges of Learning from Observation in Spatial Environments](https://doi.org/10.1145/3715928.3737476) — ACM Collective Intelligence Conference (CI)
+- 2025: [Generalization of Fine-Tuned Uncertainty Communication and Metacognition in Large Language Models](https://arxiv.org/abs/2510.05126) — arXiv (Cornell University)
+- 2025: [Metacognition and Uncertainty Communication in Humans and Large Language Models](https://doi.org/10.1177/09637214251391158) — Current Directions in Psychological Science
+- 2025: [Seeing Things Differently: The Role of Differing Perspectives in Advice-Taking](https://escholarship.org/uc/item/7w8586gz) — eScholarship (California Digital Library)
+- 2025: [The Importance of Metacognitive Sensitivity in Human-AI Decision-Making](https://escholarship.org/uc/item/0fg7g94k) — eScholarship (California Digital Library)
+- 2025: [Toward Promoting Prosocial Interactions between Humans with Autonomous Agents](https://doi.org/10.1145/3746462) — ACM Transactions on Human-Robot Interaction
+- 2025: [What large language models know and what people think they know](https://doi.org/10.1038/s42256-024-00976-7) — Nature Machine Intelligence
+- 2024: [Assessing the Impact of Differing Perspectives in Advice-Taking Behavior](https://doi.org/10.31234/osf.io/seqjr) — venue unavailable
+- 2024: [Bayesian Online Learning for Consensus Prediction](http://arxiv.org/abs/2312.07679) — arXiv (Cornell University)
+- 2024: [Combining Human and AI Strengths in Object Counting under Information Asymmetry](https://doi.org/10.1609/hcomp.v12i1.31603) — Proceedings of the AAAI Conference on Human Computation and Crowdsourcing
+- 2024: [How do you know that you don’t know?](https://doi.org/10.1016/j.cogsys.2024.101232) — Cognitive Systems Research
+- 2024: [How experts and novices judge other people’s knowledgeability from language use](https://doi.org/10.3758/s13423-023-02433-9) — Psychonomic Bulletin & Review
+- 2024: [Learning with AI Assistance: A Path to Better Task Performance or Dependence?](https://doi.org/10.1145/3643562.3672610) — venue unavailable
+- 2024: [Perceptions of Linguistic Uncertainty by Language Models and Humans](https://doi.org/10.18653/v1/2024.emnlp-main.483) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Prosocial Acts Towards AI Shaped By Reciprocation And Awareness](https://escholarship.org/uc/item/14q5z5bv) — eScholarship (California Digital Library)
+- 2024: [The metacognition of vigilance: Using self-scheduled breaks to improve sustained attention.](https://doi.org/10.1037/xap0000518) — Journal of Experimental Psychology Applied
+- 2023: [A Crowd-Sourced Approach to Identifying Hidden Critical Suppliers Nexus Supplier Index Revisited](https://doi.org/10.2139/ssrn.4648198) — SSRN Electronic Journal
+- 2023: [Capturing Humans’ Mental Models of AI: An Item Response Theory Approach](https://doi.org/10.1145/3593013.3594111) — ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+- 2023: [Cognitive Models as a Tool to Link Decision Behavior with EEG Signals](https://doi.org/10.1007/978-3-031-45271-0_10) — Springer eBooks
+- 2023: [Differentiating mental models of self and others: A hierarchical framework for knowledge assessment.](https://doi.org/10.1037/rev0000443) — Psychological Review
+- 2023: [Help me help you: A computational model for goal inference and action planning](https://doi.org/10.31234/osf.io/f6gm3) — venue unavailable
+- 2023: [How Displaying AI Confidence Affects Reliance and Hybrid Human-AI Performance](https://doi.org/10.3233/faia230087) — Frontiers in artificial intelligence and applications
+- 2023: [Hybrid forecasting of geopolitical events†](https://doi.org/10.1002/aaai.12085) — AI Magazine
+- 2023: [Jointly modeling behavioral and EEG measures of proactive control in task switching](https://doi.org/10.1111/psyp.14241) — Psychophysiology
+- 2023: [Large Language Models Are Latent Variable Models: Explaining and Finding Good Demonstrations for In-Context Learning](https://proceedings.neurips.cc/paper_files/paper/2023/file/3255a7554605a88800f4e120b3a929e1-Paper-Conference.pdf) — venue unavailable
+- 2023: [Older Adults Catch Up to Younger Adults on Cognitive Tasks After Extended Training](https://doi.org/10.1525/collabra.88156) — Collabra Psychology
+- 2023: [Teaching categories via examples and explanations](https://doi.org/10.1016/j.cognition.2023.105511) — Cognition
+- 2023: [Three Challenges for AI-Assisted Decision-Making](https://doi.org/10.1177/17456916231181102) — Perspectives on Psychological Science
+- 2023: [When Do Drivers Intervene In Autonomous Driving?](https://doi.org/10.1145/3568294.3580093) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2022: [AI-Assisted Decision-making: a Cognitive Modeling Approach to Infer Latent Reliance Strategies](https://doi.org/10.1007/s42113-022-00157-y) — Computational Brain & Behavior
+- 2022: [An Empirical Investigation of Reliance on AI-Assistance in a Noisy-Image Classification Task](https://doi.org/10.3233/faia220201) — Frontiers in artificial intelligence and applications
+- 2022: [Bayesian modeling of human–AI complementarity](https://doi.org/10.1073/pnas.2111547119) — Proceedings of the National Academy of Sciences
+- 2022: [Building and benchmarking the motivated deception corpus: Improving the quality of deceptive text through gaming](https://doi.org/10.3758/s13428-022-02028-7) — Behavior Research Methods
+- 2022: [Comparing models of learning and relearning in large-scale cognitive training data sets](https://doi.org/10.1038/s41539-022-00142-x) — npj Science of Learning
+- 2022: [Linking computational models of two core tasks of cognitive control.](https://doi.org/10.1037/rev0000395) — Psychological Review
+- 2021: [A Critical Review of Network‐Based and Distributional Approaches to Semantic Memory Structure and Processes](https://doi.org/10.1111/tops.12548) — Topics in Cognitive Science
+- 2021: [Active Bayesian Assessment of Black-Box Classifiers](https://doi.org/10.1609/aaai.v35i9.16968) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Combining Human Predictions with Model Probabilities via Confusion Matrices and Calibration](http://arxiv.org/abs/2109.14591) — arXiv (Cornell University)
+- 2021: [Explaining Algorithm Aversion with Metacognitive Bandits](https://escholarship.org/uc/item/7xc470dt) — eScholarship (California Digital Library)
+- 2021: [Perceptions of AI engaging in human expression](https://doi.org/10.1038/s41598-021-00426-z) — Scientific Reports
+- 2021: [Semantic Memory Search and Retrieval in a Novel Cooperative Word Game: A Comparison of Associative and Distributional Semantic Models](https://doi.org/10.1111/cogs.13053) — Cognitive Science
+- 2021: [The Funny Thing About Algorithm Aversion: Investigating Bias Toward AI Humor](https://escholarship.org/uc/item/0973h14f) — eScholarship (California Digital Library)
+- 2020: [Active Bayesian Assessment for Black-Box Classifiers](https://zenodo.org/record/3672105) — Zenodo (CERN European Organization for Nuclear Research)
+- 2020: [An item response theory model of matching test performance](https://doi.org/10.1016/j.jmp.2020.102327) — Journal of Mathematical Psychology
+- 2020: [Can I Trust My Fairness Metric? Assessing Fairness with Unlabeled Data and Bayesian Inference](http://arxiv.org/abs/2010.09851) — arXiv (Cornell University)
+- 2020: [Estimating COVID-19 Antibody Seroprevalence in Santa Clara County, California. A re-analysis of Bendavid et al.](https://doi.org/10.1101/2020.04.24.20078824) — medRxiv
+- 2020: [Going, going, gone: competitive decision-making in Dutch auctions](https://doi.org/10.1186/s41235-020-00259-w) — Cognitive Research Principles and Implications
+- 2020: [Inferring latent learning factors in large-scale cognitive training data](https://doi.org/10.1038/s41562-020-00935-3) — Nature Human Behaviour
+- 2019: [A large-scale analysis of task switching practice effects across the lifespan](https://doi.org/10.1073/pnas.1906788116) — Proceedings of the National Academy of Sciences
+- 2019: [Experimental design modulates variance in BOLD activation: The variance design general linear model](https://doi.org/10.1002/hbm.24677) — Human Brain Mapping
+- 2019: [Joint Models of Neural and Behavioral Data](https://doi.org/10.1007/978-3-030-03688-1) — Computational approaches to cognition and perception
+- 2019: [Monitoring the ebb and flow of attention: Does controlling the onset of stimuli during encoding enhance memory?](https://doi.org/10.3758/s13421-019-00899-4) — Memory & Cognition
+- 2019: [Predicting Task and Subject Differences with Functional Connectivity and Blood-Oxygen-Level-Dependent Variability](https://doi.org/10.1089/brain.2018.0632) — Brain Connectivity
+- 2019: [Rumelhart Symposium: Honoring Richard Shiffrin](https://doi.org/10.4324/9781315782379-8) — Routledge eBooks
+- 2019: [SAGE: A Hybrid Geopolitical Event Forecasting System](https://doi.org/10.24963/ijcai.2019/955) — International Joint Conference on Artificial Intelligence
+- 2018: [A tutorial on joint models of neural and behavioral measures of cognition](https://doi.org/10.1016/j.jmp.2018.03.003) — Journal of Mathematical Psychology
+- 2018: [Hierarchical Bayesian Analyses for Modeling BOLD Time Series Data](https://doi.org/10.1007/s42113-018-0013-5) — Computational Brain & Behavior
+- 2018: [Large scale structure-function mappings of the human subcortex](https://doi.org/10.1038/s41598-018-33796-y) — Scientific Reports
+- 2018: [Making a Wiser Crowd: Benefits of Individual Metacognitive Control on Crowd Performance](https://doi.org/10.1007/s42113-018-0006-4) — Computational Brain & Behavior
+- 2018: [Modeling the Covariance Structure of Complex Datasets Using Cognitive Models: An Application to Individual Differences and the Heritability of Cognitive Ability](https://doi.org/10.1111/cogs.12627) — Cognitive Science
+- 2018: [Predicting Task and Subject Differences with Functional Connectivity and BOLD Variability](http://arxiv.org/abs/1807.04745) — arXiv (Cornell University)
+- 2018: [The joint contribution of participation and performance to learning functions: Exploring the effects of age in large-scale data sets](https://doi.org/10.3758/s13428-018-1128-2) — Behavior Research Methods
+- 2018: [The language of interpersonal interaction: An interdisciplinary approach to assessing and processing vocal and speech data](https://doi.org/10.5964/ejcop.v7i1.82) — The European Journal of Counselling Psychology
+- 2017: [A neglected dimension of good forecasting judgment: The questions we choose also matter](https://doi.org/10.1016/j.ijforecast.2017.04.002) — International Journal of Forecasting
+- 2017: [Bayesian models of cognition revisited: Setting optimality aside and letting data drive psychological theory.](https://doi.org/10.1037/rev0000052) — Psychological Review
+- 2017: [Content Coding of Psychotherapy Transcripts Using Labeled Topic Models](https://openalex.org/W2345106796) — venue unavailable
+- 2016: [A generative joint model for spike trains and saccades during perceptual decision-making](https://doi.org/10.3758/s13423-016-1056-z) — Psychonomic Bulletin & Review
+- 2016: [Why more is better: Simultaneous modeling of EEG, fMRI, and behavioral data](https://openalex.org/W2216817108) — venue unavailable

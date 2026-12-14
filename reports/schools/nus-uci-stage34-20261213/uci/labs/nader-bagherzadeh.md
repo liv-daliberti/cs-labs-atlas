@@ -1,0 +1,109 @@
+# Nader Bagherzadeh
+
+103 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A 40 μW 8-bit Accelerator Wake-Up Circuit for Always-on Smart IoT Sensor Monitoring](https://doi.org/10.1109/iscas66217.2026.11562732) — IEEE International Symposium on Circuits and Systems proceedings
+- 2026: [Algorithm-Hardware Co-Design for Efficient Vector Symbolic Autonomous World Modeling](https://doi.org/10.1145/3816440.3818599) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2026: [HyperV: A 130 HP-GFLOPS/W Out-of-Order RISC-V Vector Processor in 28 nm for Edge AI](https://doi.org/10.1109/cicc65509.2026.11509568) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2026: [Scaling Laws in the Tiny Regime: How Small Models Change Their Mistakes](https://doi.org/10.3390/make8050112) — Machine Learning and Knowledge Extraction
+- 2026: [SenseHD: A 40 μ W 8-bit Accelerator Wake-Up Circuit for Always-on Smart IoT Sensor Monitoring](https://doi.org/10.1109/tcad.2026.3692071) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2026: [Sparse Mamba Decoder for Quantum Error Correction: Efficient Defect-Centric Processing of Surface Code Syndromes](https://arxiv.org/abs/2605.17156) — arXiv (Cornell University)
+- 2025: [Developing and Analyzing the Defect-Based Surface Codes Using Optimization Algorithms](https://doi.org/10.3390/quantum7020025) — Quantum Reports
+- 2024: [Ultimate Compression: Joint Method of Quantization and Tensor Decomposition for Compact Models on the Edge](https://doi.org/10.3390/app14209354) — Applied Sciences
+- 2023: [BNN An Ideal Architecture for Acceleration With Resistive in Memory Computation](https://doi.org/10.1109/tetc.2023.3237778) — IEEE Transactions on Emerging Topics in Computing
+- 2023: [Efficient realization of quantum balanced ternary reversible multiplier building blocks: A great step towards sustainable computing](https://doi.org/10.1016/j.suscom.2023.100908) — Sustainable Computing Informatics and Systems
+- 2023: [SUPPORT FOR STOCK TREND PREDICTION USING TRANSFORMERS AND SENTIMENT ANALYSIS](https://doi.org/10.20472/efc.2023.018.004) — venue unavailable
+- 2023: [Stock Trend Prediction: A Semantic Segmentation Approach](http://arxiv.org/pdf/2303.09323) — RePEc: Research Papers in Economics
+- 2023: [The Value of Short-term Physiological History and Contextual Data in Predicting Hypotension in the ICU Settings](https://doi.org/10.1016/j.cmpbup.2023.100100) — Computer Methods and Programs in Biomedicine Update
+- 2022: [A Two-Stage Efficient 3-D CNN Framework for EEG Based Emotion Recognition](https://doi.org/10.1109/icit48603.2022.10002796) — IEEE International Conference on Industrial Technology (ICIT)
+- 2022: [A storage-efficient ensemble classification using filter sharing on binarized convolutional neural networks](https://doi.org/10.7717/peerj-cs.924) — PeerJ Computer Science
+- 2022: [Hybrid U-Net: Semantic segmentation of high-resolution satellite images to detect war destruction](https://doi.org/10.1016/j.mlwa.2022.100381) — Machine Learning with Applications
+- 2022: [Reversible quantum communication & systems](https://doi.org/10.1049/qtc2.12037) — IET Quantum Communication
+- 2021: [Application Characterization for Near Memory Processing](https://doi.org/10.1109/pdp52278.2021.00031) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2021: [Data scheduling and placement in deep learning accelerator](https://doi.org/10.1007/s10586-021-03355-8) — Cluster Computing
+- 2021: [Energy efficient hybrid full adder design for digital signal processing in nanoelectronics](https://doi.org/10.1007/s10470-021-01831-0) — Analog Integrated Circuits and Signal Processing
+- 2021: [Near Volatile and Non-Volatile Memory Processing in 3D Systems](https://doi.org/10.1109/tetc.2021.3115495) — IEEE Transactions on Emerging Topics in Computing
+- 2021: [Optoelectronic Readout of STT-RAM Memory Cells Using Plasmon Drag Effect](https://doi.org/10.1364/cleo_at.2021.jtu3a.69) — Conference on Lasers and Electro-Optics
+- 2021: [PLAM: A Posit Logarithm-Approximate Multiplier](https://doi.org/10.1109/tetc.2021.3109127) — IEEE Transactions on Emerging Topics in Computing
+- 2021: [The Effects of Approximate Multiplication on Convolutional Neural Networks](https://doi.org/10.1109/tetc.2021.3050989) — IEEE Transactions on Emerging Topics in Computing
+- 2020: [A Fine-Grained Source-Throttling Method for Mesh Architectures](https://doi.org/10.1109/access.2020.2967459) — IEEE Access
+- 2020: [A High Performance, Multi-Bit Output Logic-in-Memory Adder](https://doi.org/10.1109/tetc.2020.2982951) — IEEE Transactions on Emerging Topics in Computing
+- 2020: [A high-performance fully programmable membership function generator based on 10 nm gate-all-around CNTFETs](https://doi.org/10.1016/j.aeue.2020.153293) — AEU - International Journal of Electronics and Communications
+- 2020: [A machine-learning approach to predicting hypotensive events in ICU settings](https://doi.org/10.1016/j.compbiomed.2020.103626) — Computers in Biology and Medicine
+- 2020: [A novel digital fuzzy system for image edge detection based on wrap-gate carbon nanotube transistors](https://doi.org/10.1016/j.compeleceng.2020.106811) — Computers & Electrical Engineering
+- 2020: [Adaptive HTF-MPR](https://doi.org/10.1145/3396949) — ACM Transactions on Intelligent Systems and Technology
+- 2020: [Effect of magnesium oxide adhesion layer on resonance behavior of plasmonic nanostructures](https://doi.org/10.1063/5.0008665) — Applied Physics Letters
+- 2020: [Enhancing Reliability of Emerging Memory Technology for Machine Learning Accelerators](https://doi.org/10.1109/tetc.2020.2984992) — IEEE Transactions on Emerging Topics in Computing
+- 2020: [Flow mapping on mesh-based deep learning accelerator](https://doi.org/10.1016/j.jpdc.2020.04.011) — Journal of Parallel and Distributed Computing
+- 2020: [Fully Reliable Dynamic Routing Logic for a Fault-Tolerant NoC Architecture](https://doi.org/10.29292/jics.v8i1.371) — Journal of Integrated Circuits and Systems
+- 2020: [IRHT: An SDC detection and recovery architecture based on value locality of instruction binary codes](https://openalex.org/W3033564814) — venue unavailable
+- 2020: [NoC Design Methodologies for Heterogeneous Architecture](https://doi.org/10.1109/pdp50117.2020.00052) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2020: [Partition Pruning: Parallelization-Aware Pruning for Dense Neural Networks](https://doi.org/10.1109/pdp50117.2020.00053) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2020: [Predicting hypotension in the ICU using noninvasive physiological signals](https://doi.org/10.1016/j.compbiomed.2020.104120) — Computers in Biology and Medicine
+- 2020: [Reliable and Energy Efficient MLC STT-RAM Buffer for CNN Accelerators](https://doi.org/10.1016/j.compeleceng.2020.106698) — Computers & Electrical Engineering
+- 2020: [Supervised Machine-Learning Algorithms in Real-time Prediction of Hypotensive Events](https://doi.org/10.1109/embc44109.2020.9175451) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Thermal TSV Optimization and Hierarchical Floorplanning for 3-D Integrated Circuits](https://doi.org/10.1109/tcpmt.2020.2970382) — IEEE Transactions on Components Packaging and Manufacturing Technology
+- 2019: [A Cost-Efficient Iterative Truncated Logarithmic Multiplication for Convolutional Neural Networks](https://doi.org/10.1109/arith.2019.00029) — Proceedings/Proceedings - Symposium on Computer Arithmetic
+- 2019: [A Machine Learning Approach to Predict Hypotensive Events in ICU Settings](https://doi.org/10.1101/794768) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [A combined three and five inputs majority gate-based high performance coplanar full adder in quantum-dot cellular automata](https://doi.org/10.1007/s41870-019-00365-z) — International Journal of Information Technology
+- 2019: [A new approach to the Population-Based Incremental Learning algorithm using virtual regions for task mapping on NoCs](https://doi.org/10.1016/j.sysarc.2019.01.013) — Journal of Systems Architecture
+- 2019: [A stream-sensitive distributed approach for configuring cascaded classifier topologies in real-time large-scale stream mining systems](https://doi.org/10.1007/s42452-019-0565-6) — SN Applied Sciences
+- 2019: [Accelerating HPC Applications Using Computational Storage Devices](https://doi.org/10.1109/hpcc/smartcity/dss.2019.00259) — IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS)
+- 2019: [Array of Symmetric Nanohole Dimers for STT-RAM Ultrathin Layer Sensing](https://www.osapublishing.org/abstract.cfm?uri=CLEO_SI-2019-JW2A.60) — venue unavailable
+- 2019: [Array of symmetric nanohole dimers with high sensitivity for detection of changes in an STT-RAM ultrathin dielectric layer](https://doi.org/10.1364/josab.36.003090) — Journal of the Optical Society of America B
+- 2019: [CLBM: Controlled load-balancing mechanism for congestion management in silicon interposer NoC architecture](https://doi.org/10.1016/j.sysarc.2019.07.003) — Journal of Systems Architecture
+- 2019: [Catalina: In-Storage Processing Acceleration for Scalable Big Data Analytics](https://doi.org/10.1109/empdp.2019.8671589) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2019: [Computational storage: an efficient and scalable platform for big data and HPC applications](https://doi.org/10.1186/s40537-019-0265-5) — Journal Of Big Data
+- 2019: [DICA: destination intensity and congestion‐aware output selection strategy for network‐on‐chip systems](https://doi.org/10.1049/iet-cdt.2018.5154) — IET Computers & Digital Techniques
+- 2019: [Design of Power-Efficient FPGA Convolutional Cores with Approximate Log Multiplier.](http://www.elen.ucl.ac.be/Proceedings/esann/esannpdf/es2019-125.pdf) — The European Symposium on Artificial Neural Networks
+- 2019: [Divisible load scheduling of image processing applications on the heterogeneous star and tree networks using a new genetic algorithm](https://doi.org/10.1002/cpe.5498) — Concurrency and Computation Practice and Experience
+- 2019: [Effect of Tantalum and MgO adhesion layers on plasmonic nanostructures](https://doi.org/10.1117/12.2531898) — venue unavailable
+- 2019: [Efficient Deep Neural Networks for Edge Computing](https://doi.org/10.1109/edge.2019.00014) — IEEE International Conference on Edge Computing (EDGE)
+- 2019: [Flow mapping and data distribution on mesh-based deep learning accelerator](https://doi.org/10.1145/3313231.3352378) — IEEE/ACM International Symposium on Networks-on-Chip (NOCS)
+- 2019: [Power and Performance Optimal NoC Design for CPU-GPU Architecture Using Formal Models](https://doi.org/10.23919/date.2019.8714769) — Design, Automation, and Test in Europe
+- 2019: [Thermal Analysis of 3D ICs With TSVs Placement Optimization](https://doi.org/10.1115/ipack2019-6417) — ASME International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems (InterPACK)
+- 2019: [Toward efficient implementation of basic balanced ternary arithmetic operations in CNFET technology](https://doi.org/10.1016/j.mejo.2019.05.010) — Microelectronics Journal
+- 2018: [Application partitioning and mapping for bypass channel based NoC](https://doi.org/10.1016/j.compeleceng.2018.08.016) — Computers & Electrical Engineering
+- 2018: [CompStor: An In-storage Computation Platform for Scalable Distributed Processing](https://doi.org/10.1109/ipdpsw.2018.00195) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2018: [Divisible Load Scheduling of Image Processing Applications on the Heterogeneous Star Network Using a new Genetic Algorithm](https://doi.org/10.1109/pdp2018.2018.00019) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2018: [Efficient Mitchell’s Approximate Log Multipliers for Convolutional Neural Networks](https://doi.org/10.1109/tc.2018.2880742) — IEEE Transactions on Computers
+- 2018: [Energy and performance-aware application mapping for inhomogeneous 3D networks-on-chip](https://doi.org/10.1016/j.sysarc.2018.08.002) — Journal of Systems Architecture
+- 2018: [First-Last: A Cost-Effective Adaptive Routing Solution for TSV-Based Three-Dimensional Networks-on-Chip](https://doi.org/10.1109/tc.2018.2822269) — IEEE Transactions on Computers
+- 2018: [HTF-MPR: A heterogeneous TensorFlow mapper targeting performance using genetic algorithms and gradient boosting regressors](https://doi.org/10.23919/date.2018.8342031) — Design, Automation, and Test in Europe
+- 2018: [Hospital enterprise Architecture Framework (Study of Iranian University Hospital Organization)](https://doi.org/10.1016/j.ijmedinf.2018.03.009) — International Journal of Medical Informatics
+- 2018: [LEAD: An Adaptive 3D-NoC Routing Algorithm with Queuing-theory Based Analytical Verification](https://doi.org/10.1109/tc.2018.2801298) — IEEE Transactions on Computers
+- 2018: [Low-power implementation of Mitchell's approximate logarithmic multiplication for convolutional neural networks](https://doi.org/10.1109/aspdac.2018.8297391) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2018: [Novel CNFET ternary circuit techniques for high‐performance and energy‐efficient design](https://doi.org/10.1049/iet-cds.2018.5036) — IET Circuits Devices & Systems
+- 2018: [Robust Coplanar Full Adder Based on Novel Inverter in Quantum Cellular Automata](https://doi.org/10.1007/s10773-018-3961-6) — International Journal of Theoretical Physics
+- 2018: [System-Level Analysis of 3D ICs with Thermal TSVs](https://doi.org/10.1145/3264736) — ACM Journal on Emerging Technologies in Computing Systems
+- 2017: [A Compositional Approach for Verifying Protocols Running on On-Chip Networks](https://doi.org/10.1109/tc.2017.2786723) — IEEE Transactions on Computers
+- 2017: [A General Fault-Tolerant Minimal Routing for Mesh Architectures](https://doi.org/10.1109/tc.2017.2651828) — IEEE Transactions on Computers
+- 2017: [A novel low power Exclusive-OR via cell level-based design function in quantum cellular automata](https://doi.org/10.1007/s10825-017-0986-7) — Journal of Computational Electronics
+- 2017: [AROMa: Aging-Aware Deadlock-Free Adaptive Routing Algorithm and Online Monitoring in 3D NoCs](https://doi.org/10.1109/tpds.2017.2780173) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [An energy and area efficient 4:2 compressor based on FinFETs](https://doi.org/10.1016/j.vlsi.2017.09.010) — Integration
+- 2017: [An energy and cost efficient majority-based RAM cell in quantum-dot cellular automata](https://doi.org/10.1016/j.rinp.2017.08.067) — Results in Physics
+- 2017: [Design and Evaluation of a Spintronic In-Memory Processing Platform for Nonvolatile Data Encryption](https://doi.org/10.1109/tcad.2017.2774291) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2017: [High-performance ternary operators for scrambling](https://doi.org/10.1016/j.vlsi.2017.03.010) — Integration
+- 2017: [Method for designing ternary adder cells based on CNFETs](https://doi.org/10.1049/iet-cds.2016.0443) — IET Circuits Devices & Systems
+- 2017: [Online monitoring and adaptive routing for aging mitigation in NoCs](https://doi.org/10.23919/date.2017.7926960) — Design, Automation, and Test in Europe
+- 2017: [Plasmonic detection of possible defects in multilayer nanohole array consisting of essential materials in simplified STT-RAM cell](https://doi.org/10.1117/12.2277545) — venue unavailable
+- 2017: [Quantum-dot cellular automata circuits with reduced external fixed inputs](https://doi.org/10.1016/j.micpro.2017.03.009) — Microprocessors and Microsystems
+- 2017: [Reducing bypass‐based network‐on‐chip latency using priority mechanism](https://doi.org/10.1049/iet-cdt.2016.0161) — IET Computers & Digital Techniques
+- 2017: [STABLE: Stress-Aware Boolean Matching to Mitigate BTI-Induced SNM Reduction in SRAM-Based FPGAs](https://doi.org/10.1109/tc.2017.2725952) — IEEE Transactions on Computers
+- 2017: [Ultra-Efficient Fuzzy Min/Max Circuits Based on Carbon Nanotube FETs](https://doi.org/10.1109/tfuzz.2017.2697404) — IEEE Transactions on Fuzzy Systems
+- 2016: [A 3D universal structure based on molecular-QCA and CNT technologies](https://doi.org/10.1016/j.molstruc.2016.04.025) — Journal of Molecular Structure
+- 2016: [A Resilient Routing Algorithm with Formal Reliability Analysis for Partially Connected 3D-NoCs](https://doi.org/10.1109/tc.2016.2532871) — IEEE Transactions on Computers
+- 2016: [A new approach for designing compressors with a new hardware‐friendly mathematical method for multi‐input XOR gates](https://doi.org/10.1049/iet-cds.2016.0041) — IET Circuits Devices & Systems
+- 2016: [ADVOCAT: Automated Deadlock Verification for On-chip Cache Coherence and Interconnects](https://doi.org/10.3850/9783981537079_0149) — Design, Automation, and Test in Europe
+- 2016: [Capacitive and Inductive TSV-to-TSV Resilient Approaches for 3D ICs](https://openalex.org/W2279696333) — venue unavailable
+- 2016: [CoBRA: Low cost compensation of TSV failures in 3D-NoC](https://doi.org/10.1109/dft.2016.7684081) — IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems (DFT)
+- 2016: [Deadlock Verification of Cache Coherence Protocols and Communication Fabrics](https://doi.org/10.1109/tc.2016.2584060) — IEEE Transactions on Computers
+- 2016: [Design of quaternary 4–2 and 5–2 compressors for nanotechnology](https://doi.org/10.1016/j.compeleceng.2016.11.006) — Computers & Electrical Engineering
+- 2016: [Loss-Aware Switch Design and Non-Blocking Detection Algorithm for Intra-Chip Scale Photonic Interconnection Networks](https://openalex.org/W2345715039) — venue unavailable
+- 2016: [Optical Investigation of Radiation Induced Conductivity Changes in STT-RAM Cells](https://doi.org/10.1364/cleo_qels.2016.fm3b.2) — Conference on Lasers and Electro-Optics
+- 2016: [Performance and Energy Aware Inhomogeneous 3D Networks-on-Chip Architecture Generation](https://openalex.org/W2382505656) — venue unavailable
+- 2016: [SENSIBle: A Highly Scalable SENsor DeSIgn for Path-Based Age Monitoring in FPGAs](https://doi.org/10.1109/tc.2016.2622688) — IEEE Transactions on Computers
+- 2016: [Ternary cyclic redundancy check by a new hardware-friendly ternary operator](https://doi.org/10.1016/j.mejo.2016.04.018) — Microelectronics Journal
+- 2016: [Ultra-low-power carbon nanotube FET-based quaternary logic gates](https://doi.org/10.1080/21681724.2016.1138506) — International Journal of Electronics

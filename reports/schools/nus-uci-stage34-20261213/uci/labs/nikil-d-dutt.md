@@ -1,0 +1,236 @@
+# Nikil D. Dutt
+
+230 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AAMLA: An Autonomous Agentic Framework for Memory-Aware LLM-Aided Hardware Generation](https://doi.org/10.1109/vlsid68508.2026.00044) — venue unavailable
+- 2026: [Approximate Storage on Rate-Distortion Optimization in VVC Encoders: Impacts and Benefits](https://doi.org/10.1109/mdat.2026.3725629) — IEEE Design and Test
+- 2026: [BLAST: Blockwise Activation Sparsity for Transformers](https://doi.org/10.1109/les.2026.3662760) — IEEE Embedded Systems Letters
+- 2026: [Can the Environment Speak for Itself? $T^{2}$-GRPO: A Turn-Trajectory Group Relative Policy Optimization for Caregiver Agents](https://arxiv.org/abs/2606.08875) — arXiv (Cornell University)
+- 2026: [Clinician Data Needs for Uncontrolled Comorbidities of Metabolic Syndrome: Insights on Assumption Testing](https://doi.org/10.1145/3806831) — ACM Transactions on Computing for Healthcare
+- 2026: [DPAS: A Prompt, Accurate and Safe I/O Completion Method for SSDs](https://www.usenix.org/system/files/fast26-seo.pdf) — venue unavailable
+- 2026: [DemMA: Dementia Multi-Turn Dialogue Agent with Expert-Guided Reasoning and Action Simulation](https://doi.org/10.18653/v1/2026.findings-acl.605) — venue unavailable
+- 2026: [DementiaBank-Emotion: A Multi-Rater Emotion Annotation Corpus for Alzheimer’s Disease Speech (Version 1.0)](https://doi.org/10.18653/v1/2026.healing-1.28) — venue unavailable
+- 2026: [Do Implicit Personalization and Explicit Styles Conflict? PsPLUG: A Lightweight Plug-in for Balancing Personalization and Style in Customized LLMs](https://arxiv.org/abs/2601.06362) — arXiv (Cornell University)
+- 2026: [Enhancing Performance and User Engagement in Everyday Stress Monitoring: A Context-Aware Active Reinforcement Learning Approach](https://doi.org/10.1145/3837063) — ACM Transactions on Computing for Healthcare
+- 2026: [HYPERDOA: Robust and Efficient DoA Estimation Using Hyperdimensional Computing](https://doi.org/10.1109/icassp55912.2026.11464439) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [MedSpeak: A Knowledge Graph-Aided ASR Error Correction Framework for Spoken Medical QA](https://doi.org/10.1109/icassp55912.2026.11464058) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Orion: Enabling Self-adaptive Memory Management for On-device Online Continual Learning](https://arxiv.org/abs/2605.26473) — arXiv (Cornell University)
+- 2026: [T-SAR: A Full-Stack Co-design for CPU-Only Ternary LLM Inference via In-Place SIMD ALU Reorganization](https://doi.org/10.23919/date69613.2026.11539096) — venue unavailable
+- 2026: [Towards community-scale resilience via repurposable computing continuum infrastructures](https://doi.org/10.3389/fcpxs.2026.1812652) — Frontiers in Complex Systems
+- 2025: [ACCESS-AV: A daptive C ommunication- C omputation Cod e sign for S u s tainable A utonomous V ehicle Localization in Smart Factories?](https://doi.org/10.1145/3771770) — ACM Transactions on Embedded Computing Systems
+- 2025: [An integrated toolbox for creating neuromorphic edge applications](https://doi.org/10.1088/2634-4386/adad0f) — Neuromorphic Computing and Engineering
+- 2025: [CoSense: Context- and Noise-Aware Object Detection in Autonomous Driving With Synthetic Data Generation](https://doi.org/10.1109/les.2025.3634531) — IEEE Embedded Systems Letters
+- 2025: [Detection of Depressive Symptoms in College Students Using Multimodal Passive Sensing Data and Light Gradient Boosting Machine: Longitudinal Pilot Study](https://doi.org/10.2196/67964) — JMIR Formative Research
+- 2025: [Employing Approximate Storage for Rate-Distortion Optimization in VVC Encoders](https://doi.org/10.1109/sbcci66862.2025.11218653) — venue unavailable
+- 2025: [Exploiting Approximate SRAM for Energy-Efficient Integer Motion Estimation on VVC Encoders](https://doi.org/10.1109/iscas56072.2025.11043308) — IEEE International Symposium on Circuits and Systems proceedings
+- 2025: [Exploiting Approximation for Run-time Resource Management of Embedded HMPs](https://doi.org/10.1145/3723357) — ACM Transactions on Embedded Computing Systems
+- 2025: [Feasibility, Acceptability, and Preliminary Outcomes of a Mobile Adaptation of a Relational Savoring Intervention to Prevent Loneliness in College Students: Mixed Methods Pilot Study](https://doi.org/10.2196/70528) — JMIR Formative Research
+- 2025: [GOLD: Green Optimization of Language Models Serving on Devices](https://doi.org/10.1109/icce63647.2025.10930004) — International Conference on Consumer Electronics
+- 2025: [Invited Paper: Mindful AI for Pervasive Health and Wellbeing (PHW)](https://doi.org/10.1109/iccad66269.2025.11240961) — venue unavailable
+- 2025: [OASIS: Optimized Adaptive System for Intelligent SLAM](https://doi.org/10.1145/3761808) — ACM Transactions on Embedded Computing Systems
+- 2025: [PRCSL: A privacy-preserving continual split learning framework for decentralized medical diagnosis](https://doi.org/10.1016/j.mlwa.2025.100828) — Machine Learning with Applications
+- 2025: [Reducing interdataset covariate shift in sleep EEG of traumatic brain injured humans and mice using Transfer Euclidean Alignment](https://doi.org/10.1016/j.bspc.2025.107948) — Biomedical Signal Processing and Control
+- 2025: [Runtime Adaptivity for Efficient Neural Network Inference on Autonomous Systems](https://doi.org/10.1145/3762640) — ACM Transactions on Embedded Computing Systems
+- 2025: [SCHED: Safe CPU Scheduling Framework with Reinforcement Learning and Decision Trees for Autonomous Vehicles](https://doi.org/10.1109/vtc2025-spring65109.2025.11174897) — IEEE Vehicular Technology Conference
+- 2025: [SPEED: Scalable and Predictable EnhancEments for Data Handling in Autonomous Systems](https://doi.org/10.1109/isqed65160.2025.11014394) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [AB002. Perspectives of Japanese elders and their healthcare providers on use of wearable technology to monitor their health at home: a qualitative exploration](https://doi.org/10.21037/jphe-2023-apru-ab002) — Journal of Public Health and Emergency
+- 2024: [Back to the Future: Reversible Runtime Neural Network Pruning for Safe Autonomous Systems](https://doi.org/10.23919/date58400.2024.10546571) — venue unavailable
+- 2024: [BoostIID: Fault-agnostic Online Detection of WCET Changes in Autonomous Driving](http://dx.doi.org/10.1109/asp-dac58780.2024.10473866) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2024: [Context-Aware Stress Monitoring Using Wearable and Mobile Technologies in Everyday Settings](https://doi.org/10.2139/ssrn.4683936) — SSRN Electronic Journal
+- 2024: [EA^2: Energy Efficient Adaptive Active Learning for Smart Wearables](https://doi.org/10.1145/3665314.3670840) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2024: [Establishing the Foundations of Emotional Intelligence in Care Companion Robots to Mitigate Agitation Among High-Risk Patients With Dementia: Protocol for an Empathetic Patient-Robot Interaction Study](https://doi.org/10.2196/55761) — JMIR Research Protocols
+- 2024: [FDPFS: Leveraging File System Abstraction for FDP SSD Data Placement](https://doi.org/10.1109/les.2024.3443205) — IEEE Embedded Systems Letters
+- 2024: [ISCA: Intelligent Sense-Compute Adaptive Co-Optimization of Multimodal Machine Learning Kernels for Resilient mHealth Services on Wearables](https://doi.org/10.1109/mdat.2024.3469828) — IEEE Design and Test
+- 2024: [Improving Virtualized I/O Performance by Expanding the Polled I/O Path of Linux](https://doi.org/10.1145/3655038.3665944) — ACM Workshop on Hot Topics in Storage and File Systems (HotStorage)
+- 2024: [Integrating wearable sensor data and self-reported diaries for personalized affect forecasting](https://doi.org/10.1016/j.smhl.2024.100464) — Smart Health
+- 2024: [KDTree-SOM: Self-organizing Map based Anomaly Detection for Lightweight Autonomous Embedded Systems](https://doi.org/10.1145/3649476.3658708) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [MUSIC-Lite: Efficient MUSIC Using Approximate Computing: An OFDM Radar Case Study](https://doi.org/10.1109/les.2024.3440208) — IEEE Embedded Systems Letters
+- 2024: [MemScape: Sculpting Tiered Memory Management for Autonomous Vehicles](https://doi.org/10.1145/3701621) — ACM Transactions on Embedded Computing Systems
+- 2024: [Multimodal Pain Recognition in Postoperative Patients: Machine Learning Approach](https://doi.org/10.2196/67969) — JMIR Formative Research
+- 2024: [Objective monitoring of loneliness levels using smart devices: A multi-device approach for mental health applications](https://doi.org/10.1371/journal.pone.0298949) — PLoS ONE
+- 2024: [PERFECT: Personalized Exercise Recommendation Framework and architECTure](https://doi.org/10.1145/3696425) — ACM Transactions on Computing for Healthcare
+- 2024: [Perspectives of Japanese elders and their healthcare providers on use of wearable technology to monitor their health at home: A qualitative exploration](https://doi.org/10.1016/j.ijnurstu.2024.104691) — International Journal of Nursing Studies
+- 2024: [Physiological and emotional assessment of college students using wearable and mobile devices during the 2020 COVID-19 lockdown: An intensive, longitudinal dataset](https://doi.org/10.1016/j.dib.2024.110228) — Data in Brief
+- 2024: [SEAL: Sensing Efficient Active Learning on Wearables through Context-awareness](https://doi.org/10.23919/date58400.2024.10546533) — venue unavailable
+- 2024: [Work-in-Progress: Context and Noise Aware Resilience for Autonomous Driving Applications](https://doi.org/10.1109/codes-isss60120.2024.00010) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2024: [ZoneTrace: Zone Monitoring Tool for F2FS on ZNS SSDs](https://doi.org/10.1145/3656172) — ACM Transactions on Design Automation of Electronic Systems
+- 2023: [A Deep Learning–based PPG Quality Assessment Approach for Heart Rate and Heart Rate Variability](https://doi.org/10.1145/3616019) — ACM Transactions on Computing for Healthcare
+- 2023: [Active Reinforcement Learning for Personalized Stress Monitoring in Everyday Settings](https://doi.org/10.1145/3580252.3586979) — ACM/IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)
+- 2023: [DynaFuse: Dynamic Fusion for Resource Efficient Multimodal Machine Learning Inference](https://doi.org/10.1109/les.2023.3298738) — IEEE Embedded Systems Letters
+- 2023: [Edge-Centric Optimization of Multi-modal ML-Driven eHealth Applications](https://doi.org/10.1007/978-3-031-40677-5_5) — Springer eBooks
+- 2023: [Error Resilience Evaluation of Approximate Storage in the Motion Compensation of VVC Decoders](https://doi.org/10.1109/lascas56464.2023.10108314) — IEEE Latin America Symposium on Circuits and Systems (LASCAS)
+- 2023: [Impact of COVID-19 Pandemic on Sleep Including HRV and Physical Activity as Mediators: A Causal ML Approach](http://dx.doi.org/10.1109/bsn58485.2023.10331423) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2023: [Information Processing Factory 2.0 - Self-awareness for Autonomous Collaborative Systems](https://doi.org/10.23919/date56975.2023.10137006) — Design, Automation, and Test in Europe
+- 2023: [Is Garbage Collection Overhead Gone? Case study of F2FS on ZNS SSDs](https://doi.org/10.1145/3599691.3603409) — ACM Workshop on Hot Topics in Storage and File Systems (HotStorage)
+- 2023: [LOCoCAT: Low-Overhead Classification of CAN Bus Attack Types](https://doi.org/10.1109/les.2023.3299217) — IEEE Embedded Systems Letters
+- 2023: [Lightning Talk: The New Era of Computational Cognitive Intelligence](http://dx.doi.org/10.1109/dac56929.2023.10247865) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Locate: Low-Power Viterbi Decoder Exploration using Approximate Adders](https://doi.org/10.1145/3583781.3590314) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2023: [Loneliness Forecasting Using Multi-modal Wearable and Mobile Sensing in Everyday Settings](https://doi.org/10.1109/bsn58485.2023.10331561) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2023: [Longitudinal changes in objective sleep parameters during pregnancy](https://doi.org/10.1177/17455057231190952) — Women s Health
+- 2023: [NeuSB: A Scalable Interconnect Architecture for Spiking Neuromorphic Hardware](https://doi.org/10.1109/tetc.2023.3238708) — IEEE Transactions on Emerging Topics in Computing
+- 2023: [Reducing Intraspecies and Interspecies Covariate Shift in Traumatic Brain Injury EEG of Humans and Mice Using Transfer Euclidean Alignment](http://arxiv.org/abs/2310.02398) — arXiv (Cornell University)
+- 2023: [Robust Detection of Social Isolation in Older Adults by Combining Biometrics with Social Interaction Data](https://doi.org/10.1109/smartcomp58114.2023.00057) — IEEE International Conference on Smart Computing
+- 2023: [SAFER: Safety Assurances for Emergent Behavior](http://dx.doi.org/10.1109/mdat.2023.3324887) — IEEE Design and Test
+- 2023: [Self-awareness in Cyber-Physical Systems: Recent Developments and Open Challenges](https://doi.org/10.23919/date56975.2023.10137197) — Design, Automation, and Test in Europe
+- 2023: [Workload Characterization for Memory Management in Emerging Embedded Platforms](https://doi.org/10.1007/978-3-031-26500-6_6) — IFIP advances in information and communication technology
+- 2023: [ZotCare: a flexible, personalizable, and affordable mhealth service provider](https://doi.org/10.3389/fdgth.2023.1253087) — Frontiers in Digital Health
+- 2022: [A Micro-Level Analysis of Physiological Responses to COVID-19: Continuous Monitoring of Pregnant Women in California](https://doi.org/10.3389/fpubh.2022.808763) — Frontiers in Public Health
+- 2022: [AMSER: Adaptive Multimodal Sensing for Energy Efficient and Resilient eHealth Systems](https://doi.org/10.23919/date54114.2022.9774590) — Design, Automation, and Test in Europe
+- 2022: [CARLsim 6: An Open Source Library for Large-Scale, Biologically Detailed Spiking Neural Network Simulation](https://doi.org/10.1109/ijcnn55064.2022.9892644) — 2022 International Joint Conference on Neural Networks (IJCNN)
+- 2022: [COVID Symptoms, Symptom Clusters, and Predictors for Becoming a Long-Hauler Looking for Clarity in the Haze of the Pandemic](https://doi.org/10.1177/10547738221125632) — Clinical Nursing Research
+- 2022: [Composing Graphical Models with Generative Adversarial Networks for EEG Signal Modeling](https://doi.org/10.1109/icassp43922.2022.9747783) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Demand Layering for Real-Time DNN Inference with Minimized Memory Usage](https://doi.org/10.1109/rtss55097.2022.00033) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2022: [Digital Health–Enabled Community-Centered Care: Scalable Model to Empower Future Community Health Workers Using Human-in-the-Loop Artificial Intelligence](https://doi.org/10.2196/29535) — JMIR Formative Research
+- 2022: [EASYR: E nergy-Efficient A daptive Sy stem R econfiguration for Dynamic Deadlines in Autonomous Driving on Multicore Processors](https://doi.org/10.1145/3570503) — ACM Transactions on Embedded Computing Systems
+- 2022: [ECG Biosignal Deidentification Using Conditional Generative Adversarial Networks](https://doi.org/10.1109/embc48229.2022.9872015) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Efficient Personalized Learning for Wearable Health Applications using HyperDimensional Computing](http://arxiv.org/abs/2208.01095) — arXiv (Cornell University)
+- 2022: [Flexible and Personalized Learning for Wearable Health Applications using HyperDimensional Computing](https://doi.org/10.1145/3526241.3530373) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [Hybrid Learning for Orchestrating Deep Learning Inference in Multi-user Edge-cloud Networks](https://doi.org/10.1109/isqed54688.2022.9806291) — International Symposium on Quality Electronic Design (ISQED)
+- 2022: [Hyperdimensional Hybrid Learning on End-Edge-Cloud Networks](https://doi.org/10.1109/iccd56317.2022.00100) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [Label Alignment Improves EEG-based Machine Learning-based Classification of Traumatic Brain Injury](https://doi.org/10.1109/embc48229.2022.9871268) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Novel Blood Pressure Waveform Reconstruction from Photoplethysmography using Cycle Generative Adversarial Networks](https://doi.org/10.1109/embc48229.2022.9871962) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Objective Prediction of Next-Day’s Affect Using Multimodal Physiological and Behavioral Data: Algorithm Development and Validation Study](https://doi.org/10.2196/39425) — JMIR Formative Research
+- 2022: [Online Learning for Orchestration of Inference in Multi-user End-edge-cloud Networks](https://doi.org/10.1145/3520129) — ACM Transactions on Embedded Computing Systems
+- 2022: [Personal mental health navigator: Harnessing the power of data, personal models, and health cybernetics to promote psychological well-being](https://doi.org/10.3389/fdgth.2022.933587) — Frontiers in Digital Health
+- 2022: [Pregnant in a Pandemic: Connecting Perceptions of Uplifts and Hassles to Mental Health](https://doi.org/10.1177/13591053221120115) — Journal of Health Psychology
+- 2022: [ProSwap: Period-aware Proactive Swapping to Maximize Embedded Application Performance](https://doi.org/10.1109/nas55553.2022.9925330) — IEEE International Conference on Networking, Architecture and Storage (NAS)
+- 2022: [SIC-EDGE: Semantic Iterative ECG Compression for Edge-Assisted Wearable Systems](https://doi.org/10.1109/wowmom54355.2022.00036) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2022: [Sleep Patterns and Affect Dynamics Among College Students During the COVID-19 Pandemic: Intensive Longitudinal Study](https://doi.org/10.2196/33964) — JMIR Formative Research
+- 2021: [A Novel Art of Electrocardiogram Assessment in Zebrafish for Cardiovascular Disease Studies and Drug Screening](https://doi.org/10.1101/2021.07.02.450921) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [A Technology-Based Pregnancy Health and Wellness Intervention (Two Happy Hearts): Case Study](https://doi.org/10.2196/30991) — JMIR Formative Research
+- 2021: [A novel wireless ECG system for prolonged monitoring of multiple zebrafish for heart disease and drug screening studies](https://doi.org/10.1016/j.bios.2021.113808) — Biosensors and Bioelectronics
+- 2021: [An Interpretable Machine Learning Model Enhanced Integrated CPU-GPU DVFS Governor](https://doi.org/10.1145/3470974) — ACM Transactions on Embedded Computing Systems
+- 2021: [Assessing the Mental Health of Emerging Adults Through a Mental Health App: Protocol for a Prospective Pilot Study](https://doi.org/10.2196/25775) — JMIR Research Protocols
+- 2021: [Chauffeur: Benchmark Suite for Design and End-to-End Analysis of Self-Driving Vehicles on Embedded Systems](https://doi.org/10.1145/3477005) — ACM Transactions on Embedded Computing Systems
+- 2021: [Data Collection and Labeling of Real-Time IoT-Enabled Bio-Signals in Everyday Settings for Mental Health Improvement](https://doi.org/10.1145/3462203.3475918) — venue unavailable
+- 2021: [Detection of COVID-19 Using Heart Rate and Blood Pressure: Lessons Learned from Patients with ARDS](https://doi.org/10.1109/embc46164.2021.9629794) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Dynamic Reliability Management in Neuromorphic Computing](https://doi.org/10.1145/3462330) — ACM Journal on Emerging Technologies in Computing Systems
+- 2021: [Endurance-Aware Mapping of Spiking Neural Networks to Neuromorphic Hardware](https://doi.org/10.1109/tpds.2021.3065591) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [Energy-Efficient Adaptive System Reconfiguration for Dynamic Deadlines in Autonomous Driving](https://doi.org/10.1109/isorc52013.2021.00023) — IEEE International Symposium on Real-Time Distributed Computing (ISORC)
+- 2021: [Exercise and Stress in At-Risk Women during Pregnancy and Postpartum](https://doi.org/10.1097/nmc.0000000000000722) — MCN The American Journal of Maternal/Child Nursing
+- 2021: [Exploring Energy Efficient Architectures for RLWE Lattice-Based Cryptography](https://doi.org/10.1007/s11265-020-01627-x) — Journal of Signal Processing Systems
+- 2021: [Exploring computation offloading in IoT systems](https://doi.org/10.1016/j.is.2021.101860) — Information Systems
+- 2021: [Intelligent Management of Mobile Systems Through Computational Self-Awareness](https://doi.org/10.4018/978-1-7998-7156-9.ch004) — Advances in systems analysis, software engineering, and high performance computing book series
+- 2021: [Investigation of Machine Learning and Deep Learning Approaches for Detection of Mild Traumatic Brain Injury from Human Sleep Electroencephalogram](https://doi.org/10.1109/embc46164.2021.9630423) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Long-Term IoT-Based Maternal Monitoring: System Design and Evaluation](https://doi.org/10.3390/s21072281) — Sensors
+- 2021: [MARS: Middleware for Adaptive Reflective Computer Systems](http://arxiv.org/abs/2107.11417) — arXiv (Cornell University)
+- 2021: [NeuroXplorer 1.0: An Extensible Framework for Architectural Exploration with Spiking Neural Networks](https://doi.org/10.1145/3477145.3477156) — International Conference on Neuromorphic Systems (ICONS)
+- 2021: [Pain Assessment Tool With Electrodermal Activity for Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25258) — JMIR mhealth and uhealth
+- 2021: [Pain Recognition With Electrocardiographic Features in Postoperative Patients: Method Validation Study](https://doi.org/10.2196/25079) — Journal of Medical Internet Research
+- 2021: [Personalized Stress Monitoring using Wearable Sensors in Everyday Settings](https://doi.org/10.1109/embc46164.2021.9630224) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [SEAMS](https://doi.org/10.1145/3466875) — ACM Transactions on Embedded Computing Systems
+- 2021: [Sleep Patterns and Affect Dynamics Among College Students during COVID-19 Pandemic (Preprint)](https://doi.org/10.2196/preprints.33964) — venue unavailable
+- 2021: [The Causality Inference of Public Interest in Restaurants and Bars on Daily COVID-19 Cases in the United States: Google Trends Analysis](https://doi.org/10.2196/22880) — JMIR Public Health and Surveillance
+- 2021: [Towards Smart and Efficient Health Monitoring Using Edge-enabled Situational-awareness](https://doi.org/10.1109/aicas51828.2021.9458477) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2021: [Using Multimodal Assessments to Capture Personalized Contexts of College Student Well-being in 2020: Case Study](https://doi.org/10.2196/26186) — JMIR Formative Research
+- 2021: [pyEDA: An Open-Source Python Toolkit for Pre-processing and Feature Extraction of Electrodermal Activity](https://doi.org/10.1016/j.procs.2021.03.021) — Procedia Computer Science
+- 2020: [An Efficient and Robust Deep Learning Method with 1-D Octave Convolution to Extract Fetal Electrocardiogram](https://doi.org/10.3390/s20133757) — Sensors
+- 2020: [CAST: Content-Aware STT-MRAM Cache Write Management for Different Levels of Approximation](https://doi.org/10.1109/tcad.2020.2986320) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Classification of Electroencephalogram in a Mouse Model of Traumatic Brain Injury Using Machine Learning Approaches](https://doi.org/10.1109/embc44109.2020.9175915) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Context-Aware Sensing via Dynamic Programming for Edge-Assisted Wearable Systems](https://doi.org/10.1145/3351286) — ACM Transactions on Computing for Healthcare
+- 2020: [Continuous Non-Invasive Blood Pressure Monitoring: A Methodological Review on Measurement Techniques](https://doi.org/10.1109/access.2020.3040257) — IEEE Access
+- 2020: [CryptoPIM: In-memory Acceleration for Lattice-based Cryptographic Hardware](https://doi.org/10.1109/dac18072.2020.9218730) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [Data Reuse for Accelerated Approximate Warps](https://doi.org/10.1109/tcad.2020.2986128) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [Dependable Embedded Systems](https://doi.org/10.1007/978-3-030-52017-5) — Embedded systems
+- 2020: [Dynamic iFogSim: A Framework for Full-Stack Simulation of Dynamic Resource Management in IoT Systems](https://doi.org/10.1109/coins49042.2020.9191663) — venue unavailable
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things](https://doi.org/10.1145/3407091) — ACM Transactions on Internet of Things
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things: A Case Study on PPG-Based Early Warning Score](https://www.utupub.fi/handle/10024/172665) — UTUPub (University of Turku)
+- 2020: [Embodied Self-Aware Computing Systems](https://doi.org/10.1109/jproc.2020.2977054) — Proceedings of the IEEE
+- 2020: [Emergent Control of MPSoC Operation by a Hierarchical Supervisor / Reinforcement Learning Approach](https://doi.org/10.23919/date48585.2020.9116574) — Design, Automation, and Test in Europe
+- 2020: [Enabling Resource-Aware Mapping of Spiking Neural Networks via Spatial Decomposition](https://doi.org/10.1109/les.2020.3025873) — IEEE Embedded Systems Letters
+- 2020: [Exploiting Heterogeneous Mobile Architectures Through a Unified Runtime Framework](https://doi.org/10.1007/978-3-030-53273-4_15) — IFIP advances in information and communication technology
+- 2020: [Exploiting Memory Resilience for Emerging Technologies: An Energy-Aware Resilience Exemplar for STT-RAM Memories](https://doi.org/10.1007/978-3-030-52017-5_21) — Embedded systems
+- 2020: [Exploring Energy Efficient Quantum-resistant Signal Processing Using Array Processors](https://doi.org/10.1109/icassp40776.2020.9053653) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [GSR Analysis for Stress: Development and Validation of an Open Source Tool for Noisy Naturalistic GSR Data](http://arxiv.org/abs/2005.01834) — arXiv (Cornell University)
+- 2020: [HCI and mHealth Wearable Tech: A Multidisciplinary Research Challenge](https://doi.org/10.1145/3334480.3375223) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Investigation of Machine Learning Approaches for Traumatic Brain Injury Classification via EEG Assessment in Mice](https://doi.org/10.3390/s20072027) — Sensors
+- 2020: [Objective stress monitoring based on wearable sensors in everyday settings](https://doi.org/10.1080/03091902.2020.1759707) — Journal of Medical Engineering & Technology
+- 2020: [Predicting Failures in Embedded Systems Using Long Short-Term Inference](https://doi.org/10.1109/les.2020.3007361) — IEEE Embedded Systems Letters
+- 2020: [Prospective Study Evaluating a Pain Assessment Tool in a Postoperative Environment: Protocol for Algorithm Testing and Enhancement](https://doi.org/10.2196/17783) — JMIR Research Protocols
+- 2020: [PyCARL: A PyNN Interface for Hardware-Software Co-Simulation of Spiking Neural Network](https://doi.org/10.1109/ijcnn48605.2020.9207142) — venue unavailable
+- 2020: [R-TOD: Real-Time Object Detector with Minimized End-to-End Delay for Autonomous Driving](https://doi.org/10.1109/rtss49844.2020.00027) — Proceedings/Proceedings - Real-Time Systems Symposium
+- 2020: [Reflecting on Self-Aware Systems-on-Chip](https://doi.org/10.1007/978-3-030-47487-4_6) — Springer eBooks
+- 2020: [Robust ECG R-peak detection using LSTM](https://doi.org/10.1145/3341105.3373945) — ACM Symposium on Applied Computing
+- 2020: [Self-aware Cyber-Physical Systems](https://doi.org/10.1145/3375716) — ACM Transactions on Cyber-Physical Systems
+- 2020: [Self-aware Memory Management for Emerging Energy-efficient Architectures](https://doi.org/10.1109/igsc51522.2020.9291086) — venue unavailable
+- 2020: [Sleep Tracking of a Commercially Available Smart Ring and Smartwatch Against Medical-Grade Actigraphy in Everyday Settings: Instrument Validation Study](https://doi.org/10.2196/20465) — JMIR mhealth and uhealth
+- 2020: [Synthesis of Flexible Accelerators for Early Adoption of Ring-LWE Post-quantum Cryptography](https://doi.org/10.1145/3378164) — ACM Transactions on Embedded Computing Systems
+- 2020: [The Self-Aware Information Processing Factory Paradigm for Mixed-Critical Multiprocessing](https://doi.org/10.1109/tetc.2020.3011663) — IEEE Transactions on Emerging Topics in Computing
+- 2019: [A Framework to Explore Workload-Specific Performance and Lifetime Trade-offs in Neuromorphic Computing](https://doi.org/10.1109/lca.2019.2951507) — IEEE Computer Architecture Letters
+- 2019: [A Real-time PPG Quality Assessment Approach for Healthcare Internet-of-Things](https://doi.org/10.1016/j.procs.2019.04.074) — Procedia Computer Science
+- 2019: [ARGA](https://doi.org/10.1145/3316781.3317776) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [Adaptive-reflective middleware for power and energy management in many-core heterogeneous systems](https://doi.org/10.1049/pbpc022e_ch7) — Institution of Engineering and Technology eBooks
+- 2019: [An Edge-Assisted and Smart System for Real-Time Pain Monitoring](https://doi.org/10.1109/chase48038.2019.00023) — IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)
+- 2019: [DNN-Assisted Sensor for Energy-Efficient ECG Monitoring](https://doi.org/10.1109/globecom38437.2019.9014002) — Globecom
+- 2019: [Dynamic Computation Migration at the Edge](https://doi.org/10.1145/3299874.3319336) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2019: [Effect of Soft Errors in Iterative Learning Control and Compensation using Cross-layer Approach](https://doi.org/10.15837/ijccc.2019.3.3513) — International Journal of Computers Communications & Control
+- 2019: [Energy-efficient and Reliable Wearable Internet-of-Things through Fog-Assisted Dynamic Goal Management](https://doi.org/10.1016/j.procs.2019.04.067) — Procedia Computer Science
+- 2019: [Flexible NTT Accelerators for RLWE Lattice-Based Cryptography](https://doi.org/10.1109/iccd46524.2019.00052) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2019: [Goal-Driven Autonomy for Efficient On-chip Resource Management: Transforming Objectives to Goals](https://doi.org/10.23919/date.2019.8715134) — Design, Automation, and Test in Europe
+- 2019: [HESSLE-FREE](https://doi.org/10.1145/3358203) — ACM Transactions on Embedded Computing Systems
+- 2019: [Hierarchical adaptive Multi-objective resource management for many-core systems](https://doi.org/10.1016/j.sysarc.2019.01.006) — Journal of Systems Architecture
+- 2019: [Mapping Spiking Neural Networks to Neuromorphic Hardware](https://doi.org/10.1109/tvlsi.2019.2951493) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2019: [Neural correlates of sparse coding and dimensionality reduction](https://doi.org/10.1371/journal.pcbi.1006908) — PLoS Computational Biology
+- 2019: [On-Chip Dynamic Resource Management](https://doi.org/10.1561/1000000055) — Foundations and Trends® in Electronic Design Automation
+- 2019: [Personalized Maternal Sleep Quality Assessment: An Objective IoT-based Longitudinal Study](https://doi.org/10.1109/access.2019.2927781) — IEEE Access
+- 2019: [Post-Quantum Lattice-Based Cryptography Implementations](https://doi.org/10.1145/3292548) — ACM Computing Surveys
+- 2019: [SOSA](https://doi.org/10.1145/3352460.3358312) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2019: [SURF: Self-aware Unified Runtime Framework for Parallel Programs on Heterogeneous Mobile Architectures](https://doi.org/10.1109/vlsi-soc.2019.8920374) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2019: [Self-Adaptive Memory Approximation: A Formal Control Theory Approach](https://doi.org/10.1109/les.2019.2941018) — IEEE Embedded Systems Letters
+- 2019: [Small Memory Footprint Neural Network Accelerators](https://doi.org/10.1109/isqed.2019.8697641) — International Symposium on Quality Electronic Design (ISQED)
+- 2019: [The Case for Exploiting Underutilized Resources in Heterogeneous Mobile Architectures](https://doi.org/10.23919/date.2019.8714970) — Design, Automation, and Test in Europe
+- 2019: [The information processing factory](https://doi.org/10.1145/3349567.3357391) — venue unavailable
+- 2019: [The power impact of hardware and software actuators on self-adaptable many-core systems](https://doi.org/10.1016/j.sysarc.2019.05.006) — Journal of Systems Architecture
+- 2018: [A Recurrent Neural Network Based Model of Predictive Smooth Pursuit Eye Movement in Primates](https://doi.org/10.1109/ijcnn.2018.8489652) — venue unavailable
+- 2018: [Approximation-Aware Coordinated Power/Performance Management for Heterogeneous Multi-cores](https://doi.org/10.1109/dac.2018.8465797) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [CARLsim 4: An Open Source Library for Large Scale, Biologically Detailed Spiking Neural Network Simulation using Heterogeneous Clusters](https://doi.org/10.1109/ijcnn.2018.8489326) — venue unavailable
+- 2018: [Design Methodology for Responsive and Rrobust MIMO Control of Heterogeneous Multicores](https://doi.org/10.1109/tmscs.2018.2808524) — IEEE Transactions on Multi-Scale Computing Systems
+- 2018: [Design methodologies for enabling self-awareness in autonomous systems](https://doi.org/10.23919/date.2018.8342259) — Design, Automation, and Test in Europe
+- 2018: [Edge-Assisted Sensor Control in Healthcare IoT](https://doi.org/10.1109/glocom.2018.8647457) — Globecom
+- 2018: [Exploring Heterogeneous Task-Level Parallelism in a BMA Video Coding Application using System-Level Simulation](https://doi.org/10.1109/sbesc.2018.00020) — venue unavailable
+- 2018: [Exploring Hybrid Memory Caches in Chip Multiprocessors](https://doi.org/10.1109/recosoc.2018.8449386) — International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)
+- 2018: [Gain scheduled control for nonlinear power management in CMPs](https://doi.org/10.23919/date.2018.8342141) — Design, Automation, and Test in Europe
+- 2018: [Goal Formulation: Abstracting Dynamic Objectives for Efficient On-chip Resource Allocation](https://doi.org/10.1109/norchip.2018.8573451) — IEEE Nordic Circuits and Systems Conference (NorCAS)
+- 2018: [Hierarchical dynamic goal management for IoT systems](https://doi.org/10.1109/isqed.2018.8357315) — International Symposium on Quality Electronic Design (ISQED)
+- 2018: [MEMCOP: memory-aware co-operative power management governor for mobile games](https://doi.org/10.1007/s10617-018-9201-8) — Design Automation for Embedded Systems
+- 2018: [Neural and Synaptic Array Transceiver: A Brain-Inspired Computing Framework for Embedded Learning](https://doi.org/10.3389/fnins.2018.00583) — Frontiers in Neuroscience
+- 2018: [On the feasibility of SISO control-theoretic DVFS for power capping in CMPs](https://doi.org/10.1016/j.micpro.2018.09.012) — Microprocessors and Microsystems
+- 2018: [Optimal Application Mapping and Scheduling for Network-on-Chips with Computation in STT-RAM Based Router](https://doi.org/10.1109/tc.2018.2864749) — IEEE Transactions on Computers
+- 2018: [Platform-Centric Self-Awareness as a Key Enabler for Controlling Changes in CPS](https://doi.org/10.1109/jproc.2018.2858023) — Proceedings of the IEEE
+- 2018: [SPECTR](https://doi.org/10.1145/3173162.3173199) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2018: [ShaVe-ICE](https://doi.org/10.1145/3157667) — ACM Transactions on Embedded Computing Systems
+- 2018: [Thermal-Aware Task Mapping on Dynamically Reconfigurable Network-on-Chip Based Multiprocessor System-on-Chip](https://doi.org/10.1109/tc.2018.2844365) — IEEE Transactions on Computers
+- 2018: [Trends in On-chip Dynamic Resource Management](https://doi.org/10.1109/dsd.2018.00025) — Euromicro Conference on Digital System Design (DSD)
+- 2018: [Unsupervised heart-rate estimation in wearables with Liquid states and a probabilistic readout](https://doi.org/10.1016/j.neunet.2017.12.015) — Neural Networks
+- 2017: [Accuracy-Aware Power Management for Many-Core Systems Running Error-Resilient Applications](https://doi.org/10.1109/tvlsi.2017.2694388) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2017: [Architecture and Cross-Layer Design Space Exploration](https://doi.org/10.1007/978-94-017-7267-9_9) — Springer eBooks
+- 2017: [Dependability evaluation of SISO control-theoretic power managers for processor architectures](https://doi.org/10.1109/norchip.2017.8124983) — IEEE Nordic Circuits and Systems Conference (NorCAS)
+- 2017: [Empowering autonomy through self-awareness in MPSoCs](https://doi.org/10.1109/newcas.2017.8010108) — IEEE International New Circuits and Systems Conference (NEWCAS)
+- 2017: [HDGM: Hierarchical Dynamic Goal Management for Many-Core Resource Allocation](https://doi.org/10.1109/les.2017.2751522) — IEEE Embedded Systems Letters
+- 2017: [HiCH](https://doi.org/10.1145/3126501) — ACM Transactions on Embedded Computing Systems
+- 2017: [Microarchitecture-Level SoC Design](https://doi.org/10.1007/978-94-017-7267-9_28) — Springer eBooks
+- 2017: [QuARK: Quality-configurable approximate STT-MRAM cache by fine-grained tuning of reliability-energy knobs](https://doi.org/10.1109/islped.2017.8009198) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2017: [SAM: Software-Assisted Memory Hierarchy for Scalable Manycore Embedded Systems](https://doi.org/10.1109/les.2017.2748098) — IEEE Embedded Systems Letters
+- 2017: [Self-Awareness in Systems on Chip— A Survey](https://doi.org/10.1109/mdat.2017.2757143) — IEEE Design and Test
+- 2017: [Self-awareness in remote health monitoring systems using wearable electronics](https://doi.org/10.23919/date.2017.7927146) — Design, Automation, and Test in Europe
+- 2017: [Special session: quality-configurable memory hierarchy through approximation](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8094837) — venue unavailable
+- 2017: [Special session: trends, challenges and needs for lattice-based cryptography implementations](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8101303) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2017: [Synergistic CPU-GPU Frequency Capping for Energy-Efficient Mobile Games](https://doi.org/10.1145/3145337) — ACM Transactions on Embedded Computing Systems
+- 2017: [Trends, challenges and needs for lattice-based cryptography implementations](https://doi.org/10.1145/3125502.3125559) — venue unavailable
+- 2017: [Work-in-progress: exploring fast and slow memories in HMP core types](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8101301) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2016: [3D Visual Response Properties of MSTd Emerge from an Efficient, Sparse Population Code](https://doi.org/10.1523/jneurosci.0396-16.2016) — Journal of Neuroscience
+- 2016: [Approximation knob](https://doi.org/10.1145/2966986.2967002) — venue unavailable
+- 2016: [Automatic management of Software Programmable Memories in Many‐core Architectures](https://doi.org/10.1049/iet-cdt.2016.0024) — IET Computers & Digital Techniques
+- 2016: [Co-Cap](https://doi.org/10.1145/2851613.2851671) — ACM Symposium on Applied Computing
+- 2016: [Cross-layer virtual/physical sensing and actuation for resilient heterogeneous many-core SoCs](https://doi.org/10.1109/aspdac.2016.7428044) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2016: [Exploiting Heterogeneity for Aging-Aware Load Balancing in Mobile Platforms](https://doi.org/10.1109/tmscs.2016.2627541) — IEEE Transactions on Multi-Scale Computing Systems
+- 2016: [HAMEX](https://doi.org/10.1145/2990299.2990316) — venue unavailable
+- 2016: [HiCAP](https://doi.org/10.1145/2934583.2934588) — International Symposium on Low Power Electronics and Design (ISLPED)
+- 2016: [Modeling and Analysis of Fault-tolerant Distributed Memories for Networks-on-Chip](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.712.2362) — venue unavailable
+- 2016: [On Detecting and Using Memory Phases in Multimedia Systems](https://doi.org/10.1145/2993452.2993566) — venue unavailable
+- 2016: [Robust Face Recognition Against Soft-errors Using a Cross-layer Approach](https://doi.org/10.15837/ijccc.2016.5.2020) — International Journal of Computers Communications & Control
+- 2016: [SPMPool](https://doi.org/10.1145/2968447) — ACM Transactions on Embedded Computing Systems
+- 2016: [Self-Awareness in Cyber-Physical Systems](https://doi.org/10.1109/vlsid.2016.129) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2016: [Toward Smart Embedded Systems](https://doi.org/10.1145/2872936) — ACM Transactions on Embedded Computing Systems

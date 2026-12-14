@@ -1,0 +1,95 @@
+# David HSU
+
+89 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [10 Open Challenges Steering the Future of Vision-Language-Action Models](https://doi.org/10.1609/aaai.v40i46.41333) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [CLASP: General-purpose clothes manipulation with semantic keypoints](https://doi.org/10.1177/02783649261478649) — The International Journal of Robotics Research
+- 2026: [CRAFT: Exploring Wearable Creative AI on Smart Glasses for Fiction Writing in Real-World Contexts](https://doi.org/10.1145/3831952) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2026: [From Obstacles to Etiquette: Robot Social Navigation With VLM-Informed Path Selection](https://doi.org/10.1109/lra.2026.3662586) — IEEE Robotics and Automation Letters
+- 2026: [Hypothesis-driven Model Expansion under Uncertainty for Open-World Robot Planning](https://doi.org/10.15607/rss.2026.xxii.181) — venue unavailable
+- 2026: [Navigation beyond Wayfinding: Robots Collaborating with Visually Impaired Users for Environmental Interactions](https://doi.org/10.1145/3757279.3785576) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2026: [TeachingBot: Robot Teacher for Human Handwriting](https://doi.org/10.1109/lra.2026.3653298) — IEEE Robotics and Automation Letters
+- 2025: [AiGet: Transforming Everyday Moments into Hidden Knowledge Discovery with AI Assistance on Smart Glasses](https://doi.org/10.1145/3706598.3713953) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Autonomous Mario Kart in the Wild: Lessons Learned From the Earth Rover Challenge at IROS 2024 \[Competitions\]](https://doi.org/10.1109/mra.2025.3565211) — IEEE Robotics & Automation Magazine
+- 2025: [Differentiable Contact Dynamics for Stable Object Placement Under Geometric Uncertainties](https://doi.org/10.1109/lra.2025.3641124) — IEEE Robotics and Automation Letters
+- 2025: [General-Purpose Clothes Manipulation with Semantic Keypoints](https://doi.org/10.1109/icra55743.2025.11128573) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [On the Effective Horizon of Inverse Reinforcement Learning](https://doi.org/10.65109/ihhc9271) — Adaptive Agents and Multi-Agents Systems
+- 2025: [Open scene graphs for open-world object-goal navigation](https://doi.org/10.1177/02783649251369549) — The International Journal of Robotics Research
+- 2025: [Optimal Motion Prediction for Human-to-Robot Handovers](https://doi.org/10.1109/robio66223.2025.11376136) — IEEE International Conference on Robotics and Biomimetics (ROBIO)
+- 2025: [Progressive Sentences: Combining the Benefits of Word and Sentence Learning](https://doi.org/10.1145/3737821.3749564) — venue unavailable
+- 2025: [Robi Butler: Multimodal Remote Interaction with a Household Robot Assistant](https://doi.org/10.1109/icra55743.2025.11128329) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [SignLoc: Robust Localization Using Navigation Signs and Public Maps](https://doi.org/10.1109/lra.2025.3641150) — IEEE Robotics and Automation Letters
+- 2025: [When Diffusion Breaks Constraints: Sequential Autoregressive Generation with RL and MCTS](https://arxiv.org/abs/2512.01242) — arXiv (Cornell University)
+- 2025: [“Set it up”: Functional object arrangement with compositional generative models](https://doi.org/10.1177/02783649251378198) — The International Journal of Robotics Research
+- 2024: [Demonstrating PANDALens: Enhancing Daily Activity Documentation with AI-assisted In-Context Writing on OHMD](https://doi.org/10.1145/3613905.3648644) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Demonstrating PilotAR: A Tool to Assist Wizard-of-Oz Pilot Studies with OHMD](https://doi.org/10.1145/3675094.3677554) — venue unavailable
+- 2024: [Demonstrating TOM : A Development Platform For Wearable Intelligent Assistants](https://doi.org/10.1145/3675094.3677551) — venue unavailable
+- 2024: [Demonstrating TOM: A Development Platform for Wearable Intelligent Assistants in Daily Activities](https://doi.org/10.1145/3640471.3680445) — International Conference on Mobile Human-Computer Interaction (MobileHCI)
+- 2024: [Invariance is Key to Generalization: Examining the Role of Representation in Sim-to-Real Transfer for Visual Navigation](https://doi.org/10.1007/978-3-031-63596-0_7) — Springer proceedings in advanced robotics
+- 2024: [LLMs for Robotic Object Disambiguation](http://arxiv.org/abs/2401.03388) — arXiv (Cornell University)
+- 2024: [Navigating Real-World Challenges: A Quadruped Robot Guiding System for Visually Impaired People in Diverse Environments](https://doi.org/10.1145/3613904.3642227) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Scene Action Maps: Behavioural Maps for Navigation without Metric Information](https://doi.org/10.1109/icra57147.2024.10610489) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [TOM: A Development Platform For Wearable Intelligent Assistants](https://doi.org/10.1145/3675094.3678382) — venue unavailable
+- 2023: ["Tidy Up the Table": Grounding Common-sense Objective for Tabletop Object Rearrangement](http://arxiv.org/abs/2307.11319) — arXiv (Cornell University)
+- 2023: [DaXBench: Benchmarking Deformable Object Manipulation with Differentiable Physics](http://arxiv.org/abs/2210.13066) — arXiv (Cornell University)
+- 2023: [Differentiable Parsing and Visual Grounding of Natural Language Instructions for Object Placement](https://doi.org/10.1109/icra48891.2023.10160640) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [LLM-State: Open World State Representation for Long-horizon Task Planning with Large Language Model](http://arxiv.org/abs/2311.17406) — arXiv (Cornell University)
+- 2023: [The Planner Optimization Problem: Formulations and Frameworks](http://arxiv.org/abs/2303.06768) — arXiv (Cornell University)
+- 2023: [What Truly Matters in Trajectory Prediction for Autonomous Driving?](http://arxiv.org/abs/2306.15136) — arXiv (Cornell University)
+- 2022: [Closing the Planning–Learning Loop With Application to Autonomous Driving](https://doi.org/10.1109/tro.2022.3210767) — IEEE Transactions on Robotics
+- 2022: [Context-Hierarchy Inverse Reinforcement Learning](http://arxiv.org/abs/2202.12597) — arXiv (Cornell University)
+- 2022: [Deep Visual Navigation under Partial Observability](https://doi.org/10.1109/icra46639.2022.9811598) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [GAMMA: A General Agent Motion Model for Autonomous Driving](https://doi.org/10.1109/lra.2022.3144501) — IEEE Robotics and Automation Letters
+- 2022: [LEADER: Learning Attention over Driving Behaviors for Planning under Uncertainty](http://arxiv.org/abs/2209.11422) — arXiv (Cornell University)
+- 2022: [Learning Latent Graph Dynamics for Visual Manipulation of Deformable Objects](https://doi.org/10.1109/icra46639.2022.9811597) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [Partially Observable Markov Decision Processes in Robotics: A Survey](https://doi.org/10.1109/tro.2022.3200138) — IEEE Transactions on Robotics
+- 2021: [Ab Initio Particle-based Object Manipulation](https://doi.org/10.15607/rss.2021.xvii.071) — venue unavailable
+- 2021: [Differentiable SLAM-net: Learning Particle SLAM for Visual Navigation](https://doi.org/10.1109/cvpr46437.2021.00284) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Hindsight Trust Region Policy Optimization](https://doi.org/10.24963/ijcai.2021/459) — venue unavailable
+- 2021: [INVIGORATE: Interactive Visual Grounding and Grasping in Clutter](https://doi.org/10.15607/rss.2021.xvii.020) — venue unavailable
+- 2021: [Interactive Planning for Autonomous Urban Driving in Adversarial Scenarios](https://doi.org/10.1109/icra48506.2021.9561344) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [MAGIC: Learning Macro-Actions for Online POMDP Planning](https://doi.org/10.15607/rss.2021.xvii.041) — venue unavailable
+- 2021: [PLEASE: Palm Leaf Search for POMDPs with Large Observation Spaces](https://doi.org/10.1609/socs.v6i1.18339) — Proceedings of the International Symposium on Combinatorial Search
+- 2020: [Contrastive Variational Reinforcement Learning for Complex Observations](http://arxiv.org/abs/2008.02430) — arXiv (Cornell University)
+- 2020: [Deep Learning and Machine Learning in Robotics \[From the Guest Editors\]](https://doi.org/10.1109/mra.2020.2984470) — IEEE Robotics & Automation Magazine
+- 2020: [DinerDash Gym: A Benchmark for Policy Learning in High-Dimensional Action Space](http://arxiv.org/abs/2007.06207) — arXiv (Cornell University)
+- 2020: [Discriminative Particle Filter Reinforcement Learning for Complex Partial Observations](http://arxiv.org/abs/2002.09884) — arXiv (Cornell University)
+- 2020: [Guided Exploration of Human Intentions for Human-Robot Interaction](https://doi.org/10.1007/978-3-030-44051-0_53) — Springer proceedings in advanced robotics
+- 2020: [HyP-DESPOT: A hybrid parallel algorithm for online planning under uncertainty](https://doi.org/10.1177/0278364920937074) — The International Journal of Robotics Research
+- 2020: [INGRESS: Interactive visual grounding of referring expressions](https://doi.org/10.1177/0278364919897133) — The International Journal of Robotics Research
+- 2020: [Particle Filter Recurrent Neural Networks](https://doi.org/10.1609/aaai.v34i04.5952) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [SUMMIT: A Simulator for Urban Driving in Massive Mixed Traffic](https://doi.org/10.1109/icra40945.2020.9197228) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2020: [Trust-Aware Decision Making for Human-Robot Collaboration](https://doi.org/10.1145/3359616) — ACM Transactions on Human-Robot Interaction
+- 2019: [Context and Intention Aware Planning for Urban Driving](https://doi.org/10.1109/iros40897.2019.8967873) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2019: [DESPOT-Alpha: Online POMDP Planning with Large State and Observation Spaces](https://doi.org/10.15607/rss.2019.xv.006) — venue unavailable
+- 2019: [Differentiable Algorithm Networks for Composable Robot Learning](https://doi.org/10.15607/rss.2019.xv.039) — venue unavailable
+- 2019: [Factored Contextual Policy Search with Bayesian optimization](https://doi.org/10.1109/icra.2019.8793808) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [LeTS-Drive: Driving in a Crowd by Learning from Tree Search](https://doi.org/10.15607/rss.2019.xv.018) — venue unavailable
+- 2019: [Learning To Grasp Under Uncertainty Using POMDPs](https://doi.org/10.1109/icra.2019.8793818) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Multi-task trust transfer for human–robot interaction](https://doi.org/10.1177/0278364919866905) — The International Journal of Robotics Research
+- 2019: [Robot Capability and Intention in Trust-Based Decisions Across Tasks](https://doi.org/10.1109/hri.2019.8673084) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2019: [Trust Dynamics and Transfer across Human-Robot Interaction Tasks: Bayesian and Neural Computational Models](https://doi.org/10.24963/ijcai.2019/868) — International Joint Conference on Artificial Intelligence
+- 2018: [Human Trust in Robot Capabilities across Tasks](https://doi.org/10.1145/3173386.3177034) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2018: [Importance sampling for online planning under uncertainty](https://doi.org/10.1177/0278364918780322) — The International Journal of Robotics Research
+- 2018: [Interactive Visual Grounding of Referring Expressions for Human-Robot Interaction](https://doi.org/10.15607/rss.2018.xiv.028) — venue unavailable
+- 2018: [PORCA: Modeling and Planning for Autonomous Driving Among Many Pedestrians](https://doi.org/10.1109/lra.2018.2852793) — IEEE Robotics and Automation Letters
+- 2018: [Particle Filter Networks with Application to Visual Localization](http://arxiv.org/abs/1805.08975) — arXiv (Cornell University)
+- 2018: [Particle Filter Networks: End-to-End Probabilistic Localization From Visual Observations.](https://arxiv.org/pdf/1805.08975.pdf) — arXiv (Cornell University)
+- 2018: [Planning with Trust for Human-Robot Collaboration](https://doi.org/10.1145/3171221.3171264) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2018: [Push-Net: Deep Planar Pushing for Objects with Unknown Physical Properties](https://doi.org/10.15607/rss.2018.xiv.024) — venue unavailable
+- 2018: [Solving the Perspective-2-Point Problem for Flying-Camera Photo Composition](https://doi.org/10.1109/cvpr.2018.00482) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [The Transfer of Human Trust in Robot Capabilities across Tasks](https://doi.org/10.15607/rss.2018.xiv.033) — venue unavailable
+- 2017: [DESPOT: Online POMDP Planning with Regularization](https://doi.org/10.1613/jair.5328) — Journal of Artificial Intelligence Research
+- 2017: [Human-Robot Mutual Adaptation in Shared Autonomy](https://doi.org/10.1145/2909824.3020252) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2017: [Human-robot mutual adaptation in collaborative tasks: Models and experiments](https://doi.org/10.1177/0278364917690593) — The International Journal of Robotics Research
+- 2017: [Intention-Net: Integrating Planning and Deep Learning for Goal-Directed Autonomous Navigation](http://arxiv.org/abs/1710.05627) — arXiv (Cornell University)
+- 2017: [Learning Dynamic Robot-to-Human Object Handover from Human Feedback](https://doi.org/10.1007/978-3-319-51532-8_10) — Springer proceedings in advanced robotics
+- 2017: [QMDP-Net: Deep Learning for Planning under Partial Observability](http://arxiv.org/abs/1703.06692) — arXiv (Cornell University)
+- 2017: [Shortest Path under Uncertainty: Exploration versus Exploitation.](http://auai.org/uai2017/proceedings/papers/26.pdf) — Uncertainty in Artificial Intelligence
+- 2017: [Supermodular mean squared error minimization for sensor scheduling in optimal Kalman Filtering](https://doi.org/10.23919/acc.2017.7963857) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2016: [Act to See and See to Act: POMDP planning for objects search in clutter](https://doi.org/10.1109/iros.2016.7759839) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2016: [Configuration Lattices for Planar Contact Manipulation Under Uncertainty](https://doi.org/10.1007/978-3-030-43089-4_49) — Springer proceedings in advanced robotics
+- 2016: [Formalizing human-robot mutual adaptation: A bounded memory model](https://doi.org/10.1109/hri.2016.7451736) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2016: [POMDP-lite for robust robot planning under uncertainty](https://doi.org/10.1109/icra.2016.7487754) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings

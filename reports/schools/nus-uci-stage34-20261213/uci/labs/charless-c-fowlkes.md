@@ -1,0 +1,61 @@
+# Charless C. Fowlkes
+
+55 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Everybody Tracking Every Body](https://arxiv.org/abs/2608.29927) — arXiv (Cornell University)
+- 2026: [PALYIM: A Modular, Open-Source Science Gateway for AI-Enabled Palynology Image Analysis](https://doi.org/10.5281/zenodo.22820350) — Zenodo (CERN European Organization for Nuclear Research)
+- 2024: [CriSp: Leveraging Tread Depth Maps for Enhanced Crime-Scene Shoeprint Matching](https://doi.org/10.1007/978-3-031-73036-8_13) — Lecture notes in computer science
+- 2024: [Instance Tracking in 3D Scenes from Egocentric Videos](https://doi.org/10.1109/cvpr52733.2024.02071) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Make the Pertinent Salient: Task-Relevant Reconstruction for Visual Control with Distractions](http://arxiv.org/abs/2410.09972) — arXiv (Cornell University)
+- 2023: [Creating a Forensic Database of Shoeprints from Online Shoe-Tread Photos](https://doi.org/10.1109/wacv56688.2023.00092) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2023: [GeoFill: Reference-Based Image Inpainting with Better Geometric Understanding](https://doi.org/10.1109/wacv56688.2023.00182) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2023: [Geometric Pose Affordance: Monocular 3D Human Pose Estimation with Scene Constraints](https://doi.org/10.1007/978-3-031-25075-0_1) — Lecture notes in computer science
+- 2022: [Automated identification of diverse Neotropical pollen samples using convolutional neural networks](https://doi.org/10.1111/2041-210x.13917) — Methods in Ecology and Evolution
+- 2022: [High-resolution structure-function mapping of intact hearts reveals altered sympathetic control of infarct border zones](https://doi.org/10.1172/jci.insight.153913) — JCI Insight
+- 2022: [SSCAP: Self-supervised Co-occurrence Action Parsing for Unsupervised Temporal Action Segmentation](https://doi.org/10.1109/wacv51458.2022.00025) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [The Best of Both Worlds: Combining Model-based and Nonparametric Approaches for 3D Human Body Estimation](https://doi.org/10.1109/cvprw56347.2022.00258) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2021: [Altered Sympathetic Control of Myocardial Infarct Border Zones: High-Resolution Mapping with Automated Structure Detection](https://doi.org/10.21203/rs.3.rs-543638/v1) — Research Square
+- 2021: [Camera Pose Matters: Improving Depth Prediction by Mitigating Pose Distribution Bias](https://doi.org/10.1109/cvpr46437.2021.01550) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Exponential Moving Average Normalization for Self-Supervised and Semi-Supervised Learning](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2101/2101.08482v1.pdf) — venue unavailable
+- 2021: [Modular Framework for Visuomotor Language Grounding](http://arxiv.org/abs/2109.02161) — arXiv (Cornell University)
+- 2020: [Celeganser: Automated Analysis of Nematode Morphology and Age](https://doi.org/10.1109/cvprw50498.2020.00492) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2020: [Domain Decluttering: Simplifying Images to Mitigate Synthetic-Real Domain Shift and Improve Depth Estimation](https://doi.org/10.1109/cvpr42600.2020.00339) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Fine-grained facial expression analysis using dimensional emotion model](https://doi.org/10.1016/j.neucom.2020.01.067) — Neurocomputing
+- 2020: [Improving the taxonomy of fossil pollen using convolutional neural networks and superresolution microscopy](https://doi.org/10.1073/pnas.2007324117) — Proceedings of the National Academy of Sciences
+- 2020: [Multicolor sparse viral labeling and 3D digital tracing of enteric plexus in mouse proximal colon using a novel adeno‐associated virus capsid](https://doi.org/10.1111/nmo.14014) — Neurogastroenterology & Motility
+- 2020: [Predicting Camera Viewpoint Improves Cross-Dataset Generalization for 3D Human Pose Estimation](https://doi.org/10.1007/978-3-030-66096-3_36) — Lecture notes in computer science
+- 2020: [Resisting Large Data Variations via Introspective Transformation Network](https://doi.org/10.1109/wacv45572.2020.9093340) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Sparse Representations for Object- and Ego-Motion Estimations in Dynamic Scenes](https://doi.org/10.1109/tnnls.2020.3006467) — IEEE Transactions on Neural Networks and Learning Systems
+- 2019: [3D Scene Reconstruction With Multi-Layer Depth and Epipolar Transformers](https://doi.org/10.1109/iccv.2019.00226) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [CeMNet: Self-Supervised Learning for Accurate Continuous Ego-Motion Estimation](https://doi.org/10.1109/cvprw.2019.00048) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2019: [Conditional Generative Adversarial Networks (cGANs) for Near Real-Time Precipitation Estimation from Multispectral GOES-16 Satellite Imageries—PERSIANN-cGAN](https://doi.org/10.3390/rs11192193) — Remote Sensing
+- 2019: [Cross-Domain Image Matching with Deep Feature Maps](https://doi.org/10.1007/s11263-018-01143-3) — International Journal of Computer Vision
+- 2019: [Geometric Pose Affordance: 3D Human Pose with Scene Constraints](http://arxiv.org/abs/1905.07718) — arXiv (Cornell University)
+- 2019: [Identification of peripheral neural circuits that regulate heart rate using optogenetic and viral vector strategies](https://doi.org/10.1038/s41467-019-09770-1) — Nature Communications
+- 2019: [Long-term Monocular Deprivation during Juvenile Critical Period Disrupts Binocular Integration in Mouse Visual Thalamus](https://doi.org/10.1523/jneurosci.1626-19.2019) — Journal of Neuroscience
+- 2019: [Modularized Textual Grounding for Counterfactual Resilience](https://doi.org/10.1109/cvpr.2019.00654) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Multi-layer Depth and Epipolar Feature Transformers for 3D Scene Reconstruction](https://arxiv.org/abs/1902.06729v1) — arXiv (Cornell University)
+- 2019: [Multigrid Predictive Filter Flow for Unsupervised Learning on Videos](http://arxiv.org/abs/1904.01693) — arXiv (Cornell University)
+- 2019: [Pixel-Wise Attentional Gating for Scene Parsing](https://doi.org/10.1109/wacv.2019.00114) — IEEE Winter Conference on Applications of Computer Vision
+- 2019: [Quantitative Comparison of the Anterior-Posterior Patterning System in the Embryos of Five Drosophila Species](https://doi.org/10.1534/g3.118.200953) — G3 Genes Genomes Genetics
+- 2019: [Task2Vec: Task Embedding for Meta-Learning](https://doi.org/10.1109/iccv.2019.00653) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Weakly-Supervised Action Localization With Background Modeling](https://doi.org/10.1109/iccv.2019.00560) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2018: [Biodiversifying bioinspiration](https://doi.org/10.1088/1748-3190/aac96a) — Bioinspiration & Biomimetics
+- 2018: [Pixels, Voxels, and Views: A Study of Shape Representations for Single View 3D Object Shape Prediction](https://doi.org/10.1109/cvpr.2018.00323) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Recurrent Pixel Embedding for Instance Grouping](https://doi.org/10.1109/cvpr.2018.00940) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Recurrent Scene Parsing with Perspective Understanding in the Loop](https://doi.org/10.1109/cvpr.2018.00106) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Structured Triplet Learning with POS-Tag Guided Attention for Visual Question Answering](https://doi.org/10.1109/wacv.2018.00209) — IEEE Winter Conference on Applications of Computer Vision
+- 2017: [Cluster-Wise Ratio Tests for Fast Camera Localization](https://doi.org/10.1109/cvprw.2017.132) — IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2017: [Low-Rank Bilinear Pooling for Fine-Grained Classification](https://doi.org/10.1109/cvpr.2017.743) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Space-Time Localization and Mapping](https://doi.org/10.1109/iccv.2017.422) — IEEE International Conference on Computer Vision (ICCV)
+- 2017: [Tracking Objects with Higher Order Interactions via Delayed Column Generation](https://proceedings.mlr.press/v54/wang17c/wang17c.pdf) — venue unavailable
+- 2016: [Do We Need More Training Data?](https://openalex.org/W1999404243) — venue unavailable
+- 2016: [Intermittent Stem Cell Cycling Balances Self-Renewal and Senescence of the C. elegans Germ Line](https://doi.org/10.1371/journal.pgen.1005985) — PLoS Genetics
+- 2016: [Laplacian Pyramid Reconstruction and Refinement for Semantic Segmentation](https://doi.org/10.1007/978-3-319-46487-9_32) — Lecture notes in computer science
+- 2016: [Learning Optimal Parameters for Multi-target Tracking with Contextual Interactions](https://doi.org/10.1007/s11263-016-0960-z) — International Journal of Computer Vision
+- 2016: [Lifting GIS maps into strong geometric context for scene understanding](https://doi.org/10.1109/wacv.2016.7477647) — IEEE Winter Conference on Applications of Computer Vision
+- 2016: [Photo Aesthetics Ranking Network with Attributes and Content Adaptation](https://doi.org/10.1007/978-3-319-46448-0_40) — Lecture notes in computer science
+- 2016: [Spatially Aware Dictionary Learning and Coding for Fossil Pollen Identification](https://doi.org/10.1109/cvprw.2016.165) — IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2016: [Visual Recognition Software for Binary Classification and Its Application to Spruce Pollen Identification](https://doi.org/10.1371/journal.pone.0148879) — PLoS ONE

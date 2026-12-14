@@ -1,0 +1,120 @@
+# Nalini Venkatasubramanian
+
+114 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [BlackOps: GIS-Informed Planning for Healthcare Resilience Amid Power Grid Outages](https://doi.org/10.1109/smartcomp69968.2026.00012) — IEEE International Conference on Smart Computing
+- 2026: [EB-Refine: Improving Suffix Prediction Accuracy for Long and Non-Pareto Event Logs through Evidence-Based Refinement](https://doi.org/10.1109/aixdke67294.2026.00032) — venue unavailable
+- 2026: [FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge](https://arxiv.org/abs/2608.15410) — arXiv (Cornell University)
+- 2026: [Microservice provisioning and event-driven adaptation in heterogeneous IoT settings](https://doi.org/10.1016/j.pmcj.2026.102195) — Pervasive and Mobile Computing
+- 2026: [Towards community-scale resilience via repurposable computing continuum infrastructures](https://doi.org/10.3389/fcpxs.2026.1812652) — Frontiers in Complex Systems
+- 2026: [VOILA: Value-of-Information Guided Fidelity Selection for Cost-Aware Multimodal Question Answering](http://arxiv.org/abs/2602.03007) — arXiv (Cornell University)
+- 2025: [ADAPT: Automated Decision-flow for Adaptive Progressive Inference on Sensor Devices](https://doi.org/10.1145/3774901.3778065) — venue unavailable
+- 2025: [DIM-SUM: Dynamic IMputation for Smart Utility Management](https://doi.org/10.14778/3749646.3749705) — Proceedings of the VLDB Endowment
+- 2025: [Experiences with Composability for Resilient IoT Systems](https://doi.org/10.1007/978-3-032-05291-9_12) — Lecture notes in computer science
+- 2025: [FOVDA: A Federated Architecture for Overcoming Data Silos in Water Domain \[Vision\]](https://doi.org/10.1007/978-3-031-84457-7_39) — Lecture notes in networks and systems
+- 2025: [Identifying and Locating Earthquake-Induced Damage in a High-Rise Using Neural Operators](https://doi.org/10.12783/shm2025/37529) — International Workshop on Structural Health Monitoring (IWSHM)
+- 2025: [In-Context Example Ordering for LLM-Based API Sequence Generation](https://doi.org/10.1145/3721464.3777432) — International Middleware Conference
+- 2025: [Meaningful Data Erasure in the Presence of Dependencies](https://doi.org/10.14778/3748191.3748206) — Proceedings of the VLDB Endowment
+- 2025: [Modeling Inhabited Smart Spaces to Support Interoperable IoT-Based Applications](https://doi.org/10.1109/mdm65600.2025.00025) — Proceedings/IEEE International Conference on Mobile Data Management
+- 2025: [OptiSeq: Ordering Examples On-The-Fly for In-Context Learning](https://doi.org/10.18653/v1/2025.findings-emnlp.1353) — venue unavailable
+- 2025: [RADAR: Resource Allocation for Disaster Resilience in Senior Health Care](https://doi.org/10.1145/3748636.3764164) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2025: [SEQUIN: A Network Science and Physics-based Approach to Identify Sequential N-k Attacks in Electric Power Grids](https://doi.org/10.1145/3716550.3722029) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2025: [Shift Happens: Mixture of Experts based Continual Adaptation in Federated Learning](https://doi.org/10.1145/3721462.3770784) — International Middleware Conference
+- 2025: [SmartParcels: Constructing Smart Communities Through Human-in-the-Loop Urban IoT Planning](https://doi.org/10.1145/3716637) — ACM Transactions on Internet of Things
+- 2025: [SoK: Hospital at Home Model of Care - Toward Appropriate Use Cases and Other Challenges](https://doi.org/10.1109/acsacw69556.2025.00019) — venue unavailable
+- 2024: [A Measurement-informed Approach to Modeling Underground IoT Communications](https://doi.org/10.1109/vtc2024-fall63153.2024.10757716) — IEEE Vehicular Technology Conference
+- 2024: [A Software-Defined Approach to Enabling Network Controllers for Smart Environment Digital Twins](https://doi.org/10.1109/cloudcom62794.2024.00018) — IEEE International Conference on Cloud Computing Technology and Science
+- 2024: [BatchIT: Intelligent and Efficient Batching for IoT Workloads at the Edge](https://doi.org/10.1109/noms59830.2024.10575298) — IEEE Network Operations and Management Symposium (NOMS)
+- 2024: [Data-CASE: Grounding Data Regulations for Compliant Data Processing Systems](https://doi.org/10.2139/ssrn.4872162) — SSRN Electronic Journal
+- 2024: [Introduction to Special Issue for ICCPS 2022](https://doi.org/10.1145/3661449) — ACM Transactions on Cyber-Physical Systems
+- 2024: [Physics-based Pollutant Source Identification in Stormwater Systems](http://dx.doi.org/10.23919/ecc64448.2024.10591142) — European Control Conference (ECC)
+- 2024: [PrivacySphere: Privacy-Preserving Smart Spaces](https://doi.org/10.1109/tps-isa62245.2024.00037) — IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)
+- 2024: [Role of Resilience in Cyber-Physical Systems: A Roundtable Panel](http://dx.doi.org/10.1109/mc.2024.3394108) — Computer
+- 2024: [STEP: toward a semantics-aware framework for monitoring community-scale infrastructure](https://doi.org/10.1017/dce.2024.32) — Data-Centric Engineering
+- 2024: [Scaling Compute-Intensive Telehealth Monitoring in IoT-Enabled Smart Spaces: A Personal-Space-State Approach](https://doi.org/10.1109/healthcom60970.2024.10880747) — IEEE International Conference on E-health Networking, Application & Services (HealthCom)
+- 2024: [Water-COLOR: Water-COnservation using a Learning-based Optimized Recommender](http://dx.doi.org/10.1109/smartcomp61445.2024.00034) — IEEE International Conference on Smart Computing
+- 2024: [iFair: Achieving Fairness in the Allocation of Scarce Resources for Senior Health Care](http://dx.doi.org/10.1109/smartcomp61445.2024.00025) — IEEE International Conference on Smart Computing
+- 2023: [DOME: Drone-assisted Monitoring of Emergent Events For Wildland Fire Resilience](https://doi.org/10.1145/3576841.3585929) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2023: [Demo Abstract: DOME – IoT-Based Monitoring Emergent Events for Wildland Fire Resilience](https://doi.org/10.1145/3576842.3589180) — venue unavailable
+- 2023: [Evaluating Subsurface Single-Hop WiFi and LoRa Networks for the Internet of Underground Things](http://dx.doi.org/10.1109/gcwkshps58843.2023.10464854) — IEEE Globecom Workshops (GC Wkshps)
+- 2023: [FLIPS](https://doi.org/10.1145/3590140.3629123) — venue unavailable
+- 2023: [FLIPS: Federated Learning using Intelligent Participant Selection](http://arxiv.org/abs/2308.03901) — arXiv (Cornell University)
+- 2023: [FedGen: Generalizable Federated Learning for Sequential Data](https://doi.org/10.1109/cloud60044.2023.00044) — IEEE ... International Conference on Cloud Computing
+- 2023: [QuIC-IoT: Model-Driven Short-Term IoT Deployment for Monitoring Physical Phenomena](https://doi.org/10.1145/3576842.3582381) — venue unavailable
+- 2023: [SAFE-PASS: Stewardship, Advocacy, Fairness and Empowerment in Privacy, Accountability, Security, and Safety for Vulnerable Groups](http://dx.doi.org/10.1145/3589608.3593830) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2023: [STEP: Semantics-Aware Sensor Placement for Monitoring Community-Scale Infrastructure](https://doi.org/10.1145/3600100.3623752) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2023: [SmartSPEC: A framework to generate customizable, semantics-based smart space datasets](https://doi.org/10.1016/j.pmcj.2023.101809) — Pervasive and Mobile Computing
+- 2023: [Workload Characterization for Memory Management in Emerging Embedded Platforms](https://doi.org/10.1007/978-3-031-26500-6_6) — IFIP advances in information and communication technology
+- 2022: [Artifact: SmartSPEC: Customizable Smart Space Datasets via Event-driven Simulations](https://doi.org/10.1109/percomworkshops53856.2022.9767264) — IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)
+- 2022: [Process scenario discovery from event logs based on activity and timing information](https://doi.org/10.1016/j.sysarc.2022.102435) — Journal of Systems Architecture
+- 2022: [QUEST: Privacy-Preserving Monitoring of Network Data](https://openalex.org/W4299937949) — venue unavailable
+- 2022: [Quest: Privacy-Preserving Monitoring of Network Data: A System for Organizational Response to Pandemics](https://doi.org/10.1109/tsc.2022.3166802) — IEEE Transactions on Services Computing
+- 2022: [Sentaur: Sensor Observable Data Model for Smart Spaces](https://doi.org/10.1145/3511808.3557147) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [SmartSPEC: Customizable Smart Space Datasets via Event-driven Simulations](https://doi.org/10.1109/percom53586.2022.9762405) — IEEE International Conference on Pervasive Computing and Communications
+- 2022: [T2C: A Multi-User System for Deploying DNNs in a Thing-to-Cloud Continuum](http://dx.doi.org/10.1109/msn57253.2022.00052) — International Conference on Mobility, Sensing and Networking (MSN)
+- 2022: [The SemIoTic Ecosystem: A Semantic Bridge between IoT Devices and Smart Spaces](https://doi.org/10.1145/3527241) — ACM Transactions on Internet Technology
+- 2021: [Canopy: A Verifiable Privacy-Preserving Token Ring based Communication Protocol for Smart Homes](http://arxiv.org/abs/2004.03841) — arXiv (Cornell University)
+- 2021: [Concealer: SGX-based Secure, Volume Hiding, and Verifiable Processing of Spatial Time-Series Datasets](http://arxiv.org/abs/2102.05238) — arXiv (Cornell University)
+- 2021: [DragonFly: Drone-Assisted High-Rise Monitoring for Fire Safety](https://doi.org/10.1109/srds53918.2021.00040) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2021: [Environment Agnostic Invariant Risk Minimization for Classification of Sequential Datasets](https://doi.org/10.1145/3447548.3467324) — venue unavailable
+- 2021: [Improving Process Discovery Results by Filtering Out Outliers from Event Logs with Hidden Markov Models](https://doi.org/10.1109/cbi52690.2021.00028) — IEEE Conference on Business Informatics
+- 2021: [IoT Notary : Attestable Sensor Data Capture in IoT Environments](https://doi.org/10.1145/3478290) — ACM Transactions on Internet of Things
+- 2021: [Multi-level feature driven storage management of surveillance videos](https://doi.org/10.1016/j.pmcj.2021.101441) — Pervasive and Mobile Computing
+- 2021: [PrioDeX](https://doi.org/10.1145/3456301) — ACM Transactions on Internet of Things
+- 2021: [REAM: A Framework for Resource Efficient Adaptive Monitoring of Community Spaces](https://doi.org/10.1016/j.pmcj.2021.101459) — Pervasive and Mobile Computing
+- 2021: [REAPS: Quasi-active Fault Tolerance for Big Data Publish-Subscribe Systems](https://doi.org/10.1109/bigdata52589.2021.9671450) — IEEE International Conference on Big Data (BigData)
+- 2021: [Robust and Generalizable Predictive Models for Business Processes](https://doi.org/10.1007/978-3-030-85469-0_9) — Lecture notes in computer science
+- 2021: [SmartParcels](https://doi.org/10.1145/3450268.3453514) — ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)
+- 2020: [Analytics-Aware Storage of Surveillance Videos: Implementation and Optimization](https://doi.org/10.1109/smartcomp50058.2020.00024) — IEEE International Conference on Smart Computing
+- 2020: [C ANOPY](https://doi.org/10.1145/3390859) — ACM Transactions on Cyber-Physical Systems
+- 2020: [Cross-Layer Energy Optimization for IoT-Enabled Smart Spaces](https://doi.org/10.1109/percomworkshops48775.2020.9156152) — IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)
+- 2020: [IoT Expunge](https://doi.org/10.1145/3374664.3375737) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2020: [LOCATER: Cleaning WiFi Connectivity Datasets for Semantic Localization](http://arxiv.org/abs/2004.09676) — arXiv (Cornell University)
+- 2020: [Multi-Network Provisioning for Perpetual Operations in IoT-Enabled Smart Spaces](https://doi.org/10.1109/smartcomp50058.2020.00032) — IEEE International Conference on Smart Computing
+- 2020: [REAM: Resource Efficient Adaptive Monitoring of Community Spaces at the Edge Using Reinforcement Learning](https://doi.org/10.1109/smartcomp50058.2020.00023) — IEEE International Conference on Smart Computing
+- 2020: [Transitioning from testbeds to ships: an experience study in deploying the TIPPERS Internet of Things platform to the US Navy](https://doi.org/10.1177/1548512920956383) — The Journal of Defense Modeling and Simulation Applications Methodology Technology
+- 2019: [A Scalable Approach for Dynamic Evacuation Routing in Large Smart Buildings](https://doi.org/10.1109/smartcomp.2019.00065) — IEEE International Conference on Smart Computing
+- 2019: [Abstracting Interactions with IoT Devices Towards a Semantic Vision of Smart Spaces](https://doi.org/10.1145/3360322.3360859) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Adaptive Mediation for Data Exchange in IoT Systems](https://doi.org/10.1145/3366612.3368122) — venue unavailable
+- 2019: [AquaEIS](https://doi.org/10.1145/3361525.3361554) — International Middleware Conference
+- 2019: [AquaSCALE - Exploring Resilience of Community Water Infrastructures](https://doi.org/10.1145/3366627.3368117) — venue unavailable
+- 2019: [Context-aware energy optimization for perpetual IoT-based safe communities](https://doi.org/10.1016/j.suscom.2019.01.016) — Sustainable Computing Informatics and Systems
+- 2019: [EnviroSCALE](https://doi.org/10.1145/3364544.3373164) — venue unavailable
+- 2019: [Exploring Privacy Breaches and Mitigation Strategies of Occupancy Sensors in Smart Buildings](https://doi.org/10.1145/3364544.3364827) — venue unavailable
+- 2019: [IoT Notary: Sensor Data Attestation in Smart Environment](https://doi.org/10.1109/nca.2019.8935047) — IEEE International Symposium on Network Computing and Applications (NCA)
+- 2019: [Multi-Sensor Calibration Planning in IoT-Enabled Smart Spaces](https://doi.org/10.1109/icdcs.2019.00077) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Multistage Adaptive Load Balancing for Big Active Data Publish Subscribe Systems](https://doi.org/10.1145/3328905.3329508) — ACM International Conference on Distributed and Event-Based Systems (DEBS)
+- 2019: [Prevent Potential Hazards Caused by Medical Device Time Differences in Integrated Clinical Environments](https://doi.org/10.1109/icess.2019.8782486) — venue unavailable
+- 2019: [SemIoTic](https://doi.org/10.1145/3360322.3360996) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Verifiable Round-Robin Scheme for Smart Homes](https://doi.org/10.1145/3292006.3300043) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2018: [An Implementation Experience with SDN-enabled IoT Data Exchange Middleware](https://doi.org/10.1145/3284014.3284025) — International Middleware Conference
+- 2018: [An adaptive IoT platform on budgeted 3G data plans](https://doi.org/10.1016/j.sysarc.2018.11.002) — Journal of Systems Architecture
+- 2018: [Edge Caching for Enriched Notifications Delivery in Big Active Data](https://doi.org/10.1109/icdcs.2018.00073) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2018: [Enabling State Estimation for Fault Identification in Water Distribution Systems Under Large Disasters](https://doi.org/10.1109/srds.2018.00027) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2018: [FireDeX](https://doi.org/10.1145/3274808.3274830) — International Middleware Conference
+- 2018: [Impact Driven Sensor Placement for Leak Detection in Community Water Networks](https://doi.org/10.1109/iccps.2018.00016) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2018: [Managed edge computing on Internet-of-Things devices for smart city applications](https://doi.org/10.1109/noms.2018.8406133) — IEEE/IFIP Network Operations and Management Symposium (NOMS)
+- 2018: [On Optimal and Fair Service Allocation in Mobile Cloud Computing](https://openalex.org/W1761399880) — venue unavailable
+- 2018: [Poster abstract: Enhancing reliability of community Internet-of-Things deployments with mobility](https://doi.org/10.1109/infcomw.2018.8406922) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2018: [Ride: A Resilient IoT Data Exchange Middleware Leveraging SDN and Edge Cloud Resources](https://doi.org/10.1109/iotdi.2018.00017) — IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI)
+- 2018: [Spatiotemporal Scheduling for Crowd Augmented Urban Sensing](https://doi.org/10.1109/infocom.2018.8485869) — venue unavailable
+- 2017: [A BAD demonstration](https://doi.org/10.14778/3137765.3137814) — Proceedings of the VLDB Endowment
+- 2017: [AQBox: An air quality measuring box from COTS gas sensors](https://doi.org/10.1109/nsyss.2017.7885824) — International Conference on Networking, Systems and Security (NSysS)
+- 2017: [Data collection and upload under dynamicity in smart community Internet-of-Things deployments](https://doi.org/10.1016/j.pmcj.2017.10.003) — Pervasive and Mobile Computing
+- 2017: [Multimedia fog computing](https://doi.org/10.1145/3122865.3122876) — venue unavailable
+- 2017: [Research Agenda in Intelligent Infrastructure to Enhance Disaster Management, Community Resilience and Public Safety](http://arxiv.org/abs/1705.01985) — arXiv (Cornell University)
+- 2017: [SAFER: An IoT-based perpetual safe community awareness and alerting network](https://doi.org/10.1109/igcc.2017.8323585) — International Green and Sustainable Computing Conference
+- 2017: [Supporting Internet-of-Things Analytics in a Fog Computing Platform](https://doi.org/10.1109/cloudcom.2017.45) — IEEE International Conference on Cloud Computing Technology and Science
+- 2017: [Toward An Integrated Approach to Localizing Failures in Community Water Networks](https://doi.org/10.1109/icdcs.2017.81) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Toward an Integrated Approach to Localizing Failures in Community Water Networks (DEMO)](https://doi.org/10.1109/icdcs.2017.294) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [Towards Privacy-Aware Smart Buildings: Capturing, Communicating, and Enforcing Privacy Policies and Preferences](https://doi.org/10.1109/icdcsw.2017.52) — IEEE International Conference on Distributed Computing Systems Workshops (ICDCSW)
+- 2016: [ADDSEN: Adaptive Data Processing and Dissemination for Drone Swarms in Urban Sensing](https://doi.org/10.1109/tc.2016.2584061) — IEEE Transactions on Computers
+- 2016: [Adaptive Lookup of Open WiFi Using Crowdsensing](https://doi.org/10.1109/tnet.2016.2533399) — IEEE/ACM Transactions on Networking
+- 2016: [Crowdsourced Mobile Data Transfer with Delay Bound](https://doi.org/10.1145/2939376) — ACM Transactions on Internet Technology
+- 2016: [Resilient Overlays for IoT-Based Community Infrastructure Communications](https://doi.org/10.1109/iotdi.2015.40) — venue unavailable
+- 2016: [RichNote: Adaptive Selection and Delivery of Rich Media Notifications to Mobile Users](https://doi.org/10.1109/icdcs.2016.107) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [TIPPERS: A privacy cognizant IoT environment](https://doi.org/10.1109/percomw.2016.7457158) — IEEE International Conference on Pervasive Computing and Communication Workshops (PerCom Workshops)
+- 2016: [The Scale2 Multi-Network Architecture for IoT-Based Resilient Communities](https://doi.org/10.1109/smartcomp.2016.7501722) — IEEE International Conference on Smart Computing
+- 2016: [Upload Planning for Mobile Data Collection in Smart Community Internet-of-Things Deployments](https://doi.org/10.1109/smartcomp.2016.7501725) — IEEE International Conference on Smart Computing

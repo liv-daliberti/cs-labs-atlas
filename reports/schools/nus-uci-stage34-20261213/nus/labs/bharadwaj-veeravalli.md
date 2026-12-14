@@ -1,0 +1,121 @@
+# Bharadwaj Veeravalli
+
+115 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Multi-Port Concurrent Communication Model for handling Compute Intensive Tasks on Distributed Satellite System Constellations](http://arxiv.org/abs/2601.01031) — arXiv (Cornell University)
+- 2026: [Accelerating Divisible Load Processing Through Machine Learning: A Practical Framework for Large-Scale Workloads](https://arxiv.org/abs/2605.23247) — arXiv (Cornell University)
+- 2026: [CERSA: Cumulative Energy-Retaining Subspace Adaptation for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2605.08174) — arXiv (Cornell University)
+- 2026: [FLARE: A Fine-Grained In-Memory Computing Heterogeneous Multi-Chiplet Accelerator for Large Language Models](https://doi.org/10.1109/jetcas.2026.3677596) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2026: [Federated learning-enabled intrusion detection framework utilizing dynamic programming based client selection and an improved linknet model in edge computing environment](https://doi.org/10.1007/s10586-026-06154-1) — Cluster Computing
+- 2026: [Integrating SAM Supervision for 3D Weakly Supervised Point Cloud Segmentation](https://doi.org/10.1109/tip.2026.3691686) — IEEE Transactions on Image Processing
+- 2026: [MAG: MAnifold Guided Semi-Supervised Multi-modal In-Context Learning](https://arxiv.org/abs/2608.12724) — arXiv (Cornell University)
+- 2026: [Observer-based adaptive affine formation maneuver control for underactuated multi-ASV systems](https://doi.org/10.1016/j.isatra.2026.07.026) — ISA Transactions
+- 2026: [Resource-Aware Task Allocator Design: Insights and Recommendations for Distributed Satellite Constellations](http://arxiv.org/abs/2601.06706) — arXiv (Cornell University)
+- 2026: [Velocity Space Representation Learning for GPR Keypoint Detection and Matching](https://doi.org/10.1109/tii.2025.3647985) — IEEE Transactions on Industrial Informatics
+- 2025: [ARMBoost+: Empowering stacking, ensemble, and boosting models for network intrusion detection with dynamic rule repository](https://doi.org/10.1016/j.jnca.2025.104292) — Journal of Network and Computer Applications
+- 2025: [DPPNet: A Depth Pixel-Wise Potential-Aware Network for RGB-D Salient Object Detection](https://doi.org/10.1109/tmm.2025.3535386) — IEEE Transactions on Multimedia
+- 2025: [SusGen-GPT: A Data-Centric LLM for Financial NLP and Sustainability Report Generation](https://doi.org/10.18653/v1/2025.findings-naacl.66) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [Underwater 3D images reconstruction via guided diffusion for streak tube imaging LiDAR](https://doi.org/10.1364/oe.562113) — Optics Express
+- 2024: [A Survey on Machine Learning Approaches for Intrusion Detection in Cloud Computing Environments for Improving Routing Payload Security and Network Privacy](https://doi.org/10.1109/iaict62357.2024.10617793) — IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)
+- 2024: [A Timely Survey on Vision Transformer for Deepfake Detection](http://arxiv.org/abs/2405.08463) — arXiv (Cornell University)
+- 2024: [Analysing e-Healthcare Data from Internet of Things Devices and Cloud Computing](https://doi.org/10.1007/978-981-97-5624-7_9) — Studies in computational intelligence
+- 2024: [CAT: Exploiting Inter-Class Dynamics for Domain Adaptive Object Detection](https://doi.org/10.1109/cvpr52733.2024.01565) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Experimental evaluation of a multi-installment scheduling strategy based on divisible load paradigm for SAR image reconstruction on a distributed computing infrastructure](https://doi.org/10.1016/j.jpdc.2024.104942) — Journal of Parallel and Distributed Computing
+- 2024: [FUS-MAE: A Cross-Attention-Based Data Fusion Approach for Masked Autoencoders in Remote Sensing](https://doi.org/10.1109/igarss53475.2024.10642424) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [Hybrid Model Design For Protein Function Prediction](https://doi.org/10.1109/embc53108.2024.10781799) — venue unavailable
+- 2024: [LaVida Drive: Vision-Text Interaction VLM for Autonomous Driving with Token Selection, Recovery and Enhancement](http://arxiv.org/abs/2411.12980) — arXiv (Cornell University)
+- 2024: [Remote Sensing Domain Adaptive Alignment via Student-Teacher Learning](http://dx.doi.org/10.1109/igarss53475.2024.10641122) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [SHIELD: A Secure Heuristic Integrated Environment for Load Distribution in Rural-AI](https://doi.org/10.1016/j.future.2024.07.026) — Future Generation Computer Systems
+- 2024: [Unsupervised 3D Lung Segmentation by Leveraging 2D Segment Anything Model](https://doi.org/10.1109/embc53108.2024.10782129) — venue unavailable
+- 2023: [2PCNet: Two-Phase Consistency Training for Day-to-Night Unsupervised Domain Adaptive Object Detection](https://doi.org/10.1109/cvpr52729.2023.01105) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [A Semi-Supervised Learning Method for Spiking Neural Networks Based on Pseudo-Labeling](https://doi.org/10.1109/ijcnn54540.2023.10191317) — venue unavailable
+- 2023: [An Efficient Deep Video Model For Deepfake Detection](https://doi.org/10.1109/icip49359.2023.10222682) — Proceedings - International Conference on Image Processing
+- 2023: [Extension of Divisible-Load Theory from Scheduling Fine-Grained to Coarse-Grained Divisible Workloads on Networked Computing Systems](https://doi.org/10.3390/math11071752) — Mathematics
+- 2023: [HeRAFC: Heuristic resource allocation and optimization in MultiFog-Cloud environment](https://doi.org/10.1016/j.jpdc.2023.104760) — Journal of Parallel and Distributed Computing
+- 2023: [Internet of Things (IoT): Key Digital Trends Shaping the Future](https://doi.org/10.1007/978-981-19-9719-8) — Lecture notes in networks and systems
+- 2023: [Joint Deployment and Request Routing for Microservice Call Graphs in Data Centers](https://doi.org/10.1109/tpds.2023.3311767) — IEEE Transactions on Parallel and Distributed Systems
+- 2023: [Machine Learning and Big Data Analytics](https://doi.org/10.1007/978-3-031-15175-0) — Springer proceedings in mathematics & statistics
+- 2023: [Maximizing Heterogeneous Server Utilization with Limited Availability Times for Divisible Loads Scheduling on Networked Systems](https://doi.org/10.3390/s23073550) — Sensors
+- 2022: [A predictive analytics approach for stroke prediction using machine learning and neural networks](https://doi.org/10.1016/j.health.2022.100032) — Healthcare Analytics
+- 2022: [ACT-NET: Asymmetric Co-Teacher Network for Semi-Supervised Memory-Efficient Medical Image Segmentation](https://doi.org/10.1109/icip46576.2022.9897494) — Proceedings - International Conference on Image Processing
+- 2022: [An FPGA-Based Co-Processor for Spiking Neural Networks with On-Chip STDP-Based Learning](https://doi.org/10.1109/iscas48785.2022.9937891) — IEEE International Symposium on Circuits and Systems proceedings
+- 2022: [CETSA Feature Based Clustering for Protein Outlier Discovery by Protein-to-Protein Interaction Prediction](https://doi.org/10.1109/embc48229.2022.9871558) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Hardware Implementation for Spiking Neural Networks on Edge Devices](https://doi.org/10.1007/978-3-031-18034-7_13) — Springer eBooks
+- 2022: [MMGL: Multi-Scale Multi-View Global-Local Contrastive Learning for Semi-Supervised Cardiac Image Segmentation](https://doi.org/10.1109/icip46576.2022.9897591) — Proceedings - International Conference on Image Processing
+- 2022: [Non-Interactive Decision Trees and Applications with Multi-Bit TFHE](https://doi.org/10.3390/a15090333) — Algorithms
+- 2022: [Object-Aware Self-Supervised Multi-Label Learning](https://doi.org/10.1109/icip46576.2022.9897968) — Proceedings - International Conference on Image Processing
+- 2022: [On the Design and Evaluation of an Optimal Security-and-Time Cognizant Data Placement for Dynamic Fog Environments](https://doi.org/10.1109/tpds.2022.3223796) — IEEE Transactions on Parallel and Distributed Systems
+- 2022: [Revisiting the Design of Parallel Stream Joins on Trusted Execution Environments](https://doi.org/10.3390/a15060183) — Algorithms
+- 2022: [Security and Makespan Trade-Off Strategy in Fog-Enabled IoT Networks](https://doi.org/10.1155/2022/5184453) — Security and Communication Networks
+- 2022: [Self-supervised Assisted Active Learning for Skin Lesion Segmentation](https://doi.org/10.1109/embc48229.2022.9871734) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Theoretical Analysis of an Adaptive Periodic Multi Installment Scheduling With Result Retrieval for SAR Image Processing](https://doi.org/10.1109/tpds.2022.3194542) — IEEE Transactions on Parallel and Distributed Systems
+- 2022: [Time and Energy trade-off analysis for Multi-Installment Scheduling with result retrieval strategy for Large Scale data processing](https://doi.org/10.1109/coins54846.2022.9854989) — IEEE International Conference on Omni-layer Intelligent Systems (COINS)
+- 2022: [Towards high performance homomorphic encryption for inference tasks on CPU: An MPI approach](https://doi.org/10.1016/j.future.2022.03.033) — Future Generation Computer Systems
+- 2021: [A novel cooperative resource provisioning strategy for Multi-Cloud load balancing](https://doi.org/10.1016/j.jpdc.2021.02.003) — Journal of Parallel and Distributed Computing
+- 2021: [Connection Pruning for Deep Spiking Neural Networks with On-Chip Learning](https://doi.org/10.1145/3477145.3477157) — International Conference on Neuromorphic Systems (ICONS)
+- 2021: [DOReN: Toward Efficient Deep Convolutional Neural Networks with Fully Homomorphic Encryption](https://doi.org/10.1109/tifs.2021.3090959) — IEEE Transactions on Information Forensics and Security
+- 2021: [Dynamic fault tolerant scheduling with response time minimization for multiple failures in cloud](https://doi.org/10.1016/j.jpdc.2021.07.019) — Journal of Parallel and Distributed Computing
+- 2021: [Performance characterization of reinforcement learning-enabled evolutionary algorithms for integrated school bus routing and scheduling problem](https://doi.org/10.1016/j.ijcce.2021.02.001) — International Journal of Cognitive Computing in Engineering
+- 2021: [Privacy-Preserving Collective Learning With Homomorphic Encryption](https://doi.org/10.1109/access.2021.3114581) — IEEE Access
+- 2021: [RENDA: Resource and Network Aware Data Placement Algorithm for Periodic Workloads in Cloud](https://doi.org/10.1109/tpds.2021.3080582) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [RRFT: A Rank-Based Resource Aware Fault Tolerant Strategy for Cloud Platforms](https://doi.org/10.1109/tcc.2021.3126677) — IEEE Transactions on Cloud Computing
+- 2021: [Service Cost Effective and Reliability Aware Job Scheduling Algorithm on Cloud Computing Systems](https://doi.org/10.1109/tcc.2021.3137323) — IEEE Transactions on Cloud Computing
+- 2020: [A game-theoretic approach for cost-aware load balancing in distributed systems](https://doi.org/10.1016/j.future.2020.03.027) — Future Generation Computer Systems
+- 2020: [CL(R)Early: An Early-stage DSE Methodology for Cross-Layer Reliability-aware Heterogeneous Embedded Systems](https://doi.org/10.1109/dac18072.2020.9218747) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [DVFS-Based Quality Maximization for Adaptive Applications With Diminishing Return](https://doi.org/10.1109/tc.2020.2997242) — IEEE Transactions on Computers
+- 2020: [Deeply Supervised Active Learning for Finger Bones Segmentation](https://doi.org/10.1109/embc44109.2020.9176662) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Fairness-Aware Mechanism for Load Balancing in Distributed Systems](https://doi.org/10.1109/tsc.2020.3044104) — IEEE Transactions on Services Computing
+- 2020: [Handling Large-Scale SAR Image Data on Network-based Compute systems using Divisible load paradigm](https://doi.org/10.1109/hpcc-smartcity-dss50907.2020.00029) — IEEE International Conference on High Performance Computing and Communications; IEEE International Conference on Smart City; IEEE International Conference on Data Science and Systems (HPCC/SmartCity/DSS)
+- 2020: [Homomorphic Comparison for Point Numbers with User-Controllable Precision and Its Applications](https://doi.org/10.3390/sym12050788) — Symmetry
+- 2020: [Markov Chain-based Modeling and Analysis of Checkpointing with Rollback Recovery for Efficient DSE in Soft Real-time Systems](https://doi.org/10.1109/dft50435.2020.9250892) — IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems (DFT)
+- 2020: [Multi-GPU Design and Performance Evaluation of Homomorphic Encryption on GPU Clusters](https://doi.org/10.1109/tpds.2020.3021238) — IEEE Transactions on Parallel and Distributed Systems
+- 2020: [Multi-Installment Scheduling for Large-Scale Workload Computation with Result Retrieval](https://doi.org/10.1016/j.neucom.2020.03.124) — Neurocomputing
+- 2020: [Multi-Phase Cross-modal Learning for Noninvasive Gene Mutation Prediction in Hepatocellular Carcinoma](https://doi.org/10.1109/embc44109.2020.9176677) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [On the strategies for Risk Aware Cloud and Fog Broker Arbitrage Mechanisms](https://doi.org/10.1109/iccmc48092.2020.iccmc-000148) — International Conference on Computing Methodologies and Communication (ICCMC)
+- 2020: [Predicting Emission Costs for Urban Transportation in Smart Cities using Machine Learning Models](https://doi.org/10.1145/3421537.3421544) — International Conference on Big Data and Internet of Things (BDIOT)
+- 2020: [Reinforcement learning-enabled genetic algorithm for school bus scheduling](https://doi.org/10.1080/15472450.2020.1852082) — Journal of Intelligent Transportation Systems
+- 2019: [A Hybrid Agent-based Design Methodology for Dynamic Cross-layer Reliability in Heterogeneous Embedded Systems](https://doi.org/10.1145/3316781.3317746) — Proceedings - ACM IEEE Design Automation Conference
+- 2019: [A Practicable Machine Learning Solution for Security-Cognizant Data Placement on Cloud Platforms](https://doi.org/10.1007/978-3-030-22277-2_5) — Springer eBooks
+- 2019: [A Scalable Multicloud Storage Architecture for Cloud-Supported Medical Internet of Things](https://doi.org/10.1109/jiot.2019.2946296) — IEEE Internet of Things Journal
+- 2019: [An Integrated Wearable Wireless Vital Signs Biosensor for Continuous Inpatient Monitoring](https://doi.org/10.1109/jsen.2019.2942099) — IEEE Sensors Journal
+- 2019: [Design and Development of SCADA Firewall Security Features for Protecting Industrial Operations](https://doi.org/10.1109/vts-apwcs.2019.8851675) — IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS)
+- 2019: [Implementation and Performance Evaluation of RNS Variants of the BFV Homomorphic Encryption Scheme](https://doi.org/10.1109/tetc.2019.2902799) — IEEE Transactions on Emerging Topics in Computing
+- 2019: [Predicting Stroke from Electronic Health Records](https://doi.org/10.1109/embc.2019.8857234) — venue unavailable
+- 2018: [Accelerating subset sum and lattice based public-key cryptosystems with multi-core CPUs and GPUs](https://doi.org/10.1016/j.jpdc.2018.04.014) — Journal of Parallel and Distributed Computing
+- 2018: [An Optimal Task-Scheduling Strategy for Large-Scale Astronomical Workloads using In-transit Computation Model](https://doi.org/10.2991/ijcis.11.1.45) — International Journal of Computational Intelligence Systems
+- 2018: [Automated Classification Using End-to-End Deep Learning](https://doi.org/10.1109/embc.2018.8512356) — venue unavailable
+- 2018: [CLRFrame: An Analysis Framework for Designing Cross-Layer Reliability in Embedded Systems](https://doi.org/10.1109/vlsid.2018.81) — International Conference on VLSI Design and International Conference on Embedded Systems (VLSID)
+- 2018: [CardioXNet: Automated Detection for Cardiomegaly Based on Deep Learning](https://doi.org/10.1109/embc.2018.8512374) — venue unavailable
+- 2018: [Design and Performance Characterization of Practically Realizable Graph-Based Security Aware Algorithms for Hierarchical and Non-hierarchical Cloud Architectures](https://doi.org/10.1007/978-981-10-7398-4_40) — Lecture notes in electrical engineering
+- 2018: [Efficient Polynomial Multiplication via Modified Discrete Galois Transform and Negacyclic Convolution](https://doi.org/10.1007/978-3-030-03402-3_47) — Advances in intelligent systems and computing
+- 2018: [Equality of public transit connectivity: the influence of mass rapid transit services on individual buildings for Singapore](https://doi.org/10.1080/21680566.2018.1449682) — Transportmetrica B Transport Dynamics
+- 2018: [Faster Number Theoretic Transform on Graphics Processors for Ring Learning with Errors Based Cryptography](https://doi.org/10.1109/soli.2018.8476725) — IEEE International Conference on Service Operations and Logistics, and Informatics (SOLI)
+- 2018: [High-Performance FV Somewhat Homomorphic Encryption on GPUs: An Implementation using CUDA](https://doi.org/10.46586/tches.v2018.i2.70-95) — IACR Transactions on Cryptographic Hardware and Embedded Systems
+- 2018: [Lifetime-aware design methodology for dynamic partially reconfigurable systems](https://doi.org/10.1109/aspdac.2018.8297355) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2018: [Multi-objective design space exploration for system partitioning of FPGA-based Dynamic Partially Reconfigurable Systems](https://doi.org/10.1016/j.vlsi.2018.10.006) — Integration
+- 2018: [On the Design of a Time, Resource and Energy Efficient Multi-Installment Large-Scale Workload Scheduling Strategy for Network-Based Compute Platforms](https://doi.org/10.1109/tpds.2018.2877668) — IEEE Transactions on Parallel and Distributed Systems
+- 2018: [Practically Realisable Anonymisation of Bitcoin Transactions with Improved Efficiency of the Zerocoin Protocol](https://doi.org/10.1007/978-3-030-03405-4_8) — Advances in intelligent systems and computing
+- 2018: [Protecting Train Balise Telegram Data Integrity](https://doi.org/10.1109/itsc.2018.8569616) — International Conference on Intelligent Transportation Systems
+- 2018: [QoS-Aware Cross-Layer Reliability-Integrated FPGA-Based Dynamic Partially Reconfigurable System Partitioning](https://doi.org/10.1109/fpt.2018.00041) — International Conference on Field-Programmable Technology (FPT)
+- 2017: [A Genetic Algorithm Based Efficient Static Load Distribution Strategy for Handling Large-Scale Workloads on Sustainable Computing Systems](https://doi.org/10.1007/978-3-319-53153-3_2) — Studies in computational intelligence
+- 2017: [Cloud-of-clouds based resource provisioning strategy for continuous write applications](https://doi.org/10.23919/apcc.2017.8304029) — Asia-Pacific Conference on Communications (APCC)
+- 2017: [Decentralized Content Trust for Docker Images](https://doi.org/10.5220/0006379404310437) — International Conference on Internet of Things, Big Data and Security (IoTBDS)
+- 2017: [Dynamic scheduling strategy with efficient node availability prediction for handling divisible loads in multi-cloud systems](https://doi.org/10.1016/j.jpdc.2017.10.006) — Journal of Parallel and Distributed Computing
+- 2017: [Enhancing CII firewall performance through hash based rule lookup](https://doi.org/10.1109/tencon.2017.8228242) — IEEE Region 10 Conference (TENCON)
+- 2017: [LVRM: On the Design of Efficient Link Based Virtual Resource Management Algorithm for Cloud Platforms](https://doi.org/10.1109/tpds.2017.2780844) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [On Service Migrations in the Cloud for Mobile Accesses](https://doi.org/10.1145/3050438) — ACM Transactions on Autonomous and Adaptive Systems
+- 2017: [Performance Characterization on Handling Large-Scale Partitionable Workloads on Heterogeneous Networked Compute Platforms](https://doi.org/10.1109/tpds.2017.2693149) — IEEE Transactions on Parallel and Distributed Systems
+- 2017: [Real-Time, Personalized Anomaly Detection in Streaming Data for Wearable Healthcare Devices](https://doi.org/10.1007/978-3-319-58280-1_15) — Scalable computing and communications
+- 2017: [Reliable and Energy Efficient Streaming Multiprocessor Systems](https://doi.org/10.1007/978-3-319-69374-3) — Embedded systems
+- 2017: [Secure sensing inputs for autonomous vehicles](https://doi.org/10.1109/tencon.2017.8228184) — IEEE Region 10 Conference (TENCON)
+- 2017: [Simultaneous Optimization of User-Centric Security-Conscious Data Storage on Cloud Platforms](https://doi.org/10.1109/lcn.2017.21) — Conference on Local Computer Networks
+- 2017: [Spatial-temporal traffic speed bands data analysis and prediction](https://doi.org/10.1109/ieem.2017.8290003) — venue unavailable
+- 2016: [A Security-Aware Data Placement Mechanism for Big Data Cloud Storage Systems](https://doi.org/10.1109/bigdatasecurity-hpsc-ids.2016.8) — IEEE International Conference on Big Data Security on Cloud, IEEE International Conference on High Performance and Smart Computing, and IEEE International Conference on Intelligent Data and Security (BigDataSecurity/HPSC/IDS)
+- 2016: [Adaptive Scheduling of Task Graphs with Dynamic Resilience](https://doi.org/10.1109/tc.2016.2574349) — IEEE Transactions on Computers
+- 2016: [Cross-layer fault-tolerant design of real-time systems](https://doi.org/10.1109/dft.2016.7684071) — IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems (DFT)
+- 2016: [Design and Evaluation of Reliability-oriented Task Re-Mapping in MPSoCs using Time-Series Analysis of Intermittent Faults](https://doi.org/10.3850/9783981537079_0385) — Design, Automation, and Test in Europe
+- 2016: [Operational cost-aware resource provisioning for continuous write applications in cloud-of-clouds](https://doi.org/10.1007/s10586-016-0543-3) — Cluster Computing
+- 2016: [ProcGen - a framework for learning computer architecture](https://doi.org/10.1109/tencon.2016.7848453) — IEEE Region 10 Conference (TENCON)
+- 2016: [Towards Secure and Fast Mapping of Genomic Sequences on Public Clouds](https://doi.org/10.1145/2898445.2898448) — venue unavailable

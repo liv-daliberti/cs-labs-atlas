@@ -1,0 +1,253 @@
+# Filippo Capolino
+
+247 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AI-Driven Optimization of Wave-Controlled RISs via Sample-and-Hold Detection](https://doi.org/10.1109/ojcoms.2026.3656443) — IEEE Open Journal of the Communications Society
+- 2026: [Berry curvature dipole induced chiral terahertz gain and lasing threshold in bulk tellurium](https://doi.org/10.1103/btgp-rj5h) — Physical review. B./Physical review. B
+- 2026: [Berry curvature dipole-induced gain and lasing in Tellurium](https://doi.org/10.1117/12.3081347) — venue unavailable
+- 2026: [Broadband Double-Corrugated Gap-Waveguide SWS for a Millimeter-Wave TWT Enabled by Glide Symmetry](https://doi.org/10.1109/tps.2026.3711547) — IEEE Transactions on Plasma Science
+- 2026: [Chiral Terahertz Amplification and Lasing using Two-Dimensional Materials with Berry Curvature Dipole](https://arxiv.org/abs/2603.05825) — arXiv (Cornell University)
+- 2026: [Electron Beam Degenerate Band Edge Oscillator in a Double-Corrugated Waveguide](https://doi.org/10.1109/ivec65405.2026.11555822) — IEEE International Vacuum Electronics Conference (IVEC)
+- 2026: [Exceptional points in the scattering resonances of a sphere dimer](https://doi.org/10.1103/b7qp-shcg) — Physical Review A
+- 2026: [Near Cubic-Root Oscillation Frequency Sensitivity of Steady-State Saturable Nonlinear Coupled Oscillators at an Exceptional Point Degeneracy](https://doi.org/10.1109/metamaterials70235.2026.11718694) — venue unavailable
+- 2026: [Plasmonic Waves in Two-Dimensional Materials with Berry Curvature Dipole](https://doi.org/10.1364/cleo_fs.2026.fw1a.8) — venue unavailable
+- 2026: [Steady-State Exceptional Point Degeneracy and Sensitivity of Nonlinear Saturable Coupled Oscillators](https://arxiv.org/abs/2601.13638) — arXiv (Cornell University)
+- 2026: [Third Harmonic Generation in Transparent Longitudinal Epsilon‐Near‐Zero Multilayers](https://doi.org/10.1002/nap2.70216) — Nanophotonics
+- 2026: [Wave-Controlled RIS with Physics-Based Unit-Cell Model for Oblique Incidence](https://doi.org/10.23919/nrsm68586.2026.11550814) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [AI-Driven Optimization of Wave-Controlled Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/ojcoms.2025.3598546) — IEEE Open Journal of the Communications Society
+- 2025: [Active Standing Wave Antenna Oscillator at Exceptional Point with Discrete Nonlinear Gain](https://doi.org/10.23919/eucap63536.2025.10999699) — European Conference on Antennas and Propagation
+- 2025: [Applications of Exceptional Degeneracy Points in Nonlinear Circuits, Oscillators and Arrays](https://doi.org/10.23919/eumc65286.2025.11235117) — European Microwave Conference (EuMC)
+- 2025: [Berry Dipoles for Chiral Terahertz Lasing](https://doi.org/10.1364/cleo_fs.2025.ff150_2) — venue unavailable
+- 2025: [Degenerate Band Edge and Stationary Inflection Point in Glide-Symmetric Double-Corrugated Waveguides](https://doi.org/10.1109/tap.2025.3624265) — IEEE Transactions on Antennas and Propagation
+- 2025: [Experimental Generation of Biasing Voltage Distribution Along a RIS by Using Standing Wave Control](https://doi.org/10.23919/usnc-ursinrsm66067.2025.10907118) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [Experimental generation of optimally chiral azimuthally‐radially polarized beams](https://doi.org/10.1515/nanoph-2024-0762) — Nanophotonics
+- 2025: [Increased Sensitivity Based on Exceptional Point Degeneracies in Nonlinear Coupled Oscillators](https://doi.org/10.1109/metamaterials65622.2025.11174236) — venue unavailable
+- 2025: [Nonlinear sensing and oscillators with exceptional points](https://doi.org/10.1117/12.3054787) — venue unavailable
+- 2025: [On RIS Bandwidth: Bandwidth Discussion and Trade-Offs for a Dual Resonant, Dual Linearly Polarized Element](https://doi.org/10.23919/usnc-ursinrsm66067.2025.10906793) — United States National Committee of URSI National Radio Science Meeting
+- 2025: [One-transmitter–multiple-receiver system for wireless power transfer using an exceptional point of degeneracy](https://doi.org/10.1103/physrevapplied.23.054046) — Physical Review Applied
+- 2025: [Small-Signal 1-D Model of Multistage Serpentine Waveguide Traveling Wave Tubes With Severs](https://doi.org/10.1109/tps.2024.3520622) — IEEE Transactions on Plasma Science
+- 2025: [Wave-Controlled RIS: Biasing RIS Elements Using Standing Waves with Single Frequency](https://doi.org/10.23919/eucap63536.2025.10999197) — European Conference on Antennas and Propagation
+- 2024: [Analysis of the Experimental Bias Voltage Generation for RIS Using Standing Wave Control](https://doi.org/10.1109/lacap63752.2024.10876310) — IEEE Latin American Conference on Antennas and Propagation (LACAP)
+- 2024: [Beyond the regular band edges: lasing near a degenerate band edge](http://dx.doi.org/10.1117/12.3005345) — venue unavailable
+- 2024: [Chiral terahertz lasing with Berry-curvature dipoles](https://doi.org/10.1103/physrevapplied.22.l041003) — Physical Review Applied
+- 2024: [Contribution of Prof. L. B. Felsen to the Theory of Time-Domain Floquet Waves](http://dx.doi.org/10.1109/ap-s/inc-usnc-ursi52054.2024.10687167) — venue unavailable
+- 2024: [Design and Operation Principles of a Wave-Controlled Reconfigurable Intelligent Surface](https://doi.org/10.1109/ojcoms.2024.3492093) — IEEE Open Journal of the Communications Society
+- 2024: [Electromagnetic Wave Propagation and Amplification in Anisotropic Material Made of Stacking Layers of Two-Dimensional Material and Dielectric](http://dx.doi.org/10.23919/usnc-ursinrsm60317.2024.10465085) — United States National Committee of URSI National Radio Science Meeting
+- 2024: [Exceptional Points of Degeneracy in Nonlinear Systems: Two Coupled Oscillators and Arrays of Oscillators](https://doi.org/10.1109/metamaterials62190.2024.10703312) — venue unavailable
+- 2024: [Exceptional-point degeneracy as a desirable operation point for an oscillator array with discrete nonlinear gain and radiative elements](https://doi.org/10.1103/physrevapplied.21.024037) — Physical Review Applied
+- 2024: [Full RIS-domain Standing Waves for Elements' Biasing](http://dx.doi.org/10.23919/usnc-ursinrsm60317.2024.10465191) — United States National Committee of URSI National Radio Science Meeting
+- 2024: [Modeling of Sever in Two-Stage Serpentine Waveguide Traveling Wave Tubes](https://doi.org/10.1109/ivecivesc60838.2024.10694945) — venue unavailable
+- 2024: [On the Synthetic Measurement of the Dispersion Diagram of Glide Symmetric Waveguides](https://doi.org/10.1109/lawp.2024.3365707) — IEEE Antennas and Wireless Propagation Letters
+- 2024: [Parametric Modeling of Serpentine Waveguide Traveling Wave Tubes](https://doi.org/10.1109/tps.2024.3379944) — IEEE Transactions on Plasma Science
+- 2024: [Progress in Wave-Controlled RIS: Experimental Demonstration of Biasing Voltage Generation](https://doi.org/10.1109/ap-s/inc-usnc-ursi52054.2024.10687107) — venue unavailable
+- 2024: [Second-Order Exceptional Point of Degeneracy in Two Directly Coupled Resonator](http://dx.doi.org/10.23919/usnc-ursinrsm60317.2024.10464536) — United States National Committee of URSI National Radio Science Meeting
+- 2024: [Simple reciprocal electric circuit exhibiting exceptional point of degeneracy](https://doi.org/10.1088/1751-8121/ad8118) — Journal of Physics A Mathematical and Theoretical
+- 2024: [Small-signal model for inhomogeneous helix traveling-wave tubes using transfer matrices](https://doi.org/10.1063/5.0218729) — Physics of Plasmas
+- 2024: [Staggered Microstrip Grating Structure for Sheet-Beam TWTs](https://doi.org/10.1109/ivecivesc60838.2024.10695015) — venue unavailable
+- 2024: [Strategies for Enhancing the Gain Bandwidth of Fabry-Pérot Cavity Antennas: a review of recent advances](http://dx.doi.org/10.23919/eucap60739.2024.10501402) — European Conference on Antennas and Propagation
+- 2024: [The Combination of the Azimuthally and Radially Polarized Beams: Helicity and Momentum Densities, Generation, and Optimal Chiral Light](https://doi.org/10.1002/adpr.202300265) — Advanced Photonics Research
+- 2024: [Wave-Controlled RIS as Reconfigurable Reflective Lens for Focusing in the Fresnel Zone](https://doi.org/10.1109/ap-s/inc-usnc-ursi52054.2024.10686629) — venue unavailable
+- 2024: [Wideband Glide-Symmetric Double Corrugated Gap Waveguide Traveling-Wave Tube for Millimeter-waves](https://doi.org/10.1109/ivecivesc60838.2024.10694978) — venue unavailable
+- 2023: [A Leaky Wave Antenna made of Two TLs With Exceptional Point Degeneracy](https://doi.org/10.23919/eucap57121.2023.10132925) — European Conference on Antennas and Propagation
+- 2023: [Analytical Solution for Space-Charge Waves in a Two-Stream Cylindrical Electron Beam](https://doi.org/10.1109/tps.2023.3249570) — IEEE Transactions on Plasma Science
+- 2023: [Classification of Bianisotropic Metasurfaces from Reflectance and Transmittance Measurements](https://doi.org/10.1021/acsphotonics.2c00940) — ACS Photonics
+- 2023: [Design of a Modified Coupled Resonators Optical Waveguide Supporting a Frozen Mode](https://doi.org/10.1109/jlt.2023.3266311) — Journal of Lightwave Technology
+- 2023: [Exceptional Point Degeneracy as Desirable Operation Point of Oscillator Array with Discrete Nonlinear Gain and Radiating Elements](http://arxiv.org/abs/2308.04562) — arXiv (Cornell University)
+- 2023: [Exceptional Points of Degeneracy Induced by Time-Periodic Modulation](https://doi.org/10.1109/metamaterials58257.2023.10289213) — venue unavailable
+- 2023: [Exceptional points of degeneracy with indirect band gap induced by mixing forward and backward propagating waves](https://doi.org/10.1103/physreva.107.012214) — Physical Review A
+- 2023: [Frozen mode regime in an optical waveguide with a distributed Bragg reflector](https://doi.org/10.1364/josab.484490) — Journal of the Optical Society of America B
+- 2023: [Impact of waveguide imperfections on lasing near a stationary inflection point](https://doi.org/10.1117/12.2677923) — Active Photonic Platforms (APP)
+- 2023: [Lasing at a stationary inflection point](https://doi.org/10.1364/ome.481906) — Optical Materials Express
+- 2023: [Low-threshold lasing with a stationary inflection point in a three-coupled-waveguide structure](https://doi.org/10.1103/physreva.108.063504) — Physical Review A
+- 2023: [Modeling of Serpentine Waveguide Traveling Wave Tube to Calculate Gain Diagram](http://dx.doi.org/10.1109/ivec56627.2023.10157517) — International Vacuum Electronics Conference (IVEC)
+- 2023: [Optimally chiral optical trapping](https://doi.org/10.1117/12.2678180) — venue unavailable
+- 2023: [Quasi PT-symmetric Nonlinear System With Exceptional Point of Degeneracy Leads to Highly Sensitive Oscillatory Regime](https://doi.org/10.23919/usnc-ursi54200.2023.10289456) — IEEE USNC-URSI Radio Science Meeting
+- 2023: [The Importance of Glide-Symmetry in Broadband Sheet-Beam Traveling-Wave Tubes](http://dx.doi.org/10.1109/icops45740.2023.10480937) — IEEE International Conference on Plasma Science (ICOPS)
+- 2023: [Time modulation to manage and increase the power harvested from external vibrations](https://doi.org/10.1063/5.0181684) — Applied Physics Letters
+- 2023: [Wave-Controlled RIS: A Novel Method for Reconfigurable Elements Biasing](https://doi.org/10.1109/usnc-ursi52151.2023.10237459) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [A Shared Aperture Ku-/Ka-Band Feed Source for a High Gain Fixed Beam Offset Reflector Antenna](http://dx.doi.org/10.1109/cama56352.2022.10002441) — IEEE Conference on Antenna Measurements and Applications (CAMA)
+- 2022: [A Versatile Polynomial Model for Reflection by a Reflective Intelligent Surface with Varactors](https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9887248) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2022: [An Accurate Analytic Model for Traveling Wave Tube Dispersion Relation](http://arxiv.org/abs/2201.01712) — arXiv (Cornell University)
+- 2022: [Degenerate Distributed Feedback Photonic Structure With Two Gratings Exhibiting Degenerate Band Edge](https://doi.org/10.1109/lpt.2022.3215661) — IEEE Photonics Technology Letters
+- 2022: [Direct detection of photoinduced magnetic force at the nanoscale reveals magnetic nearfield of structured light](https://doi.org/10.1126/sciadv.add0233) — Science Advances
+- 2022: [Eigenmode Solution for Beam-Loaded Slow Wave Structures Based on Particle-In-Cell Simulations](http://dx.doi.org/10.1109/ivec53421.2022.10292271) — International Vacuum Electronics Conference (IVEC)
+- 2022: [Enhanced Sensitivity of Gyrator-based Circuit at Exceptional Point Composed of Unstable Resonators](https://doi.org/10.23919/usnc-ursinrsm57467.2022.9881333) — United States National Committee of URSI National Radio Science Meeting
+- 2022: [Exceptional Point of Degeneracy as a Desirable Point of Operation for Oscillator With Discrete Nonlinear Gain and Radiating Elements](https://doi.org/10.23919/usnc-ursinrsm57467.2022.9881400) — United States National Committee of URSI National Radio Science Meeting
+- 2022: [Exceptional Points of Degeneracy in Electromagnetic Periodic Waveguides and the Role of Symmetries](https://doi.org/10.23919/eucap53622.2022.9769037) — European Conference on Antennas and Propagation
+- 2022: [Exceptional Points of Degeneracy in Waveguides with or without Loss and Gain](https://doi.org/10.1109/metamaterials54993.2022.9920772) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2022: [Exceptional point in a degenerate system made of a gyrator and two unstable resonators](https://doi.org/10.1103/physreva.105.032214) — Physical Review A
+- 2022: [Experimental demonstration of exceptional points of degeneracy in linear time periodic systems and exceptional sensitivity](https://doi.org/10.1063/5.0084849) — Journal of Applied Physics
+- 2022: [Force Detection of Electromagnetic Chirality of Tightly Focused Laser Beams](https://doi.org/10.1021/acsphotonics.2c00261) — ACS Photonics
+- 2022: [Force detection of electromagnetic beam chirality at the nanoscale](https://doi.org/10.1117/12.2626327) — venue unavailable
+- 2022: [Frozen Mode in Three-Way Waveguide Slow-Wave Structure for Three-Mode Synchronization](http://dx.doi.org/10.1109/ivec53421.2022.10292311) — International Vacuum Electronics Conference (IVEC)
+- 2022: [Frozen Mode in an Asymmetric Serpentine Optical Waveguide](https://doi.org/10.1002/adpr.202100377) — Advanced Photonics Research
+- 2022: [High-Sensitive Parity-Time Symmetric Oscillator in Coupled Transmission Lines With Nonlinear Gain](https://doi.org/10.1109/jmw.2022.3171505) — IEEE Journal of Microwaves
+- 2022: [High-sensitivity in various gyrator-based circuits with exceptional points of degeneracy](https://doi.org/10.1051/epjam/2022005) — EPJ Applied Metamaterials
+- 2022: [Highly Sensitive Coupled Oscillator Based on an Exceptional Point of Degeneracy and Nonlinearity](https://doi.org/10.1103/physrevapplied.18.054059) — Physical Review Applied
+- 2022: [Highly Sensitive Exceptional Degeneracy in Coupled Transmission Lines With Balanced Gain and loss](https://doi.org/10.23919/usnc-ursinrsm57467.2022.9881419) — United States National Committee of URSI National Radio Science Meeting
+- 2022: [How to achieve exceptional points in coupled resonators using a gyrator or PT-symmetry, and in a time-modulated single resonator: high sensitivity to perturbations](https://doi.org/10.1051/epjam/2022006) — EPJ Applied Metamaterials
+- 2022: [Lasing with multimode guided waves with exceptional degeneracy](https://doi.org/10.1117/12.2634283) — Active Photonic Platforms (APP)
+- 2022: [Metastructures: From physics to application](https://doi.org/10.1063/5.0084696) — Applied Physics Letters
+- 2022: [Model of Helix Traveling Wave Tube Including the Slow-Wave Structure Dispersion Characteristics and Space-Charge Effect](https://doi.org/10.1109/ivec53421.2022.10292414) — International Vacuum Electronics Conference (IVEC)
+- 2022: [Parity-Time Glide-Symmetry and Third Order Exceptional Degeneracy in a Three-Way Microstrip Waveguide](https://doi.org/10.23919/eucap53622.2022.9769390) — European Conference on Antennas and Propagation
+- 2022: [Reduced Plasma Frequency Calculation Based on Particle-in-Cell Simulations](https://doi.org/10.1109/tps.2022.3201036) — IEEE Transactions on Plasma Science
+- 2022: [Sixth-Order Degenerate Band Edge in Coupled Microstrip Waveguides](https://doi.org/10.1103/physrevapplied.17.064049) — Physical Review Applied
+- 2022: [Synthesis and Measurement of DBE Exceptional Points in Substrate-Integrated Waveguides](https://doi.org/10.1109/tmtt.2022.3200102) — IEEE Transactions on Microwave Theory and Techniques
+- 2022: [Third order modal exceptional degeneracy in waveguides with glide-time symmetry](https://doi.org/10.1103/physreva.105.052230) — Physical Review A
+- 2022: [Three-Way Serpentine Slow Wave Structures With Stationary Inflection Point and Enhanced Interaction Impedance](https://doi.org/10.1109/tps.2022.3218040) — IEEE Transactions on Plasma Science
+- 2022: [Traveling Wave Tube Eigenmode Solution for Beam-Loaded Slow Wave Structure Based on Particle-in-Cell Simulations](https://doi.org/10.1109/tps.2022.3147171) — IEEE Transactions on Plasma Science
+- 2022: [Triple Ladder Lumped Circuit With Sixth Order Modal Exceptional Degeneracy](https://doi.org/10.1109/tcsi.2022.3150723) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2022: [Two resonators with negative and positive reactive components to achieve an exceptional point of degeneracy](https://doi.org/10.1109/metamaterials54993.2022.9920844) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2022: [Wave-Controlled Metasurface-Based Reconfigurable Intelligent Surfaces](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.03273v1.pdf) — venue unavailable
+- 2021: [Design of a Wireless Power and Data Transfer System for pH Sensing inside a Small Tube](https://doi.org/10.1109/wptc51349.2021.9458159) — IEEE Wireless Power Transfer Conference
+- 2021: [Enhanced Sensitivity of Degenerate System Made of Two Unstable Resonators Coupled by Gyrator Operating at an Exceptional Point](http://arxiv.org/abs/2110.01860) — arXiv (Cornell University)
+- 2021: [Exceptional Points in Gyrator-Based Circuit and Nonlinear High-Sensitivity Oscillator](http://arxiv.org/abs/2107.00639) — arXiv (Cornell University)
+- 2021: [Exceptional Points of Degeneracy in Gyrator-Based Coupled Resonator Circuit](https://doi.org/10.1109/metamaterials52332.2021.9577154) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2021: [Exceptional Points of Degeneracy in a Transmission Line Periodically Loaded with Gain and Radiation Loss](https://doi.org/10.23919/usnc-ursinrsm51531.2021.9336503) — United States National Committee of URSI National Radio Science Meeting
+- 2021: [Exceptional degeneracies in traveling wave tubes with dispersive slow-wave structure including space-charge effect](https://doi.org/10.1063/5.0051462) — Applied Physics Letters
+- 2021: [Exceptional degeneracy in a waveguide periodically loaded with discrete gain and radiation loss elements](https://doi.org/10.1063/5.0051238) — Applied Physics Letters
+- 2021: [High Power Backward Wave Oscillator using Serpentine Waveguide with Distributed Power Extraction Operating at an Exceptional Point](https://doi.org/10.1109/ivec51707.2021.9722421) — International Vacuum Electronics Conference (IVEC)
+- 2021: [High-Power Backward-Wave Oscillator Using Folded Waveguide With Distributed Power Extraction Operating at an Exceptional Point](https://doi.org/10.1109/ted.2021.3082812) — IEEE Transactions on Electron Devices
+- 2021: [High-Power X -Band Relativistic Backward-Wave Oscillator with Exceptional Synchronous Regime Operating at an Exceptional Point](https://doi.org/10.1103/physrevapplied.15.064021) — Physical Review Applied
+- 2021: [Low Phase Noise Oscillator Design Using Degenerate Band Edge Ladder Architectures](https://doi.org/10.1109/tcsii.2021.3088322) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2021: [Photoinduced Magnetic Force Microscopy: Enabling Direct and Exclusive Detection of Optical Magnetism](http://arxiv.org/abs/2107.04739) — arXiv (Cornell University)
+- 2021: [Waveguides with Exceptional Points of Degeneracy of Order 2, 3, 4 and 6 without Loss and Gain](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=9528828) — 2021 International Applied Computational Electromagnetics Society Symposium (ACES)
+- 2020: [A 3D-Printed Metamaterial Slow Wave Structure for High-Power Microwave Generation](https://doi.org/10.1109/ivec45766.2020.9520594) — IEEE International Vacuum Electronics Conference (IVEC)
+- 2020: [A Concept for a Leaky Wave Antenna Oscillator With Second Order Degeneracy](https://doi.org/10.1109/ieeeconf35879.2020.9330065) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Asymmetric surface wave excitation through metasurface-edge diffraction](https://doi.org/10.1364/ol.398342) — Optics Letters
+- 2020: [Backward-Wave Oscillator with Distributed Power Extraction Operating at an Exceptional Point of Degeneracy](https://doi.org/10.1109/ivec45766.2020.9520521) — IEEE International Vacuum Electronics Conference (IVEC)
+- 2020: [Beamsteering Capability of a Leaky Wave-Based Curved High Impedance Surface Antenna](https://doi.org/10.1109/ieeeconf35879.2020.9330454) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Degenerate Band Edge Resonances in Air-filled Substrate Integrated Waveguide](https://doi.org/10.23919/eucap48036.2020.9135497) — European Conference on Antennas and Propagation
+- 2020: [Distributed Degenerate Band Edge Oscillator](https://doi.org/10.1109/tap.2020.3018539) — IEEE Transactions on Antennas and Propagation
+- 2020: [Exceptional Point of Degeneracy in Linear-Beam Tubes for High Power Backward-Wave Oscillators](http://arxiv.org/abs/2005.08912) — arXiv (Cornell University)
+- 2020: [Exceptional Point of Degeneracy in a Backward-Wave Oscillator with Distributed Power Extraction](https://doi.org/10.1103/physrevapplied.14.014078) — Physical Review Applied
+- 2020: [Exceptional Points of Degeneracy Directly Induced by Space–Time Modulation of a Single Transmission Line](https://doi.org/10.1109/lawp.2020.3014112) — IEEE Antennas and Wireless Propagation Letters
+- 2020: [Exceptional point of sixth-order degeneracy in a modified coupled-resonator optical waveguide](https://doi.org/10.1364/josab.385198) — Journal of the Optical Society of America B
+- 2020: [Exceptional points of degeneracy in lossless periodic multimode waveguides and applications in laser](https://doi.org/10.1117/12.2569047) — venue unavailable
+- 2020: [Experimental Testing of a 3-D-Printed Metamaterial Slow Wave Structure for High-Power Microwave Generation](https://doi.org/10.1109/tps.2020.3021041) — IEEE Transactions on Plasma Science
+- 2020: [Fabry-Pérot cavity antenna generating multi frequency overlapping apertures](https://doi.org/10.1109/ieeeconf35879.2020.9329532) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [Frozen Mode in Three-Way Periodic Microstrip Coupled Waveguide](https://doi.org/10.1109/lmwc.2020.3042205) — IEEE Microwave and Wireless Components Letters
+- 2020: [Gain Enhancement of a Wideband Fabry-Pérot Cavity Antenna Using Sparse Array Feed](https://doi.org/10.1109/ieeeconf35879.2020.9329953) — IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (AP-S/URSI)
+- 2020: [General Conditions to Realize Exceptional Points of Degeneracy in Two Uniform Coupled Transmission Lines](https://doi.org/10.1109/tmtt.2020.2999498) — IEEE Transactions on Microwave Theory and Techniques
+- 2020: [Helicity maximization below the diffraction limit](https://doi.org/10.1103/physrevb.102.165419) — Physical review. B./Physical review. B
+- 2020: [Helicity maximization in a planar array of achiral high-density dielectric nanoparticles](https://doi.org/10.1063/1.5138600) — Journal of Applied Physics
+- 2020: [Optimally Chiral Light: Upper Bound of Helicity Density of Structured Light for Chirality Detection of Matter at Nanoscale](https://doi.org/10.1021/acsphotonics.0c00304) — ACS Photonics
+- 2020: [Review of Recent Advances in the Leaky-Wave Analysis of 2-D Leaky-Wave Antennas](https://doi.org/10.23919/eucap48036.2020.9135563) — European Conference on Antennas and Propagation
+- 2020: [Sensing Via Exceptional Points in Space and Time Periodic Systems and in PT-Symmetric Systems](https://doi.org/10.1109/metamaterials49557.2020.9285058) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2020: [Simultaneous Perfect Bending and Polarization Rotation of Electromagnetic Wavefront Using Chiral Gradient Metasurfaces](https://doi.org/10.1103/physrevapplied.13.024078) — Physical Review Applied
+- 2020: [Small-Scale Beam Scanning with an Ultrathin High Impedance Surface-Based Leaky Wave Antenna with Multiple Feeds](https://doi.org/10.1109/ims30576.2020.9223801) — IEEE MTT-S International Microwave Symposium digest
+- 2020: [Traveling Wave Tube Eigenmode Solver for Interacting Hot Slow Wave Structure Based on Particle-In-Cell Simulations](http://arxiv.org/abs/2010.07530) — arXiv (Cornell University)
+- 2020: [Ultra-Sensitive Radio Frequency Biosensor at an Exceptional Point of Degeneracy Induced by Time Modulation](https://doi.org/10.1109/jsen.2020.3047886) — IEEE Sensors Journal
+- 2020: [Wide Gain-Bandwidth from an Ultrathin High Impedance Surface-Based Leaky Wave Antenna using Multi-Feed Excitation](https://doi.org/10.1109/southeastcon44009.2020.9249724) — Proceedings of IEEE Southeastcon
+- 2019: [2D Periodic Leaky-Wave Antennas in the Microwave and Optical Regimes](https://doi.org/10.1109/apusncursinrsm.2019.8888931) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [A Cross-Shaped 2-D Periodic Leaky-Wave Antenna](https://doi.org/10.1109/tap.2019.2948524) — IEEE Transactions on Antennas and Propagation
+- 2019: [Analysis of a Wideband Fabry-Pérot Cavity Antenna at 60 GHz using Grid Impedance Approximation](https://doi.org/10.1109/apusncursinrsm.2019.8888564) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Applications and Potentials of Reciprocal Bianisotropic Metasurfaces](https://doi.org/10.23919/ursi-emts.2019.8931447) — URSI International Symposium on Electromagnetic Theory
+- 2019: [Backward-Wave Oscillator with Distributed Power Extraction Based on Exceptional Point of Degeneracy and Gain and Radiation-Loss Balance](https://doi.org/10.1109/ivec.2019.8745292) — International Vacuum Electronics Conference (IVEC)
+- 2019: [Bloch analysis for the study of degenerate band edge modes in periodic substrate-integrated waveguides](https://hal.sorbonne-universite.fr/hal-03166984) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2019: [Design of substrate integrated waveguides supporting degenerate band-edge resonances](https://hal.science/hal-04473992) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2019: [Diffraction by a truncated planar array of dipoles:A Wiener–Hopf approach](https://doi.org/10.1016/j.wavemoti.2019.03.004) — Wave Motion
+- 2019: [Empowering structured light to enhance chirality detection and characterization at nanoscale](https://doi.org/10.1117/12.2509042) — venue unavailable
+- 2019: [Exceptional Points of Degeneracy Induced by Linear Time-Periodic Variation](https://doi.org/10.1103/physrevapplied.11.014007) — Physical Review Applied
+- 2019: [Exceptional Points of Degeneracy in Periodic Coupled Waveguides and the Interplay of Gain and Radiation Loss: Theoretical and Experimental Demonstration](https://doi.org/10.1109/tap.2019.2922778) — IEEE Transactions on Antennas and Propagation
+- 2019: [Exceptional Points of Degeneracy induced in Uniform and Periodic Coupled Systems](https://doi.org/10.1109/iceaa.2019.8879227) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2019: [Giant Circular Dichroism at Visible Frequencies Enabled by Plasmonic Ramp-Shaped Nanostructures](https://doi.org/10.1021/acsphotonics.8b01584) — ACS Photonics
+- 2019: [High-Q Substrate-Integrated-Waveguide Resonator with Degenerate Band Edge](https://doi.org/10.1109/iceaa.2019.8879299) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2019: [Hyperbolic Metamaterials at Microwaves With Stacked Inductive Coiled-Wire Arrays](https://doi.org/10.1109/tap.2019.2925141) — IEEE Transactions on Antennas and Propagation
+- 2019: [Illusion mechanisms with cylindrical metasurfaces: A general synthesis approach](https://doi.org/10.1103/physrevb.100.165418) — Physical review. B./Physical review. B
+- 2019: [Leaky-Wave Analysis of Wideband Planar Fabry–Pérot Cavity Antennas Formed by a Thick PRS](https://doi.org/10.1109/tap.2019.2911349) — IEEE Transactions on Antennas and Propagation
+- 2019: [Linear Time-Periodic Systems with Exceptional Points of Degeneracy](https://doi.org/10.1109/iceaa.2019.8879088) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2019: [Loss analysis for the degenerate band edge resonance in substrate integrated waveguides](https://hal.sorbonne-universite.fr/hal-03166849) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2019: [Low Starting Current Oscillator Based on the Degenerate Band Edge in a Double Helix Slow Wave Structure](https://doi.org/10.1109/ivec.2019.8745343) — International Vacuum Electronics Conference (IVEC)
+- 2019: [New oscillator concept based on band edge degeneracy in lumped double‐ladder circuits](https://doi.org/10.1049/iet-cds.2018.5048) — IET Circuits Devices & Systems
+- 2019: [Novel Regime for Antenna Array Oscillators Based on Exceptional Point of Degeneracy](https://par.nsf.gov/biblio/10156733-novel-regime-antenna-array-oscillators-based-exceptional-point-degeneracy) — European Conference on Antennas and Propagation
+- 2019: [Optical magnetic field enhancement at nanoscale: a nanoantenna comparative study](https://doi.org/10.1364/ol.44.004957) — Optics Letters
+- 2019: [Overview of Wideband Fabry-Pérot Cavity Antennas with Thick Partially Reflective Surface](https://doi.org/10.1109/iceaa.2019.8879285) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2019: [Perfect Anomalous Reflection and Refraction Accompanied by an Ideal Polarization Conversion: Potential of a Chiral Metasurface](https://doi.org/10.23919/ursi-emts.2019.8931499) — URSI International Symposium on Electromagnetic Theory
+- 2019: [Pulse Generation using a Degenerate Band Edge Structure](https://doi.org/10.1109/apusncursinrsm.2019.8888693) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2019: [Radiation Properties of a 2-D Periodic Leaky-Wave Antenna](https://doi.org/10.1109/tap.2019.2902639) — IEEE Transactions on Antennas and Propagation
+- 2019: [The Degeneracy of the Dominant Mode in Rectangular Waveguide](https://doi.org/10.23919/usnc-ursi-nrsm.2019.8712950) — United States National Committee of URSI National Radio Science Meeting
+- 2019: [Theory of Periodically Time-Varying Induced Exceptional Points of Degeneracy](https://doi.org/10.1109/metamaterials.2019.8900902) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2019: [Two-Scale Structure for Giant Field Enhancement: Combination of Rayleigh Anomaly and Colloidal Plasmonic Resonance](https://doi.org/10.1103/physrevapplied.11.054057) — Physical Review Applied
+- 2019: [Ultrathin Planar HIS Antenna with Beam Steering Capability for K-Band](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8739520) — European Conference on Antennas and Propagation
+- 2019: [Wiener-Hopf analysis of the diffraction by a half-plane dipole array](https://doi.org/10.23919/ursi-emts.2019.8931435) — URSI International Symposium on Electromagnetic Theory
+- 2018: [A New Amplification Regime for Traveling Wave Tubes With Third-Order Modal Degeneracy](https://escholarship.org/uc/item/7dz957cn) — eScholarship (California Digital Library)
+- 2018: [Achieving a Degenerate Band Edge Resonance in Substrate Integrated Waveguides](https://hal.sorbonne-universite.fr/hal-01928540) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2018: [Analyze and Design of Thin Planar High Impedance Surface as an Antenna](https://doi.org/10.1109/iceaa.2018.8520480) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2018: [Degenerate Band Edge Condition in Substrate-Integrated Waveguides](https://hal.sorbonne-universite.fr/hal-01884633) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2018: [Degenerate band edge laser](https://doi.org/10.1103/physrevb.97.195107) — Physical review. B./Physical review. B
+- 2018: [Demonstration of a Plasmo-Thermomechanical Radiation Detector with Si3N4 Waveguide Optical Readout Circuit](https://doi.org/10.1364/cleo_at.2018.jw2a.175) — Conference on Lasers and Electro-Optics
+- 2018: [Electric Field Enhancement by Two-scale Structure](https://doi.org/10.1364/cleo_at.2018.jth2a.68) — Conference on Lasers and Electro-Optics
+- 2018: [Electron-Beam-Driven Devices With Synchronous Multiple Degenerate Eigenmodes](https://doi.org/10.1109/tps.2018.2852733) — IEEE Transactions on Plasma Science
+- 2018: [Enantio-specific Detection of Chirality at Nanoscale Using Photo-induced Force](https://doi.org/10.1364/cleo_qels.2018.fth1k.2) — Conference on Lasers and Electro-Optics
+- 2018: [Exceptional Points of Degeneracy and Branch Points for Coupled Transmission Lines—Linear-Algebra and Bifurcation Theory Perspectives](https://doi.org/10.1109/tap.2018.2879761) — IEEE Transactions on Antennas and Propagation
+- 2018: [Exceptional Points of Degeneracy in a Linear Array Oscillator with Gain and Loss Balance](https://doi.org/10.1109/apusncursinrsm.2018.8608456) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [Exceptional Points of Degeneracy in lossless Periodic Coupled Waveguides](https://doi.org/10.1364/cleo_qels.2018.fm3q.5) — Conference on Lasers and Electro-Optics
+- 2018: [Exclusive Magnetic Excitation Enabled by Structured Light Illumination in a Nanoscale Mie Resonator](https://doi.org/10.1021/acsnano.8b05778) — ACS Nano
+- 2018: [General Conditions to Realize Exceptional Points of Degeneracy and Applications](https://doi.org/10.1109/metamaterials.2018.8534124) — International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)
+- 2018: [Giant Resonance and Anomalous Quality Factor Scaling in Degenerate Band Edge Coupled Resonator Optical Waveguides](https://doi.org/10.1109/jlt.2018.2822600) — Journal of Lightwave Technology
+- 2018: [In pursuit of photo-induced magnetic and chiral microscopy](https://doi.org/10.1051/epjam/2018002) — EPJ Applied Metamaterials
+- 2018: [Longitudinal Monitoring of Biofilm Formation via Robust Surface-Enhanced Raman Scattering Quantification of Pseudomonas aeruginosa-Produced Metabolites](https://doi.org/10.1021/acsami.7b18592) — ACS Applied Materials & Interfaces
+- 2018: [Microwave Circuits with Exceptional Points and Applications in Oscillators and Sensors](https://doi.org/10.1109/mms.2018.8611828) — Mediterranean Microwave Symposium
+- 2018: [Nanoscale Field Mapping of Interfering Beams from Nomarski Prism Using Photo-Induced Force Microscopy](https://doi.org/10.1364/cleo_qels.2018.fth1k.1) — Conference on Lasers and Electro-Optics
+- 2018: [Nonlinear dynamics of anisotropic epsilon-near-zero materials](https://doi.org/10.1364/np.2018.npth4c.3) — OSA Advanced Photonics Congress
+- 2018: [Realization of Fourth Order Exceptional Points of Degeneracy in Uniform Coupled-Waveguides](https://doi.org/10.1109/apusncursinrsm.2018.8608408) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [Revisiting Orbital Angular Momentum Beams: Fundamentals, Reflectarray Generation, and Novel Antenna Applications](https://doi.org/10.1109/map.2018.2796439) — IEEE Antennas and Propagation Magazine
+- 2018: [Unique Charactersitics and Applications of Systems with Exceptional Points of Degeneracy](https://doi.org/10.1109/apusncursinrsm.2018.8609108) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2018: [Unscrambling Structured Chirality with Structured Light at the Nanoscale Using Photoinduced Force](https://doi.org/10.1021/acsphotonics.8b00765) — ACS Photonics
+- 2018: [Various Topologies of Coupled-Mode Structures Exhibiting Exceptional Points of Degeneracy](https://doi.org/10.1109/iceaa.2018.8520525) — International Conference on Electromagnetics in Advanced Applications (ICEAA)
+- 2018: [Wiener-Hopf analysis of the scattering by a two dimensional periodic semi - infinite array of dipoles](https://doi.org/10.1109/apusncursinrsm.2018.8608480) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2017: [Cylindrical to rectangular coordinate transformation for planar phase front synthesis](https://doi.org/10.1049/iet-map.2017.0638) — IET Microwaves Antennas & Propagation
+- 2017: [Driving Chemical Reactions in Plasmonic Nanogaps with Electrohydrodynamic Flow](https://doi.org/10.1021/acsnano.7b05815) — ACS Nano
+- 2017: [Efficient Generation of High Power Microwaves using the Degenerate Band Edge Oscillators](https://doi.org/10.1109/plasma.2017.8496284) — IEEE International Conference on Plasma Science (ICOPS)
+- 2017: [Enantiospecific Detection of Chiral Nanosamples Using Photoinduced Force](https://escholarship.org/uc/item/53x4p56d) — eScholarship (California Digital Library)
+- 2017: [Equivalent realizations of reciprocal metasurfaces: Role of tangential and normal polarization](https://doi.org/10.1103/physrevb.95.115435) — Physical review. B./Physical review. B
+- 2017: [Exceptional points of degeneracy and PT symmetry in photonic coupled chains of scatterers](https://doi.org/10.1103/physrevb.95.104305) — Physical review. B./Physical review. B
+- 2017: [Experimental Demonstration of Degenerate Band Edge in Metallic Periodically Loaded Circular Waveguide](https://doi.org/10.1109/tmtt.2017.2706271) — IEEE Transactions on Microwave Theory and Techniques
+- 2017: [Experimental Verification of Degenerate Band Edge Dispersion in Metallic Waveguides](https://doi.org/10.1109/apusncursinrsm.2017.8072266) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2017: [Functional metasurfaces: Do we need normal polarizations?](https://doi.org/10.23919/ursigass.2017.8105076) — venue unavailable
+- 2017: [Giant field enhancement in longitudinal epsilon-near-zero films](https://doi.org/10.1103/physrevb.95.161105) — Physical review. B./Physical review. B
+- 2017: [Giant resonance and anomalous quality factor scaling in coupled\n resonator optical waveguides at the degenerate band edge](http://www.escholarship.org/uc/item/2cv0c61r) — eScholarship (California Digital Library)
+- 2017: [Magnetic Nanoantennas Made of Plasmonic Nanoclusters for Photoinduced Magnetic Field Enhancement](https://doi.org/10.1103/physrevapplied.8.024033) — Physical Review Applied
+- 2017: [Normal vs tangential polarizations in metasurfaces](https://doi.org/10.1109/apusncursinrsm.2017.8072896) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2017: [Novel concept for pulse compression via structured spatial energy\n distribution](http://www.escholarship.org/uc/item/7td54496) — eScholarship (California Digital Library)
+- 2017: [Photo-induced force vs power in chiral scatterrers](https://doi.org/10.1109/apusncursinrsm.2017.8072060) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2017: [Reflective metasurface lens with an elongated needle-shaped focus](https://doi.org/10.1364/josab.34.000374) — Journal of the Optical Society of America B
+- 2017: [Second-harmonic generation in longitudinal epsilon-near-zero materials](https://doi.org/10.1103/physrevb.96.045438) — Physical review. B./Physical review. B
+- 2017: [Self-assembled plasmonic nanogaps: Enabling early detection of biofilm formation](https://doi.org/10.1109/icsens.2017.8234376) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2017: [Sharply Focused Azimuthally Polarized Beams with Magnetic Dominance: Near-Field Characterization at Nanoscale by Photoinduced Force Microscopy](https://doi.org/10.1021/acsphotonics.7b00816) — ACS Photonics
+- 2017: [Structured light to reveal nanoscale magnetism and chirality](https://doi.org/10.23919/ursigass.2017.8105375) — venue unavailable
+- 2017: [Templated electrokinetic directed chemical assembly for the fabrication of close-packed plasmonic metamolecules](https://doi.org/10.1117/12.2274554) — venue unavailable
+- 2017: [Theory of Double Ladder Lumped Circuits With Degenerate Band Edge](https://doi.org/10.1109/tcsi.2017.2690971) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Theory of Exceptional Points of Degeneracy in Uniform Coupled Waveguides and Balance of Gain and Loss](https://doi.org/10.1109/tap.2017.2738063) — IEEE Transactions on Antennas and Propagation
+- 2017: [Theory of coupled resonator optical waveguides exhibiting high-order exceptional points of degeneracy](https://doi.org/10.1103/physrevb.96.184304) — Physical review. B./Physical review. B
+- 2017: [Third order modal degeneracy in waveguids: Features and application in amplifiers](https://doi.org/10.1109/usnc-ursi.2017.8074921) — USNC-URSI Radio Science Meeting
+- 2017: [Unveiling magnetic and chiral nanoscale properties using structured light and nanoantennas](https://doi.org/10.1109/metamaterials.2017.8107824) — International Congress on Engineered Materials Platforms for Novel Wave Phenomena (Metamaterials)
+- 2017: [Wideband single-layer Fabry-Pérot cavity antenna with a radial variation of the cavity permittivity](https://doi.org/10.1109/apusncursinrsm.2017.8073372) — IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)
+- 2016: [1-D Periodic Green’s Function for Leaky and Complex Waves Using the Ewald Method](https://doi.org/10.1109/tap.2016.2600698) — IEEE Transactions on Antennas and Propagation
+- 2016: [Artificial Magnetism via Nanoantennas under Azimuthally Polarized Vector Beam Illumination](https://doi.org/10.1364/cleo_at.2016.jw2a.21) — Conference on Lasers and Electro-Optics
+- 2016: [Concept for Pulse Compression Device Using Structured Spatial Energy Distribution](https://doi.org/10.1109/tmtt.2016.2518160) — IEEE Transactions on Microwave Theory and Techniques
+- 2016: [Degenerate band edge electron beam oscillators: Low starting current](https://doi.org/10.1109/ivec.2016.7561947) — IEEE International Vacuum Electronics Conference (IVEC)
+- 2016: [Design Formulas for Planar Fabry–Pérot Cavity Antennas Formed by Thick Partially Reflective Surfaces](https://doi.org/10.1109/tap.2016.2608934) — IEEE Transactions on Antennas and Propagation
+- 2016: [Electromagnetic coupling and array packing induce exchange of dominance on complex modes in 3D periodic arrays of spheres with large permittivity](https://doi.org/10.1364/josab.33.000261) — Journal of the Optical Society of America B
+- 2016: [Exceptional points of degeneracy in coupled-mode periodic structures](https://doi.org/10.1109/ursi-emts.2016.7571305) — URSI International Symposium on Electromagnetic Theory
+- 2016: [Experimental Demonstration of Directive Si3N4 Optical Leaky Wave Antennas With Semiconductor Perturbations](https://doi.org/10.1109/jlt.2016.2608801) — Journal of Lightwave Technology
+- 2016: [Focused azimuthally polarized vector beam and spatial magnetic resolution below the diffraction limit](https://doi.org/10.1364/josab.33.002265) — Journal of the Optical Society of America B
+- 2016: [Giant amplification in degenerate band edge slow-wave structures interacting with an electron beam](https://doi.org/10.1063/1.4942791) — Physics of Plasmas
+- 2016: [Giant gain enhancement in photonic crystals with a degenerate band edge](https://doi.org/10.1103/physrevb.93.024301) — Physical review. B./Physical review. B
+- 2016: [High-gain single-layer radial line slot array designed for V-band applications](https://doi.org/10.1109/aps.2016.7696408) — venue unavailable
+- 2016: [Low Starting Electron Beam Current in Degenerate Band Edge Oscillators](https://doi.org/10.1109/tps.2016.2558586) — IEEE Transactions on Plasma Science
+- 2016: [Optical nanoantennas as magnetic nanoprobes for enhancing light-matter interaction](https://doi.org/10.1109/metamaterials.2016.7746411) — International Congress on Advanced Electromagnetic Materials in Microwaves and Optics
+- 2016: [Parity-time symmetry in chain of scatterers](https://doi.org/10.1109/aps.2016.7696465) — venue unavailable
+- 2016: [Photoinduced Magnetic Nanoprobe Excited by an Azimuthally Polarized Vector Beam](https://doi.org/10.1021/acsphotonics.6b00329) — ACS Photonics
+- 2016: [Plasmon optical trapping using silicon nitride trench waveguides](https://doi.org/10.1364/josab.33.001182) — Journal of the Optical Society of America B
+- 2016: [Super synchronous operation of traveling wave tubes based on band edge degeneracy](https://doi.org/10.1109/aps.2016.7696065) — venue unavailable
+- 2016: [Theory and New Amplification Regime in Periodic Multimodal Slow Wave Structures With Degeneracy Interacting With an Electron Beam](https://doi.org/10.1109/tps.2016.2538786) — IEEE Transactions on Plasma Science
+- 2016: [Theory of Optical Leaky-Wave Antenna Integrated in a Ring Resonator for Radiation Control](https://doi.org/10.1109/jlt.2016.2626982) — Journal of Lightwave Technology
+- 2016: [Theory of coupled waveguides with modal degeneracies and gain](https://doi.org/10.1109/metamaterials.2016.7746507) — International Congress on Advanced Electromagnetic Materials in Microwaves and Optics
+- 2016: [Time domain analysis of coupled-waveguides with modal degeneracies and gain](https://doi.org/10.1109/usnc-ursi.2016.7588519) — USNC-URSI Radio Science Meeting
+- 2016: [Tunable optical response of bowtie nanoantenna arrays on thermoplastic substrates](https://doi.org/10.1088/0957-4484/27/10/105302) — Nanotechnology
+- 2016: [V-band planar single-layer circularly-polarized Fabry-Pérot cavity antennas](https://doi.org/10.1109/aps.2016.7696001) — venue unavailable
+- 2016: [V-band wideband Fabry-Pérot cavity antenna made of thick partially-reflective surface](https://doi.org/10.1109/aps.2016.7695883) — venue unavailable

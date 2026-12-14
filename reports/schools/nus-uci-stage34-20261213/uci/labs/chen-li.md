@@ -1,0 +1,67 @@
+# Chen Li
+
+61 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Demonstration of BobFlow: Human-Agent Collaboration Using Dataflows on Data Science Tasks](https://doi.org/10.14778/3827998.3828105) — Proceedings of the VLDB Endowment
+- 2026: [SqlRewriter: Harnessing Community Knowledge to Rewrite SQL Queries](https://doi.org/10.1109/icde65706.2026.00326) — Proceedings - International Conference on Data Engineering
+- 2025: [Agamotto: Scheduling of Deadline-Oriented Incremental Query Execution under Uncertain Resource Price](https://doi.org/10.14778/3725688.3725711) — Proceedings of the VLDB Endowment
+- 2025: [Bundled for Success: A WfBench-Driven Assessment of Texera](https://doi.org/10.1145/3750720.3757297) — Proceedings - International Workshops on Parallel Processing
+- 2025: [How Californians Tweet about Extreme Heat Events on Social Media: A Health Equity Perspective](https://doi.org/10.1175/wcas-d-24-0147.1) — Weather Climate and Society
+- 2025: [ML-Asset Management: Curation, Discovery, and Utilization](https://doi.org/10.14778/3750601.3750701) — Proceedings of the VLDB Endowment
+- 2025: [Responsive Retrieval of Consistent States in Pipelined Executions of Dataflows](https://doi.org/10.1145/3736733.3736743) — Workshop on Human-In-the-Loop Data Analytics (HILDA)
+- 2024: [Brain image data processing using collaborative data workflows on Texera](https://doi.org/10.3389/fncir.2024.1398884) — Frontiers in Neural Circuits
+- 2024: [Data Science Tasks Implemented with Scripts versus GUI-Based Workflows: The Good, the Bad, and the Ugly](http://dx.doi.org/10.1109/icdew61823.2024.00040) — IEEE International Conference on Data Engineering Workshops (ICDEW)
+- 2024: [Demonstration of Udon: Line-by-line Debugging of User-Defined Functions in Data Workflows](https://doi.org/10.1145/3626246.3654756) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2024: [How the experience of California wildfires shape Twitter climate change framings](https://doi.org/10.1007/s10584-023-03668-0) — Climatic Change
+- 2024: [IcedTea: Efficient and Responsive Time-Travel Debugging in Dataflow Systems](https://doi.org/10.14778/3712221.3712251) — Proceedings of the VLDB Endowment
+- 2024: [Pasta: A Cost-Based Optimizer for Generating Pipelining Schedules for Dataflow DAGs](https://doi.org/10.1145/3698832) — Proceedings of the ACM on Management of Data
+- 2024: [Texera: A System for Collaborative and Interactive Data Analytics Using Workflows](https://doi.org/10.14778/3681954.3682022) — Proceedings of the VLDB Endowment
+- 2024: [Wording Matters: The Effect of Linguistic Characteristics and Political Ideology on Resharing of COVID-19 Vaccine Tweets](https://doi.org/10.1145/3637876) — ACM Transactions on Computer-Human Interaction
+- 2024: [Workflows Community Summit 2024: Future Trends and Challenges in Scientific Workflows](https://doi.org/10.2172/2474744) — venue unavailable
+- 2023: [Building a Collaborative Data Analytics System: Opportunities and Challenges](https://doi.org/10.14778/3611540.3611580) — Proceedings of the VLDB Endowment
+- 2023: [Demo of QueryBooster: Supporting Middleware-Based SQL Query Rewriting as a Service](https://doi.org/10.14778/3611540.3611615) — Proceedings of the VLDB Endowment
+- 2023: [Maliva: Using Machine Learning to Rewrite Visualization Queries Under Time Constraints](http://arxiv.org/abs/2112.00182) — arXiv (Cornell University)
+- 2023: [QueryBooster: Improving SQL Performance Using Middleware Services for Human-Centered Query Rewriting](https://doi.org/10.14778/3611479.3611497) — Proceedings of the VLDB Endowment
+- 2023: [Raven](https://doi.org/10.1145/3597465.3605219) — Workshop on Human-In-the-Loop Data Analytics (HILDA)
+- 2023: [Tempura: a general cost-based optimizer framework for incremental data processing (Journal Version)](https://doi.org/10.1007/s00778-023-00785-1) — The VLDB Journal
+- 2023: [The Marketing and Perceptions of Non-Tobacco Blunt Wraps on Twitter](https://doi.org/10.1080/10826084.2023.2280572) — Substance Use & Misuse
+- 2023: [Udon: Efficient Debugging of User-Defined Functions in Big Data Systems with Line-by-Line Control](https://doi.org/10.1145/3626712) — Proceedings of the ACM on Management of Data
+- 2023: [Understanding underlying moral values and language use of COVID-19 vaccine attitudes on twitter.](https://pubmed.ncbi.nlm.nih.gov/36896130) — PubMed
+- 2023: [Veer: Verifying Equivalence of Dataflow Versions in Iterative Data Analytics (Extended Version)](http://arxiv.org/abs/2309.13762) — arXiv (Cornell University)
+- 2022: [Demo of VisBooster: Accelerating Tableau Live Mode Queries Up to 100 Times Faster](https://ceur-ws.org/Vol-3135/bigvis_short5.pdf) — venue unavailable
+- 2022: [Demonstration of accelerating machine learning inference queries with correlative proxy models](https://doi.org/10.14778/3554821.3554887) — Proceedings of the VLDB Endowment
+- 2022: [Demonstration of collaborative and interactive workflow-based data analytics in texera](https://doi.org/10.14778/3554821.3554888) — Proceedings of the VLDB Endowment
+- 2022: [Fries](https://doi.org/10.14778/3565816.3565827) — Proceedings of the VLDB Endowment
+- 2022: [Fries: Fast and Consistent Runtime Reconfiguration in Dataflow Systems with Transactional Guarantees (Extended Version)](http://arxiv.org/abs/2210.10306) — arXiv (Cornell University)
+- 2022: [GSViz](https://doi.org/10.1145/3557915.3560983) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2022: [JEDI: These aren't the JSON documents you're looking for...](https://doi.org/10.1145/3514221.3517850) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2022: [JEDI: These aren't the JSON documents you're looking for... (Extended Version*)](http://arxiv.org/abs/2201.08099) — arXiv (Cornell University)
+- 2022: [Optimizing machine learning inference queries with correlative proxy models](https://doi.org/10.14778/3547305.3547310) — Proceedings of the VLDB Endowment
+- 2022: [Public Opinions toward COVID-19 Vaccine Mandates: A Machine Learning-based Analysis of U.S. Tweets.](https://pubmed.ncbi.nlm.nih.gov/37128441) — PubMed
+- 2022: [Rainbow: A Rendering-Aware Index for High-Quality Spatial Scatterplots with Result-Size Budgets](https://doi.org/10.2312/pgv.20221060) — Eurographics
+- 2022: [Reshape: Adaptive Result-aware Skew Handling for Exploratory Analysis on Big Data](http://arxiv.org/abs/2208.13143) — arXiv (Cornell University)
+- 2021: [The social amplification and attenuation of COVID-19 risk perception shaping mask wearing behavior: A longitudinal twitter analysis](https://doi.org/10.1371/journal.pone.0257428) — PLoS ONE
+- 2021: [Why do people oppose mask wearing? A comprehensive analysis of U.S. tweets during the COVID-19 pandemic](https://doi.org/10.1093/jamia/ocab047) — Journal of the American Medical Informatics Association
+- 2020: [Amber](https://doi.org/10.14778/3377369.3377381) — Proceedings of the VLDB Endowment
+- 2020: [Demonstration of interactive runtime debugging of distributed dataflows in Texera](https://doi.org/10.14778/3415478.3415517) — Proceedings of the VLDB Endowment
+- 2020: [Grosbeak: A Data Warehouse Supporting Resource-Aware Incremental Computing](https://doi.org/10.1145/3318464.3384708) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Marviq: Quality-Aware Geospatial Visualization of Range-Selection Queries Using Materialization](https://doi.org/10.1145/3318464.3389730) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Robust and efficient memory management in Apache AsterixDB](https://doi.org/10.1002/spe.2799) — Software Practice and Experience
+- 2019: [RILCA: Collecting and Analyzing User-Behavior Information in Instant Search Using Relational DBMS](https://doi.org/10.1007/978-3-030-24124-7_1) — Lecture notes in business information processing
+- 2019: [Similarity query support in big data management systems](https://doi.org/10.1016/j.is.2019.101455) — Information Systems
+- 2019: [Synergy of Database Techniques and Machine Learning Models for String Similarity Search and Join](https://doi.org/10.1145/3357384.3360319) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [Use of Twitter data to improve Zika virus surveillance in the United States during the 2016 epidemic](https://doi.org/10.1186/s12889-019-7103-8) — BMC Public Health
+- 2018: [End-to-End Machine Learning with Apache AsterixDB](https://doi.org/10.1145/3209889.3209894) — venue unavailable
+- 2018: [Enhancing Big Data with Semantics: The AsterixDB Approach (Poster)](https://doi.org/10.1109/icsc.2018.00063) — IEEE International Conference on Semantic Computing (ICSC)
+- 2018: [Heatflip: Temporal-Spatial Sampling for Progressive Heat Maps on Social Media Data](https://doi.org/10.1109/bigdata.2018.8621939) — IEEE International Conference on Big Data (BigData)
+- 2018: [Supporting Similarity Queries in Apache AsterixDB](https://openalex.org/W2791181585) — venue unavailable
+- 2018: [Visually Analyzing A Billion Tweets: An Application for Collaborative Visual Analytics on Large High-Resolution Display](https://doi.org/10.1109/bigdata.2018.8622183) — IEEE International Conference on Big Data (BigData)
+- 2018: [ZigZag](https://doi.org/10.1145/3183713.3196936) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2017: [A Comparative Study of Log-Structured Merge-Tree-Based Spatial Indexes for Big Data](https://doi.org/10.1109/icde.2017.61) — Proceedings - International Conference on Data Engineering
+- 2017: [A Demonstration of TextDB: Declarative and Scalable Text Analytics on Large Data Sets](https://doi.org/10.1109/icde.2017.196) — Proceedings - International Conference on Data Engineering
+- 2017: [Caching Geospatial Objects in Web Browsers](https://doi.org/10.1145/3139958.3140043) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2017: [Drum: A rhythmic approach to interactive analytics on large data](https://doi.org/10.1109/bigdata.2017.8257979) — IEEE International Conference on Big Data (BigData)
+- 2016: [Hobbes3: Dynamic generation of variable-length signatures for efficient approximate subsequence mappings](https://doi.org/10.1109/icde.2016.7498238) — Proceedings - International Conference on Data Engineering
+- 2016: [Negative Factor](https://doi.org/10.1145/2847525) — ACM Transactions on Database Systems

@@ -1,0 +1,94 @@
+# Hung Cao
+
+88 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Critical role of 11-Mercaptoundecanoic acid and L-Cysteine self-assembled monolayers in electrochemical immunosensor development](https://doi.org/10.1007/s10800-026-02496-1) — Journal of Applied Electrochemistry
+- 2026: [Emerging Bioengineering Technologies in Female Reproduction: Preclinical Advances, Translational Challenges, and Future Outlook](https://doi.org/10.1002/biot.70274) — Biotechnology Journal
+- 2026: [Event-Aligned Analysis of Multi-Rater Pain Assessments Using Continuous Wearable Physiology](https://arxiv.org/abs/2606.23705) — arXiv (Cornell University)
+- 2026: [Feasibility Study of Noninvasive Subcutaneous Imaging for Vein Localization](https://doi.org/10.3390/electronics15102082) — Electronics
+- 2026: [Phage-Displayed Active Peptides for Regulation of Bacterial Quorum Sensing](https://doi.org/10.2139/ssrn.7320660) — SSRN Electronic Journal
+- 2026: [Segmentation-Guided Ejection Fraction Assessment Using Spatiotemporal Transformers in Nothobranchius furzeri](https://doi.org/10.2139/ssrn.6546792) — SSRN Electronic Journal
+- 2026: [T2D-Bench: Evidence-Gated Evaluation of LLM Outputs for Type 2 Diabetes Using a Multi-Layer Clinical-Lifestyle Knowledge Graph](https://arxiv.org/abs/2606.24145) — arXiv (Cornell University)
+- 2026: [Virtual Mice, Real Errors: A Sensor-Aware Generative Framework for In Silico Ethology](https://doi.org/10.3390/s26102977) — Sensors
+- 2026: [When Clean Signals Are Not Enough: Detecting Structural Ambiguity for Safe Wearable Stress Classification](https://arxiv.org/abs/2608.18397) — arXiv (Cornell University)
+- 2025: [A Deep-Learning-Based Approach for in Vitro Maturation Monitoring Utilizing Hexagonal Micropillar Trap Microfluidic Platform](https://doi.org/10.1109/transducers61432.2025.11111665) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2025: [A Study of Continuous Noninvasive RF Hydration Sensing on Human Forearm](https://doi.org/10.1109/imbioc63524.2025.10989678) — 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC)
+- 2025: [A Survey of Deep Learning for Non-Invasive Fetal Electrocardiogram Analysis](https://doi.org/10.1109/access.2025.3621737) — IEEE Access
+- 2025: [Experimental Evaluation of Multi-Quadrilateral-Pillar Array Microfluidic Platform for Oocyte Denudation Utilizing a Deep-Learning Approach](https://doi.org/10.1109/transducers61432.2025.11111282) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2025: [High-Precision UWB Sensor-Based Real-Time Locating System for Rodent Behavioral Studies](https://doi.org/10.1109/jsen.2025.3572031) — IEEE Sensors Journal
+- 2025: [Investigation of Using Noncontact Electrodes for Fetal ECG Monitoring](https://doi.org/10.1109/tim.2025.3628430) — IEEE Transactions on Instrumentation and Measurement
+- 2025: [Microwave Resonant Imaging for Subcutaneous Tissue Detection Using Image Analysis](https://doi.org/10.1109/imbioc63524.2025.10989723) — 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC)
+- 2025: [One-Pot Improvement of Stretchable PEDOT/PSS Alginate Conductivity for Soft Sensing Biomedical Processes](https://doi.org/10.3390/pr13072173) — Processes
+- 2025: [One-transmitter–multiple-receiver system for wireless power transfer using an exceptional point of degeneracy](https://doi.org/10.1103/physrevapplied.23.054046) — Physical Review Applied
+- 2025: [Reducing interdataset covariate shift in sleep EEG of traumatic brain injured humans and mice using Transfer Euclidean Alignment](https://doi.org/10.1016/j.bspc.2025.107948) — Biomedical Signal Processing and Control
+- 2024: [Boosting Stability and Sensing Range in Electrodeposited Iridium Oxide pH Sensors](http://dx.doi.org/10.1109/tim.2024.3428632) — IEEE Transactions on Instrumentation and Measurement
+- 2024: [Electrodeposition of Gold Nanoparticles for a Highly Sensitive Immunosensor for White Spot Syndrome Virus (WSSV) Envelope Protein VP28 Detection Based on Electrochemical Impedance Spectroscopy Technique](https://doi.org/10.1109/jsen.2024.3468318) — IEEE Sensors Journal
+- 2024: [Fetal QRS Detection from Single-Channel Abdominal ECG by Adaptive Improved Clustering](https://doi.org/10.1109/bsn63547.2024.10780673) — IEEE International Conference on Body Sensor Networks (BSN)
+- 2024: [Fetal QRS extraction from single-channel abdominal ECG using adaptive improved permutation entropy](https://doi.org/10.1007/s13246-024-01386-0) — Physical and Engineering Sciences in Medicine
+- 2024: [Polarization Conforms Performance Variability in Amorphous Electrodeposited Iridium Oxide pH Sensors: A Thorough Surface Chemistry Investigation](https://doi.org/10.3390/s24030962) — Sensors
+- 2024: [Polarized IrOx Enables Novel Referencing for Biocompatible L-Glutamate Sensors](https://doi.org/10.1109/sensors60989.2024.10784834) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2024: [Speckle Plethysmograph-Based Blood Pressure Assessment](https://doi.org/10.3390/technologies12050070) — Technologies
+- 2024: [Wireless Mouse EEG Device: Novel Design for Easy Operation](https://doi.org/10.1109/embc53108.2024.10782093) — venue unavailable
+- 2024: [Wireless and Portable Electrochemical Measurement System Integrated With Screen-Printed Immunosensor for VP28 Protein Detection](https://doi.org/10.1109/lsens.2024.3432588) — IEEE Sensors Letters
+- 2024: [Zebra II as A Novel System to Record Electrophysiological Signals in Zebrafish](http://dx.doi.org/10.3791/67066) — Journal of Visualized Experiments
+- 2023: [A Highly Sensitive Immunosensor for White Spot Syndrome Virus (WSSV) Envelope Protein VP28 Detection Based on Electrochemical Impedance Spectroscopy Technique](https://doi.org/10.1109/sensors56945.2023.10325273) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2023: [Assessing Cardiac Functions of Zebrafish from Echocardiography Using Deep Learning](https://doi.org/10.3390/info14060341) — Information
+- 2023: [Concepts, electrode configuration, characterization, and data analytics of electric and electrochemical microfluidic platforms: a review](https://doi.org/10.1039/d2an02027k) — The Analyst
+- 2023: [Consecutive treatments of methamphetamine promote the development of cardiac pathological symptoms in zebrafish](https://doi.org/10.1371/journal.pone.0294322) — PLoS ONE
+- 2023: [Improvement on Potential Drifting for Sol–Gel and Electroplated Iridium Oxide-Based pH-Sensing Films](https://doi.org/10.1109/lsens.2023.3307110) — IEEE Sensors Letters
+- 2023: [Wireless Iridium Oxide-Based Ph Sensing Inside Small Tubes with Enhanced Stability](https://doi.org/10.2139/ssrn.4426204) — SSRN Electronic Journal
+- 2022: [A Low-Cost, 3D-Printed Biosensor for Rapid Detection of Escherichia coli](https://doi.org/10.3390/s22062382) — Sensors
+- 2022: [A Novel ECG Denoising Scheme Using the Ensemble Kalman Filter](https://doi.org/10.1109/embc48229.2022.9871884) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [A phenotype-based forward genetic screen identifies Dnajb6 as a sick sinus syndrome gene](https://doi.org/10.7554/elife.77327) — eLife
+- 2022: [Composing Graphical Models with Generative Adversarial Networks for EEG Signal Modeling](https://doi.org/10.1109/icassp43922.2022.9747783) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Development of Highly Sensitive, Flexible Dual L-Glutamate and Gaba Microsensors for in Vivo Brain Sensing](https://doi.org/10.1016/j.bios.2022.114941) — Biosensors and Bioelectronics
+- 2022: [Early life sleep disruption has long lasting, sex specific effects on later development of sleep in prairie voles](https://doi.org/10.1016/j.nbscr.2022.100087) — Neurobiology of Sleep and Circadian Rhythms
+- 2022: [Fetal Electrocardiogram Extraction from the Mother’s Abdominal Signal Using the Ensemble Kalman Filter](https://doi.org/10.3390/s22072788) — Sensors
+- 2022: [Identification of bacteria strains using the Recombinase Polymerase Amplification assay on a miniaturized solid-state pH sensor](https://doi.org/10.1101/2022.01.04.474950) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [In vivo Evaluation of Non-viral NICD Plasmid-Loaded PLGA Nanoparticles in Developing Zebrafish to Improve Cardiac Functions](https://doi.org/10.3389/fphys.2022.819767) — Frontiers in Physiology
+- 2022: [Investigation of EEG-Based Biometric Identification Using State-of-the-Art Neural Architectures on a Real-Time Raspberry Pi-Based System](https://doi.org/10.3390/s22239547) — Sensors
+- 2022: [Label Alignment Improves EEG-based Machine Learning-based Classification of Traumatic Brain Injury](https://doi.org/10.1109/embc48229.2022.9871268) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2022: [Lullaby: A Novel Algorithm to Extract Fetal QRS in Real Time Using Periodic Trend Feature](https://doi.org/10.1109/lsens.2022.3200072) — IEEE Sensors Letters
+- 2022: [Microelectrode Array Membranes to Simultaneously Assess Cardiac and Neurological Signals of Xenopus Laevis Under Chemical Exposures and Environmental Changes](https://doi.org/10.2139/ssrn.4063472) — SSRN Electronic Journal
+- 2022: [Novel QRS detection based on the Adaptive Improved Permutation Entropy](https://doi.org/10.1016/j.bspc.2022.104270) — Biomedical Signal Processing and Control
+- 2022: [Scale space detector for analyzing spatiotemporal ventricular contractility and nuclear morphogenesis in zebrafish](https://doi.org/10.1016/j.isci.2022.104876) — iScience
+- 2022: [Towards Multiplexed and Multimodal Biosensor Platforms in Real-Time Monitoring of Metabolic Disorders](https://doi.org/10.3390/s22145200) — Sensors
+- 2022: [Triple-Band Implantable Antenna Design for Biotelemetry Applications in MICS/ISM/Wi-Fi/Bluetooth Bands](https://doi.org/10.3390/technologies10040091) — Technologies
+- 2021: [A Fluidics-Based Biosensor to Detect and Characterize Inhibition Patterns of Organophosphate to Acetylcholinesterase in Food Materials](https://doi.org/10.3390/mi12040397) — Micromachines
+- 2021: [A Novel Art of Electrocardiogram Assessment in Zebrafish for Cardiovascular Disease Studies and Drug Screening](https://doi.org/10.1101/2021.07.02.450921) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [A Raspberry Pi-Based Traumatic Brain Injury Detection System for Single-Channel Electroencephalogram](https://doi.org/10.3390/s21082779) — Sensors
+- 2021: [A novel wireless ECG system for prolonged monitoring of multiple zebrafish for heart disease and drug screening studies](https://doi.org/10.1016/j.bios.2021.113808) — Biosensors and Bioelectronics
+- 2021: [Automatic Segmentation and Cardiac Mechanics Analysis of Evolving Zebrafish Using Deep Learning](https://doi.org/10.3389/fcvm.2021.675291) — Frontiers in Cardiovascular Medicine
+- 2021: [Cardiotoxic effects of methamphetamine associated with electrophysiological and epigenetic aberrations in zebrafish](https://doi.org/10.1101/2021.09.16.460189) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Deep learning-based framework for cardiac function assessment in embryonic zebrafish from heart beating videos](https://doi.org/10.1016/j.compbiomed.2021.104565) — Computers in Biology and Medicine
+- 2021: [Design of a Wireless Power and Data Transfer System for pH Sensing inside a Small Tube](https://doi.org/10.1109/wptc51349.2021.9458159) — IEEE Wireless Power Transfer Conference
+- 2021: [Development of a Home-based Fetal Electrocardiogram (ECG) Monitoring System](https://doi.org/10.1109/embc46164.2021.9630827) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Early life sleep disruption alters glutamate and dendritic spines in prefrontal cortex and impairs cognitive flexibility in prairie voles](https://doi.org/10.1016/j.crneur.2021.100020) — Current Research in Neurobiology
+- 2021: [Fabrication of Highly Sensitive Pt-black Electrochemical Sensors for GABA Detection](https://doi.org/10.1109/embc46164.2021.9630176) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Facile Fabrication of Highly Sensitive Pt-black Electrochemical Sensor for L-Glutamate Detection](https://doi.org/10.1109/mems51782.2021.9375288) — Proceedings, IEEE micro electro mechanical systems
+- 2021: [Feature Detection to Segment Cardiomyocyte Nuclei for Investigating Cardiac Contractility](https://doi.org/10.2139/ssrn.3854704) — SSRN Electronic Journal
+- 2021: [Investigation of Machine Learning and Deep Learning Approaches for Detection of Mild Traumatic Brain Injury from Human Sleep Electroencephalogram](https://doi.org/10.1109/embc46164.2021.9630423) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Simultaneous Cardiac and Neurological Monitoring to Assess Chemical Exposures and Drug Toxicity in Xenopus Laevis](https://doi.org/10.1101/2021.09.07.459337) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [Aging-associated sinus arrest and sick sinus syndrome in adult zebrafish](https://doi.org/10.1371/journal.pone.0232457) — PLoS ONE
+- 2020: [An Efficient and Robust Deep Learning Method with 1-D Octave Convolution to Extract Fetal Electrocardiogram](https://doi.org/10.3390/s20133757) — Sensors
+- 2020: [Classification of Electroencephalogram in a Mouse Model of Traumatic Brain Injury Using Machine Learning Approaches](https://doi.org/10.1109/embc44109.2020.9175915) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Continuous Non-Invasive Blood Pressure Monitoring: A Methodological Review on Measurement Techniques](https://doi.org/10.1109/access.2020.3040257) — IEEE Access
+- 2020: [Correcting anisotropic intensity in light sheet images using dehazing and image morphology](https://doi.org/10.1063/1.5144613) — APL Bioengineering
+- 2020: [Detection of Traumatic Brain Injury Using Single Channel Electroencephalogram in Mice](https://doi.org/10.1109/spmb50085.2020.9353651) — IEEE Signal Processing in Medicine and Biology Symposium
+- 2020: [Electrocardiogram: Acquisition and Analysis for Biological Investigations and Health Monitoring](https://doi.org/10.1007/978-3-030-34467-2_5) — Springer eBooks
+- 2020: [Flexible Iridium Oxide Based pH Sensor Integrated With Inductively Coupled Wireless Transmission System for Wearable Applications](https://doi.org/10.1109/jsen.2020.2970926) — IEEE Sensors Journal
+- 2020: [Investigation of Machine Learning Approaches for Traumatic Brain Injury Classification via EEG Assessment in Mice](https://doi.org/10.3390/s20072027) — Sensors
+- 2020: [Investigation of Methods to Extract Fetal Electrocardiogram from the Mother’s Abdominal Signal in Practical Scenarios](https://doi.org/10.3390/technologies8020033) — Technologies
+- 2020: [Investigation of the Self-Calibration Function for IrOx-based pH Sensors](https://doi.org/10.1109/sensors47125.2020.9278822) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2020: [Wirelessly Powered Medical Implants via Radio Frequency](https://doi.org/10.1007/978-3-030-34467-2_4) — Springer eBooks
+- 2019: [Acquisition, Processing and Analysis of Electrocardiogram in Awake Zebrafish](https://doi.org/10.1109/jsen.2019.2897789) — IEEE Sensors Journal
+- 2019: [Cardiac tissue engineering: state-of-the-art methods and outlook](https://doi.org/10.1186/s13036-019-0185-0) — Journal of Biological Engineering
+- 2019: [Categorizing Sleep in Older Adults with Wireless Activity Monitors Using LSTM Neural Networks](https://doi.org/10.1109/embc.2019.8857453) — venue unavailable
+- 2019: [Home-based mobile fetal/maternal electrocardiogram acquisition and extraction with cloud assistance](https://doi.org/10.1109/imbioc.2019.8777741) — 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC)
+- 2019: [Intravascular sensors to assess unstable plaques and their compositions: a review](https://doi.org/10.1088/2516-1091/ab5418) — Progress in Biomedical Engineering
+- 2019: [MD-Link: A portable ECG monitoring device with active dry electrodes and its validation](https://doi.org/10.1109/imbioc.2019.8777773) — 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC)
+- 2019: [Phenotyping an adult zebrafish lamp2 cardiomyopathy model identifies mTOR inhibition as a candidate therapy](https://doi.org/10.1016/j.yjmcc.2019.06.013) — Journal of Molecular and Cellular Cardiology
+- 2019: [Plant Metabolite Databases: From Herbal Medicines to Modern Drug Discovery](https://doi.org/10.1021/acs.jcim.9b00826) — Journal of Chemical Information and Modeling
+- 2019: [Sample Tube pH Monitoring via Passive Powering and Communication](https://doi.org/10.1109/sensors43011.2019.8956639) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...

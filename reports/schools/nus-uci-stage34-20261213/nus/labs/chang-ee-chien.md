@@ -1,0 +1,108 @@
+# CHANG Ee-Chien
+
+102 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [DRAW: Deep Robustness-Adjustable Watermarking](https://doi.org/10.1109/tdsc.2026.3714391) — IEEE Transactions on Dependable and Secure Computing
+- 2026: [Enhancing Stateful Detection of Adversarial Attacks with Soft-labels' Temporality and Robust Similarity Approximations](https://arxiv.org/abs/2606.21592) — arXiv (Cornell University)
+- 2026: [Misleading the Planner through Deceptive Resumes: Registration-Time Injection in Centralized Multi-Agent Systems](https://arxiv.org/abs/2609.15516) — arXiv (Cornell University)
+- 2026: [ResetEdit: Precise Text-guided Editing of Generated Image via Resettable Starting Latent](https://arxiv.org/abs/2604.25128) — arXiv (Cornell University)
+- 2026: [Secret-Shared Shuffle from Authenticated Correlations](https://doi.org/10.1007/978-3-032-26734-4_11) — Lecture notes in computer science
+- 2026: [SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents](https://arxiv.org/abs/2604.25562) — arXiv (Cornell University)
+- 2026: [Targeted Bit-Flip Attacks on LLM-Based Agents](http://arxiv.org/abs/2603.10042) — arXiv (Cornell University)
+- 2026: [TrapFlow: Controllable Website Fingerprinting Defense via Dynamic Backdoor Learning](https://doi.org/10.1109/tifs.2026.3663989) — IEEE Transactions on Information Forensics and Security
+- 2026: [ZoneClaw: Mitigating Persistent Memory Attacks by Establishing Memory-Zoning in OpenClaw-Style Computer-Use Agents](https://arxiv.org/abs/2610.00450) — arXiv (Cornell University)
+- 2025: [A Practical and Secure Byzantine Robust Aggregator](https://doi.org/10.1145/3719027.3744851) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [Adaptive Attractors: A Defense Strategy Against Adversarial Collusion Attacks in Machine Learning](https://doi.org/10.1109/tdsc.2025.3621213) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [AttackSeqBench: Benchmarking the Capabilities of LLMs for Attack Sequences Understanding](http://arxiv.org/abs/2503.03170) — arXiv (Cornell University)
+- 2025: [Auto-SGCR: Automated Generation of Smart Grid Cyber Range Using IEC 61850 Standard Models](https://doi.org/10.1109/ojies.2025.3604576) — IEEE Open Journal of the Industrial Electronics Society
+- 2025: [CoSDA: Enhancing the Robustness of Inversion-based Generative Image Watermarking Framework](https://doi.org/10.1609/aaai.v39i3.32295) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Effectiveness of Distillation Attack and Countermeasure on Neural Network Watermarking](https://doi.org/10.1109/tdsc.2025.3609476) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [FOADA: Toward Robust Open-World Mobile App Fingerprinting](https://doi.org/10.1109/tifs.2025.3589008) — IEEE Transactions on Information Forensics and Security
+- 2025: [From Observations to Insights: Constructing Effective Cyberattack Provenance with PROVCON](https://doi.org/10.14722/wosoc.2025.23008) — venue unavailable
+- 2025: [Improving LLM-based Log Parsing by Learning from Errors in Reasoning Traces](https://doi.org/10.1109/ase63991.2025.00066) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [Improving adversarial transferability and imperceptibility with loss landscape and diffusion model](https://doi.org/10.1016/j.patcog.2025.112076) — Pattern Recognition
+- 2025: [Label Forensics: Interpreting Hard Labels in Black-Box Text Classifier](http://arxiv.org/abs/2512.01514) — arXiv (Cornell University)
+- 2025: [Lie Detector: Unified Backdoor Detection via Cross-Examination Framework](https://doi.org/10.52202/085713-5024) — neural information processing systems
+- 2025: [ROAR: Reducing Inversion Error in Generative Image Watermarking](https://doi.org/10.1109/iccv51701.2025.01836) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Removal Attack and Defense on AI-generated Content Latent-based Watermarking](https://doi.org/10.1145/3719027.3765175) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [SafeMobile: Chain-level Jailbreak Detection and Automated Evaluation for Multimodal Mobile Agents](http://arxiv.org/abs/2507.00841) — arXiv (Cornell University)
+- 2025: [SynTag: Enhancing the Geometric Robustness of Inversion-Based Generative Image Watermarking](https://doi.org/10.1109/iccv51701.2025.01430) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [WFCAT: Augmenting Website Fingerprinting With Channel-Wise Attention on Timing Features](https://doi.org/10.1109/tdsc.2025.3605197) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [AttacKG+: Boosting attack graph construction with Large Language Models](https://doi.org/10.1016/j.cose.2024.104220) — Computers & Security
+- 2024: [AttacKG+:Boosting Attack Knowledge Graph Construction with Large Language Models](http://arxiv.org/abs/2405.04753) — arXiv (Cornell University)
+- 2024: [BadCLIP: Dual-Embedding Guided Backdoor Attack on Multimodal Contrastive Learning](https://doi.org/10.1109/cvpr52733.2024.02327) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [DERO: Diffusion-Model-Erasure Robust Watermarking](https://doi.org/10.1145/3664647.3681220) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [DISCO: Dynamic Searchable Encryption with Constant State](https://doi.org/10.1145/3634737.3637674) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2024: [Domain Bridge: Generative model-based domain forensic for black-box models](http://arxiv.org/abs/2402.04640) — arXiv (Cornell University)
+- 2024: [Finding Input Data Domains of Image Classification Models with Hard-Label Black-Box Access](https://doi.org/10.1145/3664647.3685506) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Object Detectors in the Open Environment: Challenges, Solutions, and Outlook](http://arxiv.org/abs/2403.16271) — arXiv (Cornell University)
+- 2024: [On Practicality of Using ARM TrustZone Trusted Execution Environment for Securing Programmable Logic Controllers](https://doi.org/10.1145/3634737.3645002) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2024: [Secret-Shared Shuffle with Malicious Security](https://doi.org/10.14722/ndss.2024.24021) — Network and Distributed System Security Symposium
+- 2024: [T-Edge: Trusted Heterogeneous Edge Computing](https://doi.org/10.1109/acsac63791.2024.00027) — Annual Computer Security Applications Conference
+- 2024: [Unlearning Backdoor Threats: Enhancing Backdoor Defense in Multimodal Contrastive Learning via Local Token Unlearning](http://arxiv.org/abs/2403.16257) — arXiv (Cornell University)
+- 2023: [Adaptive Attractors: A Defense Strategy against ML Adversarial Collusion Attacks](http://arxiv.org/abs/2306.01400) — arXiv (Cornell University)
+- 2023: [An open-source framework for publishing/subscribing IEC 61850 R-GOOSE and R-SV](https://doi.org/10.1016/j.softx.2023.101415) — SoftwareX
+- 2023: [Analysis of False Data Injection Attacks Against Automated Control for Parallel Generators in IEC 61850-Based Smart Grid Systems](https://doi.org/10.1109/jsyst.2023.3236951) — IEEE Systems Journal
+- 2023: [DeNoL: A Few-Shot-Sample-Based Decoupling Noise Layer for Cross-channel Watermarking Robustness](https://doi.org/10.1145/3581783.3612068) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [End-to-End Performance Evaluation of R-SV / R-GOOSE Messages for Wide Area Protection and Control Applications](https://doi.org/10.1109/isgt51731.2023.10066414) — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)
+- 2023: [Finding Meaningful Distributions of ML Black-boxes under Forensic Investigation](http://arxiv.org/abs/2305.05869) — arXiv (Cornell University)
+- 2023: [Flow-Based Robust Watermarking with Invertible Noise Layer for Black-Box Distortions](https://doi.org/10.1609/aaai.v37i4.25633) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Improving Adversarial Transferability by Stable Diffusion](http://arxiv.org/abs/2311.11017) — arXiv (Cornell University)
+- 2023: [Mitigating Adversarial Attacks by Distributing Different Copies to Different Buyers](https://doi.org/10.1145/3579856.3582824) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2023: [Mostree: Malicious Secure Private Decision Tree Evaluation with Sublinear Communication](https://doi.org/10.1145/3627106.3627131) — Annual Computer Security Applications Conference
+- 2023: [Poisoning Online Learning Filters by Shifting on the Move](http://dx.doi.org/10.1109/dsn58367.2023.00033) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2023: [Purifier: Defending Data Inference Attacks via Transforming Confidence Scores](https://doi.org/10.1609/aaai.v37i9.26289) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Reducing Paging and Exit Overheads in Intel SGX for Oblivious Conjunctive Keyword Search](https://doi.org/10.1109/tc.2023.3281857) — IEEE Transactions on Computers
+- 2023: [Towards Automated Generation of Smart Grid Cyber Range for Cybersecurity Experiments and Training](https://doi.org/10.1109/dsn-s58398.2023.00024) — IEEE/IFIP International Conference on Dependable Systems and Networks - Supplemental Volume (DSN-S)
+- 2023: [Tracing the Origin of Adversarial Attack for Forensic Investigation and Deterrence](http://dx.doi.org/10.1109/iccv51070.2023.00400) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Using Large Language Models for Cybersecurity Capture-The-Flag Challenges and Certification Questions](http://arxiv.org/abs/2308.10443) — arXiv (Cornell University)
+- 2022: [Collaborative Paradigm of Teaching Penetration Testing using Real-World University Applications](https://doi.org/10.1145/3511861.3511874) — Australasian Computing Education Conference
+- 2022: [Confusing and Detecting ML Adversarial Attacks with Injected Attractors](https://doi.org/10.1145/3488932.3497752) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2022: [DP2Dataset Protection by Data Poisoning](https://doi.org/10.1109/tdsc.2022.3227945) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [De-END: Decoder-Driven Watermarking Network](https://doi.org/10.1109/tmm.2022.3223559) — IEEE Transactions on Multimedia
+- 2022: [Hybrid Trust Multi-party Computation with Trusted Execution Environment](https://doi.org/10.14722/ndss.2022.24173) — Network and Distributed System Security Symposium
+- 2022: [Mixed Fault Tolerance Protocols with Trusted Execution Environment](http://arxiv.org/abs/2208.01946) — arXiv (Cornell University)
+- 2022: [PIMoG: An Effective Screen-shooting Noise-Layer Simulation for Deep-Learning-Based Watermarking Network](https://doi.org/10.1145/3503161.3548049) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Rphx: Result Pattern Hiding Conjunctive Query Over Private Compressed Index Using Intel SGX](https://doi.org/10.1109/tifs.2022.3144877) — IEEE Transactions on Information Forensics and Security
+- 2022: [Scalable Private Decision Tree Evaluation with Sublinear Communication](https://doi.org/10.1145/3488932.3517413) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [A cybersecurity assessment framework for virtual operational technology in power system automation](https://doi.org/10.1016/j.simpat.2021.102453) — Simulation Modelling Practice and Theory
+- 2021: [Common Component in Black-Boxes Is Prone to Attacks](https://doi.org/10.1007/978-3-030-88418-5_28) — Lecture notes in computer science
+- 2021: [Filtering DDoS Attacks from Unlabeled Network Traffic Data Using Online Deep Learning](https://doi.org/10.1145/3433210.3453083) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [OctoBot: An Open-Source Orchestration System for a Wide Range Network Activity Generation](https://doi.org/10.1109/infocomwkshps51825.2021.9484537) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2021: [Poisoning Online Learning Filters: DDoS Attacks and Countermeasures](http://arxiv.org/abs/2107.12612) — arXiv (Cornell University)
+- 2021: [SHADOWCAST: Controllable Graph Generation with Explainability](https://openreview.net/pdf?id=tnq_O52RVbR) — venue unavailable
+- 2021: [TEE-based Privacy-Preserve in Collaborative Traffic Policy Compilation for Programmable Devices](https://doi.org/10.1145/3445968.3452091) — venue unavailable
+- 2021: [TEEKAP: Self-Expiring Data Capsule using Trusted Execution Environment](https://doi.org/10.1145/3485832.3485919) — Annual Computer Security Applications Conference
+- 2020: [Benefits and Pitfalls of Using Capture the Flag Games in University Courses](https://doi.org/10.1145/3328778.3366893) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2020: [Defending Model Inversion and Membership Inference Attacks via Prediction Purification](http://arxiv.org/abs/2005.03915) — arXiv (Cornell University)
+- 2020: [Enhancing Transformation-Based Defenses Against Adversarial Attacks with a Distribution Classifier](https://scholarbank.nus.edu.sg/handle/10635/191852) — National University of Singapore
+- 2020: [False Data Injection Cyber Range of Modernized Substation System](https://doi.org/10.1109/smartgridcomm47815.2020.9302951) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [OctoBot: Human Activity Orchestration System for Cybersecurity Experiment and Exercise](https://doi.org/10.1109/csci51800.2020.00011) — International Conference on Computational Science and Computational Intelligence (CSCI)
+- 2020: [Update Recovery Attacks on Encrypted Database within Two Updates using Range Queries Leakage](https://doi.org/10.1109/tdsc.2020.3015997) — IEEE Transactions on Dependable and Secure Computing
+- 2019: [Adversarial Neural Network Inversion via Auxiliary Knowledge Alignment](http://arxiv.org/abs/1902.08552) — arXiv (Cornell University)
+- 2019: [Autonomous Membership Service for Enclave Applications](http://arxiv.org/abs/1905.06460) — arXiv (Cornell University)
+- 2019: [Enhancing Transformation-based Defenses using a Distribution Classifier](http://arxiv.org/abs/1906.00258) — arXiv (Cornell University)
+- 2019: [Neural Network Inversion in Adversarial Setting via Background Knowledge Alignment](https://doi.org/10.1145/3319535.3354261) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [PrivDPI](https://doi.org/10.1145/3319535.3354204) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [Self-Expiring Data Capsule using Trusted Execution Environment](http://arxiv.org/abs/1911.09305) — arXiv (Cornell University)
+- 2019: [Towards Scaling Blockchain Systems via Sharding](https://doi.org/10.1145/3299869.3319889) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [Towards a Marketplace for Secure Outsourced Computations](https://doi.org/10.1007/978-3-030-29959-0_38) — Lecture notes in computer science
+- 2018: [BNV: Enabling Scalable Network Experimentation through Bare-metal Network Virtualization.](https://scholarbank.nus.edu.sg/handle/10635/155154) — National University of Singapore
+- 2018: [Fair Marketplace for Secure Outsourced Computations](http://arxiv.org/abs/1808.09682) — arXiv (Cornell University)
+- 2018: [Passive Attacks Against Searchable Encryption](https://doi.org/10.1109/tifs.2018.2866321) — IEEE Transactions on Information Forensics and Security
+- 2018: [Poster](https://doi.org/10.1145/3196494.3201587) — venue unavailable
+- 2018: [VOTNET: HYBRID SIMULATION OF VIRTUAL OPERATIONAL TECHNOLOGY NETWORK FOR CYBERSECURITY ASSESSMENT](https://doi.org/10.1109/wsc.2018.8632410) — Winter Simulation Conference
+- 2017: [A New Functional Encryption for Multidimensional Range Query (Short Paper)](https://doi.org/10.1007/978-3-319-72359-4_21) — Lecture notes in computer science
+- 2017: [A conceptural framework to federate testbeds for cybersecurity](https://doi.org/10.1109/wsc.2017.8247807) — Winter Simulation Conference
+- 2017: [Evading Classifiers by Morphing in the Dark](https://doi.org/10.1145/3133956.3133978) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [Modeling the effects of insider threats on cybersecurity of complex systems](https://doi.org/10.1109/wsc.2017.8248141) — Winter Simulation Conference
+- 2017: [Privacy-Preserving Computation with Trusted Computing via Scramble-then-Compute](https://doi.org/10.1515/popets-2017-0026) — Proceedings on Privacy Enhancing Technologies
+- 2017: [Privacy-Preserving Data Deduplication on Trusted Processors](https://doi.org/10.1109/cloud.2017.18) — IEEE ... International Conference on Cloud Computing
+- 2017: [Proofs of Data Residency](https://doi.org/10.1145/3052973.3053016) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2017: [Proofs of Data Residency: Checking whether Your Cloud Files Have Been Relocated.](https://dblp.uni-trier.de/db/journals/iacr/iacr2016.html#DangPC16) — IACR Cryptology ePrint Archive
+- 2017: [Raptor: Scalable rule placement over multiple path in software defined networks](https://doi.org/10.23919/ifipnetworking.2017.8264843) — IFIP Networking Conference (IFIP Networking)
+- 2017: [Watermarking with Fixed Decoder for Aesthetic 2D Barcode](https://doi.org/10.1007/978-3-319-53465-7_28) — Lecture notes in computer science
+- 2016: [Efficient and privacy-preserving access to sensor data for Internet of Things (IoT) based services](https://doi.org/10.1109/comsnets.2016.7439941) — venue unavailable
+- 2016: [Practical and Scalable Sharing of Encrypted Data in Cloud Storage with Key Aggregation](https://doi.org/10.1145/2909827.2930795) — ACM Workshop on Information Hiding and Multimedia Security (IH&MMSec)

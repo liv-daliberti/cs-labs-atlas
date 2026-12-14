@@ -39,7 +39,7 @@ def main(school):
                   remapped_editions=remapped, lost_original_records=lost, lost_labs=sorted(old_labs-new_labs),
                   original_records_conserved=not lost and old_labs <= new_labs)
     (report / 'paper-conservation.json').write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n')
-    print(json.dumps(result, ensure_ascii=False))
+    print(json.dumps({k: v for k, v in result.items() if k not in {'remapped_editions', 'lost_original_records'}}, ensure_ascii=False))
     assert result['original_records_conserved'], 'Review each lost scientific record before proceeding'
 
 

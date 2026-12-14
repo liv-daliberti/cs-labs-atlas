@@ -1,0 +1,263 @@
+# Roger ZIMMERMANN
+
+257 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [BL-UDA: Towards Unsupervised Domain-Adaptive Surgical Instrument Segmentation with Source Box Labels](https://doi.org/10.1145/3805622.3810665) — International Conference on Multimedia Retrieval
+- 2026: [CRBF-Net: Convolutional RBF Network for Key Grid Cells Selection in Spatial-Temporal Flow Prediction](https://doi.org/10.1145/3812803) — ACM Transactions on Spatial Algorithms and Systems
+- 2026: [DirectSpeech2LLM: A Simple End-to-End Framework to Mitigate Prompt Overfitting in Speech-LLMs](https://arxiv.org/abs/2610.08085) — arXiv (Cornell University)
+- 2026: [Dynamic Graph-Enhanced Event Refinement for Temporal Sentence Grounding of Micro-Moments](https://doi.org/10.1109/tmm.2026.3695790) — IEEE Transactions on Multimedia
+- 2026: [Evaluating Rational Contracting in Natural Language](https://arxiv.org/abs/2608.10475) — arXiv (Cornell University)
+- 2026: [Explainable multi-granularity attribution reasoning framework for fake news detection](https://doi.org/10.1038/s44387-026-00093-3) — npj Artificial Intelligence
+- 2026: [Geometry over Density: Few-Shot Cross-Domain OOD Detection](https://arxiv.org/abs/2605.03410) — arXiv (Cornell University)
+- 2026: [Grounding is All You Need? Dual Temporal Grounding for Video Dialog](https://doi.org/10.1109/tmm.2026.3668656) — IEEE Transactions on Multimedia
+- 2026: [Hyperbolic Active Learning for Label-Efficient Action Segmentation](https://doi.org/10.1145/3797032) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2026: [Improving Test-Time Efficiency in Source-Free Semantic Segmentation via Multi-Stage Self-Training](https://doi.org/10.1145/3795886) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2026: [Make Your LVLM KV Cache More Lightweight](https://arxiv.org/abs/2605.00789) — arXiv (Cornell University)
+- 2026: [OSCBench: Benchmarking Object State Change in Text-to-Video Generation](https://doi.org/10.18653/v1/2026.acl-long.1425) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Out-of-Distribution-Resistant Evaluations for Explanations of Graph Neural Networks](https://doi.org/10.1109/tpami.2026.3664091) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [SRDiff: A Cross-Modal Diffusion Model for Satellite-to-Radar Translation in Precipitation Nowcasting](https://doi.org/10.1109/tgrs.2026.3686188) — IEEE Transactions on Geoscience and Remote Sensing
+- 2026: [Trading Strategy Optimization via Textual Gradient](https://arxiv.org/abs/2610.03128) — arXiv (Cornell University)
+- 2025: [BDA: Bi-Directional Attention for Zero-Shot Learning](https://doi.org/10.26599/cvm.2025.9450401) — Computational Visual Media
+- 2025: [Causal Time Series Generation via Diffusion Models](https://arxiv.org/abs/2509.20846) — arXiv (Cornell University)
+- 2025: [CktGen: Automated Analog Circuit Design with Generative Artificial Intelligence](https://doi.org/10.1016/j.eng.2025.12.025) — Engineering
+- 2025: [CompMTL: Layer-Wise Competitive Multi-Task Learning](https://doi.org/10.1109/icassp49660.2025.10888316) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [DriveDiTFit: Fine-tuning Diffusion Transformers for Autonomous Driving Data Generation](https://doi.org/10.1145/3712064) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2025: [Few-Shot Incremental Learning via Foreground Aggregation and Knowledge Transfer for Audio-Visual Semantic Segmentation](https://doi.org/10.1609/aaai.v39i8.32950) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [HOVER: Hyperbolic Video-Text Retrieval](https://doi.org/10.1109/tip.2025.3611174) — IEEE Transactions on Image Processing
+- 2025: [Human Robot Interaction for Blind and Low Vision People: A Systematic Literature Review](https://doi.org/10.1145/3706598.3713438) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Improving Back-Projection Accuracy for the Semantic Segmentation of Indoor Point Clouds With Fewer & Sparse Image Annotations](https://doi.org/10.1109/tmm.2025.3599085) — IEEE Transactions on Multimedia
+- 2025: [JointDistill: Adaptive Multi-Task Distillation for Joint Depth Estimation and Scene Segmentation](https://doi.org/10.1109/icme59968.2025.11209389) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2025: [Language-Assisted Debiasing and Smoothing for Foundation Model-Based Semi-Supervised Learning](https://doi.org/10.1109/cvpr52734.2025.02394) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts](http://arxiv.org/abs/2410.10469) — arXiv (Cornell University)
+- 2025: [Multimodal Learning for Spatio-Temporal Data Mining](https://doi.org/10.1145/3746027.3759204) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [OpenAVS: Training-Free Open-Vocabulary Audio Visual Segmentation with Foundational Models](http://arxiv.org/abs/2505.01448) — arXiv (Cornell University)
+- 2025: [PBSM: Predictive Bi-Preference Stable Matching in Spatial Crowdsourcing](https://doi.org/10.1109/icde65448.2025.00063) — Proceedings - International Conference on Data Engineering
+- 2025: [Prompt-Aware Adapter: Learning Adaptive Visual Tokens for Multimodal Large Language Models](https://doi.org/10.1109/tai.2025.3596925) — IEEE Transactions on Artificial Intelligence
+- 2025: [Self-Perturbed Anomaly-Aware Graph Dynamics for Multivariate Time-Series Anomaly Detection](https://doi.org/10.52202/085713-2841) — neural information processing systems
+- 2025: [ShapeMoiré: Channel-Wise Shape-Guided Network for Image Demoiréing](https://doi.org/10.1145/3748657) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2025: [Synergizing Large Language Models and Task-specific Models for Time Series Anomaly Detection](http://arxiv.org/abs/2501.05675) — arXiv (Cornell University)
+- 2025: [Through the Dual-Prism: A Spectral Perspective on Graph Data Augmentation for Graph Classifications](https://doi.org/10.1609/aaai.v39i20.35467) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Toward One-Second Latency: Evolution of Live Media Streaming](https://doi.org/10.1109/comst.2025.3555514) — IEEE Communications Surveys & Tutorials
+- 2025: [Traffic Sign Localization and Orientation Classification for Automated Map Updating](https://doi.org/10.1109/tcsvt.2025.3570488) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2025: [Unsupervised Few-Shot Food Recognition With Intra-Class Variation and Inter-Class Similarity Modeling](https://doi.org/10.1109/tcsvt.2025.3585925) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2025: [Visuo-Tactile Class-Incremental Learning](https://doi.org/10.1145/3754452) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2025: [WIDE-VR: An open-source prototype for web-based VR through adaptive streaming of 6DoF content and viewport prediction](https://doi.org/10.1145/3712676.3718334) — ACM Multimedia Systems Conference (MMSys)
+- 2024: [A Survey on Service Route and Time Prediction in Instant Delivery: Taxonomy, Progress, and Prospects](https://doi.org/10.1109/tkde.2024.3441309) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Backpropagation-Free Multi-modal On-Device Model Adaptation via Cloud-Device Collaboration](https://doi.org/10.1145/3706422) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Bitrate Adaptation and Guidance With Meta Reinforcement Learning](https://doi.org/10.1109/tmc.2024.3376560) — IEEE Transactions on Mobile Computing
+- 2024: [CIRP: Cross-Item Relational Pre-training for Multimodal Product Bundling](https://doi.org/10.1145/3664647.3681349) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Described Spatial-Temporal Video Detection](http://arxiv.org/abs/2407.05610) — arXiv (Cornell University)
+- 2024: [Do as I Do: Pose Guided Human Motion Copy](https://doi.org/10.1109/tdsc.2024.3371530) — IEEE Transactions on Dependable and Secure Computing
+- 2024: [Domain-Wise Invariant Learning for Panoptic Scene Graph Generation](https://doi.org/10.1109/icassp48485.2024.10447193) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [DriveDiTFit: Fine-tuning Diffusion Transformers for Autonomous Driving](http://arxiv.org/abs/2407.15661) — arXiv (Cornell University)
+- 2024: [ExCEDA: Unlocking Attention Paradigms in Extended Duration E-Classrooms by Leveraging Attention-Mechanism Models](https://doi.org/10.1109/mipr62202.2024.00055) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2024: [GeoVQA: A Comprehensive Multimodal Geometry Dataset for Secondary Education](https://doi.org/10.1109/mipr62202.2024.00023) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2024: [Hierarchical Debiasing and Noisy Correction for Cross-domain Video Tube Retrieval](https://doi.org/10.1145/3664647.3681632) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Improving Multimodal LLMs Ability In Geometry Problem Solving, Reasoning, And Multistep Scoring](http://arxiv.org/abs/2412.00846) — arXiv (Cornell University)
+- 2024: [In Defense of Clip-Based Video Relation Detection](https://doi.org/10.1109/tip.2024.3379935) — IEEE Transactions on Image Processing
+- 2024: [LaDe: The First Comprehensive Last-mile Express Dataset from Industry](https://doi.org/10.1145/3637528.3671548) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Mrtnet: Multi-Resolution Temporal Network for Video Sentence Grounding](https://doi.org/10.1109/icassp48485.2024.10447846) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [Panoptic Scene Graph Generation with Semantics-Prototype Learning](https://doi.org/10.1609/aaai.v38i4.28098) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Predictability in Human Mobility: From Individual to Collective (Vision Paper)](https://doi.org/10.1145/3656640) — ACM Transactions on Spatial Algorithms and Systems
+- 2024: [Predicting Carpark Availability in Singapore with Cross-Domain Data: A New Dataset and A Data-Driven Approach](https://doi.org/10.24963/ijcai.2024/836) — venue unavailable
+- 2024: [Predicting Parking Availability in Singapore with Cross-Domain Data: A New Dataset and A Data-Driven Approach](http://arxiv.org/abs/2405.18910) — arXiv (Cornell University)
+- 2024: [Prompt-Based Spatio-Temporal Graph Transfer Learning](https://doi.org/10.1145/3627673.3679554) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2024: [Pulse of the Crowd: Quantifying Crowd Energy through Audio and Video Analysis](https://doi.org/10.1109/mipr62202.2024.00056) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2024: [Reinventing Node-centric Traffic Forecasting for Improved Accuracy and Efficiency](https://doi.org/10.1007/978-3-031-70352-2_2) — Lecture notes in computer science
+- 2024: [SOGDet: Semantic-Occupancy Guided Multi-View 3D Object Detection](https://doi.org/10.1609/aaai.v38i7.28600) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Solutions, Challenges, and Opportunities in Volumetric Video Streaming: An Architectural Perspective](https://doi.org/10.1145/3705321) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Through the Dual-Prism: A Spectral Perspective on Graph Data Augmentation for Graph Classification](http://arxiv.org/abs/2401.09953) — arXiv (Cornell University)
+- 2024: [Toward Complex-query Referring Image Segmentation: A Novel Benchmark](https://doi.org/10.1145/3701733) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Towards Unifying Diffusion Models for Probabilistic Spatio-Temporal Graph Learning](https://doi.org/10.1145/3678717.3691235) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2024: [Traj2Former: A Local Context-aware Snapshot and Sequential Dual Fusion Transformer for Trajectory Classification](https://doi.org/10.1145/3664647.3681340) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Trajectory-Aware Task Coalition Assignment in Spatial Crowdsourcing (Extended Abstract)](http://dx.doi.org/10.1109/icde60146.2024.00504) — Proceedings - International Conference on Data Engineering
+- 2024: [Translating street view imagery to correct perspectives to enhance bikeability and walkability studies](https://doi.org/10.1080/13658816.2024.2391969) — International Journal of Geographical Information Systems
+- 2024: [UniTime: A Language-Empowered Unified Model for Cross-Domain Time Series Forecasting](https://doi.org/10.1145/3589334.3645434) — ACM Web Conference (WWW)
+- 2024: [Universal Transfer Framework for Urban Spatiotemporal Knowledge Based on Radial Basis Function](https://doi.org/10.1109/tai.2024.3382267) — IEEE Transactions on Artificial Intelligence
+- 2024: [Unveiling Learner Dynamics: The ECLIPSE Dataset and NeuralGaze Framework for Prolonged Engagement Assessment in Online Learning](https://doi.org/10.3233/faia240551) — Frontiers in artificial intelligence and applications
+- 2024: [UrbanCLIP: Learning Text-enhanced Urban Region Profiling with Contrastive Language-Image Pretraining from the Web](https://doi.org/10.1145/3589334.3645378) — ACM Web Conference (WWW)
+- 2024: [Weakly Supervised Video Moment Retrieval via Location-irrelevant Proposal Learning](https://doi.org/10.1145/3589335.3651942) — ACM Web Conference (WWW)
+- 2023: [A Multi-Teacher Assisted Knowledge Distillation Approach for Enhanced Face Image Authentication](https://doi.org/10.1145/3591106.3592280) — ACM International Conference on Multimedia Retrieval (ICMR)
+- 2023: [A Real-Time Blind Quality-of-Experience Assessment Metric for HTTP Adaptive Streaming](https://doi.org/10.1109/icme55011.2023.00286) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2023: [AirFormer: Predicting Nationwide Air Quality in China with Transformers](https://doi.org/10.1609/aaai.v37i12.26676) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Aspect-Sentiment Embeddings for Company Profiling and Employee Opinion Mining](https://doi.org/10.1007/978-3-031-23804-8_12) — Lecture notes in computer science
+- 2023: [Bandwidth Prediction in Low-Latency Media Transport](https://doi.org/10.1145/3588444.3591017) — Mile-High Video Conference (MHV)
+- 2023: [Brave the Wind and the Waves: Discovering Robust and Generalizable Graph Lottery Tickets](https://doi.org/10.1109/tpami.2023.3342184) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [CrossMatch: Source-Free Domain Adaptive Semantic Segmentation via Cross-Modal Consistency Training](https://doi.org/10.1109/iccv51070.2023.01991) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Deciphering Spatio-Temporal Graph Forecasting: A Causal Lens and Treatment](http://arxiv.org/abs/2309.13378) — arXiv (Cornell University)
+- 2023: [Decoupling Long- and Short-Term Patterns in Spatiotemporal Inference](https://doi.org/10.1109/tnnls.2023.3293814) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [DiffSTG: Probabilistic Spatio-Temporal Graph Forecasting with Denoising Diffusion Models](https://doi.org/10.1145/3589132.3625614) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2023: [End-to-End Delay Modeling via Leveraging Competitive Interaction Among Network Flows](https://doi.org/10.1109/tnsm.2023.3340848) — IEEE Transactions on Network and Service Management
+- 2023: [FaceLivePlus: A Unified System for Face Liveness Detection and Face Verification](https://doi.org/10.1145/3591106.3592289) — ACM International Conference on Multimedia Retrieval (ICMR)
+- 2023: [GAN-Assisted Road Segmentation from Satellite Imagery](https://doi.org/10.1145/3635153) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2023: [Graph Neural Processes for Spatio-Temporal Extrapolation](https://doi.org/10.1145/3580305.3599372) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [LALISA: Adaptive Bitrate Ladder Optimization in HTTP-based Adaptive Live Streaming](https://doi.org/10.1109/noms56928.2023.10154347) — IEEE/IFIP Network Operations and Management Symposium (NOMS)
+- 2023: [LaDe: The First Comprehensive Last-mile Delivery Dataset from Industry](http://arxiv.org/abs/2306.10675) — arXiv (Cornell University)
+- 2023: [Meta Reinforcement Learning for Rate Adaptation](https://doi.org/10.1109/infocom53939.2023.10228951) — venue unavailable
+- 2023: [Multi-task Learning for Detecting Stance in Tweets](https://doi.org/10.1007/978-3-031-24340-0_17) — Lecture notes in computer science
+- 2023: [Multimodal Deep Learning for Robust Road Attribute Detection](https://doi.org/10.1145/3618108) — ACM Transactions on Spatial Algorithms and Systems
+- 2023: [PetalView: Fine-grained Location and Orientation Extraction of Street-view Images via Cross-view Local Search](https://doi.org/10.1145/3581783.3612007) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Prototypical Cross-domain Knowledge Transfer for Cervical Dysplasia Visual Inspection](https://doi.org/10.1145/3581783.3612000) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Towards Complex-query Referring Image Segmentation: A Novel Benchmark](http://arxiv.org/abs/2309.17205) — arXiv (Cornell University)
+- 2023: [Towards an Enhanced and Lightweight Face Authentication System](https://doi.org/10.1007/978-3-031-44127-1_10) — Studies in computational intelligence
+- 2023: [Trajectory-Aware Task Coalition Assignment in Spatial Crowdsourcing](https://doi.org/10.1109/tkde.2023.3336642) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Video Infringement Detection via Feature Disentanglement and Mutual Information Maximization](https://doi.org/10.1145/3581783.3612002) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Which CDN to Download From? A Client and Server Strategies](https://doi.org/10.1145/3588444.3591030) — Mile-High Video Conference (MHV)
+- 2023: [XGC-VQA: A Unified Video Quality Assessment Model for User, Professionally, and Occupationally-Generated Content](https://doi.org/10.1109/icmew59549.2023.00081) — IEEE International Conference on Multimedia and Expo workshops
+- 2022: [$\mathsf{HxL3}$: Optimized Delivery Architecture for HTTP Low-Latency Live Streaming](https://doi.org/10.1109/tmm.2022.3148587) — IEEE Transactions on Multimedia
+- 2022: [A Context-enriched Satellite Imagery Dataset and an Approach for Parking Lot Detection](https://doi.org/10.1109/wacv51458.2022.00146) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [A Random Effect Bayesian Neural Network (RE-BNN) for travel mode choice analysis across multiple regions](https://doi.org/10.1016/j.tbs.2022.08.011) — Travel Behaviour and Society
+- 2022: [Analyzing Modality Robustness in Multimodal Sentiment Analysis](https://doi.org/10.18653/v1/2022.naacl-main.50) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Beyond Geo-localization: Fine-grained Orientation of Street-view Images by Cross-view Matching with Satellite Imagery](https://doi.org/10.1145/3503161.3548102) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [BoB: Bandwidth Prediction for Real-Time Communications Using Heuristic and Reinforcement Learning](https://doi.org/10.1109/tmm.2022.3216456) — IEEE Transactions on Multimedia
+- 2022: [CADLAD: Device-aware Bitrate Ladder Construction for HTTP Adaptive Streaming](https://doi.org/10.23919/cnsm55787.2022.9964669) — International Conference on Network and Service Management (CNSM)
+- 2022: [CAdViSE or how to find the sweet spots of ABR systems](https://doi.org/10.1145/3510450.3517274) — Mile-High Video Conference (MHV)
+- 2022: [Content-Attribute Disentanglement for Generalized Zero-Shot Learning](https://doi.org/10.1109/access.2022.3178800) — IEEE Access
+- 2022: [DualFormer: Local-Global Stratified Transformer for Efficient Video Recognition](https://doi.org/10.1007/978-3-031-19830-4_33) — Lecture notes in computer science
+- 2022: [Hybrid P2P-CDN Architecture for Live Video Streaming: An Online Learning Approach](https://doi.org/10.1109/globecom48099.2022.10001091) — Globecom
+- 2022: [Low Latency Live Streaming Implementation in DASH and HLS](https://doi.org/10.1145/3503161.3548544) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Mix-Up Self-Supervised Learning for Contrast-Agnostic Applications](https://doi.org/10.1109/icme52920.2022.9859753) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2022: [Mixed-Order Relation-Aware Recurrent Neural Networks for Spatio-Temporal Forecasting](https://doi.org/10.1109/tkde.2022.3222373) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [On Privacy Risks of Watching YouTube over Cellular Networks with Carrier Aggregation](https://doi.org/10.1145/3517261) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [Parallel Edge-Image Learning for Image Inpainting](https://doi.org/10.1109/icme52920.2022.9859715) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2022: [Personalized motion kernel learning for human pose estimation](https://doi.org/10.1002/int.22817) — International Journal of Intelligent Systems
+- 2022: [RICHTER](https://doi.org/10.1145/3510450.3517290) — Mile-High Video Conference (MHV)
+- 2022: [So Different Yet So Alike! Constrained Unsupervised Text Style Transfer](https://doi.org/10.18653/v1/2022.acl-long.32) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [The benefits of server hinting when DASHing or HLSing](https://doi.org/10.1145/3510450.3517317) — Mile-High Video Conference (MHV)
+- 2022: [Towards Floor Identification and Pinpointing Position: A Multistory Localization Model with WiFi Fingerprint](https://doi.org/10.1007/s12555-020-0978-4) — International Journal of Control Automation and Systems
+- 2022: [TrajFormer: Efficient Trajectory Classification with Transformers](https://doi.org/10.1145/3511808.3557481) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [When do contrastive learning signals help spatio-temporal graph forecasting?](https://doi.org/10.1145/3557915.3560939) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2021: [A Distributed Delivery Architecture for User Generated Content Live Streaming over HTTP](https://doi.org/10.1109/lcn52139.2021.9525027) — Conference on Local Computer Networks
+- 2021: [A Spatial Regulated Patch-Wise Approach for Cervical Dysplasia Diagnosis](https://doi.org/10.1609/aaai.v35i1.16154) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [An Adaptive Multiobjective Multitask Service Composition Approach Considering Practical Constraints in Fog Manufacturing](https://doi.org/10.1109/tii.2021.3137831) — IEEE Transactions on Industrial Informatics
+- 2021: [An Attention-Based Deep Learning Model with Interpretable Patch-Weight Sharing for Diagnosing Cervical Dysplasia](https://doi.org/10.1007/978-3-030-82199-9_43) — Lecture notes in networks and systems
+- 2021: [Catching the Moment With LoL$^+$ in Twitch-Like Low-Latency Live Streaming Platforms](https://doi.org/10.1109/tmm.2021.3079288) — IEEE Transactions on Multimedia
+- 2021: [Causal Augmentation for Causal Sentence Classification](https://doi.org/10.18653/v1/2021.cinlp-1.1) — venue unavailable
+- 2021: [Common media client data (CMCD)](https://doi.org/10.1145/3458306.3461444) — venue unavailable
+- 2021: [Domain Divergences: A Survey and Empirical Analysis](https://doi.org/10.18653/v1/2021.naacl-main.147) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Enhanced Audio Tagging via Multi- to Single-Modal Teacher-Student Mutual Learning](https://doi.org/10.1609/aaai.v35i12.17280) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Evaluation of a new dataset for visual detection of cervical precancerous lesions](https://doi.org/10.1016/j.eswa.2021.116048) — Expert Systems with Applications
+- 2021: [Fine-Grained Urban Flow Prediction](https://doi.org/10.1145/3442381.3449792) — venue unavailable
+- 2021: [GPS2Vec: Pre-Trained Semantic Embeddings for Worldwide GPS Coordinates](https://doi.org/10.1109/tmm.2021.3060951) — IEEE Transactions on Multimedia
+- 2021: [GeoPalette](https://doi.org/10.1145/3474717.3483914) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2021: [LIFI: Towards Linguistically Informed Frame Interpolation](https://doi.org/10.1109/icassp39728.2021.9413998) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [Learning Multi-context Aware Location Representations from Large-scale Geotagged Images](https://doi.org/10.1145/3474085.3475268) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Modeling Trajectories with Neural Ordinary Differential Equations](https://doi.org/10.24963/ijcai.2021/207) — venue unavailable
+- 2021: [Multi-Camera Video Scene Graphs for Surveillance Videos Indexing and Retrieval](https://doi.org/10.1109/icip42928.2021.9506713) — Proceedings - International Conference on Image Processing
+- 2021: [Multimodal Fusion of Satellite Images and Crowdsourced GPS Traces for Robust Road Attribute Detection](https://doi.org/10.1145/3474717.3483917) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2021: [Multimodal research in vision and language: A review of current and emerging trends](https://doi.org/10.1016/j.inffus.2021.07.009) — Information Fusion
+- 2021: [Playing chunk-transferred DASH segments at low latency with QLive](https://doi.org/10.1145/3458305.3463376) — ACM Multimedia Systems Conference (MMSys)
+- 2021: [Quality Optimization of Live Streaming Services over HTTP with Reinforcement Learning](https://doi.org/10.1109/globecom46510.2021.9685933) — Globecom
+- 2021: [Recovering the Unbiased Scene Graphs from the Biased Ones](https://doi.org/10.1145/3474085.3475297) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Road to Salvation: Streaming Clients and Content Delivery Networks Working Together](https://doi.org/10.1109/mcom.121.2100137) — IEEE Communications Magazine
+- 2021: [ST-HOI: A Spatial-Temporal Baseline for Human-Object Interaction Detection in Videos](https://doi.org/10.1145/3463944.3469097) — venue unavailable
+- 2021: [Understanding quality of experience of heuristic-based HTTP adaptive bitrate algorithms](https://doi.org/10.1145/3458306.3458875) — venue unavailable
+- 2021: [Visual Relationship Detection With Visual-Linguistic Knowledge From Multimodal Representations](https://doi.org/10.1109/access.2021.3069041) — IEEE Access
+- 2020: ["Notic My Speech" -- Blending Speech Patterns With Multimedia](http://arxiv.org/abs/2006.08599) — arXiv (Cornell University)
+- 2020: [A Multi-task Learning Framework for Road Attribute Updating via Joint Analysis of Map Data and GPS Traces](https://doi.org/10.1145/3366423.3380021) — venue unavailable
+- 2020: [An Enhanced GAN Model for Automatic Satellite-to-Map Image Conversion](https://doi.org/10.1109/access.2020.3025008) — IEEE Access
+- 2020: [Conversational transfer learning for emotion recognition](https://doi.org/10.1016/j.inffus.2020.06.005) — Information Fusion
+- 2020: [DQ-DASH](https://doi.org/10.1145/3371040) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2020: [Data-Driven Bandwidth Prediction Models and Automated Model Selection for Low Latency](https://doi.org/10.1109/tmm.2020.3013387) — IEEE Transactions on Multimedia
+- 2020: [Grab-Posisi-L](https://doi.org/10.1145/3397536.3422218) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2020: [Harnessing GANs for Zero-Shot Learning of New Classes in Visual Speech Recognition](https://doi.org/10.1609/aaai.v34i03.5649) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Keyphrase Extraction as Sequence Labeling Using Contextualized Embeddings](https://doi.org/10.1007/978-3-030-45442-5_41) — Lecture notes in computer science
+- 2020: [Learning Based Methods for Code Runtime Complexity Prediction](https://doi.org/10.1007/978-3-030-45439-5_21) — Lecture notes in computer science
+- 2020: [MISA](https://doi.org/10.1145/3394171.3413678) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [MISA: Modality-Invariant and -Specific Representations for Multimodal Sentiment Analysis](http://arxiv.org/abs/2005.03545) — arXiv (Cornell University)
+- 2020: [MT-GCN for Multi-label Audio-tagging with Noisy Labels](https://doi.org/10.1109/icassp40776.2020.9053065) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Multimodal Multi-Task Financial Risk Forecasting](https://doi.org/10.1145/3394171.3413752) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Performance Analysis of ACTE](https://doi.org/10.1145/3387921) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2020: [Towards Automated Reentrancy Detection for Smart Contracts Based on Sequential Models](https://doi.org/10.1109/access.2020.2969429) — IEEE Access
+- 2020: [Towards Comprehensive Recommender Systems: Time-Aware Unified Recommendations Based on Listwise Ranking of Implicit Cross-Network Data](https://doi.org/10.1609/aaai.v34i01.5350) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Towards Comprehensive Recommender Systems: Time-Aware UnifiedcRecommendations Based on Listwise Ranking of Implicit Cross-Network Data](http://arxiv.org/abs/2008.13516) — arXiv (Cornell University)
+- 2020: [Towards Modelling Coherence in Spoken Discourse](http://arxiv.org/abs/2101.00056) — arXiv (Cornell University)
+- 2020: [When they go high, we go low](https://doi.org/10.1145/3339825.3397043) — ACM Multimedia Systems Conference (MMSys)
+- 2020: [Zero-Shot Multi-View Indoor Localization via Graph Location Networks](https://doi.org/10.1145/3394171.3413856) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Are You Paying Attention? Detecting Distracted Driving in Real-Time](https://doi.org/10.1109/bigmm.2019.00-28) — IEEE International Conference on Multimedia Big Data
+- 2019: [Bandwidth prediction in low-latency chunked streaming](https://doi.org/10.1145/3304112.3325611) — venue unavailable
+- 2019: [CnGAN: Generative Adversarial Networks for Cross-network user preference generation for non-overlapped users](https://doi.org/10.1145/3308558.3313733) — venue unavailable
+- 2019: [Coverless Image Steganography Framework with Increased Payload Capacity](https://doi.org/10.1109/ism46123.2019.00033) — IEEE International Symposium on Multimedia (ISM)
+- 2019: [Digital Resource Rights Confirmation and Infringement Tracking Based on Smart Contracts](https://doi.org/10.1109/ccis48116.2019.9073733) — IEEE International Conference on Cloud Computing and Intelligence Systems (CCIS)
+- 2019: [Facefetch: An Efficient and Scalable Face Retrieval System That uses Your Visual Memory](https://doi.org/10.1109/bigmm.2019.00014) — IEEE International Conference on Multimedia Big Data
+- 2019: [Flickr Image Community Analytics by Deep Noise-Refined Matrix Factorization](https://doi.org/10.1109/tmm.2019.2938664) — IEEE Transactions on Multimedia
+- 2019: [GPS2Vec](https://doi.org/10.1145/3347146.3359067) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2019: [Game of Streaming Players](https://doi.org/10.1145/3336496) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2019: [Get IT Scored Using AutoSAS — An Automated System for Scoring Short Answers](https://doi.org/10.1609/aaai.v33i01.33019662) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Grab-Posisi](https://doi.org/10.1145/3356995.3364536) — venue unavailable
+- 2019: [GrabView: A Scalable Street View System for Images Taken from Different Devices](https://doi.org/10.1109/bigmm.2019.000-6) — IEEE International Conference on Multimedia Big Data
+- 2019: [Lipper: Speaker Independent Speech Synthesis Using Multi-View Lipreading](https://doi.org/10.1609/aaai.v33i01.330110023) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Lipper: Synthesizing Thy Speech Using Multi-View Lipreading](https://doi.org/10.1609/aaai.v33i01.33012588) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Locate the Mobile Device by Enhancing the WiFi-Based Indoor Localization Model](https://doi.org/10.1109/jiot.2019.2923433) — IEEE Internet of Things Journal
+- 2019: [Mind Your Language: Abuse and Offense Detection for Code-Switched Languages](https://doi.org/10.1609/aaai.v33i01.33019951) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Multi-Level Fusion based Class-aware Attention Model for Weakly Labeled Audio Tagging](https://doi.org/10.1145/3343031.3351090) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Multi-scale Graph Convolutional Network for Intersection Detection from GPS Trajectories](https://doi.org/10.1145/3356471.3365234) — ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery (GeoAI)
+- 2019: [OSense](https://doi.org/10.1145/3311823.3311841) — Augmented Human International Conference
+- 2019: [Sextant: Grab's Scalable In-Memory Spatial Data Store for Real-Time K-Nearest Neighbour Search](https://doi.org/10.1109/mdm.2019.00-51) — Proceedings/IEEE International Conference on Mobile Data Management
+- 2019: [Towards Multimodal Sarcasm Detection (An _Obviously_ Perfect Paper)](https://doi.org/10.18653/v1/p19-1455) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Towards Natural and Accurate Future Motion Prediction of Humans and Animals](https://doi.org/10.1109/cvpr.2019.01024) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [User Input Based Style Transfer While Retaining Facial Attributes](https://doi.org/10.1109/bigmm.2019.00-41) — IEEE International Conference on Multimedia Big Data
+- 2019: [Video Summarization using Global Attention with Memory Network and LSTM](https://doi.org/10.1109/bigmm.2019.00-20) — IEEE International Conference on Multimedia Big Data
+- 2019: [fSense](https://doi.org/10.1145/3311823.3311839) — Augmented Human International Conference
+- 2018: [A Distributed Approach for Bitrate Selection in HTTP Adaptive Streaming](https://doi.org/10.1145/3240508.3240589) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [A Multimodal Approach to Predict Social Media Popularity](https://doi.org/10.1109/mipr.2018.00042) — IEEE Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2018: [A Survey on Bitrate Adaptation Schemes for Streaming Media Over HTTP](https://doi.org/10.1109/comst.2018.2862938) — IEEE Communications Surveys & Tutorials
+- 2018: [An Adaptive Primary User Emulation Attack Detection Mechanism for Cognitive Radio Networks](https://doi.org/10.1007/978-3-030-01701-9_17) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Aspect-Based Financial Sentiment Analysis using Deep Learning](https://doi.org/10.1145/3184558.3191827) — venue unavailable
+- 2018: [CASCADE: Contextual Sarcasm Detection in Online Discussion Forums](https://eprints.iisc.ac.in/75699/1/ACL_COLING_1837-1848_2018.pdf) — NOT FOUND REPOSITORY (Indian Institute of Science Bangalore)
+- 2018: [Conversational Memory Network for Emotion Recognition in Dyadic Dialogue Videos](https://doi.org/10.18653/v1/n18-1193) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2018: [Feature-based Map Matching for Low-Sampling-Rate GPS Trajectories](https://doi.org/10.1145/3223049) — ACM Transactions on Spatial Algorithms and Systems
+- 2018: [Game Theory Based Bitrate Adaptation for Dash.Js Reference Player](https://doi.org/10.1109/icmew.2018.8551495) — IEEE International Conference on Multimedia & Expo Workshops (ICMEW)
+- 2018: [Harnessing AI for Speech Reconstruction using Multi-view Silent Video Feed](https://doi.org/10.1145/3240508.3241911) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [ICON: Interactive Conversational Memory Network for Multimodal Emotion Detection](https://doi.org/10.18653/v1/d18-1280) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [IceBreaker: Solving Cold Start Problem for Video Recommendation Engines](https://doi.org/10.1109/ism.2018.000-3) — IEEE International Symposium on Multimedia (ISM)
+- 2018: [Key2Vec: Automatic Ranked Keyphrase Extraction from Scientific Articles using Phrase Embeddings](https://doi.org/10.18653/v1/n18-2100) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2018: [Kiki Kills: Identifying Dangerous Challenge Videos from Social Media](http://arxiv.org/abs/1812.00399) — arXiv (Cornell University)
+- 2018: [LSTM Networks for Online Cross-Network Recommendations](https://doi.org/10.24963/ijcai.2018/532) — International Joint Conference on Artificial Intelligence
+- 2018: [Learning Latent Stable Patterns for Image Understanding With Weak and Noisy Labels](https://doi.org/10.1109/tcyb.2018.2861419) — IEEE Transactions on Cybernetics
+- 2018: [Learning and Fusing Multimodal Deep Features for Acoustic Scene Categorization](https://doi.org/10.1145/3240508.3240631) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Modeling Inter-Aspect Dependencies for Aspect-Based Sentiment Analysis](https://doi.org/10.18653/v1/n18-2043) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2018: [Multi-Modal Multi-Task Learning for Automatic Dietary Assessment](https://doi.org/10.1609/aaai.v32i1.11848) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [MyLipper: A Personalized System for Speech Reconstruction using Multi-view Visual Feeds](https://doi.org/10.1109/ism.2018.00-19) — IEEE International Symposium on Multimedia (ISM)
+- 2018: [ORL-SDN](https://doi.org/10.1145/3219752) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2018: [QoE-Aware Bandwidth Broker for HTTP Adaptive Streaming Flows in an SDN-Enabled HFC Network](https://doi.org/10.1109/tbc.2018.2816789) — IEEE Transactions on Broadcasting
+- 2018: [Rare category exploration with noisy labels](https://doi.org/10.1016/j.eswa.2018.07.050) — Expert Systems with Applications
+- 2018: [Scene Categorization Using Deeply Learned Gaze Shifting Kernel](https://doi.org/10.1109/tcyb.2018.2820731) — IEEE Transactions on Cybernetics
+- 2018: [Self-Attentive Feature-Level Fusion for Multimodal Emotion Detection](https://doi.org/10.1109/mipr.2018.00043) — IEEE Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2018: [Theme-Weighted Ranking of Keywords from Text Documents Using Phrase Embeddings](https://doi.org/10.1109/mipr.2018.00041) — IEEE Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2018: [Toward Personalized Activity Level Prediction in Community Question Answering Websites](https://doi.org/10.1145/3187011) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2018: [Want to play DASH?](https://doi.org/10.1145/3204949.3204961) — ACM Multimedia Systems Conference (MMSys)
+- 2017: [Exploring the use of Time-Dependent Cross-Network Information for Personalized Recommendations](https://doi.org/10.1145/3123266.3123447) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [First International ACM Thematic Workshops 2017](https://doi.org/10.1145/3123266.3132060) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Geographic information use in weakly-supervised deep learning for landmark recognition](https://doi.org/10.1109/icme.2017.8019376) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2017: [Media Quality Assessment by Perceptual Gaze-Shift Patterns Discovery](https://doi.org/10.1109/tmm.2017.2679900) — IEEE Transactions on Multimedia
+- 2017: [Multimodal Analysis of User-Generated Multimedia Content](https://doi.org/10.1007/978-3-319-61807-4) — Socio-affective computing
+- 2017: [Multiview and Multimodal Pervasive Indoor Localization](https://doi.org/10.1145/3123266.3123436) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Online Modeling of Esthetic Communities Using Deep Perception Graph Analytics](https://doi.org/10.1109/tmm.2017.2769799) — IEEE Transactions on Multimedia
+- 2017: [Perceptual multi-channel visual feature fusion for scene categorization](https://doi.org/10.1016/j.ins.2017.10.051) — Information Sciences
+- 2017: [SDNHAS: An SDN-Enabled Architecture to Optimize QoE in HTTP Adaptive Streaming](https://doi.org/10.1109/tmm.2017.2733344) — IEEE Transactions on Multimedia
+- 2016: [A general feature-based map matching framework with trajectory simplification](https://doi.org/10.1145/3003421.3003426) — venue unavailable
+- 2016: [An efficient approach to finding potential products continuously](https://doi.org/10.1016/j.is.2016.10.003) — Information Systems
+- 2016: [Automatic geographic metadata correction for sensor-rich video sequences](https://doi.org/10.1145/2996913.2997015) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2016: [Concept-Level Multimodal Ranking of Flickr Photo Tags via Recall Based Weighting](https://doi.org/10.1145/2983554.2983555) — venue unavailable
+- 2016: [Discovering the Representative Skyline Over a Sliding Window](https://doi.org/10.1109/tkde.2016.2546242) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Dynamic Urban Surveillance Video Stream Processing Using Fog Computing](https://doi.org/10.1109/bigmm.2016.53) — IEEE International Conference on Multimedia Big Data
+- 2016: [Efficient Summarization From Multiple Georeferenced User-Generated Videos](https://doi.org/10.1109/tmm.2016.2520827) — IEEE Transactions on Multimedia
+- 2016: [Encoded Semantic Tree for Automatic User Profiling Applied to Personalized Video Summarization](https://doi.org/10.1109/tcsvt.2016.2602832) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2016: [Flickr Circles: Aesthetic Tendency Discovery by Multi-View Regularized Topic Modeling](https://doi.org/10.1109/tmm.2016.2567071) — IEEE Transactions on Multimedia
+- 2016: [Fusion of Magnetic and Visual Sensors for Indoor Localization: Infrastructure-Free and More Effective](https://doi.org/10.1109/tmm.2016.2636750) — IEEE Transactions on Multimedia
+- 2016: [Fuzzy clustering of lecture videos based on topic modeling](https://doi.org/10.1109/cbmi.2016.7500264) — International Workshop on Content-Based Multimedia Indexing (CBMI)
+- 2016: [GeoUGV](https://doi.org/10.1145/2910017.2910617) — venue unavailable
+- 2016: [Laplacian Sparse Coding of Scenes for Video Classification](https://doi.org/10.1109/ism.2016.0111) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Leveraging multimodal information for event summarization and concept-level sentiment analysis](https://doi.org/10.1016/j.knosys.2016.05.022) — Knowledge-Based Systems
+- 2016: [Leveraging transitions for the upload of user-generated mobile video](https://doi.org/10.1145/2910018.2910658) — venue unavailable
+- 2016: [NEWSMAN: Uploading Videos over Adaptive Middleboxes to News Servers in Weak Network Infrastructures](https://doi.org/10.1007/978-3-319-27671-7_9) — Lecture notes in computer science
+- 2016: [PROMPT: Personalized User Tag Recommendation for Social Media Photos Leveraging Personal and Social Contexts](https://doi.org/10.1109/ism.2016.0109) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Rare category exploration via wavelet analysis: Theory and applications](https://doi.org/10.1016/j.eswa.2016.06.033) — Expert Systems with Applications
+- 2016: [SDNDASH](https://doi.org/10.1145/2964284.2964332) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Semantic Photo Retargeting Under Noisy Image Labels](https://doi.org/10.1145/2886775) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2016: [Spatio-Temporal Analysis of Bandwidth Maps for Geo-Predictive Video Streaming in Mobile Environments](https://doi.org/10.1145/2964284.2964333) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [The subspace global skyline query processing over dynamic databases](https://doi.org/10.1007/s11280-016-0387-z) — World Wide Web
+- 2016: [Videopedia: Lecture Video Recommendation for Educational Blogs Using Topic Modeling](https://doi.org/10.1007/978-3-319-27671-7_20) — Lecture notes in computer science

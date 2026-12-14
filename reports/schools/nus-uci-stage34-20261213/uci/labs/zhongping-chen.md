@@ -1,0 +1,143 @@
+# Zhongping Chen
+
+137 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Advances in optical coherence elastography of ocular tissues](https://doi.org/10.1117/12.3085210) — venue unavailable
+- 2026: [Effect of probe rotation and position on in vivo OCT imaging of the neonatal airway](https://doi.org/10.1117/12.3091279) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2026: [Enhanced photo-sono therapy with dual-frequency ultrasound](https://doi.org/10.1117/12.3081860) — Photonics in Dermatology and Plastic Surgery
+- 2026: [Lightweight Head-Mounted Optical Coherence Tomography Scope for Longitudinal, Intact-Skull Imaging of Ischemic Stroke in Freely Behaving Mouse](https://doi.org/10.1021/acsphotonics.6c00287) — ACS Photonics
+- 2026: [Optical Coherence Tomography Detects Biliary Microstructural Alterations for Evaluating Bile Duct Viability in Liver Transplantation](https://doi.org/10.1016/j.ajt.2026.05.1455) — American Journal of Transplantation
+- 2026: [Static-Compression Optical Coherence Elastography for Pretransplant Kidney Evaluation](https://doi.org/10.1016/j.ajt.2026.05.2106) — American Journal of Transplantation
+- 2026: [\[Optical Coherent Tomography: A Tool for Non-Invasive Biopsy in Women's Health\].](https://pubmed.ncbi.nlm.nih.gov/41582799) — PubMed
+- 2024: [1.7-micron Optical Coherence Tomography Angiography for Diagnosis and Monitoring of Hereditary Hemorrhagic Telangiectasia - A Pilot Study](https://doi.org/10.1109/tbme.2024.3473871) — IEEE Transactions on Biomedical Engineering
+- 2024: [3D elastography of the eye tissue using ultra-fast optical coherence elastography](https://doi.org/10.1117/12.3003619) — venue unavailable
+- 2024: [Assessment of proximal airway volume (PAV) in acute respiratory distress syndrome (ARDS) using optical coherence tomography (OCT) through deep learning](https://doi.org/10.1117/12.3003599) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2024: [Diagnosis and assessment of vulvar lichen sclerosus (VLS) using optical coherence tomography angiography](https://doi.org/10.1117/12.3005726) — venue unavailable
+- 2024: [Integrated Phase Resolved Optical Coherence Tomography and Laser Speckle Imaging for Enhanced Cerebral Blood Flow Analysis in Mice under Hypercapnic Stress](https://doi.org/10.1364/translational.2024.jm4a.32) — venue unavailable
+- 2024: [Long-range optical coherence tomography of pediatric airway during drug induced sleep endoscopy: A preliminary report](https://doi.org/10.1016/j.ijporl.2024.111900) — International Journal of Pediatric Otorhinolaryngology
+- 2024: [Miniaturized Head-Mount Doppler Optical Coherence Tomography Scope for Freely Moving Mouse](https://doi.org/10.1021/acsphotonics.4c00856) — ACS Photonics
+- 2024: [Multifunctional Imaging for Monitoring Vaginal Health with Fractional Pixel CO2 Treatment](https://doi.org/10.1364/fio.2024.fm3d.2) — Frontiers in Optics + Laser Science (FiO, LS)
+- 2024: [Multimodal imaging of ciliary dynamics using optical coherence tomography and phase-resolved spectrally encoded interferometric microscopy](https://doi.org/10.1117/12.3001959) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2024: [Optical Coherence Tomography Angiography in the Assessment of Vulvar Lichen Sclerosus Vascularity and Epithelial Thickness In Vivo](https://doi.org/10.1002/tbio.70000) — Translational Biophotonics
+- 2024: [Optical coherence elastography of the cornea after electromechanical reshaping](http://dx.doi.org/10.1117/12.3008909) — venue unavailable
+- 2024: [Optical coherence tomography to identify upper airway obstruction sites in an apneic patient](https://doi.org/10.1117/1.bios.1.3.035002) — Biophotonics discovery.
+- 2024: [Publisher’s Note: Optical coherence tomography to identify upper airway obstruction sites in an apneic patient](https://doi.org/10.1117/1.bios.1.3.039802) — Biophotonics discovery.
+- 2024: [Quantitative assessment of chlorine gas inhalation injury based on endoscopic OCT and spectral encoded interferometric microscope imaging with deep learning](https://doi.org/10.1063/5.0222153) — APL Photonics
+- 2024: [Real-Time Cavitation Monitoring During Optical Coherence Tomography Guided Photo-Mediated Ultrasound Therapy of the Retina](https://doi.org/10.1109/tbme.2024.3377115) — IEEE Transactions on Biomedical Engineering
+- 2024: [Real-time mapping of photo-sono therapy induced cavitation using Doppler optical coherence tomography](https://doi.org/10.1364/ol.532993) — Optics Letters
+- 2023: [Electrochemical clearing of rabbit cornea post-acidic and alkaline injury](https://doi.org/10.1117/12.2650760) — venue unavailable
+- 2023: [High-speed imaging of cilia beat frequency using phase-resolved spectrally encoded interferometric microscopy](http://dx.doi.org/10.1117/12.2651305) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2023: [OCT angiography in the monitoring of vaginal health](https://doi.org/10.1063/5.0153461) — APL Bioengineering
+- 2023: [Phase-resolved dynamic wavefront imaging of cilia metachronal waves](https://doi.org/10.21037/qims-22-439) — Quantitative Imaging in Medicine and Surgery
+- 2023: [Quantitative Optical Coherence Elastography of the Optic Nerve Head In Vivo](https://doi.org/10.1109/tbme.2023.3316606) — IEEE Transactions on Biomedical Engineering
+- 2023: [Quantitative elastography of the optic nerve head using shaker-based optical coherence tomography](https://doi.org/10.1117/12.2651323) — venue unavailable
+- 2023: [The effects of epinephrine on ciliary beat frequency in human sinonasal mucosa](https://doi.org/10.1117/12.2670003) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2022: [Application of U-Net convolutional neural network in evaluating pig airway volume for the assessment of acute respiratory distress syndrome (ARDS) using optical coherence tomography (OCT)](https://doi.org/10.1117/12.2610666) — venue unavailable
+- 2022: [Early detection of acute respiratory distress syndrome (ARDS) using optical coherence tomographic (OCT) images by deep learning](https://doi.org/10.1117/12.2610545) — venue unavailable
+- 2022: [Enhance the delivery of light energy ultra-deep into turbid medium by controlling multiple scattering photons to travel in open channels](https://doi.org/10.1038/s41377-022-00795-8) — Light Science & Applications
+- 2022: [High speed photo-mediated ultrasound therapy integrated with OCTA](https://doi.org/10.1038/s41598-022-23188-8) — Scientific Reports
+- 2022: [Intravascular polarization-sensitive optical coherence tomography](https://doi.org/10.1117/12.2607333) — Diagnostic and Therapeutic Applications of Light in Cardiology
+- 2022: [Intravascular polarization-sensitive optical coherence tomography based on polarization mode delay](https://doi.org/10.1038/s41598-022-10709-8) — Scientific Reports
+- 2022: [OCTA-guided Photo-mediated Ultrasound Therapy](https://doi.org/10.1364/isa.2022.itu4e.6) — Imaging and Applied Optics
+- 2022: [Optical coherence tomography evaluation of vaginal epithelial thickness during CO2 laser treatment: A pilot study](https://doi.org/10.1002/jbio.202200052) — Journal of Biophotonics
+- 2022: [Potential-Driven Electrochemical Clearing of Ex Vivo Alkaline Corneal Injuries](https://doi.org/10.1167/tvst.11.1.32) — Translational Vision Science & Technology
+- 2022: [Reduction of calcified plaque volume in ex vivo pericardial tissue, with nanobubbles](https://doi.org/10.1016/j.colsurfb.2022.112666) — Colloids and Surfaces B Biointerfaces
+- 2022: [Validation of spectrally encoded interferometric microscopy (SEIM) in finding ciliary beat frequency of human ex vivo upper airway tissue](https://doi.org/10.1117/12.2607390) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2022: [Visualization of ex vivo rabbit olfactory mucosa and foramina with three-dimensional optical coherence tomography](https://doi.org/10.1007/s10103-022-03598-w) — Lasers in Medical Science
+- 2021: [1.7-Micron Optical Coherence Tomography Angiography for Characterization of Skin Lesions–A Feasibility Study](https://doi.org/10.1109/tmi.2021.3081066) — IEEE Transactions on Medical Imaging
+- 2021: [1.7-micron optical coherence tomography angiography for characterization of skin cancer](https://doi.org/10.1117/12.2576449) — Photonics in Dermatology and Plastic Surgery
+- 2021: [Advances in Endoscopic Photoacoustic Imaging](https://doi.org/10.3390/photonics8070281) — Photonics
+- 2021: [Characterization of the THz absorption spectra of nematic liquid crystals via THz time-domain spectroscopy using mode-locked Yb-doped fiber laser](https://doi.org/10.1016/j.yofte.2021.102685) — Optical Fiber Technology
+- 2021: [Equatorial sclera anisotropy measured using ultrasound elastography](https://doi.org/10.1117/12.2583975) — venue unavailable
+- 2021: [High-speed wavefront determination method based on single in-and-out electric field analysis to focus light through highly scattering medium](https://doi.org/10.1063/5.0043889) — APL Photonics
+- 2021: [Integrated pulse scope for tunable generation and intrinsic characterization of structured femtosecond laser](https://doi.org/10.1038/s41598-021-87938-w) — Scientific Reports
+- 2021: [Measurement of equatorial sclera mechanical anisotropy of using acoustic radiation force optical coherence elastography](https://doi.org/10.1117/12.2582833) — Label-free Biomedical Imaging and Sensing (LBIS)
+- 2021: [Surface kinematic and depth-resolved analysis of human vocal folds in vivo during phonation using optical coherence tomography](https://doi.org/10.1117/1.jbo.26.8.086005) — Journal of Biomedical Optics
+- 2021: [Ultrahigh sensitive optical coherence elastography](https://doi.org/10.1117/12.2576433) — venue unavailable
+- 2021: [Validation of a Point-of-Care Optical Coherence Tomography Device with Machine Learning Algorithm for Detection of Oral Potentially Malignant and Malignant Lesions](https://doi.org/10.3390/cancers13143583) — Cancers
+- 2020: [2-D Ultrasonic Array-Based Optical Coherence Elastography](https://doi.org/10.1109/tuffc.2020.3033304) — IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control
+- 2020: [Assessment of toxin-induced airway injury and therapeutic effects in a rat model by optical coherence tomography](https://doi.org/10.1117/12.2546356) — Imaging, Therapeutics, and Advanced Technology in Head and Neck Surgery and Otolaryngology
+- 2020: [Characterization of Second-Order Reflection Bands from a Cholesteric Liquid Crystal Cell Based on a Wavelength-Swept Laser](https://doi.org/10.3390/s20164643) — Sensors
+- 2020: [Coupling Pressure Sensing with Optical Coherence Tomography to Evaluate the Internal Nasal Valve](https://doi.org/10.1177/0003489420944199) — Annals of Otology Rhinology & Laryngology
+- 2020: [High resolution optical coherence elastography of retina under prosthetic electrode](https://doi.org/10.21037/qims-20-1137) — Quantitative Imaging in Medicine and Surgery
+- 2020: [In vivo evaluation of posterior eye elasticity using shaker-based optical coherence elastography](https://doi.org/10.1177/1535370219897617) — Experimental Biology and Medicine
+- 2020: [Monitoring Response to Platelet-Rich Plasma in Patients with Alopecia Areata with Optical Coherence Tomography: A Case Series](https://doi.org/10.1016/j.jisp.2020.05.008) — Journal of Investigative Dermatology Symposium Proceedings
+- 2020: [Optical Vaginal Biopsy Using Optical Coherence Tomography](https://doi.org/10.1097/spv.0000000000000839) — Urogynecology
+- 2020: [Ultrasound in the Management of Glaucoma](https://doi.org/10.1007/978-3-030-43847-0_6) — Essentials in ophthalmology/Essentials ophthalmology
+- 2020: [VIPER: Vectorial Interferometric Polarimeter for Electric-field Reconstruction](http://arxiv.org/abs/2001.02803) — arXiv (Cornell University)
+- 2019: [Advances in Doppler optical coherence tomography and angiography](https://doi.org/10.1002/tbio.201900005) — Translational Biophotonics
+- 2019: [Automatic proximal airway volume segmentation using optical coherence tomography for assessment of inhalation injury](https://doi.org/10.1097/ta.0000000000002277) — The Journal of Trauma: Injury, Infection, and Critical Care
+- 2019: [Automatic three-dimensional segmentation of endoscopic airway OCT images](https://doi.org/10.1364/boe.10.000642) — Biomedical Optics Express
+- 2019: [Characterization of oviduct ciliary beat frequency using real time phase resolved Doppler spectrally encoded interferometric microscopy](https://doi.org/10.1364/boe.10.005650) — Biomedical Optics Express
+- 2019: [Computational analysis of six optical coherence tomography systems for vocal fold imaging: A comparison study](https://doi.org/10.1002/lsm.23060) — Lasers in Surgery and Medicine
+- 2019: [Dynamic programming and automated segmentation of optical coherence tomography images of the neonatal subglottis: enabling efficient diagnostics to manage subglottic stenosis](https://doi.org/10.1117/1.jbo.24.9.096001) — Journal of Biomedical Optics
+- 2019: [Endoscopic Optical Coherence Tomography for Assessing Inhalation Airway Injury: A Technical Review.](https://pubmed.ncbi.nlm.nih.gov/31497378) — PubMed
+- 2019: [Extended imaging depth of en-face optical coherence tomography based on fast measurement of a reflection matrix by wide-field heterodyne detection](https://doi.org/10.1364/ol.382898) — Optics Letters
+- 2019: [Fiber-based polarization-sensitive optical coherence tomography of a minimalistic system configuration](https://doi.org/10.1364/ol.44.003150) — Optics Letters
+- 2019: [Functional endoscopy techniques for tracking stem cell fate](https://doi.org/10.21037/qims.2019.02.12) — Quantitative Imaging in Medicine and Surgery
+- 2019: [In-vivo 3D corneal elasticity using air-coupled ultrasound optical coherence elastography](https://doi.org/10.1364/boe.10.006272) — Biomedical Optics Express
+- 2019: [Intra-operative point-of-procedure delineation of oral cancer margins using optical coherence tomography](https://doi.org/10.1016/j.oraloncology.2019.03.006) — Oral Oncology
+- 2019: [Multimodal endoscopy for colorectal cancer detection by optical coherence tomography and near-infrared fluorescence imaging](https://doi.org/10.1364/boe.10.002419) — Biomedical Optics Express
+- 2019: [Multimodal intravascular imaging technology for characterization of atherosclerosis](https://doi.org/10.1142/s1793545820300013) — Journal of Innovative Optical Health Sciences
+- 2019: [Multimodality endoscopic imaging technology for visualization of layered architecture and vasculature](https://doi.org/10.1117/12.2520537) — International Conference on Photonics and Optical Engineering
+- 2019: [PMN-PT/Epoxy 1-3 composite based ultrasonic transducer for dual-modality photoacoustic and ultrasound endoscopy](https://doi.org/10.1016/j.pacs.2019.100138) — Photoacoustics
+- 2019: [Quantitative confocal optical coherence elastography for evaluating biomechanics of optic nerve head using Lamb wave model](https://doi.org/10.1117/1.nph.6.4.041112) — Neurophotonics
+- 2019: [Simultaneously imaging and quantifying in vivo mechanical properties of crystalline lens and cornea using optical coherence elastography with acoustic radiation force excitation](https://doi.org/10.1063/1.5118258) — APL Photonics
+- 2019: [Spatial Mapping of Tracheal Ciliary Beat Frequency Using Real Time Phase-Resolved Doppler Spectrally Encoded Interferometric Microscopy](https://doi.org/10.1021/acsphotonics.9b01235) — ACS Photonics
+- 2019: [Spatiotemporal dynamics of pial collateral blood flow following permanent middle cerebral artery occlusion in a rat model of sensory-based protection: a Doppler optical coherence tomography study](https://doi.org/10.1117/1.nph.6.4.045012) — Neurophotonics
+- 2019: [The Integration of IVUS and OCT](https://doi.org/10.1007/978-981-10-6307-7_3) — Springer eBooks
+- 2019: [The effect of melanin on in vivo optical coherence tomography of the skin in a multiethnic cohort](https://doi.org/10.1002/lsm.23086) — Lasers in Surgery and Medicine
+- 2019: [The use of optical coherence tomography and convolutional neural networks to distinguish normal and abnormal oral mucosa](https://doi.org/10.1002/jbio.201900221) — Journal of Biophotonics
+- 2018: [1.7 micron optical coherence tomography for vaginal tissue characterization in vivo](https://doi.org/10.1002/lsm.23003) — Lasers in Surgery and Medicine
+- 2018: [Acoustic radiation force optical coherence elastography for elasticity assessment of soft tissues](https://doi.org/10.1080/05704928.2018.1467436) — Applied Spectroscopy Reviews
+- 2018: [Automated 3D segmentation of methyl isocyanate-exposed rat trachea using an ultra-thin, fully fiber optic optical coherence endoscopic probe](https://doi.org/10.1038/s41598-018-26389-2) — Scientific Reports
+- 2018: [Coaxial excitation longitudinal shear wave measurement for quantitative elasticity assessment using phase-resolved optical coherence elastography](https://doi.org/10.1364/ol.43.002388) — Optics Letters
+- 2018: [Confocal Shear Wave Acoustic Radiation Force Optical Coherence Elastography for Imaging and Quantification of theIn VivoPosterior Eye](https://doi.org/10.1109/jstqe.2018.2834435) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2018: [Deep imaging in highly scattering media by combining reflection matrix measurement with Bessel-like beam based optical coherence tomography](https://doi.org/10.1063/1.5036661) — Applied Physics Letters
+- 2018: [High-Speed Integrated Endoscopic Photoacoustic and Ultrasound Imaging System](https://doi.org/10.1109/jstqe.2018.2869614) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2018: [In Vivo Elasticity Mapping of Posterior Ocular Layers Using Acoustic Radiation Force Optical Coherence Elastography](https://doi.org/10.1167/iovs.17-22971) — Investigative Ophthalmology & Visual Science
+- 2018: [Multimodal intravascular photoacoustic and ultrasound imaging](https://doi.org/10.1007/s13534-018-0061-8) — Biomedical Engineering Letters
+- 2018: [Multimodal photoacoustic imaging: systems, applications, and agents](https://doi.org/10.1007/s13534-018-0071-6) — Biomedical Engineering Letters
+- 2018: [Multimodality endoscopic optical coherence tomography and fluorescence imaging technology for visualization of layered architecture and subsurface microvasculature](https://doi.org/10.1364/ol.43.002074) — Optics Letters
+- 2018: [Perspective: Current challenges and solutions of Doppler optical coherence tomography and angiography for neuroimaging](https://doi.org/10.1063/1.5040590) — APL Photonics
+- 2018: [Phase-stability optimization of swept-source optical coherence tomography](https://doi.org/10.1364/boe.9.005280) — Biomedical Optics Express
+- 2018: [Point-of-care endoscopic optical coherence tomography detects changes in mucosal thickness in ARDS due to smoke inhalation and burns](https://doi.org/10.1016/j.burns.2018.10.014) — Burns
+- 2018: [Quantified elasticity mapping of retinal layers using synchronized acoustic radiation force optical coherence elastography](https://doi.org/10.1364/boe.9.004054) — Biomedical Optics Express
+- 2018: [Segmentation of diabetic macular edema for retinal OCT images](https://doi.org/10.1117/12.2500684) — venue unavailable
+- 2018: [Spontaneous Rayleigh-Brillouin scattering spectral analysis based on the Wiener filter](https://doi.org/10.1063/1.5001879) — AIP Advances
+- 2018: [Stimuli-disassembling gold nanoclusters for diagnosis of early stage oral cancer by optical coherence tomography](https://doi.org/10.1186/s40580-018-0134-5) — Nano Convergence
+- 2018: [Upper airway reconstruction using long‐range optical coherence tomography: Effects of airway curvature on airflow resistance](https://doi.org/10.1002/lsm.23005) — Lasers in Surgery and Medicine
+- 2018: [Viscosity Monitoring During Hemodiluted Blood Coagulation Using Optical Coherence Elastography](https://doi.org/10.1109/jstqe.2018.2833455) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2017: [An adjustable multi‐scale single beam acoustic tweezers based on ultrahigh frequency ultrasonic transducer](https://doi.org/10.1002/bit.26365) — Biotechnology and Bioengineering
+- 2017: [Association of Electrochemical Therapy With Optical, Mechanical, and Acoustic Impedance Properties of Porcine Skin](https://doi.org/10.1001/jamafacial.2017.0341) — JAMA Facial Plastic Surgery
+- 2017: [Coagulation monitoring based on blood elastic measurement using optical coherence tomography](https://doi.org/10.1117/12.2248450) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Fully integrated optical coherence tomography, ultrasound, and indocyanine green-based fluorescence tri-modality system for intravascular imaging](https://doi.org/10.1364/boe.8.001036) — Biomedical Optics Express
+- 2017: [In vivo imaging of the internal nasal valve during different conditions using optical coherence tomography](https://doi.org/10.1002/lary.26962) — The Laryngoscope
+- 2017: [Intravascular Optical Coherence Tomography for Characterization of Atherosclerosis with a 1.7 Micron Swept-Source Laser](https://doi.org/10.1038/s41598-017-15326-4) — Scientific Reports
+- 2017: [Longitudinal shear wave imaging for elasticity mapping using optical coherence elastography](https://doi.org/10.1063/1.4983292) — Applied Physics Letters
+- 2017: [Miniature probe for mapping mechanical properties of vascular lesions using acoustic radiation force optical coherence elastography](https://doi.org/10.1038/s41598-017-05077-7) — Scientific Reports
+- 2017: [Quantitative angle-insensitive flow measurement using relative standard deviation OCT](https://doi.org/10.1063/1.5009200) — Applied Physics Letters
+- 2017: [Ultra-deep imaging of optical coherence tomography in highly scattering media](https://doi.org/10.1117/12.2251606) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Visualization and Detection of Ciliary Beating Pattern and Frequency in the Upper Airway using Phase Resolved Doppler Optical Coherence Tomography](https://doi.org/10.1038/s41598-017-08968-x) — Scientific Reports
+- 2017: [Volumetric vessel reconstruction method for absolute blood flow velocity measurement in Doppler OCT images](https://doi.org/10.1117/12.2253309) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [3D mapping of elastic modulus using shear wave optical micro-elastography](https://doi.org/10.1038/srep35499) — Scientific Reports
+- 2016: [A practical optical-resolution photoacoustic microscopy prototype using a 300 mW visible laser diode](https://doi.org/10.1117/12.2209201) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Acoustic Radiation Force Optical Coherence Elastography](http://doi.org/10.11159/icbes16.1) — Proceedings of the World Congress on Electrical Engineering and Computer Systems and Science
+- 2016: [Acoustic Radiation Force Optical Coherence Elastography of Corneal Tissue](https://doi.org/10.1109/jstqe.2016.2524618) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2016: [Anatomically correct visualization of the human upper airway using a high-speed long range optical coherence tomography system with an integrated positioning sensor](https://doi.org/10.1038/srep39443) — Scientific Reports
+- 2016: [Automatic airway wall segmentation and thickness measurement for long-range optical coherence tomography images](https://doi.org/10.1117/12.2214605) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Diagnosis of subglottic stenosis in a rabbit model using long‐range optical coherence tomography](https://doi.org/10.1002/lary.26241) — The Laryngoscope
+- 2016: [Dynamic and quantitative assessment of blood coagulation using optical coherence elastography](https://doi.org/10.1038/srep24294) — Scientific Reports
+- 2016: [Fully distributed absolute blood flow velocity measurement for middle cerebral arteries using Doppler optical coherence tomography](https://doi.org/10.1364/boe.7.000601) — Biomedical Optics Express
+- 2016: [In vivo cross-sectional imaging of the phonating larynx using long-range Doppler optical coherence tomography](https://doi.org/10.1038/srep22792) — Scientific Reports
+- 2016: [In vivo imaging of retinal hemodynamics with OCT angiography and Doppler OCT](https://doi.org/10.1364/boe.7.000663) — Biomedical Optics Express
+- 2016: [Measurement of ciliary beat frequency using ultra-high resolution optical coherence tomography](https://doi.org/10.1117/12.2228181) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Optical Coherence Tomography](https://doi.org/10.1007/978-1-4939-1758-7_32) — Springer eBooks
+- 2016: [Optical coherence tomography imaging to analyze biofilm thickness from distal to proximal regions of the endotracheal tubes](https://doi.org/10.1117/12.2213247) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Q-switched Erbium-doped fiber laser at 1600 nm for photoacoustic imaging application](https://doi.org/10.1063/1.4945711) — Applied Physics Letters
+- 2016: [Quantitative Evaluation of Adult Subglottic Stenosis Using Intraoperative Long-range Optical Coherence Tomography](https://doi.org/10.1177/0003489416655353) — Annals of Otology Rhinology & Laryngology
+- 2016: [Re: Spaide et al.: Volume-rendering optical coherence tomography angiography of macular telangiectasia type 2 (Ophthalmology 2015;122:2261-9)](https://doi.org/10.1016/j.ophtha.2015.10.013) — Ophthalmology
+- 2016: [Roadmap on neurophotonics](https://doi.org/10.1088/2040-8978/18/9/093007) — Journal of Optics
+- 2016: [Simulation and fabrication of 0–3 composite PZT films for ultrahigh frequency (100–300 MHz) ultrasonic transducers](https://doi.org/10.1063/1.4942857) — Journal of Applied Physics

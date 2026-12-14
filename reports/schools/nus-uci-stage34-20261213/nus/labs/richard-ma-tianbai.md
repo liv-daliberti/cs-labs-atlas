@@ -1,0 +1,67 @@
+# Richard MA Tianbai
+
+61 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Sensing and Storing Less: A MARL-Based Solution for Energy Saving in Edge Internet of Things](https://doi.org/10.1109/tgcn.2026.3684643) — IEEE Transactions on Green Communications and Networking
+- 2026: [Sluice: End-to-End Latency Guarantee for Long-running Dataflow Systems](https://doi.org/10.1109/infocom59046.2026.11571229) — venue unavailable
+- 2025: [GraphVeri: A NAR-based control plane verification framework for routing protocols](https://doi.org/10.1016/j.comnet.2025.111635) — Computer Networks
+- 2025: [Spacker: Unified State Migration for Distributed Streaming](https://doi.org/10.1109/icdcs63083.2025.00101) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2025: [The Last Survivor of PoS Pools: Staker's Dilemma](https://doi.org/10.1145/3711704) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2024: [ByteMQ: A Cloud-native Streaming Data Layer in ByteDance](https://doi.org/10.1145/3698038.3698536) — ACM Symposium on Cloud Computing (SoCC)
+- 2024: [Emma: Elastic Multi-Resource Management for Realtime Stream Processing](http://dx.doi.org/10.1109/infocom52122.2024.10621313) — venue unavailable
+- 2024: [HyperPart: A Hypergraph-Based Abstraction for Deduplicated Storage Systems](https://doi.org/10.1109/tcc.2024.3502464) — IEEE Transactions on Cloud Computing
+- 2023: [DiffPerf: Toward Performance Differentiation and Optimization With SDN Implementation](https://doi.org/10.1109/tnsm.2023.3297966) — IEEE Transactions on Network and Service Management
+- 2023: [Latency-Oriented Elastic Memory Management at Task-Granularity for Stateful Streaming Processing](http://dx.doi.org/10.1109/infocom53939.2023.10228963) — venue unavailable
+- 2023: [StreamOps: Cloud-Native Runtime Management for Streaming Services in ByteDance](https://doi.org/10.14778/3611540.3611543) — Proceedings of the VLDB Endowment
+- 2023: [StreamSwitch: Fulfilling Latency Service-Layer Agreement for Stateful Streaming](https://doi.org/10.1109/infocom53939.2023.10228903) — venue unavailable
+- 2023: [Towards a Bandwidth Market for the Metaverse](http://dx.doi.org/10.1109/metacom57706.2023.00066) — venue unavailable
+- 2022: [A limit-order bandwidth market design for data delivery](https://doi.org/10.1145/3565011.3569059) — venue unavailable
+- 2022: [Big Winners and Small Losers of Zero-rating](https://doi.org/10.1145/3539731) — ACM Transactions on Modeling and Performance Evaluation of Computing Systems
+- 2022: [DiFi: A Go-as-You-Pay Wi-Fi Access System](https://doi.org/10.1109/infocom48880.2022.9796832) — venue unavailable
+- 2021: [A Capacity-Elastic Cuckoo Filter Design for Dynamic Set Representation](https://doi.org/10.1109/tnsm.2021.3099433) — IEEE Transactions on Network and Service Management
+- 2021: [DiffPerf: An In-Network Performance Optimization for Improving User-Perceived QoE](https://doi.org/10.1109/netsoft51509.2021.9492628) — IEEE International Conference on Network Softwarization (NetSoft)
+- 2021: [Frozen Cache: Mitigating Filter Effect and Redundancy for Network of Caches](https://doi.org/10.1109/access.2021.3111220) — IEEE Access
+- 2021: [Internet Transport Economics: Model and Analysis](https://doi.org/10.1109/tnet.2021.3103796) — IEEE/ACM Transactions on Networking
+- 2021: [MCFsyn: A Multi-Party Set Reconciliation Protocol With the Marked Cuckoo Filter](https://doi.org/10.1109/tpds.2021.3074440) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [On Multi-Resource Procurement in Internet Access Markets](https://doi.org/10.1145/3453953.3453954) — ACM SIGMETRICS Performance Evaluation Review
+- 2021: [On Private Peering Agreements between Content and Access Providers: A Contractual Equilibrium Analysis](https://doi.org/10.1145/3410220.3456277) — venue unavailable
+- 2021: [Paid Peering, Settlement-Free Peering, or Both?](https://doi.org/10.1109/tnet.2020.3045220) — IEEE/ACM Transactions on Networking
+- 2021: [Parallelizing Intra-Window Join on Multicores](https://doi.org/10.1145/3448016.3452793) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Trisk](https://doi.org/10.1145/3472883.3487010) — ACM Symposium on Cloud Computing (SoCC)
+- 2021: [Zero-Rating and Net Neutrality](https://doi.org/10.1145/3453953.3453983) — ACM SIGMETRICS Performance Evaluation Review
+- 2020: [DiffPerf: Towards Performance Differentiation and Optimization with SDN Implementation](http://arxiv.org/abs/2012.03293) — arXiv (Cornell University)
+- 2020: [Internet transport economics](https://doi.org/10.1145/3397166.3409137) — ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)
+- 2020: [Measuring and Improving the Use of Graph Information in Graph Neural Networks](http://arxiv.org/abs/2206.13170) — arXiv (Cornell University)
+- 2020: [On Private Peering Agreements between Content and Access Providers](https://doi.org/10.1145/3428326) — Proceedings of the ACM on Measurement and Analysis of Computing Systems
+- 2020: [On multi-resource procurement in internet access markets: Optimal strategies and market equilibrium](https://doi.org/10.1016/j.peva.2020.102139) — Performance Evaluation
+- 2020: [On the Tussle Between Over-the-Top and Internet Service Providers: Analysis of the Netflix- Comcast Type of Deals](https://doi.org/10.1109/tnet.2020.3024770) — IEEE/ACM Transactions on Networking
+- 2020: [Towards application performance fairness on clouds](https://doi.org/10.1145/3409963.3410495) — ACM SIGOPS Asia-Pacific Workshop on Systems (APSys)
+- 2020: [Zero-Rating and Net Neutrality: Who Wins, Who Loses?](http://arxiv.org/abs/2003.13371) — arXiv (Cornell University)
+- 2019: [Elasticutor](https://doi.org/10.1145/3299869.3319868) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [On Optimal Hybrid Premium Peering and Caching Purchasing Strategy of Internet Content Providers](https://doi.org/10.1109/infocom.2019.8737648) — venue unavailable
+- 2019: [On SDN-Enabled Online and Dynamic Bandwidth Allocation for Stream Analytics](https://doi.org/10.1109/jsac.2019.2927062) — IEEE Journal on Selected Areas in Communications
+- 2019: [On the Profitability of Bundling Sale Strategy for Online Service Markets With Network Effects](https://doi.org/10.1145/3277667) — ACM Transactions on Internet Technology
+- 2019: [Pay as Your Service Needs](https://doi.org/10.1145/3361148) — ACM Transactions on Internet Technology
+- 2019: [Regulating Monopolistic ISPs Without Neutrality](https://doi.org/10.1109/jsac.2019.2916492) — IEEE Journal on Selected Areas in Communications
+- 2019: [Set Reconciliation with Cuckoo Filters](https://doi.org/10.1145/3357384.3358065) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [The Consistent Cuckoo Filter](https://doi.org/10.1109/infocom.2019.8737454) — venue unavailable
+- 2019: [Towards An Efficient Market Mediator for Divisible Resources](https://doi.org/10.1145/3308897.3308919) — ACM SIGMETRICS Performance Evaluation Review
+- 2019: [Weighted Fair Caching](https://doi.org/10.1145/3308897.3308913) — ACM SIGMETRICS Performance Evaluation Review
+- 2018: [Enhancing Reputation via Price Discounts in E-Commerce Systems](https://doi.org/10.1145/3154417) — ACM Transactions on Knowledge Discovery from Data
+- 2018: [On Optimal Service Differentiation in Congested Network Markets](https://doi.org/10.1109/tnet.2018.2874474) — IEEE/ACM Transactions on Networking
+- 2018: [Optimizing Bloom Filter: Challenges, Solutions, and Comparisons](https://doi.org/10.1109/comst.2018.2889329) — IEEE Communications Surveys & Tutorials
+- 2018: [Weighted fair caching: Occupancy-centric allocation for space-shared resources](https://doi.org/10.1016/j.peva.2018.09.011) — Performance Evaluation
+- 2017: [DRS: Auto-Scaling for Real-Time Stream Analytics](https://doi.org/10.1109/tnet.2017.2741969) — IEEE/ACM Transactions on Networking
+- 2017: [Impacts of task placement and bandwidth allocation on stream analytics](https://doi.org/10.1109/icnp.2017.8117589) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2017: [On Optimal Two-Sided Pricing of Congested Networks](https://doi.org/10.1145/3143314.3078588) — ACM SIGMETRICS Performance Evaluation Review
+- 2017: [Paid Prioritization and Its Impact on Net Neutrality](https://doi.org/10.1109/jsac.2017.2659020) — IEEE Journal on Selected Areas in Communications
+- 2017: [Pay or Perish: The Economics of Premium Peering](https://doi.org/10.1109/jsac.2017.2659038) — IEEE Journal on Selected Areas in Communications
+- 2017: [Raptor: Scalable rule placement over multiple path in software defined networks](https://doi.org/10.23919/ifipnetworking.2017.8264843) — IFIP Networking Conference (IFIP Networking)
+- 2017: [Routing Money, Not Packets](https://doi.org/10.1145/3078505.3083764) — ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS)
+- 2017: [The Role of Data Cap in Optimal Two-Part Network Pricing](https://doi.org/10.1109/tnet.2017.2750173) — IEEE/ACM Transactions on Networking
+- 2016: [Efficient Resource Allocation and Consolidation with Selfish Agents: An Adaptive Auction Approach](https://doi.org/10.1109/icdcs.2016.12) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2016: [Monet: A User-Oriented Behavior-Based Malware Variants Detection System for Android](https://doi.org/10.1109/tifs.2016.2646641) — IEEE Transactions on Information Forensics and Security
+- 2016: [The role of data cap in two-part pricing under market competition](https://doi.org/10.1109/mnet.2016.7437019) — IEEE Network
+- 2016: [Trading Discount for Reputation?](https://doi.org/10.1145/2896377.2901500) — venue unavailable

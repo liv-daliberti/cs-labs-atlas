@@ -1,0 +1,69 @@
+# William M. Tomlinson
+
+63 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Systematic Literature Review of Climate Econometrics Research](https://doi.org/10.2139/ssrn.6178246) — SSRN Electronic Journal
+- 2026: [A Universal Declaration of AI Rights](https://doi.org/10.2139/ssrn.6074406) — SSRN Electronic Journal
+- 2026: [Decentral Intelligence Agency: The Law and Autonomous Artificial Intelligence](https://doi.org/10.2139/ssrn.6074327) — SSRN Electronic Journal
+- 2026: [In Its Right Mind - Governance of Social Superintelligence](https://doi.org/10.25148/lawrev.21.1.11) — FIU Law Review
+- 2026: [Law for a Finite Planet: A Matrix Approach to Governance of Biospheric Boundaries](https://doi.org/10.2139/ssrn.6074329) — SSRN Electronic Journal
+- 2026: [Strategies and design for increasing AI sustainability](https://doi.org/10.1038/s44359-026-00195-w) — Nature Reviews Clean Technology
+- 2026: [Students prefer personalized, AI-generated educational videos over non-personalized, human-recorded videos](https://doi.org/10.1038/s41598-026-52798-9) — Scientific Reports
+- 2026: [The Law and AI as an “Apex Collaborator”: Legal Frameworks for Optimized Cooperation](https://doi.org/10.25148/lawrev.20.3.7) — FIU Law Review
+- 2025: ["HIPPO" Law: Law and the Biodiversity Crisis of Habitat Loss, Invasive Species, Pollution, Population, and Overharvesting](https://doi.org/10.2139/ssrn.5208147) — SSRN Electronic Journal
+- 2025: [Disparities in the impact of drought on agriculture across countries](https://doi.org/10.1038/s41598-025-94166-z) — Scientific Reports
+- 2025: [Emergent Dominance Hierarchies in Reinforcement Learning Agents](https://doi.org/10.1007/978-3-031-82039-7_4) — Lecture notes in computer science
+- 2025: [Governance of the A.I., by the A.I., and for the A.I.](https://doi.org/10.2139/ssrn.5208685) — SSRN Electronic Journal
+- 2025: [Invasives: The How of Biodiversity Loss](https://doi.org/10.37419/jpl.v11.i4.2) — Texas A&M Journal of Property Law
+- 2025: [Organic Websites: Certification of AI-Generated or Human-Written Content on the Internet Content on the Internet](https://doi.org/10.2139/ssrn.5208072) — SSRN Electronic Journal
+- 2025: [Overharvesting: The Why of Biodiversity Loss](https://doi.org/10.37419/jpl.v11.i4.3) — Texas A&M Journal of Property Law
+- 2025: [Pollution: The What of Biodiversity Loss](https://doi.org/10.37419/jpl.v11.i4.4) — Texas A&M Journal of Property Law
+- 2025: [Population: The Who of Biodiversity Law](https://doi.org/10.37419/jpl.v11.i4.5) — Texas A&M Journal of Property Law
+- 2025: [Secret Agents: Hidden Governance of Autonomous Artificial Intelligence](https://doi.org/10.2139/ssrn.5991534) — SSRN Electronic Journal
+- 2025: [The Law and AI as "Apex Collaborator": Legal Frameworks for Optimized Cooperation](https://doi.org/10.2139/ssrn.5180731) — SSRN Electronic Journal
+- 2025: [The climate econometrics toolkit](https://doi.org/10.1016/j.ecoinf.2025.103504) — Ecological Informatics
+- 2025: [University students describe how they adopt AI for writing and research in a general education course](https://doi.org/10.1038/s41598-025-92937-2) — Scientific Reports
+- 2024: [Construction and Analysis of Collaborative Educational Networks based on Student Concept Maps](https://doi.org/10.1145/3637313) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Habitat Destruction: The Where of Biodiversity Law](https://doi.org/10.2139/ssrn.4997306) — SSRN Electronic Journal
+- 2024: [Invasives: The What of Biodiversity Law](https://doi.org/10.2139/ssrn.4997310) — SSRN Electronic Journal
+- 2024: [Organic Websites: Certification of AI-Generated or Human-Written Content on the Internet](https://doi.org/10.2139/ssrn.4997323) — SSRN Electronic Journal
+- 2024: [Pollution: The When of Biodiversity Law](https://doi.org/10.2139/ssrn.5020166) — SSRN Electronic Journal
+- 2024: [Reconciling the contrasting narratives on the environmental impact of large language models](https://doi.org/10.1038/s41598-024-76682-6) — Scientific Reports
+- 2024: [The carbon emissions of writing and illustrating are lower for AI than for humans](https://doi.org/10.1038/s41598-024-54271-x) — Scientific Reports
+- 2024: [Xylem: An Energy-efficient, Globally Redistributive, Financial Infrastructure Using Proof-by-Location](https://doi.org/10.1145/3653680) — Distributed Ledger Technologies Research and Practice
+- 2023: [A Bayesian Approach to Constructing Probabilistic Models from Knowledge Graphs](https://doi.org/10.1142/s1793351x24410022) — International Journal of Semantic Computing
+- 2023: [ChatGPT and Works Scholarly: Best Practices and Legal Pitfalls in Writing with AI](https://doi.org/10.25172/slrf.76.1.5) — SMU Law Review Forum
+- 2023: [Late-Binding Scholarship in the Age of AI](http://dx.doi.org/10.31219/osf.io/9szph) — venue unavailable
+- 2023: [Scientists’ warning on technology](https://doi.org/10.1016/j.jclepro.2023.140074) — Journal of Cleaner Production
+- 2023: [Training Is Everything: Artificial Intelligence, Copyright, and Fair Training](http://arxiv.org/abs/2305.03720) — arXiv (Cornell University)
+- 2022: [Improving Wikidata with Student-Generated Concept Maps](https://doi.org/10.1609/icwsm.v16i1.19285) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2022: [Proof-by-Location as a Socially Responsible Financial Infrastructure](https://doi.org/10.1109/igetblockchain56591.2022.10087087) — venue unavailable
+- 2022: [Returning ecological wealth to nonhuman species through design: the case for ecosystemas](https://doi.org/10.5751/es-13324-270234) — Ecology and Society
+- 2021: [Accountability with a Capital "Ism": A Computational Simulation of the Accountable Capitalism Act vs. Delaware Corporate Law](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID3755043_code1277914.pdf?abstractid=3755043&mirid=1) — SSRN Electronic Journal
+- 2021: [Computational Metaphor Identification in Communities of Blogs](https://doi.org/10.1609/icwsm.v2i1.18636) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [Ecosystemas: Representing Ecosystem Impacts in Design](https://doi.org/10.1145/3411763.3450382) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [Examining Privacy in Blogging from the Reader's Perspective](https://doi.org/10.1609/icwsm.v2i1.18637) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [How Sustainable is the Smart Farm?](https://doi.org/10.21428/bf6fb269.f2d0adaf) — venue unavailable
+- 2021: [Work Online, Welfare Calls, and Wine Night: Effects of the COVID-19 Pandemic on Individuals' Technology Use](http://arxiv.org/abs/2101.07388) — arXiv (Cornell University)
+- 2020: [A Participatory Simulation of the Accountable Capitalism Act](https://doi.org/10.1145/3313831.3376326) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Analyzing the sustainability of 28 ‘Blockchain for Good’ projects via affordances and constraints](https://doi.org/10.1080/02681102.2020.1828792) — Information Technology for Development
+- 2020: [Fault Lines: An Empirical Legal Study of California Secession](https://digitalcommons.law.seattleu.edu/sjteil/vol11/iss1/1) — bepress Legal Repository
+- 2020: [Judging Corporate Directors by the Companies They Keep: Results from An Interactive Simulation about the Motivations of Corporate Directors](https://scholarship.law.upenn.edu/jlpa/vol6/iss1/3) — Penn Carey Law Legal Scholarship Repository (University of Pennsylvania)
+- 2020: [Suffering-Centered Design](https://doi.org/10.1145/3334480.3381812) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [“Environment-selected directors”: An interactive simulation experiment of environmental representation on corporate boards](https://doi.org/10.1016/j.ecolecon.2020.106795) — Ecological Economics
+- 2019: [Implications of Grassroots Sustainable Agriculture Community Values on the Design of Information Systems](https://doi.org/10.1145/3359136) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [The SAGE Community Coordinator](https://doi.org/10.1145/3338103.3338108) — venue unavailable
+- 2018: [Computing within limits](https://doi.org/10.1145/3183582) — Communications of the ACM
+- 2017: [A Grand Challenge for HCI: Food + Sustainability](https://eprints.lancs.ac.uk/id/eprint/88695/1/FoodCHI_Interactions_Article_2017_Submission_Document_FINAL.pdf) — Lancaster EPrints (Lancaster University)
+- 2017: [A grand challenge for HCI](https://doi.org/10.1145/3137095) — interactions
+- 2017: [Designing Sustainable Food Systems](https://doi.org/10.1145/3027063.3027075) — venue unavailable
+- 2017: [Information Systems in a Future of Decreased and Redistributed Global Growth](https://doi.org/10.1145/3080556.3080569) — venue unavailable
+- 2017: [Political Realities of Digital Communication](https://doi.org/10.1145/3080556.3080565) — venue unavailable
+- 2016: [A report from an online course on global disruption and information technology](https://doi.org/10.1145/2926676.2926689) — venue unavailable
+- 2016: [Bridging communities: ICT4Sustainability @iConference 2015](https://openalex.org/W2252646255) — venue unavailable
+- 2016: [Computational Agroecology](https://doi.org/10.1145/2851581.2892577) — venue unavailable
+- 2016: [Introduction](https://doi.org/10.1145/3002190) — interactions
+- 2016: [Play and identity in gendered LEGO franchises](https://doi.org/10.1080/21594937.2016.1147284) — International Journal of Play
+- 2016: [Teaching global disruption and information technology online](https://doi.org/10.1145/3003818) — interactions

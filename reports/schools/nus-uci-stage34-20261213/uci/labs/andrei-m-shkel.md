@@ -1,0 +1,121 @@
+# Andrei M. Shkel
+
+115 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Analysis of Dual-Shell Hemispherical Resonator Gyroscope Geometry for Indirect Piezoelectric Actuation](https://doi.org/10.1109/jmems.2026.3732062) — Journal of Microelectromechanical Systems
+- 2026: [BUG-FIRE: A 3D Path Planning Algorithm with Augmented Reality Integration for Firefighter Navigation in Unknown Multi-floor Buildings](https://doi.org/10.1007/s10694-026-01872-9) — Fire Technology
+- 2026: [Early-Stage Feasibility of Optical Excitation and Read-out Enabled by Laser Welding Packaging of a Dual-Shell Quartz HRG](https://doi.org/10.1109/inertial69196.2026.11557821) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2026: [FM Rate Detection in Dual-Shell Gyroscopes Utilizing Phononic Frequency Combs](https://doi.org/10.1109/lsens.2026.3707053) — IEEE Sensors Letters
+- 2026: [First Observation of Phononic Frequency Combs in Dual-Shell Gyroscopes: A Path to Quasi-Digital FM Angular Sensing](https://doi.org/10.1109/inertial69196.2026.11557662) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2026: [Programmable Optical Excitation of Micromechanical Resonators](https://doi.org/10.1364/cleo_at.2026.jtu.30) — venue unavailable
+- 2026: [Self-Aligned, High-Aspect Ratio Electrodes for Fused Silica Resonators Digitally Defined by Laser Modification of Material](https://doi.org/10.1109/jmems.2026.3690712) — Journal of Microelectromechanical Systems
+- 2025: [Design, Fabrication and Characterization of a High-Quality Factor Fused Silica Toroidal Ring Gyroscope](https://doi.org/10.1109/inertial63280.2025.11036882) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2025: [Diamagnetic Levitation of Gyroscopes with Dynamic Control](https://doi.org/10.1109/transducers61432.2025.11111184) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2025: [Digital Manufacturing of Fused Quartz Resonant MEMS with Enhanced Surface Quality](https://doi.org/10.1109/inertial63280.2025.11037173) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2025: [Effect of Adding Time Correlation to SVM-Based Motion Classification in Pedestrian Navigation](https://doi.org/10.1109/jispin.2025.3536396) — IEEE Journal of Indoor and Seamless Positioning and Navigation
+- 2025: [Fast-Alignment of AR Headset From Local to Geodetic Coordinate Frame for Navigation and Mixed Reality Applications](https://doi.org/10.1109/lsens.2025.3526597) — IEEE Sensors Letters
+- 2025: [Foot Velocity in Stance Phase Is Not Zero: Revisiting Velocity Updates for Foot-Mounted Inertial Navigation Systems](https://doi.org/10.1109/jsen.2025.3646105) — IEEE Sensors Journal
+- 2025: [From Stress to Success: Demonstrating Ultrahigh Quality Factor Dual-Shell Resonator Gyroscopes with Low Stress Topology](https://doi.org/10.1109/transducers61432.2025.11109118) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2025: [Fused-Silica Dual-Shell Resonators with Photonic Integrated Readout](https://doi.org/10.1364/cleo_at.2025.jps100_85) — venue unavailable
+- 2025: [Laser Patterned Self-Aligned Electrodes for Dual-Shell Hemispherical Resonator Gyroscope](https://doi.org/10.1109/transducers61432.2025.11109164) — International Conference on Solid-State Sensors, Actuators and Microsystems
+- 2025: [NEVERLOST: Navigation Environment merging Virtuality, Ecotone, and Reality for Localization Of SubjecTs](https://doi.org/10.1109/plans61210.2025.11028433) — IEEE/ION Position Location and Navigation Symposium
+- 2025: [Non-Metallized Dual-Shell Hemispherical Resonator Gyroscope](https://doi.org/10.1109/plans61210.2025.11028339) — IEEE/ION Position Location and Navigation Symposium
+- 2024: [Far-Target Detection System for Outdoor and Indoor Environments](https://doi.org/10.1109/lsens.2024.3518433) — IEEE Sensors Letters
+- 2023: [An Inverted Pendulum Model of Walking for Predicting Navigation Uncertainty of Pedestrian in Case of Foot-mounted Inertial Sensors](http://dx.doi.org/10.1109/inertial56358.2023.10104017) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2023: [Augmented UWB-ZUPT-SLAM Utilizing Multisensor Fusion](https://doi.org/10.1109/jispin.2023.3324279) — IEEE Journal of Indoor and Seamless Positioning and Navigation
+- 2023: [Indirect Excitation of micro-HRG Using Segmented Piezoelectric ALD PHT Actuator](https://doi.org/10.1109/inertial56358.2023.10103950) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2023: [Initial Demonstration of Fused Silica Dual-Shell Gyroscope Using Indirect Method of Piezoelectric Excitation](https://doi.org/10.1109/lsens.2023.3307067) — IEEE Sensors Letters
+- 2023: [Prio-IMU: Prioritizable IMU Array for Enhancing Foot-mounted Inertial Navigation Accuracy](https://doi.org/10.1109/inertial56358.2023.10103991) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2023: [Study of IMU Mounting Position for ZUPT-Aided INS in the Case of Firefighter Crawling](https://doi.org/10.1109/inertial56358.2023.10104014) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2023: [UWB-Foot-SLAM: Bounding Position Error of Foot-mounted Pedestrian INS with Simultaneously Localized UWB Beacons](http://dx.doi.org/10.1109/plans53410.2023.10139955) — IEEE/ION Position Location and Navigation Symposium
+- 2023: [“Sugar-Cube”: Pedestrian Hardware Platform that Fits in the Sole of a Shoe](https://doi.org/10.1109/inertial56358.2023.10103995) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2022: [A Neural Network Approach to Mitigate Thermal-Induced Errors in ZUPT-aided INS](https://doi.org/10.1109/inertial53425.2022.9787518) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2022: [Digital Manufacturing of Resonance Mems From A Single-Layer Fused Silica Material](https://doi.org/10.1109/mems51670.2022.9699685) — Proceedings, IEEE micro electro mechanical systems
+- 2022: [Effect of Geometry on Energy Losses In Fused Silica Dual-Shell Gyroscopes](https://doi.org/10.1109/inertial53425.2022.9787718) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2022: [Effect of Metallization on Fused Silica Dual-Shell Gyroscopes](https://doi.org/10.1109/inertial53425.2022.9787525) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2022: [Effect of Metallization on Quality Factor and Noise Characteristics in Fused Silica Dual-Shell Gyroscopes](https://doi.org/10.1109/jmems.2022.3199231) — Journal of Microelectromechanical Systems
+- 2022: [Fused Quartz Dual-Shell Resonator Gyroscope](https://doi.org/10.1109/jmems.2022.3166213) — Journal of Microelectromechanical Systems
+- 2022: [Fused Silica Dual-Shell Gyroscope with In-Plane Actuation by Out-Of-Plane Electrodes Realized Using Glassblowing and Thru-Glass-Vias Fabrication](https://doi.org/10.1109/mems51670.2022.9699792) — Proceedings, IEEE micro electro mechanical systems
+- 2022: [PINDOC: Pedestrian Indoor Navigation System Integrating Deterministic, Opportunistic, and Cooperative Functionalities](https://doi.org/10.1109/jsen.2022.3183887) — IEEE Sensors Journal
+- 2022: [Rate-Integrating Gyroscope Operation in The Non-Linear Regime](https://doi.org/10.1109/iss55898.2022.9926373) — DGON Inertial Sensors and Systems (ISS)
+- 2022: [SVM-based Motion Classification Using Foot-mounted IMU for ZUPT-aided INS](https://doi.org/10.1109/sensors52175.2022.9967027) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2022: [Stance Phase Detection for ZUPT-Aided INS Using Knee-Mounted IMU in Crawling Scenarios](https://doi.org/10.1109/lsens.2022.3165760) — IEEE Sensors Letters
+- 2022: [Temperature Sensitivity of Angular Gain in Micro Rate-Integrating Gyroscopes (Mrig)](https://doi.org/10.1109/mems51670.2022.9699436) — Proceedings, IEEE micro electro mechanical systems
+- 2022: [UWB Sensor Placement for Foot-to-Foot Ranging in Dual-Foot-Mounted ZUPT-Aided INS](https://doi.org/10.1109/lsens.2022.3145750) — IEEE Sensors Letters
+- 2021: ["Sugar-Cube" PLT: A Real-time Pedestrian Localization Testbed Utilizing Foot-mounted IMU/Barometer/Ultrasonic Sensors](https://doi.org/10.1109/sensors47087.2021.9639847) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2021: [A Pedestrian Indoor Navigation System Using Deep-Learning-Aided Cellular Signals and ZUPT-Aided Foot-Mounted IMUs](https://doi.org/10.1109/jsen.2021.3118695) — IEEE Sensors Journal
+- 2021: [A Reconstruction Filter for Saturated Accelerometer Signals Due to Insufficient FSR in Foot-Mounted Inertial Navigation System](https://doi.org/10.1109/jsen.2021.3130120) — IEEE Sensors Journal
+- 2021: [Direct Angle Measurement Using Dynamically-Amplified Gyroscopes](https://doi.org/10.1109/jsen.2021.3139919) — IEEE Sensors Journal
+- 2021: [Effect of EAM on Capacitive Detection of Motion in MEMS Vibratory Gyroscopes](https://doi.org/10.1109/jsen.2021.3134590) — IEEE Sensors Journal
+- 2021: [Effect of EAM on Quality Factor and Noise in MEMS Vibratory Gyroscopes](https://doi.org/10.1109/inertial51137.2021.9430471) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2021: [Fabrication Process and Structural Characterization of Fused Silica-on-Silicon Toroidal Ring Gyroscope](https://doi.org/10.1109/sensors47087.2021.9639662) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2021: [Folded MEMS Platform Based on Polymeric Flexible Hinges for 3D Integration of Spatially-Distributed Sensors](https://doi.org/10.1109/jmems.2021.3109034) — Journal of Microelectromechanical Systems
+- 2021: [Identification of Gain Mismatches in Control Electronics of Rate Integrating CVGs](https://doi.org/10.1109/inertial51137.2021.9430479) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2021: [Learning-Based Floor-Type Identification in the ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/lsens.2021.3058360) — IEEE Sensors Letters
+- 2021: [Microfabricated Optically Pumped Gradiometer with Uniform Buffer Gases](https://doi.org/10.1109/inertial51137.2021.9430474) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2021: [On Correlation of Anisoelasticity, Angular Gain, and Temperature in Whole-Angle CVGs](https://doi.org/10.1109/jsen.2021.3139920) — IEEE Sensors Journal
+- 2021: [Optimization of photoresist plating mold fabrication for metal mask patterning](https://doi.org/10.1116/6.0000879) — Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena
+- 2021: [Performance of Quad Mass Gyroscope in the Angular Rate Mode](https://doi.org/10.3390/mi12030266) — Micromachines
+- 2021: [Quantification of Energy Dissipation Mechanisms in Toroidal Ring Gyroscope](https://doi.org/10.1109/jmems.2020.3045985) — Journal of Microelectromechanical Systems
+- 2021: [Scenario-Dependent ZUPT-Aided Pedestrian Inertial Navigation with Sensor Fusion](https://doi.org/10.1134/s2075108721010119) — Gyroscopy and Navigation
+- 2021: [ZUPT-Aided INS Bypassing Stance Phase Detection by Using Foot-Instability-Based Adaptive Covariance](https://doi.org/10.1109/jsen.2021.3112140) — IEEE Sensors Journal
+- 2020: [3D Dual-Shell Micro-Resonators for Harsh Environments](https://doi.org/10.1109/plans46316.2020.9109972) — IEEE/ION Position Location and Navigation Symposium
+- 2020: [A Closed-Form Analytical Estimation of Vertical Displacement Error in Pedestrian Navigation](https://doi.org/10.1109/plans46316.2020.9109913) — IEEE/ION Position Location and Navigation Symposium
+- 2020: [A Review on ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.23919/icins43215.2020.9133730) — Saint Petersburg International Conference on Integrated Navigation Systems
+- 2020: [A Zero Velocity Detector for Foot-mounted Inertial Navigation Systems Aided by Downward-facing Range Sensor](https://doi.org/10.1109/sensors47125.2020.9278755) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2020: [Compensation of Systematic Errors in ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/plans46316.2020.9110135) — IEEE/ION Position Location and Navigation Symposium
+- 2020: [Dynamically Amplified Dual-mass Gyroscopes with In-situ Shock Survival Mechanism](https://doi.org/10.1109/inertial48129.2020.9090021) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2020: [Effect of Electrostatic Nonlinearity on Force-to-Rebalance Mode of Operation in CVG](https://doi.org/10.1109/iss50053.2020.9244877) — DGON Inertial Sensors and Systems (ISS)
+- 2020: [Instabilities due to Electrostatic Tuning of Frequency-Split in Coriolis Vibratory Gyroscopes](https://doi.org/10.1109/sensors47125.2020.9278845) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2020: [Mechanical trimming with focused ion beam for permanent tuning of MEMS dual-mass gyroscope](https://doi.org/10.1016/j.sna.2020.112189) — Sensors and Actuators A Physical
+- 2020: [Pedestrian Inertial Navigation System Augmented by Vision-Based Foot-to-foot Relative Position Measurements](https://doi.org/10.1109/plans46316.2020.9109993) — IEEE/ION Position Location and Navigation Symposium
+- 2020: [Quadrature-Induced Noise in Coriolis Vibratory Gyroscopes](https://doi.org/10.1109/inertial48129.2020.9090022) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2020: [Zero Velocity Detector for Foot-mounted Inertial Navigation System Assisted by a Dynamic Vision Sensor](https://doi.org/10.1109/iss50053.2020.9244906) — DGON Inertial Sensors and Systems (ISS)
+- 2019: [A Laboratory Testbed for Self-Contained Navigation](https://doi.org/10.1109/isiss.2019.8739646) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Adaptive Threshold for Zero-Velocity Detector in ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/lsens.2019.2946129) — IEEE Sensors Letters
+- 2019: [Amplitude Amplified Dual-Mass Gyroscope: Design Architecture and Noise Mitigation Strategies](https://doi.org/10.1109/isiss.2019.8739620) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Characterization of Energy Dissipation Mechanisms in Dual Foucault Pendulum Gyroscopes](https://doi.org/10.1109/isiss.2019.8739650) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Characterization of Scale Factor Nonlinearities in Coriolis Vibratory Gyroscopes](https://doi.org/10.1109/isiss.2019.8739717) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Design Considerations for Micro-Glassblown Atomic Vapor Cells](https://doi.org/10.1109/jmems.2019.2949084) — Journal of Microelectromechanical Systems
+- 2019: [Design Space Exploration of Hemi-Toroidal Fused Quartz Shell Resonators](https://doi.org/10.1109/isiss.2019.8739447) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Development of 3D Fused Quartz Hemi-Toroidal Shells for High-Q Resonators and Gyroscopes](https://doi.org/10.1109/jmems.2019.2945713) — Journal of Microelectromechanical Systems
+- 2019: [Directional Ranging for Enhanced Performance of Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/isiss.2019.8739685) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Fused Quartz Dual Shell Resonator](https://doi.org/10.1109/isiss.2019.8739671) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Learning-Based Calibration Decision System for Bio-Inertial Motion Application](https://doi.org/10.1109/sensors43011.2019.8956789) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2019: [Retrospective Correction of Angular Gain by Virtual Carouseling in MEMS Gyroscopes](https://doi.org/10.1109/isiss.2019.8739340) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Simulation-Based Approach in Design of 3D Micro-Glassblown Structures for Inertial and Optical Sensors](https://doi.org/10.1109/sensors43011.2019.8956712) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2019: [Study on Estimation Errors in ZUPT-Aided Pedestrian Inertial Navigation Due to IMU Noises](https://doi.org/10.1109/taes.2019.2946506) — IEEE Transactions on Aerospace and Electronic Systems
+- 2019: [Study on Mems Glassblown Cells for NMR Sensors](https://doi.org/10.1109/isiss.2019.8739655) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2019: [Study on Mounting Position of IMU for Better Accuracy of ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/isiss.2019.8739708) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2018: [Analytical Closed-Form Estimation of Position Error on ZUPT-Augmented Pedestrian Inertial Navigation](https://doi.org/10.1109/lsens.2018.2879315) — IEEE Sensors Letters
+- 2018: [Compensation of frequency split by directional lapping in fused quartz micro wineglass resonators](https://doi.org/10.1088/1361-6439/aac221) — Journal of Micromechanics and Microengineering
+- 2018: [Design and Fabrication of 3D Fused Quartz Shell Resonators for Broad Range of Frequencies and Increased Decay Time](https://doi.org/10.1109/icsens.2018.8589504) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2018: [Double-Sided Process for MEMS SOI Sensors With Deep Vertical Thru-Wafer Interconnects](https://doi.org/10.1109/jmems.2017.2786663) — Journal of Microelectromechanical Systems
+- 2018: [Effect of fabrication imperfections on energy loss through mechanical mode coupling in MEMS](https://doi.org/10.1109/isiss.2018.8358155) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2018: [Error Analysis of ZUPT-Aided Pedestrian Inertial Navigation](https://doi.org/10.1109/ipin.2018.8533814) — International Conference on Indoor Positioning and Indoor Navigation
+- 2018: [High Quality Factor Mode Ordered Dual Foucault Pendulum Gyroscope](https://doi.org/10.1109/icsens.2018.8589896) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2018: [High quality factor MEMS gyroscope with whole angle mode of operation](https://doi.org/10.1109/isiss.2018.8358148) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2018: [MEMS Components for NMR Atomic Sensors](https://doi.org/10.1109/jmems.2018.2874451) — Journal of Microelectromechanical Systems
+- 2018: [MEMS Gyroscope With Concentrated Springs Suspensions Demonstrating Single Digit Frequency Split and Temperature Robustness](https://doi.org/10.1109/jmems.2018.2881209) — Journal of Microelectromechanical Systems
+- 2018: [Multi-Degree-of-Freedom MEMS Coriolis Vibratory Gyroscopes Designed for Dynamic Range, Robustness, and Sensitivity](https://doi.org/10.1109/inertialsensors.2018.8577146) — DGON Inertial Sensors and Systems (ISS)
+- 2018: [ON DECOUPLED QUANTIFICATION OF ENERGY DISSIPATION MECHANISMS IN TOROIDAL RING GYROSCOPES](https://doi.org/10.31438/trf.hh2018.90) — Solid-State Sensors, Actuators, and Microsystems Workshop (Hilton Head Workshop)
+- 2017: [A comparative study of conventional single-mass and amplitude amplified dual-mass MEMS Vibratory Gyroscopes](https://doi.org/10.1109/isiss.2017.7935686) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [A status on components development for folded micro NMR gyro](https://doi.org/10.1109/isiss.2017.7935691) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [An Ultrahigh Vacuum Packaging Process Demonstrating Over 2 Million Q-Factor in MEMS Vibratory Gyroscopes](https://doi.org/10.1109/lsens.2017.2762287) — IEEE Sensors Letters
+- 2017: [Compact roll-pitch-yaw gyroscope implemented in wafer-level Epitaxial Silicon Encapsulation process](https://doi.org/10.1109/isiss.2017.7935698) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [Controlled capacitive gaps for electrostatic actuation and tuning of 3D fused quartz micro wineglass resonator gyroscope](https://doi.org/10.1109/isiss.2017.7935688) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [Dynamicaly balanced degenerate mode gyro with sub-hz frequency symmetry and temperature robustness](https://doi.org/10.1109/memsys.2017.7863606) — Proceedings, IEEE micro electro mechanical systems
+- 2017: [Electrostatic compensation of structural imperfections in dynamically amplified dual-mass gyroscope](https://doi.org/10.1109/isiss.2017.7935690) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [Frequency split reduction by directional lapping of fused quartz micro wineglass resonators](https://doi.org/10.1109/isiss.2017.7935685) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2017: [Modeling the Effect of Imperfections in Glassblown Micro-Wineglass Fused Quartz Resonators](https://doi.org/10.1115/1.4036679) — Journal of vibration and acoustics
+- 2017: [On cross-talk between gyroscopes integrated on a folded MEMS IMU Cube](https://doi.org/10.1109/memsys.2017.7863616) — Proceedings, IEEE micro electro mechanical systems
+- 2017: [Origami-Like 3-D Folded MEMS Approach for Miniature Inertial Measurement Unit](https://doi.org/10.1109/jmems.2017.2703594) — Journal of Microelectromechanical Systems
+- 2017: [Study of environmental survivability and stability of Folded MEMS IMU](https://doi.org/10.1109/isiss.2017.7935689) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2016: [NEAR-NAVIGATION GRADE QUAD MASS GYROSCOPE WITH Q-FACTOR LIMITED BY THERMO-ELASTIC DAMPING](https://doi.org/10.31438/trf.hh2016.68) — Solid-State Sensors, Actuators, and Microsystems Workshop (Hilton Head Workshop)
+- 2016: [On ordering of fundamental wineglass modes in toroidal ring gyroscope](https://doi.org/10.1109/icsens.2016.7808401) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2016: [Predictive analytical model of fundamental frequency and imperfections in glassblown fused quartz hemi-toroidal 3D micro shells](https://doi.org/10.1109/icsens.2016.7808400) — Proceedings of IEEE Sensors/Proceedings of IEEE Sensors ...
+- 2016: [Study on surface roughness improvement of Fused Quartz after thermal and chemical post-processing](https://doi.org/10.1109/isiss.2016.7435555) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2016: [Thru-Wafer Interconnects for Double-Sided (TWIDS) fabrication of MEMS](https://doi.org/10.1109/isiss.2016.7435546) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2016: [Vacuum sealed and getter activated MEMS Quad Mass Gyroscope demonstrating better than 1.2 million quality factor](https://doi.org/10.1109/isiss.2016.7435568) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)

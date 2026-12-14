@@ -1,0 +1,131 @@
+# Hamid Jafarkhani
+
+125 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Multi-Task Foundation Model for Wireless Channel Representation Using Contrastive and Masked Autoencoder Learning](https://doi.org/10.1109/jsac.2026.3677157) — IEEE Journal on Selected Areas in Communications
+- 2026: [Asynchronous Common-Stream for Rate-Splitting: A Two-User MISO Analysis](https://escholarship.org/uc/item/42k9v442) — eScholarship (California Digital Library)
+- 2026: [Decentralized Parameter-Free Online Learning with Compressed Gossip](https://arxiv.org/abs/2605.27831) — arXiv (Cornell University)
+- 2026: [End-to-End NOMA with Perfect and Quantized CSI Over Rayleigh Fading Channels](https://doi.org/10.1109/icc59461.2026.11586986) — International Conference on Communications
+- 2026: [Offline Stochastic Optimization of Black-Box Objective Functions](https://doi.org/10.1007/978-3-032-31441-3_32) — Lecture notes in computer science
+- 2026: [PilotWiMAE: Pilot-Native Representation Learning for Wireless Channels](https://arxiv.org/abs/2605.22856) — arXiv (Cornell University)
+- 2025: [A Reinforcement Learning Approach for Wildfire Tracking With UAV Swarms](https://doi.org/10.1109/twc.2024.3524324) — IEEE Transactions on Wireless Communications
+- 2025: [AdaFortiTran: An Adaptive Transformer Model for Robust OFDM Channel Estimation](https://doi.org/10.1109/icc52391.2025.11160810) — International Conference on Communications
+- 2025: [Capacity and Coverage Optimization of Cellular Network Deployments for UAV Corridors](https://doi.org/10.1109/icc52391.2025.11161665) — International Conference on Communications
+- 2025: [Dynamic Deployment of Heterogeneous Wireless Sensor Drone Networks With Limited Communication Range](https://doi.org/10.1109/tvt.2025.3590358) — IEEE Transactions on Vehicular Technology
+- 2025: [Fluid Antenna Systems: Redefining Reconfigurable Wireless Communications](https://doi.org/10.1109/jsac.2025.3632097) — IEEE Journal on Selected Areas in Communications
+- 2025: [Mathematical Cell Deployment Optimization for Capacity and Coverage of Ground and UAV Users](http://arxiv.org/abs/2502.00928) — arXiv (Cornell University)
+- 2025: [Multi-UAV Energy-Efficient Wildfire Coverage Optimization](https://doi.org/10.1109/twc.2025.3567953) — IEEE Transactions on Wireless Communications
+- 2025: [Optimization of Hybrid Laser-Battery-Powered UAV-Assisted Backscatter Communications](https://doi.org/10.1109/tcomm.2025.3591159) — IEEE Transactions on Communications
+- 2025: [Simple Feedback Design and Beamforming for RIS-Assisted Systems](https://doi.org/10.1109/icc52391.2025.11160964) — International Conference on Communications
+- 2024: [A Framework for Constrained Deployment Optimization of Wireless Mobile Sensor Networks](https://doi.org/10.1109/vtc2024-fall63153.2024.10757477) — IEEE Vehicular Technology Conference
+- 2024: [Decentralized Optimization in Networks with Arbitrary Delays](http://dx.doi.org/10.1109/icc51166.2024.10622164) — International Conference on Communications
+- 2024: [Laser-Empowered UAVs for Aerial Data Aggregation in Passive IoT Networks](https://doi.org/10.1109/ojcoms.2024.3372881) — IEEE Open Journal of the Communications Society
+- 2024: [Modulation and Coding for NOMA and RSMA](https://doi.org/10.1109/jproc.2024.3472501) — Proceedings of the IEEE
+- 2024: [Multi-UAV Reinforcement Learning for Data Collection in Cellular MIMO Networks](https://doi.org/10.1109/twc.2024.3430228) — IEEE Transactions on Wireless Communications
+- 2024: [Operation Optimization of Laser-Powered Aerial Data Harvesting for Passive IoT Networks](https://doi.org/10.1109/wcnc57260.2024.10570862) — IEEE Wireless Communications and Networking Conference
+- 2024: [Optimizing Cellular Networks for UAV Corridors via Quantization Theory](https://doi.org/10.1109/twc.2024.3420898) — IEEE Transactions on Wireless Communications
+- 2024: [Product Quantization for Limited Feedback MISO and RIS-Aided Wireless Communication Systems](https://doi.org/10.1109/lwc.2024.3476234) — IEEE Wireless Communications Letters
+- 2024: [Quantized and Asynchronous Federated Learning](https://doi.org/10.1109/tcomm.2024.3471996) — IEEE Transactions on Communications
+- 2024: [Rate Loss Analysis of Reconfigurable Intelligent Surface-Aided NOMA With Limited Feedback](https://doi.org/10.1109/ojcoms.2024.3351956) — IEEE Open Journal of the Communications Society
+- 2024: [Sensing and Communication in UAV Cellular Networks: Design and Optimization](https://doi.org/10.1109/twc.2023.3326457) — IEEE Transactions on Wireless Communications
+- 2024: [Signal Processing and Learning for Next Generation Multiple Access in 6G](https://doi.org/10.1109/jstsp.2024.3511403) — IEEE Journal of Selected Topics in Signal Processing
+- 2023: [Analysis of UAV Corridors in Cellular Networks](https://doi.org/10.1109/icc45041.2023.10279606) — International Conference on Communications
+- 2023: [Cell-Free UAV Networks With Wireless Fronthaul: Analysis and Optimization](https://doi.org/10.1109/twc.2023.3294908) — IEEE Transactions on Wireless Communications
+- 2023: [Gossiped and Quantized Online Multi-Kernel Learning](https://doi.org/10.1109/lsp.2023.3268988) — IEEE Signal Processing Letters
+- 2023: [Outage-Aware Deployment in Heterogeneous Rayleigh Fading Wireless Sensor Networks](https://doi.org/10.1109/tcomm.2023.3327443) — IEEE Transactions on Communications
+- 2023: [Reconfigurable Intelligent Surface-Aided NOMA with Limited Feedback](https://doi.org/10.1109/icc45041.2023.10279591) — International Conference on Communications
+- 2022: [Cell-Free UAV Networks: Asymptotic Analysis and Deployment Optimization](https://doi.org/10.1109/twc.2022.3215941) — IEEE Transactions on Wireless Communications
+- 2022: [Flexible Distributed Matrix Multiplication](https://doi.org/10.1109/tit.2022.3204488) — IEEE Transactions on Information Theory
+- 2022: [Node Deployment in Heterogeneous Rayleigh Fading Sensor Networks](http://arxiv.org/abs/2204.09172) — arXiv (Cornell University)
+- 2022: [On the Optimization of Laser-Powered UAV-Assisted Backscatter Communications](https://doi.org/10.36227/techrxiv.21788447) — venue unavailable
+- 2022: [Storage Codes With Flexible Number of Nodes](https://doi.org/10.1109/tit.2022.3222736) — IEEE Transactions on Information Theory
+- 2021: [Asynchronous Transmission for Multiple Access Channels: Rate-Region Analysis and System Design for Uplink NOMA](https://doi.org/10.1109/twc.2021.3058405) — IEEE Transactions on Wireless Communications
+- 2021: [Distributed Q-Learning with State Tracking for Multi-agent Networked Control](https://doi.org/10.65109/vukt3708) — Adaptive Agents and Multi-Agents Systems
+- 2021: [Distributed and Quantized Online Multi-Kernel Learning](https://doi.org/10.1109/tsp.2021.3115357) — IEEE Transactions on Signal Processing
+- 2021: [Energy-Efficient Deployment in Static and Mobile Heterogeneous Multi-Hop Wireless Sensor Networks](https://doi.org/10.1109/twc.2021.3135385) — IEEE Transactions on Wireless Communications
+- 2021: [Energy-Efficient Node Deployment in Static and Mobile Heterogeneous Multi-Hop Wireless Sensor Networks](http://arxiv.org/abs/2101.04780) — arXiv (Cornell University)
+- 2021: [Flexible Constructions for Distributed Matrix Multiplication](https://doi.org/10.1109/isit45174.2021.9517963) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [Generalized Space-Time Super-Modulation and Its Application to Grant-Free Medium Access](https://doi.org/10.1109/tcomm.2021.3088267) — IEEE Transactions on Communications
+- 2021: [Low-Complexity Dynamic Resource Scheduling for Downlink MC-NOMA Over Fading Channels](https://doi.org/10.1109/twc.2021.3123298) — IEEE Transactions on Wireless Communications
+- 2021: [Low-Complexity Joint User and Power Scheduling for Downlink NOMA Over Fading Channels](https://doi.org/10.1109/vtc2021-spring51267.2021.9448865) — IEEE Vehicular Technology Conference
+- 2021: [On the Deployment Problem in Cell-Free UAV Networks](https://doi.org/10.1109/globecom46510.2021.9685887) — Globecom
+- 2021: [Reconfigurable Intelligent Surface Assisted mmWave UAV Wireless Cellular Networks](https://doi.org/10.1109/icc42927.2021.9500484) — International Conference on Communications
+- 2021: [Reconfigurable Intelligent Surface-Assisted mmWave multi-UAV Wireless Cellular Networks](http://arxiv.org/abs/2108.02916) — arXiv (Cornell University)
+- 2020: [Coverage Analysis of Relay Assisted Millimeter Wave Cellular Networks with Spatial Correlation](https://doi.org/10.1109/wcnc45663.2020.9120776) — IEEE Wireless Communications and Networking Conference
+- 2020: [Downlink Asynchronous Non-Orthogonal Multiple Access With Quantizer Optimization](https://doi.org/10.1109/lwc.2020.2998407) — IEEE Wireless Communications Letters
+- 2020: [Energy-Efficient Node Deployment in Heterogeneous Two-Tier Wireless Sensor Networks With Limited Communication Range](https://doi.org/10.1109/twc.2020.3023065) — IEEE Transactions on Wireless Communications
+- 2020: [Energy-Efficient Node Deployment in Wireless Ad-hoc Sensor Networks](https://doi.org/10.1109/icc40277.2020.9149186) — International Conference on Communications
+- 2020: [Exploiting Time Asynchrony in Multi-User Transmit Beamforming](https://doi.org/10.1109/twc.2020.2970910) — IEEE Transactions on Wireless Communications
+- 2020: [Fully‑automated deep‑learning segmentation of pediatric cardiovascular magnetic resonance of patients with complex congenital heart diseases](https://doi.org/10.1186/s12968-020-00678-0) — Journal of Cardiovascular Magnetic Resonance
+- 2020: [Generalizable fully automated multi-label segmentation of four-chamber view echocardiograms based on deep convolutional adversarial networks](https://doi.org/10.1098/rsif.2020.0267) — Journal of The Royal Society Interface
+- 2020: [Joint Beamwidth and Power Optimization in MmWave Hybrid Beamforming-NOMA Systems](https://doi.org/10.1109/twc.2020.3042518) — IEEE Transactions on Wireless Communications
+- 2020: [Low-complexity joint user and power scheduling in downlink NOMA over fading channels](http://arxiv.org/abs/2004.06585) — arXiv (Cornell University)
+- 2020: [MOCZ for Blind Short-Packet Communication: Practical Aspects](https://doi.org/10.1109/twc.2020.3004588) — IEEE Transactions on Wireless Communications
+- 2020: [On the Capacity of Faster Than Nyquist Signaling](https://doi.org/10.1109/lcomm.2020.2980263) — IEEE Communications Letters
+- 2020: [Optimal 3D-UAV Trajectory and Resource Allocation of DL UAV-GE Links with Directional Antennas](https://doi.org/10.1109/globecom42002.2020.9322550) — Globecom
+- 2020: [Optimal Deployments of UAVs With Directional Antennas for a Power-Efficient Coverage](https://doi.org/10.1109/tcomm.2020.2992521) — IEEE Transactions on Communications
+- 2020: [Prospect of Artificial Intelligence for the Assessment of Cardiac Function and Treatment of Cardiovascular Disease](https://doi.org/10.2217/fca-2020-0128) — Future Cardiology
+- 2020: [Two-Hop Multi-UAV Relay Network Optimization with Directional Antennas](http://arxiv.org/abs/2009.13707) — arXiv (Cornell University)
+- 2020: [mmWave Lens-Based MIMO System for Suppressing Small-Scale Fading and Shadowing](https://doi.org/10.1109/twc.2020.2991776) — IEEE Transactions on Wireless Communications
+- 2019: [A Block-Based Non-Orthogonal Multicarrier Scheme](https://doi.org/10.1109/globecom38437.2019.9013939) — Globecom
+- 2019: [A High-Diversity Transceiver Design for MISO Broadcast Channels](https://doi.org/10.1109/twc.2019.2905609) — IEEE Transactions on Wireless Communications
+- 2019: [An Analysis of Two-User Uplink Asynchronous Non-orthogonal Multiple Access Systems](https://doi.org/10.1109/twc.2019.2892486) — IEEE Transactions on Wireless Communications
+- 2019: [Artificial intelligence in pediatric and adult congenital cardiac MRI: an unmet clinical need](https://doi.org/10.21037/cdt.2019.06.09) — Cardiovascular Diagnosis and Therapy
+- 2019: [Cooperative Asynchronous Non-Orthogonal Multiple Access With Power Minimization Under QoS Constraints](https://doi.org/10.1109/twc.2019.2953902) — IEEE Transactions on Wireless Communications
+- 2019: [Downlink Asynchronous Non-Orthogonal Multiple Access Systems with Imperfect Channel Information](https://doi.org/10.1109/globecom38437.2019.9013140) — Globecom
+- 2019: [Hybrid Precoding/Combining Design in mmWave Amplify-and-Forward MIMO Relay Networks](https://doi.org/10.1109/icc.2019.8761548) — International Conference on Communications
+- 2019: [Improving NOMA Multi-Carrier Systems With Intentional Frequency Offsets](https://doi.org/10.1109/lwc.2019.2906170) — IEEE Wireless Communications Letters
+- 2019: [Movement-Efficient Sensor Deployment in Wireless Sensor Networks With Limited Communication Range](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1806/1806.07334v1.pdf) — venue unavailable
+- 2019: [On the I/O Costs in Repairing Short-Length Reed-Solomon Codes](https://doi.org/10.1109/isit.2019.8849700) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [On the Sub-Packetization Size and the Repair Bandwidth of Reed-Solomon Codes](https://doi.org/10.1109/tit.2019.2917425) — IEEE Transactions on Information Theory
+- 2019: [Quantizers with Parameterized Distortion Measures](https://doi.org/10.1109/dcc.2019.00042) — DCC
+- 2019: [Repairing Reed-Solomon Codes Over $GF(2^\ell)$](https://doi.org/10.1109/lcomm.2019.2950922) — IEEE Communications Letters
+- 2019: [Space–Time Signal Design for Multilevel Polar Coding in Slow Fading Broadcast Channels](https://doi.org/10.1109/tcomm.2019.2918454) — IEEE Transactions on Communications
+- 2019: [Time Asynchronous NOMA for Downlink Transmission](https://doi.org/10.1109/wcnc.2019.8886124) — IEEE Wireless Communications and Networking Conference
+- 2019: [Trellis-Coded Non-Orthogonal Multiple Access](https://doi.org/10.1109/lwc.2019.2961899) — IEEE Wireless Communications Letters
+- 2019: [Using Quantization to Deploy Heterogeneous Nodes in Two-Tier Wireless Sensor Networks](https://doi.org/10.1109/isit.2019.8849271) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [mmWave Amplify-and-Forward MIMO Relay Networks With Hybrid Precoding/Combining Design](https://doi.org/10.1109/twc.2019.2953032) — IEEE Transactions on Wireless Communications
+- 2018: [A New Reconfigurable Antenna MIMO Architecture for mmWave Communication](https://doi.org/10.1109/icc.2018.8422414) — International Conference on Communications
+- 2018: [A Source Coding Perspective on Node Deployment in Two-Tier Networks](https://doi.org/10.1109/tcomm.2018.2809737) — IEEE Transactions on Communications
+- 2018: [Asynchronous Local Construction of Bounded-Degree Network Topologies Using Only Neighborhood Information](https://doi.org/10.1109/tcomm.2018.2883457) — IEEE Transactions on Communications
+- 2018: [Covert Wireless Communication With a Poisson Field of Interferers](https://doi.org/10.1109/twc.2018.2854540) — IEEE Transactions on Wireless Communications
+- 2018: [Enhanced Spectrum Sharing and Cognitive Radio Using Asynchronous Primary and Secondary Users](https://doi.org/10.1109/lcomm.2018.2789338) — IEEE Communications Letters
+- 2018: [Improved Cognitive Radio Receivers Using Timing Mismatch of Primary and Secondary Users](https://doi.org/10.1109/tcsii.2018.2870840) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2018: [Interleaving Channel Estimation and Limited Feedback for Point-to-Point Systems With a Large Number of Transmit Antennas](https://doi.org/10.1109/twc.2018.2864204) — IEEE Transactions on Wireless Communications
+- 2018: [Low-Complexity Reconfigurable MIMO for Millimeter Wave Communications](https://doi.org/10.1109/tcomm.2018.2860003) — IEEE Transactions on Communications
+- 2018: [Millimeter Wave Communications with Reconfigurable Antennas](https://doi.org/10.1109/icc.2018.8422418) — International Conference on Communications
+- 2018: [Movement-Efficient Sensor Deployment in Wireless Sensor Networks](https://doi.org/10.1109/icc.2018.8422124) — International Conference on Communications
+- 2018: [Multi-User Analog Beamforming in Millimeter Wave MIMO Systems Based on Path Angle Information](https://doi.org/10.1109/twc.2018.2883279) — IEEE Transactions on Wireless Communications
+- 2018: [On Analog QAM Demodulation for Millimeter-Wave Communications](https://doi.org/10.1109/tcsii.2018.2852687) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2018: [On Uplink Asynchronous Non-Orthogonal Multiple Access Systems with Timing Error](https://doi.org/10.1109/icc.2018.8423035) — International Conference on Communications
+- 2018: [On the Performance of MRC Receiver with Unknown Timing Mismatch-A Large Scale Analysis](https://doi.org/10.1109/icc.2018.8422920) — International Conference on Communications
+- 2018: [Robust Multi-User Analog Beamforming in mmWave MIMO Systems](https://doi.org/10.1109/globalsip.2018.8646482) — IEEE Global Conference on Signal and Information Processing
+- 2018: [Wireless Secure Communication With Beamforming and Jamming in Time-Varying Wiretap Channels](https://doi.org/10.1109/tifs.2018.2809695) — IEEE Transactions on Information Forensics and Security
+- 2017: [A tradeoff between the sub-packetization size and the repair bandwidth for reed-solomon code](https://doi.org/10.1109/allerton.2017.8262839) — Allerton Conference on Communication, Control, and Computing
+- 2017: [Asynchronous Network Coding for Multiuser Cooperative Communications](https://doi.org/10.1109/twc.2017.2759208) — IEEE Transactions on Wireless Communications
+- 2017: [Automatic segmentation of the right ventricle from cardiac MRI using a learning‐based approach](https://doi.org/10.1002/mrm.26631) — Magnetic Resonance in Medicine
+- 2017: [Downlink Non-Orthogonal Multiple Access With Limited Feedback](https://doi.org/10.1109/twc.2017.2720169) — IEEE Transactions on Wireless Communications
+- 2017: [Energy efficiency in two-tiered wireless sensor networks](https://doi.org/10.1109/icc.2017.7997334) — International Conference on Communications
+- 2017: [High-Rate Space Coding for Reconfigurable 2x2 Millimeter-Wave MIMO\n Systems](http://www.escholarship.org/uc/item/4rr9v34p) — eScholarship (California Digital Library)
+- 2017: [Joint optimization of polar codes and STBCs](https://doi.org/10.1109/pimrc.2017.8292551) — IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)
+- 2017: [Joint routing, scheduling and power control for large interference wireless networks](https://doi.org/10.1109/jcn.2017.000065) — Journal of Communications and Networks
+- 2017: [Local Construction of Bounded-Degree Network Topologies Using Only Neighborhood Information](https://doi.org/10.1109/wcnc.2017.7925789) — IEEE Wireless Communications and Networking Conference
+- 2017: [On the Minimum Average Distortion of Quantizers With Index-Dependent Distortion Measures](https://doi.org/10.1109/tsp.2017.2716899) — IEEE Transactions on Signal Processing
+- 2017: [Space-Time Super-Modulation: Concept, Design Rules, and Its Application to Joint Medium Access and Rateless Transmission](https://doi.org/10.1109/twc.2017.2759768) — IEEE Transactions on Wireless Communications
+- 2017: [Two-user downlink non-orthogonal multiple access with limited feedback](https://doi.org/10.1109/isit.2017.8006937) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [A combined deep-learning and deformable-model approach to fully automatic segmentation of the left ventricle in cardiac MRI](https://doi.org/10.1016/j.media.2016.01.005) — Medical Image Analysis
+- 2016: [Amplify-and-Forward Relay Networks With Variable-Length Limited Feedback](https://doi.org/10.1109/twc.2016.2606401) — IEEE Transactions on Wireless Communications
+- 2016: [Asynchronous Channel Training in Massive MIMO Systems](https://doi.org/10.1109/glocom.2016.7841614) — Globecom
+- 2016: [Delay-Limited and Ergodic Capacities of MIMO Channels With Limited Feedback](https://doi.org/10.1109/tcomm.2016.2590546) — IEEE Transactions on Communications
+- 2016: [Full-Reference Video Quality Estimation for Videos With Different Spatial Resolutions](https://openalex.org/W2525795556) — venue unavailable
+- 2016: [Fully automatic segmentation of heart chambers in cardiac MRI using deep learning](https://doi.org/10.1186/1532-429x-18-s1-p351) — Journal of Cardiovascular Magnetic Resonance
+- 2016: [Interference Mitigation Using Asynchronous Transmission and Sampling Diversity](https://doi.org/10.1109/glocom.2016.7841912) — Globecom
+- 2016: [MDS Codes with Progressive Engagement Property for Cloud Storage Systems](http://arxiv.org/abs/1605.06927) — arXiv (Cornell University)
+- 2016: [On the Minimum Distortion of Quantizers with Heterogeneous Reproduction Points](https://doi.org/10.1109/dcc.2016.37) — DCC
+- 2016: [Outage-Optimized Multicast Beamforming With Distributed Limited Feedback](https://doi.org/10.1109/twc.2016.2629485) — IEEE Transactions on Wireless Communications
+- 2016: [Outage-optimized distributed quantizers for multicast beamforming](https://doi.org/10.1109/isit.2016.7541685) — IEEE International Symposium on Information Theory (ISIT)
+- 2016: [Sensor Deployment With Limited Communication Range in Homogeneous and Heterogeneous Wireless Sensor Networks](https://doi.org/10.1109/twc.2016.2590541) — IEEE Transactions on Wireless Communications
+- 2016: [Sensor Deployment in Heterogeneous Wireless Sensor Networks](https://openalex.org/W2583658818) — venue unavailable
+- 2016: [Space-Time Super-Modulation and Its Application to Joint Medium Access and Rateless Transmission](https://doi.org/10.1109/glocom.2016.7842276) — Globecom

@@ -1,0 +1,92 @@
+# Ozdal Boyraz
+
+86 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Ambiguity-Free Ranging Beyond Coherence Length With Quasi-CW Multi-Tone LiDAR](https://doi.org/10.1109/jlt.2026.3690633) — Journal of Lightwave Technology
+- 2026: [AraOptical Testbed: Design, Field Trials, and Channel Analysis of Long-Range FSOC System With COTS Transceivers](https://doi.org/10.1109/jlt.2026.3667493) — Journal of Lightwave Technology
+- 2026: [Demonstration of a 4.2km MISO free-space optical communication link using COTS SFP+ transceivers](https://doi.org/10.1117/12.3089075) — venue unavailable
+- 2026: [Early-Stage Feasibility of Optical Excitation and Read-out Enabled by Laser Welding Packaging of a Dual-Shell Quartz HRG](https://doi.org/10.1109/inertial69196.2026.11557821) — IEEE International Symposium on Inertial Sensors and Systems (INERTIAL)
+- 2025: [AraOptical System and Testbed for Long-Range, High-Capacity FSOC in Rural Wireless X-Haul Networks](https://doi.org/10.1145/3768986) — Proceedings of the ACM on Networking
+- 2025: [Fused-Silica Dual-Shell Resonators with Photonic Integrated Readout](https://doi.org/10.1364/cleo_at.2025.jps100_85) — venue unavailable
+- 2025: [High-resolution bioprinting of complex bio-structures via engineering of the photopatterning approaches and adaptive segmentation](https://doi.org/10.1088/1758-5090/adbc22) — Biofabrication
+- 2025: [Impact of exposure time and power intensity on cell viability in 3D bioprinting](https://doi.org/10.1117/12.3048035) — venue unavailable
+- 2024: [3D coherent lidar imaging without coherence length limitation](http://dx.doi.org/10.1117/12.3021470) — venue unavailable
+- 2024: [Advancing 3D-bioprinting with photopolymerization of orderly extruded multi-materials (POEM)](https://doi.org/10.1117/12.3001117) — venue unavailable
+- 2024: [Demo: Ara Pawr Wireless Living Lab for Smart and Connected Rural Communities](https://doi.org/10.1109/icnp61940.2024.10858584) — Proceedings/Proceedings - International Conference on Network Protocols
+- 2024: [Design and Implementation of ARA Wireless Living Lab for Rural Broadband and Applications](http://arxiv.org/abs/2408.00913) — arXiv (Cornell University)
+- 2024: [LiNbO3-Based Synaptic Sensors via Microring Resonator Modulators](https://doi.org/10.1109/jsen.2024.3402152) — IEEE Sensors Journal
+- 2024: [Modeling and characterization of LiNbO3-based microring resonator modulator for synaptic sensing](https://doi.org/10.1117/12.3002839) — Label-free Biomedical Imaging and Sensing (LBIS)
+- 2023: [A Novel 3D‐Bioprinting Technology of Orderly Extruded Multi‐Materials via Photopolymerization](https://doi.org/10.1002/admt.202201926) — Advanced Materials Technologies
+- 2023: [A Novel 3D‐Bioprinting Technology of Orderly Extruded Multi‐Materials via Photopolymerization (Adv. Mater. Technol. 12/2023)](https://doi.org/10.1002/admt.202370054) — Advanced Materials Technologies
+- 2023: [ARA PAWR: Wireless Living Lab for Smart and Connected Rural Communities](https://doi.org/10.1145/3570361.3614068) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2023: [Demonstration of Optical Clock-Free Localization and Navigation (CLAN)](http://dx.doi.org/10.1109/jlt.2023.3288555) — Journal of Lightwave Technology
+- 2023: [Design of a Modified Coupled Resonators Optical Waveguide Supporting a Frozen Mode](https://doi.org/10.1109/jlt.2023.3266311) — Journal of Lightwave Technology
+- 2023: [Frozen mode regime in an optical waveguide with a distributed Bragg reflector](https://doi.org/10.1364/josab.484490) — Journal of the Optical Society of America B
+- 2023: [Machine-learning-enhanced, phase-based multi-tone continuous-wave lidar](https://doi.org/10.1117/12.2650368) — venue unavailable
+- 2023: [Metalens integrated receiver to reduce the effect of angle of arrival jitter in free space optical communication](https://doi.org/10.1364/josab.481362) — Journal of the Optical Society of America B
+- 2023: [Optical ranging and localization at beyond the coherence length of lasers](http://dx.doi.org/10.1117/12.2647159) — venue unavailable
+- 2023: [Photonic Localization and Positioning using Multi-Tone Continuous-Wave Ranging Methodology](http://dx.doi.org/10.1109/aero55745.2023.10115739) — Proceedings - IEEE Aerospace Conference
+- 2023: [Wide field of regard metalens receiver for free space optical communication](https://doi.org/10.1117/12.2681775) — venue unavailable
+- 2022: [Design and Prototype of Auto-Track Long-Range Free-Space Optical Communication](https://doi.org/10.1364/ofc.2022.w2a.30) — Optical Fiber Communication Conference
+- 2022: [Large Aperture and Wide Field of View Meta-Receiver for Free Space Optical Communications](https://doi.org/10.1364/cleo_at.2022.jth3a.67) — Conference on Lasers and Electro-Optics
+- 2022: [Phase-Based Multi-Tone CW Lidar: A Technique for Ranging Beyond the Coherence Length of the CW Laser](https://doi.org/10.1364/cleo_at.2022.atu4m.1) — Conference on Lasers and Electro-Optics
+- 2022: [Photonics PNT Based on Multi-Tone Continuous Wave Ranging](https://doi.org/10.1364/cleo_at.2022.jth3a.57) — Conference on Lasers and Electro-Optics
+- 2022: [Polarization Sensitive Terahertz Bolometer](https://doi.org/10.1364/cleo_at.2022.jth3a.43) — Conference on Lasers and Electro-Optics
+- 2022: [Polarization-Sensitive Terahertz Bolometer Using Plasmonically-Heated Vanadium-Dioxide Beam](https://doi.org/10.1007/s10765-022-03115-9) — International Journal of Thermophysics
+- 2021: [ARA](https://doi.org/10.1145/3477086.3480837) — venue unavailable
+- 2021: [ARA: A Wireless Living Lab Vision for Smart and Connected Rural Communities.](https://dblp.uni-trier.de/db/conf/mobicom/wintech2021.html#0001GKQZABCDDJK21) — venue unavailable
+- 2021: [Enhancing the multi-tone continuous-wave lidar with phase detection](https://doi.org/10.1117/12.2596162) — Industrial Optical Devices and Systems (ODS)
+- 2021: [High Sensitivity Long-Wave Infrared Detector Design Based on Integrated Plasmonic Absorber and VO₂ Nanobeam](https://doi.org/10.1109/jqe.2021.3080287) — IEEE Journal of Quantum Electronics
+- 2021: [Mechanical design and thermal analysis of a 12U CubeSat MTCW lidar based optical measurement system for littoral ocean dynamics](https://doi.org/10.1117/12.2597709) — venue unavailable
+- 2021: [Metalens wide-angle receiver for free space optical communications](https://doi.org/10.1117/12.2596325) — venue unavailable
+- 2021: [Optoelectronic Readout of STT-RAM Based on Plasmon Drag Effect](https://doi.org/10.1109/jqe.2021.3112701) — IEEE Journal of Quantum Electronics
+- 2021: [Optoelectronic Readout of STT-RAM Memory Cells Using Plasmon Drag Effect](https://doi.org/10.1364/cleo_at.2021.jtu3a.69) — Conference on Lasers and Electro-Optics
+- 2021: [Single-shot ranging and velocimetry far beyond the coherence length of CW lasers](https://doi.org/10.21203/rs.3.rs-648502/v1) — Research Square
+- 2021: [Wide-angle beam focusing with a tuning GeSbTe phase-change metalens](https://doi.org/10.1117/12.2578700) — venue unavailable
+- 2021: [Wireless Communication Technologies in Omnidirectional CubeSat Crosslink: Feasibility Study and Performance Analysis](https://doi.org/10.1109/jmass.2021.3079102) — IEEE Journal on Miniaturization for Air and Space Systems
+- 2020: [Active modulation of optical leaky wave antenna by vanadium dioxide corrugations](https://doi.org/10.1117/12.2568976) — venue unavailable
+- 2020: [Effect of magnesium oxide adhesion layer on resonance behavior of plasmonic nanostructures](https://doi.org/10.1063/5.0008665) — Applied Physics Letters
+- 2020: [Graphene-incorporated plasmo-thermomechanical infrared radiation detection](https://doi.org/10.1364/josab.379154) — Journal of the Optical Society of America B
+- 2020: [Immunity of nanoscale magnetic tunnel junctions with perpendicular magnetic anisotropy to ionizing radiation](https://doi.org/10.1038/s41598-020-67257-2) — Scientific Reports
+- 2020: [Multi-Tone Continuous Wave Lidar in Simultaneous Ranging and Velocimetry](https://doi.org/10.1364/cleo_si.2020.sm1o.6) — Conference on Lasers and Electro-Optics
+- 2020: [Omnidirectional Optical Crosslinks for CubeSats: Transmitter Optimization](https://doi.org/10.1109/taes.2020.2995320) — IEEE Transactions on Aerospace and Electronic Systems
+- 2020: [Realization of Omnidirectional CubeSat Crosslink by Wavelength-Selective Optical Transceiver](https://doi.org/10.1109/jmass.2020.2995316) — IEEE Journal on Miniaturization for Air and Space Systems
+- 2020: [Selective and efficient infrared detection by plasmonically heated vanadium-dioxide nanowire](https://doi.org/10.1117/12.2568971) — venue unavailable
+- 2020: [Simultaneous ranging and velocimetry with multi-tone continuous wave lidar](https://doi.org/10.1364/oe.392647) — Optics Express
+- 2020: [Spectral dynamics on saturable absorber in mode-locking with time stretch spectroscopy](https://doi.org/10.1038/s41598-020-71342-x) — Scientific Reports
+- 2020: [Using numerical methods to screen magnetocaloric materials in an active magnetic regenerative cycle](https://doi.org/10.1016/j.ijrefrig.2020.08.015) — International Journal of Refrigeration
+- 2019: [A Basic Approach for Speed Profiling of Alternating Targets with Photonic Doppler Velocimetry](https://doi.org/10.1364/cleo_at.2019.aw4k.4) — Conference on Lasers and Electro-Optics
+- 2019: [Array of Symmetric Nanohole Dimers for STT-RAM Ultrathin Layer Sensing](https://www.osapublishing.org/abstract.cfm?uri=CLEO_SI-2019-JW2A.60) — venue unavailable
+- 2019: [Array of symmetric nanohole dimers with high sensitivity for detection of changes in an STT-RAM ultrathin dielectric layer](https://doi.org/10.1364/josab.36.003090) — Journal of the Optical Society of America B
+- 2019: [Effect of Tantalum and MgO adhesion layers on plasmonic nanostructures](https://doi.org/10.1117/12.2531898) — venue unavailable
+- 2019: [Graphene-coated Suspended Metallic Nanostructures for Fast and Sensitive Optomechanical Infrared Detection](https://www.osapublishing.org/abstract.cfm?uri=CLEO_SI-2019-JTu2A.51) — Conference on Lasers and Electro-Optics
+- 2019: [Multi Tone Continuous Wave Lidar](https://doi.org/10.1109/phosst.2019.8794998) — IEEE Photonics Society Summer Topical Meeting Series (SUM)
+- 2019: [Multi-tone modulated continuous-wave lidar](https://doi.org/10.1117/12.2507565) — venue unavailable
+- 2019: [Realization of Multitone Continuous Wave Lidar](https://doi.org/10.1109/jphot.2019.2922690) — IEEE photonics journal
+- 2018: [Demonstration of a Plasmo-Thermomechanical Radiation Detector with Si3N4 Waveguide Optical Readout Circuit](https://doi.org/10.1364/cleo_at.2018.jw2a.175) — Conference on Lasers and Electro-Optics
+- 2018: [Inter-satellite omnidirectional optical communicator for remote sensing](https://doi.org/10.1117/12.2322367) — venue unavailable
+- 2018: [Omnidirectional optical transceiver design techniques for multi-frequency full duplex CubeSat data communication](https://doi.org/10.1117/12.2325263) — venue unavailable
+- 2018: [Physical Layer Cryptographic Key Generation by Exploiting PMD of an Optical Fiber Link](https://doi.org/10.1109/jlt.2018.2880957) — Journal of Lightwave Technology
+- 2018: [Plastic scintillation enhancement through UV emission nanoclusters](https://doi.org/10.1117/12.2324940) — venue unavailable
+- 2018: [Quantum-dot doped polymeric scintillation material for radiation detection](https://doi.org/10.1016/j.radmeas.2018.02.008) — Radiation Measurements
+- 2018: [Spectral periodicity in soliton explosions on a broadband mode-locked Yb fiber laser using time-stretch spectroscopy](https://doi.org/10.1364/ol.43.001862) — Optics Letters
+- 2017: [A Physical Layer Security Key Generation Technique for Inter-Vehicular Visible Light Communication](https://doi.org/10.1364/sppcom.2017.sptu1f.3) — OSA Advanced Photonics Congress
+- 2017: [Infrared Detection Using Plasmonically Enhanced Thermomechanically Actuated Nanowire Arrays](https://doi.org/10.1364/cleo_at.2017.jth2a.114) — Conference on Lasers and Electro-Optics
+- 2017: [Omnidirectional Inter-Satellite Optical Communicator (ISOC)](https://ntrs.nasa.gov/api/citations/20180002972/downloads/20180002972.pdf) — NASA Technical Reports Server (NASA)
+- 2017: [On-Chip Bimetallic Plasmo-Thermomechanical Detectors for Mid-Infrared Radiation](https://doi.org/10.1109/lpt.2017.2728373) — IEEE Photonics Technology Letters
+- 2017: [Plasmo-thermomechanical suspended nanowire array detectors for mid-infrared spectrum](https://doi.org/10.1117/12.2274483) — venue unavailable
+- 2017: [Plasmonic detection of possible defects in multilayer nanohole array consisting of essential materials in simplified STT-RAM cell](https://doi.org/10.1117/12.2277545) — venue unavailable
+- 2017: [Plastic scintillator enhancement through Quantum Dot](https://doi.org/10.1117/12.2275283) — venue unavailable
+- 2017: [Polarization Mode Dispersion-Based Physical Layer Key Generation for Optical Fiber Link Security](https://doi.org/10.1364/iprsn.2017.jtu4a.20) — OSA Advanced Photonics Congress
+- 2017: [Reflective metasurface lens with an elongated needle-shaped focus](https://doi.org/10.1364/josab.34.000374) — Journal of the Optical Society of America B
+- 2016: [Electronic control of optical tweezers using space-time-wavelength mapping](https://doi.org/10.1364/josab.33.000313) — Journal of the Optical Society of America B
+- 2016: [Experimental Demonstration of Directive Si3N4 Optical Leaky Wave Antennas With Semiconductor Perturbations](https://doi.org/10.1109/jlt.2016.2608801) — Journal of Lightwave Technology
+- 2016: [Optical Investigation of Radiation Induced Conductivity Changes in STT-RAM Cells](https://doi.org/10.1364/cleo_qels.2016.fm3b.2) — Conference on Lasers and Electro-Optics
+- 2016: [Optical properties of V-groove silicon nitride trench waveguides](https://doi.org/10.1364/josaa.33.001851) — Journal of the Optical Society of America A
+- 2016: [Plasmon optical trapping using silicon nitride trench waveguides](https://doi.org/10.1364/josab.33.001182) — Journal of the Optical Society of America B
+- 2016: [Silicon Nitride on Silicon-on-Insulator: a Platform for Integration Active Control over Passive Components](https://doi.org/10.1364/cleo_at.2016.jw2a.125) — Conference on Lasers and Electro-Optics
+- 2016: [Silicon-on-sapphire mid-IR wavefront engineering by using subwavelength grating metasurfaces](https://doi.org/10.1364/josab.33.000189) — Journal of the Optical Society of America B
+- 2016: [Space-Time-Wavelength Mapping Based Electronically Controlled Two Dimensional Optical Tweezing](https://doi.org/10.1364/cleo_si.2016.sm2i.3) — Conference on Lasers and Electro-Optics
+- 2016: [Theory of Optical Leaky-Wave Antenna Integrated in a Ring Resonator for Radiation Control](https://doi.org/10.1109/jlt.2016.2626982) — Journal of Lightwave Technology

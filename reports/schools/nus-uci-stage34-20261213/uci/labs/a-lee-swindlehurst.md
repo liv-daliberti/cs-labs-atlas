@@ -1,0 +1,268 @@
+# A. Lee Swindlehurst
+
+262 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Tutorial on MIMO-OFDM ISAC: From Far-Field to Near-Field](https://doi.org/10.1109/comst.2025.3650568) — IEEE Communications Surveys & Tutorials
+- 2026: [A concise mathematical description of signal transformations across the hippocampal apical CA3 to CA1 dendritic response](https://doi.org/10.3389/fncir.2025.1545031) — Frontiers in Neural Circuits
+- 2026: [AI-Driven Optimization of Wave-Controlled RISs via Sample-and-Hold Detection](https://doi.org/10.1109/ojcoms.2026.3656443) — IEEE Open Journal of the Communications Society
+- 2026: [ASSENT: Learning-Based Association Optimization for Distributed Cell-Free ISAC](https://doi.org/10.1109/icc59461.2026.11588026) — International Conference on Communications
+- 2026: [Block-Level Interference Exploitation Precoding for BD-RIS-Aided Communication Systems](https://doi.org/10.1109/tcomm.2026.3720377) — IEEE Transactions on Communications
+- 2026: [CORDIS: A Scalable Coordinated Resource Allocation Framework for Distributed Cell-Free ISAC](https://arxiv.org/abs/2609.12195) — arXiv (Cornell University)
+- 2026: [Clutter-Aware Integrated Sensing and Communication: Models, Methods, and Future Directions](https://doi.org/10.1109/jproc.2026.3675476) — Proceedings of the IEEE
+- 2026: [DRL-Based Mitigation Against Nonreciprocal RIS-Aided Channel Reciprocity Attacks](https://doi.org/10.1109/icc59461.2026.11587061) — International Conference on Communications
+- 2026: [Efficient MMSE Receiver Design for MU-MIMO Systems With Symbol-Level Precoding](https://doi.org/10.1109/lwc.2026.3718424) — IEEE Wireless Communications Letters
+- 2026: [Exploiting Symmetric Non-Convexity for Multi-Objective Symbol-Level DFRC Signal Design](https://doi.org/10.1109/twc.2026.3653241) — IEEE Transactions on Wireless Communications
+- 2026: [Extended Target Sensing in MIMO-OFDM ISAC Systems: Modeling, Optimization and Estimation](http://arxiv.org/abs/2603.13580) — arXiv (Cornell University)
+- 2026: [Feasible but Not Safe: Constraint Violations and Report-Channel Attacks in Learned Cell-Free ISAC Association](https://doi.org/10.1145/3842433.3843753) — venue unavailable
+- 2026: [Integrated Polarimetric Sensing and Communication With Polarization-Reconfigurable Arrays](https://doi.org/10.1109/twc.2026.3653252) — IEEE Transactions on Wireless Communications
+- 2026: [Integrated Sensing and Communications with RISs](https://doi.org/10.1007/978-981-95-1814-2_21) — Springer eBooks
+- 2026: [Jammer Mitigation in Absorptive RIS-Assisted Uplink NOMA](https://doi.org/10.1109/tcomm.2026.3681624) — IEEE Transactions on Communications
+- 2026: [Knowledge Distillation for Lightweight Multimodal Sensing-Aided mmWave Beam Tracking](https://arxiv.org/abs/2604.16708) — arXiv (Cornell University)
+- 2026: [Knowledge Distillation for Sensing-Assisted Long-Term Beam Tracking in mmWave Communications](https://doi.org/10.1109/twc.2026.3714223) — IEEE Transactions on Wireless Communications
+- 2026: [Lightweight Vision-Aided Beam Tracking for Cross-Environment mmWave Communications](https://arxiv.org/abs/2607.00936) — arXiv (Cornell University)
+- 2026: [Multi-Domain Optimization Framework for ISAC: From Electromagnetic Shaping to Network Cooperation](https://doi.org/10.1109/mwc.2025.3646980) — IEEE Wireless Communications
+- 2026: [Mutual-Coupling-Aware Electromagnetic and Signal Processing Co-Design for Pixel Antenna Arrays](https://arxiv.org/abs/2610.08550) — arXiv (Cornell University)
+- 2026: [OFDM-ISAC Beyond CP Limit: Performance Analysis and Mitigation Algorithms](https://openalex.org/W7169776638) — venue unavailable
+- 2026: [Optimal ISAC Beamforming Structure and Efficient Algorithms for Sum Rate and CRLB Balancing](https://doi.org/10.1109/tsp.2026.3694198) — IEEE Transactions on Signal Processing
+- 2026: [Parametric Diffraction-Based Object Sensing: Modeling, Estimation, and Fundamental Limits](https://arxiv.org/abs/2607.13417) — arXiv (Cornell University)
+- 2026: [Recent Advances in Millimeter-Wave 4-D Imaging Radars: A Leap Toward Massive MIMO in Sensing](https://doi.org/10.1109/jproc.2026.3719796) — Proceedings of the IEEE
+- 2026: [Robust Wildfire Forecasting under Partial Observability: From Reconstruction to Prediction](http://arxiv.org/abs/2603.09042) — arXiv (Cornell University)
+- 2026: [TiamiTwin: A Digital Twin for Bistatic ISAC Drone Sensing, Validated Against Measurements](https://arxiv.org/abs/2609.22709) — arXiv (Cornell University)
+- 2025: [AI-Driven Optimization of Wave-Controlled Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/ojcoms.2025.3598546) — IEEE Open Journal of the Communications Society
+- 2025: [Beyond Diagonal RIS Aided Power Minimization Beamforming for MIMO Systems](https://doi.org/10.1109/iccworkshops67674.2025.11162302) — IEEE International Conference on Communications workshops
+- 2025: [Byzantine-Resilient Over-the-Air Federated Learning Under Zero-Trust Architecture](https://doi.org/10.1109/jsac.2025.3560046) — IEEE Journal on Selected Areas in Communications
+- 2025: [CRB Optimization Using a Parametric Scattering Model for Extended Targets in ISAC Systems](https://doi.org/10.1109/radar52380.2025.11031847) — IEEE International Radar Conference
+- 2025: [Channel Estimation for Downlink Communications Based on Dynamic Metasurface Antennas](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.12639v1.pdf) — venue unavailable
+- 2025: [Channel Estimation for RIS-Aided MU-MIMO mmWave Systems With Practical Hybrid Architecture](https://doi.org/10.1109/tsp.2025.3639478) — IEEE Transactions on Signal Processing
+- 2025: [Channel-Coded Precoding for Multi-User MISO Systems](https://doi.org/10.1109/twc.2025.3571900) — IEEE Transactions on Wireless Communications
+- 2025: [Coordinated Decentralized Resource Optimization for Cell-Free ISAC Systems](https://doi.org/10.1109/ieeeconf67917.2025.11443385) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2025: [Deep Unfolding-Empowered mmWave Massive MIMO Joint Communications and Sensing](https://doi.org/10.1109/jcs64661.2025.10880627) — venue unavailable
+- 2025: [Digital and Hybrid Precoding Designs in Massive MIMO With Low-Resolution ADCs](https://doi.org/10.1109/lwc.2025.3572281) — IEEE Wireless Communications Letters
+- 2025: [Feature Allocation for Semantic Communication With Space-Time Importance Awareness](https://doi.org/10.1109/twc.2025.3569320) — IEEE Transactions on Wireless Communications
+- 2025: [Gridless Variational Bayesian DoA Estimation with Few-Bit ADCs](https://doi.org/10.1109/ieeeconf67917.2025.11443708) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2025: [Intelligent Reflecting Surface-Aided Electromagnetic Stealth Over Extended Regions](https://doi.org/10.1109/lwc.2025.3549892) — IEEE Wireless Communications Letters
+- 2025: [Intelligent Reflecting Surface-Enabled Anti-Detection for Secure Sensing and Communications](https://doi.org/10.1109/mwc.006.2400129) — IEEE Wireless Communications
+- 2025: [Joint Array Partitioning and Beamforming Designs in ISAC Systems: A Bayesian CRB Perspective](https://doi.org/10.1109/jsac.2025.3608773) — IEEE Journal on Selected Areas in Communications
+- 2025: [Low Range-Doppler Sidelobe ISAC Waveform Design: A Low-Complexity Approach](https://doi.org/10.1109/tvt.2025.3570381) — IEEE Transactions on Vehicular Technology
+- 2025: [Low-Complexity Joint Radar-Communication Beamforming: From Optimization to Deep Unfolding](https://doi.org/10.1109/jstsp.2024.3522787) — IEEE Journal of Selected Topics in Signal Processing
+- 2025: [MIMO Detection With Spatial Sigma-Delta ADCs: A Variational Bayesian Approach](https://doi.org/10.1109/tsp.2025.3602839) — IEEE Transactions on Signal Processing
+- 2025: [Machine Learning-Based Adaptive Codebook Design and Beamforming for Near-Field Communications](https://doi.org/10.1109/tcomm.2025.3637068) — IEEE Transactions on Communications
+- 2025: [Meta-Learning-Driven Adaptive Codebook Design for Near-Field Communications](https://doi.org/10.1109/iccworkshops67674.2025.11162187) — IEEE International Conference on Communications workshops
+- 2025: [Model-Based Machine Learning for Max-Min Fairness Beamforming Design in JCAS Systems](https://doi.org/10.1109/icassp49660.2025.10889425) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [Multi-Function Reconfigurable Intelligent and Holographic Surfaces for 6G Networks](https://doi.org/10.1109/mnet.2024.3507392) — IEEE Network
+- 2025: [Near-Field Beamfocusing for Secure Transmission with Receiver-Centered Protected Zone](https://doi.org/10.1109/icc52391.2025.11160927) — International Conference on Communications
+- 2025: [Near-Field Secure Beamfocusing With Receiver-Centered Protected Zone](https://doi.org/10.1109/twc.2025.3624793) — IEEE Transactions on Wireless Communications
+- 2025: [Next Generation Advanced Transceiver Technologies for 6G and Beyond](https://doi.org/10.1109/jsac.2025.3536557) — IEEE Journal on Selected Areas in Communications
+- 2025: [Non-Reciprocal Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/lwc.2025.3593151) — IEEE Wireless Communications Letters
+- 2025: [On Optimal MMSE Channel Estimation for One-Bit Quantized MIMO Systems](https://doi.org/10.1109/tsp.2025.3531779) — IEEE Transactions on Signal Processing
+- 2025: [On the Rate Region of the Downlink NOMA System With Improper Signaling and Imperfect SIC](https://doi.org/10.1109/tcomm.2025.3543240) — IEEE Transactions on Communications
+- 2025: [Performance Analysis and Power Allocation for Massive MIMO ISAC Systems](https://doi.org/10.1109/tsp.2025.3554012) — IEEE Transactions on Signal Processing
+- 2025: [Quantization Noise as an Asset: Optimizing Physical Layer Security With Sigma-Delta Modulation](https://doi.org/10.1109/tifs.2025.3580994) — IEEE Transactions on Information Forensics and Security
+- 2025: [Reconfigurable Intelligent Surfaces Enhanced Symbol Level Interference Exploitation Precoding](https://doi.org/10.1109/lwc.2025.3561940) — IEEE Wireless Communications Letters
+- 2025: [Securing Integrated Sensing and Communication Against a Mobile Adversary: A Stackelberg Game With Deep Reinforcement Learning](https://doi.org/10.1109/jsac.2025.3611404) — IEEE Journal on Selected Areas in Communications
+- 2025: [Sensing-Oriented Adaptive Resource Allocation Designs for OFDM-ISAC Systems](https://doi.org/10.1109/tsp.2025.3638774) — IEEE Transactions on Signal Processing
+- 2025: [Simultaneously Exposing and Jamming Covert Communications via Disco Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/jsac.2025.3646955) — IEEE Journal on Selected Areas in Communications
+- 2025: [Symbol Level Precoding for Systems With Improper Gaussian Interference](https://doi.org/10.1109/twc.2025.3638968) — IEEE Transactions on Wireless Communications
+- 2025: [Task-Based Quantization for Channel Estimation in RIS Empowered mmWave Systems](https://doi.org/10.1109/tcomm.2025.3624163) — IEEE Transactions on Communications
+- 2024: [A Deep Reinforcement Learning Approach for Autonomous Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/iccworkshops59551.2024.10615955) — IEEE International Conference on Communications workshops
+- 2024: [A New Intelligent Reflecting Surface-Aided Electromagnetic Stealth Strategy](https://doi.org/10.1109/lwc.2024.3378455) — IEEE Wireless Communications Letters
+- 2024: [A Novel Joint Angle-Range-Velocity Estimation Method for MIMO-OFDM ISAC Systems](https://doi.org/10.1109/tsp.2024.3442886) — IEEE Transactions on Signal Processing
+- 2024: [AI-Empowered Mode Selection and Beamforming for STAR-RIS-Assisted Communications](https://doi.org/10.1109/pimrc59610.2024.10817397) — IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)
+- 2024: [Anti-Jamming Precoding Against Disco Intelligent Reflecting Surfaces Based Fully-Passive Jamming Attacks](http://dx.doi.org/10.1109/twc.2024.3360728) — IEEE Transactions on Wireless Communications
+- 2024: [Beyond-Diagonal RIS Attacks on Physical Layer Key Generation](https://doi.org/10.1109/spawc60668.2024.10694006) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2024: [Block-Level Interference Exploitation Precoding: An Accelerated Projected Gradient Approach](https://doi.org/10.1109/gcwkshp64532.2024.11100625) — IEEE Globecom Workshops (GC Wkshps)
+- 2024: [Block-Level MU-MISO Interference Exploitation Precoding: Optimal Structure and Explicit Duality](https://doi.org/10.1109/jiot.2024.3438569) — IEEE Internet of Things Journal
+- 2024: [CRB Optimization for Joint Array Partitioning and Beamforming Design in ISAC Systems](https://doi.org/10.1109/ieeeconf60004.2024.10942840) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Channel Estimation for RIS-Aided Communication Systems: A Task-Based Quantization Approach](https://doi.org/10.1109/iswcs61526.2024.10639167) — International Symposium on Wireless Communication Systems
+- 2024: [Channel Estimation in Low-Resolution Near-Field Massive MIMO Systems](http://dx.doi.org/10.1109/sam60225.2024.10636448) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2024: [Channel Reciprocity Attacks Using Intelligent Surfaces With Non-Diagonal Phase Shifts](https://doi.org/10.1109/ojcoms.2024.3370692) — IEEE Open Journal of the Communications Society
+- 2024: [DISCO Might Not Be Funky: Random Intelligent Reflective Surface Configurations That Attack](http://dx.doi.org/10.1109/mwc.014.2300470) — IEEE Wireless Communications
+- 2024: [DOA Estimation-Oriented Joint Array Partitioning and Beamforming Designs for ISAC Systems](https://doi.org/10.1109/twc.2024.3516037) — IEEE Transactions on Wireless Communications
+- 2024: [Decision-Directed Hybrid RIS Channel Estimation With Minimal Pilot Overhead](https://doi.org/10.1109/tcomm.2024.3395333) — IEEE Transactions on Communications
+- 2024: [Design and Operation Principles of a Wave-Controlled Reconfigurable Intelligent Surface](https://doi.org/10.1109/ojcoms.2024.3492093) — IEEE Open Journal of the Communications Society
+- 2024: [Enhanced Automotive Radar Collaborative Sensing by Exploiting Constructive Interference](http://dx.doi.org/10.1109/sam60225.2024.10636624) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2024: [Exploitation of Symmetrical Non-Convexity for Symbol-Level DFRC Signal Design](https://doi.org/10.1109/icc51166.2024.10622712) — International Conference on Communications
+- 2024: [Integrated Sensing and Communication Under DISCO Physical-Layer Jamming Attacks](https://doi.org/10.1109/lwc.2024.3439398) — IEEE Wireless Communications Letters
+- 2024: [Joint Communications and Sensing Hybrid Beamforming Design via Deep Unfolding](https://doi.org/10.1109/jstsp.2024.3463403) — IEEE Journal of Selected Topics in Signal Processing
+- 2024: [Joint Downlink and Uplink Optimization for RIS-Aided FDD MIMO Communication Systems](https://doi.org/10.1109/twc.2024.3358291) — IEEE Transactions on Wireless Communications
+- 2024: [Knowledge-Driven Signal Detector for Uplink Transmission in IoT Networks With Unknown Channel Models](https://doi.org/10.1109/jiot.2024.3373097) — IEEE Internet of Things Journal
+- 2024: [MIMO-OFDM ISAC Waveform Design for Range-Doppler Sidelobe Suppression](https://doi.org/10.1109/twc.2024.3503605) — IEEE Transactions on Wireless Communications
+- 2024: [Massive MIMO Joint Communications and Sensing with MRT Beamforming](https://doi.org/10.1109/radarconf2458775.2024.10549340) — Proceedings of the IEEE National Radar Conference
+- 2024: [Near Field Sensing Using Extra-Large MIMO Arrays](http://dx.doi.org/10.1109/iccworkshops59551.2024.10615596) — IEEE International Conference on Communications workshops
+- 2024: [Near-Field Communications: A Comprehensive Survey](https://doi.org/10.1109/comst.2024.3475884) — IEEE Communications Surveys & Tutorials
+- 2024: [Non-Diagonal RIS Empowered Channel Reciprocity Attacks on TDD-Based Wireless Systems](http://dx.doi.org/10.1109/icc51166.2024.10622674) — International Conference on Communications
+- 2024: [O2SC: Realizing Channel-Adaptive Semantic Communication With One-Shot Online-Learning](https://doi.org/10.1109/tcomm.2024.3480982) — IEEE Transactions on Communications
+- 2024: [On Secrecy Performance of RIS-Assisted MISO Systems Over Rician Channels With Spatially Random Eavesdroppers](https://doi.org/10.1109/twc.2023.3348591) — IEEE Transactions on Wireless Communications
+- 2024: [On the Information Leakage Performance of Secure Finite Blocklength Transmissions over Rayleigh Fading Channels](http://dx.doi.org/10.1109/icc51166.2024.10622223) — International Conference on Communications
+- 2024: [Optimal Detection in MIMO Systems Using Spatial Sigma-Delta ADCs](https://doi.org/10.1109/ieeeconf60004.2024.10942859) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Optimality of the Bussgang Linear MMSE Channel Estimator for MIMO Systems with 1-Bit ADCs](https://doi.org/10.1109/spawc60668.2024.10694302) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2024: [Partially-Blocked Near-Field Sensing: Joint Source DoA and Blockage Range Estimation](https://doi.org/10.1109/ieeeconf60004.2024.10942642) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Performance Analysis of Finite Blocklength Transmissions Over Wiretap Fading Channels: An Average Information Leakage Perspective](https://doi.org/10.1109/twc.2024.3400601) — IEEE Transactions on Wireless Communications
+- 2024: [RIS-Aided Dual-Polarized MIMO: How Large a Surface Is Needed to Beat Single Polarization?](https://doi.org/10.1109/lcomm.2024.3504725) — IEEE Communications Letters
+- 2024: [RIS-Aided Interference Cancellation for Joint Device-to-Device and Cellular Communications](http://dx.doi.org/10.1109/iccworkshops59551.2024.10615548) — IEEE International Conference on Communications workshops
+- 2024: [RIS-Aided Near-Field MIMO Communications: Codebook and Beam Training Design](https://doi.org/10.1109/twc.2024.3393412) — IEEE Transactions on Wireless Communications
+- 2024: [RIS-Assisted Sensing: A Nested Tensor Decomposition-Based Approach](https://doi.org/10.1109/ieeeconf60004.2024.10942744) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2024: [Secure SWIPT in the Multiuser STAR-RIS Aided MISO Rate Splitting Downlink](https://doi.org/10.1109/tvt.2024.3398057) — IEEE Transactions on Vehicular Technology
+- 2024: [Two-Way Optimization for RIS Empowered FDD MIMO Communication Systems](http://dx.doi.org/10.1109/wcnc57260.2024.10570791) — IEEE Wireless Communications and Networking Conference
+- 2024: [Variational Bayes for Joint Channel Estimation and Data Detection in Few-Bit Massive MIMO Systems](https://doi.org/10.1109/tsp.2024.3429009) — IEEE Transactions on Signal Processing
+- 2024: [WMMSE-Based Rate Maximization for RIS-Assisted MU-MIMO Systems](https://doi.org/10.1109/tcomm.2024.3381707) — IEEE Transactions on Communications
+- 2023: [A Passive EKF-Based RIS-Aided Cellular Navigation System](http://dx.doi.org/10.1109/camsap58249.2023.10403505) — IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing
+- 2023: [Applications of Absorptive Reconfigurable Intelligent Surfaces in Interference Mitigation and Physical Layer Security](https://doi.org/10.1109/twc.2023.3312693) — IEEE Transactions on Wireless Communications
+- 2023: [Asymptotic SEP Analysis and Optimization of Linear-Quantized Precoding in Massive MIMO Systems](https://doi.org/10.1109/tit.2023.3321340) — IEEE Transactions on Information Theory
+- 2023: [Beamforming Vector Design and Device Selection in Over-the-Air Federated Learning](https://doi.org/10.1109/twc.2023.3251339) — IEEE Transactions on Wireless Communications
+- 2023: [Block-Level Interference Exploitation Precoding without Symbol-by-Symbol Optimization](http://dx.doi.org/10.1109/wcnc55385.2023.10118875) — IEEE Wireless Communications and Networking Conference
+- 2023: [Clutter Suppression for Target Detection Using Hybrid Reconfigurable Intelligent Surfaces](https://doi.org/10.1109/radarconf2351548.2023.10149583) — Proceedings of the IEEE National Radar Conference
+- 2023: [Deep Reinforcement Learning for Secure MEC Service in Vehicular Networks with Reconfigurable Intelligent Surfaces](http://dx.doi.org/10.1109/ieeeconf59524.2023.10476897) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Deep Unfolding Hybrid Beamforming Designs for THz Massive MIMO Systems](https://doi.org/10.1109/tsp.2023.3322852) — IEEE Transactions on Signal Processing
+- 2023: [Deep Unfolding-Enabled Hybrid Beamforming Design for mmWave Massive MIMO Systems](https://doi.org/10.1109/icassp49357.2023.10096658) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Detection Performance of RIS-AIDED MIMO Radar with Asynchronous Propagation](https://doi.org/10.1109/camsap58249.2023.10403510) — IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing
+- 2023: [Disco Intelligent Reflecting Surfaces: Active Channel Aging for Fully-Passive Jamming Attack](https://doi.org/10.1109/twc.2023.3283133) — IEEE Transactions on Wireless Communications
+- 2023: [Disentangled Representation Learning for RF Fingerprint Extraction Under Unknown Channel Statistics](https://doi.org/10.1109/tcomm.2023.3268286) — IEEE Transactions on Communications
+- 2023: [Doubly 1-Bit Quantized Massive MIMO](https://doi.org/10.1109/ieeeconf59524.2023.10476782) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Fast Deep Unfolded Hybrid Beamforming in Multiuser Large MIMO Systems](https://doi.org/10.1109/ieeeconf59524.2023.10476967) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Hybrid Ris-Assisted Interference Mitigation for Spectrum Sharing](https://doi.org/10.1109/icassp49357.2023.10096639) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Integrated Sensing and Communication with Reconfigurable Intelligent Surfaces: Opportunities, Applications, and Future Directions](https://doi.org/10.1109/mwc.002.2200206) — IEEE Wireless Communications
+- 2023: [Intelligent Reflecting Surface Empowered Self-Interference Cancellation in Full-Duplex Systems](https://doi.org/10.1109/tcomm.2023.3347576) — IEEE Transactions on Communications
+- 2023: [Joint Antenna Selection and Transmit Beamforming for Dual-Function Radar-Communication Systems](https://doi.org/10.1109/radarconf2351548.2023.10149772) — Proceedings of the IEEE National Radar Conference
+- 2023: [One-Bit Massive MIMO Precoding for Frequency-Selective Fading Channels](https://doi.org/10.1109/ssp53291.2023.10207951) — venue unavailable
+- 2023: [Overlay Cognitive Radio Using Symbol Level Precoding With Quantized CSI](http://dx.doi.org/10.1109/icassp49357.2023.10095726) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [RIS-Assisted Interference Mitigation for Uplink NOMA](https://doi.org/10.1109/wcnc55385.2023.10119107) — IEEE Wireless Communications and Networking Conference
+- 2023: [Reconstruction Attacks in Template-Based ECG Biometric Recognition Systems](https://doi.org/10.1109/jiot.2023.3345638) — IEEE Internet of Things Journal
+- 2023: [Robust Symbol Level Precoding for Overlay Cognitive Radio Networks](https://doi.org/10.1109/twc.2023.3289190) — IEEE Transactions on Wireless Communications
+- 2023: [Robust Transmission Design for RIS-Assisted Secure Multiuser Communication Systems in the Presence of Hardware Impairments](https://doi.org/10.1109/twc.2023.3252046) — IEEE Transactions on Wireless Communications
+- 2023: [SCA-Based Beamforming Optimization for IRS-Enabled Secure Integrated Sensing and Communication](https://doi.org/10.1109/globecom54140.2023.10437283) — Globecom
+- 2023: [SNR/CRB-Constrained Joint Beamforming and Reflection Designs for RIS-ISAC Systems](https://doi.org/10.1109/twc.2023.3341429) — IEEE Transactions on Wireless Communications
+- 2023: [Secure Intelligent Reflecting Surface-Aided Integrated Sensing and Communication](https://doi.org/10.1109/twc.2023.3280179) — IEEE Transactions on Wireless Communications
+- 2023: [Secure Outage Analysis for RIS-Aided MISO Systems with Randomly Located Eavesdroppers](http://dx.doi.org/10.1109/gcwkshps58843.2023.10465162) — IEEE Globecom Workshops (GC Wkshps)
+- 2023: [Secure Short-Packet Communications via UAV-Enabled Mobile Relaying: Joint Resource Optimization and 3D Trajectory Design](https://doi.org/10.1109/twc.2023.3344802) — IEEE Transactions on Wireless Communications
+- 2023: [Secure Short-Packet Transmission with Aerial Relaying: Blocklength and Trajectory Co-Design](https://doi.org/10.1109/globecom54140.2023.10437972) — Globecom
+- 2023: [Sum-Rate Maximization for RIS-Assisted Integrated Sensing and Communication Systems With Manifold Optimization](https://doi.org/10.1109/tcomm.2023.3277872) — IEEE Transactions on Communications
+- 2023: [Theta mediated dynamics of human hippocampal-neocortical learning systems in memory formation and retrieval](https://doi.org/10.1038/s41467-023-44011-6) — Nature Communications
+- 2023: [UAV-Enabled Integrated Sensing and Communication: Opportunities and Challenges](https://doi.org/10.1109/mwc.131.2200442) — IEEE Wireless Communications
+- 2022: [A Variational Bayesian Perspective on MIMO Detection with Low-Resolution ADCs](https://doi.org/10.1109/ieeeconf56349.2022.10052059) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2022: [An Overview of Signal Processing Techniques for RIS/IRS-Aided Wireless Systems](https://doi.org/10.1109/jstsp.2022.3195671) — IEEE Journal of Selected Topics in Signal Processing
+- 2022: [Channel Estimation With Reconfigurable Intelligent Surfaces—A General Framework](https://doi.org/10.1109/jproc.2022.3170358) — Proceedings of the IEEE
+- 2022: [Channel Estimation for RIS-Aided Multi-User mmWave Systems With Uniform Planar Arrays](https://doi.org/10.1109/tcomm.2022.3214892) — IEEE Transactions on Communications
+- 2022: [Channel Estimation for RIS-Aided Multiuser Millimeter-Wave Systems](https://doi.org/10.1109/tsp.2022.3158024) — IEEE Transactions on Signal Processing
+- 2022: [Deep Learning for Estimation and Pilot Signal Design in Few-Bit Massive MIMO Systems](https://doi.org/10.1109/twc.2022.3193885) — IEEE Transactions on Wireless Communications
+- 2022: [Ieee Access Special Section Editorial: Reconfigurable Intelligent Surface Aided Communications for 6G and Beyond](https://doi.org/10.1109/access.2022.3147698) — IEEE Access
+- 2022: [Joint Beamforming and Reflection Design for RIS-assisted ISAC Systems](https://doi.org/10.23919/eusipco55093.2022.9909807) — European Signal Processing Conference (EUSIPCO)
+- 2022: [Joint Transmit Waveform and Receive Filter Design for Dual-Functional Radar-Communication Systems](https://doi.org/10.1109/icc45855.2022.9838990) — International Conference on Communications
+- 2022: [Joint Waveform and Filter Designs for STAP-SLP-Based MIMO-DFRC Systems](https://doi.org/10.1109/jsac.2022.3155501) — IEEE Journal on Selected Areas in Communications
+- 2022: [Practical Interference Exploitation Precoding Without Symbol-by-Symbol Optimization: A Block-Level Approach](https://doi.org/10.1109/twc.2022.3222780) — IEEE Transactions on Wireless Communications
+- 2022: [Signal Transformations and New Timing Rules of Hippocampal CA3 to CA1 Synapses](https://doi.org/10.1101/2022.05.26.493588) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Soft Channel Estimation and Localization for Millimeter Wave Systems With Multiple Receivers](https://doi.org/10.1109/tsp.2022.3192584) — IEEE Transactions on Signal Processing
+- 2022: [Variational Bayes Inference for Data Detection in Cell-Free Massive MIMO](https://doi.org/10.1109/ieeeconf56349.2022.10051916) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2022: [Wave-Controlled Metasurface-Based Reconfigurable Intelligent Surfaces](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.03273v1.pdf) — venue unavailable
+- 2021: [1-Bit Massive MIMO Transmission: Embracing Interference with Symbol-Level Precoding](https://doi.org/10.1109/mcom.001.2000601) — IEEE Communications Magazine
+- 2021: [A Comprehensive Overview on 5G-and-Beyond Networks With UAVs: From Communications to Sensing and Intelligence](https://doi.org/10.1109/jsac.2021.3088681) — IEEE Journal on Selected Areas in Communications
+- 2021: [A Generalizable Model-and-Data Driven Approach for Open-Set RFF Authentication](https://doi.org/10.1109/tifs.2021.3106166) — IEEE Transactions on Information Forensics and Security
+- 2021: [A Scalable Open-Set ECG Identification System Based on Compressed CNNs](https://doi.org/10.1109/tnnls.2021.3127497) — IEEE Transactions on Neural Networks and Learning Systems
+- 2021: [DNN-based Detectors for Massive MIMO Systems with Low-Resolution ADCs](https://doi.org/10.1109/icc42927.2021.9501054) — International Conference on Communications
+- 2021: [Direction Finding with 2D Arrays Using Spatial Sigma-Delta ADCs](https://doi.org/10.1109/spawc51858.2021.9593242) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2021: [Dual-Functional Radar-Communication Waveform Design: A Symbol-Level Precoding Approach](https://doi.org/10.1109/jstsp.2021.3111438) — IEEE Journal of Selected Topics in Signal Processing
+- 2021: [Intelligent Reflecting Surface Based Passive Information Transmission: A Symbol-Level Precoding Approach](https://doi.org/10.1109/tvt.2021.3081773) — IEEE Transactions on Vehicular Technology
+- 2021: [Joint Optimization for Full-Duplex Cellular Communications Via Intelligent Reflecting Surface](https://doi.org/10.1109/icassp39728.2021.9413615) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2021: [Linear and Deep Neural Network-Based Receivers for Massive MIMO Systems With One-Bit ADCs](https://doi.org/10.1109/twc.2021.3082844) — IEEE Transactions on Wireless Communications
+- 2021: [Machine Learning-based Reconfigurable Intelligent Surface-aided MIMO Systems](https://doi.org/10.1109/spawc51858.2021.9593256) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2021: [Massive MIMO Channel Estimation With Low-Resolution Spatial Sigma-Delta ADCs](https://doi.org/10.1109/access.2021.3101159) — IEEE Access
+- 2021: [Multiuser Full-Duplex Two-Way Communications via Intelligent Reflecting Surface](https://doi.org/10.1109/tsp.2021.3049652) — IEEE Transactions on Signal Processing
+- 2021: [Reconfigurable Intelligent Surfaces for 6G Systems: Principles, Applications, and Research Directions](https://doi.org/10.1109/mcom.001.2001076) — IEEE Communications Magazine
+- 2021: [Reduced Complexity Precoding for One-Bit Signaling](https://doi.org/10.1109/tvt.2021.3052113) — IEEE Transactions on Vehicular Technology
+- 2021: [SVM-Based Channel Estimation and Data Detection for One-Bit Massive MIMO Systems](https://doi.org/10.1109/tsp.2021.3068629) — IEEE Transactions on Signal Processing
+- 2021: [Secure Communication for Spatially Correlated Massive MIMO With Low-Resolution DACs](https://doi.org/10.1109/lwc.2021.3094204) — IEEE Wireless Communications Letters
+- 2021: [Sparse Linear Precoders For Mitigating Nonlinearities In Massive MIMO](https://doi.org/10.1109/ssp49050.2021.9513791) — venue unavailable
+- 2021: [UAV-Assisted Intelligent Reflecting Surface Symbiotic Radio System](https://doi.org/10.1109/twc.2021.3070014) — IEEE Transactions on Wireless Communications
+- 2021: [Wireless Physical-Layer Surveillance via Proactive Eavesdropping and Alternate Jamming](https://doi.org/10.1109/wcnc49053.2021.9417411) — IEEE Wireless Communications and Networking Conference
+- 2020: [3D UAV Trajectory and Communication Design for Simultaneous Uplink and Downlink Transmission](https://doi.org/10.1109/tcomm.2020.3003662) — IEEE Transactions on Communications
+- 2020: [Alternate-Jamming-Aided Wireless Physical-Layer Surveillance: Protocol Design and Performance Analysis](https://doi.org/10.1109/tifs.2020.3046880) — IEEE Transactions on Information Forensics and Security
+- 2020: [Bayes-Optimal MMSE Detector for Massive MIMO Relaying With Low-Precision ADCs/DACs](https://doi.org/10.1109/tsp.2020.2977265) — IEEE Transactions on Signal Processing
+- 2020: [Dynamic Hybrid Beamforming With Low-Resolution PSs for Wideband mmWave MIMO-OFDM Systems](https://doi.org/10.1109/jsac.2020.3000878) — IEEE Journal on Selected Areas in Communications
+- 2020: [ECG Biometric Recognition: Unlinkability, Irreversibility, and Security](https://doi.org/10.1109/jiot.2020.3004362) — IEEE Internet of Things Journal
+- 2020: [Exploiting Randomized Continuous Wave in Secure Backscatter Communications](https://doi.org/10.1109/jiot.2020.2968337) — IEEE Internet of Things Journal
+- 2020: [Fountain-Coding Aided Secure Transmission With Delay and Content Awareness](https://doi.org/10.1109/tvt.2020.2992619) — IEEE Transactions on Vehicular Technology
+- 2020: [Generative-Adversarial-Network Enabled Signal Detection for Communication Systems With Unknown Channel Models](https://doi.org/10.1109/jsac.2020.3036954) — IEEE Journal on Selected Areas in Communications
+- 2020: [Interference Exploitation Precoding for Multi-Level Modulations: Closed-Form Solutions](https://doi.org/10.1109/tcomm.2020.3031616) — IEEE Transactions on Communications
+- 2020: [Joint Channel Estimation and Localization for Cooperative Millimeter Wave Systems](https://doi.org/10.1109/spawc48557.2020.9154215) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2020: [Joint Symbol-Level Precoding and Reflecting Designs for IRS-Enhanced MU-MISO Systems](https://doi.org/10.1109/twc.2020.3028371) — IEEE Transactions on Wireless Communications
+- 2020: [Low SNR Asymptotic Rates of Vector Channels With One-Bit Outputs](https://doi.org/10.1109/tit.2020.3030855) — IEEE Transactions on Information Theory
+- 2020: [Multiuser Massive Mimo Downlink Precoding Using Second-Order Spatial Sigma-Delta Modulation](https://doi.org/10.1109/icassp40776.2020.9053267) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [On the Effect of Mutual Coupling in One-Bit Spatial Sigma-Delta Massive MIMO Systems](https://doi.org/10.1109/spawc48557.2020.9154251) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2020: [Power-based Capon beamforming: Avoiding the cancellation effects of GNSS multipath](https://doi.org/10.1016/j.sigpro.2020.107891) — Signal Processing
+- 2020: [Quadratic Semidefinite Programming for Waveform-Constrained Joint Filter-Signal Design in STAP](https://doi.org/10.1109/tsp.2020.2977271) — IEEE Transactions on Signal Processing
+- 2020: [Rethinking Secure Precoding via Interference Exploitation: A Smart Eavesdropper Perspective](https://doi.org/10.1109/tifs.2020.3016836) — IEEE Transactions on Information Forensics and Security
+- 2020: [SVM-based Channel Estimation and Data Detection for Massive MIMO Systems with One-Bit ADCs](https://doi.org/10.1109/icc40277.2020.9148630) — International Conference on Communications
+- 2020: [Secure Symbol-Level Miso Precoding](https://doi.org/10.1109/icassp40776.2020.9053269) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Secure Symbol-Level Precoding in MU-MISO Wiretap Systems](https://doi.org/10.1109/tifs.2020.2988127) — IEEE Transactions on Information Forensics and Security
+- 2020: [Spatial Sigma-Delta Massive MIMO: Improved Channel Estimation and Achievable Rates](https://doi.org/10.1109/ieeeconf51394.2020.9443489) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [Spectral Efficiency of One-Bit Sigma-Delta Massive MIMO](https://doi.org/10.1109/jsac.2020.3000887) — IEEE Journal on Selected Areas in Communications
+- 2020: [Supervised and Semi-Supervised Learning for MIMO Blind Detection With Low-Resolution ADCs](https://doi.org/10.1109/twc.2020.2964661) — IEEE Transactions on Wireless Communications
+- 2019: [A burst-form CSI estimation approach for FDD massive MIMO systems](https://doi.org/10.1016/j.sigpro.2019.04.002) — Signal Processing
+- 2019: [Channel Estimation in One-Bit Massive MIMO Systems: Angular Versus Unstructured Models](https://doi.org/10.1109/jstsp.2019.2933163) — IEEE Journal of Selected Topics in Signal Processing
+- 2019: [Discrete Phase Shift Design for Practical Large Intelligent Surface Communication](https://doi.org/10.1109/pacrim47961.2019.8985103) — IEEE Pacific Rim Conference on Communications, Computers and Signal Processing (PACRIM)
+- 2019: [Energy efficient downlink massive MIMO: Is 1-bit quantization a solution ?](https://doi.org/10.1109/iswcs.2019.8877256) — International Symposium on Wireless Communication Systems
+- 2019: [Massive Mimo Channel Estimation with 1-Bit Spatial Sigma-delta ADCS](https://doi.org/10.1109/icassp.2019.8682842) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [Mitigation of Jamming Attack in Massive MIMO With One-Bit FBB Sigma-Delta ADCs](https://doi.org/10.1109/ieeeconf44664.2019.9048666) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [One-Bit Sigma-Delta MIMO Precoding](https://doi.org/10.1109/jstsp.2019.2938687) — IEEE Journal of Selected Topics in Signal Processing
+- 2019: [Optimized Transmission for Parameter Estimation in Wireless Sensor Networks](https://doi.org/10.1109/tsipn.2019.2945631) — IEEE Transactions on Signal and Information Processing over Networks
+- 2019: [Secure Communication for Spatially Sparse Millimeter-Wave Massive MIMO Channels via Hybrid Precoding](https://doi.org/10.1109/tcomm.2019.2954517) — IEEE Transactions on Communications
+- 2019: [Secure Massive MIMO Communication With Low-Resolution DACs](https://doi.org/10.1109/tcomm.2019.2895023) — IEEE Transactions on Communications
+- 2019: [Space-Constrained Mixed-ADC Massive MIMO](https://doi.org/10.1109/spawc.2019.8815459) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2019: [Spatial Sigma-Delta Modulation for the Massive MIMO Downlink](https://doi.org/10.1109/ieeeconf44664.2019.9048918) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Throughput Maximization for UAV-Aided Backscatter Communication Networks](https://doi.org/10.1109/tcomm.2019.2953641) — IEEE Transactions on Communications
+- 2019: [UAV-Aided Backscatter Networks: Joint UAV Trajectory and Protocol Design](https://doi.org/10.1109/globecom38437.2019.9013759) — Globecom
+- 2019: [ZF-Based Beamforming for Wireless Powered Cognitive Satellite-Terrestrial Networks](https://doi.org/10.1109/globecom38437.2019.9013849) — Globecom
+- 2018: [1-Bit Massive MIMO Downlink Based on Constructive Interference](https://doi.org/10.23919/eusipco.2018.8553556) — European Signal Processing Conference (EUSIPCO)
+- 2018: [A Comparison of Hybrid Beamforming and Digital Beamforming With Low-Resolution ADCs for Multiple Users and Imperfect CSI](https://doi.org/10.1109/jstsp.2018.2813973) — IEEE Journal of Selected Topics in Signal Processing
+- 2018: [Are the Data Rates Predicted by the Analytic Analysis of Receivers with Low Resolution ADCs Achievable?](https://doi.org/10.1109/eucnc.2018.8443211) — European Conference on Networks and Communications
+- 2018: [Blind Estimation of Sparse Broadband Massive MIMO Channels With Ideal and One-bit ADCs](https://doi.org/10.1109/tsp.2018.2821640) — IEEE Transactions on Signal Processing
+- 2018: [Cancelable Biometric Recognition With ECGs: Subspace-Based Approaches](https://doi.org/10.1109/tifs.2018.2876838) — IEEE Transactions on Information Forensics and Security
+- 2018: [Delay-Intolerant Covert Communications With Either Fixed or Random Transmit Power](https://doi.org/10.1109/tifs.2018.2846257) — IEEE Transactions on Information Forensics and Security
+- 2018: [Direct feature extraction from multi-electrode recordings for spike sorting](https://doi.org/10.1016/j.dsp.2018.01.016) — Digital Signal Processing
+- 2018: [Estimation of Sparse Directional Connectivity With Expectation Maximization](https://doi.org/10.1109/tsp.2018.2881665) — IEEE Transactions on Signal Processing
+- 2018: [Hybrid Precoder and Combiner Design With Low-Resolution Phase Shifters in mmWave MIMO Systems](https://doi.org/10.1109/jstsp.2018.2819129) — IEEE Journal of Selected Topics in Signal Processing
+- 2018: [Joint Transmit and Receive Filter Optimization for Sub-Nyquist Delay-Doppler Estimation](https://doi.org/10.1109/tsp.2018.2806353) — IEEE Transactions on Signal Processing
+- 2018: [Limited Rate Feedback for Two-User MISO Gaussian Interference Channel With and Without Secrecy](https://doi.org/10.1109/tsp.2018.2855641) — IEEE Transactions on Signal Processing
+- 2018: [Multipair Massive MIMO Relaying Systems With One-Bit ADCs and DACs](https://doi.org/10.1109/tsp.2018.2816585) — IEEE Transactions on Signal Processing
+- 2018: [Quantized Constant Envelope Precoding With PSK and QAM Signaling](https://doi.org/10.1109/twc.2018.2873386) — IEEE Transactions on Wireless Communications
+- 2018: [Reconsidering Linear Transmit Signal Processing in 1-Bit Quantized Multi-User MISO Systems](https://doi.org/10.1109/twc.2018.2879106) — IEEE Transactions on Wireless Communications
+- 2018: [Reduced Dimension Minimum BER PSK Precoding for Constrained Transmit Signals in Massive MIMO](https://doi.org/10.1109/icassp.2018.8461642) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [Sample Entropy of High Frequency Oscillations for Epileptogenic Zone Localization](https://doi.org/10.1109/embc.2018.8512380) — venue unavailable
+- 2018: [Secret Channel Training to Enhance Physical Layer Security With a Full-Duplex Receiver](https://doi.org/10.1109/tifs.2018.2834301) — IEEE Transactions on Information Forensics and Security
+- 2018: [Spectral Efficiency of Mixed-ADC Massive MIMO](https://doi.org/10.1109/tsp.2018.2833807) — IEEE Transactions on Signal Processing
+- 2017: [Analog transmit signal optimization for undersampled delay-Doppler estimation](https://doi.org/10.23919/eusipco.2017.8081399) — European Signal Processing Conference (EUSIPCO)
+- 2017: [Analysis of MRC for Mixed-ADC massive MIMO](https://doi.org/10.1109/camsap.2017.8313067) — IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing
+- 2017: [Analysis of One-Bit Quantized Precoding for the Multiuser Massive MIMO Downlink](https://doi.org/10.1109/tsp.2017.2715006) — IEEE Transactions on Signal Processing
+- 2017: [Approaching $B \log ~(1+{\mathrm{ SNR}})$ With Direct Detection and Low-Order Asymmetric Bandpass Filtering](https://doi.org/10.1109/lcomm.2017.2730872) — IEEE Communications Letters
+- 2017: [Are Traditional Signal Processing Techniques Rate Maximizing in Quantized SU-MISO Systems?](https://doi.org/10.1109/glocom.2017.8254172) — Globecom
+- 2017: [Blind Estimation of Sparse Multi-User Massive MIMO Channels](http://arxiv.org/abs/1612.00131) — arXiv (Cornell University)
+- 2017: [Channel Estimation and Performance Analysis of One-Bit Massive MIMO Systems](https://doi.org/10.1109/tsp.2017.2706179) — IEEE Transactions on Signal Processing
+- 2017: [Channel Estimation and Rate Analysis for Multipair Massive MIMO Relaying with One-Bit Quantization](https://doi.org/10.1109/glocom.2017.8254878) — Globecom
+- 2017: [Channel training design in full-duplex wiretap channels to enhance physical layer security](https://doi.org/10.1109/icc.2017.7996663) — International Conference on Communications
+- 2017: [Downlink Achievable Rate Analysis in Massive MIMO Systems With One-Bit DACs](https://doi.org/10.1109/lcomm.2017.2687871) — IEEE Communications Letters
+- 2017: [Massive MIMO downlink 1-bit precoding for frequency selective channels](https://doi.org/10.1109/camsap.2017.8313123) — IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing
+- 2017: [Massive MIMO downlink 1-bit precoding with linear programming for PSK signaling](https://doi.org/10.1109/spawc.2017.8227757) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2017: [Minimum probability-of-error perturbation precoding for the one-bit massive MIMO downlink](https://doi.org/10.1109/icassp.2017.7953405) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2017: [Nonlinear Precoding for Multipair Relay Networks With One-Bit ADCs and DACs](https://doi.org/10.1109/lsp.2017.2787753) — IEEE Signal Processing Letters
+- 2017: [On the Optimality of Mixed-ADC Massive MIMO with MRC Detection](http://ieeexplore.ieee.org/document/7955943/) — International ITG Workshop on Smart Antennas
+- 2017: [On the delay-Doppler tracking error for sub-nyquist satellite-based synchronization](https://doi.org/10.1109/camsap.2017.8313197) — IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing
+- 2017: [Precoding Under Instantaneous Per-Antenna Peak Power Constraint](http://arxiv.org/abs/1612.04016) — arXiv (Cornell University)
+- 2017: [Predistortion techniques for vector perturbation precoding of one-bit massive-MIMO](https://doi.org/10.1109/acssc.2017.8335130) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [Relaxed Biquadratic Optimization for Joint Filter-Signal Design in Signal-Dependent STAP](https://doi.org/10.1109/tsp.2017.2775592) — IEEE Transactions on Signal Processing
+- 2017: [Secrecy metrics for physical layer security over fading channels](https://doi.org/10.1049/pbte076e_ch1) — Institution of Engineering and Technology eBooks
+- 2017: [Spectral Efficiency under Energy Constraint for Mixed-ADC MRC Massive MIMO](https://doi.org/10.1109/lsp.2017.2761356) — IEEE Signal Processing Letters
+- 2017: [The Gaussian CEO Problem for Scalar Sources With Arbitrary Memory](https://doi.org/10.1109/tit.2017.2703136) — IEEE Transactions on Information Theory
+- 2017: [mmWave massive MIMO with simple RF and appropriate DSP](https://doi.org/10.1109/acssc.2017.8335183) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2016: [Analysis of one-bit quantized ZF precoding for the multiuser massive MIMO downlink](https://doi.org/10.1109/acssc.2016.7869148) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2016: [Channel Acquisition for Massive MIMO-OFDM With Adjustable Phase Shift Pilots](https://openalex.org/W2263894897) — venue unavailable
+- 2016: [Channel estimation and uplink achievable rates in one-bit massive MIMO systems](https://doi.org/10.1109/sam.2016.7569618) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2016: [Energy efficient beamforming for secure communication in cognitive radio networks](https://doi.org/10.1109/icassp.2016.7472327) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2016: [How Much Training Is Needed in One-Bit Massive MIMO Systems at Low SNR?](https://doi.org/10.1109/glocom.2016.7841876) — Globecom
+- 2016: [Limited Rate Feedback in a MIMO Wiretap Channel With a Cooperative Jammer](https://doi.org/10.1109/tsp.2016.2572042) — IEEE Transactions on Signal Processing
+- 2016: [On Secrecy Metrics for Physical Layer Security Over Quasi-Static Fading Channels](https://doi.org/10.1109/twc.2016.2593445) — IEEE Transactions on Wireless Communications
+- 2016: [On one-bit quantized ZF precoding for the multiuser massive MIMO downlink](https://doi.org/10.1109/sam.2016.7569670) — Proceedings of the IEEE Sensor Array and Multichannel Signal Processing Workshop
+- 2016: [Stochastic-Deterministic Multipath Model for Time-Delay Estimation](https://elib.dlr.de/112473/) — elib (German Aerospace Center)
+- 2016: [Transmitter Optimization for Per-Antenna Power Constrained Multi-Antenna Downlinks:An SLNR Maximization Methodology](https://doi.org/10.1109/tsp.2016.2535378) — IEEE Transactions on Signal Processing
+- 2016: [Turbo-Like Joint Data-and-Channel Estimation in Quantized Massive MIMO Systems](https://dblp.uni-trier.de/db/conf/wsa/wsa2016.html#SteinerMSNU16) — International ITG Workshop on Smart Antennas

@@ -1,0 +1,155 @@
+# Mike SHOU Zheng
+
+149 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Survey on Foundations and Frontiers of Multimodal Agentic Frameworks: Techniques and Applications](https://arxiv.org/abs/2608.20379) — arXiv (Cornell University)
+- 2026: [AnyFlow: Any-Step Video Diffusion Model with On-Policy Flow Map Distillation](https://doi.org/10.1007/978-3-032-37235-2_10) — Lecture notes in computer science
+- 2026: [DeformGS: Scene Flow in Highly Deformable Scenes for Deformable Object Manipulation](https://doi.org/10.1007/978-3-032-09970-9_14) — Springer proceedings in advanced robotics
+- 2026: [Demo2Tutorial: From Human Experience to Multimodal Software Tutorials](https://arxiv.org/abs/2606.03951) — arXiv (Cornell University)
+- 2026: [Diffusion Models in Robotics: A Survey](https://doi.org/10.1007/s11263-026-02893-1) — International Journal of Computer Vision
+- 2026: [Dream.exe: Can Video Generation Models Dream Executable Robot Manipulation?](https://arxiv.org/abs/2606.04811) — arXiv (Cornell University)
+- 2026: [FedIGA: Improving Global Model Aggregation for Federated Self-Supervised Skeletal Action Recognition](https://doi.org/10.1109/tmm.2026.3722104) — IEEE Transactions on Multimedia
+- 2026: [FocusUI: Efficient UI Grounding via Position-Preserving Visual Token Selection](http://arxiv.org/abs/2601.03928) — arXiv (Cornell University)
+- 2026: [GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents](https://doi.org/10.1007/978-3-032-37255-0_3) — Lecture notes in computer science
+- 2026: [Hermite Curves as Trajectory Priors for Vision-Language-Action Models](https://arxiv.org/abs/2608.01265) — arXiv (Cornell University)
+- 2026: [Language-4D Cross-Boosting for Generalized Zero-Shot 6DoF Tracking and 3D Reconstruction](https://doi.org/10.1109/tpami.2026.3711593) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [Learning Long-form Movie Prior via Large Language Models](https://doi.org/10.1109/tpami.2026.3729756) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [MANGO-Grasp: Mahalanobis Fields over Geometry-Oriented 3D Gaussians for Cross-Embodiment Dexterous Grasping](https://arxiv.org/abs/2608.02014) — arXiv (Cornell University)
+- 2026: [MachaGrasp: Morphology-Aware Cross-Embodiment Dexterous Hand Articulation Generation for Grasping](https://doi.org/10.1109/icra57385.2026.11697045) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [OptMark: Robust Multi-bit Diffusion Watermarking via Inference Time Optimization](https://doi.org/10.1609/aaai.v40i13.38094) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [P-Flow: Prompting Visual Effects Generation](http://arxiv.org/abs/2603.22091) — arXiv (Cornell University)
+- 2026: [PAI-Studio: Cinematic Video Background Replacement with Camera-Aware Motion](https://doi.org/10.1007/978-3-032-37255-0_25) — Lecture notes in computer science
+- 2026: [PaperDoctor: Evidence-Grounded and Actionable Feedback for Scientific Papers in Progress](https://arxiv.org/abs/2609.16995) — arXiv (Cornell University)
+- 2026: [Parallelized Autoregressive Decoding for Omni-Modal Dense Video Captioning](https://doi.org/10.1007/978-3-032-37314-4_11) — Lecture notes in computer science
+- 2026: [ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents](https://doi.org/10.1007/978-3-032-37174-4_7) — Lecture notes in computer science
+- 2026: [Reinforcement Learning for Multimodal Foundation Models: A Survey](https://doi.org/10.1145/3837760) — ACM Computing Surveys
+- 2026: [SWEET: Sparse World Modeling with Image Editing for Embodied Task Execution](https://arxiv.org/abs/2605.19319) — arXiv (Cornell University)
+- 2026: [Show-Harness: Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522) — arXiv (Cornell University)
+- 2026: [StreamTTT: Reconciling Real-Time Perception and Long-Term Memory in Streaming VLMs](https://arxiv.org/abs/2608.13416) — arXiv (Cornell University)
+- 2026: [VLA-Touch: Enhancing Vision-Language-Action Model With Dual-Level Tactile Feedback](https://doi.org/10.1109/lra.2026.3692345) — IEEE Robotics and Automation Letters
+- 2026: [World Action Models: The Next Frontier in Embodied AI](https://arxiv.org/abs/2605.12090) — arXiv (Cornell University)
+- 2026: [WorldWander: Bridging Egocentric and Exocentric Worlds in Video Generation](https://doi.org/10.1007/978-3-032-36846-1_36) — Lecture notes in computer science
+- 2025: [Balanced Image Stylization with Style Matching Score](https://doi.org/10.1109/iccv51701.2025.01611) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Bridging Information Asymmetry in Text-video Retrieval: A Data-centric Approach](http://arxiv.org/abs/2408.07249) — arXiv (Cornell University)
+- 2025: [CLIMS++: Cross Language Image Matching with Automatic Context Discovery for Weakly Supervised Semantic Segmentation](https://doi.org/10.1007/s11263-025-02442-2) — International Journal of Computer Vision
+- 2025: [Can I Trust You? Advancing GUI Task Automation with Action Trust Score](https://doi.org/10.1145/3746027.3755618) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [CoFFT: Chain of Foresight-Focus Thought for Visual Language Models](https://doi.org/10.52202/085713-3544) — neural information processing systems
+- 2025: [ColonNeRF: High-fidelity neural reconstruction of long colonoscopy](https://doi.org/10.1016/j.neucom.2025.131445) — Neurocomputing
+- 2025: [DOTA: Distributional Test-time Adaptation of Vision-Language Models](https://doi.org/10.52202/085713-4779) — neural information processing systems
+- 2025: [DiffSim: Taming Diffusion Models for Evaluating Visual Similarity](https://doi.org/10.1109/iccv51701.2025.01570) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Diffusion-Driven Self-Supervised Learning for Shape Reconstruction and Pose Estimation](https://doi.org/10.1109/tpami.2025.3647855) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2025: [Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models](https://doi.org/10.1109/cvpr52734.2025.02424) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [DoraCycle: Domain-Oriented Adaptation of Unified Generative Model in Multimodal Cycles](https://doi.org/10.1109/cvpr52734.2025.00270) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models](http://arxiv.org/abs/2512.14666) — arXiv (Cornell University)
+- 2025: [Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives](https://doi.org/10.1007/s11263-025-02557-6) — International Journal of Computer Vision
+- 2025: [Factorized Learning for Temporally Grounded Video-Language Models](https://doi.org/10.1109/iccv51701.2025.01923) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [GUI-Narrator: Detecting and Captioning Computer GUI Actions](https://doi.org/10.1145/3746027.3755150) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation](https://doi.org/10.1109/cvpr52734.2025.00287) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Image Watermarks are Removable Using Controllable Regeneration from Clean Noise](http://arxiv.org/abs/2410.05470) — arXiv (Cornell University)
+- 2025: [In-Context Defense in Computer Agents: An Empirical Study](http://arxiv.org/abs/2503.09241) — arXiv (Cornell University)
+- 2025: [InterFeedback: Unveiling Interactive Intelligence of Large Multimodal Models with Human Feedback](https://doi.org/10.18653/v1/2025.findings-emnlp.1383) — venue unavailable
+- 2025: [LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer](https://doi.org/10.1109/iccv51701.2025.01835) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Live: Learning Video LLM with Streaming Speech Transcription at Scale](https://doi.org/10.1109/cvpr52734.2025.02708) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale](http://arxiv.org/abs/2504.16030) — arXiv (Cornell University)
+- 2025: [MoonShot: Towards Controllable Video Generation and Editing with Motion-Aware Multimodal Conditions](https://doi.org/10.1007/s11263-025-02346-1) — International Journal of Computer Vision
+- 2025: [MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation](https://doi.org/10.1109/cvpr52734.2025.02699) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [OmniConsistency: Learning Style-Agnostic Consistency from Paired Stylization Data](https://doi.org/10.52202/085713-5216) — neural information processing systems
+- 2025: [Open-world Weakly-Supervised Object Localization](https://doi.org/10.1016/j.patcog.2025.111808) — Pattern Recognition
+- 2025: [PANDA: Towards Generalist Video Anomaly Detection via Agentic AI Engineer](https://doi.org/10.52202/085713-2788) — neural information processing systems
+- 2025: [Paper2Video: Automatic Video Generation from Scientific Papers](http://arxiv.org/abs/2510.05096) — arXiv (Cornell University)
+- 2025: [Paragraph-to-Image Generation with Information-Enriched Diffusion Model](https://doi.org/10.1007/s11263-025-02435-1) — International Journal of Computer Vision
+- 2025: [ROICtrl: Boosting Instance Control for Visual Generation](https://doi.org/10.1109/cvpr52734.2025.02203) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [ReCapture: Generative Video Camera Controls for User-Provided Videos using Masked Video Fine-Tuning](https://doi.org/10.1109/cvpr52734.2025.00197) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [SAM-I2V++: Efficiently Upgrading SAM for Promptable Video Segmentation](https://doi.org/10.1109/tpami.2025.3648863) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2025: [SAM-I2V: Upgrading SAM to Support Promptable Video Segmentation with Less than 0.2% Training Cost](https://doi.org/10.1109/cvpr52734.2025.00324) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Show-o2: Improved Native Unified Multimodal Models](https://doi.org/10.52202/085713-1584) — neural information processing systems
+- 2025: [Show-o: One Single Transformer to Unify Multimodal Understanding and Generation](http://arxiv.org/abs/2408.12528) — arXiv (Cornell University)
+- 2025: [ShowUI: One Vision-Language-Action Model for GUI Visual Agent](https://doi.org/10.1109/cvpr52734.2025.01816) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Sparse Image Synthesis via Joint Latent and RoI Flow](https://doi.org/10.52202/085713-4886) — neural information processing systems
+- 2025: [Think or Not? Selective Reasoning via Reinforcement Learning for Vision-Language Models](https://doi.org/10.52202/085713-3712) — neural information processing systems
+- 2025: [UniRL: Self-Improving Unified Multimodal Models via Supervised and Reinforcement Learning](http://arxiv.org/abs/2505.23380) — arXiv (Cornell University)
+- 2025: [VG-TVP: Multimodal Procedural Planning via Visually Grounded Text-Video Prompting](https://doi.org/10.1609/aaai.v39i4.32406) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [VLog: Video-Language Models by Generative Retrieval of Narration Vocabulary](https://doi.org/10.1109/cvpr52734.2025.00306) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [WMAdapter: Adding WaterMark Control to Latent Diffusion Models](http://arxiv.org/abs/2406.08337) — arXiv (Cornell University)
+- 2025: [macOSWorld: A Multilingual Interactive Benchmark for GUI Agents](https://doi.org/10.52202/085713-4468) — neural information processing systems
+- 2024: [A Bilingual, Open World Video Text Dataset and Real-Time Video Text Spotting With Contrastive Learning](https://doi.org/10.1109/tcsvt.2024.3454331) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2024: [A large cross-modal video retrieval dataset with reading comprehension](https://doi.org/10.1016/j.patcog.2024.110818) — Pattern Recognition
+- 2024: [Apprenticeship-Inspired Elegance: Synergistic Knowledge Distillation Empowers Spiking Neural Networks for Efficient Single-Eye Emotion Recognition](https://doi.org/10.24963/ijcai.2024/350) — venue unavailable
+- 2024: [AssistEditor: Multi-Agent Collaboration for GUI Workflow Automation in Video Creation](https://doi.org/10.1145/3664647.3684998) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [AssistGPT: Towards Multi-modal Agent for Human-Centric AI Assistant](https://doi.org/10.1145/3688865.3689482) — venue unavailable
+- 2024: [AssistGUI: Task-Oriented PC Graphical User Interface Automation](https://doi.org/10.1109/cvpr52733.2024.01262) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Bootstrapping SparseFormers from Vision Foundation Models](http://dx.doi.org/10.1109/cvpr52733.2024.01677) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [COSMO: COntrastive Streamlined MultimOdal Model with Interleaved Pre-Training](http://arxiv.org/abs/2401.00849) — arXiv (Cornell University)
+- 2024: [Delocate: Detection and Localization for Deepfake Videos with Randomly-Located Tampered Traces](https://doi.org/10.24963/ijcai.2024/648) — venue unavailable
+- 2024: [DragAnything: Motion Control for Anything Using Entity Representation](https://doi.org/10.1007/978-3-031-72670-5_19) — Lecture notes in computer science
+- 2024: [DynVideo-E: Harnessing Dynamic NeRF for Large-Scale Motion- and View-Change Human-Centric Video Editing](https://doi.org/10.1109/cvpr52733.2024.00732) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Ego4D: Around the World in 3,600 Hours of Egocentric Video](https://doi.org/10.1109/tpami.2024.3381075) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Factorized Visual Tokenization and Generation](http://arxiv.org/abs/2411.16681) — arXiv (Cornell University)
+- 2024: [Free-ATM: Harnessing Free Attention Masks for Representation Learning on Diffusion-Generated Images](https://doi.org/10.1007/978-3-031-73661-2_26) — Lecture notes in computer science
+- 2024: [GENIXER: Empowering Multimodal Large Language Model as a Powerful Data Generator](https://doi.org/10.1007/978-3-031-73337-6_8) — Lecture notes in computer science
+- 2024: [GUI Action Narrator: Where and When Did That Action Take Place?](http://arxiv.org/abs/2406.13719) — arXiv (Cornell University)
+- 2024: [High Quality Human Image Animation using Regional Supervision and Motion Blur Condition](http://arxiv.org/abs/2409.19580) — arXiv (Cornell University)
+- 2024: [L4D-Track: Language-to-4D Modeling Towards 6-DoF Tracking and Shape Reconstruction in 3D Point Cloud Stream](https://doi.org/10.1109/cvpr52733.2024.01998) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Learning Video Context as Interleaved Multimodal Sequences](https://doi.org/10.1007/978-3-031-72967-6_21) — Lecture notes in computer science
+- 2024: [MAG-Edit: Localized Image Editing in Complex Scenarios via Mask-Based Attention-Adjusted Guidance](https://doi.org/10.1145/3664647.3680830) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [MagicAnimate: Temporally Consistent Human Image Animation using Diffusion Model](https://doi.org/10.1109/cvpr52733.2024.00147) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Managing Metaverse Data Tsunami: Actionable Insights](https://doi.org/10.1109/tkde.2024.3354960) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Multi-Modal Generative Embedding Model](http://arxiv.org/abs/2405.19333) — arXiv (Cornell University)
+- 2024: [Parrot Captions Teach CLIP to Spot Text](https://doi.org/10.1007/978-3-031-72946-1_21) — Lecture notes in computer science
+- 2024: [ProcessPainter: Learning to draw from sequence data](https://doi.org/10.1145/3680528.3687596) — SIGGRAPH Asia Conference Papers
+- 2024: [Rethinking the Objectives of Vector-Quantized Tokenizers for Image Synthesis](https://doi.org/10.1109/cvpr52733.2024.00729) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-key Identification](https://doi.org/10.1007/978-3-031-73390-1_20) — Lecture notes in computer science
+- 2024: [Show-1: Marrying Pixel and Latent Diffusion Models for Text-to-Video Generation](https://doi.org/10.1007/s11263-024-02271-9) — International Journal of Computer Vision
+- 2024: [Skip \n: A Simple Method to Reduce Hallucination in Large Vision-Language Models](http://arxiv.org/abs/2402.01345) — arXiv (Cornell University)
+- 2024: [SparseFormer: Sparse Visual Recognition via Limited Latent Tokens](http://arxiv.org/abs/2304.03768) — arXiv (Cornell University)
+- 2024: [Spiking-Leaf: A Learnable Auditory Front-End for Spiking Neural Networks](https://doi.org/10.1109/icassp48485.2024.10446789) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [Tune-an-Ellipse: CLIP Has Potential to Find what you Want](https://doi.org/10.1109/cvpr52733.2024.01302) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [VIT-LENS: Towards Omni-modal Representations](https://doi.org/10.1109/cvpr52733.2024.02516) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [VideoLLM-online: Online Video Large Language Model for Streaming Video](https://doi.org/10.1109/cvpr52733.2024.01742) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [VideoSwap: Customized Video Subject Swapping with Interactive Semantic Point Correspondence](https://doi.org/10.1109/cvpr52733.2024.00728) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [X- Adapter: Universal Compatibility of Plugins for Upgraded Diffusion Model](https://doi.org/10.1109/cvpr52733.2024.00838) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Affordance Grounding from Demonstration Video to Target Image](https://doi.org/10.1109/cvpr52729.2023.00657) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [All in One: Exploring Unified Video-Language Pre-Training](https://doi.org/10.1109/cvpr52729.2023.00638) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [AssistGPT: A General Multi-modal Assistant that can Plan, Execute, Inspect, and Learn](http://arxiv.org/abs/2306.08640) — arXiv (Cornell University)
+- 2023: [BoxDiff: Text-to-Image Synthesis with Training-Free Box-Constrained Diffusion](https://doi.org/10.1109/iccv51070.2023.00685) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [CONE: An Efficient COarse-to-fiNE Alignment Framework for Long Video Temporal Grounding](https://doi.org/10.18653/v1/2023.acl-long.445) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Continual Learning for Image Segmentation With Dynamic Query](https://doi.org/10.1109/tcsvt.2023.3337884) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2023: [DOAD: Decoupled One Stage Action Detection Network](https://doi.org/10.1109/cvprw59228.2023.00314) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2023: [DR-FER: Discriminative and Robust Representation Learning for Facial Expression Recognition](https://doi.org/10.1109/tmm.2023.3347849) — IEEE Transactions on Multimedia
+- 2023: [Darwinian Model Upgrades: Model Evolving with Selective Compatibility](http://dx.doi.org/10.1609/aaai.v37i3.25447) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Dataset Condensation via Generative Model](http://arxiv.org/abs/2309.07698) — arXiv (Cornell University)
+- 2023: [DiffuMask: Synthesizing Images with Pixel-level Annotations for Semantic Segmentation Using Diffusion Models](https://doi.org/10.1109/iccv51070.2023.00117) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [EgoVLPv2: Egocentric Video-Language Pre-training with Fusion in the Backbone](https://doi.org/10.1109/iccv51070.2023.00487) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Enhancing Visual Grounding in Vision-Language Pre-Training With Position-Guided Text Prompts](https://doi.org/10.1109/tpami.2023.3343736) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Free-ATM: Exploring Unsupervised Learning on Diffusion-Generated Images with Free Attention Masks](http://arxiv.org/abs/2308.06739) — arXiv (Cornell University)
+- 2023: [GazeVQA: A Video Question Answering Dataset for Multiview Eye-Gaze Task-Oriented Collaborations](https://doi.org/10.18653/v1/2023.emnlp-main.648) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Genixer: Empowering Multimodal Large Language Models as a Powerful Data Generator](http://arxiv.org/abs/2312.06731) — arXiv (Cornell University)
+- 2023: [HOSNeRF: Dynamic Human-Object-Scene Neural Radiance Fields from a Single Video](https://doi.org/10.1109/iccv51070.2023.01694) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [ICDAR 2023 Competition on Video Text Reading for Dense and Small Text](https://doi.org/10.1007/978-3-031-41679-8_23) — Lecture notes in computer science
+- 2023: [Label-Efficient Online Continual Object Detection in Streaming Video](https://doi.org/10.1109/iccv51070.2023.01763) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Learning to Learn: How to Continuously Teach Humans and Machines](https://doi.org/10.1109/iccv51070.2023.01075) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [MIST : Multi-modal Iterative Spatial-Temporal Transformer for Long-form Video Question Answering](https://doi.org/10.1109/cvpr52729.2023.01419) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [MLLMs-Augmented Visual-Language Representation Learning](http://arxiv.org/abs/2311.18765) — arXiv (Cornell University)
+- 2023: [Magi-Net: Meta Negative Network for Early Activity Prediction](https://doi.org/10.1109/tip.2023.3279991) — IEEE Transactions on Image Processing
+- 2023: [Making Vision Transformers Efficient from A Token Sparsification View](https://doi.org/10.1109/cvpr52729.2023.00600) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Mover: Mask and Recovery based Facial Part Consistency Aware Method for Deepfake Video Detection](http://arxiv.org/abs/2303.01740) — arXiv (Cornell University)
+- 2023: [Position-Guided Text Prompt for Vision-Language Pre-Training](https://doi.org/10.1109/cvpr52729.2023.02226) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Recap: Detecting Deepfake Video with Unpredictable Tampered Traces via Recovering Faces and Mapping Recovered Faces](http://arxiv.org/abs/2308.09921) — arXiv (Cornell University)
+- 2023: [Revisit Parameter-Efficient Transfer Learning: A Two-Stage Paradigm](http://arxiv.org/abs/2303.07910) — arXiv (Cornell University)
+- 2023: [Revisiting Vision Transformer from the View of Path Ensemble](https://doi.org/10.1109/iccv51070.2023.01821) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [SCT: A Simple Baseline for Parameter-Efficient Fine-Tuning via Salient Channels](https://doi.org/10.1007/s11263-023-01918-3) — International Journal of Computer Vision
+- 2023: [STPrivacy: Spatio-Temporal Privacy-Preserving Action Recognition](https://doi.org/10.1109/iccv51070.2023.00471) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Symbolic Replay: Scene Graph as Prompt for Continual Learning on VQA Task](https://doi.org/10.1609/aaai.v37i1.25208) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible Adapter](http://arxiv.org/abs/2306.12642) — arXiv (Cornell University)
+- 2023: [The Metaverse Data Deluge: What Can We Do About It?](https://doi.org/10.1109/icde55515.2023.00296) — Proceedings - International Conference on Data Engineering
+- 2023: [Too Large; Data Reduction for Vision-Language Pre-Training](https://doi.org/10.1109/iccv51070.2023.00292) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Towards Fast Adaptation of Pretrained Contrastive Models for Multi-channel Video-Language Retrieval](https://doi.org/10.1109/cvpr52729.2023.01426) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Transformer-based Open-world Instance Segmentation with Cross-task Consistency Regularization](https://doi.org/10.1145/3581783.3612493) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation](https://doi.org/10.1109/iccv51070.2023.00701) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [UniVTG: Towards Unified Video-Language Temporal Grounding](https://doi.org/10.1109/iccv51070.2023.00262) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Unsupervised Open-Vocabulary Object Localization in Videos](https://doi.org/10.1109/iccv51070.2023.01264) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [ViT-Lens: Initiating Omni-Modal Exploration through 3D Insights](http://arxiv.org/abs/2308.10185) — arXiv (Cornell University)
+- 2023: [Video-Text Pre-training with Learned Regions for Retrieval](https://doi.org/10.1609/aaai.v37i3.25414) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [X-Adapter: Adding Universal Compatibility of Plugins for Upgraded Diffusion Model](http://arxiv.org/abs/2312.02238) — arXiv (Cornell University)

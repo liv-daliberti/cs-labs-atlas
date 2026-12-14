@@ -1,0 +1,89 @@
+# Richard Futrell
+
+83 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Back to the Future: The Role of Past and Future Context Predictability in Incremental Language Production](https://doi.org/10.1162/opmi.a.397) — Open Mind
+- 2026: [Cross-cultural structures of personal name systems reflect general communicative principles](https://doi.org/10.1038/s41467-025-67079-8) — Nature Communications
+- 2026: [Examining the effect of predictability on code-switching: A production experiment](https://escholarship.org/uc/item/96d4179z) — eScholarship (California Digital Library)
+- 2026: [Making “concreteness” more concrete](https://doi.org/10.18653/v1/2026.scil-main.31) — venue unavailable
+- 2026: [Memory efficiency and resource-rational encoding in sentence processing](https://doi.org/10.18653/v1/2026.acl-long.1550) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [Quantifying mutual intelligibility gradients in Turkic languages using language models](https://doi.org/10.18653/v1/2026.scil-main.41) — venue unavailable
+- 2026: [Toward an information-theoretic model of morphological fusion based on an efficient tradeoff of memory and surprisal](https://doi.org/10.1017/s0097850725000013) — Language
+- 2026: [You can’t fight in here! This is BBS!](https://doi.org/10.1017/s0140525x26105123) — Behavioral and Brain Sciences
+- 2025: [Adaptation to noisy language input in real time: Evidence from ERPs](https://escholarship.org/uc/item/8cm7p4hw) — eScholarship (California Digital Library)
+- 2025: [Creolization versus code-switching: An agent-based cognitive model for bilingual strategies in language contact](https://doi.org/10.18653/v1/2025.cmcl-1.25) — Workshop on Cognitive Modeling and Computational Linguistics (CMCL)
+- 2025: [Examining Future Context Predictability Effects in Word-form Variation and Word Choice](https://escholarship.org/uc/item/314194w1) — eScholarship (California Digital Library)
+- 2025: [How linguistics learned to stop worrying and love the language models](https://doi.org/10.1017/s0140525x2510112x) — Behavioral and Brain Sciences
+- 2025: [Informativity enhances memory robustness against interference in sentence comprehension](https://doi.org/10.1016/j.jml.2024.104603) — Journal of Memory and Language
+- 2025: [Language Learning as Codebreaking: The Key Roles of Redundancy and Locality](https://doi.org/10.7275/scil.3099) — University of Massachusetts (UMass) Amherst
+- 2025: [Linguistic structure from a bottleneck on sequential information processing](https://doi.org/10.1038/s41562-025-02336-w) — Nature Human Behaviour
+- 2025: [Revisiting processing complexity of nested and cross-serial dependencies](https://doi.org/10.5070/g601120916) — Glossa Psycholinguistics
+- 2025: [SPACER: A Parallel Dataset of Speech Production And Comprehension of Error Repairs](https://doi.org/10.18653/v1/2025.cmcl-1.19) — Workshop on Cognitive Modeling and Computational Linguistics (CMCL)
+- 2025: [Soft production preferences emerge from a bottleneck on memory](https://escholarship.org/uc/item/8d87v78d) — eScholarship (California Digital Library)
+- 2025: [Strategic resource allocation in memory encoding: An efficiency principle shaping language processing](https://doi.org/10.1016/j.jml.2025.104706) — Journal of Memory and Language
+- 2024: [A hierarchical Bayesian model for syntactic priming](http://arxiv.org/abs/2405.15964) — arXiv (Cornell University)
+- 2024: [An information-theoretic model of shallow and deep language comprehension](http://arxiv.org/abs/2405.08223) — arXiv (Cornell University)
+- 2024: [Mission: Impossible Language Models](https://doi.org/10.18653/v1/2024.acl-long.787) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Syntactic dependency length shaped by strategic memory allocation](https://doi.org/10.18653/v1/2024.sigtyp-1.1) — venue unavailable
+- 2023: [A Cross-Linguistic Pressure for Uniform Information Density in Word Order](https://doi.org/10.1162/tacl_a_00589) — Transactions of the Association for Computational Linguistics
+- 2023: [A decomposition of surprisal tracks the N400 and P600 brain potentials](https://escholarship.org/uc/item/75c569dr) — eScholarship (California Digital Library)
+- 2023: [An Information‐Theoretic Account of Availability Effects in Language Production](https://doi.org/10.1111/tops.12716) — Topics in Cognitive Science
+- 2023: [An information-theoretic approach to the typology of spatial demonstratives](https://doi.org/10.1016/j.cognition.2023.105505) — Cognition
+- 2023: [Bridging production and comprehension: Toward an integrated computational model of error correction](https://scholarworks.umass.edu/context/scil/article/1291/viewcontent/38IntegratedComputationalModelOfErrorCorrection.pdf) — Scholarworks (University of Massachusetts Amherst)
+- 2023: [Chinese words shorten in more predictive contexts](https://escholarship.org/uc/item/4q27281d) — eScholarship (California Digital Library)
+- 2023: [Evaluating a Century of Progress on the Cognitive Science of Adjective Ordering](https://doi.org/10.1162/tacl_a_00596) — Transactions of the Association for Computational Linguistics
+- 2023: [Evidence for Efficiency in Chinese Abbreviations](https://scholarworks.umass.edu/scil/vol6/iss1/38) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2023: [Exploring the Sensitivity of LLMs’ Decision-Making Capabilities: Insights from Prompt Variations and Hyperparameters](https://doi.org/10.18653/v1/2023.findings-emnlp.241) — venue unavailable
+- 2023: [Grammatical cues to subjecthood are redundant in a majority of simple clauses across languages](https://doi.org/10.1016/j.cognition.2023.105543) — Cognition
+- 2023: [Information-theoretic principles in incremental language production](https://doi.org/10.1073/pnas.2220593120) — Proceedings of the National Academy of Sciences
+- 2023: [L0-regularization induces subregular biases in LSTMs](https://scholarworks.umass.edu/context/scil/article/1298/viewcontent/40L0_regularizationInducesSubregularBiasesInLSTMs.pdf) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2023: [Rethinking Representations: A Log-bilinear Model of Phonotactics](https://scholarworks.umass.edu/scil/vol6/iss1/24) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2023: [Simpler neural networks prefer subregular languages](http://dx.doi.org/10.18653/v1/2023.findings-emnlp.112) — venue unavailable
+- 2023: [The Linearity of the Effect of Surprisal on Reading Times across Languages](https://doi.org/10.18653/v1/2023.findings-emnlp.1052) — venue unavailable
+- 2023: [Typing time PWI: A scalable paradigm for studying lexical production](https://escholarship.org/uc/item/2t73w1fx) — eScholarship (California Digital Library)
+- 2022: [A resource-rational model of human processing of recursive linguistic structure](https://doi.org/10.1073/pnas.2122602119) — Proceedings of the National Academy of Sciences
+- 2022: [A unified information-theoretic model of EEG signatures of human language processing](http://arxiv.org/abs/2212.08205) — arXiv (Cornell University)
+- 2022: [Assessing Corpus Evidence for Formal and Psycholinguistic Constraints on Nonprojectivity](https://doi.org/10.1162/coli_a_00437) — Computational Linguistics
+- 2022: [Estimating word co-occurrence probabilities from pretrained static embeddings using a log-bilinear model](https://doi.org/10.18653/v1/2022.cmcl-1.6) — Workshop on Cognitive Modeling and Computational Linguistics (CMCL)
+- 2022: [Information Theory as a Bridge Between Language Function and Language Form](https://doi.org/10.3389/fcomm.2022.657725) — Frontiers in Communication
+- 2022: [Investigating Information-Theoretic Properties of the Typology of Spatial Demonstratives](https://doi.org/10.18653/v1/2022.sigtyp-1.12) — venue unavailable
+- 2022: [Learning Phonotactics in a Differentiable Framework of Subregular Languages](https://doi.org/10.3765/amp.v9i0.5173) — Proceedings of the Annual Meetings on Phonology
+- 2022: [Using Computational Models to Test Syntactic Learnability](https://doi.org/10.1162/ling_a_00491) — Linguistic Inquiry
+- 2022: [Validity, Reliability, and Significance: Empirical Methods for NLP and Data Science](https://doi.org/10.1162/coli_r_00467) — Computational Linguistics
+- 2022: [When Classifying Arguments, BERT Doesn't Care About Word Order... Except When It Matters](https://scholarworks.umass.edu/scil/vol5/iss1/18) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2022: [When classifying grammatical role, BERT doesn’t care about word order... except when it matters](https://doi.org/10.18653/v1/2022.acl-short.71) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2021: [A verb-frame frequency account of constraints on long-distance dependencies in English](https://doi.org/10.1016/j.cognition.2021.104902) — Cognition
+- 2021: [An Information-Theoretic Account of Semantic Interference in Word Production](https://doi.org/10.3389/fpsyg.2021.672408) — Frontiers in Psychology
+- 2021: [An Information-Theoretic Characterization of Morphological Fusion](https://doi.org/10.18653/v1/2021.emnlp-main.793) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Deep Subjecthood: Higher-Order Grammatical Features in Multilingual BERT](https://doi.org/10.18653/v1/2021.eacl-main.215) — venue unavailable
+- 2021: [Do dependency lengths explain constraints on crossing dependencies?](https://doi.org/10.1515/lingvan-2019-0070) — Linguistics Vanguard
+- 2021: [Incremental Language Comprehension Difficulty Predicts Activity in the Language Network but Not the Multiple Demand Network](https://doi.org/10.1093/cercor/bhab065) — Cerebral Cortex
+- 2021: [Predicting cross-linguistic adjective order with information gain](https://doi.org/10.18653/v1/2021.findings-acl.83) — venue unavailable
+- 2021: [Sensitivity as a Complexity Measure for Sequence Classification Tasks](https://doi.org/10.1162/tacl_a_00403) — Transactions of the Association for Computational Linguistics
+- 2021: [Simple induction of (deterministic) probabilistic finite-state automata for phonotactics by stochastic gradient descent](https://doi.org/10.18653/v1/2021.sigmorphon-1.19) — SIGMORPHON Workshop on Computational Research in Phonetics, Phonology, and Morphology (SIGMORPHON)
+- 2021: [What's new? A comprehension bias in favor of informativity](https://doi.org/10.1016/j.cognition.2020.104491) — Cognition
+- 2021: [Word order affects the frequency of adjective use across languages](https://escholarship.org/uc/item/2c99k2sw) — eScholarship (California Digital Library)
+- 2020: [Composition is the Core Driver of the Language-selective Network](https://doi.org/10.1162/nol_a_00005) — Neurobiology of Language
+- 2020: [Crosslinguistic Word Orders Enable an Efficient Tradeoff of Memory and Surprisal](https://scholarworks.umass.edu/scil/vol3/iss1/53) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2020: [Dependency Locality as an Explanatory Principle for Word Order](https://doi.org/10.1353/lan.2020.0024) — Language
+- 2020: [Information-theoretic Characterization of the Sub-regular Hierarchy](https://scholarworks.umass.edu/scil/vol3/iss1/46) — ScholarWorks@UMassAmherst (University of Massachusetts Amherst)
+- 2020: [Lossy‐Context Surprisal: An Information‐Theoretic Model of Memory Effects in Sentence Processing](https://doi.org/10.1111/cogs.12814) — Cognitive Science
+- 2020: [Structural Supervision Improves Few-Shot Learning and Syntactic Generalization in Neural Language Models](https://doi.org/10.18653/v1/2020.emnlp-main.375) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [The Natural Stories corpus: a reading-time corpus of English texts containing rare syntactic constructions](https://doi.org/10.1007/s10579-020-09503-7) — Language Resources and Evaluation
+- 2020: [Universals of word order reflect optimization of grammars for efficient communication](https://doi.org/10.1073/pnas.1910923117) — Proceedings of the National Academy of Sciences
+- 2020: [What Determines the Order of Verbal Dependents in Hindi? Effects of Efficiency in Comprehension and Production](https://doi.org/10.18653/v1/2020.cmcl-1.1) — Workshop on Cognitive Modeling and Computational Linguistics (CMCL)
+- 2020: [What determines the order of adjectives in English? Comparing efficiency-based theories using dependency treebanks](https://doi.org/10.18653/v1/2020.acl-main.181) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Are formal restrictions on crossing dependencies epiphenominal?](https://doi.org/10.18653/v1/w19-7802) — venue unavailable
+- 2019: [Communication efficiency of color naming across languages provides a new framework for the evolution of color terms](https://doi.org/10.1016/j.cognition.2019.104086) — Cognition
+- 2019: [Estimating Predictive Rate–Distortion Curves via Neural Variational Inference](https://doi.org/10.3390/e21070640) — Entropy
+- 2019: [Hierarchical Representation in Neural Language Models: Suppression and Recovery of Expectations](https://doi.org/10.18653/v1/w19-4819) — venue unavailable
+- 2019: [How Efficiency Shapes Human Language](https://doi.org/10.1016/j.tics.2019.02.003) — Trends in Cognitive Sciences
+- 2019: [How Efficiency Shapes Human Language, TICS 2019](https://doi.org/10.31234/osf.io/w5m38) — venue unavailable
+- 2019: [Information-theoretic locality properties of natural language](https://doi.org/10.18653/v1/w19-7902) — venue unavailable
+- 2019: [Maze Made Easy: Better and easier measurement of incremental processing difficulty](https://doi.org/10.1016/j.jml.2019.104082) — Journal of Memory and Language
+- 2019: [Maze Made Easy: Better and easier measures of incremental processing difficulty](https://doi.org/10.31234/osf.io/b7nqd) — venue unavailable
+- 2019: [Neural language models as psycholinguistic subjects: Representations of syntactic state](https://doi.org/10.18653/v1/n19-1004) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2019: [Structural Supervision Improves Learning of Non-Local Grammatical Dependencies](https://doi.org/10.18653/v1/n19-1334) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2019: [Syntactic dependencies correspond to word pairs with high mutual information](https://doi.org/10.18653/v1/w19-7703) — venue unavailable

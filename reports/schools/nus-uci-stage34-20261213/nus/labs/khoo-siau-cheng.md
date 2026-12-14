@@ -1,0 +1,74 @@
+# KHOO Siau Cheng
+
+68 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [Investigation of single saltwater droplet impact solidification and prediction method for macroscopic ice accretion on a flat surface](https://doi.org/10.1016/j.ijmultiphaseflow.2025.105128) — International Journal of Multiphase Flow
+- 2025: [THERMO-AERODYNAMIC PERFORMANCE SENSITIVITY TO DIMPLE'S DESIGN IN TURBULENT CHANNEL FLOW](https://doi.org/10.1615/tfec2025.the.055889) — Proceeding of Second Thermal and Fluids Engineering  Conference
+- 2024: [A tunable acoustic absorber using reconfigurable dielectric elastomer actuated petals](https://doi.org/10.1038/s44172-023-00159-z) — Communications Engineering
+- 2024: [Physics-informed quantum neural network for solving forward and inverse problems of partial differential equations](https://doi.org/10.1063/5.0226232) — Physics of Fluids
+- 2023: [A variational quantum algorithm-based numerical method for solving potential and Stokes flows](https://doi.org/10.1016/j.oceaneng.2023.116494) — Ocean Engineering
+- 2023: [Deep learning-driven nonlinear reduced-order models for predicting wave-structure interaction](https://doi.org/10.1016/j.oceaneng.2023.114511) — Ocean Engineering
+- 2023: [Drag reduction study of naturally occurring oscillating axial flow induced by helical corrugated surface in Taylor–Couette flow](https://doi.org/10.1063/5.0160209) — Physics of Fluids
+- 2023: [Effect of dimple edge ratio on the thermo-aerodynamic performance in turbulent channel flow](https://doi.org/10.1063/5.0171132) — Physics of Fluids
+- 2023: [Predicting wing-pylon-nacelle configuration flutter characteristics using adaptive continuation method](http://dx.doi.org/10.1186/s42774-023-00152-2) — Advances in Aerodynamics
+- 2023: [Smoothed particle hydrodynamics simulations of microstructure induced stress overshoot in structured fluids](https://doi.org/10.1063/5.0179269) — Physics of Fluids
+- 2023: [The thermo-aerodynamic performance of turbulent channel flow over dimples of different sizes](https://doi.org/10.1063/5.0155806) — Physics of Fluids
+- 2023: [study on factors influencing the performance of CMFs on measurement of high viscosity flows](https://doi.org/10.22201/icat.24486736e.2023.21.4.1908) — Journal of Applied Research and Technology
+- 2022: [A study on gas-liquid two-phase flow metering: Identification of flow dynamics that influence the performance of CMFs](https://doi.org/10.1016/j.flowmeasinst.2021.102113) — Flow Measurement and Instrumentation
+- 2022: [Application of a variational hybrid quantum-classical algorithm to heat conduction equation and analysis of time complexity](https://doi.org/10.1063/5.0121778) — Physics of Fluids
+- 2022: [Drag and heat transfer in turbulent channel flow over shallow circular dimples: The shift of the deepest point of dimples](https://doi.org/10.1016/j.ijthermalsci.2022.108049) — International Journal of Thermal Sciences
+- 2022: [Effect of flow structure frequency on flow separation control using dielectric barrier discharge actuator](https://doi.org/10.1063/5.0118264) — Physics of Fluids
+- 2022: [NUMERICAL INVESTIGATION OF HEAT TRANSFER AND DRAG OVER DIFFERENT DIMPLE GEOMETRIES IN TURBULENT CHANNEL FLOW](https://doi.org/10.1615/jenhheattransf.2022041456) — Enhanced heat transfer/Journal of enhanced heat transfer
+- 2022: [Nonlinear aeroelastic analysis of a multi-element airfoil with free play using continuation method](https://doi.org/10.1016/j.jfluidstructs.2021.103482) — Journal of Fluids and Structures
+- 2022: [The Numerical Recalibration Procedure of Water Calibrated CFM for Cryogenic Fluids Application.](https://doi.org/10.11159/ffhmt22.102) — Proceedings of the ... International Conference on Fluid Flow, Heat and Mass Transfer
+- 2021: [A Hybrid Immersed Boundary-Lattice Boltzmann Method for Simulation of Viscoelastic Fluid Flows Interaction with Complex Boundaries](https://doi.org/10.4208/cicp.oa-2019-0158) — Communications in Computational Physics
+- 2021: [On Drag Reduction and Heat Transferin Turbulent Channel Flow over Circular Dimples: The Shift of the Deepest Point of Dimples](https://doi.org/10.11159/enfht21.lx.304) — Proceedings of the World Congress on Momentum, Heat and Mass Transfer
+- 2021: [Study on the cavitation effects induced by the interaction between underwater blast and various boundaries](https://doi.org/10.1016/j.oceaneng.2021.108596) — Ocean Engineering
+- 2020: [A microstructure model for viscoelastic–thixotropic fluids](https://doi.org/10.1063/5.0033199) — Physics of Fluids
+- 2020: [Aeroelastic mode decomposition framework and mode selection mechanism in fluid-membrane interaction](http://arxiv.org/abs/2006.13467) — arXiv (Cornell University)
+- 2020: [Deep Learning Based Reduced Order Model for Airfoil-Gust and Aeroelastic Interaction](https://doi.org/10.2514/1.j059027) — AIAA Journal
+- 2020: [Flow field generated by a dielectric barrier discharge plasma actuator in quiescent air at initiation stage](https://doi.org/10.1016/j.cja.2020.08.013) — Chinese Journal of Aeronautics
+- 2020: [Geometric Effects of Shallow Dimples in Turbulent Channel Flows at $$Re_{\tau }\approx 180$$: A Vorticity Transport Perspective](https://doi.org/10.1007/s10494-020-00112-6) — Flow Turbulence and Combustion
+- 2020: [Nonlinear Airfoil Limit Cycle Analysis Using Continuation Method and Filtered Impulse Function](https://doi.org/10.2514/1.j058526) — AIAA Journal
+- 2020: [Numerical study of Taylor–Couette flow with longitudinal corrugated surface](https://doi.org/10.1063/1.5144589) — Physics of Fluids
+- 2020: [Study of three-dimensional air gun bubble pulsation and the surrounding fluid pressure with finite volume method](https://doi.org/10.1016/j.oceaneng.2020.108500) — Ocean Engineering
+- 2020: [The pressure wave induced by an asymmetrical Dielectric Barrier Discharge plasma actuator under the influence of residual charge](https://doi.org/10.1016/j.ast.2020.105751) — Aerospace Science and Technology
+- 2020: [Unsteady Flow Structures Induced by Single Microsecond-Pulsed Plasma Actuator](https://doi.org/10.2514/1.j058952) — AIAA Journal
+- 2019: [A comparative study of alternating current and nanosecond plasma actuators in flow separation control](https://doi.org/10.1016/j.ijheatmasstransfer.2019.02.030) — International Journal of Heat and Mass Transfer
+- 2019: [Numerical investigation of the liquid-fueled pulse detonation engine for different operating conditions](https://doi.org/10.1007/s00193-019-00898-z) — Shock Waves
+- 2019: [Numerical study on wide gap Taylor Couette flow with flow transition](https://doi.org/10.1063/1.5125640) — Physics of Fluids
+- 2019: [On evolution of flow structures induced by nanosecond pulse discharge inside a plasma synthetic jet actuator](https://doi.org/10.7567/1347-4065/aaf6e5) — Japanese Journal of Applied Physics
+- 2019: [Signal Interpolation Augmented Linear Nonintrusive Reduced-Order Model for Aeroelastic Applications](https://doi.org/10.2514/1.j058529) — AIAA Journal
+- 2019: [Study on flow separation and transition of the airfoil in low Reynolds number](https://doi.org/10.1063/1.5118736) — Physics of Fluids
+- 2019: [Study on the structure and behaviour of cavitation bubbles generated in a high-intensity focused ultrasound (HIFU) field](https://doi.org/10.1140/epje/i2019-11833-8) — The European Physical Journal E
+- 2019: [Supercavitation phenomenon research of projectiles passing through density change area](https://doi.org/10.1063/1.5087625) — AIP Advances
+- 2019: [The Influence of Shock Reflections on Detonation Re-initiation](https://doi.org/10.1007/978-3-319-91020-8_35) — Springer eBooks
+- 2019: [Ultrasound generated by alternating current dielectric barrier discharge plasma in quiescent air](https://doi.org/10.1088/1361-6595/ab5733) — Plasma Sources Science and Technology
+- 2018: [A note on supersonic flow control with nanosecond plasma actuator](https://doi.org/10.1063/1.5012054) — Physics of Fluids
+- 2018: [Damage characteristics of elastic material through a thin membrane using high-intensity focused ultrasound (HIFU)](https://doi.org/10.1063/1.5050432) — AIP Advances
+- 2018: [Experimental Measurement and CFD Simulation for Characterization of Coriolis Flowmeter Performance](https://doi.org/10.1088/1742-6596/1065/9/092005) — Journal of Physics Conference Series
+- 2018: [Flow Separation Control over a NACA 0015 Airfoil Using Nanosecond-Pulsed Plasma Actuator](https://doi.org/10.2514/1.j056111) — AIAA Journal
+- 2018: [Flow and Heat Transfer in Turbulent Channel Flow over Circular Dimples: Effect of Location of the Deepest Point Of Dimples](http://doi.org/10.11159/enfht18.1) — Proceedings of the World Congress on Momentum, Heat and Mass Transfer
+- 2018: [Freely vibrating circular cylinder in the vicinity of fully developed scour holes at low Reynolds numbers](https://doi.org/10.1016/j.compfluid.2017.12.016) — Computers & Fluids
+- 2018: [Heat transfer enhancement and drag reduction in transverse groove-bounded microchannels with offset](https://doi.org/10.1016/j.ijthermalsci.2018.04.025) — International Journal of Thermal Sciences
+- 2018: [Letter: A note on flow characterization of the FX63-137 airfoil at low Reynolds number using oil-film interferometry technique](https://doi.org/10.1063/1.5052233) — Physics of Fluids
+- 2018: [On the boundary flow using pulsed nanosecond DBD plasma actuators](https://doi.org/10.1142/s0217984918400353) — Modern Physics Letters B
+- 2018: [On the deflagration-to-detonation transition (DDT) process with added energetic solid particles for pulse detonation engines (PDE)](https://doi.org/10.1007/s00193-017-0800-2) — Shock Waves
+- 2018: [Thermal or electrical bulk properties of rod-filled composites](https://doi.org/10.1016/j.ijengsci.2018.09.010) — International Journal of Engineering Science
+- 2017: [A dissipative particle dynamics model for thixotropic materials exhibiting pseudo-yield stress behaviour](https://doi.org/10.1016/j.jnnfm.2017.01.004) — Journal of Non-Newtonian Fluid Mechanics
+- 2017: [A rheological constitutive model for semiconcentrated rod suspensions in Bingham fluids](https://doi.org/10.1063/1.4995436) — Physics of Fluids
+- 2017: [Experimental study on incident wave speed and the mechanisms of deflagration-to-detonation transition in a bent geometry](https://doi.org/10.1007/s00193-017-0721-0) — Shock Waves
+- 2017: [Flow Separation Control Over a Ramp with Nanosecond-Pulsed Plasma Actuators](https://doi.org/10.1007/978-3-319-44866-4_70) — Springer eBooks
+- 2017: [Interaction of a spark-generated bubble with a two-layered composite beam](https://doi.org/10.1016/j.jfluidstructs.2017.09.008) — Journal of Fluids and Structures
+- 2016: [Excessively Fuel-Rich Conditions for Cold Starting of Liquid-Fuel Pulse Detonation Engines](https://doi.org/10.2514/1.b36088) — Journal of Propulsion and Power
+- 2016: [Groove-induced changes of discharge in channel flows](https://doi.org/10.1017/jfm.2016.388) — Journal of Fluid Mechanics
+- 2016: [Investigation of airfoil leading edge separation control with nanosecond plasma actuator](https://doi.org/10.1103/physrevfluids.1.073501) — Physical Review Fluids
+- 2016: [Linear stability of pressure-driven flow over longitudinal superhydrophobic grooves](https://doi.org/10.1063/1.4940336) — Physics of Fluids
+- 2016: [Lithotripter shock wave interaction with a bubble near various biomaterials](https://doi.org/10.1088/0031-9155/61/19/7031) — Physics in Medicine and Biology
+- 2016: [NUMERICAL STUDY OF UNSTEADY SUPERCAVITATION PERTURBED BY A PRESSURE WAVE](https://doi.org/10.1142/s2010194516601502) — International Journal of Modern Physics Conference Series
+- 2016: [Numerical Study of Nanosecond Pulsed Plasma Actuator in Laminar Flat Plate Boundary Layer](https://doi.org/10.4208/cicp.090615.140316a) — Communications in Computational Physics
+- 2016: [Steady-shear rheological properties for suspensions of axisymmetric particles in second-order fluids](https://doi.org/10.1016/j.jnnfm.2016.12.006) — Journal of Non-Newtonian Fluid Mechanics
+- 2016: [Strongly overdamped Dissipative Particle Dynamics for fluid-solid systems](https://doi.org/10.1016/j.apm.2016.01.051) — Applied Mathematical Modelling
+- 2016: [The hydrodynamics of the WIG (Wing-In-Ground) effect craft](https://doi.org/10.1109/usys.2016.7893909) — IEEE International Conference on Underwater System Technology: Theory and Applications (USYS)

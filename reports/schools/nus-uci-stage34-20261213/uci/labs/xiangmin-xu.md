@@ -1,0 +1,121 @@
+# Xiangmin Xu
+
+115 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AAV9-Mimetic Peptides and Electroporation Synergistically Enhance Nanoparticle Transport through the Blood–Brain Barrier](https://doi.org/10.1021/acsbiomaterials.5c01483) — ACS Biomaterials Science & Engineering
+- 2026: [An Integrated Single-Cell and Epigenomic Resource for Comparative Analysis of the Basal Ganglia](https://doi.org/10.64898/2026.01.29.702575) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Epigenetic and 3D genome reprogramming during the aging of the human hippocampus](https://doi.org/10.1126/science.adt8307) — Science
+- 2026: [Evaluating the potential of acupuncture for Alzheimer’s disease treatment: A meta-analysis and systematic review of mouse model studies](https://doi.org/10.1038/s41398-026-03923-9) — Translational Psychiatry
+- 2026: [Meeting report for the Second International Conference on Unconventional Animal Models of Alzheimer's Disease and Aging (UAMAA 2026)](https://doi.org/10.1002/trc2.70281) — Alzheimer s & Dementia Translational Research & Clinical Interventions
+- 2026: [Nmur1 and Cckar fail to support functional genetic access in adult dopamine neurons and challenge GPCR atlas assignments](https://doi.org/10.64898/2026.05.11.724447) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Non‐Canonical Subiculum Circuit Organization and Function](https://doi.org/10.1002/hipo.70087) — Hippocampus
+- 2026: [Single-cell Multiome Analysis of Chromatin State and Transcriptome in the Human Basal Ganglia](https://doi.org/10.64898/2026.02.03.703645) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Spatial transcriptomics in epilepsy research: Early successes, opportunities, and challenges](https://doi.org/10.1002/epi.70079) — Epilepsia
+- 2026: [Temporal Progression of Auditory Brainstem Dysfunction and Behavioral Phenotypes in Mouse Models of Tauopathy](https://doi.org/10.1523/jneurosci.0511-26.2026) — Journal of Neuroscience
+- 2026: [Topographic CA1 input shapes subicular spatial coding](https://doi.org/10.1016/j.cub.2026.07.042) — Current Biology
+- 2026: [Transcriptomic Atlas of Human Trabecular Meshwork Uncovers the Cellular Landscape and Provides Insights into Glaucoma Pathophysiology](https://doi.org/10.21203/rs.3.rs-9540265/v1) — Research Square
+- 2026: [Unconventional animal models of Alzheimer’s disease and aging: key insights from the UAMAA 2026 conference](https://doi.org/10.1038/s41684-026-01789-4) — Lab Animal
+- 2025: [Aggrecan protects against plaque accumulation and is essential for proper microglial responses to plaques](https://doi.org/10.1016/j.celrep.2025.116064) — Cell Reports
+- 2025: [An AAV capsid proposed as microglia-targeting directs genetic expression in forebrain excitatory neurons](https://doi.org/10.1016/j.crmeth.2025.101054) — Cell Reports Methods
+- 2025: [Establishing a continuum of cell types in the visual cortex](https://doi.org/10.1101/2025.09.22.677893) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Hippocampal neural circuit mechanisms in Alzheimer's disease revealed by viral-genetic circuit mapping](https://doi.org/10.1016/j.nbd.2025.107139) — Neurobiology of Disease
+- 2025: [Identification of the velum interpositum as a meningeal-CNS route for myeloid cell trafficking into the brain](https://doi.org/10.1016/j.neuron.2025.05.004) — Neuron
+- 2025: [Meeting report for the 2025 UC Irvine Center for Neural Circuit Mapping conference: The Changing Brain](https://doi.org/10.1038/s41380-025-03411-4) — Molecular Psychiatry
+- 2025: [Miniaturized head-mount Doppler optical coherence tomography scope for freely moving mouse](https://doi.org/10.1117/12.3042438) — venue unavailable
+- 2025: [Multiscale Spatial Transcriptomic Atlas of Human Basal Ganglia Cell-Type and Cellular Community Organization](https://doi.org/10.64898/2025.12.02.691876) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Octodon degus laboratory colony management principles and methods for behavioral analysis for Alzheimer’s disease neuroscience research](https://doi.org/10.3389/fnagi.2024.1517416) — Frontiers in Aging Neuroscience
+- 2025: [Octodon degus: a natural animal model of aging and Alzheimer’s disease](https://doi.org/10.1038/s41684-025-01602-8) — Lab Animal
+- 2025: [Rewired m6A of promoter antisense RNAs in Alzheimer’s disease regulates neuronal genes in 3D nucleome](https://doi.org/10.1038/s41467-025-60378-0) — Nature Communications
+- 2025: [Specific targeting of brain endothelial cells using enhancer AAV vectors](https://doi.org/10.1016/j.neuron.2025.03.031) — Neuron
+- 2025: [UC Irvine’s Brain Initiative Cell Atlas Network (BICAN) Brain Procurement Program for the Center for Multiomic Human Brain Cell Atlas Project](https://doi.org/10.64898/2025.12.23.696304) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Unfolding neural diversity: how dynamic three-dimensional genome architecture regulates brain function and disease](https://doi.org/10.1038/s41380-025-03056-3) — Molecular Psychiatry
+- 2024: [BDNF augmentation reverses cranial radiation therapy-induced cognitive decline and neurodegenerative consequences](http://dx.doi.org/10.1101/2024.09.23.614590) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Brain image data processing using collaborative data workflows on Texera](https://doi.org/10.3389/fncir.2024.1398884) — Frontiers in Neural Circuits
+- 2024: [Distinct dynamics and intrinsic properties in ventral tegmental area populations mediate reward association and motivation](https://doi.org/10.1016/j.celrep.2024.114668) — Cell Reports
+- 2024: [First International Conference on Unconventional Animal Models of Alzheimer’s Disease and Aging](https://doi.org/10.3233/jad-249004) — Journal of Alzheimer s Disease
+- 2024: [How the forebrain transitions to adulthood: developmental plasticity markers in a long-lived rodent reveal region diversity and the uniqueness of adolescence](https://doi.org/10.3389/fnins.2024.1365737) — Frontiers in Neuroscience
+- 2024: [Immunolabeling-compatible PEGASOS tissue clearing for high-resolution whole mouse brain imaging](https://doi.org/10.3389/fncir.2024.1345692) — Frontiers in Neural Circuits
+- 2024: [Internet searches for ADHD medications surged during the COVID-19 pandemic](https://doi.org/10.61373/bm024l.0067) — Brain medicine :
+- 2024: [Massively parallel in vivo Perturb-seq reveals cell-type-specific transcriptional networks in cortical development](https://doi.org/10.1016/j.cell.2024.04.050) — Cell
+- 2024: [Monosynaptic rabies tracing reveals sex- and age-dependent dorsal subiculum connectivity alterations in an Alzheimer's disease mouse model](https://doi.org/10.1523/jneurosci.1796-23.2024) — Journal of Neuroscience
+- 2024: [Multichannel bridges and NSC synergize to enhance axon regeneration, myelination, synaptic reconnection, and recovery after SCI](https://doi.org/10.1038/s41536-024-00356-0) — npj Regenerative Medicine
+- 2024: [New rabies viral resources for multi-scale neural circuit mapping](https://doi.org/10.1038/s41380-024-02451-6) — Molecular Psychiatry
+- 2024: [Projection-specific circuits of retrosplenial cortex with differential contributions to spatial cognition](https://doi.org/10.1038/s41380-024-02819-8) — Molecular Psychiatry
+- 2024: [RegBoost: Enhancing mouse brain image registration using geometric priors and Laplacian interpolation](https://doi.org/10.1016/j.neuroimage.2024.120981) — NeuroImage
+- 2024: [Roles of alternative polyadenylation in psychiatric disorder risk](https://doi.org/10.61373/gp024i.0049) — Genomic psychiatry :
+- 2024: [Single-cell spatial transcriptomics reveals a dystrophic trajectory following a developmental bifurcation of myoblast cell fates in facioscapulohumeral muscular dystrophy](https://doi.org/10.1101/gr.278717.123) — Genome Research
+- 2024: [Single-cell spatial transcriptomics reveals distinct patterns of dysregulation in non-neuronal and neuronal cells induced by the Trem2R47H Alzheimer’s risk gene mutation](https://doi.org/10.1038/s41380-024-02651-0) — Molecular Psychiatry
+- 2024: [Small data methods in omics: the power of one](https://doi.org/10.1038/s41592-024-02390-8) — Nature Methods
+- 2024: [Subicular neurons encode concave and convex geometries](https://doi.org/10.1038/s41586-024-07139-z) — Nature
+- 2024: [Time-Varying ℓ 0 Optimization for Spike Inference from Multi-Trial Calcium Recordings](https://doi.org/10.1080/26941899.2024.2407770) — Data Science in Science
+- 2023: [Anatomical and molecular characterization of parvalbumin-cholecystokinin co-expressing inhibitory interneurons: implications for neuropsychiatric conditions](https://doi.org/10.1038/s41380-023-02153-5) — Molecular Psychiatry
+- 2023: [Anatomical organization of temporally correlated neural calcium activity in the hippocampal CA1 region](https://doi.org/10.1016/j.isci.2023.106703) — iScience
+- 2023: [Erythrocyte–brain endothelial interactions induce microglial responses and cerebral microhemorrhages in vivo](https://doi.org/10.1186/s12974-023-02932-5) — Journal of Neuroinflammation
+- 2023: [Hippocampal CA3 inhibitory neurons receive extensive noncanonical synaptic inputs from CA1 and subicular complex](https://doi.org/10.1002/cne.25510) — The Journal of Comparative Neurology
+- 2023: [Inferring neuron-neuron communications from single-cell transcriptomics through NeuronChat](https://doi.org/10.1038/s41467-023-36800-w) — Nature Communications
+- 2023: [Intranasal Delivery of Ketamine Induces Cortical Disinhibition](https://doi.org/10.1523/eneuro.0107-23.2023) — eNeuro
+- 2023: [Meeting report for the 2023 UC Irvine Center for Neural Circuit Mapping Conference: structure, function and development of neural circuits](http://dx.doi.org/10.1038/s41380-023-02308-4) — Molecular Psychiatry
+- 2023: [Monosynaptic rabies tracing maps inputs to CA1 cells in old AD model mice (APP-KI)](https://doi.org/10.1038/s41380-023-02393-5) — Molecular Psychiatry
+- 2023: [Probing neural circuit mechanisms in Alzheimer’s disease using novel technologies](https://doi.org/10.1038/s41380-023-02018-x) — Molecular Psychiatry
+- 2023: [Stress-induced plasticity of a CRH/GABA projection disrupts reward behaviors in mice](https://doi.org/10.1038/s41467-023-36780-x) — Nature Communications
+- 2023: [The subiculum encodes environmental geometry](http://dx.doi.org/10.1101/2023.05.07.539721) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2023: [Whole-brain input mapping of the lateral versus medial anterodorsal bed nucleus of the stria terminalis in the mouse](https://doi.org/10.1016/j.ynstr.2023.100527) — Neurobiology of Stress
+- 2022: [A novel H129-based anterograde monosynaptic tracer exhibits features of strong labeling intensity, high tracing efficiency, and reduced retrograde labeling](https://doi.org/10.1186/s13024-021-00508-6) — Molecular Neurodegeneration
+- 2022: [An HSV-1-H129 amplicon tracer system for rapid and efficient monosynaptic anterograde neural circuit tracing](https://doi.org/10.1038/s41467-022-35355-6) — Nature Communications
+- 2022: [Cognitively impaired aged Octodon degus recapitulate major neuropathological features of sporadic Alzheimer’s disease](https://doi.org/10.1186/s40478-022-01481-x) — Acta Neuropathologica Communications
+- 2022: [Commentary: How Do Microglia Regulate Neural Circuit Connectivity and Activity in the Adult Brain?](https://doi.org/10.1177/26331055211071124) — Neuroscience Insights
+- 2022: [Degenerate mapping of environmental location presages deficits in object-location encoding and memory in the 5xFAD mouse model for Alzheimer's disease](https://doi.org/10.1016/j.nbd.2022.105939) — Neurobiology of Disease
+- 2022: [Development of Highly Sensitive, Flexible Dual L-Glutamate and Gaba Microsensors for in Vivo Brain Sensing](https://doi.org/10.1016/j.bios.2022.114941) — Biosensors and Bioelectronics
+- 2022: [Genome Sequencing Variations in the Octodon degus, an Unconventional Natural Model of Aging and Alzheimer's Disease](https://doi.org/10.3389/fnagi.2022.894994) — Frontiers in Aging Neuroscience
+- 2022: [Hippocampal neural circuit connectivity alterations in an Alzheimer's disease mouse model revealed by monosynaptic rabies virus tracing](https://doi.org/10.1016/j.nbd.2022.105820) — Neurobiology of Disease
+- 2022: [Longitudinal dynamics of microvascular recovery after acquired cortical injury](https://doi.org/10.1186/s40478-022-01361-4) — Acta Neuropathologica Communications
+- 2022: [Meeting report for the 2022 UC Irvine Center for neural circuit mapping conference: linking brain function to cell types and circuits](https://doi.org/10.1038/s41380-022-01810-5) — Molecular Psychiatry
+- 2022: [PHGDH expression increases with progression of Alzheimer’s disease pathology and symptoms](https://doi.org/10.1016/j.cmet.2022.02.008) — Cell Metabolism
+- 2022: [Psychedelics and Neural Plasticity: Therapeutic Implications](https://doi.org/10.1523/jneurosci.1121-22.2022) — Journal of Neuroscience
+- 2022: [Single-cell epigenome analysis reveals age-associated decay of heterochromatin domains in excitatory neurons in the mouse brain](https://doi.org/10.1038/s41422-022-00719-6) — Cell Research
+- 2021: [Autistic-like behavior, spontaneous seizures, and increased neuronal excitability in a Scn8a mouse model](https://doi.org/10.1038/s41386-021-00985-9) — Neuropsychopharmacology
+- 2021: [Beyond t test and ANOVA: applications of mixed-effects models for more rigorous statistical analysis in neuroscience research](https://doi.org/10.1016/j.neuron.2021.10.030) — Neuron
+- 2021: [Host interneurons mediate plasticity reactivated by embryonic inhibitory cell transplantation in mouse visual cortex](https://doi.org/10.1038/s41467-021-21097-4) — Nature Communications
+- 2021: [Neuregulin signaling mediates the acute and sustained antidepressant effects of subanesthetic ketamine](https://doi.org/10.1038/s41398-021-01255-4) — Translational Psychiatry
+- 2021: [Non-Canonical Projections from Ventral CA1 and Subicular Complex to CA3 Augments the Feedforward Hippocampal Trisynaptic Pathway](https://doi.org/10.1101/2021.02.01.429124) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2021: [Noncanonical projections to the hippocampal CA3 regulate spatial learning and memory by modulating the feedforward hippocampal trisynaptic pathway](https://doi.org/10.1371/journal.pbio.3001127) — PLoS Biology
+- 2021: [Spatial coding defects of hippocampal neural ensemble calcium activities in the 3xTg-AD Alzheimer’s disease mouse model](https://doi.org/10.21203/rs.3.rs-550358/v1) — Research Square
+- 2021: [Spatial coding defects of hippocampal neural ensemble calcium activities in the triple-transgenic Alzheimer's disease mouse model](https://doi.org/10.1016/j.nbd.2021.105562) — Neurobiology of Disease
+- 2021: [To deconvolve, or not to deconvolve: Inferences of neuronal activities using calcium imaging data](https://doi.org/10.1016/j.jneumeth.2021.109431) — Journal of Neuroscience Methods
+- 2021: [Tracking Longitudinal Population Dynamics of Single Neuronal Calcium Signal Using SCOUT](https://doi.org/10.1016/j.crmeth.2022.100207) — Cell Reports Methods
+- 2020: [Anterograde Neuronal Circuit Tracers Derived from Herpes Simplex Virus 1: Development, Application, and Perspectives](https://doi.org/10.3390/ijms21165937) — International Journal of Molecular Sciences
+- 2020: [Anterograde Viral Tracer Herpes Simplex Virus 1 Strain H129 Transports Primarily as Capsids in Cortical Neuron Axons](https://doi.org/10.1128/jvi.01957-19) — Journal of Virology
+- 2020: [HSV-1 H129-Derived Anterograde Neural Circuit Tracers: Improvements, Production, and Applications](https://doi.org/10.1007/s12264-020-00614-3) — Neuroscience Bulletin
+- 2020: [Layer 4 Gates Plasticity in Visual Cortex Independent of a Canonical Microcircuit](https://doi.org/10.1016/j.cub.2020.05.067) — Current Biology
+- 2020: [Microglia Elimination Increases Neural Circuit Connectivity and Activity in Adult Mouse Cortex](https://doi.org/10.1523/jneurosci.2140-20.2020) — Journal of Neuroscience
+- 2020: [Robust Population Single Neuronal Calcium Signal Extraction Using SCOUT Allows for Longitudinal Analysis of Behavior-associated Neural Ensemble Dynamics](https://doi.org/10.1101/2020.08.26.268151) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2020: [Subanesthetic Ketamine Reactivates Adult Cortical Plasticity to Restore Vision from Amblyopia](https://doi.org/10.1016/j.cub.2020.07.008) — Current Biology
+- 2020: [Viral Vectors for Neural Circuit Mapping and Recent Advances in Trans-synaptic Anterograde Tracers](https://doi.org/10.1016/j.neuron.2020.07.010) — Neuron
+- 2019: [CA1-projecting subiculum neurons facilitate object–place learning](https://doi.org/10.1038/s41593-019-0496-y) — Nature Neuroscience
+- 2019: [Development of Local Circuit Connections to Hilar Mossy Cells in the Mouse Dentate Gyrus](https://doi.org/10.1523/eneuro.0370-18.2019) — eNeuro
+- 2019: [Dorsolateral septum somatostatin interneurons gate mobility to calibrate context-specific behavioral fear responses](https://doi.org/10.1038/s41593-018-0330-y) — Nature Neuroscience
+- 2019: [Fos‐CreER‐based genetic mapping of forebrain regions activated by acupuncture](https://doi.org/10.1002/cne.24789) — The Journal of Comparative Neurology
+- 2019: [Functional Reorganization of Local Circuit Connectivity in Superficial Spinal Dorsal Horn with Neuropathic Pain States](https://doi.org/10.1523/eneuro.0272-19.2019) — eNeuro
+- 2019: [Neuregulin and ErbB expression is regulated by development and sensory experience in mouse visual cortex](https://doi.org/10.1002/cne.24762) — The Journal of Comparative Neurology
+- 2019: [New viral‐genetic mapping uncovers an enrichment of corticotropin‐releasing hormone‐expressing neuronal inputs to the nucleus accumbens from stress‐related brain regions](https://doi.org/10.1002/cne.24676) — The Journal of Comparative Neurology
+- 2019: [Reduced Prefrontal Synaptic Connectivity and Disturbed Oscillatory Population Dynamics in the CNTNAP2 Model of Autism](https://doi.org/10.1016/j.celrep.2019.05.006) — Cell Reports
+- 2018: [Geometry processing of conventionally produced mouse brain slice images](https://doi.org/10.1016/j.jneumeth.2018.04.008) — Journal of Neuroscience Methods
+- 2018: [Neuregulin directed molecular mechanisms of visual cortical plasticity](https://doi.org/10.1002/cne.24414) — The Journal of Comparative Neurology
+- 2018: [Opposing and Complementary Topographic Connectivity Gradients Revealed by Quantitative Analysis of Canonical and Noncanonical Hippocampal CA1 Inputs](https://doi.org/10.1523/eneuro.0322-17.2018) — eNeuro
+- 2018: [c-Fos mapping of brain regions activated by multi-modal and electric foot shock stress](https://doi.org/10.1016/j.ynstr.2018.02.001) — Neurobiology of Stress
+- 2017: [An inhibitory pull–push circuit in frontal cortex](https://doi.org/10.1038/nn.4483) — Nature Neuroscience
+- 2017: [Automatic Detection of Histological Artifacts in Mouse Brain Slice Images](https://doi.org/10.1007/978-3-319-61188-4_10) — Lecture notes in computer science
+- 2017: [Local and Long-Range Circuit Connections to Hilar Mossy Cells in the Dentate Gyrus](https://doi.org/10.1523/eneuro.0097-17.2017) — eNeuro
+- 2017: [Melanin concentrating hormone modulates oxytocin-mediated marble burying](https://doi.org/10.1016/j.neuropharm.2017.09.008) — Neuropharmacology
+- 2017: [Prenatal one-carbon metabolism dysregulation programs schizophrenia-like deficits](https://doi.org/10.1038/mp.2017.164) — Molecular Psychiatry
+- 2017: [Sexual congruency in the connectome and translatome of VTA dopamine neurons](https://doi.org/10.1038/s41598-017-11478-5) — Scientific Reports
+- 2016: [Differential arousal regulation by prokineticin 2 signaling in the nocturnal mouse and the diurnal monkey](https://doi.org/10.1186/s13041-016-0255-x) — Molecular Brain
+- 2016: [Grass Material as a Modern Process Standard for 14C Analysis of n-Alkanes](https://doi.org/10.1017/rdc.2016.24) — Radiocarbon
+- 2016: [High-resolution and cell-type-specific photostimulation mapping shows weak excitatory vs. strong inhibitory inputs in the bed nucleus of the stria terminalis](https://doi.org/10.1152/jn.01148.2015) — Journal of Neurophysiology
+- 2016: [Neuregulin-1/ErbB4 Signaling Regulates Visual Cortical Plasticity](https://doi.org/10.1016/j.neuron.2016.08.033) — Neuron
+- 2016: [Nogo Receptor 1 Confines a Disinhibitory Microcircuit to the Critical Period in Visual Cortex](https://doi.org/10.1523/jneurosci.0935-16.2016) — Journal of Neuroscience
+- 2016: [Noncanonical connections between the subiculum and hippocampal CA1](https://doi.org/10.1002/cne.24024) — The Journal of Comparative Neurology
+- 2016: [Primary visual cortex shows laminar‐specific and balanced circuit organization of excitatory and inhibitory synaptic connectivity](https://doi.org/10.1113/jp271891) — The Journal of Physiology
+- 2016: [Pten and EphB4 regulate the establishment of perisomatic inhibition in mouse visual cortex](https://doi.org/10.1038/ncomms12829) — Nature Communications

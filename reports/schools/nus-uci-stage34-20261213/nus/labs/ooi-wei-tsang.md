@@ -1,0 +1,96 @@
+# OOI Wei Tsang
+
+90 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Query Is Not a Commitment: Learning to Correct Expert Answers in Online Deferral](https://arxiv.org/abs/2610.07084) — arXiv (Cornell University)
+- 2026: [Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer](https://arxiv.org/abs/2604.09414) — arXiv (Cornell University)
+- 2026: [Consistent Learning-to-Defer with Expert-Conditional Advice](https://arxiv.org/abs/2603.14324) — arXiv (Cornell University)
+- 2026: [EvoGS: Constructing Continuous-Layered Gaussian Splatting with Evolution Tree for Scalable 3D Streaming](https://arxiv.org/abs/2606.07179) — arXiv (Cornell University)
+- 2026: [FleetScape: A Mixed Reality Sandtable for Spatial Supervision and Control of Scalable Drone Fleets](https://arxiv.org/abs/2607.26423) — arXiv (Cornell University)
+- 2026: [Graph-Based Event and Sub-Event Grouping in User-Generated Videos with Distortion-Aware Keyframe Clustering](https://doi.org/10.1145/3820503) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2026: [Learning-to-Defer in Non-Stationary Time Series via Switching State-Space Models](https://arxiv.org/abs/2601.22538) — arXiv (Cornell University)
+- 2026: [LiDARCrafter: Dynamic 4D World Modeling from LiDAR Sequences](https://doi.org/10.1609/aaai.v40i22.38905) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Online Learning-to-Defer with Varying Experts](https://arxiv.org/abs/2605.12340) — arXiv (Cornell University)
+- 2026: [P-GSVC: Layered Progressive 2D Gaussian Splatting for Scalable Image and Video](https://doi.org/10.1145/3793853.3795755) — ACM Multimedia Systems Conference (MMSys)
+- 2026: [S ee 4D: Pose‐Free 4D Generation via Auto‐Regressive Video Inpainting](https://doi.org/10.1111/cgf.70345) — Computer Graphics Forum
+- 2026: [SCAR-GS: Spatial Context Attention for Residuals in Progressive Gaussian Splatting](https://arxiv.org/abs/2601.04348) — arXiv (Cornell University)
+- 2026: [Towards LLM-powered Assistive Drone for Blind and Low Vision Users](https://doi.org/10.1145/3772318.3791343) — CHI Conference on Human Factors in Computing Systems
+- 2025: [A Macro-to-Micro Control Approach to Balance User Agency and Automation for Mobile AI-assisted Writing on Smart Glasses](https://doi.org/10.1109/ismar-adjunct68609.2025.00183) — IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)
+- 2025: [Adversarial Robustness in One-Stage Learning-to-Defer](https://arxiv.org/abs/2510.10988) — arXiv (Cornell University)
+- 2025: [Composing Error Concealment Pipelines for Dynamic 3D Point Cloud Streaming](https://doi.org/10.1145/3731561) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2025: [EventFly: Event Camera Perception from Ground to the Sky](https://doi.org/10.1109/cvpr52734.2025.00145) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [FedRLHF: A Convergence-Guaranteed Federated Framework for Privacy-Preserving and Personalized RLHF](https://doi.org/10.2139/ssrn.5207548) — SSRN Electronic Journal
+- 2025: [GSVC: Efficient Video Representation and Compression Through 2D Gaussian Splatting](https://doi.org/10.1145/3712678.3721876) — venue unavailable
+- 2025: [Human Robot Interaction for Blind and Low Vision People: A Systematic Literature Review](https://doi.org/10.1145/3706598.3713438) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Joint Learning of Point Clouds and Motion Vectors for Volumetric Video](https://doi.org/10.1145/3712677.3720458) — venue unavailable
+- 2025: [LTS: A DASH Streaming System for Dynamic Multi-Layer 3D Gaussian Splatting Scenes](https://doi.org/10.1145/3712676.3714445) — ACM Multimedia Systems Conference (MMSys)
+- 2025: [LapisGS: Layered Progressive 3D Gaussian Splatting for Adaptive Streaming](https://doi.org/10.1109/3dv66043.2025.00096) — International Conference on 3D Vision (3DV)
+- 2025: [Multi-Modal Data-Efficient 3D Scene Understanding for Autonomous Driving](https://doi.org/10.1109/tpami.2025.3535625) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2025: [NETSPLAT: Data Plane Network Assistance for Streaming 3D Gaussian Splatting Scenes](https://doi.org/10.1145/3746441.3748225) — venue unavailable
+- 2025: [One-Stage Top-$k$ Learning-to-Defer: Score-Based Surrogates with Theoretical Guarantees](http://arxiv.org/abs/2505.10160) — arXiv (Cornell University)
+- 2025: [Perspective-Invariant 3D Object Detection](https://doi.org/10.1109/iccv51701.2025.02574) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [RBMark: Robust and blind video watermark in DT CWT domain](https://doi.org/10.1016/j.jvcir.2025.104438) — Journal of Visual Communication and Image Representation
+- 2025: [SafeSpect: Safety-First Augmented Reality Heads-up Display for Drone Inspections](https://doi.org/10.1145/3706598.3714283) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Sketch and Patch: Efficient 3D Gaussian Representation for Man-Made Scenes](https://doi.org/10.1145/3712677.3720466) — venue unavailable
+- 2025: [Talk2Event: Grounded Understanding of Dynamic Scenes from Event Cameras](https://doi.org/10.52202/085713-1159) — neural information processing systems
+- 2025: [Towards LLM-powered Drone Companion for Blind and Low Vision Users](https://doi.org/10.1145/3746058.3758437) — ACM Symposium on User Interface Software and Technology (UIST)
+- 2025: [Towards Wearable Intelligent Assistants: Challenges & Research Agenda](https://doi.org/10.1109/ismar-adjunct68609.2025.00203) — IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)
+- 2025: [Video Lecture Analysis Toolkit: An Open-Source Framework for Interactive Learning](https://doi.org/10.1145/3746027.3756873) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Why Ask One When You Can Ask $k$? Learning-to-Defer to the Top-$k$ Experts](https://arxiv.org/abs/2504.12988) — arXiv (Cornell University)
+- 2024: [A Two-Stage Learning-to-Defer Approach for Multi-Task Learning](http://arxiv.org/abs/2410.15729) — arXiv (Cornell University)
+- 2024: [Conversational Interactions with NPCs in LLM-Driven Gaming: Guidelines from a Content Analysis of Player Feedback](https://doi.org/10.1007/978-3-031-54975-5_10) — Lecture notes in computer science
+- 2024: [Drones for all: Creating an Authentic Programming Experience for Students with Visual Impairments](https://doi.org/10.1145/3663548.3688516) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2024: [GlassMail: Towards Personalised Wearable Assistant for On-the-Go Email Creation on Smart Glasses](https://doi.org/10.1145/3643834.3660683) — Designing Interactive Systems Conference
+- 2024: [Multi-frame Bitrate Allocation of Dynamic 3D Gaussian Splatting Streaming Over Dynamic Networks](https://doi.org/10.1145/3672196.3673394) — venue unavailable
+- 2024: [OpenESS: Event-Based Semantic Scene Understanding with Open Vocabularies](https://doi.org/10.1109/cvpr52733.2024.01485) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Perceptual Impact of Facial Quality in MPEG V-PCC-encoded Volumetric Videos](https://doi.org/10.1145/3652212.3652221) — venue unavailable
+- 2024: [QV4](https://doi.org/10.1145/3625468.3647619) — venue unavailable
+- 2024: [Quality Assessment and Modeling for MPEG V-PCC Volumetric Video](https://doi.org/10.1145/3652212.3652218) — venue unavailable
+- 2024: [SlideCraft: Synthetic Slides Generation for Robust Slide Analysis](https://doi.org/10.1007/978-3-031-70533-5_6) — Lecture notes in computer science
+- 2024: [Volumetric Video Compression Through Neural-based Representation](https://doi.org/10.1145/3652212.3652220) — venue unavailable
+- 2023: ["The Use of Deception in Dementia-Care Robots: Should Robots Tell \"White Lies\" to Limit Emotional Distress?"](https://doi.org/10.1145/3623809.3623932) — International Conference on Human-Agent Interaction (HAI)
+- 2023: [A Dynamic 3D Point Cloud Dataset for Immersive Applications](https://doi.org/10.1145/3587819.3592546) — ACM Multimedia Systems Conference (MMSys)
+- 2023: [A highly robust deep learning technique for overlap detection using audio fingerprinting](https://doi.org/10.1007/s11042-023-16713-y) — Multimedia Tools and Applications
+- 2023: [AdaptReview: Towards Effective Video Review Using Text Summaries and Concept Maps](https://doi.org/10.1007/978-3-031-42283-6_25) — Lecture notes in computer science
+- 2023: [Comparing How a Chatbot References User Utterances from Previous Chatting Sessions: An Investigation of Users' Privacy Concerns and Perceptions](https://doi.org/10.1145/3623809.3623875) — International Conference on Human-Agent Interaction (HAI)
+- 2023: [Enabling Low Bit-Rate MPEG V-PCC-encoded Volumetric Video Streaming with 3D Sub-sampling](https://doi.org/10.1145/3587819.3590981) — ACM Multimedia Systems Conference (MMSys)
+- 2023: [Prompting a Large Language Model to Generate Diverse Motivational Messages: A Comparison with Human-Written Messages](https://doi.org/10.1145/3623809.3623931) — International Conference on Human-Agent Interaction (HAI)
+- 2023: [SimTeG: A Frustratingly Simple Approach Improves Textual Graph Learning](http://arxiv.org/abs/2308.02565) — arXiv (Cornell University)
+- 2023: [VOLVQAD: An MPEG V-PCC Volumetric Video Quality Assessment Dataset](https://doi.org/10.1145/3587819.3592543) — ACM Multimedia Systems Conference (MMSys)
+- 2022: [Bandwidth-Efficient Multi-video Prefetching for Short Video Streaming](https://doi.org/10.1145/3503161.3551584) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Does Chatbot Language Formality Affect Users’ Self-Disclosure?](https://doi.org/10.1145/3543829.3543831) — ACM Conference on Conversational User Interfaces (CUI)
+- 2022: [Does Switching between Different Renderings Allow Blind People with Visual Neuroprostheses to Better Perceive the Environment?](https://resolver.obvsg.at/urn:nbn:at:at-ubl:3-12960) — University Library Linz repository (Johannes Kepler Universitat Linz)
+- 2022: [Error Concealment of Dynamic 3D Point Cloud Streaming](https://doi.org/10.1145/3503161.3548384) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Quantitative Comparison of Point Cloud Compression Algorithms With PCC Arena](https://doi.org/10.1109/tmm.2022.3154927) — IEEE Transactions on Multimedia
+- 2022: [Shape-Based Conditional Neural Field for Wrist-Worn Change-Point Detection](https://doi.org/10.1109/percomworkshops53856.2022.9767353) — IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)
+- 2021: [Dynamic 3D point cloud streaming](https://doi.org/10.1145/3458306.3458876) — venue unavailable
+- 2021: [Moment-to-Moment Continuous Attention Fluctuation Monitoring through Consumer-Grade EEG Device](https://doi.org/10.3390/s21103419) — Sensors
+- 2021: [Multi-Camera Video Scene Graphs for Surveillance Videos Indexing and Retrieval](https://doi.org/10.1109/icip42928.2021.9506713) — Proceedings - International Conference on Image Processing
+- 2021: [MultiLive: Adaptive Bitrate Control for Low-Delay Multi-Party Interactive Live Streaming](https://doi.org/10.1109/tnet.2021.3129481) — IEEE/ACM Transactions on Networking
+- 2021: [Playing chunk-transferred DASH segments at low latency with QLive](https://doi.org/10.1145/3458305.3463376) — ACM Multimedia Systems Conference (MMSys)
+- 2021: [The ACM Multimedia 2021 Meet Deadline Requirements Grand Challenge](https://doi.org/10.1145/3474085.3479229) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [CloudyGame: Enabling cloud gaming on the edge with dynamic asset streaming and shared game instances](https://doi.org/10.1007/s11042-020-09612-z) — Multimedia Tools and Applications
+- 2020: [DQ-DASH](https://doi.org/10.1145/3371040) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2020: [Perceptions and Acceptability of Digital Interventions Among Tuberculosis Patients in Cambodia: Qualitative Study of Video-Based Directly Observed Therapy](https://doi.org/10.2196/16856) — Journal of Medical Internet Research
+- 2020: [Tile Rate Allocation for 360-Degree Tiled Adaptive Video Streaming](https://doi.org/10.1145/3394171.3413550) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Preliminary Effects of a Mobile Interactive Supervised Therapy Intervention on People Living With HIV: Pilot Randomized Controlled Trial](https://doi.org/10.2196/15702) — JMIR mhealth and uhealth
+- 2019: [The ACM Multimedia 2019 Live Video Streaming Grand Challenge](https://doi.org/10.1145/3343031.3356083) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Using 3D Bookmarks for Desktop and Mobile DASH-3D Clients](https://doi.org/10.1145/3343031.3350606) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [An Implementation of a DASH Client for Browsing Networked Virtual Environment](https://doi.org/10.1145/3240508.3241398) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Automated Video Mashups: Research and Challenges](https://doi.org/10.1007/978-3-319-65840-7_6) — Springer eBooks
+- 2018: [Cloud Baking](https://doi.org/10.1145/3206431) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2018: [DASH for 3D Networked Virtual Environment](https://doi.org/10.1145/3240508.3240701) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [AltMM 2017 -- 2 nd International Workshop on Multimedia Alternate Realities](https://doi.org/10.1145/3123266.3132055) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [QUETRA](https://doi.org/10.1145/3123266.3123390) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Querying Multiple Simultaneous Video Streams with 3D Interest Maps](https://doi.org/10.1007/978-3-319-57687-9_6) — Springer eBooks
+- 2016: [AltMM 2016](https://doi.org/10.1145/2964284.2980531) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Impact of 3D bookmarks on navigation and streaming in a networked virtual environment](https://doi.org/10.1145/2910017.2910607) — venue unavailable
+- 2016: [JurCast: Joint user and rate allocation for video multicast over multiple APs](https://doi.org/10.1109/infocom.2016.7524569) — venue unavailable
+- 2016: [Multimedia prefetching with optimal Markovian policies](https://doi.org/10.1016/j.jnca.2016.05.002) — Journal of Network and Computer Applications
+- 2016: [Neurite Tracing With Object Process](https://doi.org/10.1109/tmi.2016.2515068) — IEEE Transactions on Medical Imaging
+- 2016: [Prospective single-arm interventional pilot study to assess a smartphone-based system for measuring and supporting adherence to medication](https://doi.org/10.1136/bmjopen-2016-014194) — BMJ Open
+- 2016: [Sprite tree: an efficient image-based representation for networked virtual environments](https://doi.org/10.1007/s00371-016-1286-0) — The Visual Computer
+- 2016: [SuperStreamer](https://doi.org/10.1145/2964284.2973827) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Throughput Estimation for Short Lived TCP Cubic Flows](https://doi.org/10.1145/2994374.2994391) — International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous)

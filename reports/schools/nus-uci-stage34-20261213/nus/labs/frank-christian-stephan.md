@@ -1,0 +1,76 @@
+# Frank Christian STEPHAN
+
+70 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [An Improved Algorithm for Sparse Instances of SAT](https://doi.org/10.2139/ssrn.7330510) — SSRN Electronic Journal
+- 2026: [New Algorithms for Parity-SAT and Its Bounded-Occurrence Versions](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAT.2026.20) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2026: [Randomness versus superspeedability](https://doi.org/10.1016/j.ic.2026.105505) — Information and Computation
+- 2026: [Strictly Unfriendly $k$-Partitions: Sharp Degree Thresholds and ETH-Based Lower Bounds](https://arxiv.org/abs/2610.04440) — arXiv (Cornell University)
+- 2025: [Classifying different criteria for learning algebraic structures](https://doi.org/10.1016/j.apal.2025.103648) — Annals of Pure and Applied Logic
+- 2025: [IMPROVED LOWER BOUNDS FOR STRONG n-CONJECTURES](https://doi.org/10.1017/s1446788725000084) — Journal of the Australian Mathematical Society
+- 2025: [Languages given by finite automata over the unary alphabet](https://doi.org/10.1016/j.jcss.2025.103634) — Journal of Computer and System Sciences
+- 2025: [Languages of Words of Low Automatic Complexity Are Hard to Compute](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2025.24) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Quasi-isometric reductions between infinite strings](https://doi.org/10.1016/j.jcss.2025.103718) — Journal of Computer and System Sciences
+- 2024: [A Bisection Approach to Subcubic Maximum Induced Matching](https://doi.org/10.1007/978-981-97-0566-5_19) — Lecture notes in computer science
+- 2023: [Addition machines, automatic functions and open problems of Floyd and Knuth](https://doi.org/10.1016/j.jcss.2023.04.003) — Journal of Computer and System Sciences
+- 2023: [Aspects of Computation and Automata Theory with Applications](http://dx.doi.org/10.1142/13479) — Lecture notes series, Institute For Mathematical Sciences
+- 2023: [How to Verify Computations with a Rational Network](http://dx.doi.org/10.1142/9789811278631_0011) — Lecture notes series, Institute For Mathematical Sciences
+- 2023: [String compression in FA–presentable structures](https://doi.org/10.1016/j.tcs.2023.113705) — Theoretical Computer Science
+- 2022: [A computation model with automatic functions and relations as primitive operations](https://doi.org/10.1016/j.tcs.2022.04.038) — Theoretical Computer Science
+- 2022: [Alternating Automatic Register Machines](https://doi.org/10.1007/978-3-031-17715-6_14) — Lecture notes in computer science
+- 2022: [An Exact Algorithm for finding Maximum Induced Matching in Subcubic Graphs](http://arxiv.org/abs/2201.03220) — arXiv (Cornell University)
+- 2022: [Lamplighter groups and automata](https://doi.org/10.1007/s00236-022-00423-3) — Acta Informatica
+- 2022: [Learnability and positive equivalence relations](https://doi.org/10.1016/j.ic.2022.104913) — Information and Computation
+- 2022: [ON TREES WITHOUT HYPERIMMUNE BRANCHES](https://doi.org/10.1007/978-3-031-08740-0_20) — Lecture notes in computer science
+- 2021: [Bi-immunity over different size alphabets](https://doi.org/10.1016/j.tcs.2021.09.005) — Theoretical Computer Science
+- 2021: [Improved algorithms for the general exact satisfiability problem](https://doi.org/10.1016/j.tcs.2021.07.036) — Theoretical Computer Science
+- 2021: [Randomness and initial segment complexity for measures](https://doi.org/10.1016/j.tcs.2021.11.003) — Theoretical Computer Science
+- 2020: [A Faster Exact Algorithm to Count X3SAT Solutions](https://doi.org/10.1007/978-3-030-58475-7_22) — Lecture notes in computer science
+- 2020: [Computable irrational numbers with representations of surprising complexity](https://doi.org/10.1016/j.apal.2020.102893) — Annals of Pure and Applied Logic
+- 2020: [Learners based on transducers](https://doi.org/10.1016/j.ic.2020.104676) — Information and Computation
+- 2020: [On the amount of nonconstructivity in learning formal languages from text](https://doi.org/10.1016/j.ic.2020.104668) — Information and Computation
+- 2020: [Ordered Semiautomatic Rings with Applications to Geometry](https://doi.org/10.1007/978-3-030-40608-0_9) — Lecture notes in computer science
+- 2020: [Randomness and Initial Segment Complexity for Probability Measures.](http://dblp.uni-trier.de/db/conf/stacs/stacs2020.html#Nies020) — Symposium on Theoretical Aspects of Computer Science
+- 2020: [members of thin $Π_1^0$ classes and generic degrees](http://arxiv.org/abs/2008.04539) — arXiv (Cornell University)
+- 2019: [A Fast Exponential Time Algorithm for Max Hamming Distance X3SAT](http://arxiv.org/abs/1910.01293) — arXiv (Cornell University)
+- 2019: [An ordered approach to solving parity games in quasi-polynomial time and quasi-linear space](https://doi.org/10.1007/s10009-019-00509-3) — International Journal on Software Tools for Technology Transfer
+- 2019: [CHAITIN’S Ω AS A CONTINUOUS FUNCTION](https://doi.org/10.1017/jsl.2019.60) — Journal of Symbolic Logic
+- 2019: [Exact Satisfiabitity with Jokers](https://doi.org/10.1007/978-3-030-14812-6_17) — Lecture notes in computer science
+- 2019: [Measure and Conquer for Max Hamming Distance XSAT](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2019.15) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2019: [On the order dimension of locally countable partial orderings](https://doi.org/10.1090/proc/14946) — Proceedings of the American Mathematical Society
+- 2019: [Pumping, with or Without Choice](https://doi.org/10.1007/978-3-030-34175-6_22) — Lecture notes in computer science
+- 2019: [Random Subgroups of Rationals](http://arxiv.org/abs/1901.04743) — arXiv (Cornell University)
+- 2019: [Reductions between types of numberings](https://doi.org/10.1016/j.apal.2019.102716) — Annals of Pure and Applied Logic
+- 2019: [Searching for shortest and least programs](https://doi.org/10.1016/j.tcs.2019.10.011) — Theoretical Computer Science
+- 2019: [The isomorphism problem for tree-automatic ordinals with addition](https://doi.org/10.1016/j.ipl.2019.05.004) — Information Processing Letters
+- 2018: [Closure of Resource-Bounded Randomness Notions Under Polynomial-Time Permutations](http://arxiv.org/abs/1709.08792) — arXiv (Cornell University)
+- 2018: [Effectivity questions for Kleene's recursion theorem](https://doi.org/10.1016/j.tcs.2018.04.036) — Theoretical Computer Science
+- 2018: [Equivalences between learning of data and probability distributions, and their applications](https://doi.org/10.1016/j.ic.2018.08.001) — Information and Computation
+- 2018: [Finitely generated semiautomatic groups](https://doi.org/10.3233/com-180089) — Computability
+- 2018: [Limit-depth and DNR degrees](https://doi.org/10.1016/j.ipl.2018.02.015) — Information Processing Letters
+- 2018: [On General Sum Approximations of Irrational Numbers](https://doi.org/10.1007/978-3-319-94418-0_20) — Lecture notes in computer science
+- 2018: [On the Help of Bounded Shot Verifiers, Comparators and Standardisers for Learnability in Inductive Inference](http://proceedings.mlr.press/v83/gao18a/gao18a.pdf) — Algorithmic Learning Theory
+- 2018: [On the Values for Factor Complexity](https://doi.org/10.1007/978-3-319-94812-6_23) — Lecture notes in computer science
+- 2018: [Randomness and Solovay degrees](https://doi.org/10.4115/jla.2018.10.3) — Journal of Logic and Analysis
+- 2018: [Subrecursive Approximations of Irrational Numbers by Variable Base Sums](http://arxiv.org/abs/1804.05330) — arXiv (Cornell University)
+- 2018: [The complexity of verbal languages over groups](https://doi.org/10.1016/j.jcss.2018.10.005) — Journal of Computer and System Sciences
+- 2017: [Algorithmic learning of probability distributions from random data in the limit](http://arxiv.org/abs/1710.11303) — arXiv (Cornell University)
+- 2017: [Automatic Learning from Repetitive Texts](http://proceedings.mlr.press/v76/hölzl17a/hölzl17a.pdf) — Algorithmic Learning Theory
+- 2017: [Automatic learning from positive data and negative counterexamples](https://doi.org/10.1016/j.ic.2017.05.002) — Information and Computation
+- 2017: [Deciding parity games in quasipolynomial time](https://doi.org/10.1145/3055399.3055409) — ACM SIGACT Symposium on Theory of Computing (STOC)
+- 2017: [Depth, Highness and DNR degrees](https://doi.org/10.23638/dmtcs-19-4-2) — Discrete Mathematics & Theoretical Computer Science
+- 2017: [Implementing fragments of ZFC within an r.e. Universe](https://doi.org/10.1093/logcom/exx030) — Journal of Logic and Computation
+- 2017: [Learning pattern languages over groups](https://doi.org/10.1016/j.tcs.2017.12.031) — Theoretical Computer Science
+- 2017: [Semiautomatic Structures](https://doi.org/10.1007/s00224-017-9792-7) — Theory of Computing Systems
+- 2016: [Closed left-r.e. sets](https://doi.org/10.3233/com-160054) — Computability
+- 2016: [Covering the recursive sets](https://doi.org/10.1016/j.apal.2016.10.017) — Annals of Pure and Applied Logic
+- 2016: [Enlarging learnable classes](https://doi.org/10.1016/j.ic.2016.09.001) — Information and Computation
+- 2016: [How to verify computation with a rational network](http://arxiv.org/abs/1606.05917) — arXiv (Cornell University)
+- 2016: [Inductive inference and reverse mathematics](https://doi.org/10.1016/j.apal.2016.06.002) — Annals of Pure and Applied Logic
+- 2016: [Learning Automatic Families of Languages](https://doi.org/10.1007/978-3-662-49192-8_3) — Lecture notes in computer science
+- 2016: [On Martin’s pointed tree theorem](https://doi.org/10.3233/com-150047) — Computability
+- 2016: [On the role of update constraints and text-types in iterative learning](https://doi.org/10.1016/j.ic.2015.12.005) — Information and Computation
+- 2016: [Tree-automatic scattered linear orders](https://doi.org/10.1016/j.tcs.2016.02.008) — Theoretical Computer Science
+- 2016: [Weakly Represented Families in Reverse Mathematics](https://doi.org/10.1007/978-3-319-50062-1_13) — Lecture notes in computer science

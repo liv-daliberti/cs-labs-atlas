@@ -1,0 +1,167 @@
+# Mohammad Al Faruque
+
+161 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Do Agents Dream of False Memories? Black-box Visual Attacks on Long-term Memory in Multimodal AI Agents](https://arxiv.org/abs/2607.15657) — arXiv (Cornell University)
+- 2026: [FlyTrap: Physical Distance-Pulling Attack Towards Camera-based Autonomous Target Tracking Systems](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2509/2509.20362v1.pdf) — venue unavailable
+- 2026: [HELIOS: Hierarchical Graph Abstraction for Structure-Aware LLM Decompilation](https://doi.org/10.14722/last-x.2026.23079) — venue unavailable
+- 2026: [Off the Rails: Hijacking the Scoring Head in Generative End-to-End Driving Planners with Safety-Violating Adversarial Perturbations](https://arxiv.org/abs/2606.30807) — arXiv (Cornell University)
+- 2026: [RampoNN: A Reachability-Guided System Falsification for Efficient Cyber-Kinetic Vulnerability Detection](https://doi.org/10.1109/iccps68698.2026.00015) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2025: [A Review of Resilience Enhancement Techniques for Cyber-Physical Systems](https://doi.org/10.1109/access.2025.3593257) — IEEE Access
+- 2025: [AGNOMIN - Architecture Agnostic Multi-Label Function Name Prediction](https://doi.org/10.1109/acsac67867.2025.00034) — venue unavailable
+- 2025: [Bridging the Binary Analysis Gap: A Cross-Compiler Dataset and Neural Framework for Industrial Control Systems](https://doi.org/10.1145/3711896.3737373) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Collaborative Task Allocation for Heterogeneous Multi-Robot Systems Through Iterative Clustering](https://doi.org/10.1109/lra.2025.3632086) — IEEE Robotics and Automation Letters
+- 2025: [DART: Distribution-Aware Hardware Trojan Detection](https://doi.org/10.1109/tifs.2025.3607240) — IEEE Transactions on Information Forensics and Security
+- 2025: [DisCovHAR: Contrastive Attention for Human Activity Recognition Under Distribution Shifts](https://doi.org/10.1109/jiot.2025.3551263) — IEEE Internet of Things Journal
+- 2025: [Environmental Rate Manipulation Attacks on Power Grid Security](https://openalex.org/W7131300302) — venue unavailable
+- 2025: [Fuse It or Lose It? Analyzing the Effects of Sensor Diversity on Multimodal Ensembles for Autonomous Vehicle Perception](https://doi.org/10.1109/tits.2025.3612873) — IEEE Transactions on Intelligent Transportation Systems
+- 2025: [Graph Deviation Network for Anomaly Detection and Localization in Additive Manufacturing Systems](https://doi.org/10.1145/3777457) — ACM Transactions on Cyber-Physical Systems
+- 2025: [Hyperdimensional Uncertainty Quantification for Multimodal Uncertainty Fusion in Autonomous Vehicles Perception](https://doi.org/10.1109/cvpr52734.2025.02078) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Invisible Ears at Your Fingertips: Acoustic Eavesdropping via Mouse Sensors](https://doi.org/10.1109/acsac67867.2025.00055) — venue unavailable
+- 2025: [LLM4CVE: Enabling Iterative Automated Vulnerability Repair with Large Language Models](https://doi.org/10.1109/dsd67783.2025.00087) — Euromicro Conference on Digital System Design (DSD)
+- 2025: [Performance Implications of Multi-Chiplet Neural Processing Units on Autonomous Driving Perception](https://doi.org/10.23919/date64628.2025.10993228) — venue unavailable
+- 2025: [Transformer-Based Contrastive Meta-Learning For Low-Resource Generalizable Activity Recognition](https://doi.org/10.1109/icassp49660.2025.10889848) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2024: [A Fly on the Wall - Exploiting Acoustic Side-Channels in Differential Pressure Sensors](https://doi.org/10.1109/acsac63791.2024.00034) — Annual Computer Security Applications Conference
+- 2024: [Adaptive Data Fusion for State Estimation and Control of Power Grids Under Attack](https://doi.org/10.1109/tii.2024.3399885) — IEEE Transactions on Industrial Informatics
+- 2024: [CASTNet: A Context-Aware, Spatio-Temporal Dynamic Motion Prediction Ensemble for Autonomous Driving](https://doi.org/10.1145/3648622) — ACM Transactions on Cyber-Physical Systems
+- 2024: [Distributed Radiance Fields for Edge Video Compression and Metaverse Integration in Autonomous Driving](http://dx.doi.org/10.1109/smartcomp61445.2024.00031) — IEEE International Conference on Smart Computing
+- 2024: [IoT-GRAF: IoT Graph Learning-Based Anomaly and Intrusion Detection Through Multi-Modal Data Fusion](https://doi.org/10.23919/date58400.2024.10546572) — venue unavailable
+- 2024: [LLM4PLC: Harnessing Large Language Models for Verifiable Programming of PLCs in Industrial Control Systems](https://doi.org/10.1145/3639477.3639743) — International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2024: [RS2G: Data-Driven Scene-Graph Extraction and Embedding for Robust Autonomous Perception and Scenario Understanding](https://doi.org/10.1109/wacv57701.2024.00732) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [Rampo: A CEGAR-based Integration of Binary Code Analysis and System Falsification for Cyber-Kinetic Vulnerability Detection](https://doi.org/10.1109/iccps61052.2024.00011) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2024: [SCAR: Scheduling Multi-Model AI Workloads on Heterogeneous Multi-Chiplet Module Accelerators](https://doi.org/10.1109/micro61859.2024.00049) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [SMORE: Similarity-Based Hyperdimensional Domain Adaptation for Multi-Sensor Time Series Classification](https://doi.org/10.1145/3649329.3658477) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [TileChain: A Blockchain-Based Framework for Security Service Management for Vehicular Communications](https://doi.org/10.1109/tvt.2024.3358784) — IEEE Transactions on Vehicular Technology
+- 2024: [Unraveling Sensor Correlations in Multi-Sensor Wearable Devices for Smart Anomaly Detection](https://doi.org/10.1109/dcas61159.2024.10539883) — IEEE Dallas Circuits and Systems Conference (DCAS)
+- 2023: [An Integrated Corridor Management for Connected Vehicles and Park and Ride Structures using Deep Reinforcement Learning](https://escholarship.org/uc/item/2z93z7xz) — eScholarship (California Digital Library)
+- 2023: [CARMA: Context-Aware Runtime Reconfiguration for Energy-Efficient Sensor Fusion](https://doi.org/10.1109/islped58423.2023.10244517) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2023: [CFG2VEC: Hierarchical Graph Neural Network for Cross-Architectural Software Reverse Engineering](https://doi.org/10.1109/icse-seip58684.2023.00031) — IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2023: [Context-Aware Adaptive Anomaly Detection in IoT Systems](https://doi.org/10.1007/978-3-031-40677-5_8) — Springer eBooks
+- 2023: [DOMINO: Domain-Invariant Hyperdimensional Classification for Multi-Sensor Time Series Data](https://doi.org/10.1109/iccad57390.2023.10323848) — venue unavailable
+- 2023: [Data-driven Energy-efficient Adaptive Sampling Using Deep Reinforcement Learning](https://doi.org/10.1145/3598301) — ACM Transactions on Computing for Healthcare
+- 2023: [ERUDITE: Human-in-the-Loop IoT for an Adaptive Personalized Learning System](https://doi.org/10.1109/jiot.2023.3343462) — IEEE Internet of Things Journal
+- 2023: [EnergyShield: Provably-Safe Offloading of Neural Network Controllers for Energy Efficiency](https://doi.org/10.1145/3576841.3585935) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2023: [HADAS: Hardware-Aware Dynamic Neural Architecture Search for Edge Performance Scaling](https://doi.org/10.23919/date56975.2023.10137095) — Design, Automation, and Test in Europe
+- 2023: [Hardware/Software Co-Design for Sensor Security](http://dx.doi.org/10.1109/mc.2023.3248779) — Computer
+- 2023: [HyperDetect: A Real-Time Hyperdimensional Solution for Intrusion Detection in IoT Networks](https://doi.org/10.1109/jiot.2023.3345279) — IEEE Internet of Things Journal
+- 2023: [MaGNAS: A Mapping-Aware Graph Neural Architecture Search Framework for Heterogeneous MPSoC Deployment](https://doi.org/10.1145/3609386) — ACM Transactions on Embedded Computing Systems
+- 2023: [MagHop: Magnetic Spectrum Hopping for Securing Voltage and Current Magnetic Sensors](http://dx.doi.org/10.1109/host55118.2023.10133158) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2023: [Map-and-Conquer: Energy-Efficient Mapping of Dynamic Neural Nets onto Heterogeneous MPSoCs](https://doi.org/10.1109/dac56929.2023.10247722) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [PrivyNAS: Privacy-Aware Neural Architecture Search for Split Computing in Edge–Cloud Systems](https://doi.org/10.1109/jiot.2023.3311761) — IEEE Internet of Things Journal
+- 2023: [SEO: Safety-Aware Energy Optimization Framework for Multi-Sensor Neural Controllers at the Edge](https://doi.org/10.1109/dac56929.2023.10247751) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Scene-Graph Embedding for Robust Autonomous Vehicle Perception](https://doi.org/10.1007/978-3-031-28016-0_18) — Springer eBooks
+- 2023: [Stress Detection Using Context-Aware Sensor Fusion From Wearable Devices](https://doi.org/10.1109/jiot.2023.3265768) — IEEE Internet of Things Journal
+- 2022: [A Wolf in Sheep's Clothing](https://doi.org/10.1145/3548606.3560643) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [AHAR: Adaptive CNN for Energy-Efficient Human Activity Recognition in Low-Power Edge Devices](https://doi.org/10.1109/jiot.2022.3140465) — IEEE Internet of Things Journal
+- 2022: [Artificial Intelligence Algorithms Enable Automated Characterization of the Positive and Negative Dielectrophoretic Ranges of Applied Frequency](https://doi.org/10.3390/mi13030399) — Micromachines
+- 2022: [BayesImposter: Bayesian Estimation Based.bss Imposter Attack on Industrial Control Systems](https://doi.org/10.1145/3564625.3564638) — Annual Computer Security Applications Conference
+- 2022: [Golden Reference-Free Hardware Trojan Localization Using Graph Convolutional Network](https://doi.org/10.1109/tvlsi.2022.3191683) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2022: [HALC: A Real-time In-sensor Defense against the Magnetic Spoofing Attack on Hall Sensors](https://doi.org/10.1145/3545948.3545964) — International Symposium on Research in Attacks, Intrusions and Defenses (RAID)
+- 2022: [Hardware Trojan Detection Using Graph Neural Networks](https://doi.org/10.1109/tcad.2022.3178355) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [HydraFusion: Context-Aware Selective Sensor Fusion for Robust and Efficient Autonomous Vehicle Perception](https://doi.org/10.1109/iccps54341.2022.00013) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2022: [Neural Contextual Bandits Based Dynamic Sensor Selection for Low-Power Body-Area Networks](https://doi.org/10.1145/3531437.3539713) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2022: [PreMSat: Preventing Magnetic Saturation Attack on Hall Sensors](https://doi.org/10.46586/tches.v2022.i4.438-462) — IACR Transactions on Cryptographic Hardware and Embedded Systems
+- 2022: [Romanus: Robust Task Offloading in Modular Multi-Sensor Autonomous Driving Systems](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.08865v1.pdf) — venue unavailable
+- 2022: [SELF-CARE: Selective Fusion with Context-Aware Low-Power Edge Computing for Stress Detection](https://doi.org/10.1109/dcoss54816.2022.00019) — International Conference on Distributed Computing in Sensor Systems (DCOSS)
+- 2022: [Sensor Security: Current Progress, Research Challenges, and Future Roadmap (Invited Paper)](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.09741v1.pdf) — venue unavailable
+- 2022: [Spatiotemporal Scene-Graph Embedding for Autonomous Vehicle Collision Prediction](https://doi.org/10.1109/jiot.2022.3141044) — IEEE Internet of Things Journal
+- 2022: [Template Matching Based Early Exit CNN for Energy-efficient Myocardial Infarction Detection on Low-power Wearable Devices](https://doi.org/10.1145/3534580) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [Testudo: Collaborative Intelligence for Latency-Critical Autonomous Systems](https://doi.org/10.1109/tcad.2022.3211480) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [roadscene2vec: A tool for extracting and embedding road scene-graphs](https://doi.org/10.1016/j.knosys.2022.108245) — Knowledge-Based Systems
+- 2021: [Attack Modeling Methodology and Taxonomy for Intelligent Transportation Systems](https://doi.org/10.1109/tits.2021.3123193) — IEEE Transactions on Intelligent Transportation Systems
+- 2021: [Brain-Inspired Golden Chip Free Hardware Trojan Detection](https://doi.org/10.1109/tifs.2021.3062989) — IEEE Transactions on Information Forensics and Security
+- 2021: [Cognitive Digital Twin for Manufacturing Systems](https://doi.org/10.23919/date51398.2021.9474166) — Design, Automation, and Test in Europe
+- 2021: [EExNAS: Early-Exit Neural Architecture Search Solutions for Low-Power Wearable Devices](https://doi.org/10.1109/islped52811.2021.9502503) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2021: [Energy-Aware Design Methodology for Myocardial Infarction Detection on Low-Power Wearable Devices](https://doi.org/10.1145/3394885.3431513) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [Energy-Efficient Real-Time Heart Monitoring on Edge–Fog–Cloud Internet of Medical Things](https://doi.org/10.1109/jiot.2021.3138516) — IEEE Internet of Things Journal
+- 2021: [Energy-efficient Blood Pressure Monitoring based on Single-site Photoplethysmogram on Wearable Devices](https://doi.org/10.1109/embc46164.2021.9630488) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Feature Augmented Hybrid CNN for Stress Recognition Using Wrist-based Photoplethysmography Sensor](https://doi.org/10.1109/embc46164.2021.9630576) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [GNN4IP: Graph Neural Network for Hardware Intellectual Property Piracy Detection](https://doi.org/10.1109/dac18074.2021.9586150) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [GNN4TJ: Graph Neural Networks for Hardware Trojan Detection at Register Transfer Level](https://doi.org/10.23919/date51398.2021.9474174) — Design, Automation, and Test in Europe
+- 2021: [Graph Learning for Cognitive Digital Twins in Manufacturing Systems](https://doi.org/10.1109/tetc.2021.3132251) — IEEE Transactions on Emerging Topics in Computing
+- 2021: [HTnet: Transfer Learning for Golden Chip-Free Hardware Trojan Detection](https://doi.org/10.23919/date51398.2021.9474076) — Design, Automation, and Test in Europe
+- 2021: [HW2VEC: a Graph Learning Tool for Automating Hardware Security](https://doi.org/10.1109/host49136.2021.9702281) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2021: [LENS: Layer Distribution Enabled Neural Architecture Search in Edge-Cloud Hierarchies](https://doi.org/10.1109/dac18074.2021.9586259) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Neuroscience-Inspired Algorithms for the Predictive Maintenance of Manufacturing Systems](https://doi.org/10.1109/tii.2021.3062030) — IEEE Transactions on Industrial Informatics
+- 2021: [Pykg2vec: A Python Library for Knowledge Graph Embedding](http://arxiv.org/abs/1906.04239) — arXiv (Cornell University)
+- 2021: [SAGE: A Split-Architecture Methodology for Efficient End-to-End Autonomous Vehicle Control](https://doi.org/10.1145/3477006) — ACM Transactions on Embedded Computing Systems
+- 2021: [Scene-Graph Augmented Data-Driven Risk Assessment of Autonomous Vehicle Decisions](https://doi.org/10.1109/tits.2021.3074854) — IEEE Transactions on Intelligent Transportation Systems
+- 2021: [Single-Channel EEG Based Arousal Level Estimation Using Multitaper Spectrum Estimation at Low-Power Wearable Devices](https://doi.org/10.1109/embc46164.2021.9629733) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Stealing Neural Network Structure Through Remote FPGA Side-Channel Analysis](https://doi.org/10.1109/tifs.2021.3106169) — IEEE Transactions on Information Forensics and Security
+- 2021: [Technical Report for HW2VEC -- A Graph Learning Tool for Automating Hardware Security](http://arxiv.org/abs/2108.00078) — arXiv (Cornell University)
+- 2021: [Towards Internet-of-Things for Wearable Neurotechnology](https://doi.org/10.1109/isqed51717.2021.9424364) — International Symposium on Quality Electronic Design (ISQED)
+- 2021: [Two Might Do: A Beat-by-Beat Classification of Cardiac Abnormalities Using Deep Learning with Domain-Specific Features](https://doi.org/10.23919/cinc53138.2021.9662935) — Computing in cardiology
+- 2020: [Acoustic Side Channel Attack Against DNA Synthesis Machines: Poster Abstract](https://doi.org/10.1109/iccps48487.2020.00026) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2020: [Channel State Information-Based Cryptographic Key Generation for Intelligent Transportation Systems](https://doi.org/10.1109/tits.2020.3003577) — IEEE Transactions on Intelligent Transportation Systems
+- 2020: [Data-Driven Modeling of Cyber-Physical Systems using Side-Channel Analysis](https://doi.org/10.1007/978-3-030-37962-9) — Springer eBooks
+- 2020: [Energy-efficient Real-time Myocardial Infarction Detection on Wearable Devices](https://doi.org/10.1109/embc44109.2020.9175232) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2020: [Eve, You Shall Not Get Access! A Cyber-Physical Blockchain Architecture for Electronic Toll Collection Security](https://doi.org/10.1109/itsc45102.2020.9294334) — IEEE International Conference on Intelligent Transportation Systems (ITSC)
+- 2020: [HEAR: Fog-Enabled Energy-Aware Online Human Eating Activity Recognition](https://doi.org/10.1109/jiot.2020.3008842) — IEEE Internet of Things Journal
+- 2020: [Hall Spoofing: A Non-Invasive DoS Attack on Grid-Tied Solar Inverter](https://escholarship.org/uc/item/0371448g) — eScholarship (California Digital Library)
+- 2020: [Hierarchical Temporal Memory Based Machine Learning for Real-Time, Unsupervised Anomaly Detection in Smart Grid: WiP Abstract](https://doi.org/10.1109/iccps48487.2020.00027) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2020: [Hierarchical Temporal Memory-Based One-Pass Learning for Real-Time Anomaly Detection and Simultaneous Data Prediction in Smart Grids](https://doi.org/10.1109/tdsc.2020.3037054) — IEEE Transactions on Dependable and Secure Computing
+- 2020: [Leaky DNN: Stealing Deep-Learning Model Secret with GPU Context-Switching Side-Channel](https://doi.org/10.1109/dsn48063.2020.00031) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2020: [Multimodal Knowledge Graph for Deep Learning Papers and Code](https://doi.org/10.1145/3340531.3417439) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Sabotage Attack Detection for Additive Manufacturing Systems](https://doi.org/10.1109/access.2020.2971947) — IEEE Access
+- 2020: [Security analysis for fixed-time traffic control systems](https://doi.org/10.1016/j.trb.2020.07.002) — Transportation Research Part B Methodological
+- 2020: [Special Session: Noninvasive Sensor-Spoofing Attacks on Embedded and Cyber-Physical Systems](https://doi.org/10.1109/iccd50377.2020.00024) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2020: [Wireless Qi-Powered, Multinodal and Multisensory Body Area Network for Mobile Health](https://doi.org/10.1109/jiot.2020.3040713) — IEEE Internet of Things Journal
+- 2019: [A Survivability-Aware Cyber-Physical Systems Design Methodology](https://doi.org/10.1109/coase.2019.8843113) — 2022 IEEE 18th International Conference on Automation Science and Engineering (CASE)
+- 2019: [Concept Design: Modeling and Synthesis from Requirements to Functional Models and Simulation](https://doi.org/10.1007/978-3-030-13050-3_1) — Springer eBooks
+- 2019: [Design Automation Using Structural Graph Convolutional Neural Networks](https://doi.org/10.1007/978-3-030-13050-3_9) — Springer eBooks
+- 2019: [GAN-Sec: Generative Adversarial Network Modeling for the Security Analysis of Cyber-Physical Production Systems](https://doi.org/10.23919/date.2019.8715283) — Design, Automation, and Test in Europe
+- 2019: [Oligo-Snoop: A Non-Invasive Side Channel Attack Against DNA Synthesis Machines](https://doi.org/10.14722/ndss.2019.23544) — Network and Distributed System Security Symposium
+- 2019: [QUILT](https://doi.org/10.1145/3302505.3310085) — ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)
+- 2019: [Security of Emergent Automotive Systems: A Tutorial Introduction and Perspectives on Practice](https://doi.org/10.1109/mdat.2019.2944086) — IEEE Design and Test
+- 2019: [Self-Secured Control with Anomaly Detection and Recovery in Automotive Cyber-Physical Systems](https://doi.org/10.23919/date.2019.8714833) — Design, Automation, and Test in Europe
+- 2019: [Tool of Spies: Leaking your IP by Altering the 3D Printer Compiler](https://doi.org/10.1109/tdsc.2019.2923215) — IEEE Transactions on Dependable and Secure Computing
+- 2018: [Aging-Aware Workload Management on Embedded GPU Under Process Variation](https://doi.org/10.1109/tc.2018.2789904) — IEEE Transactions on Computers
+- 2018: [Circuit Inspired Modeling Method for Irrigation](https://doi.org/10.1109/dsd.2018.00064) — Euromicro Conference on Digital System Design (DSD)
+- 2018: [Design and Analysis of Battery-Aware Automotive Climate Control for Electric Vehicles](https://doi.org/10.1145/3203408) — ACM Transactions on Embedded Computing Systems
+- 2018: [Extended Range Electric Vehicle With Driving Behavior Estimation in Energy Management](https://doi.org/10.1109/tsg.2018.2815689) — IEEE Transactions on Smart Grid
+- 2018: [Information Leakage-Aware Computer-Aided Cyber-Physical Manufacturing](https://doi.org/10.1109/tifs.2018.2818659) — IEEE Transactions on Information Forensics and Security
+- 2018: [Physical Layer Cryptographic Key Generation by Exploiting PMD of an Optical Fiber Link](https://doi.org/10.1109/jlt.2018.2880957) — Journal of Lightwave Technology
+- 2018: [Physical Layer Key Generation](https://doi.org/10.1145/3140257) — ACM Transactions on Cyber-Physical Systems
+- 2018: [Security Challenges of Networked Control Systems](https://doi.org/10.1007/978-3-319-74412-4_6) — Studies in systems, decision and control
+- 2018: [Survey of Low-Power Electric Vehicles: A Design Automation Perspective](https://doi.org/10.1109/mdat.2018.2873475) — IEEE Design and Test
+- 2017: [A Physical Layer Security Key Generation Technique for Inter-Vehicular Visible Light Communication](https://doi.org/10.1364/sppcom.2017.sptu1f.3) — OSA Advanced Photonics Congress
+- 2017: [A Security Perspective on Battery Systems of the Internet of Things](https://doi.org/10.1007/s41635-017-0007-0) — Journal of Hardware and Systems Security
+- 2017: [ACQUA: Adaptive and cooperative quality-aware control for automotive cyber-physical systems](https://doi.org/10.1109/iccad.2017.8203778) — venue unavailable
+- 2017: [Application-Specific Residential Microgrid Design Methodology](https://doi.org/10.1145/3007206) — ACM Transactions on Design Automation of Electronic Systems
+- 2017: [Compartmentalisation‐based design automation method for power grid](https://doi.org/10.1049/iet-cps.2017.0006) — IET Cyber-Physical Systems Theory & Applications
+- 2017: [Confidentiality Breach Through Acoustic Side-Channel in Cyber-Physical Additive Manufacturing Systems](https://doi.org/10.1145/3078622) — ACM Transactions on Cyber-Physical Systems
+- 2017: [Control-as-a-Service in Cyber-Physical Energy Systems over Fog Computing](https://doi.org/10.1007/978-3-319-57639-8_7) — Springer eBooks
+- 2017: [Cross-domain security of cyber-physical systems](https://doi.org/10.1109/aspdac.2017.7858320) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2017: [Cyber-Physical Codesign at the Functional Level for Multidomain Automotive Systems](https://openalex.org/W2525236857) — venue unavailable
+- 2017: [EcoLoc](https://doi.org/10.1145/3054977.3055000) — ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)
+- 2017: [Electric Vehicle Optimized Charge and Drive Management](https://doi.org/10.1145/3084686) — ACM Transactions on Design Automation of Electronic Systems
+- 2017: [Extensibility in Automotive Security](https://doi.org/10.1145/3061639.3072952) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [Fix the leak! an information leakage aware secured cyber-physical manufacturing system](https://doi.org/10.23919/date.2017.7927213) — Design, Automation, and Test in Europe
+- 2017: [Functional Model-Based Design Methodology for Automotive Cyber-Physical Systems](https://openalex.org/W2318900782) — venue unavailable
+- 2017: [GPU Architecture Aware Instruction Scheduling for Improving Soft-Error Reliability](https://doi.org/10.1109/tmscs.2017.2667661) — IEEE Transactions on Multi-Scale Computing Systems
+- 2017: [Low-overhead Aging-aware Resource Management on Embedded GPUs](https://doi.org/10.1145/3061639.3062277) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [Manufacturing Supply Chain and Product Lifecycle Security in the Era of Industry 4.0](https://doi.org/10.1007/s41635-017-0031-0) — Journal of Hardware and Systems Security
+- 2017: [Modeling and simulation of cyberattacks for resilient cyber-physical systems](https://doi.org/10.1109/coase.2017.8256231) — venue unavailable
+- 2017: [Path to Eco-Driving: Electric Vehicle HVAC and Route Joint Optimization](https://doi.org/10.1109/mdat.2017.2754258) — IEEE Design and Test
+- 2017: [Polarization Mode Dispersion-Based Physical Layer Key Generation for Optical Fiber Link Security](https://doi.org/10.1364/iprsn.2017.jtu4a.20) — OSA Advanced Photonics Congress
+- 2017: [Poster Abstract: EcoLoc: Encounter-Based Collaborative Indoor Localization](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7946915) — The Internet of Things
+- 2017: [Security trends and advances in manufacturing systems in the era of industry 4.0](https://doi.org/10.1109/iccad.2017.8203896) — venue unavailable
+- 2017: [Side Channels of Cyber-Physical Systems: Case Study in Additive Manufacturing](https://doi.org/10.1109/mdat.2017.2682225) — IEEE Design and Test
+- 2017: [System Level Design from HW/SW to Memory for Embedded Systems](https://doi.org/10.1007/978-3-319-90023-0) — IFIP advances in information and communication technology
+- 2016: [Acoustic Side-Channel Attacks on Additive Manufacturing Systems](https://doi.org/10.1109/iccps.2016.7479068) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2016: [Automotive Cyber–Physical Systems: A Tutorial Introduction](https://doi.org/10.1109/mdat.2016.2573598) — IEEE Design and Test
+- 2016: [Eco-Friendly Automotive Climate Control and Navigation System for Electric Vehicles](https://doi.org/10.1109/iccps.2016.7479101) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2016: [Energy Management-as-a-Service Over Fog Computing Platform](https://openalex.org/W2305446084) — venue unavailable
+- 2016: [Exploiting Wireless Channel Randomness to Generate Keys for Automotive Cyber-Physical System Security](https://doi.org/10.1109/iccps.2016.7479103) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2016: [KCAD](https://doi.org/10.1145/2966986.2967050) — venue unavailable
+- 2016: [Maintaining the Design Intent in the Synthesis of 3-D and 1-D System Models Using Constraints](https://doi.org/10.1109/jsyst.2016.2596242) — IEEE Systems Journal
+- 2016: [Modeling, analysis, and optimization of Electric Vehicle HVAC systems](https://doi.org/10.1109/aspdac.2016.7428048) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2016: [OTEM: Optimized Thermal and Energy Management for Hybrid Electrical Energy Storage in Electric Vehicles](https://doi.org/10.3850/9783981537079_0904) — Design, Automation, and Test in Europe
+- 2016: [PAIS: Parallelization Aware Instruction Scheduling for Improving Soft-error Reliability of GPU-based Systems](https://doi.org/10.3850/9783981537079_0869) — Design, Automation, and Test in Europe
+- 2016: [Poster Abstract: Thermal Side-Channel Forensics in Additive Manufacturing Systems](https://doi.org/10.1109/iccps.2016.7479115) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2016: [Poster Abstract: Unifying Modeling Substrate for Irrigation Cyber-Physical Systems](https://openalex.org/W2401148984) — venue unavailable
+- 2016: [Run-Time Scheduling Framework for Event-Driven Applications on a GPU-Based Embedded System](https://doi.org/10.1109/tcad.2016.2547916) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2016: [Thermal side-channel forensics in additive manufacturing systems: poster abstract](https://dl.acm.org/citation.cfm?id=2984486) — International Conference on Cyber-Physical Systems
+- 2016: [Unifying modeling substrate for irrigation cyber-physical systems: poster abstract](https://dl.acm.org/doi/10.5555/2984464.2984495) — venue unavailable

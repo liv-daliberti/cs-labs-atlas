@@ -1,0 +1,115 @@
+# Sameer Singh
+
+109 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Entropy-Aligned Decoding of LMs for Better Writing and Reasoning](http://arxiv.org/abs/2601.01714) — arXiv (Cornell University)
+- 2026: [From 'May' to 'Is': Certainty Distortion in Language Model Rewriting](https://arxiv.org/abs/2606.07951) — arXiv (Cornell University)
+- 2026: [Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations](https://doi.org/10.18653/v1/2026.acl-long.2192) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Characterizing Mamba’s Selective Memory using Auto-Encoders](https://doi.org/10.18653/v1/2025.ijcnlp-long.109) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2025: [Nudging: Inference-time Alignment of LLMs via Guided Decoding](https://openalex.org/W4412945275) — venue unavailable
+- 2025: [Parallel Token Prediction for Language Models](http://arxiv.org/abs/2512.21323) — arXiv (Cornell University)
+- 2025: [Small Changes, Large Consequences: Analyzing the Allocational Fairness of LLMs in Hiring Contexts](https://doi.org/10.18653/v1/2025.ijcnlp-long.143) — International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)
+- 2025: [TurtleBench: A Visual Programming Benchmark in Turtle Geometry](https://doi.org/10.18653/v1/2025.naacl-long.607) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2024: [Are Models Biased on Text without Gender-related Language?](http://arxiv.org/abs/2405.00588) — arXiv (Cornell University)
+- 2024: [Downstream Trade-offs of a Family of Text Watermarks](http://dx.doi.org/10.18653/v1/2024.findings-emnlp.821) — venue unavailable
+- 2024: [EchoPrompt: Instructing the Model to Rephrase Queries for Improved In-context Learning](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2309/2309.10687v1.pdf) — venue unavailable
+- 2024: [Measuring and Improving Attentiveness to Partial Inputs with Counterfactuals](http://dx.doi.org/10.18653/v1/2024.findings-emnlp.205) — venue unavailable
+- 2024: [MisgenderMender: A Community-Informed Approach to Interventions for Misgendering](https://doi.org/10.18653/v1/2024.naacl-long.419) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Perceptions of Linguistic Uncertainty by Language Models and Humans](https://doi.org/10.18653/v1/2024.emnlp-main.483) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Plot Twist: Multimodal Models Don’t Comprehend Simple Chart Details](https://doi.org/10.18653/v1/2024.findings-emnlp.342) — venue unavailable
+- 2024: [Selective Perception: Learning Concise State Descriptions for Language Model Actors](https://doi.org/10.18653/v1/2024.naacl-short.29) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2024: [Skill Set Optimization: Reinforcing Language Model Behavior via Transferable Skills](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2402/2402.03244v1.pdf) — venue unavailable
+- 2024: [The Bias Amplification Paradox in Text-to-Image Generation](http://arxiv.org/abs/2308.00755) — arXiv (Cornell University)
+- 2024: [What's In My Big Data?](http://arxiv.org/abs/2310.20707) — arXiv (Cornell University)
+- 2023: [ART: Automatic multi-step reasoning and tool-use for large language models](http://arxiv.org/abs/2303.09014) — arXiv (Cornell University)
+- 2023: [Coverage-based Example Selection for In-Context Learning](https://doi.org/10.18653/v1/2023.findings-emnlp.930) — venue unavailable
+- 2023: [Do Embodied Agents Dream of Pixelated Sheep: Embodied Decision Making using Language Guided World Modelling](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2301/2301.12050v1.pdf) — venue unavailable
+- 2023: [Explaining machine learning models with interactive natural language conversations using TalkToModel](https://doi.org/10.1038/s42256-023-00692-8) — Nature Machine Intelligence
+- 2023: [Factual and Informative Review Generation for Explainable Recommendation](https://doi.org/10.1609/aaai.v37i11.26618) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [MISGENDERED: Limits of Large Language Models in Understanding Pronouns](https://doi.org/10.18653/v1/2023.acl-long.293) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Maestro: A Gamified Platform for Teaching AI Robustness](https://doi.org/10.1609/aaai.v37i13.26878) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [PURR: Efficiently Editing Language Model Hallucinations by Denoising Language Model Corruptions](http://arxiv.org/abs/2305.14908) — arXiv (Cornell University)
+- 2023: [Post Hoc Explanations of Language Models Can Improve Language Models](https://doi.org/10.21203/rs.3.rs-3006112/v1) — Research Square
+- 2023: [Selective Perception: Optimizing State Descriptions with Reinforcement Learning for Language Model Actors](http://arxiv.org/abs/2307.11922) — arXiv (Cornell University)
+- 2023: [TABLET: Learning From Instructions For Tabular Data](http://arxiv.org/abs/2304.13188) — arXiv (Cornell University)
+- 2023: [To Adapt or to Annotate: Challenges and Interventions for Domain Adaptation in Open-Domain Question Answering](https://doi.org/10.18653/v1/2023.acl-long.807) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [BottleFit: Learning Compressed Representations in Deep Neural Networks for Effective and Efficient Split Computing](https://doi.org/10.1109/wowmom54355.2022.00032) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2022: [Combining Feature and Instance Attribution to Detect Artifacts](https://doi.org/10.18653/v1/2022.findings-acl.153) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Continued Pretraining for Better Zero- and Few-Shot Promptability](https://doi.org/10.18653/v1/2022.emnlp-main.300) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [Customized Training of Pretrained Language Models to Detect Post Intents in Online Health Support Groups](https://doi.org/10.1007/978-3-031-14771-5_5) — Studies in computational intelligence
+- 2022: [Cutting Down on Prompts and Parameters: Simple Few-Shot Learning with Language Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2106/2106.13353v1.pdf) — venue unavailable
+- 2022: [Design Factors of Maestro](https://doi.org/10.1145/3545947.3576265) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2022: [Evaluating the generalisability of neural rumour verification models](https://doi.org/10.1016/j.ipm.2022.103116) — Information Processing & Management
+- 2022: [FRUIT: Faithfully Reflecting Updated Information in Text](https://doi.org/10.18653/v1/2022.naacl-main.269) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Identifying Adversarial Attacks on Text Classifiers](http://arxiv.org/abs/2201.08555) — arXiv (Cornell University)
+- 2022: [Impact of Pretraining Term Frequencies on Few-Shot Numerical Reasoning](https://doi.org/10.18653/v1/2022.findings-emnlp.59) — venue unavailable
+- 2022: [Learning to Query Internet Text for Informing Reinforcement Learning Agents](http://arxiv.org/abs/2205.13079) — arXiv (Cornell University)
+- 2022: [PYLON: A PyTorch Framework for Learning with Constraints](https://doi.org/10.1609/aaai.v36i11.21711) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Prompt Waywardness: The Curious Case of Discretized Interpretation of Continuous Prompts](https://doi.org/10.18653/v1/2022.naacl-main.266) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Quantifying Social Biases Using Templates is Unreliable](http://arxiv.org/abs/2210.04337) — arXiv (Cornell University)
+- 2022: [ReCLIP: A Strong Zero-Shot Baseline for Referring Expression Comprehension](https://doi.org/10.18653/v1/2022.acl-long.357) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Rethinking Explainability as a Dialogue: A Practitioner's Perspective](http://arxiv.org/abs/2202.01875) — arXiv (Cornell University)
+- 2022: [Snoopy: An Online Interface for Exploring the Effect of Pretraining Term Frequencies on Few-Shot LM Performance](http://dx.doi.org/10.18653/v1/2022.emnlp-demos.39) — Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)
+- 2022: [Structurally Diverse Sampling for Sample-Efficient Training and Comprehensive Evaluation](http://dx.doi.org/10.18653/v1/2022.findings-emnlp.365) — venue unavailable
+- 2022: [Successive Prompting for Decomposing Complex Questions](https://doi.org/10.18653/v1/2022.emnlp-main.81) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [TCAB: A Large-Scale Text Classification Attack Benchmark](http://arxiv.org/abs/2210.12233) — arXiv (Cornell University)
+- 2022: [TalkToModel: Explaining Machine Learning Models with Interactive Natural Language Conversations](http://arxiv.org/abs/2207.04154) — arXiv (Cornell University)
+- 2021: [An Empirical Comparison of Instance Attribution Methods for NLP](https://doi.org/10.18653/v1/2021.naacl-main.75) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [An empirical comparison of machine learning methods for text-based sentiment analysis of online consumer reviews](https://doi.org/10.1016/j.ijresmar.2021.10.011) — International Journal of Research in Marketing
+- 2021: [Benchmarking Scalable Methods for Streaming Cross Document Entity Coreference](https://doi.org/10.18653/v1/2021.acl-long.364) — venue unavailable
+- 2021: [Beyond Accuracy: Behavioral Testing of NLP Models with Checklist (Extended Abstract)](https://doi.org/10.24963/ijcai.2021/659) — venue unavailable
+- 2021: [Calibrate Before Use: Improving Few-shot Performance of Language Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2102/2102.09690v1.pdf) — venue unavailable
+- 2021: [Climatology and Evolution of the Antarctic Peninsula Föhn Wind‐Induced Melt Regime From 1979–2018](https://doi.org/10.1029/2020jd033682) — Journal of Geophysical Research Atmospheres
+- 2021: [Competency Problems: On Finding and Removing Artifacts in Language Data](https://doi.org/10.18653/v1/2021.emnlp-main.135) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Concealed Data Poisoning Attacks on NLP Models](https://doi.org/10.18653/v1/2021.naacl-main.13) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [Counterfactual Explanations Can Be Manipulated](http://arxiv.org/abs/2106.02666) — arXiv (Cornell University)
+- 2021: [Enforcing Consistency in Weakly Supervised Semantic Parsing](https://doi.org/10.18653/v1/2021.acl-short.22) — venue unavailable
+- 2021: [Entity-Based Knowledge Conflicts in Question Answering](https://doi.org/10.18653/v1/2021.emnlp-main.565) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Evaluating Entity Disambiguation and the Role of Popularity in Retrieval-Based NLP](https://doi.org/10.18653/v1/2021.acl-long.345) — venue unavailable
+- 2021: [Generative Context Pair Selection for Multi-hop Question Answering](https://doi.org/10.18653/v1/2021.emnlp-main.561) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Improved Consistency Regularization for GANs](https://doi.org/10.1609/aaai.v35i12.17317) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Learning with Instance Bundles for Reading Comprehension](https://doi.org/10.18653/v1/2021.emnlp-main.584) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Modular Framework for Visuomotor Language Grounding](http://arxiv.org/abs/2109.02161) — arXiv (Cornell University)
+- 2021: [Paired Examples as Indirect Supervision in Latent Decision Models](https://doi.org/10.18653/v1/2021.emnlp-main.466) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2021: [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](http://arxiv.org/abs/2008.05030) — arXiv (Cornell University)
+- 2021: [What Models Know About Their Attackers: Deriving Attacker Information From Latent Representations](https://doi.org/10.18653/v1/2021.blackboxnlp-1.6) — BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)
+- 2020: [AutoPrompt: Eliciting Knowledge from Language Models with Automatically Generated Prompts](https://doi.org/10.18653/v1/2020.emnlp-main.346) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Benefits of Intermediate Annotations in Reading Comprehension](https://doi.org/10.18653/v1/2020.acl-main.497) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](https://doi.org/10.18653/v1/2020.acl-main.442) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Building a Better Lie Detector with BERT: The Difference Between Truth and Lies](https://doi.org/10.1109/ijcnn48605.2020.9206937) — venue unavailable
+- 2020: [COVIDLies: Detecting COVID-19 Misinformation on Social Media](https://doi.org/10.18653/v1/2020.nlpcovid19-2.11) — venue unavailable
+- 2020: [Customizing Triggers with Concealed Data Poisoning.](https://arxiv.org/pdf/2010.12563.pdf) — arXiv (Cornell University)
+- 2020: [Dynamic Sampling Strategies for Multi-Task Reading Comprehension](https://doi.org/10.18653/v1/2020.acl-main.86) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Evaluating Models’ Local Decision Boundaries via Contrast Sets](https://doi.org/10.18653/v1/2020.findings-emnlp.117) — venue unavailable
+- 2020: [Explain Your Move: Understanding Agent Actions Using Specific and Relevant Feature Attribution](http://arxiv.org/abs/1912.12191) — arXiv (Cornell University)
+- 2020: [Fooling LIME and SHAP](https://doi.org/10.1145/3375627.3375830) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2020: [Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods](http://arxiv.org/abs/1911.02508) — arXiv (Cornell University)
+- 2020: [Gradient-based Analysis of NLP Models is Manipulable](https://doi.org/10.18653/v1/2020.findings-emnlp.24) — venue unavailable
+- 2020: [Head Network Distillation: Splitting Distilled Deep Neural Networks for Resource-Constrained Edge Computing Systems](https://doi.org/10.1109/access.2020.3039714) — IEEE Access
+- 2020: [Image Augmentations for GAN Training](http://arxiv.org/abs/2006.02595) — arXiv (Cornell University)
+- 2020: [MOCHA: A Dataset for Training and Evaluating Generative Reading Comprehension Metrics](https://doi.org/10.18653/v1/2020.emnlp-main.528) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [MedICaT: A Dataset of Medical Images, Captions, and Textual References](https://doi.org/10.18653/v1/2020.findings-emnlp.191) — venue unavailable
+- 2020: [Obtaining Faithful Interpretations from Compositional Neural Networks](https://doi.org/10.18653/v1/2020.acl-main.495) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [On Importance Sampling-Based Evaluation of Latent Language Models](https://doi.org/10.18653/v1/2020.acl-main.196) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Tweeki: Linking Named Entities on Twitter to a Knowledge Graph](https://doi.org/10.18653/v1/2020.wnut-1.29) — Workshop on Noisy User-generated Text (W-NUT)
+- 2019: [40 Years of Föhn Winds on the Antarctic Peninsula: Impact on Surface Melt from 1979-2018](https://doi.org/10.1002/essoar.10501254.1) — venue unavailable
+- 2019: [AllenNLP Interpret: A Framework for Explaining Predictions of NLP Models](https://doi.org/10.18653/v1/d19-3002) — venue unavailable
+- 2019: [Are Red Roses Red? Evaluating Consistency of Question-Answering Models](https://doi.org/10.18653/v1/p19-1621) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Barack’s Wife Hillary: Using Knowledge Graphs for Fact-Aware Language Modeling](https://doi.org/10.18653/v1/p19-1598) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Compositional Generalization with Tree Stack Memory Units](http://arxiv.org/abs/1911.01545) — arXiv (Cornell University)
+- 2019: [Compositional Questions Do Not Necessitate Multi-hop Reasoning](https://doi.org/10.18653/v1/p19-1416) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Comprehensive Multi-Dataset Evaluation of Reading Comprehension](https://doi.org/10.18653/v1/d19-5820) — venue unavailable
+- 2019: [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](http://arxiv.org/abs/1903.00161) — arXiv (Cornell University)
+- 2019: [Deep Adversarial Learning for NLP](https://aclanthology.org/N19-5001.pdf) — venue unavailable
+- 2019: [Detecting conversation topics in primary care office visits from transcripts of patient-provider interactions](https://doi.org/10.1093/jamia/ocz140) — Journal of the American Medical Informatics Association
+- 2019: [Distilled Split Deep Neural Networks for Edge-Assisted Real-Time Systems](https://doi.org/10.1145/3349614.3356022) — venue unavailable
+- 2019: [Do NLP Models Know Numbers? Probing Numeracy in Embeddings](https://doi.org/10.18653/v1/d19-1534) — venue unavailable
+- 2019: [Evaluating Question Answering Evaluation](https://doi.org/10.18653/v1/d19-5817) — venue unavailable
+- 2019: [GenderQuant: Quantifying Mention-Level Genderedness](https://aclanthology.org/N19-1303.pdf) — venue unavailable
+- 2019: [Investigating Robustness and Interpretability of Link Prediction via Adversarial Modifications](https://doi.org/10.18653/v1/n19-1337) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2019: [Knowledge Enhanced Contextual Word Representations](https://doi.org/10.18653/v1/d19-1005) — venue unavailable
+- 2019: [ORB: An Open Reading Benchmark for Comprehensive Evaluation of Machine Reading Comprehension](http://arxiv.org/abs/1912.12598) — arXiv (Cornell University)
+- 2019: [PoMo: Generating Entity-Specific Post-Modifiers in Context](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1904/1904.03111v1.pdf) — venue unavailable
+- 2019: [Universal Adversarial Triggers for Attacking and Analyzing NLP](https://doi.org/10.18653/v1/d19-1221) — venue unavailable

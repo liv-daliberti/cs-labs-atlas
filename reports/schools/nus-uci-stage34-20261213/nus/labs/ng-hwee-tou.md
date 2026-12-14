@@ -1,0 +1,79 @@
+# NG Hwee Tou
+
+73 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Communicating Chess Strategies in Natural Language](https://arxiv.org/abs/2607.11486) — arXiv (Cornell University)
+- 2026: [Equity with Efficiency: An Empirical Study of Tokenizers for Multilingual Large Language Models](https://arxiv.org/abs/2606.15044) — arXiv (Cornell University)
+- 2026: [GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents](https://doi.org/10.1007/978-3-032-37255-0_3) — Lecture notes in computer science
+- 2026: [Parallelized Autoregressive Decoding for Omni-Modal Dense Video Captioning](https://doi.org/10.1007/978-3-032-37314-4_11) — Lecture notes in computer science
+- 2026: [SlideTailor: Personalized Presentation Slide Generation for Scientific Papers](https://doi.org/10.1609/aaai.v40i41.40758) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Factorized Learning for Temporally Grounded Video-Language Models](https://doi.org/10.1109/iccv51701.2025.01923) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Finding the Sweet Spot: Preference Data Construction for Scaling Preference Optimization](https://doi.org/10.18653/v1/2025.acl-long.615) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Just What You Desire: Constrained Timeline Summarization with Self-Reflection for Enhanced Relevance](https://doi.org/10.1609/aaai.v39i23.34691) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Rationalize and Align: Enhancing Writing Assistance with Rationale via Self-Training for Improved Alignment](https://doi.org/10.18653/v1/2025.findings-acl.1383) — venue unavailable
+- 2025: [Reasoning Models Hallucinate More: Factuality-Aware Reinforcement Learning for Large Reasoning Models](https://doi.org/10.52202/085713-5052) — neural information processing systems
+- 2025: [The CoNLL-2013 Shared Task on Grammatical Error Correction](http://arxiv.org/abs/2507.09474) — arXiv (Cornell University)
+- 2024: [Efficient and Interpretable Grammatical Error Correction with Mixture of Experts](https://doi.org/10.18653/v1/2024.findings-emnlp.997) — venue unavailable
+- 2024: [From Moments to Milestones: Incremental Timeline Summarization Leveraging Large Language Models](https://doi.org/10.18653/v1/2024.acl-long.390) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Multi-Agent Sampling: Scaling Inference Compute for Data Synthesis with Tree Search-Based Agentic Collaboration](http://arxiv.org/abs/2412.17061) — arXiv (Cornell University)
+- 2024: [Preference-Guided Reflective Sampling for Aligning Language Models](http://dx.doi.org/10.18653/v1/2024.emnlp-main.1206) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Self-Judge: Selective Instruction Following with Alignment Self-Evaluation](http://arxiv.org/abs/2409.00935) — arXiv (Cornell University)
+- 2024: [Towards Robust Temporal Reasoning of Large Language Models via a Multi-Hop QA Dataset and Pseudo-Instruction Tuning](https://doi.org/10.18653/v1/2024.findings-acl.374) — venue unavailable
+- 2023: [Class-Adaptive Self-Training for Relation Extraction with Incompletely Annotated Training Data](http://dx.doi.org/10.18653/v1/2023.findings-acl.549) — venue unavailable
+- 2023: [Grammatical Error Correction: A Survey of the State of the Art](https://doi.org/10.1162/coli_a_00478) — Computational Linguistics
+- 2023: [Inferring cancer disease response from radiology reports using large language models with data augmentation and prompting](https://doi.org/10.1093/jamia/ocad133) — Journal of the American Medical Informatics Association
+- 2023: [Mind the Biases: Quantifying Cognitive Biases in Language Model Prompting](https://doi.org/10.18653/v1/2023.findings-acl.324) — venue unavailable
+- 2023: [Mitigating Exposure Bias in Grammatical Error Correction with Data Augmentation and Reweighting](https://doi.org/10.18653/v1/2023.eacl-main.155) — Conference of the European Chapter of the Association for Computational Linguistics
+- 2023: [Multi-Source Test-Time Adaptation as Dueling Bandits for Extractive Question Answering](http://dx.doi.org/10.18653/v1/2023.acl-long.537) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [My Tenure as the Editor-in-Chief of Computational Linguistics](https://doi.org/10.1162/coli_e_00505) — Computational Linguistics
+- 2023: [System Combination via Quality Estimation for Grammatical Error Correction](https://doi.org/10.18653/v1/2023.emnlp-main.785) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Towards Benchmarking and Improving the Temporal Reasoning Capability of Large Language Models](https://doi.org/10.18653/v1/2023.acl-long.828) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Unsupervised Grammatical Error Correction Rivaling Supervised Methods](https://doi.org/10.18653/v1/2023.emnlp-main.185) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [WAMP: Writing, Annotation, and Marking Platform](https://doi.org/10.18653/v1/2023.ijcnlp-demo.8) — venue unavailable
+- 2022: [A Semi-supervised Learning Approach with Two Teachers to Improve Breakdown Identification in Dialogues](https://doi.org/10.1609/aaai.v36i10.21349) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Document-Level Relation Extraction with Adaptive Focal Loss and Knowledge Distillation](https://doi.org/10.18653/v1/2022.findings-acl.132) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Does BERT Know that the IS-A Relation Is Transitive?](https://doi.org/10.18653/v1/2022.acl-short.11) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Frustratingly Easy System Combination for Grammatical Error Correction](https://doi.org/10.18653/v1/2022.naacl-main.143) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [On the Robustness of Question Rewriting Systems to Questions of Varying Hardness](https://doi.org/10.18653/v1/2022.acl-long.149) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Revisiting DocRED - Addressing the False Negative Problem in Relation Extraction](https://doi.org/10.18653/v1/2022.emnlp-main.580) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [Robust Question Answering against Distribution Shifts with Test-Time Adaption: An Empirical Study](https://doi.org/10.18653/v1/2022.findings-emnlp.460) — venue unavailable
+- 2021: [A Hierarchical Entity Graph Convolutional Network for Relation Extraction across Documents](http://doi.org/10.26615/978-954-452-072-4_115) — venue unavailable
+- 2021: [Diversity-Driven Combination for Grammatical Error Correction](https://doi.org/10.1109/ictai52525.2021.00155) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2021: [Do Multi-Hop Question Answering Systems Know How to Answer the Single-Hop Sub-Questions?](https://doi.org/10.18653/v1/2021.eacl-main.283) — venue unavailable
+- 2021: [Grammatical Error Correction with Contrastive Learning in Low Error Density Domains](https://doi.org/10.18653/v1/2021.findings-emnlp.419) — venue unavailable
+- 2021: [Improved Word Sense Disambiguation with Enhanced Sense Representations](https://doi.org/10.18653/v1/2021.findings-emnlp.365) — venue unavailable
+- 2021: [System Combination for Grammatical Error Correction Based on Integer Programming](http://doi.org/10.26615/978-954-452-072-4_094) — venue unavailable
+- 2021: [Translating from Morphologically Complex Languages: A Paraphrase-Based Approach](http://arxiv.org/abs/2109.13724) — arXiv (Cornell University)
+- 2020: [A Co-Attentive Cross-Lingual Neural Model for Dialogue Breakdown Detection](https://doi.org/10.18653/v1/2020.coling-main.371) — International Conference on Computational Linguistics
+- 2020: [A Survey of Unsupervised Dependency Parsing](https://doi.org/10.18653/v1/2020.coling-main.227) — International Conference on Computational Linguistics
+- 2020: [Effective Modeling of Encoder-Decoder Architecture for Joint Entity and Relation Extraction](https://doi.org/10.1609/aaai.v34i05.6374) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Feature Adaptation of Pre-Trained Language Models across Languages and Domains with Robust Self-Training](https://doi.org/10.18653/v1/2020.emnlp-main.599) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Learning to Identify Follow-Up Questions in Conversational Question Answering](https://doi.org/10.18653/v1/2020.acl-main.90) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Unsupervised Domain Adaptation of a Pretrained Cross-Lingual Language Model](https://doi.org/10.24963/ijcai.2020/508) — International Joint Conference on Artificial Intelligence
+- 2019: [An Interactive Multi-Task Learning Network for End-to-End Aspect-Based Sentiment Analysis](https://doi.org/10.18653/v1/p19-1048) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Cross-Sentence Grammatical Error Correction](https://doi.org/10.18653/v1/p19-1042) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Effective Attention Modeling for Neural Relation Extraction](https://doi.org/10.18653/v1/k19-1056) — Conference on Computational Natural Language Learning
+- 2019: [Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations](https://doi.org/10.18653/v1/d19-1533) — venue unavailable
+- 2019: [Improving the Robustness of Question Answering Systems to Question Paraphrasing](https://doi.org/10.18653/v1/p19-1610) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2018: [A Multilayer Convolutional Encoder-Decoder Neural Network for Grammatical Error Correction](https://doi.org/10.1609/aaai.v32i1.12069) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [A Nil-Aware Answer Extraction Framework for Question Answering](https://doi.org/10.18653/v1/d18-1456) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [A Question-Focused Multi-Factor Attention Network for Question Answering](https://doi.org/10.1609/aaai.v32i1.12065) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2018: [A Reassessment of Reference-Based Grammatical Error Correction Metrics](https://www.aclweb.org/anthology/C18-1231.pdf) — International Conference on Computational Linguistics
+- 2018: [Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification](https://doi.org/10.18653/v1/d18-1383) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [Effective Attention Modeling for Aspect-Level Sentiment Classification](https://aclanthology.info/papers/C18-1096/c18-1096) — International Conference on Computational Linguistics
+- 2018: [Exploiting Document Knowledge for Aspect-level Sentiment Classification](https://doi.org/10.18653/v1/p18-2092) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2018: [Neural Quality Estimation of Grammatical Error Correction](https://doi.org/10.18653/v1/d18-1274) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [Upping the Ante: Towards a Better Benchmark for Chinese-to-English Machine Translation](https://doi.org/10.63317/4mvje9bfx9j2) — Language Resources and Evaluation Conference (LREC)
+- 2017: [A Dependency-Based Neural Reordering Model for Statistical Machine Translation](https://doi.org/10.1609/aaai.v31i1.10499) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [An Unsupervised Neural Attention Model for Aspect Extraction](https://doi.org/10.18653/v1/p17-1036) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2017: [Connecting the Dots: Towards Human-Level Grammatical Error Correction](https://doi.org/10.18653/v1/w17-5037) — Workshop on Innovative Use of NLP for Building Educational Applications
+- 2016: [A Neural Approach to Automated Essay Scoring](https://doi.org/10.18653/v1/d16-1193) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2016: [Adapting Grammatical Error Correction Based on the Native Language of Writers with Neural Network Joint Models](https://doi.org/10.18653/v1/d16-1195) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2016: [Automated Anonymization as Spelling Variant Detection](https://www.aclweb.org/anthology/W16-4214.pdf) — International Conference on Computational Linguistics
+- 2016: [CoNLL 2016 Shared Task on Multilingual Shallow Discourse Parsing](https://doi.org/10.18653/v1/k16-2001) — venue unavailable
+- 2016: [Exploiting N-Best Hypotheses to Improve an SMT Approach to Grammatical Error Correction](http://arxiv.org/abs/1606.00210) — arXiv (Cornell University)
+- 2016: [Neural Network Translation Models for Grammatical Error Correction](http://arxiv.org/abs/1606.00189) — arXiv (Cornell University)
+- 2016: [Source Language Adaptation Approaches for Resource-Poor Machine Translation](https://doi.org/10.1162/coli_a_00248) — Computational Linguistics
+- 2016: [To Swap or Not to Swap? Exploiting Dependency Word Pairs for Reordering in Statistical Machine Translation](https://doi.org/10.1609/aaai.v30i1.10386) — Proceedings of the AAAI Conference on Artificial Intelligence

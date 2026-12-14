@@ -1,0 +1,82 @@
+# LEE Wee Sun
+
+76 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Beyond Imitation: Reinforcement Learning for Active Latent Planning](http://arxiv.org/abs/2601.21598) — arXiv (Cornell University)
+- 2026: [Can Vision-Language Models Solve the Shell Game?](http://arxiv.org/abs/2603.08436) — arXiv (Cornell University)
+- 2026: [From Backward Spreading to Forward Replay: Revisiting Target Construction in LLM Parameter Editing](https://arxiv.org/abs/2605.00358) — arXiv (Cornell University)
+- 2026: [Improving Molecular Force Fields with Minimal Temporal Information](https://arxiv.org/abs/2604.19806) — arXiv (Cornell University)
+- 2026: [LinTree: Improving LLM Reasoning with Explicitly Structured Search Histories](https://arxiv.org/abs/2605.31492) — arXiv (Cornell University)
+- 2026: [On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models](https://arxiv.org/abs/2607.04332) — arXiv (Cornell University)
+- 2026: [One Token per Multimodal Evidence: Latent Memory for Resource-Constrained QA](https://arxiv.org/abs/2606.10572) — arXiv (Cornell University)
+- 2026: [Rethinking the Trust Region in LLM Reinforcement Learning](https://arxiv.org/abs/2602.04879) — arXiv (Cornell University)
+- 2025: [Approximation and Generalization Abilities of Score-based Neural Network Generative Models for Sub-Gaussian Distributions](https://doi.org/10.52202/085713-2613) — neural information processing systems
+- 2025: [Defeating the Training-Inference Mismatch via FP16](http://arxiv.org/abs/2510.26788) — arXiv (Cornell University)
+- 2025: [First Try Matters: Revisiting the Role of Reflection in Reasoning Models](http://arxiv.org/abs/2510.08308) — arXiv (Cornell University)
+- 2025: [Is Model Editing Built on Sand? Revealing Its Illusory Success and Fragile Foundation](http://arxiv.org/abs/2510.00625) — arXiv (Cornell University)
+- 2025: [Optimizing Anytime Reasoning via Budget Relative Policy Optimization](https://doi.org/10.52202/085713-0793) — neural information processing systems
+- 2025: [Solving the Asymmetric Traveling Salesman Problem via Trace-Guided Cost Augmentation](https://doi.org/10.52202/085713-1917) — neural information processing systems
+- 2025: [When Diffusion Breaks Constraints: Sequential Autoregressive Generation with RL and MCTS](https://arxiv.org/abs/2512.01242) — arXiv (Cornell University)
+- 2024: [Constrained Layout Generation with Factor Graphs](https://doi.org/10.1109/cvpr52733.2024.01221) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Continual Learning of Numerous Tasks from Long-tail Distributions](http://arxiv.org/abs/2404.02754) — arXiv (Cornell University)
+- 2024: [Differentiable Cluster Graph Neural Network](http://arxiv.org/abs/2405.16185) — arXiv (Cornell University)
+- 2024: [EVaDE : Event-Based Variational Thompson Sampling for Model-Based Reinforcement Learning](http://arxiv.org/abs/2501.09611) — arXiv (Cornell University)
+- 2024: [Efficient Global Message Passing for Heterophilous Graphs](https://doi.org/10.1145/3627673.3679907) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2024: [Hierarchical Neural Constructive Solver for Real-world TSP Scenarios](https://doi.org/10.1145/3637528.3672053) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [KeYric: Unsupervised Keywords Extraction and Expansion from Music for Coherent Lyrics Generation](https://doi.org/10.1145/3699717) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Locality Sensitive Sparse Encoding for Learning World Models Online](http://arxiv.org/abs/2401.13034) — arXiv (Cornell University)
+- 2024: [Sample-Efficient Alignment for LLMs](http://arxiv.org/abs/2411.01493) — arXiv (Cornell University)
+- 2024: [When Phrases Meet Probabilities: Enabling Open Relation Extraction with Cooperating Large Language Models](https://doi.org/10.18653/v1/2024.acl-long.709) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Differentiable Parsing and Visual Grounding of Natural Language Instructions for Object Placement](https://doi.org/10.1109/icra48891.2023.10160640) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [ExPoSe: Combining State-Based Exploration with Gradient-Based Online Search](https://doi.org/10.65109/vdap4322) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Lightweight Spatial Modeling for Combinatorial Information Extraction From Documents](http://dx.doi.org/10.18653/v1/2023.findings-eacl.108) — Findings of the Association for Computational Linguistics: EACL
+- 2023: [Tell2Design: A Dataset for Language-Guided Floor Plan Generation](https://doi.org/10.18653/v1/2023.acl-long.820) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Combining Reinforcement Learning and Optimal Transport for the Traveling Salesman Problem](http://arxiv.org/abs/2203.00903) — arXiv (Cornell University)
+- 2022: [Graph Representation Learning with Individualization and Refinement](http://arxiv.org/abs/2203.09141) — arXiv (Cornell University)
+- 2022: [Learning Latent Graph Dynamics for Visual Manipulation of Deformable Objects](https://doi.org/10.1109/icra46639.2022.9811597) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2022: [None Class Ranking Loss for Document-Level Relation Extraction](https://doi.org/10.24963/ijcai.2022/630) — International Joint Conference on Artificial Intelligence
+- 2022: [PF-GNN: Differentiable particle filtering based approximation of universal graph representations](http://arxiv.org/abs/2401.17752) — arXiv (Cornell University)
+- 2021: [AI-Lyricist](https://doi.org/10.1145/3474085.3475502) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Ensemble and Auxiliary Tasks for Data-Efficient Deep Reinforcement Learning](https://doi.org/10.1007/978-3-030-86486-6_8) — Lecture notes in computer science
+- 2021: [PLEASE: Palm Leaf Search for POMDPs with Large Observation Spaces](https://doi.org/10.1609/socs.v6i1.18339) — Proceedings of the International Symposium on Combinatorial Search
+- 2021: [State-Aware Variational Thompson Sampling for Deep Q-Networks](https://doi.org/10.65109/esmo6015) — Adaptive Agents and Multi-Agents Systems
+- 2021: [Understanding and Resolving Performance Degradation in Deep Graph Convolutional Networks](https://doi.org/10.1145/3459637.3482488) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [A bidirectional graph neural network for traveling salesman problems on arbitrary symmetric graphs](https://doi.org/10.1016/j.engappai.2020.104061) — Engineering Applications of Artificial Intelligence
+- 2020: [A reinforcement learning approach for optimizing multiple traveling salesman problems over graphs](https://doi.org/10.1016/j.knosys.2020.106244) — Knowledge-Based Systems
+- 2020: [Contrastive Variational Reinforcement Learning for Complex Observations](http://arxiv.org/abs/2008.02430) — arXiv (Cornell University)
+- 2020: [Discriminative Particle Filter Reinforcement Learning for Complex Partial Observations](http://arxiv.org/abs/2002.09884) — arXiv (Cornell University)
+- 2020: [Guided Exploration of Human Intentions for Human-Robot Interaction](https://doi.org/10.1007/978-3-030-44051-0_53) — Springer proceedings in advanced robotics
+- 2020: [HyP-DESPOT: A hybrid parallel algorithm for online planning under uncertainty](https://doi.org/10.1177/0278364920937074) — The International Journal of Robotics Research
+- 2020: [Multiplicative Gaussian Particle Filter](http://arxiv.org/abs/2003.00218) — arXiv (Cornell University)
+- 2020: [Neuralizing Efficient Higher-order Belief Propagation](http://arxiv.org/abs/2010.09283) — arXiv (Cornell University)
+- 2020: [Particle Filter Recurrent Neural Networks](https://doi.org/10.1609/aaai.v34i04.5952) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Visual Relationship Detection with Low Rank Non-Negative Tensor Decomposition](https://doi.org/10.1609/aaai.v34i07.6702) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [An Interactive Multi-Task Learning Network for End-to-End Aspect-Based Sentiment Analysis](https://doi.org/10.18653/v1/p19-1048) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [DESPOT-Alpha: Online POMDP Planning with Large State and Observation Spaces](https://doi.org/10.15607/rss.2019.xv.006) — venue unavailable
+- 2019: [Deep Graphical Feature Learning for the Feature Matching Problem](https://doi.org/10.1109/iccv.2019.00519) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Differentiable Algorithm Networks for Composable Robot Learning](https://doi.org/10.15607/rss.2019.xv.039) — venue unavailable
+- 2019: [Factor Graph Neural Network](http://arxiv.org/abs/1906.00554) — arXiv (Cornell University)
+- 2019: [Factored Contextual Policy Search with Bayesian optimization](https://doi.org/10.1109/icra.2019.8793808) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [LeTS-Drive: Driving in a Crowd by Learning from Tree Search](https://doi.org/10.15607/rss.2019.xv.018) — venue unavailable
+- 2019: [Learning To Grasp Under Uncertainty Using POMDPs](https://doi.org/10.1109/icra.2019.8793818) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2018: [Adaptive Semi-supervised Learning for Cross-domain Sentiment Classification](https://doi.org/10.18653/v1/d18-1383) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [Convolutional Sequence to Sequence Model for Human Dynamics](https://doi.org/10.1109/cvpr.2018.00548) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Effective Attention Modeling for Aspect-Level Sentiment Classification](https://aclanthology.info/papers/C18-1096/c18-1096) — International Conference on Computational Linguistics
+- 2018: [Exploiting Document Knowledge for Aspect-level Sentiment Classification](https://doi.org/10.18653/v1/p18-2092) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2018: [Importance sampling for online planning under uncertainty](https://doi.org/10.1177/0278364918780322) — The International Journal of Robotics Research
+- 2018: [PORCA: Modeling and Planning for Autonomous Driving Among Many Pedestrians](https://doi.org/10.1109/lra.2018.2852793) — IEEE Robotics and Automation Letters
+- 2018: [Particle Filter Networks with Application to Visual Localization](http://arxiv.org/abs/1805.08975) — arXiv (Cornell University)
+- 2018: [Particle Filter Networks: End-to-End Probabilistic Localization From Visual Observations.](https://arxiv.org/pdf/1805.08975.pdf) — arXiv (Cornell University)
+- 2018: [Push-Net: Deep Planar Pushing for Objects with Unknown Physical Properties](https://doi.org/10.15607/rss.2018.xiv.024) — venue unavailable
+- 2017: [An Unsupervised Neural Attention Model for Aspect Extraction](https://doi.org/10.18653/v1/p17-1036) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2017: [DESPOT: Online POMDP Planning with Regularization](https://doi.org/10.1613/jair.5328) — Journal of Artificial Intelligence Research
+- 2017: [Intention-Net: Integrating Planning and Deep Learning for Goal-Directed Autonomous Navigation](http://arxiv.org/abs/1710.05627) — arXiv (Cornell University)
+- 2017: [Learning Dynamic Robot-to-Human Object Handover from Human Feedback](https://doi.org/10.1007/978-3-319-51532-8_10) — Springer proceedings in advanced robotics
+- 2017: [QMDP-Net: Deep Learning for Planning under Partial Observability](http://arxiv.org/abs/1703.06692) — arXiv (Cornell University)
+- 2017: [Shortest Path under Uncertainty: Exploration versus Exploitation.](http://auai.org/uai2017/proceedings/papers/26.pdf) — Uncertainty in Artificial Intelligence
+- 2017: [Tensor Belief Propagation](http://proceedings.mlr.press/v70/wrigley17a/wrigley17a.pdf) — International Conference on Machine Learning
+- 2016: [Act to See and See to Act: POMDP planning for objects search in clutter](https://doi.org/10.1109/iros.2016.7759839) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2016: [POMDP-lite for robust robot planning under uncertainty](https://doi.org/10.1109/icra.2016.7487754) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2016: [Robustness of Bayesian Pool-Based Active Learning Against Prior Misspecification](https://doi.org/10.1609/aaai.v30i1.10233) — Proceedings of the AAAI Conference on Artificial Intelligence

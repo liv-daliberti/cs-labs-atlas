@@ -1,0 +1,70 @@
+# Daniel Epstein
+
+64 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [CASEbot: A Conversational Agent for Structuring and Personalizing the Design of Self-Experiments in Personal Health](https://doi.org/10.1145/3772318.3791551) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Conferences: What's in Scope for Interactive Health?](https://doi.org/10.1145/3809505.3809507) — Voices of SIGCHI
+- 2026: [Evaluating Glanceable Multi-Device Family Health Tracking with Smartwatches and Home Displays](https://doi.org/10.1145/3832000) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2026: [Family dynamics on data tracking and sharing with child-oriented wearables](https://doi.org/10.1016/j.ijcci.2026.100848) — International Journal of Child-Computer Interaction
+- 2026: [FamilyBloom: Examining Ecologies of Collaboration in Family-Centered Health Tracking](https://doi.org/10.1145/3772318.3791277) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Sharing Women’s Health Experiences Influenced by Genetic Factors: Practices, Challenges, and Opportunities](https://doi.org/10.1145/3772318.3790514) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Supporting The Many Lives of Personal Data with Rebite: LLM-Powered Goal-Directed Framing in Food Journaling](https://arxiv.org/abs/2608.21289) — arXiv (Cornell University)
+- 2026: [Understanding Adoption, Use, and Abandonment Practices in Baby Tracking](https://doi.org/10.1145/3772318.3790730) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Unpacking How Pole Dancers Come to Experience the Use of Fitness Trackers](https://doi.org/10.1145/3772318.3790412) — CHI Conference on Human Factors in Computing Systems
+- 2025: [CHI '25 Workshop on Envisioning the Future of Interactive Health](https://arxiv.org/abs/2609.01028) — arXiv (Cornell University)
+- 2025: [Envisioning the Future of Interactive Health](https://doi.org/10.1145/3706599.3706714) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [Foody Talk: Exploring Opportunities for Conversational Food Journaling](https://doi.org/10.1145/3706598.3713875) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Meditating Together: Practices, Benefits and Challenges of Meditation on Social Virtual Reality](https://doi.org/10.1145/3706598.3713172) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Understanding How Personal Activities Are Shared In Short-form Videos](https://doi.org/10.1145/3757435) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Understanding Public Agencies' Expectations and Realities of AI-Driven Chatbots for Public Health Monitoring](https://doi.org/10.1145/3706598.3713593) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Understanding Temporality of Reflection in Personal Informatics through Baby Tracking](https://doi.org/10.1145/3706598.3713197) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Co-Designing Situated Displays for Family Co-Regulation with ADHD Children](https://doi.org/10.1145/3613904.3642745) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Community College Articulation Agreement Websites: Students’ Suggestions for New Academic Advising Software Features](https://doi.org/10.1080/10668926.2024.2356330) — Community College Journal of Research and Practice
+- 2024: [Examining the Social Aspects of Pregnancy Tracking Applications](https://doi.org/10.1145/3637328) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Exploring Activity-Sharing Response Differences Between Broad-Purpose and Dedicated Online Social Platforms](https://doi.org/10.1145/3686898) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Exploring Patient-Generated Annotations to Digital Clinical Symptom Measures for Patient-Centered Communication](https://doi.org/10.1145/3686997) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Investigating Perspectives of and Experiences with Low Cost Commercial Fitness Wearables](https://doi.org/10.1145/3699740) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2024: [Optimal Academic Plan Derived from Articulation Agreements: A Preliminary Experiment on Human-Generated and (Hypothetical) Algorithm-Generated Academic Plans](https://doi.org/10.1080/10668926.2024.2395277) — Community College Journal of Research and Practice
+- 2024: [Socioeconomic Class in Physical Activity Wearables Research and Design](https://doi.org/10.1145/3613904.3642789) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Understanding the Impact of Long-Term Memory on Self-Disclosure with Large Language Model-Driven Chatbots for Public Health Intervention](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2402/2402.11353v1.pdf) — venue unavailable
+- 2024: [Unpacking the Lived Experience of Collaborative Pregnancy Tracking](https://doi.org/10.1145/3613904.3642652) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Co-designing for the Co-Use of Child-Owned Wearables](https://doi.org/10.1145/3585088.3593868) — ACM Interaction Design and Children Conference (IDC)
+- 2023: [Effects of Scaling Up Apprentice-Style Research: Perceptions from Mentors and Mentees](https://doi.org/10.1145/3573051.3596184) — ACM Conference on Learning @ Scale (L@S)
+- 2023: [Exploring Opportunities for Multimodality and Multiple Devices in Food Journaling](https://doi.org/10.1145/3604256) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Exploring User Perspectives of and Ethical Experiences With Teletherapy Apps: Qualitative Analysis of User Reviews](https://doi.org/10.2196/49684) — JMIR Mental Health
+- 2023: [Powered by AI](https://doi.org/10.1145/3631414) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2023: [Symposium: Workgroup on Interactive Systems in Healthcare (WISH)](https://doi.org/10.1145/3544549.3573804) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2023: [This Watchface Fits with my Tattoos: Investigating Customisation Needs and Preferences in Personal Tracking](https://doi.org/10.1145/3544548.3580955) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Understanding the Benefits and Challenges of Deploying Conversational AI Leveraging Large Language Models for Public Health Intervention](https://doi.org/10.1145/3544548.3581503) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Unpacking the Lived Experiences of Smartwatch Mediated Self and Co-Regulation with ADHD Children](https://doi.org/10.1145/3544548.3581316) — CHI Conference on Human Factors in Computing Systems
+- 2022: [Designing Flexible Longitudinal Regimens: Supporting Clinician Planning for Discontinuation of Psychiatric Drugs](https://doi.org/10.1145/3491102.3502206) — CHI Conference on Human Factors in Computing Systems
+- 2022: [GeniAuti: Toward Data-Driven Interventions to Challenging Behaviors of Autistic Children through Caregivers' Tracking](https://doi.org/10.1145/3512939) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Grand Challenges for Personal Informatics and AI](https://doi.org/10.1145/3491101.3503718) — CHI Conference on Human Factors in Computing Systems Extended Abstracts
+- 2022: [Mindful Garden: Supporting Reflection on Biosignals in a Co-Located Augmented Reality Mindfulness Experience](https://doi.org/10.1145/3500868.3559708) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2022: [Revisiting Piggyback Prototyping: Examining Benefits and Tradeoffs in Extending Existing Social Computing Systems](https://doi.org/10.1145/3555557) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [SnapPI: Understanding Everyday Use of Personal Informatics Data Stickers on Ephemeral Social Media](https://doi.org/10.1145/3555652) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Understanding Cultural Influence on Perspectives Around Contact Tracing Strategies](https://doi.org/10.1145/3555569) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Understanding People's Perceptions of Approaches to Semi-Automated Dietary Monitoring](https://doi.org/10.1145/3550288) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2022: [Unpacking Intention and Behavior: Explaining Contact Tracing App Adoption and Hesitancy in the United States](https://doi.org/10.1145/3491102.3501963) — CHI Conference on Human Factors in Computing Systems
+- 2021: [A Model of Socially Sustained Self-Tracking for Food and Diet](https://doi.org/10.1145/3479595) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Adapting Multidevice Deployments During a Pandemic: Lessons Learned From Two Studies](https://doi.org/10.1109/mprv.2021.3104262) — IEEE Pervasive Computing
+- 2021: [Comparing Perspectives Around Human and Technology Support for Contact Tracing](https://doi.org/10.1145/3411764.3445669) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Deciding If and How to Use a COVID-19 Contact Tracing App: Influences of Social Factors on Individual Use in Japan](https://doi.org/10.1145/3479868) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Goals, life events, and transitions: examining fertility apps for holistic health tracking](https://doi.org/10.1093/jamiaopen/ooab013) — JAMIA Open
+- 2021: [How Cultural Norms Influence Persuasive Design: A Study on Chinese Food Journaling Apps](https://doi.org/10.1145/3461778.3462142) — Designing Interactive Systems Conference
+- 2021: [Investigating Preferred Food Description Practices in Digital Food Journaling](https://doi.org/10.1145/3461778.3462145) — Designing Interactive Systems Conference
+- 2021: [Opportunities and Challenges for Long-Term Tracking](https://doi.org/10.1007/978-3-030-67322-2_9) — Human-computer interaction series
+- 2021: [The Future of Research on Online Health Communities: Discussing Membership, Structure, and Support](https://doi.org/10.1145/3462204.3481721) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2021: [The Lived Experience of Child-Owned Wearables: Comparing Children's and Parents’ Perspectives on Activity Tracking](https://doi.org/10.1145/3411764.3445376) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Understanding Delivery of Collectively Built Protocols in an Online Health Community for Discontinuation of Psychiatric Drugs](https://doi.org/10.1145/3479564) — Proceedings of the ACM on Human-Computer Interaction
+- 2021: [Understanding People’s Use of and Perspectives on Mood-Tracking Apps: Interview Study](https://doi.org/10.2196/29368) — JMIR Mental Health
+- 2021: [Understanding and Supporting Self-Tracking App Selection](https://doi.org/10.1145/3494980) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [A Life of Data](https://doi.org/10.1145/3373719) — ACM Transactions on Computing for Healthcare
+- 2020: [Exploring Design Principles for Sharing of Personal Informatics Data on Ephemeral Social Media](https://doi.org/10.1145/3415166) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Mapping and Taking Stock of the Personal Informatics Literature](https://doi.org/10.1145/3432231) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2020: [Raising the Responsible Child](https://doi.org/10.1145/3415228) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Supporting Caring among Intergenerational Family Members through Family Fitness Tracking](https://doi.org/10.1145/3421937.3422018) — EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth)
+- 2020: [Yarn: Adding Meaning to Shared Personal Data through Structured Storytelling](https://doi.org/10.20380/gi2020.18) — Proceedings
+- 2019: [Women's Health, Wellbeing, & Empowerment](https://doi.org/10.1145/3311957.3358606) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)

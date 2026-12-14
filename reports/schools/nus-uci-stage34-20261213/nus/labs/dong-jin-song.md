@@ -1,0 +1,179 @@
+# DONG Jin Song
+
+173 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [ADARULE: LLM-Driven Natural Language to LTL Conversion via Pattern-Adaptive Rule Induction](https://doi.org/10.1145/3744916.3787821) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [APREBot: Active Perception System for Reflexive Evasion Robot](https://doi.org/10.1109/icra57385.2026.11696438) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [ARuleCon: Agentic Security Rule Conversion](https://doi.org/10.1145/3774904.3792458) — ACM Web Conference (WWW)
+- 2026: [AlphaCu: A Transformation-Driven Synthesis Framework for LLM-Based GPU Kernel Generation](https://doi.org/10.1145/3832783.3837433) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2026: [An Empirical Study on Software Defect Prediction Based on Neural Network DeepDebugger Technique](https://doi.org/10.1007/978-981-95-6032-5_3) — Lecture notes in computer science
+- 2026: [Assessing Privacy Disclosure Compliance of Android Third-Party SDKs](https://doi.org/10.1109/tse.2026.3676979) — IEEE Transactions on Software Engineering
+- 2026: [Beyond the Scope: Security Testing of Permission Management in Team Workspaces](https://doi.org/10.1109/tdsc.2026.3715679) — IEEE Transactions on Dependable and Secure Computing
+- 2026: [CAMAL: Improving Attention Alignment and Faithfulness with Segmentation Masks](https://doi.org/10.48550/arxiv.2605.08325) — arXiv (Cornell University)
+- 2026: [Critiquing AI Surveys with a Case Study on Temporal Features for Trustworthy Computer Vision](https://doi.org/10.1145/3849866) — ACM Computing Surveys
+- 2026: [CuBridge: An LLM-Based Framework for Understanding and Reconstructing High-Performance Attention Kernels](https://doi.org/10.18653/v1/2026.acl-long.500) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [EditFlow: Benchmarking and Optimizing Code Edit Recommendation Systems via Reconstruction of Developer Flows](https://doi.org/10.1145/3798249) — Proceedings of the ACM on Programming Languages
+- 2026: [Event-B Agent Artifact](https://doi.org/10.5281/zenodo.19642102) — Zenodo (CERN European Organization for Nuclear Research)
+- 2026: [Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair](https://doi.org/10.1145/3808218) — Proceedings of the ACM on software engineering.
+- 2026: [Failures to Surface Harmful Contents in Video Large Language Models](https://doi.org/10.1609/aaai.v40i42.40841) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Few-Shot Precise Event Spotting via Unified Multi-Entity Graph and Distillation](https://doi.org/10.1609/aaai.v40i9.37681) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents](https://arxiv.org/abs/2605.21996) — arXiv (Cornell University)
+- 2026: [Generalized-Hukuhara Subgradient-Based Neurodynamic Approach to Nonsmooth Constrained Distributed Interval-Valued Optimization](https://doi.org/10.1109/tai.2026.3675069) — IEEE Transactions on Artificial Intelligence
+- 2026: [Generalizing Test Cases for Comprehensive Test Scenario Coverage](https://doi.org/10.1145/3808216) — Proceedings of the ACM on software engineering.
+- 2026: [Generating Project-Specific Test Cases with Requirement Validation Intention](https://doi.org/10.1145/3832181) — Proceedings of the ACM on software engineering.
+- 2026: [LLMQuA: Practical Backdoor Injection on Large Language Model Quantization](https://doi.org/10.1145/3774904.3792256) — ACM Web Conference (WWW)
+- 2026: [MINES: Explainable Anomaly Detection through Web API Invariant Inference](https://doi.org/10.1145/3744916.3773160) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [MaCTG: Multi-Agent Collaborative Thought Graph for Automatic Programming](https://doi.org/10.1145/3744916.3773221) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [Mapping LLM Capability Frontiers via Formalized and Calibrated Probes](https://doi.org/10.1145/3770855.3818029) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Model Checking the Two-Phase Commit Protocol for Distributed Database Systems](https://doi.org/10.1007/978-981-95-6032-5_10) — Lecture notes in computer science
+- 2026: [PhishSieve: Scalable and Adaptive Phishing Detection on a Live Stream](https://doi.org/10.1145/3786290) — Proceedings of the ACM on Networking
+- 2026: [PrivMark: Private Large Language Models Watermarking with MPC](https://doi.org/10.1109/icc59461.2026.11587775) — International Conference on Communications
+- 2026: [Privacy-Preserving Distributed Online Learning With Zeroth-Order Feedback Over Directed Networks](https://doi.org/10.1109/tmlcn.2026.3737073) — IEEE Transactions on Machine Learning in Communications and Networking
+- 2026: [Reasoning Beyond LLMs and a Vision for Life After Superintelligence: The Player Era](https://doi.org/10.1007/978-3-032-27272-0_1) — Lecture notes in computer science
+- 2026: [RulePilot: An LLM-Powered Agent for Security Rule Generation](https://doi.org/10.1145/3744916.3773249) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [Shot and Technical Error Detection in Tennis Using Graph Convolutional Networks](https://doi.org/10.1007/978-3-032-27272-0_23) — Lecture notes in computer science
+- 2026: [Towards Fully Automated Medical Imaging Code Generation via Validation-Based Context Engineering](https://doi.org/10.1145/3832783.3834399) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2026: [Train in Vain: Functionality-Preserving Poisoning to Prevent Unauthorized Use of Code Datasets](https://doi.org/10.18653/v1/2026.findings-acl.1564) — venue unavailable
+- 2026: [WebTestPilot: Agentic End-to-End Web Testing against Natural Language Specification by Inferring Oracles with Symbolized GUI Elements](https://doi.org/10.1145/3797115) — Proceedings of the ACM on software engineering.
+- 2026: [Which Changes Matter? Towards Trustworthy Legal AI via Relevance-Sensitive Evaluation and Solver-Grounded Reasoning](https://arxiv.org/abs/2605.26530) — arXiv (Cornell University)
+- 2026: [Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections](http://arxiv.org/abs/2602.15654) — arXiv (Cornell University)
+- 2025: [A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation](https://doi.org/10.1145/3712285.3759779) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2025: [ALMGuard: Safety Shortcuts and Where to Find Them as Guardrails for Audio–Language Models](https://doi.org/10.52202/085713-0306) — neural information processing systems
+- 2025: [Alkaid: Accelerating Three-Party Boolean Circuits by Mixing Correlations and Redundancy](https://doi.org/10.1109/tifs.2025.3648188) — IEEE Transactions on Information Forensics and Security
+- 2025: [Analyzing the Formation Strategy in Tennis Doubles Game](https://doi.org/10.1007/s42979-024-03598-3) — SN Computer Science
+- 2025: [Automated Program Refinement: Guide and Verify Code Large Language Model with Refinement Calculus](https://doi.org/10.1145/3704905) — Proceedings of the ACM on Programming Languages
+- 2025: [Bones of Contention: Exploring Query-Efficient Attacks Against Skeleton Recognition Systems](https://doi.org/10.1109/tifs.2025.3639978) — IEEE Transactions on Information Forensics and Security
+- 2025: [Characterizing Cryptocurrency-Themed Malicious Browser Extensions](https://doi.org/10.1145/3715673) — Communications of the ACM
+- 2025: [CoEdPilot: Interactively Recommending Project-Wise Code Edits](https://doi.org/10.1007/s11390-025-5139-z) — Journal of Computer Science and Technology
+- 2025: [ConTested: Consistency-Aided Tested Code Generation with LLM](https://doi.org/10.1145/3728902) — Proceedings of the ACM on software engineering.
+- 2025: [DT4LM: Differential Testing for Reliable Language Model Updates in Classification Tasks](https://doi.org/10.1109/tse.2025.3622251) — IEEE Transactions on Software Engineering
+- 2025: [Enhancing Model Defense Against Jailbreaks with Proactive Safety Reasoning](http://arxiv.org/abs/2501.19180) — arXiv (Cornell University)
+- 2025: [Explainable and Transferable Adversarial Attack for ML-Based Network Intrusion Detectors](https://doi.org/10.1109/tdsc.2025.3560486) — IEEE Transactions on Dependable and Secure Computing
+- 2025: [FracFace: Breaking the Visual Clues—Fractal-Based Privacy-Preserving Face Recognition](https://doi.org/10.52202/085713-0053) — neural information processing systems
+- 2025: [GUI Test Migration via Abstraction and Concretization](https://doi.org/10.1145/3726525) — ACM Transactions on Software Engineering and Methodology
+- 2025: [GUIPilot: A Consistency-Based Mobile GUI Testing Approach for Detecting Application-Specific Bugs](https://doi.org/10.1145/3728909) — Proceedings of the ACM on software engineering.
+- 2025: [Ignoring Directionality Leads to Compromised Graph Neural Network Explanations](https://doi.org/10.1109/spw67851.2025.00032) — IEEE Security and Privacy Workshops (SPW)
+- 2025: [Learning Project-wise Subsequent Code Edits via Interleaving Neural-based Induction and Tool-based Deduction](https://doi.org/10.1109/ase63991.2025.00117) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [Mizar: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration](https://doi.org/10.1109/acsac67867.2025.00076) — venue unavailable
+- 2025: [Model Checking Nondeterministic Behaviours in the Tendermint Byzantine Fault Tolerant Blockchain Consensus Protocol](https://doi.org/10.1007/978-3-032-00828-2_21) — Lecture notes in computer science
+- 2025: [On the Account Security Risks Posed by Password Strength Meters](https://doi.org/10.1145/3708821.3736202) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2025: [On the Mistaken Assumption of Interchangeable Deep Reinforcement Learning Implementations](https://doi.org/10.1109/icse55347.2025.00222) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2025: [PAT-Agent: Autoformalization for Model Checking](https://doi.org/10.1109/ase63991.2025.00176) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants](https://arxiv.org/abs/2507.15393) — arXiv (Cornell University)
+- 2025: [Poisoning Prompt-Guided Sampling in Video Large Language Models](https://arxiv.org/abs/2509.20851) — arXiv (Cornell University)
+- 2025: [REBot: Reflexive Evasion Robot for Instantaneous Dynamic Obstacle Avoidance](https://doi.org/10.1109/lra.2025.3643278) — IEEE Robotics and Automation Letters
+- 2025: [RvLLM: LLM Runtime Verification with Domain Knowledge](https://doi.org/10.52202/085713-2693) — neural information processing systems
+- 2025: [Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach](http://arxiv.org/abs/2508.15778) — arXiv (Cornell University)
+- 2025: [Verification of Bit-Flip Attacks against Quantized Neural Networks](https://doi.org/10.1145/3720471) — Proceedings of the ACM on Programming Languages
+- 2024: [A Symbolic Rule Integration Framework with Logic Transformer for Inductive Relation Prediction](https://doi.org/10.1145/3589334.3645594) — ACM Web Conference (WWW)
+- 2024: [Certified Quantization Strategy Synthesis for Neural Networks](https://doi.org/10.1007/978-3-031-71162-6_18) — Lecture notes in computer science
+- 2024: [CoEdPilot: Recommending Code Edits with Learned Prior Edit Relevance, Project-wise Awareness, and Interactive Nature](https://doi.org/10.1145/3650212.3652142) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2024: [Contribution Evaluation of Heterogeneous Participants in Federated Learning via Prototypical Representations](http://arxiv.org/abs/2407.02073) — arXiv (Cornell University)
+- 2024: [Detecting and Explaining Anomalies Caused by Web Tamper Attacks via Building Consistency-based Normality](https://doi.org/10.1145/3691620.3695024) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2024: [Essential or Excessive? MINDAEXT: Measuring Data Minimization Practices among Browser Extensions](https://doi.org/10.1109/saner60148.2024.00104) — IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+- 2024: [Model Checking Concurrency in Smart Contracts with a Case Study of Safe Remote Purchase](https://doi.org/10.1007/978-981-96-0617-7_22) — Lecture notes in computer science
+- 2024: [Neural Surveillance: Live-Update Visualization of Latent Training Dynamics](http://arxiv.org/abs/2405.15135) — arXiv (Cornell University)
+- 2024: [PAODING: A High-fidelity Data-free Pruning Toolkit for Debloating Pre-trained Neural Networks](http://arxiv.org/abs/2405.00074) — arXiv (Cornell University)
+- 2024: [PCSP# Denotational Semantics with an Application in Sports Analytics](https://doi.org/10.1007/978-3-031-67114-2_4) — Lecture notes in computer science
+- 2024: [Promises and perils of using Transformer-based models for SE research](https://doi.org/10.1016/j.neunet.2024.107067) — Neural Networks
+- 2024: [Revisiting the Conflict-Resolving Problem from a Semantic Perspective](https://doi.org/10.1145/3691620.3694993) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2024: [Soccer Strategy Analytics Using Probabilistic Model Checkers](https://doi.org/10.1007/978-3-031-69073-0_22) — Lecture notes in computer science
+- 2024: [ThreatPilot: Attack-Driven Threat Intelligence Extraction](http://arxiv.org/abs/2412.10872) — arXiv (Cornell University)
+- 2024: [Towards Large Language Model Aided Program Refinement](http://arxiv.org/abs/2406.18616) — arXiv (Cornell University)
+- 2024: [Towards Transferable Attacks Against Vision-LLMs in Autonomous Driving with Typography](http://arxiv.org/abs/2405.14169) — arXiv (Cornell University)
+- 2024: [Tracking Small and Fast Moving Ball in Broadcast Videos Using Transfer Learning and the Enhanced Interactive Multi-motion Model](https://doi.org/10.1007/978-3-031-69073-0_7) — Lecture notes in computer science
+- 2023: [A Quaternion-Valued Neural Network Approach to Nonsmooth Nonconvex Constrained Optimization in Quaternion Domain](https://doi.org/10.1109/tetci.2023.3318416) — IEEE Transactions on Emerging Topics in Computational Intelligence
+- 2023: [A Recurrent Neural Network Approach for Constrained Distributed Fuzzy Convex Optimization](https://doi.org/10.1109/tnnls.2023.3236607) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [A neurodynamic approach for nonsmooth optimal power consumption of intelligent and connected vehicles](https://doi.org/10.1016/j.neunet.2023.02.011) — Neural Networks
+- 2023: [A subgradient-based neurodynamic algorithm to constrained nonsmooth nonconvex interval-valued optimization](https://doi.org/10.1016/j.neunet.2023.01.012) — Neural Networks
+- 2023: [B 2 -Sampling: Fusing Balanced and Biased Sampling for Graph Contrastive Learning](https://doi.org/10.1145/3580305.3599262) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Continuous-Time Distributed Generalized Nash Equilibrium Seeking in Nonsmooth Fuzzy Aggregative Games](https://doi.org/10.1109/tcns.2023.3336829) — IEEE Transactions on Control of Network Systems
+- 2023: [DeepArc: Modularizing Neural Networks for the Model Maintenance](https://doi.org/10.1109/icse48619.2023.00092) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [DeepDebugger: An Interactive Time-Travelling Debugging Approach for Deep Classifiers](http://dx.doi.org/10.1145/3611643.3616252) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2023: [Empirical Study on Transformer-based Techniques for Software Engineering](http://arxiv.org/abs/2310.00399) — arXiv (Cornell University)
+- 2023: [Empower Post-hoc Graph Explanations with Information Bottleneck: A Pre-training and Fine-tuning Perspective](https://doi.org/10.1145/3580305.3599330) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Enhancing Federated Learning Robustness Using Data-Agnostic Model Pruning](https://doi.org/10.1007/978-3-031-33377-4_34) — Lecture notes in computer science
+- 2023: [Formalizing UML State Machines for Automated Verification – A Survey](https://doi.org/10.1145/3579821) — ACM Computing Surveys
+- 2023: [Insight Analysis for Tennis Strategy and Tactics](https://doi.org/10.1109/icdm58522.2023.00143) — Proceedings
+- 2023: [Post-GDPR Threat Hunting on Android Phones: Dissecting OS-level Safeguards of User-unresettable Identifiers](https://doi.org/10.14722/ndss.2023.23176) — Network and Distributed System Security Symposium
+- 2023: [Recognizing a Sequence of Events from Tennis Video Clips: Addressing Timestep Identification and Subtle Class Differences](https://doi.org/10.1109/prdc59308.2023.00054) — IEEE Pacific Rim International Symposium on Dependable Computing (PRDC)
+- 2023: [Sports Analytics Using Probabilistic Model Checking and Deep Learning](https://doi.org/10.1109/iceccs59891.2023.00011) — International Conference on Engineering of Complex Computer Systems
+- 2023: [Sports Injury Prediction in Professional Tennis](https://doi.org/10.1109/prdc59308.2023.00048) — IEEE Pacific Rim International Symposium on Dependable Computing (PRDC)
+- 2023: [Supervised Robustness-preserving Data-free Neural Network Pruning](http://dx.doi.org/10.1109/iceccs59891.2023.00013) — International Conference on Engineering of Complex Computer Systems
+- 2022: [A Digital Twin Runtime Verification Framework for Protecting Satellites Systems from Cyber Attacks](https://doi.org/10.1109/iceccs54210.2022.00022) — International Conference on Engineering of Complex Computer Systems
+- 2022: [A Prompting-based Approach for Adversarial Example Generation and Robustness Enhancement](http://arxiv.org/abs/2203.10714) — arXiv (Cornell University)
+- 2022: [Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective](https://doi.org/10.1109/tdsc.2022.3179131) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [Are they Toeing the Line? Diagnosing Privacy Compliance Violations among Browser Extensions](https://doi.org/10.1145/3551349.3560436) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2022: [Assessing certificate validation user interfaces of WPA supplicants](https://doi.org/10.1145/3495243.3517026) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2022: [Deep Learning for Coverage-Guided Fuzzing: How Far are We?](https://doi.org/10.1109/tdsc.2022.3200525) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [DeepVisualInsight: Time-Travelling Visualization for Spatio-Temporal Causality of Deep Classification Training](https://doi.org/10.1609/aaai.v36i5.20473) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Extracting optimal explanations for ensemble trees via automated reasoning](https://doi.org/10.1007/s10489-022-04180-1) — Applied Intelligence
+- 2022: [Fast Automated Abstract Machine Repair Using Simultaneous Modifications and Refactoring](https://doi.org/10.1145/3536430) — Formal Aspects of Computing
+- 2022: [Geometric Theory for Program Testing](http://arxiv.org/abs/2206.02083) — arXiv (Cornell University)
+- 2022: [RegMiner: mining replicable regression dataset from code repositories](https://doi.org/10.1145/3540250.3558929) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2022: [RegMiner: towards constructing a large regression dataset from code evolution history](https://doi.org/10.1145/3533767.3534224) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2022: [Repairing Adversarial Texts Through Perturbation](https://doi.org/10.1007/978-3-031-10363-6_3) — Lecture notes in computer science
+- 2022: [Repairing Failure-inducing Inputs with Input Reflection](https://doi.org/10.1145/3551349.3556932) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2022: [Self-Checking Deep Neural Networks for Anomalies and Adversaries in Deployment](https://doi.org/10.1109/tdsc.2022.3200421) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [Stochastic Ghost Batch for Self-distillation with Dynamic Soft Label](https://doi.org/10.1016/j.knosys.2021.107936) — Knowledge-Based Systems
+- 2022: [Temporality Spatialization: A Scalable and Faithful Time-Travelling Visualization for Deep Classifier Training](https://doi.org/10.24963/ijcai.2022/558) — International Joint Conference on Artificial Intelligence
+- 2022: [gDefects4DL](https://doi.org/10.1145/3510454.3516826) — ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2022: [gDefects4DL: A Dataset of General Real-World Deep Learning Program Defects](https://doi.org/10.1109/icse-companion55297.2022.9793829) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2021: [A First Look at the Effect of Deep Learning in Coverage-guided Fuzzing](https://doi.org/10.1109/ase51524.2021.9678794) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2021: [Automatic Fairness Testing of Neural Classifiers Through Adversarial Sampling](https://doi.org/10.1109/tse.2021.3101478) — IEEE Transactions on Software Engineering
+- 2021: [Extracting Optimal Explanations for Ensemble Trees via Logical Reasoning](http://arxiv.org/abs/2103.02191) — arXiv (Cornell University)
+- 2021: [Generalizing Neural Networks by Reflecting Deviating Data in Production](http://arxiv.org/abs/2110.02718) — arXiv (Cornell University)
+- 2021: [Graph-based seed object synthesis for search-based unit testing](https://doi.org/10.1145/3468264.3468619) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2021: [Identifying privacy weaknesses from multi-party trigger-action integration platforms](https://doi.org/10.1145/3460319.3464838) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2021: [It’s Not Just the Site, It’s the Contents: Intra-domain Fingerprinting Social Media Websites Through CDN Bursts](https://doi.org/10.1145/3442381.3450008) — venue unavailable
+- 2021: [Phishpedia: A Hybrid Deep Learning Based Approach to Visually Identify Phishing Webpages](http://hdl.handle.net/10072/411953) — Griffith Research Online
+- 2021: [Self-Checking Deep Neural Networks in Deployment](https://doi.org/10.1109/icse43902.2021.00044) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2021: [Silas: A high-performance machine learning foundation for logical reasoning and verification](https://doi.org/10.1016/j.eswa.2021.114806) — Expert Systems with Applications
+- 2020: [A blockchain-based decentralized booking system](https://doi.org/10.1017/s0269888920000260) — The Knowledge Engineering Review
+- 2020: [Adversarial Adaptive Neighborhood With Feature Importance-Aware Convex Interpolation](https://doi.org/10.1109/tifs.2020.3047752) — IEEE Transactions on Information Forensics and Security
+- 2020: [An Empirical Study on Correlation between Coverage and Robustness for Deep Neural Networks](https://doi.org/10.1109/iceccs51672.2020.00016) — International Conference on Engineering of Complex Computer Systems
+- 2020: [An Isabelle/HOL Formalisation of the SPARC Instruction Set Architecture and the TSO Memory Model](https://doi.org/10.1007/s10817-020-09579-4) — Journal of Automated Reasoning
+- 2020: [Automated synthesis of local time requirement for service composition](https://doi.org/10.1007/s10270-020-00787-5) — Software & Systems Modeling
+- 2020: [Deep Learning Application in Broadcast Tennis Video Annotation](https://doi.org/10.1109/iceccs51672.2020.00014) — International Conference on Engineering of Complex Computer Systems
+- 2020: [GRAVITAS: A model checking based planning and goal reasoning framework for autonomous systems](https://doi.org/10.1016/j.engappai.2020.104091) — Engineering Applications of Artificial Intelligence
+- 2020: [Model Driven Inputs to aid Athlete's Decision Making](https://doi.org/10.1109/apsec51365.2020.00061) — Proceedings - Asia Pacific Software Engineering Conference/Proceedings
+- 2020: [N-PAT: A Nested Model-Checker](https://doi.org/10.1007/978-3-030-51054-1_22) — Lecture notes in computer science
+- 2020: [RL: a Language for Formal Engineering](https://doi.org/10.1109/iceccs51672.2020.00011) — International Conference on Engineering of Complex Computer Systems
+- 2020: [Recovering fitness gradients for interprocedural Boolean flags in search-based testing](https://doi.org/10.1145/3395363.3397358) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2020: [Towards interpreting recurrent neural networks through probabilistic abstraction](https://doi.org/10.1145/3324884.3416592) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2020: [White-box fairness testing through adversarial sampling](https://doi.org/10.1145/3377811.3380331) — venue unavailable
+- 2019: [Ant Colony Optimizer: Theory, Literature Review, and Application in AUV Path Planning](https://doi.org/10.1007/978-3-030-12127-3_2) — Studies in computational intelligence
+- 2019: [Binary Harris Hawks Optimizer for High-Dimensional, Low Sample Size Feature Selection](https://doi.org/10.1007/978-981-32-9990-0_12) — Algorithms for intelligent systems
+- 2019: [Efficient Moth-Flame-Based Neuroevolution Models](https://doi.org/10.1007/978-981-32-9990-0_4) — Algorithms for intelligent systems
+- 2019: [Explaining Regressions via Alignment Slicing and Mending](https://doi.org/10.1109/tse.2019.2949568) — IEEE Transactions on Software Engineering
+- 2019: [Introduction to Nature-Inspired Algorithms](https://doi.org/10.1007/978-3-030-12127-3_1) — Studies in computational intelligence
+- 2019: [LightSense: A Novel Side Channel for Zero-permission Mobile User Tracking](https://doi.org/10.1007/978-3-030-30215-3_15) — Lecture notes in computer science
+- 2019: [Multi-objective Grey Wolf Optimizer](https://doi.org/10.1007/978-3-030-24835-2_5) — SpringerBriefs in applied sciences and technology
+- 2019: [Scrutinizing Implementations of Smart Home Integrations](https://doi.org/10.1109/tse.2019.2960690) — IEEE Transactions on Software Engineering
+- 2019: [Smart Grid Metering Networks: A Survey on Security, Privacy and Open Research Issues](https://doi.org/10.1109/comst.2019.2899354) — IEEE Communications Surveys & Tutorials
+- 2019: [There is Limited Correlation between Coverage and Robustness for Deep Neural Networks](http://arxiv.org/abs/1911.05904) — arXiv (Cornell University)
+- 2018: [A Framework for Formal Analysis of Privacy on SSO Protocols](https://doi.org/10.1007/978-3-319-78813-5_41) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [A UTP semantics for communicating processes with shared variables and its formal encoding in PVS](https://doi.org/10.1007/s00165-018-0453-7) — Formal Aspects of Computing
+- 2018: [Break the dead end of dynamic slicing: localizing data and control omission bug](https://doi.org/10.1145/3238147.3238163) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2018: [Formal Analysis of a Proof-of-Stake Blockchain](https://doi.org/10.1109/iceccs2018.2018.00031) — International Conference on Engineering of Complex Computer Systems
+- 2018: [Inferring Implicit Assumptions and Correct Usage of Mobile Payment Protocols](https://doi.org/10.1007/978-3-319-78813-5_24) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Towards Dependable and Explainable Machine Learning Using Automated Reasoning](https://doi.org/10.1007/978-3-030-02450-5_25) — Lecture notes in computer science
+- 2018: [Towards Trustworthy AI for Autonomous Systems](https://doi.org/10.1007/978-3-030-02450-5_24) — Lecture notes in computer science
+- 2018: [Verification of Strong Nash-equilibrium for Probabilistic BAR Systems](https://doi.org/10.1007/978-3-030-02450-5_7) — Lecture notes in computer science
+- 2017: [A Formal Specification and Verification Framework for Timed Security Protocols](https://doi.org/10.1109/tse.2017.2712621) — IEEE Transactions on Software Engineering
+- 2017: [A Verification Framework for Stateful Security Protocols](https://doi.org/10.1007/978-3-319-68690-5_16) — Lecture notes in computer science
+- 2017: [App Genome: Callback Sequencing in Android](https://doi.org/10.1109/icse-c.2017.82) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2017: [Feedback-Based Debugging](https://doi.org/10.1109/icse.2017.43) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2017: [Mining implicit design templates for actionable code reuse](https://doi.org/10.1109/ase.2017.8115652) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2017: [Towards Model Checking Android Applications](https://doi.org/10.1109/tse.2017.2697848) — IEEE Transactions on Software Engineering
+- 2017: [Towards Solving Decision Making Problems Using Probabilistic Model Checking](https://doi.org/10.1109/iceccs.2017.21) — International Conference on Engineering of Complex Computer Systems
+- 2016: [Automated Verification of Timed Security Protocols with Clock Drift](https://doi.org/10.1007/978-3-319-48989-6_31) — Lecture notes in computer science
+- 2016: [Automatic Construction of Callback Model for Android Application](https://doi.org/10.1109/iceccs.2016.041) — International Conference on Engineering of Complex Computer Systems
+- 2016: [Improving Quality of Use Case Documents through Learning and User Interaction](https://doi.org/10.1109/iceccs.2016.021) — International Conference on Engineering of Complex Computer Systems
+- 2016: [Optimizing selection of competing services with probabilistic hierarchical refinement](https://doi.org/10.1145/2884781.2884861) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2016: [Scaling BDD-based Timed Verification with Simulation Reduction](https://doi.org/10.1007/978-3-319-47846-3_23) — Lecture notes in computer science
+- 2016: [Service Adaptation with Probabilistic Partial Models](https://doi.org/10.1007/978-3-319-47846-3_9) — Lecture notes in computer science
+- 2016: [Towards Using Concurrent Java API Correctly](https://doi.org/10.1109/iceccs.2016.038) — International Conference on Engineering of Complex Computer Systems
+- 2016: [Verification of Nash-Equilibrium for Probabilistic BAR Systems](https://doi.org/10.1109/iceccs.2016.016) — International Conference on Engineering of Complex Computer Systems

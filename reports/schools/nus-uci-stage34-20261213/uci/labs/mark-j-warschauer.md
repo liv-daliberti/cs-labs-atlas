@@ -1,0 +1,149 @@
+# Mark J. Warschauer
+
+143 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Anchor is the key: Toward accessible automated essay scoring with large language model through prompting](https://doi.org/10.1016/j.asw.2026.101053) — Assessing Writing
+- 2026: [Boosting Coding Confidence in Elementary Students: The Impact of ELA-Integrated Computational Thinking Curriculum](https://doi.org/10.1145/3770762.3772634) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2026: [Designing Conversational Agents for Young Children: Comparing Disembodied, Embodied, and Customizable Agents](https://doi.org/10.1145/3773077.3812151) — ACM Interaction Design and Children Conference (IDC)
+- 2026: [Early-Token Confidence Predicts Reasoning Quality in Multi-Agent LLM Debate](https://doi.org/10.18653/v1/2026.gem-main.60) — venue unavailable
+- 2026: [Exploring AI-Generated Feedback for Formative Assessment in EFL Academic Writing in a Digital Context](https://doi.org/10.5281/zenodo.18134459) — Zenodo (CERN European Organization for Nuclear Research)
+- 2026: [From Wandering to Collaboration: Discourse Patterns in Middle School Generative AI Use](https://doi.org/10.1145/3785022.3785094) — International Learning Analytics and Knowledge Conference (LAK)
+- 2026: [MADRAG: Multi-Agent Debate with Retrieval-Augmented Generation for Training-Free Analytic Essay Scoring](https://doi.org/10.18653/v1/2026.nlp4dh-1.30) — venue unavailable
+- 2026: [Redistributing cognition in AI-supported writing](https://doi.org/10.22318/icls2026.412505) — Proceedings.
+- 2026: [Simulating Students' Java Programming Errors with Large Language Models](https://doi.org/10.48550/arxiv.2606.14113) — arXiv (Cornell University)
+- 2026: [The Confident Liar: Diagnosing Multi-Agent Debate with Log-Probabilities and LLM-as-Judge](https://doi.org/10.18653/v1/2026.acl-srw.121) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [The Digital Divide: Manifestations, Proposed Solutions, and Future Implications in the Age of AI](https://doi.org/10.1007/978-3-032-04596-6_7-1) — Springer international handbooks of education
+- 2026: [The Order Matters: Sequential Fine-Tuning of LLaMA for Coherent Automated Essay Scoring](https://arxiv.org/abs/2606.10327) — arXiv (Cornell University)
+- 2025: [BOARD # 250: Integrating Generative AI into an Upper Division STEM Writing and Communications Course (IUSE)](https://doi.org/10.18260/1-2--55611) — ASEE Annual Conference & Exposition
+- 2025: [Bringing New Literacies into the Secondary Classroom: A Case Study of Synchronous Collaborative Writing with Google Docs](https://doi.org/10.32038/ltrq.2025.51.12) — Language Teaching Research Quarterly
+- 2025: [Co-designing Curriculum to Discuss Environmental Disparities Using Data Science](https://doi.org/10.1145/3641555.3705143) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2025: [Designing for All: Universal Design for Learning Meets Computational Thinking for Multilingual Students](https://doi.org/10.1145/3704637.3734766) — venue unavailable
+- 2025: [Differentiated Scaffolding through Generative AI: Exploring Child-AI Interaction Patterns in Early Science Inquiry](https://doi.org/10.2139/ssrn.5968396) — SSRN Electronic Journal
+- 2025: [Humanizing AI for Education: Conversations with the JLS 2026 Special Issue Contributors](https://doi.org/10.22318/icls2025.373481) — Proceedings.
+- 2025: [Incorporating generative AI into a writing-intensive undergraduate course without off-loading learning](https://doi.org/10.1007/s10791-025-09563-9) — Discover Computing
+- 2025: [MADEST: Multi-Agent Debate Essay Scoring Triangulation](https://doi.org/10.5281/zenodo.17196205) — Zenodo (CERN European Organization for Nuclear Research)
+- 2025: [Promoting parent-child shared reading with a bilingual conversational agent](https://doi.org/10.1016/j.ijhcs.2025.103489) — International Journal of Human-Computer Studies
+- 2025: [StoryPal: Supporting Young Children's Dialogic Reading with Large Language Models](https://doi.org/10.1145/3713043.3728867) — Interaction Design and Children
+- 2025: [Supporting Middle School English Teachers' AI Literacy Goals Through a Generative AI Tutor](https://openalex.org/W4412966341) — venue unavailable
+- 2025: [Teacher Decisions and Perspectives in Scratch TIPP&SEE Implementation](https://doi.org/10.1145/3641554.3701885) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2025: [The effects of interactions with AI-enhanced media characters on learning computational thinking](https://doi.org/10.1016/j.learninstruc.2025.102149) — Learning and Instruction
+- 2025: [“Carlitos the Curious Caterpillar”: Exploring Teacher-AI Co-Creation of Culturally Responsive Educational Materials for Young Learners](https://doi.org/10.1145/3713043.3727056) — Interaction Design and Children
+- 2024: [A Home Study of Parent-Child Co-Reading with a Bilingual Conversational Agent](https://doi.org/10.1145/3613905.3650836) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [AI Literacy for Multilingual Learners: Storytelling, Role-playing, and Programming](https://doi.org/10.5070/b5.35861) — The CATESOL journal.
+- 2024: [Can AI provide useful holistic essay scoring?](https://doi.org/10.1016/j.caeai.2024.100255) — Computers and Education Artificial Intelligence
+- 2024: [Comparing the quality of human and ChatGPT feedback of students’ writing](https://doi.org/10.1016/j.learninstruc.2024.101894) — Learning and Instruction
+- 2024: [Elementary Computing for All: A Computational Thinking Curriculum for Multilingual Students](https://doi.org/10.5070/b5.34830) — The CATESOL journal.
+- 2024: [Elementary Latinx Students Apply Growth Mindset while Creating in Scratch](https://doi.org/10.1145/3626253.3635568) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2024: [Emergent AI-assisted discourse: a case study of a second language writer authoring with ChatGPT](https://doi.org/10.1515/jccall-2024-0011) — Journal of China Computer-Assisted Language Learning
+- 2024: [Empowering Latine elementary school students with disabilities: computer programming through culturally sustaining curriculum](https://doi.org/10.1080/08993408.2024.2396749) — Computer Science Education
+- 2024: [Exploring teachers’ self-efficacy and willingness to provide accommodations in teaching students with autism: An intervention study](https://doi.org/10.1016/j.tate.2024.104488) — Teaching and Teacher Education
+- 2024: [Exploring the Direct and Indirect Relations of E‐Book Narration and Bilingual Parent–Child Talk to Children's Learning Outcomes in EFL Shared Reading](https://doi.org/10.1111/ijal.12684) — International Journal of Applied Linguistics
+- 2024: [Intersectional Factors that Influence K-2 Students' Computer Science Learning](https://doi.org/10.1145/3653666.3656091) — venue unavailable
+- 2024: [Journal of research on technology in education special issue on computer science for all](http://dx.doi.org/10.1080/15391523.2024.2411151) — Journal of Research on Technology in Education
+- 2024: [Linguistic Features of Secondary School Writing: Can Natural Language Processing Shine a Light on Differences by Sex, English Language Status, or Higher Scoring Essays?](https://doi.org/10.1177/07410883241242093) — Written Communication
+- 2024: [Restorying with AI Art among Latinx Elementary Students](https://doi.org/10.1145/3626253.3635618) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2024: [Self-regulation and comprehension in shared reading: The moderating effects of verbal interactions and E-book discussion prompts](https://doi.org/10.1111/cdev.14128) — Child Development
+- 2024: [“ChatGPT seems too good to be true”: College students’ use and perceptions of generative AI](https://doi.org/10.1016/j.caeai.2024.100294) — Computers and Education Artificial Intelligence
+- 2023: [AI-writing tools in education: if you can’t beat them, join them](https://doi.org/10.1515/jccall-2023-0008) — Journal of China Computer-Assisted Language Learning
+- 2023: [Asset-based Approaches to Multilingual Students’ Computer Science Identity Development](https://doi.org/10.26716/jcsi.2023.9.21.41) — Journal of Computer Science Integration
+- 2023: [ChatGPT in education: global reactions to AI innovations](https://doi.org/10.1038/s41598-023-42227-6) — Scientific Reports
+- 2023: [Coding as Another Language: An International Comparative Study of Learning Computer Science and Computational Thinking in Kindergarten](https://doi.org/10.22318/icls2023.790853) — Proceedings.
+- 2023: [Coding attitudes of fourth-grade latinx students during distance learning](https://doi.org/10.1080/08993408.2023.2237366) — Computer Science Education
+- 2023: [Comparing Boys’ and Girls’ Attitudes Toward Computer Science](https://doi.org/10.26716/jcsi.2023.2.22.37) — Journal of Computer Science Integration
+- 2023: [Computational literacy, language, and culture](http://dx.doi.org/10.1109/respect60069.2023.00026) — Conference on Research in Equitable and Sustained Participation in Engineering, Computing, and Technology (RESPECT)
+- 2023: [Computer Science Framework to Teach Community-Based Environmental Literacy and Data Literacy to Diverse Students](http://arxiv.org/abs/2309.14098) — arXiv (Cornell University)
+- 2023: [Confidence is the Key: Unlocking Predictive Factors of Latinx Elementary Students on a Computational Thinking Measure](https://doi.org/10.1145/3545945.3569856) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2023: [Conversational agents in language learning](https://doi.org/10.1515/jccall-2022-0032) — Journal of China Computer-Assisted Language Learning
+- 2023: [Describing Elementary Students' Spheres of Influence in Scratch 'About Me' Projects](https://doi.org/10.1145/3545945.3569869) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2023: [Emergent AI-Assisted Discourse: Case Study of a Second Language Writer Authoring with ChatGPT](http://arxiv.org/abs/2310.10903) — arXiv (Cornell University)
+- 2023: [Empowering Latinx Elementary School Students with Disabilities: Computer Programming through Culturally Sustaining Curriculum](https://doi.org/10.31219/osf.io/k8rty) — venue unavailable
+- 2023: [The affordances and contradictions of AI-generated text for writers of english as a second or foreign language](https://doi.org/10.1016/j.jslw.2023.101071) — Journal of Second Language Writing
+- 2023: [“Rosita Reads With My Family”: Developing A Bilingual Conversational Agent to Support Parent-Child Shared Reading](https://doi.org/10.1145/3585088.3589354) — ACM Interaction Design and Children Conference (IDC)
+- 2022: [A Pair of ACES: An Analysis of Isomorphic Questions on an Elementary Computing Assessment](https://doi.org/10.1145/3501385.3543979) — ACM Conference on International Computing Education Research (ICER)
+- 2022: [Access, Digital Writing, and Achievement: The Data in Two Diverse School Districts](https://doi.org/10.5070/w4jwa.189) — Journal of writing assessment
+- 2022: [Can student-facing analytics improve online students’ effort and success by affecting how they explain the cause of past performance?](https://doi.org/10.1016/j.compedu.2022.104517) — Computers & Education
+- 2022: [Computational Thinking and Attitudes Towards Computing](https://doi.org/10.1145/3545947.3576256) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2022: [Contingent interaction with a television character promotes children's science learning and engagement](https://doi.org/10.1016/j.appdev.2022.101439) — Journal of Applied Developmental Psychology
+- 2022: [Equity in online learning](https://doi.org/10.1080/00461520.2022.2062597) — Educational Psychologist
+- 2022: [Examining the What, Why, and How of Multilingual Student Identity Development in Computer Science](https://doi.org/10.1145/3500918) — ACM Transactions on Computing Education
+- 2022: [Exploring the Intersectional Development of Computer Science Identities in Young Latinas](https://doi.org/10.1177/01614681221103932) — Teachers College Record The Voice of Scholarship in Education
+- 2022: [Fantastic Questions and Where to Find Them: FairytaleQA – An Authentic Dataset for Narrative Comprehension](https://doi.org/10.18653/v1/2022.acl-long.34) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Integration of computational thinking into English language arts](https://doi.org/10.1145/3507951.3519288) — ACM eBooks
+- 2022: [Salient syllabi: Examining design characteristics of science online courses in higher education](https://doi.org/10.1371/journal.pone.0276839) — PLoS ONE
+- 2022: [The role of bilingual discussion prompts in shared E-book reading](https://doi.org/10.1016/j.compedu.2022.104622) — Computers & Education
+- 2022: [“Elinor’s Talking to Me!”:Integrating Conversational AI into Children’s Narrative Science Programming](https://doi.org/10.1145/3491102.3502050) — CHI Conference on Human Factors in Computing Systems
+- 2021: [A multi-dimensional examination of adolescent writing: considering the writer, genre and task demands](https://doi.org/10.1007/s11145-021-10140-x) — Reading and Writing
+- 2021: [Are Current Voice Interfaces Designed to Support Children’s Language Development?](https://doi.org/10.1145/3411764.3445271) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Development and Preliminary Validation of the Assessment of Computing for Elementary Students (ACES)](https://doi.org/10.1145/3408877.3432376) — ACM Technical Symposium on Computer Science Education (SIGCSE)
+- 2021: [Dialogue with a conversational agent promotes children’s story comprehension via enhancing engagement](https://doi.org/10.1111/cdev.13708) — Child Development
+- 2021: [Increasing Success in Higher Education: The Relationships of Online Course Taking With College Completion and Time-to-Degree](https://doi.org/10.3102/01623737211055768) — Educational Evaluation and Policy Analysis
+- 2021: [Modifying Curriculum for Novice Computational Thinking Elementary Teachers and English Language Learners](https://doi.org/10.1145/3430665.3456355) — ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)
+- 2021: [Profiles of Instructor Responses to Emergency Distance Learning](https://doi.org/10.24059/olj.v25i1.2472) — Online Learning
+- 2021: [Project-based engineering learning in college: associations with self-efficacy, effort regulation, interest, skills, and performance](https://doi.org/10.1007/s43545-021-00286-4) — SN Social Sciences
+- 2021: [Student spacing and self-testing strategies and their associations with learning in an upper division microbiology course](https://doi.org/10.1007/s43545-020-00013-5) — SN Social Sciences
+- 2021: [Teaching computational thinking to exceptional learners: lessons from two inclusive classrooms](https://doi.org/10.1080/08993408.2021.1914459) — Computer Science Education
+- 2021: [Using Clickstream Data Mining Techniques to Understand and Support First-Generation College Students in an Online Chemistry Course](https://doi.org/10.1145/3448139.3448169) — International Learning Analytics and Knowledge Conference (LAK)
+- 2021: [“We're looking good”: Social exchange and regulation temporality in collaborative design](https://doi.org/10.1016/j.learninstruc.2021.101443) — Learning and Instruction
+- 2020: ["Elinor Is Talking to Me on the Screen!" Integrating Conversational Agents into Children's Television Programming](https://doi.org/10.1145/3334480.3383000) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Data on online and face-to-face course enrollments in a public research university during summer terms](https://doi.org/10.1016/j.dib.2020.105320) — Data in Brief
+- 2020: [High School Teachers’ Self-efficacy in Teaching Computer Science](https://doi.org/10.1145/3410631) — ACM Transactions on Computing Education
+- 2020: [Increasing success in college: Examining the impact of a project‐based introductory engineering course](https://doi.org/10.1002/jee.20319) — Journal of Engineering Education
+- 2020: [Leveraging Multilingual Identities in Computer Science Education](https://doi.org/10.1007/978-3-030-34212-8_12) — New language learning and teaching environments
+- 2020: [Mining Big Data in Education: Affordances and Challenges](https://doi.org/10.3102/0091732x20903304) — Review of Research in Education
+- 2020: [Reflection as formative assessment of computational thinking in elementary grades](https://dblp.uni-trier.de/db/conf/icls/icls2020.html#NguyenGJRW20) — International Conference of Learning Sciences
+- 2020: [Same benefits, different communication patterns: Comparing Children's reading with a conversational agent vs. a human partner](https://doi.org/10.1016/j.compedu.2020.104059) — Computers & Education
+- 2020: [Teachers' Use of Video Reflections to Reinforce Computer Science Language and Concepts](https://doi.org/10.1109/respect49803.2020.9272438) — Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT)
+- 2020: [Teaching Computational Thinking to Multilingual Students through Inquiry-based Learning](https://doi.org/10.1109/respect49803.2020.9272487) — Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT)
+- 2020: [The Effectiveness and Features of Formative Assessment in US K-12 Education: A Systematic Review](https://doi.org/10.1080/08957347.2020.1732383) — Applied Measurement in Education
+- 2020: [The benefits and caveats of using clickstream data to understand student self-regulatory behaviors: opening the black box of learning processes](https://doi.org/10.1186/s41239-020-00187-1) — International Journal of Educational Technology in Higher Education
+- 2020: [Toward the Establishment of a Data‐Driven Learning Model: Role of Learner Factors in Corpus‐Based Second Language Vocabulary Learning](https://doi.org/10.1111/modl.12634) — Modern Language Journal
+- 2020: [Using clickstream data to measure, understand, and support self-regulated learning in online courses](https://doi.org/10.1016/j.iheduc.2020.100727) — The Internet and Higher Education
+- 2020: [What Are You Talking To?: Understanding Children's Perceptions of Conversational Agents](https://doi.org/10.1145/3313831.3376416) — CHI Conference on Human Factors in Computing Systems
+- 2019: [Developing a Computational Thinking Curriculum for Multilingual Students: An Experience Report](https://doi.org/10.1109/respect46404.2019.8985944) — Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT)
+- 2019: [Does It Matter Which Parent is Absent? Labor Migration, Parenting, and Adolescent Development in China](https://doi.org/10.1007/s10826-019-01382-z) — Journal of Child and Family Studies
+- 2019: [Effects of course modality in summer session: Enrollment patterns and student performance in face-to-face and online classes](https://doi.org/10.1016/j.iheduc.2019.100710) — The Internet and Higher Education
+- 2019: [Enhancing Student Learning and Retention in Organic Chemistry: Benefits of an Online Organic Chemistry Preparatory Course](https://doi.org/10.1021/bk-2019-1341.ch009) — ACS symposium series
+- 2019: [Exploring how enrolling in an online organic chemistry preparation course relates to students’ self-efficacy](https://doi.org/10.1007/s12528-019-09244-9) — Journal of Computing in Higher Education
+- 2019: [Getting Academically Underprepared Students Ready through College Developmental Education: Does the Course Delivery Format Matter?](https://doi.org/10.1080/08923647.2019.1582404) — American Journal of Distance Education
+- 2019: [Improving College Student Success in Organic Chemistry: Impact of an Online Preparatory Course](https://doi.org/10.1021/acs.jchemed.8b01008) — Journal of Chemical Education
+- 2019: [Keypresses and Mouse Clicks: Analysis of the First National Computer-Based Writing Assessment](https://doi.org/10.1007/s10758-019-09412-x) — Technology Knowledge and Learning
+- 2019: [Learning to compose digitally: the effect of prior computer use and keyboard activity on NAEP writing](https://doi.org/10.1007/s11145-019-09940-z) — Reading and Writing
+- 2019: [Predicting Success, Preventing Failure](https://doi.org/10.1007/978-3-319-64792-0_14) — Springer eBooks
+- 2019: [Recent Contributions of Data Mining to Language Learning Research](https://doi.org/10.1017/s0267190519000023) — Annual Review of Applied Linguistics
+- 2019: [Technology as a Lever for Adolescent Writing](https://doi.org/10.1177/2372732219836440) — Policy Insights from the Behavioral and Brain Sciences
+- 2019: [Utilizing Learning Analytics to Map Students' Self-Reported Study Strategies to Click Behaviors in STEM Courses](https://doi.org/10.1145/3303772.3303841) — International Conference on Learning Analytics & Knowledge (LAK)
+- 2019: [Visual-Syntactic Text Format: Improving Adolescent Literacy](https://doi.org/10.1080/10888438.2018.1561700) — Scientific Studies of Reading
+- 2019: [Young Children's Reading and Learning with Conversational Agents](https://doi.org/10.1145/3290607.3299035) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [Advancing CALL research via data-mining techniques: Unearthing hidden groups of learners in a corpus-based L2 vocabulary learning experiment](https://doi.org/10.1017/s0958344018000162) — ReCALL
+- 2018: [Computational Thinking and Literacy](https://doi.org/10.26716/jcsi.2018.01.1.1) — Journal of Computer Science Integration
+- 2018: [Cross-national comparison of gender differences in the enrollment in and completion of science, technology, engineering, and mathematics Massive Open Online Courses](https://doi.org/10.1371/journal.pone.0202463) — PLoS ONE
+- 2018: [Do spacing and self-testing predict learning outcomes?](https://doi.org/10.1177/1469787418774185) — Active Learning in Higher Education
+- 2018: [Feedback and revision in cloud-based writing](https://doi.org/10.1558/wap.32209) — Writing & Pedagogy
+- 2018: [How do students study in STEM courses? Findings from a light-touch intervention and its relevance for underrepresented students](https://doi.org/10.1371/journal.pone.0200767) — PLoS ONE
+- 2018: [Language Development and Epistemic Engagement Among Upper Elementary Students in Synchronous Computer-Mediated Communication](https://doi.org/10.1177/0735633118794059) — Journal of Educational Computing Research
+- 2018: [Promoting High School Teachers’ Self-efficacy and the Understanding of Equity Issues in CS Classrooms](https://doi.org/10.1109/respect.2018.8491713) — Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT)
+- 2018: [Technology and Equity in Education](https://doi.org/10.1007/978-3-319-53803-7_76-1) — Springer international handbooks of education
+- 2018: [The Effects of Corpus Use on Second Language Vocabulary Learning: A Multilevel Meta-analysis](https://doi.org/10.1093/applin/amy012) — Applied Linguistics
+- 2017: [A Design-Based Research Approach to Improving Professional Development and Teacher Knowledge: The Case of the Smithsonian Learning Lab.](https://eric.ed.gov/?id=EJ1154181) — venue unavailable
+- 2017: [Epilogue: Second language writing in the age of computer-mediated communication](https://doi.org/10.1016/j.jslw.2017.05.014) — Journal of Second Language Writing
+- 2017: [Network-Based Language Teaching](https://doi.org/10.1007/978-3-319-02246-8_30) — Springer eBooks
+- 2017: [Synchronous Collaborative Writing in the Classroom](https://doi.org/10.1145/2998181.2998356) — venue unavailable
+- 2017: [The Digital Divide in Language and Literacy Education](https://doi.org/10.1007/978-3-319-02237-6_5) — Springer eBooks
+- 2017: [The effects of concordance-based electronic glosses on L2 vocabulary learning](https://doi.org/10.64152/10125/44610) — Language learning & technology
+- 2017: [The pitfalls and potential of multimodal composing](https://doi.org/10.1016/j.jslw.2017.10.005) — Journal of Second Language Writing
+- 2017: [Web-based collaborative writing in L2 contexts: Methodological insights from text mining](https://doi.org/10.64152/10125/44599) — Language learning & technology
+- 2016: [Broadening our concepts of universal access](https://openalex.org/W2115455302) — venue unavailable
+- 2016: [Data on NAEP 2011 writing assessment prior computer use](https://doi.org/10.1016/j.dib.2016.07.002) — Data in Brief
+- 2016: [Designing an iPad App to Monitor and Improve Classroom Behavior for Children with ADHD: iSelfControl Feasibility and Pilot Studies](https://doi.org/10.1371/journal.pone.0164229) — PLoS ONE
+- 2016: [Evaluating Promising Practices in Undergraduate STEM Lecture Courses](https://doi.org/10.7758/rsf.2016.2.1.10) — RSF The Russell Sage Foundation Journal of the Social Sciences
+- 2016: [Google Docs in the Classroom: A District-wide Case Study](https://doi.org/10.1177/016146811611800903) — Teachers College Record The Voice of Scholarship in Education
+- 2016: [Language learning through social networks: Perceptions and reality](https://doi.org/10.64152/10125/44449) — Language learning & technology
+- 2016: [Leading the way for open access research](https://doi.org/10.64152/10125/44467) — Language learning & technology
+- 2016: [Learning in One-to-One Laptop Environments](https://doi.org/10.3102/0034654316628645) — Review of Educational Research
+- 2016: [Syntactic enhancement and second language literacy: An experimental study](https://doi.org/10.64152/10125/44488) — Language learning & technology
+- 2016: [Tablet-Based eBooks for Young Children: What Does the Research Say?](https://doi.org/10.1097/dbp.0000000000000335) — Journal of Developmental & Behavioral Pediatrics
+- 2016: [The effects of flipped instruction on out-of-class study time, exam performance, and student perceptions](https://doi.org/10.1016/j.learninstruc.2016.07.001) — Learning and Instruction
+- 2016: [The effects of prior computer use on computer-based writing: The 2011 NAEP writing assessment](https://doi.org/10.1016/j.compedu.2016.06.001) — Computers & Education
+- 2016: [Virtual Inclusion via Telepresence Robots in the Classroom: An Exploratory Case Study](https://doi.org/10.18848/2327-0144/cgp/v23i04/9-25) — The International Journal of Technologies in Learning

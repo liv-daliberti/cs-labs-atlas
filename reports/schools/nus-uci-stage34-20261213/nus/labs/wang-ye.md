@@ -1,0 +1,64 @@
+# WANG Ye
+
+58 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [CoMelSinger: Discrete Token-Based Zero-Shot Singing Synthesis With Structured Melody Control and Guidance](https://doi.org/10.1109/taslpro.2026.3664643) — IEEE Transactions on Audio Speech and Language Processing
+- 2025: [Fostering Video Reasoning via Next-Event Prediction](http://arxiv.org/abs/2505.22457) — arXiv (Cornell University)
+- 2025: [Lead Instrument Detection from Multitrack Music](https://doi.org/10.1109/icassp49660.2025.10889928) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [LivePoem: Improving the Learning Experience of Classical Chinese Poetry with AI-Generated Musical Storyboards](https://doi.org/10.24963/ijcai.2025/1145) — International Joint Conference on Artificial Intelligence
+- 2025: [On Calibration of LLM-based Guard Models for Reliable Content Moderation](http://arxiv.org/abs/2410.10414) — arXiv (Cornell University)
+- 2025: [On Memorization in Diffusion Models](http://arxiv.org/abs/2310.02664) — arXiv (Cornell University)
+- 2025: [Peransformer: Improving Low-informed Expressive Performance Rendering with Score-aware Discriminator](https://doi.org/10.1109/apsipaasc65261.2025.11249357) — Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)
+- 2025: [SPSinger: Multi-Singer Singing Voice Synthesis with Short Reference Prompt](https://doi.org/10.1109/icassp49660.2025.10888907) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2025: [When Attention Sink Emerges in Language Models: An Empirical View](http://arxiv.org/abs/2410.10781) — arXiv (Cornell University)
+- 2024: [Advancing Test-Time Adaptation in Wild Acoustic Test Settings](http://dx.doi.org/10.18653/v1/2024.emnlp-main.405) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast](http://arxiv.org/abs/2402.08567) — arXiv (Cornell University)
+- 2024: [Automatic Lyric Transcription and Automatic Music Transcription from Multimodal Singing](https://doi.org/10.1145/3651310) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Benchmarking Large Language Models on Communicative Medical Coaching: A Dataset and a Novel System](https://doi.org/10.18653/v1/2024.findings-acl.94) — venue unavailable
+- 2024: [Benchmarking Large Language Models on Communicative Medical Coaching: a Novel System and Dataset](http://arxiv.org/abs/2402.05547) — arXiv (Cornell University)
+- 2024: [Drawlody: Sketch-Based Melody Creation With Enhanced Usability and Interpretability](https://doi.org/10.1109/tmm.2024.3360695) — IEEE Transactions on Multimedia
+- 2024: [End-to-End Real-World Polyphonic Piano Audio-to-Score Transcription with Hierarchical Decoding](https://doi.org/10.24963/ijcai.2024/862) — venue unavailable
+- 2024: [KeYric: Unsupervised Keywords Extraction and Expansion from Music for Coherent Lyrics Generation](https://doi.org/10.1145/3699717) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Pitch-Aware RNN-T for Mandarin Chinese Mispronunciation Detection and Diagnosis](https://doi.org/10.21437/interspeech.2024-2297) — Interspeech (USB)
+- 2024: [SinTechSVS: A Singing Technique Controllable Singing Voice Synthesis System](https://doi.org/10.1109/taslp.2024.3394769) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2024: [Symbolic Music Generation From Graph-Learning-Based Preference Modeling and Textual Queries](https://doi.org/10.1109/tmm.2024.3408060) — IEEE Transactions on Multimedia
+- 2024: [XAI-Lyricist: Improving the Singability of AI-Generated Lyrics with Prosody Explanations](https://doi.org/10.24963/ijcai.2024/872) — venue unavailable
+- 2023: [Disentangled Adversarial Domain Adaptation for Phonation Mode Detection in Singing and Speech](https://doi.org/10.1109/taslp.2023.3317568) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2023: [Elucidate Gender Fairness in Singing Voice Transcription](https://doi.org/10.1145/3581783.3612272) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [FedNP: Towards Non-IID Federated Learning via Federated Neural Propagation](https://doi.org/10.1609/aaai.v37i9.26237) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Joint Learning of Wording and Formatting for Singable Melody-to-Lyric Generation](http://arxiv.org/abs/2307.02146) — arXiv (Cornell University)
+- 2023: [Phonation Mode Detection in Singing: A Singer Adapted Model](https://doi.org/10.1109/icassp49357.2023.10095669) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Q&A: Query-Based Representation Learning for Multi-Track Symbolic Music re-Arrangement](http://dx.doi.org/10.24963/ijcai.2023/652) — International Joint Conference on Artificial Intelligence
+- 2023: [Songs Across Borders: Singable and Controllable Neural Lyric Translation](https://doi.org/10.18653/v1/2023.acl-long.27) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Towards Informative Few-Shot Prompt with Maximum Information Gain for In-Context Learning](https://doi.org/10.18653/v1/2023.findings-emnlp.1060) — venue unavailable
+- 2022: [Catalytic conversion of lignocellulosic biomass into chemicals and fuels](https://doi.org/10.1016/j.gee.2022.07.003) — Green Energy & Environment
+- 2022: [Content based User Preference Modeling in Music Generation](https://doi.org/10.1145/3503161.3548169) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Exploring Transformer’s Potential on Automatic Piano Transcription](https://doi.org/10.1109/icassp43922.2022.9746789) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [MM-ALT](https://doi.org/10.1145/3503161.3548411) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Personalised popular music generation using imitation and structure](https://doi.org/10.1080/09298215.2023.2166848) — Journal of New Music Research
+- 2022: [Transfer Learning of wav2vec 2.0 for Automatic Lyric Transcription](http://arxiv.org/abs/2207.09747) — arXiv (Cornell University)
+- 2021: [AI-Lyricist](https://doi.org/10.1145/3474085.3475502) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Personalized Popular Music Generation Using Imitation and Structure](http://arxiv.org/abs/2105.04709) — arXiv (Cornell University)
+- 2020: [A-CRNN: A Domain Adaptation Model for Sound Event Detection](https://doi.org/10.1109/icassp40776.2020.9054248) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [Automatic Evaluation of Song Intelligibility Using Singing Adapted STOI and Vocal-Specific Features](https://doi.org/10.1109/taslp.2019.2955253) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2019: [Automatic Leaderboard: Evaluation of Singing Quality Without a Standard Reference](https://doi.org/10.1109/taslp.2019.2947737) — IEEE/ACM Transactions on Audio Speech and Language Processing
+- 2019: [Automatic Lyrics-to-audio Alignment on Polyphonic Music Using Singing-adapted Acoustic Models](https://doi.org/10.1109/icassp.2019.8682582) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2019: [Mobile Gait Analysis Using Foot-Mounted UWB Sensors](https://doi.org/10.1145/3351231) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2019: [SubSpectralNet – Using Sub-spectrogram Based Convolutional Neural Networks for Acoustic Scene Classification](https://doi.org/10.1109/icassp.2019.8683288) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2018: [A technical framework for automatic perceptual evaluation of singing quality](https://doi.org/10.1017/atsip.2018.10) — APSIPA Transactions on Signal and Information Processing
+- 2018: [Automatic Evaluation of Singing Quality without a Reference](https://doi.org/10.23919/apsipa.2018.8659545) — Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)
+- 2018: [Catalytic amino acid production from biomass-derived intermediates](https://doi.org/10.1073/pnas.1800272115) — Proceedings of the National Academy of Sciences
+- 2018: [Empirically Weighting the Importance of Decision Factors for Singing Preference](https://zenodo.org/record/1492469) — Zenodo (CERN European Organization for Nuclear Research)
+- 2018: [MANA](https://doi.org/10.1145/3234695.3236340) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2018: [SLIONS](https://doi.org/10.1145/3240508.3240691) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Semi-supervised Lyrics and Solo-singing Alignment](https://zenodo.org/record/1492487) — Zenodo (CERN European Organization for Nuclear Research)
+- 2018: [Slions: A karaoke application to enhance foreign language learning](https://digitalcommons.ithaca.edu/scopus_articles/285) — Digital Collections - Ithaca College Library (Ithaca College)
+- 2017: [Development of a music recommendation system for motivating exercise](https://doi.org/10.1109/icot.2017.8336094) — International Conference on Orange Technologies
+- 2017: [Discourse Analysis Of Lyric And Lyric-Based Classification Of Music.](https://zenodo.org/record/1416946) — Zenodo (CERN European Organization for Nuclear Research)
+- 2017: [Intelligibility Of Sung Lyrics: A Pilot Study.](https://doi.org/10.5281/zenodo.1414729) — Zenodo (CERN European Organization for Nuclear Research)
+- 2017: [Motion initiated music ensemble with sensors for motor rehabilitation](https://doi.org/10.1109/icot.2017.8336095) — International Conference on Orange Technologies
+- 2017: [Towards Automatic Mispronunciation Detection In Singing.](https://zenodo.org/record/1418073) — Zenodo (CERN European Organization for Nuclear Research)
+- 2016: [A Computer Vision-Based System for Stride Length Estimation using a Mobile Phone Camera](https://doi.org/10.1145/2982142.2982156) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2016: [Toward precision medicine in Parkinson's disease.](https://pubmed.ncbi.nlm.nih.gov/26889479) — PubMed

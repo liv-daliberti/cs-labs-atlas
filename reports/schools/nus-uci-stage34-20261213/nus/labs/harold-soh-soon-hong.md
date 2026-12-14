@@ -1,0 +1,90 @@
+# Harold SOH Soon Hong
+
+84 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Agent Priors-guided Policy Learning](https://arxiv.org/abs/2609.35690) — arXiv (Cornell University)
+- 2026: [Divide-and-Remember: Recursive Action-Relevant Memory for Long-Horizon VLA Policies](https://arxiv.org/abs/2610.00982) — arXiv (Cornell University)
+- 2026: [Grounded World Model: Latent Planning with Language Goals](https://arxiv.org/abs/2604.11751) — arXiv (Cornell University)
+- 2026: [Guided Streaming Stochastic Interpolant Policy](https://doi.org/10.15607/rss.2026.xxii.157) — venue unavailable
+- 2026: [Heterogeneous Tactile Transformer](https://arxiv.org/abs/2606.29948) — arXiv (Cornell University)
+- 2026: [Learning Physical Interaction: A Survey of Tactile- and Force-aware Robot Learning](https://arxiv.org/abs/2608.07558) — arXiv (Cornell University)
+- 2026: [RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497) — arXiv (Cornell University)
+- 2026: [SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse](https://doi.org/10.15607/rss.2026.xxii.082) — venue unavailable
+- 2026: [SocRATES: Language-Driven Scenario Generation for Evaluating Social Navigation Algorithms](https://doi.org/10.1109/lra.2026.3737041) — IEEE Robotics and Automation Letters
+- 2026: [TOPO-Bench: An Open-Source Topological Mapping Evaluation Framework with Quantifiable Perceptual Aliasing](https://doi.org/10.1109/icra57385.2026.11696152) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [VLA-Touch: Enhancing Vision-Language-Action Model With Dual-Level Tactile Feedback](https://doi.org/10.1109/lra.2026.3692345) — IEEE Robotics and Automation Letters
+- 2025: [Arena 4.0: a Comprehensive Ros2 Development and Benchmarking Platform for Human-Centric Navigation Using Generative-Model-Based Environment Generation](https://doi.org/10.1109/icra55743.2025.11127635) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [DISCO: Language-Guided Manipulation With Diffusion Policies and Constrained Inpainting](https://doi.org/10.1109/lra.2025.3595034) — IEEE Robotics and Automation Letters
+- 2025: [Demonstrating the Octopi-1.5 Visual-Tactile-Language Model](https://doi.org/10.15607/rss.2025.xxi.058) — venue unavailable
+- 2025: [Diffusion Meets Options: Hierarchical Generative Skill Composition for Temporally-Extended Tasks](https://doi.org/10.1109/icra55743.2025.11127641) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [FG 2025 TrustFAA: the First Workshop on Towards Trustworthy Facial Affect Analysis: Advancing Insights of Fairness, Explainability, and Safety (TrustFAA)](http://arxiv.org/abs/2506.05095) — arXiv (Cornell University)
+- 2025: [GeNIE: A Generalizable Navigation System for In-the-Wild Environments](https://doi.org/10.1109/lra.2025.3623038) — IEEE Robotics and Automation Letters
+- 2025: [Imitation Learning with Limited Actions via Diffusion Planners and Deep Koopman Controllers](https://doi.org/10.1109/icra55743.2025.11128735) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Know When to Abstain: Optimal Selective Classification with Likelihood Ratios](http://arxiv.org/abs/2505.15008) — arXiv (Cornell University)
+- 2025: [NUSense: Shear Based Robust Optical Tactile Sensor](https://doi.org/10.1109/iros60139.2025.11246180) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2025: [OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving](https://doi.org/10.1109/iros60139.2025.11247516) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2025: [Optimal Motion Prediction for Human-to-Robot Handovers](https://doi.org/10.1109/robio66223.2025.11376136) — IEEE International Conference on Robotics and Biomimetics (ROBIO)
+- 2024: [Arena 3.0: Advancing Social Navigation in Collaborative and Highly Dynamic Environments](http://arxiv.org/abs/2406.00837) — arXiv (Cornell University)
+- 2024: [Demonstrating Arena 3.0: Advancing Social Navigation in Collaborative and Highly Dynamic Environments](https://doi.org/10.15607/rss.2024.xx.074) — venue unavailable
+- 2024: [Directions of Technical Innovation for Regulatable AI Systems](https://doi.org/10.1145/3653670) — Communications of the ACM
+- 2024: [Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction](https://doi.org/10.18653/v1/2024.emnlp-main.548) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Generative Modeling with Flow-Guided Density Ratio Learning](https://doi.org/10.1007/978-3-031-70344-7_15) — Lecture notes in computer science
+- 2024: [LTLDoG: Satisfying Temporally-Extended Symbolic Constraints for Safe Diffusion-Based Planning](https://doi.org/10.1109/lra.2024.3443501) — IEEE Robotics and Automation Letters
+- 2024: [NUSense: Robust Soft Optical Tactile Sensor](http://arxiv.org/abs/2410.23516) — arXiv (Cornell University)
+- 2024: [Octopi: Object Property Reasoning with Large Tactile-Language Models](https://doi.org/10.15607/rss.2024.xx.066) — venue unavailable
+- 2024: [Probable Object Location (POLo) Score Estimation for Efficient Object Goal Navigation](https://doi.org/10.1109/icra57147.2024.10610671) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [Stochastic Bandits for Egalitarian Assignment](http://arxiv.org/abs/2410.05856) — arXiv (Cornell University)
+- 2023: [Heterogeneous Beliefs and Multi-Population Learning in Network Games](http://arxiv.org/abs/2301.04929) — arXiv (Cornell University)
+- 2023: [Large Language Models as Zero-Shot Human Models for Human-Robot Interaction](https://doi.org/10.1109/iros55552.2023.10341488) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Latent Emission-Augmented Perspective-Taking (LEAPT) for Human-Robot Interaction](http://dx.doi.org/10.1109/iros55552.2023.10342126) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Neural Continuous-Discrete State Space Models for Irregularly-Sampled Time Series](http://arxiv.org/abs/2301.11308) — arXiv (Cornell University)
+- 2023: [Refining 6-DoF Grasps with Context-Specific Classifiers](http://dx.doi.org/10.1109/iros55552.2023.10341671) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Safety-Constrained Policy Transfer with Successor Features](https://doi.org/10.1109/icra48891.2023.10161256) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2023: [Small Object Navigation with Context Information](http://dx.doi.org/10.1609/aaaiss.v1i1.27487) — Proceedings of the AAAI Symposium Series
+- 2023: [Towards Regulatable AI Systems: Technical Gaps and Policy Opportunities](http://arxiv.org/abs/2306.12609) — arXiv (Cornell University)
+- 2022: [Machine Learning in Human-Robot Collaboration: Bridging the Gap](https://doi.org/10.1109/hri53351.2022.9889367) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2022: [Observed Adversaries in Deep Reinforcement Learning](http://arxiv.org/abs/2210.06787) — arXiv (Cornell University)
+- 2022: [SCALES: From Fairness Principles to Constrained Decision-Making](https://doi.org/10.1145/3514094.3534190) — Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+- 2022: [The Dynamics of Q-learning in Population Games: A Physics-inspired Continuity Equation Model](https://doi.org/10.65109/mlbh9101) — Adaptive Agents and Multi-Agents Systems
+- 2022: [When your boss is a robot: Workers are more spiteful to robot supervisors that seem more human](https://doi.org/10.1016/j.jesp.2022.104360) — Journal of Experimental Social Psychology
+- 2021: [A Theoretical Framework for Large-Scale Human-Robot Interaction with Groups of Learning Agents](https://doi.org/10.1145/3434074.3447220) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2021: [Deep Explicit Duration Switching Models for Time Series](http://arxiv.org/abs/2110.13878) — arXiv (Cornell University)
+- 2021: [Embedding Symbolic Temporal Knowledge into Deep Sequential Models](https://doi.org/10.1109/icra48506.2021.9561952) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [Extended Tactile Perception: Vibration Sensing through Tools and Grasped Objects](https://doi.org/10.1109/iros51168.2021.9636677) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2021: [Multi-Modal Mutual Information (MuMMI) Training for Robust Self-Supervised Deep Reinforcement Learning](https://doi.org/10.1109/icra48506.2021.9561187) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2021: [Refining Deep Generative Models via Discriminator Gradient Flow](http://arxiv.org/abs/2012.00780) — arXiv (Cornell University)
+- 2020: [A Characteristic Function Approach to Deep Implicit Generative Modeling](https://doi.org/10.1109/cvpr42600.2020.00750) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Efficient Exploration of Reward Functions in Inverse Reinforcement Learning via Bayesian Optimization](http://arxiv.org/abs/2011.08541) — arXiv (Cornell University)
+- 2020: [Event-Driven Visual-Tactile Sensing and Learning for Robots](https://doi.org/10.15607/rss.2020.xvi.020) — venue unavailable
+- 2020: [Factorized Inference in Deep Markov Models for Incomplete Multimodal Time Series](https://doi.org/10.1609/aaai.v34i06.6597) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Fast Texture Classification Using Tactile Neural Coding and Spiking Neural Network](https://doi.org/10.1109/iros45743.2020.9340693) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Getting to Know One Another: Calibrating Intent, Capabilities and Trust for Human-Robot Collaboration](https://doi.org/10.1109/iros45743.2020.9340736) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [Juiced and Ready to Predict Private Information in Deep Cooperative Reinforcement Learning](https://doi.org/10.1145/3371382.3378308) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2020: [Modeling the Interplay of Trust and Attention in HRI](https://doi.org/10.1145/3371382.3378262) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2020: [Robots at work: People prefer—and forgive—service robots with perceived feelings.](https://doi.org/10.1037/apl0000834) — Journal of Applied Psychology
+- 2020: [ST-MNIST -- The Spiking Tactile MNIST Neuromorphic Dataset](http://arxiv.org/abs/2005.04319) — arXiv (Cornell University)
+- 2020: [TactileSGNet: A Spiking Graph Neural Network for Event-based Tactile Object Recognition](https://doi.org/10.1109/iros45743.2020.9341421) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2020: [The Evolutionary Dynamics of Independent Learning Agents in Population Games](http://arxiv.org/abs/2006.16068) — arXiv (Cornell University)
+- 2020: [Trust in Robots: Challenges and Opportunities](https://doi.org/10.1007/s43154-020-00029-y) — Current Robotics Reports
+- 2020: [Trust-Aware Decision Making for Human-Robot Collaboration](https://doi.org/10.1145/3359616) — ACM Transactions on Human-Robot Interaction
+- 2020: [Trust-Aware Decision Making for Human-Robot Collaboration: Model Learning and Planning](http://arxiv.org/abs/1801.04099) — arXiv (Cornell University)
+- 2019: [Applying Probabilistic Programming to Affective Computing](https://doi.org/10.1109/taffc.2019.2905211) — IEEE Transactions on Affective Computing
+- 2019: [Deep language-based critiquing for recommender systems](https://doi.org/10.1145/3298689.3347009) — ACM Conference on Recommender Systems (RecSys)
+- 2019: [Embedding Symbolic Knowledge into Deep Networks](http://arxiv.org/abs/1909.01161) — arXiv (Cornell University)
+- 2019: [Hyperprior Induced Unsupervised Disentanglement of Latent Representations](https://doi.org/10.1609/aaai.v33i01.33013175) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Multi-task trust transfer for human–robot interaction](https://doi.org/10.1177/0278364919866905) — The International Journal of Robotics Research
+- 2019: [Robot Capability and Intention in Trust-Based Decisions Across Tasks](https://doi.org/10.1109/hri.2019.8673084) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2019: [Towards Effective Tactile Identification of Textures using a Hybrid Touch Approach](https://doi.org/10.1109/icra.2019.8793967) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2019: [Trust Dynamics and Transfer across Human-Robot Interaction Tasks: Bayesian and Neural Computational Models](https://doi.org/10.24963/ijcai.2019/868) — International Joint Conference on Artificial Intelligence
+- 2018: [Collaborative Filtering with Behavioral Models](https://doi.org/10.1145/3209219.3209235) — ACM Conference on User Modeling, Adaptation and Personalization (UMAP)
+- 2018: [Generation Meets Recommendation: Proposing Novel Items for Groups of Users](http://arxiv.org/abs/1808.01199) — arXiv (Cornell University)
+- 2018: [Generation meets recommendation](https://doi.org/10.1145/3240323.3240357) — ACM Conference on Recommender Systems (RecSys)
+- 2018: [Human Trust in Robot Capabilities across Tasks](https://doi.org/10.1145/3173386.3177034) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2018: [Measuring and Mitigating the Costs of Attentional Switches in Active Network Monitoring for Cybersecurity](https://doi.org/10.1177/0018720818784107) — Human Factors The Journal of the Human Factors and Ergonomics Society
+- 2018: [Planning with Trust for Human-Robot Collaboration](https://doi.org/10.1145/3171221.3171264) — ACM/IEEE International Conference on Human-Robot Interaction (HRI)
+- 2018: [The Transfer of Human Trust in Robot Capabilities across Tasks](https://doi.org/10.15607/rss.2018.xiv.033) — venue unavailable
+- 2018: [Z-Transforms and its Inference on Partially Observable Point Processes](https://doi.org/10.24963/ijcai.2018/328) — International Joint Conference on Artificial Intelligence
+- 2017: [Nonlinear Optimization and Symbolic Dynamic Programming for Parameterized Hybrid Markov Decision Processes.](https://dblp.uni-trier.de/db/conf/aaai/aaai2017w.html#KinathilSS17) — National Conference on Artificial Intelligence
+- 2017: [SimMobility Short-Term: An Integrated Microscopic Mobility Simulator](https://doi.org/10.3141/2622-02) — Transportation Research Record Journal of the Transportation Research Board

@@ -1,0 +1,579 @@
+# CHUA Tat Seng
+
+573 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [ADVersa: Abductive Driving Accident Video Understanding](https://doi.org/10.1109/tpami.2026.3663545) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [Addressing graph heterogeneity and heterophily from a spectral perspective](https://doi.org/10.1016/j.neucom.2026.133500) — Neurocomputing
+- 2026: [An Extensive Benchmark for Single-Round and Multi-Round Instruction-Based Image Editing](https://doi.org/10.1007/s11263-026-02849-5) — International Journal of Computer Vision
+- 2026: [Autonomous Information Seeking: A Roadmap for Agentic Recommender Systems](https://arxiv.org/abs/2607.04433) — arXiv (Cornell University)
+- 2026: [Beyond Action Imitation: Learning a Decision-Aware User Simulator for Online Advertising](https://arxiv.org/abs/2607.26893) — arXiv (Cornell University)
+- 2026: [Bringing Reasoning to Generative Recommendation Through the Lens of Cascaded Ranking](https://doi.org/10.1145/3774904.3792980) — ACM Web Conference (WWW)
+- 2026: [CFALR: Collaborative Filtering-Augmented Large Language Model for Personalized Fashion Outfit Recommendation](https://doi.org/10.1145/3829367) — ACM Transactions on Information Systems
+- 2026: [Can Large Language Models Derive New Knowledge? A Dynamic Benchmark for Biological Knowledge Discovery](https://doi.org/10.1145/3770855.3817545) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Co-Matching : Towards Human–Model Collaborative Legal Case Matching](https://doi.org/10.1145/3818676) — ACM Transactions on Information Systems
+- 2026: [CompArt: Operationalizing Aesthetic Alignment in Text-to-Image Generation via Principles of Art](https://doi.org/10.1145/3805622.3810794) — International Conference on Multimedia Retrieval
+- 2026: [Controllable Value Alignment in Large Language Models through Neuron-Level Editing](https://arxiv.org/abs/2602.07356) — arXiv (Cornell University)
+- 2026: [DeepTaxon: An Interpretable Retrieval-Augmented Multimodal Framework for Unified Species Identification and Discovery](https://doi.org/10.1145/3770855.3818997) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play](https://arxiv.org/abs/2606.19308) — arXiv (Cornell University)
+- 2026: [Fast Track Anything With Sparse Spatio-Temporal Propagation for Unified Video Segmentation](https://doi.org/10.1109/tip.2025.3649365) — IEEE Transactions on Image Processing
+- 2026: [FinDeepForecast: A Live Multi-Agent System for Benchmarking Deep Research Agents in Financial Forecasting](http://arxiv.org/abs/2601.05039) — arXiv (Cornell University)
+- 2026: [GIFT: Games as Informal Training for Generalizable LLMs](https://arxiv.org/abs/2601.05633) — arXiv (Cornell University)
+- 2026: [HM-RAG: Long video reasoning and anomaly detection via hierarchical multi-agent retrieval-augmented generation](https://doi.org/10.1016/j.patcog.2026.113622) — Pattern Recognition
+- 2026: [HiGraph-LLM: Hierarchical Graph Encoding and Integration with Large Language Models](https://doi.org/10.1007/978-981-95-7078-2_20) — Lecture notes in computer science
+- 2026: [Know You Before You Speak: User-State Modeling for LLM Personalization in Multi-Turn Conversation](https://arxiv.org/abs/2605.24647) — arXiv (Cornell University)
+- 2026: [LLaVA-UHD v2: Exploiting Hierarchical Vision Granularity in MLLMs via Inverse Semantic Pyramid](https://doi.org/10.1609/aaai.v40i15.38292) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Large Language Model Empowered Recommendation Meets All-Domain Continual Pre-Training](https://doi.org/10.1109/tkde.2026.3717059) — IEEE Transactions on Knowledge and Data Engineering
+- 2026: [Latent Anomaly Knowledge Excavation: Unveiling Sparse Sensitive Neurons in Vision-Language Models](https://arxiv.org/abs/2604.07802) — arXiv (Cornell University)
+- 2026: [Learning to Act under Noise: Enhancing Agent Robustness via Noisy Environments](https://arxiv.org/abs/2605.27209) — arXiv (Cornell University)
+- 2026: [Logic Unseen: Revealing the Logical Blindspots of Vision-Language Models](https://doi.org/10.1609/aaai.v40i34.40143) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [MMDocBench: Benchmarking Large Vision-Language Models for Fine-Grained Visual Document Understanding and Grounding](https://doi.org/10.1007/978-981-95-6950-2_6) — Lecture notes in computer science
+- 2026: [MURE: Hierarchical Multi-Resolution Encoding via Vision-Language Models for Visual Document Retrieval](https://doi.org/10.1145/3805622.3810864) — International Conference on Multimedia Retrieval
+- 2026: [Metis: Memory Foundation Model](https://arxiv.org/abs/2607.26760) — arXiv (Cornell University)
+- 2026: [MiniRec: Data-Efficient Reinforcement Learning for LLM-based Recommendation](http://arxiv.org/abs/2602.04278) — arXiv (Cornell University)
+- 2026: [Modeling Cross-vision Synergy for Unified Large Vision Model](http://arxiv.org/abs/2603.03564) — arXiv (Cornell University)
+- 2026: [Momentor++: Advancing Video Large Language Models With Fine-Grained Long Video Reasoning](https://doi.org/10.1109/tpami.2026.3656169) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [Multi-Way Cascade-Attention Network for Multi-Modal Sequential Recommendation](https://doi.org/10.1109/tmm.2026.3664993) — IEEE Transactions on Multimedia
+- 2026: [NExT-Guard: Training-Free Streaming Safeguard without Token-Level Labels](http://arxiv.org/abs/2603.02219) — arXiv (Cornell University)
+- 2026: [NextMem: Towards Latent Factual Memory for LLM-based Agents](http://arxiv.org/abs/2603.15634) — arXiv (Cornell University)
+- 2026: [On the Implicit Reward Overfitting and the Low-rank Dynamics in RLVR](https://arxiv.org/abs/2605.06523) — arXiv (Cornell University)
+- 2026: [One Anchor for All: Unified Multilingual and Multimodal Safety Alignment for LVLMs](https://arxiv.org/abs/2607.27917) — arXiv (Cornell University)
+- 2026: [Preference-Aware Rubric Learning for Personalized Evaluation](https://arxiv.org/abs/2605.31545) — arXiv (Cornell University)
+- 2026: [Principled Multimodal Representation Learning](https://doi.org/10.1109/tpami.2026.3675685) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [Progressive Text-to-3D Generation for Automatic 3D Prototyping](https://doi.org/10.1145/3797262) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2026: [ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval](http://arxiv.org/abs/2602.01639) — arXiv (Cornell University)
+- 2026: [Reasoning over Semantic IDs Enhances Generative Recommendation](https://doi.org/10.1145/3770855.3818122) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Reinforcing Chain-of-Thought Reasoning with Self-Evolving Rubrics](http://arxiv.org/abs/2602.10885) — arXiv (Cornell University)
+- 2026: [Reinforcing Video Reasoning with Focused Thinking](https://doi.org/10.1007/978-3-032-37577-3_34) — Lecture notes in computer science
+- 2026: [Revisiting Robustness for LLM Safety Alignment via Selective Geometry Control](https://arxiv.org/abs/2602.07340) — arXiv (Cornell University)
+- 2026: [Rubric-based On-policy Distillation](https://arxiv.org/abs/2605.07396) — arXiv (Cornell University)
+- 2026: [SafeNexus: Discovering and Steering Modality-Universal Safety Neurons in MLLMs](https://arxiv.org/abs/2607.28969) — arXiv (Cornell University)
+- 2026: [Suppressing Forgery-Specific Shortcuts for Generalizable Deepfake Detection](https://arxiv.org/abs/2606.01843) — arXiv (Cornell University)
+- 2026: [ThinkTank-ME: A Multi-Expert Framework for Middle East Event Forecasting](https://doi.org/10.1145/3774904.3792905) — ACM Web Conference (WWW)
+- 2026: [Towards Knowledgeable Deep Research: Framework and Benchmark](https://doi.org/10.1145/3805712.3809617) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2026: [Understanding Multilingualism in Mixture-of-Experts LLMs: Routing Mechanism, Expert Specialization, and Layerwise Steering](http://arxiv.org/abs/2601.14050) — arXiv (Cornell University)
+- 2026: [Unifying Group-Relative and Self-Distillation Policy Optimization via Sample Routing](http://arxiv.org/abs/2604.02288) — arXiv (Cornell University)
+- 2026: [Verifiable Reasoning for LLM-based Generative Recommendation](https://doi.org/10.1145/3805712.3809622) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2026: [Video Decoupling Networks for Accurate, Efficient, Generalizable, and Robust Video Object Segmentation](https://doi.org/10.1109/tip.2025.3649360) — IEEE Transactions on Image Processing
+- 2026: [VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions](https://arxiv.org/abs/2605.27141) — arXiv (Cornell University)
+- 2026: [Walk the Talk: Bridging the Reasoning-Action Gap for Thinking with Images via Multimodal Agentic Policy Optimization](http://arxiv.org/abs/2604.06777) — arXiv (Cornell University)
+- 2026: [When to Memorize and When to Stop: Gated Recurrent Memory for Long-Context Reasoning](http://arxiv.org/abs/2602.10560) — arXiv (Cornell University)
+- 2026: [WorldArena 2.0: Extending Embodied World Model Benchmarking on Modality, Functionality and Platform](https://arxiv.org/abs/2605.17912) — arXiv (Cornell University)
+- 2026: [WorldArena: A unified benchmark for evaluating perception and functional utility of embodied world models](https://doi.org/10.1016/j.aiopen.2026.07.002) — AI Open
+- 2025: [A Federated Framework for LLM-based Recommendation](https://doi.org/10.18653/v1/2025.findings-naacl.155) — Findings of the Association for Computational Linguistics: NAACL
+- 2025: [AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender](https://doi.org/10.18653/v1/2025.emnlp-main.1248) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Aligning Large Language Models for Faithful Integrity Against Opposing Argument](https://doi.org/10.1609/aaai.v39i26.34990) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Are Reasoning Models More Prone to Hallucination?](http://arxiv.org/abs/2505.23646) — arXiv (Cornell University)
+- 2025: [Attend and Enrich: Enhanced Visual Prompt for Zero-Shot Learning](https://doi.org/10.1609/aaai.v39i5.32586) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Benchmarking Multimodal CoT Reward Model Stepwise by Visual Program](https://doi.org/10.1109/iccv51701.2025.00168) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs](https://doi.org/10.18653/v1/2025.acl-long.544) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Bridging Jensen Gap for Max-Min Group Fairness Optimization in Recommendation](http://arxiv.org/abs/2502.09319) — arXiv (Cornell University)
+- 2025: [Brownian Bridge Diffusion for Sequential Recommendation](https://arxiv.org/abs/2507.06121) — arXiv (Cornell University)
+- 2025: [Causal-Entity Reflected Egocentric Traffic Accident Video Synthesis](https://doi.org/10.1109/iccv51701.2025.01043) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Coarse-to-Fine Cross-Modality Generation for Enhancing Vehicle Re-Identification with High-Fidelity Synthetic Data](https://doi.org/10.1109/icra55743.2025.11127895) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [Combating Multimodal LLM Hallucination via Bottom-Up Holistic Reasoning](https://doi.org/10.1609/aaai.v39i8.32913) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Continual Multimodal Contrastive Learning](https://doi.org/10.52202/085713-1616) — neural information processing systems
+- 2025: [Counterfactual Evolution of Multimodal Datasets via Visual Programming](https://doi.org/10.52202/085713-2739) — neural information processing systems
+- 2025: [Cracking the Code of Hallucination in LVLMs with Vision-aware Head Divergence](https://doi.org/10.18653/v1/2025.acl-long.175) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [DRC: Enhancing Personalized Image Generation via Disentangled Representation Composition](https://doi.org/10.1145/3746027.3755051) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention](https://doi.org/10.1145/3696410.3714608) — venue unavailable
+- 2025: [EARN: Efficient Inference Acceleration for LLM-based Generative Recommendation by Register Tokens](https://doi.org/10.1145/3711896.3736919) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [EQ-TAA: Equivariant Traffic Accident Anticipation via Diffusion-Based Accident Video Synthesis](https://doi.org/10.1109/tmm.2025.3607808) — IEEE Transactions on Multimedia
+- 2025: [Efficient Inference for Large Language Model-based Generative Recommendation](http://arxiv.org/abs/2410.05165) — arXiv (Cornell University)
+- 2025: [EgoTextVQA: Towards Egocentric Scene-Text Aware Video Question Answering](https://doi.org/10.1109/cvpr52734.2025.00319) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Enhancing Spectral Graph Neural Networks with LLM-Predicted Homophily](http://arxiv.org/abs/2506.14220) — arXiv (Cornell University)
+- 2025: [Envisioning Recommendations on an LLM-Based Agent Platform](https://doi.org/10.1145/3699952) — Communications of the ACM
+- 2025: [ExpLLM: Towards Chain of Thought for Facial Expression Recognition](https://doi.org/10.1109/tmm.2025.3557704) — IEEE Transactions on Multimedia
+- 2025: [ExplainHM++: Explainable Harmful Meme Detection With Retrieval-Augmented Debate Between Large Multimodal Models](https://doi.org/10.1109/tkde.2025.3637552) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [Exploring Training and Inference Scaling Laws in Generative Retrieval](https://doi.org/10.1145/3726302.3729973) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement](http://arxiv.org/abs/2506.15647) — arXiv (Cornell University)
+- 2025: [Extending Visual Dynamics for Video-to-Music Generation](http://arxiv.org/abs/2504.07594) — arXiv (Cornell University)
+- 2025: [External Memory Matters: Generalizable Object-Action Memory for Retrieval-Augmented Long-Term Video Understanding](https://doi.org/10.24963/ijcai.2025/97) — International Joint Conference on Artificial Intelligence
+- 2025: [Fine-Grained Verifiers: Preference Modeling as Next-token Prediction in Vision-Language Alignment](http://arxiv.org/abs/2410.14148) — arXiv (Cornell University)
+- 2025: [Fine-tuning Multimodal Large Language Models for Product Bundling](https://doi.org/10.1145/3690624.3709255) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [G2S: A General-to-Specific Learning Framework for Temporal Knowledge Graph Forecasting with Large Language Models](https://doi.org/10.18653/v1/2025.findings-acl.1077) — venue unavailable
+- 2025: [Generative Ghost: Investigating Ranking Bias Hidden in AI-Generated Videos](https://doi.org/10.1145/3746027.3754815) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Generative Recommendation Models: Progress and Directions](https://doi.org/10.1145/3701716.3715856) — venue unavailable
+- 2025: [Generative Recommendation: Towards Personalized Multimodal Content Generation](https://doi.org/10.1145/3701716.3717529) — venue unavailable
+- 2025: [Grammar induction from visual, speech and text](https://doi.org/10.1016/j.artint.2025.104306) — Artificial Intelligence
+- 2025: [GraphVideoAgent: Enhancing Long-form Video Understanding with Entity Relation Graphs](https://doi.org/10.1145/3746027.3755537) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Hello Again! LLM-powered Personalized Agent for Long-term Dialogue](https://doi.org/10.18653/v1/2025.naacl-long.272) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Heterogeneous User Modeling for LLM-based Recommendation](https://doi.org/10.1145/3705328.3748085) — venue unavailable
+- 2025: [Holistically Guided Monte Carlo Tree Search for Intricate Information Seeking](http://arxiv.org/abs/2502.04751) — arXiv (Cornell University)
+- 2025: [IGD: Token Decisiveness Modeling via Information Gain in LLMs for Personalized Recommendation](https://doi.org/10.52202/085713-2615) — neural information processing systems
+- 2025: [JavisGPT: A Unified Multi-modal LLM for Sounding-Video Comprehension and Generation](https://doi.org/10.52202/085713-4762) — neural information processing systems
+- 2025: [Knowledge Boundary of Large Language Models: A Survey](https://doi.org/10.18653/v1/2025.acl-long.256) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [L-MTP: Leap Multi-Token Prediction Beyond Adjacent Context for Large Language Models](https://doi.org/10.52202/085713-3431) — neural information processing systems
+- 2025: [LLM-based Search Assistant with Holistically Guided MCTS for Intricate Information Seeking](https://doi.org/10.1145/3726302.3730025) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [LLM2Rec: Large Language Models Are Powerful Embedding Models for Sequential Recommendation](https://doi.org/10.1145/3711896.3737029) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Language Representations Can be What Recommenders Need: Findings and Potentials](http://arxiv.org/abs/2407.05441) — arXiv (Cornell University)
+- 2025: [Large Generative Models Meet Multimodal Applications (LGM 3 A)](https://doi.org/10.1145/3746027.3762242) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Large Language Models Empowered Personalized Web Agents](https://doi.org/10.1145/3696410.3714842) — venue unavailable
+- 2025: [Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene](https://doi.org/10.1109/cvpr52734.2025.02285) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Length Controlled Generation for Black-box LLMs](https://doi.org/10.18653/v1/2025.acl-long.825) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [LightPROF: A Lightweight Reasoning Framework for Large Language Model on Knowledge Graph](https://doi.org/10.1609/aaai.v39i22.34510) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [MPO: Multilingual Safety Alignment via Reward Gap Optimization](https://doi.org/10.18653/v1/2025.acl-long.1149) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Measuring What Makes You Unique: Difference-Aware User Modeling for Enhancing LLM Personalization](https://doi.org/10.18653/v1/2025.findings-acl.1095) — venue unavailable
+- 2025: [Media Source Matters More Than Content: Unveiling Political Bias in LLM-Generated Citations](https://doi.org/10.18653/v1/2025.emnlp-main.872) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [NExT-Search: Rebuilding User Feedback Ecosystem for Generative AI Search](https://doi.org/10.1145/3726302.3730353) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [NextQuill: Causal Preference Modeling for Enhancing LLM Personalization](http://arxiv.org/abs/2506.02368) — arXiv (Cornell University)
+- 2025: [On Reasoning Strength Planning in Large Reasoning Models](https://doi.org/10.52202/085713-2115) — neural information processing systems
+- 2025: [Optimize Incompatible Parameters Through Compatibility-aware Knowledge Integration](https://doi.org/10.1609/aaai.v39i18.34117) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Optimizing Knowledge Integration in Retrieval-Augmented Generation with Self-Selection](http://arxiv.org/abs/2502.06148) — arXiv (Cornell University)
+- 2025: [Order-agnostic Identifier for Large Language Model-based Generative Recommendation](https://doi.org/10.1145/3726302.3730053) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [Personalized Generation In Large Model Era: A Survey](https://doi.org/10.18653/v1/2025.acl-long.1201) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Personalized Text Generation with Contrastive Activation Steering](https://doi.org/10.18653/v1/2025.acl-long.353) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Preference Diffusion for Recommendation](http://arxiv.org/abs/2410.13117) — arXiv (Cornell University)
+- 2025: [Proactive Conversational AI: A Comprehensive Survey of Advancements and Opportunities](https://doi.org/10.1145/3715097) — ACM Transactions on Information Systems
+- 2025: [RLAIF-V: Open-Source AI Feedback Leads to Super GPT-4V Trustworthiness](https://doi.org/10.1109/cvpr52734.2025.01861) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [RSafe: Incentivizing proactive reasoning to build robust and adaptive LLM safeguards](https://doi.org/10.52202/085713-0960) — neural information processing systems
+- 2025: [Reasoning on Time-Series for Financial Technical Analysis](http://arxiv.org/abs/2511.08616) — arXiv (Cornell University)
+- 2025: [Revolutionizing Text-to-Image Retrieval as Autoregressive Token-to-Voken Generation](https://doi.org/10.1145/3726302.3730077) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [Robust Visual Food Recognition for Enriching Nutrition Knowledge Bases](https://doi.org/10.1109/tmm.2025.3542962) — IEEE Transactions on Multimedia
+- 2025: [SILMM: Self-Improving Large Multimodal Models for Compositional Text-to-Image Generation](https://doi.org/10.1109/cvpr52734.2025.01724) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [STEP: Enhancing Video-LLMs’ Compositional Reasoning by Spatio-Temporal Graph-guided Self-Training](https://doi.org/10.1109/cvpr52734.2025.00312) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Safe + Safe = Unsafe? Exploring How Safe Images Can Be Exploited to Jailbreak Large Vision-Language Models](https://doi.org/10.52202/085713-3344) — neural information processing systems
+- 2025: [Scene-Text Grounding for Text-Based Video Question Answering](https://doi.org/10.1109/tmm.2025.3639956) — IEEE Transactions on Multimedia
+- 2025: [ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use](https://doi.org/10.1145/3746027.3755688) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Self-Calibrated Listwise Reranking with Large Language Models](https://doi.org/10.1145/3696410.3714658) — venue unavailable
+- 2025: [Self-Improvement Towards Pareto Optimality: Mitigating Preference Conflicts in Multi-Objective Alignment](https://doi.org/10.18653/v1/2025.findings-acl.574) — venue unavailable
+- 2025: [SemCORE: A Semantic-Enhanced Generative Cross-Modal Retrieval Framework with MLLMs](http://arxiv.org/abs/2504.13172) — arXiv (Cornell University)
+- 2025: [TTOM: Test-Time Optimization and Memorization for Compositional Video Generation](http://arxiv.org/abs/2510.07940) — arXiv (Cornell University)
+- 2025: [The Emergence of Abstract Thought in Large Language Models Beyond Any Language](https://doi.org/10.52202/085713-0334) — neural information processing systems
+- 2025: [Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation](http://arxiv.org/abs/2512.06690) — arXiv (Cornell University)
+- 2025: [Towards Goal-oriented Intelligent Tutoring Systems in Online Education](https://doi.org/10.1145/3760401) — ACM Transactions on Information Systems
+- 2025: [Towards Large Generative Recommendation: A Tokenization Perspective](https://doi.org/10.1145/3746252.3761451) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2025: [Towards Modality Generalization: A Benchmark and Prospective Analysis](https://doi.org/10.1145/3746027.3758174) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Towards Semantic Equivalence of Tokenization in Multimodal LLM](http://arxiv.org/abs/2406.05127) — arXiv (Cornell University)
+- 2025: [Towards Temporal-Aware Multi-Modal Retrieval Augemented Generation in Finance](https://doi.org/10.1145/3746027.3755723) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Towards Unified and Lossless Latent Space for 3D Molecular Latent Diffusion Modeling](https://doi.org/10.52202/085713-1032) — neural information processing systems
+- 2025: [Turing Patterns for Multimedia: Reaction-Diffusion Multi-Modal Fusion for Language-Guided Video Moment Retrieval](https://doi.org/10.1145/3746027.3758179) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Uncertainty-Driven Expert Control: Enhancing the Reliability of Medical Vision-Language Models](https://doi.org/10.1109/iccv51701.2025.01964) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Understanding Accuracy-Fairness Trade-offs in Re-ranking through Elasticity in Economics](https://doi.org/10.1145/3726302.3730106) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [Understanding Long Videos via LLM-Powered Entity Relation Graphs](http://arxiv.org/abs/2501.15953) — arXiv (Cornell University)
+- 2025: [Universal Scene Graph Generation](https://doi.org/10.1109/cvpr52734.2025.01321) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Video Question Answering and Beyond](https://doi.org/10.1145/3746027.3759207) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [VideoQA in the Era of LLMs: An Empirical Study](https://doi.org/10.1007/s11263-025-02385-8) — International Journal of Computer Vision
+- 2025: [When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners](https://doi.org/10.52202/085713-1290) — neural information processing systems
+- 2025: [Zero-1-to-A: Zero-Shot One Image to Animatable Head Avatars Using Video Diffusion](https://doi.org/10.1109/cvpr52734.2025.01486) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [A Comprehensive Evaluation of Large Language Models on Temporal Event Forecasting](http://arxiv.org/abs/2407.11638) — arXiv (Cornell University)
+- 2024: [A Picture Is Worth a Graph: A Blueprint Debate Paradigm for Multimodal Reasoning](https://doi.org/10.1145/3664647.3681102) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [A Study of Implicit Ranking Unfairness in Large Language Models](https://doi.org/10.18653/v1/2024.findings-emnlp.467) — venue unavailable
+- 2024: [A Survey of Generative Search and Recommendation in the Era of Large Language Models](http://arxiv.org/abs/2404.16924) — arXiv (Cornell University)
+- 2024: [A Survey on Neural Question Generation: Methods, Applications, and Prospects](https://doi.org/10.24963/ijcai.2024/889) — venue unavailable
+- 2024: [A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models](https://doi.org/10.1145/3637528.3671470) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [A Taxation Perspective for Fair Re-ranking](https://doi.org/10.1145/3626772.3657766) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [ALI-Agent: Assessing LLMs' Alignment with Human Values via Agent-based Evaluation](http://arxiv.org/abs/2405.14125) — arXiv (Cornell University)
+- 2024: [Abductive Ego-View Accident Video Understanding for Safe Driving Perception](https://doi.org/10.1109/cvpr52733.2024.02080) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Adversary and Attention Guided Knowledge Graph Reasoning Based on Reinforcement Learning](https://doi.org/10.1007/978-981-97-5489-2_1) — Lecture notes in computer science
+- 2024: [Analyzing Temporal Complex Events with Large Language Models? A Benchmark towards Temporal, Long Context Understanding](https://doi.org/10.18653/v1/2024.acl-long.87) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Ask-before-Plan: Proactive Language Agents for Real-World Planning](https://doi.org/10.18653/v1/2024.findings-emnlp.636) — venue unavailable
+- 2024: [Behavioral Intention Prediction in Driving Scenes: A Survey](https://doi.org/10.1109/tits.2024.3374342) — IEEE Transactions on Intelligent Transportation Systems
+- 2024: [Bridging Items and Language: A Transition Paradigm for Large Language Model-Based Recommendation](https://doi.org/10.1145/3637528.3671884) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [CIRP: Cross-Item Relational Pre-training for Multimodal Product Bundling](https://doi.org/10.1145/3664647.3681349) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [CLAMBER: A Benchmark of Identifying and Clarifying Ambiguous Information Needs in Large Language Models](http://arxiv.org/abs/2405.12063) — arXiv (Cornell University)
+- 2024: [CPT: Colorful Prompt Tuning for pre-trained vision-language models](https://doi.org/10.1016/j.aiopen.2024.01.004) — AI Open
+- 2024: [Can I Trust Your Answer? Visually Grounded Video Question Answering](https://doi.org/10.1109/cvpr52733.2024.01254) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Causal-driven Large Language Models with Faithful Reasoning for Knowledge Question Answering](https://doi.org/10.1145/3664647.3681263) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Causality-Enhanced Behavior Sequence Modeling in LLMs for Personalized Recommendation](http://arxiv.org/abs/2410.22809) — arXiv (Cornell University)
+- 2024: [Chain-of-Exemplar: Enhancing Distractor Generation for Multimodal Educational Question Generation](https://doi.org/10.18653/v1/2024.acl-long.432) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Composed Image Retrieval with Text Feedback via Multi-grained Uncertainty Regularization](http://arxiv.org/abs/2211.07394) — arXiv (Cornell University)
+- 2024: [Concept -- An Evaluation Protocol on Conversational Recommender Systems with System-centric and User-centric Factors](http://arxiv.org/abs/2404.03304) — arXiv (Cornell University)
+- 2024: [Contrastive Pre-training for Deep Session Data Understanding](http://arxiv.org/abs/2403.02825) — arXiv (Cornell University)
+- 2024: [Cross-view hypergraph contrastive learning for attribute-aware recommendation](https://doi.org/10.1016/j.ipm.2024.103701) — Information Processing & Management
+- 2024: [Data-efficient Fine-tuning for LLM-based Recommendation](https://doi.org/10.1145/3626772.3657807) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Denoising Diffusion Recommender Model](https://doi.org/10.1145/3626772.3657825) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Discriminative Probing and Tuning for Text-to-Image Generation](https://doi.org/10.1109/cvpr52733.2024.00710) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Disentangling Masked Autoencoders for Unsupervised Domain Generalization](https://doi.org/10.1007/978-3-031-72897-6_8) — Lecture notes in computer science
+- 2024: [Distillation Enhanced Generative Retrieval](https://doi.org/10.18653/v1/2024.findings-acl.662) — venue unavailable
+- 2024: [Domain-aware Multimodal Dialog Systems with Distribution-based User Characteristic Modeling](https://doi.org/10.1145/3704811) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Don’t Just Say “I don’t know”! Self-aligning Large Language Models for Responding to Unknown Questions with Explanations](https://doi.org/10.18653/v1/2024.emnlp-main.757) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Dual Contrastive Learning for Cross-Domain Named Entity Recognition](https://doi.org/10.1145/3678879) — ACM Transactions on Information Systems
+- 2024: [Dysen-VDM: Empowering Dynamics-Aware Text-to-Video Diffusion with LLMs](https://doi.org/10.1109/cvpr52733.2024.00730) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [EE-LCE: An Event Extraction Framework Based on LLM-Generated CoT Explanation](https://doi.org/10.1007/978-981-97-5492-2_3) — Lecture notes in computer science
+- 2024: [Effective and Efficient Adversarial Detection for Vision-Language Models via A Single Vector](http://arxiv.org/abs/2410.22888) — arXiv (Cornell University)
+- 2024: [Enhancing Out-of-distribution Generalization on Graphs via Causal Attention Learning](https://doi.org/10.1145/3644392) — ACM Transactions on Knowledge Discovery from Data
+- 2024: [Enhancing Video-Language Representations With Structural Spatio-Temporal Alignment](https://doi.org/10.1109/tpami.2024.3393452) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Fact :Teaching MLLMs with Faithful, Concise and Transferable Rationales](https://doi.org/10.1145/3664647.3681552) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [FashionReGen: LLM-Empowered Fashion Report Generation](https://doi.org/10.1145/3589335.3651232) — ACM Web Conference (WWW)
+- 2024: [Filter-based Stance Network for Rumor Verification](https://doi.org/10.1145/3649462) — ACM Transactions on Information Systems
+- 2024: [Fine-tuning Multimodal LLMs to Follow Zero-shot Demonstrative Instructions](http://arxiv.org/abs/2308.04152) — arXiv (Cornell University)
+- 2024: [GOODAT: Towards Test-Time Graph Out-of-Distribution Detection](https://doi.org/10.1609/aaai.v38i14.29480) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Generative Cross-Modal Retrieval: Memorizing Images in Multimodal Language Models for Retrieval and Beyond](https://doi.org/10.18653/v1/2024.acl-long.639) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Headache to Overstock? Promoting Long-tail Items through Debiased Product Bundling](http://arxiv.org/abs/2411.19107) — arXiv (Cornell University)
+- 2024: [Hop-based Heterogeneous Graph Transformer](https://doi.org/10.3233/faia240759) — Frontiers in artificial intelligence and applications
+- 2024: [I3: I ntent- I ntrospective Retrieval Conditioned on I nstructions](https://doi.org/10.1145/3626772.3657745) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Improving Expressive Power of Spectral Graph Neural Networks with Eigenvalue Correction](https://doi.org/10.1609/aaai.v38i13.29326) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Inductive Lottery Ticket Learning for Graph Neural Networks](https://doi.org/10.1007/s11390-023-2583-5) — Journal of Computer Science and Technology
+- 2024: [Information-Controllable Graph Contrastive Learning for Recommendation](https://doi.org/10.1145/3640457.3688122) — ACM Conference on Recommender Systems (RecSys)
+- 2024: [Instilling Multi-round Thinking to Text-guided Image Generation](http://arxiv.org/abs/2401.08472) — arXiv (Cornell University)
+- 2024: [InstructVid2Vid: Controllable Video Editing with Natural Language Instructions](https://doi.org/10.1109/icme57554.2024.10687529) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2024: [LARP: Language Audio Relational Pre-training for Cold-Start Playlist Continuation](https://doi.org/10.1145/3637528.3671772) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [LASO: Language-Guided Affordance Segmentation on 3D Object](https://doi.org/10.1109/cvpr52733.2024.01351) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [LLaVA-UHD: An LMM Perceiving Any Aspect Ratio and High-Resolution Images](https://doi.org/10.1007/978-3-031-73010-8_23) — Lecture notes in computer science
+- 2024: [Large Language Model Powered Agents for Information Retrieval](https://doi.org/10.1145/3626772.3661375) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Large Language Model Powered Agents in the Web](https://doi.org/10.1145/3589335.3641240) — ACM Web Conference (WWW)
+- 2024: [Learnable Item Tokenization for Generative Recommendation](https://doi.org/10.1145/3627673.3679569) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2024: [Learning to Ask Critical Questions for Assisting Product Search](http://arxiv.org/abs/2403.02754) — arXiv (Cornell University)
+- 2024: [Learning to Generate Explainable Stock Predictions using Self-Reflective Large Language Models](https://doi.org/10.1145/3589334.3645611) — ACM Web Conference (WWW)
+- 2024: [Leveraging Multimodal Features and Item-level User Feedback for Bundle Construction](https://doi.org/10.1145/3616855.3635854) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2024: [MM-Forecast: A Multimodal Approach to Temporal Event Forecasting with Large Language Models](https://doi.org/10.1145/3664647.3681593) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [MaskDroid: Robust Android Malware Detection with Masked Graph Representations](https://doi.org/10.1145/3691620.3695008) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2024: [MultiCBR: Multi-view Contrastive Learning for Bundle Recommendation](https://doi.org/10.1145/3640810) — ACM Transactions on Information Systems
+- 2024: [Multimodal Emotion-Cause Pair Extraction with Holistic Interaction and Label Constraint](https://doi.org/10.1145/3689646) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Multiple-environment Self-adaptive Network for aerial-view geo-localization](https://doi.org/10.1016/j.patcog.2024.110363) — Pattern Recognition
+- 2024: [NExT-Chat: An LMM for Chat, Detection and Segmentation](http://arxiv.org/abs/2311.04498) — arXiv (Cornell University)
+- 2024: [On Generative Agents in Recommendation](https://doi.org/10.1145/3626772.3657844) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [On the Multi-turn Instruction Following for Conversational Web Agents](https://doi.org/10.18653/v1/2024.acl-long.477) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [PSVMA+: Exploring Multi-Granularity Semantic-Visual Adaption for Generalized Zero-Shot Learning](https://doi.org/10.1109/tpami.2024.3467229) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Plug-and-Play Policy Planner for Large Language Model Powered Dialogue Agents](http://arxiv.org/abs/2311.00262) — arXiv (Cornell University)
+- 2024: [Prospect Personalized Recommendation on Large Language Model-based Agent Platform](http://arxiv.org/abs/2402.18240) — arXiv (Cornell University)
+- 2024: [ProtT3: Protein-to-Text Generation for Text-based Protein Understanding](https://doi.org/10.18653/v1/2024.acl-long.324) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [ROGER: Ranking-Oriented Generative Retrieval](https://doi.org/10.1145/3603167) — ACM Transactions on Information Systems
+- 2024: [ReactXT: Understanding Molecular “Reaction-ship” via Reaction-Contextualized Molecule-Text Pretraining](https://doi.org/10.18653/v1/2024.findings-acl.318) — venue unavailable
+- 2024: [Revisiting Conversation Discourse for Dialogue Disentanglement](https://doi.org/10.1145/3698191) — ACM Transactions on Information Systems
+- 2024: [STYLE: Improving Domain Transferability of Asking Clarification Questions in Large Language Model Powered Conversational Agents](https://doi.org/10.18653/v1/2024.findings-acl.632) — venue unavailable
+- 2024: [Search-in-the-Chain: Interactively Enhancing Large Language Models with Search for Knowledge-intensive Tasks](https://doi.org/10.1145/3589334.3645363) — ACM Web Conference (WWW)
+- 2024: [Self-attentive Rationalization for Interpretable Graph Contrastive Learning](https://doi.org/10.1145/3665894) — ACM Transactions on Knowledge Discovery from Data
+- 2024: [Simple but Effective Raw-Data Level Multimodal Fusion for Composed Image Retrieval](https://doi.org/10.1145/3626772.3657727) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Smart Fitting Room: A One-stop Framework for Matching-aware Virtual Try-On](https://doi.org/10.1145/3652583.3658064) — International Conference on Multimedia Retrieval
+- 2024: [Strength Lies in Differences! Improving Strategy Planning for Non-collaborative Dialogues via Diversified User Simulation](https://doi.org/10.18653/v1/2024.emnlp-main.26) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [TAT-LLM: A Specialized Language Model for Discrete Reasoning over Financial Tabular and Textual Data](https://doi.org/10.1145/3677052.3698685) — ACM International Conference on AI in Finance (ICAIF)
+- 2024: [TAT-LLM: A Specialized Language Model for Discrete Reasoning over Tabular and Textual Data](http://arxiv.org/abs/2401.13223) — arXiv (Cornell University)
+- 2024: [Temporal Relational Reasoning of Large Language Models for Detecting Stock Portfolio Crashes](http://arxiv.org/pdf/2410.17266) — RePEc: Research Papers in Economics
+- 2024: [Temporally and Distributionally Robust Optimization for Cold-Start Recommendation](https://doi.org/10.1609/aaai.v38i8.28721) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [The ACM Web Conference 2024 Report](https://doi.org/10.1145/3690177.3690178) — ACM SIGWEB Newsletter
+- 2024: [Think Twice Before Trusting: Self-Detection for Large Language Models through Comprehensive Answer Reflection](https://doi.org/10.18653/v1/2024.findings-emnlp.693) — venue unavailable
+- 2024: [Towards 3D Molecule-Text Interpretation in Language Models](http://arxiv.org/abs/2401.13923) — arXiv (Cornell University)
+- 2024: [Towards Human-centered Proactive Conversational Agents](https://doi.org/10.1145/3626772.3657843) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching](https://doi.org/10.1007/978-3-031-73247-8_13) — Lecture notes in computer science
+- 2024: [Uplift Modeling for Target User Attacks on Recommender Systems](https://doi.org/10.1145/3589334.3645403) — ACM Web Conference (WWW)
+- 2024: [XNLP: An Interactive Demonstration System for Universal Structured NLP](http://dx.doi.org/10.18653/v1/2024.acl-demos.3) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [A Comprehensive Evaluation of Large Language Models on Legal Judgment Prediction](https://doi.org/10.18653/v1/2023.findings-emnlp.490) — venue unavailable
+- 2023: [A Dual Prompt Learning Framework for Few-Shot Dialogue State Tracking](https://doi.org/10.1145/3543507.3583238) — ACM Web Conference (WWW)
+- 2023: [A Survey on Proactive Dialogue Systems: Problems, Methods, and Prospects](https://doi.org/10.24963/ijcai.2023/738) — International Joint Conference on Artificial Intelligence
+- 2023: [ACM WSDM 2023 Report](https://doi.org/10.1145/3599685.3599686) — ACM SIGWEB Newsletter
+- 2023: [Are Binary Annotations Sufficient? Video Moment Retrieval via Hierarchical Uncertainty-based Active Learning](https://doi.org/10.1109/cvpr52729.2023.02204) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Beyond Factuality: A Comprehensive Evaluation of Large Language Models as Knowledge Generators](https://doi.org/10.18653/v1/2023.emnlp-main.390) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Boosting Differentiable Causal Discovery via Adaptive Sample Reweighting](http://arxiv.org/abs/2303.03187) — arXiv (Cornell University)
+- 2023: [Causal Disentangled Recommendation against User Preference Shifts](https://doi.org/10.1145/3593022) — ACM Transactions on Information Systems
+- 2023: [Causal Distillation for Alleviating Performance Heterogeneity in Recommender Systems](https://doi.org/10.1109/tkde.2023.3290545) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Computational Technologies for Fashion Recommendation: A Survey](https://doi.org/10.1145/3627100) — ACM Computing Surveys
+- 2023: [Constructing Code-mixed Universal Dependency Forest for Unbiased Cross-lingual Relation Extraction](https://doi.org/10.18653/v1/2023.findings-acl.599) — venue unavailable
+- 2023: [Constructing Holistic Spatio-Temporal Scene Graph for Video Semantic Role Labeling](https://doi.org/10.1145/3581783.3612096) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Context-Aware Dynamic Word Embeddings for Aspect Term Extraction](https://doi.org/10.1109/taffc.2023.3262941) — IEEE Transactions on Affective Computing
+- 2023: [Context-aware Event Forecasting via Graph Disentanglement](https://doi.org/10.1145/3580305.3599285) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Contrastive Video Question Answering via Video Graph Transformer](https://doi.org/10.1109/tpami.2023.3292266) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Cooperative Explanations of Graph Neural Networks](https://doi.org/10.1145/3539597.3570378) — venue unavailable
+- 2023: [Cross2StrA: Unpaired Cross-lingual Image Captioning with Cross-lingual Cross-modal Structure-pivoted Alignment](https://doi.org/10.18653/v1/2023.acl-long.146) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Deconfounded Multimodal Learning for Spatio-temporal Video Grounding](https://doi.org/10.1145/3581783.3613822) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Deep Multimodal Learning for Information Retrieval](https://doi.org/10.1145/3581783.3610949) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [DiaASQ: A Benchmark of Conversational Aspect-based Sentiment Quadruple Analysis](https://doi.org/10.18653/v1/2023.findings-acl.849) — venue unavailable
+- 2023: [Diffusion Recommender Model](https://doi.org/10.1145/3539618.3591663) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2023: [Diffusion Variational Autoencoder for Tackling Stochasticity in Multi-Step Regression Stock Price Prediction](https://doi.org/10.1145/3583780.3614844) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Discovering Dynamic Causal Space for DAG Structure Learning](https://doi.org/10.1145/3580305.3599309) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Discovering Spatio-Temporal Rationales for Video Question Answering](https://doi.org/10.1109/iccv51070.2023.01275) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Dual Semantic Knowledge Composed Multimodal Dialog Systems](https://doi.org/10.1145/3539618.3591673) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2023: [Dynamic Multimodal Fusion via Meta-Learning Towards Micro-Video Recommendation](https://doi.org/10.1145/3617827) — ACM Transactions on Information Systems
+- 2023: [Equivariant Learning for Out-of-Distribution Cold-start Recommendation](https://doi.org/10.1145/3581783.3612522) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [FakeSV: A Multimodal Benchmark with Rich Social Context for Fake News Detection on Short Video Platforms](https://doi.org/10.1609/aaai.v37i12.26689) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Generating Visual Spatial Description via Holistic 3D Scene Understanding](https://doi.org/10.18653/v1/2023.acl-long.442) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Generative Recommendation: Towards Next-generation Recommender Paradigm](http://arxiv.org/abs/2304.03516) — arXiv (Cornell University)
+- 2023: [Gradient-Regulated Meta-Prompt Learning for Generalizable Vision-Language Models](https://doi.org/10.1109/iccv51070.2023.00241) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Hypothetical Training for Robust Machine Reading Comprehension of Tabular Context](https://doi.org/10.18653/v1/2023.findings-acl.79) — venue unavailable
+- 2023: [Improving Named Entity Recognition via Bridge-based Domain Adaptation](https://doi.org/10.18653/v1/2023.findings-acl.238) — venue unavailable
+- 2023: [Information Screening whilst Exploiting! Multimodal Relation Extraction with Feature Denoising and Multimodal Topic Modeling](https://doi.org/10.18653/v1/2023.acl-long.823) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Invariant Collaborative Filtering to Popularity Distribution Shift](https://doi.org/10.1145/3543507.3583461) — ACM Web Conference (WWW)
+- 2023: [LLMDet: A Third Party Large Language Models Generated Text Detection Tool](https://doi.org/10.18653/v1/2023.findings-emnlp.139) — venue unavailable
+- 2023: [LayoutLLM-T2I: Eliciting Layout Guidance from LLM for Text-to-Image Generation](https://doi.org/10.1145/3581783.3612012) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Learnable Pillar-based Re-ranking for Image-Text Retrieval](https://doi.org/10.1145/3539618.3591712) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2023: [Learning to Double-Check Model Prediction From a Causal Perspective](https://doi.org/10.1109/tnnls.2023.3264712) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [LightGT: A Light Graph Transformer for Multimedia Recommendation](https://doi.org/10.1145/3539618.3591716) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2023: [MacLaSa: Multi-Aspect Controllable Text Generation via Efficient Sampling from Compact Latent Space](https://doi.org/10.18653/v1/2023.findings-emnlp.292) — venue unavailable
+- 2023: [MolCA: Molecular Graph-Language Modeling with Cross-Modal Projector and Uni-Modal Adapter](https://doi.org/10.18653/v1/2023.emnlp-main.966) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Multi-view Consistent Generative Adversarial Networks for Compositional 3D-Aware Image Synthesis](https://doi.org/10.1007/s11263-023-01805-x) — International Journal of Computer Vision
+- 2023: [Personalized Latent Structure Learning for Recommendation](https://doi.org/10.1109/tpami.2023.3247563) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [PiPa: Pixel- and Patch-wise Self-supervised Learning for Domain Adaptative Semantic Segmentation](https://doi.org/10.1145/3581783.3611708) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Popularity-aware Distributionally Robust Optimization for Recommendation System](https://doi.org/10.1145/3583780.3615492) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Prompting and Evaluating Large Language Models for Proactive Dialogues: Clarification, Target-guided, and Non-collaboration](https://doi.org/10.18653/v1/2023.findings-emnlp.711) — venue unavailable
+- 2023: [Reasoning Implicit Sentiment with Chain-of-Thought Prompting](https://doi.org/10.18653/v1/2023.acl-short.101) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Redundancy-aware Transformer for Video Question Answering](https://doi.org/10.1145/3581783.3612577) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Rethinking Conversational Agents in the Era of LLMs: Proactivity, Non-collaborativity, and Beyond](https://doi.org/10.1145/3624918.3629548) — Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region (SIGIR-AP)
+- 2023: [Revisiting Disentanglement and Fusion on Modality and Context in Conversational Multimodal Emotion Recognition](https://doi.org/10.1145/3581783.3612053) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Robust Collaborative Filtering to Popularity Distribution Shift](https://doi.org/10.1145/3627159) — ACM Transactions on Information Systems
+- 2023: [Robust Prompt Optimization for Large Language Models Against Distribution Shifts](https://doi.org/10.18653/v1/2023.emnlp-main.95) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Rule-Guided Counterfactual Explainable Recommendation](https://doi.org/10.1109/tkde.2023.3322227) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [SCTc-TE: A Comprehensive Formulation and Benchmark for Temporal Event Forecasting](http://arxiv.org/abs/2312.01052) — arXiv (Cornell University)
+- 2023: [SLED: Structure Learning based Denoising for Recommendation](https://doi.org/10.1145/3611385) — ACM Transactions on Information Systems
+- 2023: [Scene Graph as Pivoting: Inference-time Image-free Unsupervised Multimodal Machine Translation with Visual Scene Hallucination](https://doi.org/10.18653/v1/2023.acl-long.329) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [SimTeG: A Frustratingly Simple Approach Improves Textual Graph Learning](http://arxiv.org/abs/2308.02565) — arXiv (Cornell University)
+- 2023: [SoarGraph: Numerical Reasoning over Financial Table-Text Data via Semantic-Oriented Hierarchical Graphs](https://doi.org/10.1145/3543873.3587598) — ACM Web Conference (WWW)
+- 2023: [Strategy-aware Bundle Recommender System](https://doi.org/10.1145/3539618.3591771) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2023: [Towards Generative Search and Recommendation: A keynote at RecSys 2023](https://doi.org/10.1145/3642979.3642986) — ACM SIGIR Forum
+- 2023: [Transformer-Empowered Invariant Grounding for Video Question Answering](https://doi.org/10.1109/tpami.2023.3303451) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Two Heads Are Better Than One: Improving Fake News Video Detection by Correlating with Neighbors](https://doi.org/10.18653/v1/2023.findings-acl.756) — venue unavailable
+- 2023: [UAVM '23: 2023 Workshop on UAVs in Multimedia: Capturing the World from a New Perspective](https://doi.org/10.1145/3581783.3610937) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Variational Cross-Graph Reasoning and Adaptive Structured Semantics Learning for Compositional Temporal Grounding](https://doi.org/10.1109/tpami.2023.3274139) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Video-Audio Domain Generalization via Confounder Disentanglement](https://doi.org/10.1609/aaai.v37i12.26787) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Visually Grounded Commonsense Knowledge Acquisition](https://doi.org/10.1609/aaai.v37i5.25809) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [A Unified Multi-task Learning Framework for Multi-goal Conversational Recommender Systems](https://doi.org/10.1145/3570640) — ACM Transactions on Information Systems
+- 2022: [CCL4Rec: Contrast over Contrastive Learning for Micro-video Recommendation](http://arxiv.org/abs/2208.08024) — arXiv (Cornell University)
+- 2022: [Causal Attention for Interpretable and Generalizable Graph Classification](https://doi.org/10.1145/3534678.3539366) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Causal Inference for Knowledge Graph Based Recommendation](https://doi.org/10.1109/tkde.2022.3231352) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [Causal Representation Learning for Out-of-Distribution Recommendation](https://doi.org/10.1145/3485447.3512251) — ACM Web Conference (WWW)
+- 2022: [ConReader: Exploring Implicit Relations in Contracts for Contract Clause Extraction](https://doi.org/10.18653/v1/2022.emnlp-main.166) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [Conditional Hyper-Network for Blind Super-Resolution With Multiple Degradations](https://doi.org/10.1109/tip.2022.3176526) — IEEE Transactions on Image Processing
+- 2022: [CrossCBR](https://doi.org/10.1145/3534678.3539229) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Deconfounding to Explanation Evaluation in Graph Neural Networks](http://arxiv.org/abs/2201.08802) — arXiv (Cornell University)
+- 2022: [Discovering Invariant Rationales for Graph Neural Networks](http://arxiv.org/abs/2201.12872) — arXiv (Cornell University)
+- 2022: [Equivariant and Invariant Grounding for Video Question Answering](https://doi.org/10.1145/3503161.3548035) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Fine-Grained Scene Graph Generation with Data Transfer](https://doi.org/10.1007/978-3-031-19812-0_24) — Lecture notes in computer science
+- 2022: [Intelligent Request Strategy Design in Recommender System](https://doi.org/10.1145/3534678.3539123) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Interacting with Non-Cooperative User](https://doi.org/10.1145/3477495.3532001) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Interacting with Non-Cooperative User: A New Paradigm for Proactive Dialogue Policy](http://arxiv.org/abs/2204.07433) — arXiv (Cornell University)
+- 2022: [Invariant Grounding for Video Question Answering](https://doi.org/10.1109/cvpr52688.2022.00294) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [KuaiRec](https://doi.org/10.1145/3511808.3557220) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [Learning to Imagine: Integrating Counterfactual Thinking in Neural Discrete Reasoning](https://doi.org/10.18653/v1/2022.acl-long.5) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [Let Invariant Rationale Discovery Inspire Graph Contrastive Learning](http://arxiv.org/abs/2206.07869) — arXiv (Cornell University)
+- 2022: [On the Robustness of Aspect-based Sentiment Analysis: Rethinking Model, Data, and Training](https://doi.org/10.1145/3564281) — ACM Transactions on Information Systems
+- 2022: [PACIFIC: Towards Proactive Conversational Question Answering over Tabular and Textual Data in Finance](https://doi.org/10.18653/v1/2022.emnlp-main.469) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [PEVL: Position-enhanced Pre-training and Prompt Tuning for Vision-language Models](https://doi.org/10.18653/v1/2022.emnlp-main.763) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [RDU: A Region-based Approach to Form-style Document Understanding](http://arxiv.org/abs/2206.06890) — arXiv (Cornell University)
+- 2022: [Re4: Learning to Re-contrast, Re-attend, Re-construct for Multi-interest Recommendation](https://doi.org/10.1145/3485447.3512094) — ACM Web Conference (WWW)
+- 2022: [Reflecting on Experiences for Response Generation](https://doi.org/10.1145/3503161.3548305) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Reinforced Causal Explainer for Graph Neural Networks](https://doi.org/10.1109/tpami.2022.3170302) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Rethinking the Two-Stage Framework for Grounded Situation Recognition](https://doi.org/10.1609/aaai.v36i3.20167) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [SHADEWATCHER: Recommendation-guided Cyber Threat Analysis using System Audit Records](https://doi.org/10.1109/sp46214.2022.9833669) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2022: [Self-Supervised Learning for Multimedia Recommendation](https://doi.org/10.1109/tmm.2022.3187556) — IEEE Transactions on Multimedia
+- 2022: [Semi-supervised New Slot Discovery with Incremental Clustering](https://doi.org/10.18653/v1/2022.findings-emnlp.462) — venue unavailable
+- 2022: [State Graph Reasoning for Multimodal Conversational Recommendation](https://doi.org/10.1109/tmm.2022.3155900) — IEEE Transactions on Multimedia
+- 2022: [Structured and Natural Responses Co-generation for Conversational Search](https://doi.org/10.1145/3477495.3532063) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Towards Complex Document Understanding By Discrete Reasoning](https://doi.org/10.1145/3503161.3548422) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Training Free Graph Neural Networks for Graph Matching](http://arxiv.org/abs/2201.05349) — arXiv (Cornell University)
+- 2022: [User Perception of Recommendation Explanation: Are Your Explanations What Users Need?](https://doi.org/10.1145/3565480) — ACM Transactions on Information Systems
+- 2022: [User-controllable Recommendation Against Filter Bubbles](https://doi.org/10.1145/3477495.3532075) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Video Graph Transformer for Video Question Answering](https://doi.org/10.1007/978-3-031-20059-5_3) — Lecture notes in computer science
+- 2022: [Video Moment Retrieval With Cross-Modal Neural Architecture Search](https://doi.org/10.1109/tip.2022.3140611) — IEEE Transactions on Image Processing
+- 2022: [Video Question Answering: Datasets, Algorithms and Challenges](https://doi.org/10.18653/v1/2022.emnlp-main.432) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2022: [Video as Conditional Graph Hierarchy for Multi-Granular Question Answering](https://doi.org/10.1609/aaai.v36i3.20184) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [3-D Relation Network for visual relation recognition in videos](https://doi.org/10.1016/j.neucom.2020.12.029) — Neurocomputing
+- 2021: [A Patience-Aware Recommendation Scheme for Shared Accounts on Mobile Devices](https://doi.org/10.1109/tkde.2021.3069002) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Advances and challenges in conversational recommender systems: A survey](https://doi.org/10.1016/j.aiopen.2021.06.002) — AI Open
+- 2021: [Affective Image Content Analysis: Two Decades Review and New Perspectives](https://doi.org/10.1109/tpami.2021.3094362) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2021: [CauseRec: Counterfactual User Sequence Synthesis for Sequential Recommendation](https://doi.org/10.1145/3404835.3462908) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Clicks can be Cheating: Counterfactual Recommendation for Mitigating Clickbait Issue](https://doi.org/10.1145/3404835.3462962) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Conceptualized and Contextualized Gaussian Embedding](https://doi.org/10.1609/aaai.v35i15.17613) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Contrastive Learning for Cold-Start Recommendation](https://doi.org/10.1145/3474085.3475665) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Cross-GCN: Enhancing Graph Convolutional Network with k-Order Feature Interactions](https://doi.org/10.1109/tkde.2021.3077524) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Deconfounded Recommendation for Alleviating Bias Amplification](https://doi.org/10.1145/3447548.3467249) — venue unavailable
+- 2021: [Deconfounded Video Moment Retrieval with Causal Intervention](https://doi.org/10.1145/3404835.3462823) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Denoising Implicit Feedback for Recommendation](https://doi.org/10.1145/3437963.3441800) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2021: [Dialogue State Tracking with Incremental Reasoning](https://doi.org/10.1162/tacl_a_00384) — Transactions of the Association for Computational Linguistics
+- 2021: [Empowering Language Understanding with Counterfactual Reasoning](https://doi.org/10.18653/v1/2021.findings-acl.196) — venue unavailable
+- 2021: [Entity Slot Filling for Visual Captioning](https://doi.org/10.1109/tcsvt.2021.3063297) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2021: [Few-shot 3D Point Cloud Semantic Segmentation](https://doi.org/10.1109/cvpr46437.2021.00876) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [GRCN: Graph-Refined Convolutional Network for Multimedia Recommendation with Implicit Feedback](http://arxiv.org/abs/2111.02036) — arXiv (Cornell University)
+- 2021: [Graph Technologies for User Modeling and Recommendation: Introduction to the Special Issue - Part 1](https://doi.org/10.1145/3477596) — ACM Transactions on Information Systems
+- 2021: [Have We Solved The Hard Problem? It’s Not Easy! Contextual Lexical Contrast as a Means to Probe Neural Coherence](https://doi.org/10.1609/aaai.v35i15.17560) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Hierarchical User Intent Graph Network for Multimedia Recommendation](https://doi.org/10.1109/tmm.2021.3088307) — IEEE Transactions on Multimedia
+- 2021: [How Knowledge Graph and Attention Help? A Qualitative Analysis into Bag-level Relation Extraction](https://doi.org/10.18653/v1/2021.acl-long.359) — venue unavailable
+- 2021: [How Knowledge Graph and Attention Help? A Quantitative Analysis into Bag-level Relation Extraction](https://arxiv.org/pdf/2107.12064.pdf) — arXiv (Cornell University)
+- 2021: [Hybrid Learning to Rank for Financial Event Ranking](https://doi.org/10.1145/3404835.3462969) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Interventional Video Relation Detection](https://doi.org/10.1145/3474085.3475540) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Learning Intents behind Interactions with Knowledge Graph for Recommendation](https://doi.org/10.1145/3442381.3450133) — venue unavailable
+- 2021: [Learning Relation Prototype from Unlabeled Texts for Long-tail Relation Extraction](https://doi.org/10.1109/tkde.2021.3096200) — IEEE Transactions on Knowledge and Data Engineering
+- 2021: [Leveraging Multiple Relations for Fashion Trend Forecasting Based on Social Media](https://doi.org/10.1109/tmm.2021.3078907) — IEEE Transactions on Multimedia
+- 2021: [Leveraging Two Types of Global Graph for Sequential Fashion Recommendation](https://doi.org/10.1145/3460426.3463638) — International Conference on Multimedia Retrieval
+- 2021: [MMConv: An Environment for Multimodal Conversational Search across Multiple Domains](https://doi.org/10.1145/3404835.3462970) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [Mixed Dish Recognition With Contextual Relation and Domain Alignment](https://doi.org/10.1109/tmm.2021.3075037) — IEEE Transactions on Multimedia
+- 2021: [Modeling Instant User Intent and Content-Level Transition for Sequential Fashion Recommendation](https://doi.org/10.1109/tmm.2021.3088281) — IEEE Transactions on Multimedia
+- 2021: [Multi-Perspective Video Captioning](https://doi.org/10.1145/3474085.3475173) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Multi-domain Dialogue State Tracking with Recursive Inference](https://doi.org/10.1145/3442381.3450134) — venue unavailable
+- 2021: [NExT-QA: Next Phase of Question-Answering to Explaining Temporal Actions](https://doi.org/10.1109/cvpr46437.2021.00965) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Neural Quality Estimation with Multiple Hypotheses for Grammatical Error Correction](https://doi.org/10.18653/v1/2021.naacl-main.429) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2021: [PS2-Net: A Locally and Globally Aware Network for Point-Based Semantic Segmentation](https://doi.org/10.1109/icpr48806.2021.9412875) — Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition
+- 2021: [Pre-training and evaluation of numeracy-oriented language model](https://doi.org/10.1145/3490354.3494412) — ACM International Conference on AI in Finance (ICAIF)
+- 2021: [Reproducibility Companion Paper](https://doi.org/10.1145/3460426.3463598) — International Conference on Multimedia Retrieval
+- 2021: [Reproducibility Companion Paper: Knowledge Enhanced Neural Fashion Trend Forecasting](https://ink.library.smu.edu.sg/sis_research/7097) — Singapore Management University Institutional Knowledge (InK) (Singapore Management University)
+- 2021: [Seamlessly Unifying Attributes and Items: Conversational Recommendation for Cold-start Users](https://doi.org/10.1145/3446427) — ACM Transactions on Information Systems
+- 2021: [Should Graph Convolution Trust Neighbors? A Simple Causal Inference Method](https://doi.org/10.1145/3404835.3462971) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2021: [TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance](https://doi.org/10.18653/v1/2021.acl-long.254) — venue unavailable
+- 2021: [The Next Generation Multimodal Conversational Search and Recommendation](https://doi.org/10.1145/3474085.3480025) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Time horizon-aware modeling of financial texts for stock price prediction](https://doi.org/10.1145/3490354.3494416) — ACM International Conference on AI in Finance (ICAIF)
+- 2021: [Towards Enriching Responses with Crowd-sourced Knowledge for Task-oriented Dialogue](https://doi.org/10.1145/3475959.3485392) — venue unavailable
+- 2021: [Towards Multi-Grained Explainability for Graph Neural Networks](https://openreview.net/pdf?id=K6y77KRUowQ) — neural information processing systems
+- 2021: [VidVRD 2021](https://doi.org/10.1145/3474085.3479232) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Video Visual Relation Detection via Iterative Inference](https://doi.org/10.1145/3474085.3475263) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Why Do We Click](https://doi.org/10.1145/3474085.3475514) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Why Do We Click: Visual Impression-aware News Recommendation](http://arxiv.org/abs/2109.12651) — arXiv (Cornell University)
+- 2020: [A Hybrid Approach for Detecting Prerequisite Relations in Multi-Modal Food Recipes](https://doi.org/10.1109/tmm.2020.3042706) — IEEE Transactions on Multimedia
+- 2020: [A Study of Multi-Task and Region-Wise Deep Learning for Food Ingredient Recognition](https://doi.org/10.1109/tip.2020.3045639) — IEEE Transactions on Image Processing
+- 2020: [Conversational Recommendation: Formulation, Methods, and Evaluation](https://doi.org/10.1145/3397271.3401419) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2020: [Disentangled Graph Collaborative Filtering](https://doi.org/10.1145/3397271.3401137) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2020: [Enhancing Anomaly Detection in Surveillance Videos with Transfer Learning from Action Recognition](https://doi.org/10.1145/3394171.3416298) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Enhancing Text Classification via Discovering Additional Semantic Clues from Logograms](https://doi.org/10.1145/3397271.3401107) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2020: [Estimation-Action-Reflection: Towards Deep Interaction Between Conversational and Recommender Systems](https://doi.org/10.1145/3336191.3371769) — venue unavailable
+- 2020: [Expertise Style Transfer: A New Task Towards Better Communication between Experts and Laymen](https://doi.org/10.18653/v1/2020.acl-main.100) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Exploring and Evaluating Attributes, Values, and Structures for Entity Alignment](https://doi.org/10.18653/v1/2020.emnlp-main.515) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Generating Face Images With Attributes for Free](https://doi.org/10.1109/tnnls.2020.3007790) — IEEE Transactions on Neural Networks and Learning Systems
+- 2020: [Graph-Refined Convolutional Network for Multimedia Recommendation with Implicit Feedback](https://doi.org/10.1145/3394171.3413556) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Heterogeneous Fusion of Semantic and Collaborative Information for Visually-Aware Food Recommendation](https://doi.org/10.1145/3394171.3413598) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Heuristic Black-Box Adversarial Attacks on Video Recognition Models](https://doi.org/10.1609/aaai.v34i07.6918) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Hierarchical Fashion Graph Network for Personalized Outfit Recommendation](https://doi.org/10.1145/3397271.3401080) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2020: [How to Learn Item Representation for Cold-Start Multimedia Recommendation?](https://doi.org/10.1145/3394171.3413628) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Hyperbolic Visual Embedding Learning for Zero-Shot Recognition](https://doi.org/10.1109/cvpr42600.2020.00929) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Image Enhanced Event Detection in News Articles](https://doi.org/10.1609/aaai.v34i05.6437) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Interactive Path Reasoning on Graph for Conversational Recommendation](https://doi.org/10.1145/3394486.3403258) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Knowledge Enhanced Neural Fashion Trend Forecasting](https://doi.org/10.1145/3372278.3390677) — International Conference on Multimedia Retrieval
+- 2020: [Learning Goal-oriented Dialogue Policy with opposite Agent Awareness](https://doi.org/10.18653/v1/2020.aacl-main.16) — Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing (AACL-IJCNLP)
+- 2020: [Learning Visual Elements of Images for Discovery of Brand Posts](https://doi.org/10.1145/3385413) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2020: [Learning and Reasoning on Graph for Recommendation](https://doi.org/10.1145/3336191.3371873) — venue unavailable
+- 2020: [MGAT: Multimodal Graph Attention Network for Recommendation](https://doi.org/10.1016/j.ipm.2020.102277) — Information Processing & Management
+- 2020: [Meta-Transfer Learning Through Hard Tasks](https://doi.org/10.1109/tpami.2020.3018506) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2020: [Mining Unfollow Behavior in Large-Scale Online Social Networks via Spatial-Temporal Interaction](https://doi.org/10.1609/aaai.v34i01.5358) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Multi-Source Domain Adaptation for Visual Sentiment Classification](https://doi.org/10.1609/aaai.v34i03.5651) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Multi-modal Cooking Workflow Construction for Food Recipes](https://doi.org/10.1145/3394171.3413765) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Neural Sparse Voxel Fields](http://arxiv.org/abs/2007.11571) — arXiv (Cornell University)
+- 2020: [PEIA: Personality and Emotion Integrated Attentive Model for Music Recommendation on Social Media Platforms](https://doi.org/10.1609/aaai.v34i01.5352) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [PiRhDy: Learning Pitch-, Rhythm-, and Dynamics-aware Embeddings for Symbolic Music](https://doi.org/10.1145/3394171.3414032) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Re-examining the Role of Schema Linking in Text-to-SQL](https://doi.org/10.18653/v1/2020.emnlp-main.564) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2020: [Reinforced Negative Sampling over Knowledge Graph for Recommendation](https://doi.org/10.1145/3366423.3380098) — venue unavailable
+- 2020: [SESS: Self-Ensembling Semi-Supervised 3D Object Detection](https://doi.org/10.1109/cvpr42600.2020.01109) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [Semantic Graphs for Generating Deep Questions](https://doi.org/10.18653/v1/2020.acl-main.135) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2020: [Solving Sequential Text Classification as Board-Game Playing](https://doi.org/10.1609/aaai.v34i05.6388) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Topic-Guided Conversational Recommender in Multiple Domains](https://doi.org/10.1109/tkde.2020.3008563) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Tree-Augmented Cross-Modal Encoding for Complex-Query Video Retrieval](https://doi.org/10.1145/3397271.3401151) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2020: [Video Relation Detection via Multiple Hypothesis Association](https://doi.org/10.1145/3394171.3413764) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Visual Relation Grounding in Videos](https://doi.org/10.1007/978-3-030-58539-6_27) — Lecture notes in computer science
+- 2020: [Zero-Shot Ingredient Recognition by Multi-Relational Graph Convolutional Network](https://doi.org/10.1609/aaai.v34i07.6626) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [A Whole New Ball Game: Harvesting Game Data for Player Profiling](https://doi.org/10.1609/aaai.v33i01.330110025) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Adversarial Training Towards Robust Multimedia Recommender System](https://doi.org/10.1109/tkde.2019.2893638) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Annotating Objects and Relations in User-Generated Videos](https://doi.org/10.1145/3323873.3325056) — venue unavailable
+- 2019: [Attentive Aspect Modeling for Review-Aware Recommendation](https://doi.org/10.1145/3309546) — ACM Transactions on Information Systems
+- 2019: [Automatic Fashion Knowledge Extraction from Social Media](https://doi.org/10.1145/3343031.3350607) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Crowd Knowledge Enhanced Multimodal Conversational Assistant in Travel Domain](https://doi.org/10.1007/978-3-030-37731-1_33) — Lecture notes in computer science
+- 2019: [DietLens-Eout](https://doi.org/10.1145/3323873.3326923) — venue unavailable
+- 2019: [Enhancing Stock Movement Prediction with Adversarial Training](https://doi.org/10.24963/ijcai.2019/810) — International Joint Conference on Artificial Intelligence
+- 2019: [Explainable Reasoning over Knowledge Graphs for Recommendation](https://doi.org/10.1609/aaai.v33i01.33015329) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Fast Matrix Factorization With Nonuniform Weights on Missing Data](https://doi.org/10.1109/tnnls.2018.2890117) — IEEE Transactions on Neural Networks and Learning Systems
+- 2019: [Graph Adversarial Training: Dynamically Regularizing Based on Graph Structure](https://doi.org/10.1109/tkde.2019.2957786) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Graph Neural Networks with Generated Parameters for Relation Extraction](https://doi.org/10.18653/v1/p19-1128) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Hierarchical Attention Network for Visually-Aware Food Recommendation](https://doi.org/10.1109/tmm.2019.2945180) — IEEE Transactions on Multimedia
+- 2019: [HoAFM: A High-order Attentive Factorization Machine for CTR Prediction](https://doi.org/10.1016/j.ipm.2019.102076) — Information Processing & Management
+- 2019: [Interpretable Fashion Matching with Rich Attributes](https://doi.org/10.1145/3331184.3331242) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2019: [KGAT](https://doi.org/10.1145/3292500.3330989) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2019: [Learning Subjective Attributes of Images from Auxiliary Sources](https://doi.org/10.1145/3343031.3350574) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Learning Using Privileged Information for Food Recognition](https://doi.org/10.1145/3343031.3350870) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Learning to Recommend With Multiple Cascading Behaviors](https://doi.org/10.1109/tkde.2019.2958808) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Legal and Ethical Challenges in Multimedia Research](https://doi.org/10.1145/3343031.3351493) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Low-Resource Name Tagging Learned with Weakly Labeled Data](https://doi.org/10.18653/v1/d19-1025) — venue unavailable
+- 2019: [MMGCN](https://doi.org/10.1145/3343031.3351034) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Meta-Transfer Learning for Few-Shot Learning](https://doi.org/10.1109/cvpr.2019.00049) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Mixed Dish Recognition through Multi-Label Learning](https://doi.org/10.1145/3326458.3326929) — venue unavailable
+- 2019: [Mixed-dish Recognition with Contextual Relation Networks](https://doi.org/10.1145/3343031.3351147) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Modeling Embedding Dimension Correlations via Convolutional Neural Collaborative Filtering](https://doi.org/10.1145/3357154) — ACM Transactions on Information Systems
+- 2019: [Multi-Channel Graph Neural Network for Entity Alignment](https://doi.org/10.18653/v1/p19-1140) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2019: [Multiple Hypothesis Video Relation Detection](https://doi.org/10.1109/bigmm.2019.000-9) — IEEE International Conference on Multimedia Big Data
+- 2019: [Neural Graph Collaborative Filtering](https://doi.org/10.1145/3331184.3331267) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2019: [Neural Multi-task Recommendation from Multi-behavior Data](https://doi.org/10.1109/icde.2019.00140) — Proceedings - International Conference on Data Engineering
+- 2019: [Neural Multimodal Belief Tracker with Adaptive Attention for Dialogue Systems](https://doi.org/10.1145/3308558.3313598) — venue unavailable
+- 2019: [Recent Advances in Neural Question Generation](http://arxiv.org/abs/1905.08949) — arXiv (Cornell University)
+- 2019: [Relation Understanding in Videos](https://doi.org/10.1145/3343031.3356082) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Revisit Automatic Error Detection for Wrong and Missing Translation – A Supervised Approach](https://doi.org/10.18653/v1/d19-1087) — venue unavailable
+- 2019: [Semi-supervised Entity Alignment via Joint Knowledge Embedding Model and Cross-graph Model](https://doi.org/10.18653/v1/d19-1274) — venue unavailable
+- 2019: [Temporal Relational Ranking for Stock Prediction](https://doi.org/10.1145/3309547) — ACM Transactions on Information Systems
+- 2019: [TransNFCM: Translation-Based Neural Fashion Compatibility Modeling](https://doi.org/10.1609/aaai.v33i01.3301403) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Unifying Knowledge Graph Learning and Recommendation: Towards a Better Understanding of User Preferences](https://doi.org/10.1145/3308558.3313705) — venue unavailable
+- 2019: [Who, Where, and What to Wear?](https://doi.org/10.1145/3343031.3350889) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Adversarial Personalized Ranking for Recommendation](https://doi.org/10.1145/3209978.3209981) — venue unavailable
+- 2018: [Affective Image Content Analysis: A Comprehensive Survey](https://doi.org/10.24963/ijcai.2018/780) — International Joint Conference on Artificial Intelligence
+- 2018: [Attentive Moment Retrieval in Videos](https://doi.org/10.1145/3209978.3210003) — venue unavailable
+- 2018: [Attributed Social Network Embedding](https://doi.org/10.1109/tkde.2018.2819980) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [Beyond the Product](https://doi.org/10.1145/3240508.3240689) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Cross-Domain Depression Detection via Harvesting Social Media](https://doi.org/10.24963/ijcai.2018/223) — International Joint Conference on Artificial Intelligence
+- 2018: [Cross-modal Moment Localization in Videos](https://doi.org/10.1145/3240508.3240549) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Deep Understanding of Cooking Procedure for Cross-modal Recipe Retrieval](https://doi.org/10.1145/3240508.3240627) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Discovering Latent Discriminative Patterns for Multi-Mode Event Representation](https://doi.org/10.1109/tmm.2018.2879749) — IEEE Transactions on Multimedia
+- 2018: [Food Photo Recognition for Dietary Tracking: System and Experiment](https://doi.org/10.1007/978-3-319-73600-6_12) — Lecture notes in computer science
+- 2018: [Improving Implicit Recommender Systems with View Data](https://doi.org/10.24963/ijcai.2018/464) — International Joint Conference on Artificial Intelligence
+- 2018: [Interpretable Multimodal Retrieval for Fashion Products](https://doi.org/10.1145/3240508.3240646) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Knowledge-aware Multimodal Dialogue Systems](https://doi.org/10.1145/3240508.3240605) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Knowledge-aware Multimodal Fashion Chatbot](https://doi.org/10.1145/3240508.3241399) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Learning a Disentangled Embedding for Monocular 3D Shape Retrieval and Pose Estimation](http://arxiv.org/abs/1812.09899) — arXiv (Cornell University)
+- 2018: [Learning on Partial-Order Hypergraphs](https://doi.org/10.1145/3178876.3186064) — venue unavailable
+- 2018: [More is Better: Precise and Detailed Image Captioning Using Online Positive Recall and Missing Concepts Mining](https://doi.org/10.1109/tip.2018.2855415) — IEEE Transactions on Image Processing
+- 2018: [NAIS: Neural Attentive Item Similarity Model for Recommendation](https://doi.org/10.1109/tkde.2018.2831682) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [Outer Product-based Neural Collaborative Filtering](https://doi.org/10.24963/ijcai.2018/308) — International Joint Conference on Artificial Intelligence
+- 2018: [Quality Matters: Assessing cQA Pair Quality via Transductive Multi-View Learning](https://doi.org/10.24963/ijcai.2018/623) — International Joint Conference on Artificial Intelligence
+- 2018: [Recommendation Technologies for Multimedia Content](https://doi.org/10.1145/3206025.3210497) — ACM International Conference on Multimedia Retrieval (ICMR)
+- 2018: [Rethinking Summarization and Storytelling for Modern Social Multimedia](https://doi.org/10.1007/978-3-319-73603-7_51) — Lecture notes in computer science
+- 2018: [TEM](https://doi.org/10.1145/3178876.3186066) — venue unavailable
+- 2018: [Temporally Grounding Natural Sentence in Video](https://doi.org/10.18653/v1/d18-1015) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2018: [Unsupervised Video Action Clustering via Motion-Scene Interaction Constraint](https://doi.org/10.1109/tcsvt.2018.2889514) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2018: [Venue Prediction for Social Images by Exploiting Rich Temporal Patterns in LBSNs](https://doi.org/10.1007/978-3-319-73600-6_28) — Lecture notes in computer science
+- 2017: [Attentional Factorization Machines: Learning the Weight of Feature Interactions via Attention Networks](https://doi.org/10.24963/ijcai.2017/435) — International Joint Conference on Artificial Intelligence
+- 2017: [Attentive Collaborative Filtering](https://doi.org/10.1145/3077136.3080797) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Compact Indexing and Judicious Searching for Billion-Scale Microblog Retrieval](https://doi.org/10.1145/3052771) — ACM Transactions on Information Systems
+- 2017: [Computational Social Indicators](https://doi.org/10.1145/3077136.3080773) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Cost-Optimized Microblog Distribution over Geo-Distributed Data Centers](https://doi.org/10.1145/3014431) — ACM Transactions on Intelligent Systems and Technology
+- 2017: [Cross-Domain Recommendation via Clustering on Multi-Layer Graphs](https://doi.org/10.1145/3077136.3080774) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Cross-Platform App Recommendation by Jointly Modeling Ratings and Texts](https://doi.org/10.1145/3017429) — ACM Transactions on Information Systems
+- 2017: [Cross-modal Recipe Retrieval with Rich Food Attributes](https://doi.org/10.1145/3123266.3123428) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Depression Detection via Harvesting Social Media: A Multimodal Dictionary Learning Solution](https://doi.org/10.24963/ijcai.2017/536) — International Joint Conference on Artificial Intelligence
+- 2017: [Detecting Stress Based on Social Interactions in Social Networks](https://doi.org/10.1109/tkde.2017.2686382) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [Discovering gender differences in facial emotion recognition via implicit behavioral cues](https://doi.org/10.1109/acii.2017.8273588) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2017: [Document Visualization using Topic Clouds](http://arxiv.org/abs/1702.01520) — arXiv (Cornell University)
+- 2017: [Embedding Factorization Models for Jointly Recommending Items and User Generated Lists](https://doi.org/10.1145/3077136.3080779) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Exploring User-Specific Information in Music Retrieval](https://doi.org/10.1145/3077136.3080772) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Gender and emotion recognition with implicit user signals](https://doi.org/10.1145/3136755.3136790) — ACM International Conference on Multimodal Interaction (ICMI)
+- 2017: [How Personality Affects our Likes](https://doi.org/10.1145/3123266.3127909) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Item Silk Road](https://doi.org/10.1145/3077136.3080771) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Item Silk Road: Recommending Items from Information Domains to Social Users](http://arxiv.org/abs/1706.03205) — arXiv (Cornell University)
+- 2017: [Laplacian-Steered Neural Style Transfer](https://doi.org/10.1145/3123266.3123425) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Learning User Attributes via Mobile Social Multimedia Analytics](https://doi.org/10.1145/2963105) — ACM Transactions on Intelligent Systems and Technology
+- 2017: [Leveraging Behavioral Factorization and Prior Knowledge for Community Discovery and Profiling](https://doi.org/10.1145/3018661.3018693) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2017: [Matryoshka Peek: Toward Learning Fine-Grained, Robust, Discriminative Features for Product Search](https://doi.org/10.1109/tmm.2017.2655422) — IEEE Transactions on Multimedia
+- 2017: [Neural Collaborative Filtering](https://doi.org/10.1145/3038912.3052569) — International World Wide Web Conference (WWW)
+- 2017: [Neural Factorization Machines for Sparse Predictive Analytics](https://doi.org/10.1145/3077136.3080777) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Object trajectory proposal](https://doi.org/10.1109/icme.2017.8019391) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2017: [PIC2DISH](https://doi.org/10.1145/3123266.3126490) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Real-Time Multimedia Social Event Detection in Microblog](https://doi.org/10.1109/tcyb.2017.2762344) — IEEE Transactions on Cybernetics
+- 2017: [Representativeness-aware Aspect Analysis for Brand Monitoring in Social Media](https://doi.org/10.24963/ijcai.2017/44) — International Joint Conference on Artificial Intelligence
+- 2017: [SCA-CNN: Spatial and Channel-Wise Attention in Convolutional Networks for Image Captioning](https://doi.org/10.1109/cvpr.2017.667) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Towards User Personality Profiling from Multiple Social Networks](https://doi.org/10.1609/aaai.v31i1.11105) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Tweet Can Be Fit](https://doi.org/10.1145/3086676) — ACM Transactions on Information Systems
+- 2017: [TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning](https://doi.org/10.1609/aaai.v31i1.10497) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2017: [Unifying Virtual and Physical Worlds](https://doi.org/10.1145/3052774) — ACM Transactions on Information Systems
+- 2017: [VIDEOWHISPER: Towards unsupervised learning of discriminative features of videos with RNN](https://doi.org/10.1109/icme.2017.8019344) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2017: [Video Visual Relation Detection](https://doi.org/10.1145/3123266.3123380) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [VideoWhisper: Toward Discriminative Unsupervised Video Feature Learning With Attention-Based Recurrent Neural Networks](https://doi.org/10.1109/tmm.2017.2722687) — IEEE Transactions on Multimedia
+- 2017: [Visual Translation Embedding Network for Visual Relation Detection](https://doi.org/10.1109/cvpr.2017.331) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2017: [Wellness Representation of Users in Social Media: Towards Joint Modelling of Heterogeneity and Temporality](https://doi.org/10.1109/tkde.2017.2722411) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: ["360° user profiling: past, future, and applications" by Aleksandr Farseev, Mohammad Akbari, Ivan Samborskii and Tat-Seng Chua with Martin Vesely as coordinator](https://doi.org/10.1145/2956573.2956577) — ACM SIGWEB Newsletter
+- 2016: [An Intention-Aware Interactive System for Mobile Video Browsing](https://doi.org/10.1145/2964284.2973814) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Deep Learning Generic Features for Cross-Media Retrieval](https://doi.org/10.1007/978-3-319-27671-7_22) — Lecture notes in computer science
+- 2016: [Discrete Collaborative Filtering](https://doi.org/10.1145/2911451.2911502) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2016: [Discrete Image Hashing Using Large Weakly Annotated Photo Collections](https://doi.org/10.1609/aaai.v30i1.10453) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [DrMAD: Distilling Reverse-Mode Automatic Differentiation for Optimizing Hyperparameters of Deep Neural Networks](http://arxiv.org/abs/1601.00917) — arXiv (Cornell University)
+- 2016: [Fast Matrix Factorization for Online Recommendation with Implicit Feedback](https://doi.org/10.1145/2911451.2911489) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2016: [Filtering of Brand-Related Microblogs Using Social-Smooth Multiview Embedding](https://doi.org/10.1109/tmm.2016.2581483) — IEEE Transactions on Multimedia
+- 2016: [From Tweets to Wellness: Wellness Event Detection from Twitter Streams](https://doi.org/10.1609/aaai.v30i1.9975) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [Generating Incremental Length Summary Based on Hierarchical Topic Coverage Maximization](https://doi.org/10.1145/2809433) — ACM Transactions on Intelligent Systems and Technology
+- 2016: [Generative Topic Embedding: a Continuous Representation of Documents](https://doi.org/10.18653/v1/p16-1063) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2016: [I Know What You Want to Express: Sentence Element Inference by Incorporating External Knowledge Base](https://doi.org/10.1109/tkde.2016.2622705) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Learning content–social influential features for influence analysis](https://doi.org/10.1007/s13735-016-0102-y) — International Journal of Multimedia Information Retrieval
+- 2016: [Learning from Collective Intelligence](https://doi.org/10.1145/2978656) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2016: [Learning from Multiple Social Networks](https://doi.org/10.1007/978-3-031-02300-2) — Synthesis lectures on information concepts, retrieval, and services
+- 2016: [Mental Visual Indexing](https://doi.org/10.1145/2964284.2967296) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Micro Tells Macro](https://doi.org/10.1145/2964284.2964314) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Play and Rewind](https://doi.org/10.1145/2964284.2964308) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Predicting Personalized Emotion Perceptions of Social Images](https://doi.org/10.1145/2964284.2964289) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Predicting Personalized Image Emotion Perceptions in Social Networks](https://doi.org/10.1109/taffc.2016.2628787) — IEEE Transactions on Affective Computing
+- 2016: [Scrutinizing Mobile App Recommendation: Identifying Important App-Related Indicators](https://doi.org/10.1007/978-3-319-48051-0_15) — Lecture notes in computer science
+- 2016: [Shorter-is-Better](https://doi.org/10.1145/2964284.2964307) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Towards organizing health knowledge on community-based health services](https://doi.org/10.1186/s13637-016-0053-x) — EURASIP Journal on Bioinformatics and Systems Biology
+- 2016: [Version-sensitive mobile App recommendation](https://doi.org/10.1016/j.ins.2016.11.025) — Information Sciences
+- 2016: [Volunteerism Tendency Prediction via Harvesting Multiple Social Networks](https://doi.org/10.1145/2832907) — ACM Transactions on Information Systems
+- 2016: [What does social media say about your stress](http://dblp.uni-trier.de/db/conf/ijcai/ijcai2016.html#LinJNSC16) — International Joint Conference on Artificial Intelligence
+- 2016: [bBridge](https://doi.org/10.1145/2964284.2973836) — ACM International Conference on Multimedia (ACM MM)

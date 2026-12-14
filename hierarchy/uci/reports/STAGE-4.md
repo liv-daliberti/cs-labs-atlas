@@ -1,3 +1,15 @@
+# UC Irvine Stage 4 closure — 2026-12-13
+
+**Current result: PASS.** The last unresolved PI, Mizuko Ito, has directly evidenced appointments in every interior gap year, 2021–2025. Gate 4 now counts 238 PIs covered by same-year listings and three with reviewed periods, with zero open items.
+
+The original all-campus faculty catalogue captures already stored in `school-captures.sqlite` list **Mizuko “Mimi” Ito** in the endowed-chair section with her **Professor in Residence of Anthropology; Education; Informatics** title. Earlier passes missed the embedded nickname. Each accepted source binds its exact archive URL, SHA-256, literal quote, capture date, and one calendar year. Captures reviewed: 2021-04-12, 2022-03-02, 2023-04-11, 2024-05-20, and 2025-04-02. Identical bytes reused across years retain distinct exact capture URLs.
+
+The school override now keeps these as both `gap_year_evidence` for the gate and `year_proofs` for the native paper builder. The earlier unresolved search log remains under `superseded_gap_review_20261213`; the prior 2023/2024 magazine evidence is retained. No career span is inferred from separated observations, no appointment starts before a listing proves it, and no departure is claimed. `faculty-periods.json` remains empty because these are individual year observations, not career-span statements.
+
+Native build, live gates, per-lab inventory, original-source checks, and paper conservation: `reports/schools/nus-uci-stage34-20261213/`.
+
+## Historical runs (superseded where corrected above)
+
 # UC Irvine stage 4: appointment periods (2026-12-10)
 
 Owner request 2026-12-10 (D-0142): every school that passed stage 3 goes through stage 4. Before this run, gate 4 had 4 open items:

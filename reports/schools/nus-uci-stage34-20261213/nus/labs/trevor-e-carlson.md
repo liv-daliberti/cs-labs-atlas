@@ -1,0 +1,87 @@
+# Trevor E. CARLSON
+
+81 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Cache Modeling Framework for Accelerator Systems](https://doi.org/10.1145/3838806) — ACM Transactions on Architecture and Code Optimization
+- 2026: [Accelerating the Simulation of Parallel Workloads using Loop-Bounded Checkpoints](https://doi.org/10.1145/3799430) — ACM Transactions on Architecture and Code Optimization
+- 2026: [Anvil: A General-Purpose Timing-Safe Hardware Description Language](https://doi.org/10.1145/3779212.3790125) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2026: [Benchmarking for Single Feature Attribution with Microarchitecture Cliffs](http://arxiv.org/abs/2602.11580) — arXiv (Cornell University)
+- 2026: [DGNA: Dissecting GPU NUMA Architecture through Microbenchmarking and Data Analysis](https://doi.org/10.1145/3841173) — ACM Transactions on Architecture and Code Optimization
+- 2026: [HiT: A Unified Sparsity-Adaptive Architecture for High-Throughput Matrix Multiplication](https://doi.org/10.1109/isca66397.2026.00187) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [Rethinking the Energy Efficiency of SNNs and ANNs: A Perspective from Neural Network Design](https://doi.org/10.1145/3822176) — ACM Transactions on Architecture and Code Optimization
+- 2026: [SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs](https://doi.org/10.1109/isca66397.2026.00127) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [SSBleed: Non-Speculative Side-Channel Attacks via Speculative Store Bypass on Armv9 CPUs](https://doi.org/10.1109/hpca68181.2026.11408465) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2026: [Towards Practical Interrupt Side-Channel Attacks on macOS for Apple Silicon](https://doi.org/10.1109/isca66397.2026.00044) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [When is LLM-Based Program Reasoning Correct? A Completion Semantics for LLM-Based Code Inference](https://arxiv.org/abs/2607.12490) — arXiv (Cornell University)
+- 2025: [AmpereBleed: Exploiting On-chip Current Sensors for Circuit-Free Attacks on ARM-FPGA SoCs](https://doi.org/10.1109/dac63849.2025.11132575) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [CTScan: A CGRA-based Platform for the Emulation of Power Side-Channel Attacks on Edge CPUs](https://doi.org/10.1145/3721294) — ACM Transactions on Reconfigurable Technology and Systems
+- 2025: [Caplification: Bridging Capability-Aware and Capability-Oblivious Software](https://doi.org/10.1145/3734436.3734449) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2025: [Cassandra: Efficient Enforcement of Sequential Execution for Cryptographic Programs](https://doi.org/10.1145/3695053.3731048) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2025: [Fully Randomized Pointers](https://doi.org/10.1145/3735950.3735959) — ACM SIGPLAN International Symposium on Memory Management (ISMM)
+- 2025: [HoBBy: Hardening Unbalanced Branches against Control Flow Attacks on Intel SGX and AMD SEV](https://doi.org/10.1109/dac63849.2025.11132915) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [LeakyDSP: Exploiting Digital Signal Processing Blocks to Sense Voltage Fluctuations in FPGAs](https://doi.org/10.1109/dac63849.2025.11132492) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [MDPeek: Breaking Balanced Branches in SGX with Memory Disambiguation Unit Side Channels](https://doi.org/10.1145/3676641.3716004) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [Multi-Stream Squash Reuse for Control-Independent Processors](https://doi.org/10.1145/3725843.3762248) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2025: [Neural Architecture Search of Time-to-First-Spike-Coded Spiking Neural Networks for Efficient Eye-based Emotion Recognition](https://arxiv.org/abs/2512.02459) — arXiv (Cornell University)
+- 2025: [PARS: A Layered Hardware Obfuscation Platform for Resilience and Secure Collaborative Multi-Module Designs](https://doi.org/10.1145/3744969.3748454) — venue unavailable
+- 2025: [SSFT: Algorithm and Hardware Co-design for Structured Sparse Fine-Tuning of Large Language Models](https://doi.org/10.1109/dac63849.2025.11133200) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [Securing Mixed Rust with Hardware Capabilities](https://doi.org/10.1145/3719027.3744861) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [TOP: A Combined Logical and Physical Obfuscation Method for Securing Networks-on-Chip Against Reverse Engineering Attacks](https://doi.org/10.1109/access.2025.3590967) — IEEE Access
+- 2025: [TPE: XPU-Point: Simulator-Agnostic Sample Selection Methodology for Heterogeneous CPU-GPU Applications](https://doi.org/10.1109/pact65351.2025.00042) — International Conference on Parallel Architectures and Compilation Techniques
+- 2025: [The Sparsity-Aware LazyGPU Architecture](https://doi.org/10.1145/3695053.3731009) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2024: [Almost Scalable Pipeline Flush](https://hal.science/hal-04766948) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2024: [Bus and Memory Architectures](https://doi.org/10.1007/978-981-15-6401-7_68-1) — Springer eBooks
+- 2024: [Conjuring: Leaking Control Flow via Speculative Fetch Attacks](https://doi.org/10.1145/3649329.3655895) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [Efficient Detection and Mitigation Schemes for Speculative Side Channels](http://dx.doi.org/10.1109/iscas58744.2024.10558385) — IEEE International Symposium on Circuits and Systems proceedings
+- 2024: [FAST-GO: Fast, Accurate, and Scalable Hardware Trojan Detection using Graph Convolutional Networks](https://doi.org/10.1109/isqed60706.2024.10528759) — International Symposium on Quality Electronic Design (ISQED)
+- 2024: [GADGETSPINNER: A New Transient Execution Primitive Using the Loop Stream Detector](https://doi.org/10.1109/hpca57654.2024.00013) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2024: [Improving (meta)comprehension: Feedback and self-assessment](https://doi.org/10.1016/j.learninstruc.2024.101922) — Learning and Instruction
+- 2024: [LOTUS: A Scalable Framework to Lock Multimodule Designs With One-Time Self-Destructing Key](https://doi.org/10.1109/les.2024.3360615) — IEEE Embedded Systems Letters
+- 2024: [Levioso: Efficient Compiler-Informed Secure Speculation](https://doi.org/10.1145/3649329.3655894) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [PARADISE: Criticality-Aware Instruction Reordering for Power Attack Resistance](https://doi.org/10.1145/3701991) — ACM Transactions on Architecture and Code Optimization
+- 2024: [PREFETCHX: Cross-Core Cache-Agnostic Prefetcher-based Side-Channel Attacks](https://doi.org/10.1109/hpca57654.2024.00037) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2024: [Pac-Sim: Simulation of Multi-threaded Workloads using Intelligent, Live Sampling](https://doi.org/10.1145/3680548) — ACM Transactions on Architecture and Code Optimization
+- 2024: [Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone](https://doi.org/10.23919/date58400.2024.10546531) — venue unavailable
+- 2024: [SRLL: Improving Security and Reliability with User-Defined Constraint-Aware Logic Locking](https://doi.org/10.1145/3709139) — ACM Journal on Emerging Technologies in Computing Systems
+- 2024: [Viper: Utilizing Hierarchical Program Structure to Accelerate Multi-Core Simulation](https://doi.org/10.1109/access.2024.3354069) — IEEE Access
+- 2023: [3DRA: Dynamic Data-Driven Reconfigurable Architecture](https://doi.org/10.1109/access.2023.3319404) — IEEE Access
+- 2023: [A Next-Generation Side-Channel Detector for General-Purpose Processors](https://doi.org/10.1109/vlsi-tsa/vlsi-dat57221.2023.10134104) — International VLSI Symposium on Technology, Systems and Applications (VLSI-TSA)
+- 2023: [A TTFS-based energy and utilization efficient neuromorphic CNN accelerator](https://doi.org/10.3389/fnins.2023.1121592) — Frontiers in Neuroscience
+- 2023: [AfterImage: Leaking Control Flow Data and Tracking Load Operations via the Hardware Prefetcher](https://doi.org/10.1145/3575693.3575719) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2023: [Capstone: A Capability-based Foundation for Trustless Secure Memory Access (Extended Version)](http://arxiv.org/abs/2302.13863) — arXiv (Cornell University)
+- 2023: [HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks](https://doi.org/10.1109/iccad57390.2023.10323979) — venue unavailable
+- 2023: [Mitigating Speculation-based Attacks through Configurable Hardware/Software Co-design](http://arxiv.org/abs/2306.11291) — arXiv (Cornell University)
+- 2023: [Multiply-and-Fire: An Event-Driven Sparse Neural Network Accelerator](https://doi.org/10.1145/3630255) — ACM Transactions on Architecture and Code Optimization
+- 2023: [New Cross-Core Cache-Agnostic and Prefetcher-based Side-Channels and Covert-Channels](http://arxiv.org/abs/2306.11195) — arXiv (Cornell University)
+- 2023: [Photon: A Fine-grained Sampled Simulation Methodology for GPU Workloads](https://doi.org/10.1145/3613424.3623773) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2023: [Secure Run-Time Hardware Trojan Detection Using Lightweight Analytical Models](https://doi.org/10.1109/tcad.2023.3316113) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [A Cross-Prefetcher Schedule Optimization Methodology](https://doi.org/10.1109/access.2022.3195046) — IEEE Access
+- 2022: [Efficient Instruction Scheduling Using Real-time Load Delay Tracking](https://doi.org/10.1145/3548681) — ACM Transactions on Computer Systems
+- 2022: [Fast, Robust and Accurate Detection of Cache-Based Spectre Attack Phases](https://doi.org/10.1145/3508352.3549330) — venue unavailable
+- 2022: [GraphWave: A Highly-Parallel Compute-at-Memory Graph Processing Accelerator](https://doi.org/10.23919/date54114.2022.9774535) — Design, Automation, and Test in Europe
+- 2022: [LoopPoint: Checkpoint-driven Sampled Simulation for Multi-threaded Applications](https://doi.org/10.1109/hpca53966.2022.00051) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2022: [Multiply-and-Fire (MNF): An Event-driven Sparse Neural Network Accelerator](http://arxiv.org/abs/2204.09797) — arXiv (Cornell University)
+- 2021: [ELFies: Executable Region Checkpoints for Performance Analysis and Simulation](https://doi.org/10.1109/cgo51591.2021.9370340) — IEEE/ACM International Symposium on Code Generation and Optimization (CGO)
+- 2021: [Mitigating Power Attacks through Fine-Grained Instruction Reordering](http://arxiv.org/abs/2107.11336) — arXiv (Cornell University)
+- 2021: [NOREBA: a compiler-informed non-speculative out-of-order commit processor](https://doi.org/10.1145/3445814.3446726) — venue unavailable
+- 2021: [Rectified Linear Postsynaptic Potential Function for Backpropagation in Deep Spiking Neural Networks](https://doi.org/10.1109/tnnls.2021.3110991) — IEEE Transactions on Neural Networks and Learning Systems
+- 2021: [Sentry-NoC](https://doi.org/10.1145/3479876.3481595) — IEEE/ACM International Symposium on Networks-on-Chip (NOCS)
+- 2021: [Ultra-Fast CGRA Scheduling to Enable Run Time, Programmable CGRAs](https://doi.org/10.1109/dac18074.2021.9586255) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [A Framework for Developing Critical Literacies in Computer Architecture Education](https://doi.org/10.1109/tale48869.2020.9368358) — IEEE International Conference on Teaching, Assessment, and Learning for Engineering
+- 2020: [Agile and Open-Source Hardware](https://doi.org/10.1109/mm.2020.3002606) — IEEE Micro
+- 2020: [CARGO : Context Augmented Critical Region Offload for Network-bound datacenter Workloads](http://arxiv.org/abs/2008.07171) — arXiv (Cornell University)
+- 2020: [Laser attack benchmark suite](https://doi.org/10.1145/3400302.3415646) — venue unavailable
+- 2020: [PIM-GraphSCC: PIM-Based Graph Processing Using Graph’s Community Structures](https://doi.org/10.1109/lca.2020.3039498) — IEEE Computer Architecture Letters
+- 2020: [Secure Your SoC: Building System-an-Chip Designs for Security](https://doi.org/10.1109/socc49529.2020.9524760) — IEEE International System-on-Chip Conference (SOCC)
+- 2020: [You Only Spike Once: Improving Energy-Efficient Neuromorphic Inference to ANN-Level Accuracy](http://arxiv.org/abs/2006.09982) — arXiv (Cornell University)
+- 2019: [Directed Statistical Warming through Time Traveling](https://doi.org/10.1145/3352460.3358264) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2018: [Active Learning to Develop Key Research Skills in Master's Level Computer Science Coursework](https://doi.org/10.1109/tale.2018.8615196) — IEEE International Conference on Teaching, Assessment, and Learning for Engineering
+- 2018: [Behind the Scenes: Memory Analysis of Graphical Workloads on Tile-Based GPUs](https://doi.org/10.1109/ispass.2018.00009) — IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+- 2018: [Maximizing Limited Resources: a Limit-Based Study and Taxonomy of Out-of-Order Commit](https://doi.org/10.1007/s11265-018-1369-4) — Journal of Signal Processing Systems
+- 2018: [Non-speculative load reordering in total store ordering](https://doi.org/10.1109/mm.2018.032271061) — IEEE Micro
+- 2018: [SWOOP: software-hardware co-design for non-speculative, execute-ahead, in-order cores](https://doi.org/10.1145/3192366.3192393) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2018: [Sampled Simulation of Task-Based Programs](https://doi.org/10.1109/tc.2018.2860012) — IEEE Transactions on Computers
+- 2017: [Power-performance tradeoffs in data center servers: DVFS, CPU pinning, horizontal, and vertical scaling](https://doi.org/10.1016/j.future.2017.10.044) — Future Generation Computer Systems
+- 2017: [Static Instruction Scheduling for High Performance on Limited Hardware](https://doi.org/10.1109/tc.2017.2769641) — IEEE Transactions on Computers

@@ -1,0 +1,104 @@
+# John S. Lowengrub
+
+98 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A phase-field model for viscoelastic compressible tumor growth](https://doi.org/10.1016/j.bpj.2026.09.008) — Biophysical Journal
+- 2026: [An Efficient Constant-Coefficient MSAV Scheme for Computing Vesicle Growth and Shrinkage](https://doi.org/10.4208/cicp.oa-2026-0008) — Communications in Computational Physics
+- 2026: [Bayesian BiLO: Bilevel Local Operator Learning for Efficient Uncertainty Quantification of Bayesian PDE Inverse Problems with Low-Rank Adaptation](https://doi.org/10.64898/2026.01.11.698927) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Bayesian bilevel operator learning with low-rank adaptation for efficient uncertainty quantification of PDE inverse problems](https://doi.org/10.1038/s41467-026-77768-7) — Nature Communications
+- 2026: [BiLO: Bilevel Local Operator Learning for PDE Inverse Problems](https://doi.org/10.1016/j.jcp.2026.114679) — Journal of Computational Physics
+- 2026: [Cell-of-origin shapes tumor subtype in BRCA1 -associated triple-negative breast cancer](https://doi.org/10.64898/2026.09.29.755499) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Cell-specific Cahn-Hilliard models predict condensed fates of the chromosomal passenger complex](https://doi.org/10.1371/journal.pcbi.1014568) — PLoS Computational Biology
+- 2026: [Hele-Shaw flow in multi-connected regions](https://doi.org/10.1103/6fmp-sp7q) — Physical Review Fluids
+- 2026: [Integrating biology and mathematics to understand checkpoint immunotherapy](https://doi.org/10.1016/j.trecan.2026.09.004) — Trends in cancer
+- 2026: [Mathematical and Mouse Models Identify Regulatory T-cell Influx as a Key Determinant of Acquired Resistance to PD-1 Immunotherapy](https://doi.org/10.1158/0008-5472.can-25-5784) — Cancer Research
+- 2026: [Membrane heterogeneity-driven dynamics of multicomponent vesicles in shear flow](https://doi.org/10.1017/jfm.2026.11276) — Journal of Fluid Mechanics
+- 2026: [PREDICT-GBM: A multicenter platform advancing personalized glioblastoma radiotherapy planning](https://doi.org/10.1038/s41746-026-03194-0) — npj Digital Medicine
+- 2025: [Cahn-Hilliard dynamical models for condensed biomolecular systems](https://doi.org/10.1101/2025.07.13.664571) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Chemomechanical regulation of growing tissues from a thermodynamically-consistent framework and its application to tumor spheroid growth](https://doi.org/10.1007/s00285-025-02257-2) — Journal of Mathematical Biology
+- 2025: [Individualizing glioma radiotherapy planning by optimization of a data and physics-informed discrete loss](https://doi.org/10.1038/s41467-025-60366-4) — Nature Communications
+- 2025: [Integrating Mathematical and Mouse Models Identifies T Regulatory Cell Influx as A Key Determinant of Acquired Resistance to PD-1 Immunotherapy](https://doi.org/10.1101/2025.10.31.685923) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Wrinkling dynamics accelerate due to sudden changes in boundary conditions](https://doi.org/10.1103/18yj-mqqz) — Physical review. E
+- 2024: [A three-layer Hele-Shaw problem driven by a sink](https://doi.org/10.1017/jfm.2024.688) — Journal of Fluid Mechanics
+- 2024: [PIEZO1 regulates leader cell formation and cellular coordination during collective keratinocyte migration](https://doi.org/10.1371/journal.pcbi.1011855) — PLoS Computational Biology
+- 2024: [Personalized predictions of Glioblastoma infiltration: Mathematical models, Physics-Informed Neural Networks and multimodal scans](https://doi.org/10.1016/j.media.2024.103423) — Medical Image Analysis
+- 2024: [tauFisher predicts circadian time from a single sample of bulk and single-cell pseudobulk transcriptomic data](https://doi.org/10.1038/s41467-024-48041-6) — Nature Communications
+- 2023: [1475 Single cell RNA-seq reveals cell-type specific circadian regulations in the mouse dermis](https://doi.org/10.1016/j.jid.2023.03.1492) — Journal of Investigative Dermatology
+- 2023: [Numerical Study on Viscous Fingering Using Electric Fields in a Hele-Shaw Cell](https://doi.org/10.4208/cicp.oa-2022-0128) — Communications in Computational Physics
+- 2023: [PIEZO1 regulates leader cell formation and cellular coordination during collective cell migration: An integrative multiscale modeling and experimental study](https://doi.org/10.1016/j.bpj.2022.11.1520) — Biophysical Journal
+- 2023: [Phase field modeling and computation of vesicle growth or shrinkage](https://doi.org/10.1007/s00285-023-01928-2) — Journal of Mathematical Biology
+- 2023: [Predictive nonlinear modeling of malignant myelopoiesis and tyrosine kinase inhibitor therapy](https://doi.org/10.7554/elife.84149) — eLife
+- 2023: [Sharp-interface problem of the Ohta-Kawasaki model for symmetric diblock copolymers](https://doi.org/10.1016/j.jcp.2023.112032) — Journal of Computational Physics
+- 2023: [Three-dimensional numerical study on wrinkling of vesicles in elongation flow based on the immersed boundary method](https://doi.org/10.1103/physreve.107.035103) — Physical review. E
+- 2022: [A human vascularized microtumor model of patient-derived colorectal cancer recapitulates clinical disease](https://doi.org/10.1016/j.trsl.2022.11.011) — Translational research
+- 2022: [Electrically controlled self-similar evolution of viscous fingering patterns](https://doi.org/10.1103/physrevfluids.7.053903) — Physical Review Fluids
+- 2022: [Mathematical modeling of cancer immunotherapy for personalized clinical translation](https://doi.org/10.1038/s43588-022-00377-z) — Nature Computational Science
+- 2022: [Modeling of Tumor Growth with Input from Patient-Specific Metabolomic Data](https://doi.org/10.1007/s10439-022-02904-5) — Annals of Biomedical Engineering
+- 2022: [Modelling glioma progression, mass effect and intracranial pressure in patient anatomy](https://doi.org/10.1098/rsif.2021.0922) — Journal of The Royal Society Interface
+- 2022: [Nonlinear simulation of vascular tumor growth with chemotaxis and the control of necrosis](https://doi.org/10.1016/j.jcp.2022.111153) — Journal of Computational Physics
+- 2022: [Spatial dynamics of feedback and feedforward regulation in cell lineages](https://doi.org/10.1371/journal.pcbi.1010039) — PLoS Computational Biology
+- 2022: [The Liver Tumor Segmentation Benchmark (LiTS)](https://doi.org/10.1016/j.media.2022.102680) — Medical Image Analysis
+- 2022: [Tumor growth towards lower extracellular matrix conductivity regions under Darcy’s Law and steady morphology](https://doi.org/10.1007/s00285-022-01759-7) — Journal of Mathematical Biology
+- 2021: [An in vitro vascularized micro-tumor model of human colorectal cancer recapitulates in vivo responses to standard-of-care therapy](https://doi.org/10.1039/d0lc01216e) — Lab on a Chip
+- 2021: [Controlling fingering instabilities in Hele-Shaw flows in the presence of wetting film effects](https://doi.org/10.1103/physreve.103.063105) — Physical review. E
+- 2021: [Nonlinear limiting dynamics of a shrinking interface in a Hele-Shaw cell](https://doi.org/10.1017/jfm.2020.983) — Journal of Fluid Mechanics
+- 2021: [Optimal experimental design for mathematical models of haematopoiesis](https://doi.org/10.1098/rsif.2020.0729) — Journal of The Royal Society Interface
+- 2021: [Second order approximation for a quasi-incompressible Navier-Stokes Cahn-Hilliard system of two-phase flows with variable density](https://doi.org/10.1016/j.jcp.2021.110727) — Journal of Computational Physics
+- 2021: [Stress generation, relaxation and size control in confined tumor growth](https://doi.org/10.1371/journal.pcbi.1009701) — PLoS Computational Biology
+- 2020: [A diffuse domain method for two-phase flows with large density ratio in complex geometries](https://doi.org/10.1017/jfm.2020.790) — Journal of Fluid Mechanics
+- 2020: [A multiscale model of virus pandemic: Heterogeneous interactive entities in a globally connected world](https://doi.org/10.1142/s0218202520500323) — Mathematical Models and Methods in Applied Sciences
+- 2020: [Complex Far-Field Geometries Determine the Stability of Solid Tumor Growth with Chemotaxis](https://doi.org/10.1007/s11538-020-00716-z) — Bulletin of Mathematical Biology
+- 2020: [Dynamics of nevus development implicate cell cooperation in the growth arrest of transformed melanocytes](https://doi.org/10.7554/elife.61026) — eLife
+- 2020: [Effect of feedback regulation on stem cell fractions in tissues and tumors: Understanding chemoresistance in cancer](https://doi.org/10.1016/j.jtbi.2020.110499) — Journal of Theoretical Biology
+- 2020: [Growing Orbs / Mingled Metabolism](https://doi.org/10.1007/978-3-030-33471-0_54) — Springer eBooks
+- 2020: [How a Tumor Gets its Spots](https://doi.org/10.1007/978-3-030-33471-0_19) — Springer eBooks
+- 2020: [Pattern formation of the three-layer Saffman-Taylor problem in a radial Hele-Shaw cell](https://doi.org/10.1103/physrevfluids.5.124005) — Physical Review Fluids
+- 2020: [Peak of the Iceberg](https://doi.org/10.1007/978-3-030-33471-0_9) — Springer eBooks
+- 2019: [Determinants of stem cell enrichment in healthy tissues and tumors: implications for non-genetic drug resistance](https://doi.org/10.1101/663146) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Effect of feedback regulation on stem cell fractions in tissues and tumors: understanding chemo-resistance in bladder cancer](https://doi.org/10.1101/818005) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Efficient simulation of thermally fluctuating biopolymers immersed in fluids on 1-micron, 1-second scales](https://doi.org/10.1016/j.jcp.2018.12.039) — Journal of Computational Physics
+- 2019: [Higher-order accurate diffuse-domain methods for partial differential equations with Dirichlet boundary conditions in complex, evolving geometries](https://doi.org/10.1016/j.jcp.2019.109174) — Journal of Computational Physics
+- 2019: [Hydrodynamics of transient cell-cell contact: The role of membrane permeability and active protrusion length](https://doi.org/10.1371/journal.pcbi.1006352) — PLoS Computational Biology
+- 2019: [Modeling the vertical growth of van der Waals stacked 2D materials using the diffuse domain method](https://doi.org/10.1088/1361-651x/ab5e9a) — Modelling and Simulation in Materials Science and Engineering
+- 2019: [Personalized Radiotherapy Design for Glioblastoma: Integrating Mathematical Tumor Models, Multimodal Scans, and Bayesian Inference](https://doi.org/10.1109/tmi.2019.2902044) — IEEE Transactions on Medical Imaging
+- 2018: [A Uniquely Solvable, Energy Stable Numerical Scheme for the Functionalized Cahn–Hilliard Equation and Its Convergence Analysis](https://doi.org/10.1007/s10915-018-0690-1) — Journal of Scientific Computing
+- 2018: [A Visually Apparent and Quantifiable CT Imaging Feature Identifies Biophysical Subtypes of Pancreatic Ductal Adenocarcinoma](https://doi.org/10.1158/1078-0432.ccr-17-3668) — Clinical Cancer Research
+- 2018: [Boundary integral methods for dispersive equations, Airy flow and the modified Korteweg de Vries equation](https://doi.org/10.1007/s10444-018-9607-7) — Advances in Computational Mathematics
+- 2018: [Computation of a Shrinking Interface in a Hele-Shaw Cell](https://doi.org/10.1137/18m1172533) — SIAM Journal on Scientific Computing
+- 2018: [Efficient energy stable schemes for isotropic and strongly anisotropic Cahn–Hilliard systems with the Willmore regularization](https://doi.org/10.1016/j.jcp.2018.03.024) — Journal of Computational Physics
+- 2018: [Mathematical modeling of tumor-associated macrophage interactions with the cancer microenvironment](https://doi.org/10.1186/s40425-017-0313-7) — Journal for ImmunoTherapy of Cancer
+- 2018: [Modeling solvent evaporation during thin film formation in phase separating polymer mixtures](https://doi.org/10.1039/c7sm02560b) — Soft Matter
+- 2018: [Morphological stability of an elastic tumor–host interface](https://doi.org/10.1016/j.cam.2018.06.044) — Journal of Computational and Applied Mathematics
+- 2018: [Multiscale modeling of glioblastoma](https://doi.org/10.21037/tcr.2017.12.10) — Translational Cancer Research
+- 2018: [Nonlinear studies of tumor morphological stability using a two-fluid flow model](https://doi.org/10.1007/s00285-018-1212-3) — Journal of Mathematical Biology
+- 2018: [Tumor growth and calcification in evolving microenvironmental geometries](https://doi.org/10.1016/j.jtbi.2018.12.006) — Journal of Theoretical Biology
+- 2017: [3D Mathematical Modeling of Glioblastoma Suggests That Transdifferentiated Vascular Endothelial Cells Mediate Resistance to Current Standard-of-Care Therapy](https://doi.org/10.1158/0008-5472.can-16-3094) — Cancer Research
+- 2017: [A mass-conservative adaptive FAS multigrid solver for cell-centered finite difference methods on block-structured, locally-cartesian grids](https://doi.org/10.1016/j.jcp.2017.09.065) — Journal of Computational Physics
+- 2017: [Activation of the HGF/c-Met axis in the tumor microenvironment: A multispecies model](https://doi.org/10.1016/j.jtbi.2017.11.025) — Journal of Theoretical Biology
+- 2017: [An Efficient Adaptive Rescaling Scheme for Computing Moving Interface Problems](https://doi.org/10.4208/cicp.oa-2016-0040) — Communications in Computational Physics
+- 2017: [Convergence analysis for second‐order accurate schemes for the periodic nonlocal Allen‐Cahn and Cahn‐Hilliard equations](https://doi.org/10.1002/mma.4497) — Mathematical Methods in the Applied Sciences
+- 2017: [Dynamics of a multicomponent vesicle in shear flow](https://doi.org/10.1039/c6sm02452a) — Soft Matter
+- 2017: [H 2 -dependent attachment kinetics and shape evolution in chemical vapor deposition graphene growth](https://doi.org/10.1088/2053-1583/aa74f1) — 2D Materials
+- 2017: [Mass conservative and energy stable finite difference methods for the quasi-incompressible Navier–Stokes–Cahn–Hilliard system: Primitive variable and projection-type schemes](https://doi.org/10.1016/j.cma.2017.08.011) — Computer Methods in Applied Mechanics and Engineering
+- 2017: [Mathematical modeling links Wnt signaling to emergent patterns of metabolism in colon cancer](https://doi.org/10.15252/msb.20167386) — Molecular Systems Biology
+- 2017: [Non-stiff methods for Airy flow and the modified Korteweg-de Vries equation](https://arxiv.org/abs/1708.09154) — arXiv (Cornell University)
+- 2017: [Three-Dimensional Spatiotemporal Modeling of Colon Cancer Organoids Reveals that Multimodal Control of Stem Cell Self-Renewal is a Critical Determinant of Size and Shape in Early Stages of Tumor Growth](https://doi.org/10.1007/s11538-017-0294-1) — Bulletin of Mathematical Biology
+- 2017: [Toward a Mechanistic Understanding of Vertical Growth of van der Waals Stacked 2D Materials: A Multiscale Model and Experiments](https://doi.org/10.1021/acsnano.7b07604) — ACS Nano
+- 2016: [ANALYSIS OF THE DIFFUSE-DOMAIN METHOD FOR SOLVING PDES IN COMPLEX GEOMETRIES∗](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.767.2792) — venue unavailable
+- 2016: [An Interdisciplinary Computational/Experimental Approach to Evaluate Drug-Loaded Gold Nanoparticle Tumor Cytotoxicity](https://doi.org/10.2217/nnm.15.195) — Nanomedicine
+- 2016: [An energy stable, hexagonal finite difference scheme for the 2D phase field crystal amplitude equations](https://doi.org/10.1016/j.jcp.2016.06.007) — Journal of Computational Physics
+- 2016: [An interface-fitted adaptive mesh method for elliptic problems and its application in free interface problems with surface tension](https://doi.org/10.1007/s10444-016-9460-5) — Advances in Computational Mathematics
+- 2016: [Cell Surface Mechanochemistry and the Determinants of Bleb Formation, Healing, and Travel Velocity](https://doi.org/10.1016/j.bpj.2016.03.008) — Biophysical Journal
+- 2016: [Collective Properties of a Transcription Initiation Model Under Varying Environment](https://openalex.org/W2400691198) — venue unavailable
+- 2016: [Consistent Hydrodynamics for Phase Field Crystals](https://doi.org/10.1103/physrevlett.116.024303) — Physical Review Letters
+- 2016: [Enhanced performance of macrophage-encapsulated nanoparticle albumin-bound-paclitaxel in hypo-perfused cancer lesions](https://doi.org/10.1039/c5nr07796f) — Nanoscale
+- 2016: [Feedback Regulation in a Cancer Stem Cell Model can Cause an Allee Effect](https://doi.org/10.1007/s11538-016-0161-5) — Bulletin of Mathematical Biology
+- 2016: [Feedback, Lineages and Self-Organizing Morphogenesis](https://doi.org/10.1371/journal.pcbi.1004814) — PLoS Computational Biology
+- 2016: [Interface-fitted adaptive mesh method for free interface problems with surface tension based on level-set formulation](https://scholars.cmich.edu/en/publications/interface-fitted-adaptive-mesh-method-for-free-interface-problems) — venue unavailable
+- 2016: [Multiscale Modeling of Glioblastoma Suggests that the Partial Disruption of Vessel/Cancer Stem Cell Crosstalk Can Promote Tumor Regression without Increasing Invasiveness](https://doi.org/10.1109/tbme.2016.2615566) — IEEE Transactions on Biomedical Engineering
+- 2016: [Nonlinear simulations of elastic fingering in a Hele-Shaw cell](https://openalex.org/W2175659469) — venue unavailable
+- 2016: [Numerical simulation of endocytosis: Viscous flow driven by membranes with non-uniformly distributed curvature-inducing molecules](https://openalex.org/W2206143663) — venue unavailable
+- 2016: [Recapitulating the human tumor microenvironment: Colon tumor-derived extracellular matrix promotes angiogenesis and tumor cell growth](https://doi.org/10.1016/j.biomaterials.2016.11.034) — Biomaterials
+- 2016: [Wrinkling dynamics of fluctuating vesicles in time-dependent viscous flow](https://doi.org/10.1039/c6sm00499g) — Soft Matter

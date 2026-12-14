@@ -1,0 +1,118 @@
+# Sharad Mehrotra
+
+112 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Challenges in Sustaining Data Management Research in the GenAI Era](https://doi.org/10.1145/3788853.3801873) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2026: [Demonstration of Doc★: Access Control for Information-Theoretically Secure Data](https://doi.org/10.14778/3827998.3828128) — Proceedings of the VLDB Endowment
+- 2026: [Don't Stir the Pot! Authorized Vector Data Retrieval via Access-Aware Indexing](https://arxiv.org/abs/2605.01342) — arXiv (Cornell University)
+- 2026: [GenIE: Simulator-Driven Iterative Data Exploration for Scientific Discovery](https://openalex.org/W4416454749) — venue unavailable
+- 2026: [Inference-Aware & Privacy-Preserving Deletion in Databases](http://arxiv.org/abs/2604.00326) — arXiv (Cornell University)
+- 2026: [LLM-CER: An Interactive System for In-Context Clustering-Based Entity Resolution with Large Language Models](https://doi.org/10.14778/3827998.3828112) — Proceedings of the VLDB Endowment
+- 2026: [LLM-powered clustering for entity resolution](https://doi.org/10.1007/s00778-026-01006-1) — The VLDB Journal
+- 2026: [MADRAG: Multi-Agent Debate with Retrieval-Augmented Generation for Training-Free Analytic Essay Scoring](https://doi.org/10.18653/v1/2026.nlp4dh-1.30) — venue unavailable
+- 2026: [O cto S elector : Efficient and Effective Batch-Aware Model Selection for Large Language Models](https://doi.org/10.1145/3802095) — Proceedings of the ACM on Management of Data
+- 2026: [ReBound: Reuse-Aware Privacy For Interactive Decision Support](https://arxiv.org/abs/2607.13441) — arXiv (Cornell University)
+- 2026: [Robust and Explainable Divide-and-Conquer Learning for Intrusion Detection](https://arxiv.org/abs/2605.02015) — arXiv (Cornell University)
+- 2026: [SALUS: Automated Auditing of NL-to-SQL Benchmarks through Weak Supervision of Multi-Agent Output](https://arxiv.org/abs/2610.05540) — arXiv (Cornell University)
+- 2026: [SPRINT: Semi-supervised Prototypical Representation for Few-Shot Class-Incremental Tabular Learning](http://arxiv.org/abs/2603.04321) — arXiv (Cornell University)
+- 2026: [SmartRabbit : An Interactive Query Processor](https://doi.org/10.1145/3802112) — Proceedings of the ACM on Management of Data
+- 2026: [W ork L oad W eaver : Realistic Synthetic Query Workloads for Adaptive Database Systems](https://doi.org/10.1145/3814574.3816743) — venue unavailable
+- 2025: [Access Control for Information-Theoretically Secure Data](https://doi.org/10.14778/3748191.3748192) — Proceedings of the VLDB Endowment
+- 2025: [ClusterFed: Self-supervised Federated Network Intrusion Detection using Clustering](https://doi.org/10.1109/milcom64451.2025.11310640) — IEEE Military Communications Conference (MILCOM)
+- 2025: [DIM-SUM: Dynamic IMputation for Smart Utility Management](https://doi.org/10.14778/3749646.3749705) — Proceedings of the VLDB Endowment
+- 2025: [FOVDA: A Federated Architecture for Overcoming Data Silos in Water Domain \[Vision\]](https://doi.org/10.1007/978-3-031-84457-7_39) — Lecture notes in networks and systems
+- 2025: [Graph structure prompt learning: A novel methodology to improve performance of graph neural networks](https://doi.org/10.1007/s10489-025-06952-x) — Applied Intelligence
+- 2025: [In-context Clustering-based Entity Resolution with Large Language Models: A Design Space Exploration](https://doi.org/10.1145/3749170) — Proceedings of the ACM on Management of Data
+- 2025: [Meaningful Data Erasure in the Presence of Dependencies](https://doi.org/10.14778/3748191.3748206) — Proceedings of the VLDB Endowment
+- 2025: [Modeling Inhabited Smart Spaces to Support Interoperable IoT-Based Applications](https://doi.org/10.1109/mdm65600.2025.00025) — Proceedings/IEEE International Conference on Mobile Data Management
+- 2025: [SSPNet: Semi-Supervised Prototypical Networks for Few-Shot Network Intrusion Detection](https://doi.org/10.1109/milcom64451.2025.11310333) — IEEE Military Communications Conference (MILCOM)
+- 2025: [Towards Secure Data Management using Multi-Cryptographic Solutions (Invited)](https://doi.org/10.1109/dac63849.2025.11133019) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [BatchIT: Intelligent and Efficient Batching for IoT Workloads at the Edge](https://doi.org/10.1109/noms59830.2024.10575298) — IEEE Network Operations and Management Symposium (NOMS)
+- 2024: [Brief Announcement: Make Master Private-Keys Secure by Keeping It Public](https://doi.org/10.1007/978-3-031-74498-3_24) — Lecture notes in computer science
+- 2024: [Data-CASE: Grounding Data Regulations for Compliant Data Processing Systems](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2308/2308.07501v1.pdf) — venue unavailable
+- 2024: [Draft& Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding](https://doi.org/10.18653/v1/2024.acl-long.607) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [PLAQUE: Automated Predicate Learning at Query Time](https://doi.org/10.1145/3639301) — Proceedings of the ACM on Management of Data
+- 2024: [PrivacySphere: Privacy-Preserving Smart Spaces](https://doi.org/10.1109/tps-isa62245.2024.00037) — IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)
+- 2024: [ProBE: Proportioning Privacy Budget for Complex Exploratory Decision Support](https://doi.org/10.1145/3658644.3670394) — venue unavailable
+- 2024: [Reminisce for Securing Private-Keys in Public](https://doi.org/10.1007/978-3-031-76934-4_11) — Lecture notes in computer science
+- 2024: [SES: Bridging the Gap Between Explainability and Prediction of Graph Neural Networks](https://doi.org/10.1109/icde60146.2024.00229) — Proceedings - International Conference on Data Engineering
+- 2024: [Secure Normal Form: Mediation Among Cross Cryptographic Leakages in Encrypted Databases](https://doi.org/10.1109/icde60146.2024.00444) — Proceedings - International Conference on Data Engineering
+- 2024: [Water-COLOR: Water-COnservation using a Learning-based Optimized Recommender](http://dx.doi.org/10.1109/smartcomp61445.2024.00034) — IEEE International Conference on Smart Computing
+- 2023: [Federated Analytics: A Survey](https://doi.org/10.1561/116.00000063) — APSIPA Transactions on Signal and Information Processing
+- 2023: [Hiding Access-pattern is Not Enough! Veil: A Storage and Communication Efficient Volume-Hiding Algorithm](http://arxiv.org/abs/2310.12491) — arXiv (Cornell University)
+- 2023: [Information-Theoretically Secure and Highly Efficient Search and Row Retrieval](https://doi.org/10.14778/3603581.3603582) — Proceedings of the VLDB Endowment
+- 2023: [Preventing Inferences Through Data Dependencies on Sensitive Data](http://dx.doi.org/10.1109/tkde.2023.3336630) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Prism: Privacy-Preserving and Verifiable Set Computation Over Multi-Owner Secret Shared Outsourced Databases](https://doi.org/10.1109/tdsc.2023.3279356) — IEEE Transactions on Dependable and Secure Computing
+- 2023: [SAFE-PASS: Stewardship, Advocacy, Fairness and Empowerment in Privacy, Accountability, Security, and Safety for Vulnerable Groups](http://dx.doi.org/10.1145/3589608.3593830) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2023: [SmartSPEC: A framework to generate customizable, semantics-based smart space datasets](https://doi.org/10.1016/j.pmcj.2023.101809) — Pervasive and Mobile Computing
+- 2023: [TransEdge: Supporting Efficient Read Queries Across Untrusted Edge Nodes](http://arxiv.org/abs/2302.08019) — arXiv (Cornell University)
+- 2023: [Veil: A Storage and Communication Efficient Volume-Hiding Algorithm](https://doi.org/10.1145/3626759) — Proceedings of the ACM on Management of Data
+- 2023: [ZIP: Lazy Imputation during Query Processing](https://doi.org/10.14778/3617838.3617841) — Proceedings of the VLDB Endowment
+- 2022: [A Case for Enrichment in Data Management Systems](https://doi.org/10.1145/3552490.3552497) — ACM SIGMOD Record
+- 2022: [Artifact: SmartSPEC: Customizable Smart Space Datasets via Event-driven Simulations](https://doi.org/10.1109/percomworkshops53856.2022.9767264) — IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)
+- 2022: [Cryptographic Techniques for Data Processing](https://doi.org/10.1145/3493700.3493771) — Joint International Conference on Data Science & Management of Data (CODS-COMAD)
+- 2022: [Don't be a tattle-tale](https://doi.org/10.14778/3551793.3551805) — Proceedings of the VLDB Endowment
+- 2022: [QUEST: Privacy-Preserving Monitoring of Network Data](https://openalex.org/W4299937949) — venue unavailable
+- 2022: [QUIP: Query-driven Missing Value Imputation](http://arxiv.org/abs/2204.00108) — arXiv (Cornell University)
+- 2022: [Quest: Privacy-Preserving Monitoring of Network Data: A System for Organizational Response to Pandemics](https://doi.org/10.1109/tsc.2022.3166802) — IEEE Transactions on Services Computing
+- 2022: [Sentaur: Sensor Observable Data Model for Smart Spaces](https://doi.org/10.1145/3511808.3557147) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [SmartSPEC: Customizable Smart Space Datasets via Event-driven Simulations](https://doi.org/10.1109/percom53586.2022.9762405) — IEEE International Conference on Pervasive Computing and Communications
+- 2022: [The SemIoTic Ecosystem: A Semantic Bridge between IoT Devices and Smart Spaces](https://doi.org/10.1145/3527241) — ACM Transactions on Internet Technology
+- 2021: [Canopy: A Verifiable Privacy-Preserving Token Ring based Communication Protocol for Smart Homes](http://arxiv.org/abs/2004.03841) — arXiv (Cornell University)
+- 2021: [Concealer: SGX-based Secure, Volume Hiding, and Verifiable Processing of Spatial Time-Series Datasets](http://arxiv.org/abs/2102.05238) — arXiv (Cornell University)
+- 2021: [IoT Notary : Attestable Sensor Data Capture in IoT Environments](https://doi.org/10.1145/3478290) — ACM Transactions on Internet of Things
+- 2021: [PRISM: Private Verifiable Set Computation over Multi-Owner Outsourced Databases](https://doi.org/10.1145/3448016.3452839) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [PrioDeX](https://doi.org/10.1145/3456301) — ACM Transactions on Internet of Things
+- 2021: [REAM: A Framework for Resource Efficient Adaptive Monitoring of Community Spaces](https://doi.org/10.1016/j.pmcj.2021.101459) — Pervasive and Mobile Computing
+- 2020: [Advances in Cryptography and Secure Hardware for Data Outsourcing](https://doi.org/10.1109/icde48307.2020.00173) — Proceedings - International Conference on Data Engineering
+- 2020: [C ANOPY](https://doi.org/10.1145/3390859) — ACM Transactions on Cyber-Physical Systems
+- 2020: [IoT Expunge](https://doi.org/10.1145/3374664.3375737) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2020: [LOCATER: Cleaning WiFi Connectivity Datasets for Semantic Localization](http://arxiv.org/abs/2004.09676) — arXiv (Cornell University)
+- 2020: [Obscure](https://doi.org/10.1145/3374664.3379533) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2020: [Obscure: Information-Theoretically Secure, Oblivious, and Verifiable Aggregation Queries on Secret-Shared Outsourced Data](https://doi.org/10.1109/tkde.2020.2983932) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [One-sided Differential Privacy](https://doi.org/10.1109/icde48307.2020.00049) — Proceedings - International Conference on Data Engineering
+- 2020: [PANDA](https://doi.org/10.1145/3397521) — ACM Transactions on Management Information Systems
+- 2020: [REAM: Resource Efficient Adaptive Monitoring of Community Spaces at the Edge Using Reinforcement Learning](https://doi.org/10.1109/smartcomp50058.2020.00023) — IEEE International Conference on Smart Computing
+- 2020: [Recent Advances in Information-Theoretically Secure Data Outsourcing](https://doi.org/10.1145/3375708.3382736) — venue unavailable
+- 2020: [Transitioning from testbeds to ships: an experience study in deploying the TIPPERS Internet of Things platform to the US Navy](https://doi.org/10.1177/1548512920956383) — The Journal of Defense Modeling and Simulation Applications Methodology Technology
+- 2020: [Visualizing complex networks by leveraging community structures](https://doi.org/10.1016/j.physa.2020.125506) — Physica A Statistical Mechanics and its Applications
+- 2019: [Abstracting Interactions with IoT Devices Towards a Semantic Vision of Smart Spaces](https://doi.org/10.1145/3360322.3360859) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Adaptive Mediation for Data Exchange in IoT Systems](https://doi.org/10.1145/3366612.3368122) — venue unavailable
+- 2019: [AquaEIS](https://doi.org/10.1145/3361525.3361554) — International Middleware Conference
+- 2019: [AquaSCALE - Exploring Resilience of Community Water Infrastructures](https://doi.org/10.1145/3366627.3368117) — venue unavailable
+- 2019: [Exploring Privacy Breaches and Mitigation Strategies of Occupancy Sensors in Smart Buildings](https://doi.org/10.1145/3364544.3364827) — venue unavailable
+- 2019: [IoT Notary: Sensor Data Attestation in Smart Environment](https://doi.org/10.1109/nca.2019.8935047) — IEEE International Symposium on Network Computing and Applications (NCA)
+- 2019: [Network2Vec: Learning Node Representation Based on Space Mapping in Networks](https://doi.org/10.1109/icdmw.2019.00109) — IEEE ... International Conference on Data Mining workshops
+- 2019: [Partitioned Data Security on Outsourced Sensitive and Non-Sensitive Data](https://doi.org/10.1109/icde.2019.00064) — Proceedings - International Conference on Data Engineering
+- 2019: [Privacy-Preserving Secret Shared Computations using MapReduce](https://doi.org/10.1109/tdsc.2019.2933844) — IEEE Transactions on Dependable and Secure Computing
+- 2019: [Scaling Cryptographic Techniques by Exploiting Data Sensitivity at a Public Cloud](https://doi.org/10.1145/3292006.3302384) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2019: [SemIoTic](https://doi.org/10.1145/3360322.3360996) — ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)
+- 2019: [Semi-Supervised Few-Shot Learning for Dual Question-Answer Extraction](http://arxiv.org/abs/1904.03898) — arXiv (Cornell University)
+- 2019: [Verifiable Round-Robin Scheme for Smart Homes](https://doi.org/10.1145/3292006.3300043) — ACM Conference on Data and Application Security and Privacy (CODASPY)
+- 2018: [An Implementation Experience with SDN-enabled IoT Data Exchange Middleware](https://doi.org/10.1145/3284014.3284025) — International Middleware Conference
+- 2018: [Enabling State Estimation for Fault Identification in Water Distribution Systems Under Large Disasters](https://doi.org/10.1109/srds.2018.00027) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2018: [Exploiting Data Sensitivity on Partitioned Data](https://doi.org/10.1007/978-3-030-04834-1_15) — Lecture notes in computer science
+- 2018: [FireDeX](https://doi.org/10.1145/3274808.3274830) — International Middleware Conference
+- 2018: [IoT-Detective](https://doi.org/10.1145/3183713.3193571) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [On Optimal and Fair Service Allocation in Mobile Cloud Computing](https://openalex.org/W1761399880) — venue unavailable
+- 2018: [PIQUE: Progressive Integrated QUery Operator with Pay-As-You-Go Enrichment](http://arxiv.org/abs/1805.12033) — arXiv (Cornell University)
+- 2018: [ProgressER](https://doi.org/10.1145/3154410) — ACM Transactions on Knowledge Discovery from Data
+- 2018: [Trustworthy Privacy Policy Translation in Untrusted IoT Environments](https://doi.org/10.5220/0006765501320143) — International Conference on Internet of Things, Big Data and Security (IoTBDS)
+- 2018: [Trustworthy Sensing in an Untrusted IoT Environment](https://doi.org/10.1109/percomw.2018.8480384) — IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)
+- 2017: [Adaptive Topic Follow-Up on Twitter](https://doi.org/10.1109/icde.2017.188) — Proceedings - International Conference on Data Engineering
+- 2017: [Aggregate Queries, Progressive Approximate](https://openalex.org/W4229495013) — venue unavailable
+- 2017: [Ditio](https://doi.org/10.1145/3131672.3131688) — ACM Conference on Embedded Networked Sensor Systems (SenSys)
+- 2017: [Multi-resolution Aggregate Tree](https://openalex.org/W4298214940) — venue unavailable
+- 2017: [Parallel Progressive Approach to Entity Resolution Using MapReduce](https://doi.org/10.1109/icde.2017.139) — Proceedings - International Conference on Data Engineering
+- 2017: [Progressive Approximate Aggregation](https://openalex.org/W1589349026) — venue unavailable
+- 2017: [SORTaki: A Framework to Integrate Sorting with Differential Private Histogramming Algorithms](https://doi.org/10.1109/pst.2017.00021) — Conference on Privacy, Security and Trust
+- 2017: [Secure and Efficient Query Processing over Hybrid Clouds](https://doi.org/10.1109/icde.2017.125) — Proceedings - International Conference on Data Engineering
+- 2017: [Towards Privacy-Aware Smart Buildings: Capturing, Communicating, and Enforcing Privacy Policies and Preferences](https://doi.org/10.1109/icdcsw.2017.52) — IEEE International Conference on Distributed Computing Systems Workshops (ICDCSW)
+- 2016: [Context Assisted Person identification for Images and Videos](https://openalex.org/W2477233375) — venue unavailable
+- 2016: [Online Adaptive Topic Focused Tweet Acquisition](https://doi.org/10.1145/2983323.2983693) — venue unavailable
+- 2016: [QDA: A Query-Driven Approach to Entity Resolution](https://doi.org/10.1109/tkde.2016.2623607) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [Query-Driven Approach to Face Clustering and Tagging](https://doi.org/10.1109/tip.2016.2592703) — IEEE Transactions on Image Processing
+- 2016: [TIPPERS: A privacy cognizant IoT environment](https://doi.org/10.1109/percomw.2016.7457158) — IEEE International Conference on Pervasive Computing and Communication Workshops (PerCom Workshops)
+- 2016: [The Beckman report on database research](https://doi.org/10.1145/2845915) — Communications of the ACM

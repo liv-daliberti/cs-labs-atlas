@@ -1,0 +1,110 @@
+# Jonathan SCARLETT
+
+104 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Distribution Testing Approach to Clustering Distributions](https://arxiv.org/abs/2512.08376) — arXiv (Cornell University)
+- 2026: [A Fast Binary Splitting Approach for Non-Adaptive Learning of Erdős–Rényi Graphs](https://doi.org/10.1109/tit.2026.3705733) — IEEE Transactions on Information Theory
+- 2026: [A General $\widetildeΩ(\sqrt{T γ_T})$ Lower Bound for Kernel Bandits](https://arxiv.org/abs/2610.11082) — arXiv (Cornell University)
+- 2026: [Batched Kernelized Bandits: Refinements and Extensions](http://arxiv.org/abs/2603.12627) — arXiv (Cornell University)
+- 2026: [Batched Stochastic Linear Bandits with 1-Bit Communication Constraints](https://arxiv.org/abs/2605.30976) — arXiv (Cornell University)
+- 2026: [Diagnosing the Refuted Mismatched Decoding Converse for Binary-Input Channels](https://arxiv.org/abs/2609.28109) — arXiv (Cornell University)
+- 2026: [Entropy Equivalence Testing](https://arxiv.org/abs/2605.23225) — arXiv (Cornell University)
+- 2026: [Group Testing with Selectable Thresholds](https://arxiv.org/abs/2607.14448) — arXiv (Cornell University)
+- 2026: [Near-Optimal Regret in Adversarial Kernel Bandits](https://arxiv.org/abs/2605.26585) — arXiv (Cornell University)
+- 2026: [Non-Adaptive 1-Bit Mean Estimation: Minimax Rates and the Sample-Interval Tradeoff](https://arxiv.org/abs/2609.08564) — arXiv (Cornell University)
+- 2026: [Open Problem: Is Interaction Necessary for Order-Optimal 1-bit Mean Estimation?](https://arxiv.org/abs/2607.02896) — arXiv (Cornell University)
+- 2026: [Optimal Non-Adaptive Group Testing With One-Sided Error Guarantees](https://doi.org/10.1109/tit.2026.3675697) — IEEE Transactions on Information Theory
+- 2026: [Order-Optimal Sequential 1-Bit Mean Estimation in General Tail Regimes](https://arxiv.org/abs/2604.07796) — arXiv (Cornell University)
+- 2026: [Robust instance optimal phase-only compressed sensing](https://doi.org/10.1093/imaiai/iaag014) — Information and Inference A Journal of the IMA
+- 2026: [Statistical Mean Estimation With Coded Relayed Observations](https://doi.org/10.1109/tit.2026.3716635) — IEEE Transactions on Information Theory
+- 2025: [A General Framework for Clustering and Distribution Matching With Bandit Feedback](https://doi.org/10.1109/tit.2025.3528655) — IEEE Transactions on Information Theory
+- 2025: [Complexity of round-robin allocation with potentially noisy queries](https://doi.org/10.1016/j.ic.2025.105332) — Information and Computation
+- 2025: [Error Exponents for DNA Storage Codes With a Variable Number of Reads](https://doi.org/10.1109/jsait.2025.3590758) — IEEE Journal on Selected Areas in Information Theory
+- 2025: [Exact Error Exponents of Concatenated Codes for DNA Storage](https://doi.org/10.1109/tit.2025.3581559) — IEEE Transactions on Information Theory
+- 2025: [Exact Thresholds for Noisy Non-Adaptive Group Testing](https://doi.org/10.1137/1.9781611978322.159) — Society for Industrial and Applied Mathematics eBooks
+- 2025: [Improved Regret Bounds for Linear Bandits with Heavy-Tailed Rewards](http://arxiv.org/abs/2506.04775) — arXiv (Cornell University)
+- 2025: [Lower Bounds for Time-Varying Kernelized Bandits](http://arxiv.org/abs/2410.16692) — arXiv (Cornell University)
+- 2025: [Quantile Multi-Armed Bandits with 1-bit Feedback](http://arxiv.org/abs/2502.06678) — arXiv (Cornell University)
+- 2025: [Sequential 1-bit Mean Estimation with Near-Optimal Sample Complexity](http://arxiv.org/abs/2509.21940) — arXiv (Cornell University)
+- 2024: [Approximate Message Passing with Rigorous Guarantees for Pooled Data and Quantitative Group Testing](https://doi.org/10.1137/23m1604928) — SIAM Journal on Mathematics of Data Science
+- 2024: [Concomitant Group Testing](https://doi.org/10.1109/tit.2024.3392239) — IEEE Transactions on Information Theory
+- 2024: [Exact Error Exponents for a Concatenated Coding Based Class of DNA Storage Codes](https://doi.org/10.1109/isit57864.2024.10619142) — IEEE International Symposium on Information Theory (ISIT)
+- 2024: [Kernelized Normalizing Constant Estimation: Bridging Bayesian Quadrature and Bayesian Optimization](http://dx.doi.org/10.1609/aaai.v38i10.28992) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Memory-Efficient Gradient Unrolling for Large-Scale Bi-level Optimization](http://arxiv.org/abs/2406.14095) — arXiv (Cornell University)
+- 2024: [Mismatched Rate-Distortion Theory: Ensembles, Bounds, and General Alphabets](http://dx.doi.org/10.1109/tit.2024.3356477) — IEEE Transactions on Information Theory
+- 2024: [No-Regret Algorithms for Safe Bayesian Optimization with Monotonicity Constraints](http://arxiv.org/abs/2406.03264) — arXiv (Cornell University)
+- 2024: [Optimal 1-bit Error Exponent for 2-Hop Relaying With Binary-Input Channels](http://dx.doi.org/10.1109/tit.2024.3407354) — IEEE Transactions on Information Theory
+- 2024: [Regret Bounds for Noise-Free Cascaded Kernelized Bandits](http://arxiv.org/abs/2211.05430) — arXiv (Cornell University)
+- 2023: [Communication-Constrained Bandits under Additive Gaussian Noise](http://arxiv.org/abs/2304.12680) — arXiv (Cornell University)
+- 2023: [Fast splitting algorithms for sparsity-constrained and noisy group testing](https://doi.org/10.1093/imaiai/iaac031) — Information and Inference A Journal of the IMA
+- 2023: [For One and All: Individual and Group Fairness in the Allocation of Indivisible Goods](https://doi.org/10.65109/wigi4026) — Adaptive Agents and Multi-Agents Systems
+- 2023: [Max-Quantile Grouped Infinite-Arm Bandits](http://arxiv.org/abs/2210.01295) — arXiv (Cornell University)
+- 2023: [Maxflow-Based Bounds for Low-Rate Information Propagation Over Noisy Networks](https://doi.org/10.1109/tit.2023.3335933) — IEEE Transactions on Information Theory
+- 2023: [Multi-Bit Relaying Over a Tandem of Channels](http://dx.doi.org/10.1109/tit.2023.3247829) — IEEE Transactions on Information Theory
+- 2023: [Non-adaptive algorithms for threshold group testing with consecutive positives](https://doi.org/10.1093/imaiai/iaad009) — Information and Inference A Journal of the IMA
+- 2023: [On Average-Case Error Bounds for Kernel-Based Bayesian Quadrature](http://arxiv.org/abs/2202.10615) — arXiv (Cornell University)
+- 2022: [A Simple Coding Scheme Attaining Positive Information Velocity](https://doi.org/10.1109/isit50566.2022.9834857) — IEEE International Symposium on Information Theory (ISIT)
+- 2022: [Adversarial Attacks on Gaussian Process Bandits](http://arxiv.org/abs/2110.08449) — arXiv (Cornell University)
+- 2022: [Data-Driven Algorithms for Gaussian Measurement Matrix Design in Compressive Sensing](https://doi.org/10.1109/icassp43922.2022.9747617) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2022: [Gaussian Process Bandit Optimization with Few Batches](http://arxiv.org/abs/2110.07788) — arXiv (Cornell University)
+- 2022: [Generative Principal Component Analysis](http://arxiv.org/abs/2203.09693) — arXiv (Cornell University)
+- 2022: [Group Testing with Blocks of Positives](https://doi.org/10.1109/isit50566.2022.9834611) — IEEE International Symposium on Information Theory (ISIT)
+- 2022: [Max-Min Grouped Bandits](https://doi.org/10.1609/aaai.v36i8.20838) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Model-Based and Graph-Based Priors for Group Testing](https://doi.org/10.1109/tsp.2022.3229942) — IEEE Transactions on Signal Processing
+- 2022: [Multi-User Random Coding Techniques for Mismatched Rate-Distortion Theory](https://doi.org/10.1109/isit50566.2022.9834423) — IEEE International Symposium on Information Theory (ISIT)
+- 2022: [Near-Optimal Sparsity-Constrained Group Testing: Improved Bounds and Algorithms](https://doi.org/10.1109/tit.2022.3141244) — IEEE Transactions on Information Theory
+- 2022: [Noisy Adaptive Group Testing via Noisy Binary Search](https://doi.org/10.1109/tit.2022.3140604) — IEEE Transactions on Information Theory
+- 2022: [Performance Bounds for Group Testing With Doubly-Regular Designs](https://doi.org/10.1109/tit.2022.3210593) — IEEE Transactions on Information Theory
+- 2022: [Simple Coding Techniques for Many-Hop Relaying](https://doi.org/10.1109/tit.2022.3180001) — IEEE Transactions on Information Theory
+- 2022: [Theoretical Perspectives on Deep Learning Methods in Inverse Problems](https://doi.org/10.1109/jsait.2023.3241123) — IEEE Journal on Selected Areas in Information Theory
+- 2022: [Tight Regret Bounds for Noisy Optimization of a Brownian Motion](https://doi.org/10.1109/tsp.2022.3144939) — IEEE Transactions on Signal Processing
+- 2022: [Universal 1-Bit Compressive Sensing for Bounded Dynamic Range Signals](https://doi.org/10.1109/isit50566.2022.9834417) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [An Analysis of the DD Algorithm for Group Testing with Size-Constrained Tests](https://doi.org/10.1109/isit45174.2021.9517947) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [An Introductory Guide to Fano’s Inequality with Applications in Statistical Estimation](https://doi.org/10.1017/9781108616799.017) — Cambridge University Press eBooks
+- 2021: [High-Dimensional Bayesian Optimization via Tree-Structured Additive Models](https://doi.org/10.1609/aaai.v35i9.16933) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Lenient Regret and Good-Action Identification in Gaussian Process Bandits](http://arxiv.org/abs/2102.05793) — arXiv (Cornell University)
+- 2021: [On Architecture Selection for Linear Inverse Problems with Untrained Neural Networks](https://doi.org/10.3390/e23111481) — Entropy
+- 2021: [On Lower Bounds for Standard and Robust Gaussian Process Bandit Optimization](http://arxiv.org/abs/2008.08757) — arXiv (Cornell University)
+- 2021: [Open Problem: Tight Online Confidence Intervals for RKHS Elements](http://arxiv.org/abs/2110.15458) — arXiv (Cornell University)
+- 2021: [Optimal Rates of Teaching and Learning Under Binary Symmetric Noise](https://doi.org/10.1109/isit45174.2021.9517768) — IEEE International Symposium on Information Theory (ISIT)
+- 2021: [Optimal Rates of Teaching and Learning Under Uncertainty](https://doi.org/10.1109/tit.2021.3107733) — IEEE Transactions on Information Theory
+- 2021: [Optimal non-adaptive probabilistic group testing in general sparsity regimes](https://doi.org/10.1093/imaiai/iaab020) — Information and Inference A Journal of the IMA
+- 2021: [Robust 1-bit Compressive Sensing with Partial Gaussian Circulant Matrices and Generative Priors](https://doi.org/10.1109/itw48936.2021.9611397) — IEEE Information Theory Workshop (ITW)
+- 2021: [Stochastic Linear Bandits Robust to Adversarial Attacks](http://arxiv.org/abs/2007.03285) — arXiv (Cornell University)
+- 2021: [Towards Sample-Optimal Compressive Phase Retrieval with Sparse and Generative Priors](http://arxiv.org/abs/2106.15358) — arXiv (Cornell University)
+- 2020: [A Characteristic Function Approach to Deep Implicit Generative Modeling](https://doi.org/10.1109/cvpr42600.2020.00750) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2020: [A Fast Binary Splitting Approach to Non-Adaptive Group Testing](http://arxiv.org/abs/1904.10102) — arXiv (Cornell University)
+- 2020: [A MaxSAT-Based Framework for Group Testing](https://doi.org/10.1609/aaai.v34i06.6574) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [Improved Bounds and Algorithms for Sparsity-Constrained Group Testing](http://arxiv.org/abs/2004.03119) — arXiv (Cornell University)
+- 2020: [Information-Theoretic Foundations of Mismatched Decoding](https://doi.org/10.1561/0100000101) — Foundations and Trends® in Communications and Information Theory
+- 2020: [Information-Theoretic Lower Bounds for Compressive Sensing With Generative Models](https://doi.org/10.1109/jsait.2020.2980676) — IEEE Journal on Selected Areas in Information Theory
+- 2020: [Learning Gaussian Graphical Models via Multiplicative Weights](http://arxiv.org/abs/2002.08663) — arXiv (Cornell University)
+- 2020: [Near-Optimal Sparse Adaptive Group Testing](https://doi.org/10.1109/isit44484.2020.9174448) — IEEE International Symposium on Information Theory (ISIT)
+- 2020: [Noisy Non-Adaptive Group Testing: A (Near-)Definite Defectives Approach](https://doi.org/10.1109/tit.2020.2970184) — IEEE Transactions on Information Theory
+- 2020: [On Gap-Based Lower Bounding Techniques for Best-Arm Identification](https://doi.org/10.3390/e22070788) — Entropy
+- 2020: [On the All-or-Nothing Behavior of Bernoulli Group Testing](https://doi.org/10.1109/jsait.2020.3039790) — IEEE Journal on Selected Areas in Information Theory
+- 2020: [Sample Complexity Bounds for 1-bit Compressive Sensing and Binary Stable Embeddings with Generative Priors](http://arxiv.org/abs/2002.01697) — arXiv (Cornell University)
+- 2020: [Sample Complexity Lower Bounds for Compressive Sensing with Generative Models](https://doi.org/10.1109/spcom50965.2020.9179594) — International Conference on Signal Processing and Communications (SPCOM)
+- 2020: [Sublinear-Time Non-Adaptive Group Testing With O(k log n) Tests via Bit-Mixing Coding](https://doi.org/10.1109/tit.2020.3046113) — IEEE Transactions on Information Theory
+- 2020: [Support Recovery in the Phase Retrieval Model: Information-Theoretic Fundamental Limit](https://doi.org/10.1109/tit.2020.3031218) — IEEE Transactions on Information Theory
+- 2020: [The Generalized Lasso with Nonlinear Observations and Generative Priors](http://arxiv.org/abs/2006.12415) — arXiv (Cornell University)
+- 2019: [A Recursive Cost-Constrained Construction that Attains the Expurgated Exponent](https://doi.org/10.1109/isit.2019.8849522) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [An Efficient Algorithm for Capacity-Approaching Noisy Adaptive Group Testing](https://doi.org/10.1109/isit.2019.8849310) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Cross-sender bit-mixing coding](https://doi.org/10.1145/3302506.3310401) — International Conference on Information Processing in Sensor Networks (IPSN)
+- 2019: [Generalized Random Gilbert-Varshamov Codes](https://doi.org/10.1109/tit.2019.2902387) — IEEE Transactions on Information Theory
+- 2019: [Group Testing: An Information Theory Perspective](https://doi.org/10.1561/0100000099) — Foundations and Trends® in Communications and Information Theory
+- 2019: [Learning Erd\H{o}s-R\'enyi Random Graphs via Edge Detecting Queries](http://arxiv.org/abs/1905.03410) — arXiv (Cornell University)
+- 2019: [Learning Erdős-Rényi Random Graphs via Edge Detecting Queries](https://doi.org/10.48550/arxiv.1905.03410) — arXiv (Cornell University)
+- 2019: [On the Information-Theoretic Limits of Noisy Sparse Phase Retrieval](https://doi.org/10.1109/itw44776.2019.8989363) — IEEE Information Theory Workshop (ITW)
+- 2019: [Overlapping Multi-Bandit Best Arm Identification](https://doi.org/10.1109/isit.2019.8849327) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Support Recovery in the Phase Retrieval Model: Information-Theoretic Fundamental Limits](http://arxiv.org/abs/1901.10647) — arXiv (Cornell University)
+- 2018: [High-Dimensional Bayesian Optimization via Additive Models with Overlapping Groups](http://arxiv.org/abs/1802.07028) — arXiv (Cornell University)
+- 2018: [Learning-Based Compressive MRI](https://doi.org/10.1109/tmi.2018.2832540) — IEEE Transactions on Medical Imaging
+- 2018: [Near-Optimal Noisy Group Testing via Separate Decoding of Items](https://doi.org/10.1109/isit.2018.8437667) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [Noisy Adaptive Group Testing: Bounds and Algorithms](https://doi.org/10.1109/tit.2018.2883604) — IEEE Transactions on Information Theory
+- 2018: [Performance of Group Testing Algorithms With Near-Constant Tests Per Item](https://doi.org/10.1109/tit.2018.2861772) — IEEE Transactions on Information Theory
+- 2018: [The Error Exponent of Generalized Random-Gilbert Varshamov Codes](https://doi.org/10.1109/isit.2018.8437312) — IEEE International Symposium on Information Theory (ISIT)
+- 2018: [The error exponent of random gilbert-varshamov codes](https://doi.org/10.1109/ciss.2018.8362299) — Conference on Information Sciences and Systems
+- 2018: [Tight Regret Bounds for Bayesian Optimization in One Dimension](http://arxiv.org/abs/1805.11792) — arXiv (Cornell University)

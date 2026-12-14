@@ -1,0 +1,144 @@
+# Marco Levorato
+
+138 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Semantic Digital Twin for Occlusion-Aware Cooperative Collision Prediction](https://openalex.org/W7171942605) — venue unavailable
+- 2026: [ADEx: Adaptive Early Exit DNNs for Inference Robustness to Popularity Drift](https://doi.org/10.23919/ifipnetworking70592.2026.11579204) — IFIP Networking Conference (IFIP Networking)
+- 2026: [AdaptaNet: Towards Modular and Dynamic Slimmable Neural Networks for Adaptive Edge Computing](https://doi.org/10.23919/ifipnetworking70592.2026.11579039) — IFIP Networking Conference (IFIP Networking)
+- 2026: [CADENCE: Context-Adaptive Depth Estimation for Navigation and Computational Efficiency](https://doi.org/10.1109/aiiot68874.2026.11569617) — IEEE World AI IoT Congress (AIIoT)
+- 2026: [CLEAR: Scheduling of Multi-Model Mobile Workloads on Chiplet Edge Platforms](https://doi.org/10.1109/wowmom69805.2026.00031) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2026: [DCP: A TCP-Inspired Domain Adaptation in Dynamic Data Drift](https://openalex.org/W7172247799) — venue unavailable
+- 2026: [Distributional Reinforcement Learning for task offloading, resource allocation and early exit selection at the edge](https://doi.org/10.1016/j.comnet.2026.112652) — Computer Networks
+- 2026: [Efficient Tensor Compression and Reconstruction in Split DNNs for Edge-Based Object Detection](https://doi.org/10.1109/jiot.2026.3658835) — IEEE Internet of Things Journal
+- 2026: [Enhancing Performance and User Engagement in Everyday Stress Monitoring: A Context-Aware Active Reinforcement Learning Approach](https://doi.org/10.1145/3837063) — ACM Transactions on Computing for Healthcare
+- 2026: [FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception](https://arxiv.org/abs/2609.30629) — arXiv (Cornell University)
+- 2026: [JASPER: Special Session on Joint Reliability And Security Assessment of SPlit Computing for Edge Robustness](https://arxiv.org/abs/2610.04396) — arXiv (Cornell University)
+- 2026: [SmartFusion-SLAM: From Passive Fusion to Temporal Uncertainty-Aware Sensor Adaptation in BEV SLAM](https://doi.org/10.1109/iccps68698.2026.00007) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2025: [A Multi-Task Supervised Compression Model for Split Computing](https://doi.org/10.1109/wacv61041.2025.00481) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [A novel middleware for adaptive and efficient split computing for real-time object detection](https://doi.org/10.1016/j.pmcj.2025.102028) — Pervasive and Mobile Computing
+- 2025: [AI-Based Classification of Adversarial Attacks vs. Hardware Fault Corruptions in the Split Computing Context](https://doi.org/10.1109/iolts65288.2025.11116959) — IEEE International Symposium on On-Line Testing and Robust System Design (IOLTS)
+- 2025: [Achieving Machine Learning Dependability Through Model Switching and Compression](https://doi.org/10.1109/tmc.2025.3619560) — IEEE Transactions on Mobile Computing
+- 2025: [CAMTEC: Context-aware Adaptive Inference for Machine Task Execution in Complex Environments](https://doi.org/10.1109/milcom64451.2025.11310025) — IEEE Military Communications Conference (MILCOM)
+- 2025: [Distributed Context-Aware Resource Allocation for Dynamic Sensor Fusion in Edge Inference](https://doi.org/10.1109/mass66014.2025.00025) — IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS)
+- 2025: [Distributed Processing of Deep Learning Models for Multi-Sensor Fusion](https://doi.org/10.1109/smc58881.2025.11343519) — Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics
+- 2025: [Distributing Inference Tasks Over Interconnected Systems Through Dynamic DNNs](https://doi.org/10.1109/ton.2025.3543848) — IEEE Transactions on Networking
+- 2025: [Distributional RL for Task Offloading, Resource Allocation and Early Exit Selection at the Edge](https://doi.org/10.36227/techrxiv.176403069.98365132/v1) — venue unavailable
+- 2025: [FUSCO: Distributed Agentic Data Acquisition and Fusion for Semantic Corner Case Detection](https://doi.org/10.1109/milcom64451.2025.11309348) — IEEE Military Communications Conference (MILCOM)
+- 2025: [HERACLES: Hierarchical Semantic Communications for Distributed Dynamic Sensor Fusion](https://doi.org/10.1109/icdcs63083.2025.00053) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2025: [Leveraging LSTM Networks for Adaptive Deep Learning in Connected Autonomous Vehicles](https://doi.org/10.1109/wcnc61545.2025.10978228) — IEEE Wireless Communications and Networking Conference
+- 2025: [POSTER: ACOFAD: 6G-enabled ASIL-Centric Offloading Framework for Autonomous Driving](https://doi.org/10.1109/wowmom65615.2025.00037) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2025: [Resource-Efficient Sensor Fusion at the Edge via System-Wide Dynamic Gated Neural Networks](https://doi.org/10.1109/tmc.2025.3586882) — IEEE Transactions on Mobile Computing
+- 2025: [SHARQ: Semantic HARQ for Reliable Distributed DNN Execution](https://doi.org/10.1109/milcom64451.2025.11310022) — IEEE Military Communications Conference (MILCOM)
+- 2025: [SOAR: Semantic Multi-User MIMO Communications for Reliable Wireless Edge Computing](https://doi.org/10.1109/dcoss-iot65416.2025.00014) — International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)
+- 2025: [SmartDepth: Motion-Aware Depth Prediction with Intelligent Computing for Navigation](https://doi.org/10.1109/dcoss-iot65416.2025.00027) — International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)
+- 2024: [An Overview of Adaptive Dynamic Deep Neural Networks via Slimmable and Gated Architectures](https://doi.org/10.1109/ictc62082.2024.10827241) — International Conference on Information and Communication Technology Convergence (ICTC)
+- 2024: [Assessing the Reliability of Different Split Computing Neural Network Applications](https://doi.org/10.1109/lats62223.2024.10534618) — IEEE Latin American Test Symposium (LATS)
+- 2024: [Benchmarking Different Strategies for Offloading ROS2 Computation to the Edge](http://dx.doi.org/10.1109/netsoft60951.2024.10588914) — IEEE International Conference on Network Softwarization (NetSoft)
+- 2024: [Condar: Context-Aware Distributed Dynamic Object Detection on Radar Data](https://doi.org/10.1109/milcom61039.2024.10773874) — IEEE Military Communications Conference (MILCOM)
+- 2024: [Context-Aware Stress Monitoring Using Wearable and Mobile Technologies in Everyday Settings](https://doi.org/10.2139/ssrn.4683936) — SSRN Electronic Journal
+- 2024: [DCP: a TCP-Inspired Method for Online Domain Adaptation under Dynamic Data Drift](http://dx.doi.org/10.1109/wowmom60985.2024.00050) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2024: [Dependable Distributed Training of Compressed Machine Learning Models](http://dx.doi.org/10.1109/wowmom60985.2024.00036) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2024: [Distributed Radiance Fields for Edge Video Compression and Metaverse Integration in Autonomous Driving](http://dx.doi.org/10.1109/smartcomp61445.2024.00031) — IEEE International Conference on Smart Computing
+- 2024: [Edge Computing with Early Exiting for Adaptive Inference in Mobile Autonomous Systems](https://doi.org/10.1109/icc51166.2024.10622411) — International Conference on Communications
+- 2024: [Effective Application-level Error Modeling of Permanent Faults on AI Accelerators](https://doi.org/10.1109/iolts60994.2024.10616087) — IEEE International Symposium on On-Line Testing and Robust System Design (IOLTS)
+- 2024: [Enhancing the Reliability of Split Computing Deep Neural Networks](https://doi.org/10.1109/iolts60994.2024.10616071) — IEEE International Symposium on On-Line Testing and Robust System Design (IOLTS)
+- 2024: [Evaluating the Reliability of Supervised Compression for Split Computing](https://doi.org/10.1109/vts60656.2024.10538938) — Proceedings - IEEE VLSI Test Symposium/Proceedings of the ... IEEE VLSI Test Symposium
+- 2024: [From Sound to Sight: Audio-Visual Fusion and Deep Learning for Drone Detection](https://doi.org/10.1145/3643833.3656133) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2024: [Improving Multi-candidate Speculative Decoding](http://arxiv.org/abs/2409.10644) — arXiv (Cornell University)
+- 2024: [NaviSlim: Adaptive Context-Aware Navigation and Sensing via Dynamic Slimmable Networks](https://doi.org/10.1109/iotdi61053.2024.00014) — IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI)
+- 2024: [NaviSplit: Dynamic Multi-Branch Split DNNs for Efficient Distributed Autonomous Navigation](https://doi.org/10.1109/wowmom60985.2024.00041) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2024: [Resource-Efficient Sensor Fusion via System-Wide Dynamic Gated Neural Networks](https://doi.org/10.1109/secon64284.2024.10934843) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2024: [Resource-aware Deployment of Dynamic DNNs over Multi-tiered Interconnected Systems](https://doi.org/10.1109/infocom52122.2024.10621218) — venue unavailable
+- 2024: [Tensor Compression and Reconstruction in Split DNN for Real-time Object Detection at the Edge](http://dx.doi.org/10.1109/meditcom61057.2024.10621382) — IEEE International Mediterranean Conference on Communications and Networking (MeditCom)
+- 2023: [Active Reinforcement Learning for Personalized Stress Monitoring in Everyday Settings](https://doi.org/10.1145/3580252.3586979) — ACM/IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)
+- 2023: [CADET: Control-Aware Dynamic Edge Computing for Real-Time Target Tracking in UAV Systems](http://dx.doi.org/10.1109/icassp49357.2023.10095902) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2023: [Context-Aware Heterogeneous Task Scheduling for Multi-Layered Systems](https://doi.org/10.1109/wowmom57956.2023.00034) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2023: [Edge Learning for B5G Networks With Distributed Signal Processing: Semantic Communication, Edge Computing, and Wireless Sensing](https://doi.org/10.1109/jstsp.2023.3239189) — IEEE Journal of Selected Topics in Signal Processing
+- 2023: [Intrusion Detection Framework for Invasive FPV Drones Using Video Streaming Characteristics](https://doi.org/10.1145/3579999) — ACM Transactions on Cyber-Physical Systems
+- 2023: [Invited Paper: Enhancing Privacy in Federated Learning via Early Exit](https://doi.org/10.1145/3584684.3597274) — venue unavailable
+- 2023: [Matching DNN Compression and Cooperative Training with Resources and Data Availability](https://doi.org/10.1109/infocom53939.2023.10229076) — venue unavailable
+- 2023: [Online Domain Adaptive Classification for Mobile-to-Edge Computing](https://doi.org/10.1109/wowmom57956.2023.00016) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2023: [Reliability Estimation of Split DNN Models for Distributed Computing in IoT Systems](https://doi.org/10.1109/isie51358.2023.10227928) — IEEE International Symposium on Industrial Electronics (ISIE)
+- 2023: [SC2 Benchmark: Supervised Compression for Split Computing](http://arxiv.org/abs/2203.08875) — arXiv (Cornell University)
+- 2023: [Selective Data Offloading in Edge Computing for Two-Tier Classification With Local Domain Partitions](http://dx.doi.org/10.1109/percomworkshops56833.2023.10150269) — IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)
+- 2023: [Slimmable Encoders for Flexible Split DNNs in Bandwidth and Resource Constrained IoT Systems](https://doi.org/10.1109/wowmom57956.2023.00014) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2023: [SplitBeam: Effective and Efficient Beamforming in Wi-Fi Networks Through Split Computing](https://doi.org/10.1109/icdcs57875.2023.00081) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2023: [State-Recovery Protocol for URLLC Applications in 5G Systems](http://dx.doi.org/10.1109/wisnet56959.2023.10046219) — IEEE Topical Conference on Wireless Sensors and Sensor Networks (WiSNeT)
+- 2023: [Tuning DNN Model Compression to Resource and Data Availability in Cooperative Training](https://doi.org/10.1109/tnet.2023.3323023) — IEEE/ACM Transactions on Networking
+- 2023: [Two-Stage Self-Adaptive Task Outsourcing Decision Making for Edge-Assisted Multi-UAV Networks](https://doi.org/10.1109/tvt.2023.3283404) — IEEE Transactions on Vehicular Technology
+- 2022: [3D Object Detection for Aerial Platforms via Edge Computing: An Experimental Evaluation](https://doi.org/10.1109/dcoss54816.2022.00050) — International Conference on Distributed Computing in Sensor Systems (DCOSS)
+- 2022: [BottleFit: Learning Compressed Representations in Deep Neural Networks for Effective and Efficient Split Computing](https://doi.org/10.1109/wowmom54355.2022.00032) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2022: [Dynamic resource scheduling for real-time group broadcasting in 6G cellular vehicular networks](https://doi.org/10.52953/cbbh2039) — ITU Journal on Future and Evolving Technologies
+- 2022: [Enabling Green Crowdsourced Social Delivery Networks in Urban Communities](https://doi.org/10.3390/s22041541) — Sensors
+- 2022: [IEEE GLOBECOM 2018](https://www.utupub.fi/handle/10024/169558) — UTUPub (University of Turku)
+- 2022: [SIC-EDGE: Semantic Iterative ECG Compression for Edge-Assisted Wearable Systems](https://doi.org/10.1109/wowmom54355.2022.00036) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2022: [SmartDet: Context-Aware Dynamic Control of Edge Task Offloading for Mobile Object Detection](https://doi.org/10.1109/wowmom54355.2022.00034) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2022: [Split Computing and Early Exiting for Deep Learning Applications: Survey and Research Challenges](https://doi.org/10.1145/3527155) — ACM Computing Surveys
+- 2022: [Supervised Compression for Resource-Constrained Edge Computing Systems](https://doi.org/10.1109/wacv51458.2022.00100) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [Testudo: Collaborative Intelligence for Latency-Critical Autonomous Systems](https://doi.org/10.1109/tcad.2022.3211480) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [A Deep Learning Approach to Predict Blood Pressure from PPG Signals](https://doi.org/10.1109/embc46164.2021.9629687) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [A Small World Graph Approach for an Efficient Indoor Positioning System](https://doi.org/10.3390/s21155013) — Sensors
+- 2021: [Cloud-backed mobile cognition](https://doi.org/10.1007/s00607-021-00953-7) — Computing
+- 2021: [Data Collection and Labeling of Real-Time IoT-Enabled Bio-Signals in Everyday Settings for Mental Health Improvement](https://doi.org/10.1145/3462203.3475918) — venue unavailable
+- 2021: [Federated Deep Reinforcement Learning for the Distributed Control of NextG Wireless Networks](https://doi.org/10.1109/dyspan53946.2021.9677132) — IEEE International Symposium on Dynamic Spectrum Access Networks
+- 2021: [Infrastructure-Assisted On-Driving Experience Sharing for Millimeter-Wave Connected Vehicles](https://doi.org/10.1109/tvt.2021.3094806) — IEEE Transactions on Vehicular Technology
+- 2021: [Neural Compression and Filtering for Edge-assisted Real-time Object Detection in Challenged Networks](https://doi.org/10.1109/icpr48806.2021.9412388) — Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition
+- 2021: [Optimal Edge Computing for Infrastructure-Assisted UAV Systems](https://doi.org/10.1109/tvt.2021.3051378) — IEEE Transactions on Vehicular Technology
+- 2021: [Personalized Stress Monitoring using Wearable Sensors in Everyday Settings](https://doi.org/10.1109/embc46164.2021.9630224) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [SeReMAS: Self-Resilient Mobile Autonomous Systems Through Predictive Edge Computing](https://doi.org/10.1109/secon52354.2021.9491618) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2021: [Spatio-Temporal Split Learning for Autonomous Aerial Surveillance using Urban Air Mobility (UAM) Networks](http://arxiv.org/abs/2111.11856) — arXiv (Cornell University)
+- 2021: [Vision-Based Two-Factor Authentication & Localization Scheme for Autonomous Vehicles](https://doi.org/10.14722/autosec.2021.23021) — venue unavailable
+- 2020: [COTS Drone Detection using Video Streaming Characteristics](https://doi.org/10.1145/3427796.3428480) — International Conference on Distributed Computing and Networking (ICDCN)
+- 2020: [Context-Aware Sensing via Dynamic Programming for Edge-Assisted Wearable Systems](https://doi.org/10.1145/3351286) — ACM Transactions on Computing for Healthcare
+- 2020: [Data Driven Optimization of Energy Management in Residential Buildings with Energy Harvesting and Storage](https://doi.org/10.3390/en13092201) — Energies
+- 2020: [Data-Driven Path Selection for Real-Time Video Streaming at the Network Edge](https://doi.org/10.1109/iccworkshops49005.2020.9145158) — IEEE International Conference on Communications workshops
+- 2020: [Dynamic Distributed Computing for Infrastructure-Assisted Autonomous UAVs](https://doi.org/10.1109/icc40277.2020.9148986) — International Conference on Communications
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things](https://doi.org/10.1145/3407091) — ACM Transactions on Internet of Things
+- 2020: [Edge-Assisted Control for Healthcare Internet of Things: A Case Study on PPG-Based Early Warning Score](https://www.utupub.fi/handle/10024/172665) — UTUPub (University of Turku)
+- 2020: [Frequency-based Multi Task learning With Attention Mechanism for Fault Detection In Power Systems](https://doi.org/10.1109/smartgridcomm47815.2020.9302968) — IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)
+- 2020: [Head Network Distillation: Splitting Distilled Deep Neural Networks for Resource-Constrained Edge Computing Systems](https://doi.org/10.1109/access.2020.3039714) — IEEE Access
+- 2020: [On the Feasibility of Infrastructure Assistance to Autonomous UAV Systems](https://doi.org/10.1109/dcoss49796.2020.00054) — International Conference on Distributed Computing in Sensor Systems (DCOSS)
+- 2020: [Optimal Task Allocation for Time-Varying Edge Computing Systems with Split DNNs](https://doi.org/10.1109/globecom42002.2020.9322344) — Globecom
+- 2020: [Privacy-Preserving Authentication Framework for UAS Traffic Management Systems](https://doi.org/10.1109/csnet50428.2020.9265534) — Cyber Security in Networking Conference (CSNet)
+- 2020: [Split Computing for Complex Object Detectors](https://doi.org/10.1145/3410338.3412338) — venue unavailable
+- 2020: [Towards Green Crowdsourced Social Delivery Networks: A Feasibility Study](https://doi.org/10.1109/globecom42002.2020.9322274) — Globecom
+- 2019: [A Measurement Study on Edge Computing for Autonomous UAVs](https://doi.org/10.1145/3341568.3342109) — venue unavailable
+- 2019: [Auction-Based Charging Scheduling With Deep Learning Framework for Multi-Drone Networks](https://doi.org/10.1109/tvt.2019.2903144) — IEEE Transactions on Vehicular Technology
+- 2019: [Cloud-Assisted On-Sensor Observation Classification in Latency-Impeded IoT Systems](https://doi.org/10.1109/isit.2019.8849760) — IEEE International Symposium on Information Theory (ISIT)
+- 2019: [Cross-Layer Analysis of RFID Systems with Correlated Shadowing and Random Radiation Efficiency](https://doi.org/10.1109/icc.2019.8761060) — International Conference on Communications
+- 2019: [DNN-Assisted Sensor for Energy-Efficient ECG Monitoring](https://doi.org/10.1109/globecom38437.2019.9014002) — Globecom
+- 2019: [Distilled Split Deep Neural Networks for Edge-Assisted Real-Time Systems](https://doi.org/10.1145/3349614.3356022) — venue unavailable
+- 2019: [Harvest-Or-Access: Slotted ALOHA for Wireless Powered Communication Networks](https://doi.org/10.1109/tvt.2019.2934439) — IEEE Transactions on Vehicular Technology
+- 2019: [Information Autonomy: Self-Adaptive Information Management for Edge-Assisted Autonomous UAV Systems](https://doi.org/10.1109/milcom47813.2019.9020956) — IEEE Military Communications Conference (MILCOM)
+- 2019: [Statistical Analysis of Wireless Traffic: An Adversarial Approach to Drone Surveillance](https://doi.org/10.1109/globecom38437.2019.9013562) — Globecom
+- 2019: [Texting and Driving Recognition Exploiting Subsequent Turns Leveraging Smartphone Sensors](https://doi.org/10.1109/wowmom.2019.8793032) — IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+- 2018: [Adaptive Wireless-Powered Relaying Schemes With Cooperative Jamming for Two-Hop Secure Communication](https://doi.org/10.1109/jiot.2018.2830880) — IEEE Internet of Things Journal
+- 2018: [Content-Aware Cognitive Interference Control for Urban IoT Systems](https://doi.org/10.1109/tccn.2018.2815604) — IEEE Transactions on Cognitive Communications and Networking
+- 2018: [Edge-Assisted Sensor Control in Healthcare IoT](https://doi.org/10.1109/glocom.2018.8647457) — Globecom
+- 2018: [Edge-Assited On-Sensor Information Selection for Bandwidth-Constrained System](https://openalex.org/W2898428097) — venue unavailable
+- 2018: [Extended Range Electric Vehicle With Driving Behavior Estimation in Energy Management](https://doi.org/10.1109/tsg.2018.2815689) — IEEE Transactions on Smart Grid
+- 2018: [FlyNetSim](https://doi.org/10.1145/3242102.3242118) — ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM)
+- 2018: [FlyNetSim: An Open Source Synchronized UAV Network Simulator based on ns-3 and Ardupilot](http://arxiv.org/abs/1808.04967) — arXiv (Cornell University)
+- 2018: [Optimal Aging–Aware Channel Access and Power Allocation for Battery–Powered Devices With Radio Frequency Energy Harvesting](https://doi.org/10.1109/tcomm.2018.2854267) — IEEE Transactions on Communications
+- 2018: [Optimal Computation Offloading in Edge-Assisted UAV Systems](https://doi.org/10.1109/glocom.2018.8648099) — Globecom
+- 2018: [Randomized Edge-Assisted On-Sensor Information Selection for Bandwidth-Constrained Systems](https://doi.org/10.1109/acssc.2018.8645182) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2018: [Rising User Privacy Against Predictive Context Awareness Through Adversarial Information Injection](https://doi.org/10.1109/glocom.2018.8648104) — Globecom
+- 2018: [Robust Multi-Path Communications for UAVs in the Urban IoT](https://doi.org/10.1109/seconw.2018.8396356) — IEEE International Conference on Sensing, Communication, and Networking (SECON)
+- 2018: [eBPF-based content and computation-aware communication for real-time edge computing](https://doi.org/10.1109/infcomw.2018.8407006) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2017: [Cognitive Networking with Dynamic Traffic Classification and QoS Constraints](https://doi.org/10.1109/wcnc.2017.7925717) — IEEE Wireless Communications and Networking Conference
+- 2017: [Content-based interference management for video transmission in D2D communications underlaying LTE](https://doi.org/10.1109/iccnc.2017.7876117) — 2012 International Conference on Computing, Networking and Communications (ICNC)
+- 2017: [Edge-assisted content and computation-driven dynamic network selection for real-time services in the urban IoT](https://doi.org/10.1109/infcomw.2017.8116478) — IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)
+- 2017: [Energy-based adaptive multiple access in LPWAN IoT systems with energy harvesting](https://doi.org/10.1109/isit.2017.8006701) — IEEE International Symposium on Information Theory (ISIT)
+- 2017: [HiCH](https://doi.org/10.1145/3126501) — ACM Transactions on Embedded Computing Systems
+- 2017: [Intelligent data filtering in constrained IoT systems](https://doi.org/10.1109/acssc.2017.8335485) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2017: [Low-Latency Approach for Secure ECG Feature Based Cryptographic Key Generation](https://doi.org/10.1109/access.2017.2766523) — IEEE Access
+- 2017: [Residential Consumer-Centric Demand Side Management](https://doi.org/10.1109/tsg.2017.2661991) — IEEE Transactions on Smart Grid
+- 2017: [Semantic compression for edge-assisted systems](https://doi.org/10.1109/ita.2017.8023457) — Information Theory and Applications Workshop (ITA)
+- 2017: [Urban IoT Edge Analytics](https://doi.org/10.1007/978-3-319-57639-8_6) — Springer eBooks
+- 2017: [Work-in-progress: driving behavior modeling and estimation for battery optimization in electric vehicles](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8101289) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2016: [Aging Aware Random Channel Access for Battery-Powered Wireless Networks](https://doi.org/10.1109/lwc.2016.2515079) — IEEE Wireless Communications Letters
+- 2016: [Content-Based Cognitive Interference Control for City Monitoring Applications in the Urban IoT](https://doi.org/10.1109/glocom.2016.7841693) — Globecom
+- 2016: [Distributed Optimization of Channel Access Strategies in Reactive Cognitive Networks](https://doi.org/10.1109/tcomm.2016.2602207) — IEEE Transactions on Communications
+- 2016: [Optimal aging-aware channel access control for wireless networks with energy harvesting](https://doi.org/10.1109/isit.2016.7541800) — IEEE International Symposium on Information Theory (ISIT)

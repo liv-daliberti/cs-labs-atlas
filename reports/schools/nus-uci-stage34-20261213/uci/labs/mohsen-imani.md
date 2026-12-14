@@ -1,0 +1,228 @@
+# Mohsen Imani
+
+222 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A 40 μW 8-bit Accelerator Wake-Up Circuit for Always-on Smart IoT Sensor Monitoring](https://doi.org/10.1109/iscas66217.2026.11562732) — IEEE International Symposium on Circuits and Systems proceedings
+- 2026: [AAMLA: An Autonomous Agentic Framework for Memory-Aware LLM-Aided Hardware Generation](https://doi.org/10.1109/vlsid68508.2026.00044) — venue unavailable
+- 2026: [Algorithm-Hardware Co-Design for Efficient Vector Symbolic Autonomous World Modeling](https://doi.org/10.1145/3816440.3818599) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2026: [Approximate quantum search](https://doi.org/10.1016/j.physleta.2026.131626) — Physics Letters A
+- 2026: [Asymmetric Capacity Allocation in Self-Refinement Pipelines](https://arxiv.org/abs/2608.21345) — arXiv (Cornell University)
+- 2026: [AudioLens: Multi-Perspective Speech Clustering with Reasoning Audio-Language Models](https://arxiv.org/abs/2608.25177) — arXiv (Cornell University)
+- 2026: [Contextual Fusion Strategies for Multimodal GNN-Based Reasoning: Performance and Computational Trade-Offs](https://doi.org/10.1109/access.2026.3653660) — IEEE Access
+- 2026: [Coupled Inference in Diffusion Models for Semantic Decomposition](http://arxiv.org/abs/2602.09983) — arXiv (Cornell University)
+- 2026: [Cross-Modal Event Encoder: Bridging Image–Text Knowledge to Event Streams](https://doi.org/10.1109/wacv61042.2026.00314) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2026: [CyberWorld: World Models for Sample-Efficient Autonomous Cyber Defense](https://arxiv.org/abs/2609.31893) — arXiv (Cornell University)
+- 2026: [Debias Once for All: A Data-Centric Strategy for Fair Machine Learning](https://doi.org/10.1145/3773966.3778010) — venue unavailable
+- 2026: [DecoHD: Decomposed Hyperdimensional Classification under Extreme Memory Budgets](https://doi.org/10.23919/date69613.2026.11539210) — venue unavailable
+- 2026: [ExaGEMM: Exploration Framework for CPU-Driven ML Inference via Associative In-Register Computing for Low-Bit GEMM](https://arxiv.org/abs/2607.14622) — arXiv (Cornell University)
+- 2026: [Exact Fusion and Coordinated Exploration in Multi-Robot Active Inference](https://arxiv.org/abs/2609.17384) — arXiv (Cornell University)
+- 2026: [F usion S ense : Tri-Stage Near-Sensor Learning for Runtime-Adaptive Multimodal Edge Intelligence](https://doi.org/10.1145/3816440.3818531) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2026: [FedQHD: Closed-Form Function-Space Federated Reinforcement Learning](https://arxiv.org/abs/2605.29002) — arXiv (Cornell University)
+- 2026: [Geometric Priors for Generalizable World Models via Vector Symbolic Architecture](http://arxiv.org/abs/2602.21467) — arXiv (Cornell University)
+- 2026: [HYPERDOA: Robust and Efficient DoA Estimation Using Hyperdimensional Computing](https://doi.org/10.1109/icassp55912.2026.11464439) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control](http://arxiv.org/abs/2602.02268) — arXiv (Cornell University)
+- 2026: [HyperV: A 130 HP-GFLOPS/W Out-of-Order RISC-V Vector Processor in 28 nm for Edge AI](https://doi.org/10.1109/cicc65509.2026.11509568) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2026: [Integrating Symbolic and Neural Mechanisms for Adversarially Robust Hyperdimensional Computing](https://doi.org/10.1145/3816440.3818596) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2026: [Internal Flow Signatures for Self-Checking and Refinement in LLMs](http://arxiv.org/abs/2602.01897) — arXiv (Cornell University)
+- 2026: [LUNE: Efficient LLM Unlearning via LoRA Fine-Tuning with Negative Examples](https://doi.org/10.18653/v1/2026.findings-acl.816) — venue unavailable
+- 2026: [LogHD: Robust Compression of Hyperdimensional Classifiers via Logarithmic Class-Axis Reduction](https://doi.org/10.23919/date69613.2026.11539277) — venue unavailable
+- 2026: [MERIT: Multi-domain Efficient RAW Image Translation](http://arxiv.org/abs/2603.20836) — arXiv (Cornell University)
+- 2026: [Neurohash: A Hyperdimensional Neuro-Symbolic Framework for Spatially-Aware Image Hashing and Retrieval](https://doi.org/10.1109/icassp55912.2026.11462307) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Optimal hyperdimensional representation for learning and cognitive computation](https://openalex.org/W7128501171) — venue unavailable
+- 2026: [PhotoHDC: An Electro-Photonic Accelerator for Hyperdimensional Computing](https://doi.org/10.1145/3802583) — ACM Journal on Emerging Technologies in Computing Systems
+- 2026: [PolyQ: Codesigning End-to-End Quantization Framework for Scalable Edge CPU LLM Inference](https://arxiv.org/abs/2607.14618) — arXiv (Cornell University)
+- 2026: [QUILL: An Algorithm-Architecture Co-Design for Cache-Local Deformable Attention](https://openalex.org/W4416364073) — venue unavailable
+- 2026: [Quantum-enhanced hyperdimensional computing for graph representation](https://doi.org/10.1016/j.knosys.2026.116550) — Knowledge-Based Systems
+- 2026: [Qubit-Efficient Quantum Search for Hyperdimensional Decomposition via Logarithmic Encoding](https://arxiv.org/abs/2607.11936) — arXiv (Cornell University)
+- 2026: [RIFT: A Single-Bitstream, Runtime-Adaptive FPGA-Based Accelerator for Multimodal AI](https://openalex.org/W7163523828) — venue unavailable
+- 2026: [ReSAE: Residualized Sparse Autoencoders for Multi-Layer Transformer Interventions](https://arxiv.org/abs/2605.27819) — arXiv (Cornell University)
+- 2026: [Scalable Symbolic Reasoning with Matrix-Based Brain-Inspired Representations and Vector-Space Acceleration](https://doi.org/10.23919/date69613.2026.11539261) — venue unavailable
+- 2026: [SenseHD: A 40 μ W 8-bit Accelerator Wake-Up Circuit for Always-on Smart IoT Sensor Monitoring](https://doi.org/10.1109/tcad.2026.3692071) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2026: [T-SAR: A Full-Stack Co-design for CPU-Only Ternary LLM Inference via In-Place SIMD ALU Reorganization](https://doi.org/10.23919/date69613.2026.11539096) — venue unavailable
+- 2026: [TRINE: A Token-Aware, Runtime-Adaptive FPGA Inference Engine for Multimodal AI](https://arxiv.org/abs/2603.22867) — arXiv (Cornell University)
+- 2026: [Tell Me What to Track: Infusing Robust Language Guidance for Enhanced Referring Multi-Object Tracking](https://doi.org/10.1109/icassp55912.2026.11464548) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [TorR: Towards Brain-Inspired Task-Oriented Reasoning via Cache-Oriented Algorithm-Architecture Co-design](http://arxiv.org/abs/2603.22855) — arXiv (Cornell University)
+- 2026: [Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)](https://arxiv.org/abs/2608.04317) — arXiv (Cornell University)
+- 2026: [Vector Symbolic Policy Gradient](https://arxiv.org/abs/2608.18404) — arXiv (Cornell University)
+- 2026: [Vector-Space Projection and Unified Complex-Valued Acceleration for Scaling Matrix-Based Brain-Inspired Representations](https://doi.org/10.1145/3816440.3818598) — ACM/IEEE International Symposium on Low Power Electronics and Design (ISLPED)
+- 2026: [World State Generator](https://arxiv.org/abs/2609.24744) — arXiv (Cornell University)
+- 2025: [A Multimodal AI Acceleration with Dynamic Pruning and Run-Time Configuration](https://doi.org/10.1109/fccm62733.2025.00072) — IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+- 2025: [ASTER: Attention-based Spiking Transformer Engine for Event-driven Reasoning](http://arxiv.org/abs/2511.06770) — arXiv (Cornell University)
+- 2025: [Attention-Based Cognitive Beam Steering for 24GHz FMCW Radar Systems](https://doi.org/10.1109/radarconf2559087.2025.11204903) — Proceedings of the IEEE National Radar Conference
+- 2025: [Can Multimodal Large Language Models Be Guided to Improve Industrial Anomaly Detection?](https://doi.org/10.1115/detc2025-168875) — venue unavailable
+- 2025: [Cauchy-Schwarz Fairness Regularizer](http://arxiv.org/abs/2512.09467) — arXiv (Cornell University)
+- 2025: [Cognitive map formation under uncertainty via local prediction learning](https://doi.org/10.1016/j.iswa.2025.200551) — Intelligent Systems with Applications
+- 2025: [Configurable hyperdimensional graph representation](https://doi.org/10.1016/j.artint.2025.104384) — Artificial Intelligence
+- 2025: [Continuous GNN-Based Anomaly Detection on Edge Using Efficient Adaptive Knowledge Graph Learning](https://doi.org/10.23919/date64628.2025.10993194) — venue unavailable
+- 2025: [Dr. RAW: Towards General High-Level Vision from RAW with Efficient Task Conditioning](https://doi.org/10.52202/085713-0769) — neural information processing systems
+- 2025: [Draft and Refine with Visual Experts](http://arxiv.org/abs/2511.11005) — arXiv (Cornell University)
+- 2025: [Dyna-Optics: Architecting a Channel-Adaptive DNN Near-Sensor Optical Accelerator for Dynamic Inference](https://doi.org/10.1109/coins65080.2025.11125769) — IEEE International Conference on Omni-layer Intelligent Systems (COINS)
+- 2025: [Enabling Efficient and Interpretable Cybersecurity Reasoning Through Hyperdimensional Computing](https://doi.org/10.1109/tai.2025.3545394) — IEEE Transactions on Artificial Intelligence
+- 2025: [Event-Driven Spatiotemporal Processing-In-Sensor with Phase Change Memory-based Optical Acceleration](https://doi.org/10.1145/3716368.3735243) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Explainable Differential Privacy-Hyperdimensional Computing for Balancing Privacy and Transparency in Additive Manufacturing Monitoring](https://openalex.org/W4407861891) — venue unavailable
+- 2025: [Exploiting Boosting in Hyperdimensional Computing for Enhanced Reliability in Healthcare](https://doi.org/10.23919/date64628.2025.10993058) — venue unavailable
+- 2025: [From Pixels to Reasoning: A Cross-Layer Photonic Design for Edge Visual Intelligence](https://doi.org/10.1109/isvlsi65124.2025.11130318) — IEEE Computer Society Annual Symposium on VLSI
+- 2025: [HEAL: Brain-Inspired H yperdimensional E fficient A ctive L earning](https://doi.org/10.1109/tai.2025.3617929) — IEEE Transactions on Artificial Intelligence
+- 2025: [Hyperdimensional Intelligent Sensing for Efficient Real-Time Audio Processing on Extreme Edge](https://doi.org/10.1109/access.2025.3543232) — IEEE Access
+- 2025: [Hyperdimensional Representation for Adaptive Information Association and Memorization](https://doi.org/10.1109/wacv61041.2025.00553) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [KGAccel: A Domain-Specific Reconfigurable Accelerator for Knowledge Graph Reasoning](https://raw.githubusercontent.com/mlresearch/v288/main/assets/chen25a/chen25a.pdf) — venue unavailable
+- 2025: [LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation](https://doi.org/10.1145/3746027.3755243) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Late Breaking Results: Hyperdimensional Regression with Fine-Grained and Scalable Confidence-Based Learning](https://doi.org/10.23919/date64628.2025.10993077) — venue unavailable
+- 2025: [Lipschitz-based robustness estimation for hyperdimensional learning](https://doi.org/10.3389/frai.2025.1637105) — Frontiers in Artificial Intelligence
+- 2025: [Missiongnn: Hierarchical Multimodal GNN-Based Weakly Supervised Video Anomaly Recognition with Mission-Specific Knowledge Graph Generation](https://doi.org/10.1109/wacv61041.2025.00464) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [Neuro-Photonix: Enabling Near-Sensor Neuro-Symbolic AI Computing on Silicon Photonics Substrate](https://doi.org/10.1109/tcasai.2025.3537968) — IEEE transactions on circuits and systems for artificial intelligence.
+- 2025: [Opto-Aligner: Optical Near-Sensor Architecture for Accelerating DNA Pre-Alignment Filtering](https://doi.org/10.1109/jetcas.2025.3619017) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2025: [PACKETCLIP: multi-modal embedding of network traffic and language for cybersecurity reasoning](https://doi.org/10.3389/frai.2025.1593944) — Frontiers in Artificial Intelligence
+- 2025: [PV-VTT: A Privacy-Centric Dataset for Mission-Specific Anomaly Detection and Natural Language Interpretation](https://doi.org/10.1109/wacv61041.2025.00625) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [Privacy-Preserving Federated Learning with Differentially Private Hyperdimensional Computing](https://doi.org/10.1016/j.compeleceng.2025.110261) — Computers & Electrical Engineering
+- 2025: [Recoverable Anonymization for Pose Estimation: A Privacy-Enhancing Approach](https://doi.org/10.1109/wacv61041.2025.00512) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [Revisiting Reconfigurable Acceleration of Vision Transformer with Patch Pruning](https://doi.org/10.1109/islped65674.2025.11261783) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2025: [Robust Reasoning and Learning with Brain-Inspired Representations under Hardware-Induced Nonlinearities](https://doi.org/10.1145/3716368.3735241) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2025: [Self-trainable and adaptive sensor intelligence for selective data generation](https://doi.org/10.3389/frai.2024.1403187) — Frontiers in Artificial Intelligence
+- 2025: [TaskCLIP: Extend Large Vision-Language Model for Task Oriented Object Detection](https://doi.org/10.1007/978-3-031-91907-7_24) — Lecture notes in computer science
+- 2025: [TorchTraceAP: A New Benchmark Dataset for Detecting Performance Anti-Patterns in Computer Vision Models](http://arxiv.org/abs/2512.14141) — arXiv (Cornell University)
+- 2025: [TriageHD: A Hyper-Dimensional Learning-to-Rank Framework for Dynamic Micro-Segmentation in Zero-Trust Network Security](https://doi.org/10.1109/access.2025.3592877) — IEEE Access
+- 2025: [Uncertainty-Weighted Fusion of Image and Synthetic Event for Video Anomaly Detection](https://arxiv.org/abs/2505.02393) — arXiv (Cornell University)
+- 2025: [Universal Adversarial Perturbations for Two-Stage Black-Box Object Detectors](https://doi.org/10.1109/ieeeconf67917.2025.11443922) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2025: [VLTP: Vision-Language Guided Token Pruning for Task-Oriented Segmentation](https://doi.org/10.1109/wacv61041.2025.00906) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [White Admitted by Stanford, Black Got Rejections: Exploring Racial Stereotypes in Text-to-Image Generation from a College Admissions Lens](https://doi.org/10.1145/3701716.3715479) — venue unavailable
+- 2025: [iTaskSense: Task-Oriented Object Detection in Resource-Constrained Environments](https://doi.org/10.1109/dac63849.2025.11133060) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [A FeFET-based Time-Domain Associative Memory for Multi-bit Similarity Computation](https://doi.org/10.23919/date58400.2024.10546522) — venue unavailable
+- 2024: [A Homogeneous FeFET-Based Time-Domain Compute-in-Memory Fabric for Matrix-Vector Multiplication and Associative Search](https://doi.org/10.1109/tcad.2024.3492994) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [A Remedy to Compute-in-Memory with Dynamic Random Access Memory: 1FeFET-1C Technology for Neuro-Symbolic AI](http://arxiv.org/abs/2410.15296) — arXiv (Cornell University)
+- 2024: [A Scalable 2T-1FeFET-Based Content Addressable Memory Design for Energy Efficient Data Search](https://doi.org/10.1109/tcad.2024.3493000) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [Advancing Hyperdimensional Computing Based on Trainable Encoding and Adaptive Training for Efficient and Accurate Learning](https://doi.org/10.1145/3665891) — ACM Transactions on Design Automation of Electronic Systems
+- 2024: [Bayesian-Informed Hyperdimensional Learning for Intelligent and Efficient Data Processing](https://doi.org/10.1145/3676536.3676684) — venue unavailable
+- 2024: [Brain-Inspired Hyperdimensional Computing in the Wild: Lightweight Symbolic Learning for Sensorimotor Controls of Wheeled Robots](https://doi.org/10.1109/icra57147.2024.10610176) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2024: [Brief Paper: Multi-Task Brain-Inspired Learning for Interlinking Machining Dynamics With Parts Geometrical Deviations](https://doi.org/10.1115/msec2024-125435) — venue unavailable
+- 2024: [Conjunctive block coding for hyperdimensional graph representation](https://doi.org/10.1016/j.iswa.2024.200353) — Intelligent Systems with Applications
+- 2024: [CyberRL: Brain-Inspired Reinforcement Learning for Efficient Network Intrusion Detection](https://doi.org/10.1109/tcad.2024.3418392) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [Deep random forest with ferroelectric analog content addressable memory](https://doi.org/10.1126/sciadv.adk8471) — Science Advances
+- 2024: [DynHD: Hyperdimensional Computing Approach for Efficient Radar Spectrum Classification](https://doi.org/10.1109/les.2024.3485638) — IEEE Embedded Systems Letters
+- 2024: [Dynamic MAC Protocol for Wireless Spectrum Sharing via Hyperdimensional Self-Learning](https://doi.org/10.1109/access.2024.3464868) — IEEE Access
+- 2024: [EcoSense: Energy-Efficient Intelligent Sensing for In-Shore Ship Detection through Edge-Cloud Collaboration](http://arxiv.org/abs/2403.14027) — arXiv (Cornell University)
+- 2024: [Efficient Exploration in Edge-Friendly Hyperdimensional Reinforcement Learning](https://doi.org/10.1145/3649476.3658760) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2024: [Efficient Forward-Only Training for Brain-Inspired Hyperdimensional Computing](https://doi.org/10.1109/iccd63220.2024.00113) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2024: [Efficient event-based robotic grasping perception using hyperdimensional computing](https://doi.org/10.1016/j.iot.2024.101207) — Internet of Things
+- 2024: [Energy-Efficient Near-Sensor Event Detector Based on Multilevel Ga2O3 RRAM](https://doi.org/10.1109/isvlsi61997.2024.00067) — IEEE Computer Society Annual Symposium on VLSI
+- 2024: [Expanding Event Modality Applications through a Robust CLIP-Based Encoder](http://arxiv.org/abs/2412.03093) — arXiv (Cornell University)
+- 2024: [FeReX: A Reconfigurable Design of Multi-Bit Ferroelectric Compute-in-Memory for Nearest Neighbor Search](https://doi.org/10.23919/date58400.2024.10546615) — venue unavailable
+- 2024: [HDQMF: Holographic Feature Decomposition using Quantum Algorithms](http://dx.doi.org/10.1109/cvpr52733.2024.01044) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [HDRLPIM: A Simulator for Hyper-Dimensional Reinforcement Learning Based on Processing In-Memory](https://doi.org/10.1145/3695875) — ACM Journal on Emerging Technologies in Computing Systems
+- 2024: [HDReason: Algorithm-Hardware Codesign for Hyperdimensional Knowledge Graph Reasoning](http://arxiv.org/abs/2403.05763) — arXiv (Cornell University)
+- 2024: [Hierarchical representation and interpretable learning for accelerated quality monitoring in machining process](https://doi.org/10.1016/j.cirpj.2024.02.010) — CIRP journal of manufacturing science and technology
+- 2024: [High-Performance Reconfigurable Accelerator for Knowledge Graph Reasoning](http://dx.doi.org/10.1109/fccm60383.2024.00040) — IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+- 2024: [HyperSense: Hyperdimensional Intelligent Sensing for Energy‐Efficient Sparse Data Processing](https://doi.org/10.1002/aisy.202400228) — Advanced Intelligent Systems
+- 2024: [Hyperdimensional Brain-Inspired Learning for Phoneme Recognition With Large-Scale Inferior Colliculus Neural Activities](https://doi.org/10.1109/tbme.2024.3408279) — IEEE Transactions on Biomedical Engineering
+- 2024: [Hyperdimensional Quantum Factorization](http://arxiv.org/abs/2406.11889) — arXiv (Cornell University)
+- 2024: [Hyperdimensional computing with holographic and adaptive encoder](https://doi.org/10.3389/frai.2024.1371988) — Frontiers in Artificial Intelligence
+- 2024: [In-Memory Acceleration of Hyperdimensional Genome Matching on Unreliable Emerging Technologies](https://doi.org/10.1109/tcsi.2024.3351966) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2024: [Intelligent Sensing Framework: Near-Sensor Machine Learning for Efficient Data Transmission](https://doi.org/10.1109/jsen.2024.3440988) — IEEE Sensors Journal
+- 2024: [Lightator: An Optical Near-Sensor Accelerator with Compressive Acquisition Enabling Versatile Image Processing](https://doi.org/10.1145/3649329.3656261) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [NetHD: Neurally Inspired Integration of Communication and Learning in Hyperspace](https://doi.org/10.1002/aisy.202300841) — Advanced Intelligent Systems
+- 2024: [OISA: Architecting an Optical In-Sensor Accelerator for Efficient Visual Computing](https://doi.org/10.23919/date58400.2024.10546822) — venue unavailable
+- 2024: [Optimal decoding of neural dynamics occurs at mesoscale spatial and temporal resolutions](http://dx.doi.org/10.3389/fncel.2024.1287123) — Frontiers in Cellular Neuroscience
+- 2024: [Promoting fairness in link prediction with graph enhancement](https://doi.org/10.3389/fdata.2024.1489306) — Frontiers in Big Data
+- 2024: [Scalable and Interpretable Brain-Inspired Hyper-Dimensional Computing Intelligence with Hardware-Software Co-Design](https://doi.org/10.1109/cicc60959.2024.10529049) — IEEE Custom Integrated Circuits Conference (CICC)
+- 2024: [Self-Attention Based Semantic Decomposition in Vector Symbolic Architectures](http://arxiv.org/abs/2403.13218) — arXiv (Cornell University)
+- 2024: [TAP-CAM: A Tunable Approximate Matching Engine based on Ferroelectric Content Addressable Memory](https://doi.org/10.1145/3676536.3676699) — venue unavailable
+- 2024: [Towards Forward-Only Learning for Hyperdimensional Computing](https://doi.org/10.23919/date58400.2024.10546643) — venue unavailable
+- 2024: [Tri-HD: Energy-Efficient On-Chip Learning With In-Memory Hyperdimensional Computing](https://doi.org/10.1109/tcad.2024.3435679) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [Variation Tolerant and Energy-Efficient Charge Domain Compute-in-Memory Array with Binary and Multi-Level Cell Ferroelectric FET](https://doi.org/10.1109/iedm50854.2024.10873305) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2024: [Vision language model for interpretable and fine-grained detection of safety compliance in diverse workplaces](https://doi.org/10.1016/j.eswa.2024.125769) — Expert Systems with Applications
+- 2023: [A Linear-Time, Optimization-Free, and Edge Device-Compatible Hypervector Encoding](https://doi.org/10.23919/date56975.2023.10137195) — Design, Automation, and Test in Europe
+- 2023: [Agile Simulation of Stochastic Computing Image Processing With Contingency Tables](https://doi.org/10.1109/tcad.2023.3243136) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2023: [Algorithm-Hardware Co-Design for Efficient Brain-Inspired Hyperdimensional Learning on Edge (Extended Abstract)](https://doi.org/10.24963/ijcai.2023/723) — International Joint Conference on Artificial Intelligence
+- 2023: [An Ultracompact Single‐Ferroelectric Field‐Effect Transistor Binary and Multibit Associative Search Engine](https://doi.org/10.1002/aisy.202200428) — Advanced Intelligent Systems
+- 2023: [BP-NTT: Fast and Compact in-SRAM Number Theoretic Transform with Bit-Parallel Modular Multiplication](https://doi.org/10.1109/dac56929.2023.10247691) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Beyond von Neumann Era](https://doi.org/10.1145/3566097.3568354) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2023: [Bit-Stream Processing with No Bit-Stream: Efficient Software Simulation of Stochastic Vision Machines](https://doi.org/10.1145/3583781.3590217) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2023: [Brain-Inspired Trustworthy Hyperdimensional Computing with Efficient Uncertainty Quantification](https://doi.org/10.1109/iccad57390.2023.10323657) — venue unavailable
+- 2023: [Brain-inspired computing for in-process melt pool characterization in additive manufacturing](https://doi.org/10.1016/j.cirpj.2022.12.009) — CIRP journal of manufacturing science and technology
+- 2023: [Comprehensive Analysis of Hyperdimensional Computing Against Gradient Based Attacks](https://doi.org/10.23919/date56975.2023.10137132) — Design, Automation, and Test in Europe
+- 2023: [Comprehensive Integration of Hyperdimensional Computing with Deep Learning towards Neuro-Symbolic AI](https://doi.org/10.1109/dac56929.2023.10248004) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Deep Mapper: A Multi-Channel Single-Cycle Near-Sensor DNN Accelerator](https://doi.org/10.1109/icrc60800.2023.10386958) — IEEE International Conference on Rebooting Computing (ICRC)
+- 2023: [DistHD: A Learner-Aware Dynamic Encoding Method for Hyperdimensional Classification](https://doi.org/10.1109/dac56929.2023.10247876) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Efficient Hyperdimensional Learning with Trainable, Quantizable, and Holistic Data Representation](https://doi.org/10.23919/date56975.2023.10137134) — Design, Automation, and Test in Europe
+- 2023: [Efficient Off-Policy Reinforcement Learning via Brain-Inspired Computing](https://doi.org/10.1145/3583781.3590298) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2023: [FeFET-Based In-Memory Hyperdimensional Encoding Design](https://doi.org/10.1109/tcad.2023.3253766) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2023: [HDGIM: Hyperdimensional Genome Sequence Matching on Unreliable highly scaled FeFET](https://doi.org/10.23919/date56975.2023.10137331) — Design, Automation, and Test in Europe
+- 2023: [Hardware-Optimized Hyperdimensional Computing for Real-Time Learning](https://doi.org/10.1109/mwscas57524.2023.10406123) — Conference proceedings
+- 2023: [Hierarchical, Distributed and Brain-Inspired Learning for Internet of Things Systems](https://doi.org/10.1109/icdcs57875.2023.00083) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2023: [HyperGRAF: Hyperdimensional Graph-Based Reasoning Acceleration on FPGA](https://doi.org/10.1109/fpl60245.2023.00013) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2023: [Hyperdimensional Cognitive Computing for Lightweight Cyberattack Detection in Industrial Internet of Things](https://doi.org/10.1115/detc2023-110699) — venue unavailable
+- 2023: [Hyperdimensional Computing for Robust and Efficient Unsupervised Learning](https://doi.org/10.1109/ieeeconf59524.2023.10476861) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2023: [Invited Paper: Hyperdimensional Computing for Resilient Edge Learning](https://doi.org/10.1109/iccad57390.2023.10323671) — venue unavailable
+- 2023: [Late Breaking Results: Scalable and Efficient Hyperdimensional Computing for Network Intrusion Detection](https://doi.org/10.1109/dac56929.2023.10247859) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Memory-Based Computing for Energy-Efficient AI: Grand Challenges](https://doi.org/10.1109/vlsi-soc57769.2023.10321880) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2023: [Modeling and Predicting Transistor Aging Under Workload Dependency Using Machine Learning](https://doi.org/10.1109/tcsi.2023.3289325) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2023: [Reconvergent Path-aware Simulation of Bit-stream Processing](https://doi.org/10.1145/3583781.3590323) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2023: [Reliable Hyperdimensional Reasoning on Unreliable Emerging Technologies](https://doi.org/10.1109/iccad57390.2023.10323935) — venue unavailable
+- 2023: [SEE-MCAM: Scalable Multi-Bit FeFET Content Addressable Memories for Energy Efficient Associative Search](https://doi.org/10.1109/iccad57390.2023.10323738) — venue unavailable
+- 2023: [Sparsity Controllable Hyperdimensional Computing for Genome Sequence Matching Acceleration](http://dx.doi.org/10.1109/vlsi-soc57769.2023.10321874) — IFIP/IEEE International Conference on Very Large Scale Integration
+- 2023: [Stochastic Computing for Reliable Memristive In-Memory Computation](https://doi.org/10.1145/3583781.3590307) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [A fast and low-cost comparison-free sorting engine with unary computing](https://doi.org/10.1145/3489517.3530615) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [Achieving software-equivalent accuracy for hyperdimensional computing with ferroelectric-based in-memory computing](https://doi.org/10.1038/s41598-022-23116-w) — Scientific Reports
+- 2022: [Adaptive neural recovery for highly robust brain-like representation](https://doi.org/10.1145/3489517.3530659) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [Algorithm-Hardware Co-Design for Efficient Brain-Inspired Hyperdimensional Learning on Edge](https://doi.org/10.23919/date54114.2022.9774524) — Design, Automation, and Test in Europe
+- 2022: [Bayesian Optimization for Expensive Smooth-Varying Functions](https://doi.org/10.1109/mis.2022.3163227) — IEEE Intelligent Systems
+- 2022: [BioHD](https://doi.org/10.1145/3470496.3527422) — Proceedings - International Symposium on Computer Architecture/Proceedings
+- 2022: [Brain-Inspired Hyperdimensional Computing for Ultra-Efficient Edge AI](https://doi.org/10.1109/codes-isss55005.2022.00017) — International Conference on Hardware/Software Codesign and System Synthesis
+- 2022: [COSIME: FeFET based Associative Memory for In-Memory Cosine Similarity Search](http://arxiv.org/abs/2207.12188) — arXiv (Cornell University)
+- 2022: [COSMO: Computing with Stochastic Numbers in Memory](https://doi.org/10.1145/3484731) — ACM Journal on Emerging Technologies in Computing Systems
+- 2022: [Density-Aware Parallel Hyperdimensional Genome Sequence Matching](https://doi.org/10.1109/fccm53951.2022.9786145) — IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+- 2022: [Design of Ultracompact Content Addressable Memory Exploiting 1T-1MTJ Cell](https://doi.org/10.1109/tcad.2022.3204515) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [Efficient Personalized Learning for Wearable Health Applications using HyperDimensional Computing](http://arxiv.org/abs/2208.01095) — arXiv (Cornell University)
+- 2022: [Energy efficient data search design and optimization based on a compact ferroelectric FET content addressable memory](https://doi.org/10.1145/3489517.3530527) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [EventHD: Robust and efficient hyperdimensional learning with neuromorphic sensor](https://doi.org/10.3389/fnins.2022.858329) — Frontiers in Neuroscience
+- 2022: [Ferroelectric Ternary Content Addressable Memories for Energy-Efficient Associative Search](https://doi.org/10.1109/tcad.2022.3197694) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2022: [Flexible and Personalized Learning for Wearable Health Applications using HyperDimensional Computing](https://doi.org/10.1145/3526241.3530373) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2022: [Full Stack Parallel Online Hyperdimensional Regression on FPGA](https://doi.org/10.1109/iccd56317.2022.00082) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [GrapHD: Graph-Based Hyperdimensional Memorization for Brain-Like Cognitive Learning](https://doi.org/10.3389/fnins.2022.757125) — Frontiers in Neuroscience
+- 2022: [HDPG](https://doi.org/10.1145/3489517.3530668) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [Hyperdimensional Hybrid Learning on End-Edge-Cloud Networks](https://doi.org/10.1109/iccd56317.2022.00100) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [Hyperdimensional neural computation](https://doi.org/10.1016/j.bpj.2021.11.1400) — Biophysical Journal
+- 2022: [Memory-inspired spiking hyperdimensional network for robust online learning](https://doi.org/10.1038/s41598-022-11073-3) — Scientific Reports
+- 2022: [Neural computation for robust and holographic face detection](https://doi.org/10.1145/3489517.3530653) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [Neurally-Inspired Hyperdimensional Classification for Efficient and Robust Biosignal Processing](https://doi.org/10.1145/3508352.3549477) — venue unavailable
+- 2022: [Online Performance and Power Prediction for Edge TPU via Comprehensive Characterization](https://doi.org/10.23919/date54114.2022.9774764) — Design, Automation, and Test in Europe
+- 2022: [Optimal Bayesian Biomarker Selection for Gene Regulatory Networks under Regulatory Model Uncertainty](https://doi.org/10.23919/acc53348.2022.9867683) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2022: [QuiltNet](https://doi.org/10.1145/3489517.3530589) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [ScaleHD](https://doi.org/10.1145/3508352.3549376) — venue unavailable
+- 2022: [Stochastic Computing in Beyond Von-Neumann Era: Processing Bit-Streams in Memristive Memory](https://doi.org/10.1109/tcsii.2022.3161995) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2022: [Store-n-Learn: Classification and Clustering with Hyperdimensional Computing across Flash Hierarchy](https://doi.org/10.1145/3503541) — ACM Transactions on Embedded Computing Systems
+- 2021: [A Framework for Efficient and Binary Clustering in High-Dimensional Space](https://doi.org/10.23919/date51398.2021.9474008) — Design, Automation, and Test in Europe
+- 2021: [AdaptBit-HD: Adaptive Model Bitwidth for Hyperdimensional Computing](https://doi.org/10.1109/iccd53106.2021.00026) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2021: [CORLD: In-Stream Correlation Manipulation for Low-Discrepancy Stochastic Computing](https://doi.org/10.1109/iccad51958.2021.9643450) — venue unavailable
+- 2021: [CascadeHD: Efficient Many-Class Learning Framework Using Hyperdimensional Computing](https://doi.org/10.1109/dac18074.2021.9586235) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Cognitive Correlative Encoding for Genome Sequence Matching in Hyperdimensional System](https://doi.org/10.1109/dac18074.2021.9586253) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Computational Associative Memory Based on Monolithically Integrated Metal-Oxide Thin Film Transistors for Update-Frequent Search Applications](https://doi.org/10.1109/iedm19574.2021.9720705) — Technical digest - International Electron Devices Meeting/Technical digest
+- 2021: [Computing-In-Memory Using Ferroelectrics: From Single- to Multi-Input Logic](https://doi.org/10.1109/mdat.2021.3063336) — IEEE Design and Test
+- 2021: [Cross-layer Design for Computing-in-Memory](https://doi.org/10.1145/3394885.3431617) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [DP-Sim](https://doi.org/10.1145/3394885.3431525) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [Efficient Brain-Inspired Hyperdimensional Learning with Spatiotemporal Structured Data](https://doi.org/10.1109/mascots53633.2021.9614302) — Proceedings - International Symposium on Modeling, Analysis, and Simulation of Computer and Telecommunication Systems
+- 2021: [FPGA Acceleration of Protein Back-Translation and Alignment](https://doi.org/10.23919/date51398.2021.9474103) — Design, Automation, and Test in Europe
+- 2021: [HyDREA: Towards More Robust and Efficient Machine Learning Systems with Hyperdimensional Computing](https://doi.org/10.23919/date51398.2021.9474218) — Design, Automation, and Test in Europe
+- 2021: [HyGraph: Accelerating Graph Processing with Hybrid Memory-centric Computing](https://doi.org/10.23919/date51398.2021.9473227) — Design, Automation, and Test in Europe
+- 2021: [HyperRec](https://doi.org/10.1145/3394885.3431553) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2021: [Joint active search and neuromorphic computing for efficient data exploitation and monitoring in additive manufacturing](https://doi.org/10.1016/j.jmapro.2021.09.048) — Journal of Manufacturing Processes
+- 2021: [Locality-Based Encoder and Model Quantization for Efficient Hyper-Dimensional Computing](https://doi.org/10.1109/tcad.2021.3069139) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [MACcelerator: Approximate Arithmetic Unit for Computational Acceleration](https://doi.org/10.1109/isqed51717.2021.9424293) — International Symposium on Quality Electronic Design (ISQED)
+- 2021: [MIMHD: Accurate and Efficient Hyperdimensional Inference Using Multi-Bit In-Memory Computing](https://doi.org/10.1109/islped52811.2021.9502498) — IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)
+- 2021: [ManiHD: Efficient Hyper-Dimensional Learning Using Manifold Trainable Encoder](https://doi.org/10.23919/date51398.2021.9473987) — Design, Automation, and Test in Europe
+- 2021: [Massively Parallel Big Data Classification on a Programmable Processing In-Memory Architecture](https://doi.org/10.1109/iccad51958.2021.9643480) — venue unavailable
+- 2021: [OnlineHD: Robust, Efficient, and Single-Pass Online Learning Using Hyperdimensional System](https://doi.org/10.23919/date51398.2021.9474107) — Design, Automation, and Test in Europe
+- 2021: [PAM: A Piecewise-Linearly-Approximated Floating-Point Multiplier With Unbiasedness and Configurability](https://doi.org/10.1109/tc.2021.3131850) — IEEE Transactions on Computers
+- 2021: [PIM-DL: Boosting DNN Inference on Digital Processing In-Memory Architectures via Data Layout Optimizations](https://openalex.org/W3205088407) — venue unavailable
+- 2021: [PRID: Model Inversion Privacy Attacks in Hyperdimensional Learning Systems](https://doi.org/10.1109/dac18074.2021.9586217) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Real-Time and Robust Hyperdimensional Classification](https://doi.org/10.1145/3453688.3461749) — ACM Great Lakes Symposium on VLSI (GLSVLSI)
+- 2021: [RegHD: Robust and Efficient Regression in Hyper-Dimensional Learning System](https://doi.org/10.1109/dac18074.2021.9586284) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Revisiting HyperDimensional Learning for FPGA and Low-Power Architectures](https://doi.org/10.1109/hpca51647.2021.00028) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2021: [Robust In-Memory Computing with Hyperdimensional Stochastic Representation](https://doi.org/10.1109/nanoarch53687.2021.9642237) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2021: [Scalable edge-based hyperdimensional learning system with brain-like neural adaptation](https://doi.org/10.1145/3458817.3480958) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2021: [Spiking Hyperdimensional Network: Neuromorphic Models Integrated with Memory-Inspired Framework](http://arxiv.org/abs/2110.00214) — arXiv (Cornell University)
+- 2021: [StocHD: Stochastic Hyperdimensional System for Efficient and Robust Learning from Raw Data](https://doi.org/10.1109/dac18074.2021.9586166) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Sunder: Enabling Low-Overhead and Scalable Near-Data Pattern Matching Acceleration](https://doi.org/10.1145/3466752.3480934) — venue unavailable
+- 2021: [TruLook: A Framework for Configurable GPU Approximation](https://doi.org/10.23919/date51398.2021.9474239) — Design, Automation, and Test in Europe

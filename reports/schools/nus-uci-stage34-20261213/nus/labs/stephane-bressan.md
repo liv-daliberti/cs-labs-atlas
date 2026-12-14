@@ -1,0 +1,86 @@
+# Stephane BRESSAN
+
+80 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [A Personalised Learning Tool for Physics Undergraduate Students Built On a Large Language Model for Symbolic Regression](https://doi.org/10.1109/cai59869.2024.00017) — IEEE Conference on Artificial Intelligence (CAI)
+- 2024: [Expected Shapley-Like Scores of Boolean functions: Complexity and Applications to Probabilistic Databases](https://doi.org/10.1145/3651593) — Proceedings of the ACM on Management of Data
+- 2024: [Extending JumpProcesses.jl for fast point process simulation with time-varying intensities](https://doi.org/10.21105/jcon.00133) — JuliaCon Proceedings
+- 2024: [Influence of TikTok on Body Satisfaction Among Generation Z in Indonesia: Mixed Methods Approach](https://doi.org/10.2196/58371) — JMIR Human Factors
+- 2024: [Periodic Hamiltonian Neural Networks](https://doi.org/10.1109/tai.2024.3515934) — IEEE Transactions on Artificial Intelligence
+- 2024: [Separable Hamiltonian neural networks](https://doi.org/10.1103/physreve.110.044205) — Physical review. E
+- 2024: [Supervised training of neural-network quantum states for the next-nearest neighbor Ising model](https://doi.org/10.1016/j.cpc.2024.109169) — Computer Physics Communications
+- 2024: [The Steepest Slope toward a Quantum Few-Body Solution: Gradient Variational Methods for the Quantum Few-Body Problem](https://doi.org/10.1007/s00601-024-01965-7) — Few-Body Systems
+- 2023: [A Comparative Evaluation of Additive Separability Tests for Physics-Informed Machine Learning](https://doi.org/10.1007/978-3-031-48316-5_13) — Lecture notes in computer science
+- 2023: [Assessing the Effectiveness of Intrinsic Dimension Estimators for Uncovering the Phase Space Dimensionality of Dynamical Systems from State Observations](https://doi.org/10.1007/978-3-031-39847-6_18) — Lecture notes in computer science
+- 2023: [COOL, a Context Outlooker, and Its Application to Question Answering and Other Natural Language Processing Tasks](http://dx.doi.org/10.24963/ijcai.2023/590) — International Joint Conference on Artificial Intelligence
+- 2023: [Celestial Machine Learning](https://doi.org/10.1007/978-3-031-39821-6_41) — Lecture notes in computer science
+- 2023: [Celestial Machine Learning: From Data to Mars and Beyond with AI Feynman](https://hal.science/hal-04915796) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2023: [Confidential Truth Finding with Multi-Party Computation](https://doi.org/10.1007/978-3-031-39847-6_25) — Lecture notes in computer science
+- 2023: [Confidential Truth Finding with Multi-Party Computation (Extended Version)](http://arxiv.org/abs/2305.14727) — arXiv (Cornell University)
+- 2023: [Constituency-Informed and Constituency-Constrained Extractive Question Answering with Heterogeneous Graph Transformer](https://doi.org/10.1007/978-3-662-66863-4_4) — Lecture notes in computer science
+- 2023: [Extending JumpProcess.jl for fast point process simulation with time-varying intensities](http://arxiv.org/abs/2306.06992) — arXiv (Cornell University)
+- 2023: [Impact of Social Media Usage on Users’ COVID-19 Protective Behavior: Survey Study in Indonesia](https://doi.org/10.2196/46661) — JMIR Formative Research
+- 2022: [A Comparative Empirical Evaluation of Neural Language Models for Thai Question-Answering](https://doi.org/10.1109/itc-cscc55581.2022.9894948) — International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC)
+- 2022: [Can a citizen-science approach to collecting data assist the management of intermittent water supply in low-income and data-scarce settings?](https://doi.org/10.3362/1756-3488.22-00065) — Waterlines
+- 2022: [Epsilon-Differentially Private and Fully Secure Logistic Regression on Vertically Split Data](https://doi.org/10.1109/icdis55630.2022.00036) — International Conference on Data Intelligence and Security (ICDIS)
+- 2022: [Latent Relational Point Process: Network Reconstruction from Discrete Event Data](https://doi.org/10.1007/978-3-031-12426-6_3) — Lecture notes in computer science
+- 2022: [Syntax-Informed Question Answering with Heterogeneous Graph Transformer](https://doi.org/10.1007/978-3-031-12423-5_2) — Lecture notes in computer science
+- 2022: [What’s Next? Predicting Hamiltonian Dynamics from Discrete Observations of a Vector Field](https://doi.org/10.1007/978-3-031-12426-6_27) — Lecture notes in computer science
+- 2021: [A Data Warehouse of Wi-Fi Sessions for Contact Tracing and Outbreak Investigation](https://doi.org/10.1007/978-3-662-63519-3_4) — Lecture notes in computer science
+- 2021: [A Large-scale Disease Outbreak Analytics System based on Wi-Fi Session Logs](https://doi.org/10.1109/mdm52706.2021.00046) — Proceedings/IEEE International Conference on Mobile Data Management
+- 2021: [Neural Ordinary Differential Equations for the Regression of Macroeconomics Data Under the Green Solow Model](https://doi.org/10.1007/978-3-030-86472-9_7) — Lecture notes in computer science
+- 2021: [Transfer Learning for Larger, Broader, and Deeper Neural-Network Quantum States](https://doi.org/10.1007/978-3-030-86475-0_21) — Lecture notes in computer science
+- 2020: [BelMan: An Information-Geometric Approach to Stochastic Bandits](https://doi.org/10.1007/978-3-030-46133-1_11) — Lecture notes in computer science
+- 2020: [Confidentialité différentielle à risque : Relier les sources d’aléa et un budget de confidentialité](https://inria.hal.science/hal-03103528) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2020: [Construction and Random Generation of Hypergraphs with Prescribed Degree and Dimension Sequences](https://doi.org/10.1007/978-3-030-59051-2_9) — Lecture notes in computer science
+- 2020: [Differential Privacy at Risk: Bridging Randomness and Privacy Budget](https://doi.org/10.2478/popets-2021-0005) — Proceedings on Privacy Enhancing Technologies
+- 2020: [Finding Quantum Critical Points with Neural-Network Quantum States](http://arxiv.org/abs/2002.02618) — arXiv (Cornell University)
+- 2020: [Hydrological Process Surrogate Modelling and Simulation with Neural Networks](https://doi.org/10.1007/978-3-030-47436-2_34) — Lecture notes in computer science
+- 2020: [Information and Communication Technology Recommendations for the Further Development of a Robust National e-Health Strategy for Epidemics and Pandemics](https://doi.org/10.21609/jsi.v16i2.979) — Jurnal Sistem Informasi
+- 2020: [Isolated Handwritten Balinese Character Recognition from Palm Leaf Manuscripts with Residual Convolutional Neural Networks](https://doi.org/10.1109/kse50997.2020.9287584) — International Conference on Knowledge and Systems Engineering/Proceedings
+- 2020: [Role-Based Access Classification: Evaluating the Performance of Machine Learning Algorithms](https://doi.org/10.1007/978-3-662-62199-8_1) — Lecture notes in computer science
+- 2020: [Sketch-Based Image Retrieval with Histogram of Oriented Gradients and Hierarchical Centroid Methods](https://doi.org/10.1051/e3sconf/202018800026) — E3S Web of Conferences
+- 2020: [Spelling Correction Application with Damerau-Levenshtein Distance to Help Teachers Examine Typographical Error in Exam Test Scripts](https://doi.org/10.1051/e3sconf/202018800027) — E3S Web of Conferences
+- 2020: [Transfer learning for scalability of neural-network quantum states](https://doi.org/10.1103/physreve.101.053301) — Physical review. E
+- 2019: [Building Extraction from Google Earth Images](https://doi.org/10.1145/3366030.3368456) — International Conference on Information Integration and Web-based Applications & Services (iiWAS)
+- 2019: [Determinants of Social Networking Usage and Regret in Two Cultural Settings: France and Thailand](https://telecom-paris.hal.science/hal-04568276) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2019: [Differentially Private Non-parametric Machine Learning as a Service](https://doi.org/10.1007/978-3-030-27615-7_14) — Lecture notes in computer science
+- 2019: [Learn-as-you-go with Megh: Efficient Live Migration of Virtual Machines](https://doi.org/10.1109/tpds.2019.2893648) — IEEE Transactions on Parallel and Distributed Systems
+- 2019: [Microbiological Water Quality Test Results Extraction from Mobile Photographs](https://doi.org/10.1145/3366030.3368455) — International Conference on Information Integration and Web-based Applications & Services (iiWAS)
+- 2019: [Privacy as a Service: Anonymisation of NetFlow Traces](https://doi.org/10.1007/978-3-030-34986-8_39) — Lecture notes on data engineering and communications technologies
+- 2019: [Privacy as a Service: Publishing Data and Models](https://doi.org/10.1007/978-3-030-18590-9_86) — Lecture notes in computer science
+- 2019: [Rainfall Estimation from Traffic Cameras](https://doi.org/10.1007/978-3-030-27615-7_2) — Lecture notes in computer science
+- 2019: [The embedded homology of hypergraphs and applications](https://doi.org/10.4310/ajm.2019.v23.n3.a6) — Asian Journal of Mathematics
+- 2019: [The empirical study: encouraging students’ interest in software development using test-driven development](https://doi.org/10.31803/tg-20191104214708) — Tehnički glasnik
+- 2019: [Topological Data Analysis with $$\epsilon $$-net Induced Lazy Witness Complex](https://doi.org/10.1007/978-3-030-27618-8_28) — Lecture notes in computer science
+- 2019: [Topological Data Analysis with ϵ -net Induced Lazy Witness Complex](https://research.chalmers.se/en/publication/514682) — Chalmers Research (Chalmers University of Technology)
+- 2018: [A Collaboration Platform for Enabling Industrial Symbiosis: Application of the Database Engine for Waste-to-Resource Matching](https://doi.org/10.1016/j.procir.2017.11.075) — Procedia CIRP
+- 2018: [A Comparative Study of Synthetic Dataset Generation Techniques](https://doi.org/10.1007/978-3-319-98812-2_35) — Lecture notes in computer science
+- 2018: [BelMan: Bayesian Bandits on the Belief--Reward Manifold](http://arxiv.org/abs/1805.01627) — arXiv (Cornell University)
+- 2018: [Differential Privacy for Regularised Linear Regression](https://doi.org/10.1007/978-3-319-98812-2_44) — Lecture notes in computer science
+- 2018: [Harnessing Truth Discovery Algorithms On The Topic Labelling Problem](https://doi.org/10.1145/3282373.3282390) — International Conference on Information Integration and Web-based Applications & Services (iiWAS)
+- 2018: [Materials informatics](https://doi.org/10.1007/s10845-018-1392-0) — Journal of Intelligent Manufacturing
+- 2018: [Set Labelling using Multi-label Classification](https://doi.org/10.1145/3282373.3282391) — International Conference on Information Integration and Web-based Applications & Services (iiWAS)
+- 2018: [Tuple Reconstruction](https://doi.org/10.1007/978-3-319-91455-8_21) — Lecture notes in computer science
+- 2018: [Who is Alice? Privacy Risk, the Case of Regression (Extended Abstract)](https://doi.org/10.1109/iwbis.2018.8471721) — International Workshop on Big Data and Information Security (IWBIS)
+- 2017: [A framework for real-time monitoring of energy efficiency of marine vessels](https://doi.org/10.1016/j.energy.2017.12.088) — Energy
+- 2017: [Data Driven Generation of Synthetic Data with Support Vector Data Description](https://doi.org/10.1007/978-3-319-64471-4_23) — Lecture notes in computer science
+- 2017: [Generating Fake but Realistic Headlines Using Deep Neural Networks](https://doi.org/10.1007/978-3-319-64471-4_34) — Lecture notes in computer science
+- 2017: [How to Find the Best Rated Items on a Likert Scale and How Many Ratings Are Enough](https://doi.org/10.1007/978-3-319-64471-4_28) — Lecture notes in computer science
+- 2017: [Hypergraph Drawing by Force-Directed Placement](https://doi.org/10.1007/978-3-319-64471-4_31) — Lecture notes in computer science
+- 2017: [Preserving privacy in distributed system (PPDS) protocol: Security analysis](https://doi.org/10.1109/pccc.2017.8280505) — IEEE International Performance, Computing, and Communications Conference
+- 2017: [Protocol for preserving privacy in distributed system (PPDS)](https://doi.org/10.1109/iwcmc.2017.7986571) — International Wireless Communications and Mobile Computing Conference (IWCMC)
+- 2017: [Set of tuples expansion by example with reliability](https://doi.org/10.1108/ijwis-04-2017-0037) — International Journal of Web Information Systems
+- 2017: [Truthfulness of Candidates in Set of t-uples Expansion](https://doi.org/10.1007/978-3-319-64468-4_24) — Lecture notes in computer science
+- 2016: [A Framework for Sampling-Based XML Data Pricing](https://doi.org/10.1007/978-3-662-49214-7_4) — Lecture notes in computer science
+- 2016: [Bus Routes Design and Optimization via Taxi Data Analytics](https://doi.org/10.1145/2983323.2983378) — venue unavailable
+- 2016: [Cost Minimization and Social Fairness for Spatial Crowdsourcing Tasks](https://doi.org/10.1007/978-3-319-32025-0_1) — Lecture notes in computer science
+- 2016: [Detecting Communities of Commuters: Graph Based Techniques Versus Generative Models](https://doi.org/10.1007/978-3-319-48472-3_29) — Lecture notes in computer science
+- 2016: [Factors Influencing The Performance of Image Captioning Model](https://doi.org/10.1145/3007120.3007136) — International Conference on Advances in Mobile Computing and Multimedia (MoMM)
+- 2016: [Regularized Cost-Model Oblivious Database Tuning with Reinforcement Learning](https://doi.org/10.1007/978-3-662-53455-7_5) — Lecture notes in computer science
+- 2016: [Routing an Autonomous Taxi with Reinforcement Learning](https://doi.org/10.1145/2983323.2983379) — venue unavailable
+- 2016: [Set of t-uples expansion by example](https://doi.org/10.1145/3011141.3011144) — International Conference on Information Integration and Web-based Applications and Services (iiWAS)
+- 2016: [Top-k Queries Over Uncertain Scores](https://doi.org/10.1007/978-3-319-48472-3_14) — Lecture notes in computer science
+- 2016: [Trajectory simulation in communities of commuters](https://doi.org/10.1109/icacsis.2016.7872718) — International Conference on Advanced Computer Science and Information Systems

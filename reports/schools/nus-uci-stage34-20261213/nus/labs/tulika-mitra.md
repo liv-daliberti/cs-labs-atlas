@@ -1,0 +1,116 @@
+# Tulika MITRA
+
+110 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference](https://arxiv.org/abs/2610.08444) — arXiv (Cornell University)
+- 2026: [Condensed Data Expansion Using Model Inversion for Knowledge Distillation](https://doi.org/10.1609/aaai.v40i24.39057) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving](https://arxiv.org/abs/2610.08373) — arXiv (Cornell University)
+- 2026: [HALO: Hardware-Aware Quantization with Low Critical-Path-Delay Weights for LLM Acceleration](https://doi.org/10.1609/aaai.v40i27.39406) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning](https://arxiv.org/abs/2608.21614) — arXiv (Cornell University)
+- 2026: [SPLASH: Co-Designing Sparse Attention with High-Bandwidth Flash for Efficient Long-Context Inference](https://arxiv.org/abs/2609.23816) — arXiv (Cornell University)
+- 2026: [Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures](https://arxiv.org/abs/2609.29219) — arXiv (Cornell University)
+- 2026: [SparrowSNN: A Hardware/software Co-design for Energy Efficient Low Power Application](https://doi.org/10.1109/tcad.2026.3706253) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2025: [A Data-Driven Dynamic Execution Orchestration Architecture](https://doi.org/10.1145/3760250.3762226) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [Building an Open CGRA Ecosystem for Agile Innovation](https://doi.org/10.1109/iccad66269.2025.11240628) — venue unavailable
+- 2025: [DAOP: Data-Aware Offloading and Predictive Pre-Calculation for Efficient MoE Inference](https://doi.org/10.23919/date64628.2025.10992741) — venue unavailable
+- 2025: [Efficient Text-to-Image Generation: An Adaptive Step Schedule Controller for Diffusion Models](https://doi.org/10.1109/icip55913.2025.11084691) — Proceedings - International Conference on Image Processing
+- 2025: [Embedded System Design: Milestones, Momentum, and the Frontier](https://doi.org/10.1109/mdat.2025.3603496) — IEEE Design and Test
+- 2025: [Enhancing CGRA Efficiency Through Aligned Compute and Communication Provisioning](https://doi.org/10.1145/3669940.3707230) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [HighP: In-Memory Acceleration of SpGEMM With High Bank-Level Parallelism](https://doi.org/10.1109/tc.2025.3624920) — IEEE Transactions on Computers
+- 2025: [HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism](https://doi.org/10.23919/date64628.2025.10993031) — venue unavailable
+- 2025: [Hybrid Photonic-digital Accelerator for Attention Mechanism](http://arxiv.org/abs/2501.11286) — arXiv (Cornell University)
+- 2025: [Inkstream: Instantaneous GNN Inference on Dynamic Graphs via Incremental Update](https://doi.org/10.1109/ipdps64566.2025.00115) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2025: [Nexus Machine: An Energy-Efficient Active Message Inspired Reconfigurable Architecture](https://doi.org/10.1145/3725843.3756091) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2025: [Para-Pipe: Exploiting Hierarchical Operator Parallelism of ML Computational Graphs on SoCs](https://doi.org/10.1109/tcad.2025.3568348) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2025: [Rewire: Advancing CGRA Mapping Through a Consolidated Routing Paradigm](https://doi.org/10.1109/dac63849.2025.11133240) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators](https://arxiv.org/abs/2512.22168) — arXiv (Cornell University)
+- 2024: [A 360 GOPS/W CGRA in a RISC-V SoC with Multi-Hop Routers and Idle-State Instructions for Edge Computing Applications](https://doi.org/10.1109/isocc62682.2024.10762131) — International SoC Design Conference
+- 2024: [ASADI: Accelerating Sparse Attention Using Diagonal-based In-Situ Computing](https://doi.org/10.1109/hpca57654.2024.00065) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2024: [CRISP: Hybrid Structured Sparsity for Class-Aware Model Pruning](https://doi.org/10.23919/date58400.2024.10546782) — venue unavailable
+- 2024: [Coarse-Grained Reconfigurable Array (CGRA)](https://doi.org/10.1007/978-981-97-9314-3_50) — Springer eBooks
+- 2024: [Generalizing Teacher Networks for Effective Knowledge Distillation Across Student Architectures](http://arxiv.org/abs/2407.16040) — arXiv (Cornell University)
+- 2024: [ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration](https://doi.org/10.1109/micro61859.2024.00099) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2024: [SADIMM: Accelerating Sparse Attention Using DIMM-Based Near-Memory Processing](https://doi.org/10.1109/tc.2024.3500362) — IEEE Transactions on Computers
+- 2024: [SPLIM: Bridging the Gap Between Unstructured SpGEMM and Structured In-Situ Computing](https://doi.org/10.1109/tcad.2024.3522882) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2024: [SWAT: Scalable and Efficient Window Attention-based Transformers Acceleration on FPGAs](https://doi.org/10.1145/3649329.3658488) — Proceedings - ACM IEEE Design Automation Conference
+- 2024: [Shedding the Bits: Pushing the Boundaries of Quantization with Minifloats on FPGAs](https://doi.org/10.1109/fpl64840.2024.00048) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2024: [Sustainable Hardware Specialization](https://doi.org/10.1145/3676536.3676777) — venue unavailable
+- 2024: [ZeD: A Generalized Accelerator for Variably Sparse Matrix Computations in ML](https://doi.org/10.1145/3656019.3689905) — International Conference on Parallel Architectures and Compilation Techniques
+- 2023: [Accelerating Edge AI with Morpher: An Integrated Design, Compilation and Simulation Framework for CGRAs](http://arxiv.org/abs/2309.06127) — arXiv (Cornell University)
+- 2023: [Chameleon: Dual Memory Replay for Online Continual Learning on Edge Devices](http://dx.doi.org/10.23919/date56975.2023.10137046) — Design, Automation, and Test in Europe
+- 2023: [FLEX: Introducing FLEXible Execution on CGRA with Spatio-Temporal Vector Dataflow](https://doi.org/10.1109/iccad57390.2023.10323612) — venue unavailable
+- 2023: [Flip : Data-centric Edge CGRA Accelerator](https://doi.org/10.1145/3631118) — ACM Transactions on Design Automation of Electronic Systems
+- 2023: [InkStream: Real-time GNN Inference on Streaming Graphs via Incremental Update](http://arxiv.org/abs/2309.11071) — arXiv (Cornell University)
+- 2023: [Pipelined CNN Inference on Heterogeneous Multi-processor System-on-Chip](https://doi.org/10.1007/978-3-031-39932-9_16) — Springer eBooks
+- 2022: [GraphWave: A Highly-Parallel Compute-at-Memory Graph Processing Accelerator](https://doi.org/10.23919/date54114.2022.9774535) — Design, Automation, and Test in Europe
+- 2022: [LISA: Graph Neural Network based Portable Mapping on Spatial Accelerators](https://doi.org/10.1109/hpca53966.2022.00040) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2022: [Load balancing for a user-level virtualized 5G cloud-RAN](https://doi.org/10.1145/3556548.3559627) — venue unavailable
+- 2022: [PANORAMA](https://doi.org/10.1145/3489517.3530429) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [Power-Performance Characterization of TinyML Systems](https://doi.org/10.1109/iccd56317.2022.00099) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2022: [Preventing Catastrophic Forgetting and Distribution Mismatch in Knowledge Distillation via Synthetic Data](https://doi.org/10.1109/wacv51458.2022.00368) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2022: [REVAMP: a systematic framework for heterogeneous CGRA realization](https://doi.org/10.1145/3503222.3507772) — venue unavailable
+- 2022: [Robust and Resource-Efficient Data-Free Knowledge Distillation by Generative Pseudo Replay](https://doi.org/10.1609/aaai.v36i6.20556) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [ASCENT: Communication Scheduling for SDF on Bufferless Software-Defined NoC](https://doi.org/10.1109/tcad.2021.3128445) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [ChordMap: Automated Mapping of Streaming Applications Onto CGRA](https://doi.org/10.1109/tcad.2021.3058313) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [FSA](https://doi.org/10.1145/3447993.3483247) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2021: [HiMap: Fast and Scalable High-Quality Mapping on CGRA via Hierarchical Abstraction](https://doi.org/10.1109/tcad.2021.3132551) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2020: [BrezeFlow: Unified Debugger for Android CPU Power Governors and Schedulers on Edge Devices](https://doi.org/10.1109/dac18072.2020.9218542) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [IsoRAN: Isolation and Scaling for 5G RANvia User-Level Data Plane Virtualization](http://arxiv.org/abs/2003.01841) — arXiv (Cornell University)
+- 2020: [KLEESPECTRE: Detecting Information Leakage through Speculative Cache Attacks via Symbolic Execution](http://arxiv.org/abs/1909.00647) — arXiv (Cornell University)
+- 2020: [KLEESpectre](https://doi.org/10.1145/3385897) — ACM Transactions on Software Engineering and Methodology
+- 2020: [Mobile Application Processors: Techniques for Software Power-Performance Optimization](https://doi.org/10.1109/mce.2020.2969171) — IEEE Consumer Electronics Magazine
+- 2020: [Neural Network Inference on Mobile SoCs](https://doi.org/10.1109/mdat.2020.2968258) — IEEE Design and Test
+- 2020: [Neural Network-based Performance Prediction for Task Migration on S-NUCA Many-Cores](https://doi.org/10.1109/tc.2020.3023022) — IEEE Transactions on Computers
+- 2020: [PkMin: Peak Power Minimization for Multi-Threaded Many-Core Applications](https://doi.org/10.3390/jlpea10040031) — Journal of Low Power Electronics and Applications
+- 2020: [Poster: IsoRAN: Isolation and Scaling for 5G RAN via User-Level Data Plane Virtualization](https://arxiv.org/pdf/2003.01841) — arXiv (Cornell University)
+- 2020: [Power-Efficient Heterogeneous Many-Core Design With NCFET Technology](https://doi.org/10.1109/tc.2020.3013567) — IEEE Transactions on Computers
+- 2020: [SPECTRUM](https://doi.org/10.1145/3400032) — ACM Transactions on Embedded Computing Systems
+- 2020: [Simultaneous Progressing Switching Protocols for Timing Predictable Real-Time Network-on-Chips](https://doi.org/10.1109/rtcsa50079.2020.9203678) — IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)
+- 2020: [Slicing 5G fronthaul networks using programmable switches](https://doi.org/10.1145/3386367.3431668) — ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)
+- 2020: [Survey on Education for Cyber-Physical Systems](https://doi.org/10.1109/mdat.2020.3009613) — IEEE Design and Test
+- 2020: [Time-Predictable Software-Defined Architecture with Sdf-Based Compiler Flow for 5g Baseband Processing](https://doi.org/10.1109/icassp40776.2020.9054285) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2020: [Unified Thread- and Data-Mapping for Multi-Threaded Multi-Phase Applications on SPM Many-Cores](https://doi.org/10.23919/date48585.2020.9116493) — Design, Automation, and Test in Europe
+- 2019: [4D-CGRA: Introducing Branch Dimension to Spatio-Temporal Application Mapping on CGRAs](https://doi.org/10.1109/iccad45719.2019.8942148) — venue unavailable
+- 2019: [CASCADE](https://doi.org/10.1145/3358177) — ACM Transactions on Embedded Computing Systems
+- 2019: [High-Throughput CNN Inference on Embedded ARM Big.LITTLE Multicore Processors](https://doi.org/10.1109/tcad.2019.2944584) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [HyCUBE: A 0.9V 26.4 MOPS/mW, 290 pJ/op, Power Efficient Accelerator for IoT Applications](https://doi.org/10.1109/a-sscc47793.2019.9056954) — IEEE Asian Solid-State Circuits Conference (A-SSCC)
+- 2019: [INVITED Time-Predictable Computing by Design: Looking Back, Looking Forward](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8806910) — venue unavailable
+- 2019: [OPTiC: Optimizing Collaborative CPU–GPU Computing on Mobile Devices With Thermal Constraints](https://doi.org/10.1109/tcad.2018.2873210) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2019: [Prediction-Based Task Migration on S-NUCA Many-Cores](https://doi.org/10.23919/date.2019.8714974) — Design, Automation, and Test in Europe
+- 2019: [SPECTRUM: a software defined predictable many-core architecture for LTE baseband processing](https://doi.org/10.1145/3316482.3326352) — ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)
+- 2019: [Scalable Optimal Greedy Scheduler for Asymmetric Multi-/Many-Core Processors](https://doi.org/10.1007/978-3-030-27562-4_9) — Lecture notes in computer science
+- 2019: [Scratchpad-Memory Management for Multi-Threaded Applications on Many-Core Architectures](https://doi.org/10.1145/3301308) — ACM Transactions on Embedded Computing Systems
+- 2019: [Synergy](https://doi.org/10.1145/3301278) — ACM Transactions on Embedded Computing Systems
+- 2019: [oo7: Low-Overhead Defense Against Spectre Attacks via Program Analysis](https://doi.org/10.1109/tse.2019.2953709) — IEEE Transactions on Software Engineering
+- 2018: [Analytical Two-Level Near Threshold Cache Exploration for Low Power Biomedical Applications](https://doi.org/10.1007/978-981-13-2423-9_8) — Communications in computer and information science
+- 2018: [DNestMap: Mapping Deeply-Nested Loops on Ultra-Low Power CGRAs](https://doi.org/10.1109/dac.2018.8465833) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Dnestmap](https://doi.org/10.1145/3195970.3196027) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [PR3: Power Efficient and Low Latency Baseband Processing for LTE Femtocells](https://doi.org/10.1109/infocom.2018.8486276) — venue unavailable
+- 2018: [Scalable Dynamic Task Scheduling on Adaptive Many-Core](https://doi.org/10.1109/mcsoc2018.2018.00037) — IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)
+- 2018: [Software Support for Heterogeneous Computing](https://doi.org/10.1109/isvlsi.2018.00142) — IEEE Computer Society Annual Symposium on VLSI
+- 2018: [Stitch: Fusible Heterogeneous Accelerators Enmeshed with Many-Core Architecture for Wearables](https://doi.org/10.1109/isca.2018.00054) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2018: [Time-Critical Systems Design: A Survey](https://doi.org/10.1109/mdat.2018.2794204) — IEEE Design and Test
+- 2017: [A Rapid Data Communication Exploration Tool for Hybrid CPU-FPGA Architectures](https://doi.org/10.1109/pdp.2017.11) — Proceedings - Euromicro Workshop on Parallel and Distributed Processing/Proceedings
+- 2017: [Accelerating Data Analytics Kernels with Heterogeneous Computing](https://doi.org/10.1007/978-3-319-54840-1_2) — Springer eBooks
+- 2017: [Application-Specific Processors](https://doi.org/10.1007/978-94-017-7267-9_13) — Springer eBooks
+- 2017: [CGPredict](https://doi.org/10.1145/3126546) — ACM Transactions on Embedded Computing Systems
+- 2017: [Defragmentation of Tasks in Many-Core Architecture](https://doi.org/10.1145/3050437) — ACM Transactions on Architecture and Code Optimization
+- 2017: [Design Space exploration of FPGA-based accelerators with multi-level parallelism](https://doi.org/10.23919/date.2017.7927161) — Design, Automation, and Test in Europe
+- 2017: [HyCUBE](https://doi.org/10.1145/3061639.3062262) — Proceedings - ACM IEEE Design Automation Conference
+- 2017: [Introduction to Hardware/Software Codesign](https://doi.org/10.1007/978-94-017-7267-9_41) — Springer eBooks
+- 2017: [LOCUS](https://doi.org/10.1145/3122786) — ACM Transactions on Embedded Computing Systems
+- 2017: [Power management of mobile GPUs](https://doi.org/10.1016/b978-0-12-803738-6.00021-5) — Elsevier eBooks
+- 2017: [Scalable probabilistic power budgeting for many-cores](https://doi.org/10.23919/date.2017.7927108) — Design, Automation, and Test in Europe
+- 2017: [TC-Release++: An Efficient Timestamp-Based Coherence Protocol for Many-Core Architectures](https://doi.org/10.1109/tpds.2017.2719679) — IEEE Transactions on Parallel and Distributed Systems
+- 2016: [Automated partitioning of android applications for trusted execution environments](https://doi.org/10.1145/2884781.2884817) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2016: [Combined on-line lifetime-energy optimization for asymmetric multicores](https://doi.org/10.1109/dft.2016.7684066) — IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems (DFT)
+- 2016: [Design of Multiple-Target Tracking System on Heterogeneous System-on-Chip Devices](https://doi.org/10.1109/tvt.2016.2546957) — IEEE Transactions on Vehicular Technology
+- 2016: [Distributed Fair Scheduling for Many-Cores](https://doi.org/10.3850/9783981537079_0286) — Design, Automation, and Test in Europe
+- 2016: [Distributed scheduling for many-cores using cooperative game theory](https://doi.org/10.1145/2897937.2898009) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Efficient Timestamp-Based Cache Coherence Protocol for Many-Core Architectures](https://doi.org/10.1145/2925426.2926270) — International Conference on Supercomputing
+- 2016: [Improving mobile gaming performance through cooperative CPU-GPU thermal management](https://doi.org/10.1145/2897937.2898031) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Lin-analyzer](https://doi.org/10.1145/2897937.2898040) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Optimal Greedy Algorithm for Many-Core Scheduling](https://doi.org/10.1109/tcad.2016.2618880) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2016: [Power Management of Asymmetric Multi-Cores in the Dark Silicon Era](https://doi.org/10.1007/978-3-319-31596-6_6) — Springer eBooks

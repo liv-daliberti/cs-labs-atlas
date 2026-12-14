@@ -1,0 +1,69 @@
+# LEE Yi-Chieh
+
+63 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AI Personalization Paradox: Reading Highlights for Personalized AI-Assisted Writing Increases Engagement but Undermines Autonomy and Ownership](https://doi.org/10.1145/3772318.3791502) — CHI Conference on Human Factors in Computing Systems
+- 2026: [AI-exhibited Personality Traits Can Shape Human Self-concept through Conversations](https://doi.org/10.1145/3772318.3790654) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Affective and Goal-Oriented Factors of Relationship Formation in the Digital Therapeutic Alliance: A Longitudinal Study of Mental Health Chatbots](https://doi.org/10.1145/3772318.3791614) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Alleviating Linguistic and Interactional Anxiety of Non-Native Speakers in Multilingual Communication](https://doi.org/10.1145/3816899) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [Branchat: A Tree-Structured Interface for Efficient Revisitation in Long-Horizon LLM Conversations](https://doi.org/10.1145/3772363.3798792) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Can AI be a Social Buffer? Investigating the Effect of AI-assisted Cognitive Reappraisal and Narrative Perspectives on Managing Difficult Workplace Conversations over Email](https://doi.org/10.1145/3772318.3790331) — CHI Conference on Human Factors in Computing Systems
+- 2026: [ChatLearn: Leveraging Non-Native Speaker Communication Challenges as Language Learning Opportunities](https://doi.org/10.1145/3772318.3791839) — CHI Conference on Human Factors in Computing Systems
+- 2026: [ConvScale: Conversational Interviews for Scale-Aligned Measurement](https://doi.org/10.1145/3772363.3798684) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Conversational AI for Social Good (CAI4SG): An Overview of Emerging Trends, Applications, and Challenges](https://doi.org/10.1609/aaai.v40i48.42131) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Correct Yourself, Keep My Trust: How Self-Correction and Social Connection Shape Credibility in Social Chatbots](https://arxiv.org/abs/2606.19286) — arXiv (Cornell University)
+- 2026: [Designing Computational Tools for Exploring Causal Relationships in Qualitative Data](https://doi.org/10.1145/3772318.3791953) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Designing with Tensions: Older Adults' Emotional Support-Seeking Under System-Level Constraints in Conversational AI](https://doi.org/10.1145/3800645.3812902) — Designing Interactive Systems Conference
+- 2026: [Fit Matters: Format–Distance Alignment Improves Conversational Search](https://doi.org/10.1145/3772318.3790317) — CHI Conference on Human Factors in Computing Systems
+- 2026: [InterPilot: Exploring the Design Space of AI-assisted Job Interview Support for HR Professionals](https://doi.org/10.1145/3772363.3798373) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Learn AI with AI: Designing conversational agents to support older adults in learning about AI](https://doi.org/10.1016/j.ijhcs.2026.103953) — International Journal of Human-Computer Studies
+- 2026: [Leveraging AI for Direct Bystander Intervention Against Cyberbullying](https://doi.org/10.1145/3816963) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [Navigating Marginalization: Toward Justice-Oriented Sociotechnical Design for Parent–Child Learning among Southeast Asian Immigrant Mothers in Taiwan](https://doi.org/10.1145/3772318.3791937) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Shared Similarity Between Humans and Chatbots: Exploring Human Willingness to Seek Social Support From Chatbots](https://doi.org/10.1145/3816998) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [Understanding Older Adults' Experiences of Support, Concerns, and Risks from Kinship-Role AI-Generated Influencers](https://doi.org/10.1145/3772318.3791224) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Understanding and Supporting Online Discussion with Opinionated Chatbots](https://doi.org/10.1145/3817024) — Proceedings of the ACM on Human-Computer Interaction
+- 2026: [Understanding, Mitigating, and Leveraging Cognitive Biases to Calibrate Trust in Evolving AI Systems](https://doi.org/10.1145/3772363.3778722) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [When Humans Don't Feel Like an Option: Contextual Factors That Shape When Older Adults Turn to Conversational AI for Emotional Support](https://doi.org/10.1145/3772363.3798404) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Who You Explain To Matters: Learning by Explaining to Conversational Agents with Different Pedagogical Roles](https://doi.org/10.1145/3772318.3790298) — CHI Conference on Human Factors in Computing Systems
+- 2026: [“Grandpa, Can You Speak Nicer?”: Envisioned Chatbot Roles and Design Tensions in Intergenerational Communication Conflicts](https://doi.org/10.1145/3800645.3813010) — Designing Interactive Systems Conference
+- 2025: [AI Literacy Education for Older Adults: Motivations, Challenges and Preferences](https://doi.org/10.1145/3706599.3720033) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [AI-Based Speaking Assistant: Supporting Non-Native Speakers' Speaking in Real-Time Multilingual Communication](https://doi.org/10.1145/3757455) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [AI-mediated social support: the prospect of human–AI collaboration](https://doi.org/10.1093/jcmc/zmaf013) — Journal of Computer-Mediated Communication
+- 2025: [ActionaBot: Structuring Metacognitive Conversations towards In-Situ Awareness in How-To Instruction Following](https://doi.org/10.1145/3719160.3736627) — venue unavailable
+- 2025: [As Confidence Aligns: Exploring the Effect of AI Confidence on Human Self-confidence in Human-AI Decision Making](http://arxiv.org/abs/2501.12868) — arXiv (Cornell University)
+- 2025: [As Confidence Aligns: Understanding the Effect of AI Confidence on Human Self-confidence in Human-AI Decision Making](https://doi.org/10.1145/3706598.3713336) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Computational and ethical considerations for using large language models in psychotherapy](https://doi.org/10.1038/s43588-025-00874-x) — Nature Computational Science
+- 2025: [Confronting verbalized uncertainty: Understanding how LLM’s verbalized uncertainty influences users in AI-assisted decision-making](https://doi.org/10.1016/j.ijhcs.2025.103455) — International Journal of Human-Computer Studies
+- 2025: [Deconstructing Depression Stigma: Integrating AI-driven Data Collection and Analysis with Causal Knowledge Graphs](https://doi.org/10.1145/3706598.3714255) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Empowering Social Service with AI: Insights from a Participatory Design Study with Practitioners](https://doi.org/10.1145/3706599.3719736) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [Exploring the Effects of Chatbot Anthropomorphism and Human Empathy on Human Prosocial Behavior Toward Chatbots](https://doi.org/10.1145/3757596) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Exploring the Human-LLM Synergy in Advancing Theory-driven Qualitative Analysis](https://doi.org/10.1145/3778354) — ACM Transactions on Computer-Human Interaction
+- 2025: [From Interaction to Attitude: Exploring the Impact of Human-AI Cooperation on Mental Illness Stigma](https://doi.org/10.1145/3710987) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Greater than the Sum of its Parts: Exploring Social Influence of Multi-Agents](https://doi.org/10.1145/3706599.3719973) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [How animal-persona chatbots enhance empathy and positive attitudes toward animals](https://doi.org/10.1016/j.ijhcs.2025.103647) — International Journal of Human-Computer Studies
+- 2025: [Humans Help Conversational AI: Exploring the Impact of Perceived AI Deservingness on People’s Decisions to Help and Their Perceptions on AI Seeking Help](https://doi.org/10.1145/3706599.3720012) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2025: [Mining Evidence about Your Symptoms: Mitigating Availability Bias in Online Self-Diagnosis](https://doi.org/10.1145/3706598.3713805) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Multi-Agent Systems Shape Social Norms for Prosocial Behavior Change](https://doi.org/10.1145/3715070.3749246) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2025: [Multi-Agents are Social Groups: Investigating Social Influence of Multiple Agents in Human-Agent Interactions](https://doi.org/10.1145/3757633) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Navigating Color Constraints in Multi-View Visualizations with MVcolor](https://doi.org/10.1109/pacificvis64226.2025.00020) — IEEE Pacific Visualization Conference (PacificVis)
+- 2025: [The Benefits of Prosociality towards AI Agents: Examining the Effects of Helping AI Agents on Human Well-Being](https://doi.org/10.1145/3706598.3713116) — CHI Conference on Human Factors in Computing Systems
+- 2025: [The Dark Side of AI Companionship: A Taxonomy of Harmful Algorithmic Behaviors in Human-AI Relationships](https://doi.org/10.1145/3706598.3713429) — CHI Conference on Human Factors in Computing Systems
+- 2025: [The Digital Therapeutic Alliance With Mental Health Chatbots: Diary Study and Thematic Analysis](https://doi.org/10.2196/76642) — JMIR Mental Health
+- 2025: [Timing Matters: How Using LLMs at Different Timings Influences Writers' Perceptions and Ideation Outcomes in AI-Assisted Ideation](https://doi.org/10.1145/3706598.3713146) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Understanding How Chatbot Phrasing Styles and Care Demonstration Influence Overweight Users' Adherence Intention Towards Chatbots Supporting Weight Management](https://doi.org/10.1145/3757517) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Understanding How Psychological Distance Influences User Preferences in Conversational versus Web Search](https://doi.org/10.1145/3706598.3713770) — CHI Conference on Human Factors in Computing Systems
+- 2025: [What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma](http://arxiv.org/abs/2505.12727) — arXiv (Cornell University)
+- 2024: [AI Privacy in Context: A Comparative Study of Public and Institutional Discourse on Conversational AI Privacy in the US and China](https://doi.org/10.31219/osf.io/qw7gx) — venue unavailable
+- 2024: [AI Privacy in Context: A Comparative Study of Public and Institutional Discourse on Conversational AI Privacy in the US and Chinese Social Media](https://doi.org/10.1177/20563051241290845) — Social Media + Society
+- 2024: [Exploring Effects of Chatbot's Interpretation and Self-disclosure on Mental Illness Stigma](https://doi.org/10.1145/3637329) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Exploring the Effect of Social-nudge Design on People's Compliance with Chatbot-recommended Practices](https://doi.org/10.1145/3758871.3758882) — International Symposium of Chinese CHI (Chinese CHI)
+- 2024: [Exploring the Role of Mom's Chat Groups in the Messaging App: Enhancing Support and Empowerment for Stay-At-Home Mothers](https://doi.org/10.1145/3633068) — Proceedings of the ACM on Human-Computer Interaction
+- 2024: [Mitigating Ageism through Virtual Reality: Intergenerational Collaborative Escape Room Design](https://doi.org/10.1145/3613905.3650914) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Understanding Public Perceptions of AI Conversational Agents: A Cross-Cultural Analysis](https://doi.org/10.1145/3613904.3642840) — CHI Conference on Human Factors in Computing Systems
+- 2023: ["A feeling of déjà vu": The Effects of Avatar Appearance-Similarity on Persuasiveness in Social Virtual Reality](https://doi.org/10.1145/3610167) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Comparing How a Chatbot References User Utterances from Previous Chatting Sessions: An Investigation of Users' Privacy Concerns and Perceptions](https://doi.org/10.1145/3623809.3623875) — International Conference on Human-Agent Interaction (HAI)
+- 2023: [Exploring Effects of Chatbot-based Social Contact on Reducing Mental Illness Stigma](https://doi.org/10.1145/3544548.3581384) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Support How-To Instruction Following via Conversational Agent](https://doi.org/10.1007/978-3-031-42141-9_19) — Lecture notes in computer science
+- 2023: [Systematic review and meta-analysis of AI-based conversational agents for promoting mental health and well-being](https://doi.org/10.1038/s41746-023-00979-5) — npj Digital Medicine

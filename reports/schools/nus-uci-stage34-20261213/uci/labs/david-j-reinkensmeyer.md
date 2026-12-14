@@ -1,0 +1,66 @@
+# David J. Reinkensmeyer
+
+60 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Multi-Level EEG–EMG Neurofeedback Platform for Hand Rehabilitation After Stroke](https://doi.org/10.3390/app16031336) — Applied Sciences
+- 2026: [Bilateral Mechanoreception Discrimination based on Bihemispheric Somatosensory Response Patterns is Associated with Proprioception and Motor Function After Stroke](https://doi.org/10.64898/2026.07.22.740075) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Comparison of Reachable Workspace Capacity to Real-World Arm Use Performance: A Wearable Accelerometry Study on Chronic Stroke](https://doi.org/10.3390/s26175651) — Sensors
+- 2026: [Dynamic thumb localization and its adaptation: quantification with a novel robotic task](https://doi.org/10.1007/s00221-025-07211-8) — Experimental Brain Research
+- 2026: [FDA-Listed Interactive Devices for Home Movement Rehabilitation After Stroke: A Mixed-Methods Study of Availability, User Needs, Information Gaps, and an Accompanying Dataset](https://doi.org/10.3390/bioengineering13040387) — Bioengineering
+- 2026: [Forecasting Dropout in Home-Based Movement Rehabilitation After Stroke With Sensors and Machine Learning](https://doi.org/10.1109/tnsre.2026.3692207) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2026: [Incorporating Lived Experience Expertise in Rehabilitation Engineering Research: A Primer](https://doi.org/10.5281/zenodo.22802347) — Zenodo (CERN European Organization for Nuclear Research)
+- 2026: [Robotic Technologies for Hand Recovery After Stroke: A Reflection on Research Paths in Honor of Dr. Steven Wolf](https://doi.org/10.1177/15459683261448473) — Neurorehabilitation and neural repair
+- 2026: [Signal-Dependent Planning Noise Reduces Task Interference by Assisting in the Formation of Stable Motor Primitives in a Neural Network Model of Muscle Coordination Learning](https://doi.org/10.1162/neco.a.1512) — Neural Computation
+- 2025: [A Home-Based Suite of Sensors for Monitoring and Improving Upper Extremity Proprioception After Stroke](https://doi.org/10.1109/icorr66766.2025.11063129) — International Conference on Rehabilitation Robotics
+- 2025: [A Novel Robotic Technique for Evaluating Thumb Proprioception Predicts Hand Function After Stroke](https://doi.org/10.1109/icorr66766.2025.11063148) — International Conference on Rehabilitation Robotics
+- 2025: [Distribution Analysis for Diagnostics and Therapeutics of Motor Actions](https://doi.org/10.1109/jbhi.2025.3636009) — IEEE Journal of Biomedical and Health Informatics
+- 2025: [Promoting arm movement practice with a novel wheelchair armrest early after stroke: A randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/41256886) — PubMed
+- 2025: [Proprioceptive Misestimation of Hand Speed](http://arxiv.org/abs/2510.11664) — arXiv (Cornell University)
+- 2025: [Rehabilitation Engineering Research Center on Mobile Rehabilitation: State of the Science Conference Report—Future Directions for mRehab for People with Disabilities](https://doi.org/10.3390/ijerph22040532) — International Journal of Environmental Research and Public Health
+- 2025: [Robotic Ankle Assessment Post-Stroke: Reliability, Comparison to Therapists, and Benchmark Dataset Development](https://doi.org/10.3390/s25206405) — Sensors
+- 2025: [The Relationship Between Stroke-Related Cognitive Impairment and Robotic Proprioceptive Assessment](https://doi.org/10.1109/icorr66766.2025.11063155) — International Conference on Rehabilitation Robotics
+- 2025: [The Weak Relationship Between Ankle Proprioception and Gait Speed After Stroke: A Robotic Assessment Study](https://doi.org/10.1177/15459683251369497) — Neurorehabilitation and neural repair
+- 2025: [Two decades of breakthroughs: charting the future of NeuroEngineering and Rehabilitation](https://doi.org/10.1186/s12984-025-01580-5) — Journal of NeuroEngineering and Rehabilitation
+- 2025: [Use of Technology in the Rehabilitation Setting: Therapy Observations, Mixed Methods Analysis, and Data Visualization](https://doi.org/10.1016/j.arrct.2024.100425) — Archives of Rehabilitation Research and Clinical Translation
+- 2025: [User Preferences and Information Gaps for AI-Assisted Selection of Engineered Devices for Home Rehabilitation After Stroke](https://doi.org/10.1109/icorr66766.2025.11062939) — International Conference on Rehabilitation Robotics
+- 2025: [Using a Robotic Device to Quantify the Impact of Conventional Gait Training on Ankle Proprioception After Stroke](https://doi.org/10.1109/icorr66766.2025.11062996) — International Conference on Rehabilitation Robotics
+- 2025: [Variants of active assist robotic therapy: feasibility of virtual assistance and proprioceptive training as gauged by their effects on success and motivation during finger movement training after stroke](https://doi.org/10.1186/s12984-025-01667-z) — Journal of NeuroEngineering and Rehabilitation
+- 2024: [A single-center, assessor-blinded, randomized controlled clinical trial to test the safety and efficacy of a novel brain-computer interface controlled functional electrical stimulation (BCI-FES) intervention for gait rehabilitation in the chronic stroke population](https://doi.org/10.1186/s12883-024-03710-3) — BMC Neurology
+- 2024: [An infrastructure for qualified data sharing and team science in late-stage translational spinal cord injury research](https://doi.org/10.1016/j.expneurol.2024.114995) — Experimental Neurology
+- 2024: [Design and Preliminary Evaluation of a Soft Finger Exoskeleton Controlled by Isometric Grip Force](https://doi.org/10.3390/machines12040230) — Machines
+- 2024: [Design of a Cable-Suspended Robot for Early Stage Gait Rehabilitation](https://doi.org/10.1109/tmrb.2024.3468381) — IEEE Transactions on Medical Robotics and Bionics
+- 2024: [Movement Diversity and Complexity Increase as Arm Impairment Decreases After Stroke: Quality of Movement Experience as a Possible Target for Wearable Feedback](https://doi.org/10.1109/tnsre.2024.3439669) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2024: [Multidimensional feature analysis shows stratification in robotic-motor-training gains based on the level of pre-training motor impairment in stroke](https://doi.org/10.1109/embc53108.2024.10781784) — venue unavailable
+- 2024: [NSF DARE—Transforming modeling in neurorehabilitation: Four threads for catalyzing progress](https://doi.org/10.1186/s12984-024-01324-x) — Journal of NeuroEngineering and Rehabilitation
+- 2024: [Real-Time Sensing of Upper Extremity Movement Diversity Using Kurtosis Implemented on a Smartwatch](https://doi.org/10.3390/s24165266) — Sensors
+- 2024: [Uncovering clinical rehabilitation technology trends: field observations, mixed methods analysis, and data visualization](https://doi.org/10.1101/2024.03.05.24303809) — medRxiv
+- 2024: [Using Large-Scale Sensor Data to Test Factors Predictive of Perseverance in Home Movement Rehabilitation: Early Exercise Frequency and Schedule Consistency](http://dx.doi.org/10.1109/tnsre.2024.3428915) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2024: [Using a Webcam to Assess Upper Extremity Proprioception: Experimental Validation and Application to Persons Post Stroke](https://doi.org/10.3390/s24237434) — Sensors
+- 2023: [A Systematic Review of the Learning Dynamics of Proprioception Training: Specificity, Acquisition, Retention, and Transfer](https://doi.org/10.1177/15459683231207354) — Neurorehabilitation and neural repair
+- 2023: [Counting Finger and Wrist Movements Using Only a Wrist-Worn, Inertial Measurement Unit: Toward Practical Wearable Sensing for Hand-Related Healthcare Applications](https://doi.org/10.3390/s23125690) — Sensors
+- 2023: [Exercise repetition rate measured with simple sensors at home can be used to estimate Upper Extremity Fugl-Meyer score after stroke](https://doi.org/10.3389/fresc.2023.1181766) — Frontiers in Rehabilitation Sciences
+- 2023: [Facilitating limb movement after stroke](https://doi.org/10.1038/s41591-023-02233-7) — Nature Medicine
+- 2023: [Optimized Home Rehabilitation Technology Reduces Upper Extremity Impairment Compared to a Conventional Home Exercise Program: A Randomized, Controlled, Single-Blind Trial in Subacute Stroke](https://doi.org/10.1177/15459683221146995) — Neurorehabilitation and neural repair
+- 2022: [A Dynamic Wheelchair Armrest for Promoting Arm Exercise and Mobility After Stroke](https://doi.org/10.1109/tnsre.2022.3187755) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2022: [Feasibility of home hand rehabilitation using musicglove after chronic spinal cord injury](https://doi.org/10.1038/s41394-022-00552-4) — Spinal Cord Series and Cases
+- 2022: [Force acquisition frequency is less impaired compared to grip strength or hand dexterity in individuals with chronic stroke](https://doi.org/10.1007/s00221-022-06432-5) — Experimental Brain Research
+- 2022: [Neurorehabilitation Technology](https://doi.org/10.1007/978-3-031-08995-4) — Springer eBooks
+- 2022: [Providing Real-Time Wearable Feedback to Increase Hand Use after Stroke: A Randomized, Controlled Trial](https://doi.org/10.3390/s22186938) — Sensors
+- 2022: [Targeting neuroplasticity to improve motor recovery after stroke: an artificial neural network model](https://doi.org/10.1093/braincomms/fcac264) — Brain Communications
+- 2022: [Using Large-Scale Sensor Data to Test Factors Predictive of Perseverance in Home Movement Rehabilitation: Optimal Challenge and Steady Engagement](https://doi.org/10.3389/fneur.2022.896298) — Frontiers in Neurology
+- 2021: [A Pilot Study of a Sensor Enhanced Activity Management System for Promoting Home Rehabilitation Exercise Performed during the COVID-19 Pandemic: Therapist Experience, Reimbursement, and Recommendations for Implementation](https://doi.org/10.3390/ijerph181910186) — International Journal of Environmental Research and Public Health
+- 2021: [A day in the life: a qualitative study of clinical decision-making and uptake of neurorehabilitation technology](https://doi.org/10.1186/s12984-021-00911-6) — Journal of NeuroEngineering and Rehabilitation
+- 2021: [Dissociating Sensorimotor Recovery and Compensation During Exoskeleton Training Following Stroke](https://doi.org/10.3389/fnhum.2021.645021) — Frontiers in Human Neuroscience
+- 2021: [Magnetically Counting Hand Movements: Validation of a Calibration-Free Algorithm and Application to Testing the Threshold Hypothesis of Real-World Hand Use after Stroke](https://doi.org/10.3390/s21041502) — Sensors
+- 2021: [Measuring Movement Quality of the Stroke-Impaired Upper Extremity with a Wearable Sensor: Toward a Smoothness Metric for Home Rehabilitation Exercise Programs](https://doi.org/10.1109/embc46164.2021.9629578) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Proprioceptive Gaming: Making Finger Sensation Training Intense and Engaging with the P-Pong Game and PINKIE Robot](https://doi.org/10.1109/embc46164.2021.9631041) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Using a bimanual lever-driven wheelchair for arm movement practice early after stroke: A pilot, randomized, controlled, single-blind trial](https://doi.org/10.1177/02692155211014362) — Clinical Rehabilitation
+- 2020: [BCI-based sensorimotor rhythm training can affect individuated finger movements](https://doi.org/10.1080/2326263x.2020.1763060) — Brain-Computer Interfaces
+- 2020: [Big Data Analytics and Sensor-Enhanced Activity Management to Improve Effectiveness and Efficiency of Outpatient Medical Rehabilitation](https://doi.org/10.3390/ijerph17030748) — International Journal of Environmental Research and Public Health
+- 2020: [Effects of soccer ball inflation pressure and velocity on peak linear and rotational accelerations of ball-to-head impacts](https://doi.org/10.1007/s12283-020-00331-0) — Sports Engineering
+- 2020: [Evaluation of an exercise-enabling control interface for powered wheelchair users: a feasibility study with Duchenne muscular dystrophy](https://doi.org/10.1186/s12984-020-00760-9) — Journal of NeuroEngineering and Rehabilitation
+- 2020: [Feasibility of Wearable Sensing for In-Home Finger Rehabilitation Early After Stroke](https://doi.org/10.1109/tnsre.2020.2988177) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2020: [Rudimentary Dexterity Corresponds With Reduced Ability to Move in Synergy After Stroke: Evidence of Competition Between Corticoreticulospinal and Corticospinal Tracts?](https://doi.org/10.1177/1545968320943582) — Neurorehabilitation and neural repair
+- 2020: [Targeting Neuroplasticity to Improve Motor Recovery after Stroke](https://doi.org/10.1101/2020.09.09.284620) — bioRxiv (Cold Spring Harbor Laboratory)

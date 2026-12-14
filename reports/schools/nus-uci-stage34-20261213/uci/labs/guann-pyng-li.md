@@ -1,0 +1,63 @@
+# Guann-Pyng Li
+
+57 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2025: [A Cyber Manufacturing IoT System for Adaptive Machine Learning Model Deployment by Interactive Causality-Enabled Self-Labeling](https://doi.org/10.3390/machines13040304) — Machines
+- 2024: [An ontology-based framework for worker’s health reasoning enabled by machine learning](https://doi.org/10.1016/j.cie.2024.110310) — Computers & Industrial Engineering
+- 2024: [Dynamic Life Cycle Assessment Framework of Cold Food Storage Facilities](https://doi.org/10.1016/j.procir.2024.01.132) — Procedia CIRP
+- 2024: [Mathematical modeling for hydrogen blending in natural gas pipelines moving towards industrial decarbonization: Economic feasibility and CO2 reduction analysis](https://doi.org/10.1016/j.ijhydene.2024.09.083) — International Journal of Hydrogen Energy
+- 2024: [Self-labeling in multivariate causality and quantification for adaptive machine learning](https://doi.org/10.1016/j.knosys.2024.112595) — Knowledge-Based Systems
+- 2023: [A Self-Labeling Method for Adaptive Machine Learning by Interactive Causality](https://doi.org/10.1109/tai.2023.3311782) — IEEE Transactions on Artificial Intelligence
+- 2023: [A Wearable Auricular Laser Acupuncture Device with IoT Sensors for Personalized Wellness Enhancement](https://doi.org/10.1109/wimob58348.2023.10187840) — International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)
+- 2023: [Designing Cloud-Friendly HPC Applications](https://doi.org/10.1007/978-3-031-29769-4_6) — Springer eBooks
+- 2023: [Interactive Causality-Enabled Adaptive Machine Learning in Cyber-Physical Systems](https://doi.org/10.4018/979-8-3693-0230-9.ch008) — Advances in computational intelligence and robotics book series
+- 2023: [The Future and Technology of Health & Wellness Wearables](https://doi.org/10.4139/sfj.74.2) — Journal of The Surface Finishing Society of Japan
+- 2022: [An Interactive and Adaptive Learning Cyber Physical Human System for Manufacturing With a Case Study in Worker Machine Interactions](https://doi.org/10.1109/tii.2022.3150795) — IEEE Transactions on Industrial Informatics
+- 2022: [Impact of New Approaches to Address Energy Management Gaps on Total Energy Use in Computer Workstations](https://doi.org/10.1007/978-3-030-79124-7_21) — Springer proceedings in energy
+- 2022: [Laser speckle-based sensor for surface measurements in smart manufacturing of AM parts](https://doi.org/10.1117/12.2614087) — venue unavailable
+- 2022: [Smart connected worker edge platform for smart manufacturing: Part 1—Architecture and platform design](https://doi.org/10.1002/amp2.10129) — Journal of Advanced Manufacturing and Processing
+- 2022: [Smart connected worker edge platform for smart manufacturing: Part 2—Implementation and on‐site deployment case study](https://doi.org/10.1002/amp2.10130) — Journal of Advanced Manufacturing and Processing
+- 2022: [State Based Approximation of Behavior Contribution to Energy Usage](https://doi.org/10.1007/978-3-030-79124-7_22) — Springer proceedings in energy
+- 2022: [Using Feedback on Computer States to Improve Power Management Behaviors](https://doi.org/10.1007/978-3-030-79124-7_19) — Springer proceedings in energy
+- 2021: [A contextual sensor system for non-intrusive machine status and energy monitoring](https://doi.org/10.1016/j.jmsy.2021.11.010) — Journal of Manufacturing Systems
+- 2021: [Energy-efficient Blood Pressure Monitoring based on Single-site Photoplethysmogram on Wearable Devices](https://doi.org/10.1109/embc46164.2021.9630488) — Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+- 2021: [Evaluating the Impact of the COVID-19 Pandemic on Residential Energy Use in Los Angeles](https://doi.org/10.3390/app11104476) — Applied Sciences
+- 2021: [Internet of Things and occupational well-being in industry 4.0: A systematic mapping study and taxonomy](https://doi.org/10.1016/j.cie.2021.107670) — Computers & Industrial Engineering
+- 2021: [Machine learning-based real-time monitoring system for smart connected worker to improve energy efficiency](https://doi.org/10.1016/j.jmsy.2021.08.009) — Journal of Manufacturing Systems
+- 2020: [A machine-learning approach to predicting hypotensive events in ICU settings](https://doi.org/10.1016/j.compbiomed.2020.103626) — Computers in Biology and Medicine
+- 2020: [Data Driven Optimization of Energy Management in Residential Buildings with Energy Harvesting and Storage](https://doi.org/10.3390/en13092201) — Energies
+- 2020: [Predictive maintenance in the Industry 4.0: A systematic literature review](https://doi.org/10.1016/j.cie.2020.106889) — Computers & Industrial Engineering
+- 2019: [A Machine Learning Approach to Predict Hypotensive Events in ICU Settings](https://doi.org/10.1101/794768) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Direct Metal Layer Forming with Good Adhesion on Porous AAO Films by Electroless Cu Plating](https://doi.org/10.1149/2.0101912jes) — Journal of The Electrochemical Society
+- 2019: [Initial Evaluation of a Novel Modulated Radiofrequency-based Bladder Denervation Device](https://doi.org/10.1016/j.urology.2019.08.046) — Urology
+- 2019: [Porous Anodic Aluminum Oxide Interposer: Fabrication, Characterization, and Evaluation](https://doi.org/10.1149/2.0061901jss) — ECS Journal of Solid State Science and Technology
+- 2019: [Ureteral Access Sheath Deployment: How Much Force Is Too Much? Initial Studies with a Novel Ureteral Access Sheath Force Sensor in the Porcine Ureter](https://doi.org/10.1089/end.2019.0211) — Journal of Endourology
+- 2018: [A Volterra-Series-Based Design Technique for the Bias Circuit of Class-AB RF Power Amplifier](https://doi.org/10.1109/imcec.2018.8469689) — IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference (IMCEC)
+- 2018: [A novel high-altitude electromagnetic pulse (HEMP) protection circuit for RF applications](https://doi.org/10.1016/j.mejo.2018.12.005) — Microelectronics Journal
+- 2018: [Advanced Anodic Aluminum Oxide Interposer Fabrication and 3D Embedded Inductors](https://doi.org/10.1109/ectc.2018.00098) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)
+- 2018: [Compact High Q Configurable Quint-Band Electromagnetic Bandgap Filter](https://doi.org/10.1109/access.2018.2877297) — IEEE Access
+- 2018: [Interconnects and Interposer in Porous Anodic Aluminum Oxide: The Fabrication Technology and Process Integration](https://doi.org/10.1149/2.0121808jss) — ECS Journal of Solid State Science and Technology
+- 2018: [Surface Mount Electroosmotic Pump for Integrated Microfluidic Printed Circuit Boards](https://doi.org/10.1109/ectc.2018.00079) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)
+- 2017: [A Digital Signal Processing-Assisted Microfluidic PCB for On-Chip Fluorescence Detection](https://doi.org/10.1109/tcpmt.2017.2691673) — IEEE Transactions on Components Packaging and Manufacturing Technology
+- 2017: [Dynamic Capacitor Ampere-Second Balance Transient Calculation Modeling Method for Switched-Capacitor Converters](https://doi.org/10.1109/tpel.2017.2779543) — IEEE Transactions on Power Electronics
+- 2017: [Dynamic Modeling and Analysis of Constant On Time Variable Frequency One-Cycle Control for Switched-Capacitor Converters](https://doi.org/10.1109/tcsi.2016.2618893) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [Fully reconfigurable evanescent mode bandpass filter embedded with metallic grid](https://doi.org/10.1109/piers.2017.8262170) — 2017 Progress In Electromagnetics Research Symposium - Spring (PIERS)
+- 2017: [Highly efficient cellular cloning using Ferro-core Micropallet Arrays](https://doi.org/10.1038/s41598-017-13242-1) — Scientific Reports
+- 2017: [Modeling and Analysis of Variable Frequency One-Cycle Control on High-Power Switched-Capacitor Converters](https://doi.org/10.1109/tpel.2017.2737469) — IEEE Transactions on Power Electronics
+- 2017: [Promoting Physical Exercise Through Embodied Trainers: A Systematic Literature Review](https://doi.org/10.1057/978-1-349-95173-4_17) — Palgrave Macmillan UK eBooks
+- 2017: [Residential Consumer-Centric Demand Side Management](https://doi.org/10.1109/tsg.2017.2661991) — IEEE Transactions on Smart Grid
+- 2017: [Thermal design of microwave power amplifiers based on GaAs HBTs](https://doi.org/10.1109/iaeac.2017.8054085) — IEEE Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)
+- 2017: [Transfer Function Reconfigurable Bandpass Filter Embedded with Metallic Grid](https://doi.org/10.1109/ectc.2017.161) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)
+- 2016: [3-D In-Bi-Sn Electrodes for Lab-on-PCB Cell Sorting](https://doi.org/10.1109/tcpmt.2016.2573161) — IEEE Transactions on Components Packaging and Manufacturing Technology
+- 2016: [A compact customizable tunable EBG filter](https://openalex.org/W2259217446) — venue unavailable
+- 2016: [A compact triple-band bandpass filter with customizable frequencies](https://doi.org/10.1587/elex.13.20160723) — IEICE Electronics Express
+- 2016: [A fluid collection system for dermal wounds in clinical investigations](https://doi.org/10.1063/1.4943133) — Biomicrofluidics
+- 2016: [Constant on-time variable frequency one-cycle control for switched-capacitor converter](https://doi.org/10.1109/itec.2016.7520201) — IEEE Transportation Electrification Conference and Expo
+- 2016: [Deep, High Aspect Ratio Etches in Alumina Films for MEMS and Advanced Packages](https://doi.org/10.1109/ectc.2016.16) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)
+- 2016: [Heterogeneous Integrated MEMS Enabled by AAO Process Technologies](https://doi.org/10.1149/2.0141612jss) — ECS Journal of Solid State Science and Technology
+- 2016: [Low Cost, High Density Interposers in Aluminum Oxide Films](https://doi.org/10.1109/ectc.2016.233) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)
+- 2016: [Multicolor Immunofluorescent Imaging of Complex Cellular Mixtures on Micropallet Arrays Enables the Identification of Single Cells of Defined Phenotype](https://doi.org/10.1002/adhm.201500859) — Advanced Healthcare Materials
+- 2016: [Nonlinear variable frequency control of high power switched-capacitor converter](https://doi.org/10.1109/ipemc.2016.7512852) — venue unavailable
+- 2016: [Packaging Architecture for Fluidic Components in Microfluidic PCBs](https://doi.org/10.1109/ectc.2016.244) — 2022 IEEE 72nd Electronic Components and Technology Conference (ECTC)

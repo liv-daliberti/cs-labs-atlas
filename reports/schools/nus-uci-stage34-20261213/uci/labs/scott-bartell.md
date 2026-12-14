@@ -1,0 +1,70 @@
+# Scott Bartell
+
+64 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Brain Health and Traumatic Brain Injury (TBI): Relationship Between Brain Care Score and Disability in Subacute-Long Term TBI](https://doi.org/10.1177/15598276261472823) — American Journal of Lifestyle Medicine
+- 2026: [Evaluation of a mother–child dyad toxicokinetic model paired with environmental doses for estimation of serum per- and polyfluoroalkyl substances in early life](https://doi.org/10.1016/j.envint.2026.110046) — Environment International
+- 2026: [Neural exposome burden stratifies cognitive trajectories in a subacute-to-chronic mild TBI outpatient cohort: an exploratory dimension-reduction study](https://doi.org/10.1080/00207454.2026.2728613) — International Journal of Neuroscience
+- 2026: [Pre- and Early Postnatal Lead Exposure, Late Adulthood Cognitive Function, and Modification by Cognitive Stimulating Activities (P5-12.012)](https://doi.org/10.1212/wnl.0000000000217636) — Neurology
+- 2026: [Prenatal and Early Postnatal Lead Exposure and Later Adulthood Cognitive Function in the St. Louis Baby Tooth–Later Life Health Study](https://doi.org/10.1212/wnl.0000000000214616) — Neurology
+- 2026: [Serum per- and polyfluoroalkyl substances and prevalent heart disease: cross-sectional analysis of the multi-site study](https://doi.org/10.1016/j.envint.2026.110522) — Environment International
+- 2026: [Spatial analysis of residential location at birth, PFAS in public water, and childhood cancers in Southern California (2000–2019)](https://doi.org/10.1038/s41370-026-00850-1) — Journal of Exposure Science & Environmental Epidemiology
+- 2026: [Spatial variation of asthma rates in Los Angeles County by environmental and socioeconomic indicators](https://doi.org/10.1186/s12940-026-01298-4) — Environmental Health
+- 2026: [The Impact of Childhood Cognitively Stimulating Activities on the Association between Prenatal and Early Postnatal Lead Exposure and Later Adulthood Cognitive Function](https://doi.org/10.1021/ehp.6c00105) — Environmental Health Perspectives
+- 2025: [Assessment of modeled serum per- and polyfluoroalkyl substances concentrations from exposure estimates for pregnant women in the general population in comparison to previously measured serum concentrations](https://doi.org/10.1016/j.envres.2025.120757) — Environmental Research
+- 2025: [Associations between per- and polyfluoroalkyl substances and metabolic dysfunction-associated steatotic liver disease in adolescents and young adults: modifying roles of age, lifestyle factors, and PNPLA3 genotype](https://doi.org/10.1016/j.envres.2025.123320) — Environmental Research
+- 2025: [Classroom air quality in a randomized crossover trial with portable HEPA air cleaners](https://doi.org/10.1038/s41370-025-00743-9) — Journal of Exposure Science & Environmental Epidemiology
+- 2025: [Exposure to per‐ and polyfluoroalkyl substances in residential settled dust and risk of childhood acute lymphoblastic leukemia](https://doi.org/10.1002/ijc.35370) — International Journal of Cancer
+- 2025: [Metabolic Signatures in Adipose Tissue Linking Lipophilic Persistent Organic Pollutant Mixtures to Blood Pressure Five Years After Bariatric Surgery Among Adolescents](https://doi.org/10.1021/acs.est.4c13902) — Environmental Science & Technology
+- 2025: [Multi-site study of communities with PFAS-contaminated drinking water: Methods, demographics, and PFAS serum concentrations](https://doi.org/10.1016/j.envint.2025.109589) — Environment International
+- 2025: [PFAS Exposure and Postoperative Weight Regain in Adolescents After Bariatric Surgery: Findings From the Teen‐ LABS Study](https://doi.org/10.1002/oby.70009) — Obesity
+- 2025: [Polyfluoroalkyl substances and altered glucose homeostasis in adolescents following bariatric surgery](https://doi.org/10.1093/enendo/wkaf003) — Environmental Endocrinology
+- 2025: [Prenatal and Early Postnatal Lead Exposure, Sensitive Periods, and Later Adult Mental Health](https://doi.org/10.1001/jamapsychiatry.2025.3012) — JAMA Psychiatry
+- 2025: [Translational framework linking perfluoroheptanoic acid (PFHpA) exposure to metabolic dysfunction associated steatotic liver disease in adolescents](https://doi.org/10.1038/s43856-025-01168-z) — Communications Medicine
+- 2024: [A Novel Approach to Integrate Human Biomonitoring Data with Model Predicted Dietary Exposures: A Crop Protection Chemical Case Study Using Lambda-Cyhalothrin](http://dx.doi.org/10.1021/acs.jafc.3c07071) — Journal of Agricultural and Food Chemistry
+- 2024: [Exposure to 4,4′‐ DDE in visceral adipose tissue and weight loss in adolescents from the Teen‐LABS cohort](https://doi.org/10.1002/oby.24009) — Obesity
+- 2024: [Exposure to per- and polyfluoroalkyl substances and alterations in plasma microRNA profiles in children](https://doi.org/10.1016/j.envres.2024.119496) — Environmental Research
+- 2024: [How well does a single blood sample represent long-term exposure for epidemiological studies of PFOA among men in the general population?](https://doi.org/10.1016/j.envint.2024.109056) — Environment International
+- 2024: [PFHpA alters lipid metabolism and increases the risk of metabolic dysfunction-associated steatotic liver disease in youth—a translational research framework](https://doi.org/10.1101/2024.07.01.24309775) — medRxiv
+- 2024: [Potential Effects of Long-Term Exposure to Air Pollution on Dementia: A Longitudinal Analysis in American Indians Aged 55 Years and Older](https://doi.org/10.3390/ijerph21020128) — International Journal of Environmental Research and Public Health
+- 2023: [Bone lead variability in bone repository skeletal samples measured with portable x-ray fluorescence](https://doi.org/10.1016/j.scitotenv.2023.163197) — The Science of The Total Environment
+- 2023: [Paired Liver:Plasma PFAS Concentration Ratios from Adolescents in the Teen-LABS Study and Derivation of Empirical and Mass Balance Models to Predict and Explain Liver PFAS Accumulation](https://doi.org/10.1021/acs.est.3c02765) — Environmental Science & Technology
+- 2023: [Unmatched spatially stratified controls: A simulation study examining efficiency and precision using spatially-diverse controls and generalized additive models](https://doi.org/10.1016/j.sste.2023.100584) — Spatial and Spatio-temporal Epidemiology
+- 2022: [Arsenic in private well water and birth outcomes in the United States](https://doi.org/10.1016/j.envint.2022.107176) — Environment International
+- 2022: [Eyes Save Lives Water Safety Program for Parents and Caregivers: Program Design and Pilot Evaluation from Southern California](https://doi.org/10.25035/ijare.13.03.07) — International Journal of Aquatic Research and Education
+- 2022: [Per- and polyfluoroalkyl substances in drinking water and hypertensive disorders of pregnancy in the United States during 2013–2015](https://doi.org/10.1097/ee9.0000000000000209) — Environmental Epidemiology
+- 2022: [Retrospective exposure reconstruction using approximate Bayesian computation: A case study on perfluorooctanoic acid and preeclampsia](https://doi.org/10.1016/j.envres.2022.112892) — Environmental Research
+- 2022: [Risk assessment for PFOA and kidney cancer based on a pooled analysis of two studies](https://doi.org/10.1016/j.envint.2022.107425) — Environment International
+- 2021: [Critical review on PFOA, kidney cancer, and testicular cancer](https://doi.org/10.1080/10962247.2021.1909668) — Journal of the Air & Waste Management Association
+- 2021: [Estimated seroprevalence of SARS-CoV-2 antibodies among adults in Orange County, California](https://doi.org/10.1038/s41598-021-82662-x) — Scientific Reports
+- 2021: [Household low pile carpet usage was associated with increased serum PFAS concentrations in 2005–2006](https://doi.org/10.1016/j.envres.2021.110758) — Environmental Research
+- 2021: [O-369 SARS-CoV-2 antibody seroprevalence among firefighters in Orange County, California](https://doi.org/10.1136/oem-2021-epi.36) — Oral Presentations
+- 2021: [Predictors of Test Positivity, Mortality, and Seropositivity during the Early Coronavirus Disease Epidemic, Orange County, California, USA](https://doi.org/10.3201/eid2710.210103) — Emerging infectious diseases
+- 2021: [SARS-CoV-2 antibody seroprevalence among firefighters in Orange County, California](https://doi.org/10.1136/oemed-2021-107461) — Occupational and Environmental Medicine
+- 2021: [Shrinkage estimation of long-term water ingestion rates](https://doi.org/10.1038/s41370-021-00300-0) — Journal of Exposure Science & Environmental Epidemiology
+- 2021: [t(14;18) Translocations in Dioxin-Exposed Workers](https://doi.org/10.1097/jom.0000000000002427) — Journal of Occupational and Environmental Medicine
+- 2020: [A stratified generalized additive model and permutation test for temporal heterogeneity of smoothed bivariate spatial effects](https://doi.org/10.1002/sim.8718) — Statistics in Medicine
+- 2020: [Environmental chemical burden in metabolic tissues and systemic biological pathways in adolescent bariatric surgery patients: A pilot untargeted metabolomic approach](https://doi.org/10.1016/j.envint.2020.105957) — Environment International
+- 2020: [Per- and polyfluoroalkyl substances in drinking water and birthweight in the US](https://doi.org/10.1097/ee9.0000000000000107) — Environmental Epidemiology
+- 2020: [Review: Evolution of evidence on PFOA and health following the assessments of the C8 Science Panel](https://doi.org/10.1016/j.envint.2020.106125) — Environment International
+- 2019: [Assessing the Efficacy of a PhotoVoice-Informed HIV Stigma Training for Health Care Workers](https://doi.org/10.1007/s10461-019-02710-6) — AIDS and Behavior
+- 2019: [Contribution of Geographic Location to Disparities in Ovarian Cancer Treatment](https://doi.org/10.6004/jnccn.2019.7325) — Journal of the National Comprehensive Cancer Network
+- 2019: [Revised threshold values for neonatal oxygen saturation at mild and moderate altitudes](https://doi.org/10.1111/apa.14962) — Acta Paediatrica
+- 2019: [Temporal Trends in Per- and Polyfluoroalkyl Substances in Bottlenose Dolphins (Tursiops truncatus) of Indian River Lagoon, Florida and Charleston, South Carolina](https://doi.org/10.1021/acs.est.9b04585) — Environmental Science & Technology
+- 2019: [Understanding and Mitigating the Replication Crisis, for Environmental Epidemiologists](https://doi.org/10.1007/s40572-019-0225-4) — Current Environmental Health Reports
+- 2019: [Using Birth Cohort Data to Estimate Prenatal Chemical Exposures for All Births around the New Bedford Harbor Superfund Site in Massachusetts](https://doi.org/10.1289/ehp4849) — Environmental Health Perspectives
+- 2018: [Early-life exposure to PM2.5 and risk of acute asthma clinical encounters among children in Massachusetts: a case-crossover analysis](https://doi.org/10.1186/s12940-018-0361-6) — Environmental Health
+- 2018: [The implementation of newborn cardiac screening in developing regions: Evaluating a training program in rural China](https://doi.org/10.1016/j.jnn.2018.09.004) — Journal of Neonatal Nursing
+- 2017: [Chronic PM2.5 exposure and risk of infant bronchiolitis and otitis media clinical encounters](https://doi.org/10.1016/j.ijheh.2017.06.007) — International Journal of Hygiene and Environmental Health
+- 2017: [Exposure to acute air pollution and risk of bronchiolitis and otitis media for preterm and term infants](https://doi.org/10.1038/s41370-017-0006-9) — Journal of Exposure Science & Environmental Epidemiology
+- 2017: [Online Serum PFOA Calculator for Adults](https://doi.org/10.1289/ehp2820) — Environmental Health Perspectives
+- 2016: [A Statewide Nested Case–Control Study of Preterm Birth and Air Pollution by Source and Composition: California, 2001–2008](https://doi.org/10.1289/ehp.1510133) — Environmental Health Perspectives
+- 2016: [Bayesian Analysis of Silica Exposure and Lung Cancer Using Human and Animal Studies](https://doi.org/10.1097/ede.0000000000000602) — Epidemiology
+- 2016: [Impacts of geocoding uncertainty on reconstructed PFOA exposures and their epidemiological association with preeclampsia](https://doi.org/10.1016/j.envres.2016.08.019) — Environmental Research
+- 2016: [Inference for the existence of hormetic dose–response relationships in toxicology studies](https://doi.org/10.1093/biostatistics/kxw004) — Biostatistics
+- 2016: [Low birth weight and air pollution in California: Which sources and components drive the risk?](https://doi.org/10.1016/j.envint.2016.04.034) — Environment International
+- 2016: [Modeled Perfluorooctanoic Acid (PFOA) Exposure and Liver Function in a Mid-Ohio Valley Community](https://doi.org/10.1289/ehp.1510391) — Environmental Health Perspectives
+- 2016: [O15-1 Bayesian analysis of silica exposure and lung cancer, incorporating prior information from animal studies and a model for measurement error](https://doi.org/10.1136/oemed-2016-103951.74) — venue unavailable
+- 2016: [Variability and epistemic uncertainty in water ingestion rates and pharmacokinetic parameters, and impact on the association between perfluorooctanoate and preeclampsia in the C8 Health Project population](https://doi.org/10.1016/j.envres.2016.01.011) — Environmental Research

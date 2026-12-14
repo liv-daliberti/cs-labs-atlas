@@ -1,0 +1,61 @@
+# Ray Luo
+
+55 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Charge Transfer Interactions in Quantum Mechanics and in Classical Force Fields](https://doi.org/10.1021/acs.jpcb.6c02675) — The Journal of Physical Chemistry B
+- 2026: [STK38/L promote tissue growth and cancer by inhibiting the Hippo pathway](https://doi.org/10.1101/gad.353309.125) — Genes & Development
+- 2025: [Automated Refinement of Property-Specific Polarizable Gaussian Multipole Water Models Using Bayesian Black-Box Optimization](https://doi.org/10.1021/acs.jctc.5c00039) — Journal of Chemical Theory and Computation
+- 2025: [DEGAUSS: A Novel Softcore Force Field Using Double Exponential van der Waals and Gaussian Charge for Molecular Dynamics Simulations I: Theory and Validation](https://doi.org/10.1021/acs.jctc.5c01324) — Journal of Chemical Theory and Computation
+- 2025: [Extending MMPBSA for membrane proteins: Addressing P2Y12R conformational changes upon ligand binding](https://doi.org/10.1016/j.bpj.2025.05.023) — Biophysical Journal
+- 2025: [Extending the MMPBSA method to membrane proteins: Addressing conformational changes upon ligand binding to P2Y12R](https://doi.org/10.26434/chemrxiv-2025-2zr3l) — ChemRxiv
+- 2025: [Grid-Context Convolutional Model for Efficient Molecular Surface Construction from Point Clouds](https://doi.org/10.1021/acs.jctc.5c00266) — Journal of Chemical Theory and Computation
+- 2025: [Isotropic Periodic Sum for Polarizable Gaussian Multipole Model](https://doi.org/10.1021/acs.jctc.5c00123) — Journal of Chemical Theory and Computation
+- 2025: [Optimization of Lennard–Jones Parameters for Induced Dipole Polarizable Gaussian Multipole Force Field](https://doi.org/10.1021/acs.jpcb.5c05129) — The Journal of Physical Chemistry B
+- 2025: [Performance Tuning of Polarizable Gaussian Multipole Model in Molecular Dynamics Simulations](https://doi.org/10.1021/acs.jctc.4c01368) — Journal of Chemical Theory and Computation
+- 2025: [Refinement of Atomic Polarizabilities for a Polarizable Gaussian Multipole Force Field with Simultaneous Considerations of Both Molecular Polarizability Tensors and In-Solution Electrostatic Potentials](https://doi.org/10.1021/acs.jcim.4c02175) — Journal of Chemical Information and Modeling
+- 2024: [Assessment of Amino Acid Electrostatic Parametrizations of the Polarizable Gaussian Multipole Model](https://doi.org/10.1021/acs.jctc.3c01347) — Journal of Chemical Theory and Computation
+- 2024: [End-to-End Reaction Field Energy Modeling via Deep Learning based Voxel-to-voxel Transform](http://arxiv.org/abs/2410.03927) — arXiv (Cornell University)
+- 2024: [Functional annotation of the Hippo pathway somatic mutations in human cancers](https://doi.org/10.1038/s41467-024-54480-y) — Nature Communications
+- 2024: [Many-body effects in machine-learned molecular surface predictions](https://doi.org/10.1016/j.bpj.2023.11.3322) — Biophysical Journal
+- 2024: [Map conformational landscapes of intrinsically disordered proteins with polymer physics quantities](https://doi.org/10.1016/j.bpj.2024.04.010) — Biophysical Journal
+- 2024: [PCMRESP: A Method for Polarizable Force Field Parameter Development and Transferability of the Polarizable Gaussian Multipole Models Across Multiple Solvents](https://doi.org/10.1021/acs.jctc.4c00064) — Journal of Chemical Theory and Computation
+- 2024: [Role of artificial intelligence in revolutionizing drug discovery](https://doi.org/10.1016/j.fmre.2024.04.021) — Fundamental Research
+- 2024: [Shifting redox reaction equilibria on demand using an orthogonal redox cofactor](https://doi.org/10.1038/s41589-024-01702-5) — Nature Chemical Biology
+- 2024: [Targeting SHP2 Cryptic Allosteric Sites for Effective Cancer Therapy](https://doi.org/10.3390/ijms25116201) — International Journal of Molecular Sciences
+- 2024: [Understanding and fine-tuning the propensity of ATP-driven liquid-liquid phase separation with oligolysine](https://doi.org/10.1016/j.bpj.2023.11.2986) — Biophysical Journal
+- 2023: [AmberTools](https://doi.org/10.1021/acs.jcim.3c01153) — Journal of Chemical Information and Modeling
+- 2023: [Computational approaches for the design of modulators targeting protein-protein interactions](https://doi.org/10.1080/17460441.2023.2171396) — Expert Opinion on Drug Discovery
+- 2023: [Grid-Robust Efficient Neural Interface Model for Universal Molecule Surface Construction from Point Clouds](https://doi.org/10.1021/acs.jpclett.3c02176) — The Journal of Physical Chemistry Letters
+- 2023: [Novel breath biomarkers identification for early detection of hepatocellular carcinoma and cirrhosis using ML tools and GCMS](https://doi.org/10.1371/journal.pone.0287465) — PLoS ONE
+- 2023: [Optimal Scheme to Achieve Energy Conservation in Induced Dipole Models](https://doi.org/10.1021/acs.jctc.3c00226) — Journal of Chemical Theory and Computation
+- 2023: [Recent Advances in Biomolecular Recognition](https://doi.org/10.3390/ijms24098310) — International Journal of Molecular Sciences
+- 2023: [Streamlining and Optimizing Strategies of Electrostatic Parameterization](https://doi.org/10.1021/acs.jctc.3c00659) — Journal of Chemical Theory and Computation
+- 2023: [Target deconvolution with matrix-augmented pooling strategy reveals cell-specific drug-protein interactions](https://doi.org/10.1016/j.chembiol.2023.08.002) — Cell chemical biology
+- 2023: [Transferability of the Electrostatic Parameters of the Polarizable Gaussian Multipole Model](https://doi.org/10.1021/acs.jctc.2c01048) — Journal of Chemical Theory and Computation
+- 2022: [Accurate Reproduction of Quantum Mechanical Many-Body Interactions in Peptide Main-Chain Hydrogen-Bonding Oligomers by the Polarizable Gaussian Multipole Model](https://doi.org/10.1021/acs.jctc.2c00710) — Journal of Chemical Theory and Computation
+- 2022: [Advancing MM/PBSA calculations with machine learning and cuda GPUs](https://doi.org/10.1016/j.bpj.2021.11.2779) — Biophysical Journal
+- 2022: [Development of polarizable Gaussian multipole model](https://doi.org/10.1016/j.bpj.2021.11.1934) — Biophysical Journal
+- 2022: [Directed evolution of phosphite dehydrogenase to cycle noncanonical redox cofactors via universal growth selection platform](https://doi.org/10.1038/s41467-022-32727-w) — Nature Communications
+- 2022: [Engineering Embden–Meyerhof–Parnas Glycolysis to Generate Noncanonical Reducing Power](https://doi.org/10.1021/acscatal.2c01837) — ACS Catalysis
+- 2022: [Heparin-Assisted Amyloidogenesis Uncovered through Molecular Dynamics Simulations](https://doi.org/10.1021/acsomega.2c01034) — ACS Omega
+- 2022: [Matrix-Augmented Pooling Strategy for High-Throughput Target Deconvolution Reveals Cell Type Specific Off-Targets and Responses](https://doi.org/10.2139/ssrn.4281073) — SSRN Electronic Journal
+- 2022: [Orthogonal glycolytic pathway enables directed evolution of noncanonical cofactor oxidase](https://doi.org/10.1038/s41467-022-35021-x) — Nature Communications
+- 2022: [PyRESP : A Program for Electrostatic Parameterizations of Additive and Induced Dipole Polarizable Force Fields](https://doi.org/10.1021/acs.jctc.2c00230) — Journal of Chemical Theory and Computation
+- 2022: [PyRESP: A flexible program for polarizable force field parameterizations](https://doi.org/10.1016/j.bpj.2021.11.1370) — Biophysical Journal
+- 2022: [Stress tensor and constant pressure simulation for polarizable Gaussian multipole model](https://doi.org/10.1063/5.0082548) — The Journal of Chemical Physics
+- 2022: [The Hippo pathway kinases LATS1 and LATS2 attenuate cellular responses to heavy metals through phosphorylating MTF1](https://doi.org/10.1038/s41556-021-00813-8) — Nature Cell Biology
+- 2021: [Development of a Pantetheine Force Field Library for Molecular Modeling](https://doi.org/10.1021/acs.jcim.0c01384) — Journal of Chemical Information and Modeling
+- 2021: [Estimating the Roles of Protonation and Electronic Polarization in Absolute Binding Affinity Simulations](https://doi.org/10.1021/acs.jctc.0c01305) — Journal of Chemical Theory and Computation
+- 2021: [Growth-Based, High-Throughput Selection for NADH Preference in an Oxygen-Dependent Biocatalyst](https://doi.org/10.1021/acssynbio.1c00258) — ACS Synthetic Biology
+- 2021: [Machine-Learned Molecular Surface and Its Application to Implicit Solvent Simulation](http://arxiv.org/abs/2105.08838) — arXiv (Cornell University)
+- 2021: [Machine-Learned Molecular Surface and Its Application to Implicit Solvent Simulations](https://doi.org/10.1021/acs.jctc.1c00492) — Journal of Chemical Theory and Computation
+- 2021: [Recent Developments in Free Energy Calculations for Drug Discovery](https://doi.org/10.3389/fmolb.2021.712085) — Frontiers in Molecular Biosciences
+- 2021: [Recent Force Field Strategies for Intrinsically Disordered Proteins](https://doi.org/10.1021/acs.jcim.0c01175) — Journal of Chemical Information and Modeling
+- 2020: [Efficient formulation of polarizable Gaussian multipole electrostatics for biomolecular simulations](https://doi.org/10.1063/5.0019560) — The Journal of Chemical Physics
+- 2020: [Environment-Specific Force Field for Intrinsically Disordered and Ordered Proteins](https://doi.org/10.1021/acs.jcim.0c00059) — Journal of Chemical Information and Modeling
+- 2020: [In Vivo, High-Throughput Selection of Thermostable Cyclohexanone Monooxygenase (CHMO)](https://doi.org/10.3390/catal10080935) — Catalysts
+- 2020: [Leveraging Oxidative Stress to Regulate Redox Balance-Based, In Vivo Growth Selections for Oxygenase Engineering](https://doi.org/10.1021/acssynbio.0c00380) — ACS Synthetic Biology
+- 2020: [Molecular Basis for Polyketide Ketoreductase–Substrate Interactions](https://doi.org/10.3390/ijms21207562) — International Journal of Molecular Sciences
+- 2020: [Pairing two growth-based, high-throughput selections to fine tune conformational dynamics in oxygenase engineering](https://doi.org/10.1101/2020.05.22.111575) — bioRxiv (Cold Spring Harbor Laboratory)

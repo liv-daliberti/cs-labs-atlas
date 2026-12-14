@@ -1,0 +1,119 @@
+# Abhik ROYCHOUDHURY
+
+113 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Agentic Concolic Execution](https://doi.org/10.1109/sp63933.2026.00003) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Agentic Verification of Software Systems](https://doi.org/10.1145/3808164) — Proceedings of the ACM on software engineering.
+- 2026: [AutoCodeRover: Agentic Program Repair for SonarQube Issues](https://doi.org/10.1145/3803437.3805209) — venue unavailable
+- 2026: [AutoCodeSherpa: Symbolic Explanations in AI Coding Agents](https://doi.org/10.1145/3832161) — Proceedings of the ACM on software engineering.
+- 2026: [Automated Lemma Discovery in Agentic Program Verification](https://doi.org/10.1145/3832783.3834356) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2026: [Code-Augur: Agentic Vulnerability Detection via Specification Inference](https://arxiv.org/abs/2606.18619) — arXiv (Cornell University)
+- 2026: [ExplainBench: Evaluating Code Explanations from Agents](https://doi.org/10.1145/3832783.3834395) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2026: [Fixing Security Vulnerabilities with Agentic AI in OSS-Fuzz](https://doi.org/10.1145/3786583.3786880) — IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2026: [Large Language Model Assisted Hybrid Fuzzing](https://doi.org/10.1109/tse.2026.3694408) — IEEE Transactions on Software Engineering
+- 2026: [Large Language Models in Software Security Analysis](https://doi.org/10.1145/3770922) — Communications of the ACM
+- 2026: [Repairing LLM Executions for Secure Automatic Programming](https://doi.org/10.1145/3744916.3773210) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [SE Journals in 2036: Looking Back at the Future We Need to Have](https://doi.org/10.1145/3793657.3793874) — venue unavailable
+- 2026: [Towards Risk-free AI Agent Deployment](https://arxiv.org/abs/2608.16411) — arXiv (Cornell University)
+- 2026: [Unified Software Engineering Agent as AI Software Engineer](https://doi.org/10.1145/3744916.3773202) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [VeriGrey: Greybox Agent Validation](http://arxiv.org/abs/2603.17639) — arXiv (Cornell University)
+- 2025: [A 2030 Roadmap for Software Engineering](https://doi.org/10.1145/3731559) — ACM Transactions on Software Engineering and Methodology
+- 2025: [A Year in TOSEM: New Research Award, Agentic AI Special Issue and Much More](https://doi.org/10.1145/3785329) — ACM Transactions on Software Engineering and Methodology
+- 2025: [AFLNet Five Years Later: On Coverage-Guided Protocol Fuzzing](https://doi.org/10.1109/tse.2025.3535925) — IEEE Transactions on Software Engineering
+- 2025: [Agent That Debugs: Dynamic State-Guided Vulnerability Repair](http://arxiv.org/abs/2504.07634) — arXiv (Cornell University)
+- 2025: [Computation Tree Logic Guided Program Repair](https://doi.org/10.1109/tse.2025.3625772) — IEEE Transactions on Software Engineering
+- 2025: [Concurrency Testing in the Linux Kernel via eBPF](https://arxiv.org/abs/2504.21394) — arXiv (Cornell University)
+- 2025: [Detecting Python Malware in the Software Supply Chain with Program Analysis](https://doi.org/10.1109/icse-seip66354.2025.00024) — IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+- 2025: [Enhancing Protocol Fuzzing via Diverse Seed Corpus Generation](https://doi.org/10.1109/tse.2025.3595396) — IEEE Transactions on Software Engineering
+- 2025: [Fuzzing: On Benchmarking Outcome as a Function of Benchmark Properties](https://doi.org/10.1145/3732936) — ACM Transactions on Software Engineering and Methodology
+- 2025: [Selectively Uniform Concurrency Testing](https://doi.org/10.1145/3669940.3707214) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [Shifting fuzzing left in software workflows](https://doi.org/10.1007/s10664-025-10702-5) — Empirical Software Engineering
+- 2025: [Software Engineering Educational Experience in Building an Intelligent Tutoring System](https://doi.org/10.1109/cseet66350.2025.00015) — venue unavailable
+- 2025: [SpecRover: Code Intent Extraction via LLMs](https://doi.org/10.1109/icse55347.2025.00080) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2024: [APR Competition 2024](https://doi.org/10.1145/3643788.3648015) — venue unavailable
+- 2024: [AutoCodeRover: Autonomous Program Improvement](https://doi.org/10.1145/3650212.3680384) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2024: [Automatic Programming: Large Language Models and Beyond](https://doi.org/10.1145/3708519) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Codexity: Secure AI-assisted Code Generation](http://arxiv.org/abs/2405.03927) — arXiv (Cornell University)
+- 2024: [EffFix: Efficient and Effective Repair of Pointer Manipulating Programs](https://doi.org/10.1145/3705310) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Evolutionary Testing for Program Repair](https://doi.org/10.1109/icst60714.2024.00058) — IEEE Conference on Software Testing, Verification and Validation (ICST)
+- 2024: [Greybox Fuzzing for Concurrency Testing](https://doi.org/10.1145/3620665.3640389) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2024: [Large Language Model guided Protocol Fuzzing](https://doi.org/10.14722/ndss.2024.24556) — Network and Distributed System Security Symposium
+- 2024: [Oracle-Guided Program Selection from Large Language Models](https://doi.org/10.1145/3650212.3680308) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2024: [Program Environment Fuzzing](https://doi.org/10.1145/3658644.3690229) — venue unavailable
+- 2024: [ProveNFix: Temporal Property-Guided Program Repair](https://doi.org/10.1145/3643737) — Proceedings of the ACM on software engineering.
+- 2024: [Timing Side-Channel Mitigation via Automated Program Repair](https://doi.org/10.1145/3678169) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Vulnerability Repair via Concolic Execution and Code Mutations](https://doi.org/10.1145/3707454) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Whose fault is it anyway? SILC: Safe Integration of LLM-Generated Code](http://arxiv.org/abs/2410.18703) — arXiv (Cornell University)
+- 2023: [Automated Repair of Programs from Large Language Models](https://doi.org/10.1109/icse48619.2023.00128) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [Cerberus: a Program Repair Framework](https://doi.org/10.1109/icse-companion58688.2023.00028) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2023: [Concept-Based Automated Grading of CS-1 Programming Assignments](https://doi.org/10.1145/3597926.3598049) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2023: [Efficient SMT-Based Network Fault Tolerance Verification](https://doi.org/10.1007/978-3-031-27481-7_7) — Lecture notes in computer science
+- 2023: [Greybox Fuzzing of Distributed Systems](https://doi.org/10.1145/3576915.3623097) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2023: [Patch Space Exploration using Static Analysis Feedback](http://arxiv.org/abs/2308.00294) — arXiv (Cornell University)
+- 2023: [Program Repair Competition](https://doi.org/10.1109/apr59189.2023.00010) — venue unavailable
+- 2023: [Program Repair Guided by Datalog-Defined Static Analysis](https://doi.org/10.1145/3611643.3616363) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2023: [Program Repair by Fuzzing over Patch and Input Space](http://arxiv.org/abs/2308.00666) — arXiv (Cornell University)
+- 2022: [Efficient Greybox Fuzzing to Detect Memory Errors](https://doi.org/10.1145/3551349.3561161) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2022: [Fair decision making via automated repair of decision trees](https://doi.org/10.1145/3524491.3527306) — venue unavailable
+- 2022: [Hippodrome : Data Race Repair Using Static Analysis Summaries](https://doi.org/10.1145/3546942) — ACM Transactions on Software Engineering and Methodology
+- 2022: [Linear-time temporal logic guided greybox fuzzing](https://doi.org/10.1145/3510003.3510082) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2022: [Program Repair](http://arxiv.org/abs/2211.12787) — arXiv (Cornell University)
+- 2022: [Program vulnerability repair via inductive inference](https://doi.org/10.1145/3533767.3534387) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2022: [Trust enhancement issues in program repair](https://doi.org/10.1145/3510003.3510040) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2022: [Verifix: Verified Repair of Programming Assignments](https://doi.org/10.1145/3510418) — ACM Transactions on Software Engineering and Methodology
+- 2021: [APIfix: output-oriented program synthesis for combating breaking changes in libraries](https://doi.org/10.1145/3485538) — Proceedings of the ACM on Programming Languages
+- 2021: [Automated patch backporting in Linux (experience paper)](https://doi.org/10.1145/3460319.3464821) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2021: [Automatic Program Repair](https://doi.org/10.1109/ms.2021.3072577) — IEEE Software
+- 2021: [Beyond Tests](https://doi.org/10.1145/3418461) — ACM Transactions on Software Engineering and Methodology
+- 2021: [Concolic program repair](https://doi.org/10.1145/3453483.3454051) — venue unavailable
+- 2021: [Finding Counterexamples of Temporal Logic properties in Software Implementations via Greybox Fuzzing](http://arxiv.org/pdf/2109.02312.pdf) — arXiv (Cornell University)
+- 2021: [Flaky test detection in Android via event order exploration](https://doi.org/10.1145/3468264.3468584) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2021: [How to trust auto-generated code patches? A developer survey and empirical assessment of existing program repair tools](https://arxiv.org/pdf/2108.13064.pdf) — arXiv (Cornell University)
+- 2021: [Localizing Vulnerabilities Statistically From One Exploit](https://doi.org/10.1145/3433210.3437528) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Scalable Fuzzing of Program Binaries with E9AFL](https://doi.org/10.1109/ase51524.2021.9678913) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2020: [AFLNET: A Greybox Fuzzer for Network Protocols](https://doi.org/10.1109/icst46399.2020.00062) — venue unavailable
+- 2020: [Automated Patch Transplantation](https://doi.org/10.1145/3412376) — ACM Transactions on Software Engineering and Methodology
+- 2020: [BesFS: A POSIX Filesystem for Enclaves with a Mechanized Safety Proof](http://arxiv.org/abs/1807.00477) — arXiv (Cornell University)
+- 2020: [Binary rewriting without control flow recovery](https://doi.org/10.1145/3385412.3385972) — Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation
+- 2020: [Concurrency-related Flaky Test Detection in Android apps](http://arxiv.org/abs/2005.10762) — arXiv (Cornell University)
+- 2020: [Fitness Guided Vulnerability Detection with Greybox Fuzzing](https://doi.org/10.1145/3387940.3391457) — venue unavailable
+- 2020: [Fuzz testing based data augmentation to improve robustness of deep neural networks](https://doi.org/10.1145/3377811.3380415) — venue unavailable
+- 2020: [Fuzzing: Challenges and Reflections](https://doi.org/10.1109/ms.2020.3016773) — IEEE Software
+- 2020: [Interactive Patch Generation and Suggestion](https://doi.org/10.1145/3387940.3392179) — venue unavailable
+- 2020: [KLEESPECTRE: Detecting Information Leakage through Speculative Cache Attacks via Symbolic Execution](http://arxiv.org/abs/1909.00647) — arXiv (Cornell University)
+- 2020: [KLEESpectre](https://doi.org/10.1145/3385897) — ACM Transactions on Software Engineering and Methodology
+- 2020: [Localizing Patch Points From One Exploit](http://arxiv.org/abs/2008.04516) — arXiv (Cornell University)
+- 2020: [Smart Contract Repair](https://doi.org/10.1145/3402450) — ACM Transactions on Software Engineering and Methodology
+- 2020: [Time-travel testing of Android apps](https://doi.org/10.1145/3377811.3380402) — venue unavailable
+- 2019: [Automated program repair](https://doi.org/10.1145/3318162) — Communications of the ACM
+- 2019: [Automated program repair: a step towards software automation](https://doi.org/10.1007/s11432-019-9947-6) — Science China Information Sciences
+- 2019: [Crash-avoiding program repair](https://doi.org/10.1145/3293882.3330558) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2019: [Neuro-Symbolic Execution: Augmenting Symbolic Execution with Neural Constraints](https://doi.org/10.14722/ndss.2019.23530) — Network and Distributed System Security Symposium
+- 2019: [Smart Greybox Fuzzing](https://doi.org/10.1109/tse.2019.2941681) — IEEE Transactions on Software Engineering
+- 2019: [oo7: Low-Overhead Defense Against Spectre Attacks via Program Analysis](https://doi.org/10.1109/tse.2019.2953709) — IEEE Transactions on Software Engineering
+- 2018: [A correlation study between automated program repair and test-suite metrics](https://doi.org/10.1145/3180155.3182517) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2018: [Android testing via synthetic symbolic execution](https://doi.org/10.1145/3238147.3238225) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2018: [Repairing crashes in Android apps](https://doi.org/10.1145/3180155.3180243) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2018: [Semantic program repair using a reference implementation](https://doi.org/10.1145/3180155.3180247) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2018: [Symbolic Verification of Cache Side-Channel Freedom](https://doi.org/10.1109/tcad.2018.2858402) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2018: [Symbolic execution with existential second-order constraints](https://doi.org/10.1145/3236024.3236049) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2018: [Test-Equivalence Analysis for Automatic Patch Generation](https://doi.org/10.1145/3241980) — ACM Transactions on Software Engineering and Methodology
+- 2018: [\[Journal First\] A Correlation Study Between Automated Program Repair and Test-Suite Metrics](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8453057) — venue unavailable
+- 2017: [A feasibility study of using automated program repair for introductory programming assignments](https://doi.org/10.1145/3106237.3106262) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2017: [Bucketing Failing Tests via Symbolic Analysis](https://doi.org/10.1007/978-3-662-54494-5_3) — Lecture notes in computer science
+- 2017: [Codeflaws: a programming competition benchmark for evaluating automated program repair tools](https://doi.org/10.1109/icse-c.2017.76) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2017: [Coverage-Based Greybox Fuzzing as Markov Chain](https://doi.org/10.1109/tse.2017.2785841) — IEEE Transactions on Software Engineering
+- 2017: [Directed Greybox Fuzzing](https://doi.org/10.1145/3133956.3134020) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [EnergyPatch: Repairing Resource Leaks to Improve Energy-Efficiency of Android Apps](https://doi.org/10.1109/tse.2017.2689012) — IEEE Transactions on Software Engineering
+- 2017: [Future of Mobile Software for Smartphones and Drones: Energy and Performance](https://doi.org/10.1109/mobilesoft.2017.1) — IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)
+- 2017: [Partitioning Patches into Test-equivalence Classes for Scaling Program Repair](http://arxiv.org/abs/1707.03139) — arXiv (Cornell University)
+- 2016: [Angelix](https://doi.org/10.1145/2884781.2884807) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2016: [Anti-patterns in search-based program repair](https://doi.org/10.1145/2950290.2950295) — ACM SIGSOFT International Symposium on Foundations of Software Engineering (FSE)
+- 2016: [Automated partitioning of android applications for trusted execution environments](https://doi.org/10.1145/2884781.2884817) — Proceedings/Proceedings - International Conference on Software Engineering
+- 2016: [Automated re-factoring of Android apps to enhance energy-efficiency](https://doi.org/10.1145/2897073.2897086) — IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)
+- 2016: [Debugging energy-efficiency related field failures in mobile apps](https://doi.org/10.1145/2897073.2897085) — IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)
+- 2016: [Formula-based software debugging](https://doi.org/10.1145/2856103) — Communications of the ACM
+- 2016: [Model-based whitebox fuzzing for program binaries](https://doi.org/10.1145/2970276.2970316) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2016: [On Testing Embedded Software](https://doi.org/10.1016/bs.adcom.2015.11.005) — Advances in computers

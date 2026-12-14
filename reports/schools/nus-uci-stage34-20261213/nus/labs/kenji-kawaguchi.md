@@ -1,0 +1,89 @@
+# Kenji KAWAGUCHI
+
+83 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A learnable frontend for underwater acoustic target detection under non-target interference](https://doi.org/10.1016/j.oceaneng.2026.124807) — Ocean Engineering
+- 2026: [Beyond Cross-Lingual Transfer: Benchmarking Propagation Boundaries in Multilingual LLM Unlearning](https://arxiv.org/abs/2609.05976) — arXiv (Cornell University)
+- 2026: [Binary node clustering via contrastive learning for haplotype phasing in de novo genome assembly](https://doi.org/10.64898/2026.07.17.739091) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [ComicVQA: A Benchmark for Visual Reasoning in Multimodal LLMs](https://doi.org/10.18653/v1/2026.findings-acl.1268) — venue unavailable
+- 2026: [DipGNNome: Diploid de Novo Genome Assembly with Geometric Deep Learning and Beam-Search](https://doi.org/10.1007/978-3-032-26891-4_15) — Lecture notes in computer science
+- 2026: [GNNome-Decision: Enhancing GNN Training for de Novo Genome Assembly by Targeting Decision Nodes](https://doi.org/10.1007/978-3-032-26891-4_16) — Lecture notes in computer science
+- 2026: [Heavy-Tailed Flow Matching via Random Clocks](https://arxiv.org/abs/2607.13841) — arXiv (Cornell University)
+- 2026: [In-Context Reinforcement Learning for Tool Use in Large Language Models](http://arxiv.org/abs/2603.08068) — arXiv (Cornell University)
+- 2026: [Learnable Mel-Frontend for Robust Underwater Acoustic Target Detection under Non-Target Interference](https://doi.org/10.1109/icassp55912.2026.11465045) — IEEE International Conference on Acoustics Speech and Signal Processing
+- 2026: [Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](https://arxiv.org/abs/2604.11399) — arXiv (Cornell University)
+- 2026: [PAWS: Policy-driven Agentic World Simulation](https://arxiv.org/abs/2609.28547) — arXiv (Cornell University)
+- 2026: [PMNO: A novel physics guided multi-step neural operator predictor for partial differential equations](https://doi.org/10.1016/j.neunet.2026.108593) — Neural Networks
+- 2026: [Rethinking Soft Tokens for Parallel Decoding in Diffusion Language Models](https://arxiv.org/abs/2609.37391) — arXiv (Cornell University)
+- 2026: [Rethinking pathology image analysis through shuffling](https://doi.org/10.1038/s44385-026-00096-4) — npj Biomedical Innovations.
+- 2026: [Score-fPINN: Fractional Score-Based Physics-Informed Neural Networks for High-Dimensional Fokker-Planck-Lévy Equations](https://doi.org/10.4208/cicp.oa-2024-0201) — Communications in Computational Physics
+- 2026: [Speculative Correction: Draft-then-Refine Decoding for Diffusion Language Models](https://arxiv.org/abs/2608.02625) — arXiv (Cornell University)
+- 2026: [Unlocking More Granular Control of Memory-Efficient LLM Finetuning](https://doi.org/10.24963/ijcai.2026/555) — International Joint Conference on Artificial Intelligence
+- 2025: [AdaMergeX: Cross-Lingual Transfer with Large Language Models via Adaptive Adapter Merging](https://doi.org/10.18653/v1/2025.naacl-long.493) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Aligning Large Language Models with Human Opinions through Persona Selection and Value--Belief--Norm Reasoning](http://arxiv.org/abs/2311.08385) — arXiv (Cornell University)
+- 2025: [Beyond In-Context Learning: Aligning Long-form Generation of Large Language Models via Task-Inherent Attribute Guidelines](https://doi.org/10.18653/v1/2025.findings-acl.176) — venue unavailable
+- 2025: [Bias-Variance Trade-Off in Physics-Informed Neural Networks with Randomized Smoothing for High-Dimensional PDEs](https://doi.org/10.1137/23m1621356) — SIAM Journal on Scientific Computing
+- 2025: [DeepOMamba: State-space model for spatio-temporal PDE neural operator learning](https://doi.org/10.1016/j.jcp.2025.114272) — Journal of Computational Physics
+- 2025: [Getting More Juice Out of Your Data: Hard Pair Refinement Enhances Visual-Language Models Without Extra Data](https://doi.org/10.18653/v1/2025.naacl-long.399) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [LLMs Are Biased Towards Output Formats! Systematically Evaluating and Mitigating Output Format Bias of LLMs](https://doi.org/10.18653/v1/2025.naacl-long.15) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [Learning diverse attacks on large language models for robust red-teaming and safety tuning](https://arxiv.org/abs/2405.18540) — arXiv (Cornell University)
+- 2025: [PrefixMemory-Tuning: Modernizing Prefix-Tuning by Decoupling the Prefix from Attention](https://arxiv.org/abs/2506.13674) — arXiv (Cornell University)
+- 2025: [Pruning General Large Language Models into Customized Expert Models](https://doi.org/10.18653/v1/2025.findings-acl.1201) — venue unavailable
+- 2025: [Reward-Instruct: A Reward-Centric Approach to Fast Photo-Realistic Image Generation](https://doi.org/10.52202/085713-5558) — neural information processing systems
+- 2025: [Score-Based Physics-Informed Neural Networks for High-Dimensional Fokker–Planck Equations](https://doi.org/10.1137/24m1638768) — SIAM Journal on Scientific Computing
+- 2025: [SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From](https://arxiv.org/abs/2509.26404) — arXiv (Cornell University)
+- 2025: [Single Character Perturbations Break LLM Alignment](https://doi.org/10.1609/aaai.v39i26.34959) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [State-space models are accurate and efficient neural operators for dynamical systems](https://doi.org/10.1016/j.neunet.2025.108496) — Neural Networks
+- 2025: [Tensor neural networks for high-dimensional Fokker–Planck equations](https://doi.org/10.1016/j.neunet.2025.107165) — Neural Networks
+- 2025: [The Emergence of Abstract Thought in Large Language Models Beyond Any Language](https://doi.org/10.52202/085713-0334) — neural information processing systems
+- 2025: [Towards Unified and Lossless Latent Space for 3D Molecular Latent Diffusion Modeling](https://doi.org/10.52202/085713-1032) — neural information processing systems
+- 2025: [What Makes a Good Natural Language Prompt?](https://doi.org/10.18653/v1/2025.acl-long.292) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Who's important? -- SUnSET: Synergistic Understanding of Stakeholder, Events and Time for Timeline Generation](http://arxiv.org/abs/2507.21903) — arXiv (Cornell University)
+- 2024: [A Dual-Perspective Approach to Evaluating Feature Attribution Methods](http://arxiv.org/abs/2308.08949) — arXiv (Cornell University)
+- 2024: [Can AI Be as Creative as Humans?](http://arxiv.org/abs/2401.01623) — arXiv (Cornell University)
+- 2024: [Enhancing Semantic Fidelity in Text-to-Image Synthesis: Attention Regulation in Diffusion Models](https://doi.org/10.1007/978-3-031-73016-0_5) — Lecture notes in computer science
+- 2024: [FinerCut: Finer-grained Interpretable Layer Pruning for Large Language Models](http://arxiv.org/abs/2405.18218) — arXiv (Cornell University)
+- 2024: [Geometric deep learning framework for de novo genome assembly](https://doi.org/10.1101/gr.279307.124) — Genome Research
+- 2024: [Hutchinson Trace Estimation for high-dimensional and high-order Physics-Informed Neural Networks](https://doi.org/10.1016/j.cma.2024.116883) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Investigating Layer Importance in Large Language Models](https://doi.org/10.18653/v1/2024.blackboxnlp-1.29) — venue unavailable
+- 2024: [Memory-Efficient Gradient Unrolling for Large-Scale Bi-level Optimization](http://arxiv.org/abs/2406.14095) — arXiv (Cornell University)
+- 2024: [Monte Carlo Tree Search Boosts Reasoning via Iterative Preference Learning](http://arxiv.org/abs/2405.00451) — arXiv (Cornell University)
+- 2024: [Multi-expert Prompting Improves Reliability, Safety and Usefulness of Large Language Models](https://doi.org/10.18653/v1/2024.emnlp-main.1135) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Prompt Optimization via Adversarial In-Context Learning](https://doi.org/10.18653/v1/2024.acl-long.395) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [ProtT3: Protein-to-Text Generation for Text-based Protein Understanding](https://doi.org/10.18653/v1/2024.acl-long.324) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [ReactXT: Understanding Molecular “Reaction-ship” via Reaction-Contextualized Molecule-Text Pretraining](https://doi.org/10.18653/v1/2024.findings-acl.318) — venue unavailable
+- 2024: [Reasoning Robustness of LLMs to Adversarial Typographical Errors](http://dx.doi.org/10.18653/v1/2024.emnlp-main.584) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Self-Evaluation as a Defense Against Adversarial Attacks on LLMs](http://arxiv.org/abs/2407.03234) — arXiv (Cornell University)
+- 2024: [Self-Supervised Dataset Distillation for Transfer Learning](http://arxiv.org/abs/2310.06511) — arXiv (Cornell University)
+- 2024: [Simple Hierarchical Planning with Diffusion](http://arxiv.org/abs/2401.02644) — arXiv (Cornell University)
+- 2024: [Tackling the curse of dimensionality in fractional and tempered fractional PDEs with physics-informed neural networks](https://doi.org/10.1016/j.cma.2024.117448) — Computer Methods in Applied Mechanics and Engineering
+- 2024: [Tackling the curse of dimensionality with physics-informed neural networks](https://doi.org/10.1016/j.neunet.2024.106369) — Neural Networks
+- 2024: [Towards 3D Molecule-Text Interpretation in Language Models](http://arxiv.org/abs/2401.13923) — arXiv (Cornell University)
+- 2024: [Towards Continual Learning Desiderata via HSIC-Bottleneck Orthogonalization and Equiangular Embedding](https://doi.org/10.1609/aaai.v38i12.29249) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Unsupervised Concept Discovery Mitigates Spurious Correlations](http://arxiv.org/abs/2402.13368) — arXiv (Cornell University)
+- 2024: [VA3: Virtually Assured Amplification Attack on Probabilistic Copyright Protection for Text-to-Image Generative Models](http://dx.doi.org/10.1109/cvpr52733.2024.01175) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Adaptive Discrete Communication Bottlenecks with Dynamic Vector Quantization for Heterogeneous Representational Coarseness](https://doi.org/10.1609/aaai.v37i7.26061) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [An Information-Theoretic Perspective on Variance-Invariance-Covariance Regularization](http://arxiv.org/abs/2303.00633) — arXiv (Cornell University)
+- 2023: [Augmented Physics-Informed Neural Networks (APINNs): A gating network-based soft domain decomposition methodology](https://doi.org/10.1016/j.engappai.2023.107183) — Engineering Applications of Artificial Intelligence
+- 2023: [Automatic Model Selection with Large Language Models for Reasoning](https://doi.org/10.18653/v1/2023.findings-emnlp.55) — venue unavailable
+- 2023: [D4FT: A Deep Learning Approach to Kohn-Sham Density Functional Theory](http://arxiv.org/abs/2303.00399) — arXiv (Cornell University)
+- 2023: [Fast Diffusion Model](http://arxiv.org/abs/2306.06991) — arXiv (Cornell University)
+- 2023: [Last-Layer Fairness Fine-tuning is Simple and Effective for Neural Networks](http://arxiv.org/abs/2304.03935) — arXiv (Cornell University)
+- 2023: [Learning Unorthogonalized Matrices for Rotation Estimation](http://arxiv.org/abs/2312.00462) — arXiv (Cornell University)
+- 2023: [MolCA: Molecular Graph-Language Modeling with Cross-Modal Projector and Uni-Modal Adapter](https://doi.org/10.18653/v1/2023.emnlp-main.966) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Multi-view class incremental learning](https://doi.org/10.1016/j.inffus.2023.102021) — Information Fusion
+- 2023: [Scalable Set Encoding with Universal Mini-Batch Consistency and Unbiased Full Set Gradient Approximation](http://arxiv.org/abs/2208.12401) — arXiv (Cornell University)
+- 2023: [Self-Distillation for Further Pre-training of Transformers](http://arxiv.org/abs/2210.02871) — arXiv (Cornell University)
+- 2023: [Simplicial Embeddings in Self-Supervised Learning and Downstream Classification](http://arxiv.org/abs/2204.00616) — arXiv (Cornell University)
+- 2023: [Sketch-Based Anomaly Detection in Streaming Graphs](https://doi.org/10.1145/3580305.3599504) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Understanding and Improving Neural Active Learning on Heteroskedastic Distributions](http://dx.doi.org/10.3233/faia230402) — Frontiers in artificial intelligence and applications
+- 2022: [Adaptive Discrete Communication Bottlenecks with Dynamic Vector Quantization](http://arxiv.org/abs/2202.01334) — arXiv (Cornell University)
+- 2022: [ExpertNet: A Symbiosis of Classification and Clustering](http://arxiv.org/abs/2201.06344) — arXiv (Cornell University)
+- 2022: [Neural Active Learning on Heteroskedastic Distributions](http://arxiv.org/abs/2211.00928) — arXiv (Cornell University)
+- 2022: [Robustness Implies Generalization via Data-Dependent Generalization Bounds](http://arxiv.org/abs/2206.13497) — arXiv (Cornell University)
+- 2022: [When Do Extended Physics-Informed Neural Networks (XPINNs) Improve Generalization?](https://doi.org/10.1137/21m1447039) — SIAM Journal on Scientific Computing
+- 2021: [Clustering Aware Classification for Risk Prediction and Subtyping in Clinical Data](http://arxiv.org/abs/2102.11872) — arXiv (Cornell University)
+- 2021: [EIGNN: Efficient Infinite-Depth Graph Neural Networks](http://arxiv.org/abs/2202.10720) — arXiv (Cornell University)
+- 2021: [Noether Networks: Meta-Learning Useful Conserved Quantities](http://arxiv.org/abs/2112.03321) — arXiv (Cornell University)

@@ -1,0 +1,133 @@
+# Carter Butts
+
+127 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Behavioral Micro-foundation for Cross-sectional Network Models](https://arxiv.org/abs/2605.02441) — arXiv (Cornell University)
+- 2026: [Jasmonate signaling and prey nutrient availability trigger distinct biochemical responses in the Drosera capensis feeding cycle](https://doi.org/10.1093/plphys/kiag018) — PLANT PHYSIOLOGY
+- 2026: [Mimicking oxidative damage in γS-crystallin with site-specific incorporation of 5-hydroxytryptophan](https://doi.org/10.1016/j.bpr.2026.100251) — Biophysical Reports
+- 2026: [Motional Degrees of Freedom in Network Hamiltonian Models](https://arxiv.org/abs/2608.21634) — arXiv (Cornell University)
+- 2026: [Peer influence decay and behavioral diffusion in adolescent networks: A simulation approach](https://doi.org/10.1126/science.aea9297) — Science
+- 2026: [The decay of impact with network distance in linear diffusion processes](https://doi.org/10.1016/j.socnet.2026.09.003) — Social Networks
+- 2026: [Working together through the storm: The role of task performance in a collaborative emergent multiorganizational disaster response network](https://doi.org/10.1016/j.socnet.2026.02.006) — Social Networks
+- 2025: [Birds of a feather sign together: Co-ratification patterns in the International environmental agreement network](https://doi.org/10.1016/j.socnet.2025.03.007) — Social Networks
+- 2025: [Calling the dead: resilience in the WTC communication networks](https://doi.org/10.1080/0022250x.2025.2496149) — Journal of Mathematical Sociology
+- 2025: [Can an eye for an eye turn the whole world sanctioned?](https://doi.org/10.1016/j.socnet.2025.08.001) — Social Networks
+- 2025: [Endogenous competition and the underrealized reproduction of infectious diseases](https://doi.org/10.1073/pnas.2502676122) — Proceedings of the National Academy of Sciences
+- 2025: [Fighting isn’t sexy in lekking greater sage-grouse: a relational event model approach for mating interactions](https://doi.org/10.1098/rspb.2024.2981) — Proceedings of the Royal Society B Biological Sciences
+- 2025: [From Voice to Ads: Auditing Commercial Smart Speakers for Targeted Advertising based on Voice Characteristics](https://doi.org/10.1145/3730567.3764444) — ACM Internet Measurement Conference (IMC)
+- 2025: [Jasmonate-induced prey response in the carnivorous plant Drosera capensis](https://doi.org/10.1101/2025.07.18.665637) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2025: [Mini‐αA‐crystallin protects a client lens protein from catastrophic aggregation due to heat stress](https://doi.org/10.1002/pro.70199) — Protein Science
+- 2025: [Simulating Social Network-Based Interventions for Adolescent Cigarette Smoking](https://doi.org/10.1016/j.socscimed.2025.118196) — Social Science & Medicine
+- 2025: [The Computer‐Assisted Sequence Annotation (CASA) workflow for enzyme discovery](https://doi.org/10.1002/aps3.70009) — Applications in Plant Sciences
+- 2024: [A return to biased nets: new specifications and approximate Bayesian Inference*](http://dx.doi.org/10.1080/0022250x.2024.2340137) — Journal of Mathematical Sociology
+- 2024: [Comparative analysis of psychrophilic serine proteases](https://doi.org/10.1016/j.bpj.2023.11.1282) — Biophysical Journal
+- 2024: [Comparative analysis of thermal adaptations of extremophilic prolyl oligopeptidases](https://doi.org/10.1016/j.bpj.2024.07.013) — Biophysical Journal
+- 2024: [Molecular dynamics of the chaperone peptide mini-αA-crystallin, and its interaction with human γS-crystallin](https://doi.org/10.1016/j.bpj.2023.11.3309) — Biophysical Journal
+- 2024: [Production of Distinct Fibrillar, Oligomeric, and Other Aggregation States from Network Models of Multibody Interaction](http://dx.doi.org/10.1021/acs.jctc.4c00916) — Journal of Chemical Theory and Computation
+- 2024: [Relating gD-crystallin WT and W42R monomer conformations to topological properties of their unstructured aggregates](https://doi.org/10.1016/j.bpj.2023.11.2954) — Biophysical Journal
+- 2023: [California Exodus? A network model of population redistribution in the United States](http://dx.doi.org/10.1080/0022250x.2023.2284431) — Journal of Mathematical Sociology
+- 2023: [Common Ground In Crisis: Causal Narrative Networks of Public Official Communications During the COVID-19 Pandemic](http://arxiv.org/abs/2309.03528) — arXiv (Cornell University)
+- 2023: [Comparative Modeling and Analysis of Extremophilic D-Ala-D-Ala Carboxypeptidases](https://doi.org/10.3390/biom13020328) — Biomolecules
+- 2023: [Comparative dynamics and structural analysis of extremophilic serine proteases from diverse environments](https://doi.org/10.1016/j.bpj.2022.11.2536) — Biophysical Journal
+- 2023: [Continuous time graph processes with known ERGM equilibria: contextual review, extensions, and synthesis](https://doi.org/10.1080/0022250x.2023.2180001) — Journal of Mathematical Sociology
+- 2023: [Effects of temporal resolution adjustments on dynamic sexual contact models](https://doi.org/10.1016/j.socnet.2022.10.003) — Social Networks
+- 2023: [Machine learning analysis of SH-dipeptide dynamics from atomistic molecular dynamics simulations](https://doi.org/10.1016/j.bpj.2022.11.929) — Biophysical Journal
+- 2023: [Manufacturing Diversity: Accomplishing Mass Passing and Legitimation within Social Influence Bot Networks](https://doi.org/10.31235/osf.io/zh94q) — venue unavailable
+- 2023: [Marginal-Preserving Imputation of Three-Way Array Data in Nested Structures, with Application to Small Areal Units](https://doi.org/10.1177/00811750231203218) — Sociological Methodology
+- 2023: [Measuring structural HIV stigma](https://doi.org/10.1016/j.socnet.2023.04.001) — Social Networks
+- 2023: [Modeling complex interactions in a disrupted environment: Relational events in the WTC response](https://doi.org/10.1017/nws.2023.4) — Network Science
+- 2023: [Mutation Effects on Structure and Dynamics: Adaptive Evolution of the SARS-CoV-2 Main Protease](https://doi.org/10.1021/acs.biochem.2c00479) — Biochemistry
+- 2023: [Network Hamiltonian Models for Unstructured Protein Aggregates, with Application to γD-Crystallin](http://dx.doi.org/10.1021/acs.jpcb.2c07672) — The Journal of Physical Chemistry B
+- 2023: [Parameter estimation procedures for exponential-family random graph models on count-valued networks: A comparative simulation study](https://doi.org/10.1016/j.socnet.2023.07.001) — Social Networks
+- 2023: [Phase behavior of 1-ribbon and 2-ribbon fibril self-assembly in a simple network Hamiltonian model of protein fibrillization](https://doi.org/10.1016/j.bpj.2022.11.1240) — Biophysical Journal
+- 2023: [Privacy by Projection: Federated Population Density Estimation by Projecting on Random Features](http://dx.doi.org/10.56553/popets-2023-0019) — Proceedings on Privacy Enhancing Technologies
+- 2023: [Relational event models in network science](https://doi.org/10.1017/nws.2023.9) — Network Science
+- 2023: [Rivalries, reputation, retaliation, and repetition: Testing plausible mechanisms for the contagion of violence between street gangs using relational event models](https://doi.org/10.1017/nws.2023.8) — Network Science
+- 2023: [Rooted America: Immobility and Segregation of the Intercounty Migration Network](https://doi.org/10.1177/00031224231212679) — American Sociological Review
+- 2023: [Spatially resolved detection of small molecules from press-dried plant tissue using MALDI imaging](https://doi.org/10.1016/j.bpj.2022.11.1560) — Biophysical Journal
+- 2023: [Structure recovery and trend estimation for dynamic network analysis](https://doi.org/10.1002/sta4.593) — Stat
+- 2023: [The spatial distribution of neighborhood safety ties: Consequences for perceived collective efficacy?](https://doi.org/10.1080/07352166.2023.2192940) — Journal of Urban Affairs
+- 2022: [A Unified Prediction Framework for Signal Maps](http://arxiv.org/abs/2202.03679) — arXiv (Cornell University)
+- 2022: [A Unified Prediction Framework for Signal Maps: Not All Measurements are Created Equal](https://doi.org/10.1109/tmc.2022.3221773) — IEEE Transactions on Mobile Computing
+- 2022: [A year in the life of SARS-CoV-2 Mpro: molecular modeling and analysis of clinically observed Mpro variants from the first year of the COVID-19 pandemic](https://doi.org/10.1016/j.bpj.2021.11.2498) — Biophysical Journal
+- 2022: [Dimethyl sulfoxide (DMSO) affects activity of SARS-CoV-2 main protease](https://doi.org/10.1016/j.bpj.2021.11.1794) — Biophysical Journal
+- 2022: [Fighting isn’t sexy in lekking Greater Sage-grouse ( Centrocercus urophasianus )](https://doi.org/10.1101/2022.08.26.505294) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2022: [Finite Mixtures of ERGMs for Modeling Ensembles of Networks](https://doi.org/10.1214/21-ba1298) — Bayesian Analysis
+- 2022: [Geographical patterns of social cohesion drive disparities in early COVID infection hazard](https://doi.org/10.1073/pnas.2121675119) — Proceedings of the National Academy of Sciences
+- 2022: [Highly scalable maximum likelihood and conjugate Bayesian inference for ERGMs on graph sets with equivalent vertices](https://doi.org/10.1371/journal.pone.0273039) — PLoS ONE
+- 2022: [Molecular adaptations of psychrophilic serine proteases](https://doi.org/10.1016/j.bpj.2021.11.2486) — Biophysical Journal
+- 2022: [Reconstructing atomistic structures from residue-level protein structure networks using artificial neural networks](https://doi.org/10.1016/j.bpj.2021.11.2046) — Biophysical Journal
+- 2021: [A cyclic peptide inhibitor of the SARS-CoV-2 main protease](https://doi.org/10.1016/j.ejmech.2021.113530) — European Journal of Medicinal Chemistry
+- 2021: [A multi-contextual examination of non-school friendships and their impact on adolescent deviance and alcohol use](https://doi.org/10.1371/journal.pone.0245837) — PLoS ONE
+- 2021: [Bayesian analysis of static light scattering data for globular proteins](https://doi.org/10.1371/journal.pone.0258429) — PLoS ONE
+- 2021: [Bayesian estimation of the hydroxyl radical diffusion coefficient at low temperature and high pressure from atomistic molecular dynamics](https://doi.org/10.1063/5.0064995) — The Journal of Chemical Physics
+- 2021: [Cutting Through the Noise: Predictors of Successful Online Message Retransmission in the First 8 Months of the COVID-19 Pandemic](https://doi.org/10.1089/hs.2020.0200) — Health Security
+- 2021: [Does the spatial distribution of social ties impact neighborhood and city attachment? Differentials among urban/rural contexts](https://doi.org/10.1016/j.socnet.2021.10.001) — Social Networks
+- 2021: [Insight into Selecting Adolescents for Drinking Intervention Programs: a Simulation Based on Stochastic Actor–Oriented Models](https://doi.org/10.1007/s11121-021-01261-4) — Prevention Science
+- 2021: [Neural Upscaling from Residue-Level Protein Structure Networks to Atomistic Structures](https://doi.org/10.3390/biom11121788) — Biomolecules
+- 2021: [The Effect of Point Mutations on Structure and Dynamics of SARS-CoV-2 Main Protease Mutants](https://doi.org/10.1016/j.bpj.2020.11.710) — Biophysical Journal
+- 2020: [#Ebola: Emergency Risk Messages on Social Media](https://doi.org/10.1089/hs.2019.0158) — Health Security
+- 2020: [A dynamic process reference model for sparse networks with reciprocity](https://doi.org/10.1080/0022250x.2020.1795652) — Journal of Mathematical Sociology
+- 2020: [Algorithms for Parameterizing Network Hamiltonians for Simulations of Amyloid Fibril Self-assembly](https://doi.org/10.1016/j.bpj.2019.11.1731) — Biophysical Journal
+- 2020: [COVID-19: Retransmission of official communications in an emerging pandemic](https://doi.org/10.1371/journal.pone.0238491) — PLoS ONE
+- 2020: [Incorporating structural stigma into network analysis](https://doi.org/10.1016/j.socnet.2020.05.005) — Social Networks
+- 2020: [Kernel-based Approximate Bayesian Inference for Exponential Family Random Graph Models](http://arxiv.org/abs/2004.08064) — arXiv (Cornell University)
+- 2020: [Model Adequacy Checking/Goodness-of-fit Testing for Behavior in Joint Dynamic Network/Behavior Models, with an Extension to Two-mode Networks](https://doi.org/10.1177/0049124120914933) — Sociological Methods & Research
+- 2020: [Network Hamiltonian models reveal pathways to amyloid fibril formation](https://doi.org/10.1038/s41598-020-72260-8) — Scientific Reports
+- 2020: [On the validity of perceived social structure](https://doi.org/10.1016/j.jmp.2020.102384) — Journal of Mathematical Psychology
+- 2020: [Phase transitions in the edge/concurrent vertex model](https://doi.org/10.1080/0022250x.2020.1746298) — Journal of Mathematical Sociology
+- 2020: [Practical Methods for Imputing Follower Count Dynamics](https://doi.org/10.1177/0049124120926210) — Sociological Methods & Research
+- 2020: [Retrospective Network Imputation from Life History Data: The Impact of Designs](https://doi.org/10.1177/0081175020905624) — Sociological Methodology
+- 2020: [Sequence Characterization and Molecular Modeling of Clinically Relevant Variants of the SARS-CoV-2 Main Protease](https://doi.org/10.1021/acs.biochem.0c00462) — Biochemistry
+- 2020: [Spatial heterogeneity can lead to substantial local variations in COVID-19 timing and severity](https://doi.org/10.1073/pnas.2011656117) — Proceedings of the National Academy of Sciences
+- 2020: [Staying connected under fire: Effects of individual roles and organizational specialization on the robustness of emergency-phase communication networks](https://doi.org/10.1016/j.socnet.2020.07.006) — Social Networks
+- 2020: [The Droserasin 1 PSI: A Membrane-Interacting Antimicrobial Peptide from the Carnivorous Plant Drosera capensis](https://doi.org/10.3390/biom10071069) — Biomolecules
+- 2020: [The First 60 Days: American Public Health Agencies' Social Media Strategies in the Emerging COVID-19 Pandemic](https://doi.org/10.1089/hs.2020.0105) — Health Security
+- 2019: [Build community before the storm: The National Weather Service's social media engagement](https://doi.org/10.1111/1468-5973.12267) — Journal of Contingencies and Crisis Management
+- 2019: [Celebrity Cancer on Twitter: Mapping a Novel Opportunity for Cancer Prevention](https://doi.org/10.1177/1073274819825826) — Cancer Control
+- 2019: [City-Wide Signal Strength Maps: Prediction with Random Forests](https://doi.org/10.1145/3308558.3313726) — venue unavailable
+- 2019: [Comparative Exploratory Analysis of Intrinsically Disordered Protein Dynamics Using Machine Learning and Network Analytic Methods](https://doi.org/10.3389/fmolb.2019.00042) — Frontiers in Molecular Biosciences
+- 2019: [Getting the Word Out, Rain or Shine: The Impact of Message Features and Hazard Context on Message Passing Online](https://doi.org/10.1175/wcas-d-19-0021.1) — Weather Climate and Society
+- 2019: [Molecular Mechanism of Aggregation of the Cataract-Related γD-Crystallin W42R Variant from Multiscale Atomistic Simulations](https://doi.org/10.1021/acs.biochem.9b00208) — Biochemistry
+- 2019: [Network-Based Classification and Modeling of Amyloid Fibrils](https://doi.org/10.1021/acs.jpcb.9b03494) — The Journal of Physical Chemistry B
+- 2019: [Network-Based Modeling of Amyloid Fibril Formation](https://doi.org/10.1016/j.bpj.2018.11.3006) — Biophysical Journal
+- 2019: [Predicting Reaction Products and Automating Reactive Trajectory Characterization in Molecular Simulations with Support Vector Machines](https://doi.org/10.1021/acs.jcim.9b00134) — Journal of Chemical Information and Modeling
+- 2019: [Selection of Exponential-Family Random Graph Models via Held-Out Predictive Evaluation (HOPE)](http://arxiv.org/abs/1908.05873) — arXiv (Cornell University)
+- 2018: [A dynamic process interpretation of the sparse ERGM reference model](https://doi.org/10.1080/0022250x.2018.1490737) — Journal of Mathematical Sociology
+- 2018: [Evolutionary and structural analyses uncover a role for solvent interactions in the diversification of cocoonases in butterflies](https://doi.org/10.1098/rspb.2017.2037) — Proceedings of the Royal Society B Biological Sciences
+- 2018: [Mutual assent or unilateral nomination? A performance comparison of intersection and union rules for integrating self-reports of social relationships](https://doi.org/10.1016/j.socnet.2018.05.005) — Social Networks
+- 2018: [Patterns of co-membership: Techniques for identifying subgraph composition](https://doi.org/10.1016/j.socnet.2018.03.006) — Social Networks
+- 2018: [Protein structure networks provide insight into active site flexibility in esterase/lipases from the carnivorous plantDrosera capensis](https://doi.org/10.1039/c8ib00140e) — Integrative Biology
+- 2018: [Retweeting Risk Communication: The Role of Threat and Efficacy](https://doi.org/10.1111/risa.13140) — Risk Analysis
+- 2018: [Social Media Communication across the Weather Continuum: Introducing the Social Media Engagement Model for the National Weather Service](https://ams.confex.com/ams/98Annual/webprogram/Paper335521.html) — 98th American Meteorological Society Annual Meeting
+- 2018: [Spectral Graph Forge: Graph Generation Targeting Modularity](https://doi.org/10.1109/infocom.2018.8485916) — venue unavailable
+- 2018: [The interdependence of cigarette, alcohol, and marijuana use in the context of school-based social networks](https://doi.org/10.1371/journal.pone.0200904) — PLoS ONE
+- 2017: [A Perfect Sampling Method for Exponential Random Graph Models](https://arxiv.org/pdf/1710.02786.pdf) — arXiv (Cornell University)
+- 2017: [A Relational Event Approach to Modeling Behavioral Dynamics](https://doi.org/10.1007/978-3-319-48941-4_4) — Computational social sciences
+- 2017: [A perfect sampling method for exponential family random graph models](https://doi.org/10.1080/0022250x.2017.1396985) — Journal of Mathematical Sociology
+- 2017: [Automated placement of interfaces in conformational kinetics calculations using machine learning](https://doi.org/10.1063/1.4989857) — The Journal of Chemical Physics
+- 2017: [Baseline Mixture Models for Social Networks](http://arxiv.org/abs/1710.02773) — arXiv (Cornell University)
+- 2017: [Cascades of emotional support in friendship networks and adolescent smoking](https://doi.org/10.1371/journal.pone.0180204) — PLoS ONE
+- 2017: [Comment: Actor Orientation and Relational Event Models](https://doi.org/10.1177/0081175017728929) — Sociological Methodology
+- 2017: [Construction of Directed 2K Graphs](https://doi.org/10.1145/3097983.3098119) — ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)
+- 2017: [Data from: Evolutionary and structural analyses uncover a role for solvent interactions in the diversification of cocoonases in butterflies](https://easy.dans.knaw.nl/ui/datasets/id/easy-dataset:102513) — Data Archiving and Networked Services (DANS)
+- 2017: [Dynamic Network Analysis with Missing Data: Theory and Methods](https://doi.org/10.5705/ss.202016.0108) — Statistica Sinica
+- 2017: [Exponential-family Random Graph Models for Rank-order Relational Data](https://doi.org/10.1177/0081175017692623) — Sociological Methodology
+- 2017: [Lung Cancer Messages on Twitter: Content Analysis and Evaluation](https://doi.org/10.1016/j.jacr.2017.09.043) — Journal of the American College of Radiology
+- 2017: [Peer Influence, Peer Selection and Adolescent Alcohol Use: a Simulation Study Using a Dynamic Network Model of Friendship Ties and Alcohol Use](https://doi.org/10.1007/s11121-017-0773-5) — Prevention Science
+- 2016: [A novel multivariate spectral regression model for learning relationships between communication activity and urban ecology](https://doi.org/10.1109/percom.2016.7456525) — IEEE International Conference on Pervasive Computing and Communications
+- 2016: [Activity correlation spectroscopy: a novel method for inferring social relationships from activity data](https://doi.org/10.1007/s13278-016-0419-9) — Social Network Analysis and Mining
+- 2016: [Multi-Conformation Monte Carlo: A Method for Introducing Flexibility in Efficient Simulations of Many-Protein Systems](https://doi.org/10.1021/acs.jpcb.6b00827) — The Journal of Physical Chemistry B
+- 2016: [Multiple imputation for missing edge data: A predictive evaluation method with application to Add Health](https://doi.org/10.1016/j.socnet.2015.12.003) — Social Networks
+- 2016: [Novel proteases from the genome of the carnivorous plant Drosera capensis: Structural prediction and comparative analysis](https://doi.org/10.1002/prot.25095) — Proteins Structure Function and Bioinformatics
+- 2016: [On the equivalence of the edge/isolate and edge/concurrent tie ERGM families, and their extensions](https://doi.org/10.1080/0022250x.2015.1112386) — Journal of Mathematical Sociology
+- 2016: [Sequence comparison, molecular modeling, and network analysis predict structural diversity in cysteine proteases from the Cape sundew, Drosera capensis](https://doi.org/10.1016/j.csbj.2016.05.003) — Computational and Structural Biotechnology Journal
+- 2016: [Shifting Attention](https://doi.org/10.1016/b978-0-12-805196-2.00007-8) — Elsevier eBooks
+- 2016: [Social fabric and fear of crime: Considering spatial location and time of day](https://doi.org/10.1016/j.socnet.2016.12.001) — Social Networks
+- 2016: [Spatio-temporal filtering techniques for the detection of disaster-related communication](https://doi.org/10.1016/j.ssresearch.2016.04.023) — Social Science Research
+- 2016: [Structure prediction and network analysis of chitinases from the Cape sundew, Drosera capensis](https://doi.org/10.1016/j.bbagen.2016.12.007) — Biochimica et Biophysica Acta (BBA) - General Subjects
+- 2016: [The Persistence of Division](https://doi.org/10.1177/2378023116634340) — Socius Sociological Research for a Dynamic World
+- 2016: [Thumbs up for privacy?: Differences in online self-disclosure behavior across national cultures](https://doi.org/10.1016/j.ssresearch.2016.04.022) — Social Science Research
+- 2016: [Why I know but don't believe](https://doi.org/10.1126/science.aaj1817) — Science

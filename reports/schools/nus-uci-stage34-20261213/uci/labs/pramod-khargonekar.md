@@ -1,0 +1,72 @@
+# Pramod Khargonekar
+
+66 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [AI Data Centers and the Grid: New Challenges and Opportunities for Reliability and Resilience](https://doi.org/10.1109/esm.2026.3677225) — IEEE Energy Sustainability Magazine
+- 2026: [CSS Participates in IEEE Tech Summit 2025 \[Member Activities\]](https://doi.org/10.1109/mcs.2026.3659287) — IEEE Control Systems
+- 2026: [Coordinating innovation grand challenges: A multilayered systems framework](https://doi.org/10.2139/ssrn.6883124) — SSRN Electronic Journal
+- 2025: [Collaborative Task Allocation for Heterogeneous Multi-Robot Systems Through Iterative Clustering](https://doi.org/10.1109/lra.2025.3632086) — IEEE Robotics and Automation Letters
+- 2025: [Fuse It or Lose It? Analyzing the Effects of Sensor Diversity on Multimodal Ensembles for Autonomous Vehicle Perception](https://doi.org/10.1109/tits.2025.3612873) — IEEE Transactions on Intelligent Transportation Systems
+- 2025: [Hyperdimensional Uncertainty Quantification for Multimodal Uncertainty Fusion in Autonomous Vehicles Perception](https://doi.org/10.1109/cvpr52734.2025.02078) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Leveraging Artificial Intelligence for Enhancing Power Grid Resilience to Extreme Weather Events: Applications and Challenges](https://doi.org/10.1109/esm.2025.3606669) — IEEE Energy Sustainability Magazine
+- 2025: [Meta-Learning Online Control for Linear Dynamical Systems](https://doi.org/10.1109/tac.2025.3536839) — IEEE Transactions on Automatic Control
+- 2025: [Tame wicked grand challenges with a systems mindset](https://doi.org/10.2139/ssrn.5254296) — SSRN Electronic Journal
+- 2024: [A Review of State-of-the-art Mixed-Precision Neural Network Frameworks](https://doi.org/10.1109/tpami.2024.3394390) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [AI Engineering: A Strategic Research Framework to Benefit Society](http://dx.doi.org/10.2139/ssrn.4778388) — SSRN Electronic Journal
+- 2024: [AI Engineering: A Strategic Research Framework to Benefit Society - Executive Summary](https://doi.org/10.2139/ssrn.4833755) — SSRN Electronic Journal
+- 2024: [Climate Change Mitigation, Adaptation, and Resilience: Challenges and Opportunities for the Control Systems Community](https://doi.org/10.1109/mcs.2024.3382377) — IEEE Control Systems
+- 2024: [Long-Term Fairness for Real-Time Decision Making: A Constrained Online Optimization Approach](https://doi.org/10.1109/tnnls.2024.3476038) — IEEE Transactions on Neural Networks and Learning Systems
+- 2024: [Systems and Control for Societal Impact: IFAC TC 9.2 Visions and UN SDGs](https://doi.org/10.1016/j.ifacol.2024.07.144) — IFAC-PapersOnLine
+- 2024: [The United Nations Sustainable Development Goals: An IFAC Agenda](https://doi.org/10.1016/j.ifacol.2024.07.142) — IFAC-PapersOnLine
+- 2023: [Change Point Detection Approach for Online Control of Unknown Time Varying Dynamical Systems](http://dx.doi.org/10.1109/cdc49753.2023.10383838) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2023: [Competing Bandits in Time Varying Matching Markets](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.11692v1.pdf) — venue unavailable
+- 2023: [Control for Societal-scale Challenges:Road Map 2030](https://research.tue.nl/en/publications/2c6fc17f-ebb8-43d2-bdcb-1fa256716f3c) — TU/e Research Portal
+- 2023: [Cyber-Physical-Human Systems: Fundamentals and Applications](https://hal.science/hal-04329475) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2022: [Adaptive Gradient Online Control](https://doi.org/10.23919/acc53348.2022.9867458) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2022: [Digital Health–Enabled Community-Centered Care: Scalable Model to Empower Future Community Health Workers Using Human-in-the-Loop Artificial Intelligence](https://doi.org/10.2196/29535) — JMIR Formative Research
+- 2022: [Memory Augmented Neural Network Adaptive Controllers: Performance and Stability](https://doi.org/10.1109/tac.2022.3144382) — IEEE Transactions on Automatic Control
+- 2022: [Mixed-Precision Neural Networks: A Survey](http://arxiv.org/abs/2208.06064) — arXiv (Cornell University)
+- 2022: [On the Performance of Reinforcement Learning Algorithms for Dynamic Matching of Renewable Energy with Flexible Loads](http://dx.doi.org/10.1109/cdc51059.2022.9992596) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2022: [Online Algorithms for Network Robustness Under Connectivity Constraints](https://doi.org/10.1109/tnse.2022.3160073) — IEEE Transactions on Network Science and Engineering
+- 2022: [Online Convex Optimization With Long-Term Constraints for Predictable Sequences](https://doi.org/10.1109/lcsys.2022.3230440) — IEEE Control Systems Letters
+- 2022: [Online Learning for Predictive Control with Provable Regret Guarantees](https://doi.org/10.1109/cdc51059.2022.9993300) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2022: [Optimal Storage and Solar Capacity of a Residential Household Under Net Metering and Time-of-Use Pricing](https://doi.org/10.1109/lcsys.2022.3232652) — IEEE Control Systems Letters
+- 2022: [Residential Demand Response-Based Load-Shifting Scheme to Increase Hosting Capacity in Distribution System](https://doi.org/10.1109/access.2022.3151172) — IEEE Access
+- 2022: [Spatiotemporal Scene-Graph Embedding for Autonomous Vehicle Collision Prediction](https://doi.org/10.1109/jiot.2022.3141044) — IEEE Internet of Things Journal
+- 2021: [Cognitive Digital Twin for Manufacturing Systems](https://doi.org/10.23919/date51398.2021.9474166) — Design, Automation, and Test in Europe
+- 2021: [Cognitive Preadaptation for Resilient Adaptive Control](https://doi.org/10.2514/6.2021-0786) — AIAA SciTech Forum
+- 2021: [Dynamic Matching Markets in Power Grid: Concepts and Solution using Deep Reinforcement Learning](http://arxiv.org/abs/2104.05654) — arXiv (Cornell University)
+- 2021: [Dynamic Matching in Power Systems using Model Predictive Control](https://doi.org/10.1109/naps52732.2021.9654765) — North American Power Symposium (NAPS)
+- 2021: [Generative Adversarial Imitation Learning for Empathy-based AI](http://arxiv.org/abs/2105.13328) — arXiv (Cornell University)
+- 2021: [Graph Learning for Cognitive Digital Twins in Manufacturing Systems](https://doi.org/10.1109/tetc.2021.3132251) — IEEE Transactions on Emerging Topics in Computing
+- 2021: [Neuroscience-Inspired Algorithms for the Predictive Maintenance of Manufacturing Systems](https://doi.org/10.1109/tii.2021.3062030) — IEEE Transactions on Industrial Informatics
+- 2021: [Offline preemptive bottom left decreasing height scheduling of power loads in smart grids](https://doi.org/10.1007/s12667-021-00453-9) — Energy Systems
+- 2021: [Online Learning Robust Control of Nonlinear Dynamical Systems](http://arxiv.org/abs/2106.04092) — arXiv (Cornell University)
+- 2021: [Scene-Graph Augmented Data-Driven Risk Assessment of Autonomous Vehicle Decisions](https://doi.org/10.1109/tits.2021.3074854) — IEEE Transactions on Intelligent Transportation Systems
+- 2020: [A Framework for Ethics in Cyber-Physical-Human Systems](https://doi.org/10.1016/j.ifacol.2020.12.1251) — IFAC-PapersOnLine
+- 2020: [Hierarchical Temporal Memory Based Machine Learning for Real-Time, Unsupervised Anomaly Detection in Smart Grid: WiP Abstract](https://doi.org/10.1109/iccps48487.2020.00027) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2020: [Hierarchical Temporal Memory-Based One-Pass Learning for Real-Time Anomaly Detection and Simultaneous Data Prediction in Smart Grids](https://doi.org/10.1109/tdsc.2020.3037054) — IEEE Transactions on Dependable and Secure Computing
+- 2020: [Improved Attention Models for Memory Augmented Neural Network Adaptive Controllers](https://doi.org/10.23919/acc45564.2020.9147493) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2020: [Online Algorithms for Dynamic Matching Markets in Power Distribution Systems](https://doi.org/10.1109/lcsys.2020.3008084) — IEEE Control Systems Letters
+- 2020: [Regret Guarantees for Online Receding Horizon Learning Control](https://arxiv.org/pdf/2010.07269.pdf) — arXiv (Cornell University)
+- 2019: [A Minimal Incentive-Based Demand Response Program With Self Reported Baseline Mechanism](https://doi.org/10.1109/tsg.2019.2949263) — IEEE Transactions on Smart Grid
+- 2019: [A Real Options Market-Based Approach to Increase Penetration of Renewables](https://doi.org/10.1109/tsg.2019.2942258) — IEEE Transactions on Smart Grid
+- 2019: [Continuous-time Look-Ahead Scheduling of Energy Storage in Regulation Markets](https://doi.org/10.24251/hicss.2019.435) — Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences
+- 2019: [Memory Augmented Neural Network Adaptive Controller for Strict Feedback Nonlinear Systems](http://arxiv.org/abs/1906.05421) — arXiv (Cornell University)
+- 2019: [Reduced-rank Analysis of the Total Least Squares](https://doi.org/10.1109/spawc.2019.8815497) — IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+- 2019: [Scheduling and Pricing of Energy Generation and Storage in Power Systems](https://doi.org/10.1109/pesgm40551.2019.8973649) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2019: [Working Memory Augmentation for Improved Learning in Neural Adaptive Control](https://doi.org/10.1109/cdc40024.2019.9029549) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2019: [Worst-Case Probabilistic Network Outage Identification Under Physical Disturbances](https://doi.org/10.1109/lcsys.2019.2922007) — IEEE Control Systems Letters
+- 2018: [A Sparse Neural Network Approach to Model Reference Adaptive Control with Hypersonic Flight Applications](https://doi.org/10.2514/6.2018-0842) — AIAA Guidance, Navigation, and Control Conference and Exhibit
+- 2018: [A Strategy to Maintain Short-Term Stability and Long-Term Profitability of Renewable Energy Aggregation](https://doi.org/10.23919/acc.2018.8430873) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2018: [Advancing systems and control research in the era of ML and AI](https://doi.org/10.1016/j.arcontrol.2018.04.001) — Annual Reviews in Control
+- 2018: [Analysis of Solar Energy Aggregation Under Various Billing Mechanisms](https://doi.org/10.1109/tsg.2018.2851512) — IEEE Transactions on Smart Grid
+- 2018: [Development of a Robust, Sparsely-Activated, and Deep Recurrent Neural Network Controller for Flight Applications](https://doi.org/10.1109/cdc.2018.8619188) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2018: [Grid Integration of Renewable Electricity and Distributed Control](https://doi.org/10.1007/978-3-319-67068-3_15) — Lecture notes in control and information sciences - proceedings
+- 2018: [Incentive Design in a Distributed Problem with Strategic Agents](https://doi.org/10.23919/acc.2018.8430876) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2018: [On the marginal value of electricity storage](https://doi.org/10.1016/j.sysconle.2018.09.007) — Systems & Control Letters
+- 2018: [Professor R.E. Kalman–Reflections on his way of thinking](https://doi.org/10.1016/j.arcontrol.2018.01.002) — Annual Reviews in Control
+- 2018: [Scheduling and Pricing of Load Flexibility in Power Systems](https://doi.org/10.1109/jstsp.2018.2849861) — IEEE Journal of Selected Topics in Signal Processing
+- 2018: [Sharing Storage in a Smart Grid: A Coalitional Game Approach](https://doi.org/10.1109/tsg.2018.2858206) — IEEE Transactions on Smart Grid

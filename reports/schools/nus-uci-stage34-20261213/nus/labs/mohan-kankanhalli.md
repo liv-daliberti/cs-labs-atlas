@@ -1,0 +1,259 @@
+# Mohan KANKANHALLI
+
+253 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [3D Scenes Motion Planning and Generation with Motion Diffusion Probabilistic Model](https://doi.org/10.1145/3789508) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2026: [Aggregating Diverse Cue Experts for AI-Generated Image Detection](https://doi.org/10.1609/aaai.v40i11.37890) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Fighting Misinformation on Social Media: Why People Share Fake News and Whether Credibility Indicators Help](https://doi.org/10.1109/mc.2026.3686119) — Computer
+- 2026: [LLM as a Database: Where We Are, and What the Future Holds](https://doi.org/10.2139/ssrn.6301644) — SSRN Electronic Journal
+- 2026: [Modeling Human Responses to Multimodal AI Content](https://doi.org/10.1109/mc.2026.3683417) — Computer
+- 2026: [Nearest Neighbor Projection Removal Adversarial Training](https://doi.org/10.1109/tai.2026.3681719) — IEEE Transactions on Artificial Intelligence
+- 2026: [Object-Centric Framework for Video Moment Retrieval](https://doi.org/10.1609/aaai.v40i8.37609) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild](https://doi.org/10.48550/arxiv.2605.10357) — arXiv (Cornell University)
+- 2026: [TailorEdit: An Adaptive Framework for Instruction-Guided Fashion Image Editing](https://doi.org/10.1109/tcsvt.2026.3657731) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2026: [The BatchNorm Illusion: Diagnosing Normalization Artifacts in Machine Unlearning Evaluation](https://arxiv.org/abs/2609.08901) — arXiv (Cornell University)
+- 2026: [UC-VLM: Consistency-Driven Learning for AI-Generated Image Detection with Vision-Language Large Models](https://doi.org/10.1007/978-3-032-37023-5_10) — Lecture notes in computer science
+- 2026: [Word-Anchored Temporal Forgery Localization](http://arxiv.org/abs/2603.06220) — arXiv (Cornell University)
+- 2025: [A New Dataset and Benchmark for Grounding Multimodal Misinformation](https://doi.org/10.1145/3746027.3758191) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Beyond L2: Divergence-Driven Concept Unlearning in Diffusion Models](https://doi.org/10.2139/ssrn.5705580) — SSRN Electronic Journal
+- 2025: [Bullying the Machine: How Personas Increase LLM Vulnerability](http://arxiv.org/abs/2505.12692) — arXiv (Cornell University)
+- 2025: [DPTraj-PM: Differentially Private Trajectory Synthesis Using Prefix Tree and Markov Process](https://doi.org/10.1145/3778164) — ACM Transactions on Spatial Algorithms and Systems
+- 2025: [Distill to Delete: Unlearning in Graph Networks With Knowledge Distillation](https://doi.org/10.1109/tnnls.2025.3607995) — IEEE Transactions on Neural Networks and Learning Systems
+- 2025: [Enhancing HOI Detection with Contextual Cues from Large Vision-Language Models](https://doi.org/10.1145/3746027.3755566) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Fair Deepfake Detectors Can Generalize](https://doi.org/10.52202/085713-1753) — neural information processing systems
+- 2025: [FractalForensics: Proactive Deepfake Detection and Localization via Fractal Watermarks](https://doi.org/10.1145/3746027.3754544) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [GroMo25: ACM Multimedia 2025 Grand Challenge for Plant Growth Modeling with Multiview Images](https://doi.org/10.1145/3746027.3762097) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Improving Video Moment Retrieval via LLM Augmented Nested Adapter](https://doi.org/10.1109/mipr67560.2025.00034) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2025: [Joint Vision-Language Social Bias Removal for CLIP](https://doi.org/10.1109/cvpr52734.2025.00401) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Multi-Modal Recommendation Unlearning for Legal, Licensing, and Modality Constraints](https://doi.org/10.1609/aaai.v39i12.33367) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Nine Ways to Break Copyright Law and Why Our LLM Won’t: A Fair Use Aligned Generation Framework](https://doi.org/10.18653/v1/2025.findings-emnlp.423) — venue unavailable
+- 2025: [Privacy Risks and Preservation Methods in Explainable Artificial Intelligence: A Scoping Review](http://arxiv.org/abs/2505.02828) — arXiv (Cornell University)
+- 2025: [Reasoning LLMs are Wandering Solution Explorers](http://arxiv.org/abs/2505.20296) — arXiv (Cornell University)
+- 2025: [SCAN: Bootstrapping Contrastive Pre-training for Data Efficiency](https://doi.org/10.1109/iccv51701.2025.00349) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [STAR: Skeleton-aware Text-based 4D Avatar Generation with in-Network Motion Retargeting](https://doi.org/10.1109/tvcg.2025.3559988) — IEEE Transactions on Visualization and Computer Graphics
+- 2025: [Strong Preferences Affect the Robustness of Preference Models and Value Alignment](http://arxiv.org/abs/2410.02451) — arXiv (Cornell University)
+- 2025: [The VLLM Safety Paradox: Dual Ease in Jailbreak Attack and Defense](https://doi.org/10.52202/085713-0168) — neural information processing systems
+- 2025: [Towards Generalizable Deepfake Detection by Primary Region Regularization](https://doi.org/10.1145/3777474) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2025: [Translution: Unifying Self-attention and Convolution for Adaptive and Relative Modeling](https://doi.org/10.36227/techrxiv.174671943.38865809/v2) — venue unavailable
+- 2025: [Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models](https://doi.org/10.18653/v1/2025.acl-long.14) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [UnStar: Unlearning with Self-Taught Anti-Sample Reasoning for LLMs](http://arxiv.org/abs/2410.17050) — arXiv (Cornell University)
+- 2025: [VideoAutoArena: An Automated Arena for Evaluating Large Multimodal Models in Video Analysis through User Simulation](https://doi.org/10.1109/cvpr52734.2025.00792) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [An LLM can Fool Itself: A Prompt-Based Adversarial Attack](http://arxiv.org/abs/2310.13345) — arXiv (Cornell University)
+- 2024: [Attribute-driven Disentangled Representation Learning for Multimodal Recommendation](https://doi.org/10.1145/3664647.3681148) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Bilateral Adaptation for Human-Object Interaction Detection with Occlusion-Robustness](https://doi.org/10.1109/cvpr52733.2024.02642) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Bridging the Intent Gap: Knowledge-Enhanced Visual Generation](http://arxiv.org/abs/2405.12538) — arXiv (Cornell University)
+- 2024: [Cluster-Based Graph Collaborative Filtering](https://doi.org/10.1145/3687481) — ACM Transactions on Information Systems
+- 2024: [Diffusion Facial Forgery Detection](https://doi.org/10.1145/3664647.3680797) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [EcoVal: An Efficient Data Valuation Framework for Machine Learning](https://doi.org/10.1145/3637528.3672068) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Gaussian Distribution-Aware Commonsense Knowledge Learning for Scene Graph Generation](https://doi.org/10.1109/tcsvt.2024.3443417) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2024: [Gender and emotion recognition from EEG and eye movement patterns](http://dx.doi.org/10.1049/pbhe056e_ch3) — Institution of Engineering and Technology eBooks
+- 2024: [Hallucination is Inevitable: An Innate Limitation of Large Language Models](http://arxiv.org/abs/2401.11817) — arXiv (Cornell University)
+- 2024: [Image-Based Virtual Try-On: A Survey](https://doi.org/10.1007/s11263-024-02305-2) — International Journal of Computer Vision
+- 2024: [Implications of Privacy Regulations on Video Surveillance Systems](https://doi.org/10.1145/3706108) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [KF-VTON: Keypoints-Driven Flow Based Virtual Try-On Network](https://doi.org/10.1145/3673903) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Learning to Predict Gradients for Semi-Supervised Continual Learning](https://doi.org/10.1109/tnnls.2024.3361375) — IEEE Transactions on Neural Networks and Learning Systems
+- 2024: [MCM: Multi-condition Motion Synthesis Framework](https://doi.org/10.24963/ijcai.2024/120) — venue unavailable
+- 2024: [Misinformation, Disinformation, and Generative AI: Implications for Perception and Policy](https://doi.org/10.1145/3689372) — Digital Government Research and Practice
+- 2024: [Multi2Human: Controllable human image generation with multimodal controls](https://doi.org/10.1016/j.neucom.2024.127682) — Neurocomputing
+- 2024: [PELA: Learning Parameter-Efficient Models with Low-Rank Approximation](https://doi.org/10.1109/cvpr52733.2024.01486) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Privacy-Enhancing Person Re-identification Framework – A Dual-Stage Approach](https://doi.org/10.1109/wacv57701.2024.00835) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [Recurrent Appearance Flow for Occlusion-Free Virtual Try-On](https://doi.org/10.1145/3659581) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2024: [Rejecting Unknown Gestures Based on Surface-Electromyography Using Variational Autoencoder](https://doi.org/10.1109/tnsre.2024.3360035) — IEEE Transactions on Neural Systems and Rehabilitation Engineering
+- 2024: [S3Editor: A Sparse Semantic-Disentangled Self-Training Framework for Face Video Editing](http://arxiv.org/abs/2404.08111) — arXiv (Cornell University)
+- 2024: [UNK-VQA: A Dataset and a Probe Into the Abstention Ability of Multi-Modal Large Models](https://doi.org/10.1109/tpami.2024.3437288) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [Understanding Before Recommendation: Semantic Aspect-Aware Review Exploitation via Large Language Models](https://doi.org/10.1145/3704999) — ACM Transactions on Information Systems
+- 2023: [A Comprehensive Picture of Factors Affecting User Willingness to Use Mobile Health Applications](https://doi.org/10.1145/3626962) — ACM Transactions on Computing for Healthcare
+- 2023: [A Study on Differentiable Logic and LLMs for EPIC-KITCHENS-100 Unsupervised Domain Adaptation Challenge for Action Recognition 2023](http://arxiv.org/abs/2307.06569) — arXiv (Cornell University)
+- 2023: [AutoLoRa: A Parameter-Free Automated Robust Fine-Tuning Framework](http://arxiv.org/abs/2310.01818) — arXiv (Cornell University)
+- 2023: [Balanced Class-Incremental 3D Object Classification and Retrieval](https://doi.org/10.1109/tkde.2023.3284032) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Can Bad Teaching Induce Forgetting? Unlearning in Deep Networks Using an Incompetent Teacher](https://doi.org/10.1609/aaai.v37i6.25879) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Combating Misinformation in the Era of Generative AI Models](https://doi.org/10.1145/3581783.3612704) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Continual Learning with Strong Experience Replay](http://arxiv.org/abs/2305.13622) — arXiv (Cornell University)
+- 2023: [DPMix: Mixture of Depth and Point Cloud Video Experts for 4D Action Segmentation](http://arxiv.org/abs/2307.16803) — arXiv (Cornell University)
+- 2023: [DSFNet: Dual Space Fusion Network for Occlusion-Robust 3D Dense Face Alignment](https://doi.org/10.1109/cvpr52729.2023.00440) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Deep Regression Unlearning](http://arxiv.org/abs/2210.08196) — arXiv (Cornell University)
+- 2023: [Do Vision-Language Transformers Exhibit Visual Commonsense? An Empirical Study of VCR](https://doi.org/10.1145/3581783.3612395) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Fast Yet Effective Machine Unlearning](https://doi.org/10.1109/tnnls.2023.3266233) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [Joint Answering and Explanation for Visual Commonsense Reasoning](https://doi.org/10.1109/tip.2023.3286259) — IEEE Transactions on Image Processing
+- 2023: [Keyword-Aware Relative Spatio-Temporal Graph Networks for Video Question Answering](https://doi.org/10.1109/tmm.2023.3345172) — IEEE Transactions on Multimedia
+- 2023: [Learning to Agree on Vision Attention for Visual Commonsense Reasoning](https://doi.org/10.1109/tmm.2023.3275874) — IEEE Transactions on Multimedia
+- 2023: [Multi-Modal Meta-Transfer Fusion Network for Few-Shot 3D Model Classification](https://doi.org/10.1007/s11263-023-01905-8) — International Journal of Computer Vision
+- 2023: [Narrative Graph for Narrative Generation from Long Videos](https://doi.org/10.1145/3607540.3617142) — venue unavailable
+- 2023: [PointListNet: Deep Learning on 3D Point Lists](https://doi.org/10.1109/cvpr52729.2023.01697) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Sample Less, Learn More: Efficient Action Recognition via Frame Feature Restoration](https://doi.org/10.1145/3581783.3611696) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Semantic-Guided Feature Distillation for Multimodal Recommendation](https://doi.org/10.1145/3581783.3611886) — ACM International Conference on Multimedia (ACM MM)
+- 2023: [Sequential Action Retrieval for Generating Narratives from Long Videos](https://doi.org/10.1145/3607540.3617143) — venue unavailable
+- 2023: [Text to Point Cloud Localization with Relation-Enhanced Transformer](https://doi.org/10.1609/aaai.v37i2.25347) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Unsupervised Domain Adaptation by Causal Learning for Biometric Signal-based HCI](https://doi.org/10.1145/3583885) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2023: [What Makes for Good Visual Tokenizers for Large Language Models?](http://arxiv.org/abs/2305.12223) — arXiv (Cornell University)
+- 2023: [Zero-Shot Machine Unlearning](https://doi.org/10.1109/tifs.2023.3265506) — IEEE Transactions on Information Forensics and Security
+- 2022: [A Unified End-to-End Retriever-Reader Framework for Knowledge-based VQA](https://doi.org/10.1145/3503161.3547870) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Chairs Can Be Stood On: Overcoming Object Bias in Human-Object Interaction Detection](https://doi.org/10.1007/978-3-031-20053-3_38) — Lecture notes in computer science
+- 2022: [Compute to Tell the Tale: Goal-Driven Narrative Generation](https://doi.org/10.1145/3503161.3549202) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [DIOT: Detecting Implicit Obstacles from Trajectories](https://doi.org/10.1007/978-3-031-00123-9_18) — Lecture notes in computer science
+- 2022: [Disentangled Multimodal Representation Learning for Recommendation](https://doi.org/10.1109/tmm.2022.3217449) — IEEE Transactions on Multimedia
+- 2022: [Distance Matters in Human-Object Interaction Detection](https://doi.org/10.1145/3503161.3547793) — ACM International Conference on Multimedia (ACM MM)
+- 2022: [Emotional Attention: From Eye Tracking to Computational Modeling](https://doi.org/10.1109/tpami.2022.3169234) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Enhanced 3D Shape Reconstruction With Knowledge Graph of Category Concept](https://doi.org/10.1145/3491224) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2022: [Entropy guided attention network for weakly-supervised action localization](https://doi.org/10.1016/j.patcog.2022.108718) — Pattern Recognition
+- 2022: [Fair Representation: Guaranteeing Approximate Multiple Group Fairness for Unknown Tasks](https://doi.org/10.1109/tpami.2022.3148905) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Learning Realistic Patterns from Visually Unrealistic Stimuli: Generalization and Data Anonymization (Extended Abstract)](https://doi.org/10.24963/ijcai.2022/806) — International Joint Conference on Artificial Intelligence
+- 2022: [Learning to Minimize the Remainder in Supervised Learning](https://doi.org/10.1109/tmm.2022.3158066) — IEEE Transactions on Multimedia
+- 2022: [My Health Sensor, My Classifier – Adapting a Trained Classifier to Unlabeled End-User Data](https://doi.org/10.1145/3559767) — ACM Transactions on Computing for Healthcare
+- 2022: [On Modality Bias Recognition and Reduction](https://doi.org/10.1145/3565266) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2022: [One-shot Video Graph Generation for Explainable Action Reasoning](https://doi.org/10.1016/j.neucom.2022.02.069) — Neurocomputing
+- 2022: [PAINT: Photo-realistic Fashion Design Synthesis](https://doi.org/10.1145/3545610) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2022: [Panel Discussion](https://doi.org/10.1145/3552463.3558051) — venue unavailable
+- 2022: [Point Spatio-Temporal Transformer Networks for Point Cloud Video Modeling](https://doi.org/10.1109/tpami.2022.3161735) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Privacy-Preserving Synthetic Data Generation for Recommendation Systems](https://doi.org/10.1145/3477495.3532044) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Self-Supervised Global-Local Structure Modeling for Point Cloud Domain Adaptation with Reliable Voted Pseudo Labels](https://doi.org/10.1109/cvpr52688.2022.00627) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Semantic-Aware Triplet Loss for Image Classification](https://doi.org/10.1109/tmm.2022.3177929) — IEEE Transactions on Multimedia
+- 2022: [Superclass-aware network for few-shot learning](https://doi.org/10.1016/j.cviu.2021.103349) — Computer Vision and Image Understanding
+- 2022: [Video Snapshot Compressive Imaging Using Residual Ensemble Network](https://doi.org/10.1109/tcsvt.2022.3164241) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2021: [A New Foreground-Background based Method for Behavior-Oriented Social Media Image Classification](https://doi.org/10.1145/3458051) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2021: [A new DCT-PCM method for license plate number detection in drone images](https://doi.org/10.1016/j.patrec.2021.05.002) — Pattern Recognition Letters
+- 2021: [Deep Hierarchical Representation of Point Cloud Videos via Spatio-Temporal Decomposition](https://doi.org/10.1109/tpami.2021.3135117) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2021: [Effective Abstract Reasoning with Dual-Contrast Network](http://arxiv.org/abs/2205.13720) — arXiv (Cornell University)
+- 2021: [Geometry-aware Instance-reweighted Adversarial Training](http://arxiv.org/abs/2010.01736) — arXiv (Cornell University)
+- 2021: [Human Attributes Prediction under Privacy-preserving Conditions](https://doi.org/10.1145/3474085.3475687) — ACM International Conference on Multimedia (ACM MM)
+- 2021: [Learning Causal Representation for Training Cross-Domain Pose Estimator via Generative Interventions](https://doi.org/10.1109/iccv48922.2021.01108) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Learning Realistic Patterns from Visually Unrealistic Stimuli: Generalization and Data Anonymization](https://doi.org/10.1613/jair.1.13252) — Journal of Artificial Intelligence Research
+- 2021: [Learning to Predict Trustworthiness with Steep Slope Loss](http://arxiv.org/abs/2110.00054) — arXiv (Cornell University)
+- 2021: [Monocular Image-Based 3-D Model Retrieval: A Benchmark](https://doi.org/10.1109/tcyb.2021.3051016) — IEEE Transactions on Cybernetics
+- 2021: [Motion = Video - Content: Towards Unsupervised Learning of Motion Representation from Videos](https://doi.org/10.1145/3469877.3490582) — ACM Multimedia Asia (MMAsia)
+- 2021: [PSTNet: Point Spatio-Temporal Convolution on Point Cloud Sequences](http://arxiv.org/abs/2205.13713) — arXiv (Cornell University)
+- 2021: [Point 4D Transformer Networks for Spatio-Temporal Modeling in Point Cloud Videos](https://doi.org/10.1109/cvpr46437.2021.01398) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Relation-Aware Compositional Zero-Shot Learning for Attribute-Object Pair Recognition](https://doi.org/10.1109/tmm.2021.3104411) — IEEE Transactions on Multimedia
+- 2021: [Toward Region-Aware Attention Learning for Scene Graph Generation](https://doi.org/10.1109/tnnls.2021.3086066) — IEEE Transactions on Neural Networks and Learning Systems
+- 2021: [Understanding Atomic Hand-Object Interaction With Human Intention](https://doi.org/10.1109/tcsvt.2021.3058688) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2021: [Understanding the Interaction of Adversarial Training with Noisy Labels](http://arxiv.org/abs/2102.03482) — arXiv (Cornell University)
+- 2021: [Unsupervised Abstract Reasoning for Raven’s Problem Matrices](https://doi.org/10.1109/tip.2021.3114987) — IEEE Transactions on Image Processing
+- 2021: [Unsupervised Motion Representation Learning with Capsule Autoencoders](http://arxiv.org/abs/2110.00529) — arXiv (Cornell University)
+- 2021: [Unsupervised Spatial–Spectral Network Learning for Hyperspectral Compressive Snapshot Reconstruction](https://doi.org/10.1109/tgrs.2021.3100393) — IEEE Transactions on Geoscience and Remote Sensing
+- 2021: [Using Under-Trained Deep Ensembles to Learn Under Extreme Label Noise: A Case Study for Sleep Apnea Detection](https://doi.org/10.1109/access.2021.3067455) — IEEE Access
+- 2020: [A Deeper Look at Human Visual Perception of Images](https://doi.org/10.1007/s42979-019-0061-5) — SN Computer Science
+- 2020: [A Matrix Factorization Based Framework for Fusion of Physical and Social Sensors](https://doi.org/10.1109/tmm.2020.3016222) — IEEE Transactions on Multimedia
+- 2020: [Adversarial Learning for Personalized Tag Recommendation](https://doi.org/10.1109/tmm.2020.2992941) — IEEE Transactions on Multimedia
+- 2020: [Attacks Which Do Not Kill Training Make Adversarial Learning Stronger](http://arxiv.org/abs/2002.11242) — arXiv (Cornell University)
+- 2020: [Augmenting Physiological Time Series Data: A Case Study for Sleep Apnea Detection](https://doi.org/10.1007/978-3-030-46133-1_23) — Lecture notes in computer science
+- 2020: [COGAM: Measuring and Moderating Cognitive Load in Machine Learning Model Explanations](https://doi.org/10.1145/3313831.3376615) — CHI Conference on Human Factors in Computing Systems
+- 2020: [DeepDance: Music-to-Dance Motion Choreography With Adversarial Learning](https://doi.org/10.1109/tmm.2020.2981989) — IEEE Transactions on Multimedia
+- 2020: [Gender and Emotion Recognition from Implicit User Behavior Signals](http://arxiv.org/abs/2006.13386) — arXiv (Cornell University)
+- 2020: [GradMix: Multi-source Transfer across Domains and Tasks](https://doi.org/10.1109/wacv45572.2020.9093343) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [Helping Users Tackle Algorithmic Threats on Social Media: A Multimedia Research Agenda](https://doi.org/10.1145/3394171.3414692) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Identifying Worry in Twitter: Beyond Emotion Analysis](https://doi.org/10.18653/v1/2020.nlpcss-1.9) — venue unavailable
+- 2020: [Inferring DQN structure for high-dimensional continuous control](https://inria.hal.science/hal-02984307) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2020: [Locality-Sensitive Hashing Scheme based on Longest Circular Co-Substring](https://doi.org/10.1145/3318464.3389778) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Multimedia Data Privacy Against Machines](https://doi.org/10.1109/mmul.2020.2993162) — IEEE Multimedia
+- 2020: [Nudging Users to Slow Down the Spread of Fake News in Social Media](https://doi.org/10.1109/icmew46912.2020.9106003) — IEEE International Conference on Multimedia & Expo Workshops (ICMEW)
+- 2020: [Protecting sensitive place visits in privacy-preserving trajectory publishing](https://doi.org/10.1016/j.cose.2020.101949) — Computers & Security
+- 2020: [Recognition of Advertisement Emotions With Application to Computational Advertising](https://doi.org/10.1109/taffc.2020.2964549) — IEEE Transactions on Affective Computing
+- 2020: [Solving Raven's Progressive Matrices with Neural Networks](http://arxiv.org/abs/2002.01646) — arXiv (Cornell University)
+- 2020: [The World has Changed - The World Needs to Change. What Multimedia has to Offer for Our Common Digital Future](https://doi.org/10.1145/3394171.3425169) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Toward Multi-Modal Conditioned Fashion Image Translation](https://doi.org/10.1109/tmm.2020.3009500) — IEEE Transactions on Multimedia
+- 2020: [Using Under-trained Deep Ensembles to Learn Under Extreme Label Noise](http://arxiv.org/abs/2009.11128) — arXiv (Cornell University)
+- 2020: [Visual Social Relationship Recognition](https://doi.org/10.1007/s11263-020-01295-1) — International Journal of Computer Vision
+- 2020: [Weakly-Supervised Multi-Person Action Recognition in 360$^{\circ}$ Videos](http://arxiv.org/abs/2002.03266) — arXiv (Cornell University)
+- 2020: [Weakly-Supervised Multi-Person Action Recognition in 360° Videos](https://doi.org/10.1109/wacv45572.2020.9093283) — IEEE Winter Conference on Applications of Computer Vision
+- 2020: [When and Why Static Images Are More Effective Than Videos](https://doi.org/10.1109/taffc.2020.3040399) — IEEE Transactions on Affective Computing
+- 2020: [Who You Are Decides How You Tell](https://doi.org/10.1145/3394171.3413589) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [n-Reference Transfer Learning for Saliency Prediction](https://doi.org/10.1007/978-3-030-58598-3_30) — Lecture notes in computer science
+- 2019: [$\mathcal{G}$ -Softmax: Improving Intraclass Compactness and Interclass Separability of Features](https://doi.org/10.1109/tnnls.2019.2909737) — IEEE Transactions on Neural Networks and Learning Systems
+- 2019: [A Multi-sensor Framework for Personal Presentation Analytics](https://doi.org/10.1145/3300941) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2019: [Attentive Long Short-Term Preference Modeling for Personalized Product Search](https://doi.org/10.1145/3295822) — ACM Transactions on Information Systems
+- 2019: [CARF-Net: CNN attention and RNN fusion network for video-based person reidentification](https://doi.org/10.1117/1.jei.28.2.023036) — Journal of Electronic Imaging
+- 2019: [CRNN Based Jersey-Bib Number/Text Recognition in Sports and Marathon Images](https://doi.org/10.1109/icdar.2019.00186) — Proceedings of the International Conference on Document Analysis and Recognition
+- 2019: [CloseUp—A Community-Driven Live Online Search Engine](https://doi.org/10.1145/3301442) — ACM Transactions on Internet Technology
+- 2019: [Deep Reinforcement Learning in Soft Viscoelastic Actuator of Dielectric Elastomer](https://doi.org/10.1109/lra.2019.2898710) — IEEE Robotics and Automation Letters
+- 2019: [Direction Concentration Learning: Enhancing Congruency in Machine Learning](https://doi.org/10.1109/tpami.2019.2963387) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2019: [Egocentric Analysis of Dash-Cam Videos for Vehicle Forensics](https://doi.org/10.1109/tcsvt.2019.2929561) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2019: [Embedding Symbolic Knowledge into Deep Networks](http://arxiv.org/abs/1909.01161) — arXiv (Cornell University)
+- 2019: [Emotion-Aware Human Attention Prediction](https://doi.org/10.1109/cvpr.2019.00415) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Evaluating salient object detection in natural images with multiple objects having multi‐level saliency](https://doi.org/10.1049/iet-ipr.2019.0787) — IET Image Processing
+- 2019: [Explainable Video Action Reasoning via Prior Knowledge and State Transitions](https://doi.org/10.1145/3343031.3351040) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Fast Video Object Segmentation via Mask Transfer Network](http://arxiv.org/abs/1908.10717) — arXiv (Cornell University)
+- 2019: [Hierarchical multi-view aggregation network for sensor-based human activity recognition](https://doi.org/10.1371/journal.pone.0221390) — PLoS ONE
+- 2019: [Human-imperceptible Privacy Protection Against Machines](https://doi.org/10.1145/3343031.3350963) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Interact as You Intend: Intention-Driven Human-Object Interaction Detection](https://doi.org/10.1109/tmm.2019.2943753) — IEEE Transactions on Multimedia
+- 2019: [Learning to Detect Human-Object Interactions With Knowledge](https://doi.org/10.1109/cvpr.2019.00212) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Learning to Learn From Noisy Labeled Data](https://doi.org/10.1109/cvpr.2019.00519) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [LiveSense](https://doi.org/10.1145/3343031.3350888) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [MMALFM](https://doi.org/10.1145/3291060) — ACM Transactions on Information Systems
+- 2019: [Overview of currency recognition using deep learning](https://doi.org/10.1007/s42786-018-00007-1) — Journal of Banking and Financial Technology
+- 2019: [Photography and Exploration of Tourist Locations Based on Optimal Foraging Theory](https://doi.org/10.1109/tcsvt.2019.2915103) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2019: [Pushing the Boundary of Multimedia Big Data: An Overview of IEEE MIPR](https://doi.org/10.1109/mmul.2019.2916957) — IEEE Multimedia
+- 2019: [Quantifying and Alleviating the Language Prior Problem in Visual Question Answering](https://doi.org/10.1145/3331184.3331186) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2019: [Self-supervised Representation Learning Using 360° Data](https://doi.org/10.1145/3343031.3351019) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Sublinear Time Nearest Neighbor Search over Generalized Weighted Space](http://proceedings.mlr.press/v97/lei19a/lei19a.pdf) — International Conference on Machine Learning
+- 2019: [Surface-Electromyography-Based Gesture Recognition by Multi-View Deep Learning](https://doi.org/10.1109/tbme.2019.2899222) — IEEE Transactions on Biomedical Engineering
+- 2019: [Towards Robust ResNet: A Small Step but a Giant Leap](https://doi.org/10.24963/ijcai.2019/595) — International Joint Conference on Artificial Intelligence
+- 2019: [Ultra-rapid object categorization in real-world scenes with top-down manipulations](https://doi.org/10.1371/journal.pone.0214444) — PLoS ONE
+- 2019: [Unsupervised Domain Adaptation for 3D Human Pose Estimation](https://doi.org/10.1145/3343031.3351052) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Unsupervised Online Video Object Segmentation With Motion Property Understanding](https://doi.org/10.1109/tip.2019.2930152) — IEEE Transactions on Image Processing
+- 2019: [User Diverse Preference Modeling by Multimodal Attentive Metric Learning](https://doi.org/10.1145/3343031.3350953) — ACM International Conference on Multimedia (ACM MM)
+- 2019: [Video Storytelling: Textual Summaries for Events](https://doi.org/10.1109/tmm.2019.2930041) — IEEE Transactions on Multimedia
+- 2019: [sEMG-Based Gesture Recognition With Embedded Virtual Hand Poses and Adversarial Learning](https://doi.org/10.1109/access.2019.2930005) — IEEE Access
+- 2018: [2D Vector Map Fragile Watermarking with Region Location](https://doi.org/10.1145/3239163) — ACM Transactions on Spatial Algorithms and Systems
+- 2018: [A Fine-Grained Spatial-Temporal Attention Model for Video Captioning](https://doi.org/10.1109/access.2018.2879642) — IEEE Access
+- 2018: [A novel attention-based hybrid CNN-RNN architecture for sEMG-based gesture recognition](https://doi.org/10.1371/journal.pone.0206049) — PLoS ONE
+- 2018: [AI + Multimedia Make Better Life?](https://doi.org/10.1145/3240508.3243932) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [A^3NCF: An Adaptive Aspect Attention Model for Rating Prediction](https://doi.org/10.24963/ijcai.2018/521) — International Joint Conference on Artificial Intelligence
+- 2018: [Aspect-Aware Latent Factor Model](https://doi.org/10.1145/3178876.3186145) — venue unavailable
+- 2018: [Aspect-Aware Latent Factor Model: Rating Prediction with Ratings and Reviews](http://arxiv.org/abs/1802.07938) — arXiv (Cornell University)
+- 2018: [Dual-Stream Recurrent Neural Network for Video Captioning](https://doi.org/10.1109/tcsvt.2018.2867286) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2018: [EEG-based Evaluation of Cognitive Workload Induced by Acoustic Parameters for Data Sonification](https://doi.org/10.1145/3242969.3243016) — ACM International Conference on Multimodal Interaction (ICMI)
+- 2018: [EPICURE - Aspect-based Multimodal Review Summarization](https://doi.org/10.1145/3201064.3202917) — ACM Conference on Web Science (WebSci)
+- 2018: [Emotional Attention: A Study of Image Sentiment and Visual Attention](https://doi.org/10.1109/cvpr.2018.00785) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2018: [Looking Beyond a Clever Narrative](https://doi.org/10.1145/3242969.3242988) — ACM International Conference on Multimodal Interaction (ICMI)
+- 2018: [Looking Beyond a Clever Narrative: Visual Context and Attention are Primary Drivers of Affect in Video Advertisements](http://eprints.iisc.ac.in/61855/1/Icm_Pro_Acm_Int_Con_Mul_Int_210_2018.pdf) — NOT FOUND REPOSITORY (Indian Institute of Science Bangalore)
+- 2018: [Multi-Modal and Multi-Domain Embedding Learning for Fashion Retrieval and Analysis](https://doi.org/10.1109/tmm.2018.2876822) — IEEE Transactions on Multimedia
+- 2018: [Multi-modal Preference Modeling for Product Search](https://doi.org/10.1145/3240508.3240541) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Multimodal Multiplatform Social Media Event Summarization](https://doi.org/10.1145/3115433) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2018: [Music auto-tagging based on the unified latent semantic modeling](https://doi.org/10.1007/s11042-018-5632-2) — Multimedia Tools and Applications
+- 2018: [Pricing Average Price Advertising Options When Underlying Spot Market Prices Are Discontinuous](https://doi.org/10.1109/tkde.2018.2867027) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [Trends and Trajectories for Explainable, Accountable and Intelligible Systems](https://doi.org/10.1145/3173574.3174156) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Unsupervised Learning of View-invariant Action Representations](http://arxiv.org/abs/1809.01844) — arXiv (Cornell University)
+- 2017: [A Spring-Electric Graph Model for Socialized Group Photography](https://doi.org/10.1109/tmm.2017.2750420) — IEEE Transactions on Multimedia
+- 2017: [A correlational study between human attention and high-level image perception](https://doi.org/10.1167/17.10.705) — Journal of Vision
+- 2017: [A multi-stream convolutional neural network for sEMG-based gesture recognition in muscle-computer interface](https://doi.org/10.1016/j.patrec.2017.12.005) — Pattern Recognition Letters
+- 2017: [Affect Recognition in Ads with Application to Computational Advertising](https://doi.org/10.1145/3123266.3123444) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Attention Transfer from Web Images for Video Recognition](https://doi.org/10.1145/3123266.3123432) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Cyber-Physical Social Networks](https://doi.org/10.1145/2996186) — ACM Transactions on Internet Technology
+- 2017: [Dual-Glance Model for Deciphering Social Relationships](https://doi.org/10.1109/iccv.2017.289) — IEEE International Conference on Computer Vision (ICCV)
+- 2017: [Evaluating content-centric vs. user-centric ad affect recognition](https://doi.org/10.1145/3136755.3136796) — ACM International Conference on Multimodal Interaction (ICMI)
+- 2017: [Exploiting Music Play Sequence for Music Recommendation](https://doi.org/10.24963/ijcai.2017/511) — International Joint Conference on Artificial Intelligence
+- 2017: [Exploring User-Specific Information in Music Retrieval](https://doi.org/10.1145/3077136.3080772) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Eye-2-I: Eye-tracking for just-in-time implicit user profiling](https://doi.org/10.1109/siprocess.2017.8124555) — IEEE International Conference on Signal and Image Processing (ICSIP)
+- 2017: [Hierarchical & multimodal video captioning: Discovering and transferring multimodal knowledge for vision to language](https://doi.org/10.1016/j.cviu.2017.04.013) — Computer Vision and Image Understanding
+- 2017: [LSTM-based multi-label video event detection](https://doi.org/10.1007/s11042-017-5532-x) — Multimedia Tools and Applications
+- 2017: [MM2RTB](https://doi.org/10.1145/3124749.3124757) — venue unavailable
+- 2017: [MM2RTB: Bringing Multimedia Metrics to Real-Time Bidding](http://arxiv.org/abs/1708.00255) — arXiv (Cornell University)
+- 2017: [Multi-Camera Action Dataset for Cross-Camera Action Recognition Benchmarking](https://doi.org/10.1109/wacv.2017.28) — IEEE Winter Conference on Applications of Computer Vision
+- 2017: [Multimedia signatures for vehicle forensics](https://doi.org/10.1109/icme.2017.8019488) — IEEE International Conference on Multimedia and Expo (ICME)
+- 2017: [Online object tracking based on CNN with spatial-temporal saliency guided sampling](https://doi.org/10.1016/j.neucom.2016.10.073) — Neurocomputing
+- 2017: [Optimizing Trade-offs Among Stakeholders in Real-Time Bidding by Incorporating Multimedia Metrics](https://doi.org/10.1145/3077136.3080802) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2017: [Robust tracking based on H-CNN with low-resource sampling and scaling by frame-wise motion localization](https://doi.org/10.1007/s11042-017-4493-4) — Multimedia Tools and Applications
+- 2017: [Saliency flow based video segmentation via motion guided contour refinement](https://doi.org/10.1016/j.sigpro.2017.07.011) — Signal Processing
+- 2017: [Semi-Supervised Learning for Surface EMG-based Gesture Recognition](https://doi.org/10.24963/ijcai.2017/225) — International Joint Conference on Artificial Intelligence
+- 2017: [The Role of Visual Attention in Sentiment Prediction](https://doi.org/10.1145/3123266.3123445) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Understanding Fashion Trends from Street Photos via Neighbor-Constrained Embedding Learning](https://doi.org/10.1145/3123266.3123441) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Analysis of Comparators for Binary Watermarks](https://doi.org/10.1007/978-981-10-2107-7_36) — Advances in intelligent systems and computing
+- 2016: [As-similar-as-possible saliency fusion](https://doi.org/10.1007/s11042-016-3615-8) — Multimedia Tools and Applications
+- 2016: [Benchmarking a Multimodal and Multiview and Interactive Dataset for Human Action Recognition](https://doi.org/10.1109/tcyb.2016.2582918) — IEEE Transactions on Cybernetics
+- 2016: [ClickSmart: A Context-Aware Viewpoint Recommendation System for Mobile Photography](https://doi.org/10.1109/tcsvt.2016.2555658) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2016: [ConTagNet](https://doi.org/10.1145/2964284.2984068) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Concept Based Hybrid Fusion of Multimodal Event Signals](https://doi.org/10.1109/ism.2016.0013) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Content based authentication of visual cryptography](https://doi.org/10.1007/s11042-016-3549-1) — Multimedia Tools and Applications
+- 2016: [Decoupled Multicamera Sensing for Flexible View Generation](https://doi.org/10.1155/2016/8137859) — Journal of Sensors
+- 2016: [Demo Paper: PreSense — An Assistive Presentation Self-Quantification System](https://doi.org/10.1109/ism.2016.0090) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Detection and removal of fence occlusions in an image using a video of the static/dynamic scene](https://doi.org/10.1364/josaa.33.001917) — Journal of the Optical Society of America A
+- 2016: [Early biological vision inspired system for salience computation in images](https://doi.org/10.1007/s11045-016-0456-6) — Multidimensional Systems and Signal Processing
+- 2016: [Face Search in Encrypted Domain](https://doi.org/10.1007/978-3-319-29451-3_61) — Lecture notes in computer science
+- 2016: [Hierarchical Clustering Multi-Task Learning for Joint Human Action Grouping and Recognition](https://doi.org/10.1109/tpami.2016.2537337) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2016: [Introduction to the Issue on Person-Centered Signal Processing for Assistive, Rehabilitative, and Wearable Health Technologies](https://doi.org/10.1109/jstsp.2016.2575438) — IEEE Journal of Selected Topics in Signal Processing
+- 2016: [Marker-Less 3D Human Motion Capture with Monocular Image Sequence and Height-Maps](https://doi.org/10.1007/978-3-319-46493-0_2) — Lecture notes in computer science
+- 2016: [Multi-stream Deep Learning Framework for Automated Presentation Assessment](https://doi.org/10.1109/ism.2016.0051) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Near-Optimal Active Learning of Multi-Output Gaussian Processes](https://doi.org/10.1609/aaai.v30i1.10209) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2016: [Tweeting Camera](https://doi.org/10.1145/2967413.2974034) — venue unavailable

@@ -1,0 +1,130 @@
+# Angela YAO
+
+124 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adaptive Latent Trajectory Anchoring for Action Segmentation Dataset Condensation](https://doi.org/10.1007/978-3-032-37359-5_21) — Lecture notes in computer science
+- 2026: [Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift](https://arxiv.org/abs/2609.39183) — arXiv (Cornell University)
+- 2026: [AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation](https://doi.org/10.1609/aaai.v40i16.38404) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Companion-style QA Assistance in Ego-Vision](https://arxiv.org/abs/2609.06721) — arXiv (Cornell University)
+- 2026: [DynFlowDrive: Flow-Based Dynamic World Modeling for Autonomous Driving](https://arxiv.org/abs/2603.19675) — arXiv (Cornell University)
+- 2026: [Ego-Grounding for Personalized Question-Answering in Egocentric Videos](http://arxiv.org/abs/2604.01966) — arXiv (Cornell University)
+- 2026: [Ego2World: Compiling Egocentric Cooking Videos into Executable Worlds for Belief-State Planning](https://arxiv.org/abs/2605.13335) — arXiv (Cornell University)
+- 2026: [EgoExo-Con: Exploring View-Invariant Video Temporal Understanding](https://doi.org/10.1007/978-3-032-37225-3_20) — Lecture notes in computer science
+- 2026: [From Reasoning Failures to Composable Video Spatial Intelligence](https://arxiv.org/abs/2610.01999) — arXiv (Cornell University)
+- 2026: [InstructHumans: Editing Animated 3D Human Textures With Instructions](https://doi.org/10.1109/tmm.2026.3668566) — IEEE Transactions on Multimedia
+- 2026: [Leveraging RGB Images for Pre-training of Event-Based Hand Pose Estimation](https://doi.org/10.1007/978-3-032-31404-8_26) — Lecture notes in computer science
+- 2026: [MuKV: Multi-Grained KV Cache Compression for Long Streaming Video Question-Answering](https://arxiv.org/abs/2605.22269) — arXiv (Cornell University)
+- 2026: [Noise-Robust tiny object localization with flows](https://doi.org/10.1016/j.patcog.2026.113041) — Pattern Recognition
+- 2026: [ONE-SHOT: Compositional Human-Environment Video Synthesis via Spatial-Decoupled Motion Injection and Hybrid Context Integration](http://arxiv.org/abs/2604.01043) — arXiv (Cornell University)
+- 2026: [On Discriminative vs. Generative classifiers: Rethinking MLLMs for Action Understanding](http://arxiv.org/abs/2603.02546) — arXiv (Cornell University)
+- 2026: [Online Test-Time Adaptation for 3D Human Pose Estimation: A Practical Perspective With Noisy 2D Labels](https://doi.org/10.1109/tcsvt.2026.3693679) — IEEE Transactions on Circuits and Systems for Video Technology
+- 2026: [Optimizing Mesh Animation from Video via Shape Flow Guidance](https://doi.org/10.1007/978-3-032-37281-9_11) — Lecture notes in computer science
+- 2026: [ReSTI: A Source-Grounded Audit and Repair of STI-Bench](https://arxiv.org/abs/2609.24727) — arXiv (Cornell University)
+- 2026: [Rethinking Probability-Based Reinforcement Learning From Posterior Concentration](https://arxiv.org/abs/2610.01458) — arXiv (Cornell University)
+- 2026: [TIGeR: Text-Instructed Generation and Refinement for Template-Free Hand-Object Interaction](https://doi.org/10.1109/icra57385.2026.11696781) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2026: [TrustCLIP: Learning Private Visual Features via Adversarial Reconstruction](https://doi.org/10.1007/978-3-032-37435-6_11) — Lecture notes in computer science
+- 2025: [A Constrained Optimization Approach for Gaussian Splatting from Coarsely-Posed Images and Noisy Lidar Point Clouds](https://doi.org/10.1109/iccv51701.2025.00284) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Analyzing the Synthetic-to-Real Domain Gap in 3D Hand Pose Estimation](https://doi.org/10.1109/cvpr52734.2025.01144) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Condensing Action Segmentation Datasets via Generative Network Inversion](https://doi.org/10.1109/cvpr52734.2025.01652) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Context-Enhanced Memory-Refined Transformer for Online Action Detection](https://doi.org/10.1109/cvpr52734.2025.00813) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Diagnosing Pretrained Models for Out-of-Distribution Detection](https://doi.org/10.1109/iccv51701.2025.00179) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [EgoBlind: Towards Egocentric Visual Assistance for the Blind](https://doi.org/10.52202/085713-0886) — neural information processing systems
+- 2025: [EgoTextVQA: Towards Egocentric Scene-Text Aware Video Question Answering](https://doi.org/10.1109/cvpr52734.2025.00319) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Geometric Alignment and Prior Modulation for View-Guided Point Cloud Completion on Unseen Categories](https://doi.org/10.1109/iccv51701.2025.02547) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [High-Pass Kernel Prediction for Efficient Video Deblurring](https://doi.org/10.1109/wacv61041.2025.00243) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2025: [Humans as Checkerboards: Calibrating Camera Motion Scale for World-Coordinate Human Mesh Recovery](https://doi.org/10.1109/iccv51701.2025.00573) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Improving Human Motion Plausibility with Body Momentum](http://arxiv.org/abs/2509.09496) — arXiv (Cornell University)
+- 2025: [Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes](https://arxiv.org/abs/2512.14177) — arXiv (Cornell University)
+- 2025: [On the Consistency of Video Large Language Models in Temporal Comprehension](https://doi.org/10.1109/cvpr52734.2025.01280) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Question-Answering Dense Video Events](https://doi.org/10.1145/3726302.3729945) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2025: [Scene-Text Grounding for Text-Based Video Question Answering](https://doi.org/10.1109/tmm.2025.3639956) — IEEE Transactions on Multimedia
+- 2025: [SfM-Free 3D Gaussian Splatting via Hierarchical Training](https://doi.org/10.1109/cvpr52734.2025.02017) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [Spatial and temporal beliefs for mistake detection in assembly tasks](https://doi.org/10.1016/j.cviu.2025.104338) — Computer Vision and Image Understanding
+- 2025: [Streaming Videollms for Real-Time Procedural Video Understanding](https://doi.org/10.1109/iccv51701.2025.02097) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [The Devil Is in the Spurious Correlations: Boosting Moment Retrieval With Dynamic Learning](https://doi.org/10.1109/iccv51701.2025.01950) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Unleashing the Power of LLMs for Medical Video Answer Localization](https://doi.org/10.1007/978-3-032-04981-0_63) — Lecture notes in computer science
+- 2025: [Video Question Answering and Beyond](https://doi.org/10.1145/3746027.3759207) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [VideoQA in the Era of LLMs: An Empirical Study](https://doi.org/10.1007/s11263-025-02385-8) — International Journal of Computer Vision
+- 2025: [Visual Intention Grounding for Egocentric Assistants](https://doi.org/10.1109/iccv51701.2025.00242) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2024: [Adaptive High-Pass Kernel Prediction for Efficient Video Deblurring](http://arxiv.org/abs/2412.01559) — arXiv (Cornell University)
+- 2024: [Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects](https://doi.org/10.1007/978-3-031-72698-9_25) — Lecture notes in computer science
+- 2024: [Can I Trust Your Answer? Visually Grounded Video Question Answering](https://doi.org/10.1109/cvpr52733.2024.01254) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Coherent Temporal Synthesis for Incremental Action Segmentation](https://doi.org/10.1109/cvpr52733.2024.02691) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [DAS3R: Dynamics-Aware Gaussian Splatting for Static Scene Reconstruction](http://arxiv.org/abs/2412.19584) — arXiv (Cornell University)
+- 2024: [Deep Imbalanced Regression via Hierarchical Classification Adjustment](https://doi.org/10.1109/cvpr52733.2024.02239) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Enhancing Video Super-Resolution via Implicit Resampling-based Alignment](https://doi.org/10.1109/cvpr52733.2024.00246) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [HiFiHR: Enhancing 3D Hand Reconstruction from a Single Image via High-Fidelity Texture](https://doi.org/10.1007/978-3-031-54605-1_8) — Lecture notes in computer science
+- 2024: [High-Resolution Be Aware! Improving the Self-Supervised Real-World Super-Resolution](http://arxiv.org/abs/2411.16175) — arXiv (Cornell University)
+- 2024: [KITRO: Refining Human Mesh by 2D Clues and Kinematic-tree Rotation](https://doi.org/10.1109/cvpr52733.2024.00106) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Learning to generate training datasets for robust semantic segmentation](http://dx.doi.org/10.1109/wacv57701.2024.00385) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [LocalSR: Image Super-Resolution in Local Region](http://arxiv.org/abs/2412.04314) — arXiv (Cornell University)
+- 2024: [Long-Tail Temporal Action Segmentation with Group-Wise Temporal Logit Adjustment](https://doi.org/10.1007/978-3-031-73404-5_19) — Lecture notes in computer science
+- 2024: [Make Me a BNN: A Simple Strategy for Estimating Bayesian Uncertainty from Pre-trained Models](https://doi.org/10.1109/cvpr52733.2024.01159) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [NL2Contact: Natural Language Guided 3D Hand-Object Contact Modeling with Diffusion Model](https://doi.org/10.1007/978-3-031-73390-1_17) — Lecture notes in computer science
+- 2024: [On the Calibration of Human Pose Estimation](http://arxiv.org/abs/2311.17105) — arXiv (Cornell University)
+- 2024: [On the Utility of 3D Hand Poses for Action Recognition](https://doi.org/10.1007/978-3-031-72658-3_25) — Lecture notes in computer science
+- 2024: [Pairwise Distance Distillation for Unsupervised Real-World Image Super-Resolution](https://doi.org/10.1007/978-3-031-73397-0_25) — Lecture notes in computer science
+- 2024: [RealViformer: Investigating Attention for Real-World Video Super-Resolution](https://doi.org/10.1007/978-3-031-73397-0_24) — Lecture notes in computer science
+- 2024: [Rethinking Visibility in Human Pose Estimation: Occluded Pose Reasoning via Transformers](https://doi.org/10.1109/wacv57701.2024.00580) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2024: [Scaling for Training Time and Post-hoc Out-of-distribution Detection Enhancement](http://arxiv.org/abs/2310.00227) — arXiv (Cornell University)
+- 2024: [WAVE: Warping DDIM Inversion Features for Zero-Shot Text-to-Video Editing](https://doi.org/10.1007/978-3-031-73116-7_3) — Lecture notes in computer science
+- 2023: [A closer look at branch classifiers of multi-exit architectures](https://doi.org/10.1016/j.cviu.2023.103900) — Computer Vision and Image Understanding
+- 2023: [Analyzing and Diagnosing Pose Estimation with Attributions](https://doi.org/10.1109/cvpr52729.2023.00467) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Bias-Compensated Integral Regression for Human Pose Estimation](https://doi.org/10.1109/tpami.2023.3264742) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [C2F-TCN: A Framework for Semi- and Fully-Supervised Temporal Action Segmentation](https://doi.org/10.1109/tpami.2023.3284080) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Contrastive Video Question Answering via Video Graph Transformer](https://doi.org/10.1109/tpami.2023.3292266) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Cross-Domain 3D Hand Pose Estimation with Dual Modalities](https://doi.org/10.1109/cvpr52729.2023.01648) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [DropIT: Dropping Intermediate Tensors for Memory-Efficient DNN Training](http://arxiv.org/abs/2202.13808) — arXiv (Cornell University)
+- 2023: [Every Mistake Counts in Assembly](http://arxiv.org/abs/2307.16453) — arXiv (Cornell University)
+- 2023: [Improving Deep Regression with Ordinal Entropy](http://arxiv.org/abs/2301.08915) — arXiv (Cornell University)
+- 2023: [Learning Unorthogonalized Matrices for Rotation Estimation](http://arxiv.org/abs/2312.00462) — arXiv (Cornell University)
+- 2023: [MHEntropy: Entropy Meets Multiple Hypotheses for Pose and Shape Recovery](https://doi.org/10.1109/iccv51070.2023.01363) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Overcoming the TradeOff between Accuracy and Plausibility in 3D Hand Shape Reconstruction](https://doi.org/10.1109/cvpr52729.2023.00060) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Temporal Action Segmentation: An Analysis of Modern Techniques](https://doi.org/10.1109/tpami.2023.3327284) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [The Robust Semantic Segmentation UNCV2023 Challenge Results](https://doi.org/10.1109/iccvw60793.2023.00496) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2022: [A Generalized & Robust Framework For Timestamp Supervision in Temporal Action Segmentation](http://arxiv.org/abs/2207.10137) — arXiv (Cornell University)
+- 2022: [A Generalized and Robust Framework for Timestamp Supervision in Temporal Action Segmentation](https://doi.org/10.1007/978-3-031-19772-7_17) — Lecture notes in computer science
+- 2022: [Accelerating Video Object Segmentation with Compressed Video](https://doi.org/10.1109/cvpr52688.2022.00140) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities](https://doi.org/10.1109/cvpr52688.2022.02042) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Comprehensive Regularization in a Bi-directional Predictive Network for Video Anomaly Detection](https://doi.org/10.1609/aaai.v36i1.19898) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Discrete-Constrained Regression for Local Counting Models](https://doi.org/10.1007/978-3-031-20053-3_36) — Lecture notes in computer science
+- 2022: [Iterative Contrast-Classify for Semi-supervised Temporal Action Segmentation](https://doi.org/10.1609/aaai.v36i2.20124) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Learning deep morphological networks with neural architecture search](https://doi.org/10.1016/j.patcog.2022.108893) — Pattern Recognition
+- 2022: [Leveraging Action Affinity and Continuity for Semi-supervised Temporal Action Segmentation](https://doi.org/10.1007/978-3-031-19833-5_2) — Lecture notes in computer science
+- 2022: [Multi-Scale Memory-Based Video Deblurring](https://doi.org/10.1109/cvpr52688.2022.00196) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Perception-Distortion Balanced ADMM Optimization for Single-Image Super-Resolution](https://doi.org/10.1007/978-3-031-19797-0_7) — Lecture notes in computer science
+- 2022: [Temporal Action Segmentation With High-Level Complex Activity Labels](https://doi.org/10.1109/tmm.2022.3231099) — IEEE Transactions on Multimedia
+- 2022: [TemporalUV: Capturing Loose Clothing with Temporally Coherent UV Coordinates](https://doi.org/10.1109/cvpr52688.2022.00344) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Transferring Knowledge From Text to Video: Zero-Shot Anticipation for Procedural Actions](https://doi.org/10.1109/tpami.2022.3218596) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2022: [Transformed ROIs for capturing visual transformations in videos](https://doi.org/10.1016/j.cviu.2022.103558) — Computer Vision and Image Understanding
+- 2022: [UV-Based 3D Hand-Object Reconstruction with Grasp Optimization](http://arxiv.org/abs/2211.13429) — arXiv (Cornell University)
+- 2022: [Video as Conditional Graph Hierarchy for Multi-Granular Question Answering](https://doi.org/10.1609/aaai.v36i3.20184) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Coarse to Fine Multi-Resolution Temporal Convolutional Network](http://arxiv.org/abs/2105.10859) — arXiv (Cornell University)
+- 2021: [Efficient Video Object Segmentation with Compressed Video.](http://arxiv.org/pdf/2107.12192.pdf) — arXiv (Cornell University)
+- 2021: [Iterative Frame-Level Representation Learning And Classification For Semi-Supervised Temporal Action Segmentation.](http://arxiv.org/pdf/2112.01402.pdf) — arXiv (Cornell University)
+- 2021: [Multi-stage Fusion for One-Click Segmentation](https://doi.org/10.1007/978-3-030-71278-5_13) — Lecture notes in computer science
+- 2021: [NExT-QA: Next Phase of Question-Answering to Explaining Temporal Actions](https://doi.org/10.1109/cvpr46437.2021.00965) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Removing the Bias of Integral Pose Regression](https://doi.org/10.1109/iccv48922.2021.01088) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [SemiHand: Semi-supervised Hand Pose Estimation with Consistency](https://doi.org/10.1109/iccv48922.2021.01117) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Technical Report: Temporal Aggregate Representations](http://arxiv.org/abs/2106.03152) — arXiv (Cornell University)
+- 2021: [Towards Compact Single Image Super-Resolution via Contrastive Self-distillation](https://doi.org/10.24963/ijcai.2021/155) — venue unavailable
+- 2020: [Deep morphological networks](https://doi.org/10.1016/j.patcog.2020.107246) — Pattern Recognition
+- 2020: [Dual Grid Net: Hand Mesh Vertex Regression from Single Depth Maps](https://doi.org/10.1007/978-3-030-58577-8_27) — Lecture notes in computer science
+- 2020: [Measuring Generalisation to Unseen Viewpoints, Articulations, Shapes and Objects for 3D Hand Pose Estimation Under Hand-Object Interaction](https://doi.org/10.1007/978-3-030-58592-1_6) — Lecture notes in computer science
+- 2020: [Neural Network Compression via Learnable Wavelet Transforms](https://doi.org/10.1007/978-3-030-61616-8_4) — Lecture notes in computer science
+- 2020: [Object-centered Fourier Motion Estimation and Segment-Transformation Prediction.](https://www.esann.org/sites/default/files/proceedings/2020/ES2020-100.pdf) — The European Symposium on Artificial Neural Networks
+- 2020: [Sequence Prediction Using Spectral RNNs](https://doi.org/10.1007/978-3-030-61609-0_65) — Lecture notes in computer science
+- 2020: [Temporal Aggregate Representations for Long-Range Video Understanding](https://doi.org/10.1007/978-3-030-58517-4_10) — Lecture notes in computer science
+- 2020: [Towards deep neural network compression via learnable wavelet transforms](https://arxiv.org/pdf/2004.09569) — arXiv (Cornell University)
+- 2020: [Two-in-One Refinement for Interactive Segmentation](https://doi.org/10.5244/c.34.158) — British Machine Vision Conference (BMVC)
+- 2019: [A two-streamed network for estimating fine-scaled depth maps from single RGB images](https://doi.org/10.1016/j.cviu.2019.06.002) — Computer Vision and Image Understanding
+- 2019: [Aligning Latent Spaces for 3D Hand Pose Estimation](https://doi.org/10.1109/iccv.2019.00242) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2019: [Bonn Activity Maps: Dataset Description](http://arxiv.org/abs/1912.06354) — arXiv (Cornell University)
+- 2019: [Content-Aware Multi-Level Guidance for Interactive Instance Segmentation](https://doi.org/10.1109/cvpr.2019.01187) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Disentangling Latent Hands for Image Synthesis and Pose Estimation](https://doi.org/10.1109/cvpr.2019.01011) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [HANDS18: Methods, Techniques and Applications for Hand Observation](https://doi.org/10.1007/978-3-030-11024-6_20) — Lecture notes in computer science
+- 2019: [Localized Interactive Instance Segmentation](https://doi.org/10.1007/978-3-030-33676-9_37) — Lecture notes in computer science
+- 2019: [Self-Supervised 3D Hand Pose Estimation Through Training by Fitting](https://doi.org/10.1109/cvpr.2019.01111) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Zero-Shot Anticipation for Instructional Activities](https://doi.org/10.1109/iccv.2019.00095) — IEEE/CVF International Conference on Computer Vision (ICCV)

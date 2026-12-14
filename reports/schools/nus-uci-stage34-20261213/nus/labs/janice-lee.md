@@ -1,0 +1,126 @@
+# Janice LEE
+
+120 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [ArtECulture: Benchmarking Culture-Conditioned Visual Emotion Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2608.03358) — arXiv (Cornell University)
+- 2026: [DREAM: Dynamic Prompts and GuidedMix for Efficient Continual Adaptation of Visual-Language Models](https://doi.org/10.1109/wacv61042.2026.00567) — IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+- 2026: [Dr.V : A Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding](https://doi.org/10.1007/s11263-026-02831-1) — International Journal of Computer Vision
+- 2026: [From Profiling to Synthesis: Benchmarking Implicit Behavioral Alignment in Personalized LLM Agents](https://arxiv.org/abs/2608.02171) — arXiv (Cornell University)
+- 2026: [Mitigating GenAI-Powered Evidence Pollution for Out-Of-Context Misinformation Detection](https://doi.org/10.1109/icde65706.2026.00242) — Proceedings - International Conference on Data Engineering
+- 2026: [MoCA: Implicit Social Context Analysis](https://arxiv.org/abs/2608.05825) — arXiv (Cornell University)
+- 2026: [OmniScientist: An Omni-Modal Omni-Discipline AI Scientist](https://arxiv.org/abs/2608.13558) — arXiv (Cornell University)
+- 2026: [Orthogonal Spatial-temporal Distributional Transfer for 4D Generation](https://doi.org/10.1609/aaai.v40i9.37666) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [R 3 Check: Reinforcement Learning for Iterative Retrieval and Structured Reasoning in Complex Fact Checking](https://doi.org/10.1145/3805712.3809601) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2026: [Reply to determining MCID threshold for Knee Society Score to assess patient satisfaction in knee arthroplasty](https://doi.org/10.1038/s41746-026-02458-z) — npj Digital Medicine
+- 2026: [SPARROW: Scalable Taxonomy Induction via Structure-Preserving Partitioning and Constraint-Guided Merging](https://arxiv.org/abs/2609.07307) — arXiv (Cornell University)
+- 2026: [Taming Actor-Observer Asymmetry in Agents via Dialectical Alignment](https://doi.org/10.18653/v1/2026.acl-long.1104) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Aristotle: Mastering Logical Reasoning with A Logic-Complete Decompose-Search-Resolve Framework](https://doi.org/10.18653/v1/2025.acl-long.153) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [ChronoFact: Timeline-based Temporal Fact Verification](https://doi.org/10.24963/ijcai.2025/893) — International Joint Conference on Artificial Intelligence
+- 2025: [Combating Online Misinformation Videos: Characterization, Detection, and Prevention](https://doi.org/10.1145/3746027.3759206) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Ensemble Machine Learning Models for Adverse Drug Reaction Prediction in Hospitalized Elderly Patients with Type 2 Diabetes: A Retrospective Cohort Study of Model Development, External Validation, and Economic Evaluation](https://doi.org/10.2139/ssrn.5569450) — SSRN Electronic Journal
+- 2025: [FormFactory: An Interactive Benchmarking Suite for Multimodal Form-Filling Agents](https://doi.org/10.1145/3746027.3758285) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [From Personas to Talks: Revisiting the Impact of Personas on LLM-Synthesized Emotional Support Conversations](https://doi.org/10.18653/v1/2025.emnlp-main.277) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Hybrid Multi-View Approach Towards Augmenting Large Language Models for Human Activity Recognition](https://doi.org/10.3233/faia250926) — Frontiers in artificial intelligence and applications
+- 2025: [LEAF-Mamba: Local Emphatic and Adaptive Fusion State Space Model for RGB-D Salient Object Detection](https://doi.org/10.1145/3746027.3754863) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [MONET: Multi-Modal Online Continual Learning with Novelty Estimation](https://doi.org/10.1109/iccvw69036.2025.00540) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2025: [Mitigating GenAI-powered Evidence Pollution for Out-of-Context Multimodal Misinformation Detection](https://doi.org/10.32388/wzw860) — Qeios
+- 2025: [MuSLR: Multimodal Symbolic Logical Reasoning](https://doi.org/10.52202/085713-1727) — neural information processing systems
+- 2025: [Multi-Modal Continual Learning via Cross-Modality Adapters and Representation Alignment with Knowledge Preservation](https://doi.org/10.3233/faia250918) — Frontiers in artificial intelligence and applications
+- 2025: [Non-invasive biopsy diagnosis of diabetic kidney disease via deep learning applied to retinal images: a population-based study](https://doi.org/10.1016/j.landig.2025.02.008) — The Lancet Digital Health
+- 2025: [Patient perspectives on patient similarity-based risk communication for uncontrolled type 2 diabetes in primary care: A qualitative study](https://doi.org/10.1371/journal.pone.0327623) — PLoS ONE
+- 2025: [Probing then Editing Response Personality of Large Language Models](http://arxiv.org/abs/2504.10227) — arXiv (Cornell University)
+- 2025: [Test-Time Adaptation by Causal Trimming](https://doi.org/10.52202/085713-0227) — neural information processing systems
+- 2025: [The ACM Multimedia 2025 Grand Challenge of Multimodal Conversational Aspect-based Sentiment Analysis](https://doi.org/10.1145/3746027.3762091) — ACM International Conference on Multimedia (ACM MM)
+- 2025: [Utility of a patient similarity-based digital tool for risk communication to patients with type 2 diabetes mellitus: perspectives from primary care physicians in ambulatory care](https://doi.org/10.1371/journal.pone.0319992) — PLoS ONE
+- 2024: [An End-to-End Vision Transformer Approach for Image Copy Detection](https://doi.org/10.1109/cvprw63382.2024.00693) — IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+- 2024: [Association between deep learning measured retinal vessel calibre and incident myocardial infarction in a retrospective cohort from the UK Biobank](https://doi.org/10.1136/bmjopen-2023-079311) — BMJ Open
+- 2024: [Cross-Domain Feature Augmentation for Domain Generalization](https://doi.org/10.24963/ijcai.2024/127) — venue unavailable
+- 2024: [Faithful Logical Reasoning via Symbolic Chain-of-Thought](https://doi.org/10.18653/v1/2024.acl-long.720) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2024: [Fine-grained Structural Hallucination Detection for Unified Visual Comprehension and Generation in Multimodal LLM](https://doi.org/10.1145/3689090.3689388) — venue unavailable
+- 2024: [Identifying who are unlikely to benefit from total knee arthroplasty using machine learning models](https://doi.org/10.1038/s41746-024-01265-8) — npj Digital Medicine
+- 2024: [Incremental Value of Multidomain Risk Factors for Dementia Prediction: A Machine Learning Approach](https://doi.org/10.1016/j.jagp.2024.07.016) — American Journal of Geriatric Psychiatry
+- 2024: [Misinformation, Disinformation, and Generative AI: Implications for Perception and Policy](https://doi.org/10.1145/3689372) — Digital Government Research and Practice
+- 2024: [Modeling Complex Interactions in Long Documents for Aspect-Based Sentiment Analysis](https://doi.org/10.18653/v1/2024.wassa-1.3) — Workshop on Computational Approaches to Subjectivity, Sentiment & Social Media Analysis (WASSA)
+- 2024: [National Use of Artificial Intelligence for Eye Screening in Singapore](https://doi.org/10.1056/aics2400404) — NEJM AI
+- 2024: [PanoSent: A Panoptic Sextuple Extraction Benchmark for Multimodal Conversational Aspect-based Sentiment Analysis](https://doi.org/10.1145/3664647.3680705) — ACM International Conference on Multimedia (ACM MM)
+- 2024: [Sniffer: Multimodal Large Language Model for Explainable Out-of-Context Misinformation Detection](https://doi.org/10.1109/cvpr52733.2024.01240) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Time Matters: An End-to-End Solution for Temporal Claim Verification](http://dx.doi.org/10.18653/v1/2024.emnlp-industry.48) — Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP)
+- 2024: [Video-of-Thought: Step-by-Step Video Reasoning from Perception to Cognition](http://arxiv.org/abs/2501.03230) — arXiv (Cornell University)
+- 2023: [Comparative effectiveness of first-line antihypertensive drug classes on the maintenance of estimated glomerular filtration rate (eGFR) in real world primary care](https://doi.org/10.1038/s41598-023-48427-4) — Scientific Reports
+- 2023: [Deep learning algorithms to detect diabetic kidney disease from retinal photographs in multiethnic populations with diabetes](https://doi.org/10.1093/jamia/ocad179) — Journal of the American Medical Informatics Association
+- 2023: [Influence of secondhand smoke exposure on the retinal vasculature of children in Hong Kong](https://doi.org/10.1038/s43856-023-00389-4) — Communications Medicine
+- 2023: [Integrating Medication Recommendation and Lab Test Response Prediction for Enhanced Clinical Decision Support](http://dx.doi.org/10.1609/aaaiss.v1i1.27489) — Proceedings of the AAAI Symposium Series
+- 2023: [Leveraging Old Knowledge to Continually Learn New Classes in Medical Images](https://doi.org/10.1609/aaai.v37i12.26659) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Predictors of HbA1c treatment response to add-on medication following metformin monotherapy: a population-based cohort study](https://doi.org/10.1038/s41598-023-47896-x) — Scientific Reports
+- 2022: [Chronic Disease Management with Personalized Lab Test Response Prediction](https://doi.org/10.24963/ijcai.2022/699) — International Joint Conference on Artificial Intelligence
+- 2022: [DP-GAT: A Framework for Image-based Disease Progression Prediction](https://doi.org/10.1145/3534678.3539113) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2022: [Deep-learning retinal vessel calibre measurements and risk of cognitive decline and dementia](https://doi.org/10.1093/braincomms/fcac212) — Brain Communications
+- 2022: [Diabetes medication recommendation system using patient similarity analytics](https://doi.org/10.1038/s41598-022-24494-x) — Scientific Reports
+- 2022: [Glycaemic control of Asian patients with type-2 diabetes mellitus on tiered up-titration of metformin monotherapy: A one-year real-world retrospective longitudinal study in primary care](https://doi.org/10.1016/j.diabres.2022.109874) — Diabetes Research and Clinical Practice
+- 2022: [Incorporating External Knowledge for Evidence-based Fact Verification](https://doi.org/10.1145/3487553.3524622) — The Web Conference (WWW)
+- 2022: [Risk of Normal Tension Glaucoma Progression From Automated Baseline Retinal-Vessel Caliber Analysis: A Prospective Cohort Study](https://doi.org/10.1016/j.ajo.2022.09.015) — American Journal of Ophthalmology
+- 2022: [The effect of oral diabetes medications on glycated haemoglobin (HbA1c) in Asians in primary care: a retrospective cohort real-world data study](https://doi.org/10.1186/s12916-021-02221-z) — BMC Medicine
+- 2022: [Using similar patients to predict complication in patients with diabetes, hypertension, and lipid disorder: a domain knowledge-infused convolutional neural network approach](https://doi.org/10.1093/jamia/ocac212) — Journal of the American Medical Informatics Association
+- 2021: [Classification with Dynamic Data Augmentation](https://doi.org/10.1109/ictai52525.2021.00228) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2021: [Comprehensible Convolutional Neural Networks via Guided Concept Learning](https://doi.org/10.1109/ijcnn52387.2021.9534269) — venue unavailable
+- 2021: [Distributional Shifts In Automated Diabetic Retinopathy Screening](https://doi.org/10.1109/icip42928.2021.9506635) — Proceedings - International Conference on Image Processing
+- 2021: [Emotion-Aware Event Summarization in Microblogs](https://doi.org/10.1145/3442442.3452311) — The Web Conference (WWW)
+- 2021: [Explanation-based Data Augmentation for Image Classification](https://papers.nips.cc/paper/2021/hash/af3b6a54e9e9338abc54258e3406e485-Abstract.html) — neural information processing systems
+- 2021: [Improving Evidence Retrieval for Automated Explainable Fact-Checking](https://doi.org/10.18653/v1/2021.naacl-demos.10) — venue unavailable
+- 2021: [LDL-cholesterol change and goal attainment following statin intensity titration among Asians in primary care: a retrospective cohort study](https://doi.org/10.1186/s12944-020-01427-z) — Lipids in Health and Disease
+- 2021: [Patient similarity analytics for explainable clinical risk prediction](https://doi.org/10.1186/s12911-021-01566-y) — BMC Medical Informatics and Decision Making
+- 2021: [Personalizing Medication Recommendation with a Graph-Based Approach](https://doi.org/10.1145/3488668) — ACM Transactions on Information Systems
+- 2021: [Predicting Major Adverse Cardiovascular Events in Asian Type 2 Diabetes Patients With Lasso-Cox Regression](https://doi.org/10.1210/jendso/bvab048.852) — Journal of the Endocrine Society
+- 2021: [Recurrent Temporal Point Process Network for First and Repeated Clinical Events](https://doi.org/10.1109/ictai52525.2021.00029) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2021: [Repurpose Image Identification for Fake News Detection](https://doi.org/10.1007/978-3-030-86475-0_4) — Lecture notes in computer science
+- 2021: [Temporal Keyword Search with Aggregates and Group-By](https://doi.org/10.1007/978-3-030-89022-3_14) — Lecture notes in computer science
+- 2021: [Using Domain Knowledge and Data-Driven Insights for Patient Similarity Analytics](https://doi.org/10.3390/jpm11080699) — Journal of Personalized Medicine
+- 2020: [A deep learning algorithm to detect chronic kidney disease from retinal photographs in community-based populations](https://doi.org/10.1016/s2589-7500(20)30063-7) — The Lancet Digital Health
+- 2020: [A deep-learning system for the assessment of cardiovascular disease risk via the measurement of retinal-vessel calibre](https://doi.org/10.1038/s41551-020-00626-4) — Nature Biomedical Engineering
+- 2020: [Approximate Manifold Defense Against Multiple Adversarial Perturbations](https://doi.org/10.1109/ijcnn48605.2020.9207312) — venue unavailable
+- 2020: [Artificial intelligence for teleophthalmology-based diabetic retinopathy screening in a national programme: an economic analysis modelling study](https://doi.org/10.1016/s2589-7500(20)30060-1) — The Lancet Digital Health
+- 2020: [Generative Data Augmentation for Diabetic Retinopathy Classification](https://doi.org/10.1109/ictai50040.2020.00167) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2020: [Latent Retrieval for Large-Scale Fact-Checking and Question Answering with NLI training](https://doi.org/10.1109/ictai50040.2020.00147) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2020: [Mitigating Misinformation in Online Social Network with Top-k Debunkers and Evolving User Opinions](https://doi.org/10.1145/3366424.3383297) — The Web Conference (WWW)
+- 2020: [Multi-Task Learning for Diabetic Retinopathy Grading and Lesion Segmentation](https://doi.org/10.1609/aaai.v34i08.7035) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [PREMIER: Personalized REcommendation for Medical prescrIptions from Electronic Records](http://arxiv.org/abs/2008.13569) — arXiv (Cornell University)
+- 2020: [Probabilistic Decision Modeling in Social Networks](https://doi.org/10.1109/ictai50040.2020.00079) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2020: [Technical and imaging factors influencing performance of deep learning systems for diabetic retinopathy](https://doi.org/10.1038/s41746-020-0247-1) — npj Digital Medicine
+- 2020: [Towards Maximizing the Representation Gap between In-Domain & Out-of-Distribution Examples](http://arxiv.org/abs/2010.10474) — arXiv (Cornell University)
+- 2019: [Artificial Intelligence Screening for Diabetic Retinopathy: the Real-World Emerging Application](https://doi.org/10.1007/s11892-019-1189-3) — Current Diabetes Reports
+- 2019: [Artificial Intelligence Using Deep Learning in Classifying Side of the Eyes and Width of Field for Retinal Fundus Photographs](https://doi.org/10.1007/978-3-030-21074-8_26) — Lecture notes in computer science
+- 2019: [Artificial Intelligence Using Deep Learning to Screen for Referable and Vision-Threatening Diabetic Retinopathy in Africa](https://doi.org/10.2139/ssrn.3324738) — SSRN Electronic Journal
+- 2019: [Artificial Intelligence for Teleophthalmology-Based Diabetic Retinopathy Screening in a National Program: A Modelledn Economic Analysis Study](https://doi.org/10.2139/ssrn.3498440) — SSRN Electronic Journal
+- 2019: [Artificial intelligence using deep learning to screen for referable and vision-threatening diabetic retinopathy in Africa: a clinical validation study](https://doi.org/10.1016/s2589-7500(19)30004-4) — The Lancet Digital Health
+- 2019: [Building Trust in Deep Learning System towards Automated Disease Detection](https://doi.org/10.1609/aaai.v33i01.33019516) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Deep learning in estimating prevalence and systemic risk factors for diabetic retinopathy: a multi-ethnic study](https://doi.org/10.1038/s41746-019-0097-x) — npj Digital Medicine
+- 2019: [Enhanced Detection of Referable Diabetic Retinopathy via DCNNs and Transfer Learning](https://doi.org/10.1007/978-3-030-21074-8_23) — Lecture notes in computer science
+- 2019: [FLEX: Faithful Linguistic Explanations for Neural Net Based Model Decisions](https://doi.org/10.1609/aaai.v33i01.33012539) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Feature Isolation for Hypothesis Testing in Retinal Imaging: An Ischemic Stroke Prediction Case Study](https://doi.org/10.1609/aaai.v33i01.33019510) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [Intermediate Goals in Deep Learning for Retinal Image Analysis](https://doi.org/10.1007/978-3-030-21074-8_22) — Lecture notes in computer science
+- 2019: [Negation in Relational Keyword Search](https://doi.org/10.1007/978-3-030-33223-5_15) — Lecture notes in computer science
+- 2019: [Patch-Level Regularizer for Convolutional Neural Network](https://doi.org/10.1109/icip.2019.8803651) — Proceedings - International Conference on Image Processing
+- 2019: [Predicting User Reported Symptoms Using a Gated Neural Network](https://doi.org/10.1109/ictai.2019.00059) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2019: [Propagation Mechanism for Deep and Wide Neural Networks](https://doi.org/10.1109/cvpr.2019.00944) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2019: [Technical and clinical challenges of A.I. in retinal image analysis](https://doi.org/10.1016/b978-0-08-102816-2.00022-8) — Elsevier eBooks
+- 2018: [A Differential-Based Approach for Vessel Type Classification in Retinal Images](https://doi.org/10.1109/icip.2018.8451834) — Proceedings - International Conference on Image Processing
+- 2018: [A Semantic Framework for Designing Temporal SQL Databases](https://doi.org/10.1007/978-3-030-00847-5_27) — Lecture notes in computer science
+- 2018: [Analyzing Temporal Keyword Queries for Interactive Search over Temporal Databases](https://doi.org/10.1007/978-3-319-98809-2_22) — Lecture notes in computer science
+- 2018: [Normal Similarity Network for Generative Modelling](https://doi.org/10.1109/icip.2018.8451432) — Proceedings - International Conference on Image Processing
+- 2018: [Predicting Stances in Twitter Conversations for Detecting Veracity of Rumors: A Neural Approach](https://doi.org/10.1109/ictai.2018.00021) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2018: [Validation of a Natural Language Processing Algorithm for Detecting Infectious Disease Symptoms in Primary Care Electronic Medical Records in Singapore](https://doi.org/10.2196/medinform.8204) — JMIR Medical Informatics
+- 2017: [Author-aware Aspect Topic Sentiment Model to Retrieve Supporting Opinions from Reviews](https://doi.org/10.18653/v1/d17-1049) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2017: [Development and Validation of a Deep Learning System for Diabetic Retinopathy and Related Eye Diseases Using Retinal Images From Multiethnic Populations With Diabetes](https://doi.org/10.1001/jama.2017.18152) — JAMA
+- 2017: [MAROON+: A System for Profiling Entities over Time](https://doi.org/10.1109/icde.2017.202) — Proceedings - International Conference on Data Engineering
+- 2017: [Profiling Entities over Time in the Presence of Unreliable Sources](https://doi.org/10.1109/tkde.2017.2684804) — IEEE Transactions on Knowledge and Data Engineering
+- 2017: [Quantifying Aspect Bias in Ordinal Ratings using a Bayesian Approach](https://doi.org/10.24963/ijcai.2017/530) — International Joint Conference on Artificial Intelligence
+- 2017: [Temporal Influence Blocking: Minimizing the Effect of Misinformation in Social Networks](https://doi.org/10.1109/icde.2017.134) — Proceedings - International Conference on Data Engineering
+- 2017: [iFACT](https://doi.org/10.1145/3132847.3132995) — venue unavailable
+- 2016: [An Incremental Feature Extraction Framework for Referable Diabetic Retinopathy Detection](https://doi.org/10.1109/ictai.2016.0140) — Proceedings - International Conference on Tools with Artificial Intelligence, TAI
+- 2016: [Comparison of Common Retinal Vessel Caliber Measurement Software and a Conversion Algorithm](https://doi.org/10.1167/tvst.5.5.11) — Translational Vision Science & Technology
+- 2016: [Improving the Correctness of Some Database Research Using ORA-Semantics](https://doi.org/10.1007/978-3-319-46397-1_1) — Lecture notes in computer science
+- 2016: [ORA-semantics based keyword search in XML and relational databases](https://doi.org/10.1109/icdew.2016.7495638) — IEEE International Conference on Data Engineering Workshops (ICDEW)
+- 2016: [Target-Oriented Keyword Search over Temporal Databases](https://doi.org/10.1007/978-3-319-44403-1_1) — Lecture notes in computer science
+- 2016: [Targeted Influence Maximization in Social Networks](https://doi.org/10.1145/2983323.2983724) — venue unavailable

@@ -1,0 +1,67 @@
+# Babak Shahbaba
+
+61 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Biomarker screen-guided care for preterm birth risk in nulliparous pregnancies: a subgroup analysis of the PRIME randomized controlled trial](https://doi.org/10.1080/14767058.2026.2689850) — The Journal of Maternal-Fetal & Neonatal Medicine
+- 2026: [Meta Fusion: a unified framework for multimodal fusion with adaptive mutual learning](https://doi.org/10.1093/jrsssb/qkag129) — Journal of the Royal Statistical Society Series B (Statistical Methodology)
+- 2026: [Neonatal impact of maternal biomarker screening for risk of preterm birth with targeted interventions (PRIME): A multicenter, randomized, controlled trial](https://doi.org/10.1002/pmf2.70202) — Pregnancy
+- 2025: [A scalable reinforcement learning framework inspired by hippocampal memory mechanisms for efficient contextual and sequential decision making](https://doi.org/10.1038/s41598-025-10586-x) — Scientific Reports
+- 2025: [Identifying dementia neuropathology using low‐burden clinical data](https://doi.org/10.1002/alz.70539) — Alzheimer s & Dementia
+- 2025: [Optimal Transport based Cross-Domain Integration for Heterogeneous Data](https://doi.org/10.1080/01621459.2025.2540653) — Journal of the American Statistical Association
+- 2025: [Reinforcement learning for individual optimal policy from heterogeneous data](https://doi.org/10.1214/25-aos2512) — The Annals of Statistics
+- 2024: [A Model-Agnostic Graph Neural Network for Integrating Local and Global Information](https://doi.org/10.1080/01621459.2024.2404668) — Journal of the American Statistical Association
+- 2024: [Genetic Variation and Stroke Recovery: The STRONG Study](https://doi.org/10.1161/strokeaha.124.047643) — Stroke
+- 2024: [Neonatal Outcomes after Maternal Biomarker-Guided Preterm Birth Intervention: The AVERT PRETERM Trial](https://doi.org/10.3390/diagnostics14141462) — Diagnostics
+- 2024: [Optimal Transport for Latent Integration with An Application to Heterogeneous Neuronal Activity Data](http://arxiv.org/abs/2407.00099) — arXiv (Cornell University)
+- 2024: [Predicting postmortem neuropathology of Alzheimer’s disease and related dementias using widely accessible clinical data](https://doi.org/10.1002/alz.092688) — Alzheimer s & Dementia
+- 2024: [Scaling Up Bayesian Neural Networks with Neural Networks](https://pubmed.ncbi.nlm.nih.gov/42376641) — PubMed
+- 2024: [Unity by Diversity: Improved Representation Learning for Multimodal VAEs](https://proceedings.neurips.cc/paper_files/paper/2024/file/87726969ce38e9a676ca1fd4459ba77d-Paper-Conference.pdf) — venue unavailable
+- 2024: [tauFisher predicts circadian time from a single sample of bulk and single-cell pseudobulk transcriptomic data](https://doi.org/10.1038/s41467-024-48041-6) — Nature Communications
+- 2023: [A horseshoe mixture model for Bayesian screening with an application to light sheet fluorescence microscopy in brain imaging](https://doi.org/10.1214/23-aoas1736) — The Annals of Applied Statistics
+- 2023: [Improving clinical efficiency in screening for cognitive impairment due to Alzheimer's](https://doi.org/10.1002/dad2.12494) — Alzheimer s & Dementia Diagnosis Assessment & Disease Monitoring
+- 2023: [Using multimodal, low‐cost data to efficiently identify clinical subgroups and classify Alzheimer’s diagnosis](https://doi.org/10.1002/alz.080159) — Alzheimer s & Dementia
+- 2022: [Association of Congenital and Acquired Cardiovascular Conditions With COVID-19 Severity Among Pediatric Patients in the US](https://doi.org/10.1001/jamanetworkopen.2022.11967) — JAMA Network Open
+- 2022: [Hierarchical, multiclass prediction of Alzheimer’s clinical diagnosis using imputed, multimodal NACC data](https://doi.org/10.1002/alz.066698) — Alzheimer s & Dementia
+- 2022: [Hippocampal ensembles represent sequential relationships among an extended sequence of nonspatial events](https://doi.org/10.1038/s41467-022-28057-6) — Nature Communications
+- 2022: [Scaling Up Bayesian Uncertainty Quantification for Inverse Problems Using Deep Neural Networks](https://doi.org/10.1137/21m1439456) — SIAM/ASA Journal on Uncertainty Quantification
+- 2021: [A Flexible Joint Longitudinal-Survival Model for Analyzing Longitudinally Sampled Biomarkers](https://doi.org/10.4236/ojs.2021.115046) — Open Journal of Statistics
+- 2021: [Brain waves analysis via a non-parametric Bayesian mixture of autoregressive kernels](https://doi.org/10.1016/j.csda.2021.107409) — Computational Statistics & Data Analysis
+- 2021: [Genetic Factors, Brain Atrophy, and Response to Rehabilitation Therapy After Stroke](https://doi.org/10.1177/15459683211062899) — Neurorehabilitation and neural repair
+- 2021: [Optimal experimental design for mathematical models of haematopoiesis](https://doi.org/10.1098/rsif.2020.0729) — Journal of The Royal Society Interface
+- 2021: [Statistical implications of relaxing the homogeneous mixing assumption in time series Susceptible-Infectious-Removed models](http://arxiv.org/abs/2112.03186) — arXiv (Cornell University)
+- 2020: [A refined cell-of-origin classifier with targeted NGS and artificial intelligence shows robust predictive value in DLBCL](https://doi.org/10.1182/bloodadvances.2020001949) — Blood Advances
+- 2020: [Conjoined Dirichlet Process](http://arxiv.org/abs/2002.03223) — arXiv (Cornell University)
+- 2020: [Electroencephalography Might Improve Diagnosis of Acute Stroke and Large Vessel Occlusion](https://doi.org/10.1161/strokeaha.120.030150) — Stroke
+- 2020: [Nonparametric Fisher Geometry with Application to Density Estimation](https://proceedings.mlr.press/v124/holbrook20a/holbrook20a.pdf) — venue unavailable
+- 2020: [Optimal Experimental Design for Mathematical Models of Hematopoiesis](http://arxiv.org/abs/2004.09065) — arXiv (Cornell University)
+- 2019: [Bayesian Causality](https://doi.org/10.1080/00031305.2019.1647876) — The American Statistician
+- 2019: [Bayesian Neural Decoding Using A Diversity-Encouraging Latent Representation Learning Method](http://arxiv.org/abs/1910.05695) — arXiv (Cornell University)
+- 2019: [Deep Markov Chain Monte Carlo](http://arxiv.org/abs/1910.05692) — arXiv (Cornell University)
+- 2019: [Flexible Bayesian Dynamic Modeling of Correlation and Covariance Matrices](https://doi.org/10.1214/19-ba1173) — Bayesian Analysis
+- 2019: [Hippocampal ensembles represent sequential relationships among discrete nonspatial events](https://doi.org/10.1101/840199) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2019: [Modeling Dynamic Functional Connectivity with Latent Factor Gaussian Processes](https://pubmed.ncbi.nlm.nih.gov/33041607) — PubMed
+- 2019: [Neural network gradient Hamiltonian Monte Carlo](https://doi.org/10.1007/s00180-018-00861-z) — Computational Statistics
+- 2019: [Spatiotemporal dynamics of pial collateral blood flow following permanent middle cerebral artery occlusion in a rat model of sensory-based protection: a Doppler optical coherence tomography study](https://doi.org/10.1117/1.nph.6.4.045012) — Neurophotonics
+- 2018: [658: Prediction of pregnancy outcomes from serum and clinical factors in women receiving 17-alpha hydroxyprogesterone caproate (17-OHPC)](https://doi.org/10.1016/j.ajog.2017.11.188) — American Journal of Obstetrics and Gynecology
+- 2018: [A Bayesian Framework for Non-Collapsible Models](http://www.escholarship.org/uc/item/8n82m9ds) — eScholarship (California Digital Library)
+- 2018: [A Flexible Joint Longitudinal-Survival Model for Analysis of End-Stage Renal Disease Data](http://arxiv.org/abs/1807.02239) — arXiv (Cornell University)
+- 2018: [A Flexible Joint Longitudinal-Survival Model for Analysis of End-Stage\n Renal Disease Data](http://www.escholarship.org/uc/item/5cw6504n) — eScholarship (California Digital Library)
+- 2018: [Evolutionary State-Space Model and Its Application to Time-Frequency Analysis of Local Field Potentials](https://doi.org/10.5705/ss.202017.0420) — Statistica Sinica
+- 2018: [Modeling Binary Time Series Using Gaussian Processes with Application to Predicting Sleep States](https://doi.org/10.1007/s00357-018-9268-8) — Journal of Classification
+- 2018: [Prostatectomy‐based validation of combined urine and plasma test for predicting high grade prostate cancer](https://doi.org/10.1002/pros.23473) — The Prostate
+- 2017: [A Bayesian supervised dual‐dimensionality reduction model for simultaneous decoding of LFP and spike train signals](https://doi.org/10.1002/sta4.137) — Stat
+- 2017: [A Multi-Center Prospective Study to Validate an Algorithm Using Urine and Plasma Biomarkers for Predicting Gleason ≥3+4 Prostate Cancer on Biopsy](https://doi.org/10.7150/jca.20031) — Journal of Cancer
+- 2017: [Bayesian Inference on Matrix Manifolds for Linear Dimensionality\n Reduction](http://www.escholarship.org/uc/item/4kz012zf) — eScholarship (California Digital Library)
+- 2017: [Bayesian Nonparametric Variable Selection as an Exploratory Tool for\n Finding Genes that Matter](http://www.escholarship.org/uc/item/3n7831ss) — eScholarship (California Digital Library)
+- 2017: [Dependent Matérn Processes for Multivariate Time Series](http://www.escholarship.org/uc/item/3h87d0kj) — eScholarship (California Digital Library)
+- 2017: [Evolutionary State-Space Model and Its Application to Time-Frequency\n Analysis of Local Field Potentials](http://www.escholarship.org/uc/item/2bg3p3w1) — eScholarship (California Digital Library)
+- 2017: [Geodesic Lagrangian Monte Carlo over the space of positive definite matrices: with application to Bayesian spectral density estimation](https://doi.org/10.1080/00949655.2017.1416470) — Journal of Statistical Computation and Simulation
+- 2017: [Variational Hamiltonian Monte Carlo via Score Matching](https://doi.org/10.1214/17-ba1060) — Bayesian Analysis
+- 2016: [Bayesian Inference on Matrix Manifolds for Linear Dimensionality Reduction](http://arxiv.org/abs/1606.04478) — arXiv (Cornell University)
+- 2016: [Development and Validation of Automated Flow Cytometry System for the Diagnosis and Prediction of Molecular Abnormalities in Myelodysplastic Syndrome](https://doi.org/10.1182/blood.v128.22.1977.1977) — Blood
+- 2016: [Hamiltonian Monte Carlo acceleration using surrogate functions with random bases](https://doi.org/10.1007/s11222-016-9699-1) — Statistics and Computing
+- 2016: [Precomputing strategy for Hamiltonian Monte Carlo method based on regularity in parameter space](https://doi.org/10.1007/s00180-016-0683-1) — Computational Statistics
+- 2016: [Projecting nuisance flooding in a warming climate using generalized linear models and Gaussian processes](https://doi.org/10.1002/2016jc012084) — Journal of Geophysical Research Oceans
+- 2016: [Sampling Constrained Probability Distributions Using Spherical Augmentation](https://doi.org/10.1007/978-3-319-45026-1_2) — Advances in computer vision and pattern recognition

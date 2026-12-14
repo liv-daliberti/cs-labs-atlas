@@ -1,0 +1,73 @@
+# Hal S. Stern
+
+67 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Anhedonia buffers the effects of early-life unpredictability on threat-reward decision-making](https://doi.org/10.64898/2026.05.16.725643) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2026: [Longitudinal MRI reveals adolescent pituitary growth patterns linked to puberty and environmental exposures](https://doi.org/10.64898/2026.06.26.26356701) — medRxiv
+- 2026: [Loss of pleasure (Anhedonia): A sex-dependent, cross-species consequence of unpredictable signals to the perinatal brain](https://doi.org/10.1016/j.ynstr.2026.100842) — Neurobiology of Stress
+- 2026: [Unpredictability is a childhood adversity that contributes to mental health problems](https://doi.org/10.1038/s44220-026-00681-x) — Nature Mental Health
+- 2025: [Contribution of an under-recognized adversity to child health risk: large-scale, population-based ACEs screening](https://doi.org/10.1101/2025.02.04.25321682) — medRxiv
+- 2025: [Sex-Specific Associations Between Early-Life Unpredictability and Trajectories of Body Mass Index From Infancy to Adolescence](https://doi.org/10.1097/psy.0000000000001435) — Psychosomatic Medicine
+- 2025: [Sex-Specific Effects of Early-Life Unpredictability on Hippocampal and Amygdala Responses to Novelty in Adolescents](https://doi.org/10.1016/j.bpsgos.2025.100561) — Biological Psychiatry Global Open Science
+- 2024: [A Dirichlet process model for directional-linear data with application to bloodstain pattern analysis](https://doi.org/10.1016/j.csda.2024.108093) — Computational Statistics & Data Analysis
+- 2024: [How signature complexity affects expert and lay ability to distinguish genuine, disguised and simulated signatures](https://doi.org/10.1111/1556-4029.15605) — Journal of Forensic Sciences
+- 2024: [Individual longitudinal changes in DNA-methylome identify signatures of early-life adversity and correlate with later outcome](https://doi.org/10.1016/j.ynstr.2024.100652) — Neurobiology of Stress
+- 2024: [Infant hedonic/anhedonic processing index (HAPI-Infant): Assessing infant anhedonia and its prospective association with adolescent depressive symptoms](https://doi.org/10.1016/j.jad.2024.01.225) — Journal of Affective Disorders
+- 2023: [Across ages and places: Unpredictability of maternal sensory signals and child internalizing behaviors](https://doi.org/10.1016/j.jad.2023.11.068) — Journal of Affective Disorders
+- 2023: [Addendum: Exposure to unpredictability and mental health: Validation of the brief version of the Questionnaire of Unpredictability in Childhood (QUIC-5) in English and Spanish](https://doi.org/10.3389/fpsyg.2023.1241626) — Frontiers in Psychology
+- 2023: [Checking the Statistical Assumptions Underlying the Application of the Standard Deviation and RMS Error to Eye-Movement Time Series: A Comparison between Human and Artificial Eyes](http://arxiv.org/abs/2303.06004) — arXiv (Cornell University)
+- 2023: [Childhood unpredictability is associated with increased risk for long- and short-term depression and anhedonia symptoms following combat deployment](https://doi.org/10.1016/j.xjmad.2023.100045) — Journal of Mood and Anxiety Disorders
+- 2023: [Combining reproducibility and repeatability studies with applications in forensic science](https://doi.org/10.1093/lpr/mgad007) — Law Probability and Risk
+- 2023: [Commentary on: Monson KL , Smith ED , Peters EM . Accuracy of comparison decisions by forensic firearms examiners. J forensic sci. 2022; 68(1):86–100. https://doi.org/10.1111/1556‐4029.15152](https://doi.org/10.1111/1556-4029.15258) — Journal of Forensic Sciences
+- 2023: [Experiences of COVID-19-Related Racism and Impact on Depression Trajectories Among Racially/Ethnically Minoritized Adolescents](https://doi.org/10.1016/j.jadohealth.2022.12.020) — Journal of Adolescent Health
+- 2023: [Prenatal Exposure to Maternal Mood Entropy Is Associated With a Weakened and Inflexible Salience Network in Adolescence](https://doi.org/10.1016/j.bpsc.2023.08.002) — Biological Psychiatry Cognitive Neuroscience and Neuroimaging
+- 2023: [Reliability of ordinal outcomes in forensic black-box studies](https://doi.org/10.1016/j.forsciint.2023.111909) — Forensic Science International
+- 2022: [A Dirichlet Process Mixture Model for Directional-Linear Data](http://arxiv.org/abs/2212.10704) — arXiv (Cornell University)
+- 2022: [A U-statistic-based test of treatment effect heterogeneity](https://doi.org/10.1080/10485252.2022.2025804) — Journal of nonparametric statistics
+- 2022: [Biometric Performance as a Function of Gallery Size](https://doi.org/10.3390/app122111144) — Applied Sciences
+- 2022: [Early life exposure to unpredictable parental sensory signals shapes cognitive development across three species](https://doi.org/10.3389/fnbeh.2022.960262) — Frontiers in Behavioral Neuroscience
+- 2022: [Exposure to unpredictability and mental health: Validation of the brief version of the Questionnaire of Unpredictability in Childhood (QUIC-5) in English and Spanish](https://doi.org/10.3389/fpsyg.2022.971350) — Frontiers in Psychology
+- 2022: [Likelihood ratios for categorical count data with applications in digital forensics](https://doi.org/10.1093/lpr/mgac016) — Law Probability and Risk
+- 2022: [Nonparametric tests for treatment effect heterogeneity in observational studies](https://doi.org/10.1002/cjs.11728) — Canadian Journal of Statistics
+- 2022: [Resource scarcity but not maternal separation provokes unpredictable maternal care sequences in mice and both upregulate Crh-associated gene expression in the amygdala](https://doi.org/10.1016/j.ynstr.2022.100484) — Neurobiology of Stress
+- 2022: [Sensitivity Analysis for the Adjusted Mann-Whitney Test with Observational Studies](https://doi.org/10.1353/obs.2022.0002) — Observational Studies
+- 2022: [Statistical Considerations for the Analysis and Interpretation of Forensic Evidence](https://doi.org/10.1007/978-3-030-75460-0_9) — Springer series in the data sciences
+- 2022: [The role of parental health and distress in assessing children’s health status](https://doi.org/10.1007/s11136-022-03186-z) — Quality of Life Research
+- 2022: [Towards a likelihood ratio approach for bloodstain pattern analysis](https://doi.org/10.1016/j.forsciint.2022.111512) — Forensic Science International
+- 2021: [A cross-species assay demonstrates that reward responsiveness is enduringly impacted by adverse, unpredictable early-life experiences](https://doi.org/10.1038/s41386-021-01250-9) — Neuropsychopharmacology
+- 2021: [Data Science and Computing: The View From a Sister Campus](https://doi.org/10.1162/99608f92.1a7d19ab) — Harvard Data Science Review
+- 2021: [Recognition of overlapping elliptical objects in a binary image](https://doi.org/10.1007/s10044-020-00951-z) — Pattern Analysis and Applications
+- 2020: [Aberrant Maturation of the Uncinate Fasciculus Follows Exposure to Unpredictable Patterns of Maternal Signals](https://doi.org/10.1523/jneurosci.0374-20.2020) — Journal of Neuroscience
+- 2020: [Development and initial validation of self‐report measures of general health, preoperative anxiety, and postoperative pain in young children using computer‐administered animation](https://doi.org/10.1111/pan.14068) — Pediatric Anesthesia
+- 2020: [Integrity of the uncinate fasciculus is associated with emotional pattern separation-related fMRI signals in the hippocampal dentate and CA3](https://doi.org/10.1016/j.nlm.2020.107359) — Neurobiology of Learning and Memory
+- 2020: [Prenatal maternal mood entropy is associated with child neurodevelopment.](https://doi.org/10.1037/emo0000726) — Emotion
+- 2020: [Quantifying the Association Between Discrete Event Time Series with Applications to Digital Forensics](https://doi.org/10.1111/rssa.12549) — Journal of the Royal Statistical Society Series A (Statistics in Society)
+- 2020: [Statistical Methods for the Forensic Analysis of Geolocated Event Data](https://doi.org/10.1016/j.fsidi.2020.301009) — Forensic Science International Digital Investigation
+- 2020: [Unpredictable maternal behavior is associated with a blunted infant cortisol response](https://doi.org/10.1002/dev.21964) — Developmental Psychobiology
+- 2020: [Using mixture models to examine group difference among jurors: an illustration involving the perceived strength of forensic science evidence](https://doi.org/10.1093/lpr/mgaa016) — Law Probability and Risk
+- 2020: [Why Temporal Persistence of Biometric Features is so Valuable for Classification Performance](http://arxiv.org/abs/2001.09100) — arXiv (Cornell University)
+- 2020: [Why Temporal Persistence of Biometric Features, as Assessed by the Intraclass Correlation Coefficient, Is So Valuable for Classification Performance](https://doi.org/10.3390/s20164555) — Sensors
+- 2019: [Across continents and demographics, unpredictable maternal signals are associated with children's cognitive function](https://doi.org/10.1016/j.ebiom.2019.07.025) — EBioMedicine
+- 2019: [Brain imaging reveals circuit changes following early-life unpredictability across species](https://doi.org/10.1016/j.psyneuen.2018.12.143) — Psychoneuroendocrinology
+- 2019: [Intra-individual methylomics detects the impact of early-life adversity](https://doi.org/10.26508/lsa.201800204) — Life Science Alliance
+- 2019: [Letter to the Editors regarding Rodriguez-Cruz, S.E., and R.S. Montreuil. “Assessing the quality and reliability of the DEA drug identification process.” Forensic Chemistry 6 (2017): 36–43](https://doi.org/10.1016/j.forc.2019.100147) — Forensic Chemistry
+- 2019: [Optimally Balanced Gaussian Process Propensity Scores for Estimating Treatment Effects](https://doi.org/10.1111/rssa.12502) — Journal of the Royal Statistical Society Series A (Statistics in Society)
+- 2019: [Reliability and Validity of Forensic Science Evidence](https://doi.org/10.1111/j.1740-9713.2019.01250.x) — Significance
+- 2019: [Unpredictable maternal signals impact children's neurodevelopment](https://doi.org/10.1016/j.psyneuen.2018.12.141) — Psychoneuroendocrinology
+- 2018: [Assessing the complexity of handwritten signatures](https://doi.org/10.1093/lpr/mgy007) — Law Probability and Risk
+- 2018: [Data and methods for studying commercial motor vehicle driver fatigue, highway safety and long-term driver health](https://doi.org/10.1016/j.aap.2018.02.021) — Accident Analysis & Prevention
+- 2018: [Does Anhedonia Presage Increased Risk of Posttraumatic Stress Disorder?](https://doi.org/10.1007/7854_2018_51) — Current topics in behavioral neurosciences
+- 2018: [Measuring novel antecedents of mental illness: the Questionnaire of Unpredictability in Childhood](https://doi.org/10.1038/s41386-018-0280-9) — Neuropsychopharmacology
+- 2018: [Perceived strength of forensic scientists’ reporting statements about source conclusions](https://doi.org/10.1093/lpr/mgy012) — Law Probability and Risk
+- 2018: [Variability of Arctic Sea Ice Thickness Using PIOMAS and the CESM Large Ensemble](https://doi.org/10.1175/jcli-d-17-0436.1) — Journal of Climate
+- 2017: [A Semantic Cross-Species Derived Data Management Application](https://doi.org/10.5334/dsj-2017-045) — Data Science Journal
+- 2017: [Exposure to unpredictable maternal sensory signals influences cognitive development across species](https://doi.org/10.1073/pnas.1703444114) — Proceedings of the National Academy of Sciences
+- 2017: [Prenatal maternal mood patterns predict child temperament and adolescent mental health](https://doi.org/10.1016/j.jad.2017.11.065) — Journal of Affective Disorders
+- 2017: [Statistical Issues in Forensic Science](https://doi.org/10.1146/annurev-statistics-041715-033554) — Annual Review of Statistics and Its Application
+- 2016: [A Test by Any Other Name:PValues, Bayes Factors, and Statistical Inference](https://doi.org/10.1080/00273171.2015.1099032) — Multivariate Behavioral Research
+- 2016: [Forensic Examination of Fingerprints: Past, Present, and Future](https://doi.org/10.1080/09332480.2016.1156353) — CHANCE
+- 2016: [Forensic bitemark identification: weak foundations, exaggerated claims](https://doi.org/10.1093/jlb/lsw045) — Journal of Law and the Biosciences
+- 2016: [Fragmentation and high entropy of neonatal experience predict adolescent emotional outcome](https://doi.org/10.1038/tp.2015.200) — Translational Psychiatry
+- 2016: [The Function Biomedical Informatics Research Network Data Repository](https://openalex.org/W1943480391) — venue unavailable

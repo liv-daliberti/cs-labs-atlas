@@ -1,0 +1,96 @@
+# Ahmed Eltawil
+
+90 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2023: [Efficient training of spiking neural networks with temporally-truncated local backpropagation through time](https://doi.org/10.3389/fnins.2023.1047008) — Frontiers in Neuroscience
+- 2023: [Resistive Neural Hardware Accelerators](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2109/2109.03934v1.pdf) — venue unavailable
+- 2023: [Supervised Local Training With Backward Links for Deep Neural Networks](https://doi.org/10.1109/tai.2023.3251313) — IEEE Transactions on Artificial Intelligence
+- 2022: [A flexible capacitive photoreceptor for the biomimetic retina](https://doi.org/10.1038/s41377-021-00686-4) — Light Science & Applications
+- 2022: [On the Optimization of Laser-Powered UAV-Assisted Backscatter Communications](https://doi.org/10.36227/techrxiv.21788447) — venue unavailable
+- 2022: [Plant stem tissue modeling and parameter identification using metaheuristic optimization algorithms](https://doi.org/10.1038/s41598-022-06737-z) — Scientific Reports
+- 2021: [A Comparative Study of Different Human Skin Impedance Models](https://doi.org/10.1109/nrsc52299.2021.9509823) — National Radio Science Conference
+- 2021: [Blind Source Separation For Full-Duplex Systems: Potential and Challenges](https://doi.org/10.1109/ojcoms.2021.3086105) — IEEE Open Journal of the Communications Society
+- 2021: [Cognitive Route Selection and Frequency Allocation for CubeSat Swarm](https://doi.org/10.1109/ccaaw50069.2021.9527305) — venue unavailable
+- 2021: [Community-Based Multi-Sensory Structural Health Monitoring System: A Smartphone Accelerometer and Camera Fusion Approach](https://doi.org/10.1109/jsen.2021.3097696) — IEEE Sensors Journal
+- 2021: [Fast and Low-Cost Mitigation of ReRAM Variability for Deep Learning Applications](https://doi.org/10.1109/iccd53106.2021.00051) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2021: [Neural Coding in Spiking Neural Networks: A Comparative Study for Robust Neuromorphic Systems](https://doi.org/10.3389/fnins.2021.638474) — Frontiers in Neuroscience
+- 2021: [Stick-Slip Classification Based on Machine Learning Techniques for Building Damage Assessment](https://doi.org/10.1080/13632469.2021.1891156) — Journal of Earthquake Engineering
+- 2021: [Wireless Communication Technologies in Omnidirectional CubeSat Crosslink: Feasibility Study and Performance Analysis](https://doi.org/10.1109/jmass.2021.3079102) — IEEE Journal on Miniaturization for Air and Space Systems
+- 2020: [Accuracy Limits of Embedded Smart Device Accelerometer Sensors](https://doi.org/10.1109/tim.2020.2964912) — IEEE Transactions on Instrumentation and Measurement
+- 2020: [Application of ICA on Self-Interference Cancellation of In-Band Full Duplex Systems](https://doi.org/10.1109/lwc.2020.2973637) — IEEE Wireless Communications Letters
+- 2020: [Biometric Identity Based on Intra-Body Communication Channel Characteristics and Machine Learning](https://doi.org/10.3390/s20051421) — Sensors
+- 2020: [Design Exploration of Sensing Techniques in 2T-2R Resistive Ternary CAMs](https://doi.org/10.1109/tcsii.2020.3017477) — IEEE Transactions on Circuits & Systems II Express Briefs
+- 2020: [Design and Implementation of an End-to-End Amplify and Forward Full-Duplex Relay Network](https://doi.org/10.1109/access.2020.3021992) — IEEE Access
+- 2020: [Error-triggered Three-Factor Learning Dynamics for Crossbar Arrays](https://doi.org/10.1109/aicas48895.2020.9073998) — IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)
+- 2020: [Feasibility of Utilizing Smart-phone Cameras for Seismic Structural Damage Detection](https://doi.org/10.1109/i2mtc43012.2020.9128554) — IEEE International Instrumentation and Measurement Technology Conference
+- 2020: [Full-Duplex Self Cancellation Techniques Using Independent Component Analysis](https://doi.org/10.1109/ieeeconf51394.2020.9443385) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2020: [IR-QNN Framework: An IR Drop-Aware Offline Training of Quantized Crossbar Arrays](https://doi.org/10.1109/access.2020.3044652) — IEEE Access
+- 2020: [Learning to Predict IR Drop with Effective Training for ReRAM-based Neural Network Hardware](https://doi.org/10.1109/dac18072.2020.9218735) — Proceedings - ACM IEEE Design Automation Conference
+- 2020: [On-Chip Error-Triggered Learning of Multi-Layer Memristive Spiking Neural Networks](https://doi.org/10.1109/jetcas.2020.3040248) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2020: [Performance Analysis and Enhancements for In-Band Full-Duplex Wireless Local Area Networks](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1903/1903.11720v1.pdf) — venue unavailable
+- 2020: [Practical Considerations for Full Duplex Enabled 5G Integrated Access and Backhaul](https://doi.org/10.1007/s11265-019-01503-3) — Journal of Signal Processing Systems
+- 2020: [Programmable constant phase element realization with crossbar arrays](https://doi.org/10.1016/j.jare.2020.08.007) — Journal of Advanced Research
+- 2020: [Spiking neural networks for inference and learning: a memristor-based design perspective](https://doi.org/10.1016/b978-0-08-102782-0.00019-8) — Elsevier eBooks
+- 2020: [Threshold Switch Modeling for Analog CAM Design](https://doi.org/10.1109/icm50269.2020.9331775) — venue unavailable
+- 2020: [Towards Efficient Neuromorphic Hardware: Unsupervised Adaptive Neuron Pruning](https://doi.org/10.3390/electronics9071059) — Electronics
+- 2020: [Unsupervised Adaptive Weight Pruning for Energy-Efficient Neuromorphic Systems](https://doi.org/10.3389/fnins.2020.598876) — Frontiers in Neuroscience
+- 2019: [A Machine Learning Approach for Structural Health Monitoring Using Noisy Data Sets](https://doi.org/10.1109/tase.2019.2950958) — IEEE Transactions on Automation Science and Engineering
+- 2019: [Activated Current Sensing Circuit for Resistive Neuromorphic Networks](https://doi.org/10.1109/newcas44328.2019.8961245) — IEEE International New Circuits and Systems Conference (NEWCAS)
+- 2019: [An Ultra-Area-Efficient 1024-Point In-Memory FFT Processor](https://doi.org/10.3390/mi10080509) — Micromachines
+- 2019: [Effect of Asymmetric Nonlinearity Dynamics in RRAMs on Spiking Neural Network Performance](https://doi.org/10.1109/ieeeconf44664.2019.9049043) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Effect of Sensor Error on the Assessment of Seismic Building Damage](https://doi.org/10.1109/tim.2019.2896371) — IEEE Transactions on Instrumentation and Measurement
+- 2019: [Feasibility Study of Plant Health Monitoring](https://doi.org/10.1109/iscas.2019.8702569) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [IBCFAP: Intra-Body Communications Five-Layers Arm Phantom Model](https://doi.org/10.1109/access.2019.2925865) — IEEE Access
+- 2019: [Identifying Stick-Slip Characteristics of a Smart Device on a Seismically Excited Surface Using On-Board Sensors](https://doi.org/10.1080/13632469.2019.1693449) — Journal of Earthquake Engineering
+- 2019: [Mask Technique for Fast and Efficient Training of Binary Resistive Crossbar Arrays](https://doi.org/10.1109/tnano.2019.2927493) — IEEE Transactions on Nanotechnology
+- 2019: [Non-Stationary Polar Codes for Resistive Memories](https://doi.org/10.1109/globecom38437.2019.9014026) — Globecom
+- 2019: [On Resistive Memories: One Step Row Readout Technique and Sensing Circuitry](http://arxiv.org/abs/1903.01512) — arXiv (Cornell University)
+- 2019: [Post-Disaster Structural Health Monitoring System Using Personal Mobile-Phones](https://doi.org/10.1109/wisnet.2019.8711805) — IEEE Topical Conference on Wireless Sensors and Sensor Networks (WiSNeT)
+- 2019: [Self-Interference Channel Characterization for Reconfigurable Antenna Based Systems](https://doi.org/10.1109/ieeeconf44664.2019.9048850) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2019: [Sensitivity of Galvanic Intra-Body Communication Channel to System Parameters](https://doi.org/10.1007/978-3-030-34833-5_13) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2019: [Simple MOS Transistor-Based Realization of Fractional-Order Capacitors](https://doi.org/10.1109/iscas.2019.8702341) — IEEE International Symposium on Circuits and Systems proceedings
+- 2019: [Supercapacitor discharge under constant resistance, constant current and constant power loads](https://doi.org/10.1016/j.jpowsour.2019.226829) — Journal of Power Sources
+- 2019: [Testing Topology Adaptive Irrigation IoT with Circuits](https://doi.org/10.1109/iscas.2019.8702559) — IEEE International Symposium on Circuits and Systems proceedings
+- 2018: [A Hybrid Approximate Computing Approach for Associative In-Memory Processors](https://doi.org/10.1109/jetcas.2018.2852701) — IEEE Journal on Emerging and Selected Topics in Circuits and Systems
+- 2018: [A Two-Dimensional Associative Processor](https://doi.org/10.1109/tvlsi.2018.2827262) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2018: [Active Cancellation of Self-Interference for Full-Duplex Amplify and Forward Wi-Fi Relay](https://doi.org/10.1109/lwc.2018.2857801) — IEEE Wireless Communications Letters
+- 2018: [Analysis and Estimation of Intra-body Communications Path Loss for Galvanic Coupling](https://doi.org/10.1007/978-3-030-02819-0_20) — Internet of things
+- 2018: [Circuit Inspired Modeling Method for Irrigation](https://doi.org/10.1109/dsd.2018.00064) — Euromicro Conference on Digital System Design (DSD)
+- 2018: [Collision Tolerance and Throughput Gain in Full-Duplex IEEE 802.11 DCF](https://doi.org/10.1109/icc.2018.8422695) — International Conference on Communications
+- 2018: [Dynamic behavior of a smart device on a surface subjected to earthquake motion](https://doi.org/10.1002/eqe.3048) — Earthquake Engineering & Structural Dynamics
+- 2018: [Electrode Impedance Modeling for Channel Characterization for Intra-body Communication](https://doi.org/10.1007/978-3-030-02819-0_19) — Internet of things
+- 2018: [Extracting the Cole-Cole Model Parameters of Tissue-mimicking Materials](https://doi.org/10.1109/biocas.2018.8584724) — IEEE Biomedical Circuits and Systems Conference (BioCAS)
+- 2018: [Hybrid pyramid-DWT-SVD dual data hiding technique for videos ownership protection](https://doi.org/10.1007/s11042-018-6723-9) — Multimedia Tools and Applications
+- 2018: [Independent Component Analysis Using RRAMs](https://doi.org/10.1109/tnano.2018.2880734) — IEEE Transactions on Nanotechnology
+- 2018: [Low-Power Resistive Associative Processor Implementation Through the Multi-Compare](https://doi.org/10.1109/icecs.2018.8617925) — IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+- 2018: [Minimal Disturbed Bits in Writing Resistive Crossbar Memories](https://doi.org/10.1145/3232195.3232207) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2018: [Overcoming Crossbar Nonidealities in Binary Neural Networks Through Learning](https://doi.org/10.1145/3232195.3232226) — IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH)
+- 2018: [Physical Multi-Layer Phantoms for Intra-Body Communications](https://doi.org/10.1109/access.2018.2849709) — IEEE Access
+- 2018: [Power Performance Tradeoffs Using Adaptive Bit Width Adjustments on Resistive Associative Processors](https://doi.org/10.1109/tcsi.2018.2850885) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2018: [Power optimization techniques for associative processors](https://doi.org/10.1016/j.sysarc.2018.08.006) — Journal of Systems Architecture
+- 2018: [Rapid in-memory matrix multiplication using associative processor](https://doi.org/10.23919/date.2018.8342152) — Design, Automation, and Test in Europe
+- 2018: [Robust Frame Boundary Synchronization for In-Band Full-Duplex OFDM System](https://doi.org/10.1109/acssc.2018.8645473) — 2018 52nd Asilomar Conference on Signals, Systems, and Computers
+- 2018: [Scheduling and power adaptation for wireless local area networks with full‐duplex capability](https://doi.org/10.1002/ett.3451) — Transactions on Emerging Telecommunications Technologies
+- 2017: [A Simple Full-Duplex MAC Protocol Exploiting Asymmetric Traffic Loads in WiFi Systems](https://doi.org/10.1109/wcnc.2017.7925604) — IEEE Wireless Communications and Networking Conference
+- 2017: [Approximate Memristive In-memory Computing](https://doi.org/10.1145/3126526) — ACM Transactions on Embedded Computing Systems
+- 2017: [Design and analysis of 2T-2M Ternary content addressable memories](https://doi.org/10.1109/mwscas.2017.8053201) — Conference proceedings
+- 2017: [Frequency and Timing Synchronization for In-Band Full-Duplex OFDM System](https://doi.org/10.1109/glocom.2017.8254928) — Globecom
+- 2017: [Low Latency Approximate Adder for Highly Correlated Input Streams](https://doi.org/10.1109/iccd.2017.26) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2017: [Microarchitecture-Level SoC Design](https://doi.org/10.1007/978-94-017-7267-9_28) — Springer eBooks
+- 2017: [Modeling and Analysis of Passive Switching Crossbar Arrays](https://doi.org/10.1109/tcsi.2017.2714101) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [On one step row readout technique of selector-less resistive arrays](https://doi.org/10.1109/mwscas.2017.8052863) — Conference proceedings
+- 2017: [Practical Framework for Downlink MU-MIMO for LTE Systems](https://doi.org/10.1109/lwc.2017.2682239) — IEEE Wireless Communications Letters
+- 2017: [Reliability Enhancement of Low-Power Sequential Circuits Using Reconfigurable Pulsed Latches](https://doi.org/10.1109/tcsi.2017.2680433) — IEEE Transactions on Circuits and Systems I Regular Papers
+- 2017: [The Feasibility of Using Smart Devices for Quantifying Seismic Damage to Buildings](https://doi.org/10.1061/9780784480427.013) — Structures Congress 2017
+- 2017: [Work-in-progress: efficient pulsed-latch implementation for multiport register files](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=8094842) — venue unavailable
+- 2016: [A System-Level Exploration of Power Delivery Architectures for Near-Threshold Manycores Considering Performance Constraints](https://doi.org/10.1109/isvlsi.2016.65) — IEEE Computer Society Annual Symposium on VLSI
+- 2016: [AS8‐static random access memory (SRAM): asymmetric SRAM architecture for soft error hardening enhancement](https://doi.org/10.1049/iet-cds.2015.0318) — IET Circuits Devices & Systems
+- 2016: [Dynamic Resource Management in High Throughput Satellite with Multi Port Amplifier (MPA)](https://doi.org/10.4018/ijitn.2016070105) — International Journal of Interdisciplinary Telecommunications and Networking
+- 2016: [Performance analysis of full-duplex multiuser decode-and-forward relay networks with interference management](https://doi.org/10.1109/wcnc.2016.7564834) — IEEE Wireless Communications and Networking Conference
+- 2016: [Poster Abstract: Unifying Modeling Substrate for Irrigation Cyber-Physical Systems](https://openalex.org/W2401148984) — venue unavailable
+- 2016: [Process variations-aware resistive associative processor design](https://doi.org/10.1109/iccd.2016.7753260) — Proceedings, IEEE International Conference on Computer Design/Proceedings - IEEE International Conference on Computer Design
+- 2016: [Resizable Data Composer (RDC) Cache: A Near-Threshold Cache Tolerating Process Variation via Architectural Fault Tolerance](https://openalex.org/W2466287349) — venue unavailable
+- 2016: [Simulating Two-Dimensional Stick-Slip Motion of a Rigid Body using a New Friction Model](https://doi.org/10.11159/icmie16.116) — Proceedings of the World Congress on Mechanical, Chemical, and Material Engineering
+- 2016: [Unifying modeling substrate for irrigation cyber-physical systems: poster abstract](https://dl.acm.org/doi/10.5555/2984464.2984495) — venue unavailable

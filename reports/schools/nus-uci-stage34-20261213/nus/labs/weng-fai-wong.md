@@ -1,0 +1,99 @@
+# Weng-Fai WONG
+
+93 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Approaching Shannon Bound with Lossless LLM Weight Compression](https://doi.org/10.1109/isca66397.2026.00024) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2026: [CARBS: Compiler Autotuning via Randomized Biased Search](https://doi.org/10.1145/3806645.3807592) — ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)
+- 2026: [Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation](https://doi.org/10.1145/3774904.3792337) — ACM Web Conference (WWW)
+- 2026: [Geometric Partition for Billion-Scale Approximate Nearest Neighbor Search](https://doi.org/10.1109/tkde.2026.3667997) — IEEE Transactions on Knowledge and Data Engineering
+- 2026: [HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning](https://arxiv.org/abs/2605.13536) — arXiv (Cornell University)
+- 2026: [Incremental GNN Embedding Computation on Streaming Graphs](https://doi.org/10.1109/icde65706.2026.00176) — Proceedings - International Conference on Data Engineering
+- 2026: [Is Agentic AI Ready for Real-World Hardware Engineering? A Deep Dive with Phoenix-bench](https://arxiv.org/abs/2605.15226) — arXiv (Cornell University)
+- 2026: [Kirin: Improving ANN efficiency with SNN Hybridization](http://arxiv.org/abs/2602.08817) — arXiv (Cornell University)
+- 2026: [MHRC-Bench: A Multilingual Hardware Repository-Level Code Completion benchmark](http://arxiv.org/abs/2601.03708) — arXiv (Cornell University)
+- 2026: [Matterhorn: Masked Time-to-First-Spike Encoding by Reassigning the Silent State for Sparse and Energy-Efficient Spiking Transformers](https://arxiv.org/abs/2601.22876) — arXiv (Cornell University)
+- 2026: [Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation](https://arxiv.org/abs/2605.13501) — arXiv (Cornell University)
+- 2026: [RidgeWalker: Perfectly Pipelined Graph Random Walks on FPGAs](https://doi.org/10.1109/hpca68181.2026.11408601) — Proceedings - International Symposium on High-Performance Computer Architecture/Proceedings
+- 2026: [SePO: Self-Evolving Prompt Agent for System Prompt Optimization](https://arxiv.org/abs/2606.04465) — arXiv (Cornell University)
+- 2026: [ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization](https://arxiv.org/abs/2605.01866) — arXiv (Cornell University)
+- 2026: [Texplorer: Efficient Tensor Program Optimization for GPUs Using a Highly Constrained Search Space](https://doi.org/10.1109/tpds.2026.3675079) — IEEE Transactions on Parallel and Distributed Systems
+- 2026: [XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA](https://doi.org/10.1109/isca66397.2026.00177) — ACM/IEEE International Symposium on Computer Architecture (ISCA)
+- 2025: [Clementi: Efficient Load Balancing and Communication Overlap for Multi-FPGA Graph Processing](https://doi.org/10.1145/3725275) — Proceedings of the ACM on Management of Data
+- 2025: [Configurable DSP-Based CAM Architecture for Data-Intensive Applications on FPGAs](https://doi.org/10.1109/dac63849.2025.11132888) — Proceedings - ACM IEEE Design Automation Conference
+- 2025: [Efficient Graph Data Access for Out-of-Memory GPU Streaming Graph Processing](https://doi.org/10.14778/3749646.3749659) — Proceedings of the VLDB Endowment
+- 2025: [Low Latency Conversion of Artificial Neural Network Models to Rate-Encoded Spiking Neural Networks](https://doi.org/10.1109/tnnls.2025.3526374) — IEEE Transactions on Neural Networks and Learning Systems
+- 2025: [Online Context Caching for Distributed Large Language Models Serving](https://doi.org/10.1109/infocom55648.2025.11044599) — venue unavailable
+- 2025: [Optimizing Neural Networks with Learnable Non-Linear Activation Functions via Lookup-Based FPGA Acceleration](https://doi.org/10.1109/iccad66269.2025.11240801) — venue unavailable
+- 2025: [QoS Awareness and Improved Throughput of Point Cloud Services With Dynamic Workloads](https://doi.org/10.1109/tc.2025.3648132) — IEEE Transactions on Computers
+- 2025: [ScalaGBM: Memory Efficient GBDT Training for High-Dimensional Data on GPU](https://doi.org/10.1145/3690624.3709271) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Scalable and Load-Balanced Full-Graph GNN Training on Multiple GPUs](https://doi.org/10.1109/tkde.2025.3558641) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators](https://arxiv.org/abs/2512.22168) — arXiv (Cornell University)
+- 2025: [Vista: Vector Indexing and Search for Large-Scale Imbalanced Datasets](https://doi.org/10.1109/icde65448.2025.00047) — Proceedings - International Conference on Data Engineering
+- 2024: [1.63 pJ/SOP Neuromorphic Processor With Integrated Partial Sum Routers for In-Network Computing](https://doi.org/10.1109/tvlsi.2024.3409652) — IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+- 2024: [Enabling Energy-Efficient Deployment of Large Language Models on Memristor Crossbar: A Synergy of Large and Small](https://doi.org/10.1109/tpami.2024.3483654) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2024: [IMI: In-memory Multi-job Inference Acceleration for Large Language Models](https://doi.org/10.1145/3673038.3673053) — Proceedings of the International Conference on Parallel Processing
+- 2024: [Integrating Deep Learning and Synthetic Biology: A Co-Design Approach for Enhancing Gene Expression via N-Terminal Coding Sequences](https://doi.org/10.1021/acssynbio.4c00371) — ACS Synthetic Biology
+- 2024: [NOVA: NoC-based Vector Unit for Mapping Attention Layers on a CNN Accelerator](http://dx.doi.org/10.23919/date58400.2024.10546727) — venue unavailable
+- 2024: [OneSpike: Ultra-low latency spiking neural networks](http://dx.doi.org/10.1109/ijcnn60899.2024.10651169) — venue unavailable
+- 2024: [Optimizing the Number of Clusters for Billion-Scale Quantization-Based Nearest Neighbor Search](https://doi.org/10.1109/tkde.2024.3408815) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [T-Edge: Trusted Heterogeneous Edge Computing](https://doi.org/10.1109/acsac63791.2024.00027) — Annual Computer Security Applications Conference
+- 2024: [Table-Lookup MAC: Scalable Processing of Quantised Neural Networks in FPGA Soft Logic](https://doi.org/10.1145/3626202.3637576) — ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA)
+- 2023: [1.7pJ/SOP Neuromorphic Processor with Integrated Partial Sum Routers for In-Network Computing](https://doi.org/10.1109/iscas46773.2023.10181759) — IEEE International Symposium on Circuits and Systems proceedings
+- 2023: [Achieving Green AI with Energy-Efficient Deep Learning Using Neuromorphic Computing](https://doi.org/10.1145/3588591) — Communications of the ACM
+- 2023: [Bedot: Bit Efficient Dot Product for Deep Generative Models](https://doi.org/10.1007/978-3-031-32180-1_2) — Lecture notes in computer science
+- 2023: [CQ+ Training: Minimizing Accuracy Loss in Conversion From Convolutional Neural Networks to Spiking Neural Networks](https://doi.org/10.1109/tpami.2023.3286121) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [DeepFire2: A Convolutional Spiking Neural Network Accelerator on FPGAs](https://doi.org/10.1109/tc.2023.3272284) — IEEE Transactions on Computers
+- 2023: [Desire backpropagation: A lightweight training algorithm for multi-layer spiking neural networks based on spike-timing-dependent plasticity](https://doi.org/10.1016/j.neucom.2023.126773) — Neurocomputing
+- 2023: [Efficient Hyperdimensional Computing](https://doi.org/10.1007/978-3-031-43415-0_9) — Lecture notes in computer science
+- 2023: [HongTu: Scalable Full-Graph GNN Training on Multiple GPUs](https://doi.org/10.1145/3626733) — Proceedings of the ACM on Management of Data
+- 2023: [LightRW: FPGA Accelerated Graph Dynamic Random Walks](https://doi.org/10.1145/3588944) — Proceedings of the ACM on Management of Data
+- 2023: [OpenEmbedding: A Distributed Parameter Server for Deep Learning Recommendation Models using Persistent Memory](https://doi.org/10.1109/icde55515.2023.00228) — Proceedings - International Conference on Data Engineering
+- 2023: [Optimizing for In-Memory Deep Learning With Emerging Memory Technology](https://doi.org/10.1109/tnnls.2023.3285488) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [Simeuro: A Hybrid CPU-GPU Parallel Simulator for Neuromorphic Computing Chips](https://doi.org/10.1109/tpds.2023.3291795) — IEEE Transactions on Parallel and Distributed Systems
+- 2023: [Towards a Better 16-Bit Number Representation for Training Neural Networks](https://doi.org/10.1007/978-3-031-32180-1_8) — Lecture notes in computer science
+- 2022: [Benchmarking Quantum(-Inspired) Annealing Hardware on Practical Use Cases](https://doi.org/10.1109/tc.2022.3219257) — IEEE Transactions on Computers
+- 2022: [Network-on-Chip-Centric Accelerator Architectures for Edge AI Computing](http://dx.doi.org/10.1109/isocc56007.2022.10031356) — International SoC Design Conference
+- 2022: [Qtorch+: Next Generation Arithmetic for Pytorch Machine Learning](https://doi.org/10.1007/978-3-031-09779-9_3) — Lecture notes in computer science
+- 2022: [REACT](https://doi.org/10.1145/3489517.3530406) — Proceedings - ACM IEEE Design Automation Conference
+- 2022: [ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines](https://doi.org/10.1109/micro56248.2022.00092) — Proceedings of the ... annual International Symposium on Microarchitecture/Proceedings of the annual International Symposium on Microarchitecture
+- 2022: [ThunderGP: Resource-Efficient Graph Processing Framework on FPGAs with HLS](https://doi.org/10.1145/3517141) — ACM Transactions on Reconfigurable Technology and Systems
+- 2021: [Coreset: Hierarchical neuromorphic computing supporting large-scale neural networks with improved resource efficiency](https://doi.org/10.1016/j.neucom.2021.12.021) — Neurocomputing
+- 2021: [DTNN: Energy-efficient Inference with Dendrite Tree Inspired Neural Networks for Edge Vision Applications](http://arxiv.org/abs/2105.11848) — arXiv (Cornell University)
+- 2021: [DeepFire: Acceleration of Convolutional Spiking Neural Network on Modern Field Programmable Gate Arrays](https://doi.org/10.1109/fpl53798.2021.00013) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2021: [GRAM](https://doi.org/10.1145/3441830) — ACM Transactions on Architecture and Code Optimization
+- 2021: [NC-Net: Efficient Neuromorphic Computing Using Aggregated Subnets on a Crossbar-Based Architecture With Nonvolatile Memory](https://doi.org/10.1109/tcad.2021.3120068) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2021: [Near Lossless Transfer Learning for Spiking Neural Networks](https://doi.org/10.1609/aaai.v35i12.17265) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [OBET: On-the-Fly Byte-Level Error Tracking for Correcting and Detecting Faults in Unreliable DRAM Systems](https://doi.org/10.3390/s21248271) — Sensors
+- 2021: [Optimizing in-memory database engine for AI-powered on-line decision augmentation using persistent memory](https://doi.org/10.14778/3446095.3446102) — Proceedings of the VLDB Endowment
+- 2021: [Posit Arithmetic for the Training and Deployment of Generative Adversarial Networks](https://doi.org/10.23919/date51398.2021.9473933) — Design, Automation, and Test in Europe
+- 2021: [Skew-Oblivious Data Routing for Data Intensive Applications on FPGAs with HLS](https://doi.org/10.1109/dac18074.2021.9586184) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [Tensorox: Accelerating GPU Applications via Neural Approximation on Unused Tensor Cores](https://doi.org/10.1109/tpds.2021.3093239) — IEEE Transactions on Parallel and Distributed Systems
+- 2021: [ThundeRiNG](https://doi.org/10.1145/3447818.3461664) — ACM International Conference on Supercomputing (ICS)
+- 2021: [ThunderGP](https://doi.org/10.1145/3431920.3439290) — venue unavailable
+- 2021: [ZEM: Zero-Cycle Bit-Masking Module for Deep Learning Refresh-Less DRAM](https://doi.org/10.1109/access.2021.3088893) — IEEE Access
+- 2020: [A future intelligent traffic system with mixed autonomous vehicles and human-driven vehicles](https://doi.org/10.1016/j.ins.2020.02.009) — Information Sciences
+- 2020: [Energy efficient ECG classification with spiking neural network](https://doi.org/10.1016/j.bspc.2020.102170) — Biomedical Signal Processing and Control
+- 2020: [Is FPGA Useful for Hash Joins](https://scholarbank.nus.edu.sg/handle/10635/173882) — National University of Singapore
+- 2020: [NCPower: Power Modelling for NVM-based Neuromorphic Chip](https://doi.org/10.1145/3407197.3407619) — International Conference on Neuromorphic Systems (ICONS)
+- 2020: [Shenjing: A low power reconfigurable neuromorphic accelerator with partial-sum and spike networks-on-chip](https://doi.org/10.23919/date48585.2020.9116516) — Design, Automation, and Test in Europe
+- 2019: [ApproxSymate: path sensitive program approximation using symbolic execution](https://doi.org/10.1145/3316482.3326341) — ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)
+- 2019: [Multi-objective Precision Optimization of Deep Neural Networks for Edge Devices](https://doi.org/10.23919/date.2019.8714785) — Design, Automation, and Test in Europe
+- 2019: [NV-Journaling: Locality-Aware Journaling Using Byte-Addressable Non-Volatile Memory](https://doi.org/10.1109/tc.2019.2948004) — IEEE Transactions on Computers
+- 2019: [On-The-Fly Parallel Data Shuffling for Graph Processing on OpenCL-Based FPGAs](https://doi.org/10.1109/fpl.2019.00020) — International Conference on Field Programmable Logic and Applications (FPL)
+- 2019: [Resource Efficient Personalized ECG Beat Classification via Temporal Logic Synthesis](https://doi.org/10.1109/bibe.2019.00073) — IEEE International Conference on Bioinformatics and Bioengineering (BIBE)
+- 2019: [Synthesis of the Dynamical Properties of Feedback Loops in Bio-Pathways](https://doi.org/10.1109/tcbb.2019.2936200) — IEEE Transactions on Computational Biology and Bioinformatics
+- 2018: [A System-Level Simulator for RRAM-Based Neuromorphic Computing Chips](https://doi.org/10.1145/3291054) — ACM Transactions on Architecture and Code Optimization
+- 2018: [An FPGA-Based Hardware Emulator for Neuromorphic Chip With RRAM](https://doi.org/10.1109/tcad.2018.2889670) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2018: [Compilation and Other Software Techniques Enabling Approximate Computing](https://doi.org/10.1007/978-3-319-99322-5_22) — Springer eBooks
+- 2018: [Gloss](https://doi.org/10.1145/3173162.3173170) — International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2018: [Making Strassen Matrix Multiplication Safe](https://doi.org/10.1109/hipc.2018.00028) — IEEE International Conference on High Performance Computing (HiPC)
+- 2018: [MemepiC: Towards a Unified In-Memory Big Data Management System](https://doi.org/10.1109/tbdata.2017.2789286) — IEEE Transactions on Big Data
+- 2017: [Automated Property Synthesis of ODEs Based Bio-pathways Models](https://doi.org/10.1007/978-3-319-67471-1_16) — Lecture notes in computer science
+- 2017: [Efficient floating point precision tuning for approximate computing](https://doi.org/10.1109/aspdac.2017.7858297) — Asia and South Pacific Design Automation Conference (ASP-DAC)
+- 2017: [Exploiting half precision arithmetic in Nvidia GPUs](https://doi.org/10.1109/hpec.2017.8091072) — IEEE High Performance Extreme Computing Conference
+- 2017: [Fault Tolerant Stencil Computation on Cloud-Based GPU Spot Instances](https://doi.org/10.1109/tcc.2017.2710311) — IEEE Transactions on Cloud Computing
+- 2017: [Parallelizing Skip Lists for In-Memory Multi-Core Database Systems](https://doi.org/10.1109/icde.2017.54) — Proceedings - International Conference on Data Engineering
+- 2016: [Exploiting Single-Threaded Model in Multi-Core In-Memory Systems](https://doi.org/10.1109/tkde.2016.2578319) — IEEE Transactions on Knowledge and Data Engineering
+- 2016: [PI : a Parallel in-memory skip list based Index](http://arxiv.org/abs/1601.00159) — arXiv (Cornell University)

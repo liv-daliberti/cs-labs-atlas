@@ -1,0 +1,98 @@
+# Stephen Schueller
+
+92 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A crowdsourced megastudy of 12 digital single-session interventions for depression in US adults](https://doi.org/10.1038/s41562-026-02415-6) — Nature Human Behaviour
+- 2026: [A new era for understanding mental health with smartphone-derived digital traces](https://doi.org/10.1038/s44360-026-00097-y) — Nature Health
+- 2026: [Development of the Rational Thinking, Emotion Regulation, and Problem-Solving Mental Fitness Mobile App for US Navy Sailors: Qualitative and Quantitative Usability Evaluation](https://doi.org/10.2196/89994) — JMIR Formative Research
+- 2026: [Digital Mental Health Research Priorities, Revisited for the AI and Large Language Model Era](https://doi.org/10.2196/104118) — JMIR Mental Health
+- 2026: [Engagement in Digital Health Interventions: Open Questions for Research and Design](https://doi.org/10.1145/3772363.3778762) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Evaluating brief digital interventions for university student mental health in mainland China: a randomized trial](https://doi.org/10.1038/s44184-026-00247-w) — npj Mental Health Research
+- 2026: [Exploring online and in-person mental healthcare access and app use in a cohort of people living with disability: results from the 2019 and 2020 California Health Interview Survey](https://doi.org/10.1016/j.invent.2026.100931) — Internet Interventions
+- 2026: [Impact of Adverse Childhood Experiences (ACEs) on Mental Health Help-Seeking Among Asian American Adults: Findings from the 2021 California Health Interview Survey](https://doi.org/10.1007/s10903-026-01874-3) — Journal of Immigrant and Minority Health
+- 2026: [Implementing digital mental health tools in the public behavioral health systems: a multi-city/county evaluation of California’s Help@Hand project](https://doi.org/10.1186/s43058-026-01053-3) — Implementation Science Communications
+- 2026: [Integrating digital therapeutics for patients with mental illness into clinical practice: perspectives for US healthcare professionals](https://doi.org/10.3389/fpubh.2026.1817617) — Frontiers in Public Health
+- 2026: [Low-burden preventative digital mental health interventions for first-year college students: A pilot feasibility microrandomized trial](https://doi.org/10.1016/j.invent.2026.100912) — Internet Interventions
+- 2026: [Popular Online Content as a Treatment-as-Usual Control in Digital Mental Health Intervention Trials: Secondary Analysis of Two Online Randomized Controlled Trials With Repeated Measures](https://doi.org/10.2196/83707) — JMIR Mental Health
+- 2026: [State of the Science in Clinical Practice: Digital Mental Health Interventions](https://doi.org/10.1016/j.cbpra.2026.03.001) — Cognitive and Behavioral Practice
+- 2026: [We don't know how social media bans will affect youth but we're doing it anyway!](https://doi.org/10.3389/fdpys.2026.1805989) — Frontiers in Developmental Psychology
+- 2025: ['It's a spectrum': Exploring Autonomy, Competence, and Relatedness in Software Development Processes and Tools](https://doi.org/10.1145/3706598.3713250) — CHI Conference on Human Factors in Computing Systems
+- 2025: [A framework for designing hybrid effectiveness-implementation trials for digital health interventions](https://doi.org/10.1016/j.annepidem.2025.02.007) — Annals of Epidemiology
+- 2025: [Adult Digital Mental Health Tool Use From 2019-2022: Findings from the California Health Interview Survey](https://doi.org/10.1007/s11126-025-10225-8) — Psychiatric Quarterly
+- 2025: [Characteristics Associated With the Use of the Mindfulness Meditation App Headspace in a Large Public Health Deployment: Cross-Sectional Survey Study](https://doi.org/10.2196/73457) — JMIR Formative Research
+- 2025: [Digital Mental Health Treatments for Depression](https://doi.org/10.1016/j.psc.2025.08.023) — Psychiatric Clinics of North America
+- 2025: [Healing Through Stories: Co-designing Digital Mental Health with Asian Americans](https://doi.org/10.1145/3706598.3714142) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Longer Single-Session Interventions May Not Be Better: Evidence From Two Randomized Controlled Trials With Online Workers Facing Mental-Health Struggles](https://doi.org/10.1177/21677026251358836) — Clinical Psychological Science
+- 2025: [Peer Perspectives on Challenges Encountered During a Multi-Site Digital Mental Health Intervention Project](https://doi.org/10.1007/s10488-025-01441-2) — Administration and Policy in Mental Health and Mental Health Services Research
+- 2025: [Popular Online Content as a Treatment-as-Usual Control in Digital Mental Health Intervention Trials: Two Online Randomized Controlled Trials (Preprint)](https://doi.org/10.2196/preprints.83707) — venue unavailable
+- 2025: [Validation of the Mandarin Chinese Version of the Detachment, Internalizing, and Somatoform Spectra of the Hierarchical Taxonomy of Psychopathology Self-Report (HiTOP-SR)](https://doi.org/10.31219/osf.io/t6vxy_v1) — venue unavailable
+- 2024: [A randomized controlled trial comparing brief online self-guided interventions for loneliness.](https://doi.org/10.1037/ccp0000908) — Journal of Consulting and Clinical Psychology
+- 2024: [Adolescents’ Digital Technology Use, Emotional Dysregulation, and Self-Esteem: No Evidence of Same-Day Linkages](https://doi.org/10.1007/s42761-024-00282-w) — Affective Science
+- 2024: [Assessing similarities and differences in thematic content across online mental health communities dedicated to trauma-related mental health conditions.](https://doi.org/10.1037/tra0001817) — Psychological Trauma Theory Research Practice and Policy
+- 2024: [Crowdsourcing integrated into a digital mental health platform for anxiety and depression: A pilot randomized controlled trial](https://doi.org/10.1016/j.invent.2024.100774) — Internet Interventions
+- 2024: [Designing personalized mental health interventions for anxiety: CBT therapists’ perspective](https://doi.org/10.1016/j.ijhcs.2024.103319) — International Journal of Human-Computer Studies
+- 2024: [Evaluation of a pilot implementation of a digital cognitive behavioral therapy platform for isolated older adults in county mental health services](https://doi.org/10.1177/26334895241288571) — Implementation Research and Practice
+- 2024: [Facilitators of and barriers to County Behavioral Health System Transformation and Innovation: an interview study](http://dx.doi.org/10.1186/s12913-024-11041-9) — BMC Health Services Research
+- 2024: [Individual and organizational outcomes of engaging peers in the cocreation of digital mental health interventions.](https://doi.org/10.1037/ser0000889) — Psychological Services
+- 2024: [Leveraging Feedback From Families of Children With Autism to Create Digital Support for Service Navigation: Descriptive Study](https://doi.org/10.2196/56043) — JMIR Formative Research
+- 2024: [Loneliness, online learning and student outcomes in college students living with disabilities: results from the National College Health Assessment Spring 2022](https://doi.org/10.3389/fpsyg.2024.1408837) — Frontiers in Psychology
+- 2024: [Multi-Media Field Test: Cognitive-Behavioral Therapy at Our Fingertips: Sanvello Provides On-Demand Support for Mental Health](https://doi.org/10.1016/j.cbpra.2023.12.008) — Cognitive and Behavioral Practice
+- 2024: [Multi-Media Field Test: Sleep Better With Cognitive-Behavioral Therapy: CBT-i Coach Provides Support for Insomnia](https://doi.org/10.1016/j.cbpra.2024.11.004) — Cognitive and Behavioral Practice
+- 2024: [State of the Science: Using Digital Mental Health Interventions to Extend the Impact of Psychological Services](https://doi.org/10.1016/j.beth.2024.04.004) — Behavior Therapy
+- 2024: [The Reach, Effectiveness, Adoption, Implementation, and Maintenance of Digital Mental Health Interventions for College Students: A Systematic Review](https://doi.org/10.1007/s11920-024-01545-w) — Current Psychiatry Reports
+- 2024: [Variability in the Integration of Peers in a Multi-site Digital Mental Health Innovation Project](https://doi.org/10.1007/s10488-023-01331-5) — Administration and Policy in Mental Health and Mental Health Services Research
+- 2024: [Youth Digital Wellbeing and Social Connectedness](https://doi.org/10.1007/978-3-031-69362-5_31) — Springer eBooks
+- 2023: [As a new challenger approaches, how will modern psychiatry cope with ’shifting realities’?](http://dx.doi.org/10.1017/neu.2023.31) — Acta Neuropsychiatrica
+- 2023: [Barriers and strategies to improve digital mental health intervention uptake among college students of color: A modified Delphi study](https://doi.org/10.1016/j.jbct.2022.12.002) — Journal of Behavioral and Cognitive Therapy
+- 2023: [Bridging HCI and Implementation Science for Innovation Adoption and Public Health Impact](https://doi.org/10.1145/3544549.3574132) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2023: [Clinical science and practice in the age of large language models and generative artificial intelligence.](https://doi.org/10.1037/ccp0000848) — Journal of Consulting and Clinical Psychology
+- 2023: [Cultural Responsivity in Technology-Enabled Services: Integrating Culture Into Technology and Service Components](https://doi.org/10.2196/45409) — Journal of Medical Internet Research
+- 2023: [Digital Tools For Youth Mental Health](https://doi.org/10.3389/frym.2023.1169684) — Frontiers for Young Minds
+- 2023: [Effectiveness and implementation of an electronic health record-integrated digital health intervention for managing depressive symptoms in ambulatory oncology: The My Well-Being Guide study rationale and protocol](https://doi.org/10.1016/j.cct.2023.107121) — Contemporary Clinical Trials
+- 2023: [Effectiveness-implementation hybrid trial of Spanish language, digital cognitive-behavioral therapy (dCBT) intervention for depression and anxiety – protocol for the SUPERA (SUpport from PEeRs to expand Access) study](https://doi.org/10.1016/j.cct.2023.107422) — Contemporary Clinical Trials
+- 2023: [Examining young adults daily perspectives on usage of anxiety apps: A user study](https://doi.org/10.1371/journal.pdig.0000185) — PLOS Digital Health
+- 2023: [Expanding, improving, and understanding behaviour research and therapy through digital mental health](https://doi.org/10.1016/j.brat.2023.104358) — Behaviour Research and Therapy
+- 2023: [Exploring User Perspectives of and Ethical Experiences With Teletherapy Apps: Qualitative Analysis of User Reviews](https://doi.org/10.2196/49684) — JMIR Mental Health
+- 2023: [Facilitators of and Barriers to Integrating Digital Mental Health Into County Mental Health Services: Qualitative Interview Analyses](https://doi.org/10.2196/45718) — JMIR Formative Research
+- 2023: [Geolocation Patterns, Wi-Fi Connectivity Rates, and Psychiatric Symptoms Among Urban Homeless Youth: Mixed Methods Study Using Self-report and Smartphone Data](https://doi.org/10.2196/45309) — JMIR Formative Research
+- 2023: [Implementing precision methods in personalizing psychological therapies: Barriers and possible ways forward](https://doi.org/10.1016/j.brat.2023.104443) — Behaviour Research and Therapy
+- 2023: [Interventions to Modify Psychological Well-Being: Progress, Promises, and an Agenda for Future Research](https://doi.org/10.1007/s42761-022-00167-w) — Affective Science
+- 2023: [Mental Health Apps for Children and Adolescents: A Clinician-Friendly Review](https://doi.org/10.1016/j.jaac.2023.07.1004) — Journal of the American Academy of Child & Adolescent Psychiatry
+- 2023: [Mental Wellbeing at Work: Perspectives of Software Engineers](https://doi.org/10.1145/3544548.3581528) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Moving Evidence-Based Mental Health Interventions into Practice: Implementation of Digital Mental Health Interventions](https://doi.org/10.1007/s40501-023-00298-2) — Current Treatment Options in Psychiatry
+- 2023: [Postmarket Surveillance for Effective Regulation of Digital Mental Health Treatments](https://doi.org/10.1176/appi.ps.20230010) — Psychiatric Services
+- 2023: [Real-World Adoption of Mental Health Support Among Adolescents: Cross-Sectional Analysis of the California Health Interview Survey](https://doi.org/10.1093/jpepsy/jsad082) — Journal of Pediatric Psychology
+- 2023: [Understanding Users’ Experiences of a Novel Web-Based Cognitive Behavioral Therapy Platform for Depression and Anxiety: Qualitative Interviews From Pilot Trial Participants](https://doi.org/10.2196/46062) — JMIR Formative Research
+- 2022: [A digital therapeutic alliance in digital mental health](https://doi.org/10.1016/b978-0-323-90045-4.00009-5) — Elsevier eBooks
+- 2022: [Accelerating the impact of artificial intelligence in mental healthcare through implementation science](https://doi.org/10.1177/26334895221112033) — Implementation Research and Practice
+- 2022: [Antifragile Behavior Change Through Digital Health Behavior Change Interventions](https://doi.org/10.2196/32571) — JMIR Formative Research
+- 2022: [Building a Tool that Draws from the Collective Wisdom of the Internet to Help Users Respond Effectively to Anxiety-Related Questions](https://doi.org/10.1007/978-3-030-99194-4_2) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2022: [Comparing Professional and Consumer Ratings of Mental Health Apps: Mixed Methods Study](https://doi.org/10.2196/39813) — JMIR Formative Research
+- 2022: [Digital Mental Health Deserves Investment but the Questions Are Which Interventions and Where?](https://doi.org/10.1080/21507740.2022.2082596) — AJOB Neuroscience
+- 2022: [Digitized thought records: a practitioner-focused review of cognitive restructuring apps](https://doi.org/10.1017/s1754470x22000320) — The Cognitive Behaviour Therapist
+- 2022: [Engaging, safe, and evidence-based: What science tells us about how to promote positive development and decrease risk in online spaces](https://doi.org/10.31234/osf.io/rvn8q) — venue unavailable
+- 2022: [Ethical considerations for developing pediatric mhealth interventions for teens with socially complex needs](https://doi.org/10.1111/jcap.12396) — Journal of Child and Adolescent Psychiatric Nursing
+- 2022: [Mobile phone–based interventions for mental health show promise of effectiveness, but what does the evidence tell us about what needs to come next?](https://doi.org/10.1371/journal.pdig.0000126) — PLOS Digital Health
+- 2022: [Rates and correlates of well‐being among youth experiencing homelessness](https://doi.org/10.1002/jcop.22869) — Journal of Community Psychology
+- 2022: [Understanding Mental Health Apps for Youth: Focus Group Study With Latinx Youth](https://doi.org/10.2196/40726) — JMIR Formative Research
+- 2022: [Understanding the Adoption and Use of Digital Mental Health Apps Among College Students: Secondary Analysis of a National Survey](https://doi.org/10.2196/43942) — JMIR Mental Health
+- 2022: [Understanding the Potential of Mental Health Apps to Address Mental Health Needs of the Deaf and Hard of Hearing Community: Mixed Methods Study](https://doi.org/10.2196/35641) — JMIR Human Factors
+- 2022: [Understanding the Role of Support in Digital Mental Health Programs With Older Adults: Users’ Perspective and Mixed Methods Study](https://doi.org/10.2196/43192) — JMIR Formative Research
+- 2022: [Understanding users’ perspectives on mobile apps for anxiety management](https://doi.org/10.3389/fdgth.2022.854263) — Frontiers in Digital Health
+- 2021: [A process for reviewing mental health apps: Using the One Mind PsyberGuide Credibility Rating System](https://doi.org/10.1177/20552076211053690) — Digital Health
+- 2021: [Accessibility and Digital Mental Health: Considerations for More Accessible and Equitable Mental Health Apps](https://doi.org/10.3389/fdgth.2021.742196) — Frontiers in Digital Health
+- 2021: [Barriers to and Facilitators of User Engagement With Digital Mental Health Interventions: Systematic Review](https://doi.org/10.2196/24387) — Journal of Medical Internet Research
+- 2021: [Curating the Digital Mental Health Landscape With a Guide to Behavioral Health Apps: A County-Driven Resource](https://doi.org/10.1176/appi.ps.202000803) — Psychiatric Services
+- 2021: [Ecological momentary interventions for mental health: A scoping review](https://doi.org/10.1371/journal.pone.0248152) — PLoS ONE
+- 2021: [Grand Challenges in Human Factors and Digital Health](https://doi.org/10.3389/fdgth.2021.635112) — Frontiers in Digital Health
+- 2021: [Impact of the COVID-19 Pandemic on Online Obsessive-Compulsive Disorder Support Community Members: Survey Study](https://doi.org/10.2196/26715) — JMIR Mental Health
+- 2021: [Increasing the total tonnage of human happiness through digital positive psychological interventions: The legacies of MEPS in digital health](https://doi.org/10.1080/17439760.2021.2016912) — The Journal of Positive Psychology
+- 2021: [Mental Health Apps: Ensuring Quality and Reimbursement Through a Dynamic Payment Formulary](https://doi.org/10.1176/appi.ps.202000754) — Psychiatric Services
+- 2021: [Mental illness, problem, disorder, distress: Does terminology matter when measuring stigma?](https://doi.org/10.1037/sah0000329) — Stigma and Health
+- 2021: [Rise in Use of Digital Mental Health Tools and Technologies in the United States During the COVID-19 Pandemic: Survey Study](https://doi.org/10.2196/26994) — Journal of Medical Internet Research
+- 2021: [The Functionality of Mobile Apps for Anxiety: Systematic Search and Analysis of Engagement and Tailoring Features](https://doi.org/10.2196/26712) — JMIR mhealth and uhealth
+- 2021: [Understanding Mental Health App Use Among Community College Students: Web-Based Survey Study](https://doi.org/10.2196/27745) — Journal of Medical Internet Research
+- 2021: [Understanding People’s Use of and Perspectives on Mood-Tracking Apps: Interview Study](https://doi.org/10.2196/29368) — JMIR Mental Health
+- 2021: [User Experience, Engagement, and Popularity in Mental Health Apps: Secondary Analysis of App Analytics and Expert App Reviews](https://doi.org/10.2196/30766) — JMIR Human Factors

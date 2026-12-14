@@ -1,0 +1,94 @@
+# Qi Alfred Chen
+
+88 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [BEVLM: Distilling Semantic Knowledge from LLMs into Bird’s-Eye View Representations](https://doi.org/10.1007/978-3-032-37261-1_14) — Lecture notes in computer science
+- 2026: [DeFT: Maintaining Determinism and Extracting Unit Tests for Autonomous Driving Planning](https://doi.org/10.1145/3744916.3773252) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [FlyTrap: Physical Distance-Pulling Attack Towards Camera-based Autonomous Target Tracking Systems](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2509/2509.20362v1.pdf) — venue unavailable
+- 2026: [The Heat is On: Understanding and Mitigating Vulnerabilities of Thermal Image Perception in Autonomous Systems](https://doi.org/10.14722/ndss.2026.230330) — Network and Distributed System Security Symposium
+- 2025: [A Comprehensive Study of Bug-Fix Patterns in Autonomous Driving Systems](https://doi.org/10.1145/3715733) — Proceedings of the ACM on software engineering.
+- 2025: [Are VLMs Ready for Autonomous Driving? An Empirical Study from the Reliability, Data, and Metric Perspectives](https://doi.org/10.1109/iccv51701.2025.00621) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2025: [Breaking the Shield: Systematic Security Analysis on Pulse Fingerprinting LiDAR Systems for Autonomous Driving](https://doi.org/10.1109/jsen.2025.3558401) — IEEE Sensors Journal
+- 2025: [Can We Trust Embodied Agents? Exploring Backdoor Attacks against Embodied LLM-based Decision-Making Systems](http://arxiv.org/abs/2405.20774) — arXiv (Cornell University)
+- 2025: [ControlLoc: Physical-World Hijacking Attack on Camera-based Perception in Autonomous Driving](https://doi.org/10.1145/3719027.3744842) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [From Lab to Road: Realizing and Detecting LiDAR Spoofing Attacks Against Autonomous Vehicles at High Speed and Long Distance](https://doi.org/10.1109/jsen.2025.3565532) — IEEE Sensors Journal
+- 2025: [Revisiting Physical-World Adversarial Attack on Traffic Sign Recognition: A Commercial Systems Perspective](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2409/2409.09860v1.pdf) — venue unavailable
+- 2025: [Slamspoof: Practical Lidar Spoofing Attacks on Localization Systems Guided by Scan Matching Vulnerability Analysis](https://doi.org/10.1109/icra55743.2025.11127495) — Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+- 2025: [To Go or Not to Go: Shedding Light on Traffic Light Signal Manipulation and Defense Strategies](https://doi.org/10.1145/3777451) — ACM Transactions on Cyber-Physical Systems
+- 2024: [A Cross-Verification Approach with Publicly Available Map for Detecting Off-Road Attacks against Lane Detection Systems](https://doi.org/10.14722/vehiclesec.2024.23032) — venue unavailable
+- 2024: [DNN-GP: Diagnosing and Mitigating Model's Faults Using Latent Concepts](https://www.usenix.org/system/files/usenixsecurity24-wang-shuo.pdf) — venue unavailable
+- 2024: [How Risky Are Cyber Security Threats Against Autonomous Vehicles?](https://escholarship.org/uc/item/4qv7r7xf) — eScholarship (California Digital Library)
+- 2024: [Intriguing Properties of Diffusion Models: An Empirical Study of the Natural Attack Capability in Text-to-Image Generative Models](https://doi.org/10.1109/cvpr52733.2024.02326) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [Invisible Reflections: Leveraging Infrared Laser Reflections to Target Traffic Sign Perception](https://doi.org/10.14722/ndss.2024.241053) — Network and Distributed System Security Symposium
+- 2024: [LiDAR Spoofing Meets the New-Gen: Capability Improvements, Broken Assumptions, and New Attack Strategies](https://doi.org/10.14722/ndss.2024.23350) — Network and Distributed System Security Symposium
+- 2024: [On Data Fabrication in Collaborative Vehicular Perception: Attacks and Countermeasures](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2309/2309.12955v1.pdf) — venue unavailable
+- 2024: [On the Cyber-Physical Security of Commercial Indoor Delivery Robot Systems](http://arxiv.org/abs/2412.10699) — arXiv (Cornell University)
+- 2024: [On the Vulnerability of Traffic Light Recognition Systems to Laser Illumination Attacks](https://doi.org/10.14722/vehiclesec.2024.23024) — venue unavailable
+- 2024: [Risk Assessment for Security Threats and Vulnerabilities of Autonomous Vehicles](https://escholarship.org/uc/item/0jh1b6t4) — eScholarship (California Digital Library)
+- 2024: [SlowTrack: Increasing the Latency of Camera-Based Perception in Autonomous Driving Using Adversarial Examples](https://doi.org/10.1609/aaai.v38i5.28200) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Under Pressure: Effectiveness and Usability of the Apple Pencil as a Biometric Authentication Tool](https://doi.org/10.14722/usec.2024.23056) — venue unavailable
+- 2024: [Understanding the Internet-Wide Vulnerability Landscape for ROS-based Robotic Vehicles](https://doi.org/10.14722/vehiclesec.2024.23018) — venue unavailable
+- 2024: [WIP: Modeling and Detecting Falsified Vehicle Trajectories Under Data Spoofing Attacks](https://doi.org/10.14722/vehiclesec.2024.23035) — venue unavailable
+- 2023: ["Prompter Says": A Linguistic Approach to Understanding and Detecting Jailbreak Attacks Against Large-Language Models](https://doi.org/10.1145/3689217.3690618) — venue unavailable
+- 2023: [Adversarial Attacks on Adaptive Cruise Control Systems](https://doi.org/10.1145/3576914.3587493) — venue unavailable
+- 2023: [Anomaly Detection Against GPS Spoofing Attacks on Connected and Autonomous Vehicles Using Learning From Demonstration](https://doi.org/10.1109/tits.2023.3269029) — IEEE Transactions on Intelligent Transportation Systems
+- 2023: [Cloud and Edge Computing for Connected and Automated Vehicles](https://doi.org/10.1561/1000000058) — Foundations and Trends® in Electronic Design Automation
+- 2023: [Detecting Data Spoofing in Connected Vehicle based Intelligent Traffic Signal Control using Infrastructure-Side Sensors and Traffic Invariants](https://doi.org/10.1109/iv55152.2023.10186689) — IEEE Intelligent Vehicles Symposium
+- 2023: [Does Physical Adversarial Example Really Matter to Autonomous Driving? Towards System-Level Effect of Adversarial Object Evasion Attack](https://doi.org/10.1109/iccv51070.2023.00407) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Doppelgänger Test Generation for Revealing Bugs in Autonomous Driving Software](https://doi.org/10.1109/icse48619.2023.00216) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [GPS Spoofing Attack Detection on Intersection Movement Assist using One-Class Classification](https://doi.org/10.14722/vehiclesec.2023.23038) — venue unavailable
+- 2023: [Invited: Waving the Double-Edged Sword: Building Resilient CAVs with Edge and Cloud Computing](http://dx.doi.org/10.1109/dac56929.2023.10247809) — Proceedings - ACM IEEE Design Automation Conference
+- 2023: [Lateral-Direction Localization Attack in High-Level Autonomous Driving: Domain-Specific Defense Opportunity via Lane Detection](https://doi.org/10.1109/iros55552.2023.10342017) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Learning Representation for Anomaly Detection of Vehicle Trajectories](https://doi.org/10.1109/iros55552.2023.10342070) — IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- 2023: [Semi-supervised Semantics-guided Adversarial Training for Robust Trajectory Prediction](https://doi.org/10.1109/iccv51070.2023.00754) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [WIP: Infrared Laser Reflection Attack Against Traffic Sign Recognition Systems](https://doi.org/10.14722/vehiclesec.2023.23055) — venue unavailable
+- 2023: [WIP: Practical Removal Attacks on LiDAR-based Object Detection in Autonomous Driving](https://doi.org/10.14722/vehiclesec.2023.23036) — venue unavailable
+- 2023: [scenoRITA: Generating Diverse, Fully Mutable, Test Scenarios for Autonomous Vehicle Planning](https://doi.org/10.1109/tse.2023.3309610) — IEEE Transactions on Software Engineering
+- 2022: [AVMaestro: A Centralized Policy Enforcement Framework for Safe Autonomous-driving Environments](https://doi.org/10.1109/iv51971.2022.9827092) — IEEE Intelligent Vehicles Symposium
+- 2022: [Demo: Remote Adversarial Attack on Automated Lane Centering](https://doi.org/10.14722/autosec.2022.23015) — venue unavailable
+- 2022: [Demo: Security of Multi-Sensor Fusion based Perception in AD under Physical-World Attacks](http://doi.org/10.14722/autosec.2022.23038) — venue unavailable
+- 2022: [Demo: Too Afraid to Drive: Systematic Discovery of Semantic DoS Vulnerability in Autonomous Driving Planning under Physical-World Attacks](https://doi.org/10.14722/autosec.2022.23046) — venue unavailable
+- 2022: [On Adversarial Robustness of Trajectory Prediction for Autonomous Vehicles](https://doi.org/10.1109/cvpr52688.2022.01473) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [On the Cybersecurity of Traffic Signal Control System With Connected Vehicles](https://doi.org/10.1109/tits.2022.3149449) — IEEE Transactions on Intelligent Transportation Systems
+- 2022: [PASS: A System-Driven Evaluation Platform for Autonomous Driving Safety and Security](https://doi.org/10.14722/autosec.2022.23018) — venue unavailable
+- 2022: [Play the Imitation Game: Model Extraction Attack against Autonomous Driving Localization](https://doi.org/10.1145/3564625.3567977) — Annual Computer Security Applications Conference
+- 2022: [Poster](https://doi.org/10.1145/3548606.3563540) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Too Afraid to Drive: Systematic Discovery of Semantic DoS Vulnerability in Autonomous Driving Planning under Physical-World Attacks](https://doi.org/10.14722/ndss.2022.24177) — Network and Distributed System Security Symposium
+- 2022: [Towards Driving-Oriented Metric for Lane Detection Models](https://doi.org/10.1109/cvpr52688.2022.01664) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [WIP: Infrastructure-Aided Defense for Autonomous Driving Systems: Opportunities and Challenges](https://doi.org/10.14722/autosec.2022.23048) — venue unavailable
+- 2022: [WIP: On Robustness of Lane Detection Models to Physical-World Adversarial Attacks](https://doi.org/10.14722/autosec.2022.23037) — venue unavailable
+- 2021: [A Systematic Framework to Identify Violations of Scenario-dependent Driving Rules in Autonomous Vehicle Software](https://doi.org/10.1145/3410220.3460101) — venue unavailable
+- 2021: [Automated Discovery of Denial-of-Service Vulnerabilities in Connected Vehicle Protocols](https://www.usenix.org/system/files/sec21-hu-shengtuo.pdf) — USENIX Security Symposium
+- 2021: [Demo: Attacking Multi-Sensor Fusion based Localization in High-Level Autonomous Driving](https://doi.org/10.1109/spw53761.2021.00039) — IEEE Security and Privacy Workshops (SPW)
+- 2021: [Demo: ROI Attacks on Traffic Light Detection in High-Level Autonomous Driving](https://doi.org/10.1109/spw53761.2021.00042) — IEEE Security and Privacy Workshops (SPW)
+- 2021: [Demo: Security of Camera-based Perception for Autonomous Driving under Adversarial Attack](https://doi.org/10.1109/spw53761.2021.00040) — IEEE Security and Privacy Workshops (SPW)
+- 2021: [Demo: Security of Deep Learning based Automated Lane Centering under Physical-World Attack](https://doi.org/10.1109/spw53761.2021.00041) — IEEE Security and Privacy Workshops (SPW)
+- 2021: [End-to-end Uncertainty-based Mitigation of Adversarial Attacks to Automated Lane Centering](https://doi.org/10.1109/iv48863.2021.9575549) — IEEE Intelligent Vehicles Symposium
+- 2021: [Fooling Perception via Location: A Case of Region-of-Interest Attacks on Traffic Light Detection in Autonomous Driving](https://doi.org/10.14722/autosec.2021.23029) — venue unavailable
+- 2021: [Impact Evaluation of Falsified Data Attacks on Connected Vehicle Based Traffic Signal Control Systems](https://doi.org/10.14722/autosec.2021.23005) — venue unavailable
+- 2021: [Invisible for both Camera and LiDAR: Security of Multi-Sensor Fusion based Perception in Autonomous Driving Under Physical-World Attacks](https://doi.org/10.1109/sp40001.2021.00076) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2021: [On Robustness of Lane Detection Models to Physical-World Adversarial Attacks in Autonomous Driving](http://arxiv.org/abs/2107.02488) — arXiv (Cornell University)
+- 2021: [On The Adversarial Robustness of 3D Point Cloud Classification](https://arxiv.org/pdf/2011.11922) — arXiv (Cornell University)
+- 2021: [Protecting Reward Function of Reinforcement Learning via Minimal and Non-catastrophic Adversarial Trajectory](https://doi.org/10.1109/srds53918.2021.00037) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2021: [Robustness Assessment of Asynchronous Advantage Actor-Critic Based on Dynamic Skewness and Sparseness Computation: A Parallel Computing View](https://doi.org/10.1007/s11390-021-1217-z) — Journal of Computer Science and Technology
+- 2021: [Sensor Adversarial Traits: Analyzing Robustness of 3D Object Detection Sensor Fusion Models](https://doi.org/10.1109/icip42928.2021.9506183) — Proceedings - International Conference on Image Processing
+- 2021: [Threat detection and investigation with system-level provenance graphs: A survey](https://doi.org/10.1016/j.cose.2021.102282) — Computers & Security
+- 2021: [Towards Revealing Parallel Adversarial Attack on Politician Socialnet of Graph Structure](https://doi.org/10.1155/2021/6631247) — Security and Communication Networks
+- 2021: [Vision-Based Two-Factor Authentication & Localization Scheme for Autonomous Vehicles](https://doi.org/10.14722/autosec.2021.23021) — venue unavailable
+- 2021: [WIP: Deployability Improvement, Stealthiness User Study, and Safety Impact Assessment on Real Vehicle for Dirty Road Patch Attack](https://doi.org/10.14722/autosec.2021.23027) — venue unavailable
+- 2021: [WIP: End-to-End Analysis of Adversarial Attacks to Automated Lane Centering Systems](https://doi.org/10.14722/autosec.2021.23034) — venue unavailable
+- 2021: [scenoRITA: Generating Less-Redundant, Safety-Critical and Motion Sickness-Inducing Scenarios for Autonomous Vehicles](http://arxiv.org/abs/2112.09725) — arXiv (Cornell University)
+- 2020: [AVGuardian: Detecting and Mitigating Publish-Subscribe Overprivilege for Autonomous Vehicle Systems](https://doi.org/10.1109/eurosp48549.2020.00035) — IEEE European Symposium on Security and Privacy
+- 2020: [Automated Cross-Platform Reverse Engineering of CAN Bus Commands From Mobile Apps](https://doi.org/10.14722/ndss.2020.24231) — Network and Distributed System Security Symposium
+- 2020: [CVShield](https://doi.org/10.1145/3375706.3380552) — venue unavailable
+- 2020: [Drift with Devil: Security of Multi-Sensor Fusion based Localization in High-Level Autonomous Driving under GPS Spoofing](https://www.usenix.org/system/files/sec20-shen.pdf) — USENIX Security Symposium
+- 2020: [Drift with Devil: Security of Multi-Sensor Fusion based Localization in High-Level Autonomous Driving under GPS Spoofing (Extended Version)](http://arxiv.org/abs/2006.10318) — arXiv (Cornell University)
+- 2020: [Exploring Data Correlation between Feature Pairs for Generating Constraint-based Adversarial Examples](https://doi.org/10.1109/icpads51040.2020.00064) — IEEE International Conference on Parallel and Distributed Systems (ICPADS)
+- 2020: [Plug-N-Pwned: Comprehensive Vulnerability Analysis of OBD-II Dongles as A New Over-the-Air Attack Surface in Automotive IoT](https://atc.usenix.org/system/files/sec20summer_wen_prepub.pdf) — USENIX Security Symposium
+- 2020: [Towards Robust LiDAR-based Perception in Autonomous Driving: General Black-box Adversarial Sensor Attack and Countermeasures](http://arxiv.org/abs/2006.16974) — arXiv (Cornell University)
+- 2019: [Adversarial Sensor Attack on LiDAR-based Perception in Autonomous Driving](https://doi.org/10.1145/3319535.3339815) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [Effective and Light-Weight Deobfuscation and Semantic-Aware Attack Detection for PowerShell Scripts](https://doi.org/10.1145/3319535.3363187) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [Understanding Fileless Attacks on Linux-based IoT Devices with HoneyCloud](https://doi.org/10.1145/3307334.3326083) — International Conference on Mobile Systems, Applications, and Services
+- 2019: [Understanding and Detecting Overlay-based Android Malware at Market Scales](https://doi.org/10.1145/3307334.3326094) — International Conference on Mobile Systems, Applications, and Services

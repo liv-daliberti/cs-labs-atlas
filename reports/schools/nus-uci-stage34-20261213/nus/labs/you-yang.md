@@ -1,0 +1,140 @@
+# YOU Yang
+
+134 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adversarial Dual On-Policy Distillation from Expressive Teacher](https://arxiv.org/abs/2605.27095) — arXiv (Cornell University)
+- 2026: [Agent-as-a-Router: Agentic Model Routing for Coding Tasks](https://arxiv.org/abs/2606.22902) — arXiv (Cornell University)
+- 2026: [AsyncLane: Decoupling Refinement from Advancement in Diffusion Language Model Decoding](https://arxiv.org/abs/2606.08411) — arXiv (Cornell University)
+- 2026: [Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs](https://arxiv.org/abs/2609.10346) — arXiv (Cornell University)
+- 2026: [CAMEL: Confidence-Gated Reflection for Reward Modeling](https://arxiv.org/abs/2602.20670) — arXiv (Cornell University)
+- 2026: [CLAP: Cross-Layer Adaptive Pipelining Inference Scheduling for Resource-Efficient Edge-Cloud Vision Systems](https://doi.org/10.1145/3803806) — ACM Transactions on Architecture and Code Optimization
+- 2026: [CaveAgent: Transforming LLMs into Stateful Runtime Operators](https://arxiv.org/abs/2601.01569) — arXiv (Cornell University)
+- 2026: [DyDiT++: Diffusion Transformers With Timestep and Spatial Dynamics for Efficient Visual Generation](https://doi.org/10.1109/tpami.2026.3654201) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [FlexMoE: One-for-All Nested Intra-Expert Pruning for MoE Language Models](https://arxiv.org/abs/2606.27866) — arXiv (Cornell University)
+- 2026: [GroupToM-Bench: Benchmarking Group Theory of Mind and Nonlinear Social Emergence in MLLMs](https://doi.org/10.18653/v1/2026.acl-long.1859) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2026: [HBVLA: Pushing 1-Bit Post-Training Quantization for Vision-Language-Action Models](https://arxiv.org/abs/2602.13710) — arXiv (Cornell University)
+- 2026: [HelixPipe: Efficient Distributed Training of Long Sequence Transformers with Attention Parallel Pipeline Parallelism](https://doi.org/10.1145/3774934.3786417) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2026: [Improving Generalization Robustness of Multimodal RLVR](https://arxiv.org/abs/2608.08802) — arXiv (Cornell University)
+- 2026: [K-Sort Eval: Efficient Preference Evaluation for Visual Generation via Corrected VLM-as-a-Judge](http://arxiv.org/abs/2602.09411) — arXiv (Cornell University)
+- 2026: [MDK12-Bench: A Multi-Discipline Benchmark for Evaluating Reasoning in Multimodal Large Language Models](https://doi.org/10.1609/aaai.v40i34.40134) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [OrScale: Orthogonalised Optimization with Layer-Wise Trust-Ratio Scaling](https://arxiv.org/abs/2605.07815) — arXiv (Cornell University)
+- 2026: [PlexRL: Cluster-Level Orchestration of Serviceized LLM Execution for RLVR](https://arxiv.org/abs/2605.20863) — arXiv (Cornell University)
+- 2026: [SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks](https://arxiv.org/abs/2608.12127) — arXiv (Cornell University)
+- 2026: [SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale](https://arxiv.org/abs/2606.03056) — arXiv (Cornell University)
+- 2026: [SortedRL: Accelerating RL Training for LLMs through Online Length-Aware Scheduling](http://arxiv.org/abs/2603.23414) — arXiv (Cornell University)
+- 2026: [SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models](https://arxiv.org/abs/2608.27857) — arXiv (Cornell University)
+- 2026: [Training Variable Long Sequences with Data-Centric Parallel](https://arxiv.org/abs/2608.07524) — arXiv (Cornell University)
+- 2026: [Transforming the Use of Earth Observation Data: Exascale Training of a Generative Compression Model with Historical Priors for up to 10,000x Data Reduction](https://arxiv.org/abs/2605.08633) — arXiv (Cornell University)
+- 2026: [Why Game Development Matters for Scaling World Models](https://doi.org/10.5281/zenodo.21264941) — Zenodo (CERN European Organization for Nuclear Research)
+- 2025: [A Closer Look at Time Steps is Worthy of Triple Speed-Up for Diffusion Model Training](https://doi.org/10.1109/cvpr52734.2025.01207) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [A Stitch in Time Saves Nine: Small VLM is a Precise Guidance for Accelerating Large VLMs](https://doi.org/10.1109/cvpr52734.2025.01845) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [CDIO: Cross-Domain Inference Optimization with Resource Preference Prediction for Edge-Cloud Collaboration](http://arxiv.org/abs/2502.04078) — arXiv (Cornell University)
+- 2025: [Concerto: Automatic Communication Optimization and Scheduling for Large-Scale Deep Learning](https://doi.org/10.1145/3669940.3707223) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [DavIR: Data Selection via Implicit Reward for Large Language Models](https://doi.org/10.18653/v1/2025.acl-long.452) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [DiM: Distilling Dataset into Generative Model](https://doi.org/10.1007/978-3-031-93806-1_4) — Lecture notes in computer science
+- 2025: [Emphasizing Discriminative Features for Dataset Distillation in Complex Scenarios](https://doi.org/10.1109/cvpr52734.2025.02835) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [HeaPS: Heterogeneity-aware participant selection for efficient federated learning](https://doi.org/10.1016/j.jpdc.2025.105168) — Journal of Parallel and Distributed Computing
+- 2025: [MoNE: Replacing Redundant Experts with Lightweight Novices for Structured Pruning of MoE](http://arxiv.org/abs/2507.00390) — arXiv (Cornell University)
+- 2025: [On-the-Fly Data Augmentation via Gradient-Guided and Sample-Aware Influence Estimation](http://arxiv.org/abs/2510.00434) — arXiv (Cornell University)
+- 2025: [POME: Post Optimization Model Edit via Muon-style Projection](http://arxiv.org/abs/2510.06627) — arXiv (Cornell University)
+- 2025: [Recurrent Diffusion for Large-Scale Parameter Generation](http://arxiv.org/abs/2501.11587) — arXiv (Cornell University)
+- 2025: [SOP-Agent: Empower General Purpose AI Agent with Domain-Specific SOPs](http://arxiv.org/abs/2501.09316) — arXiv (Cornell University)
+- 2025: [Unbiased Gradient Low-Rank Projection](http://arxiv.org/abs/2510.17802) — arXiv (Cornell University)
+- 2025: [WeiPipe: Weight Pipeline Parallelism for Communication-Effective Long-Context Large Model Training](https://doi.org/10.1145/3710848.3710869) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2024: [ASCIIEval: Benchmarking Models' Visual Perception in Text Strings via ASCII Art](http://arxiv.org/abs/2410.01733) — arXiv (Cornell University)
+- 2024: [AutoChunk: Automated Activation Chunk for Memory-Efficient Long Sequence Inference](http://arxiv.org/abs/2401.10652) — arXiv (Cornell University)
+- 2024: [Conditional LoRA Parameter Generation](http://arxiv.org/abs/2408.01415) — arXiv (Cornell University)
+- 2024: [Dataset Growth](https://doi.org/10.1007/978-3-031-72673-6_4) — Lecture notes in computer science
+- 2024: [Efficient Dataset Distillation via Minimax Diffusion](https://doi.org/10.1109/cvpr52733.2024.01495) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [EnvBridge: Bridging Diverse Environments with Cross-Environment Knowledge Transfer for Embodied AI](http://arxiv.org/abs/2410.16919) — arXiv (Cornell University)
+- 2024: [FastFold: Optimizing AlphaFold Training and Inference on GPU Clusters](https://doi.org/10.1145/3627535.3638465) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2024: [Faster Vision Mamba is Rebuilt in Minutes via Merged Token Re-training](http://arxiv.org/abs/2412.12496) — arXiv (Cornell University)
+- 2024: [GWPF: Communication-efficient federated learning with Gradient-Wise Parameter Freezing](https://doi.org/10.1016/j.comnet.2024.110886) — Computer Networks
+- 2024: [Helen: Optimizing CTR Prediction Models with Frequency-wise Hessian Eigenvalue Regularization](https://doi.org/10.1145/3589334.3645463) — ACM Web Conference (WWW)
+- 2024: [HeteGen: Heterogeneous Parallel Inference for Large Language Models on Resource-Constrained Devices](http://arxiv.org/abs/2403.01164) — arXiv (Cornell University)
+- 2024: [How Does the Textual Information Affect the Retrieval of Multimodal In-Context Learning?](https://doi.org/10.18653/v1/2024.emnlp-main.305) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [InfoBatch: Lossless Training Speed Up by Unbiased Dynamic Data Pruning](http://arxiv.org/abs/2303.04947) — arXiv (Cornell University)
+- 2024: [KMT-PLL: K-Means Cross-Attention Transformer for Partial Label Learning](https://doi.org/10.1109/tnnls.2023.3347792) — IEEE Transactions on Neural Networks and Learning Systems
+- 2024: [More Than Positive and Negative: Communicating Fine Granularity in Medical Diagnosis](http://arxiv.org/abs/2408.02214) — arXiv (Cornell University)
+- 2024: [Navigating Complexity: Toward Lossless Graph Condensation via Expanding Window Matching](http://arxiv.org/abs/2402.05011) — arXiv (Cornell University)
+- 2024: [Neural Network Diffusion](http://arxiv.org/abs/2402.13144) — arXiv (Cornell University)
+- 2024: [OpenMoE: An Early Effort on Open Mixture-of-Experts Language Models](http://arxiv.org/abs/2402.01739) — arXiv (Cornell University)
+- 2024: [Optimizing Class-Level Probability Reweighting Coefficients for Equitable Prompting Accuracy](http://arxiv.org/abs/2405.07623) — arXiv (Cornell University)
+- 2024: [ParaGAN: A Scalable Distributed Training Framework for Generative Adversarial Networks](https://doi.org/10.1145/3698038.3698563) — ACM Symposium on Cloud Computing (SoCC)
+- 2024: [Prioritize Alignment in Dataset Distillation](http://arxiv.org/abs/2408.03360) — arXiv (Cornell University)
+- 2024: [RAP: Retrieval-Augmented Planning with Contextual Memory for Multimodal LLM Agents](http://arxiv.org/abs/2402.03610) — arXiv (Cornell University)
+- 2024: [Single Domain Generalization For Scene Classification Using Style-Oriented Data Augmentation](https://doi.org/10.1109/igarss53475.2024.10641841) — IEEE International Geoscience and Remote Sensing Symposium (IGARSS)
+- 2024: [Sparse Reconstructive Evidential Clustering for Multi-View Data](https://doi.org/10.1109/jas.2023.123579) — IEEE/CAA Journal of Automatica Sinica
+- 2024: [Summarizing Stream Data for Memory-Constrained Online Continual Learning](https://doi.org/10.1609/aaai.v38i11.29111) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [The Snowflake Hypothesis: Training and Powering GNN with One Node One Receptive Field](https://doi.org/10.1145/3637528.3671766) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Towards Lossless Dataset Distillation via Difficulty-Aligned Trajectory Matching](http://arxiv.org/abs/2310.05773) — arXiv (Cornell University)
+- 2024: [WBSP: Addressing stragglers in distributed machine learning with worker-busy synchronous parallel](https://doi.org/10.1016/j.parco.2024.103092) — Parallel Computing
+- 2023: [Adaptive Computation with Elastic Input Sequence](http://arxiv.org/abs/2301.13195) — arXiv (Cornell University)
+- 2023: [Adaptive evidential K-NN classification: Integrating neighborhood search and feature weighting](https://doi.org/10.1016/j.ins.2023.119620) — Information Sciences
+- 2023: [An Efficient 2D Method for Training Super-Large Deep Learning Models](https://doi.org/10.1109/ipdps54959.2023.00031) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2023: [An Evidential Multi-Target Domain Adaptation Method Based on Weighted Fusion for Cross-Domain Pattern Classification](https://doi.org/10.1109/tnnls.2023.3275759) — IEEE Transactions on Neural Networks and Learning Systems
+- 2023: [An evidential combination method with multi-color spaces for remote sensing image scene classification](https://doi.org/10.1016/j.inffus.2022.12.025) — Information Fusion
+- 2023: [BiCro: Noisy Correspondence Rectification for Multi-modality Data via Bi-directional Cross-modal Similarity Consistency](https://doi.org/10.1109/cvpr52729.2023.01904) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [CAME: Confidence-guided Adaptive Memory Efficient Optimization](https://doi.org/10.18653/v1/2023.acl-long.243) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Color Prompting for Data-Free Continual Unsupervised Domain Adaptive Person Re-Identification](http://arxiv.org/abs/2308.10716) — arXiv (Cornell University)
+- 2023: [Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training](https://doi.org/10.1145/3605573.3605613) — Proceedings of the International Conference on Parallel Processing
+- 2023: [Colossal-Auto: Unified Automation of Parallelization and Activation Checkpoint for Large-scale Models](http://arxiv.org/abs/2302.02599) — arXiv (Cornell University)
+- 2023: [CowClip: Reducing CTR Prediction Model Training Time from 12 Hours to 10 Minutes on 1 GPU](https://doi.org/10.1609/aaai.v37i9.26347) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [DREAM: Efficient Dataset Distillation by Representative Matching](https://doi.org/10.1109/iccv51070.2023.01588) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Dataset Quantization](https://doi.org/10.1109/iccv51070.2023.01578) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Distributed and Joint Evidential K-Nearest Neighbor Classification](https://doi.org/10.1109/tkde.2023.3341098) — IEEE Transactions on Knowledge and Data Engineering
+- 2023: [Divide to Adapt: Mitigating Confirmation Bias for Domain Adaptation of Black-Box Predictors](http://arxiv.org/abs/2205.14467) — arXiv (Cornell University)
+- 2023: [GPTR: Gestalt-Perception Transformer for Diagram Object Detection](https://doi.org/10.1609/aaai.v37i1.25169) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [Hanayo: Harnessing Wave-like Pipeline Parallelism for Enhanced Large Model Training Efficiency](https://doi.org/10.1145/3581784.3607073) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2023: [Hierarchical Dialogue Understanding with Special Tokens and Turn-level Attention](http://arxiv.org/abs/2305.00262) — arXiv (Cornell University)
+- 2023: [Let's reward step by step: Step-Level reward model as the Navigators for Reasoning](http://arxiv.org/abs/2310.10080) — arXiv (Cornell University)
+- 2023: [MLLMs-Augmented Visual-Language Representation Learning](http://arxiv.org/abs/2311.18765) — arXiv (Cornell University)
+- 2023: [MSINet: Twins Contrastive Search of Multi-Scale Interaction for Object ReID](https://doi.org/10.1109/cvpr52729.2023.01844) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [One Student Knows All Experts Know: From Sparse to Dense](http://arxiv.org/abs/2201.10890) — arXiv (Cornell University)
+- 2023: [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models](https://doi.org/10.1109/iccv51070.2023.01752) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2023: [Scalable Evidential K -Nearest Neighbor Classification on Big Data](https://doi.org/10.1109/tbdata.2023.3327220) — IEEE Transactions on Big Data
+- 2023: [Self-filling evidential clustering for partial multi-view data](https://doi.org/10.1016/j.eswa.2023.121614) — Expert Systems with Applications
+- 2023: [Sequence Parallelism: Long Sequence Training from System Perspective](https://doi.org/10.18653/v1/2023.acl-long.134) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2022: [A Frequency-aware Software Cache for Large Recommendation System Embeddings](http://arxiv.org/abs/2208.05321) — arXiv (Cornell University)
+- 2022: [A Sparse Reconstructive Evidential -Nearest Neighbor Classifier for High-dimensional Data](https://doi.org/10.1109/tkde.2022.3157346) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [A new multi-source Transfer Learning method based on Two-stage Weighted Fusion](https://doi.org/10.1016/j.knosys.2022.110233) — Knowledge-Based Systems
+- 2022: [Active-Learning-as-a-Service: An Automatic and Efficient MLOps System for Data-Centric AI](http://arxiv.org/abs/2207.09109) — arXiv (Cornell University)
+- 2022: [An Efficient Training Approach for Very Large Scale Face Recognition](https://doi.org/10.1109/cvpr52688.2022.00405) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [CAFE: Learning to Condense Dataset by Aligning Features](https://doi.org/10.1109/cvpr52688.2022.01188) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Concurrent Adversarial Learning for Large-Batch Training](http://arxiv.org/abs/2106.00221) — arXiv (Cornell University)
+- 2022: [Crafting Better Contrastive Views for Siamese Representation Learning](https://doi.org/10.1109/cvpr52688.2022.01556) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Distributed EK-NN Classification](https://doi.org/10.1007/978-3-031-17801-6_10) — Lecture notes in computer science
+- 2022: [Elixir: Train a Large Language Model on a Small GPU Cluster](http://arxiv.org/abs/2212.05339) — arXiv (Cornell University)
+- 2022: [EnergonAI: An Inference System for 10-100 Billion Parameter Transformer Models](http://arxiv.org/abs/2209.02341) — arXiv (Cornell University)
+- 2022: [FaceMAE: Privacy-Preserving Face Recognition via Masked Autoencoders](http://arxiv.org/abs/2205.11090) — arXiv (Cornell University)
+- 2022: [FastFold: Reducing AlphaFold Training Time from 11 Days to 67 Hours](http://arxiv.org/abs/2203.00854) — arXiv (Cornell University)
+- 2022: [Go Wider Instead of Deeper](https://doi.org/10.1609/aaai.v36i8.20858) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Handling heavy-tailed input of transformer inference on GPUs](https://doi.org/10.1145/3524059.3532372) — ACM International Conference on Supercomputing (ICS)
+- 2022: [Joint Evidential $K$-Nearest Neighbor Classification](https://doi.org/10.1109/icde53745.2022.00204) — Proceedings - International Conference on Data Engineering
+- 2022: [MReD: A Meta-Review Dataset for Structure-Controllable Text Generation](https://doi.org/10.18653/v1/2022.findings-acl.198) — Findings of the Association for Computational Linguistics: ACL 2022
+- 2022: [Modeling Motion with Multi-Modal Features for Text-Based Video Segmentation](https://doi.org/10.1109/cvpr52688.2022.01144) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Parallel Training of Pre-Trained Models via Chunk-Based Dynamic Memory Management](https://doi.org/10.1109/tpds.2022.3219819) — IEEE Transactions on Parallel and Distributed Systems
+- 2022: [Prompt Vision Transformer for Domain Generalization](http://arxiv.org/abs/2208.08914) — arXiv (Cornell University)
+- 2022: [Reliable Label Correction is a Good Booster When Learning with Extremely Noisy Labels](http://arxiv.org/abs/2205.00186) — arXiv (Cornell University)
+- 2022: [Self-reconstructive evidential clustering for high-dimensional data](https://doi.org/10.1109/icde53745.2022.00203) — Proceedings - International Conference on Data Engineering
+- 2022: [Sky Computing: Accelerating Geo-distributed Computing in Federated Learning](http://arxiv.org/abs/2202.11836) — arXiv (Cornell University)
+- 2022: [Tesseract: Parallelize the Tensor Parallelism Efficiently](https://doi.org/10.1145/3545008.3545087) — Proceedings of the International Conference on Parallel Processing
+- 2022: [Towards Efficient and Scalable Sharpness-Aware Minimization](https://doi.org/10.1109/cvpr52688.2022.01204) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2022: [Weakly Supervised Learning for Textbook Question Answering](https://doi.org/10.1109/tip.2022.3180563) — IEEE Transactions on Image Processing
+- 2021: [Auto-Precision Scaling for Distributed Deep Learning](https://doi.org/10.1007/978-3-030-78713-4_5) — Lecture notes in computer science
+- 2021: [Communication-avoiding kernel ridge regression on parallel and distributed systems](https://doi.org/10.1007/s42514-021-00078-5) — CCF Transactions on High Performance Computing
+- 2021: [Cross-token Modeling with Conditional Computation](http://arxiv.org/abs/2109.02008) — arXiv (Cornell University)
+- 2021: [Distributed evidential clustering toward time series with big data issue](https://doi.org/10.1016/j.eswa.2021.116279) — Expert Systems with Applications
+- 2021: [Dynamic scaling for low-precision learning](https://doi.org/10.1145/3437801.3441624) — ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming
+- 2021: [Evidential instance selection for K-nearest neighbor classification of big data](https://doi.org/10.1016/j.ijar.2021.08.006) — International Journal of Approximate Reasoning
+- 2021: [Large-Scale Deep Learning Optimizations: A Comprehensive Survey](http://arxiv.org/abs/2111.00856) — arXiv (Cornell University)
+- 2021: [Mask Aware Network for Masked Face Recognition in the Wild](https://doi.org/10.1109/iccvw54120.2021.00168) — IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)
+- 2021: [Maximizing Parallelism in Distributed Training for Huge Neural Networks](http://arxiv.org/abs/2105.14450) — arXiv (Cornell University)
+- 2021: [Multitask Learning for Visual Question Answering](https://doi.org/10.1109/tnnls.2021.3105284) — IEEE Transactions on Neural Networks and Learning Systems
+- 2021: [Online evolutionary batch size orchestration for scheduling deep learning workloads in GPU clusters](https://doi.org/10.1145/3458817.3480859) — 2012 International Conference for High Performance Computing, Networking, Storage and Analysis
+- 2021: [Sequence Parallelism: Making 4D Parallelism Possible](https://arxiv.org/pdf/2105.13120.pdf) — arXiv (Cornell University)
+- 2021: [Training EfficientNets at Supercomputer Scale: 83% ImageNet Top-1 Accuracy in One Hour](https://doi.org/10.1109/ipdpsw52791.2021.00146) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2020: [Fast LSTM by dynamic decomposition on cloud and distributed systems](https://doi.org/10.1007/s10115-020-01487-8) — Knowledge and Information Systems
+- 2020: [How much progress have we made in neural network training? A New Evaluation Protocol for Benchmarking Optimizers](http://arxiv.org/abs/2010.09889) — arXiv (Cornell University)

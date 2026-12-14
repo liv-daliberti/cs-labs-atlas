@@ -1,0 +1,80 @@
+# Gloria J. Mark
+
+74 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2024: [Observer Effect in Social Media Use](https://doi.org/10.1145/3613904.3642078) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Sleep During the COVID-19 Pandemic: Longitudinal Observational Study Combining Multisensor Data With Questionnaires](https://doi.org/10.2196/53389) — JMIR mhealth and uhealth
+- 2024: [Wording Matters: The Effect of Linguistic Characteristics and Political Ideology on Resharing of COVID-19 Vaccine Tweets](https://doi.org/10.1145/3637876) — ACM Transactions on Computer-Human Interaction
+- 2023: ['Location, Location, Location': An Exploration of Different Workplace Contexts in Remote Teamwork during the COVID-19 Pandemic](https://doi.org/10.1145/3579504) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Misogynistic Extremism: A Scoping Review](https://doi.org/10.1177/15248380231176062) — Trauma Violence & Abuse
+- 2023: [Sleep during COVID-19 pandemic: Longitudinal observational study combining multisensor data with questionnaires](http://arxiv.org/abs/2310.01652) — arXiv (Cornell University)
+- 2023: [Understanding underlying moral values and language use of COVID-19 vaccine attitudes on twitter.](https://pubmed.ncbi.nlm.nih.gov/36896130) — PubMed
+- 2022: [Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers](https://doi.org/10.2196/33754) — JMIR Human Factors
+- 2022: [Characterizing Work-Life for Information Work on Mars](https://doi.org/10.1145/3492859) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Flexibility Versus Routineness in Multimodal Health Indicators: A Sensor-based Longitudinal in Situ Study of Information Workers](https://doi.org/10.1145/3514259) — ACM Transactions on Computing for Healthcare
+- 2022: [Home-Life and Work Rhythm Diversity in Distributed Teamwork: A Study with Information Workers during the COVID-19 Pandemic](https://doi.org/10.1145/3512942) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Introduction to this special issue: the future of remote work: responses to the pandemic](https://doi.org/10.1080/07370024.2022.2038170) — Human-Computer Interaction
+- 2022: [Motivated to Work or Working to Stay Motivated: A Diary and Interview Study on Working From Home](https://doi.org/10.1145/3555121) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Sleep Patterns and Sleep Alignment in Remote Teams during COVID-19](https://doi.org/10.1145/3555217) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [Triggers and Barriers to Insight Generation in Personal Visualizations](https://doi.org/10.20380/gi2022.14) — Proceedings
+- 2021: [Barriers to and Facilitators of User Engagement With Digital Mental Health Interventions: Systematic Review](https://doi.org/10.2196/24387) — Journal of Medical Internet Research
+- 2021: [Building Personalized Trust: Discovering What Makes One Trust and Act on Facebook Posts](https://doi.org/10.1145/3468977) — ACM Transactions on Social Computing
+- 2021: [Constructing Embodied Algebra by Sketching](https://doi.org/10.1145/3411764.3445460) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Curating the Digital Mental Health Landscape With a Guide to Behavioral Health Apps: A County-Driven Resource](https://doi.org/10.1176/appi.ps.202000803) — Psychiatric Services
+- 2021: [Designing an Interactive Visualization System for Monitoring Participant Compliance in a Large-Scale, Longitudinal Study](https://doi.org/10.1145/3411763.3443436) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [Evaluation of Attention Switching and Duration of Electronic Inbox Work Among Primary Care Physicians](https://doi.org/10.1001/jamanetworkopen.2020.31856) — JAMA Network Open
+- 2021: [Jointly Predicting Job Performance, Personality, Cognitive Ability, Affect, and Well-Being](https://doi.org/10.1109/mci.2021.3061877) — IEEE Computational Intelligence Magazine
+- 2021: [Person-Centered Predictions of Psychological Constructs with Social Media Contextualized by Multimodal Sensing](https://doi.org/10.1145/3448117) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2021: [Physician Stress During Electronic Health Record Inbox Work: In Situ Measurement With Wearable Sensors](https://doi.org/10.2196/24014) — JMIR Medical Informatics
+- 2021: [Predicting Participant Compliance With Fitness Tracker Wearing and Ecological Momentary Assessment Protocols in Information Workers: Observational Study](https://doi.org/10.2196/22218) — JMIR mhealth and uhealth
+- 2021: [The effects of seasons and weather on sleep patterns measured through longitudinal multimodal sensing](https://doi.org/10.1038/s41746-021-00435-2) — npj Digital Medicine
+- 2021: [The social amplification and attenuation of COVID-19 risk perception shaping mask wearing behavior: A longitudinal twitter analysis](https://doi.org/10.1371/journal.pone.0257428) — PLoS ONE
+- 2021: [Understanding Mental Health App Use Among Community College Students: Web-Based Survey Study](https://doi.org/10.2196/27745) — Journal of Medical Internet Research
+- 2021: [What Life Events are Disclosed on Social Media, How, When, and By Whom?](https://doi.org/10.1145/3411764.3445405) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Characterizing Exploratory Behaviors on a Personal Visualization Interface Using Interaction Logs](https://doi.org/10.31219/osf.io/axqwc) — venue unavailable
+- 2020: [Emotional Footprints of Email Interruptions](https://doi.org/10.1145/3313831.3376282) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Physicians’ electronic inbox work patterns and factors associated with high inbox work duration](https://doi.org/10.1093/jamia/ocaa229) — Journal of the American Medical Informatics Association
+- 2020: [Towards Monitoring Patients with Alzheimer's Disease Activity using Distributed Tangible Tabletops and Dual Reality](https://doi.org/10.1109/cbms49503.2020.00034) — IEEE International Symposium on Computer-Based Medical Systems (CBMS)
+- 2019: [A Conversational Agent in Support of Productivity and Wellbeing at Work](https://doi.org/10.1109/acii.2019.8925488) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2019: [A Multisensor Person-Centered Approach to Understand the Role of Daily Activities in Job Performance with Organizational Personas](https://doi.org/10.1145/3369828) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2019: [An Empirical Study Comparing Unobtrusive Physiological Sensors for Stress Detection in Computer Work](https://doi.org/10.3390/s19173766) — Sensors
+- 2019: [Detecting Potential Warning Behaviors of Ideological Radicalization in an Alt-Right Subreddit](https://doi.org/10.1609/icwsm.v13i01.3221) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2019: [Differentiating Higher and Lower Job Performers in the Workplace Using Mobile Sensing](https://doi.org/10.1145/3328908) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2019: [Email Makes You Sweat](https://doi.org/10.1145/3290605.3300898) — CHI Conference on Human Factors in Computing Systems
+- 2019: [How Do Interruptions Affect Productivity?](https://doi.org/10.1007/978-1-4842-4221-6_9) — Apress eBooks
+- 2019: [Imputing Missing Social Media Data Stream in Multisensor Studies of Human Behavior](https://doi.org/10.1109/acii.2019.8925479) — International Conference on Affective Computing and Intelligent Interaction (ACII)
+- 2019: [Mindfulness Meditation: Investigating Immediate Effects in an Information Multitasking Environment](https://doi.org/10.1007/978-3-030-22577-3_38) — Lecture notes in computer science
+- 2019: [Moral and Affective Differences in U.S. Immigration Policy Debate on Twitter](https://doi.org/10.1007/s10606-019-09357-w) — Computer Supported Cooperative Work (CSCW)
+- 2019: [Social Media as a Passive Sensor in Longitudinal Studies of Human Behavior and Wellbeing](https://doi.org/10.1145/3290607.3299065) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2019: [Stress and productivity patterns of interrupted, synergistic, and antagonistic office activities](https://doi.org/10.1038/s41597-019-0249-5) — Scientific Data
+- 2019: [The Perpetual Work Life of Crowdworkers](https://doi.org/10.1145/3359126) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [The Tesserae Project](https://doi.org/10.1145/3290607.3299041) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2019: [Trusting Virtual Agents](https://doi.org/10.1145/3232077) — ACM Transactions on Interactive Intelligent Systems
+- 2019: [Understanding smartphone usage in college classrooms: A long-term measurement study](https://doi.org/10.1016/j.compedu.2019.103611) — Computers & Education
+- 2018: [Effects of Individual Differences in Blocking Workplace Distractions](https://doi.org/10.1145/3173574.3173666) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Fostering Civil Discourse Online](https://doi.org/10.1145/3274416) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [More friends, more interactions? The association between network size and interactions on Facebook](https://doi.org/10.5210/fm.v22i5.8195) — First Monday
+- 2018: [Pocket Skills](https://doi.org/10.1145/3173574.3173972) — CHI Conference on Human Factors in Computing Systems
+- 2018: [Style and Alignment in Information-Seeking Conversation](https://doi.org/10.1145/3176349.3176388) — venue unavailable
+- 2018: [Supporting Workplace Detachment and Reattachment with Conversational Intelligence](https://doi.org/10.1145/3173574.3173662) — CHI Conference on Human Factors in Computing Systems
+- 2018: [The Context of College Students' Facebook Use and Academic Performance](https://doi.org/10.1145/3173574.3173992) — CHI Conference on Human Factors in Computing Systems
+- 2018: [The Effects of Virtual Agents' Characteristics on User Impressions and Language Use](https://doi.org/10.1145/3180308.3180365) — ACM International Conference on Intelligent User Interfaces (IUI)
+- 2017: [CHI 2017: Explore innovate inspire](https://eprints.soton.ac.uk/id/eprint/500697/) — ePrints Soton (University of Southampton)
+- 2017: [Confiding in and Listening to Virtual Agents](https://doi.org/10.1145/3025171.3025206) — ACM International Conference on Intelligent User Interfaces (IUI)
+- 2017: [Confiding in and Listening to Virtual Agents: The Effect of Personality](http://arxiv.org/abs/1811.00746) — arXiv (Cornell University)
+- 2017: [Engaging with Political and Social Issues on Facebook in College Life](https://doi.org/10.1145/2998181.2998295) — venue unavailable
+- 2017: [How blocking distractions affects workplace focus and productivity](https://doi.org/10.1145/3123024.3124558) — venue unavailable
+- 2017: [Taking Action in a Changing World](https://doi.org/10.1145/3027063.3051707) — venue unavailable
+- 2017: [Unpacking Happiness: Lessons from Smartphone Photography Among College Students](https://doi.org/10.1109/ichi.2017.25) — IEEE International Conference on Healthcare Informatics (ICHI)
+- 2016: [An Exploratory Study Toward the Preferred Conversational Style for Compatible Virtual Agents](https://doi.org/10.1007/978-3-319-47665-0_4) — Lecture notes in computer science
+- 2016: [Constantly connected](https://doi.org/10.1145/2818052.2893364) — venue unavailable
+- 2016: [Designing Guidelines for Mobile Health Technology](https://doi.org/10.1145/2858036.2858553) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Email Duration, Batching and Self-interruption](https://doi.org/10.1145/2858036.2858262) — CHI Conference on Human Factors in Computing Systems
+- 2016: [For Richer, for Poorer, in Sickness or in Health...](https://doi.org/10.1145/2851581.2856481) — venue unavailable
+- 2016: [Neurotics Can't Focus](https://doi.org/10.1145/2858036.2858202) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Promoting Positive Affect through Smartphone Photography](https://doi.org/10.1186/s13612-016-0044-4) — Psychology of Well-Being Theory Research and Practice
+- 2016: [Shining (blue) light on creative ability](https://doi.org/10.1145/2971648.2971751) — ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)
+- 2016: [Sleep Debt in Student Life](https://doi.org/10.1145/2858036.2858437) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Workplace Indicators of Mood](https://doi.org/10.1145/2896338.2896360) — venue unavailable

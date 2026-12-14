@@ -1,0 +1,111 @@
+# Ramesh Chandra Jain
+
+105 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Beyond the Query Box](https://openalex.org/W7203743003) — venue unavailable
+- 2026: [Empathy Through Multimodality in Conversational Interfaces](https://doi.org/10.1016/j.procs.2026.08.390) — Procedia Computer Science
+- 2026: [T2D-Bench: Evidence-Gated Evaluation of LLM Outputs for Type 2 Diabetes Using a Multi-Layer Clinical-Lifestyle Knowledge Graph](https://arxiv.org/abs/2606.24145) — arXiv (Cornell University)
+- 2026: [The Dawn of Multimodal Assistive Intelligence](https://doi.org/10.1109/mmul.2026.3656983) — IEEE Multimedia
+- 2025: [A Conversation Between the Founding and the Current EICs on 30 Years of Multimedia Computing](https://doi.org/10.1109/mmul.2025.3646085) — IEEE Multimedia
+- 2025: [A Scoping Review of Artificial Intelligence for Precision Nutrition](https://doi.org/10.1016/j.advnut.2025.100398) — Advances in Nutrition
+- 2025: [Causal Inference Hashing for Long-Tailed Image Retrieval](https://doi.org/10.1109/tip.2025.3588054) — IEEE Transactions on Image Processing
+- 2025: [Conversational health agents: a personalized large language model-powered agent framework](https://doi.org/10.1093/jamiaopen/ooaf067) — JAMIA Open
+- 2025: [Enhancing FKG.in: Automating Indian Food Composition Analysis](https://doi.org/10.1007/978-3-031-88217-3_6) — Lecture notes in computer science
+- 2025: [Extending FKG.in: Towards A Food Claim Traceability Network](https://doi.org/10.1145/3746264.3760496) — venue unavailable
+- 2025: [Panel - Multimodal Food Computing: Bridging Cultural Heritage, Artificial Intelligence, and Sustainable Food Futures](https://doi.org/10.1145/3746264.3761800) — venue unavailable
+- 2025: [Thirty Years of Multimedia Computing: From Academic Vision to Ubiquitous Intelligence](https://doi.org/10.1109/mmul.2025.3646084) — IEEE Multimedia
+- 2024: [A large-scale multivariate soccer athlete health, performance, and position monitoring dataset](https://doi.org/10.1038/s41597-024-03386-x) — Scientific Data
+- 2024: [AVES: An Audio-Visual Emotion Stream Dataset for Temporal Emotion Detection](https://doi.org/10.1109/taffc.2024.3440924) — IEEE Transactions on Affective Computing
+- 2024: [Alleviating Over-Fitting in Hashing-Based Fine-Grained Image Retrieval: From Causal Feature Learning to Binary-Injected Hash Learning](https://doi.org/10.1109/tmm.2024.3410136) — IEEE Transactions on Multimedia
+- 2024: [Building FKG.in: a Knowledge Graph for Indian Food](http://arxiv.org/abs/2409.00830) — arXiv (Cornell University)
+- 2024: [ChatDiet: Empowering personalized nutrition-oriented food recommender chatbots through an LLM-augmented framework](https://doi.org/10.1016/j.smhl.2024.100465) — Smart Health
+- 2024: [Food Recommendation as Language Processing (F-RLP): A Personalized and Contextual Paradigm](https://doi.org/10.1109/embc53108.2024.10782762) — venue unavailable
+- 2024: [Foundation metrics for evaluating effectiveness of healthcare conversations powered by generative AI](https://doi.org/10.1038/s41746-024-01074-z) — npj Digital Medicine
+- 2024: [Knowledge-Infused LLM-Powered Conversational Health Agent: A Case Study for Diabetes Patients](https://doi.org/10.1109/embc53108.2024.10781547) — venue unavailable
+- 2024: [MemoMusic 4.0: Personalized Emotion Music Generation Conditioned by Valence and Arousal as Virtual Tokens](http://dx.doi.org/10.1109/icmew63481.2024.10645420) — IEEE International Conference on Multimedia and Expo workshops
+- 2024: [Multimodal Agents: From Vision to Reality](https://doi.org/10.1109/mmul.2024.3485253) — IEEE Multimedia
+- 2024: [Physiological and emotional assessment of college students using wearable and mobile devices during the 2020 COVID-19 lockdown: An intensive, longitudinal dataset](https://doi.org/10.1016/j.dib.2024.110228) — Data in Brief
+- 2023: [A Comprehensive Picture of Factors Affecting User Willingness to Use Mobile Health Applications](https://doi.org/10.1145/3626962) — ACM Transactions on Computing for Healthcare
+- 2023: [Conversational Health Agents: A Personalized LLM-Powered Agent Framework](http://arxiv.org/abs/2310.02374) — arXiv (Cornell University)
+- 2023: [Driver Emotion Recognition With a Hybrid Attentional Multimodal Fusion Framework](https://doi.org/10.1109/taffc.2023.3250460) — IEEE Transactions on Affective Computing
+- 2023: [From Plate to Production: Artificial Intelligence in Modern Consumer-Driven Food Systems](http://arxiv.org/abs/2311.02400) — arXiv (Cornell University)
+- 2023: [MemoMusic 3.0: Considering Context at Music Recommendation and Combining Music Theory at Music Generation](https://doi.org/10.1109/icmew59549.2023.00057) — IEEE International Conference on Multimedia and Expo workshops
+- 2023: [Multimodal driver distraction detection using dual-channel network of CNN and Transformer](https://doi.org/10.1016/j.eswa.2023.121066) — Expert Systems with Applications
+- 2023: [ScopeSense: An 8.5-Month Sport, Nutrition, and Lifestyle Lifelogging Dataset](https://doi.org/10.1007/978-3-031-27077-2_39) — Lecture notes in computer science
+- 2023: [Towards Deep Personal Lifestyle Models Using Multimodal N-of-1 Data](https://doi.org/10.1007/978-3-031-27077-2_46) — Lecture notes in computer science
+- 2022: [A Review of Personalized Health Navigation for Drivers](https://doi.org/10.1109/mipr54900.2022.00059) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2022: [CEA++2022 Panel - Toward Building a Global Food Network](https://doi.org/10.1145/3552485.3554972) — venue unavailable
+- 2022: [Cardiac Evidence Mining for Eating Monitoring using Collocative Electrocardiogram Imagining](https://doi.org/10.36227/techrxiv.18093275.v1) — venue unavailable
+- 2022: [Lifeblood of Health is Data](https://doi.org/10.1109/mmul.2022.3151996) — IEEE Multimedia
+- 2022: [Objective Prediction of Next-Day’s Affect Using Multimodal Physiological and Behavioral Data: Algorithm Development and Validation Study](https://doi.org/10.2196/39425) — JMIR Formative Research
+- 2022: [Personal mental health navigator: Harnessing the power of data, personal models, and health cybernetics to promote psychological well-being](https://doi.org/10.3389/fdgth.2022.933587) — Frontiers in Digital Health
+- 2022: [Sleep Patterns and Affect Dynamics Among College Students During the COVID-19 Pandemic: Intensive Longitudinal Study](https://doi.org/10.2196/33964) — JMIR Formative Research
+- 2022: [World Food Atlas for Food Navigation](https://doi.org/10.1145/3552484.3555748) — venue unavailable
+- 2021: [Assessing the Mental Health of Emerging Adults Through a Mental Health App: Protocol for a Prospective Pilot Study](https://doi.org/10.2196/25775) — JMIR Research Protocols
+- 2021: [Driver stress detection via multimodal fusion using attention-based CNN-LSTM](https://doi.org/10.1016/j.eswa.2021.114693) — Expert Systems with Applications
+- 2021: [Event Mining Driven Context-Aware Personal Food Preference Modelling](https://doi.org/10.1007/978-3-030-68821-9_52) — Lecture notes in computer science
+- 2021: [Event Mining for Explanatory Modeling](https://doi.org/10.1145/3462257) — ACM eBooks
+- 2021: [Isotropic Self-Supervised Learning for Driver Drowsiness Detection With Attention-Based Multimodal Fusion](https://doi.org/10.1109/tmm.2021.3128738) — IEEE Transactions on Multimedia
+- 2021: [MemoMusic: A Personalized Music Recommendation Framework Based on Emotion and Memory](https://doi.org/10.1109/mipr51284.2021.00064) — IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)
+- 2021: [Sleep Patterns and Affect Dynamics Among College Students during COVID-19 Pandemic (Preprint)](https://doi.org/10.2196/preprints.33964) — venue unavailable
+- 2021: [Understanding “Atmosome”, the Personal Atmospheric Exposome: Comprehensive Approach](https://doi.org/10.2196/28920) — JMIR Biomedical Engineering
+- 2021: [Using Multimodal Assessments to Capture Personalized Contexts of College Student Well-being in 2020: Case Study](https://doi.org/10.2196/26186) — JMIR Formative Research
+- 2021: [World Food Atlas Project](https://doi.org/10.1145/3463947.3469235) — venue unavailable
+- 2020: [Continuous Health Interface Event Retrieval](https://doi.org/10.1145/3372278.3390705) — International Conference on Multimedia Retrieval
+- 2020: [Coping with Pandemics](https://doi.org/10.1145/3394171.3424910) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [MEMOS: A Multi-modal Emotion Stream Database for Temporal Spontaneous Emotional State Detection](https://doi.org/10.1145/3395035.3425358) — Companion Publication of the International Conference on Multimodal Interaction (ICMI Companion)
+- 2020: [Multimedia Food Logger](https://doi.org/10.1145/3394171.3414454) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [N=1 Modelling of Lifestyle Impact on SleepPerformance](http://arxiv.org/abs/2006.10884) — arXiv (Cornell University)
+- 2020: [PMData: A sports logging dataset](https://doi.org/10.31219/osf.io/k2apb) — venue unavailable
+- 2020: [Personal Food Model](https://doi.org/10.1145/3394171.3414691) — ACM International Conference on Multimedia (ACM MM)
+- 2020: [Personalized User Modelling for Context-Aware Lifestyle Recommendations to Improve Sleep.](http://ceur-ws.org/Vol-2684/2-paginated.pdf) — Conference on Recommender Systems
+- 2020: [Personalized User Modelling for Sleep Insight](https://doi.org/10.1145/3422852.3423478) — venue unavailable
+- 2019: [A Navigational Approach to Health: Actionable Guidance for Improved Quality of Life](https://doi.org/10.1109/mc.2018.2883280) — Computer
+- 2019: [A Survey on Food Computing](https://doi.org/10.1145/3329168) — ACM Computing Surveys
+- 2019: [Detecting Events of Daily Living Using Multimodal Data](http://arxiv.org/abs/1905.09402) — arXiv (Cornell University)
+- 2019: [Digital Health-Active and Healthy Living](https://doi.org/10.1109/mc.2019.2934590) — Computer
+- 2019: [Flavour Enhanced Food Recommendation](https://doi.org/10.1145/3347448.3357169) — venue unavailable
+- 2019: [Food Recommendation: Framework, Existing Solutions, and Challenges](https://doi.org/10.1109/tmm.2019.2958761) — IEEE Transactions on Multimedia
+- 2019: [Healthism@MediaEval 2019 - Insights for Wellbeing Task: Factors Related to Subjective and Objective Health](https://ceur-ws.org/Vol-2670/MediaEval_19_paper_41.pdf) — venue unavailable
+- 2019: [Respiration rate and volume measurements using wearable strain sensors](https://doi.org/10.1038/s41746-019-0083-3) — npj Digital Medicine
+- 2018: [Cross-Modal Health State Estimation](https://doi.org/10.1145/3240508.3241913) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Deep Learning for Multimedia](https://doi.org/10.1145/3240508.3243931) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [Discovering Context for Real-World Events](https://doi.org/10.21494/iste.op.2018.0212) — Modélisation et utilisation du contexte
+- 2018: [HealthMedia 2018](https://doi.org/10.1145/3240508.3243722) — ACM International Conference on Multimedia (ACM MM)
+- 2018: [HealthMedia’18 organizers’ welcome](https://asu.pure.elsevier.com/en/publications/healthmedia18-organizers-welcome) — venue unavailable
+- 2018: [Hookworm Detection in Wireless Capsule Endoscopy Images With Deep Learning](https://doi.org/10.1109/tip.2018.2801119) — IEEE Transactions on Image Processing
+- 2018: [MMHealth 2017: Workshop on Multimedia for Personal Health and Health Care](https://doi.org/10.1109/mmul.2018.011921230) — IEEE Multimedia
+- 2018: [Multimedia Data](https://openalex.org/W4247885902) — venue unavailable
+- 2018: [Multimedia Databases](https://openalex.org/W4233788185) — venue unavailable
+- 2018: [Multimodal Food Journaling](https://doi.org/10.1145/3264996.3265000) — venue unavailable
+- 2018: [New Signals in Multimedia Systems and Applications](https://doi.org/10.1109/mmul.2018.011921231) — IEEE Multimedia
+- 2018: [Sangati — A Social Event Web approach to Index Videos](https://doi.org/10.1109/icacci.2018.8554606) — International Conference on Advances in Computing, Communications and Informatics (ICACCI)
+- 2018: [Ubiquitous Event Mining to Enhance Personal Health](https://doi.org/10.1145/3267305.3267684) — venue unavailable
+- 2017: [Cybernetic Health](http://arxiv.org/abs/1705.08514) — arXiv (Cornell University)
+- 2017: [Discovering Context to Prune Large and Complex Search Spaces](https://doi.org/10.1007/978-3-319-57837-8_7) — Lecture notes in computer science
+- 2017: [From Multimedia Logs to Personal Chronicles](https://doi.org/10.1145/3123266.3123375) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [From Photo Streams to Evolving Situations](http://arxiv.org/abs/1702.05878) — arXiv (Cornell University)
+- 2017: [Health Multimedia](https://doi.org/10.1145/3078971.3080545) — ACM International Conference on Multimedia Retrieval (ICMR)
+- 2017: [Investigating named entity recognition of contextual information in online consumer health text](https://doi.org/10.1109/intelcis.2017.8260078) — International Conference on Intelligent Computing and Information Systems (ICICIS)
+- 2017: [Live Personalized Nutrition Recommendation Engine](https://doi.org/10.1145/3132635.3132643) — venue unavailable
+- 2017: [MMHealth 2017](https://doi.org/10.1145/3123266.3132051) — ACM International Conference on Multimedia (ACM MM)
+- 2017: [Multimedia Rescue Systems for Floods](https://doi.org/10.1145/3167020.3167052) — International Conference on Management of Digital EcoSystems (MEDES)
+- 2017: [Panel: Cross-media Intelligence](https://openalex.org/W2766989065) — venue unavailable
+- 2017: [Pocket Dietitian: Automated Healthy Dish Recommendations by Location](https://doi.org/10.1007/978-3-319-70742-6_43) — Lecture notes in computer science
+- 2017: [Semi-supervised learning on large-scale geotagged photos for situation recognition](https://doi.org/10.1016/j.jvcir.2017.07.005) — Journal of Visual Communication and Image Representation
+- 2017: [TargetZIKA: Epidemic situation detection and risk preparedness for ZIKA virus](https://doi.org/10.1109/umedia.2017.8074107) — International Conference on Ubi-Media Computing and Workshops (Ubi-Media)
+- 2016: [A framework for event co-occurrence detection in event streams](http://arxiv.org/abs/1603.09012) — arXiv (Cornell University)
+- 2016: [A graph regularized dimension reduction method for out-of-sample data](https://doi.org/10.1016/j.neucom.2016.11.012) — Neurocomputing
+- 2016: [Capped Lp-Norm Graph Embedding for Photo Clustering](https://doi.org/10.1145/2964284.2967257) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Exploration of Large Image Corpuses in Virtual Reality](https://doi.org/10.1145/2964284.2967291) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Human Behavior Analysis from Smartphone Data Streams](https://doi.org/10.1007/978-3-319-46843-3_5) — Lecture notes in computer science
+- 2016: [Integration of Diverse Data Sources for Spatial PM2.5 Data Interpolation](https://doi.org/10.1109/tmm.2016.2613639) — IEEE Transactions on Multimedia
+- 2016: [Introduction to Special Issue on Multimedia Big Data](https://doi.org/10.1145/2989214) — ACM Transactions on Multimedia Computing Communications and Applications
+- 2016: [Research Challenges in Developing Multimedia Systems for Managing Emergency Situations](https://doi.org/10.1145/2964284.2976761) — ACM International Conference on Multimedia (ACM MM)
+- 2016: [Situation Recognition Using EventShop](https://doi.org/10.1007/978-3-319-30537-0) — Springer eBooks
+- 2016: [Situation Recognition from Multimodal Data](https://doi.org/10.1145/2911996.2930061) — ACM International Conference on Multimedia Retrieval (ICMR)
+- 2016: [Social Multimedia Ming: From Special to General](https://doi.org/10.1109/ism.2016.0108) — IEEE International Symposium on Multimedia (ISM)
+- 2016: [Tri-Clustered Tensor Completion for Social-Aware Image Tag Refinement](https://doi.org/10.1109/tpami.2016.2608882) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2016: [Using Photos as Micro-Reports of Events](https://doi.org/10.1145/2911996.2912020) — ACM International Conference on Multimedia Retrieval (ICMR)

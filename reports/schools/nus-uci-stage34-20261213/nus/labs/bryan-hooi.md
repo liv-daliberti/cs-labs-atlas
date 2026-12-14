@@ -1,0 +1,194 @@
+# Bryan HOOI
+
+188 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Self-Evolving Multi-Agent Framework Defense against LLM Jailbreak Attacks](https://arxiv.org/abs/2608.26008) — arXiv (Cornell University)
+- 2026: [APEX: Autonomous Policy Exploration for Self-Evolving LLM Agents](https://arxiv.org/abs/2605.21240) — arXiv (Cornell University)
+- 2026: [AliMark: Enhancing Robustness of Sentence-Level Watermarking Against Text Paraphrasing](https://arxiv.org/abs/2605.29434) — arXiv (Cornell University)
+- 2026: [Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes](https://arxiv.org/abs/2606.02215) — arXiv (Cornell University)
+- 2026: [Beyond ’Aha!’: Toward Systematic Meta-Abilities Alignment in Large Reasoning Models](https://doi.org/10.18653/v1/2026.findings-acl.1981) — venue unavailable
+- 2026: [Campolina: a deep neural framework for accurate segmentation of nanopore signals](https://doi.org/10.1186/s13059-026-03950-1) — Genome biology
+- 2026: [DGP: A Dual-Granularity Prompting Framework for Fraud Detection with Graph-Enhanced LLMs](https://doi.org/10.1609/aaai.v40i18.38541) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Echoless Label-Based Pre-computation for Memory-Efficient Heterogeneous Graph Learning](https://doi.org/10.1609/aaai.v40i17.38507) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Efficient Inference for Large Reasoning Models: A Survey](https://doi.org/10.1109/tpami.2026.3701928) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments](https://arxiv.org/abs/2606.13681) — arXiv (Cornell University)
+- 2026: [FineVerify: Scaling Test-Time Compute with Fine-Grained Self-Verification for Agentic Search](https://arxiv.org/abs/2606.00660) — arXiv (Cornell University)
+- 2026: [FrugalEvo: Towards Cost-Aware LLM-Guided Program Evolution](https://arxiv.org/abs/2610.03675) — arXiv (Cornell University)
+- 2026: [How Creative Are Large Language Models in Generating Molecules?](https://arxiv.org/abs/2604.18031) — arXiv (Cornell University)
+- 2026: [Learn2Play Bench: How Well Do LLM Agents Learn from Experience in Unfamiliar Environments?](https://arxiv.org/abs/2610.08215) — arXiv (Cornell University)
+- 2026: [LookAhead Tuning: Safer Language Models via Partial Answer Previews](https://doi.org/10.1145/3773966.3779370) — venue unavailable
+- 2026: [Meta-Reasoner: Dynamic Guidance for Optimized Inference-time Reasoning in Large Language Models](https://doi.org/10.18653/v1/2026.findings-acl.649) — venue unavailable
+- 2026: [Meta-TTL: Meta-Learning Self-Improvement Policies for Language Agents](https://arxiv.org/abs/2604.00830) — arXiv (Cornell University)
+- 2026: [NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification](https://doi.org/10.1609/aaai.v40i17.38506) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2026: [Red-TTT: Test-Time Training for Automated Jailbreaking Large Language Models](https://arxiv.org/abs/2610.05282) — arXiv (Cornell University)
+- 2026: [Rewarding the Rare: Uniqueness-Aware RL for Creative Problem Solving in LLMs](https://doi.org/10.48550/arxiv.2601.08763) — arXiv (Cornell University)
+- 2026: [Robust Multimodal Recommendation via Graph Retrieval-Enhanced Modality Completion](https://doi.org/10.1145/3805712.3809607) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2026: [Robustness via Referencing: Defending against Prompt Injection Attacks by Referencing the Executed Instruction](https://doi.org/10.18653/v1/2026.findings-acl.61) — venue unavailable
+- 2026: [SkillComposer: Learning to Evolve Agent Skills for Specification and Generalization](https://arxiv.org/abs/2606.06079) — arXiv (Cornell University)
+- 2026: [TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering](https://arxiv.org/abs/2605.05980) — arXiv (Cornell University)
+- 2026: [WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections](https://arxiv.org/abs/2605.15030) — arXiv (Cornell University)
+- 2026: [WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents](https://arxiv.org/abs/2604.12284) — arXiv (Cornell University)
+- 2026: [When Order Matters: First-Speaker Bias and Mitigation through Personality in Sequential Multi-Agent Debate](https://arxiv.org/abs/2609.38964) — arXiv (Cornell University)
+- 2026: [Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections](http://arxiv.org/abs/2602.15654) — arXiv (Cornell University)
+- 2025: [A Survey of Imbalanced Learning on Graphs: Problems, Techniques, and Future Directions](https://doi.org/10.1109/tkde.2025.3549299) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [Backdoor-Powered Prompt Injection Attacks Nullify Defense Methods](https://doi.org/10.18653/v1/2025.findings-emnlp.242) — venue unavailable
+- 2025: [CHiP: Cross-modal Hierarchical Direct Preference Optimization for Multimodal LLMs](http://arxiv.org/abs/2501.16629) — arXiv (Cornell University)
+- 2025: [Can Indirect Prompt Injection Attacks Be Detected and Removed?](https://doi.org/10.18653/v1/2025.acl-long.890) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering](https://doi.org/10.18653/v1/2025.acl-long.622) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Con-ReCall: Detecting Pre-training Data in LLMs via Contrastive Decoding](http://arxiv.org/abs/2409.03363) — arXiv (Cornell University)
+- 2025: [ConfTuner: Training Large Language Models to Express Their Confidence Verbally](https://doi.org/10.52202/085713-1783) — neural information processing systems
+- 2025: [DRS: Deep Question Reformulation With Structured Output](https://doi.org/10.18653/v1/2025.findings-acl.666) — venue unavailable
+- 2025: [Defense Against Prompt Injection Attack by Leveraging Attack Techniques](https://doi.org/10.18653/v1/2025.acl-long.897) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Efficient Reasoning via Chain of Unconscious Thought](http://arxiv.org/abs/2505.19756) — arXiv (Cornell University)
+- 2025: [Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance](https://doi.org/10.18653/v1/2025.emnlp-industry.115) — Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP)
+- 2025: [Enhancing LLM Character-Level Manipulation via Divide and Conquer](http://arxiv.org/abs/2502.08180) — arXiv (Cornell University)
+- 2025: [Enhancing Multi-Agent Debate System Performance via Confidence Expression](https://doi.org/10.18653/v1/2025.findings-emnlp.343) — venue unavailable
+- 2025: [EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220) — arXiv (Cornell University)
+- 2025: [Exploring Visual Vulnerabilities via Multi-Loss Adversarial Search for Jailbreaking Vision-Language Models](https://doi.org/10.1109/cvpr52734.2025.01852) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [FiDeLiS: Faithful Reasoning in Large Language Models for Knowledge Graph Question Answering](https://doi.org/10.18653/v1/2025.findings-acl.436) — venue unavailable
+- 2025: [FlipAttack: Jailbreak LLMs via Flipping](https://arxiv.org/abs/2410.02832) — arXiv (Cornell University)
+- 2025: [FlowReasoner: Reinforcing Query-Level Meta-Agents](http://arxiv.org/abs/2504.15257) — arXiv (Cornell University)
+- 2025: [GRAVER: Generative Graph Vocabularies for Robust Graph Foundation Models Fine-tuning](https://doi.org/10.52202/085713-0560) — neural information processing systems
+- 2025: [Generalizing Graph Transformers Across Diverse Graphs and Tasks via Pre-Training](https://doi.org/10.1109/tkde.2025.3632394) — IEEE Transactions on Knowledge and Data Engineering
+- 2025: [GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning](https://doi.org/10.52202/085713-0977) — neural information processing systems
+- 2025: [Guiding VLM Agents with Process Rewards at Inference Time for GUI Navigation](http://arxiv.org/abs/2504.16073) — arXiv (Cornell University)
+- 2025: [How Does Response Length Affect Long-Form Factuality](https://doi.org/10.18653/v1/2025.findings-acl.161) — venue unavailable
+- 2025: [Interrelated Dense Pattern Detection in Multilayer Networks (Extended Abstract)](https://doi.org/10.1109/icde65448.2025.00388) — Proceedings - International Conference on Data Engineering
+- 2025: [Lost in Edits? A $λ$-Compass for AIGC Provenance](http://arxiv.org/abs/2502.04364) — arXiv (Cornell University)
+- 2025: [MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research](https://doi.org/10.52202/085713-3945) — neural information processing systems
+- 2025: [Making Every Step Effective: Jailbreaking Large Vision-Language Models Through Hierarchical KV Equalization](https://doi.org/10.18653/v1/2025.findings-emnlp.618) — venue unavailable
+- 2025: [Modality-Independent Graph Neural Networks with Global Transformers for Multimodal Recommendation](https://doi.org/10.1609/aaai.v39i11.33283) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design](http://arxiv.org/abs/2501.08603) — arXiv (Cornell University)
+- 2025: [Multi-Label Node Classification with Label Influence Propagation](https://arxiv.org/abs/2607.00671) — arXiv (Cornell University)
+- 2025: [N ode I mport : Imbalanced Node Classification with Node Importance Assessment](https://doi.org/10.1145/3690624.3709215) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [PhishAgent: A Robust Multimodal Agent for Phishing Webpage Detection](https://doi.org/10.1609/aaai.v39i27.35003) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [PhishIntel: Toward Practical Deployment of Reference-Based Phishing Detection](https://doi.org/10.1145/3701716.3715192) — venue unavailable
+- 2025: [RNA-FrameFlow: Flow Matching for de novo 3D RNA Backbone Design.](https://pubmed.ncbi.nlm.nih.gov/38947930) — PubMed
+- 2025: [SODA: Out-of-Distribution Detection in Domain-Shifted Point Clouds via Neighborhood Propagation](https://doi.org/10.1007/978-3-032-05962-8_4) — Lecture notes in computer science
+- 2025: [Safety in Large Reasoning Models: A Survey](https://doi.org/10.18653/v1/2025.findings-emnlp.185) — venue unavailable
+- 2025: [Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models](https://arxiv.org/abs/2505.15489) — arXiv (Cornell University)
+- 2025: [Spatio-Temporal Foundation Models: Vision, Challenges, and Opportunities](http://arxiv.org/abs/2501.09045) — arXiv (Cornell University)
+- 2025: [Test-Time Scaling in Reasoning Models Is Not Effective for Knowledge-Intensive Tasks Yet](https://arxiv.org/abs/2509.06861) — arXiv (Cornell University)
+- 2025: [TopicAttack: An Indirect Prompt Injection Attack via Topic Transition](https://doi.org/10.18653/v1/2025.emnlp-main.372) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2025: [Tricking Retrievers with Influential Tokens: An Efficient Black-Box Corpus Poisoning Attack](https://doi.org/10.18653/v1/2025.naacl-long.210) — Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL)
+- 2025: [UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs](https://doi.org/10.1145/3696410.3714818) — venue unavailable
+- 2025: [UniGraph: Learning a Unified Cross-Domain Foundation Model for Text-Attributed Graphs](https://doi.org/10.1145/3690624.3709277) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents](http://arxiv.org/abs/2506.02456) — arXiv (Cornell University)
+- 2025: [Vulnerability of LLMs to Vertically Aligned Text Manipulations](https://doi.org/10.18653/v1/2025.acl-long.978) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2025: [Words or Vision: Do Vision-Language Models Have Blind Faith in Text?](https://doi.org/10.1109/cvpr52734.2025.00366) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2024: [A Comparative Review of Deep Learning Methods for RNA Tertiary Structure Prediction](https://doi.org/10.1101/2024.11.27.625779) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2024: [Are Anomaly Scores Telling the Whole Story? A Benchmark for Multilevel Anomaly Detection](http://arxiv.org/abs/2411.14515) — arXiv (Cornell University)
+- 2024: [Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs](http://arxiv.org/abs/2306.13063) — arXiv (Cornell University)
+- 2024: [EGNN-AD: An Effective Graph Neural Network-Based Approach for Anomaly Detection on Edge-Attributed Graphs](https://doi.org/10.1007/978-981-97-5572-1_21) — Lecture notes in computer science
+- 2024: [Efficient Heterogeneous Graph Learning via Random Projection](https://doi.org/10.1109/tkde.2024.3434956) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Fake News in Sheep's Clothing: Robust Fake News Detection Against LLM-Empowered Style Attacks](https://doi.org/10.1145/3637528.3671977) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [FiDeLiS: Faithful Reasoning in Large Language Model for Knowledge Graph Question Answering](http://arxiv.org/abs/2405.13873) — arXiv (Cornell University)
+- 2024: [Harnessing Explanations: LLM-to-LM Interpreter for Enhanced Text-Attributed Graph Representation Learning](http://arxiv.org/abs/2305.19523) — arXiv (Cornell University)
+- 2024: [ID$^3$: Identity-Preserving-yet-Diversified Diffusion Models for Synthetic Face Recognition](http://arxiv.org/abs/2409.17576) — arXiv (Cornell University)
+- 2024: [Information Extraction in Low-Resource Scenarios: Survey and Perspective](https://doi.org/10.1109/ickg63256.2024.00013) — IEEE International Conference on Knowledge Graph (ICKG)
+- 2024: [Interrelated Dense Pattern Detection in Multilayer Networks](http://dx.doi.org/10.1109/tkde.2024.3398683) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [KnowPhish: Large Language Models Meet Multimodal Knowledge Graphs for Enhancing Reference-Based Phishing Detection](http://arxiv.org/abs/2403.02253) — arXiv (Cornell University)
+- 2024: [Learning the Unlearned: Mitigating Feature Suppression in Contrastive Learning](https://doi.org/10.1007/978-3-031-73010-8_3) — Lecture notes in computer science
+- 2024: [MGDCF: Distance Learning via Markov Graph Diffusion for Neural Collaborative Filtering](https://doi.org/10.1109/tkde.2023.3348537) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Multimodal Large Language Models for Phishing Webpage Detection and Identification](https://doi.org/10.1109/ecrime66200.2024.00007) — APWG Symposium on Electronic Crime Research (eCrime)
+- 2024: [Partitioning Message Passing for Graph Fraud Detection](http://arxiv.org/abs/2412.00020) — arXiv (Cornell University)
+- 2024: [PoetryDiffusion: Towards Joint Semantic and Metrical Manipulation in Poetry Generation](https://doi.org/10.1609/aaai.v38i16.29787) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2024: [Reinventing Node-centric Traffic Forecasting for Improved Accuracy and Efficiency](https://doi.org/10.1007/978-3-031-70352-2_2) — Lecture notes in computer science
+- 2024: [Think Carefully and Check Again! Meta-Generation Unlocking LLMs for Low-Resource Cross-Lingual Summarization](http://arxiv.org/abs/2410.20021) — arXiv (Cornell University)
+- 2024: [Towards A Unified View of Answer Calibration for Multi-Step Reasoning](http://dx.doi.org/10.18653/v1/2024.nlrse-1.3) — venue unavailable
+- 2024: [Truth Table Net: Scalable, Compact & Verifiable Neural Networks with a Dual Convolutional Small Boolean Circuit Networks Form](https://doi.org/10.24963/ijcai.2024/2) — venue unavailable
+- 2024: [Uncertainty of Thoughts: Uncertainty-Aware Planning Enhances Information Seeking in Large Language Models](http://arxiv.org/abs/2402.03271) — arXiv (Cornell University)
+- 2024: [UniTime: A Language-Empowered Unified Model for Cross-Domain Time Series Forecasting](https://doi.org/10.1145/3589334.3645434) — ACM Web Conference (WWW)
+- 2024: [When Text and Images Don't Mix: Bias-Correcting Language-Image Similarity Scores for Anomaly Detection](http://arxiv.org/abs/2407.17083) — arXiv (Cornell University)
+- 2023: [A Generalization of ViT/MLP-Mixer to Graphs](http://arxiv.org/abs/2212.13350) — arXiv (Cornell University)
+- 2023: [ARES: Locally Adaptive Reconstruction-Based Anomaly Scoring](https://doi.org/10.1007/978-3-031-26387-3_12) — Lecture notes in computer science
+- 2023: [Benefit-aware early prediction of health outcomes on multivariate EEG time series](https://doi.org/10.1016/j.jbi.2023.104296) — Journal of Biomedical Informatics
+- 2023: [Construction and Applications of Billion-Scale Pre-Trained Multimodal Business Knowledge Graph](https://doi.org/10.1109/icde55515.2023.00229) — Proceedings - International Conference on Data Engineering
+- 2023: [Continuous-time graph directed information maximization for temporal network representation](https://doi.org/10.1016/j.ins.2023.119240) — Information Sciences
+- 2023: [DECOR: Degree-Corrected Social Graph Refinement for Fake News Detection](https://doi.org/10.1145/3580305.3599298) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Deep Long-Tailed Learning: A Survey](https://doi.org/10.1109/tpami.2023.3268118) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2023: [Dynamic Graph-Based Anomaly Detection in the Electrical Grid](http://dx.doi.org/10.1109/pesgm52003.2023.10252204) — IEEE Power & Energy Society General Meeting (PESGM)
+- 2023: [Enhancing Large Language Model Induced Task-Oriented Dialogue Systems Through Look-Forward Motivated Goals](http://arxiv.org/abs/2309.08949) — arXiv (Cornell University)
+- 2023: [Graph Explicit Neural Networks: Explicitly Encoding Graphs for Efficient and Accurate Inference](https://doi.org/10.1145/3539597.3570388) — venue unavailable
+- 2023: [How Fragile is Relation Extraction under Entity Replacements?](https://doi.org/10.18653/v1/2023.conll-1.27) — Conference on Computational Natural Language Learning
+- 2023: [LSCALE: Latent Space Clustering-Based Active Learning for Node Classification](https://doi.org/10.1007/978-3-031-26387-3_4) — Lecture notes in computer science
+- 2023: [Learning Hierarchical Spatial Tasks with Visiting Relations for Next POI Recommendation](https://doi.org/10.1145/3610584) — ACM Transactions on Recommender Systems
+- 2023: [Multimodal Graph Learning for Generative Tasks](http://arxiv.org/abs/2310.07478) — arXiv (Cornell University)
+- 2023: [Primacy Effect of ChatGPT](https://doi.org/10.18653/v1/2023.emnlp-main.8) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2023: [Probabilistic Knowledge Distillation of Face Ensembles](https://doi.org/10.1109/cvpr52729.2023.00340) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2023: [Probing Spurious Correlations in Popular Event-Based Rumor Detection Benchmarks](https://doi.org/10.1007/978-3-031-26390-3_17) — Lecture notes in computer science
+- 2023: [Prompt-Based Zero- and Few-Shot Node Classification: A Multimodal Approach](http://arxiv.org/abs/2307.11572) — arXiv (Cornell University)
+- 2023: [Prompt-and-Align: Prompt-Based Social Alignment for Few-Shot Fake News Detection](https://doi.org/10.1145/3583780.3615015) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2023: [Reachability-Aware Laplacian Representation in Reinforcement Learning](http://arxiv.org/abs/2210.13153) — arXiv (Cornell University)
+- 2023: [SPEECH: Structured Prediction with Energy-Based Event-Centric Hyperspheres](http://dx.doi.org/10.18653/v1/2023.acl-long.21) — Annual Meeting of the Association for Computational Linguistics (ACL)
+- 2023: [Scalable Neural Network Training over Distributed Graphs](http://arxiv.org/abs/2302.13053) — arXiv (Cornell University)
+- 2023: [Sketch-Based Anomaly Detection in Streaming Graphs](https://doi.org/10.1145/3580305.3599504) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [TAP: A Comprehensive Data Repository for Traffic Accident Prediction in Road Networks](https://doi.org/10.1145/3589132.3625655) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2023: [Truth-Table Net: A New Convolutional Architecture Encodable by Design into SAT Formulas](https://doi.org/10.1007/978-3-031-25056-9_31) — Lecture notes in computer science
+- 2023: [Unlocking the Potential of User Feedback: Leveraging Large Language Model as User Simulators to Enhance Dialogue System](https://doi.org/10.1145/3583780.3615220) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2022: [A multi-scale reconstruction method for the anomaly detection in stochastic dynamic networks](https://doi.org/10.1016/j.neucom.2022.11.002) — Neurocomputing
+- 2022: [Autonomous graph mining algorithm search with best performance trade-off](https://doi.org/10.1007/s10115-022-01683-8) — Knowledge and Information Systems
+- 2022: [Birds of a Feather Trust Together: Knowing When to Trust a Classifier via Adaptive Neighborhood Aggregation](http://arxiv.org/abs/2211.16466) — arXiv (Cornell University)
+- 2022: [CADET: Calibrated Anomaly Detection for Mitigating Hardness Bias](https://doi.org/10.24963/ijcai.2022/278) — International Joint Conference on Artificial Intelligence
+- 2022: [CapMax: A Framework for Dynamic Network Representation Learning From the View of Multiuser Communication](https://doi.org/10.1109/tnnls.2022.3222165) — IEEE Transactions on Neural Networks and Learning Systems
+- 2022: [Dangling-Aware Entity Alignment with Mixed High-Order Proximities](https://doi.org/10.18653/v1/2022.findings-naacl.88) — Findings of the Association for Computational Linguistics: NAACL
+- 2022: [GraphCache: Message Passing as Caching for Sentence-Level Relation Extraction](https://doi.org/10.18653/v1/2022.findings-naacl.128) — Findings of the Association for Computational Linguistics: NAACL
+- 2022: [Hierarchical Multi-Task Graph Recurrent Network for Next POI Recommendation](https://doi.org/10.1145/3477495.3531989) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2022: [Joint Triplet Loss Learning for Next New POI Recommendation](http://arxiv.org/abs/2209.12162) — arXiv (Cornell University)
+- 2022: [LPGNet](https://doi.org/10.1145/3548606.3560705) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [LPGNet: Link Private Graph Networks for Node Classification](http://arxiv.org/abs/2205.03105) — arXiv (Cornell University)
+- 2022: [LUNAR: Unifying Local Outlier Detection Methods via Graph Neural Networks](https://doi.org/10.1609/aaai.v36i6.20629) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [MemStream: Memory-Based Streaming Anomaly Detection](https://doi.org/10.1145/3485447.3512221) — ACM Web Conference (WWW)
+- 2022: [MonLAD](https://doi.org/10.1145/3488560.3498418) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2022: [Neural PCA for Flow-Based Representation Learning](https://doi.org/10.24963/ijcai.2022/448) — International Joint Conference on Artificial Intelligence
+- 2022: [Real-Time Anomaly Detection in Edge Streams](https://doi.org/10.1145/3494564) — ACM Transactions on Knowledge Discovery from Data
+- 2022: [Should We Rely on Entity Mentions for Relation Extraction? Debiasing Relation Extraction with Counterfactual Analysis](https://doi.org/10.18653/v1/2022.naacl-main.224) — Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)
+- 2022: [Spade](https://doi.org/10.14778/3570690.3570696) — Proceedings of the VLDB Endowment
+- 2022: [Spade: A Real-Time Fraud Detection Framework on Evolving Graphs (Complete Version)](http://arxiv.org/abs/2211.06977) — arXiv (Cornell University)
+- 2022: [Time Series Anomaly Detection With Adversarial Reconstruction Networks](https://doi.org/10.1109/tkde.2021.3140058) — IEEE Transactions on Knowledge and Data Engineering
+- 2022: [Time-Aware Neighbor Sampling on Temporal Graphs](https://doi.org/10.1109/ijcnn55064.2022.9892942) — 2022 International Joint Conference on Neural Networks (IJCNN)
+- 2022: [Trust, but Verify: Using Self-supervised Probing to Improve Trustworthiness](https://doi.org/10.1007/978-3-031-19778-9_21) — Lecture notes in computer science
+- 2022: [When do contrastive learning signals help spatio-temporal graph forecasting?](https://doi.org/10.1145/3557915.3560939) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2021: [Adaptive Data Augmentation on Temporal Graphs](https://papers.nips.cc/paper/2021/hash/0b0b0994d12ad343511adfbfc364256e-Abstract.html) — neural information processing systems
+- 2021: [CurGraph: Curriculum Learning for Graph Classification](https://doi.org/10.1145/3442381.3450025) — venue unavailable
+- 2021: [Detecting Group Anomalies in Tera-Scale Multi-Aspect Data via Dense-Subtensor Mining](https://doi.org/10.3389/fdata.2020.594302) — Frontiers in Big Data
+- 2021: [EIGNN: Efficient Infinite-Depth Graph Neural Networks](http://arxiv.org/abs/2202.10720) — arXiv (Cornell University)
+- 2021: [ExGAN: Adversarial Generation of Extreme Samples](https://doi.org/10.1609/aaai.v35i8.16834) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Graph Neural Network-Based Anomaly Detection in Multivariate Time Series](https://doi.org/10.1609/aaai.v35i5.16523) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [GraphAnoGAN: Detecting Anomalous Snapshots from Attributed Graphs](https://doi.org/10.1007/978-3-030-86520-7_3) — Lecture notes in computer science
+- 2021: [Isconna: Streaming Anomaly Detection with Frequency and Patterns](http://arxiv.org/abs/2104.01632) — arXiv (Cornell University)
+- 2021: [MStream: Fast Anomaly Detection in Multi-Aspect Streams](https://doi.org/10.1145/3442381.3450023) — venue unavailable
+- 2021: [Mixup for Node and Graph Classification](https://doi.org/10.1145/3442381.3449796) — venue unavailable
+- 2021: [ODD: Outlier Detection and Description](https://doi.org/10.1145/3447548.3469483) — venue unavailable
+- 2021: [Origin-Aware Next Destination Recommendation with Personalized Preference Attention](https://doi.org/10.1145/3437963.3441797) — ACM International Conference on Web Search and Data Mining (WSDM)
+- 2021: [PathEnum: Towards Real-Time Hop-Constrained s-t Path Enumeration](https://doi.org/10.1145/3448016.3457290) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2021: [Probabilistic Contrastive Loss for Self-Supervised Learning](http://arxiv.org/abs/2112.01642) — arXiv (Cornell University)
+- 2021: [Progressive Supervision for Node Classification](https://doi.org/10.1007/978-3-030-67658-2_16) — Lecture notes in computer science
+- 2021: [Robust and Task-Aware Training of Deep Residual Networks for Varying-Lead ECG Classification](https://doi.org/10.23919/cinc53138.2021.9662739) — Computing in cardiology
+- 2021: [SHADOWCAST: Controllable Graph Generation with Explainability](https://openreview.net/pdf?id=tnq_O52RVbR) — venue unavailable
+- 2021: [SSMF: Shifting Seasonal Matrix Factorization](http://arxiv.org/abs/2110.12763) — arXiv (Cornell University)
+- 2021: [Sketch-Based Streaming Anomaly Detection in Dynamic Graphs.](http://export.arxiv.org/pdf/2106.04486) — arXiv (Cornell University)
+- 2021: [Spherical Confidence Learning for Face Recognition](https://doi.org/10.1109/cvpr46437.2021.01537) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2021: [Structure-Aware Label Smoothing for Graph Neural Networks](http://arxiv.org/abs/2112.00499) — arXiv (Cornell University)
+- 2021: [Time-Aware Neighbor Sampling for Temporal Graph Networks](http://arxiv.org/abs/2112.09845) — arXiv (Cornell University)
+- 2021: [Towards Better Laplacian Representation in Reinforcement Learning with Generalized Graph Drawing](http://arxiv.org/abs/2107.05545) — arXiv (Cornell University)
+- 2021: [Understanding and Resolving Performance Degradation in Deep Graph Convolutional Networks](https://doi.org/10.1145/3459637.3482488) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [Unleashing the Power of Contrastive Self-Supervised Visual Models via Contrast-Regularized Fine-Tuning](http://arxiv.org/abs/2102.06605) — arXiv (Cornell University)
+- 2020: [Autonomous Graph Mining Algorithm Search with Best Speed/Accuracy Trade-off](https://doi.org/10.1109/icdm50108.2020.00084) — Proceedings
+- 2020: [Detecting Implementation Bugs in Graph Convolutional Network based Node Classifiers](https://doi.org/10.1109/issre5003.2020.00037) — IEEE International Symposium on Software Reliability Engineering (ISSRE)
+- 2020: [EagleMine: Vision-guided Micro-clusters recognition and collective anomaly detection](https://doi.org/10.1016/j.future.2020.08.033) — Future Generation Computer Systems
+- 2020: [Fast, Accurate and Provable Triangle Counting in Fully Dynamic Graph Streams](https://doi.org/10.1145/3375392) — ACM Transactions on Knowledge Discovery from Data
+- 2020: [FlowScope: Spotting Money Laundering Based on Graphs](https://doi.org/10.1609/aaai.v34i04.5906) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [GraphCrop: Subgraph Cropping for Graph Classification](http://arxiv.org/abs/2009.10564) — arXiv (Cornell University)
+- 2020: [Identifying through Flows for Recovering Latent Representations](http://arxiv.org/abs/1909.12555) — arXiv (Cornell University)
+- 2020: [Midas: Microcluster-Based Detector of Anomalies in Edge Streams](https://doi.org/10.1609/aaai.v34i04.5724) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2020: [NodeAug: Semi-Supervised Node Classification with Data Augmentation](https://doi.org/10.1145/3394486.3403063) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [Provably Robust Node Classification via Low-Pass Message Passing](https://doi.org/10.1109/icdm50108.2020.00071) — Proceedings
+- 2020: [Robustness of Autoencoders for Anomaly Detection Under Adversarial Impact](https://doi.org/10.24963/ijcai.2020/173) — International Joint Conference on Artificial Intelligence
+- 2020: [STP-UDGAT: Spatial-Temporal-Preference User Dimensional Graph Attention Network for Next POI Recommendation](https://doi.org/10.1145/3340531.3411876) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2020: [Structural Patterns and Generative Models of Real-world Hypergraphs](https://doi.org/10.1145/3394486.3403060) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2020: [TellTail: Fast Scoring and Detection of Dense Subgraphs](https://doi.org/10.1609/aaai.v34i04.5835) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2019: [BeatGAN: Anomalous Rhythm Detection using Adversarially Generated Time Series](https://doi.org/10.24963/ijcai.2019/616) — International Joint Conference on Artificial Intelligence
+- 2019: [Fast and Accurate Anomaly Detection in Dynamic Graphs with a Two-Pronged Approach](https://doi.org/10.1145/3292500.3330946) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)

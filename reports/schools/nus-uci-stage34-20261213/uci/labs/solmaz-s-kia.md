@@ -1,0 +1,70 @@
+# Solmaz S. Kia
+
+64 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Adaptive Threshold-Driven Continuous Greedy Method for Scalable Submodular Optimization](https://doi.org/10.1109/lcsys.2026.3704520) — IEEE Control Systems Letters
+- 2026: [From Inverse Problems to Adjoint Gradients: A Discrete, Implementation-Oriented Tutorial on PDE-Constrained Optimization](https://arxiv.org/abs/2610.04789) — arXiv (Cornell University)
+- 2025: [BEASST: Behavioral Entropic Gradient Based Adaptive Source Seeking for Mobile Robots](https://doi.org/10.1109/lra.2025.3645685) — IEEE Robotics and Automation Letters
+- 2025: [Bayesian online learning for human-assisted target localization](https://doi.org/10.1016/j.automatica.2025.112288) — Automatica
+- 2025: [FORWARD: Feasibility Oriented Random-Walk Inspired Algorithm for Radial Reconfiguration in Distribution Networks](https://doi.org/10.23919/acc63710.2025.11107625) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2025: [ResQue Greedy: Rewiring Sequential Greedy for Improved Submodular Maximization](https://doi.org/10.1109/cdc57313.2025.11312997) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2025: [Submodular Maximization Subject to Uniform and Partition Matroids: From Theory to Practical Applications and Distributed Solutions](http://arxiv.org/abs/2501.01071) — arXiv (Cornell University)
+- 2025: [Time-varying convex optimization with O(n) computational complexity](https://doi.org/10.1016/j.automatica.2025.112355) — Automatica
+- 2024: [First-Order Dynamic Optimization for Streaming Convex Costs](https://doi.org/10.23919/acc60939.2024.10645050) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2024: [OptiTrack-Aided Supervised Learning for Neural Network-Based Ultra-Wideband Ranging Bias Correction](https://doi.org/10.1109/jsen.2024.3360187) — IEEE Sensors Journal
+- 2024: [Optimality Gap of Decentralized Submodular Maximization under Probabilistic Communication](https://doi.org/10.1109/cdc56724.2024.10886660) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2024: [Projected Forward Gradient-Guided Frank-Wolfe Algorithm via Variance Reduction](https://doi.org/10.1109/lcsys.2024.3523243) — IEEE Control Systems Letters
+- 2024: [Sequential Gaussian Variational Inference for Nonlinear State Estimation and Its Application in Robot Navigation](https://doi.org/10.1109/lra.2024.3505782) — IEEE Robotics and Automation Letters
+- 2024: [Stein Coverage: A Variational Inference Approach to Distribution-Matching Multisensor Deployment](https://doi.org/10.1109/lra.2024.3390541) — IEEE Robotics and Automation Letters
+- 2023: [A Study of Privacy Preservation in Average Consensus Algorithm via Deterministic Obfuscation Signals](https://doi.org/10.1109/tcns.2023.3290114) — IEEE Transactions on Control of Network Systems
+- 2023: [Augmented UWB-ZUPT-SLAM Utilizing Multisensor Fusion](https://doi.org/10.1109/jispin.2023.3324279) — IEEE Journal of Indoor and Seamless Positioning and Navigation
+- 2023: [Distributed Unconstrained Optimization with Time-varying Cost Functions](https://doi.org/10.23919/ecc57647.2023.10178122) — European Control Conference (ECC)
+- 2023: [Distributed optimal resource allocation using transformed primal-dual method](https://doi.org/10.23919/acc55779.2023.10156601) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2023: [Distributed strategy selection: A submodular set function maximization approach](https://doi.org/10.1016/j.automatica.2023.111000) — Automatica
+- 2023: [Federated Learning Using Variance Reduced Stochastic Gradient for Probabilistically Activated Agents](https://doi.org/10.23919/acc55779.2023.10155945) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2023: [Optimal Multi-Sensor Deployment via Sample-Based Quality-of-Service Distribution Matching](http://dx.doi.org/10.23919/ecc57647.2023.10178375) — European Control Conference (ECC)
+- 2023: [Self-Localizing On-Demand Portable Wireless Beacons for Coverage Enhancement of RF Beacon-Based Indoor Localization Systems](https://doi.org/10.1109/jispin.2023.3338186) — IEEE Journal of Indoor and Seamless Positioning and Navigation
+- 2022: [A Distributed Service-Matching Coverage Via Heterogeneous Agents](https://doi.org/10.1109/lra.2022.3148472) — IEEE Robotics and Automation Letters
+- 2022: [A Study on Accelerating Average Consensus Algorithms Using Delayed Feedback](https://doi.org/10.1109/tcns.2022.3188481) — IEEE Transactions on Control of Network Systems
+- 2022: [Cooperative Localization Using Learning-Based Constrained Optimization](https://doi.org/10.1109/lra.2022.3180039) — IEEE Robotics and Automation Letters
+- 2022: [Distributed Optimal Resource Allocation with Time-Varying Quadratic Cost Functions and Resources over Switching Agents](https://doi.org/10.23919/ecc55457.2022.9838317) — European Control Conference (ECC)
+- 2022: [Distributed submodular maximization: trading performance for privacy](https://doi.org/10.1109/cdc51059.2022.9992452) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2022: [Learning Contraction Policies From Offline Data](https://doi.org/10.1109/lra.2022.3145100) — IEEE Robotics and Automation Letters
+- 2022: [Learning-Based Measurement Scheduling for Loosely-Coupled Cooperative Localization](https://doi.org/10.1109/lra.2022.3169604) — IEEE Robotics and Automation Letters
+- 2022: [Online Target Localization Using Adaptive Belief Propagation in the HMM Framework](https://doi.org/10.1109/lra.2022.3193243) — IEEE Robotics and Automation Letters
+- 2022: [PINDOC: Pedestrian Indoor Navigation System Integrating Deterministic, Opportunistic, and Cooperative Functionalities](https://doi.org/10.1109/jsen.2022.3183887) — IEEE Sensors Journal
+- 2022: [PrivOpt: an intrinsically private distributed optimization algorithm](https://doi.org/10.23919/acc53348.2022.9867222) — Proceedings of the ... American Control Conference/Proceedings of the American Control Conference
+- 2022: [Quantum-Inspired Evolutionary Algorithm for Optimal Service-Matching Task Assignment](https://doi.org/10.3390/info13090438) — Information
+- 2022: [UWB Sensor Placement for Foot-to-Foot Ranging in Dual-Foot-Mounted ZUPT-Aided INS](https://doi.org/10.1109/lsens.2022.3145750) — IEEE Sensors Letters
+- 2021: [A Server-Assisted Loosely Coupled Cooperative Localization Under Limited Connectivity](https://doi.org/10.1109/lsens.2021.3065931) — IEEE Sensors Letters
+- 2021: [A distributed continuous-time modified Newton–Raphson algorithm](https://doi.org/10.1016/j.automatica.2021.109886) — Automatica
+- 2021: [A sub-modular receding horizon solution for mobile multi-agent persistent monitoring](https://doi.org/10.1016/j.automatica.2020.109460) — Automatica
+- 2021: [Cluster-based distributed augmented Lagrangian algorithm for a class of constrained convex optimization problems](https://doi.org/10.1016/j.automatica.2021.109608) — Automatica
+- 2021: [Decentralized Cooperative Localization With LoS and NLoS UWB Inter-Agent Ranging](https://doi.org/10.1109/jsen.2021.3083724) — IEEE Sensors Journal
+- 2021: [Multi-Agent Maximization of a Monotone Submodular Function via Maximum Consensus](https://doi.org/10.1109/cdc45484.2021.9682818) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2020: [A SPIN-Based Dynamic TDMA Communication for a UWB-Based Infrastructure-Free Cooperative Navigation](https://doi.org/10.1109/lsens.2020.3004890) — IEEE Sensors Letters
+- 2020: [A distributed service-matching coverage via heterogeneous mobile agents](http://arxiv.org/abs/2009.11943) — arXiv (Cornell University)
+- 2020: [An IMM-based Decentralized Cooperative Localization with LoS and NLoS UWB Inter-agent Ranging](http://arxiv.org/abs/2009.03538) — arXiv (Cornell University)
+- 2020: [An UWB-based communication protocol design for an infrastructure-free cooperative navigation](https://doi.org/10.1109/plans46316.2020.9110154) — IEEE/ION Position Location and Navigation Symposium
+- 2020: [Deterministic Privacy Preservation in Static Average Consensus Problem](https://doi.org/10.1109/lcsys.2020.3046432) — IEEE Control Systems Letters
+- 2020: [Distributed leader following of an active leader for linear heterogeneous multi-agent systems](https://doi.org/10.1016/j.sysconle.2020.104621) — Systems & Control Letters
+- 2020: [Dynamic Active Average Consensus](https://doi.org/10.1109/lcsys.2020.3019827) — IEEE Control Systems Letters
+- 2020: [Dynamic Active Average Consensus and its Application in Containment Control](http://arxiv.org/abs/2008.05722) — arXiv (Cornell University)
+- 2020: [High-Resolution Modeling of the Fastest First-Order Optimization Method for Strongly Convex Functions](https://doi.org/10.1109/cdc42340.2020.9304444) — Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes
+- 2020: [Measurement Scheduling for Cooperative Localization in Resource-Constrained Conditions](https://doi.org/10.1109/lra.2020.2969916) — IEEE Robotics and Automation Letters
+- 2020: [UWB ranging aided pedestrian geolocation with GPB-based Filtering for LoS and NLoS Measurement processing](https://doi.org/10.1109/plans46316.2020.9110175) — IEEE/ION Position Location and Navigation Symposium
+- 2019: [A sub-modular receding horizon approach to persistent monitoring for a group of mobile agents over an urban area](https://doi.org/10.1016/j.ifacol.2019.12.161) — IFAC-PapersOnLine
+- 2019: [Accelerated Average Consensus Algorithm Using Outdated Feedback](https://doi.org/10.23919/ecc.2019.8795623) — European Control Conference (ECC)
+- 2019: [Bias Compensation for UWB Ranging for Pedestrian Geolocation Applications](https://doi.org/10.1109/lsens.2019.2936007) — IEEE Sensors Letters
+- 2019: [Communication-Computation co-Design of Decentralized Task Chain in CPS Applications](https://doi.org/10.23919/date.2019.8714952) — Design, Automation, and Test in Europe
+- 2019: [Cooperative Localization Under Limited Connectivity](https://doi.org/10.1109/tro.2019.2930404) — IEEE Transactions on Robotics
+- 2019: [Cycle flow formulation of optimal network flow problems and respective distributed solutions](https://doi.org/10.1109/jas.2019.1911705) — IEEE/CAA Journal of Automatica Sinica
+- 2019: [Distributed Minimum Energy Leader-Follower Algorithm for Multi-Agent Systems with an Active Non-Homogenous Leader](https://doi.org/10.23919/ecc.2019.8795673) — European Control Conference (ECC)
+- 2019: [Distributed dynamic containment control over a strongly connected and weight-balanced digraph](https://doi.org/10.1016/j.ifacol.2019.12.137) — IFAC-PapersOnLine
+- 2019: [On Robustness Analysis of a Dynamic Average Consensus Algorithm to Communication Delay](https://openalex.org/W2803547981) — venue unavailable
+- 2019: [On the Positive Effect of Delay on the Rate of Convergence of a Class of Linear Time-Delayed Systems](https://doi.org/10.1109/tac.2019.2961348) — IEEE Transactions on Automatic Control
+- 2019: [Privacy preservation in continuous-time average consensus algorithm via deterministic additive obfuscation signals](https://arxiv.org/abs/1904.05286) — arXiv (Cornell University)
+- 2019: [Privacy preservation in continuous-time average consensus algorithm via\n deterministic additive perturbation signals](http://www.escholarship.org/uc/item/1xm9k280) — eScholarship (California Digital Library)
+- 2019: [Tutorial on Dynamic Average Consensus: The Problem, Its Applications, and the Algorithms](https://doi.org/10.1109/mcs.2019.2900783) — IEEE Control Systems

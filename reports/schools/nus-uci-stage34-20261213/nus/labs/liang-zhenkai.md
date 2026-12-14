@@ -1,0 +1,91 @@
+# LIANG Zhenkai
+
+85 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A General Framework for Defending against Query-based Black-box Attacks on Neural Network Models](https://doi.org/10.1145/3820765) — ACM Transactions on Software Engineering and Methodology
+- 2026: [ACME: Automated Clause Mapping Engine for Testing Emerging Database Systems](https://doi.org/10.1145/3797134) — Proceedings of the ACM on software engineering.
+- 2026: [Cosine Misleads: Auxiliary Losses Reshape Vision Language Models, Not Their Latents](https://arxiv.org/abs/2606.05753) — arXiv (Cornell University)
+- 2026: [Fine-Grained Kernel Auditing Using Augmented Syscall Reference Behavior Analysis and Virtualized Selective Tracing](https://doi.org/10.1109/sp63933.2026.00013) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Heimdallr: Characterizing and Detecting LLM-Induced Security Risks in GitHub CI Workflows](https://arxiv.org/abs/2605.05969) — arXiv (Cornell University)
+- 2026: [LMSM: LLM Security Framework Inspired by Linux Security Modules](https://arxiv.org/abs/2608.25697) — arXiv (Cornell University)
+- 2026: [Promoguardian: Detecting Promotion Abuse Fraud with Multi-Relation Fused Graph Neural Networks](https://doi.org/10.1109/sp63933.2026.00045) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Self-Evaluation Is Already There: Eliciting Latent Judge Calibration in Base LLMs with Minimal Data](https://arxiv.org/abs/2606.05122) — arXiv (Cornell University)
+- 2026: [SymFlow: Event-Chain-Aware Symbolic Execution for Serverless Sensitive Data Flow Detection](https://doi.org/10.1145/3814943.3816168) — ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)
+- 2026: [SymWeb: Feedback-Driven Context Exploration and Context-Aware Symbolic Execution for Browser-Embedded WebAssembly Vulnerability Detection](https://doi.org/10.1145/3832163) — Proceedings of the ACM on software engineering.
+- 2026: [SysEvolve: An AI-native, safe, autonomous adversarial attack-defense co-evolutionary system](https://arxiv.org/abs/2608.15012) — arXiv (Cornell University)
+- 2026: [TANS-Agent: Structured, Multi-agent Tactical Reasoning for Tennis Match Analysis and Strategy Recommendation](https://doi.org/10.1007/978-3-032-27272-0_14) — Lecture notes in computer science
+- 2026: [Unraveling the Key of Machine Learning-based Android Malware Detection](https://doi.org/10.1145/3809491) — ACM Transactions on Software Engineering and Methodology
+- 2026: [WASCII: Bridging WebAssembly Specifications and Implementations through LLM-Enhanced Validation](https://doi.org/10.1145/3832152) — Proceedings of the ACM on software engineering.
+- 2026: [You Shall Not Pass into Ring-0! A User Privacy-Friendly Anti-Cheat Architecture for Personal Computers](https://arxiv.org/abs/2609.17525) — arXiv (Cornell University)
+- 2025: [AttackSeqBench: Benchmarking the Capabilities of LLMs for Attack Sequences Understanding](http://arxiv.org/abs/2503.03170) — arXiv (Cornell University)
+- 2025: [Enhanced Differential Testing in Emerging Database Systems](http://arxiv.org/abs/2501.01236) — arXiv (Cornell University)
+- 2025: [Erebor: A Drop-In Sandbox Solution for Private Data Processing in Untrusted Confidential Virtual Machines](https://doi.org/10.1145/3689031.3717464) — venue unavailable
+- 2025: [Evaluating Disassembly Errors With Only Binaries](https://doi.org/10.1145/3708821.3733884) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2025: [Fork State-Aware Differential Fuzzing for Blockchain Consensus Implementations](https://doi.org/10.1109/icse55347.2025.00085) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2025: [From Observations to Insights: Constructing Effective Cyberattack Provenance with PROVCON](https://doi.org/10.14722/wosoc.2025.23008) — venue unavailable
+- 2025: [Fuzzing the PHP Interpreter via Dataflow Fusion](http://arxiv.org/abs/2410.21713) — arXiv (Cornell University)
+- 2025: [Improving LLM-based Log Parsing by Learning from Errors in Reasoning Traces](https://doi.org/10.1109/ase63991.2025.00066) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [PiMRef: Deducing Ever-evolving Spear-phishing Emails with Knowledge Base Invariants](https://arxiv.org/abs/2507.15393) — arXiv (Cornell University)
+- 2025: [Propagation-Based Vulnerability Impact Assessment for Software Supply Chains](https://doi.org/10.1109/ase63991.2025.00014) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2025: [ProvGuard: Detecting SDN Control Policy Manipulation via Contextual Semantics of Provenance Graphs](https://doi.org/10.14722/ndss.2025.241244) — Network and Distributed System Security Symposium
+- 2025: [PsyScam: A Benchmark for Psychological Techniques in Real-World Scams](https://doi.org/10.18653/v1/2025.findings-emnlp.675) — venue unavailable
+- 2025: [RSafe: Incentivizing proactive reasoning to build robust and adaptive LLM safeguards](https://doi.org/10.52202/085713-0960) — neural information processing systems
+- 2025: [SCRUTINIZER: Towards Secure Forensics on Compromised TrustZone](https://doi.org/10.14722/ndss.2025.230147) — Network and Distributed System Security Symposium
+- 2025: [TANS: A Chess-Inspired Notation System for Strategy Analysis of Tennis Games](https://doi.org/10.1007/978-3-032-06167-6_19) — Lecture notes in computer science
+- 2025: [TAPPecker: TAP Logic Inference and Violation Detection in Heterogeneous Smart Home Systems](https://doi.org/10.1109/raid67961.2025.00067) — International Symposium on Research in Attacks, Intrusions and Defenses (RAID)
+- 2025: [TraceAegis: Securing LLM-Based Agents via Hierarchical and Behavioral Anomaly Detection](http://arxiv.org/abs/2510.11203) — arXiv (Cornell University)
+- 2025: [Your Scale Factors are My Weapon: Targeted Bit-Flip Attacks on Vision Transformers via Scale Factor Manipulation](https://doi.org/10.1109/cvpr52734.2025.01872) — IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings
+- 2025: [ZendDiff: Differential Testing of PHP Interpreter](https://doi.org/10.1109/ase63991.2025.00095) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2024: [CrypTody: Cryptographic Misuse Analysis of IoT Firmware via Data-flow Reasoning](https://doi.org/10.1145/3678890.3678914) — venue unavailable
+- 2024: [Detecting Logic Bugs in Graph Database Management Systems via Injective and Surjective Graph Query Transformation](https://doi.org/10.1145/3597503.3623307) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2024: [Evaluating Disassembly Ground Truth Through Dynamic Tracing (abstract)](https://doi.org/10.14722/bar.2024.23013) — venue unavailable
+- 2024: [KernJC: Automated Vulnerable Environment Generation for Linux Kernel Vulnerabilities](https://doi.org/10.1145/3678890.3678891) — venue unavailable
+- 2024: [MaskDroid: Robust Android Malware Detection with Masked Graph Representations](https://doi.org/10.1145/3691620.3695008) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2024: [Securing Web Inputs Using Parallel Session Attachments](https://doi.org/10.1007/978-3-031-64954-7_10) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2024: [The HitchHiker's Guide to High-Assurance System Observability Protection with Efficient Permission Switches](https://doi.org/10.1145/3658644.3690188) — venue unavailable
+- 2024: [VulZoo: A Comprehensive Vulnerability Intelligence Dataset](https://doi.org/10.1145/3691620.3695345) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2023: [Learning graph-based code representations for source-level functional similarity detection](https://zenodo.org/record/7533280) — Zenodo (CERN European Organization for Nuclear Research)
+- 2022: [AttacKG: Constructing Technique Knowledge Graph from Cyber Threat Intelligence Reports](https://doi.org/10.1007/978-3-031-17140-6_29) — Lecture notes in computer science
+- 2022: [Extensible Virtual Call Integrity](https://doi.org/10.1007/978-3-031-17143-7_35) — Lecture notes in computer science
+- 2022: [I Know Your Social Network Accounts: A Novel Attack Architecture for Device-Identity Association](https://doi.org/10.1109/tdsc.2022.3147785) — IEEE Transactions on Dependable and Secure Computing
+- 2022: [PalanTír](https://doi.org/10.1145/3548606.3560570) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [RecIPE: Revisiting the Evaluation of Memory Error Defenses](https://doi.org/10.1145/3488932.3524127) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2022: [SHADEWATCHER: Recommendation-guided Cyber Threat Analysis using System Audit Records](https://doi.org/10.1109/sp46214.2022.9833669) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2022: [TeLL: log level suggestions via modeling multi-level code block information](https://doi.org/10.1145/3533767.3534379) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2021: [Identifying privacy weaknesses from multi-party trigger-action integration platforms](https://doi.org/10.1145/3460319.3464838) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2021: [Semantic-Fuzzing-Based Empirical Analysis of Voice Assistant Systems of Asian Symbol Languages](https://doi.org/10.1109/jiot.2021.3113645) — IEEE Internet of Things Journal
+- 2021: [WATSON: Abstracting Behaviors from Audit Logs via Aggregation of Contextual Semantics](https://doi.org/10.14722/ndss.2021.24549) — Network and Distributed System Security Symposium
+- 2020: [Robust P2P Primitives Using SGX Enclaves](https://doi.org/10.1109/icdcs47774.2020.00134) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Adversarial Neural Network Inversion via Auxiliary Knowledge Alignment](http://arxiv.org/abs/1902.08552) — arXiv (Cornell University)
+- 2019: [Detecting Android Side Channel Probing Attacks Based on System States](https://doi.org/10.1007/978-3-030-23597-0_16) — Lecture notes in computer science
+- 2019: [Fuzzing Program Logic Deeply Hidden in Binary Program Stages](https://doi.org/10.1109/saner.2019.8668022) — IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+- 2019: [I Can See Your Brain: Investigating Home-Use Electroencephalography System Security](https://doi.org/10.1109/jiot.2019.2910115) — IEEE Internet of Things Journal
+- 2019: [LightSense: A Novel Side Channel for Zero-permission Mobile User Tracking](https://doi.org/10.1007/978-3-030-30215-3_15) — Lecture notes in computer science
+- 2019: [Neural Network Inversion in Adversarial Setting via Background Knowledge Alignment](https://doi.org/10.1145/3319535.3354261) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [One Engine To Serve 'em All: Inferring Taint Rules Without Architectural Semantics](https://doi.org/10.14722/ndss.2019.23339) — Network and Distributed System Security Symposium
+- 2019: [Phishing page detection via learning classifiers from page layout feature](https://doi.org/10.1186/s13638-019-1361-0) — EURASIP Journal on Wireless Communications and Networking
+- 2019: [Scrutinizing Implementations of Smart Home Integrations](https://doi.org/10.1109/tse.2019.2960690) — IEEE Transactions on Software Engineering
+- 2018: [Automated Identification of Sensitive Data via Flexible User Requirements](https://doi.org/10.1007/978-3-030-01701-9_9) — Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering
+- 2018: [Automated identification of sensitive data from implicit user specification](https://doi.org/10.1186/s42400-018-0011-x) — Cybersecurity
+- 2018: [DTaint: Detecting the Taint-Style Vulnerability in Embedded Device Firmware](https://doi.org/10.1109/dsn.2018.00052) — IEEE/IFIP International Conference on Dependable Systems and Networks (DSN)
+- 2018: [Detecting Malicious Behaviors in JavaScript Applications](https://doi.org/10.1109/access.2018.2795383) — IEEE Access
+- 2018: [Detecting Phishing Websites via Aggregation Analysis of Page Layouts](https://doi.org/10.1016/j.procs.2018.03.053) — Procedia Computer Science
+- 2018: [HOMESCAN: Scrutinizing Implementations of Smart Home Integrations](https://doi.org/10.1109/iceccs2018.2018.00011) — International Conference on Engineering of Complex Computer Systems
+- 2018: [Robust Detection of Android UI Similarity](https://doi.org/10.1109/icc.2018.8422189) — International Conference on Communications
+- 2018: [SplitPass: A Mutually Distrusting Two-Party Password Manager](https://doi.org/10.1007/s11390-018-1810-y) — Journal of Computer Science and Technology
+- 2017: [Automatically assessing crashes from heap overflows](https://doi.org/10.1109/ase.2017.8115640) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2017: [Enabling practical experimentation in cyber-security training](https://doi.org/10.1109/desec.2017.8073870) — IEEE Conference on Dependable and Secure Computing (DSC)
+- 2017: [Neural Nets Can Learn Function Type Signatures From Binaries](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-chua.pdf) — USENIX Security Symposium
+- 2017: [Phishing Website Detection Based on Effective CSS Features of Web Pages](https://doi.org/10.1007/978-3-319-60033-8_68) — Lecture notes in computer science
+- 2017: [Phishing-Alarm: Robust and Efficient Phishing Detection via Page Component Similarity](https://doi.org/10.1109/access.2017.2743528) — IEEE Access
+- 2017: [Privilege Leakage and Information Stealing through the Android Task Mechanism](https://doi.org/10.1109/pac.2017.29) — venue unavailable
+- 2017: [R opp D roid : Robust permission re-delegation prevention in Android inter-component communication](https://doi.org/10.1016/j.cose.2017.04.002) — Computers & Security
+- 2017: [Toward Exposing Timing-Based Probing Attacks in Web Applications](https://doi.org/10.3390/s17030464) — Sensors
+- 2016: ["The Web/Local" Boundary Is Fuzzy](https://doi.org/10.1145/2976749.2978414) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [A Function-Level Behavior Model for Anomalous Behavior Detection in Hybrid Mobile Applications](https://doi.org/10.1109/iiki.2016.2) — International Conference on Identification, Information and Knowledge in the Internet of Things (IIKI)
+- 2016: [Anonymity in Peer-assisted CDNs: Inference Attacks and Mitigation](https://doi.org/10.1515/popets-2016-0041) — Proceedings on Privacy Enhancing Technologies
+- 2016: [Automatic permission inference for hybrid mobile apps](https://doi.org/10.3233/jhs-160538) — Journal of High Speed Networks
+- 2016: [Data-Oriented Programming: On the Expressiveness of Non-control Data Attacks](https://doi.org/10.1109/sp.2016.62) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2016: [Monet: A User-Oriented Behavior-Based Malware Variants Detection System for Android](https://doi.org/10.1109/tifs.2016.2646641) — IEEE Transactions on Information Forensics and Security

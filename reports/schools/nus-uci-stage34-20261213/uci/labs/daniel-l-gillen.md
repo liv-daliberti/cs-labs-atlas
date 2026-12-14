@@ -1,0 +1,103 @@
+# Daniel L. Gillen
+
+97 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Eligibility of men vs. women in Alzheimer’s trials: Inclusive vs. representative](https://doi.org/10.1016/j.tjpad.2026.100625) — The Journal of Prevention of Alzheimer s Disease
+- 2026: [Interrupted Time Series Methods for Nonrandom Sampling Study Designs With Known Sampling Weights](https://doi.org/10.1002/sim.70560) — Statistics in Medicine
+- 2026: [The Safety of a Combination Hemostatic Powder During Spine Surgical Procedures:](https://doi.org/10.1097/bn9.0000000000000085) — Spine Open
+- 2026: [Validation of a Renal Papillary Grading System: Comparison of Patients Forming Calcium Oxalate and Apatite Stones](https://doi.org/10.1177/08927790261427870) — Journal of Endourology
+- 2025: [An interrupted time‐series design experiment of research registry recruitment interventions](https://doi.org/10.1002/alz70859_103378) — Alzheimer s & Dementia
+- 2025: [Discordance in the presumptive etiologic diagnosis and amyloid burden by ethnoracial status](https://doi.org/10.1002/alz70856_107729) — Alzheimer s & Dementia
+- 2025: [Effectiveness of a local recruitment registry in older adults in Southern California](https://doi.org/10.1186/s12874-025-02640-z) — BMC Medical Research Methodology
+- 2025: [Effects of intensive lifestyle changes on the progression of mild cognitive impairment or early dementia due to Alzheimer’s disease: the need for rigor](https://doi.org/10.1186/s13195-024-01621-6) — Alzheimer s Research & Therapy
+- 2025: [Maternal allostatic load in pregnancy is prospectively associated with child adiposity and metabolic function across infancy and early childhood.](https://doi.org/10.1016/j.psyneuen.2025.107450) — Psychoneuroendocrinology
+- 2025: [Neuropsychiatric symptoms across levels of cognition in Alzheimer's disease in Down Syndrome and late‐life sporadic Alzheimer's disease](https://doi.org/10.1002/alz70857_101619) — Alzheimer s & Dementia
+- 2025: [Neuropsychiatric symptoms and emerging dementia in people with Down syndrome and older adults](https://doi.org/10.1002/alz.70871) — Alzheimer s & Dementia
+- 2025: [Research Attitudes Questionnaire scores and retention in a recruitment registry](https://doi.org/10.1177/13872877241302422) — Journal of Alzheimer s Disease
+- 2025: [Reweighted penalized regression for convenience samples](https://doi.org/10.1002/cjs.70005) — Canadian Journal of Statistics
+- 2024: [Alzheimer's Disease Biomarker Decision-Making among Patients with Mild Cognitive Impairment and Their Care Partners](https://doi.org/10.14283/jpad.2024.10) — The Journal of Prevention of Alzheimer s Disease
+- 2024: [Effectiveness of a Local Recruitment Registry](https://doi.org/10.1002/alz.086986) — Alzheimer s & Dementia
+- 2024: [Experiences recruiting from neighborhoods based on area deprivation index (ADI)](https://doi.org/10.1002/alz.092673) — Alzheimer s & Dementia
+- 2024: [Impacts of Informant Replacement in Industry‐Sponsored Alzheimer’s Disease Clinical Trials](https://doi.org/10.1002/alz.093015) — Alzheimer s & Dementia
+- 2024: [Post‐disclosure distress among racial and ethnic groups in a preclinical AD trial](https://doi.org/10.1002/alz.13726) — Alzheimer s & Dementia
+- 2024: [Reasons for undergoing amyloid imaging among diverse enrollees in the A4 study](https://doi.org/10.1002/alz.14077) — Alzheimer s & Dementia
+- 2024: [The utility of recruitment incentives in early Alzheimer's disease trials](https://doi.org/10.1002/alz.14143) — Alzheimer s & Dementia
+- 2024: [Utility of recruitment incentives in early Alzheimer’s disease clinical trials](https://doi.org/10.1002/alz.092808) — Alzheimer s & Dementia
+- 2023: [A Phase 2a proof‐of‐concept double‐blind, randomized, placebo‐controlled trial of nicotinamide in early Alzheimer’s disease](http://dx.doi.org/10.1002/alz.077979) — Alzheimer s & Dementia
+- 2023: [Association of race/ethnicity with renewal to the Consent‐to‐Contact (C2C) local recruitment registry](https://doi.org/10.1002/alz.080625) — Alzheimer s & Dementia
+- 2023: [Estimating attrition in mild-to-moderate Alzheimer’s disease and mild cognitive impairment clinical trials](https://doi.org/10.1186/s13195-023-01352-0) — Alzheimer s Research & Therapy
+- 2023: [Impact of study partner type on primary endpoint volatility in a phase 3 registration trial of mild‐to‐moderate Alzheimer’s disease](https://doi.org/10.1002/alz.067945) — Alzheimer s & Dementia
+- 2023: [Neuropsychiatric Symptoms and Alzheimer’s Disease Risk Differences across Racial and Ethnic Groups](http://dx.doi.org/10.1002/alz.075870) — Alzheimer s & Dementia
+- 2023: [Retention of American Indian and Alaska Native participants in the National Alzheimer's Coordinating Center Uniform Data Set](https://doi.org/10.1002/alz.13573) — Alzheimer s & Dementia
+- 2022: [Anxiety and Depressive Symptoms and Cortical Amyloid-β Burden in Cognitively Unimpaired Older Adults](https://doi.org/10.14283/jpad.2022.13) — The Journal of Prevention of Alzheimer s Disease
+- 2022: [Chlorhexidine and Mupirocin for Clearance of Methicillin-Resistant Staphylococcus aureus Colonization After Hospital Discharge: A Secondary Analysis of the Changing Lives by Eradicating Antibiotic Resistance Trial](https://doi.org/10.1093/cid/ciac402) — Clinical Infectious Diseases
+- 2022: [Cohort effects in mild to moderate AD trials: an empirical assessment utilizing data from the Alzheimer’s disease cooperative study](https://doi.org/10.1002/alz.060609) — Alzheimer s & Dementia
+- 2022: [Dyadic Enrollment in a Phase 3 Mild Cognitive Impairment Clinical Trial](https://doi.org/10.1097/wad.0000000000000506) — Alzheimer Disease & Associated Disorders
+- 2022: [Effect of Aducanumab Approval on Willingness to Participate in Preclinical Alzheimer’s Disease Trials](https://doi.org/10.3233/jad-220801) — Journal of Alzheimer s Disease
+- 2022: [Factors that affect decisions whether to undergo biomarker testing among older adults with mild cognitive impairment and their family members](https://doi.org/10.1002/alz.067865) — Alzheimer s & Dementia
+- 2022: [Impact of Study Partner Replacement in Mild Cognitive Impairment Clinical Trials](https://doi.org/10.1002/alz.065311) — Alzheimer s & Dementia
+- 2022: [Incentives to increase willingness to undergo research lumbar puncture](https://doi.org/10.1002/alz.066443) — Alzheimer s & Dementia
+- 2022: [Intrusive thoughts and distress following amyloid status disclosure in a preclinical Alzheimer’s disease trial: Comparisons across racial and ethnic groups](https://doi.org/10.1002/alz.063973) — Alzheimer s & Dementia
+- 2022: [Maternal insulin resistance in pregnancy is associated with fetal fat deposition: findings from a longitudinal study](https://doi.org/10.1016/j.ajog.2022.10.015) — American Journal of Obstetrics and Gynecology
+- 2022: [Retention of American Indian and Alaskan Native Patients in National Alzheimer’s Coordinating Center Data](https://doi.org/10.1002/alz.066291) — Alzheimer s & Dementia
+- 2022: [Retention of Participant and Study Partner Dyads in Alzheimer’s Disease Clinical Trials](https://doi.org/10.1002/alz.065189) — Alzheimer s & Dementia
+- 2022: [The Institute on Methods and Protocols for Advancement of Clinical Trials for ADRD (IMPACT‐AD): An update after two years of conduct.](https://doi.org/10.1002/alz.064617) — Alzheimer s & Dementia
+- 2022: [The relationship between study partner type and rate of AE reporting in mild‐to‐moderate AD clinical trials](https://doi.org/10.1002/alz.065014) — Alzheimer s & Dementia
+- 2021: [A Flexible Joint Longitudinal-Survival Model for Analyzing Longitudinally Sampled Biomarkers](https://doi.org/10.4236/ojs.2021.115046) — Open Journal of Statistics
+- 2021: [Diversifying Recruitment Registries: Considering Neighborhood Health Metrics](https://doi.org/10.14283/jpad.2021.50) — The Journal of Prevention of Alzheimer s Disease
+- 2021: [Evaluation of the Safety and Efficacy of a Novel Thrombin Containing Combination Hemostatic Powder Using a Historical Control](https://doi.org/10.1177/10760296211017238) — Clinical and Applied Thrombosis/Hemostasis
+- 2021: [Is Reluctance to Share Alzheimer's Disease Biomarker Status with a Study Partner a Barrier to Preclinical Trial Recruitment?](https://doi.org/10.14283/jpad.2020.36) — The Journal of Prevention of Alzheimer s Disease
+- 2021: [On the design of early-phase Alzheimer’s disease clinical trials with cerebrospinal fluid tau outcomes](https://doi.org/10.1177/17407745211034497) — Clinical Trials
+- 2021: [Post-discharge decolonization of patients harboring methicillin-resistant Staphylococcus aureus (MRSA) USA300 strains: secondary analysis of the CLEAR Trial](https://doi.org/10.1017/ice.2021.482) — Infection Control and Hospital Epidemiology
+- 2021: [Reasons for undergoing amyloid imaging among cognitively unimpaired older adults](https://doi.org/10.1002/acn3.51414) — Annals of Clinical and Translational Neurology
+- 2021: [Recruitment and retention of participant and study partner dyads in two multinational Alzheimer’s disease registration trials](https://doi.org/10.1186/s13195-020-00762-8) — Alzheimer s Research & Therapy
+- 2021: [Reproducible Hyperparameter Optimization](https://doi.org/10.1080/10618600.2021.1950004) — Journal of Computational and Graphical Statistics
+- 2021: [The ANTsX ecosystem for quantitative biological and medical imaging](https://doi.org/10.1038/s41598-021-87564-6) — Scientific Reports
+- 2020: [Anterolateral entorhinal cortex thickness as a new biomarker for early detection of Alzheimer's disease](https://doi.org/10.1002/dad2.12068) — Alzheimer s & Dementia Diagnosis Assessment & Disease Monitoring
+- 2020: [Epidemiology](https://doi.org/10.1016/b978-0-12-815328-4.00023-1) — Statistics in Medicine
+- 2020: [Hippocampal volume loss is associated with PET amyloid deposition in nondemented elderly individuals](https://doi.org/10.1002/alz.046563) — Alzheimer s & Dementia
+- 2020: [Placental Corticotrophin-Releasing Hormone is a Modulator of Fetal Liver Blood Perfusion](https://doi.org/10.1210/clinem/dgaa908) — The Journal of Clinical Endocrinology & Metabolism
+- 2020: [Postdischarge Decolonization of Patients Harboring MRSA USA300 Strains: Secondary Analysis of the CLEAR Trial](https://doi.org/10.1017/ice.2020.565) — Infection Control and Hospital Epidemiology
+- 2020: [Psychological stress and cortisol during pregnancy: An ecological momentary assessment (EMA)-Based within- and between-person analysis](https://doi.org/10.1016/j.psyneuen.2020.104848) — Psychoneuroendocrinology
+- 2020: [Quantity vs. Quality: On Hyperparameter Optimization for Deep Reinforcement Learning](http://arxiv.org/abs/2007.14604) — arXiv (Cornell University)
+- 2020: [Racial and ethnic differences in older adults’ willingness to be contacted about Alzheimer's disease research participation](https://doi.org/10.1002/trc2.12023) — Alzheimer s & Dementia Translational Research & Clinical Interventions
+- 2020: [SPOT GRADE II: Clinical Validation of a New Method for Reproducibly Quantifying Surgical Wound Bleeding: Prospective, Multicenter, Multispecialty, Single-Arm Study](https://doi.org/10.1177/1076029620936340) — Clinical and Applied Thrombosis/Hemostasis
+- 2020: [The challenge of ascertainment of exposure to childhood maltreatment: Issues and considerations](https://doi.org/10.1016/j.psyneuen.2020.105102) — Psychoneuroendocrinology
+- 2019: [Association between psychological stress and cortisol during pregnancy. Results: from an EMA study](https://doi.org/10.1016/j.psyneuen.2018.12.066) — Psychoneuroendocrinology
+- 2019: [Decolonization to Reduce Postdischarge Infection Risk among MRSA Carriers](https://doi.org/10.1056/nejmoa1716771) — New England Journal of Medicine
+- 2019: [Evidence for disordered acid-base handling in calcium stone-forming patients](https://doi.org/10.1152/ajprenal.00400.2019) — American Journal of Physiology-Renal Physiology
+- 2019: [Factors Associated With Withdrawal From Dialysis Therapy in Incident Hemodialysis Patients Aged 80 Years or Older](https://doi.org/10.1016/j.jamda.2018.11.030) — Journal of the American Medical Directors Association
+- 2019: [Hippocampal gene expression patterns linked to late-life physical activity oppose age and AD-related transcriptional decline](https://doi.org/10.1016/j.neurobiolaging.2019.02.012) — Neurobiology of Aging
+- 2019: [Longitudinal Mapping of Cortical Thickness Measurements: An Alzheimer’s Disease Neuroimaging Initiative-Based Evaluation Study](https://doi.org/10.3233/jad-190283) — Journal of Alzheimer s Disease
+- 2019: [Participant and study partner prediction and identification of cognitive impairment in preclinical Alzheimer’s disease: study partner vs. participant accuracy](https://doi.org/10.1186/s13195-019-0539-3) — Alzheimer s Research & Therapy
+- 2019: [Prospective, multicenter, randomized, controlled trial evaluating the performance of a novel combination powder vs hemostatic matrix in cardiothoracic operations](https://doi.org/10.1111/jocs.14376) — Journal of Cardiac Surgery
+- 2019: [Retention of Alzheimer Disease Research Participants](https://doi.org/10.1097/wad.0000000000000353) — Alzheimer Disease & Associated Disorders
+- 2019: [Statin Therapy Before Transition to End‐Stage Renal Disease With Posttransition Outcomes](https://doi.org/10.1161/jaha.118.011869) — Journal of the American Heart Association
+- 2019: [Study partner types and prediction of cognitive performance: implications to preclinical Alzheimer’s trials](https://doi.org/10.1186/s13195-019-0544-6) — Alzheimer s Research & Therapy
+- 2019: [The SPOT GRADE II: Clinical Validation of a New Method for Reproducibly Quantifying Surgical Wound Bleeding](https://doi.org/10.21203/rs.2.18326/v1) — venue unavailable
+- 2019: [Which MCI Patients Should be Included in Prodromal Alzheimer Disease Clinical Trials?](https://doi.org/10.1097/wad.0000000000000303) — Alzheimer Disease & Associated Disorders
+- 2018: [A Flexible Joint Longitudinal-Survival Model for Analysis of End-Stage Renal Disease Data](http://arxiv.org/abs/1807.02239) — arXiv (Cornell University)
+- 2018: [Constructing a Local Potential Participant Registry to Improve Alzheimer’s Disease Clinical Research Recruitment](https://doi.org/10.3233/jad-180069) — Journal of Alzheimer s Disease
+- 2018: [Mechanism for higher urine pH in normal women compared with men](https://doi.org/10.1152/ajprenal.00494.2017) — American Journal of Physiology-Renal Physiology
+- 2018: [Predialysis Kidney Function and Its Rate of Decline Predict Mortality and Hospitalizations After Starting Dialysis](https://doi.org/10.1016/j.mayocp.2018.01.030) — Mayo Clinic Proceedings
+- 2017: [Attitudes toward Potential Participant Registries](https://doi.org/10.3233/jad-160873) — Journal of Alzheimer s Disease
+- 2017: [Attitudes toward clinical trials across the Alzheimer’s disease spectrum](https://doi.org/10.1186/s13195-017-0311-5) — Alzheimer s Research & Therapy
+- 2017: [Impact of Obesity on Modality Longevity, Residual Kidney Function, Peritonitis, and Survival Among Incident Peritoneal Dialysis Patients](https://doi.org/10.1053/j.ajkd.2017.09.010) — American Journal of Kidney Diseases
+- 2017: [Prospective association of fetal liver blood flow at 30 weeks gestation with newborn adiposity](https://doi.org/10.1016/j.ajog.2017.04.022) — American Journal of Obstetrics and Gynecology
+- 2017: [Sample size and power determination when limited preliminary information is available](https://doi.org/10.1186/s12874-017-0329-1) — BMC Medical Research Methodology
+- 2017: [Seasonal variations in transition, mortality and kidney transplantation among patients with end-stage renal disease in the USA](https://doi.org/10.1093/ndt/gfx049) — Nephrology Dialysis Transplantation
+- 2017: [The ANTs Longitudinal Cortical Thickness Pipeline](https://doi.org/10.1101/170209) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2017: [The RhoJ-BAD signaling network: An Achilles’ heel for BRAF mutant melanomas](https://doi.org/10.1371/journal.pgen.1006913) — PLoS Genetics
+- 2017: [The SPOT GRADE](https://doi.org/10.1097/brs.0000000000002447) — Spine
+- 2017: [Transition of care from pre-dialysis prelude to renal replacement therapy: the blueprints of emerging research in advanced chronic kidney disease](https://doi.org/10.1093/ndt/gfw357) — Nephrology Dialysis Transplantation
+- 2017: [\[P4–012\]: HOW DO PEOPLE WITH MILD COGNITIVE IMPAIRMENT AND THEIR FAMILY MEMBERS DECIDE WHETHER TO ENROLL IN PRODROMAL ALZHEIMER's DISEASE CLINICAL TRIALS?](https://doi.org/10.1016/j.jalz.2017.06.1876) — Alzheimer s & Dementia
+- 2016: [529: Prospective association of fetal liver blood flow at 30 weeks gestation with newborn adiposity](https://doi.org/10.1016/j.ajog.2016.11.264) — American Journal of Obstetrics and Gynecology
+- 2016: [Association of body weight changes with mortality in incident hemodialysis patients](https://doi.org/10.1093/ndt/gfw373) — Nephrology Dialysis Transplantation
+- 2016: [Association of ultrasound‐based measures of fetal body composition with newborn adiposity](https://doi.org/10.1111/ijpo.12198) — Pediatric Obesity
+- 2016: [Endoscopic Evidence That Randall's Plaque is Associated with Surface Erosion of the Renal Papilla](https://doi.org/10.1089/end.2016.0537) — Journal of Endourology
+- 2016: [IC‐P‐116: Lateral Entorhinal Cortical Thinning Predicts Cognitive Decline in The ADNI Sample](https://doi.org/10.1016/j.jalz.2016.06.146) — Alzheimer s & Dementia
+- 2016: [Maternal cortisol during pregnancy and infant adiposity: a prospective investigation](https://doi.org/10.1210/jc.2016-3025) — The Journal of Clinical Endocrinology & Metabolism
+- 2016: [Mean platelet volume and mortality risk in a national incident hemodialysis cohort](https://doi.org/10.1016/j.ijcard.2016.06.074) — International Journal of Cardiology
+- 2016: [P4‐207: Lateral Entorhinal Cortical Thinning Predicts Cognitive Decline in the ADNI Sample](https://doi.org/10.1016/j.jalz.2016.06.2299) — Alzheimer s & Dementia

@@ -1,0 +1,62 @@
+# Prateek SAXENA
+
+56 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Anvil: A General-Purpose Timing-Safe Hardware Description Language](https://doi.org/10.1145/3779212.3790125) — ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- 2025: [A Practical and Secure Byzantine Robust Aggregator](https://doi.org/10.1145/3719027.3744851) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [Adversarial Agent Collaboration for Correctness Improvements of C to Safe Rust Translation](https://arxiv.org/abs/2510.03879) — arXiv (Cornell University)
+- 2025: [Caplification: Bridging Capability-Aware and Capability-Oblivious Software](https://doi.org/10.1145/3734436.3734449) — ACM Symposium on Access Control Models and Technologies (SACMAT)
+- 2025: [Epistemic Bias Injection: Manipulating LLM Opinion via Selective Context Retrieval](https://arxiv.org/abs/2512.00804) — arXiv (Cornell University)
+- 2025: [Model Inversion meets Cryptographic Fuzzy Extractors](https://arxiv.org/abs/2510.25687) — arXiv (Cornell University)
+- 2025: [Model Provenance Testing for Large Language Models](https://doi.org/10.52202/085713-1146) — neural information processing systems
+- 2025: [Program Skeletons for Automated Program Translation](https://doi.org/10.1145/3729287) — Proceedings of the ACM on Programming Languages
+- 2025: [Securing Mixed Rust with Hardware Capabilities](https://doi.org/10.1145/3719027.3744861) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [Throughput of Byzantine Broadcast](https://doi.org/10.1016/j.jpdc.2025.105104) — Journal of Parallel and Distributed Computing
+- 2025: [Translating C To Rust: Lessons from a User Study](https://doi.org/10.14722/ndss.2025.241407) — Network and Distributed System Security Symposium
+- 2024: [Attacking Byzantine Robust Aggregation in High Dimensions](https://doi.org/10.1109/sp54263.2024.00217) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2023: [Capstone: A Capability-based Foundation for Trustless Secure Memory Access (Extended Version)](http://arxiv.org/abs/2302.13863) — arXiv (Cornell University)
+- 2023: [Scalable Neural Network Training over Distributed Graphs](http://arxiv.org/abs/2302.13053) — arXiv (Cornell University)
+- 2023: [TransMap: Pinpointing Mistakes in Neural Code Translation](https://doi.org/10.1145/3611643.3616322) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2023: [Unforgeability in Stochastic Gradient Descent](https://doi.org/10.1145/3576915.3623093) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2023: [User-Customizable Transpilation of Scripting Languages](https://doi.org/10.1145/3586034) — Proceedings of the ACM on Programming Languages
+- 2022: [Dynamic Binary Translation for SGX Enclaves](https://doi.org/10.1145/3532862) — ACM Transactions on Privacy and Security
+- 2022: [LPGNet](https://doi.org/10.1145/3548606.3560705) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [LPGNet: Link Private Graph Networks for Node Classification](http://arxiv.org/abs/2205.03105) — arXiv (Cornell University)
+- 2022: [Membership Inference Attacks and Generalization](https://doi.org/10.1145/3548606.3560694) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Using Throughput-Centric Byzantine Broadcast to Tolerate Malicious Majority in Blockchains](https://doi.org/10.1109/sp46214.2022.9833617) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2021: [Localizing Vulnerabilities Statistically From One Exploit](https://doi.org/10.1145/3433210.3437528) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2021: [Private Hierarchical Clustering in Federated Networks](https://doi.org/10.1145/3460120.3484822) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [Refined Grey-Box Fuzzing with Sivo](https://doi.org/10.1007/978-3-030-80825-9_6) — Lecture notes in computer science
+- 2021: [Scalable Quantitative Verification for Deep Neural Networks](https://doi.org/10.1109/icse43902.2021.00039) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2021: [SmashEx: Smashing SGX Enclaves Using Exceptions](https://doi.org/10.1145/3460120.3484821) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [SynGuar: guaranteeing generalization in programming by example](https://doi.org/10.1145/3468264.3468621) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2020: [Localizing Patch Points From One Exploit](http://arxiv.org/abs/2008.04516) — arXiv (Cornell University)
+- 2020: [OHIE: Blockchain Scaling Made Simple](https://doi.org/10.1109/sp40000.2020.00008) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2020: [Randomized View Reconciliation in Permissionless Distributed Systems](https://doi.org/10.1109/tnet.2020.3004834) — IEEE/ACM Transactions on Networking
+- 2020: [Robust P2P Primitives Using SGX Enclaves](https://doi.org/10.1109/icdcs47774.2020.00134) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Exploiting the laws of order in smart contracts](https://doi.org/10.1145/3293882.3330560) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2019: [Neuro-Symbolic Execution: Augmenting Symbolic Execution with Neural Constraints](https://doi.org/10.14722/ndss.2019.23530) — Network and Distributed System Security Symposium
+- 2019: [One Engine To Serve 'em All: Inferring Taint Rules Without Architectural Semantics](https://doi.org/10.14722/ndss.2019.23339) — Network and Distributed System Security Symposium
+- 2019: [PRO-ORAM: Practical Read-Only Oblivious {RAM}](https://www.usenix.org/system/files/raid2019-tople.pdf) — Recent Advances in Intrusion Detection
+- 2019: [Practical Verifiable In-network Filtering for DDoS Defense](https://doi.org/10.1109/icdcs.2019.00118) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [Quantitative Verification of Neural Networks and Its Security Applications](https://doi.org/10.1145/3319535.3354245) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2018: [(Invited Paper) on the Security of Blockchain Consensus Protocols](https://doi.org/10.1007/978-3-030-05171-6_24) — Lecture notes in computer science
+- 2018: [Finding The Greedy, Prodigal, and Suicidal Contracts at Scale](https://doi.org/10.1145/3274694.3274743) — Annual Computer Security Applications Conference
+- 2018: [Obscuro](https://doi.org/10.1145/3274694.3274750) — Annual Computer Security Applications Conference
+- 2018: [VeriCount: Verifiable Resource Accounting Using Hardware and Software Isolation](https://doi.org/10.1007/978-3-319-93387-0_34) — Lecture notes in computer science
+- 2017: [A Traceability Analysis of Monero’s Blockchain](https://doi.org/10.1007/978-3-319-66399-9_9) — Lecture notes in computer science
+- 2017: [Neural Nets Can Learn Function Type Signatures From Binaries](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-chua.pdf) — USENIX Security Symposium
+- 2017: [On the Trade-Offs in Oblivious Execution Techniques](https://doi.org/10.1007/978-3-319-60876-1_2) — Lecture notes in computer science
+- 2017: [SMART POOL : Practical Decentralized Pooled Mining.](https://eprint.iacr.org/2017/019.pdf) — IACR Cryptology ePrint Archive
+- 2017: [When Cryptocurrencies Mine Their Own Business](https://doi.org/10.1007/978-3-662-54970-4_29) — Lecture notes in computer science
+- 2016: ["The Web/Local" Boundary Is Fuzzy](https://doi.org/10.1145/2976749.2978414) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [A Secure Sharding Protocol For Open Blockchains](https://doi.org/10.1145/2976749.2978389) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [Anonymity in Peer-assisted CDNs: Inference Attacks and Mitigation](https://doi.org/10.1515/popets-2016-0041) — Proceedings on Privacy Enhancing Technologies
+- 2016: [Data-Oriented Programming: On the Expressiveness of Non-control Data Attacks](https://doi.org/10.1109/sp.2016.62) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2016: [How to verify computation with a rational network](http://arxiv.org/abs/1606.05917) — arXiv (Cornell University)
+- 2016: [Making Smart Contracts Smarter](https://doi.org/10.1145/2976749.2978309) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [OblivP2P: An Oblivious Peer-to-Peer Content Sharing System](https://atc.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_jia.pdf) — USENIX Security Symposium
+- 2016: [On Scaling Decentralized Blockchains](https://doi.org/10.1007/978-3-662-53357-4_8) — Lecture notes in computer science
+- 2016: [Preventing Page Faults from Telling Your Secrets](https://doi.org/10.1145/2897845.2897885) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)

@@ -1,0 +1,120 @@
+# Eric Potma
+
+114 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Alkyne Tags for Multiplexed, Optical Photothermal Infrared Imaging of Cellular Metabolites](https://doi.org/10.1021/acschembio.6c00300) — ACS Chemical Biology
+- 2026: [Broadband Photo- and Electroluminescence from Bulk Silicon via Strong Photonic Confinement](https://doi.org/10.1021/acsphotonics.6c01377) — ACS Photonics
+- 2026: [Design-for-manufacture, fabrication, and assembly of an all-reflective freeform microscope objective](https://doi.org/10.37188/lam.2026.113) — Light Advanced Manufacturing
+- 2026: [Detection of mid-IR radiation based on nondegenerate two-photon absorption (NTA)](https://doi.org/10.1117/12.3115832) — venue unavailable
+- 2026: [Modeling fatty liver disease and progression with stem cell derived hepatocytes](https://doi.org/10.1038/s41598-025-34762-1) — Scientific Reports
+- 2026: [Nanometric voids as optical antennas for rewritable momentum-engineered photonics in silicon](https://arxiv.org/abs/2606.29551) — arXiv (Cornell University)
+- 2026: [Overcoming the Indirect Band Gap: Efficient Silicon Emission via Momentum-Engineered Photonic States](https://doi.org/10.1021/acs.nanolett.6c00596) — Nano Letters
+- 2026: [Selective Visualization of Type II Collagen Using Sum‐Frequency Generation ( SFG )](https://doi.org/10.1002/jbio.70258) — Journal of Biophotonics
+- 2026: [Video-rate mid-infrared imaging in the molecular fingerprint region via nanosecond non-degenerate two-photon absorption](https://doi.org/10.1063/5.0324530) — APL Photonics
+- 2025: [Design-for-manufacture and assembly of an all-reflective freeform microscope objective](https://doi.org/10.1364/opticaopen.29922719) — venue unavailable
+- 2025: [Nonlinear optical microscopy with an obscuration-free, freeform reflective objective](https://doi.org/10.1364/boe.577063) — Biomedical Optics Express
+- 2025: [Photo-induced force microscopy](https://doi.org/10.1038/s43586-025-00403-0) — Nature Reviews Methods Primers
+- 2025: [Revisiting Our First Nano Letters Publication](https://doi.org/10.1021/acs.nanolett.5c03461) — Nano Letters
+- 2025: [Sum-frequency Generation (SFG) Visualization of Collagen Tissue through Its CH, NH, and OH Vibrational Modes](https://doi.org/10.1364/ntm.2025.nw2c.7) — venue unavailable
+- 2025: [Sum-frequency generation imaging of tissue proteins](https://doi.org/10.1117/12.3064068) — venue unavailable
+- 2025: [Superstable lipid vacuoles endow cartilage with its shape and biomechanics](https://doi.org/10.1126/science.ads9960) — Science
+- 2025: [Surface Form Measurements of Mirrors for a Reflective Freeform Microscope](https://doi.org/10.1364/freeform.2025.frtu1a.2) — venue unavailable
+- 2024: [Photon Momentum Enabled Light Absorption in Silicon](https://doi.org/10.1021/acsnano.4c02656) — ACS Nano
+- 2024: [Photon-Momentum-Enabled Electronic Raman Scattering in Silicon Glass](https://doi.org/10.1021/acsnano.3c12666) — ACS Nano
+- 2024: [Sensing nanoscale electromagnetic forces when the heat is on](https://doi.org/10.1093/nsr/nwae184) — National Science Review
+- 2024: [Spectroscopic analysis of the sum-frequency response of the carbon–hydrogen stretching modes in collagen type I](https://doi.org/10.1063/5.0205685) — The Journal of Chemical Physics
+- 2024: [Two-photon absorption in silicon using real density matrix approach](http://arxiv.org/abs/2403.01019) — arXiv (Cornell University)
+- 2024: [Two-photon absorption in silicon using the real density matrix approach](https://doi.org/10.1063/5.0219329) — The Journal of Chemical Physics
+- 2024: [Vibrational tags for infrared-based bio-imaging](https://doi.org/10.1117/12.3022470) — Advanced Chemical Microscopy for Life Science and Translational Medicine
+- 2023: [Electronic Raman scattering in silicon glass](http://arxiv.org/abs/2312.00900) — arXiv (Cornell University)
+- 2023: [Enhancing Alkyne-Based Raman Tags with a Sulfur Linker](https://doi.org/10.1021/acs.jpcb.2c09093) — The Journal of Physical Chemistry B
+- 2023: [Light-Controlled Multiphase Structuring of Perovskite Crystal Enabled by Thermoplasmonic Metasurface](https://doi.org/10.1021/acsnano.3c00373) — ACS Nano
+- 2023: [Rapid hyperspectral mid-IR imaging with non-degenerate two-photon absorption](https://doi.org/10.1117/12.2678240) — venue unavailable
+- 2023: [Thermal dynamics of atomically sharp tips](https://doi.org/10.1117/12.2678239) — Enhanced Spectroscopies and Nanoimaging
+- 2022: [Chemically selective 2D and 3D mid-infrared imaging at high speeds and definition](https://doi.org/10.1364/3d.2022.3f1a.4) — Imaging and Applied Optics
+- 2022: [Direct detection of photoinduced magnetic force at the nanoscale reveals magnetic nearfield of structured light](https://doi.org/10.1126/sciadv.add0233) — Science Advances
+- 2022: [Enhancement of Molecular Coherent Anti-Stokes Raman Scattering with Silicon Nanoantennas](https://doi.org/10.1021/acs.nanolett.2c02040) — Nano Letters
+- 2022: [Force Detection of Electromagnetic Chirality of Tightly Focused Laser Beams](https://doi.org/10.1021/acsphotonics.2c00261) — ACS Photonics
+- 2022: [Force detection of electromagnetic beam chirality at the nanoscale](https://doi.org/10.1117/12.2626327) — venue unavailable
+- 2022: [Photo-induced force microscopy (PiFM) – principles and implementations](https://doi.org/10.1039/d2cs00052k) — Chemical Society Reviews
+- 2022: [Spectral imaging at high definition and high speed in the mid-infrared](https://doi.org/10.1126/sciadv.ade4247) — Science Advances
+- 2022: [Stimulated Raman scattering: Ensembles to single molecules](https://doi.org/10.1016/b978-0-323-85158-9.00038-5) — Elsevier eBooks
+- 2022: [Surface-Enhanced Coherent Anti-Stokes Raman Scattering of Molecules near Metal–Dielectric Nanojunctions](https://doi.org/10.1021/acs.jpcc.2c01642) — The Journal of Physical Chemistry C
+- 2022: [Surface-enhanced coherent anti-Stokes Raman scattering at metal-metal and metal-dielectric nanojunctions](https://doi.org/10.1117/12.2609930) — venue unavailable
+- 2021: [Coherent Raman scattering microscopy: capable solution in search of a larger audience](https://doi.org/10.1117/1.jbo.26.6.060601) — Journal of Biomedical Optics
+- 2021: [Fast mid-infrared imaging through non-degenerate two-photon absorption in an CMOS camera](https://doi.org/10.1117/12.2595758) — venue unavailable
+- 2021: [High-speed 2D and 3D mid-IR imaging with an InGaAs camera](https://doi.org/10.1063/5.0061661) — APL Photonics
+- 2021: [Infrared chemical imaging with a silicon-based camera using non-degenerate two photon absorption](https://doi.org/10.1117/12.2578965) — venue unavailable
+- 2021: [Kinetic analysis of lipid metabolism in live breast cancer cells via nonlinear optical microscopy](https://doi.org/10.1117/12.2577702) — venue unavailable
+- 2021: [Monitoring Fast Thermal Dynamics at the Nanoscale through Frequency Domain Photoinduced Force Microscopy](https://doi.org/10.1021/acs.jpcc.1c00874) — The Journal of Physical Chemistry C
+- 2021: [Nanoscale investigation of two-photon polymerized microstructures with tip-enhanced Raman spectroscopy](https://doi.org/10.1088/2515-7647/abdcba) — Journal of Physics Photonics
+- 2021: [Non-linear optical imaging of atherosclerotic plaques in the context of SIV and HIV infection prominently detects crystalline cholesterol esters](https://doi.org/10.1371/journal.pone.0251599) — PLoS ONE
+- 2021: [Nonlinear optics improves mid-infrared vibrational imaging](https://doi.org/10.1117/12.2579115) — Advanced Chemical Microscopy for Life Science and Translational Medicine
+- 2021: [Optimizing the near‐field and far‐field properties of tips in tip‐enhanced Raman scattering](https://doi.org/10.1002/jrs.6113) — Journal of Raman Spectroscopy
+- 2021: [Photoinduced Magnetic Force Microscopy: Enabling Direct and Exclusive Detection of Optical Magnetism](http://arxiv.org/abs/2107.04739) — arXiv (Cornell University)
+- 2021: [Protocol for rapid ammonia detection via surface-enhanced Raman spectroscopy](https://doi.org/10.1016/j.xpro.2021.100599) — STAR Protocols
+- 2021: [Rapid chemically selective 3D imaging in the mid-infrared with a Si-based camera](http://arxiv.org/abs/2103.01159) — arXiv (Cornell University)
+- 2021: [Squeezed light improves sensitivity of microscopy technique](https://doi.org/10.1038/d41586-021-01514-w) — Nature
+- 2021: [Using Clickstream Data Mining Techniques to Understand and Support First-Generation College Students in an Online Chemistry Course](https://doi.org/10.1145/3448139.3448169) — International Learning Analytics and Knowledge Conference (LAK)
+- 2020: [Eicosapentaenoic acid (EPA) activates PPARγ signaling leading to cell cycle exit, lipid accumulation, and autophagy in human meibomian gland epithelial cells (hMGEC)](https://doi.org/10.1016/j.jtos.2020.04.012) — The Ocular Surface
+- 2020: [Enhanced adhesion in two-photon polymerization direct laser writing](https://doi.org/10.1063/5.0005548) — AIP Advances
+- 2020: [Facile All-Optical Method for In Situ Detection of Low Amounts of Ammonia](https://doi.org/10.1016/j.isci.2020.101757) — iScience
+- 2020: [Infrared chemical imaging through non-degenerate two-photon absorption in silicon-based cameras.](https://escholarship.org/uc/item/1cm943p4) — eScholarship (California Digital Library)
+- 2020: [Kinetic Analysis of Lipid Metabolism in Breast Cancer Cells via Nonlinear Optical Microscopy](https://doi.org/10.1016/j.bpj.2020.06.007) — Biophysical Journal
+- 2020: [Nanoscale Excitation Dynamics of Carbon Nanotubes Probed with Photoinduced Force Microscopy](https://doi.org/10.1021/acs.jpcc.0c01776) — The Journal of Physical Chemistry C
+- 2020: [Photosensitizer delivery by fibrin glue: potential for bypassing the blood-brain barrier](https://doi.org/10.1007/s10103-020-03140-w) — Lasers in Medical Science
+- 2020: [Toward Chemistry in Real Space and Real Time Preface](https://doi.org/10.1021/acs.jpcc.0c02087) — The Journal of Physical Chemistry C
+- 2019: [Going visible: high-resolution coherent Raman imaging of cells and tissues](https://doi.org/10.1038/s41377-018-0119-5) — Light Science & Applications
+- 2019: [Laser heating of cantilevered tips: Implications for photoinduced force microscopy](https://doi.org/10.1103/physrevb.100.195416) — Physical review. B./Physical review. B
+- 2019: [Nanoscale spectroscopic origins of photoinduced tip–sample force in the midinfrared](https://doi.org/10.1073/pnas.1913729116) — Proceedings of the National Academy of Sciences
+- 2019: [Nonlinear optical microscopy with achromatic lenses extending from the visible to the mid-infrared](https://doi.org/10.1063/1.5111406) — APL Photonics
+- 2019: [Second harmonic generation signal from type I collagen fibers grown in vitro](https://doi.org/10.1364/boe.10.006449) — Biomedical Optics Express
+- 2019: [Sensing Biomolecular Interactions by the Luminescence of a Planar Gold Film](https://doi.org/10.1021/acs.analchem.9b04335) — Analytical Chemistry
+- 2019: [Super broadband achromatic lenses extending from the visible to the mid-infrared](https://doi.org/10.1117/12.2510293) — venue unavailable
+- 2019: [Visualizing TPP structures with coherent Raman scattering microscopy](https://doi.org/10.1016/b978-0-12-817827-0.00055-2) — Elsevier eBooks
+- 2018: [Characterization of expressed human meibum using hyperspectral stimulated Raman scattering microscopy](https://doi.org/10.1016/j.jtos.2018.10.003) — The Ocular Surface
+- 2018: [Coherent Raman scattering with plasmonic antennas](https://doi.org/10.1515/nanoph-2019-0097) — Nanophotonics
+- 2018: [Coherent Vibrational Spectroscopy in the Single Molecule Limit](https://doi.org/10.1109/ipcon.2018.8527228) — IEEE Photonics Conference
+- 2018: [Exclusive Magnetic Excitation Enabled by Structured Light Illumination in a Nanoscale Mie Resonator](https://doi.org/10.1021/acsnano.8b05778) — ACS Nano
+- 2018: [High-resolution infrared imaging of biological samples with third-order sum-frequency generation microscopy](https://doi.org/10.1364/boe.9.004807) — Biomedical Optics Express
+- 2018: [In pursuit of photo-induced magnetic and chiral microscopy](https://doi.org/10.1051/epjam/2018002) — EPJ Applied Metamaterials
+- 2018: [Junction Plasmon Driven Population Inversion of Molecular Vibrations: A Picosecond Surface-Enhanced Raman Spectroscopy Study](https://doi.org/10.1021/acs.nanolett.8b02438) — Nano Letters
+- 2018: [PTEN Deficiency and AMPK Activation Promote Nutrient Scavenging and Anabolism in Prostate Cancer Cells](https://doi.org/10.1158/2159-8290.cd-17-1215) — Cancer Discovery
+- 2018: [Particle sensing with confined optical field enhanced fluorescence emission (Cofefe)](https://doi.org/10.1364/oe.26.012959) — Optics Express
+- 2018: [PiFM vs s-SNOM: a comparative study](https://doi.org/10.1117/12.2319340) — venue unavailable
+- 2018: [Pyrroloquinoline quinone prevents developmental programming of microbial dysbiosis and macrophage polarization to attenuate liver fibrosis in offspring of obese mice](https://doi.org/10.1002/hep4.1139) — Hepatology Communications
+- 2018: [Tip-Enhanced Thermal Expansion Force for Nanoscale Chemical Imaging and Spectroscopy in Photoinduced Force Microscopy](https://doi.org/10.1021/acs.analchem.8b02871) — Analytical Chemistry
+- 2018: [Triple Modal Coherent Nonlinear Imaging with Vibrational Contrast](https://doi.org/10.1109/jstqe.2018.2846030) — IEEE Journal of Selected Topics in Quantum Electronics
+- 2018: [Visualization of Breast Cancer Metabolism Using Multimodal Nonlinear Optical Microscopy of Cellular Lipids and Redox State](https://doi.org/10.1158/0008-5472.can-17-2618) — Cancer Research
+- 2017: [2477](https://doi.org/10.1017/cts.2017.233) — Journal of Clinical and Translational Science
+- 2017: [A machine learning framework to analyze hyperspectral stimulated Raman scattering microscopy images of expressed human meibum](https://doi.org/10.1002/jrs.5118) — Journal of Raman Spectroscopy
+- 2017: [CDCP1 drives triple-negative breast cancer metastasis through reduction of lipid-droplet abundance and stimulation of fatty acid oxidation](https://doi.org/10.1073/pnas.1703791114) — Proceedings of the National Academy of Sciences
+- 2017: [Crossing the arterial wall with CARS](https://doi.org/10.1073/pnas.1704101114) — Proceedings of the National Academy of Sciences
+- 2017: [Dyadic Green's function formalism for photoinduced forces in tip-sample nanojunctions](https://doi.org/10.1103/physrevb.95.205440) — Physical review. B./Physical review. B
+- 2017: [Effect of scattering on coherent anti-Stokes Raman scattering (CARS) signals](https://doi.org/10.1364/oe.25.008638) — Optics Express
+- 2017: [Eigenmodes of a quartz tuning fork and their application to photoinduced force microscopy](https://doi.org/10.1103/physrevb.95.075440) — Physical review. B./Physical review. B
+- 2017: [Hyperspectral imaging with laser-scanning sum-frequency generation microscopy](https://doi.org/10.1364/boe.8.004230) — Biomedical Optics Express
+- 2017: [Imaging properties of surface-enhanced coherent anti-Stokes Raman scattering microscopy on thin gold films](https://doi.org/10.1364/josab.34.002104) — Journal of the Optical Society of America B
+- 2017: [Rapid hyperspectral, vibrationally resonant sum-frequency generation microscopy](https://doi.org/10.1117/12.2253295) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2017: [Unveiling magnetic and chiral nanoscale properties using structured light and nanoantennas](https://doi.org/10.1109/metamaterials.2017.8107824) — International Congress on Engineered Materials Platforms for Novel Wave Phenomena (Metamaterials)
+- 2016: [Correlating two-photon excited fluorescence imaging of breast cancer cellular redox state with seahorse flux analysis of normalized cellular oxygen consumption](https://doi.org/10.1117/1.jbo.21.6.060503) — Journal of Biomedical Optics
+- 2016: [Distance dependent photo-induced electron current in nm-sized junctions driven by surface plasmon polaritons](https://doi.org/10.1364/cleo_qels.2016.ftu3b.4) — Conference on Lasers and Electro-Optics
+- 2016: [Distance-dependent photo-induced electron transport in nanometer-sized junctions](https://doi.org/10.1088/2040-8978/18/5/054004) — Journal of Optics
+- 2016: [Early PQQ supplementation has persistent long‐term protective effects on developmental programming of hepatic lipotoxicity and inflammation in obese mice](https://doi.org/10.1096/fj.201600906r) — The FASEB Journal
+- 2016: [Infrared Spectrum of Toluene: Comparison of Anharmonic Isolated-Molecule Calculations and Experiments in Liquid Phase and in a Ne Matrix](https://doi.org/10.1021/acs.jpca.6b01604) — The Journal of Physical Chemistry A
+- 2016: [Label-free identification of macrophage phenotype by fluorescence lifetime imaging microscopy](https://doi.org/10.1117/1.jbo.21.4.046005) — Journal of Biomedical Optics
+- 2016: [Large field of view multiphoton microscopy of human skin](https://doi.org/10.1117/12.2216163) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Nanoscale chemical imaging by photoinduced force microscopy](https://doi.org/10.1126/sciadv.1501571) — Science Advances
+- 2016: [PPARγ Regulates Mouse Meibocyte Differentiation and Lipid Synthesis](https://doi.org/10.1016/j.jtos.2016.08.001) — The Ocular Surface
+- 2016: [Photo-induced force for spectroscopic imaging at the nanoscale](https://doi.org/10.1117/12.2208199) — Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+- 2016: [Quantitative analysis of sideband coupling in photoinduced force microscopy](https://doi.org/10.1103/physrevb.94.195407) — Physical review. B./Physical review. B
+- 2016: [Rapid mesoscale multiphoton microscopy of human skin](https://doi.org/10.1364/boe.7.004375) — Biomedical Optics Express
+- 2016: [Spaceflight Activates Lipotoxic Pathways in Mouse Liver](https://doi.org/10.1371/journal.pone.0152877) — PLoS ONE
+- 2016: [Stimulated Raman Scattering: From Bulk to Nano](https://doi.org/10.1021/acs.chemrev.6b00545) — Chemical Reviews
+- 2016: [Surface-enhanced coherent anti-Stokes Raman imaging of lipids](https://doi.org/10.1364/ao.55.005994) — Applied Optics
+- 2016: [Targeting cancer metabolism by simultaneously disrupting parallel nutrient access pathways](https://doi.org/10.1172/jci87148) — Journal of Clinical Investigation
+- 2016: [Two-Photon Excited Fluorescence Imaging and Oxygen Flux Analysis of Optical Redox Ratios in Breast Cancer Cells](https://doi.org/10.1364/cancer.2016.cth2a.2) — venue unavailable
+- 2016: [Ultrafast Coherent Raman Scattering at Plasmonic Nanojunctions](https://doi.org/10.1021/acs.jpcc.6b02760) — The Journal of Physical Chemistry C
+- 2016: [Visualizing Cellular Metabolic Processes With Combined Nonlinear Optical Microscopy](https://doi.org/10.1364/ots.2016.oth4c.7) — venue unavailable

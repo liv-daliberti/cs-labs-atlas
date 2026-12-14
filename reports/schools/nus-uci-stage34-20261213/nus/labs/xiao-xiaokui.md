@@ -1,0 +1,163 @@
+# XIAO Xiaokui
+
+157 attributed papers in the current NUS build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Accurate Table Question Answering with Accessible LLMs](https://doi.org/10.1109/icde65706.2026.00020) — Proceedings - International Conference on Data Engineering
+- 2026: [Auditing Apple's DifferentialPrivacy.framework: Implementation Bugs, Misconfigurations, and Practical Risks](https://doi.org/10.1109/sp63933.2026.00225) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [Benchmarking Text-to-SQL under Role-Based Access Control](https://doi.org/10.1145/3837098) — Proceedings of the ACM on Management of Data
+- 2026: [DP-S4S: Accurate and Scalable Select-Join-Aggregate Query Processing with User-Level Differential Privacy](https://doi.org/10.1145/3802042) — Proceedings of the ACM on Management of Data
+- 2026: [Differentially Private Contrastive Learning via Bounding Group-level Contribution](https://arxiv.org/abs/2604.26467) — arXiv (Cornell University)
+- 2026: [Distributed and Private Textual Data Synthesis from Embeddings](https://arxiv.org/abs/2609.10104) — arXiv (Cornell University)
+- 2026: [EncFormer: Secure and Efficient Transformer Inference Over Encrypted Data](https://doi.org/10.1109/tdsc.2026.3714715) — IEEE Transactions on Dependable and Secure Computing
+- 2026: [Enhancing Graph-based Approximate Maximum Inner Product Search via Norm-Adaptive Partitioning](https://doi.org/10.1145/3802051) — Proceedings of the ACM on Management of Data
+- 2026: [FESC: Remodeling Long-Context Private Inference with Encrypted State-Space Models](https://arxiv.org/abs/2608.17442) — arXiv (Cornell University)
+- 2026: [GEM-Bench: A Benchmark for Ad-Injected Response Generation within Generative Engine Marketing](https://doi.org/10.1145/3770855.3817474) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Generalized Entity Matching with Adaptivity via Large Language Models](https://doi.org/10.1145/3802066) — Proceedings of the ACM on Management of Data
+- 2026: [NBQ: Next-Best-Question for Dynamic Profiling](https://doi.org/10.1145/3770855.3817658) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Near-Optimality for Single-Source Personalized PageRank](https://doi.org/10.1145/3801906) — Proceedings of the ACM on Management of Data
+- 2026: [On Self-Designing Learned Indexes](https://doi.org/10.1145/3802096) — Proceedings of the ACM on Management of Data
+- 2026: [Parameterized Fair Resource Allocation under Diversity Constraints](https://doi.org/10.1145/3770855.3817920) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [Private Direct Preference Optimization for LLM Alignment](https://arxiv.org/abs/2608.05040) — arXiv (Cornell University)
+- 2026: [Rethinking Link Prediction for Directed Graphs](https://doi.org/10.1109/tpami.2026.3688944) — IEEE Transactions on Pattern Analysis and Machine Intelligence
+- 2026: [SCOPE: Cost-Efficient Model Selection for Compound AI Systems under Quality Constraints](https://doi.org/10.1145/3770855.3818067) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2026: [SaGD: A Node-Level Differentially Private Graph Learning Framework with Sensitivity-Aware Gradient Descent](https://doi.org/10.1145/3774904.3792223) — ACM Web Conference (WWW)
+- 2026: [Safeguarding Federated Learning From Data Reconstruction Attacks via Gradient Dropout](https://doi.org/10.1109/tifs.2026.3659401) — IEEE Transactions on Information Forensics and Security
+- 2025: [A Framework for Evaluating AI Agents in Open-Ended Conversations via Scripted Simulation](https://doi.org/10.1145/3711896.3737390) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Advances in Designing Scalable Graph Neural Networks: The Perspective of Graph Data Management](https://doi.org/10.1145/3722212.3725634) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2025: [From Randomized Response to Randomized Index: Answering Subset Counting Queries with Local Differential Privacy](https://doi.org/10.1109/sp61157.2025.00215) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [GCON: Differentially Private Graph Convolutional Network via Objective Perturbation](https://doi.org/10.1109/icde65448.2025.00189) — Proceedings - International Conference on Data Engineering
+- 2025: [GegenNet: Spectral Convolutional Neural Networks for Link Sign Prediction in Signed Bipartite Graphs](https://doi.org/10.1145/3746252.3761129) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2025: [Hyperparametric Influence Minimization: Feature-Driven Intervention Beyond Blocking](https://doi.org/10.1145/3711896.3736999) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [Hyperparametric Robust and Dynamic Influence Maximization](https://doi.org/10.1609/aaai.v39i12.33362) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2025: [KET-RAG: A Cost-Efficient Multi-Granular Indexing Framework for Graph-RAG](https://doi.org/10.1145/3711896.3737012) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2025: [NeurStore: Efficient In-database Deep Learning Model Management System](https://doi.org/10.1145/3769809) — Proceedings of the ACM on Management of Data
+- 2025: [Passive Inference Attacks on Split Learning via Adversarial Regularization](https://doi.org/10.14722/ndss.2025.230030) — Network and Distributed System Security Symposium
+- 2025: [PrivPetal: Relational Data Synthesis via Permutation Relations](https://doi.org/10.1145/3725341) — Proceedings of the ACM on Management of Data
+- 2025: [Prompt Inference Attack on Distributed Large Language Model Inference Frameworks](https://doi.org/10.1145/3719027.3744820) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2025: [TAPAS: Fast and Automatic Derivation of Tensor Parallel Strategies for Large Neural Networks](https://doi.org/10.1145/3754598.3754677) — Proceedings of the International Conference on Parallel Processing
+- 2025: [ThriftLLM: On Cost-Effective Selection of Large Language Models for Classification Queries](https://doi.org/10.14778/3749646.3749702) — Proceedings of the VLDB Endowment
+- 2025: [Towards Learning on Vertically Partitioned Data with Distributed Differential Privacy](https://doi.org/10.1109/icde65448.2025.00161) — Proceedings - International Conference on Data Engineering
+- 2025: [You Are What You Bought: Generating Customer Personas for E-commerce Applications](https://doi.org/10.1145/3726302.3730118) — International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- 2024: [A Benchmark Study of Deep-RL Methods for Maximum Coverage Problems over Graphs](https://doi.org/10.14778/3681954.3682029) — Proceedings of the VLDB Endowment
+- 2024: [AAA: An Adaptive Mechanism for Locally Differentially Private Mean Estimation](http://dx.doi.org/10.14778/3659437.3659442) — Proceedings of the VLDB Endowment
+- 2024: [AAA: an Adaptive Mechanism for Locally Differential Private Mean Estimation](http://arxiv.org/abs/2404.01625) — arXiv (Cornell University)
+- 2024: [Calibrating Noise for Group Privacy in Subsampled Mechanisms](https://doi.org/10.14778/3705829.3705848) — Proceedings of the VLDB Endowment
+- 2024: [EGNN-AD: An Effective Graph Neural Network-Based Approach for Anomaly Detection on Edge-Attributed Graphs](https://doi.org/10.1007/978-981-97-5572-1_21) — Lecture notes in computer science
+- 2024: [Effective Edge-wise Representation Learning in Edge-Attributed Bipartite Graphs](https://doi.org/10.1145/3637528.3671805) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Efficient and Effective Algorithms for A Family of Influence Maximization Problems with A Matroid Constraint](https://doi.org/10.14778/3705829.3705833) — Proceedings of the VLDB Endowment
+- 2024: [Exploring Privacy and Fairness Risks in Sharing Diffusion Models: An Adversarial Perspective](https://doi.org/10.1109/tifs.2024.3453555) — IEEE Transactions on Information Forensics and Security
+- 2024: [Graph Computation with Adaptive Granularity](http://dx.doi.org/10.1109/icde60146.2024.00169) — Proceedings - International Conference on Data Engineering
+- 2024: [Information Diffusion Meets Invitation Mechanism](https://doi.org/10.1145/3589335.3648337) — ACM Web Conference (WWW)
+- 2024: [Managing Metaverse Data Tsunami: Actionable Insights](https://doi.org/10.1109/tkde.2024.3354960) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Misinformation, Disinformation, and Generative AI: Implications for Perception and Policy](https://doi.org/10.1145/3689372) — Digital Government Research and Practice
+- 2024: [NeurDB: an AI-powered autonomous data system](https://doi.org/10.1007/s11432-024-4125-9) — Science China Information Sciences
+- 2024: [On Data Distribution Leakage in Cross-Silo Federated Learning](https://doi.org/10.1109/tkde.2023.3349323) — IEEE Transactions on Knowledge and Data Engineering
+- 2024: [Optimizing Polynomial Graph Filters: A Novel Adaptive Krylov Subspace Approach](https://doi.org/10.1145/3589334.3645705) — ACM Web Conference (WWW)
+- 2024: [Performance-Based Pricing for Federated Learning via Auction](https://doi.org/10.14778/3648160.3648169) — Proceedings of the VLDB Endowment
+- 2024: [Predicting Cascading Failures with a Hyperparametric Diffusion Model](https://doi.org/10.1145/3637528.3672048) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2024: [Proof of Quality: A Costless Paradigm for Trustless Generative AI Model Inference on Blockchains](http://arxiv.org/abs/2405.17934) — arXiv (Cornell University)
+- 2024: [Protecting Label Distribution in Cross-Silo Federated Learning](https://doi.org/10.1109/sp54263.2024.00113) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2024: [Publishing Common Neighbors Histograms of Social Networks under Edge Differential Privacy](https://doi.org/10.1145/3634737.3637646) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2024: [Scalable Continuous-time Diffusion Framework for Network Inference and Influence Estimation](https://doi.org/10.1145/3589334.3645652) — ACM Web Conference (WWW)
+- 2024: [Secure and Verifiable Data Collaboration with Low-Cost Zero-Knowledge Proofs](https://doi.org/10.14778/3665844.3665860) — Proceedings of the VLDB Endowment
+- 2024: [Sharing Information with Differential Privacy: A Database Perspective (VLDB 2024 Keynote)](https://doi.org/10.14778/3685800.3685917) — Proceedings of the VLDB Endowment
+- 2023: [Blink: Link Local Differential Privacy in Graph Neural Networks via Bayesian Estimation](https://doi.org/10.1145/3576915.3623165) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2023: [Capacity Constrained Influence Maximization in Social Networks](https://doi.org/10.1145/3580305.3599267) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Communication Efficient and Differentially Private Logistic Regression under the Distributed Setting](https://doi.org/10.1145/3580305.3599279) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Effective and Efficient PageRank-based Positioning for Graph Visualization](https://doi.org/10.1145/3588930) — Proceedings of the ACM on Management of Data
+- 2023: [Efficient Approximation Algorithms for Spanning Centrality](https://doi.org/10.1145/3580305.3599323) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Efficient and Effective Edge-wise Graph Representation Learning](https://doi.org/10.1145/3580305.3599321) — ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+- 2023: [Falcon: A Privacy-Preserving and Interpretable Vertical Federated Learning System](https://doi.org/10.14778/3603581.3603588) — Proceedings of the VLDB Endowment
+- 2023: [GlassDB: An Efficient Verifiable Ledger Database System Through Transparency](https://doi.org/10.14778/3583140.3583152) — Proceedings of the VLDB Endowment
+- 2023: [LSCALE: Latent Space Clustering-Based Active Learning for Node Classification](https://doi.org/10.1007/978-3-031-26387-3_4) — Lecture notes in computer science
+- 2023: [Node-wise Diffusion for Scalable Graph Learning](https://doi.org/10.1145/3543507.3583408) — ACM Web Conference (WWW)
+- 2023: [PANE: scalable and effective attributed network embedding](https://doi.org/10.1007/s00778-023-00790-4) — The VLDB Journal
+- 2023: [PrivLava: Synthesizing Relational Data with Foreign Keys under Differential Privacy](https://doi.org/10.1145/3589287) — Proceedings of the ACM on Management of Data
+- 2023: [SeRaNDiP](https://doi.org/10.1145/3596252) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2023: [The Metaverse Data Deluge: What Can We Do About It?](https://doi.org/10.1109/icde55515.2023.00296) — Proceedings - International Conference on Data Engineering
+- 2022: [A Fusion-Denoising Attack on InstaHide with Data Augmentation](https://doi.org/10.1609/aaai.v36i2.20084) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2022: [Approximating probabilistic group steiner trees in graphs](https://doi.org/10.14778/3565816.3565834) — Proceedings of the VLDB Endowment
+- 2022: [DPIS](https://doi.org/10.1145/3548606.3560562) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Dangling-Aware Entity Alignment with Mixed High-Order Proximities](https://doi.org/10.18653/v1/2022.findings-naacl.88) — Findings of the Association for Computational Linguistics: NAACL
+- 2022: [Differentially private multivariate time series forecasting of aggregated human mobility with deep learning: Input or gradient perturbation?](https://doi.org/10.1007/s00521-022-07393-0) — Neural Computing and Applications
+- 2022: [ERGCN: Data enhancement-based robust graph convolutional network against adversarial attacks](https://doi.org/10.1016/j.ins.2022.10.115) — Information Sciences
+- 2022: [Feature Inference Attack on Shapley Values](https://doi.org/10.1145/3548606.3560573) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2022: [Improving the utility of locally differentially private protocols for longitudinal and multidimensional frequency estimates](https://doi.org/10.1016/j.dcan.2022.07.003) — Digital Communications and Networks
+- 2022: [Measuring Friendship Closeness: A Perspective of Social Identity Theory](https://doi.org/10.1145/3511808.3557076) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2022: [No PANE, No Gain](https://doi.org/10.1145/3542700.3542711) — ACM SIGMOD Record
+- 2022: [Scalable and Effective Bipartite Network Embedding](https://doi.org/10.1145/3514221.3517838) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2022: [Skellam Mixture Mechanism: a Novel Approach to Federated Learning with Differential Privacy](http://arxiv.org/abs/2212.04371) — arXiv (Cornell University)
+- 2022: [Skellam mixture mechanism](https://doi.org/10.14778/3551793.3551798) — Proceedings of the VLDB Endowment
+- 2022: [VC-Tune: Tuning and Exploring Distributed Vertex-Centric Graph Systems](https://doi.org/10.1109/icde53745.2022.00283) — Proceedings - International Conference on Data Engineering
+- 2021: [Almost Optimal Anytime Algorithm for Batched Multi-Armed Bandits](http://lbdiscover.ust.hk/uresolver?url_ver=Z39.88-2004&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rfr_id=info:sid/HKUST:SPI&rft.genre=article&rft.issn=2640-3498&rft.volume=139&rft.issue=&rft.date=2021&rft.spage=&rft.aulast=Jin&rft.aufirst=Tian&rft.atitle=Almost+Optimal+Anytime+Algorithm+for+Batched+Multi-Armed+Bandits&rft.title=INTERNATIONAL+CONFERENCE+ON+MACHINE+LEARNING%2C+VOL+139) — Rare & Special e-Zone (The Hong Kong University of Science and Technology)
+- 2021: [CGM](https://doi.org/10.14778/3476249.3476277) — Proceedings of the VLDB Endowment
+- 2021: [Data synthesis via differentially private markov random fields](https://doi.org/10.14778/3476249.3476272) — Proceedings of the VLDB Endowment
+- 2021: [Double Explore-then-Commit: Asymptotic Optimality and Beyond](http://arxiv.org/abs/2002.09174) — arXiv (Cornell University)
+- 2021: [EIGNN: Efficient Infinite-Depth Graph Neural Networks](http://arxiv.org/abs/2202.10720) — arXiv (Cornell University)
+- 2021: [Effective and Scalable Clustering on Massive Attributed Graphs](https://doi.org/10.1145/3442381.3449875) — venue unavailable
+- 2021: [Exploiting Explanations for Model Inversion Attacks](https://doi.org/10.1109/iccv48922.2021.00072) — IEEE/CVF International Conference on Computer Vision (ICCV)
+- 2021: [Fast Approximate All Pairwise CoSimRanks via Random Projection](https://doi.org/10.1007/978-3-030-90888-1_34) — Lecture notes in computer science
+- 2021: [Feature Inference Attack on Model Predictions in Vertical Federated Learning](https://doi.org/10.1109/icde51399.2021.00023) — Proceedings - International Conference on Data Engineering
+- 2021: [Finding group Steiner trees in graphs with both vertex and edge weights](https://doi.org/10.14778/3450980.3450982) — Proceedings of the VLDB Endowment
+- 2021: [Incremental Community Detection on Large Complex Attributed Network](https://doi.org/10.1145/3451216) — ACM Transactions on Knowledge Discovery from Data
+- 2021: [Longitudinal Collection and Analysis of Mobile Phone Data with Local Differential Privacy](https://doi.org/10.1007/978-3-030-72465-8_3) — IFIP advances in information and communication technology
+- 2021: [MOTS: Minimax Optimal Thompson Sampling](http://arxiv.org/abs/2003.01803) — arXiv (Cornell University)
+- 2021: [Optimal Streaming Algorithms for Multi-Armed Bandits](http://arxiv.org/abs/2410.17835) — arXiv (Cornell University)
+- 2021: [Random Sampling Plus Fake Data](https://doi.org/10.1145/3459637.3482467) — Proceedings of the ... ACM International Conference on Information & Knowledge Management
+- 2021: [Random Sampling Plus Fake Data: Multidimensional Frequency Estimates With Local Differential Privacy](https://hal.science/hal-03551918v1/document) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2021: [Synthetic Data Generation with Differential Privacy via Bayesian Networks](https://doi.org/10.29012/jpc.776) — Journal of Privacy and Confidentiality
+- 2021: [Unconstrained submodular maximization with modular costs](https://doi.org/10.14778/3467861.3467866) — Proceedings of the VLDB Endowment
+- 2020: [Analysis of Indexing Structures for Immutable Data](https://doi.org/10.1145/3318464.3389773) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Efficient Approximation Algorithms for Adaptive Target Profit Maximization](https://doi.org/10.1109/icde48307.2020.00062) — Proceedings - International Conference on Data Engineering
+- 2020: [Efficient approximation algorithms for adaptive influence maximization](https://doi.org/10.1007/s00778-020-00615-8) — The VLDB Journal
+- 2020: [FERRARI: an efficient framework for visual exploratory subgraph search in graph databases](https://doi.org/10.1007/s00778-020-00601-0) — The VLDB Journal
+- 2020: [Finding skyline communities in multi-valued networks](https://doi.org/10.1007/s00778-020-00618-5) — The VLDB Journal
+- 2020: [Forecasting the Number of Firefighters Interventions per Region with Local-Differential-Privacy-Based Data](https://hal.science/hal-02993831) — HAL (Le Centre pour la Communication Scientifique Directe)
+- 2020: [Forecasting the number of firefighter interventions per region with local-differential-privacy-based data](https://doi.org/10.1016/j.cose.2020.101888) — Computers & Security
+- 2020: [GPU-Accelerated Subgraph Enumeration on Partitioned Graphs](https://doi.org/10.1145/3318464.3389699) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [Homogeneous network embedding for massive graphs via reweighted personalized PageRank](https://doi.org/10.14778/3377369.3377376) — Proceedings of the VLDB Endowment
+- 2020: [Hunting multiple bumps in graphs](https://doi.org/10.14778/3377369.3377375) — Proceedings of the VLDB Endowment
+- 2020: [I/O-Efficient Algorithms for Degeneracy Computation on Massive Networks](https://doi.org/10.1109/tkde.2020.3021484) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [LATTE: Visual Construction of Smart Contracts](https://doi.org/10.1145/3318464.3384687) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2020: [LF-GDPR: A Framework for Estimating Graph Metrics With Local Differential Privacy](https://doi.org/10.1109/tkde.2020.3047124) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Leveraging Machine Learning Techniques and Engineering of Multi-Nature Features for National Daily Regional Ambulance Demand Prediction](https://doi.org/10.3390/ijerph17114179) — International Journal of Environmental Research and Public Health
+- 2020: [Mobility modeling through mobile data: generating an optimized and open dataset respecting privacy](https://doi.org/10.1109/iwcmc48107.2020.9148138) — International Wireless Communications and Mobile Computing Conference (IWCMC)
+- 2020: [Privacy preserving vertical federated learning for tree-based models](https://doi.org/10.14778/3407790.3407811) — Proceedings of the VLDB Endowment
+- 2020: [Privacy-Preserving Stochastic Gradual Learning](https://doi.org/10.1109/tkde.2020.2963977) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Realtime index-free single source SimRank processing on web-scale graphs](https://doi.org/10.14778/3384345.3384347) — Proceedings of the VLDB Endowment
+- 2020: [Scaling attributed network embedding to massive graphs](https://doi.org/10.14778/3421424.3421430) — Proceedings of the VLDB Endowment
+- 2020: [The Disruptions of 5G on Data-Driven Technologies and Applications](https://doi.org/10.1109/tkde.2020.2967670) — IEEE Transactions on Knowledge and Data Engineering
+- 2020: [Towards Locally Differentially Private Generic Graph Metric Estimation](https://doi.org/10.1109/icde48307.2020.00204) — Proceedings - International Conference on Data Engineering
+- 2019: [An Indexing Framework for Efficient Visual Exploratory Subgraph Search in Graph Databases](https://doi.org/10.1109/icde.2019.00168) — Proceedings - International Conference on Data Engineering
+- 2019: [Analyzing Subgraph Statistics from Extended Local Views with Decentralized Differential Privacy](https://doi.org/10.1145/3319535.3354253) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2019: [BATON: Batch One-Hop Personalized PageRanks with Efficiency and Accuracy](https://doi.org/10.1109/tkde.2019.2912606) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Best Bang for the Buck: Cost-Effective Seed Selection for Online Social Networks](https://doi.org/10.1109/tkde.2019.2922271) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Collecting and Analyzing Multidimensional Data with Local Differential Privacy](https://doi.org/10.1109/icde.2019.00063) — Proceedings - International Conference on Data Engineering
+- 2019: [Community Detection on Large Complex Attribute Network](https://doi.org/10.1145/3292500.3330721) — ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD)
+- 2019: [Efficient Algorithms for Approximate Single-Source Personalized PageRank Queries](https://doi.org/10.1145/3360902) — ACM Transactions on Database Systems
+- 2019: [Efficient Approximation Algorithms for Adaptive Seed Minimization](https://doi.org/10.1145/3299869.3319881) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [Efficient Batch One-Hop Personalized PageRanks](https://doi.org/10.1109/icde.2019.00142) — Proceedings - International Conference on Data Engineering
+- 2019: [Efficient Estimation of Heat Kernel PageRank for Local Clustering](https://doi.org/10.1145/3299869.3319886) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [Efficient Pure Exploration in Adaptive Round model](https://papers.nips.cc/paper/2019/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf) — neural information processing systems
+- 2019: [Efficient and effective algorithms for clustering uncertain graphs](https://doi.org/10.14778/3311880.3311884) — Proceedings of the VLDB Endowment
+- 2019: [GraphMP: I/O-Efficient Big Graph Analytics on a Single Commodity Machine](https://doi.org/10.1109/tbdata.2019.2908384) — IEEE Transactions on Big Data
+- 2019: [PRSim](https://doi.org/10.1145/3299869.3319873) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2019: [Path Travel Time Estimation using Attribute-related Hybrid Trajectories Network](https://doi.org/10.1145/3357384.3357927) — ACM International Conference on Information and Knowledge Management (CIKM)
+- 2019: [ROAM: A Fundamental Routing Query on Road Networks with Efficiency](https://doi.org/10.1109/tkde.2019.2906188) — IEEE Transactions on Knowledge and Data Engineering
+- 2019: [Realtime top-k personalized pagerank over large graphs on GPUs](https://doi.org/10.14778/3357377.3357379) — Proceedings of the VLDB Endowment
+- 2019: [Signed Clique Search in Signed Networks: Concepts and Algorithms](https://doi.org/10.1109/tkde.2019.2904569) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [A Scalable Approach to Inferring Travel Time in Singapore’s Metro Network using Smart Card Data](https://doi.org/10.1109/isc2.2018.8656881) — IEEE International Smart Cities Conference (ISC2)
+- 2018: [Budget-Constrained Organization of Influential Social Events](https://doi.org/10.1109/icde.2018.00087) — Proceedings - International Conference on Data Engineering
+- 2018: [Disease Gene Classification with Metagraph Representations](https://doi.org/10.1007/978-1-4939-8561-6_16) — Methods in molecular biology
+- 2018: [Efficient Signed Clique Search in Signed Networks](https://doi.org/10.1109/icde.2018.00031) — Proceedings - International Conference on Data Engineering
+- 2018: [Efficient algorithms for adaptive influence maximization](https://doi.org/10.14778/3213880.3213883) — Proceedings of the VLDB Endowment
+- 2018: [Millionaire: a hint-guided approach for crowdsourcing](https://doi.org/10.1007/s10994-018-5766-5) — Machine Learning
+- 2018: [Online Processing Algorithms for Influence Maximization](https://doi.org/10.1145/3183713.3183749) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [Organizing an Influential Social Event Under a Budget Constraint](https://doi.org/10.1109/tkde.2018.2875914) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [PTrider](https://doi.org/10.14778/3229863.3236229) — Proceedings of the VLDB Endowment
+- 2018: [PrivTrie: Effective Frequent Term Discovery under Local Differential Privacy](https://doi.org/10.1109/icde.2018.00079) — Proceedings - International Conference on Data Engineering
+- 2018: [Privacy Enhanced Matrix Factorization for Recommendation with Local Differential Privacy](https://doi.org/10.1109/tkde.2018.2805356) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [Skyline Community Search in Multi-valued Networks](https://doi.org/10.1145/3183713.3183736) — Proceedings - ACM-SIGMOD International Conference on Management of Data
+- 2018: [TopPPR](https://doi.org/10.1145/3183713.3196920) — Proceedings - ACM-SIGMOD International Conference on Management of Data

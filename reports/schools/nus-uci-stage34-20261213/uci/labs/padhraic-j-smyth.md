@@ -1,0 +1,92 @@
+# Padhraic J. Smyth
+
+86 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [From 'May' to 'Is': Certainty Distortion in Language Model Rewriting](https://arxiv.org/abs/2606.07951) — arXiv (Cornell University)
+- 2026: [Hamilton- Interactive Ontology Learning](https://doi.org/10.14778/3827998.3828059) — Proceedings of the VLDB Endowment
+- 2026: [How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles](https://doi.org/10.1145/3834580.3838741) — venue unavailable
+- 2026: [Learning to Assign Prediction Tasks to Agents with Capacity Constraints](https://arxiv.org/abs/2605.27999) — arXiv (Cornell University)
+- 2026: [The Impact of AI Usage and Informativeness on Skill Development in Logical Reasoning](https://doi.org/10.3233/faia260500) — Frontiers in artificial intelligence and applications
+- 2025: [A Generative Diffusion Model for Probabilistic Ensembles of Precipitation Maps Conditioned on Multisensor Satellite Observations](https://doi.org/10.1109/tgrs.2025.3548518) — IEEE Transactions on Geoscience and Remote Sensing
+- 2025: [Bayesian Inference for Correlated Human Experts and Classifiers](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.05636v1.pdf) — venue unavailable
+- 2025: [Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?](https://pubmed.ncbi.nlm.nih.gov/42583348) — PubMed
+- 2025: [Deep Continuous-Time State-Space Models for Marked Event Sequences](https://doi.org/10.52202/085713-5431) — neural information processing systems
+- 2025: [ELBOing Stein: Variational Bayes with Stein Mixture Inference](http://arxiv.org/abs/2410.22948) — arXiv (Cornell University)
+- 2025: [Efficient Inference for Coupled Hidden Markov Models in Continuous Time and Discrete Space](https://pubmed.ncbi.nlm.nih.gov/42751685) — PubMed
+- 2025: [Generalization of Fine-Tuned Uncertainty Communication and Metacognition in Large Language Models](https://arxiv.org/abs/2510.05126) — arXiv (Cornell University)
+- 2025: [JANET: Joint Adaptive predictioN-region Estimation for Time-series](https://doi.org/10.1007/s10994-025-06812-2) — Machine Learning
+- 2025: [Sequential Bayesian Evaluation of Large Language Model Behavior](https://arxiv.org/abs/2511.10661) — arXiv (Cornell University)
+- 2025: [Understanding Gender Bias in AI-Generated Product Descriptions](https://doi.org/10.1145/3715275.3732169) — ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+- 2025: [What large language models know and what people think they know](https://doi.org/10.1038/s42256-024-00976-7) — Nature Machine Intelligence
+- 2024: [Bayesian Online Learning for Consensus Prediction](http://arxiv.org/abs/2312.07679) — arXiv (Cornell University)
+- 2024: [Dynamic Conditional Optimal Transport through Simulation-Free Flows](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2404/2404.04240v1.pdf) — venue unavailable
+- 2024: [EventFlow: Forecasting Temporal Point Processes with Flow Matching](https://pubmed.ncbi.nlm.nih.gov/42751635) — PubMed
+- 2024: [Functional Flow Matching](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2305/2305.17209v1.pdf) — venue unavailable
+- 2024: [Likelihood ratios for changepoints in categorical event data with applications in digital forensics](https://doi.org/10.1111/1556-4029.15512) — Journal of Forensic Sciences
+- 2024: [Perceptions of Linguistic Uncertainty by Language Models and Humans](https://doi.org/10.18653/v1/2024.emnlp-main.483) — Conference on Empirical Methods in Natural Language Processing (EMNLP)
+- 2024: [Probabilistic Modeling for Sequences of Sets in Continuous-Time](http://arxiv.org/abs/2312.15045) — arXiv (Cornell University)
+- 2024: [Systematically tracking the hourly progression of large wildfires using GOES satellite observations](https://doi.org/10.5194/essd-16-1395-2024) — Earth system science data
+- 2023: [A Brief Tour of Deep Learning from a Statistical Perspective](https://doi.org/10.1146/annurev-statistics-032921-013738) — Annual Review of Statistics and Its Application
+- 2023: [A cell-level discriminative neural network model for diagnosis of blood cancers](https://doi.org/10.1093/bioinformatics/btad585) — Bioinformatics
+- 2023: [Capturing Humans’ Mental Models of AI: An Item Response Theory Approach](https://doi.org/10.1145/3593013.3594111) — ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+- 2023: [Climate-driven changes in the predictability of seasonal precipitation](https://doi.org/10.1038/s41467-023-39463-9) — Nature Communications
+- 2023: [Deep Anomaly Detection under Labeling Budget Constraints](http://arxiv.org/abs/2302.07832) — arXiv (Cornell University)
+- 2023: [Differentiating mental models of self and others: A hierarchical framework for knowledge assessment.](https://doi.org/10.1037/rev0000443) — Psychological Review
+- 2023: [Diffusion Generative Models in Infinite Dimensions](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.00886v1.pdf) — venue unavailable
+- 2023: [Fair Survival Time Prediction via Mutual Information Minimization.](https://pubmed.ncbi.nlm.nih.gov/38707261) — PubMed
+- 2023: [Inference for mark-censored temporal point processes](https://proceedings.mlr.press/v216/boyd23a/boyd23a.pdf) — venue unavailable
+- 2023: [Predicting Postfire Sediment Yields of Small Steep Catchments Using Airborne Lidar Differencing](https://doi.org/10.1029/2023gl104626) — Geophysical Research Letters
+- 2023: [Probabilistic Querying of Continuous-Time Event Sequences](http://arxiv.org/abs/2211.08499) — arXiv (Cornell University)
+- 2023: [Variable-Based Calibration for Machine Learning Classifiers](https://doi.org/10.1609/aaai.v37i7.25991) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2023: [When More is Less: Incorporating Additional Datasets Can Hurt Performance By Introducing Spurious Correlations](https://proceedings.mlr.press/v219/do23a/do23a.pdf) — venue unavailable
+- 2023: [Zero-Shot Anomaly Detection via Batch Normalization](https://proceedings.neurips.cc/paper_files/paper/2023/file/8078e8c3055303a884ffae2d3ea00338-Paper-Conference.pdf) — venue unavailable
+- 2022: [A Joint Fairness Model with Applications to Risk Predictions for Underrepresented Populations](https://doi.org/10.1111/biom.13632) — Biometrics
+- 2022: [AI-Assisted Decision-making: a Cognitive Modeling Approach to Infer Latent Reliance Strategies](https://doi.org/10.1007/s42113-022-00157-y) — Computational Brain & Behavior
+- 2022: [Automating data science](https://doi.org/10.1145/3495256) — Communications of the ACM
+- 2022: [Bayesian modeling of human–AI complementarity](https://doi.org/10.1073/pnas.2111547119) — Proceedings of the National Academy of Sciences
+- 2022: [California wildfire spread derived using VIIRS satellite observations and an object-based tracking system](https://doi.org/10.1038/s41597-022-01343-0) — Scientific Data
+- 2022: [Fair Generalized Linear Models with a Convex Penalty](https://pubmed.ncbi.nlm.nih.gov/37016636) — PubMed
+- 2022: [Likelihood ratios for categorical count data with applications in digital forensics](https://doi.org/10.1093/lpr/mgac016) — Law Probability and Risk
+- 2022: [Predictive Querying for Autoregressive Neural Sequence Models](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.06464v1.pdf) — venue unavailable
+- 2021: [Active Bayesian Assessment of Black-Box Classifiers](https://doi.org/10.1609/aaai.v35i9.16968) — Proceedings of the AAAI Conference on Artificial Intelligence
+- 2021: [Automated rating of patient and physician emotion in primary care visits](https://doi.org/10.1016/j.pec.2021.01.004) — Patient Education and Counseling
+- 2021: [Combining Human Predictions with Model Probabilities via Confusion Matrices and Calibration](http://arxiv.org/abs/2109.14591) — arXiv (Cornell University)
+- 2021: [Detecting and Adapting to Irregular Distribution Shifts in Bayesian Online Learning](http://arxiv.org/abs/2012.08101) — arXiv (Cornell University)
+- 2021: [Dynamic Survival Analysis for EHR Data with Personalized Parametric Distributions.](https://pubmed.ncbi.nlm.nih.gov/35425906) — PubMed
+- 2021: [Dynamic Survival Analysis with Individualized Truncated Parametric Distributions.](https://pubmed.ncbi.nlm.nih.gov/35372850) — PubMed
+- 2021: [Latent Set Models for Two-Mode Network Data](https://doi.org/10.1609/icwsm.v5i1.14131) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [Machine learning and artificial intelligence for wildfire prediction](https://doi.org/10.2172/1769739) — venue unavailable
+- 2021: [Modeling Response Time in Digital Human Communication](https://doi.org/10.1609/icwsm.v9i1.14594) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [Zonally contrasting shifts of the tropical rain belt in response to climate change](https://doi.org/10.1038/s41558-020-00963-x) — Nature Climate Change
+- 2020: [Active Bayesian Assessment for Black-Box Classifiers](https://zenodo.org/record/3672105) — Zenodo (CERN European Organization for Nuclear Research)
+- 2020: [Can I Trust My Fairness Metric? Assessing Fairness with Unlabeled Data and Bayesian Inference](http://arxiv.org/abs/2010.09851) — arXiv (Cornell University)
+- 2020: [Forecasting Daily Wildfire Activity Using Poisson Regression](https://doi.org/10.1109/tgrs.2020.2968029) — IEEE Transactions on Geoscience and Remote Sensing
+- 2020: [Forecasting Global Fire Emissions on Subseasonal to Seasonal (S2S) Time Scales](https://doi.org/10.1029/2019ms001955) — Journal of Advances in Modeling Earth Systems
+- 2020: [Graph-Guided Regularized Regression of Pacific Ocean Climate Variables to Increase Predictive Skill of Southwestern U.S. Winter Precipitation](https://doi.org/10.1175/jcli-d-20-0079.1) — Journal of Climate
+- 2020: [Quantifying the Association Between Discrete Event Time Series with Applications to Digital Forensics](https://doi.org/10.1111/rssa.12549) — Journal of the Royal Statistical Society Series A (Statistics in Society)
+- 2020: [Statistical Methods for the Forensic Analysis of Geolocated Event Data](https://doi.org/10.1016/j.fsidi.2020.301009) — Forensic Science International Digital Investigation
+- 2020: [The benefits and caveats of using clickstream data to understand student self-regulatory behaviors: opening the black box of learning processes](https://doi.org/10.1186/s41239-020-00187-1) — International Journal of Educational Technology in Higher Education
+- 2020: [User-Dependent Neural Sequence Models for Continuous-Time Event Data](http://arxiv.org/abs/2011.03231) — arXiv (Cornell University)
+- 2019: [Detecting conversation topics in primary care office visits from transcripts of patient-provider interactions](https://doi.org/10.1093/jamia/ocz140) — Journal of the American Medical Informatics Association
+- 2019: [Dropout as a Structured Shrinkage Prior](http://arxiv.org/abs/1810.04045) — arXiv (Cornell University)
+- 2019: [Machine Learning of Discriminative Gate Locations for Clinical Diagnosis](https://doi.org/10.1002/cyto.a.23906) — Cytometry Part A
+- 2019: [Machine learning to predict final fire size at the time of ignition](https://doi.org/10.1071/wf19023) — International Journal of Wildland Fire
+- 2018: [Bayesian Trees for Automated Cytometry Data Analysis](https://doi.org/10.1101/414904) — bioRxiv (Cold Spring Harbor Laboratory)
+- 2018: [Intelligent systems for geosciences](https://doi.org/10.1145/3192335) — Communications of the ACM
+- 2018: [Learning Priors for Invariance.](http://proceedings.mlr.press/v84/nalisnick18a/nalisnick18a.pdf) — International Conference on Artificial Intelligence and Statistics
+- 2018: [Predicting Consumption Patterns with Repeated and Novel Events](https://doi.org/10.1109/tkde.2018.2832132) — IEEE Transactions on Knowledge and Data Engineering
+- 2018: [Prediction of Sparse User-Item Consumption Rates with Zero-Inflated Poisson Regression](https://doi.org/10.1145/3178876.3186153) — venue unavailable
+- 2018: [Understanding Student Procrastination via Mixture Models.](http://educationaldatamining.org/files/conferences/EDM2018/papers/EDM2018_paper_122.pdf) — Educational Data Mining
+- 2018: [Using Social Media to Measure Temporal Ambient Population: Does it Help Explain Local Crime Rates?](https://doi.org/10.1080/07418825.2018.1445276) — Justice Quarterly
+- 2017: [A VISION FOR THE DEVELOPMENT OF BENCHMARKS TO BRIDGE GEOSCIENCE AND DATA SCIENCE](https://par.nsf.gov/biblio/10143795-vision-development-benchmarks-bridge-geoscience-data-science) — International Workshop Climate Informatics
+- 2017: [Analyzing user-event data using score-based likelihood ratios with marked point processes](https://doi.org/10.1016/j.diin.2017.06.009) — Digital Investigation
+- 2017: [Bayesian nonhomogeneous Markov models via Pólya-Gamma data augmentation with applications to rainfall modeling](https://doi.org/10.1214/16-aoas1009) — The Annals of Applied Statistics
+- 2017: [Content Coding of Psychotherapy Transcripts Using Labeled Topic Models](https://openalex.org/W2345106796) — venue unavailable
+- 2017: [Science and data science](https://doi.org/10.1073/pnas.1702076114) — Proceedings of the National Academy of Sciences
+- 2017: [Stick-Breaking Variational Autoencoders](http://arxiv.org/abs/1605.06197) — arXiv (Cornell University)
+- 2017: [Variational Reference Priors](https://openreview.net/pdf?id=rJnjwsYde) — International Conference on Learning Representations
+- 2016: [Analyzing NIH Funding Patterns over Time with Statistical Text Analysis.](https://dblp.uni-trier.de/db/conf/aaai/data2016.html#ParkBKNS16) — National Conference on Artificial Intelligence
+- 2016: [Bayesian Detection of Changepoints in Finite-State Markov Chains for Multiple Sequences](https://openalex.org/W1499623499) — venue unavailable
+- 2016: [Final technical report for Decadal Prediction and Stochastic Simulation of Hydroclimate over Monsoonal Asia](https://doi.org/10.2172/1241554) — venue unavailable

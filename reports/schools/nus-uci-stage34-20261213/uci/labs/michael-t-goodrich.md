@@ -1,0 +1,103 @@
+# Michael T. Goodrich
+
+97 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [A Quantum Scaling Algorithm for Maximum-Weight Perfect Matching in General Graphs](https://arxiv.org/abs/2609.39457) — arXiv (Cornell University)
+- 2026: [History-Independent Dynamic Partitioning with Applications to B-Trees, Skip Lists and Fusion Trees](https://doi.org/10.1145/3810240) — ACM Transactions on Database Systems
+- 2026: [How to Sort in a Refrigerator: Simple Entropy-Sensitive Strictly In-Place Sorting Algorithms](http://arxiv.org/abs/2603.05676) — arXiv (Cornell University)
+- 2026: [Improved Low-Overhead Communication-Efficient String Reconciliation and Edit Distance](https://arxiv.org/abs/2608.25179) — arXiv (Cornell University)
+- 2026: [Layer-Respecting Linear Graph Layouts](https://arxiv.org/abs/2607.06968) — arXiv (Cornell University)
+- 2026: [Organic Mergesort and Finger Buffer-Tree Sort: Adaptive Sorting Algorithms with External-Memory or Parallel Implementations](https://doi.org/10.1109/ipdps65963.2026.00029) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2026: [Parallel Integer and Learning-Augmented Sorting Algorithms in the Binary-Forking Model](https://doi.org/10.1109/ipdps65963.2026.00026) — Proceedings - IEEE International Parallel and Distributed Processing Symposium
+- 2026: [Raiders of the Lost Log: Synchronous Parallel In-Place Models and Algorithms](https://doi.org/10.1109/ipdpsw71298.2026.00008) — IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)
+- 2026: [Simple Low-Overhead Communication-Efficient String Reconciliation and Edit Distance](https://arxiv.org/abs/2608.19149) — arXiv (Cornell University)
+- 2026: [Sublinear Work Parallel Quantum Algorithms for Computational Geometry](https://doi.org/10.1007/978-3-032-17801-5_17) — Lecture notes in computer science
+- 2026: [The Local/Global Disk Problem: How to Use Shared High-Bandwidth Storage Economically](https://doi.org/10.1145/3816782.3819205) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2026: [Zip-zip Trees: Making Zip Trees More Balanced, Biased, Compact, or Persistent](https://doi.org/10.1007/s00453-025-01364-2) — Algorithmica
+- 2025: [A lower bound for the Quickhull convex hull algorithm that disproves the Quickhull precision conjecture](https://doi.org/10.1016/j.ipl.2025.106558) — Information Processing Letters
+- 2025: [Bandwidth vs BFS Width in Matrix Reordering, Graph Reconstruction, and Graph Drawing](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2025.69) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Circle Quasi-Cartograms: Dorling Cartograms with Edge Connections and Relaxed Overlap Conditions](https://doi.org/10.1145/3764917.3771335) — venue unavailable
+- 2025: [Computational Geometry with Probabilistically Noisy Primitive Operations](http://arxiv.org/abs/2501.07707) — arXiv (Cornell University)
+- 2025: [Dynamic Accountable Storage: An Efficient Protocol for Real-Time Cloud Storage Auditing](https://doi.org/10.1007/978-3-031-94677-6_3) — Lecture notes in computer science
+- 2025: [Entropy-Bounded Computational Geometry Made Easier and Sensitive to Sortedness](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2508/2508.20489v1.pdf) — venue unavailable
+- 2025: [Exact Learning of Weighted Graphs Using Composite Queries](https://doi.org/10.1007/978-3-031-98740-3_8) — Lecture notes in computer science
+- 2025: [External-Memory Priority Queues with Optimal Insertions](https://pure.au.dk/portal/en/publications/2631cade-d480-4a21-8d37-4c6fec3b29f6) — venue unavailable
+- 2025: [Fast Geographic Routing in Fixed-Growth Graphs](https://doi.org/10.1007/978-3-031-92935-9_10) — Lecture notes in computer science
+- 2025: [History-Independent Dynamic Partitioning: Operation-Order Privacy in Ordered Data Structures](https://doi.org/10.1145/3733620.3733625) — ACM SIGMOD Record
+- 2025: [Optimal Parallel Algorithms for Convex Hulls in 2D and 3D under Noisy Primitive Operations](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2506/2506.17507v1.pdf) — venue unavailable
+- 2025: [Parallel Joinable B-Trees in the Fork-Join I/O Model](http://arxiv.org/abs/2510.20053) — arXiv (Cornell University)
+- 2025: [Parallel Peeling of Invertible Bloom Lookup Tables in a Constant Number of Rounds](https://doi.org/10.1007/978-3-031-82697-9_6) — Lecture notes in computer science
+- 2025: [Quantum Combine and Conquer and Its Applications to Sublinear Quantum Convex Hull and Maxima Set Construction](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2025.51) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Quantum Speedups for Polynomial-Time Dynamic Programming Algorithms](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.WADS.2025.14) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [SGV: Spatial Graph Visualization](https://doi.org/10.1145/3748636.3762772) — ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL)
+- 2025: [The Marco Polo Problem: A Combinatorial Approach to Geometric Localization](http://arxiv.org/abs/2504.17955) — arXiv (Cornell University)
+- 2025: [The Rectilinear Marco Polo Problem](http://arxiv.org/abs/2508.14820) — arXiv (Cornell University)
+- 2025: [Visualizing Treewidth](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2025.17) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2025: [Zip-Tries: Simple Dynamic Data Structures for Strings](https://doi.org/10.1137/1.9781611978759.10) — Society for Industrial and Applied Mathematics eBooks
+- 2024: [Drawing Planar Graphs and 1-Planar Graphs Using Cubic Bézier Curves with Bounded Curvature](http://arxiv.org/abs/2410.12083) — arXiv (Cornell University)
+- 2024: [Grandchildren-Weight-Balanced Binary Search Trees](http://arxiv.org/abs/2410.08825) — arXiv (Cornell University)
+- 2024: [Leveraging parameterized Chernoff bounds for simplified algorithm analyses](https://doi.org/10.1016/j.ipl.2024.106516) — Information Processing Letters
+- 2024: [Making Quickhull More Like Quicksort: A Simple Randomized Output-Sensitive Convex Hull Algorithm](http://arxiv.org/abs/2409.19784) — arXiv (Cornell University)
+- 2024: [Polygonally Anchored Graph Drawing (Poster Abstract)](https://openalex.org/W7223747945) — venue unavailable
+- 2023: [External-Memory Sorting with Comparison Errors](https://doi.org/10.1007/978-3-031-38906-1_32) — Lecture notes in computer science
+- 2023: [Graph Sparsifications using Neural Network Assisted Monte Carlo Tree Search](http://arxiv.org/abs/2311.10316) — arXiv (Cornell University)
+- 2023: [Hiding Access-pattern is Not Enough! Veil: A Storage and Communication Efficient Volume-Hiding Algorithm](http://arxiv.org/abs/2310.12491) — arXiv (Cornell University)
+- 2023: [Highway Preferential Attachment Models for Geographic Routing](https://doi.org/10.1007/978-3-031-49614-1_4) — Lecture notes in computer science
+- 2023: [Improved kernels for tracking paths](https://doi.org/10.1016/j.ipl.2023.106360) — Information Processing Letters
+- 2023: [Manipulating Weights to Improve Stress-Graph Drawings of 3-Connected Planar Graphs](https://doi.org/10.1007/978-3-031-49275-4_10) — Lecture notes in computer science
+- 2023: [Noisy Sorting Without Searching: Data Oblivious Sorting with Comparison Errors](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SEA.2023.8) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2023: [Optimal Parallel Sorting with Comparison Errors](https://doi.org/10.1145/3558481.3591093) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2023: [Quantum Tutte Embeddings](http://arxiv.org/abs/2307.08851) — arXiv (Cornell University)
+- 2023: [Secure and Accurate Summation of Many Floating-Point Numbers](http://dx.doi.org/10.56553/popets-2023-0090) — Proceedings on Privacy Enhancing Technologies
+- 2023: [Simplified Chernoff bounds with powers-of-two probabilities](https://doi.org/10.1016/j.ipl.2023.106397) — Information Processing Letters
+- 2023: [Veil: A Storage and Communication Efficient Volume-Hiding Algorithm](https://doi.org/10.1145/3626759) — Proceedings of the ACM on Management of Data
+- 2022: [Diamonds are Forever in the Blockchain: Geometric Polyhedral Point-Set Pattern Matching](http://arxiv.org/abs/2208.05597) — arXiv (Cornell University)
+- 2022: [Efficient Exact Learning Algorithms for Road Networks and Other Graphs with Bounded Clustering Degrees](https://openalex.org/W7223768559) — venue unavailable
+- 2022: [Exact Learning of Multitrees and Almost-Trees Using Path Queries](https://doi.org/10.1007/978-3-031-20624-5_18) — Lecture notes in computer science
+- 2022: [Mapping Networks via Parallel kth-Hop Traceroute Queries](https://openalex.org/W7223772920) — venue unavailable
+- 2022: [Modeling the small-world phenomenon with road networks](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.09888v1.pdf) — venue unavailable
+- 2021: [Atomic Power in Forks: A Super-Logarithmic Lower Bound for Implementing Butterfly Networks in the Nonatomic Binary Fork-Join Model](https://doi.org/10.1137/1.9781611976465.128) — Society for Industrial and Applied Mathematics eBooks
+- 2021: [C-Planarity Testing of Embedded Clustered Graphs with Bounded Dual Carving-Width](https://doi.org/10.1007/s00453-021-00839-2) — Algorithmica
+- 2021: [Convex-Straight-Skeleton Voronoi Diagrams for Segments and Convex Polygons](https://doi.org/10.1007/s00453-021-00824-9) — Algorithmica
+- 2021: [How to Catch Marathon Cheaters: New Approximation Algorithms for Tracking Paths](https://doi.org/10.1007/978-3-030-83508-8_32) — Lecture notes in computer science
+- 2021: [Parallel Network Mapping Algorithms](https://doi.org/10.1145/3409964.3461822) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2020: [A competitive analysis for the Start-Gap algorithm for online memory wear leveling](https://doi.org/10.1016/j.ipl.2020.106042) — Information Processing Letters
+- 2020: [Adaptive Exact Learning in a Mixed-Up World: Dealing with Periodicity, Errors and Jumbled-Index Queries in String Reconstruction](https://doi.org/10.1007/978-3-030-59212-7_12) — Lecture notes in computer science
+- 2020: [Inverse-Rendering-Based Analysis of the Fine Illumination Effects inSalvator Mundi](https://doi.org/10.1162/leon_a_01923) — Leonardo
+- 2020: [Reconstructing Binary Trees in Parallel](https://doi.org/10.1145/3350755.3400229) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2020: [Reconstructing Biological and Digital Phylogenetic Trees in Parallel](http://arxiv.org/abs/2006.15259) — arXiv (Cornell University)
+- 2019: [Computing k-Modal Embeddings of Planar Digraphs](http://arxiv.org/abs/1907.01630) — arXiv (Cornell University)
+- 2019: [Euclidean TSP, Motorcycle Graphs, and Other New Applications of Nearest-Neighbor Chains](http://arxiv.org/abs/1902.06875) — arXiv (Cornell University)
+- 2019: [Minimum-Width Drawings of Phylogenetic Trees](https://doi.org/10.1007/978-3-030-36412-0_4) — Lecture notes in computer science
+- 2019: [New applications of nearest-neighbor chains: Euclidean TSP and motorcycle graphs](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ISAAC.2019.51) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2019: [Tracking Paths in Planar Graphs](http://arxiv.org/abs/1908.05445) — arXiv (Cornell University)
+- 2018: [Computing Convex-Straight-Skeleton Voronoi Diagrams for Segments and Convex Polygons](https://doi.org/10.1007/978-3-319-94776-1_12) — Lecture notes in computer science
+- 2018: [Geometric Fingerprint Recognition via Oriented Point-Set Pattern Matching](http://arxiv.org/abs/1808.00561) — arXiv (Cornell University)
+- 2018: [Isogrammic-Fusion ORAM](https://doi.org/10.1145/3196494.3196500) — venue unavailable
+- 2018: [Optimally Sorting Evolving Data](http://arxiv.org/abs/1805.03350) — arXiv (Cornell University)
+- 2018: [Planar and poly-arc Lombardi drawings](https://openalex.org/W2890636645) — venue unavailable
+- 2018: [Quadratic Time Algorithms Appear to be Optimal for Sorting Evolving Data](http://arxiv.org/abs/1805.05443) — arXiv (Cornell University)
+- 2018: [Reactive Proximity Data Structures for Graphs](https://doi.org/10.1007/978-3-319-77404-6_56) — Lecture notes in computer science
+- 2018: [Stable-Matching Voronoi Diagrams: Combinatorial Complexity and Algorithms](https://jocg.org/index.php/jocg/article/view/3092) — Journal of computational geometry
+- 2018: [Subexponential-Time and FPT Algorithms for Embedded Flat Clustered Planarity](https://doi.org/10.1007/978-3-030-00256-5_10) — Lecture notes in computer science
+- 2017: [2-3 Cuckoo Filters for Faster Triangle Listing and Set Intersection](https://doi.org/10.1145/3034786.3056115) — ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS)
+- 2017: [Accountable Storage](https://doi.org/10.1007/978-3-319-61204-1_31) — Lecture notes in computer science
+- 2017: [Algorithms for Stable Matching and Clustering in a Grid](https://doi.org/10.1007/978-3-319-59108-7_10) — Lecture notes in computer science
+- 2017: [Answering Spatial Multiple-Set Intersection Queries Using 2-3 Cuckoo Hash-Filters](https://doi.org/10.1145/3139958.3140021) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2017: [Auditable Data Structures](https://doi.org/10.1109/eurosp.2017.46) — IEEE European Symposium on Security and Privacy
+- 2017: [BIOS ORAM](https://doi.org/10.1145/3139550.3139558) — venue unavailable
+- 2017: [BIOS ORAM: Improved Privacy-Preserving Data Access for Parameterized Outsourced Storage](http://arxiv.org/abs/1709.06534) — arXiv (Cornell University)
+- 2017: [Brief Announcement](https://doi.org/10.1145/3087556.3087599) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2017: [Defining Equitable Geographic Districts in Road Networks via Stable Matching](https://doi.org/10.1145/3139958.3140015) — ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)
+- 2017: [Low Ply Drawings of Trees of Bounded Degrees](http://gdea.informatik.uni-koeln.de/1646/) — Graph Drawing E-print Archive (Die Universität zu Köln)
+- 2016: [A topological algorithm for determining how road networks evolve over time](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1609/1609.07239v1.pdf) — venue unavailable
+- 2016: [J-Viz: Finding algorithmic complexity attacks via graph visualization of Java bytecode](https://doi.org/10.1109/vizsec.2016.7739575) — IEEE Symposium on Visualization for Cyber Security (VIZSEC)
+- 2016: [Models and Algorithms for Graph Watermarking](https://doi.org/10.1007/978-3-319-45871-7_18) — Lecture notes in computer science
+- 2016: [More Practical and Secure History-Independent Hash Tables](https://doi.org/10.1007/978-3-319-45741-3_2) — Lecture notes in computer science
+- 2016: [Parallel Algorithms for Summing Floating-Point Numbers](https://doi.org/10.1145/2935764.2935779) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2016: [Parallel Equivalence Class Sorting](https://doi.org/10.1145/2935764.2935778) — ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)
+- 2016: [Parallel Equivalence Class Sorting: Algorithms, Lower Bounds, and Distribution-Based Analysis](http://arxiv.org/abs/1605.03643) — arXiv (Cornell University)
+- 2016: [Scheduling Autonomous Vehicle Platoons Through an Unregulated Intersection](https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2016.5) — DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)
+- 2016: [Verifiable Zero-Knowledge Order Queries and Updates for Fully Dynamic Lists and Trees](https://doi.org/10.1007/978-3-319-44618-9_12) — Lecture notes in computer science

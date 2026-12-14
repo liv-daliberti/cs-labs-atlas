@@ -1,0 +1,132 @@
+# Gene Y. Tsudik
+
+126 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Consumer Beware! Exploring Data Brokers' CCPA Compliance](https://doi.org/10.1109/sp63933.2026.00104) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2026: [DuoLungo: Usability Study of Duo 2FA](https://doi.org/10.14722/usec.2026.23017) — venue unavailable
+- 2026: [Let My Data Go: Data Brokers' Compliance with Opt-Out and Deletion Requests](https://arxiv.org/abs/2607.04552) — arXiv (Cornell University)
+- 2026: [Resilient Software Integrity for IoT Networks](https://doi.org/10.1145/3833428.3833433) — GetMobile Mobile Computing and Communications
+- 2026: [Scoop: Mitigation of Recapture Attacks on Provenance-Based Media Authentication](https://doi.org/10.1145/3810919.3810925) — GetMobile Mobile Computing and Communications
+- 2026: [Supporting Private and Efficient Consumer Requests to Data Brokers](https://doi.org/10.1145/3847192.3847365) — Workshop on Privacy in the Electronic Society
+- 2026: [What's on Your Mind? Exploring Privacy of Mental Health Apps](https://arxiv.org/abs/2605.02016) — arXiv (Cornell University)
+- 2025: [AuthentiSafe: Lightweight and Future-Proof Device-to-Device Authentication for IoT](https://doi.org/10.1145/3708821.3710831) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2025: [Congested by the Past: The Dataset Lag in Network Traffic Analysis](https://doi.org/10.1109/nca67271.2025.00018) — venue unavailable
+- 2025: [DB-PAISA: Discovery-Based Privacy-Agile IoT Sensing+Actuation](https://doi.org/10.56553/popets-2025-0070) — Proceedings on Privacy Enhancing Technologies
+- 2025: [EILID: Execution Integrity for Low-end IoT Devices](https://doi.org/10.23919/date64628.2025.10993255) — venue unavailable
+- 2025: [MADEA: A Malware Detection Architecture for IoT Blending Network Monitoring and Device Attestation](https://doi.org/10.1109/icc52391.2025.11161770) — International Conference on Communications
+- 2025: [Oblivious Digital Tokens](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2503/2503.03494v1.pdf) — venue unavailable
+- 2025: [SoK: Decoding the Enigma of Encrypted Network Traffic Classifiers](https://doi.org/10.1109/sp61157.2025.00165) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2025: [TOCTOU Resilient Attestation for IoT Networks](https://doi.org/10.1145/3715014.3722057) — ACM Conference on Embedded Networked Sensor Systems (SenSys)
+- 2025: [TOCTOU Resilient Attestation for IoT Networks (Full Version)](http://arxiv.org/abs/2502.07053) — arXiv (Cornell University)
+- 2025: [URL Inspection Tasks: Helping Users Detect Phishing Links in Emails](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2502/2502.20234v1.pdf) — venue unavailable
+- 2025: [Understanding reCAPTCHAv2 via a Large-Scale Live User Study](https://doi.org/10.14722/usec.2025.23021) — venue unavailable
+- 2024: [$$\mathcal {P}\textsf{IVA}$$: Privacy-Preserving Identity Verification Methods for Accountless Users via Private List Intersection and Variants](https://doi.org/10.1007/978-3-031-70896-1_18) — Lecture notes in computer science
+- 2024: [Acoustic Side-Channel Attacks on a Computer Mouse](https://doi.org/10.1007/978-3-031-64171-8_3) — Lecture notes in computer science
+- 2024: [Element Distinctness and Bounded Input Size in Private Set Intersection and Related Protocols](https://doi.org/10.1007/978-3-031-54770-6_2) — Lecture notes in computer science
+- 2024: [KESIC: Kerberos Extensions for Smart, IoT and CPS Devices](http://dx.doi.org/10.1109/icccn61486.2024.10637617) — Proceedings/Proceedings - International Conference on Computer Communications and Networks
+- 2024: [ProvCam: A Camera Module with Self-Contained TCB for Producing Verifiable Videos](https://doi.org/10.1145/3636534.3649383) — Proceedings of the 28th Annual International Conference on Mobile Computing And Networking
+- 2024: [Robust Secure Aggregation for Co-located IoT Devices with Corruption Localization](https://doi.org/10.1007/978-3-031-76934-4_3) — Lecture notes in computer science
+- 2024: [The SA4P Framework: Sensing and Actuation as a Privilege](https://doi.org/10.1145/3634737.3657006) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2024: [Toward Remotely Verifiable Software Integrity in Resource-Constrained IoT Devices](https://doi.org/10.1109/mcom.001.2300514) — IEEE Communications Magazine
+- 2024: [Towards Remotely Verifiable Software Integrity in Resource-Constrained IoT Devices](http://arxiv.org/abs/2401.04308) — arXiv (Cornell University)
+- 2023: [$\mathcal{P}\text{ARseL}$: Towards a Verified Root-of-Trust Over seL4](https://doi.org/10.1109/iccad57390.2023.10323832) — venue unavailable
+- 2023: [An Empirical Study & Evaluation of Modern CAPTCHAs](http://arxiv.org/abs/2307.12108) — arXiv (Cornell University)
+- 2023: [BLUFADER: Blurred face detection & recognition for privacy-friendly continuous authentication](https://doi.org/10.1016/j.pmcj.2023.101801) — Pervasive and Mobile Computing
+- 2023: [Caveat (IoT) Emptor: Towards Transparency of IoT Device Presence](https://doi.org/10.1145/3576915.3623089) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2023: [Caveat (IoT) Emptor: Towards Transparency of IoT Device Presence (Full Version)](https://doi.org/10.48550/arxiv.2309.03574) — arXiv (Cornell University)
+- 2023: [Dazed & Confused: A Large-Scale Real-World User Study of reCAPTCHAv2](http://arxiv.org/abs/2311.10911) — arXiv (Cornell University)
+- 2023: [Looking Backwards (and Forwards): NSF Secure and Trustworthy Computing 20-Year Retrospective Panel Transcription](https://doi.org/10.1109/msec.2022.3208721) — IEEE Security & Privacy
+- 2023: [PARseL: Towards a Verified Root-of-Trust over seL4](http://arxiv.org/abs/2308.11921) — arXiv (Cornell University)
+- 2023: [Poster: Control-Flow Integrity in Low-end Embedded Devices](https://doi.org/10.1145/3576915.3624374) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2023: [Puppy: A Publicly Verifiable Watermarking Protocol](http://arxiv.org/abs/2312.09125) — arXiv (Cornell University)
+- 2023: [VICEROY: GDPR-/CCPA-compliant Enforcement of Verifiable Accountless Consumer Requests](https://doi.org/10.14722/ndss.2023.23074) — Network and Distributed System Security Symposium
+- 2022: [Balancing Security and Privacy in Genomic Range Queries](https://doi.org/10.1145/3575796) — ACM Transactions on Privacy and Security
+- 2022: [CASU](https://doi.org/10.1145/3508352.3549450) — venue unavailable
+- 2022: [CASU: Compromise Avoidance via Secure Update for Low-end Embedded Systems](http://arxiv.org/abs/2209.00813) — arXiv (Cornell University)
+- 2022: [Privacy-Friendly De-authentication with BLUFADE: Blurred Face Detection](https://doi.org/10.1109/percom53586.2022.9762394) — IEEE International Conference on Pervasive Computing and Communications
+- 2022: [Privacy-from-Birth: Protecting Sensed Data from Malicious Sensors with VERSA](https://doi.org/10.1109/sp46214.2022.9833737) — Proceedings - IEEE Symposium on Security and Privacy/Proceedings of the ... IEEE Symposium on Security and Privacy
+- 2022: [SCRAPS : Scalable Collective Remote Attestation for Pub-Sub IoT Networks with Untrusted Proxy Verifier](https://www.usenix.org/conference/usenixsecurity22/presentation/petzi) — Universitätsbibliographie, Universität Duisburg-Essen
+- 2022: [SEDIMENT: An IoT-device-centric Methodology for Scalable 5G Network Security](https://doi.org/10.1109/wcnc51071.2022.9771654) — IEEE Wireless Communications and Networking Conference
+- 2022: [Thermal (and Hybrid Thermal/Audio) Side-Channel Attacks on Keyboard Input](http://arxiv.org/abs/2210.02234) — arXiv (Cornell University)
+- 2022: [V'CER: Efficient Certificate Validation in Constrained Networks](http://arxiv.org/abs/2205.01973) — arXiv (Cornell University)
+- 2022: [Vronicle: verifiable provenance for videos from mobile devices](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2109/2109.12712v1.pdf) — venue unavailable
+- 2022: [We Can Hear Your PIN Drop: An Acoustic Side-Channel Attack on ATM PIN Pads](https://doi.org/10.1007/978-3-031-17140-6_31) — Lecture notes in computer science
+- 2021: [CACTI: Captcha Avoidance via Client-side TEE Integration](http://arxiv.org/abs/2007.10397) — arXiv (Cornell University)
+- 2021: [DIALED: Data Integrity Attestation for Low-end Embedded Devices](https://doi.org/10.1109/dac18074.2021.9586180) — Proceedings - ACM IEEE Design Automation Conference
+- 2021: [GAROTA: Generalized Active Root-Of-Trust Architecture](http://arxiv.org/abs/2102.07014) — arXiv (Cornell University)
+- 2021: [On the Root of Trust Identification Problem](https://doi.org/10.1145/3412382.3458274) — International Conference on Information Processing in Sensor Networks (IPSN)
+- 2021: [On the TOCTOU Problem in Remote Attestation](https://doi.org/10.1145/3460120.3484532) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2021: [PDoT](https://doi.org/10.1145/3431171) — Digital Threats Research and Practice
+- 2021: [ROSEN](https://doi.org/10.1145/3474123.3486763) — venue unavailable
+- 2021: [Tiny-CFA: Minimalistic Control-Flow Attestation Using Verified Proofs of Execution](https://doi.org/10.23919/date51398.2021.9474029) — Design, Automation, and Test in Europe
+- 2020: [A Proactive Cache Privacy Attack on NDN](https://doi.org/10.1109/noms47738.2020.9110318) — IEEE/IFIP Network Operations and Management Symposium (NOMS)
+- 2020: [APEX: A Verified Architecture for Proofs of Execution on Remote Devices under Full Software Compromise.](http://arxiv.org/pdf/1908.02444.pdf) — arXiv (Cornell University)
+- 2020: [DE-auth of the Blue! Transparent De-authentication Using Bluetooth Low Energy Beacon](https://doi.org/10.1007/978-3-030-58951-6_14) — Lecture notes in computer science
+- 2020: [Exploring Effects of Auditory Stimuli on CAPTCHA Performance](https://doi.org/10.1007/978-3-030-54455-3_11) — Lecture notes in computer science
+- 2020: [ProMACs: Progressive and Resynchronizing MACs for Continuous Efficient Authentication of Message Streams](https://doi.org/10.1145/3372297.3423349) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2020: [SIMPLE: A Remote Attestation Approach for Resource-constrained IoT devices](https://doi.org/10.1109/iccps48487.2020.00036) — ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)
+- 2020: [Tiny-CFA: A Minimalistic Approach for Control-Flow Attestation Using Verified Proofs of Execution](http://arxiv.org/abs/2011.07400) — arXiv (Cornell University)
+- 2019: [A Verified Architecture for Proofs of Execution on Remote Devices under Full Software Compromise](http://arxiv.org/abs/1908.02444) — arXiv (Cornell University)
+- 2019: [Advancing remote attestation via computer-aided formal verification of designs and synthesis of executables](https://doi.org/10.1145/3317549.3323403) — venue unavailable
+- 2019: [HEALED: HEaling & Attestation for Low-End Embedded Devices](https://doi.org/10.1007/978-3-030-32101-7_36) — Lecture notes in computer science
+- 2019: [In Content We Trust: Network-Layer Trust in Content-Centric Networking](https://doi.org/10.1109/tnet.2019.2926320) — IEEE/ACM Transactions on Networking
+- 2019: [PDoT: private DNS-over-TLS with TEE support](https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1909/1909.11601v1.pdf) — venue unavailable
+- 2019: [PILOT : Password and PIN information leakage from obfuscated typing videos](https://doi.org/10.3233/jcs-191289) — Journal of Computer Security
+- 2019: [PURE: Using Verified Remote Attestation to Obtain Proofs of Update, Reset and Erasure in low-End Embedded Systems](https://doi.org/10.1109/iccad45719.2019.8942118) — venue unavailable
+- 2019: [Skype & Type](https://doi.org/10.1145/3365366) — ACM Transactions on Privacy and Security
+- 2019: [Thermanator](https://doi.org/10.1145/3321705.3329846) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2019: [Towards Systematic Design of Collective Remote Attestation Protocols](https://doi.org/10.1109/icdcs.2019.00120) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2019: [{VRASED}: A Verified Hardware/Software Co-Design for Remote Attestation](https://www.usenix.org/system/files/sec19-nunes.pdf) — USENIX Security Symposium
+- 2018: [ASSURED: Architecture for Secure Software Update of Realistic Embedded Devices](https://doi.org/10.1109/tcad.2018.2858422) — IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+- 2018: [Assentication: User De-authentication and Lunchtime Attack Mitigation with Seated Posture Biometric](https://doi.org/10.1007/978-3-319-93387-0_32) — Lecture notes in computer science
+- 2018: [Content-Centric and Named-Data Networking Security: The Good, The Bad and The Rest](https://doi.org/10.1109/lanman.2018.8475052) — IEEE International Symposium on Local and Metropolitan Area Networks (LANMAN)
+- 2018: [ERASMUS: Efficient remote attestation via self-measurement for unattended settings](https://doi.org/10.23919/date.2018.8342195) — Design, Automation, and Test in Europe
+- 2018: [Formally Verified Hardware/Software Co-Design for Remote Attestation](http://arxiv.org/abs/1811.00175) — arXiv (Cornell University)
+- 2018: [Initializing trust in smart devices via presence attestation](https://doi.org/10.1016/j.comcom.2018.07.004) — Computer Communications
+- 2018: [Invited: Reconciling Remote Attestation and Safety-Critical Operation on Simple IoT Devices](https://doi.org/10.1109/dac.2018.8465928) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [KRB-CCN: Lightweight Authentication & Access Control for Private Content-Centric Networks](http://arxiv.org/abs/1804.03820) — arXiv (Cornell University)
+- 2018: [KRB-CCN: Lightweight Authentication and Access Control for Private Content-Centric Networks](https://doi.org/10.1007/978-3-319-93387-0_31) — Lecture notes in computer science
+- 2018: [MTRA: Multi-Tier randomized remote attestation in IoT networks](https://doi.org/10.1016/j.cose.2018.10.008) — Computers & Security
+- 2018: [Reconciling remote attestation and safety-critical operation on simple IoT devices](https://doi.org/10.1145/3195970.3199853) — Proceedings - ACM IEEE Design Automation Conference
+- 2018: [Remote Attestation via Self-Measurement](https://doi.org/10.1145/3279950) — ACM Transactions on Design Automation of Electronic Systems
+- 2018: [Remote attestation of IoT devices via SMARM: Shuffled measurements against roving malware](https://doi.org/10.1109/hst.2018.8383885) — IEEE International Symposium on Hardware Oriented Security and Trust (HOST)
+- 2018: [SILK-TV: Secret Information Leakage from Keystroke Timing Videos](https://doi.org/10.1007/978-3-319-99073-6_13) — Lecture notes in computer science
+- 2018: [Security and Privacy Analysis of National Science Foundation Future Internet Architectures](https://doi.org/10.1109/comst.2018.2798280) — IEEE Communications Surveys & Tutorials
+- 2018: [Temporal Consistency of Integrity-Ensuring Computations and Applications to Embedded Systems Security](https://doi.org/10.1145/3196494.3196526) — venue unavailable
+- 2018: [Thermanator: Thermal Residue-Based Post Factum Attacks On Keyboard Password Entry](http://arxiv.org/abs/1806.10189) — arXiv (Cornell University)
+- 2018: [US-AID: Unattended Scalable Attestation of IoT Devices](https://doi.org/10.1109/srds.2018.00013) — Proceedings/Proceedings - Symposium on Reliable Distributed Systems
+- 2017: [An Exploration of the Effects of Sensory Stimuli on the Completion of Security Tasks](https://doi.org/10.1109/msp.2017.4251110) — IEEE Security & Privacy
+- 2017: [Authentication using pulse-response biometrics](https://doi.org/10.1145/3023359) — Communications of the ACM
+- 2017: [Can We Make a Cake and Eat it Too? A Discussion of ICN Security and Privacy](https://doi.org/10.1145/3041027.3041034) — ACM SIGCOMM Computer Communication Review
+- 2017: [Closing the Floodgate with Stateless Content-Centric Networking](https://doi.org/10.1109/icccn.2017.8038367) — International Conference on Computer Communication and Networks (ICCCN)
+- 2017: [Ditio](https://doi.org/10.1145/3131672.3131688) — ACM Conference on Embedded Networked Sensor Systems (SenSys)
+- 2017: [Don't Skype & Type!](https://doi.org/10.1145/3052973.3053005) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2017: [Don't Skype & Type! Acoustic Eavesdropping in Voice-Over-IP](http://arxiv.org/abs/1609.09359) — arXiv (Cornell University)
+- 2017: [FADEWICH: Fast Deauthentication Over the Wireless Channel](https://doi.org/10.1109/icdcs.2017.296) — IEEE International Conference on Distributed Computing Systems (ICDCS)
+- 2017: [FUsing Hybrid Remote Attestation with a Formally Verified Microkernel: Lessons Learned](https://doi.org/10.1109/dsn-w.2017.31) — IEEE/IFIP International Conference on Dependable Systems and Networks Workshops (DSN-W)
+- 2017: [Genomic Security (Lest We Forget)](https://doi.org/10.1109/msp.2017.3681055) — IEEE Security & Privacy
+- 2017: [Lights, Camera, Action! Exploring Effects of Visual Distractions on Completion of Security Tasks](https://doi.org/10.1007/978-3-319-61204-1_7) — Lecture notes in computer science
+- 2017: [Lightweight Swarm Attestation](https://doi.org/10.1145/3052973.3053010) — ACM Asia Conference on Computer and Communications Security (ASIA CCS)
+- 2017: [MTRA: Multiple-tier remote attestation in IoT networks](https://doi.org/10.1109/cns.2017.8228638) — IEEE Conference on Communications and Network Security
+- 2017: [Mitigating On-Path Adversaries in Content-Centric Networks](https://doi.org/10.1109/lcn.2017.97) — Conference on Local Computer Networks
+- 2017: [Namespace Tunnels in Content-Centric Networks](https://doi.org/10.1109/lcn.2017.105) — Conference on Local Computer Networks
+- 2017: [Presence Attestation](https://doi.org/10.1145/3133956.3134094) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2017: [Privacy-Aware Caching in Information-Centric Networking](https://doi.org/10.1109/tdsc.2017.2679711) — IEEE Transactions on Dependable and Secure Computing
+- 2017: [Private Set Projections & Variants](https://doi.org/10.1145/3139550.3139554) — venue unavailable
+- 2017: [Pulse-Response](https://doi.org/10.1145/3064645) — ACM Transactions on Privacy and Security
+- 2017: [When encryption is not enough](https://doi.org/10.1145/3125719.3125723) — ACM Conference on Information-Centric Networking (ICN)
+- 2016: [(The Futility of) Data Privacy in Content-Centric Networking](https://doi.org/10.1145/2994620.2994639) — venue unavailable
+- 2016: [AC3N: Anonymous communication in Content-Centric Networking](https://doi.org/10.1109/ccnc.2016.7444924) — IEEE Consumer Communications & Networking Conference (CCNC)
+- 2016: [BEAD: Best effort autonomous deletion in content-centric networking](https://doi.org/10.1109/ifipnetworking.2016.7497241) — IFIP Networking Conference (IFIP Networking)
+- 2016: [Bounded Size-Hiding Private Set Intersection](https://doi.org/10.1007/978-3-319-44618-9_24) — Lecture notes in computer science
+- 2016: [C-FLAT](https://doi.org/10.1145/2976749.2978358) — ACM SIGSAC Conference on Computer and Communications Security (CCS)
+- 2016: [C-FLAT: Control-FLow ATtestation for Embedded Systems Software](http://arxiv.org/abs/1605.07763) — arXiv (Cornell University)
+- 2016: [DARPA](https://doi.org/10.1145/2939918.2939938) — ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)
+- 2016: [Generating Secret Keys from Biometric Body Impedance Measurements](https://doi.org/10.1145/2994620.2994626) — venue unavailable
+- 2016: [Invited - Things, trouble, trust](https://doi.org/10.1145/2897937.2905020) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Network Names in Content-Centric Networking](https://doi.org/10.1145/2984356.2984373) — ACM Conference on Information-Centric Networking (ICN)
+- 2016: [Practical accounting in content-centric networking](https://doi.org/10.1109/noms.2016.7502841) — IEEE/IFIP Network Operations and Management Symposium (NOMS)
+- 2016: [Remote attestation for low-end embedded devices](https://doi.org/10.1145/2897937.2898083) — Proceedings - ACM IEEE Design Automation Conference
+- 2016: [Security and Privacy Analysis of NSF Future Internet Architectures](http://arxiv.org/abs/1610.00355) — arXiv (Cornell University)

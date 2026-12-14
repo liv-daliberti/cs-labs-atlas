@@ -1,0 +1,93 @@
+# Gillian Hayes
+
+87 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Collaboration and Assistive Technology: Facilitating Joint Awareness for Noise Sensitivity](https://doi.org/10.1145/3772318.3793203) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Digital Inequality in the Age of GenAI: How Rural versus Urban Parents Differ in AI Perceptions and Adoption](https://doi.org/10.1145/3773077.3812185) — ACM Interaction Design and Children Conference (IDC)
+- 2026: [Evaluating Glanceable Multi-Device Family Health Tracking with Smartwatches and Home Displays](https://doi.org/10.1145/3832000) — Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies
+- 2026: [FamilyBloom: Examining Ecologies of Collaboration in Family-Centered Health Tracking](https://doi.org/10.1145/3772318.3791277) — CHI Conference on Human Factors in Computing Systems
+- 2026: [Not Alone: Mental Health Support-Seeking Among Childhood and Young Adult Cancer Survivors](https://doi.org/10.1007/978-3-032-29596-5_22) — Lecture notes in computer science
+- 2026: [Perceptions of AI-Driven EdTech: Nationwide Survey and Focus Group Insights from Key End Users](https://doi.org/10.1145/3798278) — ACM Transactions on Computer-Human Interaction
+- 2026: [Shaping HCI Research for Children's Care Ecosystem Involvement](https://doi.org/10.1145/3772363.3778689) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [Sona: Personalized Soundscape Mediation to Support People with Sound Sensitivity](https://arxiv.org/abs/2604.00447) — arXiv (Cornell University)
+- 2026: [Sona: Towards Context-Aware, Real-Time Personalization of Acoustic Environments for Noise Sensitivity](https://doi.org/10.1145/3772363.3799034) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2026: [The Capacity to Care: Designing Social Technology for Sustained Engagement With Societal Challenges](https://doi.org/10.1145/3785651.3816117) — venue unavailable
+- 2026: [Understanding the Perspectives of Autistic Gamers through an Online Autistic Community and a Survey](https://doi.org/10.1145/3803421) — ACM Transactions on Accessible Computing
+- 2025: ["As an Autistic Person Myself:" The Bias Paradox Around Autism in LLMs](https://doi.org/10.1145/3706598.3713420) — CHI Conference on Human Factors in Computing Systems
+- 2025: [AudioBuddy: Demonstrating a Wearable and Mobile System Approach for Noise Sensitivity Awareness](https://doi.org/10.1145/3714394.3754370) — venue unavailable
+- 2025: [Beyond Individual Accommodations: The Collaborative Practices of ADHD Students in Post-Secondary Education](https://doi.org/10.1145/3663547.3746324) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2025: [Design Considerations for Conversational Agents to Assess the Social-emotional Well-being of Young Children in Low-Income South African Communities](https://doi.org/10.1145/3757232.3757235) — venue unavailable
+- 2025: [Design for Hope: Cultivating Deliberate Hope in the Face of Complex Societal Challenges](https://doi.org/10.1145/3715070.3748287) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2025: [Enchanted Forest: A Gamified Approach for Children's Self-Regulation in Noisy and Overstimulating Settings](https://doi.org/10.1145/3713043.3731554) — Interaction Design and Children
+- 2025: [Feasibility and Acceptability of the Mazi Umntanakho Digital Tool in South African Settings: A Qualitative Evaluation](https://doi.org/10.1002/icd.2567) — Infant and Child Development
+- 2025: [Informing the Design of Mobile and Wearable Technology for Noise Sensitivity MHCI017](https://doi.org/10.1145/3743725) — Proceedings of the ACM on Human-Computer Interaction
+- 2025: [Social by Nature: How Socio-tecture Shapes the Work of SMBs and Considerations for Reimagining Collaborative Human-AI Systems](https://doi.org/10.1145/3706598.3715019) — CHI Conference on Human Factors in Computing Systems
+- 2025: [Testing the feasibility of passive sensing among adolescents: Implications for mental health.](https://doi.org/10.1037/abn0001027) — Journal of Psychopathology and Clinical Science
+- 2024: [Accessibility through Awareness of Noise Sensitivity Management and Regulation Practices](https://doi.org/10.1145/3663548.3675630) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2024: [Co-Designing Situated Displays for Family Co-Regulation with ADHD Children](https://doi.org/10.1145/3613904.3642745) — CHI Conference on Human Factors in Computing Systems
+- 2024: [Designing Inclusive Future Augmented Realities](https://doi.org/10.1145/3613905.3636313) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2024: [Digital health intervention for children with ADHD to improve mental health intervention, patient experiences, and outcomes: a study protocol](https://doi.org/10.1186/s44247-024-00134-4) — BMC Digital Health
+- 2024: [What does Open Science mean for Educational Technology Research? Challenges, Opportunities, and a Call for Research](https://doi.org/10.35542/osf.io/s73xb) — venue unavailable
+- 2024: [Young Children’s Mental Well-Being in Low-Income South African Settings: A Qualitative Study](https://doi.org/10.1007/s10826-024-02929-5) — Journal of Child and Family Studies
+- 2023: [Codesign and the Art of Creating a Global Research-Practice Network Built for Impact](https://doi.org/10.1145/3583823) — interactions
+- 2023: [Designing an Evidence-based Mental Health Intervention Alongside University Students](https://doi.org/10.1007/978-3-031-35572-1_13) — Lecture notes in computer science
+- 2023: [Mazi Umntanakho “Know Your Child”: An Accessible Social-Emotional Assessment Tool for Children in Low-Income South African Communities](https://doi.org/10.1145/3594739.3610685) — venue unavailable
+- 2023: [Plan For Tomorrow: The Experience of Adolescent and Young Adult Childhood Cancer Survivors as they Transition to Adult Care](https://doi.org/10.1145/3610201) — Proceedings of the ACM on Human-Computer Interaction
+- 2023: [Supporting Noise Sensitivity and Emotion Regulation with Children](https://doi.org/10.1145/3585088.3593887) — ACM Interaction Design and Children Conference (IDC)
+- 2023: [Understanding Noise Sensitivity through Interactions in Two Online Autism Forums](https://doi.org/10.1145/3597638.3608413) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2023: [Unpacking the Lived Experiences of Smartwatch Mediated Self and Co-Regulation with ADHD Children](https://doi.org/10.1145/3544548.3581316) — CHI Conference on Human Factors in Computing Systems
+- 2023: [Young children’s mental well-being in vulnerable South African settings: qualitative insights for Mazi Umntanakho co-design](https://doi.org/10.21203/rs.3.rs-3720363/v1) — Research Square
+- 2022: ["It's a lonely disease": Cultivating Online Spaces for Social Support among People Living with Dementia and Dementia Caregivers](https://doi.org/10.1145/3555133) — Proceedings of the ACM on Human-Computer Interaction
+- 2022: [A Systematic Review and Thematic Analysis of Community-Collaborative Approaches to Computing Research](https://doi.org/10.1145/3491102.3517716) — CHI Conference on Human Factors in Computing Systems
+- 2022: [AudioBuddy: Using Sound Sensors to Support Sound Sensitivity Awareness in Autistic Individuals](https://doi.org/10.1145/3544793.3560336) — venue unavailable
+- 2022: [Digital health interventions for youth with ADHD: A mapping review](https://doi.org/10.1016/j.chbr.2022.100174) — Computers in Human Behavior Reports
+- 2022: [Global Filter: Augmenting Images to Support Seeing the “Big Picture” for People with Local Interference](https://doi.org/10.1145/3571812) — ACM Transactions on Computer-Human Interaction
+- 2022: [Interdisciplinary Tensions When Developing Digital Interventions Supporting Individuals With ADHD](https://doi.org/10.3389/fdgth.2022.876039) — Frontiers in Digital Health
+- 2022: [Me, My Health, and My Watch: How Children with ADHD Understand Smartwatch Health Data](https://doi.org/10.1145/3577008) — ACM Transactions on Computer-Human Interaction
+- 2022: [When Worlds Collide: Boundary Management of Adolescent and Young Adult Childhood Cancer Survivors and Caregivers](https://doi.org/10.1145/3491102.3517544) — CHI Conference on Human Factors in Computing Systems
+- 2021: [Adapting Multidevice Deployments During a Pandemic: Lessons Learned From Two Studies](https://doi.org/10.1109/mprv.2021.3104262) — IEEE Pervasive Computing
+- 2021: [Analysis Of Distance-Based Mental Health Support For Underrepresented University Students](https://doi.org/10.1145/3411763.3451708) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2021: [Grief-Stricken in a Crowd: The Language of Bereavement and Distress in Social Media](https://doi.org/10.1609/icwsm.v6i1.14256) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2021: [Parents’ perspectives on a smartwatch intervention for children with ADHD: Rapid deployment and feasibility evaluation of a pilot intervention to support distance learning during COVID-19](https://doi.org/10.1371/journal.pone.0258959) — PLoS ONE
+- 2021: [Research Advances in ADHD and Technology](https://doi.org/10.1007/978-3-031-01606-6) — Synthesis lectures on technology and health
+- 2021: [Social and Emotional Development](https://doi.org/10.1007/978-3-031-01606-6_5) — Synthesis lectures on assistive, rehabilitative, and health-preserving technologies
+- 2021: [The potential for emerging technologies to support self-regulation in children with ADHD: A literature review](https://doi.org/10.1016/j.ijcci.2021.100421) — International Journal of Child-Computer Interaction
+- 2020: [An Activity Centered Approach to Nonvisual Computer Interaction](https://doi.org/10.1145/3374211) — ACM Transactions on Computer-Human Interaction
+- 2020: [CoolCraig: A Smart Watch/Phone Application Supporting Co-Regulation of Children with ADHD](https://doi.org/10.1145/3334480.3382991) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [HCI and mHealth Wearable Tech: A Multidisciplinary Research Challenge](https://doi.org/10.1145/3334480.3375223) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2020: [Inclusive and engaged HCI](https://doi.org/10.1145/3378561) — interactions
+- 2020: [Interactive Technologies and Autism, Second Edition](https://doi.org/10.2200/s00988ed2v01y202002arh013) — Synthesis lectures on assistive, rehabilitative, and health-preserving technologies
+- 2020: [Roles in the Discussion](https://doi.org/10.1145/3415198) — Proceedings of the ACM on Human-Computer Interaction
+- 2020: [Supporting Self-Regulation of Children with ADHD Using Wearables](https://doi.org/10.1145/3313831.3376837) — CHI Conference on Human Factors in Computing Systems
+- 2020: [Why doesn't the conversational agent understand me?](https://doi.org/10.1145/3410530.3414401) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2019: [DanceCraft: A Whole-body Interactive System for Children with Autism](https://doi.org/10.1145/3308561.3354604) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2019: [Design in the Public Square](https://doi.org/10.1145/3359257) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [Designing a wearable technology application for enhancing executive functioning skills in children with ADHD](https://doi.org/10.1145/3341162.3343819) — Adjunct ACM International Joint Conference on Pervasive and Ubiquitous Computing and ACM International Symposium on Wearable Computers (UbiComp/ISWC)
+- 2019: [Home Worlds: Situating Domestic Computing in Everyday Life Through a Study of DIY Home Repair](https://doi.org/10.1145/3359263) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [Inclusive and Engaged Research](https://doi.org/10.1145/3290607.3313771) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2019: [Older Adults with Dementia in an Online Forum](https://doi.org/10.1145/3311957.3359477) — ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
+- 2019: [Orienting to Networked Grief](https://doi.org/10.1145/3359129) — Proceedings of the ACM on Human-Computer Interaction
+- 2019: [Paper Prototyping Comfortable VR Play for Diverse Sensory Needs](https://doi.org/10.1145/3290607.3313080) — Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)
+- 2018: [How Much is 'Too Much'?](https://doi.org/10.1145/3274370) — Proceedings of the ACM on Human-Computer Interaction
+- 2018: [Wearable Assistive Technologies for Autism: Opportunities and Challenges](https://doi.org/10.1109/mprv.2018.022511239) — IEEE Pervasive Computing
+- 2018: [vrSocial](https://doi.org/10.1145/3173574.3173778) — CHI Conference on Human Factors in Computing Systems
+- 2017: [(In)Visibility in Disability and Assistive Technology](https://doi.org/10.1145/3132040) — ACM Transactions on Accessible Computing
+- 2017: [Changes in Social Media Affect, Disclosure, and Sociality for a Sample of Transgender Americans in 2016’s Political Climate](https://doi.org/10.1609/icwsm.v11i1.14866) — Proceedings of the International AAAI Conference on Web and Social Media
+- 2017: [Class Confessions](https://doi.org/10.1145/3025453.3025921) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Evaluating an iPad Game to Address Overselectivity in Preliterate AAC Users with Minimal Verbal Behavior](https://doi.org/10.1145/3132525.3132551) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+- 2017: [Making in Minecraft](https://doi.org/10.1145/3078072.3079749) — ACM Conference on Interaction Design and Children (IDC)
+- 2017: [ProCom](https://doi.org/10.1145/3025453.3026014) — CHI Conference on Human Factors in Computing Systems
+- 2017: [Relationship breakup disclosures and media ideologies on Facebook](https://doi.org/10.1177/1461444817711402) — New Media & Society
+- 2017: [The Tangible Desktop](https://doi.org/10.1145/3075222) — ACM Transactions on Accessible Computing
+- 2017: [Understanding the Role Fluidity of Stakeholders During Assistive Technology Research "In the Wild"](https://doi.org/10.1145/3025453.3025493) — CHI Conference on Human Factors in Computing Systems
+- 2016: ["Will I always be not social?"](https://doi.org/10.1145/2858036.2858038) — CHI Conference on Human Factors in Computing Systems
+- 2016: [AIR](https://doi.org/10.1145/2968219.2971447) — venue unavailable
+- 2016: [Creating Meaning in a World of Quantified Selves](https://doi.org/10.1109/mprv.2016.39) — IEEE Pervasive Computing
+- 2016: [Digital Footprints and Changing Networks During Online Identity Transitions](https://doi.org/10.1145/2858036.2858136) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Integrating Patient-Generated Health Data Into Clinical Care Settings or Clinical Decision-Making: Lessons Learned From Project HealthDesign](https://doi.org/10.2196/humanfactors.5919) — JMIR Human Factors
+- 2016: [Pervasive Displays in Classrooms of Children with Severe Autism](https://doi.org/10.1109/mprv.2016.49) — IEEE Pervasive Computing
+- 2016: [SayWAT](https://doi.org/10.1145/2858036.2858215) — CHI Conference on Human Factors in Computing Systems
+- 2016: [Supplementing Public Health Inspection via Social Media](https://doi.org/10.1371/journal.pone.0152117) — PLoS ONE
+- 2016: [Would You Be Mine](https://doi.org/10.1145/2982142.2982172) — International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)

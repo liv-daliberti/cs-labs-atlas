@@ -1,0 +1,61 @@
+# Iftekhar Ahmed
+
+55 attributed papers in the current UC Irvine build.
+
+Attribution is provisional until the later identity and paper audits pass. See the CSV for appointment and identity evidence.
+
+- 2026: [Agents with Feelings? Personality and Emotion in Multi-Agent Software Teams](https://arxiv.org/abs/2607.05659) — arXiv (Cornell University)
+- 2026: [An Empirical Study on Evaluating Accessible Code Generation Capabilities of LLMs](https://doi.org/10.1145/3820782) — ACM Transactions on Software Engineering and Methodology
+- 2026: [Automated Repair of Alloy Specifications in the Era of Large Language Models](https://doi.org/10.1109/tse.2026.3682711) — IEEE Transactions on Software Engineering
+- 2026: [Beyond Output Correctness: Benchmarking and Evaluating Large Language Model Reasoning in Coding Tasks](https://arxiv.org/abs/2604.12379) — arXiv (Cornell University)
+- 2026: [Enhancing LLM Performance Through Debate: An Empirical Study on Multi-Agent Debate for Coding Tasks](https://doi.org/10.1145/3846189) — ACM Transactions on Software Engineering and Methodology
+- 2026: [Evolving with AI: A Longitudinal Analysis of Developer Logs](https://doi.org/10.1145/3744916.3787811) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [Fine-Tuning vs. RAG for Multi-Hop Question Answering with Novel Knowledge](https://doi.org/10.18653/v1/2026.gem-main.37) — venue unavailable
+- 2026: [From Anatomy to Smells: An Empirical Study of SKILL.md in Agent Skills](https://arxiv.org/abs/2607.01456) — arXiv (Cornell University)
+- 2026: [Inside Out: Uncovering How Comment Internalization Steers LLMs for Better or Worse](https://doi.org/10.1145/3744916.3787776) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2026: [Learning From Humans: Automated Commit Message Generation Leveraging Human-Written Commit Message and Context](https://doi.org/10.1109/tse.2026.3701958) — IEEE Transactions on Software Engineering
+- 2026: [ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation](https://arxiv.org/abs/2607.08691) — arXiv (Cornell University)
+- 2026: [What Do Agents Communicate? Characterizing Information Exchange in Multi-Agent Systems](https://arxiv.org/abs/2605.20548) — arXiv (Cornell University)
+- 2025: ['It's a spectrum': Exploring Autonomy, Competence, and Relatedness in Software Development Processes and Tools](https://doi.org/10.1145/3706598.3713250) — CHI Conference on Human Factors in Computing Systems
+- 2025: [An Empirical Study on Automatically Detecting AI-Generated Source Code: How Far are We?](https://doi.org/10.1109/icse55347.2025.00064) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2025: [Artificial Intelligence for Software Engineering: The Journey So Far and the Road Ahead](https://doi.org/10.1145/3719006) — ACM Transactions on Software Engineering and Methodology
+- 2025: [Context Conquers Parameters: Outperforming Proprietary Llm in Commit Message Generation](https://doi.org/10.1109/icse55347.2025.00048) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2025: [Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories](https://doi.org/10.1109/msr66628.2025.00106) — IEEE/ACM International Conference on Mining Software Repositories (MSR)
+- 2025: [Test smell: A parasitic energy consumer in software testing](https://doi.org/10.1016/j.infsof.2025.107671) — Information and Software Technology
+- 2025: [What Makes a Great Software Quality Assurance Engineer?](https://doi.org/10.1109/tse.2025.3542763) — IEEE Transactions on Software Engineering
+- 2024: [A Deep Dive Into Large Language Model Code Generation Mistakes: What and Why?](http://arxiv.org/abs/2411.01414) — arXiv (Cornell University)
+- 2024: [Bug Analysis in Jupyter Notebook Projects: An Empirical Study](https://doi.org/10.1145/3641539) — ACM Transactions on Software Engineering and Methodology
+- 2024: [Carving Out Control Code: Automated Identification of Control Software in Autopilot Systems](https://doi.org/10.1145/3678259) — ACM Transactions on Cyber-Physical Systems
+- 2024: [Investigating the Impact of Code Comment Inconsistency on Bug Introducing](http://arxiv.org/abs/2409.10781) — arXiv (Cornell University)
+- 2024: [Ma11y: A Mutation Framework for Web Accessibility Testing](https://doi.org/10.1145/3650212.3652113) — ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
+- 2024: [Only diff Is Not Enough: Generating Commit Messages Leveraging Reasoning and Action of Large Language Model](https://doi.org/10.1145/3643760) — Proceedings of the ACM on software engineering.
+- 2024: [Using AI-based coding assistants in practice: State of affairs, perceptions, and ways forward](https://doi.org/10.1016/j.infsof.2024.107610) — Information and Software Technology
+- 2023: [Aligning Documentation and Q&A Forum through Constrained Decoding with Weak Supervision](https://doi.org/10.1109/icsme58846.2023.00043) — IEEE International Conference on Software Maintenance and Evolution (ICSME)
+- 2023: [Commit Message Matters: Investigating Impact and Evolution of Commit Message Quality](https://doi.org/10.1109/icse48619.2023.00076) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [Let's Go to the Whiteboard (Again): Perceptions From Software Architects on Whiteboard Architecture Meetings](https://doi.org/10.1109/tse.2023.3314410) — IEEE Transactions on Software Engineering
+- 2023: [Leveraging Feature Bias for Scalable Misprediction Explanation of Machine Learning Models](https://doi.org/10.1109/icse48619.2023.00135) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2023: [Mental Wellbeing at Work: Perspectives of Software Engineers](https://doi.org/10.1145/3544548.3581528) — CHI Conference on Human Factors in Computing Systems
+- 2023: [The Smelly Eight: An Empirical Study on the Prevalence of Code Smells in Quantum Computing](https://doi.org/10.1109/icse48619.2023.00041) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2022: [A case study of implicit mentoring, its prevalence, and impact in Apache](https://doi.org/10.1145/3540250.3549167) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2022: [An empirical study of emoji use in software development communication](https://doi.org/10.1016/j.infsof.2022.106912) — Information and Software Technology
+- 2022: [Code Smells in Machine Learning Systems](http://arxiv.org/abs/2203.00803) — arXiv (Cornell University)
+- 2022: [Different, Really! A comparison of Highly-Configurable Systems and Single Systems](https://doi.org/10.1016/j.infsof.2022.107035) — Information and Software Technology
+- 2022: [Investigating replication challenges through multiple replications of an experiment](https://doi.org/10.1016/j.infsof.2022.106870) — Information and Software Technology
+- 2021: [A Deep Dive into the Impact of COVID-19 on Software Development](https://doi.org/10.1109/tse.2021.3088759) — IEEE Transactions on Software Engineering
+- 2021: [AID: An Automated Detector for Gender-Inclusivity Bugs in OSS Project Pages](https://doi.org/10.1109/icse43902.2021.00128) — IEEE/ACM International Conference on Software Engineering (ICSE)
+- 2021: [An Empirical Examination of the Impact of Bias on Just-in-time Defect Prediction](https://doi.org/10.1145/3475716.3475791) — Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement
+- 2021: [An Empirical Study of Emoji Usage Impact in Open-Source Software](https://zenodo.org/record/5712320) — Zenodo (CERN European Organization for Nuclear Research)
+- 2021: [Are UX Evaluation Methods Providing the Same Big Picture?](https://doi.org/10.3390/s21103480) — Sensors
+- 2021: [Changes from the Trenches: Should We Automate Them?](http://arxiv.org/abs/2105.10157) — arXiv (Cornell University)
+- 2021: [Evaluating and Improving Static Analysis Tools Via Differential Mutation Analysis](https://doi.org/10.1109/qrs54544.2021.00032) — IEEE International Conference on Software Quality, Reliability and Security (QRS)
+- 2021: [Latte: Use-Case and Assistive-Service Driven Automated Accessibility Testing Framework for Android](https://doi.org/10.1145/3411764.3445455) — CHI Conference on Human Factors in Computing Systems
+- 2021: [PyNose: A Test Smell Detector For Python](https://doi.org/10.1109/ase51524.2021.9678615) — IEEE/ACM International Conference on Automated Software Engineering (ASE)
+- 2021: [We’ll Fix it in Post: What Do Bug Fixes in Video Game Update Notes Tell Us?](https://doi.org/10.1109/icse-companion52605.2021.00120) — IEEE/ACM International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+- 2020: [A Multiple Case Study of Artificial Intelligent System Development in Industry](https://doi.org/10.1145/3383219.3383220) — Evaluation and Assessment in Software Engineering
+- 2020: [Examining user reviews of conversational systems: a case study of Alexa skills](http://arxiv.org/abs/2003.00919) — arXiv (Cornell University)
+- 2020: [On the relationship between design discussions and design quality: a case study of Apache projects](https://doi.org/10.1145/3368089.3409707) — ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)
+- 2020: [Using Relative Lines of Code to Guide Automated Test Generation for Python](https://doi.org/10.1145/3408896) — ACM Transactions on Software Engineering and Methodology
+- 2019: [An empirical investigation into merge conflicts and their effect on software quality](https://doi.org/10.1007/s10664-019-09735-4) — Empirical Software Engineering
+- 2019: [Collaboration in Global Software Development: An Investigation on Research Trends and Evolution](https://doi.org/10.1109/icgse.2019.00028) — venue unavailable
+- 2019: [Land of Lost Knowledge: An Initial Investigation into Projects Lost Knowledge](https://doi.org/10.1109/esem.2019.8870171) — Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement
+- 2019: [Understanding Development Process of Machine Learning Systems: Challenges and Solutions](https://doi.org/10.1109/esem.2019.8870157) — Proceedings of the ... ACM-IEEE International Symposium on Empirical Software Engineering and Measurement/International Symposium on Empirical Software Engineering and Measurement
