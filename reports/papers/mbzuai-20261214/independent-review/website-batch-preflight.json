@@ -1,0 +1,108 @@
+{
+  "reviewed_at": "2026-12-14T16:24:52.607665+00:00",
+  "reviewed_by": "codex-mbzuai-s3-independent-1214",
+  "scope": "Actual serialized whole109 batch preflight, not a native sample audit; worker inputs never edited.",
+  "input_sha256": {
+    "lab-websites.json": "2399b7d24819c91049314cf0c5b6d0aa5a3cdf09a52fc93a219678f89b8eebcf",
+    "person-website-review.json": "dc6fafc1c552ad266548f5a763a15d39808162decac5ac6e60f1adbcd1fbffe1"
+  },
+  "source_packets": {
+    "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-20261214/sealed-v1/MANIFEST.json": "6fcaa4d623ab1873ca1862840bcba6cd8d90742e29a3084208973db1cd63ea1a",
+    "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-20261214/classifier-context-v2-sealed/classifier-context-receipt-v2.json": "018e64415c5f12fb1b17f699644b277e6c23850421940776248f770e8e16d7a4",
+    "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-20261214/tim-home-supplement/source-facts.json": "4c842af42388ce255e89cc2ac976ebad7e254f2be1784c72cbb6d6169cc20ce7",
+    "/n/fs/resemble/homogenizing-science/scratch/mbzuai-independent-20261214/yaqub-source-batch/sealed/yaqub-primary-source-facts.json": "df312757d47a877ae3d90670bbe4695b8309a21407f238b191bb1f09d392f107"
+  },
+  "counts": {
+    "population": 109,
+    "website": 78,
+    "reason": 31,
+    "passed": 107,
+    "failed": 2
+  },
+  "failures": [
+    {
+      "pi": "Dezhen Song",
+      "failed_checks": [
+        "expected_sourcequalified_kind"
+      ]
+    },
+    {
+      "pi": "Salem Lahlou",
+      "failed_checks": [
+        "expected_sourcequalified_kind"
+      ]
+    }
+  ],
+  "graph_checks": [
+    {
+      "kind": "actual_HTTP_original",
+      "url": "https://mbzuai-biomedia.com/",
+      "sha256": "022ecef9070fea0fe713f9861f78062fafdd02d9959d8c40cddffbae65b254dd",
+      "passed": true
+    },
+    {
+      "kind": "actual_HTTP_original",
+      "url": "https://mbzuai-biomedia.com/team",
+      "sha256": "3f526c5ae5916263d902e740d53b4de722841585cd590daa9ee3f5d1434000d1",
+      "passed": true
+    },
+    {
+      "kind": "actual_HTTP_original",
+      "url": "https://mbzuai-biomedia.com/about",
+      "sha256": "73d36d5abb0c5646bf56483b56523249a36602c0e67c6870c87a97a270e1ebeb",
+      "passed": true
+    },
+    {
+      "kind": "actual_HTTP_original",
+      "url": "https://mbzuai-biomedia.com/assets/index-kjLA64VL.js",
+      "sha256": "bb7a9ba31e37e8baab37d77af59472ee2e706046a7cf4f082940a2061ecbdcf6",
+      "passed": true
+    },
+    {
+      "kind": "actual_HTTP_original",
+      "url": "https://mbzuai-biomedia.com/assets/index-BSONqIt3.css",
+      "sha256": "1277b207de6bc9dd851e45bd7d2cf51c6d0fe7b5c26d336938c217df29911549",
+      "passed": true
+    },
+    {
+      "kind": "derived_dom",
+      "url": "https://mbzuai-biomedia.com/",
+      "sha256": "d4536c12bdf49026f7b5fe1a763ce088cb69eb5781afbcfffc5fef9ed16acd34",
+      "passed": true
+    },
+    {
+      "kind": "derived_visible",
+      "url": "https://mbzuai-biomedia.com/",
+      "sha256": "1b258373c571d3e549dde95be4eb882e5322629af515ab5f46ef3cce99d43142",
+      "passed": true
+    },
+    {
+      "kind": "derived_dom",
+      "url": "https://mbzuai-biomedia.com/team",
+      "sha256": "a896b45f46c822129436cd5834ebdead945acdac152831fa50020688f9088244",
+      "passed": true
+    },
+    {
+      "kind": "derived_visible",
+      "url": "https://mbzuai-biomedia.com/team",
+      "sha256": "bfbacbc8a01ce88053eba5c7380884f064d575fa3cc94af112981cf14b763f10",
+      "passed": true
+    },
+    {
+      "kind": "derived_dom",
+      "url": "https://mbzuai-biomedia.com/about",
+      "sha256": "c886d2880d117496000a1190109f8d3139cf56ea11e7ccd059edf2de4a9b3dd9",
+      "passed": true
+    },
+    {
+      "kind": "derived_visible",
+      "url": "https://mbzuai-biomedia.com/about",
+      "sha256": "7eb4eec265797eeafe1c11686508d7f9ab9a10caa328a28827364b010794f9c8",
+      "passed": true
+    }
+  ],
+  "existing_homes_audit_retained": true,
+  "native_final50_status": "Not yet supplied; this preflight does not replace required fresh final website audit.",
+  "network_requests": 0,
+  "canonical_writes": false
+}
