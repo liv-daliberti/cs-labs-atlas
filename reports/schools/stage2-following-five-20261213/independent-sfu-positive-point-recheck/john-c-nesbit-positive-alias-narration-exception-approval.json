@@ -1,0 +1,66 @@
+{
+ "status": "INDEPENDENTLY_APPROVED_EXACT_ADDITIONAL_POSITIVE_NARRATION_METADATA_EXCEPTION",
+ "reviewer": "codex-fresh-reviewer-20261213",
+ "source_freeze": "5979f0dd1",
+ "source_science": "2909268b0",
+ "name": "John C. Nesbit",
+ "existing_positive_decision": "census_alias",
+ "existing_physical_name": "John Nesbit",
+ "json_pointer": "cs-related-review.json/decisions/248/faculty_evidence/0/historical_appointment",
+ "old_value": {
+  "start": "2025-01-24",
+  "end": "2025-01-24",
+  "start_quote": "January 24, 2025",
+  "end_quote": "January 24, 2025"
+ },
+ "approved_operation": "Remove only the artificial paired bounds from this exact positive faculty-evidence narration and add this exact dated_role_observation. Preserve the complete existing role/source/quote/retrieval fields and existing alias decision/identity. No native or negative changes.",
+ "approved_dated_role_observation": {
+  "date": "2025-01-24",
+  "date_quote": "January 24, 2025",
+  "precision": "day",
+  "kind": "publication"
+ },
+ "exact_positive_node_preimage": {
+  "name": "John Nesbit",
+  "unit": "EDUC",
+  "url": "https://www.sfu.ca/education-research-hub/research-in-focus/research-matters/research-matters-past/john-nesbit.html",
+  "sha256": "a894a1c006ac9dab3bc62899e7a463995158139a9ad03777d4a127c42046c416",
+  "observed": "20261213151842",
+  "quote": "January 24, 2025 Dr. John Nesbit is a professor in the Faculty of Education",
+  "ladder": true,
+  "appointment_rank": "ladder",
+  "role": "Professor",
+  "reviewed_by": "codex-sfu-finish-author-20261213",
+  "reviewed_on": "2026-12-13",
+  "source_role_observation_point": "2025-01-24",
+  "interpretation_limit": "Actual single source-supported role point only; preserve current qualified status and other historical roles. No continuous appointment, source-capture employment start, or student/publication completeness inferred.",
+  "historical_appointment": {
+   "start": "2025-01-24",
+   "end": "2025-01-24",
+   "start_quote": "January 24, 2025",
+   "end_quote": "January 24, 2025"
+  }
+ },
+ "actual_original": {
+  "url": "https://www.sfu.ca/education-research-hub/research-in-focus/research-matters/research-matters-past/john-nesbit.html",
+  "sha256": "a894a1c006ac9dab3bc62899e7a463995158139a9ad03777d4a127c42046c416",
+  "status": 200,
+  "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-point-author/sealed-primary-originals-32884033.sqlite",
+  "table": "live",
+  "independently_reopened_raw_hash_verified": true,
+  "actual_role_quote": "Dr. John Nesbit is a professor in the Faculty of Education",
+  "actual_date_quote": "January 24, 2025"
+ },
+ "prior_same_source_replay_job": "32884507 COMPLETED0:0",
+ "same_case_old13_approved_person": "John Nesbit",
+ "new_eligibility_or_identity_judgment": false,
+ "native_object_change": false,
+ "negative_row_change": false,
+ "required_after_checks": [
+  "Exactly134 operations after previously approved Stephen FE and this alias FE correction.",
+  "Exhaustive positive-source guard has zero paired observation bounds; actual distinct stated employment intervals are preserved.",
+  "All185 fingerprints and original185/abbd95233ba5/50 signed50PASS0FAIL audit bytes remain exact.",
+  "All301 native154 fullobjects,346oldphysical/relations,353candidates and3918raw remain exact.",
+  "A coherent new frozen author handoff and independent final positive metadata recheck remain required."
+ ]
+}
