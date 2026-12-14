@@ -22,6 +22,9 @@ pis = json.loads(P.data('pis.json', 'mbzuai').read_text())
 original = json.loads((out / 'before-pis.json').read_text())
 bindings = json.loads(P.data('identity-bindings-school.json', 'mbzuai').read_text())
 websites = {r['pi']: r for r in json.loads(P.data('lab-websites.json', 'mbzuai').read_text())['labs']}
+paper_audit = json.loads((Path(__file__).parent / 'independent-review/paper-round1.json').read_text())
+assert paper_audit['accepted'] is False
+hold = f"held: independent paper20 weighted error {paper_audit['weighted_error']} exceeds {paper_audit['scoring']['maximum_accepted_weight']}"
 inventory = Path(os.environ.get('MBZUAI_INVENTORY_ROOT') or out)
 persons = json.load(gzip.open(inventory / 'dblp-persons.json.gz', 'rt'))['persons']
 with gzip.open(P.data('lab_papers.jsonl.gz', 'mbzuai'), 'rt') as stream:
@@ -115,7 +118,8 @@ for key, row in rows.items():
         variants[(row['pi'], row['doi'])].add(key)
 for row in rows.values():
     row['metadata_conflict'] = bool(row['doi'] and len(variants[(row['pi'], row['doi'])]) > 1)
-fields = ['pi', 'year', 'title', 'doi', 'paper_url', 'metadata_conflict', 'source_basis', 'source_urls', 'native_work_ids']
+    row['native_accuracy_status'] = hold if row['native_work_ids'] else 'source bibliography; no native school attribution'
+fields = ['pi', 'year', 'title', 'doi', 'paper_url', 'metadata_conflict', 'source_basis', 'source_urls', 'native_work_ids', 'native_accuracy_status']
 ordered = sorted(rows.values(), key=lambda r: (r['pi'].casefold(), -r['year'], r['title']))
 for filename, selected in [('faculty-bibliography.csv', ordered), ('native-lab-papers.csv', [r for r in ordered if r['native_work_ids']])]:
     with (target / filename).open('w', newline='') as stream:
@@ -137,12 +141,14 @@ alias = {}
 assert len({slug(p['pi']) for p in original}) == len(original), 'Distinct lab pages must not overwrite one another.'
 index = ['# MBZUAI: papers by lab', '',
          '2016–2026 source bibliographies and provisional native school links. Global bibliographies do not establish MBZUAI affiliation or appointment years. Metadata variants are retained and flagged; counts are citation records.', '',
-         '| Original record | Canonical PI | Source citations | Provisional native links |', '| --- | --- | ---: | ---: |']
+         'Native school-attribution batch ' + hold + '. [Failed accuracy audit](../independent-review/paper-round1.md).', '',
+         '| Original record | Canonical PI | Source citations | Native links (held) |', '| --- | --- | ---: | ---: |']
 for frame in sorted(original, key=lambda p: p['pi'].casefold()):
     name = alias.get(frame['pi'], frame['pi'])
     index.append(f"| [{frame['pi']}](linked-labs/{slug(frame['pi'])}.md) | {name} | {len(by_pi[name])} | {counts[name]} |")
     lines = ['# ' + frame['pi'], '', 'Canonical PI: ' + name + '.', '',
-             'Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.', '']
+             'Source-bound author citations; school affiliation and appointment years require separate evidence.', '',
+             'Native school-attribution batch ' + hold + '. [Failed accuracy audit](../../independent-review/paper-round1.md).', '']
     website = websites[name]
     if website.get('coverage') == 'website':
         lines += [f"Lab / PI page: [{website['url']}]({website['url']}).", '']
@@ -154,7 +160,7 @@ for frame in sorted(original, key=lambda p: p['pi'].casefold()):
         title = row['title'].replace('[', '\\[').replace(']', '\\]')
         note = ' [metadata conflict retained]' if row['metadata_conflict'] else ''
         if row['native_work_ids']:
-            note += ' [provisional MBZUAI link]'
+            note += ' [native school attribution held]'
         lines.append(f"- {row['year']}: [{title}]({row['paper_url']}){note}")
     if not by_pi[name]:
         lines.append('Source attribution remains open; zero records here does not establish no papers.')

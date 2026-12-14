@@ -130,6 +130,7 @@ if not result['private']:
               f"| Distinct works / publishing PIs | {result['unique_works']} / {result['labs_with_native_links']} |",
               f"| Website register | {len(verified)} captured websites; {len(doc['labs']) - len(verified)} scoped reasons |", '',
               'Native paper-batch acceptance: ' + ('accepted by recorded independent audit.' if paper_review.get('accepted') else 'held; see the independent paper audit and recorded acceptance decision.'),
+              paper_review.get('reason') or '',
               'Global author bibliographies do not establish school affiliation or appointment years.', '',
               'Source inventory: reports/papers/mbzuai-20261214/bibliography/all-labs.md',
               'Source and audit receipts: reports/papers/mbzuai-20261214/README.md', '']
