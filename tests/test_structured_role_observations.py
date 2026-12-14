@@ -1,0 +1,201 @@
+import copy
+import hashlib
+import json
+import sqlite3
+import zlib
+
+import pytest
+
+import cs_related_school as C
+import structured_role_observations as R
+
+
+def example():
+    record = dict(source='0000-0002-6406-1983', sourceName='Ming Li', visibility=dict(visibility='PUBLIC'),
+                  affiliationType=dict(value='employment'), roleTitle=dict(value='Associate Professor'),
+                  affiliationName=dict(value='Sun Yat-sen University'),
+                  departmentName=dict(value='School of Electronics and Information Technology'),
+                  startDate=dict(year='2017', month='04', day=''), endDate=dict(year='2018', month='02', day=''))
+    document = dict(affiliationGroups=dict(EMPLOYMENT=[dict(defaultAffiliation=record)]))
+    pointer = '/affiliationGroups/EMPLOYMENT/0/defaultAffiliation'
+    entry = dict(name='Ming Li', unit='SEIT', role='Associate Professor', quote='Associate Professor',
+                 url='https://orcid.org/0000-0002-6406-1983/affiliationGroups.json', observed='2026-12-14T04:34:57',
+                 json_pointer=pointer, ladder=True, appointment_rank='ladder',
+                 structured_role_observation=dict(format='orcid_self_entered_employment_end', record_pointer=pointer,
+                     source_orcid=record['source'], source_name='Ming Li', school_name_quote='Sun Yat-sen University',
+                     department_name_quote='School of Electronics and Information Technology', date_field='endDate',
+                     date='2018-02', precision='month', date_components=dict(year='2018', month='02', day='')))
+    return entry, document
+
+
+def test_ended_role_is_one_month_precision_point_and_keeps_raw_objects():
+    entry, document = example()
+    before = copy.deepcopy((entry, document))
+    point = R.validate(entry, 'sysu', document=document)
+    assert (entry, document) == before and point == entry['structured_role_observation']
+    assert C.faculty_observed(entry) == '201802'
+    assert C.dated_source_fields(entry) == dict(structured_role_observation=point, retrieved_at=entry['observed'])
+    assert 'historical_appointment' not in C.dated_source_fields(entry)
+
+
+def test_structured_observation_never_removes_a_role_qualification():
+    entry, document = example()
+    role = 'Visiting Associate Professor'
+    document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['roleTitle']['value'] = role
+    entry.update(role=role, quote=role, ladder=False, appointment_rank='visiting')
+    before = copy.deepcopy(entry)
+    assert R.validate(entry, 'sysu', document=document)['date'] == '2018-02'
+    assert entry == before and entry['appointment_rank'] == 'visiting' and entry['ladder'] is False
+
+
+@pytest.mark.parametrize('field', ['historical_appointment', 'dated_listing', 'dated_roster', 'dated_role_observation'])
+def test_even_an_empty_competing_date_mode_is_rejected(field):
+    entry, document = example()
+    entry[field] = {}
+    with pytest.raises(SystemExit, match='one supported structured observation'):
+        R.validate(entry, 'sysu', document=document)
+
+
+@pytest.mark.parametrize('change', ['record', 'person', 'self_source', 'institution', 'unit', 'role', 'private',
+                                  'education', 'different_endpoint', 'query', 'another_date', 'invented_day',
+                                  'invalid_day', 'missing_month', 'future', 'before_window', 'bounds', 'wrong_field',
+                                  'invalid_url', 'invalid_visibility'])
+def test_date_cannot_be_borrowed_or_fabricated(change):
+    entry, document = example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    proof = entry['structured_role_observation']
+    if change == 'record':
+        proof['record_pointer'] = '/affiliationGroups/EMPLOYMENT/1/defaultAffiliation'
+    elif change == 'person':
+        record['sourceName'] = 'Another Person'
+    elif change == 'self_source':
+        record['source'] = '0000-0002-1111-1111'
+    elif change == 'institution':
+        record['affiliationName']['value'] = proof['school_name_quote'] = 'National Sun Yat-sen University'
+    elif change == 'unit':
+        entry['unit'] = 'CSE'
+    elif change == 'role':
+        entry['quote'] = 'Professor'
+    elif change == 'private':
+        record['visibility']['visibility'] = 'PRIVATE'
+    elif change == 'education':
+        record['affiliationType']['value'] = 'education'
+    elif change == 'different_endpoint':
+        entry['url'] = 'https://orcid.org/0000-0002-6406-1983/public-record.json'
+    elif change == 'query':
+        entry['url'] += '?other=record'
+    elif change == 'another_date':
+        entry['dated_role_observation'] = dict(date='2018', date_quote='2018', kind='publication')
+    elif change == 'invented_day':
+        proof.update(date='2018-02-01', precision='day')
+    elif change == 'invalid_day':
+        record['endDate']['day'] = proof['date_components']['day'] = '30'
+        proof.update(date='2018-02-30', precision='day')
+    elif change == 'missing_month':
+        record['endDate'].update(month='', day='1')
+        proof['date_components'].update(month='', day='1')
+    elif change == 'future':
+        record['endDate']['year'] = proof['date_components']['year'] = '2027'
+        proof['date'] = '2027-02'
+    elif change == 'before_window':
+        record['endDate']['year'] = proof['date_components']['year'] = '2015'
+        proof['date'] = '2015-02'
+    elif change == 'bounds':
+        proof['start'] = '2017-04'
+    elif change == 'wrong_field':
+        proof['date_field'] = 'lastModified'
+    elif change == 'invalid_url':
+        entry['url'] = 'https://[invalid'
+    elif change == 'invalid_visibility':
+        record['visibility'] = ['PUBLIC']
+    with pytest.raises(SystemExit):
+        R.validate(entry, 'sysu', document=document)
+
+
+def test_hand_reader_binds_original_url_hash_and_same_record_without_joined_date_quote():
+    entry, document = example()
+    raw = json.dumps(document).encode()
+    entry['sha256'] = hashlib.sha256(raw).hexdigest()
+    db = sqlite3.connect(':memory:')
+    db.execute('create table captures (sha256 text,text text)')
+    db.execute('create table live (url text,status integer,sha256 text,raw_zlib blob,fetched_at text)')
+    db.execute('insert into live values(?,?,?,?,?)', (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
+    checked = C.hand_evidence('sysu', db, entries=[entry])['ming li'][0]
+    assert C.faculty_observed(checked) == '201802'
+    assert checked['quote'] == 'Associate Professor'
+    assert checked['structured_role_observation']['date_components'] == dict(year='2018', month='02', day='')
+    db.execute('update live set fetched_at=?', ('2017-12-31T00:00:00',))
+    with pytest.raises(SystemExit, match='retrieval must match its exact original receipt'):
+        C.hand_evidence('sysu', db, entries=[entry])
+    db.execute('update live set fetched_at=?', (entry['observed'],))
+    db.execute('update live set url=?', ('https://example.org/same-bytes',))
+    with pytest.raises(SystemExit, match='exact successful original URL/hash'):
+        C.hand_evidence('sysu', db, entries=[entry])
+
+
+def institution_example():
+    entry, document = example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['departmentName']['value'] = None
+    entry.update(unit='sysu', institution_context_only=True)
+    entry['structured_role_observation'].update(format='orcid_self_entered_institution_employment_end',
+                                               department_name_quote=None)
+    return entry, document
+
+
+def test_explicit_institution_only_end_keeps_unknown_department_and_one_point():
+    entry, document = institution_example()
+    before = copy.deepcopy((entry, document))
+    assert R.validate(entry, 'sysu', document=document)['date'] == '2018-02'
+    assert (entry, document) == before
+    assert C.faculty_observed(entry) == '201802'
+    assert entry['structured_role_observation']['department_name_quote'] is None
+
+
+@pytest.mark.parametrize('change', ['named_department', 'empty_department', 'missing_department',
+                                  'malformed_department', 'invented_quote', 'named_unit',
+                                  'missing_context_flag', 'false_context_flag'])
+def test_institution_only_format_cannot_invent_or_erase_a_unit(change):
+    entry, document = institution_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    if change == 'named_department':record['departmentName']['value'] = 'Computer Science'
+    elif change == 'empty_department':record['departmentName']['value'] = ''
+    elif change == 'missing_department':del record['departmentName']
+    elif change == 'malformed_department':record['departmentName'] = 'Computer Science'
+    elif change == 'invented_quote':entry['structured_role_observation']['department_name_quote'] = 'Computer Science'
+    elif change == 'named_unit':entry['unit'] = 'SEIT'
+    elif change == 'missing_context_flag':del entry['institution_context_only']
+    elif change == 'false_context_flag':entry['institution_context_only'] = False
+    with pytest.raises(SystemExit, match='institution-only'):
+        R.validate(entry, 'sysu', document=document)
+
+
+@pytest.mark.parametrize('change', ['person', 'self_source', 'school', 'role', 'date', 'visibility', 'pointer', 'endpoint'])
+def test_institution_only_format_retains_all_original_person_school_role_date_guards(change):
+    entry, document = institution_example()
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    if change == 'person':record['sourceName'] = 'Someone Else'
+    elif change == 'self_source':record['source'] = '0000-0000-0000-0000'
+    elif change == 'school':record['affiliationName']['value'] = 'National Sun Yat-sen University'
+    elif change == 'role':record['roleTitle']['value'] = 'Visiting Professor'
+    elif change == 'date':entry['structured_role_observation']['date'] = '2026-12'
+    elif change == 'visibility':record['visibility']['visibility'] = 'PRIVATE'
+    elif change == 'pointer':entry['json_pointer'] = '/affiliationGroups/EMPLOYMENT/1/defaultAffiliation'
+    elif change == 'endpoint':entry['url'] = 'https://example.org/affiliationGroups.json'
+    with pytest.raises(SystemExit):
+        R.validate(entry, 'sysu', document=document)
+
+
+def test_named_unit_format_still_rejects_original_null_department():
+    entry, document = example()
+    document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['departmentName']['value'] = None
+    entry['structured_role_observation']['department_name_quote'] = None
+    with pytest.raises(SystemExit, match='named charter unit'):
+        R.validate(entry, 'sysu', document=document)
+
+
+def test_institution_only_format_requires_an_explicit_null_value_key():
+    entry, document = institution_example()
+    del document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['departmentName']['value']
+    with pytest.raises(SystemExit, match='institution-only'):
+        R.validate(entry, 'sysu', document=document)

@@ -131,8 +131,13 @@ def test_source_group_ids_never_satisfy_person_or_bibliography_anchors(payload):
         SIG.reject_person_export(payload)
 
 
-def test_census_exports_only_resolved_people_and_preserves_partition(sources, monkeypatch):
-    rows, _, _, path, write = sources
+@pytest.mark.parametrize('observation_count', [1, 2])
+def test_census_exports_only_resolved_people_and_preserves_partition(sources, monkeypatch, observation_count):
+    rows, group, doc, path, write = sources
+    rows = rows[:observation_count]
+    group['observations'] = rows
+    group['id'] = SIG.group_id(group)
+    write('census-name-aliases.json', doc)
     resolved = dict(rows[0], name='Ada Example', name_listed='Ada Example',
                     titles=['Professor'], dept_title=['Professor'], rank='ladder',
                     profile='https://official.example/ada', quote='Ada Example Professor')
@@ -145,7 +150,7 @@ def test_census_exports_only_resolved_people_and_preserves_partition(sources, mo
     C.main('cas')
     census = json.loads(path('census-faculty.json').read_text())
     assert [record['name'] for record in census['faculty']] == ['Ada Example']
-    assert census['source_observation_partition']['unresolved_observations'] == 2
+    assert census['source_observation_partition']['unresolved_observations'] == observation_count
     assert census['source_observation_partition']['retained_observations'] == 1
     collection = json.loads(gzip.decompress(path('collection.json.gz').read_bytes()))
     assert [person['name'] for person in collection['people']] == ['Ada Example']
@@ -276,3 +281,12 @@ def test_source_only_cannot_erase_positive_basis_or_merge_resolved_rows(sources,
     monkeypatch.setattr(C.CO, 'section', lambda *args, **kwargs: {})
     with pytest.raises(ValueError, match='source-only identity conflicts'):
         C.main('cas')
+
+
+def test_empty_source_group_still_rejected(sources):
+    rows, group, doc, _, write = sources
+    group['observations'] = []
+    group['id'] = SIG.group_id(group)
+    write('census-name-aliases.json', doc)
+    with pytest.raises(ValueError, match='at least one unresolved observation'):
+        SIG.partition('cas', rows)

@@ -1135,12 +1135,14 @@ def dated_listing(entry, pdf):
 
 def faculty_observed(entry):
     """Date of the faculty assertion, distinct from retrieval of an old document."""
-    dated = entry.get('dated_listing') or entry.get('dated_roster') or entry.get('dated_role_observation')
+    dated = (entry.get('dated_listing') or entry.get('dated_roster') or entry.get('dated_role_observation')
+             or entry.get('structured_role_observation') or entry.get('teaching_role_observation'))
     return dated['date'].replace('-', '') if dated else entry.get('observed') or ''
 
 
 def dated_source_fields(entry):
-    field = next((name for name in ('dated_listing', 'dated_roster', 'dated_role_observation') if entry.get(name)), None)
+    field = next((name for name in ('dated_listing', 'dated_roster', 'dated_role_observation',
+                                   'structured_role_observation', 'teaching_role_observation') if entry.get(name)), None)
     return {field: entry[field], 'retrieved_at': entry['observed']} if field else {}
 
 
@@ -1374,6 +1376,32 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         historical = historical_appointment(key, e)
         from role_observations import validate as role_observation
         role_point = role_observation(e, original_texts=texts)
+        structured_point = None
+        if e.get('structured_role_observation') is not None:
+            from structured_role_observations import validate as structured_role_observation
+            row = c.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                            (e['url'], e['sha256'])).fetchone()
+            if not row or row[0] != 200 or not row[1]:
+                raise SystemExit(f"{e['name']}: structured role date needs its exact successful original URL/hash")
+            if row[2] != e.get('observed'):
+                raise SystemExit(f"{e['name']}: structured role date retrieval must match its exact original receipt")
+            raw = zlib.decompress(row[1])
+            if hashlib.sha256(raw).hexdigest() != e['sha256']:
+                raise SystemExit(f"{e['name']}: structured role date original hash mismatch")
+            try:
+                document = json.loads(raw)
+            except (ValueError, UnicodeError) as exc:
+                raise SystemExit(f"{e['name']}: structured role date needs original JSON") from exc
+            structured_point = structured_role_observation(e, key, document=document)
+        teaching_point = None
+        if e.get('teaching_role_observation') is not None:
+            from teaching_role_observations import validate as teaching_role_observation
+            row = c.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                            (e['url'], e['sha256'])).fetchone()
+            if not row or not row[1]:
+                raise SystemExit(f"{e['name']}: teaching responsibility needs its exact live original receipt")
+            teaching_point = teaching_role_observation(e, key, raw_html=zlib.decompress(row[1]),
+                receipt=dict(url=e['url'], sha256=e['sha256'], status=row[0], fetched_at=row[2]))
         dated = None
         if e.get('dated_listing') is not None:
             raw = (pdf_by_sha.get(e['sha256']) or {}).get(e['url'])
@@ -1388,6 +1416,8 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
             if rows is None:
                 raise SystemExit(f"{e['name']}: dated roster needs hash-verified PDF bytes at its exact source URL")
             roster = dated_roster(e, rows)
+        from qualified_professorships import validate as qualified_professorship
+        qualified = qualified_professorship(key, e, c)
         out.setdefault(' '.join(toks(e['name'])), []).append(dict(unit=e['unit'], url=e['url'], sha256=e['sha256'], observed=e.get('observed') or '', quote=e['quote'],
                                                                    ladder=bool(e.get('ladder', True)), hand=True,
                                                                    **({'json_pointer': e['json_pointer']} if 'json_pointer' in e else {}),
@@ -1397,7 +1427,10 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'dated_listing': dated} if dated else {}),
                                                                    **({'dated_roster': roster} if roster else {}),
                                                                    **({'historical_appointment': historical} if historical else {}),
-                                                                   **({'dated_role_observation': role_point} if role_point else {})))
+                                                                   **({'dated_role_observation': role_point} if role_point else {}),
+                                                                   **({'structured_role_observation': structured_point} if structured_point else {}),
+                                                                   **({'teaching_role_observation': teaching_point} if teaching_point else {}),
+                                                                   **({'qualified_academic_professorship': qualified} if qualified else {})))
     return out
 
 
@@ -1464,7 +1497,9 @@ def reviewed_pi_basis(key):
                if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
-        if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or e.get('appointment_rank') not in NONLADDER_PI_RANKS:
+        if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
+                        or e.get('appointment_rank') == 'other' and e.get('kind') == 'own_group'
+                        and e.get('qualified_academic_professorship')):
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
@@ -1499,6 +1534,14 @@ def reviewed_pi_basis(key):
     for e in entries:
         out[' '.join(toks(e['pi']))].append(e)
     return out
+
+
+def _group_role_match(faculty, basis):
+    return (faculty['unit'] == basis['unit'] and not faculty['ladder']
+            and faculty.get('appointment_rank') == basis['appointment_rank']
+            and (basis['appointment_rank'] != 'other'
+                 or bool(faculty.get('qualified_academic_professorship'))
+                 and faculty['qualified_academic_professorship'] == basis.get('qualified_academic_professorship')))
 
 
 def candidate_identity(candidate):
@@ -1842,8 +1885,9 @@ def review(key):
             fac = faculty_evidence(pages, names, TEACHING) + [e for k in dict.fromkeys(' '.join(toks(n)) for n in names) for e in hand.get(k, [])]
         lad = [e for e in fac if e['ladder']]
         group_basis = next((e for name in names for e in group_reviews.get(' '.join(toks(name)), [])
-                            if any(f['unit'] == e['unit'] and not f['ladder'] and f.get('appointment_rank') == e['appointment_rank'] for f in fac)), None)
-        pi_fac = lad or ([f for f in fac if f['unit'] == group_basis['unit'] and not f['ladder'] and f.get('appointment_rank') == group_basis['appointment_rank']] if group_basis else [])
+                            if any(_group_role_match(f, e)
+                                   for f in fac)), None)
+        pi_fac = lad or ([f for f in fac if _group_role_match(f, group_basis)] if group_basis else [])
         if not lad and group_basis and group_basis['kind'] == 'current_project_pi':
             role_point = group_basis['faculty_role_evidence']
             pi_fac = [f for f in pi_fac if all(f.get(k) == role_point.get(k) for k in ('url', 'sha256', 'quote', 'observed'))]

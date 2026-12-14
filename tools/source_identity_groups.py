@@ -64,8 +64,8 @@ def load(key, rows=None, document=None):
                 or not re.fullmatch(r'[0-9a-f]{64}', e.get('sha256') or '') for e in attempts):
             raise ValueError('source identity group: actual source-search receipts required')
         observations = group.get('observations')
-        if not isinstance(observations, list) or len(observations) < 2:
-            raise ValueError('source identity group: at least two unresolved observations required')
+        if not isinstance(observations, list) or not observations:
+            raise ValueError('source identity group: at least one unresolved observation required')
         for row in observations:
             fingerprint = digest(row)
             if fingerprint not in actual or actual[fingerprint] != row:

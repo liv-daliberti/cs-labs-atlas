@@ -31,7 +31,16 @@ def fold(s):
     return re.sub(r'[^a-z]', '', unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower())
 
 
-def same_person(found, person, name_listed=''):
+def caps_family_first(name):
+    """A literal all-capitals leading family name followed by mixed-case given names."""
+    words = squash(name).split()
+    if (len(words) < 2 or not re.fullmatch(r"[A-Z][A-Z'’-]+", words[0])
+            or re.fullmatch(r"[A-Z][A-Z'’-]+", words[1])):
+        return None
+    return words[1:], words[0]
+
+
+def same_person(found, person, name_listed='', *, family_first_caps=False):
     """True when the name a profile page prints is the roster person: the family-name tokens agree and one given name agrees or is an initial of it.
     `person` is the roster's given-first name, `name_listed` its 'Last, First' form (either may name the family name)."""
     def tokens(n):
@@ -40,7 +49,9 @@ def same_person(found, person, name_listed=''):
             last, first = (x.strip() for x in n.split(',', 1))
         else:
             words = n.split()
-            first, last = ' '.join(words[:-1]), (words[-1] if words else '')
+            family_first = caps_family_first(n) if family_first_caps else None
+            first, last = (' '.join(family_first[0]), family_first[1]) if family_first else (
+                ' '.join(words[:-1]), (words[-1] if words else ''))
         return [fold(w) for w in first.split() if fold(w)], fold(last)
     a_first, a_last = tokens(found)
     for ref in (person, name_listed):
@@ -149,7 +160,7 @@ _CJK = re.compile(r'[⺀-鿿豈-﫿＀-￯()（）]+')
 def cityu_staff_profile(html):
     """CityU staff profile (www6.cityu.edu.hk/stfprofile/<id>.htm and www.cs.cityu.edu.hk/profile/<id>.html, 2016-2019 template): the page's <h1> is the
     person ('Prof. JIA Xiaohua (CJK)', 'Prof LI, Qing CJK'), the first <h2> after it the title ('Head & Chair Professor of CS', 'Professor'). The honorific and
-    the Chinese characters are dropped; a page that prints the family name first without a comma ('JIA Xiaohua') returns None: no verbatim form of it passes same_person with a full name. The Contact Information
+    the Chinese characters are dropped. A printed family-first form remains verbatim; profile_evidence opts into the explicit uppercase-family marker when matching this format. The Contact Information
     block, the research text and the publications are never read."""
     soup = BeautifulSoup(html, 'html.parser')
     for tag in soup(['script', 'style']):
@@ -158,13 +169,6 @@ def cityu_staff_profile(html):
     if h1 is None:
         return None
     name = squash(_CJK.sub(' ', _CITYU_HONORIFIC.sub('', squash(h1.get_text(' '))))).strip()
-    if ',' not in name:
-        words = name.split()
-        fam = []
-        while words and len(words[0]) > 1 and words[0].isupper():
-            fam.append(words.pop(0))
-        if fam and words:
-            return None   # 'JIA Xiaohua': family name first without a comma cannot be both verbatim and read by same_person (the row would carry the family name alone)
     h2 = h1.find_next('h2')
     title = squash(h2.get_text(' ')) if h2 is not None else ''
     if not name or not title or re.match(r'(?i)contact', title):

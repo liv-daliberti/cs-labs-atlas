@@ -334,7 +334,7 @@ def judge(sw, con, cap, fmt, person, name_listed, year, half):
     parsed = PF.parse(html, fmt)
     if not parsed:
         return 'unusable', f'profile format {fmt} finds no person name and title', None
-    if not PF.same_person(parsed['name_listed'], person, name_listed):
+    if not PF.same_person(parsed['name_listed'], person, name_listed, family_first_caps=fmt == 'cityu_staff_profile'):
         return 'unusable', f"the page names {parsed['name_listed']!r}, not {person!r}", None
     flat = flat_text(sw, raw, ct, cap)
     parts = quote_parts(flat, parsed)
@@ -519,7 +519,14 @@ def rows_and_coverage(cfg, listing_db, rank_words, title_match, listing_rank, gi
             n, m = len(h['found']), len(h['people'])
             for person, (cap, ts, name_found, titles, parts, sha, url) in sorted(h['found'].items()):
                 dt = [t for t in titles if title_match[dept].search(t)]
-                rows.append(evidence_row(dept, f'{dept} {SLOT_SUFFIX}', year, half, ts, given_first(name_found) if ',' in name_found else name_found, titles, dt,
+                semantic_name = given_first(name_found) if ',' in name_found else name_found
+                if (settings(next(d for d in cfg['departments'] if d['code'] == dept))['format'] == 'cityu_staff_profile'
+                        and PF.caps_family_first(name_found)
+                        and PF.same_person(name_found, person, family_first_caps=True)):
+                    # The plan binds this exact adjacent-roster person to this exact profile URI.
+                    # Keep that semantic identity and the printed profile name as separate fields.
+                    semantic_name = person
+                rows.append(evidence_row(dept, f'{dept} {SLOT_SUFFIX}', year, half, ts, semantic_name, titles, dt,
                                          listing_rank(titles, dt, 'main', rank_words, None, year), url, cap, sha, public_quote(' [...] '.join(parts)), SOURCE_KIND,
                                          f'archived profile page dated {ts[:8]}; person listed in an adjacent-half roster'))
                 rows[-1]['name_listed'] = name_found
