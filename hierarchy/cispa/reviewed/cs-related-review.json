@@ -1,0 +1,5984 @@
+{
+ "school": "cispa",
+ "reviewed": "2026-12-11",
+ "rule": "CS-related faculty for a protocol school (protocol stage 2; owner rule 2026-10-22/28: computing-related faculty in any\ndepartment, computing being the object or the method of their research; administrative advisers are not PIs).\n\ncandidates  (a) every person a department with coverage \"affiliated\" lists with a professor rank (census rank ladder),\n                whose computing work is to be decided (Michigan ECE)\n            (b) every DBLP person whose dump record names the school (tools/dblp_affiliated.py: affiliation note or a URL\n                on a school domain) with >= MIN_DBLP records 2016-2026 and who is not in the census\n            (c) once the OpenAlex sweep is complete: tools/cs_related_candidates.py's rule on the school's sweep\n                (>= 8 school works, >= 5 DBLP-indexed and >= 20% so, ...), read from\n                hierarchy/<key>/cs-related-candidates-openalex.json (run it with --no-venues --stats --out that name);\n                an author id whose names match a census person or an (a)/(b) candidate is not a new candidate\n            -> hierarchy/<key>/cs-related-candidates.json\nunits       one Wayback capture per year 2016-2026 of every faculty listing URL the charter's [[affiliated_units]] name\n            (`listings`), into captures/<key>.sqlite (live only where the host's charter `use` is live)\nreview      faculty evidence: a 2016-2026 unit capture whose text has the candidate's name followed (within 300\n            characters, before the next person's name) by a professor title; the quote runs from the name through the\n            title. For (a) the department listing itself is the evidence.\n            computing evidence: the person's DBLP record (for (a) the one tools/dblp_ids_school.py decides; for (b) the\n            record that names the school) with its 2016-2026 record count (every DBLP record is a computing venue or a CS\n            preprint); >= MIN_DBLP records is computing as object or method. Learned 2026-10-29: a DBLP record without\n            the school in its notes is not evidence of no computing output (Hun-Seok Kim, Nadakuditi), so (a) is decided\n            negatively only when no DBLP person of the name has a 2016-2026 record.\n            computing-share test (owner decision 2026-10-30, Michigan; once hierarchy/<key>/oa-author-stats.json.gz\n            exists): it decides computing for pending (a) people, OpenAlex-rule (c) candidates, people without >=\n            MIN_DBLP DBLP records, and the acceptances the charter's [cs_related].share_test_settles names. Any other\n            DBLP-decided acceptance stands; its share result is recorded, with share_flag when the test fails. The person's\n            OpenAlex author ids at the school are (1) ids carrying the person's ORCID (census, from DBLP), and (2) ids\n            whose raw name has the person's family name and first spelled-out given name (nicknames allowed; 'Hyungjin\n            Myra Kim' is not Hun-Seok Kim), unless the id carries another ORCID or all its works end more than one year\n            before the person's first listing (a namesake: 'Joyce Wang', infectious diseases 2017-2023, is not Joyce\n            Yan-Ran Wang, listed from 2026). Over these ids' school works (papers only, 2016-2026): computing when >=\n            SHARE_MIN_CS are DBLP-indexed and they are >= SHARE_MIN of the works (the candidate rule's thresholds);\n            not computing when the test fails on >= SHARE_MIN_N works. With fewer works the test cannot fail: the\n            DBLP decision stands (>= MIN_DBLP records of the decided DBLP person: accepted), and a person with no\n            decided DBLP record (pending) is too_few_school_works (new and recent faculty: nothing to place in a lab\n            yet; revisit at the next sweep). When the person has no ORCID and the name-matched ids carry several, the\n            ids of the ORCID with the most school works are kept (with ids that carry none).\n            decision  accepted                 faculty evidence (ladder professor title) and computing evidence\n                      faculty_not_computing    faculty evidence, < MIN_DBLP DBLP records naming the school\n                      not_faculty_listed       reviewed source-specific exclusion (for example, an owner-decided\n                                               non-faculty record in the school charter)\n                      pending_source_coverage  no faculty evidence in the collected pages; absence cannot be decided\n                                               until the unit directories and pagination are reviewed for completeness\n                      research_or_other_rank   listed, but with a research / adjunct / emeritus / clinical title only\n                      pending_openalex         (a) only: DBLP has namesakes and none names the school; decided with the\n                                               OpenAlex sweep (an open coverage item until then)\n                      too_few_school_works     faculty evidence, fewer than SHARE_MIN_N school works and the share\n                                               test does not pass (revisit at the next sweep; not open)\n                      census_alias             the DBLP person is a census person under another name form\n                                               ('Satinder Singh' / 'Satinder Singh Baveja'); recorded for stage 5\n            -> hierarchy/<key>/cs-related-review.json {school, rule, reviewed, provisional, decisions: [...]}\n            -> census/<key>-additions.json: accepted people of other units (census format; is_pi with pi_basis\n               ladder_faculty from the unit listing; added = cs_related_review_<date>)\nhand        reviewed/cs-related-hand.json: faculty evidence from a person's own profile page (a unit directory that is a script shell proves nothing):\n            [{name, unit, url, sha256, observed, quote, ladder}]. `cs_related_school.py profile <key> \"<Name>\" <unit> <url>` fetches the page (the live page where\n            robots allows, else the latest Wayback capture), requires the name followed by a professor title, and appends the entry; `review` reads the file as\n            faculty evidence only when the sha256 is a stored capture whose text holds the quote verbatim. Computing uses the normal share test or the\n            existing minimum output of an evidenced, decided DBLP person; undecided namesake counts cannot supply that output.\nnon-ladder PIs: a source-checked non-ladder appointment can use an explicit\n            pi-basis-evidence.json own_group, advises_phd or advises_students record marked stage2_review=true,\n            with unit, role, observed and the original non-ladder appointment_rank. Its group/advising\n            quote is checked against stored source bytes. Appointment evidence, computing scope,\n            and candidate identity remain separate requirements. The appointment hand-review must\n            carry the same appointment_rank and unit; the original rank is retained.\ncandidate dispositions: a hand review may carry candidate_review with source, complete ids,\n            decision, why, identity_note and source-bound identity_evidence. Only negative\n            rank/status decisions or excluded_scope (R-HIER-05, with separate scope_evidence)\n            are supported. Exact source IDs keep homonyms separate; these reviews never admit a PI.\nhistorical appointments: a hand review may carry historical_appointment={start,end}\n            with explicit year or month bounds stated in its quote and matching a source-bound\n            census override period. The biography observation date is preserved but\n            supplies no current listing year. Research/teaching ranks still require the\n            separate PI-basis review. Native builders use the reviewed period.\ndated officer listings: a hand review may carry dated_listing with the PDF's date\n            and literal date quote, physical page, active PROFESSORS/READERS heading,\n            full entry name, appointment year and column-definition quote. The saved\n            PDF bytes and exact URL are checked. It supplies that calendar year only;\n            retrieval is retained separately and no appointment interval is inferred.",
+ "min_dblp": 5,
+ "share_test": {
+  "min_dblp_indexed": 5,
+  "min_share": 0.2,
+  "min_works_for_negative": 8,
+  "applied": true
+ },
+ "units_searched": [],
+ "counts": {
+  "pending_source_coverage": 125
+ },
+ "decisions": [
+  {
+   "name": "Abdallah Dawoud",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/239/8919"
+    ],
+    "dblp_window": 7,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/239/8919",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/239/8919",
+   "source_record": {
+    "name": "Abdallah Dawoud",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/239/8919",
+    "dblp_window": 7,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ahmad Ibrahim",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/23/5695-2"
+    ],
+    "dblp_window": 21,
+    "affiliation_notes": [
+     "CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH, Germany",
+     "TU Darmstadt, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/23/5695-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/23/5695-2",
+   "source_record": {
+    "name": "Ahmad Ibrahim",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/23/5695-2",
+    "dblp_window": 21,
+    "affiliations": [
+     "CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH, Germany",
+     "TU Darmstadt, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ahmed Salem",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/41/506-1"
+    ],
+    "dblp_window": 65,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/41/506-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/41/506-1",
+   "source_record": {
+    "name": "Ahmed Salem",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/41/506-1",
+    "dblp_window": 65,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alessandro Erba",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/315/0835-1"
+    ],
+    "dblp_window": 13,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/315/0835-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/315/0835-1",
+   "source_record": {
+    "name": "Alessandro Erba",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/315/0835-1",
+    "dblp_window": 13,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alexander Dax",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/240/8159"
+    ],
+    "dblp_window": 15,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/240/8159",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/240/8159",
+   "source_record": {
+    "name": "Alexander Dax",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/240/8159",
+    "dblp_window": 15,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alexander Kampmann",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/147/9010"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/147/9010",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/147/9010",
+   "source_record": {
+    "name": "Alexander Kampmann",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/147/9010",
+    "dblp_window": 11,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alexander Krause",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/40/7792-2"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "CISPA - Helmholtz-Zentrum für Informationssicherheit, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/40/7792-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA - Helmholtz-Zentrum für Informationssicherheit, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/40/7792-2",
+   "source_record": {
+    "name": "Alexander Krause",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/40/7792-2",
+    "dblp_window": 11,
+    "affiliations": [
+     "CISPA - Helmholtz-Zentrum für Informationssicherheit, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alexander Marx",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/178/7878"
+    ],
+    "dblp_window": 38,
+    "affiliation_notes": [
+     "TU Dortmund University, Dortmund, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Chair for Clinical Bioinformatics, Medical Faculty, Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/178/7878",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "TU Dortmund University, Dortmund, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/178/7878",
+   "source_record": {
+    "name": "Alexander Marx",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/178/7878",
+    "dblp_window": 38,
+    "affiliations": [
+     "TU Dortmund University, Dortmund, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Chair for Clinical Bioinformatics, Medical Faculty, Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Andreas Rau",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/14/3958-1"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA, Saarbrücken, Germany",
+     "Saarland University, Department of Computer Science, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/14/3958-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/14/3958-1",
+   "source_record": {
+    "name": "Andreas Rau",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/14/3958-1",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA, Saarbrücken, Germany",
+     "Saarland University, Department of Computer Science, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Anurag Singh",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/73/10122-6"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/73/10122-6",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/73/10122-6",
+   "source_record": {
+    "name": "Anurag Singh",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/73/10122-6",
+    "dblp_window": 8,
+    "affiliations": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ashwin Jha",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/170/3669"
+    ],
+    "dblp_window": 64,
+    "affiliation_notes": [
+     "Ruhr-University Bochum, Bochum, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Indian Statistical Institute, Kolkata, India"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/170/3669",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Ruhr-University Bochum, Bochum, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/170/3669",
+   "source_record": {
+    "name": "Ashwin Jha",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/170/3669",
+    "dblp_window": 64,
+    "affiliations": [
+     "Ruhr-University Bochum, Bochum, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Indian Statistical Institute, Kolkata, India"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Augusto Modanese",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/180/6827"
+    ],
+    "dblp_window": 42,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, St. Ingbert, Germany",
+     "Aalto University, Espoo, Finland",
+     "Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/180/6827",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, St. Ingbert, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/180/6827",
+   "source_record": {
+    "name": "Augusto Modanese",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/180/6827",
+    "dblp_window": 42,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, St. Ingbert, Germany",
+     "Aalto University, Espoo, Finland",
+     "Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Bartlomiej Surma",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/206/8592"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/206/8592",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/206/8592",
+   "source_record": {
+    "name": "Bartlomiej Surma",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/206/8592",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Benoit Cogliati",
+   "aliases": [
+    "Benoît Cogliati"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/154/9580"
+    ],
+    "dblp_window": 41,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Luxembourg"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/154/9580",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/154/9580",
+   "source_record": {
+    "name": "Benoit Cogliati",
+    "aliases": [
+     "Benoît Cogliati"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/154/9580",
+    "dblp_window": 41,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Luxembourg"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Björn Mathis",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/202/8379"
+    ],
+    "dblp_window": 14,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/202/8379",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/202/8379",
+   "source_record": {
+    "name": "Björn Mathis",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/202/8379",
+    "dblp_window": 14,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Boyang Zhang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/34/10139-8"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/34/10139-8",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/34/10139-8",
+   "source_record": {
+    "name": "Boyang Zhang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/34/10139-8",
+    "dblp_window": 11,
+    "affiliations": [
+     "Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Charlie Jacomme",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/195/3195"
+    ],
+    "dblp_window": 35,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "ENS Paris-Saclay, France"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/195/3195",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/195/3195",
+   "source_record": {
+    "name": "Charlie Jacomme",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/195/3195",
+    "dblp_window": 35,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "ENS Paris-Saclay, France"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Christine Utz",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/129/4413"
+    ],
+    "dblp_window": 24,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/129/4413",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/129/4413",
+   "source_record": {
+    "name": "Christine Utz",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/129/4413",
+    "dblp_window": 24,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Daniel Neuen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/176/5089"
+    ],
+    "dblp_window": 79,
+    "affiliation_notes": [
+     "Simon Fraser University, Burnaby, Canada",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/176/5089",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Simon Fraser University, Burnaby, Canada"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/176/5089",
+   "source_record": {
+    "name": "Daniel Neuen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/176/5089",
+    "dblp_window": 79,
+    "affiliations": [
+     "Simon Fraser University, Burnaby, Canada",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Daniel Weber",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/04/5465-7"
+    ],
+    "dblp_window": 16,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/04/5465-7",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/04/5465-7",
+   "source_record": {
+    "name": "Daniel Weber",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/04/5465-7",
+    "dblp_window": 16,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Daniele Taufer",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/239/4055"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/239/4055",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/239/4055",
+   "source_record": {
+    "name": "Daniele Taufer",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/239/4055",
+    "dblp_window": 8,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "David Kaltenpoth",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/234/7955"
+    ],
+    "dblp_window": 13,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/234/7955",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/234/7955",
+   "source_record": {
+    "name": "David Kaltenpoth",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/234/7955",
+    "dblp_window": 13,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "David Pfaff",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/159/0708"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/159/0708",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/159/0708",
+   "source_record": {
+    "name": "David Pfaff",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/159/0708",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Dhiman Chakraborty",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/239/8680-1"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/239/8680-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/239/8680-1",
+   "source_record": {
+    "name": "Dhiman Chakraborty",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/239/8680-1",
+    "dblp_window": 8,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Dipayan Das",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/75/9427-1"
+    ],
+    "dblp_window": 19,
+    "affiliation_notes": [
+     "Florida Atlantic University, Department of Mathematical Sciences, Boca Raton, FL, USA",
+     "NTT Corporation, Tokyo, Japan",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "National Institute of Technology, Department of Mathematics, Durgapur, India"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/75/9427-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Florida Atlantic University, Department of Mathematical Sciences, Boca Raton, FL, USA"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/75/9427-1",
+   "source_record": {
+    "name": "Dipayan Das",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/75/9427-1",
+    "dblp_window": 19,
+    "affiliations": [
+     "Florida Atlantic University, Department of Mathematical Sciences, Boca Raton, FL, USA",
+     "NTT Corporation, Tokyo, Japan",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "National Institute of Technology, Department of Mathematics, Durgapur, India"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Divyanshu Bhardwaj",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/191/4048-1"
+    ],
+    "dblp_window": 10,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/191/4048-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/191/4048-1",
+   "source_record": {
+    "name": "Divyanshu Bhardwaj",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/191/4048-1",
+    "dblp_window": 10,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Dominic Steinhöfel",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/188/4887"
+    ],
+    "dblp_window": 27,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Technical University of Darmstadt, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/188/4887",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/188/4887",
+   "source_record": {
+    "name": "Dominic Steinhöfel",
+    "aliases": [
+     "Dominic Scheurer"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/188/4887",
+    "dblp_window": 27,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Technical University of Darmstadt, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Dominik Wermke",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/203/1800"
+    ],
+    "dblp_window": 41,
+    "affiliation_notes": [
+     "North Carolina State University, Raleigh, NC, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/203/1800",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "North Carolina State University, Raleigh, NC, USA"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/203/1800",
+   "source_record": {
+    "name": "Dominik Wermke",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/203/1800",
+    "dblp_window": 41,
+    "affiliations": [
+     "North Carolina State University, Raleigh, NC, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Duc Cuong Nguyen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/45/1042-1"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/45/1042-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/45/1042-1",
+   "source_record": {
+    "name": "Duc Cuong Nguyen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/45/1042-1",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Esther Galby",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/159/6772"
+    ],
+    "dblp_window": 50,
+    "affiliation_notes": [
+     "Chalmers University of Technology, Gothenburg, Sweden",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/159/6772",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Chalmers University of Technology, Gothenburg, Sweden"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/159/6772",
+   "source_record": {
+    "name": "Esther Galby",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/159/6772",
+    "dblp_window": 50,
+    "affiliations": [
+     "Chalmers University of Technology, Gothenburg, Sweden",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Fabian Schwarz",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/272/7031"
+    ],
+    "dblp_window": 9,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/272/7031",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/272/7031",
+   "source_record": {
+    "name": "Fabian Schwarz",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/272/7031",
+    "dblp_window": 9,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Fionn Mc Inerney",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/210/4340"
+    ],
+    "dblp_window": 68,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/210/4340",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/210/4340",
+   "source_record": {
+    "name": "Fionn Mc Inerney",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/210/4340",
+    "dblp_window": 68,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Hadar Frenkel",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/199/3308"
+    ],
+    "dblp_window": 31,
+    "affiliation_notes": [
+     "Bar Ilan University, Israel",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/199/3308",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Bar Ilan University, Israel"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/199/3308",
+   "source_record": {
+    "name": "Hadar Frenkel",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/199/3308",
+    "dblp_window": 31,
+    "affiliations": [
+     "Bar Ilan University, Israel",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Hai Huang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/51/944-14"
+    ],
+    "dblp_window": 9,
+    "affiliation_notes": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/51/944-14",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/51/944-14",
+   "source_record": {
+    "name": "Hai Huang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/51/944-14",
+    "dblp_window": 9,
+    "affiliations": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Hamid Reza Ghaeini",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/154/7635"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/154/7635",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/154/7635",
+   "source_record": {
+    "name": "Hamid Reza Ghaeini",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/154/7635",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ilkan Esiyok",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/220/5413"
+    ],
+    "dblp_window": 9,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/220/5413",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/220/5413",
+   "source_record": {
+    "name": "Ilkan Esiyok",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/220/5413",
+    "dblp_window": 9,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ilya Grishchenko",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/180/7263"
+    ],
+    "dblp_window": 32,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "TU Wien, Vienna, Austria"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/180/7263",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/180/7263",
+   "source_record": {
+    "name": "Ilya Grishchenko",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/180/7263",
+    "dblp_window": 32,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "TU Wien, Vienna, Austria"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Inken Hagestedt",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/232/3003"
+    ],
+    "dblp_window": 10,
+    "affiliation_notes": [
+     "Apheris AI GmbH, Berlin, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Department of Computer Science, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/232/3003",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Apheris AI GmbH, Berlin, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/232/3003",
+   "source_record": {
+    "name": "Inken Hagestedt",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/232/3003",
+    "dblp_window": 10,
+    "affiliations": [
+     "Apheris AI GmbH, Berlin, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Department of Computer Science, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ivan Pryvalov",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/145/1626"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/145/1626",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/145/1626",
+   "source_record": {
+    "name": "Ivan Pryvalov",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/145/1626",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jacob Focke",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/202/1955"
+    ],
+    "dblp_window": 38,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/202/1955",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/202/1955",
+   "source_record": {
+    "name": "Jacob Focke",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/202/1955",
+    "dblp_window": 38,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jakob Greilhuber",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/372/1606"
+    ],
+    "dblp_window": 9,
+    "affiliation_notes": [
+     "CISPA, Saarbrücken, Germany",
+     "TU Wien, Austria"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/372/1606",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/372/1606",
+   "source_record": {
+    "name": "Jakob Greilhuber",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/372/1606",
+    "dblp_window": 9,
+    "affiliations": [
+     "CISPA, Saarbrücken, Germany",
+     "TU Wien, Austria"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Janis Kalofolias",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/194/4254"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/194/4254",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/194/4254",
+   "source_record": {
+    "name": "Janis Kalofolias",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/194/4254",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jenny Rau",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/202/8388"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/202/8388",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Saarland University, CISPA, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/202/8388",
+   "source_record": {
+    "name": "Jenny Rau",
+    "aliases": [
+     "Jenny Hotzkow"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/202/8388",
+    "dblp_window": 5,
+    "affiliations": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jie Huang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/29/6643-10"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/29/6643-10",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/29/6643-10",
+   "source_record": {
+    "name": "Jie Huang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/29/6643-10",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Johannes Krupp",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/153/5752"
+    ],
+    "dblp_window": 14,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/153/5752",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/153/5752",
+   "source_record": {
+    "name": "Johannes Krupp",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/153/5752",
+    "dblp_window": 14,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jonas Bushart",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/169/8821"
+    ],
+    "dblp_window": 7,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/169/8821",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/169/8821",
+   "source_record": {
+    "name": "Jonas Bushart",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/169/8821",
+    "dblp_window": 7,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jonas Schneider-Bensch",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/136/8459-1"
+    ],
+    "dblp_window": 17,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/136/8459-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/136/8459-1",
+   "source_record": {
+    "name": "Jonas Schneider-Bensch",
+    "aliases": [
+     "Jonas Schneider"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/136/8459-1",
+    "dblp_window": 17,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jordan Naccache (Ethan)",
+   "aliases": [
+    "Jordan Remy Reuven Naccache"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/307/9506"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "University of Luxembourg, Interdisciplinary Centre for Security, Reliability and Trust (SnT), Luxembourg",
+     "Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/307/9506",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Luxembourg, Interdisciplinary Centre for Security, Reliability and Trust (SnT), Luxembourg"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/307/9506",
+   "source_record": {
+    "name": "Jordan Naccache (Ethan)",
+    "aliases": [
+     "Jordan Remy Reuven Naccache",
+     "Jordan Ethan"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/307/9506",
+    "dblp_window": 11,
+    "affiliations": [
+     "University of Luxembourg, Interdisciplinary Centre for Security, Reliability and Trust (SnT), Luxembourg",
+     "Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Joscha Cüppers",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/285/3656"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/285/3656",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/285/3656",
+   "source_record": {
+    "name": "Joscha Cüppers",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/285/3656",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Junjie Chu",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/202/0112-2"
+    ],
+    "dblp_window": 14,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Uppsala University, Department of Information Technology, Uppsala, Sweden"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/202/0112-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/202/0112-2",
+   "source_record": {
+    "name": "Junjie Chu",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/202/0112-2",
+    "dblp_window": 14,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Uppsala University, Department of Information Technology, Uppsala, Sweden"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Kathrin Grosse",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/120/1856"
+    ],
+    "dblp_window": 44,
+    "affiliation_notes": [
+     "IBM Research, Zurich, Switzerland",
+     "EPFL, Lausanne, Switzerland",
+     "University of Cagliari, PRALab, Italy",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/120/1856",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "IBM Research, Zurich, Switzerland"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/120/1856",
+   "source_record": {
+    "name": "Kathrin Grosse",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/120/1856",
+    "dblp_window": 44,
+    "affiliations": [
+     "IBM Research, Zurich, Switzerland",
+     "EPFL, Lausanne, Switzerland",
+     "University of Cagliari, PRALab, Italy",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "University of Osnabrück, Institute of Cognitive Science, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Kecheng Shi",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/270/3558-1"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/270/3558-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/270/3558-1",
+   "source_record": {
+    "name": "Kecheng Shi",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/270/3558-1",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Kevin Morio",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/267/9482"
+    ],
+    "dblp_window": 7,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/267/9482",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/267/9482",
+   "source_record": {
+    "name": "Kevin Morio",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/267/9482",
+    "dblp_window": 7,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Konstantin Kuznetsov",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/52/7477-1"
+    ],
+    "dblp_window": 20,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/52/7477-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/52/7477-1",
+   "source_record": {
+    "name": "Konstantin Kuznetsov",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/52/7477-1",
+    "dblp_window": 20,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Leon Bettscheider",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/274/5801"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/274/5801",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/274/5801",
+   "source_record": {
+    "name": "Leon Bettscheider",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/274/5801",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Lukas Gerlach",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/156/3555"
+    ],
+    "dblp_window": 36,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/156/3555",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/156/3555",
+   "source_record": {
+    "name": "Lukas Gerlach",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/156/3555",
+    "dblp_window": 36,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Mang Zhao",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/270/6872"
+    ],
+    "dblp_window": 16,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/270/6872",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/270/6872",
+   "source_record": {
+    "name": "Mang Zhao",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/270/6872",
+    "dblp_window": 16,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Marco Vassena",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/185/6272"
+    ],
+    "dblp_window": 20,
+    "affiliation_notes": [
+     "Utrecht University, The Netherlands",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/185/6272",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Utrecht University, The Netherlands"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/185/6272",
+   "source_record": {
+    "name": "Marco Vassena",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/185/6272",
+    "dblp_window": 20,
+    "affiliations": [
+     "Utrecht University, The Netherlands",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Marius Steffens",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/205/2051"
+    ],
+    "dblp_window": 7,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/205/2051",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/205/2051",
+   "source_record": {
+    "name": "Marius Steffens",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/205/2051",
+    "dblp_window": 7,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Markus Bauer",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/38/2093-4"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/38/2093-4",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/38/2093-4",
+   "source_record": {
+    "name": "Markus Bauer",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/38/2093-4",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "María Gómez",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/172/3612-1"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz-Zentrum, Saarbrücken, Germany",
+     "Inria Lille Nord Europe, SPIRALS team, France"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/172/3612-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz-Zentrum, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/172/3612-1",
+   "source_record": {
+    "name": "María Gómez",
+    "aliases": [
+     "María Gómez Lacruz"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/172/3612-1",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz-Zentrum, Saarbrücken, Germany",
+     "Inria Lille Nord Europe, SPIRALS team, France"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Meng Wang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/93/6765-71"
+    ],
+    "dblp_window": 9,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/93/6765-71",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/93/6765-71",
+   "source_record": {
+    "name": "Meng Wang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/93/6765-71",
+    "dblp_window": 9,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Michael Kamp",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/133/7744"
+    ],
+    "dblp_window": 63,
+    "affiliation_notes": [
+     "TU Dortmund University, Germany",
+     "Ruhr University Bochum, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Monash, Australia"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/133/7744",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "TU Dortmund University, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/133/7744",
+   "source_record": {
+    "name": "Michael Kamp",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/133/7744",
+    "dblp_window": 63,
+    "affiliations": [
+     "TU Dortmund University, Germany",
+     "Ruhr University Bochum, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Monash, Australia"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Michael Schilling",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/40/1587"
+    ],
+    "dblp_window": 10,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/40/1587",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/40/1587",
+   "source_record": {
+    "name": "Michael Schilling",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/40/1587",
+    "dblp_window": 10,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Min Chen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/50/6996-32"
+    ],
+    "dblp_window": 35,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/50/6996-32",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/50/6996-32",
+   "source_record": {
+    "name": "Min Chen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/50/6996-32",
+    "dblp_window": 35,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Mingjie Li",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/48/10103-7"
+    ],
+    "dblp_window": 39,
+    "affiliation_notes": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/48/10103-7",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/48/10103-7",
+   "source_record": {
+    "name": "Mingjie Li",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/48/10103-7",
+    "dblp_window": 39,
+    "affiliations": [
+     "CISPA, Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Nataniel P. Borges",
+   "aliases": [
+    "Nataniel P. Borges Jr.",
+    "Nataniel Pereira Borges Jr."
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/202/8462"
+    ],
+    "dblp_window": 13,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/202/8462",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/202/8462",
+   "source_record": {
+    "name": "Nataniel P. Borges",
+    "aliases": [
+     "Nataniel P. Borges Jr.",
+     "Nataniel Pereira Borges Jr."
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/202/8462",
+    "dblp_window": 13,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Nicolas Huaman Groschopf",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/213/7298"
+    ],
+    "dblp_window": 19,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/213/7298",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/213/7298",
+   "source_record": {
+    "name": "Nicolas Huaman Groschopf",
+    "aliases": [
+     "Nicolas Huaman"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/213/7298",
+    "dblp_window": 19,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Niklas Medinger",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/272/7168"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/272/7168",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/272/7168",
+   "source_record": {
+    "name": "Niklas Medinger",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/272/7168",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Niklas Metzger",
+   "aliases": [
+    "Niklas O. Metzger"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/296/4267"
+    ],
+    "dblp_window": 31,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Reactive Systems Group, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/296/4267",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Reactive Systems Group, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/296/4267",
+   "source_record": {
+    "name": "Niklas Metzger",
+    "aliases": [
+     "Niklas O. Metzger"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/296/4267",
+    "dblp_window": 31,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Reactive Systems Group, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Nikolas Havrikov",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/153/5426"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/153/5426",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/153/5426",
+   "source_record": {
+    "name": "Nikolas Havrikov",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/153/5426",
+    "dblp_window": 11,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Nils Fleischhacker",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/78/10700"
+    ],
+    "dblp_window": 41,
+    "affiliation_notes": [
+     "Ruhr University Bochum, Germany",
+     "Carnegie Mellon University, Pittsburgh, PA, USA",
+     "Johns Hopkins University, Baltimore, MD, USA",
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/78/10700",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Ruhr University Bochum, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/78/10700",
+   "source_record": {
+    "name": "Nils Fleischhacker",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/78/10700",
+    "dblp_window": 41,
+    "affiliations": [
+     "Ruhr University Bochum, Germany",
+     "Carnegie Mellon University, Pittsburgh, PA, USA",
+     "Johns Hopkins University, Baltimore, MD, USA",
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Noa Izsak",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/350/0314"
+    ],
+    "dblp_window": 7,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Ben-Gurion University of the Negev, Israel"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/350/0314",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/350/0314",
+   "source_record": {
+    "name": "Noa Izsak",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/350/0314",
+    "dblp_window": 7,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Ben-Gurion University of the Negev, Israel"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Noemi Passing",
+   "aliases": [
+    "Noemi E. Passing"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/183/6327"
+    ],
+    "dblp_window": 20,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University: Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/183/6327",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/183/6327",
+   "source_record": {
+    "name": "Noemi Passing",
+    "aliases": [
+     "Noemi E. Passing"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/183/6327",
+    "dblp_window": 20,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University: Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Norine Coenen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/167/7922"
+    ],
+    "dblp_window": 17,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/167/7922",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/167/7922",
+   "source_record": {
+    "name": "Norine Coenen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/167/7922",
+    "dblp_window": 17,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Osman Mian",
+   "aliases": [
+    "Osman Ali Mian"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/294/0815"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/294/0815",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/294/0815",
+   "source_record": {
+    "name": "Osman Mian",
+    "aliases": [
+     "Osman Ali Mian"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/294/0815",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Panagiotis Mandros",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/186/1481"
+    ],
+    "dblp_window": 13,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/186/1481",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/186/1481",
+   "source_record": {
+    "name": "Panagiotis Mandros",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/186/1481",
+    "dblp_window": 13,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Patrick Speicher",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/200/8198"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/200/8198",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/200/8198",
+   "source_record": {
+    "name": "Patrick Speicher",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/200/8198",
+    "dblp_window": 8,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Paul Eichler",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/300/7516-1"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/300/7516-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/300/7516-1",
+   "source_record": {
+    "name": "Paul Eichler",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/300/7516-1",
+    "dblp_window": 8,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Philip Lukert",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/223/5136"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/223/5136",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/223/5136",
+   "source_record": {
+    "name": "Philip Lukert",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/223/5136",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Philipp Schepper",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/271/8024"
+    ],
+    "dblp_window": 27,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/271/8024",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/271/8024",
+   "source_record": {
+    "name": "Philipp Schepper",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/271/8024",
+    "dblp_window": 27,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Philipp Schneider",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/121/6445-1"
+    ],
+    "dblp_window": 23,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Bern, Switzerland",
+     "University of Freiburg, Department of Algorithms and Complexity, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/121/6445-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/121/6445-1",
+   "source_record": {
+    "name": "Philipp Schneider",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/121/6445-1",
+    "dblp_window": 23,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Bern, Switzerland",
+     "University of Freiburg, Department of Algorithms and Complexity, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Philipp von Styp-Rekowsky",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/94/9829"
+    ],
+    "dblp_window": 8,
+    "affiliation_notes": [
+     "Nimiq Foundation",
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/94/9829",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Nimiq Foundation"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/94/9829",
+   "source_record": {
+    "name": "Philipp von Styp-Rekowsky",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/94/9829",
+    "dblp_window": 8,
+    "affiliations": [
+     "Nimiq Foundation",
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Prafullkumar Tale",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/186/2898"
+    ],
+    "dblp_window": 90,
+    "affiliation_notes": [
+     "Indian Institute of Science Education and Research Pune, Mathematics Department, India",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/186/2898",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Indian Institute of Science Education and Research Pune, Mathematics Department, India"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/186/2898",
+   "source_record": {
+    "name": "Prafullkumar Tale",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/186/2898",
+    "dblp_window": 90,
+    "affiliations": [
+     "Indian Institute of Science Education and Research Pune, Mathematics Department, India",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Praveen Manoharan",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/134/8943"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/134/8943",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Saarland University, CISPA, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/134/8943",
+   "source_record": {
+    "name": "Praveen Manoharan",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/134/8943",
+    "dblp_window": 11,
+    "affiliations": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Rahul Gopinath",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/93/11109"
+    ],
+    "dblp_window": 48,
+    "affiliation_notes": [
+     "University of Sydney, Australia",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/93/11109",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Sydney, Australia"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/93/11109",
+   "source_record": {
+    "name": "Rahul Gopinath",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/93/11109",
+    "dblp_window": 48,
+    "affiliations": [
+     "University of Sydney, Australia",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Rakibul Hasan",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/157/1889-1"
+    ],
+    "dblp_window": 25,
+    "affiliation_notes": [
+     "Arizona State University, PERSUE Lab, Tempe, AZ, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Indiana University Bloomington, IN, USA"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/157/1889-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Arizona State University, PERSUE Lab, Tempe, AZ, USA"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/157/1889-1",
+   "source_record": {
+    "name": "Rakibul Hasan",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/157/1889-1",
+    "dblp_window": 25,
+    "affiliations": [
+     "Arizona State University, PERSUE Lab, Tempe, AZ, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Indiana University Bloomington, IN, USA"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ronald Petrlic",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/59/11240"
+    ],
+    "dblp_window": 22,
+    "affiliation_notes": [
+     "LfDI Baden-Württemberg, Germany",
+     "Saarland University, CISPA, Saarbrücken, Germany",
+     "University of Paderborn, Department of Computer Science, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/59/11240",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "LfDI Baden-Württemberg, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/59/11240",
+   "source_record": {
+    "name": "Ronald Petrlic",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/59/11240",
+    "dblp_window": 22,
+    "affiliations": [
+     "LfDI Baden-Württemberg, Germany",
+     "Saarland University, CISPA, Saarbrücken, Germany",
+     "University of Paderborn, Department of Computer Science, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Rui Wen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/63/10765-2"
+    ],
+    "dblp_window": 35,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/63/10765-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/63/10765-2",
+   "source_record": {
+    "name": "Rui Wen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/63/10765-2",
+    "dblp_window": 35,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ruiyi Zhang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/08/7975-1"
+    ],
+    "dblp_window": 16,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/08/7975-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/08/7975-1",
+   "source_record": {
+    "name": "Ruiyi Zhang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/08/7975-1",
+    "dblp_window": 16,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Sabrina Klivan",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/251/3013"
+    ],
+    "dblp_window": 18,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/251/3013",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/251/3013",
+   "source_record": {
+    "name": "Sabrina Klivan",
+    "aliases": [
+     "Sabrina Amft"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/251/3013",
+    "dblp_window": 18,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Leibniz University Hannover, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Sanam Ghorbani Lyastani",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/211/8100"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "Helmholtz Center for Information Security (CISPA), Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/211/8100",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Helmholtz Center for Information Security (CISPA), Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/211/8100",
+   "source_record": {
+    "name": "Sanam Ghorbani Lyastani",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/211/8100",
+    "dblp_window": 6,
+    "affiliations": [
+     "Helmholtz Center for Information Security (CISPA), Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Sebastian Dalleiger",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/266/4791"
+    ],
+    "dblp_window": 16,
+    "affiliation_notes": [
+     "KTH Royal Institute of Technology, Stockholm, Sweden",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/266/4791",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "KTH Royal Institute of Technology, Stockholm, Sweden"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/266/4791",
+   "source_record": {
+    "name": "Sebastian Dalleiger",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/266/4791",
+    "dblp_window": 16,
+    "affiliations": [
+     "KTH Royal Institute of Technology, Stockholm, Sweden",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Sebastian Roth",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/244/5274"
+    ],
+    "dblp_window": 13,
+    "affiliation_notes": [
+     "University of Bayreuth, Germany",
+     "TU Wien, Vienna, Austria",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/244/5274",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Bayreuth, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/244/5274",
+   "source_record": {
+    "name": "Sebastian Roth",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/244/5274",
+    "dblp_window": 13,
+    "affiliations": [
+     "University of Bayreuth, Germany",
+     "TU Wien, Vienna, Austria",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Shaohua Li",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/83/1926-5"
+    ],
+    "dblp_window": 31,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Warsaw, Institute of Informatics, Warsaw, Poland",
+     "Central South University, School of Information Science and Engineering, Changsha, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/83/1926-5",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/83/1926-5",
+   "source_record": {
+    "name": "Shaohua Li",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/83/1926-5",
+    "dblp_window": 31,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "University of Warsaw, Institute of Informatics, Warsaw, Poland",
+     "Central South University, School of Information Science and Engineering, Changsha, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Shyam Lal Karra",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/241/6392"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/241/6392",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/241/6392",
+   "source_record": {
+    "name": "Shyam Lal Karra",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/241/6392",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Simon Koch",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/168/9554-1"
+    ],
+    "dblp_window": 17,
+    "affiliation_notes": [
+     "University of Innsbruck, Security and Privacy Lab, Innsbruck, Austria",
+     "TU Braunschweig, Institute for Application Security, Braunschweig, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/168/9554-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "University of Innsbruck, Security and Privacy Lab, Innsbruck, Austria"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/168/9554-1",
+   "source_record": {
+    "name": "Simon Koch",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/168/9554-1",
+    "dblp_window": 17,
+    "affiliations": [
+     "University of Innsbruck, Security and Privacy Lab, Innsbruck, Austria",
+     "TU Braunschweig, Institute for Application Security, Braunschweig, Germany",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Tahleen A. Rahman",
+   "aliases": [
+    "Tahleen Awazid Rahman"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/142/1806"
+    ],
+    "dblp_window": 5,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Tezpur University, Department of Computer Science & Engineering, Napaam, India"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/142/1806",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/142/1806",
+   "source_record": {
+    "name": "Tahleen A. Rahman",
+    "aliases": [
+     "Tahleen Awazid Rahman"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/142/1806",
+    "dblp_window": 5,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Tezpur University, Department of Computer Science & Engineering, Napaam, India"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Till Schlüter",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/284/0400"
+    ],
+    "dblp_window": 6,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/284/0400",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/284/0400",
+   "source_record": {
+    "name": "Till Schlüter",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/284/0400",
+    "dblp_window": 6,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Tim Ruffing",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/136/8340"
+    ],
+    "dblp_window": 27,
+    "affiliation_notes": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/136/8340",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Saarland University, CISPA, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/136/8340",
+   "source_record": {
+    "name": "Tim Ruffing",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/136/8340",
+    "dblp_window": 27,
+    "affiliations": [
+     "Saarland University, CISPA, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Tobias Lorenz",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/25/6006-2"
+    ],
+    "dblp_window": 17,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Max Planck Institute for Informatics, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/25/6006-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/25/6006-2",
+   "source_record": {
+    "name": "Tobias Lorenz",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/25/6006-2",
+    "dblp_window": 17,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Max Planck Institute for Informatics, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Wei-Zhu Yeoh",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/243/2692"
+    ],
+    "dblp_window": 10,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Universiti Sains Malaysia, Penang, Malaysia"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/243/2692",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/243/2692",
+   "source_record": {
+    "name": "Wei-Zhu Yeoh",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/243/2692",
+    "dblp_window": 10,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Universiti Sains Malaysia, Penang, Malaysia"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Xinlei He",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/227/7262-1"
+    ],
+    "dblp_window": 130,
+    "affiliation_notes": [
+     "Hong Kong University of Science and Technology, Hong Kong",
+     "CISPA Helmholtz Center for Information Security, Saarland University, Germany",
+     "Fudan University, Shanghai, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/227/7262-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Hong Kong University of Science and Technology, Hong Kong"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/227/7262-1",
+   "source_record": {
+    "name": "Xinlei He",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/227/7262-1",
+    "dblp_window": 130,
+    "affiliations": [
+     "Hong Kong University of Science and Technology, Hong Kong",
+     "CISPA Helmholtz Center for Information Security, Saarland University, Germany",
+     "Fudan University, Shanghai, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Xinyue Shen",
+   "aliases": [
+    "Xinyue (Vera) Shen"
+   ],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/148/9731-1"
+    ],
+    "dblp_window": 41,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrucken, Saarland, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/148/9731-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrucken, Saarland, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/148/9731-1",
+   "source_record": {
+    "name": "Xinyue Shen",
+    "aliases": [
+     "Xinyue (Vera) Shen"
+    ],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/148/9731-1",
+    "dblp_window": 41,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrucken, Saarland, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Yihan Ma",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/199/0302-1"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/199/0302-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/199/0302-1",
+   "source_record": {
+    "name": "Yihan Ma",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/199/0302-1",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Yixin Wu",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/47/2819-1"
+    ],
+    "dblp_window": 29,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Sichuan University, College of Cybersecurity, Chengdu, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/47/2819-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/47/2819-1",
+   "source_record": {
+    "name": "Yixin Wu",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/47/2819-1",
+    "dblp_window": 29,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Sichuan University, College of Cybersecurity, Chengdu, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Yuan Gao",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/76/2452-25"
+    ],
+    "dblp_window": 11,
+    "affiliation_notes": [
+     "Saarland University, CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/76/2452-25",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Saarland University, CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/76/2452-25",
+   "source_record": {
+    "name": "Yuan Gao",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/76/2452-25",
+    "dblp_window": 11,
+    "affiliations": [
+     "Saarland University, CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Yukun Jiang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/297/4655-1"
+    ],
+    "dblp_window": 19,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Sichuan University, School of Cyber Science and Engineering, Chengdu, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/297/4655-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/297/4655-1",
+   "source_record": {
+    "name": "Yukun Jiang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/297/4655-1",
+    "dblp_window": 19,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Sichuan University, School of Cyber Science and Engineering, Chengdu, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Zeyuan Chen",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/191/1578-2"
+    ],
+    "dblp_window": 12,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/191/1578-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/191/1578-2",
+   "source_record": {
+    "name": "Zeyuan Chen",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/191/1578-2",
+    "dblp_window": 12,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Zheng Li",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/10/1143-23"
+    ],
+    "dblp_window": 68,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Shandong University, School of Computer Science and Technology, Qingdao, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/10/1143-23",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/10/1143-23",
+   "source_record": {
+    "name": "Zheng Li",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/10/1143-23",
+    "dblp_window": 68,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Saarland University, Saarbrücken, Germany",
+     "Shandong University, School of Computer Science and Technology, Qingdao, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Zhengyu Zhao",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/58/10770-1"
+    ],
+    "dblp_window": 115,
+    "affiliation_notes": [
+     "Xi'an Jiaotong University, China",
+     "CISPA Helmholtz Center for Information Security, Germany",
+     "Radboud University, Nijmegen, The Netherlands",
+     "Tianjin University, Tianjin, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/58/10770-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Xi'an Jiaotong University, China"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/58/10770-1",
+   "source_record": {
+    "name": "Zhengyu Zhao",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/58/10770-1",
+    "dblp_window": 115,
+    "affiliations": [
+     "Xi'an Jiaotong University, China",
+     "CISPA Helmholtz Center for Information Security, Germany",
+     "Radboud University, Nijmegen, The Netherlands",
+     "Tianjin University, Tianjin, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Zhikun Zhang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/90/545-1"
+    ],
+    "dblp_window": 95,
+    "affiliation_notes": [
+     "Stanford University, Palo Alto, CA, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Zhejiang University, Cyber Innovation Joint Research Center, Hangzhou, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/90/545-1",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "Stanford University, Palo Alto, CA, USA"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/90/545-1",
+   "source_record": {
+    "name": "Zhikun Zhang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/90/545-1",
+    "dblp_window": 95,
+    "affiliations": [
+     "Stanford University, Palo Alto, CA, USA",
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Zhejiang University, Cyber Innovation Joint Research Center, Hangzhou, China"
+    ],
+    "matched_by": [
+     "affiliation_note",
+     "url_domain"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Zihan Wang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/152/5077-2"
+    ],
+    "dblp_window": 39,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Germany",
+     "Shandong University, Qingdao, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/152/5077-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/152/5077-2",
+   "source_record": {
+    "name": "Zihan Wang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/152/5077-2",
+    "dblp_window": 39,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Germany",
+     "Shandong University, Qingdao, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ziqing Yang",
+   "aliases": [],
+   "source": "dblp_affiliation",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [
+     "https://dblp.org/pid/243/3448-2"
+    ],
+    "dblp_window": 22,
+    "affiliation_notes": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Peking University, Beijing, China"
+    ],
+    "evidence": [
+     {
+      "url": "https://dblp.org/pid/243/3448-2",
+      "source": "DBLP dump dblp-2026-09-01.xml.gz",
+      "quote": "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany"
+     }
+    ]
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://dblp.org/pid/243/3448-2",
+   "source_record": {
+    "name": "Ziqing Yang",
+    "aliases": [],
+    "source": "dblp_affiliation",
+    "dblp": "https://dblp.org/pid/243/3448-2",
+    "dblp_window": 22,
+    "affiliations": [
+     "CISPA Helmholtz Center for Information Security, Saarbrücken, Germany",
+     "Peking University, Beijing, China"
+    ],
+    "matched_by": [
+     "affiliation_note"
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Raven Beutner",
+   "aliases": [
+    "Beutner, Raven"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5078182410",
+   "source_record": {
+    "name": "Raven Beutner",
+    "aliases": [
+     "Beutner, Raven"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5078182410"
+    ],
+    "oa_works": 41,
+    "oa_dblp_works": 33,
+    "oa_cs_share": 0.805,
+    "oa_years": [
+     2021,
+     2025
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Florian Hörsch",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5083296983",
+   "source_record": {
+    "name": "Florian Hörsch",
+    "aliases": [
+     "Florian Hörsch"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5083296983"
+    ],
+    "oa_works": 34,
+    "oa_dblp_works": 28,
+    "oa_cs_share": 0.824,
+    "oa_years": [
+     2023,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Jan Baumeister",
+   "aliases": [
+    "Baumeister, Jan",
+    "Baumeister, Jan Eric",
+    "Jan E. Baumeister"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5014234993",
+   "source_record": {
+    "name": "Jan Baumeister",
+    "aliases": [
+     "Baumeister, Jan",
+     "Baumeister, Jan Eric",
+     "Jan E. Baumeister"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5014234993"
+    ],
+    "oa_works": 35,
+    "oa_dblp_works": 25,
+    "oa_cs_share": 0.714,
+    "oa_years": [
+     2020,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Alexandre Nolin",
+   "aliases": [
+    "Nolin, Alexandre"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5009128709",
+   "source_record": {
+    "name": "Alexandre Nolin",
+    "aliases": [
+     "Nolin, Alexandre"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5009128709"
+    ],
+    "oa_works": 25,
+    "oa_dblp_works": 24,
+    "oa_cs_share": 0.96,
+    "oa_years": [
+     2022,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Arthur Correnson",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5080014914",
+   "source_record": {
+    "name": "Arthur Correnson",
+    "aliases": [
+     "Arthur Correnson"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5080014914"
+    ],
+    "oa_works": 30,
+    "oa_dblp_works": 22,
+    "oa_cs_share": 0.733,
+    "oa_years": [
+     2023,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Florian Kohn",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5011361976",
+   "source_record": {
+    "name": "Florian Kohn",
+    "aliases": [
+     "Florian Kohn"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5011361976"
+    ],
+    "oa_works": 33,
+    "oa_dblp_works": 19,
+    "oa_cs_share": 0.576,
+    "oa_years": [
+     2022,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Julian Siber",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5090566528",
+   "source_record": {
+    "name": "Julian Siber",
+    "aliases": [
+     "Julian Siber"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5090566528"
+    ],
+    "oa_works": 27,
+    "oa_dblp_works": 18,
+    "oa_cs_share": 0.667,
+    "oa_years": [
+     2021,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Ivaxi Sheth",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5088355092",
+   "source_record": {
+    "name": "Ivaxi Sheth",
+    "aliases": [
+     "Ivaxi Sheth"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5088355092"
+    ],
+    "oa_works": 35,
+    "oa_dblp_works": 16,
+    "oa_cs_share": 0.457,
+    "oa_years": [
+     2023,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Benedikt Wagner",
+   "aliases": [
+    "Wagner, Benedikt"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5082127871",
+   "source_record": {
+    "name": "Benedikt Wagner",
+    "aliases": [
+     "Wagner, Benedikt"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5082127871"
+    ],
+    "oa_works": 15,
+    "oa_dblp_works": 15,
+    "oa_cs_share": 1.0,
+    "oa_years": [
+     2022,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Frederik Scheerer",
+   "aliases": [],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5107164797",
+   "source_record": {
+    "name": "Frederik Scheerer",
+    "aliases": [
+     "Frederik Scheerer"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5107164797"
+    ],
+    "oa_works": 21,
+    "oa_dblp_works": 14,
+    "oa_cs_share": 0.667,
+    "oa_years": [
+     2024,
+     2026
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  },
+  {
+   "name": "Sihang Pu",
+   "aliases": [
+    "Pu, Sihang"
+   ],
+   "source": "openalex_rule",
+   "decision": "excluded_unresolved",
+   "reason": "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion",
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "affiliation_notes": [],
+    "evidence": []
+   },
+   "faculty_evidence": [],
+   "years_listed": [],
+   "units_searched": [],
+   "source_id": "https://openalex.org/A5073736250",
+   "source_record": {
+    "name": "Sihang Pu",
+    "aliases": [
+     "Pu, Sihang"
+    ],
+    "source": "openalex_rule",
+    "openalex": [
+     "https://openalex.org/A5073736250"
+    ],
+    "oa_works": 8,
+    "oa_dblp_works": 8,
+    "oa_cs_share": 1.0,
+    "oa_years": [
+     2020,
+     2024
+    ]
+   },
+   "converted_from": "pending_source_coverage",
+   "reason_code": "no_source_covers_window",
+   "sources_tried": [
+    "no faculty evidence in the collected pages of ; directory coverage and pagination require review before exclusion"
+   ],
+   "converted_on": "2026-12-11"
+  }
+ ]
+}
