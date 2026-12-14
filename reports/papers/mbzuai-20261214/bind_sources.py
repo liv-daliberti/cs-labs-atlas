@@ -68,11 +68,14 @@ for row in facts['rows']:
         for source in own:
             direct = next((u for u in source['links'] if pid_link(u) == pid), None)
             same_home = next((u for u in person.get('urls', []) if link_key(u) == link_key(source['source']['url'])), None)
-            if direct or same_home:
-                basis = 'literal_named_owned_dblp_link' if direct else 'exact_owned_homepage_on_original_dblp_profile'
+            owned_orcid = next((u for u in source['links'] if urlsplit(u).hostname in {'orcid.org', 'www.orcid.org'}
+                                and urlsplit(u).path.strip('/') in person.get('orcid', [])), None)
+            if direct or same_home or owned_orcid:
+                basis = ('literal_named_owned_dblp_link' if direct else 'exact_owned_homepage_on_original_dblp_profile'
+                         if same_home else 'literal_owned_orcid_matches_exact_dblp_original')
                 evidence.append(dict(url=source['source']['url'], sha256=source['source']['sha256'],
-                                     quote=direct or source['source']['url'], quote_kind='literal_href' if direct else 'observed_original_source_url',
-                                     source_heading_inventory=source['source']['heading_quotes'], linked_url=direct or same_home,
+                                     quote=direct or owned_orcid or source['source']['url'], quote_kind='literal_href' if direct or owned_orcid else 'observed_original_source_url',
+                                     source_heading_inventory=source['source']['heading_quotes'], linked_url=direct or owned_orcid or same_home,
                                      matched_dblp_url=same_home,
                                      normalization_policy='HTTP/HTTPS carrier and terminal slash only; host, path and query otherwise unchanged.'))
         for source in official:
@@ -118,12 +121,18 @@ for row in facts['rows']:
     chosen = profiles[0]
     person = persons[chosen['pid']]
     # Multiple ORCIDs stay held until individually owner/author scoped.
-    orcids = person.get('orcid', []) if len(person.get('orcid', [])) == 1 else []
+    owned_orcid_evidence = {}
+    for source in own:
+        for href in source['links']:
+            value = urlsplit(href).path.strip('/')
+            if urlsplit(href).hostname in {'orcid.org', 'www.orcid.org'} and value in person.get('orcid', []):
+                owned_orcid_evidence[value] = dict(orcid=value, url=source['source']['url'], sha256=source['source']['sha256'], quote=href)
+    orcids = person.get('orcid', []) if len(person.get('orcid', [])) == 1 else sorted(owned_orcid_evidence)
     bindings[name] = dict(dblp=[chosen['pid']], orcid=orcids, aliases=aliases.get(name, {}).get('aliases', []),
                           reviewed_by='codex-mbzuai-1214', reviewed_on='2026-12-14',
                           dblp_orcid_review=dict(allowed=orcids,
                                                  why='Inherit only individually reviewed identifiers from this exact selected-person original; multiple auxiliary identifiers remain held.',
-                                                 evidence=[dict(orcid=o, url=chosen['pid'], sha256=originals[chosen['pid']]['sha256'], quote=o) for o in orcids]),
+                                                 evidence=[owned_orcid_evidence.get(o) or dict(orcid=o, url=chosen['pid'], sha256=originals[chosen['pid']]['sha256'], quote=o) for o in orcids]),
                           dblp_identity_review=dict(decision=chosen['basis'], evidence=chosen['evidence'],
                                                     held_auxiliary_orcids=person.get('orcid', []) if not orcids else [],
                                                     why='Named original identifiers, exact owned URL bridges, school-qualified originals or distinct credited titles establish global identity. MBZUAI affiliation and dates require separate evidence.'))
