@@ -1393,6 +1393,10 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
             except (ValueError, UnicodeError) as exc:
                 raise SystemExit(f"{e['name']}: structured role date needs original JSON") from exc
             structured_point = structured_role_observation(e, key, document=document)
+        leadership = None
+        if e.get('research_group_leadership') is not None:
+            from research_group_leadership import validate as research_group_leadership
+            leadership = research_group_leadership(key, e, c)
         teaching_point = None
         if e.get('teaching_role_observation') is not None:
             from teaching_role_observations import validate as teaching_role_observation
@@ -1429,6 +1433,7 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'historical_appointment': historical} if historical else {}),
                                                                    **({'dated_role_observation': role_point} if role_point else {}),
                                                                    **({'structured_role_observation': structured_point} if structured_point else {}),
+                                                                   **({'research_group_leadership': leadership} if leadership else {}),
                                                                    **({'teaching_role_observation': teaching_point} if teaching_point else {}),
                                                                    **({'qualified_academic_professorship': qualified} if qualified else {})))
     return out
@@ -1499,7 +1504,7 @@ def reviewed_pi_basis(key):
     for e in entries:
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
                         or e.get('appointment_rank') == 'other' and e.get('kind') == 'own_group'
-                        and e.get('qualified_academic_professorship')):
+                        and (e.get('qualified_academic_professorship') or e.get('research_group_leadership'))):
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
