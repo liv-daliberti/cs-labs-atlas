@@ -25,11 +25,11 @@ module = next(s for s in facts['actual_http_originals'] if s['url'].endswith('.j
 assert root['sha256'] == '022ecef9070fea0fe713f9861f78062fafdd02d9959d8c40cddffbae65b254dd'
 assert module['sha256'] == 'bb7a9ba31e37e8baab37d77af59472ee2e706046a7cf4f082940a2061ecbdcf6'
 for source in facts['actual_http_originals']:
-    raw = Path(source['raw_file']).read_bytes()
+    raw = (packet / 'originals' / source['raw_filename']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == source['sha256']
-module_body = Path(module['raw_file']).read_bytes()
+module_body = (packet / 'originals' / module['raw_filename']).read_bytes()
 assert b'Mohammad Yaqub' in module_body and b'Mohamed bin Zayed University of Artificial Intelligence' in module_body
-root_body = Path(root['raw_file']).read_bytes()
+root_body = (packet / 'originals' / root['raw_filename']).read_bytes()
 assert module['url'].split('mbzuai-biomedia.com', 1)[1].encode() in root_body
 derived = []
 for route in ['root', 'team', 'about']:

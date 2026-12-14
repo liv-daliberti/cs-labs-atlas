@@ -93,8 +93,10 @@ row.update(url=source['url'], sha256=source['sha256'], kind='lab_site', coverage
            papers_page_status='pending_review', students_page_status='pending_review', found_via='web_search_reviewed',
            checks=[dict(source='web_search_reviewed', url=source['url'], at=source['fetched_at'], result='primary_owned_page_read',
                         sha256=source['sha256'], name_quote='Tim Baldwin', tie_quote='MBZUAI', reviewer='codex-mbzuai-1214')])
-reviews.append(dict(person=name, url=source['url'], sha256=source['sha256'], decision='website_found',
-                    reviewer='codex-mbzuai-1214', reviewed_on='2026-12-14', name_quote='Tim Baldwin', tie_quote='MBZUAI',
+reviews.append(dict(person=name, url=source['url'], sha256=source['sha256'], decision='verified',
+                    reviewer='codex-mbzuai-1214', reviewed_on='2026-12-14', at=source['fetched_at'],
+                    reason='Exact original named Tim Baldwin homepage, reciprocal full CV naming Timothy John Baldwin, and literal link to canonical Timothy Baldwin official profile establish this same owner; actual own MBZUAI staff/student roster read.',
+                    name_quote='Tim Baldwin', tie_quote='MBZUAI',
                     kind_review=kind_review))
 
 # The selected Hang page describes its MBZUAI role as prior and its current
