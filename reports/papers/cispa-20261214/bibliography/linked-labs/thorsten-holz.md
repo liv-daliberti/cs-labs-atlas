@@ -1,0 +1,298 @@
+# Thorsten Holz
+
+Canonical PI: Thorsten Holz.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/holz](https://cispa.de/en/research/groups/holz).
+
+- 2026: ["That's another doom I haven't thought about": A User Study on AI Labels as a Safeguard Against Image-Based Misinformation.](https://dblp.org/rec/conf/chi/HoltervennhoffR26)
+- 2026: [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](https://doi.org/10.48550/arxiv.2510.02373) [metadata conflict retained]
+- 2026: [AI is set to completely transform cybersecurity — here’s how researchers must prepare](https://doi.org/10.1038/d41586-026-02214-z)
+- 2026: [An Empirical Study of Fuzz Harness Degradation.](https://dblp.org/rec/journals/pacmse/GorzSBH26)
+- 2026: [Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization](https://doi.org/10.14722/ndss.2026.240938)
+- 2026: [Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization.](https://dblp.org/rec/conf/ndss/WangGSHGHA26)
+- 2026: [Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization.](https://doi.org/10.60882/cispa.31834255)
+- 2026: [CCX: Enabling Unmodified Intel SGX Applications on Arm CCA.](https://dblp.org/rec/journals/corr/abs-2605-07548)
+- 2026: [Cross-National Information Attacks: A Two-Decade Analysis of Troll Behavior in Korea.](https://dblp.org/rec/journals/corr/abs-2606-22785)
+- 2026: [DirtyFree: Simplified Data-Oriented Programming in the Linux Kernel](https://doi.org/10.14722/ndss.2026.240527)
+- 2026: [DirtyFree: Simplified Data-Oriented Programming in the Linux Kernel.](https://dblp.org/rec/conf/ndss/LeeKH26)
+- 2026: [ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](https://dblp.org/rec/journals/corr/abs-2605-11086)
+- 2026: [HEAP LOCALIZATION: Cache Side-Channel Based Linux Kernel Heap Exploit Techniques.](https://dblp.org/rec/conf/sp/LeeRKLH26)
+- 2026: [Jazzer: Coverage-Guided Fuzzing for Semantic Vulnerabilities in the Java Ecosystem.](https://dblp.org/rec/conf/sp/DechandWMSRYHT26)
+- 2026: [Nyx: Greybox Hypervisor Fuzzing using Fast Snapshots and Affine Types](https://doi.org/10.60882/cispa.32772093) [metadata conflict retained]
+- 2026: [OS-Sanitizer: System-wide Latent Defect Inference in Linux Applications](https://openalex.org/W7242724598)
+- 2026: [SmuFuzz: Enable Deep System Management Mode Fuzzing in Fully Featured UEFI Runtime Environment](https://doi.org/10.60882/cispa.32771439)
+- 2026: [SmuFuzz: Enable Deep System Management Mode Fuzzing in Fully Featured UEFI Runtime Environment.](https://dblp.org/rec/conf/sp/WangXWWAH26)
+- 2026: [SoK: A Systematic Review of Integration and Reproducibility of Fuzzing Research into AFL++](https://doi.org/10.60882/cispa.32771586)
+- 2026: [SoK: A Systematic Review of Integration and Reproducibility of Fuzzing Research into AFL++.](https://dblp.org/rec/conf/eurosp/SchillerBSH26)
+- 2026: [The Algorithmic Self-Portrait: Deconstructing Memory in ChatGPT.](https://dblp.org/rec/conf/www/DashDKWKGHZZ26)
+- 2026: [The Algorithmic Self-Portrait: Deconstructing Memory in ChatGPT.](https://dblp.org/rec/journals/corr/abs-2602-01450)
+- 2026: [The Capability Paradox: How Smarter Auditors Make Multi-Agent Systems Less Secure.](https://dblp.org/rec/journals/corr/abs-2605-17480)
+- 2026: [Themis: Context-Aware Grey-box Fuzzing for WordPress Plugins.](https://dblp.org/rec/conf/eurosp/LeonelliDH26)
+- 2026: [Toward Securing AI Agents Like Operating Systems.](https://dblp.org/rec/journals/corr/abs-2605-14932)
+- 2026: [Who checks what AI can do?](https://doi.org/10.1126/science.ael2161)
+- 2025: [A Comparative Study of Fuzzers and Static Analysis Tools for Finding Memory Unsafety in C and C++.](https://dblp.org/rec/journals/corr/abs-2505-22052)
+- 2025: [A Comprehensive Memory Safety Analysis of Bootloaders](https://doi.org/10.14722/ndss.2025.240330) [provisional CISPA link]
+- 2025: [A Comprehensive Memory Safety Analysis of Bootloaders.](https://dblp.org/rec/conf/ndss/WangWWLS0H25)
+- 2025: [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory.](https://dblp.org/rec/journals/corr/abs-2510-02373) [metadata conflict retained]
+- 2025: [AidFuzzer: Adaptive Interrupt-Driven Firmware Fuzzing via Run-Time State Recognition](https://doi.org/10.60882/cispa.31900156)
+- 2025: [AidFuzzer: Adaptive Interrupt-Driven Firmware Fuzzing via Run-Time State Recognition.](https://dblp.org/rec/conf/uss/WangWSSWH25)
+- 2025: [An Empirical Study of Fuzz Harness Degradation.](https://dblp.org/rec/journals/corr/abs-2505-06177)
+- 2025: [Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization.](https://dblp.org/rec/journals/corr/abs-2512-20705)
+- 2025: [Confusing Value with Enumeration: Studying the Use of CVEs in Academia](https://doi.org/10.60882/cispa.29948726)
+- 2025: [Confusing Value with Enumeration: Studying the Use of CVEs in Academia.](https://dblp.org/rec/conf/uss/SchloegelK000WT25)
+- 2025: [Empirical Security Analysis of Software-based Fault Isolation through Controlled Fault Injection.](https://dblp.org/rec/conf/ccs/BarsBSH25)
+- 2025: [Empirical Security Analysis of Software-based Fault Isolation through Controlled Fault Injection.](https://dblp.org/rec/journals/corr/abs-2509-07757)
+- 2025: [Exploration of the Dynamics of Buy and Sale of Social Media Accounts.](https://dblp.org/rec/conf/imc/BeluriAKSPH25) [provisional CISPA link]
+- 2025: [Exploring the Potential of LLMs for Code Deobfuscation.](https://dblp.org/rec/conf/dimva/BesteMHFCBHES25) [provisional CISPA link]
+- 2025: [GDMA: Fully Automated DMA Rehosting via Iterative Type Overlays.](https://dblp.org/rec/conf/uss/ScharnowskiHBWK25)
+- 2025: [GDMA:Fully Automated DMA Rehosting via Iterative Type Overlays](https://doi.org/10.5555/3766078.3766173) [provisional CISPA link]
+- 2025: [Novelty Not Found: Exploring Input Shadowing in Fuzzing through Adaptive Fuzzer Restarts - RCR Report.](https://dblp.org/rec/journals/tosem/SchillerXBBSH25a) [provisional CISPA link]
+- 2025: [Novelty Not Found: Exploring Input Shadowing in Fuzzing through Adaptive Fuzzer Restarts.](https://dblp.org/rec/journals/tosem/SchillerXBBSH25) [provisional CISPA link]
+- 2025: [Pirates of Charity: Exploring Donation-based Abuses in Social Media Platforms.](https://dblp.org/rec/conf/www/AcharyaLCH25) [provisional CISPA link]
+- 2025: [Protocol-Aware Firmware Rehosting for Effective Fuzzing of Embedded Network Stacks](https://doi.org/10.60882/cispa.30500246) [provisional CISPA link]
+- 2025: [Protocol-Aware Firmware Rehosting for Effective Fuzzing of Embedded Network Stacks.](https://dblp.org/rec/conf/ccs/BleySWSH25)
+- 2025: [Protocol-Aware Firmware Rehosting for Effective Fuzzing of Embedded Network Stacks.](https://dblp.org/rec/journals/corr/abs-2509-13740)
+- 2025: [Security Benefits and Side Effects of Labeling AI-Generated Images.](https://dblp.org/rec/journals/corr/abs-2505-22845)
+- 2025: [Space RADSIM: Binary-Agnostic Fault Injection to Evaluate Cosmic Radiation Impact on Exploit Mitigation Techniques in Space.](https://dblp.org/rec/conf/sp/WillboldCWBSDH25) [provisional CISPA link]
+- 2025: [TWINFUZZ: Differential Testing of Video Hardware Acceleration Stacks](https://doi.org/10.14722/ndss.2025.240526) [provisional CISPA link]
+- 2025: [TWINFUZZ: Differential Testing of Video Hardware Acceleration Stacks.](https://dblp.org/rec/conf/ndss/LeonelliCWBH0H25)
+- 2025: [Understanding Regional Filter Lists: Efficacy and Impact.](https://dblp.org/rec/journals/popets/BottgerDHAPHGU25) [provisional CISPA link]
+- 2025: [Unsafe Code Still a Hurdle Copilot Must Clear.](https://dblp.org/rec/journals/cacm/Holz25)
+- 2025: [VMIGEN: Utilizing Virtual Machine Introspection for Fuzzing Complex Closed-Source Targets.](https://dblp.org/rec/conf/acsac/SchweinsSBSH25)
+- 2024: [A Binary-level Thread Sanitizer or Why Sanitizing on the Binary Level is Hard.](https://dblp.org/rec/conf/uss/SchillingWGBSH24)
+- 2024: [A Binary-level Thread Sanitizer or Why Sanitizing on the Binary Level is Hard.](https://doi.org/10.60882/cispa.26805238) [provisional CISPA link]
+- 2024: [A Representative Study on Human Detection of Artificially Generated Media Across Countries.](https://dblp.org/rec/conf/sp/FrankHRSEFDH24) [provisional CISPA link]
+- 2024: [AI-Generated Faces in the Real World: A Large-Scale Case Study of Twitter Profile Images.](https://dblp.org/rec/conf/raid/RickerAHFQ24) [provisional CISPA link]
+- 2024: [AI-Generated Faces in the Real World: A Large-Scale Case Study of Twitter Profile Images.](https://dblp.org/rec/journals/corr/abs-2404-14244)
+- 2024: [An Explorative Study of Pig Butchering Scams.](https://dblp.org/rec/journals/corr/abs-2412-15423) [provisional CISPA link]
+- 2024: [Atropos: Effective Fuzzing of Web Applications for Server-Side Vulnerabilities.](https://dblp.org/rec/conf/uss/GulerSSBGXKH24)
+- 2024: [Atropos: Effective Fuzzing of Web Applications for Server-Side Vulnerabilities.](https://doi.org/10.60882/cispa.26805889) [provisional CISPA link]
+- 2024: [Bad Neighbors: On Understanding VPN Provider Networks.](https://dblp.org/rec/journals/corr/abs-2410-08737) [provisional CISPA link]
+- 2024: [CodeLMSec Benchmark: Systematically Evaluating and Finding Security Vulnerabilities in Black-Box Code Language Models.](https://dblp.org/rec/conf/satml/HajipourHHSF24) [provisional CISPA link]
+- 2024: [Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-based Technical Support Scams.](https://dblp.org/rec/conf/sp/AcharyaSCSNOVH24) [provisional CISPA link]
+- 2024: [Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-based Technical Support Scams.](https://dblp.org/rec/journals/corr/abs-2401-09824)
+- 2024: [DarthShader: Fuzzing WebGPU Shader Translators & Compilers.](https://dblp.org/rec/conf/ccs/BernhardSSBH24) [provisional CISPA link]
+- 2024: [DarthShader: Fuzzing WebGPU Shader Translators & Compilers.](https://dblp.org/rec/journals/corr/abs-2409-01824)
+- 2024: [Exploration of the Dynamics of Buy and Sale of Social Media Accounts.](https://dblp.org/rec/journals/corr/abs-2412-14985)
+- 2024: [HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data.](https://dblp.org/rec/journals/corr/abs-2409-06446) [provisional CISPA link]
+- 2024: [Memory Corruption at the Border of Trusted Execution.](https://dblp.org/rec/journals/ieeesp/CloostersDWHD24) [provisional CISPA link]
+- 2024: [No Peer, no Cry: Network Application Fuzzing via Fault Injection.](https://dblp.org/rec/conf/ccs/BarsSSBH24) [provisional CISPA link]
+- 2024: [No Peer, no Cry: Network Application Fuzzing via Fault Injection.](https://dblp.org/rec/journals/corr/abs-2409-01059)
+- 2024: [Pirates of Charity: Exploring Donation-based Abuses in Social Media Platforms.](https://dblp.org/rec/journals/corr/abs-2412-15621)
+- 2024: [Scaling Software Security Analysis to Satellites: Automated Fuzz Testing and Its Unique Challenges](https://doi.org/10.1109/aero58975.2024.10521316) [provisional CISPA link]
+- 2024: [ScamChatBot: An End-to-End Analysis of Fake Account Recovery on Social Media via Chatbots.](https://dblp.org/rec/journals/corr/abs-2412-15072) [provisional CISPA link]
+- 2024: [SoK: Prudent Evaluation Practices for Fuzzing.](https://dblp.org/rec/conf/sp/SchloegelBSBSCEBMH24) [provisional CISPA link]
+- 2024: [SoK: Prudent Evaluation Practices for Fuzzing.](https://dblp.org/rec/journals/corr/abs-2405-10220)
+- 2024: [The Imitation Game: Exploring Brand Impersonation Attacks on Social Media Platforms](https://doi.org/10.60882/cispa.27118623) [provisional CISPA link]
+- 2024: [The Imitation Game: Exploring Brand Impersonation Attacks on Social Media Platforms.](https://dblp.org/rec/conf/uss/AcharyaLLO0CSH24)
+- 2024: [Towards the Detection of Diffusion Model Deepfakes.](https://dblp.org/rec/conf/visigrapp/RickerDHF24) [provisional CISPA link]
+- 2024: [VSAsTer: Uncovering Inherent Security Issues in Current VSAT System Practices.](https://dblp.org/rec/conf/wisec/WillboldSBSHL24) [provisional CISPA link]
+- 2024: [WebAssembly as a Fuzzing Compilation Target (Registered Report).](https://dblp.org/rec/conf/fuzzing/BauckholtH24) [provisional CISPA link]
+- 2023: [A Case Study on Fuzzing Satellite Firmware.](https://dblp.org/rec/conf/spacesec/ScharnowskiBWH23) [provisional CISPA link]
+- 2023: [A Representative Study on Human Detection of Artificially Generated Media Across Countries.](https://dblp.org/rec/journals/corr/abs-2312-05976)
+- 2023: [Container Orchestration Honeypot: Observing Attacks in the Wild.](https://dblp.org/rec/conf/raid/SpahnHHKV23) [provisional CISPA link]
+- 2023: [CrabSandwich: Fuzzing Rust with Rust (Registered Report).](https://dblp.org/rec/conf/fuzzing/CrumpZAMFHB23) [provisional CISPA link]
+- 2023: [Drone Security and the Mysterious Case of DJI's DroneID](https://doi.org/10.14722/ndss.2023.24217) [provisional CISPA link]
+- 2023: [Drone Security and the Mysterious Case of DJI's DroneID.](https://dblp.org/rec/conf/ndss/SchillerCSBESDS23)
+- 2023: [EF/CF: High Performance Smart Contract Fuzzing for Exploit Generation.](https://dblp.org/rec/journals/corr/abs-2304-06341)
+- 2023: [EF↯CF: High Performance Smart Contract Fuzzing for Exploit Generation.](https://dblp.org/rec/conf/eurosp/RodlerPLBHKD23) [provisional CISPA link]
+- 2023: [FUZZILLI: Fuzzing for JavaScript JIT Compiler Vulnerabilities](https://doi.org/10.14722/ndss.2023.24290) [provisional CISPA link]
+- 2023: [FUZZILLI: Fuzzing for JavaScript JIT Compiler Vulnerabilities.](https://dblp.org/rec/conf/ndss/GrossKBHJ23)
+- 2023: [Fuzztruction: Using Fault Injection-based Fuzzing to Leverage Implicit Domain Knowledge](https://doi.org/10.60882/cispa.24614589) [provisional CISPA link]
+- 2023: [Fuzztruction: Using Fault Injection-based Fuzzing to Leverage Implicit Domain Knowledge.](https://dblp.org/rec/conf/uss/BarsSSSH23)
+- 2023: [Hoedur: Embedded Firmware Fuzzing using Multi-Stream Inputs.](https://dblp.org/rec/conf/uss/ScharnowskiWBBS23)
+- 2023: [Hoedur: Embedded Firmware Fuzzing using Multi-Stream Inputs.](https://doi.org/10.60882/cispa.25442188)
+- 2023: [More than you've asked for: A Comprehensive Analysis of Novel Prompt Injection Threats to Application-Integrated Large Language Models.](https://dblp.org/rec/journals/corr/abs-2302-12173)
+- 2023: [No more Reviewer #2: Subverting Automatic Paper-Reviewer Assignment using Adversarial Learning](https://doi.org/10.5281/zenodo.8047494) [provisional CISPA link]
+- 2023: [No more Reviewer #2: Subverting Automatic Paper-Reviewer Assignment using Adversarial Learning.](https://dblp.org/rec/conf/uss/EisenhoferQMRHR23)
+- 2023: [No more Reviewer #2: Subverting Automatic Paper-Reviewer Assignment using Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-2303-14443)
+- 2023: [Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.](https://dblp.org/rec/conf/ccs/AbdelnabiGMEHF23) [provisional CISPA link]
+- 2023: [Novelty Not Found: Adaptive Fuzzer Restarts to Improve Input Space Coverage (Registered Report).](https://dblp.org/rec/conf/fuzzing/SchillerXBBSH23) [provisional CISPA link]
+- 2023: [On the Similarity of Web Measurements Under Different Experimental Setups](https://doi.org/10.60882/cispa.32825669)
+- 2023: [On the Similarity of Web Measurements Under Different Experimental Setups.](https://dblp.org/rec/conf/imc/DemirHGUPHW23)
+- 2023: [Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites.](https://dblp.org/rec/journals/popets/UtzADHFS23) [provisional CISPA link]
+- 2023: [Space Odyssey: An Experimental Software Security Analysis of Satellites](https://doi.org/10.1109/sp46215.2023.10351029) [provisional CISPA link]
+- 2023: [Space Odyssey: An Experimental Software Security Analysis of Satellites.](https://dblp.org/rec/conf/sp/WillboldSVGH023)
+- 2023: [Systematic Assessment of Fuzzers using Mutation Analysis](https://doi.org/10.48550/arxiv.2212.03075) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Systematic Assessment of Fuzzers using Mutation Analysis.](https://dblp.org/rec/conf/uss/GorzMHGHZG23)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://dblp.org/rec/journals/corr/abs-2302-04012)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://doi.org/10.60882/cispa.32772345) [provisional CISPA link]
+- 2023: [Venomave: Targeted Poisoning Against Speech Recognition.](https://dblp.org/rec/conf/satml/AghakhaniSEKHKV23) [provisional CISPA link]
+- 2022: [Exploring accidental triggers of smart speakers.](https://dblp.org/rec/journals/csl/SchonherrGEWKH22) [metadata conflict retained]
+- 2022: [Fuzzware: Using Precise MMIO Modeling for Effective Firmware Fuzzing](https://doi.org/10.60882/cispa.24614871) [provisional CISPA link]
+- 2022: [Fuzzware: Using Precise MMIO Modeling for Effective Firmware Fuzzing.](https://dblp.org/rec/conf/uss/ScharnowskiBSGM22)
+- 2022: [How to Compare Fuzzers.](https://dblp.org/rec/journals/corr/abs-2212-03075) [metadata conflict retained]
+- 2022: [JIT-Picking](https://doi.org/10.1145/3548606.3560624) [metadata conflict retained] [provisional CISPA link]
+- 2022: [JIT-Picking: Differential Fuzzing of JavaScript Engines.](https://dblp.org/rec/conf/ccs/BernhardSSBH22) [metadata conflict retained]
+- 2022: [JIT-Ppcking: differential fuzzing of JavaScript engines](https://openalex.org/W6982690686) [provisional CISPA link]
+- 2022: [Jit-Picking: Differential Fuzzing of JavaScript Engines](https://doi.org/10.60882/cispa.24614433) [provisional CISPA link]
+- 2022: [Loki: Hardening Code Obfuscation Against Automated Attacks](https://doi.org/10.60882/cispa.24614121) [provisional CISPA link]
+- 2022: [Loki: Hardening Code Obfuscation Against Automated Attacks.](https://dblp.org/rec/conf/uss/SchlogelBCABH022)
+- 2022: [Nyx-net](https://doi.org/10.1145/3492321.3519591) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Nyx-net: network fuzzing with incremental snapshots.](https://dblp.org/rec/conf/eurosys/SchumiloAJ0H22) [metadata conflict retained]
+- 2022: [Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites.](https://dblp.org/rec/journals/corr/abs-2203-11387)
+- 2022: [Reproducibility and Replicability of Web Measurement Studies.](https://dblp.org/rec/conf/www/DemirGUWHP22) [provisional CISPA link]
+- 2022: [SGXFuzz: Efficiently Synthesizing Nested Structures for SGX Enclave Fuzzing](https://doi.org/10.60882/cispa.24614199) [provisional CISPA link]
+- 2022: [SGXFuzz: Efficiently Synthesizing Nested Structures for SGX Enclave Fuzzing.](https://dblp.org/rec/conf/uss/CloostersWHD22)
+- 2022: [Selected Papers From the 2021 IEEE Symposium on Security and Privacy.](https://dblp.org/rec/journals/ieeesp/BenzelH22)
+- 2022: [Systematic Assessment of Fuzzers using Mutation Analysis](https://doi.org/10.48550/arxiv.2212.03075) [metadata conflict retained]
+- 2022: [Towards the Detection of Diffusion Model Deepfakes.](https://dblp.org/rec/journals/corr/abs-2210-14571)
+- 2022: [xTag: Mitigating Use-After-Free Vulnerabilities via Software-Based Pointer Tagging on Intel x86-64.](https://dblp.org/rec/conf/eurosp/BernhardRHD22) [provisional CISPA link]
+- 2022: [xTag: Mitigating Use-After-Free Vulnerabilities via Software-Based Pointer Tagging on Intel x86-64.](https://dblp.org/rec/journals/corr/abs-2203-04117)
+- 2021: [5G SUCI-catchers: still catching them all?](https://dblp.org/rec/conf/wisec/ChlostaRPH21)
+- 2021: [CollabFuzz: A Framework for Collaborative Fuzzing.](https://dblp.org/rec/conf/eurosec/OsterlundGJGGHG21)
+- 2021: [Digging Deeper: An Analysis of Domain Impersonation in the Lower DNS Hierarchy.](https://dblp.org/rec/conf/dimva/QuinkertTH21)
+- 2021: [Dompteur: Taming Audio Adversarial Examples](https://doi.org/10.48550/arxiv.2102.05431)
+- 2021: [Dompteur: Taming Audio Adversarial Examples.](https://dblp.org/rec/conf/uss/EisenhoferSFSKH21)
+- 2021: [Exploring accidental triggers of smart speakers](https://doi.org/10.1016/j.csl.2021.101328) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Extended Abstract: A First Large-Scale Analysis on Usage of MTA-STS.](https://dblp.org/rec/conf/dimva/TatangFH21)
+- 2021: [Likes are not Likes A Crowdworking Platform Analysis.](https://dblp.org/rec/conf/icwsm/TatangKSQDH21)
+- 2021: [Loki: Hardening Code Obfuscation Against Automated Attacks.](https://dblp.org/rec/journals/corr/abs-2106-08913)
+- 2021: [Nyx-Net: Network Fuzzing with Incremental Snapshots.](https://dblp.org/rec/journals/corr/abs-2111-03013)
+- 2021: [Nyx: Greybox Hypervisor Fuzzing using Fast Snapshots and Affine Types](https://doi.org/10.60882/cispa.32772093) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Nyx: Greybox Hypervisor Fuzzing using Fast Snapshots and Affine Types.](https://dblp.org/rec/conf/uss/SchumiloA0WH21)
+- 2021: [On the challenges of automata reconstruction in LTE networks.](https://dblp.org/rec/conf/wisec/ChlostaRH21)
+- 2021: [Spotlight on Phishing: A Longitudinal Study on Phishing Awareness Trainings.](https://dblp.org/rec/conf/dimva/QuinkertDH21)
+- 2021: [Technical Report: Hardening Code Obfuscation Against Automated Attacks](https://doi.org/10.48550/arxiv.2106.08913) [provisional CISPA link]
+- 2021: [The Evolution of DNS-based Email Authentication: Measuring Adoption and Finding Flaws.](https://dblp.org/rec/conf/raid/TatangZH21)
+- 2021: [Towards Automating Code-Reuse Attacks Using Synthesized Gadget Chains.](https://dblp.org/rec/conf/esorics/SchlogelBBHH21)
+- 2021: [\[RE\] CNN-generated images are surprisingly easy to spot...for now](https://doi.org/10.48550/arxiv.2104.02984)
+- 2021: [\[RE\] CNN-generated images are surprisingly easy to spot...for now.](https://dblp.org/rec/journals/corr/abs-2104-02984)
+- 2020: [AURORA: Statistical Crash Analysis for Automated Root Cause Explanation.](https://dblp.org/rec/conf/uss/BlazytkoSAAFWH20)
+- 2020: [AURORA: Statistical Crash Analysis for Automated Root Cause Explanation.](https://doi.org/10.60882/cispa.32771673)
+- 2020: [An Exploratory Analysis of Microcode as a Building Block for System Defenses.](https://dblp.org/rec/journals/corr/abs-2007-03549)
+- 2020: [Automated Multi-Architectural Discovery of CFI-Resistant Code Gadgets](https://doi.org/10.48550/arxiv.2007.04116)
+- 2020: [Automated Multi-Architectural Discovery of CFI-Resistant Code Gadgets.](https://dblp.org/rec/journals/corr/abs-2007-04116)
+- 2020: [Be the Phisher - Understanding Users' Perception of Malicious Domains.](https://dblp.org/rec/conf/ccs/QuinkertDBH20)
+- 2020: [Beyond the Front Page: Measuring Third Party Dynamics in the Field.](https://dblp.org/rec/conf/www/UrbanDHP20)
+- 2020: [Beyond the Front Page: Measuring Third Party Dynamics in the Field.](https://dblp.org/rec/journals/corr/abs-2001-10248)
+- 2020: [Breaking and Fixing Destructive Code Read Defenses](https://doi.org/10.48550/arxiv.2007.03548)
+- 2020: [Breaking and Fixing Destructive Code Read Defenses.](https://dblp.org/rec/journals/corr/abs-2007-03548)
+- 2020: [CORSICA: Cross-Origin Web Service Identification.](https://dblp.org/rec/conf/ccs/DresenIPKHS20)
+- 2020: [CORSICA: Cross-Origin Web Service Identification.](https://dblp.org/rec/journals/corr/abs-2004-00939)
+- 2020: [Call Me Maybe: Eavesdropping Encrypted LTE Calls With ReVoLTE.](https://dblp.org/rec/conf/uss/RupprechtKHP20)
+- 2020: [Challenges in Designing Exploit Mitigations for Deeply Embedded Systems.](https://dblp.org/rec/journals/corr/abs-2007-02307)
+- 2020: [Cupid : Automatic Fuzzer Selection for Collaborative Fuzzing.](https://dblp.org/rec/conf/acsac/GulerGGJOBGH20)
+- 2020: [Detile: Fine-Grained Information Leak Detection in Script Engines](https://doi.org/10.48550/arxiv.2007.03550)
+- 2020: [Detile: Fine-Grained Information Leak Detection in Script Engines.](https://dblp.org/rec/journals/corr/abs-2007-03550)
+- 2020: [ETHBMC: A Bounded Model Checker for Smart Contracts.](https://dblp.org/rec/conf/uss/FrankAH20)
+- 2020: [EvilCoder: Automated Bug Insertion](https://doi.org/10.48550/arxiv.2007.02326)
+- 2020: [EvilCoder: Automated Bug Insertion.](https://dblp.org/rec/journals/corr/abs-2007-02326)
+- 2020: [HYPER-CUBE: High-Dimensional Hypervisor Fuzzing](https://doi.org/10.14722/ndss.2020.23096)
+- 2020: [HYPER-CUBE: High-Dimensional Hypervisor Fuzzing.](https://dblp.org/rec/conf/ndss/SchumiloAAWH20)
+- 2020: [IMP4GT: IMPersonation Attacks in 4G NeTworks](https://doi.org/10.14722/ndss.2020.24283)
+- 2020: [IMP4GT: IMPersonation Attacks in 4G NeTworks.](https://dblp.org/rec/conf/ndss/RupprechtKHP20)
+- 2020: [Ijon: Exploring Deep State Spaces via Fuzzing.](https://dblp.org/rec/conf/sp/AschermannSAH20)
+- 2020: [Imperio: Robust Over-the-Air Adversarial Examples for Automatic Speech Recognition Systems.](https://dblp.org/rec/conf/acsac/SchonherrEZHK20)
+- 2020: [Leveraging Frequency Analysis for Deep Fake Image Recognition](https://doi.org/10.48550/arxiv.2003.08685)
+- 2020: [Leveraging Frequency Analysis for Deep Fake Image Recognition.](https://dblp.org/rec/conf/icml/FrankESFKH20)
+- 2020: [Measuring the Impact of the GDPR on Data Sharing in Ad Networks.](https://dblp.org/rec/conf/ccs/UrbanTDHP20)
+- 2020: [On Using Application-Layer Middlebox Protocols for Peeking Behind NAT Gateways](https://doi.org/10.14722/ndss.2020.24389)
+- 2020: [On Using Application-Layer Middlebox Protocols for Peeking Behind NAT Gateways.](https://dblp.org/rec/conf/ndss/RytilahtiH20)
+- 2020: [Plenty of Phish in the Sea: Analyzing Potential Pre-attack Surfaces.](https://dblp.org/rec/conf/esorics/UrbanGTHP20)
+- 2020: [Static Detection of Uninitialized Stack Variables in Binary Code](https://doi.org/10.48550/arxiv.2007.02314)
+- 2020: [Static Detection of Uninitialized Stack Variables in Binary Code.](https://dblp.org/rec/journals/corr/abs-2007-02314)
+- 2020: [Steroids for DOPed Applications: A Compiler for Automated Data-Oriented Programming.](https://dblp.org/rec/journals/corr/abs-2007-02308)
+- 2020: [Study of DNS Rebinding Attacks on Smart Home Devices](https://doi.org/10.1007/978-3-030-42048-2_25) [metadata conflict retained]
+- 2020: [Unacceptable, where is my privacy? Exploring Accidental Triggers of Smart Speakers.](https://dblp.org/rec/journals/corr/abs-2008-00508)
+- 2020: [VENOMAVE: Clean-Label Poisoning Against Speech Recognition.](https://dblp.org/rec/journals/corr/abs-2010-10682)
+- 2020: [VPS: Excavating High-Level C++ Constructs from Low-Level Binaries to Protect Dynamic Dispatching](https://doi.org/10.48550/arxiv.2007.03302)
+- 2020: [VPS: Excavating High-Level C++ Constructs from Low-Level Binaries to Protect Dynamic Dispatching.](https://dblp.org/rec/journals/corr/abs-2007-03302)
+- 2019: [" Your hashed IP address: Ubuntu. "](https://doi.org/10.1145/3359789.3359798) [metadata conflict retained]
+- 2019: ["Your hashed IP address: Ubuntu.": perspectives on transparency tools for online advertising.](https://dblp.org/rec/conf/acsac/UrbanDHP19) [metadata conflict retained]
+- 2019: [(Un)informed Consent: Studying GDPR Consent Notices in the Field.](https://dblp.org/rec/conf/ccs/UtzDFSH19)
+- 2019: [(Un)informed Consent: Studying GDPR Consent Notices in the Field.](https://dblp.org/rec/journals/corr/abs-1909-02638)
+- 2019: [A Study of Newly Observed Hostnames and DNS Tunneling in the Wild](https://doi.org/10.48550/arxiv.1902.08454)
+- 2019: [A Study of Newly Observed Hostnames and DNS Tunneling in the Wild.](https://dblp.org/rec/journals/corr/abs-1902-08454)
+- 2019: [A Study on Subject Data Access in Online Advertising After the GDPR.](https://dblp.org/rec/conf/esorics/UrbanTDHP19)
+- 2019: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding](https://doi.org/10.14722/ndss.2019.23288)
+- 2019: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding.](https://dblp.org/rec/conf/ndss/SchonherrKZHK19)
+- 2019: [Analyzing leakage of personal information by malware.](https://dblp.org/rec/journals/jcs/UrbanTHP19)
+- 2019: [AntiFuzz: Impeding Fuzzing Audits of Binary Executables.](https://dblp.org/rec/conf/uss/GulerAAH19)
+- 2019: [Below the Radar: Spotting DNS Tunnels in Newly Observed Hostnames in the Wild.](https://dblp.org/rec/conf/ecrime/TatangQH19)
+- 2019: [Breaking LTE on Layer Two.](https://dblp.org/rec/conf/sp/RupprechtKHP19)
+- 2019: [Challenges in Designing Exploit Mitigations for Deeply Embedded Systems](https://doi.org/10.48550/arxiv.2007.02307)
+- 2019: [Challenges in Designing Exploit Mitigations for Deeply Embedded Systems.](https://dblp.org/rec/conf/eurosp/AbbasiWHE19)
+- 2019: [Die DSGVO als internationales Vorbild?](https://dblp.org/rec/journals/dud/UtzKHT19) [metadata conflict retained]
+- 2019: [Die DSGVO als internationales Vorbild? Erste Forschungsergebnisse zu Grundprinzipien der DSGVO und Gedanken zu ihrer Umsetzbarkeit](https://doi.org/10.1007/s11623-019-1192-5) [metadata conflict retained]
+- 2019: [GDPiRated - Stealing Personal Information On- and Offline.](https://dblp.org/rec/conf/esorics/CagnazzoHP19)
+- 2019: [GRIMOIRE: Synthesizing Structure while Fuzzing.](https://dblp.org/rec/conf/uss/BlazytkoASASWH19)
+- 2019: [GRIMOIRE: Synthesizing Structure while Fuzzing.](https://doi.org/10.60882/cispa.32771676)
+- 2019: [It's Not what It Looks Like: Measuring Attacks and Defensive Registrations of Homograph Domains.](https://dblp.org/rec/conf/cns/QuinkertLRKH19)
+- 2019: [LTE security disabled: misconfiguration in commercial networks.](https://dblp.org/rec/conf/wisec/ChlostaRHP19)
+- 2019: [Large-Scale Analysis of Infrastructure-Leaking DNS Servers.](https://dblp.org/rec/conf/dimva/TatangSH19)
+- 2019: [Lost traffic encryption: fingerprinting LTE/4G traffic on layer two.](https://dblp.org/rec/conf/wisec/KohlsRHP19)
+- 2019: [NAUTILUS: Fishing for Deep Bugs with Grammars](https://doi.org/10.14722/ndss.2019.23412)
+- 2019: [NAUTILUS: Fishing for Deep Bugs with Grammars.](https://dblp.org/rec/conf/ndss/AschermannFHJST19)
+- 2019: [On the Challenges of Geographical Avoidance for Tor](https://doi.org/10.14722/ndss.2019.23402)
+- 2019: [On the Challenges of Geographical Avoidance for Tor.](https://dblp.org/rec/conf/ndss/KohlsJRHP19)
+- 2019: [REDQUEEN: Fuzzing with Input-to-State Correspondence](https://doi.org/10.14722/ndss.2019.23371)
+- 2019: [REDQUEEN: Fuzzing with Input-to-State Correspondence.](https://dblp.org/rec/conf/ndss/AschermannSBGH19)
+- 2019: [Reverse Engineering x86 Processor Microcode](https://doi.org/10.48550/arxiv.1910.00948)
+- 2019: [Reverse Engineering x86 Processor Microcode.](https://dblp.org/rec/journals/corr/abs-1910-00948)
+- 2019: [Robust Over-the-Air Adversarial Examples Against Automatic Speech Recognition Systems.](https://dblp.org/rec/journals/corr/abs-1908-01551)
+- 2019: [Robust Over-the-Air Adversarial Examples Against Automatic Speech Recognition Systems.](https://doi.org/10.60882/cispa.32772381)
+- 2019: [STEROIDS for DOPed Applications: A Compiler for Automated Data-Oriented Programming.](https://dblp.org/rec/conf/eurosp/PewnyKH19)
+- 2019: [Static Detection of Uninitialized Stack Variables in Binary Code.](https://dblp.org/rec/conf/esorics/GarmanySGH19)
+- 2019: [Study of DNS Rebinding Attacks on Smart Home Devices.](https://dblp.org/rec/conf/esorics/TatangSH19) [metadata conflict retained]
+- 2019: [Sustainable Security & Safety: Challenges and Opportunities.](https://dblp.org/rec/conf/ecrts/PaverdVBSASVSH19)
+- 2019: [Towards Automated Application-Specific Software Stacks.](https://dblp.org/rec/conf/esorics/DavidssonPH19)
+- 2019: [Towards Automated Application-Specific Software Stacks.](https://dblp.org/rec/journals/corr/abs-1907-01933)
+- 2019: [VPS: excavating high-level C++ constructs from low-level binaries to protect dynamic dispatching.](https://dblp.org/rec/conf/acsac/PawlowskiVAKHGB19)
+- 2019: [We Value Your Privacy ... Now Take Some Cookies - Measuring the GDPR's Impact on Web Privacy.](https://dblp.org/rec/journals/insk/DegelingULHSH19)
+- 2019: [We Value Your Privacy ... Now Take Some Cookies: Measuring the GDPR's Impact on Web Privacy.](https://dblp.org/rec/conf/ndss/DegelingULHSH19)
+- 2018: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding.](https://dblp.org/rec/journals/corr/abs-1808-05665)
+- 2018: [An Empirical Study on Online Price Differentiation.](https://dblp.org/rec/conf/codaspy/HupperichTWH18)
+- 2018: [An Exploratory Analysis of Microcode as a Building Block for System Defenses.](https://dblp.org/rec/conf/ccs/KollendaKFKPH18)
+- 2018: [Attacking dynamic code.](https://dblp.org/rec/books/mc/18/SchusterH18)
+- 2018: [Masters of Time: An Overview of the NTP Ecosystem.](https://dblp.org/rec/conf/eurosp/RytilahtiTKH18)
+- 2018: [On Security Research Towards Future Mobile Network Generations.](https://dblp.org/rec/journals/comsur/RupprechtDHWP18)
+- 2018: [On the Weaknesses of Function Table Randomization.](https://dblp.org/rec/conf/dimva/ContagGPH18)
+- 2018: [Position-Independent Code Reuse: On the Effectiveness of ASLR in the Absence of Information Disclosure.](https://dblp.org/rec/conf/eurosp/GoktasKKBPHBG18)
+- 2018: [Preventing Malicious SDN Applications From Hiding Adverse Network Manipulations.](https://dblp.org/rec/conf/sigcomm/RopkeH18)
+- 2018: [RAPTOR: Ransomware Attack PredicTOR](https://doi.org/10.48550/arxiv.1803.01598)
+- 2018: [RAPTOR: Ransomware Attack PredicTOR.](https://dblp.org/rec/journals/corr/abs-1803-01598)
+- 2018: [SoK: Make JIT-Spray Great Again.](https://dblp.org/rec/conf/woot/GawlikH18)
+- 2018: [The Unwanted Sharing Economy: An Analysis of Cookie Syncing and User Transparency under GDPR](https://doi.org/10.48550/arxiv.1811.08660)
+- 2018: [The Unwanted Sharing Economy: An Analysis of Cookie Syncing and User Transparency under GDPR.](https://dblp.org/rec/journals/corr/abs-1811-08660)
+- 2018: [Threat modeling for mobile health systems.](https://dblp.org/rec/conf/wcnc/CagnazzoHHP18)
+- 2018: [Towards Automated Generation of Exploitation Primitives for Web Browsers.](https://dblp.org/rec/conf/acsac/GarmanySGKBH18)
+- 2018: [Towards Understanding Privacy Implications of Adware and Potentially Unwanted Programs.](https://dblp.org/rec/conf/esorics/UrbanTHP18)
+- 2018: [We Value Your Privacy ... Now Take Some Cookies: Measuring the GDPR's Impact on Web Privacy.](https://dblp.org/rec/journals/corr/abs-1808-05096)
+- 2017: [An Empirical Study on Price Differentiation Based on System Fingerprints.](https://dblp.org/rec/journals/corr/abs-1712-03031)
+- 2017: [Breaking and Fixing Destructive Code Read Defenses.](https://dblp.org/rec/conf/acsac/PewnyKDH17)
+- 2017: [Cross-architecture bug search in binary executables.](https://dblp.org/rec/journals/it/PewnyGGRH17)
+- 2017: [ECFI: Asynchronous Control Flow Integrity for Programmable Logic Controllers.](https://dblp.org/rec/conf/acsac/AbbasiHZE17)
+- 2017: [How They Did It: An Analysis of Emission Defeat Devices in Modern Automobiles.](https://dblp.org/rec/conf/sp/ContagLPDLHS17)
+- 2017: [MARX: Uncovering Class Hierarchies in C++ Programs](https://doi.org/10.14722/ndss.2017.23096)
+- 2017: [MARX: Uncovering Class Hierarchies in C++ Programs.](https://dblp.org/rec/conf/ndss/PawlowskiCVOHBA17)
+- 2017: [May the Force Be with You: The Future of Force-Sensitive Authentication.](https://dblp.org/rec/journals/internet/KrombholzHH17)
+- 2017: [On Security Research towards Future Mobile Network Generations.](https://dblp.org/rec/journals/corr/abs-1710-08932)
+- 2017: [Reverse Engineering x86 Processor Microcode.](https://dblp.org/rec/conf/uss/KoppeKFKGPH17)
+- 2017: [SDN-Guard: Protecting SDN controllers against SDN rootkits.](https://dblp.org/rec/conf/nfvsdn/TatangQFRH17)
+- 2017: [Syntia: Synthesizing the Semantics of Obfuscated Code.](https://dblp.org/rec/conf/uss/BlazytkoCAH17)
+- 2017: [Toward Improved Audio CAPTCHAs Based on Auditory Perception and Language Understanding.](https://dblp.org/rec/journals/tissec/MeutznerGNHK17) [metadata conflict retained]
+- 2017: [Towards Automated Discovery of Crash-Resistant Primitives in Binary Executables.](https://dblp.org/rec/conf/dsn/KollendaGBKGKGB17)
+- 2017: [kAFL: Hardware-Assisted Feedback Fuzzing for OS Kernels.](https://dblp.org/rec/conf/uss/SchumiloAGSH17)
+- 2016: [A Tough Call: Mitigating Advanced Code-Reuse Attacks at the Binary Level.](https://dblp.org/rec/conf/sp/VeenGCPCRBHAG16)
+- 2016: [Automated Multi-architectural Discovery of CFI-Resistant Code Gadgets.](https://dblp.org/rec/conf/esorics/WollgastGGKH16)
+- 2016: [Detile: Fine-Grained Information Leak Detection in Script Engines.](https://dblp.org/rec/conf/dimva/GawlikKKPGH16)
+- 2016: [Enabling Client-Side Crash-Resistance to Overcome Diversification and Information Hiding](https://doi.org/10.14722/ndss.2016.23262)
+- 2016: [Enabling Client-Side Crash-Resistance to Overcome Diversification and Information Hiding.](https://dblp.org/rec/conf/ndss/GawlikKKGH16)
+- 2016: [Evaluating Analysis Tools for Android Apps: Status Quo and Robustness Against Obfuscation.](https://dblp.org/rec/conf/codaspy/HoffmannRMWGH16)
+- 2016: [EvilCoder: automated bug insertion](https://doi.org/10.1145/2991079.2991103)
+- 2016: [EvilCoder: automated bug insertion.](https://dblp.org/rec/conf/acsac/PewnyH16)
+- 2016: [How Secure is TextSecure?](https://dblp.org/rec/conf/eurosp/FroschMBBSH16)
+- 2016: [Leveraging Sensor Fingerprinting for Mobile Device Authentication.](https://dblp.org/rec/conf/dimva/HupperichHH16)
+- 2016: [No Honor Among Thieves: A Large-Scale Analysis of Malicious Web Shells.](https://dblp.org/rec/conf/www/StarovDAHN16)
+- 2016: [On Locational Privacy in the Absence of Anonymous Payments](https://doi.org/10.1007/978-94-017-7376-8_4)
+- 2016: [On network operating system security.](https://dblp.org/rec/journals/ijnm/RopkeH16)
+- 2016: [On the Feasibility of TTL-Based Filtering for DRDoS Mitigation.](https://dblp.org/rec/conf/raid/0001HRRSS16)
+- 2016: [Probfuscation: An Obfuscation Approach Using Probabilistic Control Flows.](https://dblp.org/rec/conf/dimva/PawlowskiCH16)
+- 2016: [Sensor Captchas: On the Usability of Instrumenting Hardware Sensors to Prove Liveliness.](https://dblp.org/rec/conf/trust/HupperichKH16)
+- 2016: [SkypeLine: Robust Hidden Data Transmission for VoIP.](https://dblp.org/rec/conf/ccs/KohlsHKP16)
+- 2016: [Subversive-C: Abusing and Protecting Dynamic Message Dispatch.](https://dblp.org/rec/conf/usenix/LettnerKHLSDSHF16)
+- 2016: [Toward Improved Audio CAPTCHAs Based on Auditory Perception and Language Understanding](https://doi.org/10.1145/2856820) [metadata conflict retained]
+- 2016: [Use the Force: Evaluating Force-Sensitive Authentication for Mobile Devices.](https://dblp.org/rec/conf/soups/KrombholzHH16)

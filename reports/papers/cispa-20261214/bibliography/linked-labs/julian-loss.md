@@ -1,0 +1,176 @@
+# Julian Loss
+
+Canonical PI: Julian Loss.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/loss](https://cispa.de/en/research/groups/loss).
+
+- 2026: [Adaptively Secure (Aggregatable) PVSS from Standard Assumptions.](https://dblp.org/rec/conf/crypto/BachoCL26)
+- 2026: [Adaptively Secure (Aggregatable) PVSS from Standard Assumptions.](https://dblp.org/rec/journals/iacr/BachoCL26)
+- 2026: [Adaptively Secure Partially Non-interactive Threshold Schnorr Signatures in the AGM.](https://dblp.org/rec/conf/eurocrypt/BachoCLTZ26)
+- 2026: [Asynchronous YOSO a la Paillier](https://doi.org/10.1007/978-3-032-43617-7_5)
+- 2026: [Byzantine Consensus in the Partially Authenticated Setting.](https://dblp.org/rec/conf/podc/LenzenLSW26)
+- 2026: [Byzantine Consensus in the Partially Authenticated Setting.](https://dblp.org/rec/journals/iacr/LenzenLSW26)
+- 2026: [Early-Stabilizing Counting.](https://dblp.org/rec/conf/podc/LenzenL26)
+- 2026: [Early-Stabilizing Counting.](https://dblp.org/rec/journals/corr/abs-2605-18171)
+- 2026: [Early-stopping Consensus with Adaptive Bit Complexity.](https://dblp.org/rec/journals/iacr/BlumLL26)
+- 2026: [Ipotane: Balancing the Good and Bad Cases of Asynchronous BFT](https://doi.org/10.14722/ndss.2026.230003)
+- 2026: [Ipotane: Balancing the Good and Bad Cases of Asynchronous BFT.](https://dblp.org/rec/conf/ndss/DaiDJLR26)
+- 2026: [Nearly Quadratic Asynchronous Distributed Key Generation from Recursive Consensus.](https://dblp.org/rec/conf/podc/AbrahamBLS26)
+- 2026: [OmniBA: Round-Efficient BA with Quadratic Communication under Mixed Faults](https://doi.org/10.60882/cispa.32780370)
+- 2026: [On the (Im)possibility of Asynchronous Proactive Secret Sharing](https://doi.org/10.1007/978-3-032-45186-6_16)
+- 2026: [Optimal Best-of-Both-Worlds Consensus.](https://dblp.org/rec/conf/crypto/ElsheimyKLN26)
+- 2026: [Optimal Best-of-Both-Worlds Consensus.](https://dblp.org/rec/journals/iacr/ElsheimyKLN26)
+- 2026: [Schnorr Signatures and MuSig2 are Jointly Secure, Even in Deterministic Wallets](https://doi.org/10.1145/3830454.3846778)
+- 2026: [Strong Efficiency Lower Bounds for Byzantine Agreement](https://doi.org/10.60882/cispa.32771745)
+- 2026: [Strong Efficiency Lower Bounds for Byzantine Agreement](https://doi.org/10.4230/lipics.disc.2026.41)
+- 2026: [Strong Efficiency Lower Bounds for Byzantine Agreement.](https://dblp.org/rec/journals/iacr/DucrosLR26)
+- 2026: [Stronger Security for Blind Signatures with Attributes](https://doi.org/10.1007/978-3-032-45142-2_12)
+- 2026: [Tight Lattice-Based Signatures Without Trapdoors from Search LWE.](https://dblp.org/rec/conf/crypto/ChairattanaApiromDLTW26)
+- 2026: [Tight Lattice-Based Signatures without Trapdoors from Search LWE](https://doi.org/10.60882/cispa.32771358)
+- 2026: [Tight Lattice-Based Signatures without Trapdoors from Search LWE.](https://dblp.org/rec/journals/iacr/Chairattana-Apirom26a)
+- 2026: [Towards Optimal Parallel Broadcast Under a Dishonest Majority](https://doi.org/10.1007/978-3-032-07024-1_20) [metadata conflict retained]
+- 2025: [Adaptively Secure Partially Non-Interactive Threshold Schnorr Signatures in the AGM.](https://dblp.org/rec/journals/iacr/BachoCLTZ25)
+- 2025: [Adaptively Secure Three-Round Threshold Schnorr Signatures from DDH.](https://dblp.org/rec/conf/crypto/BachoDLR25) [provisional CISPA link]
+- 2025: [Adaptively Secure Three-Round Threshold Schnorr Signatures from DDH.](https://dblp.org/rec/journals/iacr/BachoDLR25)
+- 2025: [Asynchronous YOSO a la Paillier.](https://dblp.org/rec/journals/iacr/DamgardKLN25)
+- 2025: [BIP32-Compatible Threshold Wallets.](https://dblp.org/rec/conf/asiaccs/0003EFLLQ025) [provisional CISPA link]
+- 2025: [Dimensional e$$\textsf{ROS}$$ion: Improving the $$\textsf{ROS}$$ Attack with Decomposition in Higher Bases](https://doi.org/10.1007/978-3-032-12296-4_11) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Dimensional eROSion: Improving the ROS Attack with Decomposition in Higher Bases](https://doi.org/10.60882/cispa.32778504) [provisional CISPA link]
+- 2025: [Dimensional eROSion: Improving the ROS Attack with Decomposition in Higher Bases.](https://dblp.org/rec/journals/iacr/JouxLS25)
+- 2025: [Dimensional esfROSion: Improving the sfROS Attack with Decomposition in Higher Bases.](https://dblp.org/rec/conf/tcc/JouxLS25) [metadata conflict retained]
+- 2025: [Early Stopping is Cheap.](https://dblp.org/rec/journals/iacr/ElsheimyKL25)
+- 2025: [Efficient Agreement Over Byzantine Gossip](https://doi.org/10.1007/978-3-031-78676-1_5) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Glacius: Threshold Schnorr Signatures from DDH with Full Adaptive Security.](https://dblp.org/rec/conf/eurocrypt/BachoDLR25) [provisional CISPA link]
+- 2025: [Kleptographic Attacks Against Implicit Rejection.](https://dblp.org/rec/conf/pkc/JouxLW25) [provisional CISPA link]
+- 2025: [Leader Election with Poly-Logarithmic Communication Per Party.](https://dblp.org/rec/conf/crypto/BhangaleLLNY25) [provisional CISPA link]
+- 2025: [Leader Election with Poly-logarithmic Communication Per Party.](https://dblp.org/rec/journals/iacr/BhangaleLLNY25)
+- 2025: [Minicrypt PIR for Big Batches.](https://dblp.org/rec/journals/iacr/DottlingDLO25)
+- 2025: [Nearly Optimal Parallel Broadcast in the Plain Public Key Model.](https://dblp.org/rec/conf/crypto/GellesLLY25) [provisional CISPA link]
+- 2025: [Nearly Optimal Parallel Broadcast in the Plain Public Key Model.](https://dblp.org/rec/journals/iacr/GellesLLY25)
+- 2025: [Nearly Quadratic Asynchronous Distributed Key Generation.](https://dblp.org/rec/journals/iacr/AbrahamBLS25)
+- 2025: [Network agnostic consensus in constant time.](https://dblp.org/rec/journals/iacr/KampLN25)
+- 2025: [OmniBA: Round-Efficient BA with Quadratic Communication under Mixed Faults.](https://dblp.org/rec/journals/iacr/KampLNS25)
+- 2025: [Secure Showing of Partial Attributes.](https://dblp.org/rec/journals/iacr/BaldimtsiKLR25)
+- 2025: [Sublinear-Round Broadcast without Trusted Setup.](https://dblp.org/rec/conf/soda/AlexandruLPTW25) [provisional CISPA link]
+- 2025: [Towards Optimal Early Stopping Agreement Protocols.](https://dblp.org/rec/journals/iacr/ElsheimyLP25)
+- 2025: [Towards Optimal Parallel Broadcast Under a Dishonest Majority.](https://dblp.org/rec/conf/fc/CollinsDLPTW25) [metadata conflict retained]
+- 2024: [A Concrete Analysis of Wagner's k-List Algorithm over ℤp.](https://dblp.org/rec/journals/iacr/JouxKL24)
+- 2024: [A Concrete Analysis of Wagner's k-List Algorithm over ℤp.](https://doi.org/10.60882/cispa.25878592) [provisional CISPA link]
+- 2024: [A Holistic Security Analysis of Monero Transactions.](https://dblp.org/rec/conf/eurocrypt/CremersLW24) [provisional CISPA link]
+- 2024: [Blind Multisignatures for Anonymous Tokens with Decentralized Issuance.](https://dblp.org/rec/conf/ccs/KarantaidouRBKK24) [provisional CISPA link]
+- 2024: [Blind Multisignatures for Anonymous Tokens with Decentralized Issuance.](https://dblp.org/rec/journals/iacr/KarantaidouRBKKL24)
+- 2024: [Breaking RSA Generically Is Equivalent to Factoring, with Preprocessing.](https://dblp.org/rec/conf/citc/Dachman-SoledLO24) [provisional CISPA link]
+- 2024: [Consensus in the Presence of Overlapping Faults and Total Omission.](https://dblp.org/rec/conf/tcc/LossSS24) [provisional CISPA link]
+- 2024: [Early Stopping Byzantine Agreement in $$(1+\epsilon ) \cdot f$$ Rounds](https://doi.org/10.1007/978-981-96-0938-3_13) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Early Stopping Byzantine Agreement in $(1+ε)\cdot f$ Rounds](https://doi.org/10.60882/cispa.27118233) [provisional CISPA link]
+- 2024: [Early Stopping Byzantine Agreement in (1+ε ) · f Rounds.](https://dblp.org/rec/conf/asiacrypt/ElsheimyLP24) [metadata conflict retained]
+- 2024: [Early Stopping Byzantine Agreement in (1+ε)· f Rounds.](https://dblp.org/rec/journals/iacr/ElsheimyLP24)
+- 2024: [Early Stopping for Any Number of Corruptions.](https://dblp.org/rec/conf/eurocrypt/LossN24) [provisional CISPA link]
+- 2024: [Efficient Agreement Over Byzantine Gossip.](https://dblp.org/rec/conf/fc/CohenLM24) [metadata conflict retained]
+- 2024: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Log-)Quadratic Communication Complexity.](https://dblp.org/rec/conf/ccs/Bacho0LOP24) [provisional CISPA link]
+- 2024: [Glacius: Threshold Schnorr Signatures from DDH with Full Adaptive Security.](https://dblp.org/rec/journals/iacr/BachoDLR24)
+- 2024: [HARTS: High-Threshold, Adaptively Secure, and Robust Threshold Schnorr Signatures.](https://dblp.org/rec/conf/asiacrypt/BachoLSW24) [provisional CISPA link]
+- 2024: [HARTS: High-Threshold, Adaptively Secure, and Robust Threshold Schnorr Signatures.](https://dblp.org/rec/journals/iacr/BachoLSW24)
+- 2024: [Ipotane: Achieving the Best of All Worlds in Asynchronous BFT.](https://dblp.org/rec/journals/iacr/DaiDJLR24)
+- 2024: [Kleptographic Attacks against Implicit Rejection.](https://dblp.org/rec/journals/iacr/JouxLW24)
+- 2024: [Optimal Consensus in the Presence of Overlapping Faults and Total Omission.](https://dblp.org/rec/journals/iacr/LossSS24)
+- 2024: [Round Efficient Byzantine Agreement from VDFs.](https://dblp.org/rec/conf/scn/DasEFLM24) [provisional CISPA link]
+- 2024: [Sublinear-Round Broadcast without Trusted Setup.](https://dblp.org/rec/journals/iacr/AlexandruLPTW24)
+- 2024: [Sweep-UC: Swapping Coins Privately.](https://dblp.org/rec/conf/sp/HanzlikLTW24) [provisional CISPA link]
+- 2024: [Towards Optimal Parallel Broadcast under a Dishonest Majority.](https://dblp.org/rec/journals/iacr/CollinsDLPTW24)
+- 2024: [Twinkle: Threshold Signatures from DDH with Full Adaptive Security.](https://dblp.org/rec/conf/eurocrypt/BachoLTWZ24) [provisional CISPA link]
+- 2023: [A Holistic Security Analysis of Monero Transactions.](https://dblp.org/rec/journals/iacr/CremersLW23)
+- 2023: [A New Look at Blockchain Leader Election: Simple, Efficient, Sustainable and Post-Quantum.](https://dblp.org/rec/conf/asiaccs/EsginEKLSSYZ23) [provisional CISPA link]
+- 2023: [Abraxas: Throughput-Efficient Hybrid Asynchronous Consensus.](https://dblp.org/rec/conf/ccs/BlumKLNO23) [provisional CISPA link]
+- 2023: [Abraxas: Throughput-Efficient Hybrid Asynchronous Consensus.](https://dblp.org/rec/journals/iacr/BlumKLNO23)
+- 2023: [Adaptively Secure (Aggregatable) PVSS and Application to Distributed Randomness Beacons.](https://dblp.org/rec/conf/ccs/BachoL23) [provisional CISPA link]
+- 2023: [Adaptively Secure (Aggregatable) PVSS and Application to Distributed Randomness Beacons.](https://dblp.org/rec/journals/iacr/BachoL23)
+- 2023: [Analyzing the Real-World Security of the Algorand Blockchain.](https://dblp.org/rec/conf/ccs/BlumLLKR23) [provisional CISPA link]
+- 2023: [Analyzing the Real-World Security of the Algorand Blockchain.](https://dblp.org/rec/journals/iacr/BenhamoudaBKLLR23)
+- 2023: [BIP32-Compatible Threshold Wallets.](https://dblp.org/rec/journals/iacr/DasEFLR23)
+- 2023: [Concurrent Security of Anonymous Credentials Light, Revisited.](https://dblp.org/rec/conf/ccs/KastnerLR23) [provisional CISPA link]
+- 2023: [Concurrent Security of Anonymous Credentials Light, Revisited.](https://dblp.org/rec/journals/iacr/KastnerLR23)
+- 2023: [Early Stopping for Any Number of Corruptions.](https://dblp.org/rec/journals/iacr/LossN23)
+- 2023: [Efficient Agreement Over Byzantine Gossip.](https://dblp.org/rec/journals/iacr/CohenLM23)
+- 2023: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Almost) Quadratic Communication Complexity.](https://dblp.org/rec/journals/iacr/BachoLLOP23)
+- 2023: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Almost) Quadratic Communication Complexity.](https://doi.org/10.60882/cispa.25243273) [provisional CISPA link]
+- 2023: [Network-Agnostic Security Comes (Almost) for Free in DKG and MPC.](https://dblp.org/rec/conf/crypto/BachoCLL23) [provisional CISPA link]
+- 2023: [Rai-Choo! Evolving Blind Signatures to the Next Level.](https://dblp.org/rec/conf/eurocrypt/HanzlikLW23) [provisional CISPA link]
+- 2023: [Token meets Wallet: Formalizing Privacy and Revocation for FIDO2.](https://dblp.org/rec/conf/sp/HanzlikLW23) [provisional CISPA link]
+- 2023: [Transparent Batchable Time-lock Puzzles and Applications to Byzantine Consensus.](https://dblp.org/rec/conf/pkc/SrinivasanLMNPT23) [provisional CISPA link]
+- 2023: [Twinkle: Threshold Signatures from DDH with Full Adaptive Security.](https://dblp.org/rec/journals/iacr/BachoLTWZ23)
+- 2023: [Zombies and Ghosts: Optimal Byzantine Agreement in the Presence of Omission Faults.](https://dblp.org/rec/conf/tcc/LossS23) [provisional CISPA link]
+- 2023: [Zombies and Ghosts: Optimal Byzantine Agreement in the Presence of Omission Faults.](https://dblp.org/rec/journals/iacr/LossS23)
+- 2022: [(Nondeterministic) Hardness vs. Non-Malleability.](https://dblp.org/rec/journals/eccc/BallDL22)
+- 2022: [(Nondeterministic) Hardness vs. Non-malleability.](https://dblp.org/rec/conf/crypto/BallDL22) [provisional CISPA link]
+- 2022: [A New Look at Blockchain Leader Election: Simple, Efficient, Sustainable and Post-Quantum.](https://dblp.org/rec/journals/iacr/EsginEKLSSYZ22)
+- 2022: [Breaking RSA Generically is Equivalent to Factoring, with Preprocessing.](https://dblp.org/rec/journals/iacr/Dachman-SoledLO22)
+- 2022: [Efficient Adaptively-Secure Byzantine Agreement for Long Messages.](https://dblp.org/rec/conf/asiacrypt/BhangaleLLN22) [provisional CISPA link]
+- 2022: [Gossiping for Communication-Efficient Broadcast.](https://dblp.org/rec/conf/crypto/TsimosLP22) [provisional CISPA link]
+- 2022: [How Byzantine is a Send Corruption?](https://dblp.org/rec/conf/acns/EldefrawyLT22)
+- 2022: [Network-Agnostic Security Comes for Free in DKG and MPC.](https://dblp.org/rec/journals/iacr/BachoCLL22)
+- 2022: [On Pairing-Free Blind Signature Schemes in the Algebraic Group Model.](https://dblp.org/rec/conf/pkc/KastnerLX22) [provisional CISPA link]
+- 2022: [On the (in)Security of ROS.](https://dblp.org/rec/journals/joc/BenhamoudaLLOR22)
+- 2022: [On the Adaptive Security of the Threshold BLS Signature Scheme.](https://dblp.org/rec/conf/ccs/BachoL22) [provisional CISPA link]
+- 2022: [On the Adaptive Security of the Threshold BLS Signature Scheme.](https://dblp.org/rec/journals/iacr/BachoL22)
+- 2022: [Optimal Clock Synchronization with Signatures.](https://dblp.org/rec/conf/podc/LenzenL22) [provisional CISPA link]
+- 2022: [Optimal Clock Synchronization with Signatures.](https://dblp.org/rec/journals/corr/abs-2203-02553)
+- 2022: [PI-Cut-Choo and Friends: Compact Blind Signatures via Parallel Instance Cut-and-Choose and More.](https://dblp.org/rec/conf/crypto/Chairattana-Apirom22) [provisional CISPA link]
+- 2022: [PI-Cut-Choo! Parallel Instance Cut and Choose for Practical Blind Signatures.](https://dblp.org/rec/journals/iacr/WagnerHL22)
+- 2022: [Rai-Choo! Evolving Blind Signatures to the Next Level.](https://dblp.org/rec/journals/iacr/HanzlikLW22a)
+- 2022: [Round Efficient Byzantine Agreement from VDFs.](https://dblp.org/rec/journals/iacr/0003EFLM22)
+- 2022: [State Machine Replication Under Changing Network Conditions.](https://dblp.org/rec/conf/asiacrypt/AlexandruBKL22) [provisional CISPA link]
+- 2022: [State Machine Replication under Changing Network Conditions.](https://dblp.org/rec/journals/iacr/AlexandruBKL22)
+- 2022: [Sublinear-round Broadcast without trusted setup against dishonest majority.](https://dblp.org/rec/journals/iacr/AlexandruLPT22)
+- 2022: [Sweep-UC: Swapping Coins Privately.](https://dblp.org/rec/journals/iacr/HanzlikLTW22)
+- 2022: [The Abe-Okamoto Partially Blind Signature Scheme Revisited.](https://dblp.org/rec/conf/asiacrypt/KastnerLX22) [provisional CISPA link]
+- 2022: [The Abe-Okamoto Partially Blind Signature Scheme Revisited.](https://dblp.org/rec/journals/iacr/KastnerLX22)
+- 2022: [Token meets Wallet: Formalizing Privacy and Revocation for FIDO2.](https://dblp.org/rec/journals/iacr/HanzlikLW22)
+- 2022: [Transparent Batchable Time-lock Puzzles and Applications to Byzantine Consensus.](https://dblp.org/rec/journals/iacr/SrinivasanLMNPT22)
+- 2021: [A New Way to Achieve Round-Efficient Byzantine Agreement.](https://dblp.org/rec/conf/podc/FitziLL21)
+- 2021: [A New Way to Achieve Round-Efficient Byzantine Agreement.](https://dblp.org/rec/journals/iacr/FitziLL21)
+- 2021: [Algebraic Adversaries in the Universal Composability Framework.](https://dblp.org/rec/conf/asiacrypt/AbdallaBKLX21) [provisional CISPA link]
+- 2021: [Algebraic Adversaries in the Universal Composability Framework.](https://dblp.org/rec/journals/iacr/AbdallaBKLX21)
+- 2021: [Boosting the Security of Blind Signature Schemes.](https://dblp.org/rec/conf/asiacrypt/KatzLR21) [provisional CISPA link]
+- 2021: [Boosting the Security of Blind Signature Schemes.](https://dblp.org/rec/journals/iacr/KatzLR21)
+- 2021: [Efficient Adaptively-Secure Byzantine Agreement for Long Messages.](https://dblp.org/rec/journals/iacr/BhangaleLLN21)
+- 2021: [How Byzantine is a Send Corruption?](https://dblp.org/rec/journals/iacr/EldefrawyLT21)
+- 2021: [On the (in)security of ROS.](https://dblp.org/rec/conf/eurocrypt/BenhamoudaLLO021)
+- 2021: [Tardigrade: An Atomic Broadcast Protocol for Arbitrary Network Conditions.](https://dblp.org/rec/conf/asiacrypt/BlumKL21) [provisional CISPA link]
+- 2021: [The Exact Security of BIP32 Wallets.](https://dblp.org/rec/conf/ccs/0003EFL021)
+- 2021: [The Exact Security of BIP32 Wallets.](https://dblp.org/rec/journals/iacr/DasEFLR21)
+- 2020: [A Classification of Computational Assumptions in the Algebraic Group Model.](https://dblp.org/rec/conf/crypto/BauerFL20)
+- 2020: [A Classification of Computational Assumptions in the Algebraic Group Model.](https://dblp.org/rec/journals/iacr/BauerFL20)
+- 2020: [Always Have a Backup Plan: Fully Secure Synchronous MPC with Asynchronous Fallback.](https://dblp.org/rec/conf/crypto/BlumZL20)
+- 2020: [Always Have a Backup Plan: Fully Secure Synchronous MPC with Asynchronous Fallback.](https://dblp.org/rec/journals/iacr/BlumZL20)
+- 2020: [Asynchronous Byzantine Agreement with Subquadratic Communication.](https://dblp.org/rec/conf/tcc/BlumKLL20)
+- 2020: [Asynchronous Byzantine Agreement with Subquadratic Communication.](https://dblp.org/rec/journals/iacr/BlumKZL20)
+- 2020: [Lattice-Based Blind Signatures, Revisited.](https://dblp.org/rec/conf/crypto/HauckKL020)
+- 2020: [Lattice-Based Blind Signatures, Revisited.](https://dblp.org/rec/journals/iacr/HauckKLN20)
+- 2020: [MPC with Synchronous Security and Asynchronous Responsiveness.](https://dblp.org/rec/conf/asiacrypt/Liu-ZhangLMMT20)
+- 2020: [Nearly Quadratic Broadcast Without Trusted Setup Under Dishonest Majority.](https://dblp.org/rec/journals/iacr/TsimosLP20)
+- 2020: [Network-Agnostic State Machine Replication](https://doi.org/10.48550/arxiv.2002.03437)
+- 2020: [Network-Agnostic State Machine Replication.](https://dblp.org/rec/journals/iacr/BlumKL20)
+- 2020: [On Pairing-Free Blind Signature Schemes in the Algebraic Group Model.](https://dblp.org/rec/journals/iacr/KastnerLRX20)
+- 2020: [On the Security of Time-Lock Puzzles and Timed Commitments.](https://dblp.org/rec/conf/tcc/KatzLX20)
+- 2020: [On the Security of Time-Locked Puzzles and Timed Commitments.](https://dblp.org/rec/journals/iacr/KatzLX20)
+- 2019: [A Formal Treatment of Deterministic Wallets.](https://dblp.org/rec/conf/ccs/0003FL19)
+- 2019: [A Formal Treatment of Deterministic Wallets.](https://dblp.org/rec/journals/iacr/DasFL19)
+- 2019: [A Modular Treatment of Blind Signatures from Identification Schemes.](https://dblp.org/rec/conf/eurocrypt/HauckKL19)
+- 2019: [A Modular Treatment of Blind Signatures from Identification Schemes.](https://dblp.org/rec/journals/iacr/HauckKL19)
+- 2019: [On the Security of Two-Round Multi-Signatures.](https://dblp.org/rec/conf/sp/DrijversEFKLNS19)
+- 2019: [Robust MPC: Asynchronous Responsiveness yet Synchronous Security.](https://dblp.org/rec/journals/iacr/ZhangLMMT19)
+- 2019: [Synchronous Consensus with Optimal Asynchronous Fallback Guarantees.](https://dblp.org/rec/conf/tcc/BlumKL19)
+- 2019: [Synchronous Consensus with Optimal Asynchronous Fallback Guarantees.](https://dblp.org/rec/journals/iacr/BlumKL19)
+- 2018: [Combining Asynchronous and Synchronous Byzantine Agreement: The Best of Both Worlds.](https://dblp.org/rec/journals/iacr/LossM18)
+- 2018: [Strong Separations Between Broadcast and Authenticated Channels](https://doi.org/10.3929/ethz-b-000315339)
+- 2018: [Strong Separations Between Broadcast and Authenticated Channels.](https://dblp.org/rec/conf/wdag/LossMT18)
+- 2018: [The Algebraic Group Model and its Applications.](https://dblp.org/rec/conf/crypto/FuchsbauerKL18)
+- 2017: [Efficient Algorithms for Broadcast and Consensus Based on Proofs of Work.](https://dblp.org/rec/journals/iacr/EckeyFL17)
+- 2017: [Efficient and Universally Composable Protocols for Oblivious Transfer from the CDH Assumption.](https://dblp.org/rec/journals/iacr/HauckL17)
+- 2017: [The Algebraic Group Model and its Applications.](https://dblp.org/rec/journals/iacr/KiltzL17)
+- 2017: [Tightly-Secure Signatures from Five-Move Identification Protocols.](https://dblp.org/rec/conf/asiacrypt/KiltzLP17)
+- 2017: [Tightly-Secure Signatures from Five-Move Identification Protocols.](https://dblp.org/rec/journals/iacr/KiltzLP17)
+- 2016: [Hierarchy of three-party consistency specifications.](https://dblp.org/rec/conf/isit/LossMT16)

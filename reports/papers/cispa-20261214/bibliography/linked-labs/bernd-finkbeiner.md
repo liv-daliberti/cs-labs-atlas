@@ -1,0 +1,358 @@
+# Bernd Finkbeiner
+
+Canonical PI: Bernd Finkbeiner.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/finkbeiner](https://cispa.de/en/research/groups/finkbeiner).
+
+- 2026: [Almost Fair Simulations.](https://dblp.org/rec/journals/corr/abs-2605-26698)
+- 2026: [Completing Almost Fair Simulations](https://doi.org/10.60882/cispa.32781264)
+- 2026: [Completing Almost Fair Simulations.](https://dblp.org/rec/conf/itp/CorrensonKF26) [provisional CISPA link]
+- 2026: [Complexity of Model Checking Second-Order Hyperproperties on Finite Structures.](https://dblp.org/rec/conf/fossacs/FinkbeinerFR26) [provisional CISPA link]
+- 2026: [Complexity of Model Checking Second-Order Hyperproperties on Finite Structures.](https://dblp.org/rec/journals/corr/abs-2601-12361)
+- 2026: [Concurrent $$\forall \exists $$-Hyperproperties](https://doi.org/10.1007/978-3-032-13711-1_9) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Concurrent ∀ ∃-Hyperproperties.](https://dblp.org/rec/conf/birthday/FinkbeinerO26) [metadata conflict retained]
+- 2026: [Cutting Corners on Uncertainty: Zonotope Abstractions for Stream-Based Runtime Monitoring](https://doi.org/10.1007/978-3-032-41160-0_10) [provisional CISPA link]
+- 2026: [Cutting Corners on Uncertainty: Zonotope Abstractions for Stream-based Runtime Monitoring.](https://dblp.org/rec/journals/corr/abs-2601-11358)
+- 2026: [Differentially Private Runtime Monitoring.](https://dblp.org/rec/conf/cav/FinkbeinerS26) [provisional CISPA link]
+- 2026: [Differentially Private Runtime Monitoring.](https://dblp.org/rec/journals/corr/abs-2605-02391)
+- 2026: [Disintegration Temporal Logic for Probabilistic Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2607-15223) [provisional CISPA link]
+- 2026: [Dominant Strategies for Hyperproperties.](https://dblp.org/rec/conf/birthday/FinkbeinerP26) [metadata conflict retained]
+- 2026: [Extending RTLola with External Data Queries](https://doi.org/10.1007/978-3-032-41160-0_19) [provisional CISPA link]
+- 2026: [FairMon: A Tool for Monitoring and Visualizing Algorithmic Fairness](https://doi.org/10.1007/978-3-032-41160-0_13) [provisional CISPA link]
+- 2026: [Flowing Through States: Neural ODE Regularization for Reinforcement Learning](https://doi.org/10.48550/arxiv.2608.06595) [provisional CISPA link]
+- 2026: [Flowing Through States: Neural ODE Regularization for Reinforcement Learning](https://doi.org/10.60882/cispa.32780475)
+- 2026: [Flowing Through States: Neural ODE Regularization for Reinforcement Learning](https://openalex.org/W7236524694)
+- 2026: [Knowledge Compilation for Quantification in Alternating Automata.](https://dblp.org/rec/conf/kr/AkshayCCFM26) [provisional CISPA link]
+- 2026: [Knowledge Compilation for Quantification in Alternating Automata.](https://dblp.org/rec/journals/corr/abs-2605-02017)
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin](https://doi.org/10.60882/cispa.32779902) [provisional CISPA link]
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin](https://doi.org/10.1145/3830454.3846717)
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin.](https://dblp.org/rec/journals/corr/abs-2605-23643)
+- 2026: [Natural Synthesis: Outperforming Reactive Synthesis Tools with Large Reasoning Models](https://doi.org/10.60882/cispa.32779905) [provisional CISPA link]
+- 2026: [Natural Synthesis: Outperforming Reactive Synthesis Tools with Large Reasoning Models.](https://dblp.org/rec/journals/corr/abs-2605-15131)
+- 2026: [Pacing Types for Asynchronous Stream Equations.](https://dblp.org/rec/conf/fm/KohnCBF26) [provisional CISPA link]
+- 2026: [Pacing Types for Asynchronous Stream Equations.](https://dblp.org/rec/journals/corr/abs-2605-26635)
+- 2026: [Precision in the Presence of Uncertainty: SMT-Based Runtime Validation of CPS](https://doi.org/10.1007/978-3-032-16855-9_22) [provisional CISPA link]
+- 2026: [Predictive Zonotope Reduction: Precise Runtime Monitoring under Uncertainty](https://doi.org/10.48550/arxiv.2609.03699) [provisional CISPA link]
+- 2026: [Stream-based Online and Offline Monitoring under Measurement Noise](https://doi.org/10.48550/arxiv.2608.13211) [provisional CISPA link]
+- 2026: [Stream-based monitoring with RTLola.](https://dblp.org/rec/journals/scp/BaumeisterFKS26) [provisional CISPA link]
+- 2026: [Trace Repair for Temporal Behavior Trees.](https://dblp.org/rec/conf/tacas/SchirmerSDFS26) [provisional CISPA link]
+- 2026: [Two Ways to See the Future: Combining Prediction and Future-Offset Accesses in RTLola](https://doi.org/10.1007/978-3-032-41160-0_12) [provisional CISPA link]
+- 2026: [Type-safe Monitoring of Parameterized Streams](https://doi.org/10.60882/cispa.32780259) [provisional CISPA link]
+- 2026: [Type-safe Monitoring of Parameterized Streams.](https://dblp.org/rec/journals/corr/abs-2603-11104)
+- 2026: [Universal Safety Controllers with Learned Prophecies.](https://dblp.org/rec/conf/aaai/FinkbeinerMNS26) [provisional CISPA link]
+- 2025: [A ROS Adapter for RTLola.](https://dblp.org/rec/conf/rv/BaumeisterFJKST25) [provisional CISPA link]
+- 2025: [A Tutorial on Stream-based Monitoring.](https://dblp.org/rec/journals/corr/abs-2501-15913)
+- 2025: [Active Monitoring with RTLola: A Specification-Guided Scheduling Approach.](https://dblp.org/rec/conf/rv/BaumeisterFS25) [provisional CISPA link]
+- 2025: [Active Monitoring with RTLola: A Specification-Guided Scheduling Approach.](https://dblp.org/rec/journals/corr/abs-2507-20615)
+- 2025: [Almost Fair Simulations.](https://dblp.org/rec/journals/pacmpl/CorrensonKF25) [provisional CISPA link]
+- 2025: [An Information-Flow Perspective on Explainability Requirements: Specification and Verification.](https://dblp.org/rec/conf/kr/FinkbeinerFS25) [provisional CISPA link]
+- 2025: [An Information-Flow Perspective on Explainability Requirements: Specification and Verification.](https://dblp.org/rec/journals/corr/abs-2509-01479)
+- 2025: [An Intermediate Program Representation for Optimizing Stream-Based Languages.](https://dblp.org/rec/conf/cav/BaumeisterCFS25) [provisional CISPA link]
+- 2025: [An Intermediate Program Representation for Optimizing Stream-Based Languages.](https://dblp.org/rec/journals/corr/abs-2504-21458)
+- 2025: [AutoHyper: leveraging language inclusion checking for hyperproperty model-checking](https://doi.org/10.1007/s10009-025-00801-5) [provisional CISPA link]
+- 2025: [Checking Satisfiability of Hyperproperties Using First-Order Logic](https://doi.org/10.1007/978-3-031-78750-8_10) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Checking Satisfiability of Hyperproperties using First-Order Logic.](https://dblp.org/rec/journals/corr/abs-2512-23332)
+- 2025: [Closure and Complexity of Temporal Causality.](https://dblp.org/rec/conf/lics/CarelliFS25) [provisional CISPA link]
+- 2025: [Closure and Complexity of Temporal Causality.](https://dblp.org/rec/journals/corr/abs-2505-10186)
+- 2025: [Coinductive Proofs for Temporal Hyperliveness.](https://dblp.org/rec/journals/pacmpl/CorrensonF25) [provisional CISPA link]
+- 2025: [Coinductive Proofs for Temporal Hyperliveness.](https://dblp.org/rec/journals/corr/abs-2501-07920)
+- 2025: [Dominant Strategies for Hyperproperties](https://doi.org/10.1007/978-3-031-97537-0_18) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Explainability Requirements as Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2510-16402)
+- 2025: [Explainability requirements as hyperproperties.](https://dblp.org/rec/journals/acta/FinkbeinerS25) [provisional CISPA link]
+- 2025: [Finding ∀∃ Hyperbugs using Symbolic Execution.](https://dblp.org/rec/journals/corr/abs-2501-07918)
+- 2025: [Learning Representations Through Contrastive Neural Model Checking.](https://dblp.org/rec/journals/corr/abs-2510-01853) [provisional CISPA link]
+- 2025: [Logics and Algorithms for Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2501-08063)
+- 2025: [Multiplayer Games With Incomplete Information for Hyperproperty Verification](https://doi.org/10.65109/wxyv5477) [provisional CISPA link]
+- 2025: [Multiplayer Games With Incomplete Information for Hyperproperty Verification.](https://dblp.org/rec/conf/ifaamas/BeutnerF25)
+- 2025: [On Conformant Planning and Model-Checking of $\exists^*\forall^*$ Hyperproperties](https://doi.org/10.48550/arxiv.2512.23324) [metadata conflict retained] [provisional CISPA link]
+- 2025: [On Conformant Planning and Model-Checking of ∃*∀* Hyperproperties.](https://dblp.org/rec/conf/ecai/BeutnerF25) [provisional CISPA link]
+- 2025: [On Conformant Planning and Model-Checking of ∃*∀* Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2512-23324) [metadata conflict retained]
+- 2025: [On Hyperproperty Verification, Quantifier Alternations, and Games under Partial Information.](https://dblp.org/rec/conf/fmcad/BeutnerF25)
+- 2025: [On Hyperproperty Verification, Quantifier Alternations, and Games under Partial Information.](https://dblp.org/rec/journals/corr/abs-2510-03942)
+- 2025: [Pacing Types: Safe Monitoring of Asynchronous Streams.](https://dblp.org/rec/journals/corr/abs-2509-06724) [provisional CISPA link]
+- 2025: [Predicate abstraction for hyperliveness verification.](https://dblp.org/rec/journals/fmsd/BeutnerF25) [provisional CISPA link]
+- 2025: [Strategy Logic, Imperfect Information, and Hyperproperties.](https://dblp.org/rec/conf/kr/BeutnerF25) [provisional CISPA link]
+- 2025: [Strategy Logic, Imperfect Information, and Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2510-03952)
+- 2025: [Stream-Based Monitoring of Algorithmic Fairness.](https://dblp.org/rec/conf/tacas/BaumeisterFSSW25) [provisional CISPA link]
+- 2025: [Stream-Based Monitoring of Algorithmic Fairness.](https://dblp.org/rec/journals/corr/abs-2501-18331)
+- 2025: [Symbolic execution for refuting ∀∃ hyperproperties.](https://dblp.org/rec/journals/acta/CorrensonNFW25) [provisional CISPA link]
+- 2025: [Synthesis of Universal Safety Controllers.](https://dblp.org/rec/conf/tacas/FinkbeinerMNS25) [provisional CISPA link]
+- 2025: [Synthesis of Universal Safety Controllers.](https://dblp.org/rec/journals/corr/abs-2501-18445)
+- 2025: [Trace Repair for Temporal Behavior Trees.](https://dblp.org/rec/journals/corr/abs-2509-08610)
+- 2025: [Universal Safety Controllers with Learned Prophecies.](https://dblp.org/rec/journals/corr/abs-2511-11390)
+- 2025: [Verifying Asynchronous Hyperproperties in Reactive Systems.](https://dblp.org/rec/journals/pacmpl/BeutnerF25) [provisional CISPA link]
+- 2025: [Verifying Asynchronous Hyperproperties in Reactive Systems.](https://dblp.org/rec/journals/corr/abs-2512-23344)
+- 2025: [Visualizing Game-Based Certificates for Hyperproperty Verification.](https://dblp.org/rec/journals/corr/abs-2501-10184)
+- 2024: [A Tutorial on Stream-Based Monitoring.](https://dblp.org/rec/conf/fm/BaumeisterFKS24) [provisional CISPA link]
+- 2024: [Certification Aspects of Runtime Assurance for Urban Air Mobility](https://doi.org/10.2514/6.2024-1464) [provisional CISPA link]
+- 2024: [Checking Satisfiability of Hyperproperties Using First-Order Logic.](https://dblp.org/rec/conf/atva/BeutnerF24) [metadata conflict retained]
+- 2024: [Counterfactual Explanations for MITL Violations.](https://dblp.org/rec/conf/fsttcs/FinkbeinerJS24) [metadata conflict retained]
+- 2024: [Counterfactual Explanations for MITL Violations.](https://dblp.org/rec/journals/corr/abs-2412-10386) [provisional CISPA link]
+- 2024: [Finding ∀∃ Hyperbugs using Symbolic Execution.](https://dblp.org/rec/journals/pacmpl/CorrensonNFW24) [provisional CISPA link]
+- 2024: [Hyper Strategy Logic](https://doi.org/10.65109/dspj1876) [provisional CISPA link]
+- 2024: [Hyper Strategy Logic.](https://dblp.org/rec/conf/atal/BeutnerF24)
+- 2024: [Hyper Strategy Logic.](https://dblp.org/rec/journals/corr/abs-2403-13741)
+- 2024: [Hyperproperties: the Exciting World Beyond k-Hypersafety](https://doi.org/10.4204/eptcs.409.1) [provisional CISPA link]
+- 2024: [Information Flow Guided Synthesis with Unbounded Communication.](https://dblp.org/rec/conf/cav/FinkbeinerMM24) [provisional CISPA link]
+- 2024: [Information Flow Guided Synthesis with Unbounded Communication.](https://dblp.org/rec/journals/corr/abs-2407-12298)
+- 2024: [Learning Better Representations From Less Data For Propositional Satisfiability](https://doi.org/10.52202/079017-1532)
+- 2024: [Learning Better Representations From Less Data For Propositional Satisfiability.](https://dblp.org/rec/conf/nips/GhanemSSF24)
+- 2024: [Learning Better Representations From Less Data For Propositional Satisfiability.](https://doi.org/10.60882/cispa.28541165) [provisional CISPA link]
+- 2024: [Monitoring Second-Order Hyperproperties](https://doi.org/10.65109/rrma4800) [provisional CISPA link]
+- 2024: [Monitoring Second-Order Hyperproperties.](https://dblp.org/rec/conf/atal/BeutnerFF024)
+- 2024: [Monitoring Second-Order Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2404-09652)
+- 2024: [Monitoring Unmanned Aircraft: Specification, Integration, and Lessons-Learned.](https://dblp.org/rec/conf/cav/BaumeisterFKLMST24) [provisional CISPA link]
+- 2024: [Monitoring Unmanned Aircraft: Specification, Integration, and Lessons-learned.](https://dblp.org/rec/journals/corr/abs-2404-12035)
+- 2024: [NeuRes: Learning Proofs of Propositional Satisfiability.](https://dblp.org/rec/journals/corr/abs-2402-08365)
+- 2024: [Non-Deterministic Planning for Hyperproperty Verification.](https://dblp.org/rec/journals/corr/abs-2405-13488)
+- 2024: [Non-deterministic Planning for Hyperproperty Verification.](https://dblp.org/rec/conf/icaps/BeutnerF24) [provisional CISPA link]
+- 2024: [On Alternating-Time Temporal Logic, Hyperproperties, and Strategy Sharing.](https://dblp.org/rec/conf/aaai/BeutnerF24) [provisional CISPA link]
+- 2024: [RTLolaMo3Vis - A Mobile and Modular Visualization Framework for Online Monitoring.](https://dblp.org/rec/conf/rv/BaumeisterFKR24) [provisional CISPA link]
+- 2024: [Stream-Based Monitoring Under Measurement Noise.](https://dblp.org/rec/conf/rv/FinkbeinerFKK24) [provisional CISPA link]
+- 2024: [Syntax-Guided Automated Program Repair for Hyperproperties.](https://dblp.org/rec/conf/cav/BeutnerHBF24) [provisional CISPA link]
+- 2024: [Syntax-Guided Automated Program Repair for Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2408-06035)
+- 2024: [Synthesis of Temporal Causality.](https://dblp.org/rec/conf/cav/FinkbeinerFMS24) [provisional CISPA link]
+- 2024: [Synthesis of Temporal Causality.](https://dblp.org/rec/journals/corr/abs-2405-10912)
+- 2024: [Temporal Behavior Trees - Segmentation.](https://dblp.org/rec/conf/hybrid/SchirmerSJDFS24) [provisional CISPA link]
+- 2024: [Temporal Behavior Trees: Robustness and Segmentation.](https://dblp.org/rec/conf/hybrid/SchirmerSJDF024) [provisional CISPA link]
+- 2024: [Ten Years of Petri Games.](https://dblp.org/rec/conf/birthday/FinkbeinerO25) [provisional CISPA link]
+- 2024: [The Reactive Synthesis Competition (SYNTCOMP): 2018-2021.](https://dblp.org/rec/journals/sttt/JacobsPABCCDDDFFKKLMMPR24) [provisional CISPA link]
+- 2024: [Visualizing Game-Based Certificates for Hyperproperty Verification.](https://dblp.org/rec/conf/fm/BeutnerFG24) [provisional CISPA link]
+- 2023: [A Hierarchy of Monitoring Properties for Autonomous Systems](https://doi.org/10.2514/6.2023-2588) [provisional CISPA link]
+- 2023: [AutoHyper: Explicit-State Model Checking for HyperLTL.](https://dblp.org/rec/conf/tacas/BeutnerF23) [provisional CISPA link]
+- 2023: [AutoHyper: Explicit-State Model Checking for HyperLTL.](https://dblp.org/rec/journals/corr/abs-2301-11229)
+- 2023: [Automata-Based Software Model Checking of Hyperproperties.](https://dblp.org/rec/conf/nfm/FinkbeinerFHL23) [provisional CISPA link]
+- 2023: [Automata-Based Software Model Checking of Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2303-14796)
+- 2023: [Bounded Model Checking for Asynchronous Hyperproperties.](https://dblp.org/rec/conf/tacas/HsuBFS23) [provisional CISPA link]
+- 2023: [Bounded Model Checking for Asynchronous Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2301-07208)
+- 2023: [Checking and Sketching Causes on Temporal Sequences.](https://dblp.org/rec/conf/atva/BeutnerFFS23) [provisional CISPA link]
+- 2023: [Concurrent Hyperproperties.](https://dblp.org/rec/conf/birthday/FinkbeinerO23) [provisional CISPA link]
+- 2023: [Concurrent Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2310-00705)
+- 2023: [Counterfactuals Modulo Temporal Logics.](https://dblp.org/rec/conf/lpar/FinkbeinerS23) [provisional CISPA link]
+- 2023: [Counterfactuals Modulo Temporal Logics.](https://dblp.org/rec/journals/corr/abs-2306-08916)
+- 2023: [HyperATL*: A Logic for Hyperproperties in Multi-Agent Systems.](https://dblp.org/rec/journals/lmcs/BeutnerF23) [provisional CISPA link]
+- 2023: [Iterative Circuit Repair Against Formal Specifications.](https://dblp.org/rec/conf/iclr/CoslerSHF23)
+- 2023: [Iterative Circuit Repair Against Formal Specifications.](https://dblp.org/rec/journals/corr/abs-2303-01158) [provisional CISPA link]
+- 2023: [Leveraging Static Analysis: An IDE for RTLola.](https://dblp.org/rec/conf/atva/FinkbeinerKS23) [provisional CISPA link]
+- 2023: [Leveraging Static Analysis: An IDE for RTLola.](https://dblp.org/rec/journals/corr/abs-2311-08096)
+- 2023: [Logics and Algorithms for Hyperproperties.](https://dblp.org/rec/journals/siglog/Finkbeiner23) [provisional CISPA link]
+- 2023: [Model Checking Omega-Regular Hyperproperties with AutoHyperQ.](https://dblp.org/rec/conf/lpar/BeutnerF23) [provisional CISPA link]
+- 2023: [Monitoring with verified guarantees.](https://dblp.org/rec/journals/sttt/BaumeisterDFS23) [provisional CISPA link]
+- 2023: [On Alternating-time Temporal Logic, Hyperproperties, and Strategy Sharing.](https://dblp.org/rec/journals/corr/abs-2312-12403)
+- 2023: [On the road with RTLola.](https://dblp.org/rec/journals/sttt/BiewerFHKSS23) [metadata conflict retained] [provisional CISPA link]
+- 2023: [On the road with RTLola: Testing Real Driving Emissions on your Phone](https://doi.org/10.1007/s10009-022-00689-5) [metadata conflict retained]
+- 2023: [Reactive Synthesis of Smart Contract Control Flows.](https://dblp.org/rec/conf/atva/FinkbeinerHKP23) [provisional CISPA link]
+- 2023: [Second-Order Hyperproperties.](https://dblp.org/rec/conf/cav/BeutnerFFM23) [provisional CISPA link]
+- 2023: [Second-Order Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2305-17935)
+- 2023: [Smart Contract Synthesis Modulo Hyperproperties.](https://dblp.org/rec/conf/csfw/CoenenFHT23) [provisional CISPA link]
+- 2023: [Specification decomposition for reactive synthesis.](https://dblp.org/rec/journals/isse/FinkbeinerGP23) [metadata conflict retained]
+- 2022: [A Logic for Hyperproperties in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2203-07283)
+- 2022: [A Truly Robust Signal Temporal Logic: Monitoring Safety Properties of Interacting Cyber-Physical Systems under Uncertain Observation.](https://dblp.org/rec/journals/algorithms/FinkbeinerFKK22) [provisional CISPA link]
+- 2022: [Attention Flows for General Transformers.](https://dblp.org/rec/journals/corr/abs-2205-15389) [provisional CISPA link]
+- 2022: [BOCoSy: Small but Powerful Symbolic Output-Feedback Control.](https://dblp.org/rec/conf/hybrid/FinkbeinerMPSS22) [provisional CISPA link]
+- 2022: [Can reactive synthesis and syntax-guided synthesis be friends?](https://dblp.org/rec/conf/pldi/ChoiFPS22) [provisional CISPA link]
+- 2022: [Compositional synthesis of modular systems.](https://dblp.org/rec/journals/isse/FinkbeinerP22) [provisional CISPA link]
+- 2022: [Deciding Hyperproperties Combined with Functional Specifications.](https://dblp.org/rec/conf/lics/BeutnerCFHK22) [provisional CISPA link]
+- 2022: [Deciding Hyperproperties Combined with Functional Specifications.](https://dblp.org/rec/journals/corr/abs-2205-15138)
+- 2022: [Explaining Hyperproperty Violations.](https://dblp.org/rec/conf/cav/CoenenDFFHHMS22) [provisional CISPA link]
+- 2022: [Explaining Hyperproperty Violations.](https://dblp.org/rec/journals/corr/abs-2206-02074)
+- 2022: [Formal Specifications from Natural Language.](https://dblp.org/rec/journals/corr/abs-2206-01962) [provisional CISPA link]
+- 2022: [Global Winning Conditions in Synthesis of Distributed Systems with Causal Memory.](https://dblp.org/rec/conf/csl/FinkbeinerGHO22) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Information Flow Guided Synthesis (Full Version).](https://dblp.org/rec/journals/corr/abs-2205-12085) [provisional CISPA link]
+- 2022: [Information Flow Guided Synthesis.](https://dblp.org/rec/conf/cav/FinkbeinerMM22) [provisional CISPA link]
+- 2022: [Live synthesis.](https://dblp.org/rec/journals/isse/FinkbeinerKM22) [provisional CISPA link]
+- 2022: [Prophecy Variables for Hyperproperty Verification.](https://dblp.org/rec/conf/csfw/BeutnerF22) [provisional CISPA link]
+- 2022: [Prophecy Variables for Hyperproperty Verification.](https://dblp.org/rec/journals/corr/abs-2206-01797)
+- 2022: [Reactive Synthesis of Smart Contract Control Flows.](https://dblp.org/rec/journals/corr/abs-2205-06039)
+- 2022: [Real-Time Visualization of Stream-Based Monitoring Data.](https://dblp.org/rec/conf/rv/BaumeisterFGS22) [provisional CISPA link]
+- 2022: [Real-time Visualization of Stream-based Monitoring Data.](https://dblp.org/rec/journals/corr/abs-2205-12823)
+- 2022: [Runtime Enforcement of Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2203-04146)
+- 2022: [Smart Contract Synthesis Modulo Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2208-07180)
+- 2022: [Software Verification of Hyperproperties Beyond k-Safety.](https://dblp.org/rec/conf/cav/BeutnerF22) [provisional CISPA link]
+- 2022: [Software Verification of Hyperproperties Beyond k-Safety.](https://dblp.org/rec/journals/corr/abs-2206-03381)
+- 2022: [Specification decomposition for reactive synthesis](https://doi.org/10.1007/s11334-022-00462-6) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Synthesizing Dominant Strategies for Liveness (Full Version).](https://dblp.org/rec/journals/corr/abs-2210-01660)
+- 2022: [Synthesizing Dominant Strategies for Liveness.](https://dblp.org/rec/conf/fsttcs/FinkbeinerP22) [provisional CISPA link]
+- 2022: [Temporal Causality in Reactive Systems.](https://dblp.org/rec/conf/atva/CoenenFFHMS22) [provisional CISPA link]
+- 2022: [Temporal Stream Logic modulo Theories.](https://dblp.org/rec/conf/fossacs/FinkbeinerHP22) [provisional CISPA link]
+- 2022: [The Reactive Synthesis Competition (SYNTCOMP): 2018-2021.](https://dblp.org/rec/journals/corr/abs-2206-00251)
+- 2022: [Visual Analysis of Hyperproperties for Understanding Model Checking Results.](https://dblp.org/rec/journals/tvcg/HorakCMHFMDFD22) [metadata conflict retained]
+- 2021: [A Temporal Logic for Asynchronous Hyperproperties.](https://dblp.org/rec/conf/cav/BaumeisterCBFS21) [provisional CISPA link]
+- 2021: [A Temporal Logic for Asynchronous Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2104-14025)
+- 2021: [A Temporal Logic for Strategic Hyperproperties.](https://dblp.org/rec/conf/concur/BeutnerF21) [provisional CISPA link]
+- 2021: [A Temporal Logic for Strategic Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2107-02509)
+- 2021: [Causal Modeling With Infinitely Many Variables](https://doi.org/10.4230/lipics.fsttcs.2024.22) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Causality-Based Game Solving.](https://dblp.org/rec/conf/cav/BaierCFFJS21) [provisional CISPA link]
+- 2021: [Causality-Based Game Solving.](https://dblp.org/rec/journals/corr/abs-2105-14247)
+- 2021: [Compositional Synthesis of Modular Systems (Full Version)](https://doi.org/10.48550/arxiv.2106.14783) [provisional CISPA link]
+- 2021: [Compositional Synthesis of Modular Systems (Full Version).](https://dblp.org/rec/journals/corr/abs-2106-14783)
+- 2021: [Compositional Synthesis of Modular Systems.](https://dblp.org/rec/conf/atva/FinkbeinerP21)
+- 2021: [Controller Synthesis for Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2101-08880)
+- 2021: [Deep Learning for Temporal Logics](https://doi.org/10.60882/cispa.24614565) [provisional CISPA link]
+- 2021: [Efficient Monitoring of Hyperproperties using Prefix Trees.](https://dblp.org/rec/journals/corr/abs-2101-07109)
+- 2021: [Global Winning Conditions in Synthesis of Distributed Systems with Causal Memory](https://doi.org/10.4230/lipics.csl.2022.20) [metadata conflict retained]
+- 2021: [Global Winning Conditions in Synthesis of Distributed Systems with Causal Memory.](https://dblp.org/rec/journals/corr/abs-2107-09280)
+- 2021: [Künstliche Intelligenz in der Softwareentwicklung: Über die Schulter geschaut](https://doi.org/10.60882/cispa.24612492) [provisional CISPA link]
+- 2021: [Linear-Time Temporal Logic with Team Semantics: Expressivity and Complexity.](https://dblp.org/rec/conf/fsttcs/VirtemaHFK021)
+- 2021: [Live Synthesis.](https://dblp.org/rec/conf/atva/FinkbeinerKM21)
+- 2021: [Live Synthesis.](https://dblp.org/rec/journals/corr/abs-2107-01136)
+- 2021: [Model Checking Algorithms for Hyperproperties (Invited Paper).](https://dblp.org/rec/conf/vmcai/Finkbeiner21) [provisional CISPA link]
+- 2021: [Model Checking Algorithms for Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2107-11841)
+- 2021: [Monitoring with Verified Guarantees.](https://dblp.org/rec/conf/rv/DauerFS21)
+- 2021: [Monitoring with Verified Guarantees.](https://dblp.org/rec/journals/corr/abs-2110-11755)
+- 2021: [Neural Circuit Synthesis from Specification Patterns](https://doi.org/10.48550/arxiv.2107.11864) [provisional CISPA link]
+- 2021: [Neural Circuit Synthesis from Specification Patterns.](https://dblp.org/rec/conf/nips/SchmittHRF21)
+- 2021: [Program Repair for Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2101-08257)
+- 2021: [RTLola on Board: Testing Real Driving Emissions on your Phone.](https://dblp.org/rec/conf/tacas/BiewerFHKSS21) [provisional CISPA link]
+- 2021: [RTLola on Board: Testing Real Driving Emissions on your Phone.](https://dblp.org/rec/journals/corr/abs-2111-05255)
+- 2021: [Realizing Omega-regular Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2101-07161)
+- 2021: [Robust monitoring for medical cyber-physical systems](https://doi.org/10.1145/3446913.3460318) [provisional CISPA link]
+- 2021: [Runtime Enforcement of Hyperproperties.](https://dblp.org/rec/conf/atva/CoenenFHHS21) [provisional CISPA link]
+- 2021: [Specification Decomposition for Reactive Synthesis (Full Version).](https://dblp.org/rec/journals/corr/abs-2103-08459)
+- 2021: [Specification Decomposition for Reactive Synthesis.](https://dblp.org/rec/conf/nfm/FinkbeinerGP21)
+- 2021: [Syntroids: Synthesizing a Game for FPGAs using Temporal Logic Specifications.](https://dblp.org/rec/journals/corr/abs-2101-07232)
+- 2021: [Teaching Temporal Logics to Neural Networks](https://doi.org/10.48550/arxiv.2003.04218) [provisional CISPA link]
+- 2021: [Teaching Temporal Logics to Neural Networks.](https://dblp.org/rec/conf/iclr/HahnSKRF21)
+- 2021: [Temporal Stream Logic modulo Theories (Full Version)](https://doi.org/10.48550/arxiv.2104.14988) [provisional CISPA link]
+- 2021: [Temporal Stream Logic modulo Theories.](https://dblp.org/rec/journals/corr/abs-2104-14988)
+- 2021: [The Complexity of Monitoring Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2101-07847)
+- 2021: [Visual Analysis of Hyperproperties for Understanding Model Checking Results](https://doi.org/10.1109/tvcg.2021.3114866) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Visual Analysis of Hyperproperties for Understanding Model Checking Results.](https://dblp.org/rec/journals/corr/abs-2108-03698)
+- 2020: [AdamMC: A Model Checker for Petri Nets with Transits against Flow-LTL (Full Version)](https://doi.org/10.48550/arxiv.2005.07130)
+- 2020: [AdamMC: A Model Checker for Petri Nets with Transits against Flow-LTL (Full Version).](https://dblp.org/rec/journals/corr/abs-2005-07130)
+- 2020: [AdamMC: A Model Checker for Petri Nets with Transits against Flow-LTL.](https://dblp.org/rec/conf/cav/FinkbeinerGHO20)
+- 2020: [Approximate Automata for Omega-Regular Languages.](https://dblp.org/rec/journals/corr/abs-2012-14590)
+- 2020: [Automatic Optimizations for Stream-Based Monitoring Languages.](https://dblp.org/rec/conf/rv/BaumeisterFKS20) [provisional CISPA link]
+- 2020: [Automatic Optimizations for Stream-based Monitoring Languages.](https://dblp.org/rec/journals/corr/abs-2011-13344)
+- 2020: [Canonical Representations of k-Safety Hyperproperties.](https://dblp.org/rec/journals/corr/abs-2012-14586)
+- 2020: [Controller Synthesis for Hyperproperties.](https://dblp.org/rec/conf/csfw/BonakdarpourF20)
+- 2020: [Dependency-Based Compositional Synthesis.](https://dblp.org/rec/conf/atva/FinkbeinerP20) [provisional CISPA link]
+- 2020: [Dependency-based Compositional Synthesis (Full Version)](https://doi.org/10.48550/arxiv.2007.06941) [provisional CISPA link]
+- 2020: [Dependency-based Compositional Synthesis (Full Version).](https://dblp.org/rec/journals/corr/abs-2007-06941)
+- 2020: [Efficient monitoring of hyperproperties using prefix trees.](https://dblp.org/rec/journals/sttt/FinkbeinerHST20)
+- 2020: [Explainable Reactive Synthesis.](https://dblp.org/rec/conf/atva/BaumeisterFT20) [provisional CISPA link]
+- 2020: [Explainable Reactive Synthesis.](https://dblp.org/rec/journals/corr/abs-2012-14582)
+- 2020: [FPGA Stream-Monitoring of Real-time Properties.](https://dblp.org/rec/journals/corr/abs-2003-12477)
+- 2020: [How to Win First-Order Safety Games.](https://dblp.org/rec/conf/vmcai/SeidlMF20)
+- 2020: [Linear-Time Temporal Logic with Team Semantics: Expressivity and Complexity](https://doi.org/10.15488/16493)
+- 2020: [Linear-time Temporal Logic with Team Semantics: Expressivity and Complexity.](https://dblp.org/rec/journals/corr/abs-2010-03311)
+- 2020: [Model Checking Branching Properties on Petri Nets with Transits (Full Version)](https://doi.org/10.48550/arxiv.2007.07235) [provisional CISPA link]
+- 2020: [Model Checking Branching Properties on Petri Nets with Transits (Full Version).](https://dblp.org/rec/journals/corr/abs-2007-07235)
+- 2020: [Model Checking Branching Properties on Petri Nets with Transits.](https://dblp.org/rec/conf/atva/FinkbeinerGHO20) [provisional CISPA link]
+- 2020: [Probabilistic Hyperproperties of Markov Decision Processes.](https://dblp.org/rec/conf/atva/DimitrovaFT20) [provisional CISPA link]
+- 2020: [Probabilistic Hyperproperties of Markov Decision Processes.](https://dblp.org/rec/journals/corr/abs-2005-03362)
+- 2020: [RTLola Cleared for Take-Off: Monitoring Autonomous Aircraft.](https://dblp.org/rec/conf/cav/BaumeisterFSST20)
+- 2020: [RTLola Cleared for Take-Off: Monitoring Autonomous Aircraft.](https://dblp.org/rec/journals/corr/abs-2004-06488)
+- 2020: [Realizing $$\omega $$-regular Hyperproperties](https://doi.org/10.1007/978-3-030-53291-8_4) [metadata conflict retained]
+- 2020: [Realizing Omega-regular Hyperproperties](https://doi.org/10.60882/cispa.24613293) [provisional CISPA link]
+- 2020: [Realizing ømega-regular Hyperproperties.](https://dblp.org/rec/conf/cav/FinkbeinerHHT20) [metadata conflict retained]
+- 2020: [Simplex Architecture Meets RTLola](https://openalex.org/W3159832004)
+- 2020: [Synthesis from hyperproperties.](https://dblp.org/rec/journals/acta/FinkbeinerHLST20) [metadata conflict retained]
+- 2020: [Synthesizing Approximate Implementations for Unrealizable Specifications.](https://dblp.org/rec/journals/corr/abs-2012-14592)
+- 2020: [Teaching Temporal Logics to Neural Networks.](https://dblp.org/rec/journals/corr/abs-2003-04218)
+- 2020: [The Hierarchy of Hyperlogics.](https://dblp.org/rec/journals/corr/abs-2005-05934)
+- 2020: [The Hierarchy of Hyperlogics: A Knowledge Reasoning Perspective](https://doi.org/10.60882/cispa.24614556) [provisional CISPA link]
+- 2020: [Verified Rust Monitors for Lola Specifications.](https://dblp.org/rec/conf/rv/FinkbeinerOPS20) [provisional CISPA link]
+- 2020: [Verified Rust Monitors for Lola Specifications.](https://dblp.org/rec/journals/corr/abs-2012-08961)
+- 2020: [Verifying Hyperliveness.](https://dblp.org/rec/journals/corr/abs-2005-07425)
+- 2019: [Approximate Automata for Omega-Regular Languages](https://doi.org/10.60882/cispa.24613122.v1) [provisional CISPA link]
+- 2019: [Approximate Automata for Omega-Regular Languages.](https://dblp.org/rec/conf/atva/DimitrovaFT19)
+- 2019: [Canonical Representations of k-Safety Hyperproperties](https://doi.org/10.60882/cispa.24613101) [provisional CISPA link]
+- 2019: [Canonical Representations of k-Safety Hyperproperties.](https://dblp.org/rec/conf/csfw/FinkbeinerHT19)
+- 2019: [FPGA Stream-Monitoring of Real-time Properties.](https://dblp.org/rec/journals/tecs/BaumeisterFST19)
+- 2019: [How to Win First-Order Safety Games.](https://dblp.org/rec/journals/corr/abs-1908-05964)
+- 2019: [MGHyper: Checking Satisfiability of HyperLTL Formulas Beyond the ∃*∀* Fragment.](https://dblp.org/rec/journals/corr/abs-1903-11138)
+- 2019: [Model Checking Data Flows in Concurrent Network Updates (Full Version)](https://doi.org/10.48550/arxiv.1907.11061)
+- 2019: [Model Checking Data Flows in Concurrent Network Updates (Full Version).](https://dblp.org/rec/journals/corr/abs-1907-11061)
+- 2019: [Model Checking Data Flows in Concurrent Network Updates.](https://dblp.org/rec/conf/atva/FinkbeinerGHO19)
+- 2019: [Model Checking Quantitative Hyperproperties.](https://dblp.org/rec/journals/corr/abs-1905-13514)
+- 2019: [Monitoring hyperproperties.](https://dblp.org/rec/journals/fmsd/FinkbeinerHST19)
+- 2019: [Program Repair for Hyperproperties](https://doi.org/10.60882/cispa.24613128) [provisional CISPA link]
+- 2019: [Program Repair for Hyperproperties.](https://dblp.org/rec/conf/atva/BonakdarpourF19)
+- 2019: [RVHyper: A Runtime Verification Tool for Temporal Hyperproperties.](https://dblp.org/rec/journals/corr/abs-1906-00798)
+- 2019: [StreamLAB: Stream-based Monitoring of Cyber-Physical Systems.](https://dblp.org/rec/conf/cav/FaymonvilleFSSS19)
+- 2019: [Synthesis from hyperproperties](https://doi.org/10.1007/s00236-019-00358-2) [metadata conflict retained]
+- 2019: [Synthesizing Approximate Implementations for Unrealizable Specifications](https://doi.org/10.60882/cispa.24613119) [provisional CISPA link]
+- 2019: [Synthesizing Approximate Implementations for Unrealizable Specifications.](https://dblp.org/rec/conf/cav/DimitrovaFT19)
+- 2019: [Synthesizing Functional Reactive Programs.](https://dblp.org/rec/journals/corr/abs-1905-09825)
+- 2019: [Synthesizing Reactive Systems from Hyperproperties.](https://dblp.org/rec/journals/corr/abs-1905-13511)
+- 2019: [Synthesizing functional reactive programs.](https://dblp.org/rec/conf/haskell/Finkbeiner0PS19)
+- 2019: [Syntroids: Synthesizing a Game for FPGAs using Temporal Logic Specifications.](https://dblp.org/rec/conf/fmcad/GeierH0F19)
+- 2019: [Temporal Stream Logic: Synthesis Beyond the Bools.](https://dblp.org/rec/conf/cav/Finkbeiner0PS19)
+- 2019: [The 5th Reactive Synthesis Competition (SYNTCOMP 2018): Benchmarks, Participants & Results](https://doi.org/10.48550/arxiv.1904.07736) [provisional CISPA link]
+- 2019: [The 5th Reactive Synthesis Competition (SYNTCOMP 2018): Benchmarks, Participants & Results.](https://dblp.org/rec/journals/corr/abs-1904-07736)
+- 2019: [The Hierarchy of Hyperlogics](https://doi.org/10.60882/cispa.24613098) [provisional CISPA link]
+- 2019: [The Hierarchy of Hyperlogics.](https://dblp.org/rec/conf/lics/CoenenFHH19)
+- 2019: [Translating Asynchronous Games for Distributed Synthesis (Full Version).](https://dblp.org/rec/journals/corr/abs-1907-00829)
+- 2019: [Translating Asynchronous Games for Distributed Synthesis.](https://dblp.org/rec/conf/concur/BeutnerFH19)
+- 2019: [Verifying Hyperliveness.](https://dblp.org/rec/conf/cav/CoenenFST19)
+- 2018: [$$\text {RVHyper}$$ RVHyper : A Runtime Verification Tool for Temporal Hyperproperties](https://doi.org/10.1007/978-3-319-89963-3_11) [metadata conflict retained]
+- 2018: [BoSy: An Experimentation Framework for Bounded Synthesis](https://doi.org/10.48550/arxiv.1803.09566)
+- 2018: [BoSy: An Experimentation Framework for Bounded Synthesis.](https://dblp.org/rec/journals/corr/abs-1803-09566)
+- 2018: [Bounded Synthesis of Reactive Programs](https://doi.org/10.48550/arxiv.1807.09047)
+- 2018: [Bounded Synthesis of Reactive Programs.](https://dblp.org/rec/conf/atva/GerstackerKF18)
+- 2018: [Bounded Synthesis of Reactive Programs.](https://dblp.org/rec/journals/corr/abs-1807-09047)
+- 2018: [Encodings of Bounded Synthesis.](https://dblp.org/rec/journals/corr/abs-1803-09570)
+- 2018: [Facets of Software Doping.](https://dblp.org/rec/journals/corr/abs-1803-10154)
+- 2018: [MGHyper: Checking Satisfiability of HyperLTL Formulas Beyond the \exists ^*\forall ^* ∃ ∗ ∀ ∗ Fragment.](https://dblp.org/rec/conf/atva/FinkbeinerHH18)
+- 2018: [MGHyper: Checking Satisfiability of HyperLTL Formulas Beyond the ∃* ∀* Fragment](https://doi.org/10.60882/cispa.24612813) [provisional CISPA link]
+- 2018: [Model Checking Quantitative Hyperproperties](https://doi.org/10.48550/arxiv.1905.13514)
+- 2018: [Model Checking Quantitative Hyperproperties.](https://dblp.org/rec/conf/cav/FinkbeinerHT18)
+- 2018: [Monitoring Hyperproperties.](https://dblp.org/rec/journals/corr/abs-1807-00758)
+- 2018: [RVHyper: A Runtime Verification Tool for Temporal Hyperproperties](https://doi.org/10.48550/arxiv.1906.00798) [provisional CISPA link]
+- 2018: [RVHyper: A Runtime Verification Tool for Temporal Hyperproperties.](https://dblp.org/rec/conf/tacas/FinkbeinerHST18) [metadata conflict retained]
+- 2018: [Reactive Synthesis: Towards Output-Sensitive Algorithms.](https://dblp.org/rec/journals/corr/abs-1803-10104)
+- 2018: [Stream Runtime Monitoring on UAS.](https://dblp.org/rec/journals/corr/abs-1804-04487)
+- 2018: [Synthesizing Reactive Systems from Hyperproperties.](https://dblp.org/rec/conf/cav/FinkbeinerHLST18)
+- 2018: [Synthesizing Skeletons for Reactive Systems](https://doi.org/10.48550/arxiv.1803.09285)
+- 2018: [Synthesizing Skeletons for Reactive Systems.](https://dblp.org/rec/journals/corr/abs-1803-09285)
+- 2018: [The Complexity of Monitoring Hyperproperties.](https://dblp.org/rec/conf/csfw/BonakdarpourF18)
+- 2018: [The Density of Linear-time Properties](https://doi.org/10.48550/arxiv.1803.08890)
+- 2018: [The Density of Linear-time Properties.](https://dblp.org/rec/journals/corr/abs-1803-08890)
+- 2018: [Transforming Undecidable Synthesis Problems into Decidable Problems](https://doi.org/10.29007/tj84)
+- 2018: [Vehicle Platooning Simulations with Functional Reactive Programming.](https://dblp.org/rec/journals/corr/abs-1803-10383)
+- 2017: [BoSy: An Experimentation Framework for Bounded Synthesis.](https://dblp.org/rec/conf/cav/FaymonvilleFT17)
+- 2017: [Causality-based Model Checking.](https://dblp.org/rec/journals/corr/abs-1710-03391)
+- 2017: [EAHyper: Satisfiability, Implication, and Equivalence Checking of Hyperproperties.](https://dblp.org/rec/conf/cav/FinkbeinerHS17)
+- 2017: [Encodings of Bounded Synthesis.](https://dblp.org/rec/conf/tacas/FaymonvilleFRT17)
+- 2017: [Is Your Software on Dope? - Formal Analysis of Surreptitiously "enhanced" Programs.](https://dblp.org/rec/conf/esop/DArgenioBBFH17)
+- 2017: [Is your software on dope? Formal analysis of surreptitiously "enhanced" programs](https://doi.org/10.48550/arxiv.1702.04693)
+- 2017: [Is your software on dope? Formal analysis of surreptitiously "enhanced" programs.](https://dblp.org/rec/journals/corr/DArgenioBBFH17)
+- 2017: [Monitoring Hyperproperties.](https://dblp.org/rec/conf/rv/FinkbeinerHST17)
+- 2017: [Monitoring hyperproperties](https://doi.org/10.60882/cispa.24612573) [provisional CISPA link]
+- 2017: [Petri games: Synthesis of distributed systems with causal memory.](https://dblp.org/rec/journals/iandc/FinkbeinerO17) [metadata conflict retained]
+- 2017: [Reactive Synthesis: Towards Output-Sensitive Algorithms.](https://dblp.org/rec/series/natosec/Finkbeiner017)
+- 2017: [Real-time Stream-based Monitoring.](https://dblp.org/rec/journals/corr/abs-1711-03829)
+- 2017: [Stream Runtime Monitoring on UAS.](https://dblp.org/rec/conf/rv/AdolfFFST17)
+- 2017: [Symbolic vs. Bounded Synthesis for Petri Games.](https://dblp.org/rec/journals/corr/abs-1711-10637)
+- 2017: [Symmetric Synthesis.](https://dblp.org/rec/conf/fsttcs/EhlersF17)
+- 2017: [Symmetric Synthesis.](https://dblp.org/rec/journals/corr/abs-1710-05633)
+- 2017: [Synthesis in Distributed Environments.](https://dblp.org/rec/conf/fsttcs/FinkbeinerG17)
+- 2017: [Synthesis in Distributed Environments.](https://dblp.org/rec/journals/corr/abs-1710-05368)
+- 2017: [Temporal Hyperproperties.](https://dblp.org/rec/journals/eatcs/Finkbeiner17)
+- 2017: [Temporal Stream Logic: Synthesis beyond the Bools](https://doi.org/10.48550/arxiv.1712.00246)
+- 2017: [Temporal Stream Logic: Synthesis beyond the Bools.](https://dblp.org/rec/journals/corr/abs-1712-00246)
+- 2017: [The 4th Reactive Synthesis Competition (SYNTCOMP 2017): Benchmarks, Participants & Results.](https://dblp.org/rec/journals/corr/abs-1711-11439)
+- 2017: [The Density of Linear-Time Properties.](https://dblp.org/rec/conf/atva/FinkbeinerT17)
+- 2017: [The First-Order Logic of Hyperproperties.](https://dblp.org/rec/conf/stacs/Finkbeiner017) [metadata conflict retained]
+- 2017: [Vehicle Platooning Simulations with Functional Reactive Programming.](https://dblp.org/rec/conf/cpsweek/Finkbeiner0PS17)
+- 2017: [Verifying Security Policies in Multi-agent Workflows with Loops.](https://dblp.org/rec/conf/ccs/Finkbeiner0SZ17) [provisional CISPA link]
+- 2017: [Verifying Security Policies in Multi-agent Workflows with Loops.](https://dblp.org/rec/journals/corr/abs-1708-09013)
+- 2016: [A Stream-Based Specification Language for Network Monitoring.](https://dblp.org/rec/conf/rv/FaymonvilleFST16)
+- 2016: [Bounded Cycle Synthesis.](https://dblp.org/rec/conf/cav/FinkbeinerK16)
+- 2016: [Bounded Cycle Synthesis.](https://dblp.org/rec/journals/corr/FinkbeinerK16)
+- 2016: [Deciding Hyperproperties.](https://dblp.org/rec/conf/concur/FinkbeinerH16)
+- 2016: [Deciding Hyperproperties.](https://dblp.org/rec/journals/corr/FinkbeinerH16)
+- 2016: [Facets of Software Doping.](https://dblp.org/rec/conf/isola/BartheDFH16)
+- 2016: [Petri games: Synthesis of distributed systems with causal memory](https://doi.org/10.1016/j.ic.2016.07.006) [metadata conflict retained]
+- 2016: [Runtime Verification for HyperLTL.](https://dblp.org/rec/conf/rv/BonakdarpourF16)
+- 2016: [Specifying and Verifying Secrecy in Workflows with Arbitrarily Many Agents.](https://dblp.org/rec/conf/atva/FinkbeinerS016)
+- 2016: [Synthesis of Reactive Systems.](https://dblp.org/rec/series/natosec/Finkbeiner16)
+- 2016: [Synthesizing Skeletons for Reactive Systems.](https://dblp.org/rec/conf/atva/FinkbeinerT16)
+- 2016: [The First-Order Logic of Hyperproperties](https://doi.org/10.4230/lipics.stacs.2017.30) [metadata conflict retained]
+- 2016: [The First-Order Logic of Hyperproperties.](https://dblp.org/rec/journals/corr/FinkbeinerZ16)
+- 2016: [Verifying hyperproperties of hardware systems](https://openalex.org/W2603347757)
+- 2016: [Verifying hyperproperties of hardware systems.](https://dblp.org/rec/conf/fmcad/FinkbeinerR16)
+- 2016: [What You Really Need To Know About Your Neighbor.](https://dblp.org/rec/journals/corr/DammFR16)

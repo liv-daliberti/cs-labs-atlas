@@ -1,0 +1,117 @@
+# Katharina Krombholz
+
+Canonical PI: Katharina Krombholz.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/krombholz](https://cispa.de/en/research/groups/krombholz).
+
+- 2026: ["That's a Red Flag!": How Young Adult Instagram Users Assess Sexual Threats and Perceive Nudity Protection in Direct Messages](https://doi.org/10.1145/3830454.3846560)
+- 2026: [Artifact: Now You See Me, Now You Don't: Consent-Driven Privacy for Smart Glasses.](https://dblp.org/rec/conf/percom/KhawajaNHJKAB26a) [provisional CISPA link]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App](https://doi.org/10.60882/cispa.31125484) [metadata conflict retained] [provisional CISPA link]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App Users and Their Implications on Privacy](https://doi.org/10.60882/cispa.31125484) [metadata conflict retained]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App Users and Their Implications on Privacy.](https://dblp.org/rec/conf/chi/RiyadhBHHKB26) [provisional CISPA link]
+- 2026: [Mapping the Cloud: A Mixed-Methods Study of Cloud Security and Privacy Configuration Challenges](https://doi.org/10.14722/ndss.2026.241302)
+- 2026: [Mapping the Cloud: A Mixed-Methods Study of Cloud Security and Privacy Configuration Challenges](https://doi.org/10.60882/cispa.31350478)
+- 2026: [Mapping the Cloud: A Mixed-Methods Study of Cloud Security and Privacy Configuration Challenges.](https://dblp.org/rec/conf/ndss/HashmiKGKJ26)
+- 2026: [Now You See Me, Now You Don't: Consent-Driven Privacy for Smart Glasses.](https://dblp.org/rec/conf/percom/KhawajaNHJKAB26) [provisional CISPA link]
+- 2026: [Privacy & Safety Challenges of On-Body Interaction Techniques.](https://dblp.org/rec/conf/chi/GerhardtBRZSK26) [provisional CISPA link]
+- 2026: [See Me If You Can: A Multi-Layer Protocol for Bystander Privacy with Consent-Based Restoration.](https://dblp.org/rec/conf/chi/KhawajaRPBKAB26) [provisional CISPA link]
+- 2026: [WiP: Revisiting South Asian Users' Perceptions of Secure Communication](https://doi.org/10.1145/3803632.3807890) [provisional CISPA link]
+- 2025: [AirTag-Facilitated Stalking Protection: Evaluating Unwanted Tracking Notifications and Tracker Locating Features](https://doi.org/10.60882/cispa.29246318)
+- 2025: [AirTag-Facilitated Stalking Protection: Evaluating Unwanted Tracking Notifications and Tracker Locating Features.](https://dblp.org/rec/conf/uss/GerhardtFGDK25)
+- 2025: [Analyzing the iOS Local Network Permission from a Technical and User Perspective.](https://dblp.org/rec/conf/sp/SchmidtPSKL25) [provisional CISPA link]
+- 2025: [How Blind and Low-Vision Users Manage Their Passwords.](https://dblp.org/rec/conf/ccs/PonticelloSAK25) [provisional CISPA link]
+- 2025: [How Blind and Low-Vision Users Manage Their Passwords.](https://dblp.org/rec/journals/corr/abs-2510-13538)
+- 2025: [Understanding How Users Prepare for and React to Smartphone Theft](https://doi.org/10.60882/cispa.29391710)
+- 2025: [Understanding How Users Prepare for and React to Smartphone Theft.](https://dblp.org/rec/conf/uss/BhardwajHKG25)
+- 2025: [Understanding the Security Advice Mechanisms of Low Socioeconomic Pakistanis.](https://dblp.org/rec/conf/chi/HashmiSGJK25) [provisional CISPA link]
+- 2024: ["I chose to fight, be brave, and to deal with it": Threat Experiences and Security Practices of Pakistani Content Creators.](https://dblp.org/rec/conf/uss/GroberASGRMK24)
+- 2024: [In Focus, Out of Privacy: The Wearer's Perspective on the Privacy Dilemma of Camera Glasses.](https://dblp.org/rec/conf/chi/BhardwajPTDK24) [provisional CISPA link]
+- 2024: [Let me quickly share it - Time Pressure when Sharing on Social Media.](https://dblp.org/rec/conf/mum/PanskusTPMSKM24) [provisional CISPA link]
+- 2024: [Mental Models, Expectations and Implications of Client-Side Scanning: An Interview Study with Experts.](https://dblp.org/rec/conf/chi/BhardwajGDFK24) [provisional CISPA link]
+- 2024: [Towards Privacy and Security in Private Clouds: A Representative Survey on the Prevalence of Private Hosting and Administrator Characteristics.](https://dblp.org/rec/conf/uss/GroberLWG0K24)
+- 2024: [Towards Privacy and Security in Private Clouds: A Representative Survey on the Prevalence of Private Hosting and Administrator Characteristics.](https://doi.org/10.60882/cispa.26805856) [provisional CISPA link]
+- 2024: [Trust Me If You Can - How Usable Is Trusted Types In Practice?](https://dblp.org/rec/conf/uss/RothGBKS24)
+- 2024: [Trust Me If You Can – How Usable Is Trusted Types In Practice?](https://doi.org/10.60882/cispa.25826353)
+- 2024: [Usable Authentication in Virtual Reality: Exploring the Usability of PINs and Gestures.](https://dblp.org/rec/conf/acns/RiyadhBDK24) [provisional CISPA link]
+- 2024: [“I chose to fight, be brave, and to deal with it”: Threat Experiences and Security Practices of Pakistani Content Creators](https://doi.org/10.60882/cispa.25878790) [provisional CISPA link]
+- 2023: [A Psychometric Scale to Measure Individuals' Value of Other People's Privacy (VOPP).](https://dblp.org/rec/conf/chi/HasanWSK23) [provisional CISPA link]
+- 2023: [Different Researchers, Different Results? Analyzing the Influence of Researcher Experience and Data Type During Qualitative Analysis of an Interview and Survey Study on Security Advice.](https://dblp.org/rec/conf/chi/OrtloffFPMMK023) [provisional CISPA link]
+- 2023: [Empirical Research Methods in Usable Privacy and Security](https://doi.org/10.1007/978-3-031-28643-8_3) [provisional CISPA link]
+- 2023: [Investigating Security Folklore: A Case Study on the Tor over VPN Phenomenon.](https://dblp.org/rec/journals/pacmhci/FasslPDK23) [provisional CISPA link]
+- 2023: [Investigating Verification Behavior and Perceptions of Visual Digital Certificates](https://doi.org/10.60882/cispa.24614601) [provisional CISPA link]
+- 2023: [Investigating Verification Behavior and Perceptions of Visual Digital Certificates.](https://dblp.org/rec/conf/uss/GerhardtPDK23)
+- 2023: [Machine Learning Security in Industry: A Quantitative Survey.](https://dblp.org/rec/journals/tifs/GrosseBBBK23) [provisional CISPA link]
+- 2023: [Pakistani Teens and Privacy - How Gender Disparities, Religion and Family Values Impact the Privacy Design Space.](https://dblp.org/rec/conf/ccs/MustafaAHHDK23) [provisional CISPA link]
+- 2023: [Perceptions of Distributed Ledger Technology Key Management - An Interview Study with Finance Professionals.](https://dblp.org/rec/conf/sp/GuthoffAHDK23) [provisional CISPA link]
+- 2023: [To Cloud or not to Cloud: A Qualitative Study on Self-Hosters' Motivation, Operation, and Security Mindset.](https://dblp.org/rec/conf/uss/GroberMVMDK23)
+- 2023: [To Cloud or not to Cloud: A Qualitative Study on Self-Hosters’ Motivation, Operation, and Security Mindset](https://doi.org/10.60882/cispa.25304431) [provisional CISPA link]
+- 2023: [Value of Other People's Privacy](https://openalex.org/W7162272304)
+- 2023: [Why I Can't Authenticate - Understanding the Low Adoption of Authentication Ceremonies with Autoethnography.](https://dblp.org/rec/conf/chi/FasslK23) [provisional CISPA link]
+- 2022: ["Why do so?" - A Practical Perspective on Machine Learning Security.](https://dblp.org/rec/journals/corr/abs-2207-05164)
+- 2022: [Are HTTPS Configurations Still a Challenge?: Validating Theories of Administrators' Difficulties with TLS Configurations.](https://dblp.org/rec/conf/hci/MaiSWK22) [provisional CISPA link]
+- 2022: [Comparing User Perceptions of Anti-Stalkerware Apps with the Technical Reality](https://doi.org/10.60882/cispa.24614319) [provisional CISPA link]
+- 2022: [Comparing User Perceptions of Anti-Stalkerware Apps with the Technical Reality.](https://dblp.org/rec/conf/soups/FasslAHLK22)
+- 2022: [Industrial practitioners' mental models of adversarial machine learning](https://doi.org/10.60882/cispa.24614376) [provisional CISPA link]
+- 2022: [Industrial practitioners' mental models of adversarial machine learning.](https://dblp.org/rec/conf/soups/BieringerG0BK22)
+- 2022: [Industrial practitioners’ mental models of adversarial machine learning](https://doi.org/10.22028/d291-47312)
+- 2022: [Mental Models of the Internet and Its Online Risks: Children and Their Parent(s).](https://dblp.org/rec/conf/hci/MaiGPWK22) [provisional CISPA link]
+- 2022: [Replication: Stories as Informal Lessons about Security](https://doi.org/10.60882/cispa.24614373) [provisional CISPA link]
+- 2022: [Replication: Stories as Informal Lessons about Security.](https://dblp.org/rec/conf/soups/PfefferMWRK22)
+- 2022: [Security at the End of the Tunnel: The Anatomy of VPN Mental Models Among Experts and Non-Experts in a Corporate Context](https://doi.org/10.60882/cispa.24614289) [provisional CISPA link]
+- 2022: [Security at the End of the Tunnel: The Anatomy of VPN Mental Models Among Experts and Non-Experts in a Corporate Context.](https://dblp.org/rec/conf/uss/BinkhorstFKPL22)
+- 2022: [Transferring Update Behavior from Smartphones to Smart Consumer Devices](https://doi.org/10.1007/978-3-030-95484-0_21) [metadata conflict retained] [provisional CISPA link]
+- 2022: [VRG Program Evaluation 2021. Report by the International Review Panel.](https://doi.org/10.22163/fteval.2022.534)
+- 2021: [12 Angry Developers - A Qualitative Study on Developers' Struggles with CSP](https://doi.org/10.22028/d291-47318)
+- 2021: [12 Angry Developers - A Qualitative Study on Developers' Struggles with CSP.](https://dblp.org/rec/conf/ccs/RothG0KS21) [provisional CISPA link]
+- 2021: [A Systematic Literature Review of Empirical Methods and Risk Representation in Usable Privacy and Security Research.](https://dblp.org/rec/journals/tochi/DistlerFHKLLCK21) [provisional CISPA link]
+- 2021: [Exploring Authentication for Security-Sensitive Tasks on Smart Home Voice Assistants](https://doi.org/10.60882/cispa.24613662) [provisional CISPA link]
+- 2021: [Exploring Authentication for Security-Sensitive Tasks on Smart Home Voice Assistants.](https://dblp.org/rec/conf/soups/PonticelloFK21)
+- 2021: [Exploring User-Centered Security Design for Usable Authentication Ceremonies.](https://dblp.org/rec/conf/chi/FasslGK21) [provisional CISPA link]
+- 2021: [Investigating Car Drivers' Information Demand after Safety and Security Critical Incidents.](https://dblp.org/rec/conf/chi/GroberFGK21) [provisional CISPA link]
+- 2021: [Mental Models of Adversarial Machine Learning](https://doi.org/10.48550/arxiv.2105.03726) [provisional CISPA link]
+- 2021: [Mental Models of Adversarial Machine Learning.](https://dblp.org/rec/journals/corr/abs-2105-03726)
+- 2021: [On the Usability of Authenticity Checks for Hardware Security Tokens](https://doi.org/10.60882/cispa.24613560) [provisional CISPA link]
+- 2021: [On the Usability of Authenticity Checks for Hardware Security Tokens.](https://dblp.org/rec/conf/uss/PfefferMDGSWFK21)
+- 2021: [Stop the Consent Theater.](https://dblp.org/rec/conf/chi/FasslGK21a) [provisional CISPA link]
+- 2021: [Transferring Update Behavior from Smartphones to Smart Consumer Devices.](https://dblp.org/rec/conf/esorics/FasslNSK21) [metadata conflict retained]
+- 2020: [Body Shape Privacy in Images: Understanding Privacy and Preventing Automatic Shape Extraction.](https://dblp.org/rec/conf/eccv/SattarKPF20) [provisional CISPA link]
+- 2020: [Cash, Cards or Cryptocurrencies? A Study of Payment Culture in Four Countries.](https://dblp.org/rec/conf/eurosp/BusseTKZ0TX20) [provisional CISPA link]
+- 2020: [End User and Expert Perceptions of Threats and Potential Countermeasures.](https://dblp.org/rec/conf/eurosp/AnellGK20) [provisional CISPA link]
+- 2020: [Security, Availability, and Multiple Information Sources: Exploring Update Behavior of System Administrators](https://doi.org/10.48550/arxiv.2007.08875) [provisional CISPA link]
+- 2020: [Security, Availability, and Multiple Information Sources: Exploring Update Behavior of System Administrators.](https://dblp.org/rec/conf/soups/TiefenauHKZ20)
+- 2020: [User Mental Models of Cryptocurrency Systems - A Grounded Theory Approach](https://doi.org/10.60882/cispa.24613239) [provisional CISPA link]
+- 2020: [User Mental Models of Cryptocurrency Systems - A Grounded Theory Approach.](https://dblp.org/rec/conf/soups/MaiPGWK20)
+- 2020: [VisualPhishNet: Zero-Day Phishing Website Detection by Visual Similarity.](https://dblp.org/rec/conf/ccs/AbdelnabiKF20) [provisional CISPA link]
+- 2019: ["If HTTPS Were Secure, I Wouldn't Need 2FA" - End User and Administrator Mental Models of HTTPS.](https://dblp.org/rec/conf/sp/KrombholzBP0Z19) [provisional CISPA link]
+- 2019: [A Usability Evaluation of Let's Encrypt and Certbot](https://doi.org/10.1145/3319535.3363220) [metadata conflict retained] [provisional CISPA link]
+- 2019: [A Usability Evaluation of Let's Encrypt and Certbot: Usable Security Done Right](https://doi.org/10.60882/cispa.24613044) [provisional CISPA link]
+- 2019: [A Usability Evaluation of Let's Encrypt and Certbot: Usable Security Done Right.](https://dblp.org/rec/conf/ccs/TiefenauZHK019) [metadata conflict retained]
+- 2019: [Let History not Repeat Itself (this Time) - Tackling WebAuthn Developer Issues Early On](https://doi.org/10.60882/cispa.24614541) [provisional CISPA link]
+- 2019: [Poster](https://doi.org/10.1145/3319535.3363283) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Poster: Let History not Repeat Itself (this Time) - Tackling WebAuthn Developer Issues Early On.](https://dblp.org/rec/conf/ccs/AlamKB19) [metadata conflict retained]
+- 2019: [Shape Evasion: Preventing Body Shape Inference of Multi-Stage Approaches.](https://dblp.org/rec/journals/corr/abs-1905-11503)
+- 2019: [Stop to Unlock - Improving the Security of Android Unlock Patterns](https://doi.org/10.14722/usec.2019.23017) [provisional CISPA link]
+- 2019: [WhiteNet: Phishing Website Detection by Visual Whitelists.](https://dblp.org/rec/journals/corr/abs-1909-00300)
+- 2018: [Investigating System Operators' Perspective on Security Misconfigurations.](https://dblp.org/rec/conf/ccs/DietrichKBF18)
+- 2018: [Poster: The Petri Dish Attack - Guessing Secrets Based on Bacterial Growth](https://openalex.org/W3086986980)
+- 2017: ["I Have No Idea What I'm Doing" - On the Usability of Deploying HTTPS.](https://dblp.org/rec/conf/uss/KrombholzMSW17)
+- 2017: [Background](https://doi.org/10.1007/978-3-031-02352-1_2)
+- 2017: [Bitcoin](https://doi.org/10.1007/978-3-031-02352-1_4)
+- 2017: [Blocks and Chains: Introduction to Bitcoin, Cryptocurrencies, and Their Consensus Mechanisms](https://dblp.org/rec/series/synthesis/2017Judmayer)
+- 2017: [Coin Management Tools](https://doi.org/10.1007/978-3-031-02352-1_5)
+- 2017: [Conclusion and Open Challenges](https://doi.org/10.1007/978-3-031-02352-1_7)
+- 2017: [Exploring Design Directions for Wearable Privacy](https://doi.org/10.14722/usec.2017.23001)
+- 2017: [History of Cryptographic Currencies](https://doi.org/10.1007/978-3-031-02352-1_3)
+- 2017: [Introduction](https://doi.org/10.1007/978-3-031-02352-1_1)
+- 2017: [May the Force Be with You: The Future of Force-Sensitive Authentication.](https://dblp.org/rec/journals/internet/KrombholzHH17)
+- 2017: [Nakamoto Consensus](https://doi.org/10.1007/978-3-031-02352-1_6)
+- 2017: [Securing the Internet, One HTTP 200 OK at a Time.](https://dblp.org/rec/journals/usenix-login/MayerKSW17)
+- 2017: [The Other Side of the Coin: User Experiences with Bitcoin Security and Privacy](https://doi.org/10.1007/978-3-662-54970-4_33) [metadata conflict retained]
+- 2016: [Für bare Münze? NutzerInnenerfahrungen mit Sicherheit und Datenschutz bei Bitcoin.](https://dblp.org/rec/conf/sicherheit/KrombholzJGW16)
+- 2016: [Hand Dynamics for Behavioral User Authentication.](https://dblp.org/rec/conf/IEEEares/GarciaKMW16)
+- 2016: [Sensor Captchas: On the Usability of Instrumenting Hardware Sensors to Prove Liveliness.](https://dblp.org/rec/conf/trust/HupperichKH16)
+- 2016: [The Other Side of the Coin: User Experiences with Bitcoin Security and Privacy.](https://dblp.org/rec/conf/fc/KrombholzJGW16) [metadata conflict retained]
+- 2016: [Use the Force: Evaluating Force-Sensitive Authentication for Mobile Devices.](https://dblp.org/rec/conf/soups/KrombholzHH16)
+- 2016: [Who Are You Now? Fading to Multiple Personas.](https://dblp.org/rec/conf/soups/DietrichBK16)

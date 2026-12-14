@@ -1,0 +1,101 @@
+# Ben Stock
+
+Canonical PI: Ben Stock.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/stock](https://cispa.de/en/research/groups/stock).
+
+- 2026: [LEAKYLINKS: Measuring the Security and Privacy Risks of URL Scanning Services.](https://dblp.org/rec/conf/sp/MustafaRHACS26) [provisional CISPA link]
+- 2026: [R eflection, E ducation, C onsistency: Towards Best Ethics Practices At Security And Privacy Conferences](https://doi.org/10.1145/3830454.3832690)
+- 2026: [Reflection, Education, Consistency: Towards Best Ethics Practices At Security And Privacy Conferences](https://doi.org/10.60882/cispa.32782149) [provisional CISPA link]
+- 2025: ["I have no idea how to make it safer": Studying Security and Privacy Mindsets of Browser Extension Developers.](https://dblp.org/rec/conf/uss/0006MHS25)
+- 2025: [403 Forbidden? Ethically Evaluating Broken Access Control in the Wild.](https://dblp.org/rec/conf/sp/ChehadeHS25) [provisional CISPA link]
+- 2025: [403 Forbidden? Ethically Evaluation Broken Access Control in the Wild](https://doi.org/10.60882/cispa.29064029) [provisional CISPA link]
+- 2025: [A Permissions Odyssey: A Systematic Study of Browser Permissions on Modern Websites.](https://dblp.org/rec/conf/imc/RetanaRSS25) [provisional CISPA link]
+- 2025: [Behind the Curtain: A Server-Side View of Web Session Security.](https://dblp.org/rec/conf/secdev/BozzolanCHS25) [provisional CISPA link]
+- 2025: [Double-Edged Shield: On the Fingerprintability of Customized Ad Blockers](https://doi.org/10.60882/cispa.29064047) [provisional CISPA link]
+- 2025: [Double-Edged Shield: On the Fingerprintability of Customized Ad Blockers.](https://dblp.org/rec/conf/uss/ChehadeST25)
+- 2025: [Head(er)s Up! Detecting Security Header Inconsistencies in Browsers.](https://dblp.org/rec/conf/ccs/RautenstrauchNR25) [provisional CISPA link]
+- 2025: [Open Access Alert: Studying the Privacy Risks in Android WebView's Web Permission Enforcement.](https://dblp.org/rec/conf/asiaccs/NguyenS25) [provisional CISPA link]
+- 2025: [The (Un)usual Suspects - Studying Reasons for Lacking Updates in WordPress.](https://dblp.org/rec/conf/ndss/HellenthalGMK0S25)
+- 2025: [The (Un)usual Suspects – Studying Reasons for Lacking Updates in WordPress](https://doi.org/10.14722/ndss.2025.230277) [provisional CISPA link]
+- 2025: [Web Execution Bundles: Reproducible, Accurate, and Archivable Web Measurements.](https://dblp.org/rec/conf/uss/HantkeSHS25)
+- 2025: [Web Execution Bundles: Reproducible, Accurate, and Archivable Web Measurements.](https://dblp.org/rec/journals/corr/abs-2501-15911) [provisional CISPA link]
+- 2025: [“I have no idea how to make it safer”: Studying Security and Privacy Mindsets of Browser Extension Developers](https://doi.org/10.60882/cispa.29564534) [provisional CISPA link]
+- 2024: [From Blocking to Breaking: Evaluating the Impact of Adblockers on Web Usability.](https://dblp.org/rec/journals/corr/abs-2410-23504) [provisional CISPA link]
+- 2024: [Information flow control for comparative privacy analyses.](https://dblp.org/rec/journals/ijisec/AhmadCCS24) [provisional CISPA link]
+- 2024: [Peeking through the window: Fingerprinting Browser Extensions through Page-Visible Execution Traces and Interactions.](https://dblp.org/rec/conf/ccs/AgarwalFS24) [provisional CISPA link]
+- 2024: [To Auth or Not To Auth? A Comparative Analysis of the Pre- and Post-Login Security Landscape.](https://dblp.org/rec/conf/sp/RautenstrauchMHHS24) [provisional CISPA link]
+- 2024: [Trust Me If You Can - How Usable Is Trusted Types In Practice?](https://dblp.org/rec/conf/uss/RothGBKS24)
+- 2024: [Trust Me If You Can – How Usable Is Trusted Types In Practice?](https://doi.org/10.60882/cispa.25826353) [provisional CISPA link]
+- 2024: [Where Are the Red Lines? Towards Ethical Server-Side Scans in Security and Privacy Research.](https://dblp.org/rec/conf/sp/HantkeRMUS24) [provisional CISPA link]
+- 2024: [Who's Breaking the Rules? Studying Conformance to the HTTP Specifications and its Security Impact.](https://dblp.org/rec/conf/asiaccs/RautenstrauchS24) [provisional CISPA link]
+- 2023: [Comparing Large-Scale Privacy and Security Notifications.](https://dblp.org/rec/journals/popets/UtzMDMS23) [provisional CISPA link]
+- 2023: [DiffCSP: Finding Browser Bugs in Content Security Policy Enforcement through Differential Testing](https://doi.org/10.14722/ndss.2023.24200) [provisional CISPA link]
+- 2023: [DiffCSP: Finding Browser Bugs in Content Security Policy Enforcement through Differential Testing.](https://dblp.org/rec/conf/ndss/WiNKSS23)
+- 2023: [Extended Hell(o): A Comprehensive Large-Scale Study on Email Confidentiality and Integrity Mechanisms in the Wild](https://doi.org/10.60882/cispa.24614616) [provisional CISPA link]
+- 2023: [Extended Hell(o): A Comprehensive Large-Scale Study on Email Confidentiality and Integrity Mechanisms in the Wild.](https://dblp.org/rec/conf/uss/BlechschmidtS23)
+- 2023: [Honey, I Cached our Security Tokens Re-usage of Security Tokens in the Wild.](https://dblp.org/rec/conf/raid/TrampertSR23) [provisional CISPA link]
+- 2023: [Pareto-optimal Defenses for the Web Infrastructure: Theory and Practice.](https://dblp.org/rec/journals/tissec/TizioSSBSK23) [metadata conflict retained]
+- 2023: [The Leaky Web: Automated Discovery of Cross-Site Information Leaks in Browsers and the Web.](https://dblp.org/rec/conf/sp/RautenstrauchPS23) [provisional CISPA link]
+- 2023: [You Call This Archaeology? Evaluating Web Archives for Reproducible Web Security Measurements.](https://dblp.org/rec/conf/ccs/HantkeCWRS23) [provisional CISPA link]
+- 2022: [Freely Given Consent?](https://doi.org/10.1145/3548606.3560564) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Freely Given Consent? Studying Consent Notice of Third-Party Tracking and Its Violations of GDPR in Android Apps](https://doi.org/10.60882/cispa.24614397) [provisional CISPA link]
+- 2022: [Freely Given Consent?: Studying Consent Notice of Third-Party Tracking and Its Violations of GDPR in Android Apps](https://doi.org/10.22028/d291-47294)
+- 2022: [Freely Given Consent?: Studying Consent Notice of Third-Party Tracking and Its Violations of GDPR in Android Apps.](https://dblp.org/rec/conf/ccs/Nguyen0S22) [metadata conflict retained]
+- 2022: [HTML Violations and Where to Find Them: A Longitudinal Analysis of Specification Violations in HTML](https://doi.org/10.60882/cispa.24614481) [provisional CISPA link]
+- 2022: [HTML violations and where to find them](https://doi.org/10.1145/3517745.3561437) [metadata conflict retained] [provisional CISPA link]
+- 2022: [HTML violations and where to find them: a longitudinal analysis of specification violations in HTML.](https://dblp.org/rec/conf/imc/HantkeS22) [metadata conflict retained]
+- 2022: [Hand Sanitizers in the Wild: A Large-scale Study of Custom JavaScript Sanitizer Functions.](https://dblp.org/rec/conf/eurosp/KleinBBSJ22) [provisional CISPA link]
+- 2022: [Pareto-optimal Defenses for the Web Infrastructure: Theory and Practice](https://doi.org/10.1145/3567595) [metadata conflict retained] [provisional CISPA link]
+- 2022: [The Security Lottery: Measuring Client-Side Web Security Inconsistencies](https://doi.org/10.60882/cispa.24614202) [provisional CISPA link]
+- 2022: [The Security Lottery: Measuring Client-Side Web Security Inconsistencies.](https://dblp.org/rec/conf/uss/RothCWRS22)
+- 2022: [To hash or not to hash: A security assessment of CSP's unsafe-hashes expression.](https://dblp.org/rec/conf/sp/StolzRS22) [provisional CISPA link]
+- 2021: [12 Angry Developers - A Qualitative Study on Developers' Struggles with CSP](https://doi.org/10.22028/d291-47318)
+- 2021: [12 Angry Developers - A Qualitative Study on Developers' Struggles with CSP.](https://dblp.org/rec/conf/ccs/RothG0KS21) [provisional CISPA link]
+- 2021: [Careful Who You Trust: Studying the Pitfalls of Cross-Origin Communication.](https://dblp.org/rec/conf/asiaccs/MeiserLS21) [provisional CISPA link]
+- 2021: [DoubleX: Statically Detecting Vulnerable Data Flows in Browser Extensions at Scale](https://doi.org/10.22028/d291-47317)
+- 2021: [DoubleX: Statically Detecting Vulnerable Data Flows in Browser Extensions at Scale.](https://dblp.org/rec/conf/ccs/FassS0S21) [provisional CISPA link]
+- 2021: [First, Do No Harm: Studying the manipulation of security headers in browser extensions](https://doi.org/10.14722/madweb.2021.23016) [provisional CISPA link]
+- 2021: [Reining in the Web's Inconsistencies with Site Policy](https://doi.org/10.14722/ndss.2021.23091) [provisional CISPA link]
+- 2021: [Reining in the Web's Inconsistencies with Site Policy.](https://dblp.org/rec/conf/ndss/CalzavaraUTSS21)
+- 2021: [Share First, Ask Later (or Never?) - Studying Violations of GDPR's Explicit Consent in Android Apps](https://doi.org/10.22028/d291-47488) [provisional CISPA link]
+- 2021: [Share First, Ask Later (or Never?) Studying Violations of GDPR's Explicit Consent in Android Apps.](https://dblp.org/rec/conf/uss/Nguyen0MS21)
+- 2021: [Who's Hosting the Block Party? Studying Third-Party Blockage of CSP and SRI](https://doi.org/10.14722/ndss.2021.24028) [provisional CISPA link]
+- 2021: [Who's Hosting the Block Party? Studying Third-Party Blockage of CSP and SRI.](https://dblp.org/rec/conf/ndss/SteffensMJS21)
+- 2020: [A Tale of Two Headers: A Formal Analysis of Inconsistent Click-Jacking Protection on the Web](https://doi.org/10.22028/d291-47369) [provisional CISPA link]
+- 2020: [A Tale of Two Headers: A Formal Analysis of Inconsistent Click-Jacking Protection on the Web.](https://dblp.org/rec/conf/uss/CalzavaraRR0S20)
+- 2020: [Assessing the Impact of Script Gadgets on CSP at Scale](https://doi.org/10.22028/d291-47327)
+- 2020: [Assessing the Impact of Script Gadgets on CSP at Scale.](https://dblp.org/rec/conf/ccs/Roth0S20) [provisional CISPA link]
+- 2020: [Complex Security Policy? A Longitudinal Analysis of Deployed Content Security Policies](https://doi.org/10.14722/ndss.2020.23046) [provisional CISPA link]
+- 2020: [Complex Security Policy? A Longitudinal Analysis of Deployed Content Security Policies.](https://dblp.org/rec/conf/ndss/RothBCNS20)
+- 2020: [PMForce: Systematically Analyzing postMessage Handlers at Scale.](https://dblp.org/rec/conf/ccs/SteffensS20) [provisional CISPA link]
+- 2020: [SecWeb 2020 Preface.](https://dblp.org/rec/conf/eurosp/CalzavaraS20)
+- 2019: [Don't Trust The Locals: Investigating the Prevalence of Persistent Client-Side Cross-Site Scripting in the Wild](https://doi.org/10.14722/ndss.2019.23009) [provisional CISPA link]
+- 2019: [Don't Trust The Locals: Investigating the Prevalence of Persistent Client-Side Cross-Site Scripting in the Wild.](https://dblp.org/rec/conf/ndss/SteffensRJS19)
+- 2019: [HideNoSeek](https://doi.org/10.1145/3319535.3345656) [metadata conflict retained] [provisional CISPA link]
+- 2019: [HideNoSeek: Camouflaging Malicious JavaScript in Benign ASTs](https://doi.org/10.60882/cispa.24612984) [provisional CISPA link]
+- 2019: [HideNoSeek: Camouflaging Malicious JavaScript in Benign ASTs](https://doi.org/10.22028/d291-47340)
+- 2019: [HideNoSeek: Camouflaging Malicious JavaScript in Benign ASTs.](https://dblp.org/rec/conf/ccs/Fass0S19) [metadata conflict retained]
+- 2019: [JStap](https://doi.org/10.1145/3359789.3359813) [metadata conflict retained] [provisional CISPA link]
+- 2019: [JStap: A Static Pre-Filter for Malicious JavaScript Detection](https://doi.org/10.60882/cispa.24613020) [provisional CISPA link]
+- 2019: [JStap: a static pre-filter for malicious JavaScript detection](https://doi.org/10.22028/d291-47333)
+- 2019: [JStap: a static pre-filter for malicious JavaScript detection.](https://dblp.org/rec/conf/acsac/Fass0S19) [metadata conflict retained]
+- 2019: [ScriptProtect](https://doi.org/10.1145/3321705.3329841) [metadata conflict retained] [provisional CISPA link]
+- 2019: [ScriptProtect: Mitigating Unsafe Third-Party JavaScript Practices](https://doi.org/10.60882/cispa.24612936) [provisional CISPA link]
+- 2019: [ScriptProtect: Mitigating Unsafe Third-Party JavaScript Practices.](https://dblp.org/rec/conf/ccs/MuschSRSJ19) [metadata conflict retained]
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.14722/ndss.2018.23171)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.22028/d291-47421)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications.](https://dblp.org/rec/conf/ndss/StockPL0R18)
+- 2018: [JaSt: Fully Syntactic Detection of Malicious (Obfuscated) JavaScript](https://doi.org/10.22028/d291-47387)
+- 2018: [JaSt: Fully Syntactic Detection of Malicious (Obfuscated) JavaScript.](https://dblp.org/rec/conf/dimva/FassK0S18)
+- 2017: [Efficient and Flexible Discovery of PHP Application Vulnerabilities](https://doi.org/10.22028/d291-47416)
+- 2017: [Efficient and Flexible Discovery of PHP Application Vulnerabilities.](https://dblp.org/rec/conf/eurosp/0001RSSY17)
+- 2017: [How the Web Tangled Itself: Uncovering the History of Client-Side Web (In)Security](https://doi.org/10.22028/d291-47403)
+- 2017: [How the Web Tangled Itself: Uncovering the History of Client-Side Web (In)Security.](https://dblp.org/rec/conf/uss/StockJS017)
+- 2016: [Client-Side XSS in Theorie und Praxis.](https://dblp.org/rec/journals/dud/StockJ16)
+- 2016: [Hey, You Have a Problem: On the Feasibility of Large-Scale Web Vulnerability Notification.](https://dblp.org/rec/conf/uss/StockPRJ016)
+- 2016: [Kizzle: A Signature Compiler for Detecting Exploit Kits.](https://dblp.org/rec/conf/dsn/StockLZ16)
+- 2016: [On the Feasibility of TTL-Based Filtering for DRDoS Mitigation.](https://dblp.org/rec/conf/raid/0001HRRSS16)
+- 2016: [POSTER: Mapping the Landscape of Large-Scale Vulnerability Notifications.](https://dblp.org/rec/conf/ccs/StockPRJ016)

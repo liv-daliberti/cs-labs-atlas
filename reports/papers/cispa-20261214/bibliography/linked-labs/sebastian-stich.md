@@ -1,0 +1,212 @@
+# Sebastian Stich
+
+Canonical PI: Sebastian Stich.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/stich](https://cispa.de/en/research/groups/stich).
+
+- 2026: [Accelerated Distributed Optimization with Compression and Error Feedback](https://doi.org/10.48550/arxiv.2503.08427) [metadata conflict retained]
+- 2026: [Composite Optimization with Error Feedback: the Dual Averaging Approach](https://doi.org/10.48550/arxiv.2510.03507) [metadata conflict retained]
+- 2026: [DADA: Dual Averaging with Distance Adaptation](https://doi.org/10.48550/arxiv.2501.10258) [metadata conflict retained]
+- 2026: [Efficient Gradient Methods for Distributed Saddle Problems.](https://dblp.org/rec/journals/corr/abs-2605-18604) [provisional CISPA link]
+- 2026: [Enhancing LLM Training via Spectral Clipping](https://doi.org/10.60882/cispa.32774613) [provisional CISPA link]
+- 2026: [Enhancing LLM Training via Spectral Clipping.](https://dblp.org/rec/journals/corr/abs-2603-14315)
+- 2026: [FedMuon: Federated Learning with Bias-corrected LMO-based Optimization](https://doi.org/10.60882/cispa.31795669) [provisional CISPA link]
+- 2026: [FedMuon: Federated Learning with Bias-corrected LMO-based Optimization](https://doi.org/10.48550/arxiv.2509.26337) [metadata conflict retained]
+- 2026: [Forgetting Has Neighbors: Localized Collateral Forgetting in Machine Unlearning.](https://dblp.org/rec/journals/corr/abs-2605-31317) [provisional CISPA link]
+- 2026: [Improved Convergence Analysis of Topology Dependence in Decentralized SGD](https://doi.org/10.60882/cispa.32774631) [provisional CISPA link]
+- 2026: [Improved Convergence Analysis of Topology Dependence in Decentralized SGD](https://doi.org/10.60882/cispa.35119063)
+- 2026: [Improved Convergence Analysis of Topology Dependence in Decentralized SGD.](https://dblp.org/rec/journals/corr/abs-2606-09154)
+- 2026: [Learning When to Adapt.](https://dblp.org/rec/journals/corr/abs-2605-19028) [provisional CISPA link]
+- 2026: [LoRA vs. Full Fine-Tuning: A Theoretical Perspective.](https://dblp.org/rec/journals/corr/abs-2605-19018) [provisional CISPA link]
+- 2026: [Monotone Near-Zero-Sum Games: A Generalization of Convex-Concave Minimax](https://doi.org/10.48550/arxiv.2512.02690) [metadata conflict retained]
+- 2026: [Monotone and Nonmonotone Linearized Block Coordinate Descent Methods for Nonsmooth Composite Optimization Problems](https://doi.org/10.1007/s10957-026-03120-0) [provisional CISPA link]
+- 2026: [Non-Convex Federated Optimization under Cost-Aware Client Selection](https://doi.org/10.48550/arxiv.2512.05327) [metadata conflict retained]
+- 2026: [On the Stability of Nonlinear Dynamics in GD and SGD: Beyond Quadratic Potentials](https://doi.org/10.60882/cispa.32774646) [provisional CISPA link]
+- 2026: [On the Stability of Nonlinear Dynamics in GD and SGD: Beyond Quadratic Potentials.](https://dblp.org/rec/conf/colt/MulayoffS26)
+- 2026: [On the Stability of Nonlinear Dynamics in GD and SGD: Beyond Quadratic Potentials.](https://dblp.org/rec/journals/corr/abs-2602-14789)
+- 2026: [Optimizers for Diffusion Models: A Controlled Benchmark](https://doi.org/10.48550/arxiv.2609.23055) [provisional CISPA link]
+- 2026: [Sequential Subspace Noise Injection Prevents Accuracy Collapse in Certified Unlearning.](https://dblp.org/rec/journals/corr/abs-2601-05134) [provisional CISPA link]
+- 2026: [The Dual Averaging Power-Prox Method with Application to Heavy-Tail Incremental Gradient](https://doi.org/10.48550/arxiv.2606.10110) [provisional CISPA link]
+- 2026: [Training-Free Transformer Merging via Sequential Local Operator Alignment](https://doi.org/10.48550/arxiv.2610.06415) [provisional CISPA link]
+- 2026: [What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2607-14731) [provisional CISPA link]
+- 2025: [A Bias Correction Mechanism for Distributed Asynchronous Optimization](https://doi.org/10.60882/cispa.31151275) [provisional CISPA link]
+- 2025: [A Bias Correction Mechanism for Distributed Asynchronous Optimization.](https://dblp.org/rec/journals/tmlr/GaoTS25)
+- 2025: [Accelerated Distributed Optimization with Compression and Error Feedback.](https://dblp.org/rec/journals/corr/abs-2503-08427) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Breaking the Likelihood-Quality Trade-off in Diffusion Models by Merging Pretrained Experts](https://doi.org/10.60882/cispa.32838347) [provisional CISPA link]
+- 2025: [Breaking the Likelihood-Quality Trade-off in Diffusion Models by Merging Pretrained Experts.](https://dblp.org/rec/journals/corr/abs-2511-19434)
+- 2025: [Composite Optimization with Error Feedback: the Dual Averaging Approach.](https://dblp.org/rec/journals/corr/abs-2510-03507) [metadata conflict retained]
+- 2025: [DADA: Dual Averaging with Distance Adaptation.](https://dblp.org/rec/journals/corr/abs-2501-10258) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Decentralized gradient tracking with local steps.](https://dblp.org/rec/journals/oms/LiuLKS25) [metadata conflict retained]
+- 2025: [Decoupled SGDA for Games with Intermittent Strategy Communication.](https://dblp.org/rec/conf/icml/ZindariYRCS25)
+- 2025: [Decoupled SGDA for Games with Intermittent Strategy Communication.](https://dblp.org/rec/journals/corr/abs-2501-14652) [provisional CISPA link]
+- 2025: [Exploiting Similarity for Computation and Communication-Efficient Decentralized Optimization.](https://dblp.org/rec/conf/icml/TakezawaJRS25)
+- 2025: [Exploiting Similarity for Computation and Communication-Efficient Decentralized Optimization.](https://dblp.org/rec/journals/corr/abs-2506-05791) [provisional CISPA link]
+- 2025: [FedMuon: Federated Learning with Bias-corrected LMO-based Optimization.](https://dblp.org/rec/journals/corr/abs-2509-26337) [metadata conflict retained]
+- 2025: [LoRAM: Low-Rank Adaptation of Large Language Models on Manifold](https://doi.org/10.60882/cispa.32838377) [provisional CISPA link]
+- 2025: [Monotone Near-Zero-Sum Games: A Generalization of Convex-Concave Minimax.](https://dblp.org/rec/journals/corr/abs-2512-02690) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Non-Convex Federated Optimization under Cost-Aware Client Selection.](https://dblp.org/rec/journals/corr/abs-2512-05327) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Optimizing $(L_0, L_1)$-Smooth Functions by Gradient Methods](https://doi.org/10.48550/arxiv.2410.10800) [provisional CISPA link]
+- 2025: [Optimizing (L0, L1)-Smooth Functions by Gradient Methods.](https://dblp.org/rec/conf/iclr/VankovRNSS25)
+- 2025: [Personalized Federated Learning via Low-Rank Matrix Optimization](https://doi.org/10.60882/cispa.31911969) [provisional CISPA link]
+- 2025: [Personalized Federated Learning via Low-Rank Matrix Optimization.](https://dblp.org/rec/journals/tmlr/DadrasSY25)
+- 2025: [Revisiting Consensus Error: A Fine-grained Analysis of Local SGD under Second-order Data Heterogeneity](https://doi.org/10.52202/085713-1959) [provisional CISPA link]
+- 2025: [Revisiting Consensus Error: A Fine-grained Analysis of Local SGD under Second-order Data Heterogeneity.](https://dblp.org/rec/conf/nips/PatelZSW25)
+- 2025: [Revisiting LocalSGD and SCAFFOLD: Improved Rates and Missing Analysis.](https://dblp.org/rec/conf/aistats/LuoSHT25)
+- 2025: [Revisiting LocalSGD and SCAFFOLD: Improved Rates and Missing Analysis.](https://dblp.org/rec/journals/corr/abs-2501-04443) [provisional CISPA link]
+- 2025: [Scalable Decentralized Learning with Teleportation.](https://dblp.org/rec/conf/iclr/TakezawaS25)
+- 2025: [Scalable Decentralized Learning with Teleportation.](https://dblp.org/rec/journals/corr/abs-2501-15259) [provisional CISPA link]
+- 2025: [Towards Faster Decentralized Stochastic Optimization with Communication Compression](https://doi.org/10.48550/arxiv.2405.20114) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Towards Faster Decentralized Stochastic Optimization with Communication Compression.](https://dblp.org/rec/conf/iclr/IslamovGS25)
+- 2024: [An improved analysis of per-sample and per-update clipping in federated learning](https://doi.org/10.5281/zenodo.13220579) [provisional CISPA link]
+- 2024: [An improved analysis of per-sample and per-update clipping in federated learning.](https://dblp.org/rec/conf/iclr/0119JSAS24)
+- 2024: [Communication-Efficient Gradient Descent-Accent Methods for Distributed Variational Inequalities: Unified Analysis and Local Updates](https://doi.org/10.48550/arxiv.2306.05100) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Communication-Efficient Gradient Descent-Accent Methods for Distributed Variational Inequalities: Unified Analysis and Local Updates.](https://dblp.org/rec/conf/iclr/ZhangCSL24)
+- 2024: [Decentralized gradient tracking with local steps](https://doi.org/10.1080/10556788.2024.2322095) [metadata conflict retained] [provisional CISPA link]
+- 2024: [EControl: Fast Distributed Optimization with Compression and Error Control.](https://dblp.org/rec/conf/iclr/GaoIS24)
+- 2024: [Federated Optimization with Doubly Regularized Drift Correction.](https://dblp.org/rec/conf/icml/JiangRS24)
+- 2024: [Federated Optimization with Doubly Regularized Drift Correction.](https://dblp.org/rec/journals/corr/abs-2404-08447) [provisional CISPA link]
+- 2024: [Locally Adaptive Federated Learning](https://doi.org/10.48550/arxiv.2307.06306) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Locally Adaptive Federated Learning.](https://dblp.org/rec/journals/tmlr/MukherjeeLS24)
+- 2024: [Near Optimal Decentralized Optimization with Compression and Momentum Tracking.](https://dblp.org/rec/journals/corr/abs-2405-20114) [metadata conflict retained]
+- 2024: [Non-Convex Stochastic Composite Optimization with Polyak Momentum.](https://dblp.org/rec/journals/corr/abs-2403-02967) [provisional CISPA link]
+- 2024: [Non-convex Stochastic Composite Optimization with Polyak Momentum.](https://dblp.org/rec/conf/icml/GaoRS24)
+- 2024: [On Convergence of Incremental Gradient for Non-Convex Smooth Functions](https://doi.org/10.48550/arxiv.2305.19259) [metadata conflict retained] [provisional CISPA link]
+- 2024: [On Convergence of Incremental Gradient for Non-convex Smooth Functions.](https://dblp.org/rec/conf/icml/KoloskovaDSJ24)
+- 2024: [Spectral Preconditioning for Gradient Methods on Graded Non-convex Functions](https://doi.org/10.48550/arxiv.2402.04843) [provisional CISPA link]
+- 2024: [Spectral Preconditioning for Gradient Methods on Graded Non-convex Functions.](https://dblp.org/rec/conf/icml/DoikovSJ24)
+- 2024: [Stabilized Proximal-Point Methods for Federated Optimization](https://doi.org/10.52202/079017-3164) [provisional CISPA link]
+- 2024: [Stabilized Proximal-Point Methods for Federated Optimization.](https://dblp.org/rec/conf/nips/JiangRS24)
+- 2024: [Stabilized Proximal-Point Methods for Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2407-07084)
+- 2024: [Synthetic data shuffling accelerates the convergence of federated learning under data heterogeneity](https://doi.org/10.48550/arxiv.2306.13263) [metadata conflict retained] [provisional CISPA link]
+- 2024: [The Limits and Potentials of Local SGD for Distributed Heterogeneous Learning with Intermittent Communication.](https://dblp.org/rec/conf/colt/PatelGZWSCJS24)
+- 2024: [The Limits and Potentials of Local SGD for Distributed Heterogeneous Learning with Intermittent Communication.](https://dblp.org/rec/journals/corr/abs-2405-11667) [provisional CISPA link]
+- 2024: [Universality of AdaGrad Stepsizes for Stochastic Optimization: Inexact Oracle, Acceleration and Variance Reduction](https://doi.org/10.52202/079017-0841) [provisional CISPA link]
+- 2024: [Universality of AdaGrad Stepsizes for Stochastic Optimization: Inexact Oracle, Acceleration and Variance Reduction.](https://dblp.org/rec/conf/nips/RodomanovJS24)
+- 2023: [Adaptive SGD with Polyak stepsize and Line-search: Robust Convergence and Variance Reduction](https://doi.org/10.52202/075280-1148)
+- 2023: [Adaptive SGD with Polyak stepsize and Line-search: Robust Convergence and Variance Reduction.](https://dblp.org/rec/conf/nips/JiangS23)
+- 2023: [Adaptive SGD with Polyak stepsize and Line-search: Robust Convergence and Variance Reduction.](https://dblp.org/rec/journals/corr/abs-2308-06058) [provisional CISPA link]
+- 2023: [Communication-Efficient Gradient Descent-Accent Methods for Distributed Variational Inequalities: Unified Analysis and Local Updates.](https://dblp.org/rec/journals/corr/abs-2306-05100) [metadata conflict retained]
+- 2023: [Decentralized Gradient Tracking with Local Steps.](https://dblp.org/rec/journals/corr/abs-2301-01313)
+- 2023: [Diversity-adjusted adaptive step size](https://doi.org/10.60882/cispa.27203244) [provisional CISPA link]
+- 2023: [EControl: Fast Distributed Optimization with Compression and Error Control.](https://dblp.org/rec/journals/corr/abs-2311-05645)
+- 2023: [Locally Adaptive Federated Learning via Stochastic Polyak Stepsizes.](https://dblp.org/rec/journals/corr/abs-2307-06306) [metadata conflict retained]
+- 2023: [Noise Injection Irons Out Local Minima and Saddle Points](https://doi.org/10.60882/cispa.27203214) [provisional CISPA link]
+- 2023: [On the Convergence of Local SGD Under Third-Order Smoothness and Hessian Similarity](https://doi.org/10.60882/cispa.27203253) [provisional CISPA link]
+- 2023: [On the Effectiveness of Partial Variance Reduction in Federated Learning with Heterogeneous Data.](https://dblp.org/rec/conf/cvpr/LiSAS23) [provisional CISPA link]
+- 2023: [Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees.](https://dblp.org/rec/conf/icml/KoloskovaHS23)
+- 2023: [Revisiting Gradient Clipping: Stochastic bias and tight convergence guarantees.](https://dblp.org/rec/journals/corr/abs-2305-01588) [provisional CISPA link]
+- 2023: [Shuffle SGD is Always Better than SGD: Improved Analysis of SGD with Arbitrary Data Orders.](https://dblp.org/rec/journals/corr/abs-2305-19259) [metadata conflict retained]
+- 2023: [Special Properties of Gradient Descent with Large Learning Rates.](https://dblp.org/rec/conf/icml/MohtashamiJS23)
+- 2023: [Stochastic distributed learning with gradient quantization and double-variance reduction.](https://dblp.org/rec/journals/oms/HorvathKMRS23) [metadata conflict retained]
+- 2023: [Synthetic data shuffling accelerates the convergence of federated learning under data heterogeneity.](https://dblp.org/rec/journals/corr/abs-2306-13263) [metadata conflict retained]
+- 2022: [An Improved Analysis of Gradient Tracking for Decentralized Machine Learning.](https://dblp.org/rec/journals/corr/abs-2202-03836)
+- 2022: [Characterizing & Finding Good Data Orderings for Fast Convergence of Sequential Gradient Methods](https://doi.org/10.48550/arxiv.2202.01838) [provisional CISPA link]
+- 2022: [Characterizing & Finding Good Data Orderings for Fast Convergence of Sequential Gradient Methods.](https://dblp.org/rec/journals/corr/abs-2202-01838)
+- 2022: [Data-heterogeneity-aware Mixing for Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2204-06477) [provisional CISPA link]
+- 2022: [Decentralized Local Stochastic Extra-Gradient for Variational Inequalities](https://doi.org/10.52202/068431-2762) [provisional CISPA link]
+- 2022: [Decentralized Local Stochastic Extra-Gradient for Variational Inequalities.](https://dblp.org/rec/conf/nips/BeznosikovDKSSG22)
+- 2022: [Masked Training of Neural Networks with Partial Gradients](https://doi.org/10.48550/arxiv.2106.08895) [provisional CISPA link]
+- 2022: [Masked Training of Neural Networks with Partial Gradients.](https://dblp.org/rec/conf/aistats/MohtashamiJS22)
+- 2022: [On Avoiding Local Minima Using Gradient Descent With Large Learning Rates.](https://dblp.org/rec/journals/corr/abs-2205-15142)
+- 2022: [Partial Variance Reduction improves Non-Convex Federated learning on heterogeneous data.](https://dblp.org/rec/journals/corr/abs-2212-02191)
+- 2022: [Preserving privacy with PATE for heterogeneous data](https://doi.org/10.60882/cispa.24614826) [provisional CISPA link]
+- 2022: [ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training.](https://dblp.org/rec/conf/icml/WangS0F22)
+- 2022: [ProxSkip: Yes! Local Gradient Steps Provably Lead to Communication Acceleration! Finally!](https://dblp.org/rec/conf/icml/MishchenkoMSR22)
+- 2022: [ProxSkip: Yes! Local Gradient Steps Provably Lead to Communication Acceleration! Finally!](https://doi.org/10.48550/arxiv.2202.09357) [provisional CISPA link]
+- 2022: [Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning](https://doi.org/10.60882/cispa.24614472) [provisional CISPA link]
+- 2022: [Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning](https://doi.org/10.52202/068431-1251)
+- 2022: [Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.](https://dblp.org/rec/conf/nips/KoloskovaSJ22)
+- 2022: [Sharper Convergence Guarantees for Asynchronous SGD for Distributed and Federated Learning.](https://dblp.org/rec/journals/corr/abs-2206-08307)
+- 2022: [Stochastic distributed learning with gradient quantization and double-variance reduction](https://doi.org/10.1080/10556788.2022.2117355) [metadata conflict retained]
+- 2022: [Tackling benign nonconvexity with smoothing and stochastic gradients.](https://dblp.org/rec/journals/corr/abs-2202-09052)
+- 2021: [A Field Guide to Federated Optimization](https://doi.org/10.48550/arxiv.2107.06917)
+- 2021: [A Field Guide to Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2107-06917)
+- 2021: [A Linearly Convergent Algorithm for Decentralized Optimization: Sending Less Bits for Free!](https://dblp.org/rec/conf/aistats/KovalevKJRS21)
+- 2021: [Advances and Open Problems in Federated Learning.](https://dblp.org/rec/journals/ftml/KairouzMABBBBCC21)
+- 2021: [An Improved Analysis of Gradient Tracking for Decentralized Machine Learning](https://doi.org/10.48550/arxiv.2202.03836)
+- 2021: [An Improved Analysis of Gradient Tracking for Decentralized Machine Learning.](https://dblp.org/rec/conf/nips/KoloskovaLS21)
+- 2021: [Breaking the centralized barrier for cross-device federated learning.](https://dblp.org/rec/conf/nips/KarimireddyJKMR21)
+- 2021: [Consensus Control for Decentralized Deep Learning](https://doi.org/10.48550/arxiv.2102.04828)
+- 2021: [Consensus Control for Decentralized Deep Learning.](https://dblp.org/rec/conf/icml/00010KJS21)
+- 2021: [Critical Parameters for Scalable Distributed Learning with Large Batches and Asynchronous Updates](https://doi.org/10.48550/arxiv.2103.02351)
+- 2021: [Critical Parameters for Scalable Distributed Learning with Large Batches and Asynchronous Updates.](https://dblp.org/rec/conf/aistats/StichMJ21)
+- 2021: [Decentralized Local Stochastic Extra-Gradient for Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2106-08315)
+- 2021: [LENA: Communication-Efficient Distributed Learning with Self-Triggered Gradient Uploads.](https://dblp.org/rec/conf/aistats/GhadikolaeiSJ21)
+- 2021: [Linear Speedup in Personalized Collaborative Learning](https://doi.org/10.48550/arxiv.2111.05968)
+- 2021: [Linear Speedup in Personalized Collaborative Learning.](https://dblp.org/rec/journals/corr/abs-2111-05968)
+- 2021: [On Second-order Optimization Methods for Federated Learning](https://doi.org/10.48550/arxiv.2109.02388)
+- 2021: [On Second-order Optimization Methods for Federated Learning.](https://dblp.org/rec/journals/corr/abs-2109-02388)
+- 2021: [ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training.](https://dblp.org/rec/journals/corr/abs-2110-05323)
+- 2021: [Quasi-Global Momentum: Accelerating Decentralized Deep Learning on Heterogeneous Data](https://doi.org/10.48550/arxiv.2102.04761)
+- 2021: [Quasi-global Momentum: Accelerating Decentralized Deep Learning on Heterogeneous Data.](https://dblp.org/rec/conf/icml/0004KSJ21)
+- 2021: [RelaySum for Decentralized Deep Learning on Heterogeneous Data](https://doi.org/10.48550/arxiv.2110.04175)
+- 2021: [RelaySum for Decentralized Deep Learning on Heterogeneous Data.](https://dblp.org/rec/conf/nips/VogelsHKKLSJ21)
+- 2021: [Semantic Perturbations with Normalizing Flows for Improved Generalization](https://doi.org/10.48550/arxiv.2108.07958)
+- 2021: [Semantic Perturbations with Normalizing Flows for Improved Generalization.](https://dblp.org/rec/conf/iccv/YukselSJC21)
+- 2021: [Semantic Perturbations with Normalizing Flows for Improved Generalization.](https://dblp.org/rec/journals/corr/abs-2108-07958)
+- 2021: [Simultaneous Training of Partially Masked Neural Networks.](https://dblp.org/rec/journals/corr/abs-2106-08895)
+- 2021: [Tackling benign nonconvexity with smoothing and stochastic gradients](https://doi.org/10.48550/arxiv.2202.09052)
+- 2021: [Taming GANs with Lookahead-Minmax.](https://dblp.org/rec/conf/iclr/ChavdarovaPSFJ21)
+- 2021: [The Peril of Popular Deep Learning Uncertainty Estimation Methods](https://doi.org/10.48550/arxiv.2112.05000)
+- 2021: [The Peril of Popular Deep Learning Uncertainty Estimation Methods.](https://dblp.org/rec/journals/corr/abs-2112-05000)
+- 2020: [A Linearly Convergent Algorithm for Decentralized Optimization: Sending Less Bits for Free!](https://dblp.org/rec/journals/corr/abs-2011-01697)
+- 2020: [A Linearly Convergent Algorithm for Decentralized Optimization: Sending Less Bits for Free!](https://doi.org/10.48550/arxiv.2011.01697)
+- 2020: [A Unified Theory of Decentralized SGD with Changing Topology and Local Updates](https://doi.org/10.48550/arxiv.2003.10422)
+- 2020: [A Unified Theory of Decentralized SGD with Changing Topology and Local Updates.](https://dblp.org/rec/conf/icml/KoloskovaLBJS20)
+- 2020: [Analysis of SGD with Biased Gradient Estimators.](https://dblp.org/rec/journals/corr/abs-2008-00051)
+- 2020: [Decentralized Deep Learning with Arbitrary Communication Compression](https://doi.org/10.48550/arxiv.1907.09356)
+- 2020: [Decentralized Deep Learning with Arbitrary Communication Compression.](https://dblp.org/rec/conf/iclr/KoloskovaLSJ20)
+- 2020: [Don't Use Large Mini-batches, Use Local SGD.](https://dblp.org/rec/conf/iclr/LinSPJ20)
+- 2020: [Dynamic Model Pruning with Feedback](https://doi.org/10.48550/arxiv.2006.07253)
+- 2020: [Dynamic Model Pruning with Feedback.](https://dblp.org/rec/conf/iclr/LinSBDJ20)
+- 2020: [Ensemble Distillation for Robust Model Fusion in Federated Learning](https://doi.org/10.48550/arxiv.2006.07242)
+- 2020: [Ensemble Distillation for Robust Model Fusion in Federated Learning.](https://dblp.org/rec/conf/nips/LinKSJ20)
+- 2020: [Extrapolation for Large-batch Training in Deep Learning](https://doi.org/10.48550/arxiv.2006.05720)
+- 2020: [Extrapolation for Large-batch Training in Deep Learning.](https://dblp.org/rec/conf/icml/LinKSJ20)
+- 2020: [Is Local SGD Better than Minibatch SGD?](https://dblp.org/rec/conf/icml/WoodworthPSDBMS20)
+- 2020: [Is Local SGD Better than Minibatch SGD?](https://doi.org/10.48550/arxiv.2002.07839)
+- 2020: [Mime: Mimicking Centralized Stochastic Algorithms in Federated Learning](https://doi.org/10.48550/arxiv.2008.03606)
+- 2020: [Mime: Mimicking Centralized Stochastic Algorithms in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2008-03606)
+- 2020: [On Communication Compression for Distributed Optimization on Heterogeneous Data](https://doi.org/10.48550/arxiv.2009.02388)
+- 2020: [On Communication Compression for Distributed Optimization on Heterogeneous Data.](https://dblp.org/rec/journals/corr/abs-2009-02388)
+- 2020: [SCAFFOLD: Stochastic Controlled Averaging for Federated Learning](https://doi.org/10.48550/arxiv.1910.06378)
+- 2020: [SCAFFOLD: Stochastic Controlled Averaging for Federated Learning.](https://dblp.org/rec/conf/icml/KarimireddyKMRS20)
+- 2019: [Advances and Open Problems in Federated Learning.](https://dblp.org/rec/journals/corr/abs-1912-04977)
+- 2019: [Decentralized Deep Learning with Arbitrary Communication Compression.](https://dblp.org/rec/journals/corr/abs-1907-09356)
+- 2019: [Decentralized Stochastic Optimization and Gossip Algorithms with Compressed Communication](https://doi.org/10.48550/arxiv.1902.00340)
+- 2019: [Decentralized Stochastic Optimization and Gossip Algorithms with Compressed Communication.](https://dblp.org/rec/conf/icml/KoloskovaSJ19)
+- 2019: [Efficient Greedy Coordinate Descent for Composite Problems.](https://dblp.org/rec/conf/aistats/KarimireddyKSJ19)
+- 2019: [Error Feedback Fixes SignSGD and other Gradient Compression Schemes](https://doi.org/10.48550/arxiv.1901.09847)
+- 2019: [Error Feedback Fixes SignSGD and other Gradient Compression Schemes.](https://dblp.org/rec/conf/icml/KarimireddyRSJ19)
+- 2019: [Local SGD Converges Fast and Communicates Little.](https://dblp.org/rec/conf/iclr/Stich19)
+- 2019: [SCAFFOLD: Stochastic Controlled Averaging for On-Device Federated Learning.](https://dblp.org/rec/journals/corr/abs-1910-06378)
+- 2019: [The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Communication](https://doi.org/10.48550/arxiv.1909.05350)
+- 2019: [The Error-Feedback Framework: Better Rates for SGD with Delayed Gradients and Compressed Communication.](https://dblp.org/rec/journals/corr/abs-1909-05350)
+- 2019: [Unified Optimal Analysis of the (Stochastic) Gradient Method](https://doi.org/10.48550/arxiv.1907.04232)
+- 2019: [Unified Optimal Analysis of the (Stochastic) Gradient Method.](https://dblp.org/rec/journals/corr/abs-1907-04232)
+- 2018: [Accelerated Stochastic Matrix Inversion: General Theory and Speeding up BFGS Rules for Faster Second-Order Optimization](https://doi.org/10.48550/arxiv.1802.04079)
+- 2018: [Accelerated Stochastic Matrix Inversion: General Theory and Speeding up BFGS Rules for Faster Second-Order Optimization.](https://dblp.org/rec/conf/nips/GowerHRS18)
+- 2018: [Adaptive balancing of gradient and update computation times using global geometry and approximate subproblems.](https://dblp.org/rec/conf/aistats/KarimireddySJ18)
+- 2018: [Don't Use Large Mini-Batches, Use Local SGD](https://doi.org/10.48550/arxiv.1808.07217)
+- 2018: [Don't Use Large Mini-Batches, Use Local SGD.](https://dblp.org/rec/journals/corr/abs-1808-07217)
+- 2018: [Efficient Greedy Coordinate Descent for Composite Problems](https://doi.org/10.48550/arxiv.1810.06999)
+- 2018: [Efficient Greedy Coordinate Descent for Composite Problems.](https://dblp.org/rec/journals/corr/abs-1810-06999)
+- 2018: [Global linear convergence of Newton's method without strong-convexity or Lipschitz gradients](https://doi.org/10.48550/arxiv.1806.00413)
+- 2018: [Global linear convergence of Newton's method without strong-convexity or Lipschitz gradients.](https://dblp.org/rec/journals/corr/abs-1806-00413)
+- 2018: [Local SGD Converges Fast and Communicates Little](https://doi.org/10.48550/arxiv.1805.09767)
+- 2018: [Local SGD Converges Fast and Communicates Little.](https://dblp.org/rec/journals/corr/abs-1805-09767)
+- 2018: [On Matching Pursuit and Coordinate Descent](https://doi.org/10.48550/arxiv.1803.09539)
+- 2018: [On Matching Pursuit and Coordinate Descent.](https://dblp.org/rec/conf/icml/LocatelloRKRSSJ18)
+- 2018: [Revisiting First-Order Convex Optimization Over Linear Spaces.](https://dblp.org/rec/journals/corr/abs-1803-09539)
+- 2018: [SVRG meets SAGA: k-SVRG - A Tale of Limited Memory.](https://dblp.org/rec/journals/corr/abs-1805-00982)
+- 2018: [Sparsified SGD with Memory.](https://dblp.org/rec/conf/nips/StichCJ18)
+- 2017: [Approximate Steepest Coordinate Descent](https://doi.org/10.48550/arxiv.1706.08427)
+- 2017: [Approximate Steepest Coordinate Descent.](https://dblp.org/rec/conf/icml/StichRJ17)
+- 2017: [Efficiency of the Accelerated Coordinate Descent Method on Structured Optimization Problems.](https://dblp.org/rec/journals/siamjo/NesterovS17)
+- 2017: [On the existence of ordinary triangles.](https://dblp.org/rec/journals/comgeo/FulekMNSSS17)
+- 2017: [Safe Adaptive Importance Sampling](https://doi.org/10.48550/arxiv.1711.02637)
+- 2017: [Safe Adaptive Importance Sampling.](https://dblp.org/rec/conf/nips/StichRJ17)
+- 2016: [On Two Continuum Armed Bandit Problems in High Dimensions.](https://dblp.org/rec/journals/mst/TyagiSG16)
+- 2016: [Variable metric random pursuit.](https://dblp.org/rec/journals/mp/StichMG16)

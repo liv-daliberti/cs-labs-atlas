@@ -1,0 +1,123 @@
+# Rebekka Burkholz
+
+Canonical PI: Rebekka Burkholz.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/burkholz](https://cispa.de/en/research/groups/burkholz).
+
+- 2026: [Bridging Domains through Subspace-Aware Model Merging.](https://dblp.org/rec/journals/corr/abs-2603-05768) [provisional CISPA link]
+- 2026: [Continuous Sparsification via Minimizing Movement](https://doi.org/10.60882/cispa.32771496) [provisional CISPA link]
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks](https://doi.org/10.60882/cispa.31951449) [provisional CISPA link]
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks](https://doi.org/10.60882/cispa.32771607)
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks.](https://dblp.org/rec/journals/corr/abs-2603-15809)
+- 2026: [Fixed Aggregation Features Can Rival GNNs](https://doi.org/10.60882/cispa.32771526) [provisional CISPA link]
+- 2026: [Fixed Aggregation Features Can Rival GNNs.](https://dblp.org/rec/journals/corr/abs-2601-19449)
+- 2026: [Frequency-Based Hyperparameter Selection in Games](https://doi.org/10.60882/cispa.32323710) [provisional CISPA link]
+- 2026: [Frequency-Based Hyperparameter Selection in Games](https://doi.org/10.60882/cispa.31157677)
+- 2026: [Frequency-Based Hyperparameter Selection in Games](https://openalex.org/W7238663171)
+- 2026: [Frequency-Based Hyperparameter Selection in Games.](https://dblp.org/rec/journals/corr/abs-2601-18409)
+- 2026: [GNNs Getting ComFy: Community and Feature Similarity Guided Rewiring](https://openalex.org/W7238721715)
+- 2026: [HAM: A Hyperbolic Step to Regulate Implicit Bias](https://doi.org/10.60882/cispa.31229218) [provisional CISPA link]
+- 2026: [HORST: Composing Optimizer Geometries for Sparse Transformer Training](https://doi.org/10.60882/cispa.32771553) [provisional CISPA link]
+- 2026: [HORST: Composing Optimizer Geometries for Sparse Transformer Training.](https://dblp.org/rec/journals/corr/abs-2605-21104)
+- 2026: [Hyperbolic Aware Minimization: Implicit Bias for Sparsity](https://doi.org/10.48550/arxiv.2506.02630) [metadata conflict retained]
+- 2026: [Linear GCNs Need Better Bias, Not More Expressive Power](https://doi.org/10.60882/cispa.32771808) [provisional CISPA link]
+- 2026: [Mind the Drift: Diagonal Linear Networks Under Large Learning Rates](https://doi.org/10.48550/arxiv.2610.06120) [provisional CISPA link]
+- 2026: [Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?](https://dblp.org/rec/journals/corr/abs-2605-25929)
+- 2026: [Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?](https://doi.org/10.60882/cispa.32771649) [provisional CISPA link]
+- 2026: [Never Saddle for Reparameterized Steepest Descent as Mirror Flow](https://doi.org/10.60882/cispa.31171063) [provisional CISPA link]
+- 2026: [Never Saddle for Reparameterized Steepest Descent as Mirror Flow.](https://dblp.org/rec/journals/corr/abs-2603-02064)
+- 2026: [Prune to Protect: Faster Training and Enhanced Privacy by Dynamic Data Pruning](https://doi.org/10.60882/cispa.32771721) [provisional CISPA link]
+- 2026: [RoSA: Rotational Sparse Adaptation for Memory-Efficient Fine-Tuning](https://doi.org/10.48550/arxiv.2610.06243) [provisional CISPA link]
+- 2026: [Robustness of Mixtures of Experts to Feature Noise](https://doi.org/10.60882/cispa.32771433) [provisional CISPA link]
+- 2026: [Robustness of Mixtures of Experts to Feature Noise](https://openalex.org/W7238671458)
+- 2026: [Robustness of Mixtures of Experts to Feature Noise.](https://dblp.org/rec/journals/corr/abs-2601-14792)
+- 2026: [Sex differences in gene regulation and its impact on cancer incidence](https://doi.org/10.1016/j.isci.2026.115570) [provisional CISPA link]
+- 2026: [Sign-In to the Lottery: Reparameterizing Sparse Training](https://doi.org/10.60882/cispa.31169662)
+- 2026: [SparseOpt: Addressing Normalization-induced Gradient Skew in Sparse Training](https://doi.org/10.60882/cispa.32771370) [provisional CISPA link]
+- 2026: [SparseOpt: Addressing Normalization-induced Gradient Skew in Sparse Training.](https://dblp.org/rec/journals/corr/abs-2605-27541)
+- 2026: [Spectral Graph Pruning Against Over-Squashing and Over-Smoothing](https://doi.org/10.60882/cispa.31169929) [metadata conflict retained]
+- 2026: [The Graphon Limit Hypothesis: Understanding Neural Network Pruning via Infinite Width Analysis](https://doi.org/10.60882/cispa.31170061)
+- 2026: [When Shift Happens - Confounding Is to Blame](https://doi.org/10.48550/arxiv.2505.21422) [metadata conflict retained]
+- 2025: [GNNs Getting ComFy: Community and Feature Similarity Guided Rewiring.](https://dblp.org/rec/conf/iclr/Rubio-MadrigalJ25)
+- 2025: [GNNs Getting ComFy: Community and Feature Similarity Guided Rewiring.](https://dblp.org/rec/journals/corr/abs-2502-04891) [provisional CISPA link]
+- 2025: [HAM: A Hyperbolic Step to Regulate Implicit Bias.](https://dblp.org/rec/journals/corr/abs-2506-02630) [metadata conflict retained]
+- 2025: [Hyperbolic Aware Minimization: Implicit Bias for Sparsity](https://doi.org/10.48550/arxiv.2506.02630) [metadata conflict retained] [provisional CISPA link]
+- 2025: [MASK IN THE MIRROR: IMPLICIT SPARSIFICATION](https://doi.org/10.48550/arxiv.2408.09966) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Mask in the Mirror: Implicit Sparsification.](https://dblp.org/rec/conf/iclr/JacobsB25)
+- 2025: [Mirror, Mirror of the Flow: How Does Regularization Shape Implicit Bias?](https://dblp.org/rec/conf/icml/JacobsZB25)
+- 2025: [Mirror, Mirror of the Flow: How Does Regularization Shape Implicit Bias?](https://dblp.org/rec/journals/corr/abs-2504-12883) [provisional CISPA link]
+- 2025: [Pay Attention to Small Weights](https://doi.org/10.52202/085713-4890) [provisional CISPA link]
+- 2025: [Pay Attention to Small Weights.](https://dblp.org/rec/conf/nips/ZhouJGB25)
+- 2025: [Pay Attention to Small Weights.](https://dblp.org/rec/journals/corr/abs-2506-21374)
+- 2025: [Sign-In to the Lottery: Reparameterizing Sparse Training](https://doi.org/10.52202/085713-3932) [provisional CISPA link]
+- 2025: [Sign-In to the Lottery: Reparameterizing Sparse Training From Scratch.](https://dblp.org/rec/journals/corr/abs-2504-12801)
+- 2025: [Sign-In to the Lottery: Reparameterizing Sparse Training.](https://dblp.org/rec/conf/nips/GadhikarJZB25)
+- 2025: [The Graphon Limit Hypothesis: Understanding Neural Network Pruning via Infinite Width Analysis](https://doi.org/10.52202/085713-1775) [provisional CISPA link]
+- 2025: [The Graphon Limit Hypothesis: Understanding Neural Network Pruning via Infinite Width Analysis.](https://dblp.org/rec/conf/nips/PhamTJBT25)
+- 2025: [The Graphon Limit Hypothesis: Understanding Neural Network Pruning via Infinite Width Analysis.](https://dblp.org/rec/journals/corr/abs-2510-17515)
+- 2025: [When Shift Happens - Confounding Is to Blame.](https://dblp.org/rec/journals/corr/abs-2505-21422) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Batch normalization is sufficient for universal function approximation in CNNs.](https://dblp.org/rec/conf/iclr/Burkholz24)
+- 2024: [Batch normalization is sufficient for universal function approximation in CNNs.](https://doi.org/10.60882/cispa.26892709) [provisional CISPA link]
+- 2024: [Biologically informed NeuralODEs for genome-wide regulatory dynamics](https://doi.org/10.1186/s13059-024-03264-0) [provisional CISPA link]
+- 2024: [CAVACHON: a hierarchical variational autoencoder to integrate multi-modal single-cell data.](https://dblp.org/rec/journals/corr/abs-2405-18655) [provisional CISPA link]
+- 2024: [Cyclic Sparse Training: Is it Enough?](https://dblp.org/rec/journals/corr/abs-2406-02773) [provisional CISPA link]
+- 2024: [Dynamic Rescaling for Training GNNs](https://doi.org/10.52202/079017-3982) [provisional CISPA link]
+- 2024: [Dynamic Rescaling for Training GNNs.](https://dblp.org/rec/conf/nips/MustafaB24)
+- 2024: [Edge-LLMs: Edge-Device Large Language Model Competition](https://openalex.org/W7127237122) [provisional CISPA link]
+- 2024: [GATE: How to Keep Out Intrusive Neighbors.](https://dblp.org/rec/conf/icml/MustafaB24)
+- 2024: [GATE: How to Keep Out Intrusive Neighbors.](https://dblp.org/rec/journals/corr/abs-2406-00418) [provisional CISPA link]
+- 2024: [Mask in the Mirror: Implicit Sparsification.](https://dblp.org/rec/journals/corr/abs-2408-09966) [metadata conflict retained]
+- 2024: [Masks, Signs, And Learning Rate Rewinding.](https://dblp.org/rec/conf/iclr/GadhikarB24)
+- 2024: [Masks, Signs, And Learning Rate Rewinding.](https://dblp.org/rec/journals/corr/abs-2402-19262)
+- 2024: [Masks, Signs, And Learning Rate Rewinding.](https://doi.org/10.60882/cispa.26808280) [provisional CISPA link]
+- 2024: [Not all tickets are equal and we know it: Guiding pruning with domain-specific knowledge.](https://dblp.org/rec/journals/corr/abs-2403-04805)
+- 2024: [Pruning neural network models for gene regulatory dynamics using data and domain knowledge](https://doi.org/10.52202/079017-3732) [provisional CISPA link]
+- 2024: [Pruning neural network models for gene regulatory dynamics using data and domain knowledge.](https://dblp.org/rec/conf/nips/HossainFBQ24)
+- 2024: [Spectral Graph Pruning Against Over-Squashing and Over-Smoothing](https://doi.org/10.60882/cispa.31169929) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Spectral Graph Pruning Against Over-Squashing and Over-Smoothing](https://doi.org/10.52202/079017-0331)
+- 2024: [Spectral Graph Pruning Against Over-Squashing and Over-Smoothing.](https://dblp.org/rec/conf/nips/JamadandiRB24)
+- 2024: [Spectral Graph Pruning Against Over-Squashing and Over-Smoothing.](https://dblp.org/rec/journals/corr/abs-2404-04612)
+- 2023: [Are GATs Out of Balance?](https://dblp.org/rec/conf/nips/MustafaBB23)
+- 2023: [Are GATs Out of Balance?](https://dblp.org/rec/journals/corr/abs-2310-07235)
+- 2023: [Are GATs Out of Balance?](https://doi.org/10.60882/cispa.25887262) [provisional CISPA link]
+- 2023: [Preserving local densities in low-dimensional embeddings.](https://dblp.org/rec/journals/corr/abs-2301-13732) [provisional CISPA link]
+- 2023: [The Network Zoo: a multilingual package for the inference and analysis of gene regulatory networks](https://doi.org/10.1186/s13059-023-02877-1) [provisional CISPA link]
+- 2023: [Why Random Pruning Is All We Need to Start Sparse](https://doi.org/10.48550/arxiv.2210.02412) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Why Random Pruning Is All We Need to Start Sparse.](https://dblp.org/rec/conf/icml/GadhikarMB23)
+- 2022: [An online notebook resource for reproducible inference, analysis and publication of gene regulatory networks](https://doi.org/10.1038/s41592-022-01479-2) [provisional CISPA link]
+- 2022: [Convolutional and Residual Networks Provably Contain Lottery Tickets.](https://dblp.org/rec/conf/icml/Burkholz22)
+- 2022: [Convolutional and Residual Networks Provably Contain Lottery Tickets.](https://dblp.org/rec/journals/corr/abs-2205-02343) [provisional CISPA link]
+- 2022: [DRAGON: Determining Regulatory Associations using Graphical models on multi-Omic Networks](https://doi.org/10.1093/nar/gkac1157) [provisional CISPA link]
+- 2022: [Dynamical Isometry for Residual Networks.](https://dblp.org/rec/journals/corr/abs-2210-02411) [provisional CISPA link]
+- 2022: [GRAND: a database of gene regulatory network models across human conditions.](https://dblp.org/rec/journals/nar/GuebilaLWSBSPGK22) [metadata conflict retained]
+- 2022: [How Erdös and Rényi Win the Lottery.](https://dblp.org/rec/journals/corr/abs-2210-02412) [metadata conflict retained]
+- 2022: [Most Activation Functions Can Win the Lottery Without Excessive Depth](https://doi.org/10.60882/cispa.24614478) [provisional CISPA link]
+- 2022: [Most Activation Functions Can Win the Lottery Without Excessive Depth](https://doi.org/10.52202/068431-1359)
+- 2022: [Most Activation Functions Can Win the Lottery Without Excessive Depth.](https://dblp.org/rec/conf/nips/Burkholz22)
+- 2022: [Most Activation Functions Can Win the Lottery Without Excessive Depth.](https://dblp.org/rec/journals/corr/abs-2205-02321)
+- 2022: [On the Existence of Universal Lottery Tickets](https://doi.org/10.48550/arxiv.2111.11146) [provisional CISPA link]
+- 2022: [On the Existence of Universal Lottery Tickets.](https://dblp.org/rec/conf/iclr/BurkholzLMG22)
+- 2022: [Plant 'n' Seek: Can You Find the Winning Ticket?](https://dblp.org/rec/conf/iclr/FischerB22)
+- 2022: [Plant 'n' Seek: Can You Find the Winning Ticket?](https://doi.org/10.48550/arxiv.2111.11153) [provisional CISPA link]
+- 2022: [The Network Zoo: a multilingual package for the inference and analysis of biological networks](https://doi.org/10.1101/2022.05.30.494077) [provisional CISPA link]
+- 2021: [Cascade Size Distributions: Why They Matter and How to Compute Them Efficiently](https://openalex.org/W4288112459)
+- 2021: [Cascade Size Distributions: Why They Matter and How to Compute Them Efficiently.](https://dblp.org/rec/conf/aaai/BurkholzQ21)
+- 2021: [GRAND: a database of gene regulatory network models across human conditions](https://doi.org/10.1093/nar/gkab778) [metadata conflict retained]
+- 2021: [Gene Regulatory Network Inference as Relaxed Graph Matching.](https://dblp.org/rec/conf/aaai/WeighillGLGQPB21)
+- 2021: [Lottery Tickets with Nonzero Biases](https://doi.org/10.48550/arxiv.2110.11150) [provisional CISPA link]
+- 2021: [On the Existence of Universal Lottery Tickets.](https://dblp.org/rec/journals/corr/abs-2111-11146)
+- 2021: [Plant 'n' Seek: Can You Find the Winning Ticket?](https://dblp.org/rec/journals/corr/abs-2111-11153)
+- 2021: [Scaling up Continuous-Time Markov Chains Helps Resolve Underspecification](https://doi.org/10.48550/arxiv.2107.02911)
+- 2021: [Scaling up Continuous-Time Markov Chains Helps Resolve Underspecification.](https://dblp.org/rec/conf/nips/GotovosBQJ21)
+- 2021: [Towards strong pruning for lottery tickets with non-zero biases.](https://dblp.org/rec/journals/corr/abs-2110-11150)
+- 2020: [Gene Regulatory Network Inference as Relaxed Graph Matching](https://doi.org/10.1101/2020.06.23.167999)
+- 2019: [Cascade Size Distributions and Why They Matter.](https://dblp.org/rec/journals/corr/abs-1909-05416)
+- 2019: [Initialization of ReLUs for Dynamical Isometry](https://doi.org/10.3929/ethz-b-000386928)
+- 2019: [Initialization of ReLUs for Dynamical Isometry.](https://dblp.org/rec/conf/nips/BurkholzD19)
+- 2019: [On the performance of wireless powered communication networks over generalized κ-μ fading channels.](https://dblp.org/rec/journals/phycomm/NaoremB19)
+- 2018: [Exact information propagation through fully-connected feed forward neural networks.](https://dblp.org/rec/journals/corr/abs-1806-06362)
+- 2017: [A framework for cascade size calculations on random networks.](https://dblp.org/rec/journals/corr/BurkholzS17)
+- 2017: [Modeling the formation of R&D alliances: An agent-based model with empirical validation](https://doi.org/10.3929/ethz-b-000231979)
+- 2017: [Modeling the formation of R\&D alliances: An agent-based model with empirical validation.](https://dblp.org/rec/journals/corr/abs-1712-01755)

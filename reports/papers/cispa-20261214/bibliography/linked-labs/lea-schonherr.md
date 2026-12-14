@@ -1,0 +1,105 @@
+# Lea Schönherr
+
+Canonical PI: Lea Schönherr.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/schoenherr](https://cispa.de/en/research/groups/schoenherr).
+
+- 2026: ["That's another doom I haven't thought about": A User Study on AI Labels as a Safeguard Against Image-Based Misinformation.](https://dblp.org/rec/conf/chi/HoltervennhoffR26) [provisional CISPA link]
+- 2026: [Are Modern Speech Enhancement Systems Vulnerable to Adversarial Attacks?](https://doi.org/10.1109/icassp55912.2026.11464211) [provisional CISPA link]
+- 2026: [Are Modern Speech Enhancement Systems Vulnerable to Adversarial Attacks?](https://doi.org/10.60882/cispa.32772261)
+- 2026: [Buffer-free class-incremental learning with out-of-distribution detection.](https://dblp.org/rec/journals/pr/GuptaAPDSRB26) [metadata conflict retained]
+- 2026: [Chasing Shadows: Pitfalls in LLM Security Research](https://doi.org/10.14722/ndss.2026.241749)
+- 2026: [Chasing Shadows: Pitfalls in LLM Security Research](https://doi.org/10.60882/cispa.31861624)
+- 2026: [Chasing Shadows: Pitfalls in LLM Security Research.](https://dblp.org/rec/conf/ndss/EvertzRNMNSGPSS26)
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks](https://doi.org/10.60882/cispa.31951449) [provisional CISPA link]
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks](https://doi.org/10.60882/cispa.32771607)
+- 2026: [Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks.](https://dblp.org/rec/journals/corr/abs-2603-15809)
+- 2026: [Evaluation of Audio Language Models for Fairness, Safety, and Security](https://doi.org/10.60882/cispa.32772258) [provisional CISPA link]
+- 2026: [Evaluation of Audio Language Models for Fairness, Safety, and Security.](https://dblp.org/rec/journals/corr/abs-2603-13262)
+- 2026: [No More, No Less: Task Alignment in Terminal Agents](https://doi.org/10.60882/cispa.32772243) [provisional CISPA link]
+- 2026: [No More, No Less: Task Alignment in Terminal Agents.](https://dblp.org/rec/journals/corr/abs-2605-12233)
+- 2026: [Rag n' Roll: A Framework to Evaluate Indirect Prompt Manipulation Attacks against RAG-based Applications](https://doi.org/10.1145/3847352.3848095)
+- 2026: [The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility](https://doi.org/10.60882/cispa.32772240) [provisional CISPA link]
+- 2026: [The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility.](https://dblp.org/rec/journals/corr/abs-2605-19537)
+- 2026: [Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias](https://doi.org/10.14722/ndss.2026.242066) [provisional CISPA link]
+- 2026: [Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias](https://doi.org/10.60882/cispa.32772225)
+- 2026: [Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias](https://doi.org/10.60882/cispa.32772273)
+- 2026: [Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias.](https://dblp.org/rec/conf/ndss/BernsteinBASM26)
+- 2026: [Unknown Unknowns: Do Hidden Intentions in LLMs Evade Detection?](https://doi.org/10.48550/arxiv.2601.18552) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Unknown Unknowns: Do Hidden Intentions in LLMs Evade Detection?](https://doi.org/10.18653/2026.findings-emnlp.1702)
+- 2026: [Unknown Unknowns: Why Hidden Intentions in LLMs Evade Detection](https://doi.org/10.60882/cispa.32772270) [provisional CISPA link]
+- 2026: [Unknown Unknowns: Why Hidden Intentions in LLMs Evade Detection.](https://dblp.org/rec/journals/corr/abs-2601-18552) [metadata conflict retained]
+- 2026: [WISE-ATTA: When to Ask for Labels in Budgeted Active Test-Time Adaptation](https://doi.org/10.48550/arxiv.2609.37687) [provisional CISPA link]
+- 2026: [Whispers in the Machine: Confidentiality in Agentic Systems](https://doi.org/10.60882/cispa.32770998) [provisional CISPA link]
+- 2025: [Are Modern Speech Enhancement Systems Vulnerable to Adversarial Attacks?](https://dblp.org/rec/journals/corr/abs-2509-21087)
+- 2025: [Buffer-free Class-Incremental Learning with Out-of-Distribution Detection.](https://dblp.org/rec/journals/corr/abs-2505-23412)
+- 2025: [Buffer-free class-incremental learning with out-of-distribution detection](https://doi.org/10.1016/j.patcog.2025.112441) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Chasing Shadows: Pitfalls in LLM Security Research.](https://dblp.org/rec/journals/corr/abs-2512-09549)
+- 2025: [Code Generation of Smart Contracts with LLMs: A Case Study on Hyperledger Fabric.](https://dblp.org/rec/conf/issre/OlivieriBNSCF25) [provisional CISPA link]
+- 2025: [Exploring the Potential of LLMs for Code Deobfuscation.](https://dblp.org/rec/conf/dimva/BesteMHFCBHES25) [provisional CISPA link]
+- 2025: [Prompt Obfuscation for Large Language Models](https://doi.org/10.48550/arxiv.2409.11026) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Prompt Obfuscation for Large Language Models.](https://dblp.org/rec/conf/uss/PapeMES25)
+- 2025: [Rethinking Robustness in Machine Learning: A Posterior Agreement Approach.](https://dblp.org/rec/journals/tmlr/CarvalhoRTCCSB25)
+- 2025: [Rethinking Robustness in Machine Learning: A Posterior Agreement Approach.](https://dblp.org/rec/journals/corr/abs-2503-16271) [provisional CISPA link]
+- 2025: [Security Benefits and Side Effects of Labeling AI-Generated Images.](https://dblp.org/rec/journals/corr/abs-2505-22845)
+- 2025: [Trust Me, I Know This Function: Hijacking LLM Static Analysis using Bias.](https://dblp.org/rec/journals/corr/abs-2508-17361)
+- 2025: [σ -zero: Gradient-based Optimization of ℓ0-norm Adversarial Examples](https://doi.org/10.60882/cispa.32772294) [provisional CISPA link]
+- 2025: [σ-zero: Gradient-based Optimization of ℓ0-norm Adversarial Examples.](https://dblp.org/rec/conf/iclr/CinaVPSBP25)
+- 2024: [$σ$-zero: Gradient-based Optimization of $\ell_0$-norm Adversarial Examples](https://doi.org/10.48550/arxiv.2402.01879) [metadata conflict retained] [provisional CISPA link]
+- 2024: [A Representative Study on Human Detection of Artificially Generated Media Across Countries.](https://dblp.org/rec/conf/sp/FrankHRSEFDH24) [provisional CISPA link]
+- 2024: [Adversarial Robustness of AI-Generated Image Detectors in the Real World](https://doi.org/10.48550/arxiv.2410.01574) [metadata conflict retained] [provisional CISPA link]
+- 2024: [BUILD: Buffer-free Incremental Learning with OOD Detection for the Wild](https://doi.org/10.60882/cispa.27118917) [provisional CISPA link]
+- 2024: [CodeLMSec Benchmark: Systematically Evaluating and Finding Security Vulnerabilities in Black-Box Code Language Models.](https://dblp.org/rec/conf/satml/HajipourHHSF24) [provisional CISPA link]
+- 2024: [Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-based Technical Support Scams.](https://dblp.org/rec/conf/sp/AcharyaSCSNOVH24) [provisional CISPA link]
+- 2024: [Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-based Technical Support Scams.](https://dblp.org/rec/journals/corr/abs-2401-09824)
+- 2024: [Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation](https://doi.org/10.52202/079017-2658) [provisional CISPA link]
+- 2024: [Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation.](https://dblp.org/rec/conf/nips/AbdelnabiGSSF24)
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition](https://doi.org/10.52202/079017-1164) [provisional CISPA link]
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition.](https://dblp.org/rec/conf/nips/DebenedettiRPFA24)
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition.](https://dblp.org/rec/journals/corr/abs-2406-07954)
+- 2024: [Fake It Until You Break It: On the Adversarial Robustness of AI-generated Image Detectors](https://doi.org/10.60882/cispa.27372414) [provisional CISPA link]
+- 2024: [Fake It Until You Break It: On the Adversarial Robustness of AI-generated Image Detectors.](https://dblp.org/rec/journals/corr/abs-2410-01574) [metadata conflict retained]
+- 2024: [Generated Audio Detectors are Not Robust in Real-World Conditions](https://doi.org/10.60882/cispa.27118677) [provisional CISPA link]
+- 2024: [HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data.](https://dblp.org/rec/journals/corr/abs-2409-06446)
+- 2024: [Prompt Obfuscation for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2409-11026) [metadata conflict retained]
+- 2024: [Rag and Roll: An End-to-End Evaluation of Indirect Prompt Manipulations in LLM-based Application Frameworks.](https://dblp.org/rec/journals/corr/abs-2408-05025)
+- 2024: [The Imitation Game: Exploring Brand Impersonation Attacks on Social Media Platforms](https://doi.org/10.60882/cispa.27118623) [provisional CISPA link]
+- 2024: [The Imitation Game: Exploring Brand Impersonation Attacks on Social Media Platforms.](https://dblp.org/rec/conf/uss/AcharyaLLO0CSH24)
+- 2024: [Whispers in the Machine: Confidentiality in Agentic Systems](https://doi.org/10.48550/arxiv.2402.06922) [metadata conflict retained]
+- 2024: [Whispers in the Machine: Confidentiality in LLM-integrated Systems.](https://dblp.org/rec/journals/corr/abs-2402-06922) [metadata conflict retained]
+- 2024: [σ-zero: Gradient-based Optimization of 𝓁0-norm Adversarial Examples.](https://dblp.org/rec/journals/corr/abs-2402-01879) [metadata conflict retained]
+- 2023: [A Representative Study on Human Detection of Artificially Generated Media Across Countries.](https://dblp.org/rec/journals/corr/abs-2312-05976)
+- 2023: [Drone Security and the Mysterious Case of DJI's DroneID](https://doi.org/10.14722/ndss.2023.24217) [provisional CISPA link]
+- 2023: [Drone Security and the Mysterious Case of DJI's DroneID.](https://dblp.org/rec/conf/ndss/SchillerCSBESDS23)
+- 2023: [LLM-Deliberation: Evaluating LLMs with Interactive Multi-Agent Negotiation Games.](https://dblp.org/rec/journals/corr/abs-2309-17234)
+- 2023: [On the Limitations of Model Stealing with Uncertainty Quantification Models.](https://dblp.org/rec/conf/esann/PapeDECS23) [provisional CISPA link]
+- 2023: [On the Limitations of Model Stealing with Uncertainty Quantification Models.](https://dblp.org/rec/journals/corr/abs-2305-05293)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://dblp.org/rec/journals/corr/abs-2302-04012)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://doi.org/10.60882/cispa.32772345) [provisional CISPA link]
+- 2023: [Venomave: Targeted Poisoning Against Speech Recognition.](https://dblp.org/rec/conf/satml/AghakhaniSEKHKV23) [provisional CISPA link]
+- 2022: [Clustering-based Wake Word Detection in Privacy-aware Acoustic Sensor Networks.](https://dblp.org/rec/conf/interspeech/KoppelmannBNGS022) [provisional CISPA link]
+- 2022: [Exploring accidental triggers of smart speakers.](https://dblp.org/rec/journals/csl/SchonherrGEWKH22) [metadata conflict retained]
+- 2021: [Dompteur: Taming Audio Adversarial Examples](https://doi.org/10.48550/arxiv.2102.05431)
+- 2021: [Dompteur: Taming Audio Adversarial Examples.](https://dblp.org/rec/conf/uss/EisenhoferSFSKH21)
+- 2021: [Exploring accidental triggers of smart speakers](https://doi.org/10.1016/j.csl.2021.101328) [metadata conflict retained]
+- 2021: [Privacy-Preserving Feature Extraction for Cloud-Based Wake Word Verification.](https://dblp.org/rec/conf/interspeech/KoppelmannNSK021)
+- 2021: [WaveFake: A Data Set to Facilitate Audio Deepfake Detection](https://doi.org/10.48550/arxiv.2111.02813)
+- 2021: [WaveFake: A Data Set to Facilitate Audio Deepfake Detection.](https://dblp.org/rec/conf/nips/FrankS21)
+- 2021: [WaveFake: A Data Set to Facilitate Audio Deepfake Detection.](https://doi.org/10.60882/cispa.32772360)
+- 2020: [Detecting Adversarial Examples for Speech Recognition via Uncertainty Quantification.](https://dblp.org/rec/conf/interspeech/DaubenerSFK20)
+- 2020: [Detecting Adversarial Examples for Speech Recognition via Uncertainty Quantification.](https://dblp.org/rec/journals/corr/abs-2005-14611)
+- 2020: [Imperio: Robust Over-the-Air Adversarial Examples for Automatic Speech Recognition Systems.](https://dblp.org/rec/conf/acsac/SchonherrEZHK20)
+- 2020: [Leveraging Frequency Analysis for Deep Fake Image Recognition](https://doi.org/10.48550/arxiv.2003.08685)
+- 2020: [Leveraging Frequency Analysis for Deep Fake Image Recognition.](https://dblp.org/rec/conf/icml/FrankESFKH20)
+- 2020: [Loss Functions for Deep Monaural Speech Enhancement.](https://dblp.org/rec/conf/ijcnn/FreiwaldSSZK20)
+- 2020: [Unacceptable, where is my privacy? Exploring Accidental Triggers of Smart Speakers.](https://dblp.org/rec/journals/corr/abs-2008-00508)
+- 2020: [VENOMAVE: Clean-Label Poisoning Against Speech Recognition.](https://dblp.org/rec/journals/corr/abs-2010-10682)
+- 2019: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding](https://doi.org/10.14722/ndss.2019.23288)
+- 2019: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding.](https://dblp.org/rec/conf/ndss/SchonherrKZHK19)
+- 2019: [Robust Over-the-Air Adversarial Examples Against Automatic Speech Recognition Systems.](https://dblp.org/rec/journals/corr/abs-1908-01551)
+- 2019: [Robust Over-the-Air Adversarial Examples Against Automatic Speech Recognition Systems.](https://doi.org/10.60882/cispa.32772381)
+- 2018: [Adversarial Attacks Against Automatic Speech Recognition Systems via Psychoacoustic Hiding.](https://dblp.org/rec/journals/corr/abs-1808-05665)
+- 2017: [Spoofing detection via simultaneous verification of audio-visual synchronicity and transcription.](https://dblp.org/rec/conf/asru/SchonherrZK17)
+- 2016: [Environmentally robust audio-visual speaker identification.](https://dblp.org/rec/conf/slt/SchonherrOHK16)

@@ -1,0 +1,94 @@
+# Aleksandar Bojchevski
+
+Canonical PI: Aleksandar Bojchevski.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The retained HTTP403 is from the cited shared-host group URL. The later candidate request was not performed under that host stop; it did not itself return a recorded403. Archived profile/discovery originals and bounded archive outcomes remain separate. No site or archive absence is asserted.
+
+- 2026: [Optimal Conformal Prediction under Epistemic Uncertainty](https://doi.org/10.48550/arxiv.2505.19033) [metadata conflict retained]
+- 2026: [Reward-Gated On-Policy Distillation.](https://dblp.org/rec/journals/corr/abs-2607-04037)
+- 2026: [Test-Time Training Undermines Safety Guardrails.](https://dblp.org/rec/journals/corr/abs-2605-22984)
+- 2025: [EvA: Evolutionary Attacks on Graphs.](https://dblp.org/rec/journals/corr/abs-2507-08212)
+- 2025: [Evaluating the transferability of adversarial robustness to target domains.](https://dblp.org/rec/journals/kais/KopetzkiBG25)
+- 2025: [KurTail : Kurtosis-based LLM Quantization](https://doi.org/10.48448/bzqb-mc20)
+- 2025: [KurTail : Kurtosis-based LLM Quantization.](https://dblp.org/rec/conf/emnlp/AkhondzadehBED25)
+- 2025: [KurTail : Kurtosis-based LLM Quantization.](https://dblp.org/rec/journals/corr/abs-2503-01483)
+- 2025: [Node-Level Data Valuation on Graphs.](https://dblp.org/rec/journals/tmlr/AntonelliB25)
+- 2025: [One Sample is Enough to Make Conformal Prediction Robust](https://doi.org/10.52202/085713-2489)
+- 2025: [One Sample is Enough to Make Conformal Prediction Robust.](https://dblp.org/rec/conf/nips/ZargarbashiAB25)
+- 2025: [One Sample is Enough to Make Conformal Prediction Robust.](https://dblp.org/rec/journals/corr/abs-2506-16553)
+- 2025: [Optimal Conformal Prediction under Epistemic Uncertainty.](https://dblp.org/rec/journals/corr/abs-2505-19033) [metadata conflict retained]
+- 2025: [Robust Conformal Prediction with a Single Binary Certificate](https://doi.org/10.60882/cispa.29618666)
+- 2025: [Robust Conformal Prediction with a Single Binary Certificate.](https://dblp.org/rec/conf/iclr/ZargarbashiB25)
+- 2025: [Robust Conformal Prediction with a Single Binary Certificate.](https://dblp.org/rec/journals/corr/abs-2503-05239)
+- 2024: [Conformal Inductive Graph Neural Networks.](https://dblp.org/rec/conf/iclr/ZargarbashiB24)
+- 2024: [Conformal Inductive Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2407-09173)
+- 2024: [Rethinking Label Poisoning for GNNs: Pitfalls and Attacks.](https://dblp.org/rec/conf/iclr/LingamAB24)
+- 2024: [Robust Yet Efficient Conformal Prediction Sets.](https://dblp.org/rec/conf/icml/ZargarbashiAB24)
+- 2024: [Robust Yet Efficient Conformal Prediction Sets.](https://dblp.org/rec/journals/corr/abs-2407-09165)
+- 2024: [SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors](https://doi.org/10.52202/079017-1311)
+- 2024: [SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors.](https://dblp.org/rec/conf/nips/LingamNVSGGCDBS24)
+- 2024: [SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors.](https://dblp.org/rec/journals/corr/abs-2405-19597)
+- 2024: [SafePowerGraph: Safety-aware Evaluation of Graph Neural Networks for Transmission Power Grids.](https://dblp.org/rec/journals/corr/abs-2407-12421)
+- 2023: [Adversarial Weight Perturbation Improves Generalization in Graph Neural Networks.](https://dblp.org/rec/conf/aaai/WuBH23)
+- 2023: [Are Defenses for Graph Neural Networks Robust?](https://dblp.org/rec/journals/corr/abs-2301-13694) [metadata conflict retained]
+- 2023: [Are GATs Out of Balance?](https://dblp.org/rec/conf/nips/MustafaBB23)
+- 2023: [Are GATs Out of Balance?](https://dblp.org/rec/journals/corr/abs-2310-07235)
+- 2023: [Collective Robustness Certificates: Exploiting Interdependence in Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2302-02829) [metadata conflict retained]
+- 2023: [Conformal Prediction Sets for Graph Neural Networks.](https://dblp.org/rec/conf/icml/ZargarbashiAB23)
+- 2023: [Hierarchical Randomized Smoothing](https://doi.org/10.52202/075280-2167)
+- 2023: [Hierarchical Randomized Smoothing.](https://dblp.org/rec/conf/nips/ScholtenSBG23)
+- 2023: [Hierarchical Randomized Smoothing.](https://dblp.org/rec/journals/corr/abs-2310-16221)
+- 2023: [Localized Randomized Smoothing for Collective Robustness Certification](https://doi.org/10.48550/arxiv.2210.16140) [metadata conflict retained]
+- 2023: [Localized Randomized Smoothing for Collective Robustness Certification.](https://dblp.org/rec/conf/iclr/SchuchardtWBG23)
+- 2023: [Probing Graph Representations.](https://dblp.org/rec/conf/aistats/AkhondzadehLB23)
+- 2023: [Probing Graph Representations.](https://dblp.org/rec/journals/corr/abs-2303-03951)
+- 2023: [Randomized Message-Interception Smoothing: Gray-box Certificates for Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2301-02039) [metadata conflict retained]
+- 2023: [Unveiling the Sampling Density in Non-Uniform Geometric Graphs](https://doi.org/10.48550/arxiv.2210.08219) [metadata conflict retained]
+- 2023: [Unveiling the sampling density in non-uniform geometric graphs.](https://dblp.org/rec/conf/iclr/PaolinoBGKL23)
+- 2022: [Adversarial Weight Perturbation Improves Generalization in Graph Neural Network.](https://dblp.org/rec/journals/corr/abs-2212-04983)
+- 2022: [Are Defenses for Graph Neural Networks Robust?](https://dblp.org/rec/conf/nips/MujkanovicGGB22)
+- 2022: [Are Defenses for Graph Neural Networks Robust?](https://doi.org/10.48550/arxiv.2301.13694) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Are Defenses for Graph Neural Networks Robust?](https://doi.org/10.52202/068431-0651)
+- 2022: [Generalization of Neural Combinatorial Solvers Through the Lens of Adversarial Robustness](https://doi.org/10.48550/arxiv.2110.10942) [provisional CISPA link]
+- 2022: [Generalization of Neural Combinatorial Solvers Through the Lens of Adversarial Robustness.](https://dblp.org/rec/conf/iclr/GeislerSSBG22)
+- 2022: [Localized Randomized Smoothing for Collective Robustness Certification.](https://dblp.org/rec/journals/corr/abs-2210-16140) [metadata conflict retained]
+- 2022: [Randomized Message-Interception Smoothing: Gray-Box Certificates for Graph Neural Networks](https://doi.org/10.52202/068431-2402)
+- 2022: [Randomized Message-Interception Smoothing: Gray-box Certificates for Graph Neural Networks](https://doi.org/10.48550/arxiv.2301.02039) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Randomized Message-Interception Smoothing: Gray-box Certificates for Graph Neural Networks.](https://dblp.org/rec/conf/nips/ScholtenSGBG22)
+- 2022: [Unveiling the Sampling Density in Non-Uniform Geometric Graphs.](https://dblp.org/rec/journals/corr/abs-2210-08219) [metadata conflict retained]
+- 2021: [Collective Robustness Certificates: Exploiting Interdependence in Graph Neural Networks](https://doi.org/10.48550/arxiv.2302.02829) [metadata conflict retained]
+- 2021: [Collective Robustness Certificates: Exploiting Interdependence in Graph Neural Networks.](https://dblp.org/rec/conf/iclr/SchuchardtBKG21)
+- 2021: [Completing the Picture: Randomized Smoothing Suffers from the Curse of Dimensionality for a Large Family of Distributions.](https://dblp.org/rec/conf/aistats/WuBKG21)
+- 2021: [Generalization of Neural Combinatorial Solvers Through the Lens of Adversarial Robustness.](https://dblp.org/rec/journals/corr/abs-2110-10942)
+- 2021: [Robustness of Graph Neural Networks at Scale](https://doi.org/10.48550/arxiv.2110.14038)
+- 2021: [Robustness of Graph Neural Networks at Scale.](https://dblp.org/rec/conf/nips/GeislerSSZBG21)
+- 2020: [Efficient Robustness Certificates for Discrete Data: Sparsity-Aware Randomized Smoothing for Graphs, Images and More](https://doi.org/10.48550/arxiv.2008.12952)
+- 2020: [Efficient Robustness Certificates for Discrete Data: Sparsity-Aware Randomized Smoothing for Graphs, Images and More.](https://dblp.org/rec/conf/icml/BojchevskiKG20)
+- 2020: [Group Centrality Maximization for Large-scale Graphs.](https://dblp.org/rec/conf/alenex/AngrimanGBZGM20)
+- 2020: [Scaling Graph Neural Networks with Approximate PageRank.](https://dblp.org/rec/conf/kdd/BojchevskiKPKBR20)
+- 2020: [Scaling Graph Neural Networks with Approximate PageRank.](https://dblp.org/rec/journals/corr/abs-2007-01570)
+- 2019: [Adversarial Attacks on Node Embeddings via Graph Poisoning.](https://dblp.org/rec/conf/icml/BojchevskiG19)
+- 2019: [Certifiable Robustness to Graph Perturbations](https://doi.org/10.48550/arxiv.1910.14356)
+- 2019: [Certifiable Robustness to Graph Perturbations.](https://dblp.org/rec/conf/nips/BojchevskiG19)
+- 2019: [Group Centrality Maximization for Large-scale Graphs.](https://dblp.org/rec/journals/corr/abs-1910-13874)
+- 2019: [Predict then Propagate: Graph Neural Networks meet Personalized PageRank.](https://dblp.org/rec/conf/iclr/KlicperaBG19)
+- 2018: [Adversarial Attacks on Node Embeddings via Graph Poisoning](https://doi.org/10.48550/arxiv.1809.01093)
+- 2018: [Adversarial Attacks on Node Embeddings.](https://dblp.org/rec/journals/corr/abs-1809-01093)
+- 2018: [Anomaly Detection in Car-Booking Graphs.](https://dblp.org/rec/conf/icdm/ShchurBFGS18)
+- 2018: [Bayesian Robust Attributed Graph Clustering: Joint Learning of Partial Anomalies and Group Structure.](https://dblp.org/rec/conf/aaai/BojchevskiG18)
+- 2018: [Deep Gaussian Embedding of Graphs: Unsupervised Inductive Learning via Ranking.](https://dblp.org/rec/conf/iclr/BojchevskiG18)
+- 2018: [Dual-Primal Graph Convolutional Networks](https://doi.org/10.48550/arxiv.1806.00770)
+- 2018: [Dual-Primal Graph Convolutional Networks.](https://dblp.org/rec/journals/corr/abs-1806-00770)
+- 2018: [LocText: relation extraction of protein localizations to assist database curation.](https://dblp.org/rec/journals/bmcbi/CejuelaVGSBBUOR18)
+- 2018: [NetGAN: Generating Graphs via Random Walks](https://doi.org/10.48550/arxiv.1803.00816)
+- 2018: [NetGAN: Generating Graphs via Random Walks.](https://dblp.org/rec/conf/icml/BojchevskiSZG18)
+- 2018: [Personalized Embedding Propagation: Combining Neural Networks on Graphs with Personalized PageRank.](https://dblp.org/rec/journals/corr/abs-1810-05997)
+- 2018: [Pitfalls of Graph Neural Network Evaluation](https://doi.org/10.48550/arxiv.1811.05868)
+- 2018: [Pitfalls of Graph Neural Network Evaluation.](https://dblp.org/rec/journals/corr/abs-1811-05868)
+- 2018: [Predict then Propagate: Graph Neural Networks meet Personalized PageRank](https://doi.org/10.48550/arxiv.1810.05997)
+- 2017: [Deep Gaussian Embedding of Attributed Graphs: Unsupervised Inductive Learning via Ranking.](https://dblp.org/rec/journals/corr/BojchevskiG17)
+- 2017: [Deep Gaussian Embedding of Graphs: Unsupervised Inductive Learning via Ranking](https://doi.org/10.48550/arxiv.1707.03815)
+- 2017: [Robust Spectral Clustering for Noisy Data: Modeling Sparse Corruptions Improves Latent Embeddings.](https://dblp.org/rec/conf/kdd/BojchevskiMG17)
+- 2017: [nala: text mining natural language mutation mentions.](https://dblp.org/rec/journals/bioinformatics/CejuelaBUBKMBDS17)

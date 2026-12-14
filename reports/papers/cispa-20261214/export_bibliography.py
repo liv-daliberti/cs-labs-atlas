@@ -21,6 +21,7 @@ labs.mkdir(parents=True, exist_ok=True)
 pis = json.loads(P.data('pis.json', 'cispa').read_text())
 original = json.loads((out / 'before-pis.json').read_text())
 bindings = json.loads(P.data('identity-bindings-school.json', 'cispa').read_text())
+websites = {r['pi']: r for r in json.loads(P.data('lab-websites.json', 'cispa').read_text())['labs']}
 inventory = Path(os.environ.get('CISPA_INVENTORY_ROOT') or out)
 persons = json.load(gzip.open(inventory / 'dblp-persons.json.gz', 'rt'))['persons']
 with gzip.open(P.data('lab_papers.jsonl.gz', 'cispa'), 'rt') as stream:
@@ -125,11 +126,18 @@ for frame in sorted(original, key=lambda p: p['pi'].casefold()):
     index.append(f"| [{frame['pi']}](linked-labs/{slug(frame['pi'])}.md) | {name} | {len(by_pi[name])} | {counts[name]} |")
     lines = ['# ' + frame['pi'], '', 'Canonical PI: ' + name + '.', '',
              'Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.', '']
+    website = websites[name]
+    if website.get('coverage') == 'website':
+        lines += [f"Lab / PI page: [{website['url']}]({website['url']}).", '']
+    else:
+        lines += ['Website review: ' + website['reason'], '']
     if frame['pi'] in alias:
         lines += ['This exact official-profile alias shares the same lab bibliography.', '']
     for row in by_pi[name]:
         title = row['title'].replace('[', '\\[').replace(']', '\\]')
         note = ' [metadata conflict retained]' if row['metadata_conflict'] else ''
+        if row['native_work_ids']:
+            note += ' [provisional CISPA link]'
         lines.append(f"- {row['year']}: [{title}]({row['paper_url']}){note}")
     if not by_pi[name]:
         lines.append('Source attribution remains open; zero records here does not establish no papers.')

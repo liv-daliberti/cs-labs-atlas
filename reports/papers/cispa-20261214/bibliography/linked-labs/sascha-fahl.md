@@ -1,0 +1,136 @@
+# Sascha Fahl
+
+Canonical PI: Sascha Fahl.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/fahl](https://cispa.de/en/research/groups/fahl).
+
+- 2026: ["That's another doom I haven't thought about": A User Study on AI Labels as a Safeguard Against Image-Based Misinformation.](https://dblp.org/rec/conf/chi/HoltervennhoffR26) [provisional CISPA link]
+- 2026: [A Qualitative Study on Ethics Perspectives in Cryptography Research](https://doi.org/10.1145/3830454.3846747)
+- 2026: [An Analysis of the Security, Usability, and Automation Capabilities of Password Update Processes on Top-Ranked Websites](https://doi.org/10.60882/cispa.32770629) [provisional CISPA link]
+- 2026: [An Analysis of the Security, Usability, and Automation Capabilities of Password Update Processes on Top-Ranked Websites.](https://dblp.org/rec/conf/soups/KrauseSSOWGF26)
+- 2026: [An Exploratory Study: Students' Security Behaviours with Potential to Become Habits](https://doi.org/10.1145/3861188.3861195)
+- 2026: [From Paranoia to Compliance: The Bumpy Road of System Hardening Practices on Stack Exchange](https://doi.org/10.14722/usec.2026.23055) [provisional CISPA link]
+- 2026: [Position Paper: Replication Crisis in Human-Centered Security Research-Are We There Yet?](https://dblp.org/rec/conf/sp/SchmuserHSF26) [provisional CISPA link]
+- 2026: [SoK: Another Arms Race -- 20 Years of (Anti-)Cheating in Video Games](https://openalex.org/W7242686609)
+- 2025: ["I'm Pretty Expert and I Still Screw It Up": Qualitative Insights into Experiences and Challenges of Designing and Implementing Cryptographic Library APIs.](https://dblp.org/rec/conf/sp/SchmuserKFF25) [provisional CISPA link]
+- 2025: ["It's Not My Data Anymore": Exploring Non-Users' Privacy Perceptions of Medical Data Donation Apps.](https://dblp.org/rec/journals/popets/GaballahAZFMM25) [metadata conflict retained]
+- 2025: ["It's Time. Time for Digital Security.": An End User Study on Actionable Security and Privacy Advice.](https://dblp.org/rec/conf/sp/RotthalerRSFA25) [provisional CISPA link]
+- 2025: ["That's my perspective from 30 years of doing this": An Interview Study on Practices, Experiences, and Challenges of Updating Cryptographic Code.](https://dblp.org/rec/conf/uss/KrauseKKWF25)
+- 2025: ["Threat modeling is very formal, it's very technical, and also very hard to do correctly": Investigating Threat Modeling Practices in Open-Source Software Projects.](https://dblp.org/rec/conf/uss/KaurPTFV25)
+- 2025: [A Qualitative Study of Adoption Barriers and Challenges for Passwordless Authentication in German Public Administrations.](https://dblp.org/rec/conf/chi/HoltgraveKMF25) [provisional CISPA link]
+- 2025: [An Analysis of the Security, Usability, and Automation Capabilities of Password Update Processes on Top-Ranked Websites](https://doi.org/10.48550/arxiv.2511.10111) [metadata conflict retained]
+- 2025: [An In-Depth Systematic Analysis of the Security, Usability, and Automation Capabilities of Password Update Processes on Top-Ranked Websites.](https://dblp.org/rec/journals/corr/abs-2511-10111) [metadata conflict retained]
+- 2025: [Attributing Open-Source Contributions is Critical but Difficult: A Systematic Analysis of GitHub Practices and Their Impact on Software Supply Chain Security](https://doi.org/10.14722/ndss.2025.240613) [provisional CISPA link]
+- 2025: [Attributing Open-Source Contributions is Critical but Difficult: A Systematic Analysis of GitHub Practices and Their Impact on Software Supply Chain Security.](https://dblp.org/rec/conf/ndss/HoltgraveFFHBKF25)
+- 2025: [Competing for Attention: An Interview Study with Participants of Cryptography Competitions.](https://dblp.org/rec/conf/ccs/TrummovaSHF25) [provisional CISPA link]
+- 2025: [From Paranoia to Compliance: The Bumpy Road of System Hardening Practices on Stack Exchange.](https://dblp.org/rec/journals/corr/abs-2507-13028)
+- 2025: [How Transparent is Usable Privacy and Security Research? A Meta-Study on Current Research Transparency Practices](https://doi.org/10.60882/cispa.29561735)
+- 2025: [How Transparent is Usable Privacy and Security Research? A Meta-Study on Current Research Transparency Practices.](https://dblp.org/rec/conf/uss/KlemmerS0SHLLSF25)
+- 2025: [Investigating Threat Modeling Practices in Open-Source Software Projects - Supplemental Materials](https://openalex.org/W7113033998)
+- 2025: [Poster: Computer Security Researchers' Experiences with Vulnerability Disclosures.](https://dblp.org/rec/conf/ccs/RamuluRRRWFKSA25) [provisional CISPA link]
+- 2025: [Security Benefits and Side Effects of Labeling AI-Generated Images.](https://dblp.org/rec/journals/corr/abs-2505-22845)
+- 2025: [Towards Secure and Usable XR Authentication Schemes for Head-Mounted Displays: A Co-Creation Study with Experts.](https://dblp.org/rec/conf/vrst/DuzgunKSFM25) [provisional CISPA link]
+- 2025: [Transparency Guidelines for Human-Centered Security and Privacy Research](https://doi.org/10.5281/zenodo.18030544) [provisional CISPA link]
+- 2025: [Transparency in Usable Privacy and Security Research: Scholars' Perspectives, Practices, and Recommendations.](https://dblp.org/rec/conf/sp/KlemmerSL0SSF25) [provisional CISPA link]
+- 2025: [Unraveling Challenges with Supply-Chain Levels for Software Artifacts (Slsa) for Securing the Software Supply Chain](https://doi.org/10.2139/ssrn.5119626) [metadata conflict retained] [provisional CISPA link]
+- 2024: ["You Received $100,000 From Johnny": A Mixed-Methods Study on Push Notification Security and Privacy in Android Apps.](https://dblp.org/rec/journals/access/NetelerFI24) [provisional CISPA link]
+- 2024: ["You have to read 50 different RFCs that contradict each other": An Interview Study on the Experiences of Implementing Cryptographic Standards.](https://dblp.org/rec/conf/uss/HuamanSKFATAF24)
+- 2024: ["You have to read 50 different RFCs that contradict each other": An Interview Study on the Experiences of Implementing Cryptographic Standards.](https://doi.org/10.60882/cispa.26805835) [provisional CISPA link]
+- 2024: [A Mixed-Methods Study on User Experiences and Challenges of Recovery Codes for an End-to-End Encrypted Service.](https://dblp.org/rec/conf/uss/HoltervennhoffW24)
+- 2024: [A Mixed-Methods Study on User Experiences and Challenges of Recovery Codes for an End-to-End Encrypted Service.](https://doi.org/10.60882/cispa.26805160) [provisional CISPA link]
+- 2024: [Adoption Challenges for Cryptographic Protocols.](https://dblp.org/rec/journals/ieeesp/FischerTGAFS24) [provisional CISPA link]
+- 2024: [Always Contribute Back: A Qualitative Study on Security Challenges of the Open Source Supply Chain.](https://dblp.org/rec/conf/se/WermkeKWSRAF24)
+- 2024: [Analyzing Challenges in Deployment of the SLSA Framework for Software Supply Chain Security](https://doi.org/10.48550/arxiv.2409.05014) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Analyzing Security and Privacy Advice During the 2022 Russian Invasion of Ukraine on Twitter.](https://dblp.org/rec/conf/chi/SchmuserRWSB0SW24) [provisional CISPA link]
+- 2024: [Committed to Trust: A Qualitative Study on Security and Trust in Open Source Software Projects](https://doi.org/10.60882/cispa.24614139) [provisional CISPA link]
+- 2024: [Committed to Trust: A Qualitative Study on Security and Trust in Open Source Software Projects.](https://dblp.org/rec/conf/se/WermkeWKFAF24)
+- 2024: [Everyone for Themselves? A Qualitative Study about Individual Security Setups of Open Source Software Contributors.](https://dblp.org/rec/conf/sp/AmftHPMF24) [provisional CISPA link]
+- 2024: [How the Future Works at SOUPS: Analyzing Future Work Statements and Their Impact on Usable Security and Privacy Research.](https://dblp.org/rec/journals/corr/abs-2405-20785) [provisional CISPA link]
+- 2024: [Mental Models, Expectations and Implications of Client-Side Scanning: An Interview Study with Experts.](https://dblp.org/rec/conf/chi/BhardwajGDFK24) [provisional CISPA link]
+- 2024: [Passwords To-Go: Investigating Multifaceted Challenges for Password Managers in the Android Ecosystem.](https://dblp.org/rec/conf/acsac/HuamanOKEF24) [provisional CISPA link]
+- 2024: [Poster: Future Work Statements at SOUPS](https://doi.org/10.60882/cispa.32774022) [provisional CISPA link]
+- 2024: [Skipping the Security Side Quests: A Qualitative Study on Security Practices and Challenges in Game Development.](https://dblp.org/rec/conf/ccs/KlostermeyerAHK24) [provisional CISPA link]
+- 2024: [The Challenges of Bringing Cryptography from Research Papers to Products: Results from an Interview Study with Experts.](https://dblp.org/rec/conf/uss/FischerTGAFS24)
+- 2024: [The Challenges of Bringing Cryptography from Research Papers to Products: Results from an Interview Study with Experts.](https://doi.org/10.60882/cispa.26830828) [provisional CISPA link]
+- 2024: [Unraveling Challenges with Supply-Chain Levels for Software Artifacts (SLSA) for Securing the Software Supply Chain.](https://dblp.org/rec/journals/corr/abs-2409-05014) [metadata conflict retained]
+- 2024: [Unraveling Challenges with Supply-Chain Levels for Software Artifacts (Slsa) Forsecuring the Software Supply Chain](https://doi.org/10.2139/ssrn.5119626) [metadata conflict retained]
+- 2024: [Using AI Assistants in Software Development: A Qualitative Study on Security Practices and Concerns.](https://dblp.org/rec/conf/ccs/KlemmerHPLBPMRV24) [provisional CISPA link]
+- 2024: [Using AI Assistants in Software Development: A Qualitative Study on Security Practices and Concerns.](https://dblp.org/rec/journals/corr/abs-2405-06371)
+- 2024: [“Always Contribute Back”: A Qualitative Study on Security Challenges of the Open Source Supply Chain](https://doi.org/10.15488/22664)
+- 2024: [“It’s Not My Data Anymore”: Exploring Non-Users’ Privacy Perceptions of Medical Data Donation Apps](https://doi.org/10.56553/popets-2025-0035) [metadata conflict retained] [provisional CISPA link]
+- 2023: ["Always Contribute Back": A Qualitative Study on Security Challenges of the Open Source Supply Chain.](https://dblp.org/rec/conf/sp/WermkeKWSRAF23) [provisional CISPA link]
+- 2023: ["I wouldn't want my unsafe code to run my pacemaker": An Interview Study on the Use, Comprehension, and Perceived Risks of Unsafe Rust.](https://dblp.org/rec/conf/uss/HoltervennhoffK23)
+- 2023: ["I wouldn't want my unsafe code to run my pacemaker": An Interview Study on the Use, Comprehension, and Perceived Risks of Unsafe Rust.](https://doi.org/10.60882/cispa.25428826) [provisional CISPA link]
+- 2023: ["Make Them Change it Every Week!": A Qualitative Exploration of Online Developer Advice on Usable and Secure Authentication.](https://dblp.org/rec/conf/ccs/KlemmerGSASF23) [provisional CISPA link]
+- 2023: ["Make Them Change it Every Week!": A Qualitative Exploration of Online Developer Advice on Usable and Secure Authentication.](https://dblp.org/rec/journals/corr/abs-2309-00744)
+- 2023: ["Security is not my field, I'm a stats guy": A Qualitative Root Cause Analysis of Barriers to Adversarial Machine Learning Defenses in Industry.](https://dblp.org/rec/conf/uss/MinkKSFA23)
+- 2023: ["Security is not my field, I'm a stats guy": A Qualitative Root Cause Analysis of Barriers to Adversarial Machine Learning Defenses in Industry.](https://doi.org/10.60882/cispa.25442002) [provisional CISPA link]
+- 2023: ["We've Disabled MFA for You": An Evaluation of the Security and Usability of Multi-Factor Authentication Recovery Deployments.](https://dblp.org/rec/conf/ccs/AmftHHKSAF23) [provisional CISPA link]
+- 2023: ["Would You Give the Same Priority to the Bank and a Game? I Do Not!" Exploring Credential Management Strategies and Obstacles during Password Manager Setup.](https://dblp.org/rec/conf/soups/AmftHHAF23)
+- 2023: ["Would You Give the Same Priority to the Bank and a Game? I Do Not!" Exploring Credential Management Strategies and Obstacles during Password Manager Setup.](https://doi.org/10.60882/cispa.27117247) [provisional CISPA link]
+- 2023: [A Viewpoint on Human Factors in Software Supply Chain Security: A Research Agenda.](https://dblp.org/rec/journals/ieeesp/FourneWFA23)
+- 2023: [It's like flossing your teeth: On the Importance and Challenges of Reproducible Builds for Software Supply Chain Security.](https://dblp.org/rec/conf/sp/FourneWEFA23) [provisional CISPA link]
+- 2023: [Lost and not Found: An Investigation of Recovery Methods for Multi-Factor Authentication.](https://dblp.org/rec/journals/corr/abs-2306-09708)
+- 2023: [On The Challenges of Bringing Cryptography from Papers to Products: Results from an Interview Study with Experts (Extended Version)](https://doi.org/10.5281/zenodo.8404610) [provisional CISPA link]
+- 2023: [Privacy Mental Models of Electronic Health Records: A German Case Study.](https://dblp.org/rec/conf/soups/PanskusNFM23)
+- 2023: [Privacy Mental Models of Electronic Health Records: A German Case Study.](https://doi.org/10.60882/cispa.27117295) [provisional CISPA link]
+- 2023: [Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites.](https://dblp.org/rec/journals/popets/UtzADHFS23) [provisional CISPA link]
+- 2023: [Pushed by Accident: A Mixed-Methods Study on Strategies of Handling Secret Information in Source Code Repositories](https://doi.org/10.48550/arxiv.2211.06213) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Pushed by Accident: A Mixed-Methods Study on Strategies of Handling Secret Information in Source Code Repositories.](https://dblp.org/rec/conf/uss/KrauseKHWAF23)
+- 2023: [Securing Your Crypto-API Usage Through Tool Support - A Usability Study.](https://dblp.org/rec/conf/secdev/KrugerRWNABAMF23) [provisional CISPA link]
+- 2022: ["Please help share!": Security and Privacy Advice on Twitter during the 2022 Russian Invasion of Ukraine.](https://dblp.org/rec/journals/corr/abs-2208-11581) [provisional CISPA link]
+- 2022: [27 Years and 81 Million Opportunities Later: Investigating the Use of Email Encryption for an Entire University.](https://dblp.org/rec/conf/sp/StranskyW0AF22) [provisional CISPA link]
+- 2022: [Committed by Accident: Studying Prevention and Remediation Strategies Against Secret Leakage in Source Code Repositories.](https://dblp.org/rec/journals/corr/abs-2211-06213) [metadata conflict retained]
+- 2022: [Committed to Trust: A Qualitative Study on Security & Trust in Open Source Software Projects.](https://dblp.org/rec/conf/sp/WermkeWKFAF22) [provisional CISPA link]
+- 2022: [How Does Usable Security (Not) End Up in Software Products? Results From a Qualitative Interview Study.](https://dblp.org/rec/conf/sp/GutfleischKBASF22) [provisional CISPA link]
+- 2022: [If You Can't Get Them to the Lab: Evaluating a Virtual Study Environment with Security Information Workers](https://doi.org/10.60882/cispa.24614379) [provisional CISPA link]
+- 2022: [If You Can't Get Them to the Lab: Evaluating a Virtual Study Environment with Security Information Workers.](https://dblp.org/rec/conf/soups/HuamanKWKSAF22)
+- 2022: [Privacy Rarely Considered: Exploring Considerations in the Adoption of Third-Party Services by Websites.](https://dblp.org/rec/journals/corr/abs-2203-11387)
+- 2022: [They Would Do Better If They Worked Together: Interaction Problems Between Password Managers and the Web.](https://dblp.org/rec/journals/ieeesp/HuamanAOAF22) [provisional CISPA link]
+- 2022: [Where to Recruit for Security Development Studies: Comparing Six Software Developer Samples](https://doi.org/10.60882/cispa.24614367) [provisional CISPA link]
+- 2022: [Where to Recruit for Security Development Studies: Comparing Six Software Developer Samples.](https://dblp.org/rec/conf/uss/KaurAVAF22)
+- 2021: [A Large-Scale Interview Study on Information Security in and Attacks against Small and Medium-sized Enterprises](https://doi.org/10.15496/publikation-83869) [provisional CISPA link]
+- 2021: [A Large-Scale Interview Study on Information Security in and Attacks against Small and Medium-sized Enterprises.](https://dblp.org/rec/conf/uss/HuamanSSWADF21)
+- 2021: [Never ever or no matter what: Investigating Adoption Intentions and Misconceptions about the Corona-Warn-App in Germany](https://doi.org/10.60882/cispa.24613671) [provisional CISPA link]
+- 2021: [Never ever or no matter what: Investigating Adoption Intentions and Misconceptions about the Corona-Warn-App in Germany.](https://dblp.org/rec/conf/soups/HaringGT0WFA21)
+- 2021: [On the Limited Impact of Visualizing Encryption: Perceptions of E2E Messaging Security](https://doi.org/10.60882/cispa.24613674) [provisional CISPA link]
+- 2021: [On the Limited Impact of Visualizing Encryption: Perceptions of E2E Messaging Security.](https://dblp.org/rec/conf/soups/StranskyWSHAFWU21)
+- 2021: [They Would do Better if They Worked Together: The Case of Interaction Problems Between Password Managers and Websites.](https://dblp.org/rec/conf/sp/HuamanAOAF21) [provisional CISPA link]
+- 2021: [What's in a name? Exploring CA certificate control](https://openalex.org/W3162044294)
+- 2021: [Why Eve and Mallory Still Love Android: Revisiting TLS (In)Security in Android Applications](https://doi.org/10.22028/d291-47437)
+- 2021: [Why Eve and Mallory Still Love Android: Revisiting TLS (In)Security in Android Applications.](https://dblp.org/rec/conf/uss/OltroggeHAA0F21)
+- 2020: [Cloudy with a Chance of Misconceptions: Exploring Users' Perceptions and Expectations of Security and Privacy in Cloud Office Suites.](https://dblp.org/rec/conf/soups/WermkeHSBAF20)
+- 2020: [From Needs to Actions to Secure Apps? The Effect of Requirements and Developer Practices on App Security.](https://dblp.org/rec/conf/uss/WeirHF20)
+- 2020: [Listen to Developers! A Participatory Design Study on Security Warnings for Cryptographic APIs.](https://dblp.org/rec/conf/chi/GorskiAIF20)
+- 2019: [(Un)informed Consent: Studying GDPR Consent Notices in the Field.](https://dblp.org/rec/conf/ccs/UtzDFSH19)
+- 2019: [(Un)informed Consent: Studying GDPR Consent Notices in the Field.](https://dblp.org/rec/journals/corr/abs-1909-02638)
+- 2019: [Replication: Do We Snooze If We Can't Lose? Modelling Risk with Incentives in Habituation User Studies](https://doi.org/10.14722/usec.2019.23001)
+- 2018: [A Large Scale Investigation of Obfuscation Use in Google Play.](https://dblp.org/rec/conf/acsac/WermkeHARTF18)
+- 2018: [A Large Scale Investigation of Obfuscation Use in Google Play.](https://dblp.org/rec/journals/corr/abs-1801-02742)
+- 2018: [Better managed than memorized? Studying the Impact of Managers on Password Strength and Reuse](https://doi.org/10.22028/d291-47372)
+- 2018: [Better managed than memorized? Studying the Impact of Managers on Password Strength and Reuse.](https://dblp.org/rec/conf/uss/LyastaniSF0B18)
+- 2018: [Developers Deserve Security Warnings, Too: On the Effect of Integrated Security Advice on Cryptographic API Misuse.](https://dblp.org/rec/conf/soups/GorskiIWSMAF18)
+- 2018: [On the Effect of Security Warnings on Cryptographic API Misuse](https://openalex.org/W3005198370)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators](https://doi.org/10.22028/d291-47376)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators.](https://dblp.org/rec/conf/sp/OltroggeDSAFRPB18)
+- 2018: [Your Secrets Are Safe: How Browsers' Explanations Impact Misconceptions About Private Browsing Mode.](https://dblp.org/rec/conf/www/WuGWAFU18)
+- 2017: [A Stitch in Time: Supporting Android Developers in WritingSecure Code.](https://dblp.org/rec/conf/ccs/NguyenWA0WF17)
+- 2017: [Comparing the Usability of Cryptographic APIs.](https://dblp.org/rec/conf/sp/Acar0FGKMS17)
+- 2017: [Developers Need Support, Too: A Survey of Security Advice for Software Developers.](https://dblp.org/rec/conf/secdev/AcarSWWMF17)
+- 2017: [How Internet Resources Might Be Helping You Develop Faster but Less Securely.](https://dblp.org/rec/journals/ieeesp/AcarBFKMS17)
+- 2017: [Keep me Updated: An Empirical Study of Third-Party Library Updatability on Android.](https://dblp.org/rec/conf/ccs/DerrBFA017)
+- 2017: [Lessons Learned from Using an Online Platform to Conduct Large-Scale, Online Controlled Security Experiments with Software Developers.](https://dblp.org/rec/conf/uss/StranskyANWKR0G17)
+- 2017: [Security Developer Studies with GitHub Users: Exploring a Convenience Sample.](https://dblp.org/rec/conf/soups/AcarSWMF17)
+- 2017: [Stack Overflow Considered Harmful? The Impact of Copy&Paste on Android Application Security.](https://dblp.org/rec/conf/sp/FischerBXSA0F17)
+- 2017: [Stack Overflow Considered Harmful? The Impact of Copy&Paste on Android Application Security.](https://dblp.org/rec/journals/corr/abs-1710-03135)
+- 2017: [Studying the Impact of Managers on Password Strength and Reuse](https://doi.org/10.48550/arxiv.1712.08940)
+- 2017: [Studying the Impact of Managers on Password Strength and Reuse.](https://dblp.org/rec/journals/corr/abs-1712-08940)
+- 2017: [Where the Wild Warnings Are: Root Causes of Chrome HTTPS Certificate Errors.](https://dblp.org/rec/conf/ccs/AcerSFFBDBST17)
+- 2016: [An Empirical Study of Textual Key-Fingerprint Representations.](https://dblp.org/rec/conf/uss/DechandSBAF016)
+- 2016: [Lightning Talks and Demos](https://openalex.org/W2904335239)
+- 2016: [SoK: Lessons Learned from Android Security Research for Appified Software Platforms.](https://dblp.org/rec/conf/sp/Acar0BFM016)
+- 2016: [Towards Ecological Validity for Password Alternative User Studies](https://openalex.org/W3004243332)
+- 2016: [You Get Where You're Looking for: The Impact of Information Sources on Code Security.](https://dblp.org/rec/conf/sp/AcarBFKMS16)
+- 2016: [You are Not Your Developer, Either: A Research Agenda for Usable Security and Privacy Research Beyond End Users.](https://dblp.org/rec/conf/secdev/AcarFM16)

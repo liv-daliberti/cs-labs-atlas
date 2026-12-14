@@ -1,0 +1,148 @@
+# Sebastian Brandt
+
+Canonical PI: Sebastian Brandt.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/brandt](https://cispa.de/en/research/groups/brandt).
+
+- 2026: [A Fast Deterministic Algorithm for $(Δ+1)$-edge coloring in CONGEST](https://doi.org/10.48550/arxiv.2608.19184) [provisional CISPA link]
+- 2026: [A Fast Deterministic Algorithm for (Δ + 1)-Edge Coloring in CONGEST](https://doi.org/10.4230/lipics.disc.2026.50)
+- 2026: [A Post-Quantum Lower Bound for the Distributed Lovasz Local Lemma.](https://dblp.org/rec/conf/soda/0002G26) [provisional CISPA link]
+- 2026: [Distributed Edge Coloring in Time Polylogarithmic in \({\Delta }\).](https://dblp.org/rec/journals/siamcomp/BalliuBKO26) [provisional CISPA link]
+- 2026: [Distributed Δ-Coloring Plays Hide-and-Seek](https://doi.org/10.1145/3819817) [provisional CISPA link]
+- 2026: [Faster Distributed \(\Delta\)-Coloring via a Reduction to MIS](https://doi.org/10.1137/1.9781611978971.162) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Faster Distributed Δ-Coloring via a Reduction to MIS](https://doi.org/10.60882/cispa.32772132) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Faster Distributed Δ-Coloring via a Reduction to MIS.](https://dblp.org/rec/conf/soda/Bourreau0N26) [metadata conflict retained]
+- 2026: [Music Performance Anxiety Exposure Training in Virtual Reality Through Dynamic Real-to-Virtual Instrument Mapping](https://doi.org/10.1007/978-3-032-43871-3_20)
+- 2026: [On the Node-Averaged Complexity of Locally Checkable Problems on Trees](https://doi.org/10.1145/3820037) [provisional CISPA link]
+- 2026: [On the Universality of Round Elimination Fixed Points.](https://dblp.org/rec/conf/soda/Balliu0GOS26) [provisional CISPA link]
+- 2026: [The Distributed Complexity Landscape on Trees Depends on the Knowledge About the Network Size](https://doi.org/10.60882/cispa.32771979)
+- 2026: [The Distributed Complexity Landscape on Trees Depends on the Knowledge About the Network Size.](https://dblp.org/rec/conf/podc/SchmidBKOBP26) [provisional CISPA link]
+- 2026: [The Distributed Complexity Landscape on Trees Depends on the Knowledge About the Network Size.](https://dblp.org/rec/journals/corr/abs-2605-12787)
+- 2025: [A Post-Quantum Lower Bound for the Distributed Lovász Local Lemma.](https://dblp.org/rec/journals/corr/abs-2510-15698)
+- 2025: [Distributed Computation with Local Advice](https://doi.org/10.60882/cispa.30625172)
+- 2025: [Distributed Computation with Local Advice.](https://dblp.org/rec/conf/wdag/Balliu0K0ORS25) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Distributed Quantum Advantage for Local Problems.](https://dblp.org/rec/conf/stoc/Balliu0C0EGLMOR25) [provisional CISPA link]
+- 2025: [Exponential speedup over locality in MPC with optimal memory.](https://dblp.org/rec/journals/dc/BalliuBFLMOU25) [provisional CISPA link]
+- 2025: [Faster Distributed Δ-Coloring via Ruling Subgraphs.](https://dblp.org/rec/conf/stoc/BourreauBN25) [provisional CISPA link]
+- 2025: [Faster Distributed Δ-Coloring via Ruling Subgraphs.](https://dblp.org/rec/journals/corr/abs-2503-04320)
+- 2025: [Faster Distributed Δ-Coloring via a Reduction to MIS](https://doi.org/10.60882/cispa.32772132) [metadata conflict retained]
+- 2025: [Faster Distributed Δ-Coloring via a Reduction to MIS.](https://dblp.org/rec/journals/corr/abs-2508-01762)
+- 2025: [On the Complexity of Distributed Edge Coloring and Orientation Problems](https://doi.org/10.60882/cispa.32772129) [provisional CISPA link]
+- 2025: [On the Complexity of Distributed Edge Coloring and Orientation Problems.](https://dblp.org/rec/conf/opodis/0002KP25)
+- 2025: [On the Complexity of Distributed Edge Coloring and Orientation Problems.](https://dblp.org/rec/journals/corr/abs-2510-21327)
+- 2025: [On the Locality of Hall's Theorem.](https://dblp.org/rec/conf/soda/0002MNSU25) [provisional CISPA link]
+- 2025: [On the Locality of Hall's Theorem.](https://dblp.org/rec/journals/corr/abs-2501-03649)
+- 2025: [On the Universality of Round Elimination Fixed Points](https://doi.org/10.60882/cispa.32772015)
+- 2025: [On the Universality of Round Elimination Fixed Points.](https://dblp.org/rec/journals/corr/abs-2510-17639)
+- 2025: [Towards Fully Automatic Distributed Lower Bounds.](https://dblp.org/rec/conf/wdag/Balliu0KOS25) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Towards Optimal Deterministic LOCAL Algorithms on Trees.](https://dblp.org/rec/conf/podc/0002N25) [provisional CISPA link]
+- 2025: [Towards Optimal Deterministic LOCAL Algorithms on Trees.](https://dblp.org/rec/journals/corr/abs-2505-01410)
+- 2024: [Brief Announcement: Local Advice and Local Decompression.](https://dblp.org/rec/conf/podc/Balliu0K0ORS24) [provisional CISPA link]
+- 2024: [Completing the Node-Averaged Complexity Landscape of LCLs on Trees.](https://dblp.org/rec/conf/podc/Balliu0KOS24) [provisional CISPA link]
+- 2024: [Completing the Node-Averaged Complexity Landscape of LCLs on Trees.](https://dblp.org/rec/journals/corr/abs-2405-01366)
+- 2024: [Distributed Computation with Local Advice](https://doi.org/10.4230/lipics.disc.2025.12) [metadata conflict retained]
+- 2024: [Distributed Quantum Advantage for Local Problems.](https://dblp.org/rec/journals/corr/abs-2411-03240)
+- 2024: [Local Advice and Local Decompression.](https://dblp.org/rec/journals/corr/abs-2405-04519)
+- 2024: [ON HOMOMORPHISM GRAPHS](https://doi.org/10.1017/fmp.2024.8) [provisional CISPA link]
+- 2024: [Tight Lower Bounds in the Supported LOCAL Model.](https://dblp.org/rec/conf/podc/BalliuB0O24) [provisional CISPA link]
+- 2024: [Tight Lower Bounds in the Supported LOCAL Model.](https://dblp.org/rec/journals/corr/abs-2405-00825)
+- 2024: [Towards Fully Automatic Distributed Lower Bounds](https://doi.org/10.4230/lipics.disc.2025.13) [metadata conflict retained]
+- 2024: [Towards Fully Automatic Distributed Lower Bounds.](https://dblp.org/rec/journals/corr/abs-2410-20224)
+- 2023: [Distributed Maximal Matching and Maximal Independent Set on Hypergraphs.](https://dblp.org/rec/conf/soda/Balliu0KO23) [provisional CISPA link]
+- 2023: [Locally checkable problems in rooted trees.](https://dblp.org/rec/journals/dc/BalliuBCOSST23) [metadata conflict retained]
+- 2023: [Location Estimation and Recovery using 5G Positioning: Thwarting GNSS Spoofing Attacks.](https://dblp.org/rec/journals/corr/abs-2310-14885) [provisional CISPA link]
+- 2023: [On the Node-Averaged Complexity of Locally Checkable Problems on Trees.](https://dblp.org/rec/conf/wdag/Balliu0KOS23)
+- 2023: [On the Node-Averaged Complexity of Locally Checkable Problems on Trees.](https://dblp.org/rec/journals/corr/abs-2308-04251)
+- 2022: [Deterministic Distributed Algorithms and Measurable Combinatorics on $Δ$-Regular Forests](https://doi.org/10.48550/arxiv.2204.09329) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Deterministic Distributed algorithms and Descriptive Combinatorics on Δ-regular trees.](https://dblp.org/rec/journals/corr/abs-2204-09329) [metadata conflict retained]
+- 2022: [Distributed Edge Coloring in Time Polylogarithmic in Δ.](https://dblp.org/rec/conf/podc/Balliu0KO22a) [provisional CISPA link]
+- 2022: [Distributed Edge Coloring in Time Polylogarithmic in Δ.](https://dblp.org/rec/journals/corr/abs-2206-00976)
+- 2022: [Distributed Lower Bounds for Ruling Sets.](https://dblp.org/rec/journals/siamcomp/BalliuBO22) [metadata conflict retained]
+- 2022: [Distributed Maximal Matching and Maximal Independent Set on Hypergraphs.](https://dblp.org/rec/journals/corr/abs-2211-01945)
+- 2022: [Distributed ∆-coloring plays hide-and-seek.](https://dblp.org/rec/conf/stoc/Balliu0KO22) [provisional CISPA link]
+- 2022: [Efficient Classification of Local Problems in Regular Trees.](https://dblp.org/rec/journals/corr/abs-2202-08544)
+- 2022: [Efficient Classification of Locally Checkable Problems in Regular Trees.](https://dblp.org/rec/conf/wdag/Balliu0COSS22) [provisional CISPA link]
+- 2022: [Exponential Speedup Over Locality in MPC with Optimal Memory.](https://dblp.org/rec/journals/corr/abs-2208-09453)
+- 2022: [Exponential Speedup over Locality in MPC with Optimal Memory.](https://dblp.org/rec/conf/wdag/Balliu0FLMOU22)
+- 2022: [Local Problems on Trees from the Perspectives of Distributed Algorithms, Finitary Factors, and Descriptive Combinatorics.](https://dblp.org/rec/conf/innovations/0002CGGRV22) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Locally checkable problems in rooted trees](https://doi.org/10.1007/s00446-022-00435-9) [metadata conflict retained] [provisional CISPA link]
+- 2022: [The Landscape of Distributed Complexities on Trees and Beyond.](https://dblp.org/rec/conf/podc/GrunauR022) [provisional CISPA link]
+- 2022: [The Landscape of Distributed Complexities on Trees and Beyond.](https://dblp.org/rec/journals/corr/abs-2202-04724)
+- 2021: [Almost global problems in the LOCAL model.](https://dblp.org/rec/journals/dc/BalliuBOS21) [metadata conflict retained]
+- 2021: [Breaking the linear-memory barrier in MPC: Fast MIS on trees with strongly sublinear memory.](https://dblp.org/rec/journals/tcs/0002FU21) [metadata conflict retained]
+- 2021: [Brief Announcement: Memory Efficient Massively Parallel Algorithms for LCL Problems on Trees.](https://dblp.org/rec/conf/wdag/BrandtLU21)
+- 2021: [Distributed Δ-Coloring Plays Hide-and-Seek.](https://dblp.org/rec/journals/corr/abs-2110-00643)
+- 2021: [Efficient Load-Balancing through Distributed Token Dropping.](https://dblp.org/rec/conf/spaa/0002KRSU21)
+- 2021: [Improved Distributed Lower Bounds for MIS and Bounded (Out-)Degree Dominating Sets in Trees.](https://dblp.org/rec/conf/podc/Balliu0KO21)
+- 2021: [Improved Distributed Lower Bounds for MIS and Bounded (Out-)Degree Dominating Sets in Trees.](https://dblp.org/rec/journals/corr/abs-2106-02440)
+- 2021: [Local Problems on Trees from the Perspectives of Distributed Algorithms, Finitary Factors, and Descriptive Combinatorics](https://doi.org/10.4230/lipics.itcs.2022.29) [metadata conflict retained]
+- 2021: [Local Problems on Trees from the Perspectives of Distributed Algorithms, Finitary Factors, and Descriptive Combinatorics.](https://dblp.org/rec/journals/corr/abs-2106-02066)
+- 2021: [Locally Checkable Problems in Rooted Trees.](https://dblp.org/rec/conf/podc/Balliu0OSST21)
+- 2021: [Locally Checkable Problems in Rooted Trees.](https://dblp.org/rec/journals/corr/abs-2102-09277)
+- 2021: [Lower Bounds for Maximal Matchings and Maximal Independent Sets.](https://dblp.org/rec/journals/jacm/BalliuBHORS21)
+- 2021: [Memory Efficient Massively Parallel Algorithms for LCL Problems on Trees.](https://dblp.org/rec/journals/corr/abs-2112-09479)
+- 2021: [On Homomorphism Graphs.](https://dblp.org/rec/journals/corr/abs-2111-03683)
+- 2021: [The Randomized Local Computation Complexity of the Lovász Local Lemma.](https://dblp.org/rec/conf/podc/0002GR21)
+- 2021: [The randomized local computation complexity of the Lovász local lemma.](https://dblp.org/rec/journals/corr/abs-2103-16251)
+- 2020: [A tight lower bound for semi-synchronous collaborative grid exploration.](https://dblp.org/rec/journals/dc/BrandtUW20)
+- 2020: [A tight lower bound for the capture time of the Cops and Robbers game.](https://dblp.org/rec/journals/tcs/BrandtEUW20)
+- 2020: [Almost global problems in the LOCAL model](https://doi.org/10.1007/s00446-020-00375-2) [metadata conflict retained]
+- 2020: [Breaking the linear-memory barrier in MPC : Fast MIS on trees with strongly sublinear memory](https://doi.org/10.1016/j.tcs.2020.10.007) [metadata conflict retained]
+- 2020: [Brief Announcement: Classification of Distributed Binary Labeling Problems.](https://dblp.org/rec/conf/podc/Balliu0EHMOS20)
+- 2020: [Brief Announcement: Efficient Load-Balancing Through Distributed Token Dropping](https://doi.org/10.3929/ethz-b-000466919)
+- 2020: [Brief Announcement: Efficient Load-Balancing Through Distributed Token Dropping.](https://dblp.org/rec/conf/wdag/0002KRSU20)
+- 2020: [Brief Announcement: Efficient Load-Balancing through Distributed Token Dropping](https://openalex.org/W4287777994)
+- 2020: [Classification of Distributed Binary Labeling Problems.](https://dblp.org/rec/conf/wdag/Balliu0EHMOS20) [metadata conflict retained]
+- 2020: [Distributed Lower Bounds for Ruling Sets](https://doi.org/10.1137/20m1381770) [metadata conflict retained]
+- 2020: [Distributed Lower Bounds for Ruling Sets.](https://dblp.org/rec/conf/focs/Balliu0O20)
+- 2020: [Distributed Lower Bounds for Ruling Sets.](https://dblp.org/rec/journals/corr/abs-2004-08282)
+- 2020: [Efficient Load-Balancing through Distributed Token Dropping.](https://dblp.org/rec/journals/corr/abs-2005-07761)
+- 2020: [Generalizing the Sharp Threshold Phenomenon for the Distributed Complexity of the Lovász Local Lemma.](https://dblp.org/rec/conf/podc/0002GR20)
+- 2020: [Generalizing the Sharp Threshold Phenomenon for the Distributed Complexity of the Lovász Local Lemma.](https://dblp.org/rec/journals/corr/abs-2006-04625)
+- 2020: [How much does randomness help with locally checkable problems?](https://dblp.org/rec/conf/podc/Balliu0OS20)
+- 2020: [Online graph exploration on a restricted graph class: Optimal solutions for tadpole graphs.](https://dblp.org/rec/journals/tcs/BrandtFMW20)
+- 2020: [Tight Bounds for Deterministic High-Dimensional Grid Exploration.](https://dblp.org/rec/conf/wdag/0002PU20)
+- 2020: [Tight Bounds for Deterministic High-Dimensional Grid Exploration.](https://dblp.org/rec/journals/corr/abs-2005-12623)
+- 2020: [Truly Tight-in-Δ Bounds for Bipartite Maximal Matching and Variants.](https://dblp.org/rec/conf/podc/0002O20)
+- 2020: [Truly Tight-in-Δ Bounds for Bipartite Maximal Matching and Variants.](https://dblp.org/rec/journals/corr/abs-2002-08216)
+- 2020: [Wireless evacuation on m rays with k searchers.](https://dblp.org/rec/journals/tcs/BrandtFRW20) [metadata conflict retained]
+- 2019: [A Sharp Threshold Phenomenon for the Distributed Complexity of the Lovász Local Lemma.](https://dblp.org/rec/conf/podc/BrandtMU19)
+- 2019: [A Sharp Threshold Phenomenon for the Distributed Complexity of the Lovász Local Lemma.](https://dblp.org/rec/journals/corr/abs-1908-06270)
+- 2019: [An Automatic Speedup Theorem for Distributed Problems.](https://dblp.org/rec/conf/podc/Brandt19)
+- 2019: [An Automatic Speedup Theorem for Distributed Problems.](https://dblp.org/rec/journals/corr/abs-1902-09958)
+- 2019: [Approximating Small Balanced Vertex Separators in Almost Linear Time.](https://dblp.org/rec/journals/algorithmica/BrandtW19) [metadata conflict retained]
+- 2019: [Breaking the Linear-Memory Barrier in $$\mathsf {MPC}$$: Fast $$\mathsf {MIS}$$ on Trees with Strongly Sublinear Memory](https://doi.org/10.1007/978-3-030-24922-9_9) [metadata conflict retained]
+- 2019: [Breaking the Linear-Memory Barrier in MPC: Fast MIS on Trees with Strongly Sublinear Memory.](https://dblp.org/rec/conf/sirocco/0002FU19) [metadata conflict retained]
+- 2019: [Classification of Distributed Binary Labeling Problems](https://doi.org/10.4230/lipics.disc.2020.17) [metadata conflict retained]
+- 2019: [Classification of distributed binary labeling problems.](https://dblp.org/rec/journals/corr/abs-1911-13294)
+- 2019: [How much does randomness help with locally checkable problems?](https://dblp.org/rec/journals/corr/abs-1902-06803)
+- 2019: [Lower Bounds for Maximal Matchings and Maximal Independent Sets.](https://dblp.org/rec/conf/focs/Balliu0HORS19)
+- 2019: [Lower bounds for maximal matchings and maximal independent sets.](https://dblp.org/rec/journals/corr/abs-1901-02441)
+- 2019: [Massively Parallel Computation of Matching and MIS in Sparse Graphs.](https://dblp.org/rec/conf/podc/Behnezhad0DFHKU19)
+- 2019: [Online Graph Exploration on a Restricted Graph Class: Optimal Solutions for Tadpole Graphs.](https://dblp.org/rec/journals/corr/abs-1903-00581)
+- 2019: [SIROCCO 2019 Review.](https://dblp.org/rec/journals/sigact/BrandtFU19)
+- 2019: [The Distributed Complexity of Locally Checkable Problems on Paths is Decidable.](https://dblp.org/rec/conf/podc/Balliu0CORS19)
+- 2018: [A Tight Lower Bound for Semi-Synchronous Collaborative Grid Exploration.](https://dblp.org/rec/conf/wdag/BrandtUW18)
+- 2018: [Almost Global Problems in the LOCAL Model.](https://dblp.org/rec/conf/wdag/BalliuBOS18)
+- 2018: [Almost Global Problems in the LOCAL Model.](https://dblp.org/rec/journals/corr/abs-1805-04776)
+- 2018: [Approximating Small Balanced Vertex Separators in Almost Linear Time](https://doi.org/10.1007/s00453-018-0490-x) [metadata conflict retained]
+- 2018: [Fine-grained Lower Bounds on Cops and Robbers.](https://dblp.org/rec/conf/esa/BrandtPU18)
+- 2018: [Matching and MIS for Uniformly Sparse Graphs in the Low-Memory MPC Model](https://doi.org/10.48550/arxiv.1807.05374)
+- 2018: [Matching and MIS for Uniformly Sparse Graphs in the Low-Memory MPC Model.](https://dblp.org/rec/journals/corr/abs-1807-05374)
+- 2018: [The distributed complexity of locally checkable problems on paths is decidable.](https://dblp.org/rec/journals/corr/abs-1811-01672)
+- 2018: [Wireless evacuation on m rays with k searchers](https://doi.org/10.1016/j.tcs.2018.10.032) [metadata conflict retained]
+- 2017: [A Tight Lower Bound for the Capture Time of the Cops and Robbers Game.](https://dblp.org/rec/conf/icalp/BrandtEUW17)
+- 2017: [Approximating Small Balanced Vertex Separators in Almost Linear Time.](https://dblp.org/rec/conf/wads/BrandtW17)
+- 2017: [Augmenting flows for the consistent migration of multi-commodity single-destination flows in SDNs.](https://dblp.org/rec/journals/percom/BrandtFW17) [metadata conflict retained]
+- 2017: [Collaboration Without Communication: Evacuating Two Robots from a Disk.](https://dblp.org/rec/conf/ciac/BrandtLLSW17)
+- 2017: [LCL Problems on Grids.](https://dblp.org/rec/conf/podc/BrandtHKLOPRSU17)
+- 2017: [LCL problems on grids.](https://dblp.org/rec/journals/corr/BrandtHKLOPRSU17)
+- 2017: [Tight Bounds for Asynchronous Collaborative Grid Exploration](https://doi.org/10.48550/arxiv.1705.03834)
+- 2017: [Tight Bounds for Asynchronous Collaborative Grid Exploration.](https://dblp.org/rec/journals/corr/BrandtUW17)
+- 2017: [Wireless Evacuation on m Rays with k Searchers.](https://dblp.org/rec/conf/sirocco/BrandtFRW17)
+- 2016: [A lower bound for the distributed Lovász local lemma.](https://dblp.org/rec/conf/stoc/BrandtFHKLRSU16)
+- 2016: [Augmenting anycast network flows.](https://dblp.org/rec/conf/icdcn/BrandtFW16)
+- 2016: [Augmenting flows for the consistent migration of multi-commodity single-destination flows in SDNs](https://doi.org/10.1016/j.pmcj.2016.09.012) [metadata conflict retained]
+- 2016: [On consistent migration of flows in SDNs.](https://dblp.org/rec/conf/infocom/BrandtFW16)

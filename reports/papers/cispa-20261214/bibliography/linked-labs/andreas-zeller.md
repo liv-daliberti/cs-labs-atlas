@@ -1,0 +1,221 @@
+# Andreas Zeller
+
+Canonical PI: Andreas Zeller.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/zeller](https://cispa.de/en/research/groups/zeller).
+
+- 2026: [Can LLMs Really Reason about Code? Studying How Well LLMs Understand the Relation between Input, Code, and Output.](https://dblp.org/rec/conf/aiware/BeckerMZ26) [provisional CISPA link]
+- 2026: [Can Open-Weight LLMs Predict Test Outcomes from Traces? A Cross-Subject Boundary Study on Tests4Py](https://doi.org/10.1145/3843782.3844663) [provisional CISPA link]
+- 2026: [Combining Input Constraints with Execution Goals.](https://dblp.org/rec/conf/icst/BettscheiderSZ26) [provisional CISPA link]
+- 2026: [Constraint-Driven Fuzzing at Scale with FANDANGO.](https://dblp.org/rec/conf/icst/AmayaSLHZ26) [provisional CISPA link]
+- 2026: [Denoising Fault Localization with Test Line Proximity.](https://dblp.org/rec/journals/pacmse/SmytzekZ26) [provisional CISPA link]
+- 2026: [FANDANGO: Evolving Language-Based Testing](https://doi.org/10.18420/se2026_23)
+- 2026: [FLAT: Formal Languages as Types](https://doi.org/10.1145/3799978) [provisional CISPA link]
+- 2026: [Feature-Focused Test Generation](https://doi.org/10.1145/3832783.3837479) [provisional CISPA link]
+- 2026: [Generating Test Inputs and Interactions with the Fandango Fuzzer: How to Test Complex Systems Automatically and Exhaustively.](https://dblp.org/rec/conf/sigsoft/AmayaLSZ26) [provisional CISPA link]
+- 2026: [How Execution Features Relate to Failures: An Empirical Study and Diagnosis Approach](https://doi.org/10.1145/3783989) [metadata conflict retained]
+- 2026: [How Good are Input Grammar Miners? An Empirical Study](https://doi.org/10.1145/3744916.3773156) [provisional CISPA link]
+- 2026: [How Grammar-Based Synthetic Data Shapes Behavior Learning](https://doi.org/10.1145/3820756.3844912) [metadata conflict retained] [provisional CISPA link]
+- 2026: [How Grammar-Based Synthetic Data Shapes Behavior Learning: An Empirical Study of Input Generation Strategies](https://doi.org/10.1145/3820756.3844912) [metadata conflict retained]
+- 2026: [How do Execution Features Improve Statistical Fault Localization? An Empirical Study](https://doi.org/10.48550/arxiv.2611.36733)
+- 2026: [How do Execution Features Improve Statistical Fault Localization? An Empirical Study.](https://dblp.org/rec/journals/corr/abs-2606-30324) [provisional CISPA link]
+- 2026: [Inferring Input Grammars from Code with Symbolic Parsing](https://doi.org/10.1145/3776743) [metadata conflict retained]
+- 2026: [Language-Based Software Testing.](https://dblp.org/rec/conf/icsoft/Zeller26)
+- 2026: [Learning Program Behavioral Models from Synthesized Input-Output Pairs](https://doi.org/10.18420/se2026_36)
+- 2026: [Learning Program Behavioral Models from Synthesized Input-Output Pairs.](https://dblp.org/rec/journals/tosem/MammadovKKZ26) [metadata conflict retained]
+- 2026: [Neural Change Prediction: Relating Software Changes to Their Effects and Vice Versa](https://doi.org/10.60882/cispa.33060419) [provisional CISPA link]
+- 2026: [Neural Change Prediction: Relating Software Changes to Their Effects and Vice Versa.](https://dblp.org/rec/journals/corr/abs-2606-03378)
+- 2026: [Neural Program Modeling Learning Program-Specific Models that Predict Execution Features from Input Features and vice versa](https://doi.org/10.1145/3845620) [provisional CISPA link]
+- 2026: [PYURIFY: Purifying Python Tests for Precise Fault Localization.](https://dblp.org/rec/conf/sigsoft/SmytzekZ26) [provisional CISPA link]
+- 2026: [Search-Based Generation of Complex Inputs with FANDANGO.](https://dblp.org/rec/conf/ssbse/AmayaSZ26) [provisional CISPA link]
+- 2026: [SecretFan: Synthesizing Realistic Data without Breaking Privacy](https://doi.org/10.48550/arxiv.2602.05833) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Synthesizing Precise Protocol Specs from Natural Language for Effective Test Generation.](https://dblp.org/rec/conf/icst/LiuLCZ26) [provisional CISPA link]
+- 2026: [Synthesizing Realistic Test Data without Breaking Privacy.](https://dblp.org/rec/journals/corr/abs-2602-05833) [metadata conflict retained]
+- 2025: [A Retrospective on Mining Version Histories to Guide Software Changes.](https://dblp.org/rec/journals/tse/0001W0Z25) [provisional CISPA link]
+- 2025: [BASHIRI: Learning Failure Oracles from Execution Features.](https://dblp.org/rec/conf/kbse/SmytzekEMGZ25) [provisional CISPA link]
+- 2025: [FANDANGO: Evolving Language-Based Testing.](https://dblp.org/rec/journals/pacmse/AmayaSZ25) [provisional CISPA link]
+- 2025: [FLAT: Formal Languages as Types.](https://dblp.org/rec/journals/corr/abs-2501-11501)
+- 2025: [Finding Information Leaks with Information Flow Fuzzing - RCR Report.](https://dblp.org/rec/journals/tosem/GrunerBZ25a) [provisional CISPA link]
+- 2025: [Finding Information Leaks with Information Flow Fuzzing.](https://dblp.org/rec/journals/tosem/GrunerBZ25) [provisional CISPA link]
+- 2025: [Fuzzing with Fandango - Tutorial and Reference](https://doi.org/10.60882/cispa.33049604) [provisional CISPA link]
+- 2025: [GDBMiner: Mining Precise Input Grammars on (Almost) Any System](https://doi.org/10.22028/d291-47800)
+- 2025: [GDBMiner: Mining Precise Input Grammars on (Almost) Any System.](https://dblp.org/rec/journals/lites/EiseleHHZ25) [provisional CISPA link]
+- 2025: [High-Performance Generation of Constrained Inputs.](https://dblp.org/rec/journals/corr/abs-2511-05987) [provisional CISPA link]
+- 2025: [How Execution Features Relate to Failures: An Empirical Study and Diagnosis Approach](https://doi.org/10.1145/3783989) [metadata conflict retained] [provisional CISPA link]
+- 2025: [How Execution Features Relate to Failures: An Empirical Study and Diagnosis Approach.](https://dblp.org/rec/journals/corr/abs-2502-18664)
+- 2025: [Inferring Input Grammars from Code with Symbolic Parsing](https://doi.org/10.1145/3776743) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Inferring Input Grammars from Code with Symbolic Parsing.](https://dblp.org/rec/journals/corr/abs-2503-08486)
+- 2025: [Learning Program Behavioral Models from Synthesized Input–Output Pairs](https://doi.org/10.1145/3748720) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Personalized Fuzzing: A Case Study with the FANDANGO Fuzzer on a GNSS Module (Short Paper).](https://dblp.org/rec/conf/issta/NeuhausAZ25) [provisional CISPA link]
+- 2025: [Protocol Testing with I/O Grammars.](https://dblp.org/rec/journals/corr/abs-2509-20308)
+- 2025: [Simplifying and Isolating Failure-Inducing Input: A Retrospective on Delta Debugging.](https://dblp.org/rec/journals/tse/ZellerH25) [provisional CISPA link]
+- 2025: [Synthesizing Precise Protocol Specs from Natural Language for Effective Test Generation.](https://dblp.org/rec/journals/corr/abs-2511-17977)
+- 2025: [Will AI replace Software Engineers? Do not hold your breath.](https://dblp.org/rec/journals/corr/abs-2502-20429) [provisional CISPA link]
+- 2025: [XAVIER: Grammar-Based Testing for XML Injection Attacks.](https://dblp.org/rec/conf/issta/KalbitzerAZ25) [provisional CISPA link]
+- 2025: [jAST: Analyzing and Modifying Java ASTs with Python.](https://dblp.org/rec/conf/sigsoft/SmytzekEGZ25) [provisional CISPA link]
+- 2024: [A Generalized Approach for Solving Web Form Constraints.](https://dblp.org/rec/conf/kbse/KartheinSZ24) [provisional CISPA link]
+- 2024: [AndroLog: Android Instrumentation and Code Coverage Analysis.](https://dblp.org/rec/conf/sigsoft/SamhiZ24) [provisional CISPA link]
+- 2024: [AndroLog: Android Instrumentation and Code Coverage Analysis.](https://dblp.org/rec/journals/corr/abs-2404-11223)
+- 2024: [FixKit: A Program Repair Collection for Python.](https://dblp.org/rec/conf/kbse/SmytzekEWGZ24) [provisional CISPA link]
+- 2024: [FormatFuzzer: Effective Fuzzing of Binary File Formats.](https://dblp.org/rec/journals/tosem/DutraGZ24) [metadata conflict retained]
+- 2024: [Language-Based Software Testing.](https://dblp.org/rec/journals/cacm/SteinhofelZ24) [provisional CISPA link]
+- 2024: [Learning Program Behavioral Models from Synthesized Input-Output Pairs.](https://dblp.org/rec/journals/corr/abs-2407-08597)
+- 2024: [Look Ma, No Input Samples! Mining Input Grammars from Code with Symbolic Parsing.](https://dblp.org/rec/conf/sigsoft/BettscheiderZ24) [provisional CISPA link]
+- 2024: [PEER-REVIEW Current use and openness to use assistive technologies among home-dwelling elders in Switzerland: a cross-sectional study](https://doi.org/10.4414/smi.2024.1533586071)
+- 2024: [Recommending and Release Planning of User-Driven Functionality Deletion for Mobile Apps.](https://dblp.org/rec/journals/corr/abs-2410-07370)
+- 2024: [Recommending and release planning of user-driven functionality deletion for mobile apps.](https://dblp.org/rec/journals/re/NayebiKZR24) [provisional CISPA link]
+- 2024: [Semantic Debugging.](https://dblp.org/rec/conf/se/EberleinSSGZ24)
+- 2024: [Tests4Py: A Benchmark for System Testing.](https://dblp.org/rec/conf/sigsoft/SmytzekESGZ24) [provisional CISPA link]
+- 2023: [FormatFuzzer : Effective Fuzzing of Binary File Formats](https://doi.org/10.1145/3628157) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Fuzzing Embedded Systems using Debug Interfaces.](https://dblp.org/rec/conf/issta/EiseleEHZ23) [provisional CISPA link]
+- 2023: [Input Invariants.](https://dblp.org/rec/conf/se/SteinhofelZ23)
+- 2023: [Revisiting Neural Program Smoothing for Fuzzing.](https://dblp.org/rec/conf/sigsoft/NicolaeEZ23) [provisional CISPA link]
+- 2023: [Revisiting Neural Program Smoothing for Fuzzing.](https://dblp.org/rec/journals/corr/abs-2309-16618)
+- 2023: [Semantic Debugging.](https://dblp.org/rec/conf/sigsoft/EberleinSSGZ23) [provisional CISPA link]
+- 2023: [Systematic Assessment of Fuzzers using Mutation Analysis](https://doi.org/10.48550/arxiv.2212.03075) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Systematic Assessment of Fuzzers using Mutation Analysis.](https://dblp.org/rec/conf/uss/GorzMHGHZG23)
+- 2023: [Tests4Py: A Benchmark for System Testing.](https://dblp.org/rec/journals/corr/abs-2307-05147)
+- 2023: [User Driven Functionality Deletion for Mobile Apps.](https://dblp.org/rec/conf/re/NayebiKZR23) [provisional CISPA link]
+- 2023: [User Driven Functionality Deletion for Mobile Apps.](https://dblp.org/rec/journals/corr/abs-2305-19384)
+- 2022: ["Synthesizing input grammars": a replication study.](https://dblp.org/rec/conf/pldi/BendrissouGZ22) [provisional CISPA link]
+- 2022: [Academic prototyping (invited tutorial).](https://dblp.org/rec/conf/sigsoft/Zeller22)
+- 2022: [CLIFuzzer: mining grammars for command-line invocations.](https://dblp.org/rec/conf/sigsoft/GuptaGZ22) [provisional CISPA link]
+- 2022: [Electronic Appendix to "Input Invariants".](https://dblp.org/rec/journals/corr/abs-2208-12049) [provisional CISPA link]
+- 2022: [From Input Coverage to Code Coverage: Systematically Covering Input Structure with k-Paths](https://doi.org/10.60882/cispa.24612432) [provisional CISPA link]
+- 2022: [How to Compare Fuzzers.](https://dblp.org/rec/journals/corr/abs-2212-03075) [metadata conflict retained]
+- 2022: [IEEE International Conference on Software Testing, Verification and Validation (ICST 2020).](https://dblp.org/rec/journals/stvr/PasareanuZ22)
+- 2022: [Input Repair via Synthesis and Lightweight Error Feedback.](https://dblp.org/rec/journals/corr/abs-2208-08235) [provisional CISPA link]
+- 2022: [Input invariants.](https://dblp.org/rec/conf/sigsoft/SteinhofelZ22) [provisional CISPA link]
+- 2022: [Inputs From Hell.](https://dblp.org/rec/journals/tse/SoremekunPHGZ22) [metadata conflict retained]
+- 2022: [Message from the ICSE 2022 Program Chairs.](https://dblp.org/rec/conf/icse/DamianZ22)
+- 2022: [SFLKit](https://doi.org/10.1145/3554333)
+- 2022: [SFLKit: a workbench for statistical fault localization.](https://dblp.org/rec/conf/sigsoft/SmytzekZ22) [provisional CISPA link]
+- 2022: [Systematic Assessment of Fuzzers using Mutation Analysis](https://doi.org/10.48550/arxiv.2212.03075) [metadata conflict retained]
+- 2021: [DroidMate-2: A Platform for Android Test Generation (Source Code)](https://doi.org/10.1145/3264864)
+- 2021: [FormatFuzzer: Effective Fuzzing of Binary File Formats.](https://dblp.org/rec/journals/corr/abs-2109-11277)
+- 2021: [Frontmatter: mining Android user interfaces at scale.](https://dblp.org/rec/conf/sigsoft/0001FGJ0Z21)
+- 2021: [Generating Tests that Cover Input Structure.](https://dblp.org/rec/conf/se/BorgesHZ21)
+- 2021: [Generating Tests that Cover Input Structure.](https://doi.org/10.60882/cispa.25745178) [provisional CISPA link]
+- 2021: [Heaps'n Leaks: How Heap Snapshots Improve Android Taint Analysis.](https://dblp.org/rec/conf/se/BenzKLBBZ21) [metadata conflict retained]
+- 2021: [Inducing Subtle Mutations with Program Repair.](https://dblp.org/rec/conf/icst/SchwanderGZ21) [provisional CISPA link]
+- 2021: [Input Algebras.](https://dblp.org/rec/conf/icse/GopinathNZ21) [provisional CISPA link]
+- 2021: [Isolating Faults in Failure-Inducing Inputs.](https://dblp.org/rec/conf/se/KirschnerSZ21) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Learning Circumstances of Software Failures.](https://dblp.org/rec/conf/se/GopinathHKSZ21) [metadata conflict retained]
+- 2021: [Locating Faults with Program Slicing: An Empirical Analysis.](https://dblp.org/rec/journals/corr/abs-2101-03008)
+- 2021: [Locating faults with program slicing: an empirical analysis.](https://dblp.org/rec/journals/ese/SoremekunKBZ21) [provisional CISPA link]
+- 2021: [Mining Input Grammars.](https://dblp.org/rec/conf/se/GopinathMZ21) [metadata conflict retained]
+- 2021: [Probabilistic Grammar-based Test Generation.](https://dblp.org/rec/conf/se/SoremekunPHGZ21) [metadata conflict retained]
+- 2021: [Restoring Execution Environments of Jupyter Notebooks.](https://dblp.org/rec/conf/icse/WangLZ21) [provisional CISPA link]
+- 2021: [Restoring Execution Environments of Jupyter Notebooks.](https://dblp.org/rec/journals/corr/abs-2103-02959)
+- 2021: [What do all these Buttons do? Statically Mining Android User Interfaces at Scale](https://doi.org/10.48550/arxiv.2105.03144) [provisional CISPA link]
+- 2021: [What do all these Buttons do? Statically Mining Android User Interfaces at Scale.](https://dblp.org/rec/journals/corr/abs-2105-03144)
+- 2021: [When life gives you oranges: detecting and diagnosing intermittent job failures at Mozilla.](https://dblp.org/rec/conf/sigsoft/LampelJAZ21) [provisional CISPA link]
+- 2020: [Abstracting failure-inducing inputs.](https://dblp.org/rec/conf/issta/GopinathKHSZ20) [provisional CISPA link]
+- 2020: [Assessing and Restoring Reproducibility of Jupyter Notebooks.](https://dblp.org/rec/conf/kbse/WangKLZ20) [provisional CISPA link]
+- 2020: [Automatically Granted Permissions in Android apps](https://doi.org/10.1145/3379597.3387469) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Automatically Granted Permissions in Android apps: An Empirical Study on their Prevalence and on the Potential Threats for Privacy](https://doi.org/10.60882/cispa.24613410) [provisional CISPA link]
+- 2020: [Automatically Granted Permissions in Android apps: An Empirical Study on their Prevalence and on the Potential Threats for Privacy.](https://dblp.org/rec/conf/msr/CalciatiKGZ20) [metadata conflict retained]
+- 2020: [Better Code, Better Sharing: On the Need of Analyzing Jupyter Notebooks](https://doi.org/10.48550/arxiv.1906.05234) [provisional CISPA link]
+- 2020: [Better code, better sharing](https://doi.org/10.1145/3377816.3381724) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Better code, better sharing: on the need of analyzing jupyter notebooks.](https://dblp.org/rec/conf/icse/WangLZ20) [metadata conflict retained]
+- 2020: [Debugging inputs.](https://dblp.org/rec/conf/icse/KirschnerSZ20) [provisional CISPA link]
+- 2020: [Debugging inputs.](https://dblp.org/rec/conf/icse/KirschnerSZ20a)
+- 2020: [Exposing Backdoors in Robust Machine Learning Models.](https://dblp.org/rec/journals/corr/abs-2003-00865)
+- 2020: [Formale Methoden für rekonfigurierbare cyber-physische Systeme in der Produktion.](https://dblp.org/rec/journals/at/GrochowskiSBKLM20) [metadata conflict retained]
+- 2020: [Fuzzing with Fast Failure Feedback](https://doi.org/10.48550/arxiv.2012.13516) [provisional CISPA link]
+- 2020: [Fuzzing with Fast Failure Feedback.](https://dblp.org/rec/journals/corr/abs-2012-13516)
+- 2020: [Heaps'n Leaks: How Heap Snapshots Improve Android Taint Analysis](https://doi.org/10.18420/se2021_02) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Heaps'n leaks](https://doi.org/10.1145/3377811.3380438) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Heaps'n leaks: how heap snapshots improve Android taint analysis.](https://dblp.org/rec/conf/icse/BenzKLBBZ20) [metadata conflict retained]
+- 2020: [Inputs From Hell:](https://doi.org/10.1109/tse.2020.3013716) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Isolating Faults in Failure-Inducing Inputs](https://doi.org/10.18420/se2021_20) [metadata conflict retained]
+- 2020: [Learning Circumstances of Software Failures](https://doi.org/10.18420/se2021_12) [metadata conflict retained]
+- 2020: [Learning input tokens for effective fuzzing.](https://dblp.org/rec/conf/issta/MathisGZ20) [provisional CISPA link]
+- 2020: [Mining Input Grammars](https://doi.org/10.18420/se2021_13) [metadata conflict retained]
+- 2020: [Mining input grammars from dynamic control flow.](https://dblp.org/rec/conf/sigsoft/GopinathMZ20) [provisional CISPA link]
+- 2020: [Poster: Debugging Inputs](https://openalex.org/W3041839434) [provisional CISPA link]
+- 2020: [Probabilistic Grammar-based Test Generation](https://doi.org/10.18420/se2021_36) [metadata conflict retained]
+- 2020: [Restoring reproducibility of Jupyter notebooks.](https://dblp.org/rec/conf/icse/WangK0Z20) [provisional CISPA link]
+- 2020: [Speeding up GUI Testing by On-Device Test Generation.](https://dblp.org/rec/conf/kbse/BorgesRZ20) [provisional CISPA link]
+- 2020: [Testing Apps With Real-World Inputs.](https://dblp.org/rec/conf/icse/WanwarangBBZ20) [provisional CISPA link]
+- 2020: [When does my program do this? learning circumstances of software behavior.](https://dblp.org/rec/conf/sigsoft/KampmannHSZ20) [provisional CISPA link]
+- 2019: [AccessiLeaks: Investigating Privacy Leaks Exposed by the Android Accessibility Service.](https://dblp.org/rec/journals/popets/NaseriBZR19) [provisional CISPA link]
+- 2019: [Better Code, Better Sharing: On the Need of Analyzing Jupyter Notebooks.](https://dblp.org/rec/journals/corr/abs-1906-05234)
+- 2019: [Bridging the Gap between Unit Test Generation and System Test Generation](https://doi.org/10.48550/arxiv.1906.01463) [provisional CISPA link]
+- 2019: [Bridging the Gap between Unit Test Generation and System Test Generation.](https://dblp.org/rec/journals/corr/abs-1906-01463)
+- 2019: [Building Fast Fuzzers](https://doi.org/10.48550/arxiv.1911.07707) [provisional CISPA link]
+- 2019: [Building Fast Fuzzers.](https://dblp.org/rec/journals/corr/abs-1911-07707)
+- 2019: [Carving parameterized unit tests.](https://dblp.org/rec/conf/icse/KampmannZ19) [provisional CISPA link]
+- 2019: [Das Einzeltutoriat in der Hausarzt- oder Kinderarztpraxis – der Blockbuster im Medizinstudium an der Uni Basel](https://openalex.org/W2964993150)
+- 2019: [Formale Methoden für rekonfigurierbare cyber-physische Systeme in der Produktion](https://doi.org/10.1515/auto-2019-0115) [metadata conflict retained]
+- 2019: [Functional verification of distributed automation systems: Assisting production line operators by an automated model composition](https://doi.org/10.1007/s00170-019-03791-2)
+- 2019: [Inferring Input Grammars from Dynamic Control Flow.](https://dblp.org/rec/journals/corr/abs-1912-05937)
+- 2019: [Learning user interface element interactions.](https://dblp.org/rec/conf/issta/DegottBZ19) [provisional CISPA link]
+- 2019: [Parser-directed fuzzing.](https://dblp.org/rec/conf/pldi/MathisGMKHZ19) [provisional CISPA link]
+- 2019: [Quantifying the Information Leakage in Cache Attacks via Symbolic Execution](https://doi.org/10.60882/cispa.24612585) [provisional CISPA link]
+- 2019: [Quantifying the Information Leakage in Cache Attacks via Symbolic Execution.](https://dblp.org/rec/journals/tecs/ChattopadhyayBR19)
+- 2019: [Systematically Covering Input Structure.](https://dblp.org/rec/conf/kbse/HavrikovZ19) [provisional CISPA link]
+- 2019: [The Fuzzing Book](https://doi.org/10.60882/cispa.24614928) [provisional CISPA link]
+- 2019: [Why Does this App Need this Data? Automatic Tightening of Resource Access.](https://dblp.org/rec/conf/icst/BorgesZ19) [provisional CISPA link]
+- 2018: [Analyzing the user interface of Android apps.](https://dblp.org/rec/conf/icse/KuznetsovAGZ18)
+- 2018: [Anatomy of functionality deletion: an exploratory study on mobile apps.](https://dblp.org/rec/conf/msr/NayebiKCZR18)
+- 2018: [Carving Parameterized Unit Tests.](https://dblp.org/rec/journals/corr/abs-1812-07932)
+- 2018: [Component based Verification of Distributed Automation Systems based on Model Composition](https://doi.org/10.1016/j.procir.2018.03.183)
+- 2018: [Composition of Modular Models for Verification of Distributed Automation Systems](https://doi.org/10.1016/j.promfg.2018.10.139)
+- 2018: [Detecting Information Flow by Mutating Input Data.](https://dblp.org/rec/conf/se/MathisASBZ18)
+- 2018: [DroidMate-2: a platform for Android test generation.](https://dblp.org/rec/conf/kbse/BorgesHZ18)
+- 2018: [Efficient GUI test generation by learning from tests of other apps.](https://dblp.org/rec/conf/icse/RauHZ18)
+- 2018: [Guiding app testing with mined interaction models.](https://dblp.org/rec/conf/icse/BorgesGZ18)
+- 2018: [If You Can't Kill a Supermutant, You Have a Problem](https://doi.org/10.1109/icstw.2018.00023)
+- 2018: [If You Can't Kill a Supermutant, You Have a Problem.](https://dblp.org/rec/conf/icst/GopinathMZ18)
+- 2018: [Inputs from Hell: Generating Uncommon Inputs from Common Samples](https://doi.org/10.48550/arxiv.1812.07525) [provisional CISPA link]
+- 2018: [Inputs from Hell: Generating Uncommon Inputs from Common Samples.](https://dblp.org/rec/journals/corr/abs-1812-07525)
+- 2018: [Practical Test Dependency Detection.](https://dblp.org/rec/conf/icst/GambiBZ18) [provisional CISPA link]
+- 2018: [Sample-Free Learning of Input Grammars for Comprehensive Software Fuzzing](https://doi.org/10.48550/arxiv.1810.08289) [provisional CISPA link]
+- 2018: [Sample-Free Learning of Input Grammars for Comprehensive Software Fuzzing.](https://dblp.org/rec/journals/corr/abs-1810-08289)
+- 2018: [Testen vernetzter Systeme für die Industrie 4.0: Auszug aus dem Statusreport des VDI/VDE-Fachausschusses 7.25](https://doi.org/10.17560/atp.v58i03.2343)
+- 2018: [Transferring Tests Across Web Applications.](https://dblp.org/rec/conf/icwe/RauHZ18)
+- 2018: [VDI Status Report Testing of Networked Systems for Industrie 4.0](https://openalex.org/W2906590898)
+- 2018: [Verifikation verteilter Automatisierungssysteme auf Basis einer Modellkomposition.](https://dblp.org/rec/journals/at/ZellerJW18)
+- 2018: [Wo ist der Fehler und wie wird er behoben? Ein Experiment mit Softwareentwicklern.](https://dblp.org/rec/conf/se/BohmeS0UZ18)
+- 2018: [Wo ist der Fehler und wie wird er behoben? Ein Experiment mit Softwareentwicklern.](https://doi.org/10.60882/cispa.25745226) [provisional CISPA link]
+- 2017: [Active Learning of Input Grammars.](https://dblp.org/rec/journals/corr/abs-1708-08731)
+- 2017: [Agentenbasierte Testplanung für industrielle IT-Systeme in der Fertigung: Planung von Systemtests verteilt entwickelter, variantenreicher Systeme](https://doi.org/10.17560/atp.v59i09.1880)
+- 2017: [App Mining.](https://dblp.org/rec/conf/se/AvdiienkoKGZARB17)
+- 2017: [CUT: automatic unit testing in the cloud.](https://dblp.org/rec/conf/issta/GambiKLZ17)
+- 2017: [Detecting behavior anomalies in graphical user interfaces.](https://dblp.org/rec/conf/icse/AvdiienkoKRRGZ17)
+- 2017: [Detecting information flow by mutating input data.](https://dblp.org/rec/conf/kbse/MathisASBZ17)
+- 2017: [Generating Unit Tests with Structured System Interactions.](https://dblp.org/rec/conf/icse/HavrikovGZAG17)
+- 2017: [How Developers Debug Software — The DBGBENCH Dataset](https://doi.org/10.1109/icse-c.2017.94) [metadata conflict retained] [provisional CISPA link]
+- 2017: [How developers debug software the DbgBench dataset: poster.](https://dblp.org/rec/conf/icse/BohmeS0UZ17) [metadata conflict retained]
+- 2017: [Mining Sandboxes for Security - Automatisches Sandboxing für Software-Sicherheit.](https://dblp.org/rec/conf/se/JamrozikZ17)
+- 2017: [Mining Sandboxes for Security - Automatisches Sandboxing für Software-Sicherheit.](https://doi.org/10.60882/cispa.25745292) [provisional CISPA link]
+- 2017: [Mining input grammars with AUTOGRAM.](https://dblp.org/rec/conf/icse/HoscheleZ17)
+- 2017: [Model-based testing of end-user collaboration intensive systems.](https://dblp.org/rec/conf/sac/GambiMZ17)
+- 2017: [Modellgetriebene Entwicklung serviceorientierter Anlagensteuerungen.](https://dblp.org/rec/journals/at/SchmidtZW17)
+- 2017: [O!Snap: Cost-Efficient Testing in the Cloud.](https://dblp.org/rec/conf/icst/GambiGZ17)
+- 2017: [Quantifying the information leak in cache attacks via symbolic execution.](https://dblp.org/rec/conf/memocode/ChattopadhyayBR17)
+- 2017: [Search-Based Testing and System Testing: A Marriage in Heaven.](https://dblp.org/rec/conf/icse/Zeller17)
+- 2017: [Where is the bug and how is it fixed? an experiment with practitioners.](https://dblp.org/rec/conf/sigsoft/BohmeS0UZ17)
+- 2016: [1. uniham-bb Innovationspreis der Sandoz: Eine Weltpremiere an der SFD-Conference in Montreux](https://doi.org/10.4414/phc-d.2016.01386)
+- 2016: [1. uniham-bb Innovationspreis der Sandoz: Eine Weltpremiere an der SFD-Conference in Montreux](https://doi.org/10.4414/phc-f.2016.01386)
+- 2016: [Abnormal sensitive data usage in android apps](https://openalex.org/W2785336180)
+- 2016: [Arztberuf und Familiengründung: Karrierevorstellungen von Medizinstudierenden der Universität Basel](https://doi.org/10.1024/1661-8157/a002423)
+- 2016: [Automatic Test Transfer across Applications](https://openalex.org/W3035533338)
+- 2016: [Automatisches Sicherheitstesten.](https://dblp.org/rec/journals/dud/Zeller16)
+- 2016: [CALAPPA: a toolchain for mining Android applications.](https://dblp.org/rec/conf/sigsoft/AvdiienkoKCRGZ16)
+- 2016: [Challenges for functional testing of reconfigurable production systems.](https://dblp.org/rec/conf/etfa/ZellerW16)
+- 2016: [Checking app user interfaces against app descriptions.](https://dblp.org/rec/conf/sigsoft/KuznetsovAGZ16)
+- 2016: [DroidMate: a robust and extensible test generator for Android.](https://dblp.org/rec/conf/icse/JamrozikZ16)
+- 2016: [Mining apps for anomalies.](https://dblp.org/rec/conf/kbse/Zeller16)
+- 2016: [Mining apps for anomalies.](https://dblp.org/rec/books/el/16/Zeller16)
+- 2016: [Mining input grammars from dynamic taints.](https://dblp.org/rec/conf/kbse/HoscheleZ16)
+- 2016: [Mining sandboxes.](https://dblp.org/rec/conf/icse/JamrozikSZ16) [provisional CISPA link]
+- 2016: [Quantifying the Information Leak in Cache Attacks through Symbolic Execution.](https://dblp.org/rec/journals/corr/ChattopadhyayBR16)
+- 2016: [Software verstehen, zerstören, schützen mit automatischen Software-Modellen.](https://dblp.org/rec/conf/gi/Zeller16)
+- 2016: [The Truth, The Whole Truth, and Nothing But the Truth: A Pragmatic Guide to Assessing Empirical Evaluations](https://doi.org/10.1145/2983574)
+- 2016: [The Truth, The Whole Truth, and Nothing But the Truth: A Pragmatic Guide to Assessing Empirical Evaluations.](https://dblp.org/rec/journals/toplas/BlackburnDHSABB16)
+- 2016: [The impact of tangled code changes on defect prediction models.](https://dblp.org/rec/journals/ese/HerzigJZ16)
+- 2016: [Thread-level speculation with kernel support.](https://dblp.org/rec/conf/cc/HammacherSZH16)

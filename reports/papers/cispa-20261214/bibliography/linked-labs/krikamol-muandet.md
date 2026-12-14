@@ -1,0 +1,140 @@
+# Krikamol Muandet
+
+Canonical PI: Krikamol Muandet.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/muandet](https://cispa.de/en/research/groups/muandet).
+
+- 2026: [Exact Shapley Attributions in Quadratic-time for FANOVA Gaussian Processes.](https://dblp.org/rec/conf/aaai/MohammadiMTTC26) [provisional CISPA link]
+- 2026: [Explanation Design in Strategic Learning: Sufficient Explanations That Induce Non-harmful Responses](https://doi.org/10.48550/arxiv.2502.04058) [metadata conflict retained]
+- 2026: [Incentive Aware AI Regulations: A Credal Characterisation.](https://dblp.org/rec/journals/corr/abs-2603-05175) [provisional CISPA link]
+- 2026: [Instrumental and Proximal Causal Inference with Gaussian Processes.](https://dblp.org/rec/journals/corr/abs-2603-02159) [provisional CISPA link]
+- 2026: [Lost in Aggregation: The Causal Interpretation of the IV Estimand](https://doi.org/10.48550/arxiv.2601.12120) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Lost in Aggregation: The Causal Interpretation of the Instrumental Variable Estimand](https://doi.org/10.48550/arxiv.2601.12120) [metadata conflict retained]
+- 2026: [Off-Policy Evaluation with Strategic Agents via Local Disclosure](https://doi.org/10.60882/cispa.32771559) [provisional CISPA link]
+- 2026: [Off-Policy Evaluation with Strategic Agents via Local Disclosure.](https://dblp.org/rec/journals/corr/abs-2606-07308)
+- 2026: [Open-ended Scientific Discovery with Possibilistic Reasoning](https://doi.org/10.48550/arxiv.2610.11289) [provisional CISPA link]
+- 2026: [Performative Learning Theory](https://doi.org/10.60882/cispa.32770764) [provisional CISPA link]
+- 2026: [Performative Learning Theory.](https://dblp.org/rec/journals/corr/abs-2602-04402)
+- 2026: [QuadraSHAP: $ε$-Exact Shapley Values for Product Games in Logarithmic Parallel Time](https://doi.org/10.48550/arxiv.2605.05870) [metadata conflict retained] [provisional CISPA link]
+- 2026: [QuadraSHAP: Stable and Scalable Shapley Values for Product Games via Gauss-Legendre Quadrature.](https://dblp.org/rec/journals/corr/abs-2605-05870) [metadata conflict retained]
+- 2026: [Quantification of Credal Uncertainty: A Distance-Based Approach.](https://dblp.org/rec/journals/corr/abs-2603-27270) [provisional CISPA link]
+- 2026: [Self-Reinforcing Controllable Synthesis of Rare Relational Data via Bayesian Calibration.](https://dblp.org/rec/conf/acl/ZhangWYARZLFMH26) [provisional CISPA link]
+- 2026: [Self-Reinforcing Controllable Synthesis of Rare Relational Data via Bayesian Calibration.](https://dblp.org/rec/journals/corr/abs-2604-16817)
+- 2026: [Symmetry-Informed Causal Partial Identification](https://doi.org/10.48550/arxiv.2610.09230) [provisional CISPA link]
+- 2026: [Verbalizing LLM's Higher-order Uncertainty via Imprecise Probabilities.](https://dblp.org/rec/journals/corr/abs-2603-10396) [provisional CISPA link]
+- 2026: [When Shift Happens - Confounding Is to Blame](https://doi.org/10.48550/arxiv.2505.21422) [metadata conflict retained]
+- 2025: [Amortized Linear-time Exact Shapley Value for Product-Kernel Methods](https://doi.org/10.48550/arxiv.2505.16516) [metadata conflict retained] [provisional CISPA link]
+- 2025: [An Analysis of Causal Effect Estimation using Outcome Invariant Data Augmentation](https://doi.org/10.52202/085713-3290)
+- 2025: [An Analysis of Causal Effect Estimation using Outcome Invariant Data Augmentation.](https://dblp.org/rec/conf/nips/AkbarKSMD25)
+- 2025: [An Analysis of Causal Effect Estimation using Outcome Invariant Data Augmentation.](https://dblp.org/rec/journals/corr/abs-2510-25128)
+- 2025: [Bayesian Optimization for Building Social-Influence-Free Consensus.](https://dblp.org/rec/journals/corr/abs-2502-07166) [provisional CISPA link]
+- 2025: [Computing Exact Shapley Values in Polynomial Time for Product-Kernel Methods.](https://dblp.org/rec/journals/corr/abs-2505-16516) [metadata conflict retained]
+- 2025: [Credal Two-Sample Tests of Epistemic Uncertainty](https://doi.org/10.48550/arxiv.2410.12921) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Credal Two-Sample Tests of Epistemic Uncertainty.](https://dblp.org/rec/conf/aistats/ChauSGSM25)
+- 2025: [Exact Shapley Attributions in Quadratic-time for FANOVA Gaussian Processes.](https://dblp.org/rec/journals/corr/abs-2508-14499)
+- 2025: [Explanation Design in Strategic Learning: Sufficient Explanations that Induce Non-harmful Responses](https://doi.org/10.48550/arxiv.2502.04058) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Fixed Points and Envelope Dynamics on Credal Hyperspaces](https://doi.org/10.48550/arxiv.2510.04769) [metadata conflict retained]
+- 2025: [Integral Imprecise Probability Metrics](https://doi.org/10.52202/085713-4654)
+- 2025: [Integral Imprecise Probability Metrics.](https://dblp.org/rec/conf/nips/ChauCM25)
+- 2025: [Integral Imprecise Probability Metrics.](https://dblp.org/rec/journals/corr/abs-2505-16156)
+- 2025: [Kernel Quantile Embeddings and Associated Probability Metrics.](https://dblp.org/rec/conf/icml/NaslidnykCBM25)
+- 2025: [Kernel Quantile Embeddings and Associated Probability Metrics.](https://dblp.org/rec/journals/corr/abs-2505-20433) [provisional CISPA link]
+- 2025: [Strategic Learning with Local Explanations as Feedback.](https://dblp.org/rec/journals/corr/abs-2502-04058) [metadata conflict retained]
+- 2025: [Sufficient Invariant Learning for Distribution Shift.](https://dblp.org/rec/conf/cvpr/KimP0JMS25) [provisional CISPA link]
+- 2025: [Truthful Elicitation of Imprecise Forecasts.](https://dblp.org/rec/conf/uai/SinghCM25)
+- 2025: [Truthful Elicitation of Imprecise Forecasts.](https://dblp.org/rec/journals/corr/abs-2503-16395) [provisional CISPA link]
+- 2025: [When Do Credal Sets Stabilize? Fixed-Point Theorems for Credal Set Updates.](https://dblp.org/rec/journals/corr/abs-2510-04769) [metadata conflict retained]
+- 2025: [When Shift Happens - Confounding Is to Blame.](https://dblp.org/rec/journals/corr/abs-2505-21422) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Causal Strategic Learning with Competitive Selection.](https://dblp.org/rec/conf/aaai/VoACM24) [provisional CISPA link]
+- 2024: [Credal Two-Sample Tests of Epistemic Ignorance.](https://dblp.org/rec/journals/corr/abs-2410-12921) [metadata conflict retained]
+- 2024: [Domain Generalisation via Imprecise Learning.](https://dblp.org/rec/conf/icml/SinghCBM24)
+- 2024: [Domain Generalisation via Imprecise Learning.](https://dblp.org/rec/journals/corr/abs-2404-04669) [provisional CISPA link]
+- 2024: [Learning Counterfactually Invariant Predictors](https://doi.org/10.48550/arxiv.2207.09768) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Learning Counterfactually Invariant Predictors.](https://dblp.org/rec/journals/tmlr/QuinzanCMLK24)
+- 2024: [Looping in the Human Collaborative and Explainable Bayesian Optimization](https://doi.org/10.48550/arxiv.2310.17273) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Looping in the Human: Collaborative and Explainable Bayesian Optimization.](https://dblp.org/rec/conf/aistats/AdachiPHOOAMC24)
+- 2024: [Robust Feature Inference: A Test-time Defense Strategy using Spectral Projections](https://doi.org/10.48550/arxiv.2307.11672) [metadata conflict retained]
+- 2024: [Robust Feature Inference: A Test-time Defense Strategy using Spectral Projections.](https://dblp.org/rec/journals/tmlr/0006SMG24)
+- 2023: [A Measure-Theoretic Axiomatisation of Causality](https://doi.org/10.52202/075280-1239)
+- 2023: [A Measure-Theoretic Axiomatisation of Causality.](https://dblp.org/rec/conf/nips/ParkBSM23)
+- 2023: [A Measure-Theoretic Axiomatisation of Causality.](https://dblp.org/rec/journals/corr/abs-2305-17139)
+- 2023: [A Measure-Theoretic Axiomatisation of Causality.](https://doi.org/10.60882/cispa.25651263) [provisional CISPA link]
+- 2023: [Causal Strategic Learning with Competitive Selection.](https://dblp.org/rec/journals/corr/abs-2308-16262)
+- 2023: [Explaining the Uncertain: Stochastic Shapley Values for Gaussian Process Models](https://doi.org/10.52202/075280-2209)
+- 2023: [Explaining the Uncertain: Stochastic Shapley Values for Gaussian Process Models.](https://dblp.org/rec/conf/nips/ChauMS23)
+- 2023: [Explaining the Uncertain: Stochastic Shapley Values for Gaussian Process Models.](https://dblp.org/rec/journals/corr/abs-2305-15167) [provisional CISPA link]
+- 2023: [Fast Adaptive Test-Time Defense with Robust Features.](https://dblp.org/rec/journals/corr/abs-2307-11672) [metadata conflict retained]
+- 2023: [Gated Domain Units for Multi-source Domain Generalization.](https://dblp.org/rec/journals/tmlr/FollDECMOTBWM23)
+- 2023: [Gated Domain Units for Multi-source Domain Generalization.](https://doi.org/10.60882/cispa.26808301) [provisional CISPA link]
+- 2023: [Instrumental variable regression via kernel maximum moment loss](https://doi.org/10.1515/jci-2022-0073) [provisional CISPA link]
+- 2023: [Looping in the Human: Collaborative and Explainable Bayesian Optimization.](https://dblp.org/rec/journals/corr/abs-2310-17273) [metadata conflict retained]
+- 2023: [On the Relationship Between Explanation and Prediction: A Causal View](https://doi.org/10.48550/arxiv.2212.06925) [metadata conflict retained]
+- 2023: [On the Relationship Between Explanation and Prediction: A Causal View.](https://dblp.org/rec/conf/icml/KarimiMKSK23)
+- 2023: [Towards Empirical Process Theory for Vector-Valued Functions: Metric Entropy of Smooth Function Classes](https://doi.org/10.48550/arxiv.2202.04415)
+- 2023: [Towards Empirical Process Theory for Vector-Valued Functions: Metric Entropy of Smooth Function Classes.](https://dblp.org/rec/conf/alt/ParkM23)
+- 2022: [A Witness Two-Sample Test.](https://dblp.org/rec/conf/aistats/KublerJSM22)
+- 2022: [AutoML Two-Sample Test](https://doi.org/10.52202/068431-1159)
+- 2022: [AutoML Two-Sample Test.](https://dblp.org/rec/conf/nips/KublerSBMS22)
+- 2022: [AutoML Two-Sample Test.](https://dblp.org/rec/journals/corr/abs-2206-08843)
+- 2022: [Functional Generalized Empirical Likelihood Estimation for Conditional Moment Restrictions.](https://dblp.org/rec/conf/icml/KremerZMS22)
+- 2022: [Functional Generalized Empirical Likelihood Estimation for Conditional Moment Restrictions.](https://dblp.org/rec/journals/corr/abs-2207-04771)
+- 2022: [Gated Domain Units for Multi-source Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2206-12444)
+- 2022: [Impossibility of Collective Intelligence.](https://dblp.org/rec/journals/corr/abs-2206-02786) [provisional CISPA link]
+- 2022: [Learning Counterfactually Invariant Predictors.](https://dblp.org/rec/journals/corr/abs-2207-09768) [metadata conflict retained]
+- 2022: [On the Relationship Between Explanation and Prediction: A Causal View.](https://dblp.org/rec/journals/corr/abs-2212-06925) [metadata conflict retained]
+- 2021: [An Optimal Witness Function for Two-Sample Testing.](https://dblp.org/rec/journals/corr/abs-2102-05573)
+- 2021: [Conditional Distributional Treatment Effect with Kernel Conditional Mean Embeddings and U-Statistic Regression](https://doi.org/10.48550/arxiv.2102.08208)
+- 2021: [Conditional Distributional Treatment Effect with Kernel Conditional Mean Embeddings and U-Statistic Regression.](https://dblp.org/rec/conf/icml/ParkSSM21)
+- 2021: [Counterfactual Mean Embeddings.](https://dblp.org/rec/journals/jmlr/MuandetKSM21)
+- 2021: [Instrument Space Selection for Kernel Maximum Moment Restriction](https://doi.org/10.48550/arxiv.2106.03340)
+- 2021: [Instrument Space Selection for Kernel Maximum Moment Restriction.](https://dblp.org/rec/journals/corr/abs-2106-03340)
+- 2021: [MATE: Plugging in Model Awareness to Task Embedding for Meta Learning](https://doi.org/10.3929/ethz-b-000466892)
+- 2021: [Proximal Causal Learning with Kernels: Two-Stage Estimation and Moment Restriction](https://doi.org/10.48550/arxiv.2105.04544)
+- 2021: [Proximal Causal Learning with Kernels: Two-Stage Estimation and Moment Restriction.](https://dblp.org/rec/conf/icml/MastouriZGKSKGM21)
+- 2020: [A Measure-Theoretic Approach to Kernel Conditional Mean Embeddings](https://doi.org/10.48550/arxiv.2002.03689)
+- 2020: [A Measure-Theoretic Approach to Kernel Conditional Mean Embeddings.](https://dblp.org/rec/conf/nips/ParkM20)
+- 2020: [A New Distribution-Free Concept for Representing, Comparing, and Propagating Uncertainty in Dynamical Systems with Kernel Probabilistic Programming](https://doi.org/10.1016/j.ifacol.2020.12.557)
+- 2020: [Dual Instrumental Variable Regression](https://doi.org/10.48550/arxiv.1910.12358)
+- 2020: [Dual Instrumental Variable Regression.](https://dblp.org/rec/conf/nips/MuandetMLR20)
+- 2020: [Eigendecompositions of Transfer Operators in Reproducing Kernel Hilbert Spaces.](https://dblp.org/rec/journals/jns/KlusSM20) [metadata conflict retained]
+- 2020: [Fair Decisions Despite Imperfect Predictions](https://doi.org/10.48550/arxiv.1902.02979)
+- 2020: [Fair Decisions Despite Imperfect Predictions.](https://dblp.org/rec/conf/aistats/KilbertusRSMV20)
+- 2020: [Grasping Field: Learning Implicit Representations for Human Grasps.](https://dblp.org/rec/conf/3dim/KarunratanakulY20)
+- 2020: [Grasping Field: Learning Implicit Representations for Human Grasps.](https://dblp.org/rec/journals/corr/abs-2008-04451)
+- 2020: [Kernel Conditional Density Operators](https://doi.org/10.48550/arxiv.1905.11255)
+- 2020: [Kernel Conditional Density Operators.](https://dblp.org/rec/conf/aistats/SchusterMKM20)
+- 2020: [Kernel Conditional Moment Test via Maximum Moment Restriction](https://doi.org/10.48550/arxiv.2002.09225)
+- 2020: [Kernel Conditional Moment Test via Maximum Moment Restriction.](https://dblp.org/rec/conf/uai/MuandetJK20)
+- 2020: [Learning Kernel Tests Without Data Splitting](https://doi.org/10.48550/arxiv.2006.02286)
+- 2020: [Learning Kernel Tests Without Data Splitting.](https://dblp.org/rec/conf/nips/KublerJSM20)
+- 2020: [MATE: Plugging in Model Awareness to Task Embedding for Meta Learning.](https://dblp.org/rec/conf/nips/ChenWTM20)
+- 2020: [Maximum Moment Restriction for Instrumental Variable Regression.](https://dblp.org/rec/journals/corr/abs-2010-07684)
+- 2020: [Regularised Least-Squares Regression with Infinite-Dimensional Output Space](https://doi.org/10.48550/arxiv.2010.10973)
+- 2020: [Regularised Least-Squares Regression with Infinite-Dimensional Output Space.](https://dblp.org/rec/journals/corr/abs-2010-10973)
+- 2019: [A New Distribution-Free Concept for Representing, Comparing, and Propagating Uncertainty in Dynamical Systems with Kernel Probabilistic Programming.](https://dblp.org/rec/journals/corr/abs-1911-11082)
+- 2019: [Dual IV: A Single Stage Instrumental Variable Regression.](https://dblp.org/rec/journals/corr/abs-1910-12358)
+- 2019: [Eigendecompositions of Transfer Operators in Reproducing Kernel Hilbert Spaces](https://doi.org/10.1007/s00332-019-09574-z) [metadata conflict retained]
+- 2019: [Frontal low-rank random tensors for high-order feature representation](https://openalex.org/W3007352569)
+- 2019: [Improving Consequential Decision Making under Imperfect Predictions.](https://dblp.org/rec/journals/corr/abs-1902-02979)
+- 2019: [Kernel Conditional Density Operators.](https://dblp.org/rec/journals/corr/abs-1905-11255)
+- 2019: [Local Temporal Bilinear Pooling for Fine-Grained Action Parsing.](https://dblp.org/rec/conf/cvpr/ZhangTMJN19)
+- 2019: [Low-rank Random Tensor for Bilinear Pooling.](https://dblp.org/rec/journals/corr/abs-1906-01004)
+- 2019: [Private Causal Inference using Propensity Scores.](https://dblp.org/rec/journals/corr/abs-1905-12592)
+- 2019: [Quantum Mean Embedding of Probability Distributions.](https://dblp.org/rec/journals/corr/abs-1905-13526)
+- 2019: [Quantum mean embedding of probability distributions](https://doi.org/10.1103/physrevresearch.1.033159)
+- 2019: [Witnessing Adversarial Training in Reproducing Kernel Hilbert Spaces.](https://dblp.org/rec/journals/corr/abs-1901-09206)
+- 2018: [Counterfactual Mean Embedding: A Kernel Method for Nonparametric Causal Inference.](https://dblp.org/rec/journals/corr/abs-1805-08845)
+- 2018: [Design and Analysis of the NIPS 2016 Review Process.](https://dblp.org/rec/journals/jmlr/ShahTMGL18)
+- 2018: [Local Temporal Bilinear Pooling for Fine-grained Action Parsing.](https://dblp.org/rec/journals/corr/abs-1812-01922)
+- 2017: [Design and Analysis of the NIPS 2016 Review Process](https://doi.org/10.48550/arxiv.1708.09794)
+- 2017: [Design and Analysis of the NIPS 2016 Review Process.](https://dblp.org/rec/journals/corr/abs-1708-09794)
+- 2017: [Eigendecompositions of Transfer Operators in Reproducing Kernel Hilbert Spaces.](https://dblp.org/rec/journals/corr/abs-1712-01572)
+- 2017: [Kernel Mean Embedding of Distributions: A Review and Beyond](https://doi.org/10.1561/9781680832891)
+- 2017: [Kernel Mean Embedding of Distributions: A Review and Beyond.](https://dblp.org/rec/journals/ftml/MuandetFSS17)
+- 2017: [Minimax Estimation of Kernel Mean Embeddings.](https://dblp.org/rec/journals/jmlr/TolstikhinSM17)
+- 2016: [Kernel Mean Embedding of Distributions: A Review and Beyonds.](https://dblp.org/rec/journals/corr/MuandetFSS16)
+- 2016: [Kernel Mean Shrinkage Estimators.](https://dblp.org/rec/journals/jmlr/MuandetSFGS16)
+- 2016: [Minimax Estimation of Kernel Mean Embeddings](https://doi.org/10.48550/arxiv.1602.04361)
+- 2016: [TerseSVM : A Scalable Approach for Learning Compact Models in Large-scale Classification.](https://dblp.org/rec/conf/sdm/BabbarMS16)

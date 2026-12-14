@@ -1,0 +1,123 @@
+# Marcel Böhme
+
+Canonical PI: Marcel Böhme.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://mboehme.github.io/](https://mboehme.github.io/).
+
+- 2026: [An Empirical Study of Fuzz Harness Degradation](https://doi.org/10.1145/3808172)
+- 2026: [Cottontail: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation.](https://dblp.org/rec/conf/sp/TuLLCJB26)
+- 2026: [Empirical Computation: Prompting versus Programming](https://doi.org/10.1145/3832783.3834540) [provisional CISPA link]
+- 2026: [Evaluating LLM-Based Regression Test Generation.](https://dblp.org/rec/journals/pacmse/LiuLLB26)
+- 2026: [Feature-Focused Test Generation](https://doi.org/10.1145/3832783.3837479) [provisional CISPA link]
+- 2026: [Fuzzing: On Benchmarking Outcome as a Function of Benchmark Properties.](https://dblp.org/rec/journals/tosem/WolffBR26)
+- 2026: [How and Why Agents Can Identify Bug-Introducing Commits.](https://dblp.org/rec/journals/corr/abs-2603-29378)
+- 2026: [ICSE 2022 Sustainability Report.](https://dblp.org/rec/journals/corr/abs-2603-01541)
+- 2026: [ICSE 2023 Sustainability Report.](https://dblp.org/rec/journals/corr/abs-2603-02694)
+- 2026: [In Bugs We Trust? On Measuring the Randomness of a Fuzzer Benchmarking Outcome.](https://dblp.org/rec/journals/pacmse/MadadiLAB26)
+- 2026: [Incoherence as Oracle-less Measure of Error in LLM-Based Code Generation.](https://dblp.org/rec/conf/aaai/ValentinMSB26)
+- 2026: [Keynote Talk: Adversarial Benchmarking An Urgent Call for a Stronger Signal of Technological Progress.](https://dblp.org/rec/conf/icst/Bohme26)
+- 2026: [LLM-Based Agents for Identifying Bug-Introducing Commits](https://doi.org/10.1145/3832783.3834337) [provisional CISPA link]
+- 2026: [On Interaction Effects in Greybox Fuzzing](https://doi.org/10.1145/3744916.3773128)
+- 2026: [VeriGrey: Greybox Agent Validation.](https://dblp.org/rec/journals/corr/abs-2603-17639)
+- 2026: [Vital: Vulnerability-Oriented Symbolic Execution via Type-Unsafe Pointer-Guided Monte Carlo Tree Search](https://doi.org/10.1145/3786795)
+- 2025: [A Comparative Study of Fuzzers and Static Analysis Tools for Finding Memory Unsafety in C and C++.](https://dblp.org/rec/journals/corr/abs-2505-22052)
+- 2025: [AFLNet Five Years Later: On Coverage-Guided Protocol Fuzzing.](https://dblp.org/rec/journals/tse/MengPBR25)
+- 2025: [Accounting for Missing Events in Statistical Information Leakage Analysis.](https://dblp.org/rec/conf/icse/0001MB25)
+- 2025: [An Empirical Study of Fuzz Harness Degradation.](https://dblp.org/rec/journals/corr/abs-2505-06177)
+- 2025: [Bootstrapping Fuzzers for Compilers of Low-Resource Language Dialects Using Language Models.](https://dblp.org/rec/journals/corr/abs-2512-05887)
+- 2025: [Can LLM Generate Regression Tests for Software Commits?](https://dblp.org/rec/journals/corr/abs-2501-11086)
+- 2025: [Empirical Computation.](https://dblp.org/rec/journals/corr/abs-2503-10954)
+- 2025: [Estimating Correctness Without Oracles in LLM-Based Code Generation.](https://dblp.org/rec/journals/corr/abs-2507-00057)
+- 2025: [How Much is Unseen Depends Chiefly on Information About the Seen](https://doi.org/10.48550/arxiv.2402.05835) [metadata conflict retained]
+- 2025: [How Much is Unseen Depends Chiefly on Information About the Seen.](https://dblp.org/rec/conf/iclr/LeeB25)
+- 2025: [How to Solve Cybersecurity Once and For All.](https://dblp.org/rec/journals/ieeesp/Bohme25)
+- 2025: [Invivo Fuzzing by Amplifying Actual Executions.](https://dblp.org/rec/conf/icse/GallandB25)
+- 2025: [Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation.](https://dblp.org/rec/journals/corr/abs-2504-17542)
+- 2025: [MendelFuzz: The Return of the Deterministic Stage.](https://dblp.org/rec/journals/pacmse/ZhengTBP25)
+- 2025: [On Interaction Effects in Greybox Fuzzing.](https://dblp.org/rec/journals/corr/abs-2510-19984)
+- 2025: [Software Security Analysis in 2030 and Beyond: A Research Roadmap.](https://dblp.org/rec/journals/tosem/BohmeBBCLS25)
+- 2025: [Top Score on the Wrong Exam: On Benchmarking in Machine Learning for Vulnerability Detection.](https://dblp.org/rec/journals/pacmse/RisseLB25)
+- 2024: [AFLNet Five Years Later: On Coverage-Guided Protocol Fuzzing.](https://dblp.org/rec/journals/corr/abs-2412-20324)
+- 2024: [Extrapolating Coverage Rate in Greybox Fuzzing.](https://dblp.org/rec/conf/icse/Liyanage0TB24)
+- 2024: [Fundamental Challenges in Cybersecurity and a Philosophy of Vulnerability-Guided Hardening](https://doi.org/10.48550/arxiv.2402.01944) [metadata conflict retained]
+- 2024: [Guarantees in Software Security.](https://dblp.org/rec/journals/corr/abs-2402-01944) [metadata conflict retained]
+- 2024: [How Much is Unseen Depends Chiefly on Information About the Seen.](https://dblp.org/rec/journals/corr/abs-2402-05835) [metadata conflict retained]
+- 2024: [Large Language Model guided Protocol Fuzzing](https://doi.org/10.14722/ndss.2024.24556)
+- 2024: [Large Language Model guided Protocol Fuzzing.](https://dblp.org/rec/conf/ndss/MengMBR24)
+- 2024: [On the Impact of Lower Recall and Precision in Defect Prediction for Guiding Search-based Software Testing.](https://dblp.org/rec/journals/tosem/PereraTAB24)
+- 2024: [Software Security Analysis in 2030 and Beyond: A Research Roadmap.](https://dblp.org/rec/journals/corr/abs-2409-17844)
+- 2024: [Testing Side-channel Security of Cryptographic Implementations against Future Microarchitectures.](https://dblp.org/rec/conf/ccs/BartheBCCGGRSWY24)
+- 2024: [Testing side-channel security of cryptographic implementations against future microarchitectures.](https://dblp.org/rec/journals/corr/abs-2402-00641)
+- 2024: [Top Score on the Wrong Exam: On Benchmarking in Machine Learning for Vulnerability Detection.](https://dblp.org/rec/journals/corr/abs-2408-12986)
+- 2024: [Uncovering the Limits of Machine Learning for Automatic Vulnerability Detection](https://doi.org/10.48550/arxiv.2306.17193) [metadata conflict retained]
+- 2024: [Uncovering the Limits of Machine Learning for Automatic Vulnerability Detection.](https://dblp.org/rec/conf/uss/RisseB24)
+- 2024: [Vital: Vulnerability-Oriented Symbolic Execution via Type-Unsafe Pointer-Guided Monte Carlo Tree Search.](https://dblp.org/rec/journals/corr/abs-2408-08772)
+- 2023: [An Experimental Assessment of Using Theoretical Defect Predictors to Guide Search-Based Software Testing.](https://dblp.org/rec/journals/tse/PereraATB23) [metadata conflict retained]
+- 2023: [Boosting Fuzzer Efficiency: An Information Theoretic Perspective.](https://dblp.org/rec/journals/cacm/BohmeMC23)
+- 2023: [Continuous Fuzzing: A Study of the Effectiveness and Scalability of Fuzzing in CI/CD Pipelines.](https://dblp.org/rec/conf/icse/KloosterTBHB23)
+- 2023: [Evaluating the Impact of Experimental Assumptions in Automated Fault Localization.](https://dblp.org/rec/conf/icse/SoremekunKBP23)
+- 2023: [Finding Bug-Inducing Program Environments.](https://dblp.org/rec/journals/corr/abs-2304-10044)
+- 2023: [Green Fuzzing: A Saturation-Based Stopping Criterion using Vulnerability Prediction.](https://dblp.org/rec/conf/issta/LippEKPBB23)
+- 2023: [Human-in-the-Loop Automatic Program Repair.](https://dblp.org/rec/journals/tse/GeethalBP23)
+- 2023: [Limits of Machine Learning for Automatic Vulnerability Detection.](https://dblp.org/rec/journals/corr/abs-2306-17193) [metadata conflict retained]
+- 2023: [Precise Data-Driven Approximation for Program Analysis via Fuzzing.](https://dblp.org/rec/conf/kbse/ParasaramBMB23)
+- 2023: [Reachable Coverage: Estimating Saturation in Fuzzing.](https://dblp.org/rec/conf/icse/LiyanageBTL23)
+- 2023: [SBFT Tool Competition 2023 - Fuzzing Track.](https://dblp.org/rec/conf/icse/LiuMBCA23)
+- 2023: [SBFT Tool Competition 2023 - Fuzzing Track.](https://dblp.org/rec/journals/corr/abs-2304-10070)
+- 2023: [Statistical Reachability Analysis.](https://dblp.org/rec/conf/sigsoft/0009B23)
+- 2022: [An Experimental Assessment of Using Theoretical Defect Predictors to Guide Search-Based Software Testing](https://doi.org/10.1109/tse.2022.3147008) [metadata conflict retained]
+- 2022: [Effectiveness and Scalability of Fuzzing Techniques in CI/CD Pipelines.](https://dblp.org/rec/journals/corr/abs-2205-14964)
+- 2022: [Explainable Fuzzer Evaluation.](https://dblp.org/rec/journals/corr/abs-2212-09519)
+- 2022: [FuzzTastic: A Fine-grained, Fuzzer-agnostic Coverage Analyzer.](https://dblp.org/rec/conf/icse/LippEHBPB22)
+- 2022: [FuzzTastic: a fine-grained, fuzzer-agnostic coverage analyzer](https://doi.org/10.1145/3510454.3516847)
+- 2022: [Human-in-the-loop oracle learning for semantic bugs in string processing programs.](https://dblp.org/rec/conf/issta/KapugamaPAB22)
+- 2022: [On the Reliability of Coverage-Based Fuzzer Benchmarking.](https://dblp.org/rec/conf/icse/BohmeSM22)
+- 2022: [Stateful Greybox Fuzzing.](https://dblp.org/rec/conf/uss/BaBMR22)
+- 2022: [Stateful Greybox Fuzzing.](https://dblp.org/rec/journals/corr/abs-2204-02545)
+- 2022: [Statistical Reasoning About Programs](https://doi.org/10.1145/3510455.3512796)
+- 2022: [Statistical Reasoning About Programs.](https://dblp.org/rec/conf/icse/Bohme22)
+- 2021: [Defect Prediction Guided Search-Based Software Testing.](https://dblp.org/rec/journals/corr/abs-2109-12645)
+- 2021: [Estimating residual risk in greybox fuzzing.](https://dblp.org/rec/conf/sigsoft/BohmeLW21)
+- 2021: [Fuzzing: Challenges and Reflections.](https://dblp.org/rec/journals/software/BohmeCR21) [metadata conflict retained]
+- 2021: [How good does a Defect Predictor need to be to guide Search-Based Software Testing?](https://dblp.org/rec/journals/corr/abs-2110-02682)
+- 2021: [Locating Faults with Program Slicing: An Empirical Analysis.](https://dblp.org/rec/journals/corr/abs-2101-03008)
+- 2021: [Locating faults with program slicing: an empirical analysis.](https://dblp.org/rec/journals/ese/SoremekunKBZ21)
+- 2021: [Regression Greybox Fuzzing.](https://dblp.org/rec/conf/ccs/ZhuB21)
+- 2021: [Smart Greybox Fuzzing.](https://dblp.org/rec/journals/tse/PhamBSCR21)
+- 2020: [AFLNET: A Greybox Fuzzer for Network Protocols.](https://dblp.org/rec/conf/icst/PhamBR20)
+- 2020: [Boosting fuzzer efficiency: an information theoretic perspective.](https://dblp.org/rec/conf/sigsoft/BohmeMC20)
+- 2020: [Defect Prediction Guided Search-Based Software Testing.](https://dblp.org/rec/conf/kbse/PereraABT20)
+- 2020: [Fuzzing: Challenges and Reflections](https://doi.org/10.1109/ms.2020.3016773) [metadata conflict retained]
+- 2020: [Fuzzing: on the exponential cost of vulnerability discovery.](https://dblp.org/rec/conf/sigsoft/BohmeF20)
+- 2020: [Human-In-The-Loop Automatic Program Repair.](https://dblp.org/rec/conf/icst/BohmeGP20)
+- 2020: [HyDiff: hybrid differential software analysis.](https://dblp.org/rec/conf/icse/NollerPBSNG20)
+- 2020: [Time-travel testing of Android apps.](https://dblp.org/rec/conf/icse/DongBCR20)
+- 2019: [Assurance in software testing: a roadmap.](https://dblp.org/rec/conf/icse/Bohme19) [metadata conflict retained]
+- 2019: [Assurances in Software Testing: A Roadmap](https://doi.org/10.1109/icse-nier.2019.00010) [metadata conflict retained]
+- 2019: [Coverage-Based Greybox Fuzzing as Markov Chain.](https://dblp.org/rec/journals/tse/BohmePR19) [metadata conflict retained]
+- 2019: [Fuzzing and Symbolic Execution: Reflections, Challenges, and Opportunities (NII Shonan Meeting 160).](https://dblp.org/rec/journals/shonan-reports/BohmeCR19)
+- 2019: [Human-In-The-Loop Automatic Program Repair.](https://dblp.org/rec/journals/corr/abs-1912-07758)
+- 2019: [MCPA: Program Analysis as Machine Learning](https://doi.org/10.48550/arxiv.1911.04687)
+- 2019: [MCPA: Program Analysis as Machine Learning.](https://dblp.org/rec/journals/corr/abs-1911-04687)
+- 2018: [A correlation study between automated program repair and test-suite metrics.](https://dblp.org/rec/conf/icse/YiTMBR18)
+- 2018: [A correlation study between automated program repair and test-suite metrics.](https://dblp.org/rec/journals/ese/YiTMBR18) [metadata conflict retained]
+- 2018: [Assurances in Software Testing: A Roadmap.](https://dblp.org/rec/journals/corr/abs-1807-10255)
+- 2018: [Detecting Information Flow by Mutating Input Data.](https://dblp.org/rec/conf/se/MathisASBZ18)
+- 2018: [STADS: Software Testing as Species Discovery.](https://dblp.org/rec/journals/tosem/Bohme18)
+- 2018: [STADS: Software Testing as Species Discovery.](https://dblp.org/rec/journals/corr/abs-1803-02130)
+- 2018: [Smart Greybox Fuzzing.](https://dblp.org/rec/journals/corr/abs-1811-09447)
+- 2018: [Verifying the long-run behavior of probabilistic system models in the presence of uncertainty.](https://dblp.org/rec/conf/sigsoft/LlerenaBBSR18)
+- 2018: [Wo ist der Fehler und wie wird er behoben? Ein Experiment mit Softwareentwicklern.](https://dblp.org/rec/conf/se/BohmeS0UZ18)
+- 2018: [Wo ist der Fehler und wie wird er behoben? Ein Experiment mit Softwareentwicklern.](https://doi.org/10.60882/cispa.25745226)
+- 2017: [A correlation study between automated program repair and test-suite metrics](https://doi.org/10.1007/s10664-017-9552-y) [metadata conflict retained]
+- 2017: [Coverage-Based Greybox Fuzzing as Markov Chain](https://doi.org/10.1109/tse.2017.2785841) [metadata conflict retained]
+- 2017: [Detecting information flow by mutating input data.](https://dblp.org/rec/conf/kbse/MathisASBZ17)
+- 2017: [Directed Greybox Fuzzing.](https://dblp.org/rec/conf/ccs/BohmePNR17)
+- 2017: [How Developers Debug Software — The DBGBENCH Dataset](https://doi.org/10.1109/icse-c.2017.94) [metadata conflict retained]
+- 2017: [How developers debug software the DbgBench dataset: poster.](https://dblp.org/rec/conf/icse/BohmeS0UZ17) [metadata conflict retained]
+- 2017: [Where is the bug and how is it fixed? an experiment with practitioners.](https://dblp.org/rec/conf/sigsoft/BohmeS0UZ17)
+- 2016: [A Probabilistic Analysis of the Efficiency of Automated Software Testing.](https://dblp.org/rec/journals/tse/BohmeP16)
+- 2016: [Coverage-based Greybox Fuzzing as Markov Chain.](https://dblp.org/rec/conf/ccs/BohmePR16)
+- 2016: [Model-based whitebox fuzzing for program binaries.](https://dblp.org/rec/conf/kbse/PhamBR16)

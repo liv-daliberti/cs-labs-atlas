@@ -59,9 +59,16 @@ for name, url in choices.items():
     tie_quote = text[max(0, tie.start() - 70):tie.end() + 140]
     soup = BeautifulSoup(W.capture_body_view(base64.b64decode(originals[source['sha256']])), 'html.parser')
     headings = ([soup.title.get_text(' ', strip=True)] if soup.title else []) + [h.get_text(' ', strip=True) for h in soup.select('h1,h2,h3,h4')]
-    heading_text = ' | '.join(headings)
+    # The captured heading inventory includes talks, publications and employer
+    # captions. Only the site's own title qualifies by default. Windl's own
+    # first-person group description is an additional explicit group heading.
+    kind_parts = headings[:1]
+    if name == 'Maximiliane Windl':
+        kind_parts += [h for h in headings if 'My group develops intelligent environments' in h]
+        assert len(kind_parts) == 2
+    heading_text = ' | '.join(kind_parts)
     kind = W.site_kind(url, heading_text, W.school_domains('cispa'), W.dept_hosts('cispa'))
-    note = 'Captured title/headings; group heading: ' + heading_text
+    note = 'Own site title / explicit first-person group description; external event titles and institutional affiliation captions excluded; group heading: ' + heading_text
     reviews.append(dict(person=name, url=url, decision='website_found', sha256=source['sha256'], name_quote=name_quote,
                         tie_quote=tie_quote, at=source['fetched_at'], reviewer='codex-cispa-1214', reviewed_on='2026-12-14',
                         reason='Actual owned original names the PI and explicitly states the CISPA tie.',
@@ -81,7 +88,7 @@ for name, url in choices.items():
     r.update(evidence=dict(url=source['actual_document_url'], sha256=source['sha256'], quote=name_quote,
                            original_url=url, source_fetched_at=source['fetched_at']),
              students_page_status='pending_review', papers_page_status='pending_review',
-             source_heading_quote_parts=headings)
+             source_heading_quote_parts=headings, kind_heading_quote_parts=kind_parts)
     r.setdefault('checks', []).extend([check, dict(source='candidate_site', url=url, at=source['fetched_at'], result='ok', sha256=source['sha256'], capture_url=source.get('capture_url'))])
     r.update(url=url, sha256=source['sha256'], coverage='website', status='found', kind=kind,
              reason_code='lab_site' if kind == 'lab_site' else 'pi_homepage_only_no_lab_site',

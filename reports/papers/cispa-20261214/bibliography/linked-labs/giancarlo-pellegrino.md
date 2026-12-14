@@ -1,0 +1,85 @@
+# Giancarlo Pellegrino
+
+Canonical PI: Giancarlo Pellegrino.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/pellegrino](https://cispa.de/en/research/groups/pellegrino).
+
+- 2026: [A Large-scale Measurement of In-Page Prompt Injections Against LLM Web Agents](https://doi.org/10.1145/3830454.3846661)
+- 2026: [Behind the Curtain: How Shared Hosting Providers Respond to Vulnerability Notifications.](https://dblp.org/rec/conf/sp/StivalaMHP26) [provisional CISPA link]
+- 2026: [Call Me Maybe: Enhancing JavaScript Call Graph Construction using Graph Neural Networks](https://doi.org/10.60882/cispa.32771373) [provisional CISPA link]
+- 2026: [From Signup to Takedown: An Analysis of Malicious File Distribution in Free Hosting Providers](https://doi.org/10.60882/cispa.32780256) [provisional CISPA link]
+- 2026: [Indirect Prompt Injection in the Wild: An Empirical Study of Prevalence, Techniques, and Objectives](https://doi.org/10.60882/cispa.32770638) [provisional CISPA link]
+- 2026: [Indirect Prompt Injection in the Wild: An Empirical Study of Prevalence, Techniques, and Objectives.](https://dblp.org/rec/journals/corr/abs-2604-27202)
+- 2026: [Omniscience for the Masses: New Threats in the Metaverse's Democratized World Creation](https://doi.org/10.48550/arxiv.2609.12554) [provisional CISPA link]
+- 2026: [Omniscience for the Masses: New Threats in the Metaverse's Democratized World Creation](https://doi.org/10.1145/3830454.3846573)
+- 2026: [Rag n' Roll: A Framework to Evaluate Indirect Prompt Manipulation Attacks against RAG-based Applications](https://doi.org/10.1145/3847352.3848095)
+- 2026: [You Get What You Sample: Evaluating Sampling Strategies for Web Security Measurements](https://doi.org/10.48550/arxiv.2609.11218) [provisional CISPA link]
+- 2026: [You Get What You Sample: Evaluating Sampling Strategies for Web Security Measurements](https://doi.org/10.1145/3830454.3846754)
+- 2025: [Behind the Curtain: How Shared Hosting Providers Respond to Vulnerability Notifications.](https://dblp.org/rec/journals/corr/abs-2512-01891)
+- 2025: [CHARON: Polyglot Code Analysis for Detecting Vulnerabilities in Scripting Languages Native Extensions.](https://dblp.org/rec/conf/eurosp/ScholtesKSP25) [provisional CISPA link]
+- 2025: [Call Me Maybe: Enhancing JavaScript Call Graph Construction using Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2506-18191)
+- 2025: [Data and materials for "Permission Rationales in the Web Ecosystem: An Exploration of Rationale Text and Design Patterns"](https://openalex.org/W7170120249)
+- 2025: [Do (Not) Follow the White Rabbit: Challenging the Myth of Harmless Open Redirection](https://doi.org/10.14722/ndss.2025.240523) [provisional CISPA link]
+- 2025: [Do (Not) Follow the White Rabbit: Challenging the Myth of Harmless Open Redirection.](https://dblp.org/rec/conf/ndss/KhodayariGP25)
+- 2025: [Exploration of the Dynamics of Buy and Sale of Social Media Accounts.](https://dblp.org/rec/conf/imc/BeluriAKSPH25) [provisional CISPA link]
+- 2025: [Exploring the Design Space for Security Warnings in Immersive Environments.](https://dblp.org/rec/conf/eurosp/MengasciniWWSP25) [provisional CISPA link]
+- 2025: [In the DOM We Trust: Exploring the Hidden Dangers of Reading from the DOM on the Web.](https://dblp.org/rec/conf/ccs/DrescherMK0BJP25) [provisional CISPA link]
+- 2025: [Less is More: Boosting Coverage of Web Crawling through Adversarial Multi-Armed Bandit.](https://dblp.org/rec/conf/dsn/CazzaroCKSP25) [provisional CISPA link]
+- 2025: [Permission Rationales in the Web Ecosystem: An Exploration of Rationale Text and Design Patterns.](https://dblp.org/rec/conf/chi/ElbitarKHSEPB25) [provisional CISPA link]
+- 2025: [YuraScanner: A Task-driven Web Application Scanner](https://doi.org/10.14722/ndss.2025.240388) [provisional CISPA link]
+- 2025: [YuraScanner: Leveraging LLMs for Task-driven Web App Scanning.](https://dblp.org/rec/conf/ndss/StafeevRSKP25)
+- 2024: [Exploration of the Dynamics of Buy and Sale of Social Media Accounts.](https://dblp.org/rec/journals/corr/abs-2412-14985)
+- 2024: [Rag and Roll: An End-to-End Evaluation of Indirect Prompt Manipulations in LLM-based Application Frameworks.](https://dblp.org/rec/journals/corr/abs-2408-05025) [provisional CISPA link]
+- 2024: [SSRF vs. Developers: A Study of SSRF-Defenses in PHP Applications](https://doi.org/10.60882/cispa.27118431) [provisional CISPA link]
+- 2024: [SSRF vs. Developers: A Study of SSRF-Defenses in PHP Applications.](https://dblp.org/rec/conf/uss/WesselsKPJ24)
+- 2024: [SoK: State of the Krawlers - Evaluating the Effectiveness of Crawling Algorithms for Web Security Measurements](https://doi.org/10.60882/cispa.25381438) [provisional CISPA link]
+- 2024: [SoK: State of the Krawlers - Evaluating the Effectiveness of Crawling Algorithms for Web Security Measurements.](https://dblp.org/rec/conf/uss/StafeevP24)
+- 2024: [The Big Brother's New Playground: Unmasking the Illusion of Privacy in Web Metaverses from a Malicious User's Perspective.](https://dblp.org/rec/conf/ccs/MengasciniAP24) [provisional CISPA link]
+- 2024: [The Great Request Robbery: An Empirical Study of Client-side Request Hijacking Vulnerabilities on the Web.](https://dblp.org/rec/conf/sp/KhodayariBP24) [provisional CISPA link]
+- 2024: [Uncovering the Role of Support Infrastructure in Clickbait PDF Campaigns.](https://dblp.org/rec/conf/eurosp/StivalaSMGP24) [provisional CISPA link]
+- 2024: [Uncovering the Role of Support Infrastructure in Clickbait PDF Campaigns.](https://dblp.org/rec/journals/corr/abs-2408-06133)
+- 2023: [A Large-Scale Study of Phishing PDF Documents.](https://dblp.org/rec/journals/corr/abs-2308-01273)
+- 2023: [From Attachments to SEO: Click Here to Learn More about Clickbait PDFs!](https://dblp.org/rec/conf/acsac/StivalaAMGFP23) [provisional CISPA link]
+- 2023: [It's (DOM) Clobbering Time: Attack Techniques, Prevalence, and Defenses.](https://dblp.org/rec/conf/sp/KhodayariP23) [provisional CISPA link]
+- 2023: [The Leaky Web: Automated Discovery of Cross-Site Information Leaks in Browsers and the Web.](https://dblp.org/rec/conf/sp/RautenstrauchPS23) [provisional CISPA link]
+- 2022: [TESTABLE: Testability-driven security and privacy testing for Web Applications](https://doi.org/10.5281/zenodo.7068721) [provisional CISPA link]
+- 2022: [The State of the SameSite: Studying the Usage, Effectiveness, and Adequacy of SameSite Cookies.](https://dblp.org/rec/conf/sp/KhodayariP22) [provisional CISPA link]
+- 2021: [Black Widow: Blackbox Data-driven Web Scanning.](https://dblp.org/rec/conf/sp/ErikssonPS21) [provisional CISPA link]
+- 2021: [JAW: Studying Client-side CSRF with Hybrid Property Graphs and Declarative Traversals](https://doi.org/10.60882/cispa.24613581) [provisional CISPA link]
+- 2021: [JAW: Studying Client-side CSRF with Hybrid Property Graphs and Declarative Traversals.](https://dblp.org/rec/conf/uss/KhodayariP21)
+- 2021: [Where We Stand (or Fall): An Analysis of CSRF Defenses in Web Frameworks.](https://dblp.org/rec/conf/raid/LikajKP21) [provisional CISPA link]
+- 2020: [Automatic Uncovering of Hidden Behaviors From Input Validation in Mobile Apps.](https://dblp.org/rec/conf/sp/ZhaoZDPL20) [provisional CISPA link]
+- 2020: [Deceptive Previews: A Study of the Link Preview Trustworthiness in Social Platforms](https://doi.org/10.14722/ndss.2020.24252) [provisional CISPA link]
+- 2020: [Deceptive Previews: A Study of the Link Preview Trustworthiness in Social Platforms.](https://dblp.org/rec/conf/ndss/StivalaP20)
+- 2020: [Raccoon: Automated Verification of Guarded Race Conditions in Web Applications](https://doi.org/10.60882/cispa.24613170) [provisional CISPA link]
+- 2020: [Raccoon: automated verification of guarded race conditions in web applications.](https://dblp.org/rec/conf/sac/KochSJP20)
+- 2020: [SentiNet: Detecting Localized Universal Attack Against Deep Learning Systems](https://doi.org/10.60882/cispa.24613338) [provisional CISPA link]
+- 2020: [SentiNet: Detecting Localized Universal Attacks Against Deep Learning Systems.](https://dblp.org/rec/conf/sp/ChouTP20) [provisional CISPA link]
+- 2019: [AdVersarial](https://doi.org/10.1145/3319535.3354222) [metadata conflict retained] [provisional CISPA link]
+- 2019: [AdVersarial: Perceptual Ad Blocking meets Adversarial Machine Learning](https://doi.org/10.48550/arxiv.1811.03194) [provisional CISPA link]
+- 2019: [AdVersarial: Perceptual Ad Blocking meets Adversarial Machine Learning.](https://dblp.org/rec/conf/ccs/TramerDRPB19) [metadata conflict retained]
+- 2019: [Fidelius: Protecting User Secrets from Compromised Browsers](https://doi.org/10.60882/cispa.24612837) [provisional CISPA link]
+- 2019: [Fidelius: Protecting User Secrets from Compromised Browsers](https://doi.org/10.22028/d291-47354)
+- 2019: [Fidelius: Protecting User Secrets from Compromised Browsers.](https://dblp.org/rec/conf/sp/EskandarianCBBF19)
+- 2019: [Geo-locating Drivers: A Study of Sensitive Data Leakage in Ride-Hailing Services](https://doi.org/10.14722/ndss.2019.23052) [provisional CISPA link]
+- 2019: [Geo-locating Drivers: A Study of Sensitive Data Leakage in Ride-Hailing Services.](https://dblp.org/rec/conf/ndss/ZhaoZPL19)
+- 2018: [Ad-versarial: Defeating Perceptual Ad-Blocking.](https://dblp.org/rec/journals/corr/abs-1811-03194)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.14722/ndss.2018.23171)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.22028/d291-47421)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications.](https://dblp.org/rec/conf/ndss/StockPL0R18)
+- 2018: [Fidelius: Protecting User Secrets from Compromised Browsers.](https://dblp.org/rec/journals/corr/abs-1809-04774)
+- 2018: [Formally Reasoning about the Cost and Efficacy of Securing the Email Infrastructure (full version)](https://openalex.org/W2791684433)
+- 2018: [Formally Reasoning about the Cost and Efficacy of Securing the Email Infrastructure.](https://dblp.org/rec/conf/eurosp/SpeicherSKSP0018)
+- 2018: [Il Futuro della Cybersecurity in Italia: Ambiti Progettuali Strategici](https://openalex.org/W7217641598)
+- 2018: [SentiNet: Detecting Physical Attacks Against Deep Learning Systems.](https://dblp.org/rec/journals/corr/abs-1812-00292)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators](https://doi.org/10.22028/d291-47376)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators.](https://dblp.org/rec/conf/sp/OltroggeDSAFRPB18)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs](https://doi.org/10.48550/arxiv.1708.08786)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs.](https://dblp.org/rec/conf/ccs/PellegrinoJ0BR17)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs.](https://dblp.org/rec/journals/corr/abs-1708-08786)
+- 2017: [Who Controls the Internet?: Analyzing Global Threats using Property Graph Traversals.](https://dblp.org/rec/conf/www/SimeonovskiPR017)
+- 2016: [Hey, You Have a Problem: On the Feasibility of Large-Scale Web Vulnerability Notification.](https://dblp.org/rec/conf/uss/StockPRJ016)
+- 2016: [POSTER: Mapping the Landscape of Large-Scale Vulnerability Notifications.](https://dblp.org/rec/conf/ccs/StockPRJ016)
+- 2016: [Uses and Abuses of Server-Side Requests.](https://dblp.org/rec/conf/raid/PellegrinoCBR16)

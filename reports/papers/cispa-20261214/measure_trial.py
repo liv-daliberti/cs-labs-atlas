@@ -46,10 +46,11 @@ with gzip.open(P.data('lab_papers.jsonl.gz', 'cispa'), 'rt') as stream:
 with gzip.open(out / 'before-lab_papers.jsonl.gz', 'rt') as stream:
     original = [json.loads(line) for line in stream if line.strip()]
 assert all(row in papers for row in original)
-result = dict(private=True, pis=len(pis), paper_links=len(papers), labs_with_native_links=len({r['pi'] for r in papers}),
+result = dict(private=P.overlay_main() is not None, pis=len(pis), paper_links=len(papers), labs_with_native_links=len({r['pi'] for r in papers}),
               unique_works=len({r.get('work') or r.get('oa') for r in papers}), original_rows_conserved=len(original),
               website_originals_reverified=verified, website_counts=W.counts(doc),
               gates={str(s): evaluate('cispa', s) for s in [2, 3, 4, 5]})
-(out / 'coherent-trial-summary.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
-subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'cispa', '--reviewed', '--json', str(out / 'coherent-trial-schema.json')], check=True)
+prefix = os.environ.get('CISPA_RESULT_PREFIX', 'coherent-trial')
+(out / (prefix + '-summary.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'cispa', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
 print(json.dumps({k: result[k] for k in ['pis', 'paper_links', 'labs_with_native_links', 'unique_works', 'website_counts']}), flush=True)

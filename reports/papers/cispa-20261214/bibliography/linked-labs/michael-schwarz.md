@@ -1,0 +1,160 @@
+# Michael Schwarz
+
+Canonical PI: Michael Schwarz.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/schwarz](https://cispa.de/en/research/groups/schwarz).
+
+- 2026: [A Systematic Look at Quality-of-Service Feature Effects on Side Channels in AMD SEV-SNP](https://doi.org/10.1007/978-3-032-38692-2_11) [provisional CISPA link]
+- 2026: [Crucible: Retrofitting Commodity CPUs with Vulnerabilities via Transparent Software Emulation.](https://dblp.org/rec/conf/sp/HornetzGS26) [provisional CISPA link]
+- 2026: [Do Compilers Break Constant-Time Guarantees?](https://doi.org/10.1007/978-3-032-07035-7_20) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Lixom: Protecting Encryption Keys with Execute-Only Memory](https://doi.org/10.1007/978-3-032-07024-1_22) [metadata conflict retained] [provisional CISPA link]
+- 2026: [RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence.](https://dblp.org/rec/conf/sp/ThomasS26) [provisional CISPA link]
+- 2026: [SNPeek: Side-Channel Analysis for Privacy Applications on Confidential VMs](https://doi.org/10.14722/ndss.2026.240699) [provisional CISPA link]
+- 2026: [SNPeek: Side-Channel Analysis for Privacy Applications on Confidential VMs.](https://dblp.org/rec/conf/ndss/ZhangCGMSSS26)
+- 2026: [Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors](https://openalex.org/W7203563527) [provisional CISPA link]
+- 2026: [StackWarp: Breaking AMD SEV-SNP Integrity via Deterministic Stack-Pointer Manipulation through the CPU’s Stack Engine](https://doi.org/10.60882/cispa.32771397) [provisional CISPA link]
+- 2026: [TDXRay: Microarchitectural Side-Channel Analysis of Intel TDX for Real-World Workloads.](https://dblp.org/rec/conf/sp/HornetzYCGGMSSZ26) [provisional CISPA link]
+- 2026: [TREVEX: A Black-Box Detection Framework For Data-Flow Transient Execution Vulnerabilities](https://doi.org/10.60882/cispa.32771382)
+- 2026: [Trevex: A Black-Box Detection Framework for Data-Flow Transient Execution Vulnerabilities.](https://dblp.org/rec/conf/sp/WeberTTZS26) [provisional CISPA link]
+- 2026: [Using graph databases for machine learning data-driven conflict forecasting models](https://doi.org/10.2172/3874831)
+- 2026: [Zero-Store Elimination and its Implications on the SIKE Cryptosystem](https://doi.org/10.46586/uasc.2026.003) [provisional CISPA link]
+- 2025: [Cascading Spy Sheets: Exploiting the Complexity of Modern CSS for Email and Browser Fingerprinting](https://doi.org/10.14722/ndss.2025.230238) [provisional CISPA link]
+- 2025: [Cascading Spy Sheets: Exploiting the Complexity of Modern CSS for Email and Browser Fingerprinting.](https://dblp.org/rec/conf/ndss/Trampert00R025)
+- 2025: [Confusing Value with Enumeration: Studying the Use of CVEs in Academia](https://doi.org/10.60882/cispa.29948726)
+- 2025: [Confusing Value with Enumeration: Studying the Use of CVEs in Academia.](https://dblp.org/rec/conf/uss/SchloegelK000WT25)
+- 2025: [Do Compilers Break Constant-Time Guarantees?](https://dblp.org/rec/conf/fc/GerlachPS25) [metadata conflict retained]
+- 2025: [ExfilState: Automated Discovery of Timer-Free Cache Side Channels on ARM CPUs.](https://dblp.org/rec/conf/ccs/ThomasTM025) [provisional CISPA link]
+- 2025: [FARFETCH'D: A Side-Channel Analysis Framework for Privacy Applications on Confidential Virtual Machines.](https://dblp.org/rec/journals/corr/abs-2506-15924)
+- 2025: [Hidden in Plain Sight: Scriptless Microarchitectural Attacks via TrueType Font Hinting](https://doi.org/10.46586/uasc.2025.005) [provisional CISPA link]
+- 2025: [Lixom: Protecting Encryption Keys with Execute-Only Memory.](https://dblp.org/rec/conf/fc/HornetzGS25) [metadata conflict retained]
+- 2025: [Peripheral Instinct: How External Devices Breach Browser Sandboxes.](https://dblp.org/rec/conf/www/TrampertH0SR025) [provisional CISPA link]
+- 2025: [PortPrint: Identifying Inaccessible Code with Port Contention](https://doi.org/10.46586/uasc.2025.004) [provisional CISPA link]
+- 2025: [RISCover: Automatic Discovery of User-exploitable Architectural Security Vulnerabilities in Closed-Source RISC-V CPUs.](https://dblp.org/rec/conf/ccs/ThomasAH000025) [provisional CISPA link]
+- 2025: [Rapid Reversing of Non-Linear CPU Cache Slice Functions: Unlocking Physical Address Leakage.](https://dblp.org/rec/conf/sp/RainerHTHT0025) [provisional CISPA link]
+- 2025: [SCASE: Automated Secret Recovery via Side-Channel-Assisted Symbolic Execution](https://doi.org/10.60882/cispa.29561906)
+- 2025: [SCASE: Automated Secret Recovery via Side-Channel-Assisted Symbolic Execution.](https://dblp.org/rec/conf/uss/00070TLB025)
+- 2025: [SNPeek: Side-Channel Analysis for Privacy Applications on Confidential VMs](https://doi.org/10.60882/cispa.32771400)
+- 2025: [ShadowLoad: Injecting State into Hardware Prefetchers.](https://dblp.org/rec/conf/asplos/HetterichT00BE025) [provisional CISPA link]
+- 2025: [Styled to Steal: The Overlooked Attack Surface in Email Clients.](https://dblp.org/rec/conf/ccs/Trampert0R025) [provisional CISPA link]
+- 2025: [Taming the Linux Memory Allocator for Rapid Prototyping.](https://dblp.org/rec/conf/dimva/ZhangHGS25) [provisional CISPA link]
+- 2024: [A Rowhammer Reproduction Study Using the Blacksmith Fuzzer](https://doi.org/10.1007/978-3-031-51479-1_4) [metadata conflict retained] [provisional CISPA link]
+- 2024: [CacheWarp: Software-based Fault Injection using Selective State Reset](https://doi.org/10.60882/cispa.25060169) [provisional CISPA link]
+- 2024: [CacheWarp: Software-based Fault Injection using Selective State Reset.](https://dblp.org/rec/conf/uss/Zhang00HLK024)
+- 2024: [Efficient and Generic Microarchitectural Hash-Function Recovery.](https://dblp.org/rec/conf/sp/GerlachSFS24) [provisional CISPA link]
+- 2024: [Indirect Meltdown: Building Novel Side-Channel Attacks from Transient-Execution Attacks](https://doi.org/10.1007/978-3-031-51479-1_2) [metadata conflict retained] [provisional CISPA link]
+- 2024: [No Leakage Without State Change: Repurposing Configurable CPU Exceptions to Prevent Microarchitectural Attacks.](https://dblp.org/rec/conf/acsac/WeberNGRS24) [provisional CISPA link]
+- 2024: [Reviving Meltdown 3a](https://doi.org/10.1007/978-3-031-51479-1_5) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Switchpoline: A Software Mitigation for Spectre-BTB and Spectre-BHB on ARMv8.](https://dblp.org/rec/conf/asiaccs/Hetterich00R24) [provisional CISPA link]
+- 2023: [(M)WAIT for It: Bridging the Gap between Microarchitectural and Architectural Side Channels](https://doi.org/10.60882/cispa.24614631) [provisional CISPA link]
+- 2023: [(M)WAIT for It: Bridging the Gap between Microarchitectural and Architectural Side Channels.](https://dblp.org/rec/conf/uss/ZhangK0023)
+- 2023: [A Rowhammer Reproduction Study Using the Blacksmith Fuzzer.](https://dblp.org/rec/conf/esorics/GerlachTPS23) [metadata conflict retained]
+- 2023: [A Security RISC: Microarchitectural Attacks on Hardware RISC-V CPUs.](https://dblp.org/rec/conf/sp/GerlachWZS23) [provisional CISPA link]
+- 2023: [Collide+Power: Leaking Inaccessible Data with Software-based Power Side Channels](https://doi.org/10.60882/cispa.24614619) [provisional CISPA link]
+- 2023: [Collide+Power: Leaking Inaccessible Data with Software-based Power Side Channels.](https://dblp.org/rec/conf/uss/KoglerJG0S0GM23)
+- 2023: [CustomProcessingUnit: Reverse Engineering and Customization of Intel Microcode.](https://dblp.org/rec/conf/sp/BorrelloESC023) [provisional CISPA link]
+- 2023: [FetchBench: Systematic Identification and Characterization of Proprietary Prefetchers.](https://dblp.org/rec/conf/ccs/SchluterCHTN00R23) [provisional CISPA link]
+- 2023: [Indirect Meltdown: Building Novel Side-Channel Attacks from Transient-Execution Attacks.](https://dblp.org/rec/conf/esorics/WeberTGZS23) [metadata conflict retained]
+- 2023: [Indirect Meltdown: Building Novel Side-Channel Attacks from Transient-Execution Attacks.](https://dblp.org/rec/journals/corr/abs-2310-04183)
+- 2023: [Practical Timing Side-Channel Attacks on Memory Compression.](https://dblp.org/rec/conf/sp/SchwarzlBSMSG23) [provisional CISPA link]
+- 2023: [Reviving Meltdown 3a.](https://dblp.org/rec/conf/esorics/WeberTGZS23a) [metadata conflict retained]
+- 2023: [Reviving Meltdown 3a.](https://dblp.org/rec/journals/corr/abs-2310-04192)
+- 2023: [TALUS: Reinforcing TEE Confidentiality with Cryptographic Coprocessors (Technical Report).](https://dblp.org/rec/journals/corr/abs-2306-03643) [provisional CISPA link]
+- 2023: [TALUS: Reinforcing TEE Confidentiality with Cryptographic Coprocessors.](https://dblp.org/rec/conf/fc/ChakrabortySB23) [provisional CISPA link]
+- 2022: [AMD Prefetch Attacks through Power and Time](https://doi.org/10.60882/cispa.24614046) [provisional CISPA link]
+- 2022: [AMD Prefetch Attacks through Power and Time.](https://dblp.org/rec/conf/uss/LippG022)
+- 2022: [Branch Different - Spectre Attacks on Apple Silicon.](https://dblp.org/rec/conf/dimva/HetterichS22) [provisional CISPA link]
+- 2022: [Browser-Based CPU Fingerprinting.](https://dblp.org/rec/conf/esorics/TrampertRS22) [provisional CISPA link]
+- 2022: [CPU Port Contention Without SMT.](https://dblp.org/rec/conf/esorics/RokickiMS22) [provisional CISPA link]
+- 2022: [Finding and Exploiting CPU Features using MSR Templating.](https://dblp.org/rec/conf/sp/KoglerWHLG022) [provisional CISPA link]
+- 2022: [HyperDbg: Reinventing Hardware-Assisted Debugging](https://doi.org/10.20944/preprints202205.0416.v1)
+- 2022: [HyperDbg: Reinventing Hardware-Assisted Debugging (Extended Version)](https://doi.org/10.48550/arxiv.2207.05676) [metadata conflict retained] [provisional CISPA link]
+- 2022: [HyperDbg: Reinventing Hardware-Assisted Debugging.](https://dblp.org/rec/conf/ccs/KarvandiGMZAAM022) [provisional CISPA link]
+- 2022: [HyperDbg: Reinventing Hardware-Assisted Debugging.](https://dblp.org/rec/journals/corr/abs-2207-05676) [metadata conflict retained]
+- 2022: [Minefield: A Software-only Protection for SGX Enclaves against DVFS Attacks](https://doi.org/10.60882/cispa.24614085) [provisional CISPA link]
+- 2022: [Minefield: A Software-only Protection for SGX Enclaves against DVFS Attacks.](https://dblp.org/rec/conf/uss/KoglerG022)
+- 2022: [Rapid Prototyping for Microarchitectural Attacks](https://doi.org/10.60882/cispa.24614031) [provisional CISPA link]
+- 2022: [Rapid Prototyping for Microarchitectural Attacks.](https://dblp.org/rec/conf/uss/Easdon0SG22)
+- 2022: [Repurposing Segmentation as a Practical LVI-NULL Mitigation in SGX](https://doi.org/10.60882/cispa.24614040) [provisional CISPA link]
+- 2022: [Repurposing Segmentation as a Practical LVI-NULL Mitigation in SGX.](https://dblp.org/rec/conf/uss/GinerKC0G22)
+- 2022: [Robust and Scalable Process Isolation Against Spectre in the Cloud.](https://dblp.org/rec/conf/esorics/SchwarzlBKVSSG22) [provisional CISPA link]
+- 2022: [SFIP: Coarse-Grained Syscall-Flow-Integrity Protection in Modern Systems](https://doi.org/10.48550/arxiv.2202.13716) [provisional CISPA link]
+- 2022: [SFIP: Coarse-Grained Syscall-Flow-Integrity Protection in Modern Systems.](https://dblp.org/rec/journals/corr/abs-2202-13716)
+- 2022: [ÆPIC Leak: Architecturally Leaking Uninitialized Data from the Microarchitecture](https://doi.org/10.60882/cispa.24614385) [provisional CISPA link]
+- 2022: [ÆPIC Leak: Architecturally Leaking Uninitialized Data from the Microarchitecture.](https://dblp.org/rec/conf/uss/BorrelloKSLG022)
+- 2021: [Automating Seccomp Filter Generation for Linux Applications.](https://dblp.org/rec/conf/ccsw-ws/CanellaWG021) [provisional CISPA link]
+- 2021: [Domain Page-Table Isolation](https://doi.org/10.48550/arxiv.2111.10876) [provisional CISPA link]
+- 2021: [Domain Page-Table Isolation.](https://dblp.org/rec/journals/corr/abs-2111-10876)
+- 2021: [Dynamic Process Isolation](https://doi.org/10.48550/arxiv.2110.04751) [provisional CISPA link]
+- 2021: [Dynamic Process Isolation.](https://dblp.org/rec/journals/corr/abs-2110-04751)
+- 2021: [Osiris: Automated Discovery of Microarchitectural Side Channels](https://doi.org/10.48550/arxiv.2106.03470) [provisional CISPA link]
+- 2021: [Osiris: Automated Discovery of Microarchitectural Side Channels.](https://dblp.org/rec/conf/uss/Weber0NSR21)
+- 2021: [PLATYPUS: Software-based Power Side-Channel Attacks on x86.](https://dblp.org/rec/conf/sp/LippKOSECG21) [provisional CISPA link]
+- 2021: [Practical Timing Side Channel Attacks on Memory Compression](https://doi.org/10.48550/arxiv.2111.08404)
+- 2021: [Practical Timing Side Channel Attacks on Memory Compression.](https://dblp.org/rec/journals/corr/abs-2111-08404)
+- 2021: [Specfuscator: Evaluating Branch Removal as a Spectre Mitigation.](https://dblp.org/rec/conf/fc/SchwarzlCGS21) [provisional CISPA link]
+- 2021: [Speculative Dereferencing: Reviving Foreshadow.](https://dblp.org/rec/conf/fc/SchwarzlSSG21) [provisional CISPA link]
+- 2020: [Automating Seccomp Filter Generation for Linux Applications.](https://dblp.org/rec/journals/corr/abs-2012-02554)
+- 2020: [ConTExT: A Generic Approach for Mitigating Spectre](https://doi.org/10.14722/ndss.2020.24271)
+- 2020: [ConTExT: A Generic Approach for Mitigating Spectre.](https://dblp.org/rec/conf/ndss/0001LCSKG20)
+- 2020: [Donky: Domain Keys - Efficient In-Process Isolation for RISC-V and x86.](https://dblp.org/rec/conf/uss/SchrammelWSS0MG20)
+- 2020: [How Trusted Execution Environments Fuel Research on Microarchitectural Attacks.](https://dblp.org/rec/journals/ieeesp/SchwarzG20)
+- 2020: [KASLR: Break It, Fix It, Repeat.](https://dblp.org/rec/conf/ccs/Canella0HSG20)
+- 2020: [LVI: Hijacking Transient Execution through Microarchitectural Load Value Injection.](https://dblp.org/rec/conf/sp/BulckM0LMGYSGP20)
+- 2020: [Malware Guard Extension: abusing Intel SGX to conceal cache attacks.](https://dblp.org/rec/journals/cybersec/SchwarzWGMM20)
+- 2020: [Medusa: Microarchitectural Data Leakage via Automated Attack Synthesis.](https://dblp.org/rec/conf/uss/MoghimiLS020)
+- 2020: [Meltdown: reading kernel memory from user space.](https://dblp.org/rec/journals/cacm/LippSGPHHMKGYHS20)
+- 2020: [Nethammer: Inducing Rowhammer Faults through Network Requests.](https://dblp.org/rec/conf/eurosp/Lipp0RLAMG20)
+- 2020: [Spectre attacks: exploiting speculative execution.](https://dblp.org/rec/journals/cacm/KocherHFGGHHLMP20)
+- 2020: [Speculative Dereferencing of Registers: Reviving Foreshadow](https://doi.org/10.48550/arxiv.2008.02307) [provisional CISPA link]
+- 2020: [Speculative Dereferencing of Registers: Reviving Foreshadow.](https://dblp.org/rec/journals/corr/abs-2008-02307)
+- 2020: [Take A Way: Exploring the Security Implications of AMD's Cache Way Predictors.](https://dblp.org/rec/conf/ccs/LippH0PMG20)
+- 2019: [A Systematic Evaluation of Transient Execution Attacks and Defenses.](https://dblp.org/rec/conf/uss/CanellaB0LBOPEG19)
+- 2019: [ConTExT: Leakage-Free Transient Execution.](https://dblp.org/rec/journals/corr/abs-1905-09100)
+- 2019: [Fallout: Leaking Data on Meltdown-resistant CPUs.](https://dblp.org/rec/conf/ccs/CanellaGGGLMMP019)
+- 2019: [Fallout: Reading Kernel Writes From User Space](https://doi.org/10.48550/arxiv.1905.12701)
+- 2019: [Fallout: Reading Kernel Writes From User Space.](https://dblp.org/rec/journals/corr/abs-1905-12701)
+- 2019: [Investigating Mechanisms for User Integration in the Activity Goal Recommendation Process by Interface Design.](https://openalex.org/W2978907255)
+- 2019: [JavaScript Template Attacks: Automatically Inferring Host Information for Targeted Exploits](https://doi.org/10.14722/ndss.2019.23155)
+- 2019: [JavaScript Template Attacks: Automatically Inferring Host Information for Targeted Exploits.](https://dblp.org/rec/conf/ndss/0001LG19)
+- 2019: [NetSpectre: Read Arbitrary Memory over Network.](https://dblp.org/rec/conf/esorics/0001SLMG19)
+- 2019: [Page Cache Attacks.](https://dblp.org/rec/conf/ccs/GrussKT0THIF19)
+- 2019: [Page Cache Attacks.](https://dblp.org/rec/journals/corr/abs-1901-01161)
+- 2019: [Practical Enclave Malware with Intel SGX](https://doi.org/10.48550/arxiv.1902.03256)
+- 2019: [Practical Enclave Malware with Intel SGX.](https://dblp.org/rec/conf/dimva/0001WG19)
+- 2019: [Practical Enclave Malware with Intel SGX.](https://dblp.org/rec/journals/corr/abs-1902-03256)
+- 2019: [SGXJail: Defeating Enclave Malware via Confinement.](https://dblp.org/rec/conf/raid/WeiserMSG19)
+- 2019: [ScatterCache: Thwarting Cache Attacks via Cache Set Randomization.](https://dblp.org/rec/conf/uss/WernerUG0GM19)
+- 2019: [Spectre Attacks: Exploiting Speculative Execution.](https://dblp.org/rec/conf/sp/KocherHFGGHHLM019)
+- 2019: [Store-to-Leak Forwarding: Leaking Data on Meltdown-resistant CPUs.](https://dblp.org/rec/journals/corr/abs-1905-05725)
+- 2019: [ZombieLoad: Cross-Privilege-Boundary Data Sampling](https://doi.org/10.48550/arxiv.1905.05726)
+- 2019: [ZombieLoad: Cross-Privilege-Boundary Data Sampling.](https://dblp.org/rec/conf/ccs/0001LMBS0G19)
+- 2019: [ZombieLoad: Cross-Privilege-Boundary Data Sampling.](https://dblp.org/rec/journals/corr/abs-1905-05726)
+- 2018: [A Systematic Evaluation of Transient Execution Attacks and Defenses](https://doi.org/10.48550/arxiv.1811.05441)
+- 2018: [A Systematic Evaluation of Transient Execution Attacks and Defenses.](https://dblp.org/rec/journals/corr/abs-1811-05441)
+- 2018: [Another Flip in the Wall of Rowhammer Defenses.](https://dblp.org/rec/conf/sp/GrussLSGJOSY18)
+- 2018: [Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features.](https://dblp.org/rec/conf/ccs/0001GLMSFM18)
+- 2018: [JavaScript Zero: Real JavaScript and Zero Side-Channel Attacks](https://doi.org/10.14722/ndss.2018.23094)
+- 2018: [JavaScript Zero: Real JavaScript and Zero Side-Channel Attacks.](https://dblp.org/rec/conf/ndss/0001LG18)
+- 2018: [KeyDrown: Eliminating Software-Based Keystroke Timing Side-Channel Attacks](https://doi.org/10.14722/ndss.2018.23027)
+- 2018: [KeyDrown: Eliminating Software-Based Keystroke Timing Side-Channel Attacks.](https://dblp.org/rec/conf/ndss/0001LGWMSM18)
+- 2018: [Meltdown.](https://dblp.org/rec/journals/corr/abs-1801-01207)
+- 2018: [Meltdown: Reading Kernel Memory from User Space.](https://dblp.org/rec/conf/uss/Lipp0G0HFHMKGYH18)
+- 2018: [NetSpectre: Read Arbitrary Memory over Network.](https://dblp.org/rec/journals/corr/abs-1807-10535)
+- 2018: [Nethammer: Inducing Rowhammer Faults through Network Requests.](https://dblp.org/rec/journals/corr/abs-1805-04956)
+- 2018: [Spectre Attacks: Exploiting Speculative Execution.](https://dblp.org/rec/journals/corr/abs-1801-01203)
+- 2018: [Use-After-FreeMail: Generalizing the Use-After-Free Problem and Applying it to Email Services.](https://dblp.org/rec/conf/ccs/Gruss0WGMML18)
+- 2017: [Another Flip in the Wall of Rowhammer Defenses.](https://dblp.org/rec/journals/corr/abs-1710-00551)
+- 2017: [Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features.](https://dblp.org/rec/journals/corr/abs-1711-01254)
+- 2017: [Fantastic Timers and Where to Find Them: High-Resolution Microarchitectural Attacks in JavaScript.](https://dblp.org/rec/conf/fc/SchwarzMGM17)
+- 2017: [Hello from the Other Side: SSH over Robust Cache Covert Channels in the Cloud](https://doi.org/10.14722/ndss.2017.23294)
+- 2017: [Hello from the Other Side: SSH over Robust Cache Covert Channels in the Cloud.](https://dblp.org/rec/conf/ndss/MauriceW0GGBMR17)
+- 2017: [Human computation for constraint-based recommenders.](https://dblp.org/rec/journals/jiis/UlzSFHSRS17) [metadata conflict retained]
+- 2017: [KASLR is Dead: Long Live KASLR.](https://dblp.org/rec/conf/essos/GrussLSFMM17)
+- 2017: [KeyDrown: Eliminating Keystroke Timing Side-Channel Attacks.](https://dblp.org/rec/journals/corr/SchwarzLGWMSM17)
+- 2017: [Malware Guard Extension: Using SGX to Conceal Cache Attacks.](https://dblp.org/rec/conf/dimva/SchwarzWGMM17)
+- 2017: [Malware Guard Extension: Using SGX to Conceal Cache Attacks.](https://dblp.org/rec/journals/corr/SchwarzWGMM17)
+- 2017: [Practical Keystroke Timing Attacks in Sandboxed JavaScript.](https://dblp.org/rec/conf/esorics/LippGSBMM17)
+- 2016: [DRAMA: Exploiting DRAM Addressing for Cross-CPU Attacks.](https://dblp.org/rec/conf/uss/PesslGMSM16)
+- 2016: [Human computation for constraint-based recommenders](https://doi.org/10.1007/s10844-016-0433-4) [metadata conflict retained]

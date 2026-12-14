@@ -1,0 +1,155 @@
+# Cas Cremers
+
+Canonical PI: Cas Cremers.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/cremers](https://cispa.de/en/research/groups/cremers).
+
+- 2026: [3PaaS: Privacy-Preserving Post-Compromise Security as a Service](https://doi.org/10.1145/3830454.3832732)
+- 2026: [3PaaS: Privacy-Preserving Post-Compromise Security as a Service.](https://dblp.org/rec/journals/iacr/CremersNPR26)
+- 2026: [A Formal Treatment of the Limits of Authenticated Key Exchange Security.](https://dblp.org/rec/conf/birthday/FeltzC26) [provisional CISPA link]
+- 2026: [A full software stack for epidemic disease management: Unlocking the joint potential of software technology and supercomputing](https://doi.org/10.48550/arxiv.2608.09933) [provisional CISPA link]
+- 2026: [An Extended Hierarchy of Security Notions for Threshold Signature Schemes and Automated Analysis of Protocols That Use Them](https://doi.org/10.1145/3830454.3832738)
+- 2026: [Bob DyLean: A Framework for the Symbolic Analysis of Cryptographic Protocols in Lean.](https://dblp.org/rec/journals/iacr/WallezC26)
+- 2026: [ETK: External-Operations TreeKEM and the Security of MLS in $$\text {RFC}$$ $$\text {9420}$$](https://doi.org/10.1007/978-3-032-25317-0_1) [metadata conflict retained] [provisional CISPA link]
+- 2026: [ETK: External-Operations TreeKEM and the Security of MLS in RFC 9420](https://doi.org/10.60882/cispa.32779785) [provisional CISPA link]
+- 2026: [ETK: External-Operations TreeKEM and the Security of MLS in RFC 9420.](https://dblp.org/rec/conf/eurocrypt/CremersGWZ26) [metadata conflict retained]
+- 2026: [Formal Security Analysis of the Olvid Messenger](https://doi.org/10.5281/zenodo.20647106) [provisional CISPA link]
+- 2026: [Formal Security Analysis of the Olvid Messenger](https://doi.org/10.1145/3830454.3832668)
+- 2026: [Formal Security Analysis of the Olvid Messenger.](https://dblp.org/rec/journals/iacr/TerzoCGSYZ26)
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin](https://doi.org/10.60882/cispa.32779902) [provisional CISPA link]
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin](https://doi.org/10.1145/3830454.3846717)
+- 2026: [Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin.](https://dblp.org/rec/journals/corr/abs-2605-23643)
+- 2026: [Modeling and Analyzing Security Protocols with Tamarin - A Comprehensive Guide](https://dblp.org/rec/series/isc/BasinCDS26) [metadata conflict retained]
+- 2026: [Modeling and Analyzing Security Protocols with Tamarin: A Comprehensive Guide](https://doi.org/10.60882/cispa.30136291) [provisional CISPA link]
+- 2026: [Secure Protocol Composition under Dynamic Corruption: Scaling Up Symbolic Analysis for Real-World Security Properties.](https://dblp.org/rec/journals/iacr/CremersPP26)
+- 2025: [A First Glimpse Under the Hood](https://doi.org/10.1007/978-3-031-90936-8_6)
+- 2025: [Advanced Modeling of Cryptographic Primitives](https://doi.org/10.1007/978-3-031-90936-8_15)
+- 2025: [An Example](https://doi.org/10.1007/978-3-031-90936-8_2)
+- 2025: [Analyzing Protocol Families](https://doi.org/10.1007/978-3-031-90936-8_17)
+- 2025: [Basic Modeling](https://doi.org/10.1007/978-3-031-90936-8_10)
+- 2025: [Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks.](https://dblp.org/rec/conf/ccs/CremersDN25) [provisional CISPA link]
+- 2025: [Built-in Equational Theories for Common Operators](https://doi.org/10.1007/978-3-031-90936-8_7)
+- 2025: [Case Study: 5G-AKA](https://doi.org/10.1007/978-3-031-90936-8_12)
+- 2025: [Common Workflows](https://doi.org/10.1007/978-3-031-90936-8_11)
+- 2025: [Conditions on user-specified equational theories](https://doi.org/10.1007/978-3-031-90936-8_14)
+- 2025: [ETK: External-Operations TreeKEM and the Security of MLS in RFC 9420.](https://dblp.org/rec/journals/iacr/CremersGWZ25)
+- 2025: [Falsifiability, Composability, and Comparability of Game-Based Security Models for Key Exchange Protocols.](https://dblp.org/rec/conf/birthday/BrzuskaCJSW25) [provisional CISPA link]
+- 2025: [Foundations of Protocol Modeling in tamarin](https://doi.org/10.1007/978-3-031-90936-8_3)
+- 2025: [Impact in Practice](https://doi.org/10.1007/978-3-031-90936-8_18)
+- 2025: [Impossibility Results for Post-Compromise Security in Real-World Communication Systems.](https://dblp.org/rec/conf/sp/CremersMN25) [provisional CISPA link]
+- 2025: [Introduction](https://doi.org/10.1007/978-3-031-90936-8_1)
+- 2025: [Lemma Annotations](https://doi.org/10.1007/978-3-031-90936-8_9)
+- 2025: [Looping for Good: Cyclic Proofs for Security Protocols.](https://dblp.org/rec/conf/ccs/Linker0CB25) [provisional CISPA link]
+- 2025: [Modeling State Machines](https://doi.org/10.1007/978-3-031-90936-8_4)
+- 2025: [Modeling and Analyzing Security Protocols with Tamarin](https://doi.org/10.1007/978-3-031-90936-8) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Modeling and Analyzing Security Protocols with Tamarin: A Comprehensive Guide](https://doi.org/10.1007/978-3-031-90936-8) [metadata conflict retained]
+- 2025: [Observational Equivalence](https://doi.org/10.1007/978-3-031-90936-8_13)
+- 2025: [Pre-computations and Partial Deconstructions](https://doi.org/10.1007/978-3-031-90936-8_8)
+- 2025: [Reducing Proof-Construction Time](https://doi.org/10.1007/978-3-031-90936-8_16)
+- 2025: [Secure Protocol Composition under Dynamic Corruption: Scaling Up Symbolic Analysis for Real-World Security Protocols](https://doi.org/10.60882/cispa.30903956) [provisional CISPA link]
+- 2025: [Specifying Trace Properties in tamarin](https://doi.org/10.1007/978-3-031-90936-8_5)
+- 2025: [Token Weaver: Privacy Preserving and Post-Compromise Secure Attestation.](https://dblp.org/rec/conf/sp/CremersHJR25) [provisional CISPA link]
+- 2024: [A Holistic Security Analysis of Monero Transactions.](https://dblp.org/rec/conf/eurocrypt/CremersLW24) [provisional CISPA link]
+- 2024: [A Spectral Analysis of Noise: A Comprehensive, Automated, Formal Analysis of Diffie-Hellman Protocols.](https://dblp.org/rec/journals/iacr/GirolHSJCB24)
+- 2024: [An Extended Hierarchy of Security Notions for Threshold Signature Schemes and Automated Analysis of Protocols That Use Them.](https://dblp.org/rec/journals/iacr/CremersPZ24)
+- 2024: [Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks.](https://dblp.org/rec/journals/iacr/CremersDN24)
+- 2024: [Falsifiability, Composability, and Comparability of Game-based Security Models for Key Exchange Protocols.](https://dblp.org/rec/journals/iacr/BrzuskaCJSW24)
+- 2024: [Impossibility Results for Post-Compromise Security in Real-World Communication Systems.](https://dblp.org/rec/journals/iacr/CremersMN24)
+- 2024: [Keeping Up with the KEMs: Stronger Security Notions for KEMs and Automated Analysis of KEM-based Protocols.](https://dblp.org/rec/conf/ccs/CremersDM24) [provisional CISPA link]
+- 2024: [Multi-Stage Group Key Distribution and PAKEs: Securing Zoom Groups against Malicious Servers without New Security Elements.](https://dblp.org/rec/conf/sp/CremersRZ24) [provisional CISPA link]
+- 2024: [Secure Messaging with Strong Compromise Resilience, Temporal Privacy, and Immediate Decryption.](https://dblp.org/rec/conf/sp/CremersZ24) [provisional CISPA link]
+- 2023: [A Holistic Security Analysis of Monero Transactions.](https://dblp.org/rec/journals/iacr/CremersLW23)
+- 2023: [Automated Analysis of Protocols that use Authenticated Encryption: How Subtle AEAD Differences can impact Protocol Security](https://doi.org/10.60882/cispa.25304404) [provisional CISPA link]
+- 2023: [Automated Analysis of Protocols that use Authenticated Encryption: How Subtle AEAD Differences can impact Protocol Security.](https://dblp.org/rec/conf/uss/CremersDJZ23)
+- 2023: [FIDO2, CTAP 2.1, and WebAuthn 2: Provable Security and Post-Quantum Instantiation.](https://dblp.org/rec/conf/sp/BindelCZ23) [provisional CISPA link]
+- 2023: [Formal Analysis of SPDM: Security Protocol and Data Model version 1.2](https://doi.org/10.60882/cispa.24614763) [provisional CISPA link]
+- 2023: [Formal Analysis of SPDM: Security Protocol and Data Model version 1.2.](https://dblp.org/rec/conf/uss/CremersDN23)
+- 2023: [Formal Analysis of Session-Handling in Secure Messaging: Lifting Security from Sessions to Conversations](https://doi.org/10.60882/cispa.24614598) [provisional CISPA link]
+- 2023: [Formal Analysis of Session-Handling in Secure Messaging: Lifting Security from Sessions to Conversations.](https://dblp.org/rec/conf/uss/CremersJN23)
+- 2023: [Hash Gone Bad: Automated discovery of protocol attacks that exploit hash function weaknesses](https://doi.org/10.60882/cispa.24614592) [provisional CISPA link]
+- 2023: [Hash Gone Bad: Automated discovery of protocol attacks that exploit hash function weaknesses.](https://dblp.org/rec/conf/uss/ChevalCDHJK23)
+- 2023: [Keeping Up with the KEMs: Stronger Security Notions for KEMs.](https://dblp.org/rec/journals/iacr/CremersDM23)
+- 2023: [Multi-Stage Group Key Distribution and PAKEs: Securing Zoom Groups against Malicious Servers without New Security Elements.](https://dblp.org/rec/journals/iacr/CremersRZ23)
+- 2023: [Subterm-Based Proof Techniques for Improving the Automation and Scope of Security Protocol Analysis.](https://dblp.org/rec/conf/csfw/CremersJL23) [provisional CISPA link]
+- 2022: [A Logic and an Interactive Prover for the Computational Post-Quantum Security of Protocols.](https://dblp.org/rec/conf/sp/CremersFJ22) [provisional CISPA link]
+- 2022: [A Logic and an Interactive Prover for the Computational Post-Quantum Security of Protocols.](https://dblp.org/rec/journals/iacr/CremersFJ22)
+- 2022: [CHIP and CRISP: Protecting All Parties Against Compromise Through Identity-Binding PAKEs.](https://dblp.org/rec/conf/crypto/CremersNPR22) [provisional CISPA link]
+- 2022: [Deploying decentralized, privacy-preserving proximity tracing.](https://dblp.org/rec/journals/cacm/TroncosoBBCCGHJ22) [provisional CISPA link]
+- 2022: [FIDO2, CTAP 2.1, and WebAuthn 2: Provable Security and Post-Quantum Instantiation.](https://dblp.org/rec/journals/iacr/BindelCZ22)
+- 2022: [Formal Analysis of SPDM: Security Protocol and Data Model version 1.2.](https://dblp.org/rec/journals/iacr/CremersDN22)
+- 2022: [Formal Analysis of Session-Handling in Secure Messaging: Lifting Security from Sessions to Conversations.](https://dblp.org/rec/journals/iacr/CremersJN22)
+- 2022: [Hash Gone Bad: Automated discovery of protocol attacks that exploit hash function weaknesses.](https://dblp.org/rec/journals/iacr/ChevalCDHJK22)
+- 2022: [Provably Post-Quantum Secure Messaging with Strong Compromise Resilience and Immediate Decryption.](https://dblp.org/rec/journals/iacr/CremersZ22)
+- 2022: [Subterm-based proof techniques for improving the automation and scope of security protocol analysis.](https://dblp.org/rec/journals/iacr/CremersJL22)
+- 2022: [Tamarin: Verification of Large-Scale, Real-World, Cryptographic Protocols.](https://dblp.org/rec/journals/ieeesp/BasinCDS22) [provisional CISPA link]
+- 2022: [TokenWeaver: Privacy Preserving and Post-Compromise Secure Attestation.](https://dblp.org/rec/journals/iacr/CremersJR22)
+- 2021: [BUFFing signature schemes beyond unforgeability and the case of post-quantum signatures.](https://dblp.org/rec/conf/sp/CremersDFFJ21) [provisional CISPA link]
+- 2021: [SoK: Computer-Aided Cryptography.](https://dblp.org/rec/conf/sp/BarbosaBBBCLP21) [provisional CISPA link]
+- 2021: [The Complexities of Healing in Secure Group Messaging: Why Cross-Group Effects Matter](https://doi.org/10.60882/cispa.24613830) [provisional CISPA link]
+- 2021: [The Complexities of Healing in Secure Group Messaging: Why Cross-Group Effects Matter.](https://dblp.org/rec/conf/uss/CremersHK21)
+- 2021: [The Provable Security of Ed25519: Theory and Practice.](https://dblp.org/rec/conf/sp/BrendelCJZ21) [provisional CISPA link]
+- 2020: [A Formal Analysis of IEEE 802.11's WPA2: Countering the Kracks Caused by Cracking the Counters](https://doi.org/10.60882/cispa.24613353) [provisional CISPA link]
+- 2020: [A Formal Analysis of IEEE 802.11's WPA2: Countering the Kracks Caused by Cracking the Counters.](https://dblp.org/rec/conf/uss/CremersKM20)
+- 2020: [A Formal Security Analysis of Key Establishment in the Signal Messaging Protocol](https://openalex.org/W3158726550)
+- 2020: [A Formal Security Analysis of the Signal Messaging Protocol.](https://dblp.org/rec/journals/joc/Cohn-GordonCDGS20) [provisional CISPA link]
+- 2020: [A Spectral Analysis of Noise: A Comprehensive, Automated, Formal Analysis of Diffie-Hellman Protocols](https://doi.org/10.3929/ethz-b-000448132) [provisional CISPA link]
+- 2020: [A Spectral Analysis of Noise: A Comprehensive, Automated, Formal Analysis of Diffie-Hellman Protocols.](https://dblp.org/rec/conf/uss/GirolHSJCB20)
+- 2020: [BUFFing signature schemes beyond unforgeability and the case of post-quantum signatures.](https://dblp.org/rec/journals/iacr/CremersDFFJ20)
+- 2020: [Clone Detection in Secure Messaging: Improving Post-Compromise Security in Practice.](https://dblp.org/rec/conf/ccs/CremersFKN20) [provisional CISPA link]
+- 2020: [Decentralized Privacy-Preserving Proximity Tracing](https://doi.org/10.3929/ethz-b-000448853) [provisional CISPA link]
+- 2020: [Decentralized Privacy-Preserving Proximity Tracing.](https://dblp.org/rec/journals/debu/TroncosoPHSLLSP20)
+- 2020: [Limiting the impact of unreliable randomness in deployed security protocols.](https://dblp.org/rec/conf/csfw/AkhmetzyanovaCG20) [provisional CISPA link]
+- 2020: [Randomness Improvements for Security Protocols](https://openalex.org/W2885085113)
+- 2020: [Randomness Improvements for Security Protocols.](https://dblp.org/rec/journals/rfc/rfc8937)
+- 2020: [The Provable Security of Ed25519: Theory and Practice.](https://dblp.org/rec/journals/iacr/BrendelCJZ20)
+- 2019: [Component-Based Formal Analysis of 5G-AKA: Channel Assumptions and Session Confusion](https://doi.org/10.14722/ndss.2019.23394) [provisional CISPA link]
+- 2019: [Component-Based Formal Analysis of 5G-AKA: Channel Assumptions and Session Confusion.](https://dblp.org/rec/conf/ndss/CremersD19)
+- 2019: [Highly Efficient Key Exchange Protocols with Optimal Tightness - Enabling real-world deployments with theoretically sound parameters.](https://dblp.org/rec/journals/iacr/Cohn-GordonCGJJ19)
+- 2019: [Highly Efficient Key Exchange Protocols with Optimal Tightness.](https://dblp.org/rec/conf/crypto/Cohn-GordonCGJJ19) [provisional CISPA link]
+- 2019: [Highly Efficient Key Exchange Protocols with Optimal Tightness: Enabling real-world deployments with theoretically sound parameters](https://doi.org/10.60882/cispa.24612996) [provisional CISPA link]
+- 2019: [Improving Automated Symbolic Analysis of Ballot Secrecy for E-Voting Protocols: A Method Based on Sufficient Conditions.](https://dblp.org/rec/conf/eurosp/HirschiC19) [provisional CISPA link]
+- 2019: [Prime, Order Please! Revisiting Small Subgroup and Invalid Curve Attacks on Protocols using Diffie-Hellman.](https://dblp.org/rec/conf/csfw/CremersJ19) [provisional CISPA link]
+- 2019: [Prime, Order Please! Revisiting Small Subgroup and Invalid Curve Attacks on Protocols using Diffie-Hellman.](https://dblp.org/rec/journals/iacr/CremersJ19)
+- 2019: [Revisiting Post-Compromise Security Guarantees in Group Messaging.](https://dblp.org/rec/journals/iacr/CremersHK19)
+- 2019: [Revisiting Post-Compromise Security Guarantees in Group Messaging.](https://doi.org/10.60882/cispa.25435252)
+- 2019: [Secure authentication in the grid: A formal analysis of DNP3 SAv5.](https://dblp.org/rec/journals/jcs/CremersDM19) [metadata conflict retained]
+- 2019: [Seems Legit](https://doi.org/10.1145/3319535.3339813) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Seems Legit: Automated Analysis of Subtle Attacks on Protocols that Use Signatures.](https://dblp.org/rec/conf/ccs/JacksonCCS19) [metadata conflict retained]
+- 2019: [Seems Legit: Automated Analysis of Subtle Attacks on Protocols that Use Signatures.](https://dblp.org/rec/journals/iacr/JacksonCCS19)
+- 2019: [Seems Legit: Automated Analysis of Subtle Attacks on Protocols that use Signatures](https://doi.org/10.60882/cispa.24612999) [provisional CISPA link]
+- 2019: [SoK: Computer-Aided Cryptography.](https://dblp.org/rec/journals/iacr/BarbosaBBBCLP19)
+- 2018: [Abstractions for security protocol verification.](https://dblp.org/rec/journals/jcs/NguyenSC18)
+- 2018: [DECIM: Detecting Endpoint Compromise In Messaging.](https://dblp.org/rec/journals/tifs/YuRC18) [metadata conflict retained]
+- 2018: [Design, Analysis, and Implementation of ARPKI: An Attack-Resilient Public-Key Infrastructure.](https://dblp.org/rec/journals/tdsc/BasinCKPSS18) [metadata conflict retained]
+- 2018: [Model Checking Security Protocols.](https://dblp.org/rec/reference/mc/BasinCM18)
+- 2018: [On Ends-to-Ends Encryption: Asynchronous Group Messaging with Strong Security Guarantees](https://doi.org/10.60882/cispa.24612732)
+- 2018: [On Ends-to-Ends Encryption: Asynchronous Group Messaging with Strong Security Guarantees.](https://dblp.org/rec/conf/ccs/Cohn-GordonCGMM18)
+- 2018: [Secure authentication in the grid: A formal analysis of DNP3 SAv5](https://doi.org/10.3233/jcs-181139) [metadata conflict retained]
+- 2018: [Security Analysis for Randomness Improvements for Security Protocols.](https://dblp.org/rec/journals/iacr/AkhmetzyanovaCG18)
+- 2018: [Strengthening the security of authenticated key exchange against bad randomness.](https://dblp.org/rec/journals/dcc/FeltzC18) [metadata conflict retained]
+- 2018: [When the Crypto in Cryptocurrencies Breaks: Bitcoin Security under Broken Primitives.](https://dblp.org/rec/journals/ieeesp/GiechaskielCR18)
+- 2017: [A Comprehensive Symbolic Analysis of TLS 1.3.](https://dblp.org/rec/conf/ccs/CremersHHSM17)
+- 2017: [A Formal Security Analysis of the Signal Messaging Protocol.](https://dblp.org/rec/conf/eurosp/Cohn-GordonCDGS17)
+- 2017: [ASICS: authenticated key exchange security incorporating certification systems.](https://dblp.org/rec/journals/ijisec/BoydCFPPS17) [metadata conflict retained]
+- 2017: [Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications.](https://dblp.org/rec/conf/csfw/MilnerCYR17)
+- 2017: [Automatically Detecting the Misuse of Secrets: Foundations, Design Principles, and Applications.](https://dblp.org/rec/journals/iacr/MilnerCYR17)
+- 2017: [DECIM: Detecting Endpoint Compromise In Messaging](https://doi.org/10.1109/tifs.2017.2738609) [metadata conflict retained]
+- 2017: [Improving Automated Symbolic Analysis for E-voting Protocols: A Method Based on Sufficient Conditions for Ballot Secrecy.](https://dblp.org/rec/journals/corr/abs-1709-00194)
+- 2017: [Mind the Gap: Where Provable Security and Real-World Messaging Don't Quite Meet.](https://dblp.org/rec/journals/iacr/Cohn-GordonC17)
+- 2017: [On Ends-to-Ends Encryption: Asynchronous Group Messaging with Strong Security Guarantees.](https://dblp.org/rec/journals/iacr/Cohn-GordonCGMM17)
+- 2017: [Secure Authentication in the Grid: A Formal Analysis of DNP3: SAv5.](https://dblp.org/rec/conf/esorics/CremersDM17)
+- 2017: [Strengthening the security of authenticated key exchange against bad randomness](https://doi.org/10.1007/s10623-017-0337-5) [metadata conflict retained]
+- 2017: [Symbolic security analysis using the Tamarin prover.](https://dblp.org/rec/conf/fmcad/Cremers17)
+- 2017: [Symbolically analyzing security protocols using tamarin.](https://dblp.org/rec/journals/siglog/BasinCDS17)
+- 2016: [A Formal Security Analysis of the Signal Messaging Protocol.](https://dblp.org/rec/journals/iacr/Cohn-GordonCDGS16)
+- 2016: [ASICS: authenticated key exchange security incorporating certification systems](https://doi.org/10.1007/s10207-015-0312-y) [metadata conflict retained]
+- 2016: [Automated Analysis and Verification of TLS 1.3: 0-RTT, Resumption and Delayed Authentication.](https://dblp.org/rec/conf/sp/CremersHSM16)
+- 2016: [Design, Analysis, and Implementation of ARPKI: An Attack-Resilient Public-Key Infrastructure](https://doi.org/10.1109/tdsc.2016.2601610) [metadata conflict retained]
+- 2016: [Improving the ISO/IEC 11770 standard for key management techniques.](https://dblp.org/rec/journals/ijisec/CremersH16)
+- 2016: [On Bitcoin Security in the Presence of Broken Crypto Primitives.](https://dblp.org/rec/journals/iacr/GiechaskielCR16)
+- 2016: [On Bitcoin Security in the Presence of Broken Cryptographic Primitives.](https://dblp.org/rec/conf/esorics/GiechaskielCR16)
+- 2016: [On Post-Compromise Security.](https://dblp.org/rec/journals/iacr/Cohn-GordonCG16)
+- 2016: [On Post-compromise Security.](https://dblp.org/rec/conf/csfw/Cohn-GordonCG16)
+- 2016: [Symmetric polynomial & CRT based algorithms for multiple frequency determination from undersampled waveforms.](https://dblp.org/rec/conf/globalsip/XiaoCG16)

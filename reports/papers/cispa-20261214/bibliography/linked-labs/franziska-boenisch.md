@@ -1,0 +1,156 @@
+# Franziska Boenisch
+
+Canonical PI: Franziska Boenisch.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The captured named page identifies the PI with another current academic or research institution. The separately sourced historical CISPA role remains valid. This records the captured page scope, not a current CISPA lab page or an unstated departure date.
+
+- 2026: [ADAGE: Active Defenses Against GNN Extraction.](https://dblp.org/rec/conf/asiaccs/XuBD26) [provisional CISPA link]
+- 2026: [AgentProv: Auditing Agentic LLM API Providers via Tool-use Policy Probes](https://doi.org/10.48550/arxiv.2609.00052) [provisional CISPA link]
+- 2026: [AgentProv: Auditing Agentic LLM API Providers via Tool-use Policy Probes](https://doi.org/10.18653/2026.emnlp-main.638)
+- 2026: [Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images](https://doi.org/10.48448/a6v2-4r49)
+- 2026: [Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images.](https://dblp.org/rec/conf/aaai/KumarBDB26) [provisional CISPA link]
+- 2026: [Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models](https://doi.org/10.60882/cispa.32779227) [provisional CISPA link]
+- 2026: [Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2606-09401)
+- 2026: [Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training](https://doi.org/10.60882/cispa.34944385)
+- 2026: [Concept Removal for Frontier Image Generative Models.](https://dblp.org/rec/journals/corr/abs-2606-25548)
+- 2026: [Conditioned Activation Transport for T2I Safety Steering.](https://dblp.org/rec/journals/corr/abs-2603-03163) [provisional CISPA link]
+- 2026: [Curation Leaks: Membership Inference Attacks against Data Curation for Machine Learning](https://doi.org/10.60882/cispa.32056179) [provisional CISPA link]
+- 2026: [Curation Leaks: Membership Inference Attacks against Data Curation for Machine Learning.](https://dblp.org/rec/journals/corr/abs-2603-00811)
+- 2026: [Data Provenance for Image Auto-Regressive Generation](https://doi.org/10.60882/cispa.32794521) [provisional CISPA link]
+- 2026: [Data Provenance for Image Auto-Regressive Generation](https://openalex.org/W7236546107)
+- 2026: [Data Provenance for Image Auto-Regressive Generation.](https://dblp.org/rec/journals/corr/abs-2606-28386)
+- 2026: [Dataset Usage Inference without Shadow Models or Held-out Data.](https://dblp.org/rec/journals/corr/abs-2606-26257)
+- 2026: [Demystifying Foreground-Background Memorization in Diffusion Models.](https://dblp.org/rec/conf/aaai/DiLYKDB26) [provisional CISPA link]
+- 2026: [Finding DoRI: Discovery of Retained Images in Diffusion Models](https://doi.org/10.48550/arxiv.2507.16880) [metadata conflict retained] [provisional CISPA link]
+- 2026: [MGI: Member vs Generated Inference](https://doi.org/10.1007/978-3-032-37369-4_22) [provisional CISPA link]
+- 2026: [MGI: Member vs Generated Inference.](https://dblp.org/rec/journals/corr/abs-2606-23872)
+- 2026: [MultiMem: Measuring and Mitigating Memorization in Multi-Modal Contrastive Learning](https://doi.org/10.60882/cispa.32772111)
+- 2026: [MultiMem: Measuring and Mitigating Memorization in Multi-Modal Contrastive Learning.](https://dblp.org/rec/journals/corr/abs-2606-22220)
+- 2026: [MultiMem: Measuring and Mitigating Memorization in Multi-modal Contrastive Learning](https://doi.org/10.1007/978-3-032-37029-7_8) [provisional CISPA link]
+- 2026: [Natural Identifiers for Privacy and Data Audits in Large Language Models](https://doi.org/10.60882/cispa.32779194) [provisional CISPA link]
+- 2026: [Natural Identifiers for Privacy and Data Audits in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2606-24408)
+- 2026: [On Stealing Graph Neural Network Models](https://doi.org/10.48448/w0za-kt67)
+- 2026: [On Stealing Graph Neural Network Models.](https://dblp.org/rec/conf/aaai/PodhajskiDBDPM26) [provisional CISPA link]
+- 2026: [RADIUM: RadioActive Decay of Image-Underlaid Marks](https://doi.org/10.60882/cispa.35191600)
+- 2026: [SERUM: Simple, Efficient, Robust, and Unifying Marking for Diffusion-based Image Generation](https://doi.org/10.60882/cispa.31950951) [provisional CISPA link]
+- 2026: [SERUM: Simple, Efficient, Robust, and Unifying Marking for Diffusion-based Image Generation.](https://dblp.org/rec/journals/corr/abs-2603-13396)
+- 2026: [TabPATE: Differentially Private Tabular In-Context Learning Without Public Data.](https://dblp.org/rec/journals/corr/abs-2606-31474)
+- 2026: [Visual distinctiveness drives memorization beyond rarity in fine-tuned medical imaging models](https://doi.org/10.21203/rs.3.rs-10416892/v1) [provisional CISPA link]
+- 2026: [Watermark Degradation Across Model Iterations.](https://dblp.org/rec/conf/ih/MeintzSZKBD26) [provisional CISPA link]
+- 2025: [A self-portrayal of GI Junior Fellow Franziska Boenisch: trustworthy machine learning for individuals.](https://dblp.org/rec/journals/it/Boenisch25) [provisional CISPA link]
+- 2025: [Adversarial Attacks and Defenses on Graph-aware Large Language Models (LLMs).](https://dblp.org/rec/journals/corr/abs-2508-04894)
+- 2025: [Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images](https://doi.org/10.60882/cispa.30603953)
+- 2025: [Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images.](https://dblp.org/rec/journals/corr/abs-2502-05066)
+- 2025: [BitMark for Infinity: Watermarking Bitwise Autoregressive Image Generative Models.](https://dblp.org/rec/journals/corr/abs-2506-21209) [metadata conflict retained]
+- 2025: [BitMark: Watermarking Bitwise Autoregressive Image Generative Models](https://doi.org/10.52202/085713-3330) [provisional CISPA link]
+- 2025: [BitMark: Watermarking Bitwise Autoregressive Image Generative Models](https://doi.org/10.48550/arxiv.2506.21209) [metadata conflict retained]
+- 2025: [BitMark: Watermarking Bitwise Autoregressive Image Generative Models](https://doi.org/10.60882/cispa.30600833)
+- 2025: [BitMark: Watermarking Bitwise Autoregressive Image Generative Models.](https://dblp.org/rec/conf/nips/KernerMZBD25)
+- 2025: [CDI: Copyrighted Data Identification in Diffusion Models.](https://dblp.org/rec/conf/cvpr/DubinskiKBD25) [provisional CISPA link]
+- 2025: [Captured by Captions: On Memorization and its Mitigation in CLIP Models](https://doi.org/10.22028/d291-47479)
+- 2025: [Captured by Captions: On Memorization and its Mitigation in CLIP Models.](https://dblp.org/rec/conf/iclr/WangDK0B25)
+- 2025: [Captured by Captions: On Memorization and its Mitigation in CLIP Models.](https://dblp.org/rec/journals/corr/abs-2502-07830)
+- 2025: [Controlled privacy leakage propagation throughout overlapping grouped learning.](https://dblp.org/rec/journals/corr/abs-2503-04054)
+- 2025: [Demystifying Foreground-Background Memorization in Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2508-12148)
+- 2025: [Differentially Private Federated Learning With Time-Adaptive Privacy Spending.](https://dblp.org/rec/journals/corr/abs-2502-18706) [provisional CISPA link]
+- 2025: [Differentially Private Federated Learning with Time-Adaptive Privacy Spending.](https://dblp.org/rec/conf/iclr/KianiKDDB25)
+- 2025: [Differentially Private Prototypes for Imbalanced Transfer Learning.](https://dblp.org/rec/conf/aaai/WahdanyJDB25) [provisional CISPA link]
+- 2025: [Efficient and Privacy-Preserving Soft Prompt Transfer for LLMs](https://doi.org/10.22028/d291-47211)
+- 2025: [Efficient and Privacy-Preserving Soft Prompt Transfer for LLMs.](https://dblp.org/rec/conf/icml/WangXB0CD25)
+- 2025: [Efficient and Privacy-Preserving Soft Prompt Transfer for LLMs.](https://dblp.org/rec/journals/corr/abs-2506-16196) [provisional CISPA link]
+- 2025: [Exploring the limits of strong membership inference attacks on large language models](https://doi.org/10.52202/085713-2934) [provisional CISPA link]
+- 2025: [Exploring the limits of strong membership inference attacks on large language models](https://doi.org/10.48550/arxiv.2505.18773) [metadata conflict retained]
+- 2025: [Exploring the limits of strong membership inference attacks on large language models](https://doi.org/10.60882/cispa.32800941)
+- 2025: [Exploring the limits of strong membership inference attacks on large language models.](https://dblp.org/rec/conf/nips/HayesSCJKNAMSMM25)
+- 2025: [Finding Dori: Memorization in Text-to-Image Diffusion Models Is Less Local Than Assumed.](https://dblp.org/rec/journals/corr/abs-2507-16880) [metadata conflict retained]
+- 2025: [Implementing Adaptations for Vision AutoRegressive Model.](https://dblp.org/rec/journals/corr/abs-2507-11441)
+- 2025: [Localizing and Mitigating Memorization in Image Autoregressive Models.](https://dblp.org/rec/journals/corr/abs-2509-00488)
+- 2025: [MUC: Machine Unlearning for Contrastive Learning with Black-box Evaluation](https://doi.org/10.48550/arxiv.2406.03603) [metadata conflict retained]
+- 2025: [MUC: Machine Unlearning for Contrastive Learning with Black-box Evaluation.](https://dblp.org/rec/journals/tmlr/WangLZBDYG25)
+- 2025: [Memorization in Graph Neural Networks](https://doi.org/10.52202/085713-0988) [provisional CISPA link]
+- 2025: [Memorization in Graph Neural Networks](https://doi.org/10.60882/cispa.30610715)
+- 2025: [Memorization in Graph Neural Networks.](https://dblp.org/rec/conf/nips/JamadandiXDB25)
+- 2025: [Memorization in Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2508-19352)
+- 2025: [On Stealing Graph Neural Network Models.](https://dblp.org/rec/journals/corr/abs-2511-07170)
+- 2025: [Personalized Differential Privacy for Ridge Regression Under Output Perturbation](https://doi.org/10.1002/nav.70016) [provisional CISPA link]
+- 2025: [Precise Parameter Localization for Textual Generation in Diffusion Models.](https://dblp.org/rec/conf/iclr/StaniszewskiCBD25)
+- 2025: [Precise Parameter Localization for Textual Generation in Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2502-09935) [provisional CISPA link]
+- 2025: [Privacy Attacks on Image AutoRegressive Models.](https://dblp.org/rec/conf/icml/KowalczukDBD25)
+- 2025: [Privacy Attacks on Image AutoRegressive Models.](https://dblp.org/rec/journals/corr/abs-2502-02514) [provisional CISPA link]
+- 2025: [Radioactive Watermarks in Diffusion and Autoregressive Image Generative Models.](https://dblp.org/rec/journals/corr/abs-2506-23731) [provisional CISPA link]
+- 2025: [Strong Membership Inference Attacks on Massive Datasets and (Moderately) Large Language Models.](https://dblp.org/rec/journals/corr/abs-2505-18773) [metadata conflict retained]
+- 2025: [Unlocking Post-hoc Dataset Inference with Synthetic Data.](https://dblp.org/rec/conf/icml/ZhaoMBD25)
+- 2025: [Unlocking Post-hoc Dataset Inference with Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2506-15271) [provisional CISPA link]
+- 2024: [Alignment Calibration: Machine Unlearning for Contrastive Learning under Auditing.](https://dblp.org/rec/journals/corr/abs-2406-03603) [metadata conflict retained]
+- 2024: [Auditing Empirical Privacy Protection for Adaptations of Large Language Models](https://doi.org/10.60882/cispa.32780286) [provisional CISPA link]
+- 2024: [Augment then Smooth: Reconciling Differential Privacy with Certified Robustness](https://doi.org/10.48550/arxiv.2306.08656) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Augment then Smooth: Reconciling Differential Privacy with Certified Robustness.](https://dblp.org/rec/journals/tmlr/WuGGCBP24)
+- 2024: [Benchmarking Robust Self-Supervised Learning Across Diverse Downstream Tasks.](https://dblp.org/rec/journals/corr/abs-2407-12588) [provisional CISPA link]
+- 2024: [Beyond the Mean: Differentially Private Prototypes for Private Transfer Learning.](https://dblp.org/rec/journals/corr/abs-2406-08039)
+- 2024: [CDI: Copyrighted Data Identification in Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2411-12858)
+- 2024: [Controlled Privacy Leakage Propagation Throughout Overlapping Grouped Learning.](https://dblp.org/rec/journals/jsait/KianiBD24) [provisional CISPA link]
+- 2024: [Controlled privacy leakage propagation throughout differential private overlapping grouped learning.](https://dblp.org/rec/conf/isit/KianiBD24) [provisional CISPA link]
+- 2024: [Efficient Model-Stealing Attacks Against Inductive Graph Neural Networks.](https://dblp.org/rec/conf/ecai/PodhajskiDBDPM24) [provisional CISPA link]
+- 2024: [Efficient Model-Stealing Attacks Against Inductive Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2405-12295)
+- 2024: [Finding NeMo: Localizing Neurons Responsible For Memorization in Diffusion Models](https://doi.org/10.52202/079017-2800) [provisional CISPA link]
+- 2024: [Finding NeMo: Localizing Neurons Responsible For Memorization in Diffusion Models.](https://dblp.org/rec/conf/nips/HintersdorfSKDB24)
+- 2024: [Finding NeMo: Localizing Neurons Responsible For Memorization in Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2406-02366)
+- 2024: [From Differential Privacy to Bounds on Membership Inference: Less can be More](https://doi.org/10.60882/cispa.32801004) [provisional CISPA link]
+- 2024: [From Differential Privacy to Bounds on Membership Inference: Less can be More.](https://dblp.org/rec/journals/tmlr/ThudiSBP24)
+- 2024: [Localizing Memorization in SSL Vision Encoders](https://doi.org/10.60882/cispa.28494131) [provisional CISPA link]
+- 2024: [Localizing Memorization in SSL Vision Encoders](https://doi.org/10.52202/079017-1934)
+- 2024: [Localizing Memorization in SSL Vision Encoders.](https://dblp.org/rec/conf/nips/WangD0B24)
+- 2024: [Localizing Memorization in SSL Vision Encoders.](https://dblp.org/rec/journals/corr/abs-2409-19069)
+- 2024: [Memorization in Self-Supervised Learning Improves Downstream Generalization](https://doi.org/10.22028/d291-47304)
+- 2024: [Memorization in Self-Supervised Learning Improves Downstream Generalization.](https://dblp.org/rec/conf/iclr/WangKD0PB24)
+- 2024: [Memorization in Self-Supervised Learning Improves Downstream Generalization.](https://dblp.org/rec/journals/corr/abs-2401-12233) [provisional CISPA link]
+- 2024: [On the Privacy Risk of In-context Learning.](https://dblp.org/rec/journals/corr/abs-2411-10512) [metadata conflict retained]
+- 2024: [Open LLMs are Necessary for Current Private Adaptations and Outperform their Closed Alternatives](https://doi.org/10.52202/079017-0038)
+- 2024: [Open LLMs are Necessary for Current Private Adaptations and Outperform their Closed Alternatives.](https://dblp.org/rec/conf/nips/HankeBBO0D24)
+- 2024: [Open LLMs are Necessary for Current Private Adaptations and Outperform their Closed Alternatives.](https://dblp.org/rec/journals/corr/abs-2411-05818)
+- 2024: [Open LLMs are Necessary for Private Adaptations and Outperform their Closed Alternatives](https://doi.org/10.60882/cispa.32758239) [provisional CISPA link]
+- 2024: [POST: A Framework for Privacy of Soft-prompt Transfer](https://doi.org/10.60882/cispa.32812772) [provisional CISPA link]
+- 2024: [Personalized Differential Privacy for Ridge Regression.](https://dblp.org/rec/journals/corr/abs-2401-17127) [provisional CISPA link]
+- 2024: [Regulation Games for Trustworthy Machine Learning.](https://dblp.org/rec/journals/corr/abs-2402-03540)
+- 2023: [A Unified Framework for Quantifying Privacy Risk in Synthetic Data.](https://dblp.org/rec/journals/popets/GiomiBWT23)
+- 2023: [Augment then Smooth: Reconciling Differential Privacy with Certified Robustness.](https://dblp.org/rec/journals/corr/abs-2306-08656) [metadata conflict retained]
+- 2023: [Bucks for Buckets (B4B): Active Defenses Against Stealing Encoders](https://doi.org/10.52202/075280-2411) [provisional CISPA link]
+- 2023: [Bucks for Buckets (B4B): Active Defenses Against Stealing Encoders.](https://dblp.org/rec/conf/nips/DubinskiPBTD23)
+- 2023: [Bucks for Buckets (B4B): Active Defenses Against Stealing Encoders.](https://dblp.org/rec/journals/corr/abs-2310-08571)
+- 2023: [Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models](https://doi.org/10.52202/075280-3358) [provisional CISPA link]
+- 2023: [Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models.](https://dblp.org/rec/conf/nips/DuanDPB23)
+- 2023: [Flocks of Stochastic Parrots: Differentially Private Prompt Learning for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2305-15594)
+- 2023: [Have it your way: Individualized Privacy Assignment for DP-SGD](https://doi.org/10.52202/075280-0836)
+- 2023: [Have it your way: Individualized Privacy Assignment for DP-SGD.](https://dblp.org/rec/conf/nips/BoenischMDRP23)
+- 2023: [Have it your way: Individualized Privacy Assignment for DP-SGD.](https://dblp.org/rec/journals/corr/abs-2303-17046) [provisional CISPA link]
+- 2023: [Individualized PATE: Differentially Private Machine Learning with Individual Privacy Guarantees.](https://dblp.org/rec/journals/popets/BoenischMRID23)
+- 2023: [Introducing Model Inversion Attacks on Automatic Speaker Recognition.](https://dblp.org/rec/journals/corr/abs-2301-03206)
+- 2023: [Is Federated Learning a Practical PET Yet?](https://dblp.org/rec/journals/corr/abs-2301-04017)
+- 2023: [Learning with Impartiality to Walk on the Pareto Frontier of Fairness, Privacy, and Utility.](https://dblp.org/rec/journals/corr/abs-2302-09183)
+- 2023: [On the Privacy Risk of In-context Learning](https://doi.org/10.48550/arxiv.2411.10512) [metadata conflict retained]
+- 2023: [Reconstructing Individual Data Points in Federated Learning Hardened with Differential Privacy and Secure Aggregation.](https://dblp.org/rec/conf/eurosp/BoenischDSSSP23a)
+- 2023: [When the Curious Abandon Honesty: Federated Learning Is Not Private.](https://dblp.org/rec/conf/eurosp/BoenischDSSSP23)
+- 2022: [A Unified Framework for Quantifying Privacy Risk in Synthetic Data.](https://dblp.org/rec/journals/corr/abs-2211-10459)
+- 2022: [Bounding Membership Inference.](https://dblp.org/rec/journals/corr/abs-2202-12232)
+- 2022: [Dataset Inference for Self-Supervised Models](https://doi.org/10.52202/068431-0876)
+- 2022: [Dataset Inference for Self-Supervised Models.](https://dblp.org/rec/conf/nips/DziedzicDKDGCBP22)
+- 2022: [Dataset Inference for Self-Supervised Models.](https://dblp.org/rec/journals/corr/abs-2209-09024)
+- 2022: [Introducing model inversion attacks on automatic speaker recognition](https://doi.org/10.21437/spsc.2022-3)
+- 2022: [Personalized PATE: Differential Privacy for Machine Learning with Individual Privacy Guarantees.](https://dblp.org/rec/journals/corr/abs-2202-10517)
+- 2022: [The Influence of Training Parameters on Neural Networks' Vulnerability to Membership Inference Attacks.](https://dblp.org/rec/conf/gi/BouananiB22)
+- 2022: [Toward Sharing Brain Images: Differentially Private TOF-MRA Images With Segmentation Labels Using Generative Adversarial Networks.](https://dblp.org/rec/journals/frai/KossenHMBHHPSHS22)
+- 2021: ["I Never Thought About Securing My Machine Learning Systems": A Study of Security and Privacy Awareness of Machine Learning Practitioners.](https://dblp.org/rec/conf/mc/BoenischBBP21)
+- 2021: [A Systematic Review on Model Watermarking for Neural Networks.](https://dblp.org/rec/journals/fdata/Boenisch21)
+- 2021: [Gradient Masking and the Underestimated Robustness Threats of Differential Privacy in Deep Learning](https://doi.org/10.48550/arxiv.2105.07985)
+- 2021: [Gradient Masking and the Underestimated Robustness Threats of Differential Privacy in Deep Learning.](https://dblp.org/rec/journals/corr/abs-2105-07985)
+- 2021: [Privacy Needs Reflection: Conceptional Design Rationales for Privacy-Preserving Explanation User Interfaces.](https://dblp.org/rec/conf/mc/SorriesMGBMSR21)
+- 2021: [Privatsphäre und Maschinelles Lernen.](https://dblp.org/rec/journals/dud/Boenisch21) [metadata conflict retained]
+- 2021: [Privatsphäre und Maschinelles Lernen: Über Gefahren und Schutzmaßnahmen](https://doi.org/10.1007/s11623-021-1469-3) [metadata conflict retained]
+- 2021: [Side-Channel Attacks on Query-Based Data Anonymization.](https://dblp.org/rec/conf/ccs/BoenischMTHKF21)
+- 2021: [When the Curious Abandon Honesty: Federated Learning Is Not Private.](https://dblp.org/rec/journals/corr/abs-2112-02918)
+- 2020: [A Survey on Model Watermarking Neural Networks.](https://dblp.org/rec/journals/corr/abs-2009-12153)
+- 2019: [Applying Differential Privacy to Machine Learning: Challenges and Potentials.](https://dblp.org/rec/conf/kryptotag/Boenisch19)
+- 2018: [Tracking All Members of a Honey Bee Colony Over Their Lifetime Using Learned Models of Correspondence.](https://dblp.org/rec/journals/firai/BoenischRWDWL18)
+- 2018: [Tracking all members of a honey bee colony over their lifetime.](https://dblp.org/rec/journals/corr/abs-1802-03192)

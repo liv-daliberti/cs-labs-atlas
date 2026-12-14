@@ -1,0 +1,103 @@
+# Antoine Joux
+
+Canonical PI: Antoine Joux.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/joux](https://cispa.de/en/research/groups/joux).
+
+- 2026: [A Correlation Duet: Correlation Attacks on Correlation Generators](https://doi.org/10.1007/978-3-032-45182-8_9)
+- 2026: [A correlation duet: Correlation attacks on correlation generators.](https://dblp.org/rec/journals/iacr/Joux26)
+- 2026: [Chosen Ciphertext Secure Pseudorandom Codes in the Standard Model.](https://dblp.org/rec/conf/crypto/DottlingJKRW26) [provisional CISPA link]
+- 2026: [Chosen Ciphertext Secure Pseudorandom Codes in the Standard Model.](https://dblp.org/rec/journals/iacr/DottlingJKRW26)
+- 2026: [Fherret: Proof of FHE Correct-and-Honest Evaluation with Circuit Privacy from MPCitH](https://doi.org/10.62056/av4fe0fgx) [provisional CISPA link]
+- 2026: [Improving Lagarias-Odlyzko Algorithm for Average-Case Subset Sum: Modular Arithmetic Approach.](https://dblp.org/rec/conf/stacs/JouxW26) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Pigeonhole Equal Subset Sum: Subexponential Algorithm, Tight Lower Bounds, and Average-Case Analysis](https://doi.org/10.60882/cispa.34937794)
+- 2026: [Two-Round 2PC ECDSA at the Cost of 1 OLE: Applications to Embedded Cryptocurrency Wallets.](https://dblp.org/rec/conf/pkc/AdjedjBCGJM26) [provisional CISPA link]
+- 2025: [A High Dimensional Cramer's Rule Connecting Homogeneous Multilinear Equations to Hyperdeterminants.](https://dblp.org/rec/conf/innovations/JouxN25) [provisional CISPA link]
+- 2025: [Dimensional e$$\textsf{ROS}$$ion: Improving the $$\textsf{ROS}$$ Attack with Decomposition in Higher Bases](https://doi.org/10.1007/978-3-032-12296-4_11) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Dimensional eROSion: Improving the ROS Attack with Decomposition in Higher Bases](https://doi.org/10.60882/cispa.32778504) [provisional CISPA link]
+- 2025: [Dimensional eROSion: Improving the ROS Attack with Decomposition in Higher Bases.](https://dblp.org/rec/journals/iacr/JouxLS25)
+- 2025: [Dimensional esfROSion: Improving the sfROS Attack with Decomposition in Higher Bases.](https://dblp.org/rec/conf/tcc/JouxLS25) [metadata conflict retained]
+- 2025: [Elliptic curves over Hasse pairs](https://doi.org/10.1016/j.jnt.2025.05.008) [provisional CISPA link]
+- 2025: [Fherret: Proof of FHE Correct-and-Honest Evaluation with Circuit Privacy from MPCitH.](https://dblp.org/rec/journals/iacr/HuthJS25)
+- 2025: [Indefiniteness makes lattice reduction easier.](https://dblp.org/rec/journals/corr/abs-2511-16151) [provisional CISPA link]
+- 2025: [Kleptographic Attacks Against Implicit Rejection.](https://dblp.org/rec/conf/pkc/JouxLW25) [provisional CISPA link]
+- 2025: [RYDE: a digital signature scheme based on rank syndrome decoding problem with MPC-in-the-Head paradigm.](https://dblp.org/rec/journals/dcc/BidouxCFGJRV25) [provisional CISPA link]
+- 2025: [Space-Lock Puzzles and Verifiable Space-Hard Functions from Root-Finding in Sparse Polynomials.](https://dblp.org/rec/journals/iacr/DottlingDJ25)
+- 2025: [The Regular Multivariate Quadratic Problem](https://doi.org/10.69091/koine/vol-5-w09)
+- 2025: [The regular multivariate quadratic problem.](https://dblp.org/rec/journals/dcc/JouxM25) [provisional CISPA link]
+- 2025: [The regular multivariate quadratic problem.](https://dblp.org/rec/journals/corr/abs-2503-07342)
+- 2025: [VOLE-in-the-Head Signatures from Subfield Bilinear Collisions.](https://dblp.org/rec/conf/asiacrypt/HuthJ25) [provisional CISPA link]
+- 2024: [A Concrete Analysis of Wagner's k-List Algorithm over ℤp.](https://dblp.org/rec/journals/iacr/JouxKL24)
+- 2024: [A Concrete Analysis of Wagner's k-List Algorithm over ℤp.](https://doi.org/10.60882/cispa.25878592) [provisional CISPA link]
+- 2024: [A high dimensional Cramer's rule connecting homogeneous multilinear equations to hyperdeterminants.](https://dblp.org/rec/journals/eccc/JouxN24)
+- 2024: [Algorithmic aspects of elliptic bases in finite field discrete logarithm algorithms.](https://dblp.org/rec/journals/amco/JouxP24) [metadata conflict retained]
+- 2024: [Elliptic curves over Hasse pairs.](https://dblp.org/rec/journals/corr/abs-2406-03399)
+- 2024: [Faster Signatures from MPC-in-the-Head.](https://dblp.org/rec/conf/asiacrypt/BuiCCGJ24) [provisional CISPA link]
+- 2024: [Improving Lagarias-Odlyzko Algorithm For Average-Case Subset Sum: Modular Arithmetic Approach](https://doi.org/10.4230/lipics.stacs.2026.57) [metadata conflict retained]
+- 2024: [Improving Lagarias-Odlyzko Algorithm For Average-Case Subset Sum: Modular Arithmetic Approach.](https://dblp.org/rec/journals/corr/abs-2408-16108)
+- 2024: [KEYNOTE: MPC in the head for isomorphisms and group action](https://doi.org/10.69091/koine/vol-1-m02)
+- 2024: [Key Recovery Attack on the Partial Vandermonde Knapsack Problem.](https://dblp.org/rec/conf/eurocrypt/DasJ24) [provisional CISPA link]
+- 2024: [Key Recovery Attack on the Partial Vandermonde Knapsack Problem.](https://dblp.org/rec/journals/iacr/DasJ24)
+- 2024: [Keynote: MPC in the head for isomorphisms and group action](https://doi.org/10.69091/koine/vol-2-m02)
+- 2024: [Kleptographic Attacks against Implicit Rejection.](https://dblp.org/rec/journals/iacr/JouxLW24)
+- 2024: [MPC in the Head Using the Subfield Bilinear Collision Problem.](https://dblp.org/rec/conf/crypto/HuthJ24) [provisional CISPA link]
+- 2024: [On Digital Signatures Based on Group Actions: QROM Security and Ring Signatures.](https://dblp.org/rec/conf/pqcrypto/BlaserCDJNPQST24) [provisional CISPA link]
+- 2024: [Polynomial Time Algorithms for Integer Programming and Unbounded Subset Sum in the Total Regime.](https://dblp.org/rec/journals/corr/abs-2407-05435) [provisional CISPA link]
+- 2024: [Short Signatures from Regular Syndrome Decoding, Revisited.](https://dblp.org/rec/journals/iacr/BuiCCGJ24)
+- 2024: [Space-Lock Puzzles and Verifiable Space-Hard Functions from Root-Finding in Sparse Polynomials.](https://dblp.org/rec/conf/tcc/DottlingDJ24) [provisional CISPA link]
+- 2024: [Two-Round 2PC ECDSA at the Cost of 1 OLE.](https://dblp.org/rec/journals/iacr/AdjedjBCJM24)
+- 2024: [VOLE-in-the-head signatures from Subfield Bilinear Collisions.](https://dblp.org/rec/journals/iacr/HuthJ24)
+- 2023: [MPC in the head for isomorphisms and group actions.](https://dblp.org/rec/journals/iacr/Joux23)
+- 2023: [MPC in the head using the subfield bilinear collision problem.](https://dblp.org/rec/journals/iacr/HuthJ23)
+- 2023: [On the Hardness of the Finite Field Isomorphism Problem.](https://dblp.org/rec/conf/eurocrypt/DasJ23) [provisional CISPA link]
+- 2023: [RYDE: A Digital Signature Scheme based on Rank-Syndrome-Decoding Problem with MPCitH Paradigm.](https://dblp.org/rec/journals/corr/abs-2307-08726) [provisional CISPA link]
+- 2023: [Shared permutation for syndrome decoding: new zero-knowledge protocol and code-based signature.](https://dblp.org/rec/journals/dcc/FeneuilJR23) [metadata conflict retained]
+- 2023: [Short Signatures from Regular Syndrome Decoding in the Head.](https://dblp.org/rec/conf/eurocrypt/CarozzaCJ23) [provisional CISPA link]
+- 2023: [Short Signatures from Regular Syndrome Decoding in the Head.](https://dblp.org/rec/journals/iacr/CarozzaCJ23)
+- 2022: [Algorithmic aspects of elliptic bases in finite field discrete logarithm algorithms](https://doi.org/10.3934/amc.2022085) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Classical and Quantum Algorithms for Variants of Subset-Sum via Dynamic Programming.](https://dblp.org/rec/conf/esa/AllcockHJKS22) [provisional CISPA link]
+- 2022: [Fiat-Shamir signatures without aborts using Ring-and-Noise assumptions.](https://dblp.org/rec/journals/iacr/DasJN22)
+- 2022: [On the Hardness of the Finite Field Isomorphism Problem.](https://dblp.org/rec/journals/iacr/0001J22)
+- 2022: [Practical Post-Quantum Signature Schemes from Isomorphism Problems of Trilinear Forms.](https://dblp.org/rec/conf/eurocrypt/TangDJPQS22) [provisional CISPA link]
+- 2022: [Practical Post-Quantum Signature Schemes from Isomorphism Problems of Trilinear Forms.](https://dblp.org/rec/journals/iacr/TangDJPQS22)
+- 2022: [Shared permutation for syndrome decoding: new zero-knowledge protocol and code-based signature](https://doi.org/10.1007/s10623-022-01116-1) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Syndrome Decoding in the Head: Shorter Signatures from Zero-Knowledge Proofs.](https://dblp.org/rec/conf/crypto/FeneuilJR22) [provisional CISPA link]
+- 2022: [Syndrome Decoding in the Head: Shorter Signatures from Zero-Knowledge Proofs.](https://dblp.org/rec/journals/iacr/FeneuilJR22)
+- 2021: [Algorithms for Sparse Random 3XOR: The Low-Density Case](https://openalex.org/W3205542998) [provisional CISPA link]
+- 2021: [Classical and quantum dynamic programming for Subset-Sum and variants.](https://dblp.org/rec/journals/corr/abs-2111-07059)
+- 2021: [Computing Discrete Logarithms.](https://dblp.org/rec/journals/iacr/GrangerJ21)
+- 2021: [Shared Permutation for Syndrome Decoding: New Zero-Knowledge Protocol and Code-Based Signature.](https://dblp.org/rec/journals/iacr/FeneuilJR21)
+- 2020: [Certified Lattice Reduction](https://doi.org/10.60882/cispa.24612525) [provisional CISPA link]
+- 2020: [Certified lattice reduction.](https://dblp.org/rec/journals/amco/EspitauJ20) [metadata conflict retained]
+- 2020: [On a Dual/Hybrid Approach to Small Secret LWE](https://doi.org/10.1007/978-3-030-65277-7_20) [metadata conflict retained] [provisional CISPA link]
+- 2020: [On a Dual/Hybrid Approach to Small Secret LWE - A Dual/Enumeration Technique for Learning with Errors and Application to Security Estimates of FHE Schemes.](https://dblp.org/rec/conf/indocrypt/EspitauJK20) [metadata conflict retained]
+- 2020: [On a Dual/Hybrid Approach to Small Secret LWE - A Dual/Enumeration Technique for Learning with Errors and Application to Security Estimates of FHE Schemes.](https://doi.org/10.60882/cispa.32778714) [provisional CISPA link]
+- 2020: [On a hybrid approach to solve binary-LWE.](https://dblp.org/rec/journals/iacr/EspitauJK20)
+- 2019: [A simplified approach to rigorous degree 2 elimination in discrete logarithm algorithms.](https://dblp.org/rec/journals/moc/GololuJ19) [metadata conflict retained]
+- 2019: [Algorithmic aspects of elliptic bases in finite field discrete logarithm algorithms.](https://dblp.org/rec/journals/iacr/JouxP19)
+- 2019: [Certified lattice reduction](https://doi.org/10.3934/amc.2020011) [metadata conflict retained]
+- 2019: [Certified lattice reduction.](https://dblp.org/rec/journals/corr/abs-1905-11743)
+- 2019: [Discrete logarithm and Diffie-Hellman problems in identity black-box groups](https://doi.org/10.48550/arxiv.1911.01662)
+- 2019: [Discrete logarithm and Diffie-Hellman problems in identity black-box groups.](https://dblp.org/rec/journals/corr/abs-1911-01662)
+- 2019: [Drinfeld modules are not for isogeny based cryptography.](https://dblp.org/rec/journals/iacr/JouxN19)
+- 2019: [Fully homomorphic encryption modulo Fermat numbers.](https://dblp.org/rec/journals/iacr/Joux19)
+- 2018: [A Crossbred Algorithm for Solving Boolean Polynomial Systems](https://doi.org/10.1007/978-3-319-76620-1_1) [metadata conflict retained]
+- 2018: [A New Public-Key Cryptosystem via Mersenne Numbers.](https://dblp.org/rec/conf/crypto/AggarwalJPS18)
+- 2018: [A Simplified Approach to Rigorous Degree 2 Elimination in Discrete Logarithm Algorithms.](https://dblp.org/rec/journals/iacr/GologluJ18)
+- 2018: [A simplified approach to rigorous degree 2 elimination in discrete logarithm algorithms](https://doi.org/10.1090/mcom/3404) [metadata conflict retained]
+- 2018: [How to Securely Compute with Noisy Leakage in Quasilinear Complexity.](https://dblp.org/rec/conf/asiacrypt/GoudarziJR18)
+- 2018: [Optimal quantum-programmable projective measurement with linear optics](https://doi.org/10.1103/physreva.98.062318)
+- 2017: [A Crossbred Algorithm for Solving Boolean Polynomial Systems.](https://dblp.org/rec/conf/nutmic/JouxV17) [metadata conflict retained]
+- 2017: [A New Public-Key Cryptosystem via Mersenne Numbers.](https://dblp.org/rec/journals/iacr/AggarwalJPS17)
+- 2017: [A crossbred algorithm for solving Boolean polynomial systems.](https://dblp.org/rec/journals/iacr/JouxV17)
+- 2017: [Discrete Logarithms in Small Characteristic Finite Fields: a Survey of Recent Advances](https://openalex.org/W2740237699)
+- 2017: [Discrete Logarithms in Small Characteristic Finite Fields: a Survey of Recent Advances (Invited Talk).](https://dblp.org/rec/conf/stacs/Joux17)
+- 2017: [How to Securely Compute with Noisy Leakage in Quasilinear Complexity.](https://dblp.org/rec/journals/iacr/GoudarziJR17)
+- 2016: [Adaptive precision LLL and Potential-LLL reductions with Interval arithmetic.](https://dblp.org/rec/journals/iacr/EspitauJ16)
+- 2016: [La cryptographie à l’honneur : Diffie et Hellman, prix Turing 2015](https://doi.org/10.48556/sif.1024.8.119)
+- 2016: [Nearly sparse linear algebra and application to discrete logarithms computations](https://doi.org/10.1142/9789814719261_0008)
+- 2016: [Reducing number field defining polynomials: An application to class group computations.](https://dblp.org/rec/journals/iacr/GelinJ16)
+- 2016: [Reducing number field defining polynomials: an application to class group computations.](https://dblp.org/rec/journals/lmsjcm/GelinJ16)
+- 2016: [Technical history of discrete logarithms in small characteristic finite fields - The road from subexponential to quasi-polynomial complexity.](https://dblp.org/rec/journals/dcc/JouxP16)

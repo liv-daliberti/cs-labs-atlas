@@ -1,0 +1,130 @@
+# Christoph Lenzen
+
+Canonical PI: Christoph Lenzen.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The retained HTTP403 is from the cited shared-host group URL. The later candidate request was not performed under that host stop; it did not itself return a recorded403. Archived profile/discovery originals and bounded archive outcomes remain separate. No site or archive absence is asserted.
+
+- 2026: [Byzantine Consensus in the Partially Authenticated Setting.](https://dblp.org/rec/conf/podc/LenzenLSW26)
+- 2026: [Byzantine Consensus in the Partially Authenticated Setting.](https://dblp.org/rec/journals/iacr/LenzenLSW26)
+- 2026: [Codes for Metastability-Containing Addition.](https://dblp.org/rec/journals/tc/BundLM26)
+- 2026: [Codes for Metastability-Containing Addition.](https://dblp.org/rec/journals/corr/abs-2602-06467)
+- 2026: [Early-Stabilizing Counting.](https://dblp.org/rec/conf/podc/LenzenL26)
+- 2026: [Early-Stabilizing Counting.](https://dblp.org/rec/journals/corr/abs-2605-18171)
+- 2026: [Early-stopping Consensus with Adaptive Bit Complexity.](https://dblp.org/rec/journals/iacr/BlumLL26)
+- 2026: [Gradient Clock Synchronization with Practically Constant Local Skew](https://openalex.org/W7166839383)
+- 2026: [Gradient Clock Synchronization with Practically Constant Local Skew.](https://dblp.org/rec/conf/podc/Lenzen26)
+- 2025: [Clock Distribution with Gradient TRIX.](https://dblp.org/rec/conf/podc/Srinivas025) [provisional CISPA link]
+- 2025: [Latch Based Design for Fast Voltage Droop Response.](https://dblp.org/rec/journals/corr/abs-2501-18843)
+- 2025: [Model-Agnostic Approximation of Constrained Forest Problems.](https://dblp.org/rec/conf/wdag/CoupetteM025) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Nearly Optimal Parallel Broadcast in the Plain Public Key Model.](https://dblp.org/rec/conf/crypto/GellesLLY25) [provisional CISPA link]
+- 2025: [Nearly Optimal Parallel Broadcast in the Plain Public Key Model.](https://dblp.org/rec/journals/iacr/GellesLLY25)
+- 2025: [Small Hazard-Free Transducers.](https://dblp.org/rec/journals/tc/BundLM25) [provisional CISPA link]
+- 2024: [Brief Announcement: Clock Distribution with Gradient TRIX.](https://dblp.org/rec/conf/wdag/0001S24) [provisional CISPA link]
+- 2024: [Decentralized Low-Stretch Trees via Low Diameter Graph Decompositions.](https://dblp.org/rec/journals/siamcomp/BeckerEGL24) [provisional CISPA link]
+- 2024: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Log-)Quadratic Communication Complexity.](https://dblp.org/rec/conf/ccs/Bacho0LOP24) [provisional CISPA link]
+- 2024: [Model-Agnostic Approximation of Constrained Forest Problems](https://doi.org/10.4230/lipics.disc.2025.25) [metadata conflict retained]
+- 2024: [Model-Agnostic Approximation of Constrained Forest Problems.](https://dblp.org/rec/journals/corr/abs-2407-14536)
+- 2024: [Robust Routing Made Easy: Reinforcing Networks Against Non-Benign Faults.](https://dblp.org/rec/journals/ton/LenzenMSS24) [metadata conflict retained]
+- 2024: [Tight Bounds for Constant-Round Domination on Graphs of High Girth and Low Expansion](https://doi.org/10.1007/978-3-031-74498-3_20) [provisional CISPA link]
+- 2023: [Almost universally optimal distributed Laplacian solvers via low-congestion shortcuts.](https://dblp.org/rec/journals/dc/AnagnostidesLHZG23) [provisional CISPA link]
+- 2023: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Almost) Quadratic Communication Complexity.](https://dblp.org/rec/journals/iacr/BachoLLOP23)
+- 2023: [GRandLine: Adaptively Secure DKG and Randomness Beacon with (Almost) Quadratic Communication Complexity.](https://doi.org/10.60882/cispa.25243273) [provisional CISPA link]
+- 2023: [Gradient TRIX.](https://dblp.org/rec/journals/corr/abs-2301-05073)
+- 2023: [Gradient TRIX.](https://doi.org/10.60882/cispa.32781504) [provisional CISPA link]
+- 2023: [Robust Routing Made Easy: Reinforcing Networks Against Non-Benign Faults](https://doi.org/10.1109/tnet.2023.3283184) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Robust Routing Made Easy: Reinforcing Networks Against Non-Benign Faults.](https://dblp.org/rec/journals/corr/abs-2307-05547)
+- 2022: [A Recursive Early-Stopping Phase King Protocol.](https://dblp.org/rec/conf/podc/0001S22) [provisional CISPA link]
+- 2022: [Almost Universally Optimal Distributed Laplacian Solvers via Low-Congestion Shortcuts.](https://dblp.org/rec/conf/wdag/Anagnostides0HZ22)
+- 2022: [Brief Announcement: Almost Universally Optimal Distributed Laplacian Solver.](https://dblp.org/rec/conf/podc/Anagnostides0HZ22) [provisional CISPA link]
+- 2022: [Current Challenges in Reliable and Secure Clock Synchronization.](https://dblp.org/rec/journals/eatcs/Jacobs022)
+- 2022: [Current Challenges in Reliable and Secure Clock Synchronization.](https://doi.org/10.60882/cispa.32779578) [provisional CISPA link]
+- 2022: [Fast All-Digital Clock Frequency Adaptation Circuit for Voltage Droop Tolerance.](https://dblp.org/rec/journals/tcad/FuggerKLW22) [metadata conflict retained]
+- 2022: [G-SINC: Global Synchronization Infrastructure for Network Clocks.](https://dblp.org/rec/conf/srds/FreiKTWLP22) [provisional CISPA link]
+- 2022: [G-SINC: Global Synchronization Infrastructure for Network Clocks.](https://dblp.org/rec/journals/corr/abs-2207-06116)
+- 2022: [On Specifications and Proofs of Timed Circuits.](https://dblp.org/rec/conf/birthday/Fugger0022) [provisional CISPA link]
+- 2022: [On Specifications and Proofs of Timed Circuits.](https://dblp.org/rec/journals/corr/abs-2208-08147)
+- 2022: [Optimal Clock Synchronization with Signatures.](https://dblp.org/rec/conf/podc/LenzenL22) [provisional CISPA link]
+- 2022: [Optimal Clock Synchronization with Signatures.](https://dblp.org/rec/journals/corr/abs-2203-02553)
+- 2022: [Small Hazard-Free Transducers.](https://dblp.org/rec/conf/innovations/BundLM22) [metadata conflict retained]
+- 2021: [A Breezing Proof of the KMW Bound](https://doi.org/10.1137/1.9781611976472.21)
+- 2021: [A Breezing Proof of the KMW Bound.](https://dblp.org/rec/conf/sosa/CoupetteL21)
+- 2021: [Accelerated Distributed Laplacian Solvers via Shortcuts.](https://dblp.org/rec/journals/corr/abs-2109-05151)
+- 2021: [Approximate Minimum Directed Spanning Trees Under Congestion.](https://dblp.org/rec/conf/sirocco/Lenzen021)
+- 2021: [Fast All-Digital Clock Frequency Adaptation Circuit for Voltage Droop Tolerance](https://doi.org/10.1109/tcad.2021.3097599) [metadata conflict retained]
+- 2021: [Near-Optimal Approximate Shortest Paths and Transshipment in Distributed and Streaming Models.](https://dblp.org/rec/journals/siamcomp/BeckerFKL21)
+- 2020: [A Breezing Proof of the KMW Bound.](https://dblp.org/rec/journals/corr/abs-2002-06005)
+- 2020: [Brief Announcement: TRIX: Low-Skew Pulse Propagation for Fault-Tolerant Hardware.](https://dblp.org/rec/conf/sss/LenzenW20)
+- 2020: [Fooling views: a new lower bound technique for distributed computations under congestion.](https://dblp.org/rec/journals/dc/AbboudCKL20)
+- 2020: [Low Diameter Graph Decompositions by Approximate Distance Computation.](https://dblp.org/rec/conf/innovations/BeckerEL20) [metadata conflict retained]
+- 2020: [Optimal Metastability-Containing Sorting via Parallel Prefix Computation.](https://dblp.org/rec/journals/tc/BundLM20) [metadata conflict retained]
+- 2020: [PALS: Plesiochronous and Locally Synchronous Systems.](https://dblp.org/rec/conf/async/BundFLMR20)
+- 2020: [PALS: Plesiochronous and Locally Synchronous Systems.](https://dblp.org/rec/journals/corr/abs-2003-05542)
+- 2020: [Synchronizer-Free Digital Link Controller.](https://dblp.org/rec/journals/tcas/BundFLM20)
+- 2020: [Synchronizer-Free Digital Link Controller.](https://dblp.org/rec/journals/corr/abs-2010-02017)
+- 2020: [TRIX: Low-Skew Pulse Propagation for Fault-Tolerant Hardware](https://doi.org/10.48550/arxiv.2010.01415)
+- 2020: [TRIX: Low-Skew Pulse Propagation for Fault-Tolerant Hardware.](https://dblp.org/rec/journals/corr/abs-2010-01415)
+- 2019: [Algebraic methods in the congested clique.](https://dblp.org/rec/journals/dc/Censor-HillelKK19) [metadata conflict retained]
+- 2019: [Distributed Algorithms for Low Stretch Spanning Trees.](https://dblp.org/rec/conf/wdag/BeckerEGL19)
+- 2019: [Distributed distance computation and routing with small messages.](https://dblp.org/rec/journals/dc/LenzenPP19) [metadata conflict retained]
+- 2019: [Fault Tolerant Gradient Clock Synchronization.](https://dblp.org/rec/conf/podc/BundLR19)
+- 2019: [Fault Tolerant Gradient Clock Synchronization.](https://dblp.org/rec/journals/corr/abs-1902-08042)
+- 2019: [Locality of Not-so-Weak Coloring.](https://dblp.org/rec/conf/sirocco/BalliuHLOS19)
+- 2019: [Locality of not-so-weak coloring.](https://dblp.org/rec/journals/corr/abs-1904-05627)
+- 2019: [Low Diameter Graph Decompositions by Approximate Distance Computation](https://doi.org/10.4230/lipics.itcs.2020.50) [metadata conflict retained]
+- 2019: [Low Diameter Graph Decompositions by Approximate Distance Computation.](https://dblp.org/rec/journals/corr/abs-1909-09002)
+- 2019: [Near-optimal self-stabilising counting and firing squads.](https://dblp.org/rec/journals/dc/LenzenR19) [metadata conflict retained]
+- 2019: [On the Complexity of Hazard-free Circuits.](https://dblp.org/rec/journals/jacm/IkenmeyerKLLMS19)
+- 2019: [Optimal Metastability-Containing Sorting via Parallel Prefix Computation](https://doi.org/10.1109/tc.2019.2939818) [metadata conflict retained]
+- 2019: [Optimal Metastability-Containing Sorting via Parallel Prefix Computation.](https://dblp.org/rec/journals/corr/abs-1911-00267)
+- 2019: [Parallel Balanced Allocations: The Heavily Loaded Case.](https://dblp.org/rec/conf/spaa/LenzenPY19)
+- 2019: [Parallel Balanced Allocations: The Heavily Loaded Case.](https://dblp.org/rec/journals/corr/abs-1904-07532)
+- 2019: [Self-Stabilising Byzantine Clock Synchronisation Is Almost as Easy as Consensus.](https://dblp.org/rec/journals/jacm/LenzenR19)
+- 2019: [Self-Stabilizing Byzantine Clock Synchronization with Optimal Precision.](https://dblp.org/rec/journals/mst/KhanchandaniL19) [metadata conflict retained]
+- 2018: [A Centralized Local Algorithm for the Sparse Spanning Graph Problem.](https://dblp.org/rec/conf/icalp/LenzenL18)
+- 2018: [Distributed distance computation and routing with small messages](https://doi.org/10.1007/s00446-018-0326-6) [metadata conflict retained]
+- 2018: [Fast All-Digital Clock Frequency Adaptation Circuit for Voltage Droop Tolerance.](https://dblp.org/rec/conf/async/FuggerKLW18)
+- 2018: [Metastability-Containing Circuits.](https://dblp.org/rec/journals/tc/FriedrichsFL18)
+- 2018: [Near-Optimal Distributed Maximum Flow.](https://dblp.org/rec/journals/siamcomp/GhaffariKKLP18)
+- 2018: [Near-optimal self-stabilising counting and firing squads](https://doi.org/10.1007/s00446-018-0342-6) [metadata conflict retained]
+- 2018: [On the complexity of hazard-free circuits.](https://dblp.org/rec/conf/stoc/IkenmeyerKLLMS18)
+- 2018: [Optimal Gradient Clock Synchronization in Dynamic Networks (Version 3)](https://openalex.org/W2922144133)
+- 2018: [Optimal Metastability-Containing Sorting Networks.](https://dblp.org/rec/journals/corr/abs-1801-07549)
+- 2018: [Optimal metastability-containing sorting networks.](https://dblp.org/rec/conf/date/BundLM18)
+- 2018: [Parallel Metric Tree Embedding Based on an Algebraic View on Moore-Bellman-Ford.](https://dblp.org/rec/journals/jacm/FriedrichsL18)
+- 2018: [Self-Stabilizing Byzantine Clock Synchronization with Optimal Precision](https://doi.org/10.1007/s00224-017-9840-3) [metadata conflict retained]
+- 2018: [Small Hazard-Free Transducers](https://doi.org/10.4230/lipics.itcs.2022.32) [metadata conflict retained]
+- 2018: [Small Hazard-free Transducers.](https://dblp.org/rec/journals/corr/abs-1811-12369)
+- 2017: [A Local Algorithm for the Sparse Spanning Graph Problem](https://doi.org/10.48550/arxiv.1703.05418)
+- 2017: [A Local Algorithm for the Sparse Spanning Graph Problem.](https://dblp.org/rec/journals/corr/LenzenL17)
+- 2017: [Brief Announcement: A Centralized Local Algorithm for the Sparse Spanning Graph Problem.](https://dblp.org/rec/conf/wdag/LenzenL17)
+- 2017: [Efficient Counting with Optimal Resilience.](https://dblp.org/rec/journals/siamcomp/LenzenRS17)
+- 2017: [Fooling Views: A New Lower Bound Technique for Distributed Computations under Congestion.](https://dblp.org/rec/journals/corr/abs-1711-01623)
+- 2017: [Metastability Tolerant Computing.](https://dblp.org/rec/conf/async/TarawnehFL17)
+- 2017: [Metastability-Aware Memory-Efficient Time-to-Digital Converters.](https://dblp.org/rec/conf/async/FuggerKLP17)
+- 2017: [Near-Optimal Approximate Shortest Paths and Transshipment in Distributed and Streaming Models.](https://dblp.org/rec/conf/wdag/BeckerKKL17)
+- 2017: [Near-optimal metastability-containing sorting networks.](https://dblp.org/rec/conf/date/BundLM17)
+- 2017: [On the complexity of hazard-free circuits.](https://dblp.org/rec/journals/corr/abs-1711-01904)
+- 2017: [Robust Routing Made Easy.](https://dblp.org/rec/conf/sss/LenzenM17)
+- 2017: [Robust Routing Made Easy.](https://dblp.org/rec/journals/corr/LenzenM17)
+- 2017: [Searching without communicating: tradeoffs between performance and selection complexity.](https://dblp.org/rec/journals/dc/LenzenLNR17) [metadata conflict retained]
+- 2017: [Self-Stabilising Byzantine Clock Synchronisation is Almost as Easy as Consensus.](https://dblp.org/rec/conf/wdag/LenzenR17)
+- 2017: [Self-stabilising Byzantine Clock Synchronisation is Almost as Easy as Consensus.](https://dblp.org/rec/journals/corr/LenzenR17)
+- 2016: [Algebraic methods in the congested clique](https://doi.org/10.1007/s00446-016-0270-2) [metadata conflict retained]
+- 2016: [Approximate Undirected Transshipment and Shortest Paths via Gradient Descent.](https://dblp.org/rec/journals/corr/BeckerKKL16)
+- 2016: [CLEX: Yet Another Supercomputer Architecture?](https://dblp.org/rec/journals/corr/LenzenW16)
+- 2016: [CLEX: Yet Another Supercomputer Architecture?](https://doi.org/10.48550/arxiv.1607.00298)
+- 2016: [Efficient Metastability-Containing Gray Code 2-Sort.](https://dblp.org/rec/conf/async/LenzenM16)
+- 2016: [Fault-Tolerant Clock Synchronization with High Precision.](https://dblp.org/rec/conf/isvlsi/KinaliHL16)
+- 2016: [HEX: Scaling honeycombs is easier than scaling clock trees.](https://dblp.org/rec/journals/jcss/DolevFLPS16)
+- 2016: [Metastability-Containing Circuits.](https://dblp.org/rec/journals/corr/FriedrichsFL16)
+- 2016: [Near-Optimal Approximate Shortest Paths and Transshipment in Distributed and Streaming Models](https://openalex.org/W4298280542)
+- 2016: [Near-Optimal Self-Stabilising Counting and Firing Squads.](https://dblp.org/rec/journals/corr/LenzenR16)
+- 2016: [Near-Optimal Self-stabilising Counting and Firing Squads.](https://dblp.org/rec/conf/sss/LenzenR16)
+- 2016: [Parallel Metric Tree Embedding based on an Algebraic View on Moore-Bellman-Ford.](https://dblp.org/rec/conf/spaa/FriedrichsL16)
+- 2016: [Searching without communicating: tradeoffs between performance and selection complexity](https://doi.org/10.1007/s00446-016-0283-x) [metadata conflict retained]
+- 2016: [Self-stabilizing Byzantine Clock Synchronization with Optimal Precision.](https://dblp.org/rec/conf/sss/KhanchandaniL16)
+- 2016: [Self-stabilizing Byzantine Clock Synchronization with Optimal Precision.](https://dblp.org/rec/journals/corr/KhanchandaniL16)
+- 2016: [Synchronous counting and computational algorithm design.](https://dblp.org/rec/journals/jcss/DolevHJKLRSW16)
+- 2016: [Tight bounds for parallel randomized load balancing.](https://dblp.org/rec/journals/dc/LenzenW16)

@@ -1,0 +1,203 @@
+# Jilles Vreeken
+
+Canonical PI: Jilles Vreeken.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/vreeken](https://cispa.de/en/research/groups/vreeken).
+
+- 2026: [Causal Characterization of Measurement and Mechanistic Anomalies.](https://dblp.org/rec/journals/corr/abs-2601-23026) [metadata conflict retained]
+- 2026: [Causal Discovery from Interval-Based Event Sequences](https://doi.org/10.48448/9k6s-w865)
+- 2026: [Causal Discovery from Interval-Based Event Sequences.](https://dblp.org/rec/conf/aaai/CornanguerCV26) [provisional CISPA link]
+- 2026: [Differentiably Discovering Sets of Rules](https://doi.org/10.1145/3770855.3817887) [provisional CISPA link]
+- 2026: [Differential Subgroup Discovery: Characterizing Where Two Populations Differ, and Why.](https://dblp.org/rec/journals/corr/abs-2604-27741) [provisional CISPA link]
+- 2026: [Discovering Subgroups with Exceptional Survival Characteristics](https://doi.org/10.48550/arxiv.2602.22179) [metadata conflict retained]
+- 2026: [Explainable Mixture Models through Differentiable Rule Learning](https://openalex.org/W7236514568)
+- 2026: [Identifying Structural Biases from Causal Mechanism Shifts.](https://dblp.org/rec/journals/corr/abs-2606-18834) [provisional CISPA link]
+- 2026: [In-Context Time Series Classification with Random Convolutional Features.](https://dblp.org/rec/journals/corr/abs-2607-19234) [provisional CISPA link]
+- 2026: [Learning Causal Orderings for In-Context Tabular Prediction.](https://dblp.org/rec/journals/corr/abs-2605-22335) [provisional CISPA link]
+- 2026: [Learning and Naming Subgroups with Exceptional Survival Characteristics.](https://dblp.org/rec/journals/corr/abs-2602-22179) [metadata conflict retained]
+- 2026: [Mapping and Advancing the Scalability-Accuracy Frontier of Nonlinear Causal Discovery](https://doi.org/10.48550/arxiv.2610.03258) [provisional CISPA link]
+- 2026: [Root Cause Analysis of Measurement and Mechanistic Anomalies](https://doi.org/10.48550/arxiv.2601.23026) [metadata conflict retained] [provisional CISPA link]
+- 2026: [SEQRET: Mining Rule Sets from Event Sequences](https://doi.org/10.48448/cjhc-9c54)
+- 2026: [SEQRET: Mining Rule Sets from Event Sequences.](https://dblp.org/rec/conf/aaai/SijiCMV26) [provisional CISPA link]
+- 2025: [Accurately Estimating Unreported Infections using Information Theory.](https://dblp.org/rec/conf/sdm/CuiAHAVVP25) [provisional CISPA link]
+- 2025: [Accurately Estimating Unreported Infections using Information Theory.](https://dblp.org/rec/journals/corr/abs-2502-00039)
+- 2025: [Causal Mixture Models: Characterization and Discovery](https://doi.org/10.52202/085713-1511) [provisional CISPA link]
+- 2025: [Causal Mixture Models: Characterization and Discovery.](https://dblp.org/rec/conf/nips/MamecheKV25)
+- 2025: [Federated Binary Matrix Factorization Using Proximal Optimization.](https://dblp.org/rec/conf/aaai/DalleigerVK25) [provisional CISPA link]
+- 2025: [From Your Block to Our Block: How to Find Shared Structure Between Stochastic Block Models over Multiple Graphs.](https://dblp.org/rec/conf/aaai/KumpulainenDVT25) [provisional CISPA link]
+- 2025: [Information-Theoretic Causal Discovery in Topological Order.](https://dblp.org/rec/conf/aistats/XuMV25)
+- 2025: [Neural Rule Lists: Learning Discretizations, Rules, and Order in One Go](https://doi.org/10.52202/085713-4970) [provisional CISPA link]
+- 2025: [Neural Rule Lists: Learning Discretizations, Rules, and Order in One Go.](https://dblp.org/rec/conf/nips/XuWV25)
+- 2025: [Now you see me! A framework for obtaining class-relevant saliency maps.](https://dblp.org/rec/journals/corr/abs-2503-07346)
+- 2025: [SPACETIME: Causal Discovery from Non-Stationary Time Series.](https://dblp.org/rec/conf/aaai/MamecheCNV25) [provisional CISPA link]
+- 2025: [Seqret: Mining Rule Sets from Event Sequences.](https://dblp.org/rec/journals/corr/abs-2505-06049)
+- 2025: [Snor: Simpler Descriptions Through Overlapping Patterns.](https://dblp.org/rec/conf/birthday/LeeuwenV25) [provisional CISPA link]
+- 2025: [SpaceTime: Causal Discovery from Non-Stationary Time Series.](https://dblp.org/rec/journals/corr/abs-2501-10235)
+- 2025: [Succinct Interaction-Aware Explanations.](https://dblp.org/rec/conf/kdd/XuCV25) [provisional CISPA link]
+- 2025: [When Flatness Does (Not) Guarantee Adversarial Robustness.](https://dblp.org/rec/journals/corr/abs-2510-14231) [provisional CISPA link]
+- 2024: [All the world's a (hyper)graph: A data drama.](https://dblp.org/rec/journals/lalc/CoupetteVR24) [metadata conflict retained]
+- 2024: [Causal Discovery from Event Sequences by Local Cause-Effect Attribution](https://doi.org/10.52202/079017-0763)
+- 2024: [Causal Discovery from Event Sequences by Local Cause-Effect Attribution.](https://dblp.org/rec/conf/nips/CuppersXMV24)
+- 2024: [Data is Moody: Discovering Data Modification Rules from Process Event Logs.](https://dblp.org/rec/conf/pkdd/SchusterWV24) [provisional CISPA link]
+- 2024: [Discovering Sequential Patterns with Predictable Inter-event Delays.](https://dblp.org/rec/conf/aaai/CuppersKV24) [provisional CISPA link]
+- 2024: [Federated Binary Matrix Factorization using Proximal Optimization.](https://dblp.org/rec/journals/corr/abs-2407-01776)
+- 2024: [Finding Interpretable Class-Specific Patterns through Efficient Neural Search.](https://dblp.org/rec/conf/aaai/WalterFV24) [provisional CISPA link]
+- 2024: [From your Block to our Block: How to Find Shared Structure between Stochastic Block Models over Multiple Graphs.](https://dblp.org/rec/journals/corr/abs-2412-15476)
+- 2024: [Identifying Confounding from Causal Mechanism Shifts.](https://dblp.org/rec/conf/aistats/MamecheVK24)
+- 2024: [Identifying Confounding from Causal Mechanism Shifts.](https://doi.org/10.60882/cispa.25887364) [provisional CISPA link]
+- 2024: [Learning Causal Networks from Episodic Data.](https://dblp.org/rec/conf/kdd/MianMV24) [provisional CISPA link]
+- 2024: [Learning Exceptional Subgroups by End-to-End Maximizing KL-Divergence.](https://dblp.org/rec/conf/icml/XuWKV24)
+- 2024: [Learning Exceptional Subgroups by End-to-End Maximizing KL-divergence.](https://dblp.org/rec/journals/corr/abs-2402-12930) [provisional CISPA link]
+- 2024: [Neuro-Symbolic Rule Lists.](https://dblp.org/rec/journals/corr/abs-2411-06428) [provisional CISPA link]
+- 2024: [Succint Interaction-Aware Explanations.](https://dblp.org/rec/journals/corr/abs-2402-05566)
+- 2024: [The Uncanny Valley: Exploring Adversarial Robustness from a Flatness Perspective.](https://dblp.org/rec/journals/corr/abs-2405-16918) [provisional CISPA link]
+- 2024: [What Are the Rules? Discovering Constraints from Data.](https://dblp.org/rec/conf/aaai/WiegandKV24) [provisional CISPA link]
+- 2023: [All the world’s a (hyper)graph: A data drama](https://doi.org/10.1093/llc/fqad071) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Below the Surface: Summarizing Event Sequences with Generalized Sequential Patterns.](https://dblp.org/rec/conf/kdd/CuppersV23) [provisional CISPA link]
+- 2023: [Causal Discovery with Hidden Confounders using the Algorithmic Markov Condition.](https://dblp.org/rec/conf/uai/KaltenpothV23)
+- 2023: [Data is Moody: Discovering Data Modification Rules from Process Event Logs.](https://dblp.org/rec/journals/corr/abs-2312-14571)
+- 2023: [Efficiently Factorizing Boolean Matrices using Proximal Gradient Descent.](https://dblp.org/rec/journals/corr/abs-2307-07615)
+- 2023: [Federated Learning from Small Datasets](https://doi.org/10.48550/arxiv.2110.03469) [provisional CISPA link]
+- 2023: [Federated Learning from Small Datasets.](https://dblp.org/rec/conf/iclr/KampFV23)
+- 2023: [Finding Interpretable Class-Specific Patterns through Efficient Neural Search.](https://dblp.org/rec/journals/corr/abs-2312-04311)
+- 2023: [Identifying Selection Bias from Observational Data.](https://dblp.org/rec/conf/aaai/KaltenpothV23) [provisional CISPA link]
+- 2023: [Information-Theoretic Causal Discovery and Intervention Detection over Multiple Environments.](https://dblp.org/rec/conf/aaai/MianKV23) [provisional CISPA link]
+- 2023: [Learning Causal Models under Independent Changes](https://doi.org/10.52202/075280-3304) [provisional CISPA link]
+- 2023: [Learning Causal Models under Independent Changes.](https://dblp.org/rec/conf/nips/MamecheKV23)
+- 2023: [Nonlinear Causal Discovery with Latent Confounders.](https://dblp.org/rec/conf/icml/KaltenpothV23)
+- 2023: [Nothing but Regrets - Privacy-Preserving Federated Causal Discovery.](https://dblp.org/rec/conf/aistats/MianKKV23)
+- 2023: [Preserving local densities in low-dimensional embeddings.](https://dblp.org/rec/journals/corr/abs-2301-13732) [provisional CISPA link]
+- 2023: [Towards Concept-Aware Large Language Models.](https://dblp.org/rec/conf/emnlp/ShaniVS23) [provisional CISPA link]
+- 2023: [Towards Concept-Aware Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-01866)
+- 2023: [Understanding and Mitigating Classification Errors Through Interpretable Token Patterns.](https://dblp.org/rec/journals/corr/abs-2311-10920) [provisional CISPA link]
+- 2023: [Why Are We Waiting? Discovering Interpretable Models for Predicting Sojourn and Waiting Times.](https://dblp.org/rec/conf/sdm/WiegandKV23) [provisional CISPA link]
+- 2022: [All the World's a (Hyper)Graph: A Data Drama.](https://dblp.org/rec/journals/corr/abs-2206-08225)
+- 2022: [Differentially Describing Groups of Graphs.](https://dblp.org/rec/conf/aaai/CoupetteDV22) [provisional CISPA link]
+- 2022: [Differentially Describing Groups of Graphs.](https://dblp.org/rec/journals/corr/abs-2201-04064)
+- 2022: [Discovering Interpretable Data-to-Sequence Generators.](https://dblp.org/rec/conf/aaai/WiegandKV22) [provisional CISPA link]
+- 2022: [Discovering Invariant and Changing Mechanisms from Data.](https://dblp.org/rec/conf/kdd/MamecheKV22) [provisional CISPA link]
+- 2022: [Discovering Significant Patterns under Sequential False Discovery Control.](https://dblp.org/rec/conf/kdd/DalleigerV22) [provisional CISPA link]
+- 2022: [Efficiently Factorizing Boolean Matrices Using Proximal Gradient Descent](https://doi.org/10.52202/068431-0342)
+- 2022: [Efficiently Factorizing Boolean Matrices using Proximal Gradient Descent](https://doi.org/10.60882/cispa.24614835) [provisional CISPA link]
+- 2022: [Efficiently Factorizing Boolean Matrices using Proximal Gradient Descent.](https://dblp.org/rec/conf/nips/DalleigerV22)
+- 2022: [Inferring Cause and Effect in the Presence of Heteroscedastic Noise](https://doi.org/10.60882/cispa.24614352) [provisional CISPA link]
+- 2022: [Inferring Cause and Effect in the Presence of Heteroscedastic Noise.](https://dblp.org/rec/conf/icml/XuMMV22)
+- 2022: [Label-Descriptive Patterns and Their Application to Characterizing Classification Errors](https://doi.org/10.48550/arxiv.2110.09599) [provisional CISPA link]
+- 2022: [Label-Descriptive Patterns and Their Application to Characterizing Classification Errors.](https://dblp.org/rec/conf/icml/HedderichFKV22)
+- 2022: [Naming the Most Anomalous Cluster in Hilbert Space for Structures with Attribute Information.](https://dblp.org/rec/conf/aaai/KalofoliasV22) [provisional CISPA link]
+- 2022: [Omen: discovering sequential patterns with reliable prediction delays.](https://dblp.org/rec/journals/kais/CuppersKV22) [provisional CISPA link]
+- 2021: [Accurately Estimating Total COVID-19 Infections using Information Theory](https://doi.org/10.60882/cispa.25671051) [provisional CISPA link]
+- 2021: [Data-driven equation for drug–membrane permeability across drugs and membranes](https://doi.org/10.1063/5.0053931) [provisional CISPA link]
+- 2021: [Differentiable Pattern Set Mining.](https://dblp.org/rec/conf/kdd/FischerV21) [provisional CISPA link]
+- 2021: [Discovering Fully Oriented Causal Networks](https://openalex.org/W3173683412)
+- 2021: [Discovering Fully Oriented Causal Networks.](https://dblp.org/rec/conf/aaai/MianMV21) [provisional CISPA link]
+- 2021: [Discovering Reliable Causal Rules.](https://dblp.org/rec/conf/sdm/BudhathokiBV21) [provisional CISPA link]
+- 2021: [Factoring out prior knowledge from low-dimensional embeddings](https://doi.org/10.48550/arxiv.2103.01828) [provisional CISPA link]
+- 2021: [Factoring out prior knowledge from low-dimensional embeddings.](https://dblp.org/rec/journals/corr/abs-2103-01828)
+- 2021: [Federated Learning from Small Datasets.](https://dblp.org/rec/journals/corr/abs-2110-03469)
+- 2021: [Formally Justifying MDL-based Inference of Cause and Effect](https://doi.org/10.48550/arxiv.2105.01902) [provisional CISPA link]
+- 2021: [Formally Justifying MDL-based Inference of Cause and Effect.](https://dblp.org/rec/journals/corr/abs-2105-01902)
+- 2021: [Graph Similarity Description](https://doi.org/10.1145/3447548.3467257) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Graph Similarity Description: How Are These Graphs Similar?](https://dblp.org/rec/conf/kdd/CoupetteV21) [metadata conflict retained]
+- 2021: [Graph Similarity Description: How Are These Graphs Similar?](https://dblp.org/rec/journals/corr/abs-2105-14364)
+- 2021: [Integrative analysis of epigenetics data identifies gene-specific regulatory elements](https://doi.org/10.1093/nar/gkab798) [provisional CISPA link]
+- 2021: [Label-Descriptive Patterns and their Application to Characterizing Classification Errors.](https://dblp.org/rec/journals/corr/abs-2110-09599)
+- 2021: [Mining Easily Understandable Models from Complex Event Logs.](https://dblp.org/rec/conf/sdm/WiegandKV21) [provisional CISPA link]
+- 2021: [Publisher’s Note: “Data-driven equation for drug–membrane permeability across drugs and membranes” \[J. Chem. Phys. 154, 244114 (2021)\]](https://doi.org/10.1063/5.0061875) [provisional CISPA link]
+- 2021: [SUSAN: The Structural Similarity Random Walk Kernel.](https://dblp.org/rec/conf/sdm/KalofoliasWV21) [provisional CISPA link]
+- 2021: [What's in the Box? Exploring the Inner Life of Neural Networks with Robust Rules](https://doi.org/10.60882/cispa.24613848) [provisional CISPA link]
+- 2021: [What's in the Box? Exploring the Inner Life of Neural Networks with Robust Rules.](https://dblp.org/rec/conf/icml/FischerOV21)
+- 2020: [Discovering Approximate Functional Dependencies using Smoothed Mutual Information.](https://dblp.org/rec/conf/kdd/PennerathMV20) [provisional CISPA link]
+- 2020: [Discovering Functional Dependencies from Mixed-Type Data.](https://dblp.org/rec/conf/kdd/MandrosKBV20) [provisional CISPA link]
+- 2020: [Discovering Reliable Causal Rules.](https://dblp.org/rec/journals/corr/abs-2009-02728)
+- 2020: [Discovering Succinct Pattern Sets Expressing Co-Occurrence and Mutual Exclusivity.](https://dblp.org/rec/conf/kdd/FischerV20) [provisional CISPA link]
+- 2020: [Discovering dependencies with reliable mutual information.](https://dblp.org/rec/journals/kais/MandrosBV20) [provisional CISPA link]
+- 2020: [Explainable Data Decompositions.](https://dblp.org/rec/conf/aaai/DalleigerV20) [provisional CISPA link]
+- 2020: [Identifying domains of applicability of machine learning models for materials science](https://doi.org/10.1038/s41467-020-17112-9) [provisional CISPA link]
+- 2020: [Just Wait For It... Mining Sequential Patterns with Reliable Prediction Delays.](https://dblp.org/rec/conf/icdm/CuppersV20) [provisional CISPA link]
+- 2020: [Sets of Robust Rules, and How to Find Them](https://doi.org/10.1007/978-3-030-46150-8_3) [metadata conflict retained] [provisional CISPA link]
+- 2020: [The Relaxed Maximum Entropy Distribution and its Application to Pattern Discovery.](https://dblp.org/rec/conf/icdm/DalleigerV20) [provisional CISPA link]
+- 2020: [Towards Plausible Graph Anonymization](https://doi.org/10.14722/ndss.2020.23032) [provisional CISPA link]
+- 2020: [Towards Plausible Graph Anonymization.](https://dblp.org/rec/conf/ndss/0016HSMV020)
+- 2020: [What is Normal, What is Strange, and What is Missing in a Knowledge Graph: Unified Characterization via Inductive Summarization.](https://dblp.org/rec/conf/www/BelthZVK20) [provisional CISPA link]
+- 2020: [What is Normal, What is Strange, and What is Missing in a Knowledge Graph: Unified Characterization via Inductive Summarization.](https://dblp.org/rec/journals/corr/abs-2003-10412)
+- 2020: [What is Normal, What is Strange, and What is Missing in an Knowledge Graph](https://doi.org/10.60882/cispa.24613188) [provisional CISPA link]
+- 2019: [Addendum to the Special Issue on Interactive Data Exploration and Analytics (TKDD, Vol. 12 Iss. 1).](https://dblp.org/rec/journals/tkdd/LeeuwenCVSF19) [metadata conflict retained]
+- 2019: [Addendum to the Special Issue on Interactive Data Exploration and Analytics (TKDD, Vol. 12, Iss. 1): Introduction by the Guest Editors](https://doi.org/10.1145/3298786) [metadata conflict retained]
+- 2019: [Approximating Algorithmic Conditional Independence for Discrete Data](https://doi.org/10.60882/cispa.24612957) [provisional CISPA link]
+- 2019: [Causal Inference on Multivariate and Mixed-Type Data](https://doi.org/10.1007/978-3-030-10928-8_39) [metadata conflict retained]
+- 2019: [Comparing Apples and Oranges: Measuring Differences between Data Mining Results.](https://dblp.org/rec/journals/corr/abs-1902-07165)
+- 2019: [Discovering Descriptive Tile Trees by Mining Optimal Geometric Subtiles.](https://dblp.org/rec/journals/corr/abs-1902-02861)
+- 2019: [Discovering Reliable Correlations in Categorical Data.](https://dblp.org/rec/conf/icdm/MandrosBV19) [provisional CISPA link]
+- 2019: [Discovering Reliable Correlations in Categorical Data.](https://dblp.org/rec/journals/corr/abs-1908-11682)
+- 2019: [Discovering Reliable Dependencies from Data: Hardness and Improved Algorithms (Extended Abstract)](https://doi.org/10.60882/cispa.24613065) [provisional CISPA link]
+- 2019: [Discovering Reliable Dependencies from Data: Hardness and Improved Algorithms.](https://dblp.org/rec/conf/ijcai/MandrosBV19) [provisional CISPA link]
+- 2019: [Discovering Robustly Connected Subgraphs with Simple Descriptions.](https://dblp.org/rec/conf/icdm/KalofoliasBV19) [provisional CISPA link]
+- 2019: [Finding Good Itemsets by Packing Data.](https://dblp.org/rec/journals/corr/abs-1902-02392)
+- 2019: [Identifiability of Cause and Effect using Regularized Regression.](https://dblp.org/rec/conf/kdd/MarxV19) [provisional CISPA link]
+- 2019: [Modern MDL meets Data Mining Insights, Theory, and Practice.](https://dblp.org/rec/conf/kdd/VreekenY19)
+- 2019: [Sets of Robust Rules, and How to Find Them.](https://dblp.org/rec/conf/pkdd/FischerV19) [metadata conflict retained]
+- 2019: [Summarizing Data Succinctly with the Most Informative Itemsets.](https://dblp.org/rec/journals/corr/abs-1904-11134)
+- 2019: [Summarizing Dynamic Graphs using MDL](https://doi.org/10.60882/cispa.24613059) [provisional CISPA link]
+- 2019: [Telling cause from effect by local and global regression.](https://dblp.org/rec/journals/kais/MarxV19) [metadata conflict retained]
+- 2019: [Testing Conditional Independence on Discrete Data using Stochastic Complexity](https://doi.org/10.48550/arxiv.1903.04829) [provisional CISPA link]
+- 2019: [Testing Conditional Independence on Discrete Data using Stochastic Complexity.](https://dblp.org/rec/conf/aistats/MarxV19)
+- 2019: [The Long and the Short of It: Summarising Event Sequences with Serial Episodes](https://doi.org/10.48550/arxiv.1902.02834)
+- 2019: [The Long and the Short of It: Summarising Event Sequences with Serial Episodes.](https://dblp.org/rec/journals/corr/abs-1902-02834)
+- 2019: [We Are Not Your Real Parents: Telling Causal from Confounded using MDL](https://doi.org/10.48550/arxiv.1901.06950)
+- 2019: [We Are Not Your Real Parents: Telling Causal from Confounded using MDL.](https://dblp.org/rec/conf/sdm/KaltenpothV19)
+- 2019: [We Are Not Your Real Parents: Telling Causal from Confounded using MDL.](https://dblp.org/rec/journals/corr/abs-1901-06950)
+- 2018: [Accurate Causal Inference on Discrete Data.](https://dblp.org/rec/conf/icdm/BudhathokiV18)
+- 2018: [Beyond Pairwise Similarity: Quantifying and Characterizing Linguistic Similarity between Groups of Languages by MDL](https://doi.org/10.13053/cys-21-4-2865) [metadata conflict retained]
+- 2018: [Causal Discovery by Telling Apart Parents and Children](https://doi.org/10.48550/arxiv.1808.06356)
+- 2018: [Causal Discovery by Telling Apart Parents and Children.](https://dblp.org/rec/journals/corr/abs-1808-06356)
+- 2018: [Causal Inference on Event Sequences.](https://dblp.org/rec/conf/sdm/BudhathokiV18)
+- 2018: [Causal Inference on Multivariate and Mixed-Type Data.](https://dblp.org/rec/conf/pkdd/MarxV18) [metadata conflict retained]
+- 2018: [Discovering Reliable Dependencies from Data: Hardness and Improved Algorithms.](https://dblp.org/rec/conf/icdm/MandrosBV18)
+- 2018: [Discovering Reliable Dependencies from Data: Hardness and Improved Algorithms.](https://dblp.org/rec/journals/corr/abs-1809-05467)
+- 2018: [Generating Realistic Synthetic Population Datasets.](https://dblp.org/rec/journals/tkdd/WuNCVTR18)
+- 2018: [JAMI: fast computation of conditional mutual information for ceRNA network analysis.](https://dblp.org/rec/journals/bioinformatics/HornakovaLVS18)
+- 2018: [Origo: causal inference by compression.](https://dblp.org/rec/journals/kais/BudhathokiV18) [metadata conflict retained]
+- 2018: [Subgroup Discovery for Finding Interpretable Local Patterns in Data from Materials-Science](https://openalex.org/W2902232545)
+- 2018: [Summarizing Graphs at Multiple Scales: New Trends.](https://dblp.org/rec/conf/icdm/KoutraVB18)
+- 2018: [Telling cause from effect by local and global regression](https://doi.org/10.1007/s10115-018-1286-7) [metadata conflict retained]
+- 2017: [Beyond Pairwise Similarity: Quantifying and Characterizing Linguistic Similarity between Groups of Languages by MDL.](https://dblp.org/rec/journals/cys/FischerVK17) [metadata conflict retained]
+- 2017: [CTRL+Z: Recovering Anonymized Social Graphs.](https://dblp.org/rec/journals/corr/abs-1711-05441)
+- 2017: [CTRL+Z: Recovering Anonymized Social Graphs.](https://doi.org/10.60882/cispa.32791401)
+- 2017: [Causal Inference by Stochastic Complexity](https://doi.org/10.48550/arxiv.1702.06776)
+- 2017: [Causal Inference by Stochastic Complexity.](https://dblp.org/rec/journals/corr/BudhathokiV17)
+- 2017: [Causal Inference on Multivariate Mixed-Type Data by Minimum Description Length.](https://dblp.org/rec/journals/corr/MarxV17)
+- 2017: [Causal Inference on Multivariate and Mixed Type Data](https://doi.org/10.48550/arxiv.1702.06385)
+- 2017: [Characterising the Difference and the Norm between Sequence Databases](https://openalex.org/W3006953682)
+- 2017: [Correlation by Compression.](https://dblp.org/rec/conf/sdm/BudhathokiV17)
+- 2017: [Discovering Reliable Approximate Functional Dependencies.](https://dblp.org/rec/conf/kdd/MandrosBV17)
+- 2017: [Discovering Reliable Approximate Functional Dependencies.](https://dblp.org/rec/journals/corr/MandrosBV17)
+- 2017: [Efficiently Discovering Locally Exceptional Yet Globally Representative Subgroups.](https://dblp.org/rec/conf/icdm/KalofoliasBV17)
+- 2017: [Efficiently Discovering Locally Exceptional yet Globally Representative Subgroups.](https://dblp.org/rec/journals/corr/abs-1709-07941)
+- 2017: [Efficiently Discovering Unexpected Pattern-Co-Occurrences.](https://dblp.org/rec/conf/sdm/BertensVS17)
+- 2017: [Efficiently Summarising Event Sequences with Rich Interleaving Patterns](https://doi.org/10.48550/arxiv.1701.08096)
+- 2017: [Efficiently Summarising Event Sequences with Rich Interleaving Patterns.](https://dblp.org/rec/conf/sdm/BhattacharyyaV17)
+- 2017: [Efficiently Summarising Event Sequences with Rich Interleaving Patterns.](https://dblp.org/rec/journals/corr/BhattacharyyaV17)
+- 2017: [FACETS: Adaptive Local Exploration of Large Graphs.](https://dblp.org/rec/conf/sdm/PientaKLVTAPC17)
+- 2017: [Finding patterns, correlations, and descriptors in materials-science data using subgroup discovery](https://openalex.org/W2580644572)
+- 2017: [Identifying Consistent Statements about Numerical Data with Dispersion-Corrected Subgroup Discovery.](https://dblp.org/rec/journals/corr/BoleyGGV17)
+- 2017: [Identifying consistent statements about numerical data with dispersion-corrected subgroup discovery.](https://dblp.org/rec/journals/datamine/BoleyGGV17)
+- 2017: [MDL for Causal Inference on Discrete Data.](https://dblp.org/rec/conf/icdm/BudhathokiV17)
+- 2017: [Origo: causal inference by compression](https://doi.org/10.1007/s10115-017-1130-5) [metadata conflict retained]
+- 2017: [Summarising Event Sequences using Serial Episodes and an Ontology](https://openalex.org/W2789092070)
+- 2017: [Telling Cause from Effect Using MDL-Based Local and Global Regression.](https://dblp.org/rec/conf/icdm/MarxV17)
+- 2017: [Uncovering structure-property relationships of materials by subgroup discovery](https://doi.org/10.1088/1367-2630/aa57c2)
+- 2016: [Causal Inference by Compression.](https://dblp.org/rec/conf/icdm/BudhathokiV16)
+- 2016: [European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases, ECML PKDD 2016](https://openalex.org/W2614129090)
+- 2016: [Flexibly Mining Better Subgroups.](https://dblp.org/rec/conf/sdm/NguyenV16)
+- 2016: [Generating Realistic Synthetic Population Datasets.](https://dblp.org/rec/journals/corr/WuNCVTR16)
+- 2016: [Interactive and Iterative Discovery of Entity Network Subgraphs](https://doi.org/10.48550/arxiv.1608.03889)
+- 2016: [Interactive and Iterative Discovery of Entity Network Subgraphs.](https://dblp.org/rec/journals/corr/WuSVTNR16)
+- 2016: [Is exploratory search different? A comparison of information search behavior for exploratory and lookup tasks.](https://dblp.org/rec/journals/jasis/AthukoralaGJOV16)
+- 2016: [Keeping it Short and Simple: Summarising Complex Event Sequences with Multivariate Patterns.](https://dblp.org/rec/conf/kdd/BertensVS16)
+- 2016: [Linear-time Detection of Non-linear Changes in Massively High Dimensional Time Series.](https://dblp.org/rec/conf/sdm/NguyenV16a)
+- 2016: [Machine Learning and Knowledge Discovery in Databases (ECML PKDD 2016)](https://openalex.org/W2785392309)
+- 2016: [Reconstructing an Epidemic Over Time.](https://dblp.org/rec/conf/kdd/RozenshteinGPV16)
+- 2016: [Universal Dependency Analysis.](https://dblp.org/rec/conf/sdm/NguyenMV16)

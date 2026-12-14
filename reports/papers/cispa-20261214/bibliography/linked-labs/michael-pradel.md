@@ -1,0 +1,205 @@
+# Michael Pradel
+
+Canonical PI: Michael Pradel.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/pradel](https://cispa.de/en/research/groups/pradel).
+
+- 2026: [AgentStepper: Interactive Debugging of Software Development Agents.](https://dblp.org/rec/journals/corr/abs-2602-06593) [provisional CISPA link]
+- 2026: [Agentic AI Software Engineers: Programming with Trust](https://doi.org/10.60882/cispa.32770989) [provisional CISPA link]
+- 2026: [Agentic AI Software Engineers: Programming with Trust.](https://dblp.org/rec/journals/cacm/RoychoudhuryPPR26)
+- 2026: [An Empirical Study of WebAssembly Usage in Node.js](https://doi.org/10.1145/3744916.3764533) [provisional CISPA link]
+- 2026: [Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study](https://doi.org/10.1145/3744916.3764576) [provisional CISPA link]
+- 2026: [Artisan: Agentic Artifact Evaluation](https://doi.org/10.60882/cispa.32771013) [provisional CISPA link]
+- 2026: [Artisan: Agentic Artifact Evaluation.](https://dblp.org/rec/journals/corr/abs-2602-10046)
+- 2026: [Automated Table Reproduction via Code Generation](https://doi.org/10.1145/3832783.3834440) [provisional CISPA link]
+- 2026: [Change And Cover: Last-Mile, Pull Request-Based Regression Test Augmentation](https://doi.org/10.1145/3744916.3787768) [provisional CISPA link]
+- 2026: [Change And Cover: Last-Mile, Pull Request-Based Regression Test Augmentation](https://doi.org/10.60882/cispa.32771040)
+- 2026: [Change And Cover: Last-Mile, Pull Request-Based Regression Test Augmentation.](https://dblp.org/rec/journals/corr/abs-2601-10942)
+- 2026: [CodeCureAgent: Automatic Classification and Repair of Static Analysis Warnings.](https://dblp.org/rec/journals/pacmse/JoosBP26) [provisional CISPA link]
+- 2026: [CodeMapper: A Language-Agnostic Approach to Mapping Code Regions Across Commits](https://doi.org/10.1145/3744916.3773267) [provisional CISPA link]
+- 2026: [DiffTestGen: Change-Directed LLM-Based Testing for Exposing Behavioral Differences.](https://dblp.org/rec/journals/corr/abs-2607-16024) [provisional CISPA link]
+- 2026: [Doc2Feat-Bench: Evaluating Documentation-Driven Feature Addition](https://doi.org/10.1145/3832783.3837489) [provisional CISPA link]
+- 2026: [Evaluating LLM Agents on Automated Software Analysis Tasks](https://doi.org/10.60882/cispa.32770980) [provisional CISPA link]
+- 2026: [Evaluating LLM Agents on Automated Software Analysis Tasks.](https://dblp.org/rec/journals/corr/abs-2604-11270)
+- 2026: [FlyCatcher: Neural Inference of Runtime Checkers from Tests.](https://dblp.org/rec/journals/corr/abs-2604-22028) [provisional CISPA link]
+- 2026: [From Bugs to Benchmarks: A Comprehensive Survey of Software Defect Datasets.](https://dblp.org/rec/journals/csur/ZhuFPR26)
+- 2026: [Issue2Test: Generating Reproducing Test Cases from Issue Reports](https://doi.org/10.1145/3744916.3773129) [provisional CISPA link]
+- 2026: [IterTestQ: Assembly-Level, Cross-Platform Testing of Quantum Computing Platforms](https://doi.org/10.1145/3832211) [provisional CISPA link]
+- 2026: [LLM-Based Repair of Static Nullability Errors](https://doi.org/10.1145/3832114) [provisional CISPA link]
+- 2026: [Names Are All You Need: Effective and Safe Regression Test Selection for Python](https://doi.org/10.1145/3832218) [provisional CISPA link]
+- 2026: [Names Are All You Need: Effective and Safe Regression Test Selection for Python.](https://dblp.org/rec/journals/corr/abs-2605-25356)
+- 2026: [Natural Language-Focused Software Engineering via Code-Documentation Equivalence.](https://dblp.org/rec/journals/pacmse/EghbaliLP26) [provisional CISPA link]
+- 2026: [Natural Language-Focused Software Engineering via Code-Documentation Equivalence.](https://dblp.org/rec/journals/corr/abs-2606-22247)
+- 2026: [PatchGuru: Patch Oracle Inference from Natural Language Artifacts](https://doi.org/10.48550/arxiv.2602.05270) [metadata conflict retained] [provisional CISPA link]
+- 2026: [PatchGuru: Patch Oracle Inference from Natural Language Artifacts with Large Language Models](https://doi.org/10.60882/cispa.32771031) [provisional CISPA link]
+- 2026: [PatchGuru: Patch Oracle Inference from Natural Language Artifacts with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2602-05270) [metadata conflict retained]
+- 2026: [PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages.](https://dblp.org/rec/journals/pacmse/SimsekEP26) [provisional CISPA link]
+- 2026: [Prefactory: Automated Discovery and Application of Library-Adoption Refactorings.](https://dblp.org/rec/journals/corr/abs-2607-17211) [provisional CISPA link]
+- 2026: [READU: Inconsistency-Driven Just-in-Time Detection and Repair of README Bugs.](https://dblp.org/rec/journals/corr/abs-2607-15780) [provisional CISPA link]
+- 2026: [RippleGUItester: Change-Aware Exploratory Testing](https://doi.org/10.1145/3832240) [provisional CISPA link]
+- 2026: [RippleGUItester: Change-Aware Exploratory Testing.](https://dblp.org/rec/journals/corr/abs-2603-03121)
+- 2026: [STARS: Static Analysis-Guided Assertion Synthesis using Large Language Models](https://doi.org/10.1145/3832283) [provisional CISPA link]
+- 2026: [Testora: Using Natural Language Intent to Detect Behavioral Regressions](https://doi.org/10.1145/3744916.3764527) [provisional CISPA link]
+- 2026: [Trust the Delta: Rethinking Software Validation in the AI Era (Keynote)](https://doi.org/10.1145/3832783.3857283) [provisional CISPA link]
+- 2025: [AI Software Engineer: Programming with Trust.](https://dblp.org/rec/journals/corr/abs-2502-13767)
+- 2025: [An Empirical Study of Suppressed Static Analysis Warnings.](https://dblp.org/rec/journals/pacmse/HuWRP25)
+- 2025: [Are "Solved Issues" in SWE-bench Really Solved Correctly? An Empirical Study.](https://dblp.org/rec/journals/corr/abs-2503-15223)
+- 2025: [Calibration and Correctness of Language Models for Code.](https://dblp.org/rec/conf/icse/Spiess0PPRAJDA25)
+- 2025: [Can LLMs Replace Manual Annotation of Software Engineering Artifacts?](https://dblp.org/rec/conf/msr/AhmedDTP25)
+- 2025: [ChangeGuard: Validating Code Changes via Pairwise Learning-Guided Execution.](https://dblp.org/rec/journals/pacmse/GroningerSP25)
+- 2025: [CodeCureAgent: Automatic Classification and Repair of Static Analysis Warnings.](https://dblp.org/rec/journals/corr/abs-2509-11787)
+- 2025: [CodeMapper: A Language-Agnostic Approach to Mapping Code Regions Across Commits.](https://dblp.org/rec/journals/corr/abs-2511-05205)
+- 2025: [DyLin: A Dynamic Linter for Python.](https://dblp.org/rec/journals/pacmse/EghbaliBP25)
+- 2025: [Execution-Aware Program Reduction for WebAssembly via Record and Replay.](https://dblp.org/rec/conf/kbse/BaekLTRP25) [provisional CISPA link]
+- 2025: [Execution-Aware Program Reduction for WebAssembly via Record and Replay.](https://dblp.org/rec/journals/corr/abs-2506-07834)
+- 2025: [Freezing the Web: A Study of ReDoS Vulnerabilities in JavaScript-based Web Servers.](https://doi.org/10.60882/cispa.32771274)
+- 2025: [From Bugs to Benchmarks: A Comprehensive Survey of Software Defect Datasets.](https://dblp.org/rec/journals/corr/abs-2504-17977)
+- 2025: [Issue2Test: Generating Reproducing Test Cases from Issue Reports.](https://dblp.org/rec/journals/corr/abs-2503-16320)
+- 2025: [LLM-Based Repair of Static Nullability Errors.](https://dblp.org/rec/journals/corr/abs-2507-20674)
+- 2025: [NoCode-bench: A Benchmark for Evaluating Natural Language-Driven Feature Addition.](https://dblp.org/rec/journals/corr/abs-2507-18130)
+- 2025: [PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages.](https://dblp.org/rec/journals/corr/abs-2506-04962)
+- 2025: [QITE: Assembly-Level, Cross-Platform Testing of Quantum Computing Platforms.](https://dblp.org/rec/journals/corr/abs-2503-17322)
+- 2025: [Regression Testing with a Natural Language Oracle.](https://dblp.org/rec/journals/corr/abs-2503-18597)
+- 2025: [RepairAgent: An Autonomous, LLM-Based Agent for Program Repair.](https://dblp.org/rec/conf/icse/BouzeniaDP25)
+- 2025: [Treefix: Enabling Execution with a Tree of Prefixes.](https://dblp.org/rec/conf/icse/SouzaP25)
+- 2025: [Treefix: Enabling Execution with a Tree of Prefixes.](https://dblp.org/rec/journals/corr/abs-2501-12339)
+- 2025: [Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories.](https://dblp.org/rec/conf/kbse/BouzeniaP25) [provisional CISPA link]
+- 2025: [Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories.](https://dblp.org/rec/journals/corr/abs-2506-18824)
+- 2025: [You Name It, I Run It: An LLM Agent to Execute Tests of Arbitrary Projects.](https://dblp.org/rec/journals/pacmse/BouzeniaP25)
+- 2024: [A Survey on Testing and Analysis of Quantum Software.](https://dblp.org/rec/journals/corr/abs-2410-00650)
+- 2024: [Analyzing Quantum Programs with LintQ: A Static Analysis Framework for Qiskit.](https://dblp.org/rec/journals/pacmse/PaltenghiP24)
+- 2024: [Calibration and Correctness of Language Models for Code.](https://dblp.org/rec/journals/corr/abs-2402-02047)
+- 2024: [Can LLMs Replace Manual Annotation of Software Engineering Artifacts?](https://dblp.org/rec/journals/corr/abs-2408-05534)
+- 2024: [ChangeGuard: Validating Code Changes via Pairwise Learning-Guided Execution.](https://dblp.org/rec/journals/corr/abs-2410-16092)
+- 2024: [De-Hallucinator: Iterative Grounding for LLM-Based Code Completion.](https://dblp.org/rec/journals/corr/abs-2401-01701) [metadata conflict retained]
+- 2024: [De-Hallucinator: Mitigating LLM Hallucinations in Code Generation Tasks via Iterative Grounding](https://doi.org/10.48550/arxiv.2401.01701) [metadata conflict retained]
+- 2024: [DyPyBench: A Benchmark of Executable Python Software.](https://dblp.org/rec/journals/pacmse/BouzeniaKP24)
+- 2024: [DyPyBench: A Benchmark of Executable Python Software.](https://dblp.org/rec/journals/corr/abs-2403-00539)
+- 2024: [Fuzz4All: Universal Fuzzing with Large Language Models.](https://dblp.org/rec/conf/icse/XiaPTP024)
+- 2024: [PyTy: Repairing Static Type Errors in Python.](https://dblp.org/rec/conf/icse/ChowGP24)
+- 2024: [PyTy: Repairing Static Type Errors in Python.](https://dblp.org/rec/journals/corr/abs-2401-06619)
+- 2024: [RepairAgent: An Autonomous, LLM-Based Agent for Program Repair.](https://dblp.org/rec/journals/corr/abs-2403-17134)
+- 2024: [Resource Usage and Optimization Opportunities in Workflows of GitHub Actions.](https://dblp.org/rec/conf/icse/BouzeniaP24)
+- 2024: [Scoping Software Engineering for AI: The TSE Perspective.](https://dblp.org/rec/journals/tse/UchitelCPAABBBCDFHHLLMM24)
+- 2024: [Wasm-R3: Record-Reduce-Replay for Realistic and Standalone WebAssembly Benchmarks.](https://dblp.org/rec/journals/pacmpl/BaekGS0TRP24)
+- 2024: [Wasm-R3: Record-Reduce-Replay for Realistic and Standalone WebAssembly Benchmarks.](https://dblp.org/rec/journals/corr/abs-2409-00708)
+- 2024: [You Name It, I Run It: An LLM Agent to Execute Tests of Arbitrary Projects.](https://dblp.org/rec/journals/corr/abs-2412-10133)
+- 2023: [Beware of the Unexpected: Bimodal Taint Analysis.](https://dblp.org/rec/conf/issta/ChowSP23)
+- 2023: [Beware of the Unexpected: Bimodal Taint Analysis.](https://dblp.org/rec/journals/corr/abs-2301-10545)
+- 2023: [Code Search: A Survey of Techniques for Finding Code.](https://dblp.org/rec/journals/csur/GraziaP23)
+- 2023: [DiffSearch: A Scalable and Precise Search Engine for Code Changes.](https://dblp.org/rec/journals/tse/GraziaBP23) [metadata conflict retained]
+- 2023: [LExecutor: Learning-Guided Execution.](https://dblp.org/rec/conf/sigsoft/SouzaP23)
+- 2023: [LExecutor: Learning-Guided Execution.](https://dblp.org/rec/journals/corr/abs-2302-02343)
+- 2023: [LintQ: A Static Analysis Framework for Qiskit Quantum Programs.](https://dblp.org/rec/journals/corr/abs-2310-00718)
+- 2023: [MorphQ: Metamorphic Testing of the Qiskit Quantum Computing Platform.](https://dblp.org/rec/conf/icse/PaltenghiP23)
+- 2023: [SecBench.js: An Executable Security Benchmark Suite for Server-Side JavaScript.](https://dblp.org/rec/conf/icse/BhuiyanPVPS23)
+- 2023: [That's a Tough Call: Studying the Challenges of Call Graph Construction for WebAssembly.](https://dblp.org/rec/conf/issta/0002TTP23)
+- 2023: [TraceFixer: Execution Trace-Driven Program Repair.](https://dblp.org/rec/journals/corr/abs-2304-12743)
+- 2023: [Universal Fuzzing via Large Language Models.](https://dblp.org/rec/journals/corr/abs-2308-04748)
+- 2023: [VULGEN: Realistic Vulnerability Generation Via Pattern Mining and Deep Learning.](https://dblp.org/rec/conf/icse/NongOPCC23)
+- 2023: [When to Say What: Learning to Find Condition-Message Inconsistencies.](https://dblp.org/rec/conf/icse/BouzeniaP23)
+- 2023: [Where to Look When Repairing Code? Comparing the Attention of Neural Models and Developers.](https://dblp.org/rec/journals/corr/abs-2305-07287)
+- 2022: [Bugs in Quantum computing platforms: an empirical study.](https://dblp.org/rec/journals/pacmpl/PaltenghiP22)
+- 2022: [Code Generation Tools (Almost) for Free? A Study of Few-Shot, Pre-Trained Language Models on Code.](https://dblp.org/rec/journals/corr/abs-2206-01335)
+- 2022: [Code Search: A Survey of Techniques for Finding Code.](https://dblp.org/rec/journals/corr/abs-2204-02765)
+- 2022: [CrystalBLEU: Precisely and Efficiently Measuring the Similarity of Code](https://doi.org/10.1145/3510454.3528648)
+- 2022: [CrystalBLEU: Precisely and Efficiently Measuring the Similarity of Code.](https://dblp.org/rec/conf/kbse/EghbaliP22)
+- 2022: [CrystalBLEU: Precisely and Efficiently Measuring the Similarity of Code.](https://dblp.org/rec/conf/icse/EghbaliP22)
+- 2022: [DiffSearch: A Scalable and Precise Search Engine for Code Changes](https://doi.org/10.1109/tse.2022.3218859) [metadata conflict retained]
+- 2022: [DiffSearch: A Scalable and Precise Search Engine for Code Changes.](https://dblp.org/rec/journals/corr/abs-2204-02787)
+- 2022: [DynaPyt: a dynamic analysis framework for Python.](https://dblp.org/rec/conf/sigsoft/EghbaliP22)
+- 2022: [Finding the dwarf: recovering precise types from WebAssembly binaries.](https://dblp.org/rec/conf/pldi/0002P22)
+- 2022: [Generating realistic vulnerabilities via neural code editing: an empirical study.](https://dblp.org/rec/conf/sigsoft/NongOP0C22)
+- 2022: [Meta Learning for Code Summarization](https://doi.org/10.48550/arxiv.2201.08310)
+- 2022: [Meta Learning for Code Summarization.](https://dblp.org/rec/journals/corr/abs-2201-08310)
+- 2022: [MorphQ: Metamorphic Testing of Quantum Computing Platforms.](https://dblp.org/rec/journals/corr/abs-2206-01111)
+- 2022: [Nalin: learning from Runtime Behavior to Find Name-Value Inconsistencies in Jupyter Notebooks.](https://dblp.org/rec/conf/icse/PatraP22)
+- 2022: [Nessie: Automatically Testing JavaScript APIs with Asynchronous Callbacks.](https://dblp.org/rec/conf/icse/ArtecaHPT22)
+- 2022: [Neural software analysis.](https://dblp.org/rec/journals/cacm/PradelC22) [metadata conflict retained]
+- 2022: [The evolution of type annotations in python: an empirical study.](https://dblp.org/rec/conf/sigsoft/GraziaP22)
+- 2022: [Wobfuscator: Obfuscating JavaScript Malware via Opportunistic Translation to WebAssembly.](https://dblp.org/rec/conf/sp/RomanoLP022)
+- 2021: [A Survey of Compiler Testing.](https://dblp.org/rec/journals/csur/ChenPPXZHZ20) [metadata conflict retained]
+- 2021: [An Empirical Study of Real-World WebAssembly Binaries: Security, Languages, Use Cases.](https://dblp.org/rec/conf/www/Hilbig0P21)
+- 2021: [Automatic Program Repair.](https://dblp.org/rec/journals/software/GouesPRC21)
+- 2021: [Bugs in Quantum Computing Platforms: An Empirical Study.](https://dblp.org/rec/journals/corr/abs-2110-14560)
+- 2021: [ConfProf: White-Box Performance Profiling of Configuration Options.](https://dblp.org/rec/conf/wosp/HanYP21)
+- 2021: [Continuous test suite failure prediction.](https://dblp.org/rec/conf/issta/PanP21)
+- 2021: [Finding data compatibility bugs with JSON subschema checking.](https://dblp.org/rec/conf/issta/HabibSHP21)
+- 2021: [Fuzzm: Finding Memory Bugs through Binary-Only Instrumentation and Fuzzing of WebAssembly](https://doi.org/10.48550/arxiv.2110.15433)
+- 2021: [Fuzzm: Finding Memory Bugs through Binary-Only Instrumentation and Fuzzing of WebAssembly.](https://dblp.org/rec/journals/corr/abs-2110-15433)
+- 2021: [IdBench: Evaluating Semantic Representations of Identifier Names in Source Code.](https://dblp.org/rec/conf/icse/WainakhRP21)
+- 2021: [Learning to Make Compiler Optimizations More Effective.](https://dblp.org/rec/journals/corr/abs-2102-13514)
+- 2021: [Learning to make compiler optimizations more effective.](https://dblp.org/rec/conf/pldi/MammadliS0P21)
+- 2021: [Nalin: Learning from Runtime Behavior to Find Name-Value Inconsistencies in Jupyter Notebooks.](https://dblp.org/rec/journals/corr/abs-2112-06186)
+- 2021: [Neural software analysis](https://doi.org/10.1145/3460348) [metadata conflict retained]
+- 2021: [Preventing Dynamic Library Compromise on Node.js via RWX-Based Privilege Reduction.](https://dblp.org/rec/conf/ccs/VasilakisSNKKDP21)
+- 2021: [Satisfying Increasing Performance Requirements With Caching at the Application Level.](https://dblp.org/rec/journals/software/MertzNTSP21) [metadata conflict retained]
+- 2021: [Semantic bug seeding: a learning-based approach for creating realistic bugs.](https://dblp.org/rec/conf/sigsoft/PatraP21)
+- 2021: [Thinking Like a Developer? Comparing the Attention of Humans with Neural Models of Code.](https://dblp.org/rec/conf/kbse/PaltenghiP21)
+- 2020: [A Survey of Compiler Testing](https://doi.org/10.1145/3363562) [metadata conflict retained]
+- 2020: [Everything Old is New Again: Binary Security of WebAssembly.](https://dblp.org/rec/conf/uss/0002KP20)
+- 2020: [Extracting taint specifications for JavaScript libraries.](https://dblp.org/rec/conf/icse/StaicuTSMP20)
+- 2020: [Mir: Automated Quantifiable Privilege Reduction Against Dynamic Library Compromise in JavaScript](https://doi.org/10.48550/arxiv.2011.00253)
+- 2020: [Mir: Automated Quantifiable Privilege Reduction Against Dynamic Library Compromise in JavaScript.](https://dblp.org/rec/journals/corr/abs-2011-00253)
+- 2020: [Neural Software Analysis.](https://dblp.org/rec/journals/corr/abs-2011-07986)
+- 2020: [No Strings Attached: An Empirical Study of String-related Software Bugs.](https://dblp.org/rec/conf/kbse/EghbaliP20)
+- 2020: [Satisfying Increasing Performance Requirements With Caching at the Application Level](https://doi.org/10.1109/ms.2020.3033508) [metadata conflict retained]
+- 2020: [Satisfying Increasing Performance Requirements with Caching at the Application Level.](https://dblp.org/rec/journals/corr/abs-2010-12939)
+- 2020: [Scaffle: bug localization on millions of files.](https://dblp.org/rec/conf/issta/PradelMQMM020)
+- 2020: [TypeWriter: neural type prediction with search-based validation.](https://dblp.org/rec/conf/sigsoft/PradelGL020)
+- 2019: [An Empirical Study of Information Flows in Real-World JavaScript.](https://dblp.org/rec/conf/ccs/StaicuSBPS19)
+- 2019: [An Empirical Study of Information Flows in Real-World JavaScript.](https://dblp.org/rec/journals/corr/abs-1906-11507)
+- 2019: [Anything to Hide? Studying Minified and Obfuscated Code in the Web.](https://dblp.org/rec/conf/www/SkolkaSP19)
+- 2019: [Automated program repair.](https://dblp.org/rec/journals/cacm/GouesPR19)
+- 2019: [Easy to Fool? Testing the Anti-evasion Capabilities of PDF Malware Scanners](https://doi.org/10.48550/arxiv.1901.05674)
+- 2019: [Easy to Fool? Testing the Anti-evasion Capabilities of PDF Malware Scanners.](https://dblp.org/rec/journals/corr/abs-1901-05674)
+- 2019: [Evaluating Semantic Representations of Source Code.](https://dblp.org/rec/journals/corr/abs-1910-05177)
+- 2019: [Getafix: learning to fix bugs automatically.](https://dblp.org/rec/journals/pacmpl/BaderSP019)
+- 2019: [Interactive metamorphic testing of debuggers.](https://dblp.org/rec/conf/issta/TolksdorfLP19)
+- 2019: [Leaky Images: Targeted Privacy Attacks in the Web.](https://dblp.org/rec/conf/uss/StaicuP19)
+- 2019: [NL2Type: inferring JavaScript function types from natural language information.](https://dblp.org/rec/conf/icse/MalikPP19)
+- 2019: [Neural Bug Finding: A Study of Opportunities and Challenges](https://doi.org/10.48550/arxiv.1906.00307)
+- 2019: [Neural Bug Finding: A Study of Opportunities and Challenges.](https://dblp.org/rec/journals/corr/abs-1906-00307)
+- 2019: [Small World with High Risks: A Study of Security Threats in the npm Ecosystem](https://doi.org/10.48550/arxiv.1902.09217)
+- 2019: [Small World with High Risks: A Study of Security Threats in the npm Ecosystem.](https://dblp.org/rec/conf/uss/ZimmermannSTP19)
+- 2019: [Type Safety with JSON Subschema.](https://dblp.org/rec/journals/corr/abs-1911-12651)
+- 2019: [TypeWriter: Neural Type Prediction with Search-based Validation.](https://dblp.org/rec/journals/corr/abs-1912-03768)
+- 2019: [Wasabi: A Framework for Dynamically Analyzing WebAssembly.](https://dblp.org/rec/conf/asplos/LehmannP19)
+- 2018: [Change-Aware Dynamic Program Analysis for JavaScript.](https://dblp.org/rec/conf/icsm/MurthyP18)
+- 2018: [ConflictJS: finding and understanding conflicts between JavaScript libraries.](https://dblp.org/rec/conf/icse/PatraDP18)
+- 2018: [Context2Name: A Deep Learning-Based Approach to Infer Natural Variable Names from Usage Contexts](https://doi.org/10.48550/arxiv.1809.05193)
+- 2018: [Context2Name: A Deep Learning-Based Approach to Infer Natural Variable Names from Usage Contexts.](https://dblp.org/rec/journals/corr/abs-1809-05193)
+- 2018: [DeepBugs: A Learning Approach to Name-based Bug Detection.](https://dblp.org/rec/journals/corr/abs-1805-11683)
+- 2018: [DeepBugs: a learning approach to name-based bug detection.](https://dblp.org/rec/journals/pacmpl/PradelS18)
+- 2018: [Feedback-directed differential testing of interactive debuggers.](https://dblp.org/rec/conf/sigsoft/LehmannP18)
+- 2018: [Freezing the Web: A Study of ReDoS Vulnerabilities in JavaScript-based Web Servers.](https://dblp.org/rec/conf/uss/StaicuP18)
+- 2018: [How many of all bugs do we find? a study of static bug detectors.](https://dblp.org/rec/conf/kbse/HabibP18a)
+- 2018: [Is this class thread-safe? inferring documentation using graph-based learning.](https://dblp.org/rec/conf/kbse/HabibP18)
+- 2018: [Pinpointing and repairing performance bottlenecks in concurrent programs.](https://dblp.org/rec/journals/ese/YuP18) [metadata conflict retained]
+- 2018: [SYNODE: Understanding and Automatically Preventing Injection Attacks on NODE.JS](https://doi.org/10.14722/ndss.2018.23071)
+- 2018: [SYNODE: Understanding and Automatically Preventing Injection Attacks on NODE.JS.](https://dblp.org/rec/conf/ndss/StaicuPL18)
+- 2018: [Synthesizing programs that expose performance bottlenecks.](https://dblp.org/rec/conf/cgo/ToffolaPG18)
+- 2018: [Test generation for higher-order functions in dynamic languages.](https://dblp.org/rec/journals/pacmpl/SelakovicPKT18)
+- 2018: [Wasabi: A Framework for Dynamically Analyzing WebAssembly](https://doi.org/10.48550/arxiv.1808.10652)
+- 2018: [Wasabi: A Framework for Dynamically Analyzing WebAssembly.](https://dblp.org/rec/journals/corr/abs-1808-10652)
+- 2017: [A Survey of Dynamic Analysis and Test Generation for JavaScript.](https://dblp.org/rec/journals/csur/AndreasenGMPSSS17)
+- 2017: [An actionable performance profiler for optimizing the order of evaluations.](https://dblp.org/rec/conf/issta/SelakovicGP17)
+- 2017: [Automatically reducing tree-structured test inputs.](https://dblp.org/rec/conf/kbse/HerfertPP17)
+- 2017: [Deep Learning to Find Bugs](https://openalex.org/W2804707184)
+- 2017: [Detecting argument selection defects.](https://dblp.org/rec/journals/pacmpl/RiceAJJPA17)
+- 2017: [Efficient detection of thread safety violations via coverage-guided generation of concurrent tests.](https://dblp.org/rec/conf/icse/ChoudharyLP17)
+- 2017: [Front Matter - ECOOP 2017 Artifacts, Table of Contents, Preface, Artifact Evaluation Committee.](https://dblp.org/rec/journals/darts/HallerPS17)
+- 2017: [Making malory behave maliciously: targeted fuzzing of android execution environments.](https://dblp.org/rec/conf/icse/RasthoferATP17)
+- 2017: [Monkey See, Monkey Do: Effective Generation of GUI Tests with Inferred Macro Events.](https://dblp.org/rec/conf/se/ErmuthP17)
+- 2017: [Performance Issues and Optimizations in JavaScript: An Empirical Study.](https://dblp.org/rec/conf/se/SelakovicP17)
+- 2017: [Pinpointing and repairing performance bottlenecks in concurrent programs](https://doi.org/10.1007/s10664-017-9578-1) [metadata conflict retained]
+- 2017: [Saying 'hi!' is not enough: mining inputs for effective test generation.](https://dblp.org/rec/conf/kbse/ToffolaSP17)
+- 2017: [Systematic black-box analysis of collaborative web applications](https://doi.org/10.1145/3140587.3062364)
+- 2017: [Systematic black-box analysis of collaborative web applications.](https://dblp.org/rec/conf/pldi/BillesMP17)
+- 2016: [Learning to Fuzz: Application-Independent Fuzz Testing with Probabilistic, Generative Models of Input Data](https://openalex.org/W2886081690)
+- 2016: [Monkey see, monkey do: effective generation of GUI tests with inferred macro events.](https://dblp.org/rec/conf/issta/ErmuthP16)
+- 2016: [Nomen est omen: exploring and exploiting similarities between argument and parameter names.](https://dblp.org/rec/conf/icse/LiuLSPL16)
+- 2016: [Performance issues and optimizations in JavaScript: an empirical study.](https://dblp.org/rec/conf/icse/SelakovicP16)
+- 2016: [SyncProf: detecting, localizing, and optimizing synchronization bottlenecks.](https://dblp.org/rec/conf/issta/YuP16)

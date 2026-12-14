@@ -1,0 +1,160 @@
+# Nils Ole Tippenhauer
+
+Canonical PI: Nils Ole Tippenhauer.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/tippenhauer](https://cispa.de/en/research/groups/tippenhauer).
+
+- 2026: [AutoTAG: A Testbed to Generate Automotive Attack Datasets](https://doi.org/10.1145/3847353.3847496) [provisional CISPA link]
+- 2026: [DNA: Automated Vulnerability Variant Detection through AI-Synthesized Queries.](https://dblp.org/rec/conf/eurosec/EbrahimAT26) [provisional CISPA link]
+- 2026: [Execution Divergence Graphs:Effective Discovery of Control-Flows from Execution Traces as Fuzzing Feedback](https://doi.org/10.60882/cispa.32955482) [provisional CISPA link]
+- 2026: [Execution Divergence Graphs:Effective Discovery of Control-Flows from Execution Traces as Fuzzing Feedback.](https://dblp.org/rec/journals/corr/abs-2607-03396)
+- 2026: [Pitfalls for Security Isolation in Multi-CPU Systems](https://doi.org/10.14722/ndss.2026.240971)
+- 2026: [Pitfalls for Security Isolation in Multi-CPU Systems.](https://dblp.org/rec/conf/ndss/HoffmannT26)
+- 2026: [Protocol Prying: Systematic Vulnerability Research in the AirDrop and Android Quick Share Proximity Transfer Protocols](https://doi.org/10.60882/cispa.32772315) [provisional CISPA link]
+- 2026: [Protocol Prying: Systematic Vulnerability Research in the AirDrop and Android Quick Share Proximity Transfer Protocols.](https://dblp.org/rec/conf/woot/EbrahimT26)
+- 2026: [Protocol Prying: Systematic Vulnerability Research in the Apple AirDrop and Android Quick Share Proximity Transfer Protocols](https://doi.org/10.5281/zenodo.20662312) [provisional CISPA link]
+- 2026: [Protocol Prying: Systematic Vulnerability Research in the Apple AirDrop and Android Quick Share Proximity Transfer Protocols.](https://dblp.org/rec/journals/corr/abs-2606-26967)
+- 2026: [ShadowICS: Detecting OT Sandboxes via Passive Industrial Traffic Monitoring](https://doi.org/10.1007/978-3-032-42936-0_19)
+- 2025: [Attack Detection for Cyber-Physical Systems](https://doi.org/10.1007/978-3-030-71522-9_1720)
+- 2025: [ConfuSense: Sensor Reconfiguration Attacks for Stealthy UAV Manipulation](https://doi.org/10.5445/ir/1000185498) [provisional CISPA link]
+- 2025: [ConfuSense: Sensor Reconfiguration Attacks for Stealthy UAV Manipulation.](https://dblp.org/rec/conf/vehiclesec/0001CSZT25)
+- 2025: [FASER-IN: Evasion of Network Intrusion Detection Systems in Industrial Networks.](https://dblp.org/rec/conf/cpss/ShettyMK0T25) [provisional CISPA link]
+- 2025: [GDMA: Fully Automated DMA Rehosting via Iterative Type Overlays.](https://dblp.org/rec/conf/uss/ScharnowskiHBWK25)
+- 2025: [GDMA:Fully Automated DMA Rehosting via Iterative Type Overlays](https://doi.org/10.5555/3766078.3766173) [provisional CISPA link]
+- 2025: [PreFence: A Fine-Grained and Scheduling-Aware Defense Against Prefetching-Based Attacks.](https://dblp.org/rec/conf/eurosp/SchluterT25) [provisional CISPA link]
+- 2024: [A Scheduling-Aware Defense Against Prefetching-Based Side-Channel Attacks.](https://dblp.org/rec/journals/corr/abs-2410-00452) [provisional CISPA link]
+- 2024: [Enabling Physical Localization of Uncooperative Cellular Devices.](https://dblp.org/rec/conf/mobicom/OhBALHKTK24) [provisional CISPA link]
+- 2024: [Enabling Physical Localization of Uncooperative Cellular Devices.](https://dblp.org/rec/journals/corr/abs-2403-14963)
+- 2024: [Enabling Uncooperative Physical Localization in Cellular Networks](https://doi.org/10.60882/cispa.27002665) [provisional CISPA link]
+- 2024: [On Practical Realization of Evasion Attacks for Industrial Control Systems.](https://dblp.org/rec/conf/ricss/0001MTGT24) [metadata conflict retained]
+- 2024: [Sensor Deprivation Attacks for Stealthy UAV Manipulation.](https://dblp.org/rec/journals/corr/abs-2410-11131) [provisional CISPA link]
+- 2024: [Transparent TSN for Agnostic End-hosts via P4-based Traffic Characterization at Switches.](https://dblp.org/rec/conf/lcn/BrulhartBTF24) [provisional CISPA link]
+- 2023: [Attack Detection for Cyber-Physical Systems](https://doi.org/10.1007/978-3-642-27739-9_1720-2)
+- 2023: [Blind Concealment from Reconstruction-based Attack Detectors for Industrial Control Systems via Backdoor Attacks.](https://dblp.org/rec/conf/cpss/Walita0CT23) [provisional CISPA link]
+- 2023: [FetchBench: Systematic Identification and Characterization of Proprietary Prefetchers.](https://dblp.org/rec/conf/ccs/SchluterCHTN00R23) [provisional CISPA link]
+- 2023: [FieldFuzz: In Situ Blackbox Fuzzing of Proprietary Industrial Automation Runtimes via the Network.](https://dblp.org/rec/conf/raid/BytesRDM0T23) [provisional CISPA link]
+- 2023: [Get Your Cyber-Physical Tests Done! Data-Driven Vulnerability Assessment of Robotic Aerial Vehicles.](https://dblp.org/rec/conf/dsn/DingCHTMZ23) [provisional CISPA link]
+- 2023: [Get Your Cyber-Physical Tests Done! Data-Driven Vulnerability Assessment of Robotic Vehicle](https://doi.org/10.60882/cispa.24614667) [provisional CISPA link]
+- 2023: [High-Fidelity Cyber and Physical Simulation of Water Distribution Systems. I: Models and Data](https://doi.org/10.1061/jwrmd5.wreng-5853) [provisional CISPA link]
+- 2023: [High-Fidelity Cyber and Physical Simulation of Water Distribution Systems. II: Enabling Cyber-Physical Attack Localization](https://doi.org/10.1061/jwrmd5.wreng-5854) [provisional CISPA link]
+- 2023: [On Practical Realization of Evasion Attacks for Industrial Control Systems](https://doi.org/10.1145/3689930.3695213) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Time sensitive networking security: issues of precision time protocol and its implementation.](https://dblp.org/rec/journals/cybersec/BerardiTMPC23) [provisional CISPA link]
+- 2023: [White-Box Concealment Attacks Against Anomaly Detectors for Cyber-Physical Systems.](https://dblp.org/rec/conf/dimva/0001T23) [provisional CISPA link]
+- 2023: [Why Don't You Clean Your Glasses? Perception Attacks with Dynamic Optical Perturbations.](https://dblp.org/rec/journals/corr/abs-2307-13131) [provisional CISPA link]
+- 2022: [A Thorough Cybersecurity Dataset for Intrusion Detection in Smart Water Networks](https://doi.org/10.4995/wdsa-ccwi2022.2022.14793) [provisional CISPA link]
+- 2022: [Assessing Model-free Anomaly Detection in Industrial Control Systems Against Generic Concealment Attacks.](https://dblp.org/rec/conf/acsac/ErbaT22) [provisional CISPA link]
+- 2022: [BLURtooth](https://doi.org/10.1145/3488932.3523258) [metadata conflict retained] [provisional CISPA link]
+- 2022: [BLURtooth: Exploiting Cross-Transport Key Derivation in Bluetooth Classic and Bluetooth Low Energy.](https://dblp.org/rec/conf/asiaccs/AntonioliTRP22) [metadata conflict retained]
+- 2022: [C-Town dataset generated with DHALSIM](https://doi.org/10.5281/zenodo.6545034) [provisional CISPA link]
+- 2022: [Constrained Proximity Attacks on Mobile Targets.](https://dblp.org/rec/journals/tissec/WangHRTO22) [provisional CISPA link]
+- 2022: [Déjà Vu? Challenges and Opportunities for AM Security from an ICS perspective.](https://dblp.org/rec/conf/ccs/Tippenhauer22)
+- 2022: [HADES-IoT: A Practical and Effective Host-Based Anomaly Detection System for IoT Devices (Extended Version).](https://dblp.org/rec/journals/iotj/BreitenbacherHA22) [metadata conflict retained]
+- 2022: [Hiding in Plain Sight? On the Efficacy of Power Side Channel-Based Control Flow Monitoring](https://doi.org/10.60882/cispa.24614166) [provisional CISPA link]
+- 2022: [Hiding in Plain Sight? On the Efficacy of Power Side Channel-Based Control Flow Monitoring.](https://dblp.org/rec/conf/uss/HanCATZ22)
+- 2022: [Identifying Near-Optimal Single-Shot Attacks on ICSs with Limited Process Knowledge.](https://dblp.org/rec/conf/acns/Esquivel-Vargas22) [provisional CISPA link]
+- 2022: [Identifying Near-Optimal Single-Shot Attacks on ICSs with Limited Process Knowledge.](https://dblp.org/rec/journals/corr/abs-2204-09106)
+- 2022: [Microarchitectural Leakage Templates and Their Application to Cache-Based Side Channels.](https://dblp.org/rec/conf/ccs/0002NSTR22) [provisional CISPA link]
+- 2022: [Microarchitectural Leakage Templates and Their Application to Cache-Based Side Channels.](https://dblp.org/rec/journals/corr/abs-2211-13958)
+- 2022: [Security Analysis of Vendor Implementations of the OPC UA Protocol for Industrial Control Systems.](https://dblp.org/rec/conf/ccs/ErbaMT22) [provisional CISPA link]
+- 2022: [Smooth Transition of Vehicles' Maximum Speed for Lane Detection based on Computer Vision.](https://dblp.org/rec/conf/vtc/GhaeiniT22) [provisional CISPA link]
+- 2021: [Assessing the Use of Insecure ICS Protocols via IXP Network Traffic Analysis.](https://dblp.org/rec/conf/icccn/BarbieriCTT21) [provisional CISPA link]
+- 2021: [Attack Detection for CPS](https://doi.org/10.1007/978-3-642-27739-9_1720-1)
+- 2021: [COTS Drone Detection using Video Streaming Characteristics.](https://dblp.org/rec/conf/icdcn/AlsolimanRLPTC21) [metadata conflict retained]
+- 2021: [HADES-IoT: A Practical and Effective Host-Based Anomaly Detection System for IoT Devices (Extended Version)](https://doi.org/10.1109/jiot.2021.3135789) [metadata conflict retained] [provisional CISPA link]
+- 2021: [LIGHTBLUE: Automatic Profile-Aware Debloating of Bluetooth Stacks](https://doi.org/10.60882/cispa.24613554) [provisional CISPA link]
+- 2021: [LIGHTBLUE: Automatic Profile-Aware Debloating of Bluetooth Stacks.](https://dblp.org/rec/conf/uss/WuWAPTXTB21)
+- 2021: [Practical Pitfalls for Security in OPC UA.](https://dblp.org/rec/journals/corr/abs-2104-06051)
+- 2021: [Security Analysis of Vendor Implementations of the OPC UA Protocol for Industrial Control Systems](https://doi.org/10.48550/arxiv.2104.06051)
+- 2021: [Session details: Session 1: CPS Formalization and Protocols](https://openalex.org/W3179554078)
+- 2021: [vBump](https://doi.org/10.1145/3462633.3483983) [metadata conflict retained] [provisional CISPA link]
+- 2021: [vBump: Securing Ethernet-based Industrial Control System Networks with VLAN-based Traffic Aggregation](https://doi.org/10.60882/cispa.24613890) [provisional CISPA link]
+- 2021: [vBump: Securing Ethernet-based Industrial Control System Networks with VLAN-based Traffic Aggregation.](https://dblp.org/rec/conf/ccs/TippenhauerCMN21) [metadata conflict retained]
+- 2020: [A Statistical Analysis Framework for ICS Process Datasets.](https://dblp.org/rec/conf/ccs/TurrinETC20) [provisional CISPA link]
+- 2020: [BIAS: Bluetooth Impersonation AttackS.](https://dblp.org/rec/conf/sp/AntonioliTR20) [provisional CISPA link]
+- 2020: [BLURtooth: Exploiting Cross-Transport Key Derivation in Bluetooth Classic and Bluetooth Low Energy.](https://dblp.org/rec/journals/corr/abs-2009-11776)
+- 2020: [COTS Drone Detection using Video Streaming Characteristics](https://doi.org/10.1145/3427796.3428480) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Co-Simulating Physical Processes and Network Data for High-Fidelity Cyber-Security Experiments](https://doi.org/10.1145/3442144.3442147) [provisional CISPA link]
+- 2020: [Constrained Concealment Attacks against Reconstruction-based Anomaly Detectors in Industrial Control Systems.](https://dblp.org/rec/conf/acsac/ErbaTGPCZT20) [provisional CISPA link]
+- 2020: [Decentralized Privacy-Preserving Proximity Tracing](https://doi.org/10.3929/ethz-b-000448853) [provisional CISPA link]
+- 2020: [Decentralized Privacy-Preserving Proximity Tracing.](https://dblp.org/rec/journals/debu/TroncosoPHSLLSP20)
+- 2020: [Key Negotiation Downgrade Attacks on Bluetooth and Bluetooth Low Energy.](https://dblp.org/rec/journals/tissec/AntonioliTR20) [provisional CISPA link]
+- 2020: [No Need to Know Physics: Resilience of Process-based Model-free Anomaly Detection for Industrial Control Systems](https://doi.org/10.48550/arxiv.2012.03586) [provisional CISPA link]
+- 2020: [No Need to Know Physics: Resilience of Process-based Model-free Anomaly Detection for Industrial Control Systems.](https://dblp.org/rec/journals/corr/abs-2012-03586)
+- 2020: [Securing urban water infrastructures with digital twins](https://openalex.org/W3214985147)
+- 2020: [Sorry, Shodan is not Enough! Assessing ICS Security via IXP Network Traffic Analysis.](https://dblp.org/rec/journals/corr/abs-2007-01114)
+- 2020: [Trust, But Verify? Perspectives On Industrial Device Security.](https://dblp.org/rec/conf/ccs/Tippenhauer20)
+- 2019: [A toolbox for assessing the impacts of cyber-physical attacks on water distribution systems.](https://dblp.org/rec/journals/envsoft/TaorminaGDTSO19) [metadata conflict retained]
+- 2019: [CPS-SPC 2019](https://doi.org/10.1145/3319535.3353549) [metadata conflict retained] [provisional CISPA link]
+- 2019: [CPS-SPC 2019: Fifth Workshop on Cyber-Physical Systems Security and PrivaCy.](https://dblp.org/rec/conf/ccs/TippenhauerW19) [metadata conflict retained]
+- 2019: [Challenges for Security Assessment of Enterprises in the IoT Era](https://doi.org/10.48550/arxiv.1906.10922) [provisional CISPA link]
+- 2019: [Challenges for Security Assessment of Enterprises in the IoT Era.](https://dblp.org/rec/journals/corr/abs-1906-10922)
+- 2019: [Design and Realization of Testbeds for Security Research in the Industrial Internet of Things.](https://dblp.org/rec/books/sp/19/Tippenhauer19) [provisional CISPA link]
+- 2019: [Detection of Threats to IoT Devices using Scalable VPN-forwarded Honeypots.](https://dblp.org/rec/conf/codaspy/TambeASOTSE19) [provisional CISPA link]
+- 2019: [HADES-IoT](https://doi.org/10.1145/3321705.3329847) [metadata conflict retained] [provisional CISPA link]
+- 2019: [HADES-IoT: A Practical Host-Based Anomaly Detection System for IoT Devices](https://doi.org/10.60882/cispa.24612930) [provisional CISPA link]
+- 2019: [HADES-IoT: A Practical Host-Based Anomaly Detection System for IoT Devices (Extended Version)](https://doi.org/10.48550/arxiv.1905.01027) [provisional CISPA link]
+- 2019: [HADES-IoT: A Practical Host-Based Anomaly Detection System for IoT Devices (Extended Version).](https://dblp.org/rec/journals/corr/abs-1905-01027)
+- 2019: [HADES-IoT: A Practical Host-Based Anomaly Detection System for IoT Devices.](https://dblp.org/rec/conf/ccs/BreitenbacherHA19) [metadata conflict retained]
+- 2019: [Hide and Seek: An Architecture for Improving Attack-Visibility in Industrial Control Systems.](https://dblp.org/rec/conf/acns/GiraldoUCT19) [provisional CISPA link]
+- 2019: [Low Entropy Key Negotiation Attacks on Bluetooth and Bluetooth Low Energy.](https://dblp.org/rec/journals/iacr/AntonioliTR19)
+- 2019: [Nearby Threats: Reversing, Analyzing, and Attacking Google's 'Nearby Connections' on Android](https://doi.org/10.14722/ndss.2019.23367) [provisional CISPA link]
+- 2019: [Nearby Threats: Reversing, Analyzing, and Attacking Google's 'Nearby Connections' on Android.](https://dblp.org/rec/conf/ndss/AntonioliTR19)
+- 2019: [PAtt: Physics-based Attestation of Control Systems](https://doi.org/10.60882/cispa.24612948) [provisional CISPA link]
+- 2019: [PAtt: Physics-based Attestation of Control Systems.](https://dblp.org/rec/conf/raid/GhaeiniCBBG0STZ19)
+- 2019: [Real-time Evasion Attacks with Physical Constraints on Deep Learning-based Anomaly Detectors in Industrial Control Systems.](https://dblp.org/rec/journals/corr/abs-1907-07487)
+- 2019: [The KNOB is Broken: Exploiting Low Entropy in the Encryption Key Negotiation Of Bluetooth BR/EDR](https://doi.org/10.60882/cispa.24612933) [provisional CISPA link]
+- 2019: [The KNOB is Broken: Exploiting Low Entropy in the Encryption Key Negotiation Of Bluetooth BR/EDR.](https://dblp.org/rec/conf/uss/AntonioliTR19)
+- 2019: [Zero Residual Attacks on Industrial Control Systems and Stateful Countermeasures.](https://dblp.org/rec/conf/IEEEares/GhaeiniTZ19) [provisional CISPA link]
+- 2018: [A Survey of Physics-Based Attack Detection in Cyber-Physical Systems.](https://dblp.org/rec/journals/csur/GiraldoUCVFRTSC18)
+- 2018: [A toolbox for assessing the impacts of cyber-physical attacks on water distribution systems](https://doi.org/10.1016/j.envsoft.2018.11.008) [metadata conflict retained]
+- 2018: [Battle of the Attack Detection Algorithms: Disclosing Cyber Attacks on Water Distribution Networks](https://doi.org/10.1061/(asce)wr.1943-5452.0000969)
+- 2018: [CPS-SPC 2018: Fourth Workshop on Cyber-Physical Systems Security and PrivaCy.](https://dblp.org/rec/conf/ccs/RashidT18)
+- 2018: [Design and Large-Scale Evaluation of WiFi Proximity Metrics](https://openalex.org/W2796360637)
+- 2018: [Location Proximity Attacks Against Mobile Targets: Analytical Bounds and Attacker Strategies.](https://dblp.org/rec/conf/esorics/WangHRHTO18)
+- 2018: [On Practical Threat Scenario Testing in an Electric Power ICS Testbed.](https://dblp.org/rec/conf/ccs/SiddiqiTMC18)
+- 2018: [Practical Evaluation of Passive COTS Eavesdropping in 802.11b/n/ac WLAN](https://doi.org/10.1007/978-3-030-02641-7_19) [metadata conflict retained]
+- 2018: [State-aware anomaly detection for industrial control systems.](https://dblp.org/rec/conf/sac/GhaeiniABST18)
+- 2018: [Taking Control: Design and Implementation of Botnets for Cyber-Physical Attacks with CPSBot](https://doi.org/10.48550/arxiv.1802.00152)
+- 2018: [Taking Control: Design and Implementation of Botnets for Cyber-Physical Attacks with CPSBot.](https://dblp.org/rec/journals/corr/abs-1802-00152)
+- 2018: [WADAC: Privacy-Preserving Anomaly Detection and Attack Classification on Wireless Traffic.](https://dblp.org/rec/conf/wisec/SridharanMT18)
+- 2017: [Characterizing Cyber-Physical Attacks on Water Distribution Systems](https://doi.org/10.1061/(asce)wr.1943-5452.0000749)
+- 2017: [Detection of Unauthorized IoT Devices Using Machine Learning Techniques](https://doi.org/10.48550/arxiv.1709.04647)
+- 2017: [Detection of Unauthorized IoT Devices Using Machine Learning Techniques.](https://dblp.org/rec/journals/corr/abs-1709-04647)
+- 2017: [Evaluation of Transport Mode Using Wearable Sensor Data from Thousands of Students](https://openalex.org/W2595965265)
+- 2017: [Gamifying Education and Research on ICS Security: Design, Implementation and Results of S3.](https://dblp.org/rec/journals/corr/AntonioliGAOT17)
+- 2017: [Gamifying ICS Security Training and Research: Design, Implementation, and Results of S3.](https://dblp.org/rec/conf/ccs/AntonioliGAOT17)
+- 2017: [IoTScanner: Detecting Privacy Threats in IoT Neighborhoods.](https://dblp.org/rec/conf/ccs/SibyMT17)
+- 2017: [IoTScanner: Detecting and Classifying Privacy Threats in IoT Neighborhoods.](https://dblp.org/rec/journals/corr/SibyMT17)
+- 2017: [Legacy-Compliant Data Authentication for Industrial Control System Traffic.](https://dblp.org/rec/conf/acns/CastellanosATO17)
+- 2017: [Link-Layer Device Type Classification on Encrypted Wireless Traffic with COTS Radios.](https://dblp.org/rec/conf/esorics/MaitiSST17)
+- 2017: [On Ladder Logic Bombs in Industrial Control Systems](https://doi.org/10.48550/arxiv.1702.05241)
+- 2017: [On Ladder Logic Bombs in Industrial Control Systems.](https://dblp.org/rec/conf/esorics/GovilAT17)
+- 2017: [On Ladder Logic Bombs in Industrial Control Systems.](https://dblp.org/rec/journals/corr/GovilAT17)
+- 2017: [Practical Evaluation of Passive COTS Eavesdropping in 802.11b/n/ac WLAN.](https://dblp.org/rec/conf/cans/AntonioliST17) [metadata conflict retained]
+- 2017: [ProfilIoT: a machine learning approach for IoT device identification based on network traffic analysis.](https://dblp.org/rec/conf/sac/MeidanBSGOTE17)
+- 2017: [SIPHON: Towards Scalable High-Interaction Physical Honeypots](https://doi.org/10.48550/arxiv.1701.02446)
+- 2017: [SIPHON: Towards Scalable High-Interaction Physical Honeypots.](https://dblp.org/rec/conf/ccs/GuarnizoTBOTSE17)
+- 2017: [SIPHON: Towards Scalable High-Interaction Physical Honeypots.](https://dblp.org/rec/journals/corr/GuarnizoTBOTSE17)
+- 2017: [Towards Formal Security Analysis of Industrial Control Systems.](https://dblp.org/rec/conf/ccs/RocchettoT17)
+- 2016: [Advanced Security Testbed Framework for Wearable IoT Devices.](https://dblp.org/rec/journals/toit/SiboniSTLE16)
+- 2016: [Attacking Fieldbus Communications in ICS: Applications to the SWaT Testbed.](https://dblp.org/rec/conf/sgcrc/UrbinaGTC16)
+- 2016: [CPDY: Extending the Dolev-Yao Attacker with Physical-Layer Interactions](https://doi.org/10.48550/arxiv.1607.02562)
+- 2016: [CPDY: Extending the Dolev-Yao Attacker with Physical-Layer Interactions.](https://dblp.org/rec/conf/icfem/RocchettoT16)
+- 2016: [CPDY: Extending the Dolev-Yao Attacker with Physical-Layer Interactions.](https://dblp.org/rec/journals/corr/RocchettoT16)
+- 2016: [HAMIDS: Hierarchical Monitoring Intrusion Detection System for Industrial Control Systems.](https://dblp.org/rec/conf/ccs/GhaeiniT16)
+- 2016: [Limiting the Impact of Stealthy Attacks on Industrial Control Systems.](https://dblp.org/rec/conf/ccs/UrbinaGCTVFRCS16)
+- 2016: [Multi-receiver GPS spoofing detection: error models and realization](https://doi.org/10.1145/2991079.2991092)
+- 2016: [Multi-receiver GPS spoofing detection: error models and realization.](https://dblp.org/rec/conf/acsac/JansenTP16)
+- 2016: [On Attacker Models and Profiles for Cyber-Physical Systems.](https://dblp.org/rec/conf/esorics/RocchettoT16)
+- 2016: [Physical-layer integrity for wireless messages.](https://dblp.org/rec/journals/cn/TippenhauerRC16)
+- 2016: [SENSg: Large-Scale Deployment of Wearable Sensors for Trip and Transport Mode Logging](https://openalex.org/W2297583880)
+- 2016: [SWaT: a water treatment testbed for research and training on ICS security.](https://dblp.org/rec/conf/cpsweek/MathurT16)
+- 2016: [Simulation of Cyber-Physical Attacks on Water Distribution Systems with EPANET.](https://dblp.org/rec/conf/sgcrc/TaorminaGTSO16)
+- 2016: [Survey and new directions for physics-based attack detection in control systems](https://doi.org/10.6028/nist.gcr.16-010)
+- 2016: [The Right Tool for the Job: A Case for Common Input Scenarios for Security Assessment.](https://dblp.org/rec/conf/csfw/DongJTCKSTN16)
+- 2016: [Towards High-Interaction Virtual ICS Honeypots-in-a-Box.](https://dblp.org/rec/conf/ccs/AntonioliAT16)
+- 2016: [Unequal Importance Multipath Video Streaming for Wireless Networks.](https://dblp.org/rec/journals/jmpt/NaithGTT16)
+- 2016: [Vulnerability of water supply systems to cyber-physical attacks](https://openalex.org/W3020091822)
+- 2016: [Wearable Environmental Sensors and Infrastructure for Mobile Large-Scale Urban Deployment](https://doi.org/10.1109/jsen.2016.2603158)

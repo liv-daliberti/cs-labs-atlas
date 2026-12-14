@@ -1,0 +1,164 @@
+# Nico Döttling
+
+Canonical PI: Nico Döttling.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/doettling](https://cispa.de/en/research/groups/doettling).
+
+- 2026: [Batch Arguments with Optimal Communication](https://doi.org/10.1007/978-3-032-43624-5_2)
+- 2026: [Batch Arguments with Optimal Communication.](https://dblp.org/rec/journals/iacr/DottlingMP26)
+- 2026: [Chosen Ciphertext Secure Pseudorandom Codes in the Standard Model.](https://dblp.org/rec/conf/crypto/DottlingJKRW26) [provisional CISPA link]
+- 2026: [Chosen Ciphertext Secure Pseudorandom Codes in the Standard Model.](https://dblp.org/rec/journals/iacr/DottlingJKRW26)
+- 2026: [Fast and Compact Lattice-Based Registration-Based Encryption.](https://dblp.org/rec/journals/iacr/ZhangDMD26)
+- 2026: [GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head](https://doi.org/10.60882/cispa.32771484) [provisional CISPA link]
+- 2026: [GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head.](https://dblp.org/rec/journals/iacr/DottlingMZ26)
+- 2026: [Hidden-Bits Generators with Succinct CRS and Openings](https://doi.org/10.1007/978-3-032-43630-6_7)
+- 2026: [Laconic Cryptography with Preprocessing](https://doi.org/10.5445/ir/1000188713)
+- 2026: [On Robust Combiners for Pseudorandom Codes and PKE with Pseudorandom Ciphertexts](https://doi.org/10.1007/978-3-032-43617-7_11)
+- 2026: [The Quantum Decoherence Model: Everlasting Composable Secure Computation and More](https://doi.org/10.1007/978-3-032-36264-3_19) [provisional CISPA link]
+- 2026: [Tight Lattice-Based Signatures Without Trapdoors from Search LWE.](https://dblp.org/rec/conf/crypto/ChairattanaApiromDLTW26) [provisional CISPA link]
+- 2026: [Tight Lattice-Based Signatures without Trapdoors from Search LWE](https://doi.org/10.60882/cispa.32771358)
+- 2026: [Tight Lattice-Based Signatures without Trapdoors from Search LWE.](https://dblp.org/rec/journals/iacr/Chairattana-Apirom26a)
+- 2026: [Witness Pseudorandom Functions for Vector Commitments and Applications](https://doi.org/10.1007/978-3-032-45166-8_20)
+- 2026: [Witness Pseudorandom Functions for Vector Commitments and Applications.](https://dblp.org/rec/journals/iacr/BhadauriaBDGP26)
+- 2025: [A Haskell to FHE Transpiler With Circuit Parallelisation.](https://dblp.org/rec/conf/wahc/MullerKD25) [provisional CISPA link]
+- 2025: [A Haskell to FHE Transpiler.](https://dblp.org/rec/journals/corr/abs-2510-08343) [provisional CISPA link]
+- 2025: [Black-Box Non-interactive Zero Knowledge from Vector Trapdoor Hash.](https://dblp.org/rec/conf/eurocrypt/BrancoCDJMS25) [provisional CISPA link]
+- 2025: [Everlasting Anonymous Rate-Limited Tokens.](https://dblp.org/rec/conf/asiacrypt/ChairattanaApiromDLT25) [provisional CISPA link]
+- 2025: [Everlasting Anonymous Rate-Limited Tokens.](https://dblp.org/rec/journals/iacr/ChairattanaApiromDLT25)
+- 2025: [Laconic Cryptography with Preprocessing.](https://dblp.org/rec/conf/asiacrypt/BhadauriaDHL25) [provisional CISPA link]
+- 2025: [Laconic Cryptography with Preprocessing.](https://dblp.org/rec/journals/iacr/BhadauriaDHL25)
+- 2025: [Minicrypt PIR for Big Batches.](https://dblp.org/rec/journals/iacr/DottlingDLO25)
+- 2025: [Pseudorandom Obfuscation and Applications.](https://dblp.org/rec/conf/crypto/BrancoDJMMPV25) [provisional CISPA link]
+- 2025: [Rate-1 Statistical Non-interactive Zero-Knowledge.](https://dblp.org/rec/conf/crypto/BrancoDS25) [provisional CISPA link]
+- 2025: [Separating Pseudorandom Codes from Local Oracles.](https://dblp.org/rec/conf/tcc/DottlingMR25) [provisional CISPA link]
+- 2025: [Separating Pseudorandom Codes from Local Oracles.](https://dblp.org/rec/journals/iacr/DottlingMR25)
+- 2025: [Simple and General Counterexamples for Private-Coin Evasive LWE.](https://dblp.org/rec/conf/crypto/DottlingJMMV25) [provisional CISPA link]
+- 2025: [Simple and General Counterexamples for Private-Coin Evasive LWE.](https://dblp.org/rec/journals/iacr/DottlingJMMV25)
+- 2025: [Space-Lock Puzzles and Verifiable Space-Hard Functions from Root-Finding in Sparse Polynomials.](https://dblp.org/rec/journals/iacr/DottlingDJ25)
+- 2025: [The Quantum Decoherence Model: Everlasting Composable Secure Computation and More.](https://dblp.org/rec/journals/iacr/DottlingKMMMMT25)
+- 2024: [Black-Box Non-Interactive Zero Knowledge from Vector Trapdoor Hash.](https://dblp.org/rec/journals/iacr/BrancoCDJMS24)
+- 2024: [On the Black-Box Complexity of Correlation Intractability.](https://dblp.org/rec/conf/innovations/DottlingM24)
+- 2024: [On the Black-Box Complexity of Correlation Intractability.](https://doi.org/10.60882/cispa.25878358) [provisional CISPA link]
+- 2024: [Practical Lattice-Based Distributed Signatures for a Small Number of Signers.](https://dblp.org/rec/conf/acns/AlkadriDP24) [provisional CISPA link]
+- 2024: [Practical Lattice-Based Distributed Signatures for a Small Number of Signers.](https://dblp.org/rec/journals/iacr/AlkadriDP24)
+- 2024: [Private Laconic Oblivious Transfer with Preprocessing.](https://dblp.org/rec/journals/iacr/BhadauriaDHL24)
+- 2024: [Pseudorandom Obfuscation and Applications.](https://dblp.org/rec/journals/iacr/BrancoDJMMPV24)
+- 2024: [Rate-1 Fully Local Somewhere Extractable Hashing from DDH.](https://dblp.org/rec/conf/pkc/BrancoDSZ24) [provisional CISPA link]
+- 2024: [Rate-1 Fully Local Somewhere Extractable Hashing from DDH.](https://dblp.org/rec/journals/iacr/BrancoDSZ24)
+- 2024: [Rate-1 Statistical Non-Interactive Zero-Knowledge.](https://dblp.org/rec/journals/iacr/BrancoDS24a)
+- 2024: [Signature-Based Witness Encryption with Compact Ciphertext.](https://dblp.org/rec/conf/asiacrypt/AvitabileDMSW24) [provisional CISPA link]
+- 2024: [Signature-based Witness Encryption with Compact Ciphertext.](https://dblp.org/rec/journals/iacr/AvitabileDMSW24)
+- 2024: [Space-Lock Puzzles and Verifiable Space-Hard Functions from Root-Finding in Sparse Polynomials.](https://dblp.org/rec/conf/tcc/DottlingDJ24) [provisional CISPA link]
+- 2024: [Two-Round Maliciously-Secure Oblivious Transfer with Optimal Rate.](https://dblp.org/rec/conf/eurocrypt/BrancoDS24) [provisional CISPA link]
+- 2024: [Two-Round Maliciously-Secure Oblivious Transfer with Optimal Rate.](https://dblp.org/rec/journals/iacr/BrancoDS24)
+- 2023: [A Framework for Statistically Sender Private OT with Optimal Rate.](https://dblp.org/rec/conf/crypto/BrancoDS23) [provisional CISPA link]
+- 2023: [A Framework for Statistically Sender Private OT with Optimal Rate.](https://dblp.org/rec/journals/iacr/0005DS23)
+- 2023: [Algebraic Restriction Codes and Their Applications.](https://dblp.org/rec/journals/algorithmica/AggarwalDDHMO23) [provisional CISPA link]
+- 2023: [Candidate iO from Homomorphic Encryption Schemes.](https://dblp.org/rec/journals/joc/BrakerskiDGM23) [provisional CISPA link]
+- 2023: [Efficient Laconic Cryptography from Learning With Errors.](https://dblp.org/rec/journals/iacr/DottlingKLLMR23)
+- 2023: [Efficient Laconic Cryptography from Learning with Errors.](https://dblp.org/rec/conf/eurocrypt/DottlingKLLMR23) [provisional CISPA link]
+- 2023: [Laconic Function Evaluation for Turing Machines.](https://dblp.org/rec/conf/pkc/DottlingGM23) [provisional CISPA link]
+- 2023: [Laconic Function Evaluation for Turing Machines.](https://dblp.org/rec/journals/iacr/DottlingGM23)
+- 2023: [McFly: Verifiable Encryption to the Future Made Practical.](https://dblp.org/rec/conf/fc/DottlingHMW23) [provisional CISPA link]
+- 2023: [On The Black-Box Complexity of Correlation Intractability.](https://dblp.org/rec/journals/iacr/DottlingM23)
+- 2023: [Post Quantum Fuzzy Stealth Signatures and Applications.](https://dblp.org/rec/conf/ccs/PuTDH23) [provisional CISPA link]
+- 2023: [Post Quantum Fuzzy Stealth Signatures and Applications.](https://dblp.org/rec/journals/iacr/PuTDH23)
+- 2022: [Algebraic Restriction Codes and Their Applications.](https://dblp.org/rec/conf/innovations/AggarwalDDHMO22)
+- 2022: [Batch-OT with Optimal Rate.](https://dblp.org/rec/conf/eurocrypt/BrakerskiBDP22) [provisional CISPA link]
+- 2022: [Batch-OT with Optimal Rate.](https://dblp.org/rec/journals/iacr/BrakerskiBDP22)
+- 2022: [Factoring and Pairings Are Not Necessary for IO: Circular-Secure LWE Suffices.](https://dblp.org/rec/conf/icalp/BrakerskiDGM22) [provisional CISPA link]
+- 2022: [IBE with Incompressible Master Secret and Small Identity Secrets.](https://dblp.org/rec/conf/tcc/DottlingGSW22) [provisional CISPA link]
+- 2022: [IBE with Incompressible Master Secret and Small Identity Secrets.](https://dblp.org/rec/journals/iacr/DottlingGSW22)
+- 2022: [Interaction-Preserving Compilers for Secure Computation.](https://dblp.org/rec/conf/innovations/DottlingGMR22) [provisional CISPA link]
+- 2022: [Maliciously Circuit-Private FHE from Information-Theoretic Principles.](https://dblp.org/rec/conf/citc/DottlingD22) [provisional CISPA link]
+- 2022: [Maliciously Circuit-Private FHE from Information-Theoretic Principles.](https://dblp.org/rec/journals/iacr/DottlingD22)
+- 2022: [McFly: Verifiable Encryption to the Future Made Practical.](https://dblp.org/rec/journals/iacr/DottlingHMW22)
+- 2022: [Rate-1 Incompressible Encryption from Standard Assumptions.](https://dblp.org/rec/conf/tcc/BrancoDD22) [provisional CISPA link]
+- 2022: [Rate-1 Incompressible Encryption from Standard Assumptions.](https://dblp.org/rec/journals/iacr/BrancoDD22)
+- 2022: [Two-Round Oblivious Linear Evaluation from Learning with Errors.](https://dblp.org/rec/conf/pkc/0005DM22) [provisional CISPA link]
+- 2022: [Universal Ring Signatures in the Standard Model.](https://dblp.org/rec/conf/asiacrypt/BrancoDW22) [provisional CISPA link]
+- 2022: [Universal Ring Signatures in the Standard Model.](https://dblp.org/rec/journals/iacr/BrancoDW22)
+- 2021: [Algebraic Restriction Codes and their Applications.](https://dblp.org/rec/journals/iacr/AggarwalDDHMO21)
+- 2021: [Identity-based Encryption from the Diffie-Hellman Assumption.](https://dblp.org/rec/journals/jacm/DottlingG21) [provisional CISPA link]
+- 2021: [Interaction-Preserving Compilers for Secure Computation.](https://dblp.org/rec/journals/iacr/DottlingGMR21)
+- 2021: [Laconic Private Set Intersection and Applications.](https://dblp.org/rec/conf/tcc/Alamati0DGHP21) [provisional CISPA link]
+- 2021: [Laconic Private Set Intersection and Applications.](https://dblp.org/rec/journals/iacr/AlamatiBDGHP21)
+- 2021: [Multiparty Cardinality Testing for Threshold Private Intersection.](https://dblp.org/rec/conf/pkc/0005DP21) [provisional CISPA link]
+- 2021: [On the Impossibility of Purely Algebraic Signatures.](https://dblp.org/rec/conf/tcc/DottlingHHKSU21) [provisional CISPA link]
+- 2021: [On the Impossibility of Short Algebraic Signatures.](https://dblp.org/rec/journals/iacr/DottlingHHKSU21)
+- 2021: [On the Impossibility of Short Algebraic Signatures.](https://doi.org/10.60882/cispa.25605507)
+- 2021: [Rate-1 Quantum Fully Homomorphic Encryption.](https://dblp.org/rec/conf/tcc/ChardouvelisDM21) [provisional CISPA link]
+- 2021: [Universal Proxy Re-Encryption.](https://dblp.org/rec/conf/pkc/DottlingN21) [provisional CISPA link]
+- 2020: [A Combinatorial Approach to Quantum Random Functions.](https://dblp.org/rec/conf/asiacrypt/DottlingMP20) [provisional CISPA link]
+- 2020: [A Combinatorial Approach to Quantum Random Functions.](https://dblp.org/rec/journals/iacr/DottlingMP20)
+- 2020: [Adversarial Examples and Metrics](https://doi.org/10.48550/arxiv.2007.06993) [provisional CISPA link]
+- 2020: [Adversarial Examples and Metrics.](https://dblp.org/rec/journals/corr/abs-2007-06993)
+- 2020: [Candidate iO from Homomorphic Encryption Schemes.](https://dblp.org/rec/conf/eurocrypt/BrakerskiDGM20)
+- 2020: [Candidate iO from Homomorphic Encryption Schemes.](https://dblp.org/rec/journals/iacr/BrakerskiDGM20)
+- 2020: [Constant Ciphertext-Rate Non-Committing Encryption from Standard Assumptions.](https://dblp.org/rec/journals/iacr/BrakerskiBDGM20)
+- 2020: [Constant Ciphertext-Rate Non-committing Encryption from Standard Assumptions.](https://dblp.org/rec/conf/tcc/Brakerski0DGM20) [provisional CISPA link]
+- 2020: [Factoring and Pairings are not Necessary for iO: Circular-Secure LWE Suffices.](https://dblp.org/rec/journals/iacr/BrakerskiDGM20a)
+- 2020: [Hardness of LWE on General Entropic Distribution](https://doi.org/10.60882/cispa.24613206) [provisional CISPA link]
+- 2020: [Hardness of LWE on General Entropic Distributions.](https://dblp.org/rec/conf/eurocrypt/BrakerskiD20) [provisional CISPA link]
+- 2020: [Hardness of LWE on General Entropic Distributions.](https://dblp.org/rec/journals/iacr/BrakerskiD20)
+- 2020: [Lossiness and Entropic Hardness for Ring-LWE.](https://dblp.org/rec/conf/tcc/BrakerskiD20) [provisional CISPA link]
+- 2020: [Lossiness and Entropic Hardness for Ring-LWE.](https://dblp.org/rec/journals/iacr/BrakerskiD20a)
+- 2020: [Minting Mechanism for Proof of Stake Blockchains.](https://dblp.org/rec/conf/acns/DeuberDMMT20) [provisional CISPA link]
+- 2020: [Minting Mechanisms for (PoS) Blockchains](https://doi.org/10.60882/cispa.24613260) [provisional CISPA link]
+- 2020: [Multiparty Cardinality Testing for Threshold Private Set Intersection.](https://dblp.org/rec/journals/iacr/BrancoDP20)
+- 2020: [Tight Verifiable Delay Functions.](https://dblp.org/rec/conf/scn/DottlingGMV20) [provisional CISPA link]
+- 2020: [Two-Round Oblivious Linear Evaluation from Learning with Errors.](https://dblp.org/rec/journals/iacr/BrancoDM20)
+- 2020: [Two-Round Oblivious Transfer from CDH or LPN.](https://dblp.org/rec/conf/eurocrypt/DottlingGHMW20) [provisional CISPA link]
+- 2020: [Verifiable Timed Signatures Made Practical.](https://dblp.org/rec/conf/ccs/ThyagarajanBMDK20) [provisional CISPA link]
+- 2020: [Verifiable Timed Signatures Made Practical.](https://dblp.org/rec/journals/iacr/ThyagarajanBMDK20)
+- 2019: [Continuous Non-Malleable Codes in the 8-Split-State Model.](https://dblp.org/rec/conf/eurocrypt/AggarwalDNOP19) [provisional CISPA link]
+- 2019: [Efficient UC Commitment Extension with Homomorphism for Free (and Applications).](https://dblp.org/rec/conf/asiacrypt/CascudoDDDDG19) [provisional CISPA link]
+- 2019: [Incremental Proofs of Sequential Work.](https://dblp.org/rec/conf/eurocrypt/DottlingLM19) [provisional CISPA link]
+- 2019: [Incremental Proofs of Sequential Work.](https://dblp.org/rec/journals/iacr/DottlingLM19)
+- 2019: [Laconic Conditional Disclosure of Secrets and Applications.](https://dblp.org/rec/conf/focs/DottlingGGM19) [provisional CISPA link]
+- 2019: [Laconic Conditional Disclosure of Secrets and Applications.](https://dblp.org/rec/journals/iacr/DottlingGGM19)
+- 2019: [Leveraging Linear Decryption: Rate-1 Fully-Homomorphic Encryption and Time-Lock Puzzles.](https://dblp.org/rec/conf/tcc/BrakerskiDGM19) [provisional CISPA link]
+- 2019: [Leveraging Linear Decryption: Rate-1 Fully-Homomorphic Encryption and Time-Lock Puzzles.](https://dblp.org/rec/journals/iacr/BrakerskiDGM19)
+- 2019: [Rate-1 Trapdoor Functions from the Diffie-Hellman Problem.](https://dblp.org/rec/conf/asiacrypt/DottlingGHLM19) [provisional CISPA link]
+- 2019: [Rate-1 Trapdoor Functions from the Diffie-Hellman Problem.](https://dblp.org/rec/journals/iacr/DottlingGHLM19)
+- 2019: [Ring Signatures: Logarithmic Size, No Setup -- from Standard Assumptions](https://doi.org/10.22028/d291-47371)
+- 2019: [Ring Signatures: Logarithmic-Size, No Setup - from Standard Assumptions.](https://dblp.org/rec/conf/eurocrypt/0001DHKS19) [provisional CISPA link]
+- 2019: [Ring Signatures: Logarithmic-Size, No Setup - from Standard Assumptions.](https://dblp.org/rec/journals/iacr/BackesDHKS19)
+- 2019: [Tight Verifiable Delay Functions.](https://dblp.org/rec/journals/iacr/DottlingGMV19)
+- 2019: [Trapdoor Hash Functions and Their Applications.](https://dblp.org/rec/conf/crypto/DottlingGIMMO19) [provisional CISPA link]
+- 2019: [Trapdoor Hash Functions and Their Applications.](https://dblp.org/rec/journals/iacr/DottlingGIMMO19)
+- 2019: [Two-Round Oblivious Transfer from CDH or LPN.](https://dblp.org/rec/journals/iacr/DottlingGHMW19)
+- 2018: [Efficient UC Commitment Extension with Homomorphism for Free (and Applications).](https://dblp.org/rec/journals/iacr/CascudoDDDDG18)
+- 2018: [Minting Mechanisms for Blockchain - or - Moving from Cryptoassets to Cryptocurrencies.](https://dblp.org/rec/journals/iacr/DeuberDMMT18)
+- 2018: [Minting Mechanisms for Blockchain - or - Moving from Cryptoassets to Cryptocurrencies.](https://doi.org/10.60882/cispa.25605213)
+- 2018: [New Constructions of Identity-Based and Key-Dependent Message Secure Encryption Schemes.](https://dblp.org/rec/conf/pkc/DottlingGHM18)
+- 2018: [Obfuscation from Low Noise Multilinear Maps.](https://dblp.org/rec/conf/indocrypt/DottlingG0MM18)
+- 2018: [Two-Message Statistical Sender-Private OT from LWE.](https://dblp.org/rec/journals/iacr/BrakerskiD18)
+- 2018: [Two-Message Statistically Sender-Private OT from LWE.](https://dblp.org/rec/conf/tcc/BrakerskiD18)
+- 2018: [Universal Proxy Re-Encryption.](https://dblp.org/rec/journals/iacr/DottlingN18)
+- 2017: [Concurrently Composable Security with Shielded Super-Polynomial Simulators.](https://dblp.org/rec/conf/eurocrypt/BroadnaxDHMN17)
+- 2017: [Cryptanalysis of Indistinguishability Obfuscations of Circuits over GGH13.](https://dblp.org/rec/conf/icalp/AponDGM17)
+- 2017: [From Selective IBE to Full IBE and Selective HIBE.](https://dblp.org/rec/conf/tcc/DottlingG17)
+- 2017: [From Selective IBE to Full IBE and Selective HIBE.](https://dblp.org/rec/journals/iacr/DottlingG17a)
+- 2017: [Identity-Based Encryption from the Diffie-Hellman Assumption.](https://dblp.org/rec/conf/crypto/DottlingG17)
+- 2017: [Identity-Based Encryption from the Diffie-Hellman Assumption.](https://dblp.org/rec/journals/iacr/DottlingG17)
+- 2017: [Information Theoretic Continuously Non-Malleable Codes in the Constant Split-State Model.](https://dblp.org/rec/journals/eccc/DottlingNO17)
+- 2017: [Laconic Oblivious Transfer and Its Applications.](https://dblp.org/rec/conf/crypto/ChoDG0MP17)
+- 2017: [Laconic Oblivious Transfer and its Applications.](https://dblp.org/rec/journals/iacr/ChoDG0MP17)
+- 2017: [Linear-Time Non-Malleable Codes in the Bit-Wise Independent Tampering Model.](https://dblp.org/rec/conf/icits/CramerDDGX17)
+- 2017: [New Constructions of Identity-Based and Key-Dependent Message Secure Encryption Schemes.](https://dblp.org/rec/journals/iacr/DottlingGHM17)
+- 2017: [TinyOLE: Efficient Actively Secure Two-Party Computation from Oblivious Linear Function Evaluation.](https://dblp.org/rec/conf/ccs/DottlingGNNT17)
+- 2017: [TinyOLE: Efficient Actively Secure Two-Party Computation from Oblivious Linear Function Evaluation.](https://dblp.org/rec/journals/iacr/DottlingGNNT17)
+- 2017: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](https://dblp.org/rec/journals/iacr/DottlingFKS17)
+- 2016: [Concurrently Composable Security With Shielded Super-polynomial Simulators.](https://dblp.org/rec/journals/iacr/BroadnaxDHMN16)
+- 2016: [Cryptanalysis of Indistinguishability Obfuscations of Circuits over GGH13.](https://dblp.org/rec/journals/iacr/AponDGM16)
+- 2016: [From Stateful Hardware to Resettable Hardware Using Symmetric Assumptions.](https://dblp.org/rec/journals/iacr/DottlingKMN16)
+- 2016: [Linear-Time Non-Malleable Codes in the Bit-Wise Independent Tampering Model.](https://dblp.org/rec/journals/iacr/CramerDDGX16)
+- 2016: [Low Noise LPN: Key dependent message secure public key encryption an sample amplification.](https://dblp.org/rec/journals/iet-ifs/Dottling16)
+- 2016: [Obfuscation from Low Noise Multilinear Maps.](https://dblp.org/rec/journals/iacr/DottlingG0MM16)
+- 2016: [Rate-1, Linear Time and Additively Homomorphic UC Commitments.](https://dblp.org/rec/conf/crypto/CascudoDDDN16)
+- 2016: [Rate-1, Linear Time and Additively Homomorphic UC Commitments.](https://dblp.org/rec/journals/iacr/CascudoDDDN16)
+- 2016: [Secure Multiparty Interactive Communication with Unknown Noise Rate.](https://dblp.org/rec/journals/corr/AggarwalDDHS16)
+- 2016: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](https://dblp.org/rec/conf/crypto/DottlingFKS16)

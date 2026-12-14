@@ -1,0 +1,116 @@
+# Lucjan Hanzlik
+
+Canonical PI: Lucjan Hanzlik.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/hanzlik](https://cispa.de/en/research/groups/hanzlik).
+
+- 2026: [Age Verification in the Web - Holy Grail to Control Access to Restricted Content.](https://dblp.org/rec/journals/corr/abs-2605-05513)
+- 2026: [Age Verification in the Web -- Holy Grail to Control Access to Restricted Content](https://doi.org/10.60882/cispa.32779977) [provisional CISPA link]
+- 2026: [BRaccoon: Concurrently Secure Blind Lattice Signatures from Raccoon.](https://dblp.org/rec/journals/iacr/HanzlikMMPSS26)
+- 2026: [Failure is Not Silent: Attacks on Blind Signatures](https://doi.org/10.1007/978-3-032-45142-2_1)
+- 2026: [Non-interactive Anonymous Tokens with Private Metadata Bit](https://doi.org/10.1145/3830454.3832714)
+- 2026: [Non-interactive Blind Signatures with Threshold Issuance.](https://dblp.org/rec/journals/iacr/BaldimtsiHY26)
+- 2026: [Non-interactive Blind Signatures with Threshold Issuance.](https://doi.org/10.60882/cispa.32779974) [provisional CISPA link]
+- 2026: [Post-Quantum Blind Signature from Standard Group Action Assumptions and More.](https://dblp.org/rec/conf/eurocrypt/HanzlikLPP26) [provisional CISPA link]
+- 2026: [When Threshold Meets Anamorphic Signatures: What is Possible and What is Not!](https://dblp.org/rec/journals/popets/ChuDHT26) [provisional CISPA link]
+- 2026: [When Threshold Meets Anamorphic Signatures: What is Possible and What is Not!](https://doi.org/10.60882/cispa.32779911)
+- 2026: [Wombat: Post-Quantum Blind Signature from Standard Group Action Assumptions and More.](https://dblp.org/rec/journals/iacr/HanzlikLPP26)
+- 2025: [A Note on the Blindness of the Scheme from ePrint 2025/397.](https://dblp.org/rec/journals/iacr/Hanzlik25)
+- 2025: [InstaRand: Instantly Available and Instantly Verifiable On-chain Randomness.](https://dblp.org/rec/journals/iacr/GormanHKMST25)
+- 2025: [InstaRand: Instantly Available and Instantly Verifiable On-chain Randomness.](https://doi.org/10.60882/cispa.32779932) [provisional CISPA link]
+- 2025: [Non-Interactive Blind Signatures from RSA Assumption and More.](https://dblp.org/rec/journals/iacr/HanzlikPZ25)
+- 2025: [Non-interactive Anonymous Tokens with Private Metadata Bit.](https://dblp.org/rec/journals/iacr/BaldimtsiHNY25)
+- 2025: [Non-interactive Anonymous Tokens with Private Metadata Bit.](https://doi.org/10.60882/cispa.32779941) [provisional CISPA link]
+- 2025: [Non-interactive Blind Signatures from RSA Assumption and More.](https://dblp.org/rec/conf/eurocrypt/HanzlikPZ25) [provisional CISPA link]
+- 2025: [SoK: Signatures with Randomizable Keys](https://doi.org/10.1007/978-3-031-78679-2_9) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Tanuki: New Frameworks for (Concurrently Secure) Blind Signatures from Post-Quantum Group Actions.](https://dblp.org/rec/conf/asiacrypt/HanzlikLMPST25) [provisional CISPA link]
+- 2025: [Tanuki: New Frameworks for (Concurrently Secure) Blind Signatures from Post-Quantum Groups Actions.](https://dblp.org/rec/journals/iacr/HanzlikLMPST25)
+- 2025: [Tanuki: New Frameworks for (Concurrently Secure) Blind Signatures from Post-Quantum Groups Actions.](https://doi.org/10.60882/cispa.32779959) [provisional CISPA link]
+- 2025: [VITARIT: Paying for Threshold Services on Bitcoin and Friends.](https://dblp.org/rec/journals/iacr/HanzlikKMMT25)
+- 2025: [VRaaS: Verifiable Randomness as a Service on Blockchains.](https://dblp.org/rec/conf/csfw/GormanHKMMST25) [provisional CISPA link]
+- 2025: [Vitārit: Paying for Threshold Services on Bitcoin and Friends.](https://dblp.org/rec/conf/sp/ThyagarajanMHKM25) [provisional CISPA link]
+- 2025: [When Threshold Meets Anamorphic Signatures: What is Possible and What is Not!](https://dblp.org/rec/journals/iacr/ChuDHT25)
+- 2024: [Delegating FIDO Credentials Using Single-use ECDSA Signatures.](https://dblp.org/rec/conf/asiaccs/YeohHV24) [provisional CISPA link]
+- 2024: [M&M'S: Mix and Match Attacks on Schnorr-Type Blind Signatures with Repetition.](https://dblp.org/rec/conf/eurocrypt/DoHP24) [provisional CISPA link]
+- 2024: [SoK: Signatures with Randomizable Keys.](https://dblp.org/rec/conf/fc/CeliGHPS24) [metadata conflict retained]
+- 2024: [Sweep-UC: Swapping Coins Privately.](https://dblp.org/rec/conf/sp/HanzlikLTW24) [provisional CISPA link]
+- 2024: [VRaaS: Verifiable Randomness as a Service on Blockchains.](https://dblp.org/rec/journals/iacr/GormanHKMMST24)
+- 2023: [Fast IDentity Online with Anonymous Credentials (FIDO-AC).](https://dblp.org/rec/conf/uss/YeohKHKH23)
+- 2023: [Fast IDentity Online with Anonymous Credentials (FIDO-AC).](https://dblp.org/rec/journals/corr/abs-2305-16758) [provisional CISPA link]
+- 2023: [M&M'S: Mix and Match Attacks on Schnorr-type Blind Signatures with Repetition.](https://dblp.org/rec/journals/iacr/DoHP23)
+- 2023: [McFly: Verifiable Encryption to the Future Made Practical.](https://dblp.org/rec/conf/fc/DottlingHMW23) [provisional CISPA link]
+- 2023: [Non-Interactive Blind Signatures for Random Messages.](https://dblp.org/rec/journals/iacr/Hanzlik23)
+- 2023: [Non-interactive Blind Signatures for Random Messages.](https://dblp.org/rec/conf/eurocrypt/Hanzlik23) [provisional CISPA link]
+- 2023: [On the Security of Rate-limited Privacy Pass.](https://dblp.org/rec/conf/ccs/ChuDH23) [provisional CISPA link]
+- 2023: [On the Security of Rate-limited Privacy Pass.](https://dblp.org/rec/journals/iacr/ChuDH23)
+- 2023: [Post Quantum Fuzzy Stealth Signatures and Applications.](https://dblp.org/rec/conf/ccs/PuTDH23) [provisional CISPA link]
+- 2023: [Post Quantum Fuzzy Stealth Signatures and Applications.](https://dblp.org/rec/journals/iacr/PuTDH23)
+- 2023: [Rai-Choo! Evolving Blind Signatures to the Next Level.](https://dblp.org/rec/conf/eurocrypt/HanzlikLW23) [provisional CISPA link]
+- 2023: [SoK: Signatures With Randomizable Keys.](https://dblp.org/rec/journals/iacr/CeliGHKS23)
+- 2023: [Token meets Wallet: Formalizing Privacy and Revocation for FIDO2.](https://dblp.org/rec/conf/sp/HanzlikLW23) [provisional CISPA link]
+- 2022: [A Framework for Constructing Single Secret Leader Election from MPC](https://doi.org/10.22028/d291-47307)
+- 2022: [A Framework for Constructing Single Secret Leader Election from MPC.](https://dblp.org/rec/conf/esorics/BackesBHP22) [provisional CISPA link]
+- 2022: [A framework for constructing Single Secret Leader Election from MPC.](https://dblp.org/rec/journals/iacr/0001BHP22)
+- 2022: [Explainable Arguments.](https://dblp.org/rec/conf/fc/HanzlikK22) [provisional CISPA link]
+- 2022: [FeIDo](https://doi.org/10.1145/3548606.3560584) [metadata conflict retained] [provisional CISPA link]
+- 2022: [FeIDo: Recoverable FIDO2 Tokens Using Electronic IDs](https://doi.org/10.60882/cispa.24614415) [provisional CISPA link]
+- 2022: [FeIDo: Recoverable FIDO2 Tokens Using Electronic IDs.](https://dblp.org/rec/conf/ccs/SchwarzDHHR22) [metadata conflict retained]
+- 2022: [How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy.](https://dblp.org/rec/journals/popets/KepkowskiHWK22) [provisional CISPA link]
+- 2022: [How Not to Handle Keys: Timing Attacks on FIDO Authenticator Privacy.](https://dblp.org/rec/journals/corr/abs-2205-08071)
+- 2022: [McFly: Verifiable Encryption to the Future Made Practical.](https://dblp.org/rec/journals/iacr/DottlingHMW22)
+- 2022: [PI-Cut-Choo and Friends: Compact Blind Signatures via Parallel Instance Cut-and-Choose and More.](https://dblp.org/rec/conf/crypto/Chairattana-Apirom22) [provisional CISPA link]
+- 2022: [PI-Cut-Choo! Parallel Instance Cut and Choose for Practical Blind Signatures.](https://dblp.org/rec/journals/iacr/WagnerHL22)
+- 2022: [Rai-Choo! Evolving Blind Signatures to the Next Level.](https://dblp.org/rec/journals/iacr/HanzlikLW22a)
+- 2022: [Sweep-UC: Swapping Coins Privately.](https://dblp.org/rec/journals/iacr/HanzlikLTW22)
+- 2022: [Token meets Wallet: Formalizing Privacy and Revocation for FIDO2.](https://dblp.org/rec/journals/iacr/HanzlikLW22)
+- 2021: [MLCapsule: Guarded Offline Deployment of Machine Learning as a Service.](https://dblp.org/rec/conf/cvpr/Hanzlik0G0A0F21) [provisional CISPA link]
+- 2021: [With a Little Help from My Friends](https://doi.org/10.1145/3460120.3484582) [metadata conflict retained] [provisional CISPA link]
+- 2021: [With a Little Help from My Friends: Constructing Practical Anonymous Credentials](https://doi.org/10.60882/cispa.24613794) [provisional CISPA link]
+- 2021: [With a Little Help from My Friends: Constructing Practical Anonymous Credentials.](https://dblp.org/rec/conf/ccs/HanzlikS21) [metadata conflict retained]
+- 2021: [With a Little Help from My Friends: Constructing Practical Anonymous Credentials.](https://dblp.org/rec/journals/iacr/HanzlikS21)
+- 2021: [ePassport and eID Technologies.](https://dblp.org/rec/books/sp/21/HanzlikK21) [provisional CISPA link]
+- 2020: [Single Secret Leader Election.](https://dblp.org/rec/conf/aft/BonehEHG20) [provisional CISPA link]
+- 2020: [Single Secret Leader Election.](https://dblp.org/rec/journals/iacr/BonehEHG20)
+- 2020: [TrollThrottle - Raising the Cost of Astroturfing.](https://dblp.org/rec/conf/acns/EsiyokHKB020) [provisional CISPA link]
+- 2020: [Trollthrottle - Raising the Cost of Astroturfing.](https://dblp.org/rec/journals/corr/abs-2004-08836)
+- 2019: [CTRL-PACE: Controlled Randomness for e-Passport Password Authentication.](https://dblp.org/rec/journals/fuin/HanzlikKK19) [provisional CISPA link]
+- 2019: [Efficient Non-Interactive Zero-Knowledge Proofs in Cross-Domains Without Trusted Setup](https://doi.org/10.22028/d291-47367)
+- 2019: [Efficient Non-Interactive Zero-Knowledge Proofs in Cross-Domains Without Trusted Setup.](https://dblp.org/rec/conf/pkc/BackesHHKP19) [provisional CISPA link]
+- 2019: [Efficient Non-Interactive Zero-Knowledge Proofs in Cross-Domains without Trusted Setup.](https://dblp.org/rec/journals/iacr/0001HHKP19)
+- 2019: [Membership Privacy for Fully Dynamic Group Signatures](https://doi.org/10.22028/d291-47342)
+- 2019: [Membership Privacy for Fully Dynamic Group Signatures.](https://dblp.org/rec/conf/ccs/0001HS19) [provisional CISPA link]
+- 2019: [Pseudonymous Signature Schemes](https://doi.org/10.60882/cispa.24614898) [provisional CISPA link]
+- 2019: [Pseudonymous Signature Schemes.](https://dblp.org/rec/books/sp/18/BlaskiewiczHKKKSW19) [metadata conflict retained]
+- 2019: [Ring Signatures: Logarithmic Size, No Setup -- from Standard Assumptions](https://doi.org/10.22028/d291-47371)
+- 2019: [Ring Signatures: Logarithmic-Size, No Setup - from Standard Assumptions.](https://dblp.org/rec/conf/eurocrypt/0001DHKS19) [provisional CISPA link]
+- 2019: [Ring Signatures: Logarithmic-Size, No Setup - from Standard Assumptions.](https://dblp.org/rec/journals/iacr/BackesDHKS19)
+- 2019: [simTPM: User-centric TPM for Mobile Devices](https://doi.org/10.60882/cispa.24612963) [provisional CISPA link]
+- 2019: [simTPM: User-centric TPM for Mobile Devices (Technical Report)](https://doi.org/10.48550/arxiv.1905.08164) [provisional CISPA link]
+- 2019: [simTPM: User-centric TPM for Mobile Devices (Technical Report).](https://dblp.org/rec/journals/corr/abs-1905-08164)
+- 2019: [simTPM: User-centric TPM for Mobile Devices.](https://dblp.org/rec/conf/uss/ChakrabortyHB19)
+- 2018: [Efficient VLR group signatures for smart cards](https://doi.org/10.1504/ijes.2018.091780)
+- 2018: [Efficient VLR group signatures for smart cards.](https://dblp.org/rec/journals/ijes/KluczniakHW18)
+- 2018: [MLCapsule: Guarded Offline Deployment of Machine Learning as a Service.](https://dblp.org/rec/journals/corr/abs-1808-00590)
+- 2018: [Membership Privacy for Fully Dynamic Group Signatures.](https://dblp.org/rec/journals/iacr/BackesHS18)
+- 2018: [Pseudonymous Signature Schemes](https://doi.org/10.1007/978-981-13-1483-4_8) [metadata conflict retained]
+- 2018: [Signatures with Flexible Public Key: A Unified Approach to Privacy-Preserving Signatures (Full Version).](https://dblp.org/rec/journals/iacr/0001HKS18)
+- 2018: [Signatures with Flexible Public Key: Introducing Equivalence Classes for Public Keys.](https://dblp.org/rec/conf/asiacrypt/0001HKS18)
+- 2018: [Towards Practical Security of Pseudonymous Signature on the BSI eIDAS Token.](https://dblp.org/rec/journals/iacr/KutylowskiHK18)
+- 2017: [A Short Paper on Blind Signatures from Knowledge Assumptions](https://doi.org/10.1007/978-3-662-54970-4_31) [metadata conflict retained]
+- 2017: [Controlled Randomness – A Defense Against Backdoors in Cryptographic Devices](https://doi.org/10.1007/978-3-319-61273-7_11) [metadata conflict retained]
+- 2017: [Protecting Electronic Signatures in Case of Key Leakage](https://doi.org/10.1007/978-3-319-61273-7_13) [metadata conflict retained]
+- 2017: [Two-Move and Setup-Free Blind Signatures with Perfect Blindness.](https://dblp.org/rec/conf/ccs/HanzlikK17)
+- 2016: [A Formal Concept of Domain Pseudonymous Signatures.](https://dblp.org/rec/conf/ispec/KluczniakHK16)
+- 2016: [A Short Paper on Blind Signatures from Knowledge Assumptions.](https://dblp.org/rec/conf/fc/HanzlikK16) [metadata conflict retained]
+- 2016: [Biometrics safety engineering in mobile devices](https://doi.org/10.1109/ftc.2016.7821717)
+- 2016: [Chip Authentication for E-Passports: PACE with Chip Authentication Mapping v2.](https://dblp.org/rec/conf/isw/HanzlikK16)
+- 2016: [Computations on Private Sets and their Application to Biometric based Authentication Systems.](https://dblp.org/rec/conf/secrypt/WodoHK16)
+- 2016: [Controlled Randomness - A Defense Against Backdoors in Cryptographic Devices.](https://dblp.org/rec/conf/mycrypt/HanzlikKK16) [metadata conflict retained]
+- 2016: [Local Self-Organization with Strong Privacy Protection.](https://dblp.org/rec/conf/trustcom/HanzlikKKD16)
+- 2016: [Protecting Electronic Signatures in Case of Key Leakage.](https://dblp.org/rec/conf/mycrypt/KutylowskiCHKCW16) [metadata conflict retained]
+- 2016: [Pseudonymous Signature on eIDAS Token - Implementation Based Privacy Threats.](https://dblp.org/rec/conf/acisp/KutylowskiHK16)
+- 2016: [Pseudonymous identification for embedded devices](https://doi.org/10.1109/emergitech.2016.7737317)
+- 2016: [Security Analysis of ePrint Report 2016/500 "Efficient Identity-Based Encryption and Public-Key Signature from Trapdoor Subgroups".](https://dblp.org/rec/journals/iacr/HanzlikK16)
+- 2016: [Thermal Imaging Attacks on Keypad Security Systems.](https://dblp.org/rec/conf/secrypt/WodoH16)

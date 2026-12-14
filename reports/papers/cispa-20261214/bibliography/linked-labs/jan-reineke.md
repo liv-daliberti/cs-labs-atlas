@@ -1,0 +1,81 @@
+# Jan Reineke
+
+Canonical PI: Jan Reineke.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The recorded HTTP status belongs to the cited robots document, not the candidate homepage. The retained policy reader could not grant permission, so the target body was not fetched in that check. Earlier source/archive observations remain history; no website or archive absence is asserted.
+
+- 2026: [Detecting speculative leaks with compositional semantics.](https://dblp.org/rec/journals/corr/abs-2603-29800)
+- 2026: [Foundations of Hardware-Software Leakage Contracts](https://doi.org/10.1007/978-981-95-8617-2_4) [metadata conflict retained]
+- 2025: [A Unified Framework for Quantitative Cache Analysis.](https://dblp.org/rec/conf/rtas/Kahlen025)
+- 2025: [A Unified Framework for Quantitative Cache Analysis.](https://dblp.org/rec/journals/corr/abs-2503-16588)
+- 2025: [Coverage-Guided Pre-Silicon Fuzzing of Open-Source Processors based on Leakage Contracts.](https://dblp.org/rec/journals/corr/abs-2511-08443)
+- 2025: [Foundations of Hardware-Software Leakage Contracts.](https://dblp.org/rec/conf/setss/Reineke25) [metadata conflict retained]
+- 2025: [Synthesis of Sound and Precise Leakage Contracts for Open-Source RISC-V Processors.](https://dblp.org/rec/conf/ccs/WangMG0G25)
+- 2025: [Synthesis of Sound and Precise Leakage Contracts for Open-Source RISC-V Processors.](https://dblp.org/rec/journals/corr/abs-2509-06509)
+- 2025: [WCDT: Systematic WCET Optimization for Decision Tree Implementations.](https://dblp.org/rec/journals/corr/abs-2501-17428)
+- 2024: [No Leakage Without State Change: Repurposing Configurable CPU Exceptions to Prevent Microarchitectural Attacks.](https://dblp.org/rec/conf/acsac/WeberNGRS24)
+- 2024: [Sound WCET Analysis, Explanation of the Method and of the Results.](https://dblp.org/rec/conf/ersa2/Wilhelm024)
+- 2024: [Synthesizing Hardware-Software Leakage Contracts for RISC-V Open-Source Processors.](https://dblp.org/rec/conf/date/MohrG024)
+- 2024: [Synthesizing Hardware-Software Leakage Contracts for RISC-V Open-Source Processors.](https://dblp.org/rec/journals/corr/abs-2401-09383)
+- 2023: [Facile: Fast, Accurate, and Interpretable Basic-Block Throughput Prediction.](https://dblp.org/rec/conf/iiswc/AbelSR23)
+- 2023: [Facile: Fast, Accurate, and Interpretable Basic-Block Throughput Prediction.](https://dblp.org/rec/journals/corr/abs-2310-13212)
+- 2023: [Leveraging LLVM's ScalarEvolution for Symbolic Data Cache Analysis.](https://dblp.org/rec/conf/rtss/Touzeau023)
+- 2023: [Leveraging LLVM's ScalarEvolution for Symbolic Data Cache Analysis.](https://dblp.org/rec/journals/corr/abs-2310-04809)
+- 2023: [Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts.](https://dblp.org/rec/conf/ccs/WangMG0G23)
+- 2023: [Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts.](https://dblp.org/rec/journals/corr/abs-2305-06979)
+- 2023: [Type-Aware Federated Scheduling for Typed DAG Tasks on Heterogeneous Multicore Platforms.](https://dblp.org/rec/journals/tc/LinSUGRC23) [metadata conflict retained]
+- 2022: [LLVMTA: An LLVM-Based WCET Analysis Tool.](https://dblp.org/rec/conf/wcet/00010HCCR22)
+- 2022: [On the Trade-offs between Generalization and Specialization in Real-Time Systems.](https://dblp.org/rec/conf/rtcsa/BruggenBCDR22)
+- 2022: [Type-Aware Federated Scheduling for Typed DAG Tasks on Heterogeneous Multicore Platforms](https://doi.org/10.1109/tc.2022.3202748) [metadata conflict retained]
+- 2022: [Warping Cache Simulation of Polyhedral Programs.](https://dblp.org/rec/journals/corr/abs-2203-14845)
+- 2022: [Warping cache simulation of polyhedral programs.](https://dblp.org/rec/conf/pldi/MorelliR22)
+- 2022: [uiCA: accurate throughput prediction of basic blocks on recent intel microarchitectures.](https://dblp.org/rec/conf/ics/0002R22)
+- 2021: [Accurate Throughput Prediction of Basic Blocks on Recent Intel Microarchitectures.](https://dblp.org/rec/journals/corr/abs-2107-14210)
+- 2021: [Hardware-Software Contracts for Secure Speculation.](https://dblp.org/rec/conf/sp/GuarnieriKRV21)
+- 2020: [Design and analysis of SIC: a provably timing-predictable pipelined processor core.](https://dblp.org/rec/journals/rts/HahnR20) [metadata conflict retained]
+- 2020: [Flushgeist: Cache Leaks from Beyond the Flush](https://doi.org/10.48550/arxiv.2005.13853)
+- 2020: [Flushgeist: Cache Leaks from Beyond the Flush.](https://dblp.org/rec/journals/corr/abs-2005-13853)
+- 2020: [Hardware-Software Contracts for Secure Speculation.](https://dblp.org/rec/journals/corr/abs-2006-03841)
+- 2020: [Spectector: Principled Detection of Speculative Information Flows.](https://dblp.org/rec/conf/sp/GuarnieriKMRS20)
+- 2020: [nanoBench: A Low-Overhead Tool for Running Microbenchmarks on x86 Systems.](https://dblp.org/rec/conf/ispass/0002R20)
+- 2019: [Basic problems in multi-view modeling.](https://dblp.org/rec/journals/sosym/ReinekeST19) [metadata conflict retained]
+- 2019: [Cache Persistence Analysis: Finally Exact.](https://dblp.org/rec/conf/rtss/00020R19)
+- 2019: [Cache Persistence Analysis: Finally Exact.](https://dblp.org/rec/journals/corr/abs-1909-04374)
+- 2019: [Design and analysis of SIC: a provably timing-predictable pipelined processor core](https://doi.org/10.1007/s11241-019-09341-z) [metadata conflict retained]
+- 2019: [Fast and exact analysis for LRU caches.](https://dblp.org/rec/journals/pacmpl/TouzeauMMR19)
+- 2019: [On the Incomparability of Cache Algorithms in Terms of Timing Leakage.](https://dblp.org/rec/journals/lmcs/CanonesKR19)
+- 2019: [nanoBench: A Low-Overhead Tool for Running Microbenchmarks on x86 Systems.](https://dblp.org/rec/journals/corr/abs-1911-03282)
+- 2019: [uops.info: Characterizing Latency, Throughput, and Port Usage of Instructions on Intel Microarchitectures.](https://dblp.org/rec/conf/asplos/0002R19)
+- 2018: [An extensible framework for multicore response time analysis.](https://dblp.org/rec/journals/rts/DavisAIMNR18) [metadata conflict retained]
+- 2018: [Checking multi-view consistency of discrete systems with respect to periodic sampling abstractions.](https://dblp.org/rec/journals/scp/PittouMRT18)
+- 2018: [Design and Analysis of SIC: A Provably Timing-Predictable Pipelined Processor Core.](https://dblp.org/rec/conf/rtss/0001R18)
+- 2018: [Experimental Evaluation of Cache-Related Preemption Delay Aware Timing Analysis.](https://dblp.org/rec/conf/wcet/Shah0R18)
+- 2018: [Fast and exact analysis for LRU caches.](https://dblp.org/rec/journals/corr/abs-1811-01670)
+- 2018: [Keeping up with Real Time.](https://dblp.org/rec/books/sp/18/WilhelmRW18)
+- 2018: [On the Incomparability of Cache Algorithms in Terms of Timing Leakage.](https://dblp.org/rec/journals/corr/abs-1807-01240)
+- 2018: [On the Smoothness of Paging Algorithms.](https://dblp.org/rec/journals/mst/ReinekeS18) [metadata conflict retained]
+- 2018: [Response-time analysis for fixed-priority systems with a write-back cache.](https://dblp.org/rec/journals/rts/DavisAR18)
+- 2018: [SPECTECTOR: Principled Detection of Speculative Information Flows.](https://dblp.org/rec/journals/corr/abs-1812-08639)
+- 2018: [The Semantic Foundations and a Landscape of Cache-Persistence Analyses](https://doi.org/10.22028/d291-47737)
+- 2018: [The Semantic Foundations and a Landscape of Cache-Persistence Analyses.](https://dblp.org/rec/journals/lites/Reineke18)
+- 2018: [uops.info: Characterizing Latency, Throughput, and Port Usage of Instructions on Intel Microarchitectures.](https://dblp.org/rec/journals/corr/abs-1810-04610)
+- 2017: [Abstract PRET Machines.](https://dblp.org/rec/conf/rtss/LeeRZ17)
+- 2017: [An extensible framework for multicore response time analysis](https://doi.org/10.1007/s11241-017-9285-4) [metadata conflict retained]
+- 2017: [Ascertaining Uncertainty for Efficient Exact Cache Analysis.](https://dblp.org/rec/conf/cav/TouzeauMMR17)
+- 2017: [Ascertaining Uncertainty for Efficient Exact Cache Analysis.](https://dblp.org/rec/journals/corr/abs-1709-10008)
+- 2017: [Basic problems in multi-view modeling](https://doi.org/10.1007/s10270-017-0638-1) [metadata conflict retained]
+- 2017: [Challenges for Timing Analysis of Multi-Core Architectures: Invited Talk at the 8th Workshop on Developments in Implicit Computational complExity and 5th Workshop on FOundational and Practical Aspects of Resource Analysis](https://doi.org/10.4204/eptcs.248.3)
+- 2017: [Memory Bank Partitioning for Fixed-Priority Tasks in a Multi-core System.](https://dblp.org/rec/conf/rtss/ChengCRK17)
+- 2017: [On the Smoothness of Paging Algorithms](https://doi.org/10.1007/s00224-017-9813-6) [metadata conflict retained]
+- 2017: [Security Analysis of Cache Replacement Policies.](https://dblp.org/rec/conf/post/CanonesKR17)
+- 2017: [Security Analysis of Cache Replacement Policies.](https://dblp.org/rec/journals/corr/CanonesKR17)
+- 2017: [Write-Back Caches in WCET Analysis.](https://dblp.org/rec/conf/ecrts/Blass0R17)
+- 2016: [A Formal Model for Capability Machines An Illustrative Case Study towards Secure Compilation to CHERI](https://openalex.org/W2590240820)
+- 2016: [A Survey on Static Cache Analysis for Real-Time Systems.](https://dblp.org/rec/journals/lites/LvGRW016)
+- 2016: [Analysis of Write-back Caches under Fixed-priority Preemptive and Non-preemptive Scheduling.](https://dblp.org/rec/conf/rtns/DavisAR16)
+- 2016: [Enabling Compositionality for Multicore Timing Analysis.](https://dblp.org/rec/conf/rtns/00010R16)
+- 2016: [Gray-Box Learning of Serial Compositions of Mealy Machines.](https://dblp.org/rec/conf/nfm/0002R16)
+- 2016: [MIRROR: symmetric timing analysis for real-time tasks on multicore platforms with shared resources.](https://dblp.org/rec/conf/dac/HuangCR16)
+- 2016: [Static Timing Analysis - What is Special?](https://dblp.org/rec/conf/birthday/ReinekeW16)

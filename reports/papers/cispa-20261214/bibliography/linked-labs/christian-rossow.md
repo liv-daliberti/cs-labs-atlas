@@ -1,0 +1,113 @@
+# Christian Rossow
+
+Canonical PI: Christian Rossow.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/rossow](https://cispa.de/en/research/groups/rossow).
+
+- 2026: [Beyond Reproducibility: Towards Security-Aware Evaluation of Research Artifacts](https://doi.org/10.48550/arxiv.2605.06508) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Crashing Through Defenses: Exploiting Segfaults and Chaining Around Intel CET.](https://dblp.org/rec/conf/sp/BajoGCR26) [provisional CISPA link]
+- 2026: [Crashing Through Defenses: Exploiting Segfaults and Chaining around Intel CET](https://doi.org/10.60882/cispa.32304933)
+- 2026: [Memclave: Secure In-Memory Enclave for Untrusted Hosts](https://doi.org/10.60882/cispa.32770830) [provisional CISPA link]
+- 2026: [On the Security of Research Artifacts.](https://dblp.org/rec/journals/corr/abs-2605-06508) [metadata conflict retained]
+- 2026: [PLaTypus: Restricting Cross-Module Transitions to Mitigate Code-Reuse Attacks.](https://dblp.org/rec/conf/sp/ChatzianagnostouBR26) [provisional CISPA link]
+- 2026: [Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting](https://doi.org/10.48550/arxiv.2609.05119) [provisional CISPA link]
+- 2026: [Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting](https://doi.org/10.1145/3830454.3846538)
+- 2025: [Await() a Second: Evading Control Flow Integrity by Hijacking C++ Coroutines](https://doi.org/10.60882/cispa.28718642) [provisional CISPA link]
+- 2025: [Await() a Second: Evading Control Flow Integrity by Hijacking C++ Coroutines.](https://dblp.org/rec/conf/uss/BajoR25)
+- 2025: [Cascading Spy Sheets: Exploiting the Complexity of Modern CSS for Email and Browser Fingerprinting](https://doi.org/10.14722/ndss.2025.230238) [provisional CISPA link]
+- 2025: [Cascading Spy Sheets: Exploiting the Complexity of Modern CSS for Email and Browser Fingerprinting.](https://dblp.org/rec/conf/ndss/Trampert00R025)
+- 2025: [GET /large. file HTTP /1.1: Connection-Based TCP Amplification Attacks.](https://dblp.org/rec/conf/acsac/PanRR25) [provisional CISPA link]
+- 2025: [KeyVisor - A Lightweight ISA Extension for Protected Key Handles with CPU-enforced Usage Policies.](https://dblp.org/rec/journals/tches/SchwarzTRG25) [provisional CISPA link]
+- 2025: [NICraft: Malicious NIC Firmware-Based Cache Side-Channel Attack.](https://dblp.org/rec/conf/esorics/ChoudhariKR25) [provisional CISPA link]
+- 2025: [Peripheral Instinct: How External Devices Breach Browser Sandboxes.](https://dblp.org/rec/conf/www/TrampertH0SR025) [provisional CISPA link]
+- 2025: [Poster: Isolating PIM from OS Level Adversaries](https://doi.org/10.46586/uasc.2025.202) [provisional CISPA link]
+- 2025: [Styled to Steal: The Overlooked Attack Surface in Email Clients.](https://dblp.org/rec/conf/ccs/Trampert0R025) [provisional CISPA link]
+- 2024: [00SEVen - Re-enabling Virtual Machine Forensics: Introspecting Confidential VMs Using Privileged in-VM Agents.](https://dblp.org/rec/conf/uss/SchwarzR24)
+- 2024: [00SEVen -- Re-enabling Virtual Machine Forensics: Introspecting Confidential VMs Using Privileged in-VM Agents](https://doi.org/10.60882/cispa.26790001) [provisional CISPA link]
+- 2024: [Down to earth! Guidelines for DGA-based Malware Detection.](https://dblp.org/rec/conf/raid/CebereFSPR24) [provisional CISPA link]
+- 2024: [KeyVisor - A Lightweight ISA Extension for Protected Key Handles with CPU-enforced Usage Policies.](https://dblp.org/rec/journals/corr/abs-2410-01777)
+- 2024: [Loopy Hell(ow): Infinite Traffic Loops at the Application Layer.](https://dblp.org/rec/conf/uss/PanAR24)
+- 2024: [Loopy Hell(ow): Inﬁnite Traffic Loops at the Application Layer](https://doi.org/10.60882/cispa.25470952) [provisional CISPA link]
+- 2024: [ResolFuzz: Differential Fuzzing of DNS Resolvers](https://doi.org/10.1007/978-3-031-51476-0_4) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Switchpoline: A Software Mitigation for Spectre-BTB and Spectre-BHB on ARMv](https://doi.org/10.60882/cispa.25304857) [provisional CISPA link]
+- 2024: [Switchpoline: A Software Mitigation for Spectre-BTB and Spectre-BHB on ARMv8.](https://dblp.org/rec/conf/asiaccs/Hetterich00R24) [provisional CISPA link]
+- 2024: [TCP Spoofing: Reliable Payload Transmission Past the Spoofed TCP Handshake.](https://dblp.org/rec/conf/sp/PanR24) [provisional CISPA link]
+- 2024: [The Age of DDoScovery: An Empirical Comparison of Industry and Academic DDoS Assessments.](https://dblp.org/rec/conf/imc/HiesgenNBKHCDDR24) [provisional CISPA link]
+- 2024: [The Age of DDoScovery: An Empirical Comparison of Industry and Academic DDoS Assessments.](https://dblp.org/rec/journals/corr/abs-2410-11708)
+- 2024: [Understanding Web Fingerprinting with a Protocol-Centric Approach.](https://dblp.org/rec/conf/raid/CebereR24) [provisional CISPA link]
+- 2023: [Anomaly-based Filtering of Application-Layer DDoS Against DNS Authoritatives.](https://dblp.org/rec/conf/eurosp/BushartR23) [provisional CISPA link]
+- 2023: [FetchBench: Systematic Identification and Characterization of Proprietary Prefetchers.](https://dblp.org/rec/conf/ccs/SchluterCHTN00R23) [provisional CISPA link]
+- 2023: [ResolFuzz: Differential Fuzzing of DNS Resolvers.](https://dblp.org/rec/conf/esorics/BushartR23) [metadata conflict retained]
+- 2022: [AmpFuzz: Fuzzing for Amplification DDoS Vulnerabilities](https://doi.org/10.60882/cispa.24614196) [provisional CISPA link]
+- 2022: [AmpFuzz: Fuzzing for Amplification DDoS Vulnerabilities.](https://dblp.org/rec/conf/uss/KruppGR22)
+- 2022: [Browser-Based CPU Fingerprinting.](https://dblp.org/rec/conf/esorics/TrampertRS22) [provisional CISPA link]
+- 2022: [FeIDo](https://doi.org/10.1145/3548606.3560584) [metadata conflict retained] [provisional CISPA link]
+- 2022: [FeIDo: Recoverable FIDO2 Tokens Using Electronic IDs](https://doi.org/10.60882/cispa.24614415) [provisional CISPA link]
+- 2022: [FeIDo: Recoverable FIDO2 Tokens Using Electronic IDs.](https://dblp.org/rec/conf/ccs/SchwarzDHHR22) [metadata conflict retained]
+- 2022: [Microarchitectural Leakage Templates and Their Application to Cache-Based Side Channels.](https://dblp.org/rec/conf/ccs/0002NSTR22) [provisional CISPA link]
+- 2022: [Microarchitectural Leakage Templates and Their Application to Cache-Based Side Channels.](https://dblp.org/rec/journals/corr/abs-2211-13958)
+- 2022: [TyPro: Forward CFI for C-Style Indirect Function Calls Using Type Propagation.](https://dblp.org/rec/conf/acsac/0004GR22) [provisional CISPA link]
+- 2021: [ANYway: Measuring the Amplification DDoS Potential of Domains.](https://dblp.org/rec/conf/cnsm/ToornKJRRS21) [provisional CISPA link]
+- 2021: [BGPeek-a-Boo: Active BGP-based Traceback for Amplification DDoS Attacks.](https://dblp.org/rec/conf/eurosp/KruppR21) [provisional CISPA link]
+- 2021: [BGPeek-a-Boo: Active BGP-based Traceback for Amplification DDoS Attacks.](https://dblp.org/rec/journals/corr/abs-2103-08440)
+- 2021: [Cali: Compiler-Assisted Library Isolation.](https://dblp.org/rec/conf/asiaccs/BauerR21) [provisional CISPA link]
+- 2021: [NoVT: Eliminating C++ Virtual Calls to Mitigate Vtable Hijacking.](https://dblp.org/rec/conf/eurosp/BauerR21) [provisional CISPA link]
+- 2021: [Osiris: Automated Discovery of Microarchitectural Side Channels](https://doi.org/10.48550/arxiv.2106.03470) [provisional CISPA link]
+- 2021: [Osiris: Automated Discovery of Microarchitectural Side Channels.](https://dblp.org/rec/conf/uss/Weber0NSR21)
+- 2021: [YARIX: Scalable YARA-based Malware Intelligence.](https://dblp.org/rec/conf/uss/BrengelR21)
+- 2021: [YarIx: Scalable YARA-based Malware Intelligence](https://doi.org/10.60882/cispa.24613578) [provisional CISPA link]
+- 2020: [DPIFuzz: A Differential Fuzzing Framework to Detect DPI Elusion Strategies for QUIC.](https://dblp.org/rec/conf/acsac/ReenR20) [provisional CISPA link]
+- 2020: [On the Origin of Scanning](https://doi.org/10.1145/3419394.3424214) [metadata conflict retained] [provisional CISPA link]
+- 2020: [On the Origin of Scanning: The Impact of Location on Internet-Wide Scans](https://doi.org/10.60882/cispa.24613467) [provisional CISPA link]
+- 2020: [On the Origin of Scanning: The Impact of Location on Internet-Wide Scans.](https://dblp.org/rec/conf/imc/WanIAYHRD20) [metadata conflict retained]
+- 2020: [Padding Ain't Enough: Assessing the Privacy Guarantees of Encrypted DNS](https://doi.org/10.48550/arxiv.1907.01317) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Padding Ain't Enough: Assessing the Privacy Guarantees of Encrypted DNS.](https://dblp.org/rec/conf/uss/BushartR20)
+- 2020: [SENG, the SGX-Enforcing Network Gateway: Authorizing Communication from Shielded Clients](https://doi.org/10.60882/cispa.24613236) [provisional CISPA link]
+- 2020: [SENG, the SGX-Enforcing Network Gateway: Authorizing Communication from Shielded Clients.](https://dblp.org/rec/conf/uss/SchwarzR20)
+- 2020: [Slitheen++: Stealth TLS-based Decoy Routing](https://doi.org/10.60882/cispa.24613296) [provisional CISPA link]
+- 2020: [Slitheen++: Stealth TLS-based Decoy Routing.](https://dblp.org/rec/conf/uss/BirtelR20)
+- 2020: [xOSSig: Leveraging OS Diversity to Automatically Extract Malware Code Signatures](https://doi.org/10.60882/cispa.32770848) [provisional CISPA link]
+- 2019: [Don't Trust The Locals: Investigating the Prevalence of Persistent Client-Side Cross-Site Scripting in the Wild](https://doi.org/10.14722/ndss.2019.23009) [provisional CISPA link]
+- 2019: [Don't Trust The Locals: Investigating the Prevalence of Persistent Client-Side Cross-Site Scripting in the Wild.](https://dblp.org/rec/conf/ndss/SteffensRJS19)
+- 2019: [MALPITY: Automatic Identification and Exploitation of Tarpit Vulnerabilities in Malware.](https://dblp.org/rec/conf/eurosp/SebastianR19) [provisional CISPA link]
+- 2019: [Padding Ain't Enough: Assessing the Privacy Guarantees of Encrypted DNS](https://doi.org/10.48550/arxiv.1907.01317) [metadata conflict retained]
+- 2019: [Padding Ain't Enough: Assessing the Privacy Guarantees of Encrypted DNS.](https://dblp.org/rec/journals/corr/abs-1907-01317)
+- 2018: [DNS Unchained: Amplified Application-Layer DoS Attacks Against DNS Authoritatives.](https://dblp.org/rec/conf/raid/BushartR18)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.14722/ndss.2018.23171)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications](https://doi.org/10.22028/d291-47421)
+- 2018: [Didn't You Hear Me? - Towards More Successful Web Vulnerability Notifications.](https://dblp.org/rec/conf/ndss/StockPL0R18)
+- 2018: [Evasive Malware via Identifier Implanting.](https://dblp.org/rec/conf/dimva/TanabeUIYMKIR18)
+- 2018: [Identifying Key Leakage of Bitcoin Users.](https://dblp.org/rec/conf/raid/BrengelR18)
+- 2018: [MemScrimper: Time- and Space-Efficient Storage of Malware Sandbox Memory Dumps.](https://dblp.org/rec/conf/dimva/BrengelR18)
+- 2018: [Speculose: Analyzing the Security Implications of Speculative Execution in CPUs](https://doi.org/10.48550/arxiv.1801.04084)
+- 2018: [Speculose: Analyzing the Security Implications of Speculative Execution in CPUs.](https://dblp.org/rec/journals/corr/abs-1801-04084)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators](https://doi.org/10.22028/d291-47376)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators.](https://dblp.org/rec/conf/sp/OltroggeDSAFRPB18)
+- 2018: [ret2spec: Speculative Execution Using Return Stack Buffers.](https://dblp.org/rec/conf/ccs/MaisuradzeR18)
+- 2018: [ret2spec: Speculative Execution Using Return Stack Buffers.](https://dblp.org/rec/journals/corr/abs-1807-10364)
+- 2018: [teEther: Gnawing at Ethereum to Automatically Exploit Smart Contracts](https://doi.org/10.60882/cispa.24612708)
+- 2018: [teEther: Gnawing at Ethereum to Automatically Exploit Smart Contracts.](https://dblp.org/rec/conf/uss/KruppR18)
+- 2017: [Cross-Architecture Comparison of Binary Executables](https://openalex.org/W2805890554)
+- 2017: [Cross-architecture bug search in binary executables.](https://dblp.org/rec/journals/it/PewnyGGRH17)
+- 2017: [Dachshund: Digging for and Securing (Non-)Blinded Constants in JIT Code](https://doi.org/10.14722/ndss.2017.23224)
+- 2017: [Dachshund: Digging for and Securing (Non-)Blinded Constants in JIT Code.](https://dblp.org/rec/conf/ndss/Maisuradze0R17)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs](https://doi.org/10.48550/arxiv.1708.08786)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs.](https://dblp.org/rec/conf/ccs/PellegrinoJ0BR17)
+- 2017: [Deemon: Detecting CSRF with Dynamic Analysis and Property Graphs.](https://dblp.org/rec/journals/corr/abs-1708-08786)
+- 2017: [Linking Amplification DDoS Attacks to Booter Services.](https://dblp.org/rec/conf/raid/KruppKRM017)
+- 2017: [Millions of targets under attack: a macroscopic characterization of the DoS ecosystem.](https://dblp.org/rec/conf/imc/JonkerKKRSD17)
+- 2017: [Who Controls the Internet?: Analyzing Global Threats using Property Graph Traversals.](https://dblp.org/rec/conf/www/SimeonovskiPR017)
+- 2016: [- vatiCAN - Vetted, Authenticated CAN Bus.](https://dblp.org/rec/conf/ches/NurnbergerR16) [provisional CISPA link]
+- 2016: [Angreiferjagd im "Internet der Dinge".](https://dblp.org/rec/journals/dud/GerlingR16)
+- 2016: [Detecting Hardware-Assisted Virtualization.](https://dblp.org/rec/conf/dimva/Brengel0R16) [provisional CISPA link]
+- 2016: [Hey, You Have a Problem: On the Feasibility of Large-Scale Web Vulnerability Notification.](https://dblp.org/rec/conf/uss/StockPRJ016)
+- 2016: [Identifying the Scan and Attack Infrastructures Behind Amplification DDoS Attacks.](https://dblp.org/rec/conf/ccs/Krupp0R16) [provisional CISPA link]
+- 2016: [IoTPOT: A Novel Honeypot for Revealing Current IoT Threats.](https://dblp.org/rec/journals/jip/PaSYMKR16)
+- 2016: [On the Feasibility of TTL-Based Filtering for DRDoS Mitigation.](https://dblp.org/rec/conf/raid/0001HRRSS16) [provisional CISPA link]
+- 2016: [POSTER](https://doi.org/10.1145/2976749.2989057) [metadata conflict retained] [provisional CISPA link]
+- 2016: [POSTER: Mapping the Landscape of Large-Scale Vulnerability Notifications.](https://dblp.org/rec/conf/ccs/StockPRJ016) [metadata conflict retained]
+- 2016: [SandPrint: Fingerprinting Malware Sandboxes to Provide Intelligence for Sandbox Evasion.](https://dblp.org/rec/conf/raid/YokoyamaITPYMKI16) [provisional CISPA link]
+- 2016: [Uses and Abuses of Server-Side Requests.](https://dblp.org/rec/conf/raid/PellegrinoCBR16) [provisional CISPA link]
+- 2016: [What Cannot Be Read, Cannot Be Leveraged? Revisiting Assumptions of JIT-ROP Defenses.](https://dblp.org/rec/conf/uss/Maisuradze0R16) [provisional CISPA link]

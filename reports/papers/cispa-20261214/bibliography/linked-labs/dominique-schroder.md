@@ -1,0 +1,99 @@
+# Dominique Schröder
+
+Canonical PI: Dominique Schröder.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The recorded HTTP status belongs to the cited robots document, not the candidate homepage. The retained policy reader could not grant permission, so the target body was not fetched in that check. Earlier source/archive observations remain history; no website or archive absence is asserted.
+
+- 2026: [Adaptive Distributed Key Generation for Discrete-Log Cryptosystems.](https://dblp.org/rec/journals/iacr/BaeckerGJNRS26)
+- 2026: [Fair Distributed Exchange via Threshold Adaptor Signatures](https://doi.org/10.1007/978-3-032-45142-2_9)
+- 2026: [Fully Adaptive FROST with Identifiable Aborts from AOMDL](https://doi.org/10.1007/978-3-032-45142-2_2)
+- 2026: [Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH.](https://dblp.org/rec/conf/eurocrypt/GerhartCRS26)
+- 2026: [Universally Composable Adaptor Signatures](https://doi.org/10.1145/3830454.3832721)
+- 2025: [1-Adaptive Weak Pseudorandom Functions.](https://dblp.org/rec/journals/iacr/CalsiST25)
+- 2025: [A Fully-Adaptive Threshold Partially-Oblivious PRF.](https://dblp.org/rec/conf/crypto/BaeckerGRS25)
+- 2025: [A Fully-Adaptive Threshold Partially-Oblivious PRF.](https://dblp.org/rec/journals/iacr/BaeckerGRS25)
+- 2025: [Automated Analysis and Synthesis of Message Authentication Codes.](https://dblp.org/rec/conf/csfw/MiliusPSST25)
+- 2025: [Automated Analysis and Synthesis of Message Authentication Codes.](https://dblp.org/rec/journals/iacr/MiliusPSST25)
+- 2025: [BitPriv: A Privacy-Preserving Protocol for DeFi Applications on Bitcoin.](https://dblp.org/rec/journals/iacr/AlexopoulosAGMS25)
+- 2025: [Bounded-Equivocable Pseudorandom Functions.](https://dblp.org/rec/journals/iacr/GerhartCRS25a)
+- 2025: [Fair Exchange for Decentralized Autonomous Organizations via Threshold Adaptor Signatures.](https://dblp.org/rec/journals/iacr/BaeckerGKS25)
+- 2025: [Fully Adaptive FROST in the Algebraic Group Model From Falsifiable Assumptions.](https://dblp.org/rec/journals/iacr/BaeckerGCRSY25)
+- 2025: [Fully-Adaptive Two-Round Threshold Schnorr Signatures from DDH.](https://dblp.org/rec/journals/iacr/GerhartCRS25)
+- 2025: [Increasing the Resilience of Secure Multiparty Computation Using Security Modules.](https://dblp.org/rec/journals/tdsc/AbdullahFS25)
+- 2025: [Password-Hardened Encryption Revisited.](https://dblp.org/rec/conf/asiacrypt/BaeckerGS25)
+- 2025: [Password-Hardened Encryption Revisited.](https://dblp.org/rec/journals/iacr/BaeckerGS25)
+- 2025: [SoK: Descriptive Statistics Under Local Differential Privacy.](https://dblp.org/rec/journals/popets/RaabBGS25)
+- 2025: [Universally Composable Adaptor Signatures.](https://dblp.org/rec/journals/iacr/GerhartRS25)
+- 2025: [Universally Composable Password-Hardened Encryption.](https://dblp.org/rec/conf/asiacrypt/AbdolmalekiBGGKRS25)
+- 2025: [Universally Composable Password-Hardened Encryption.](https://dblp.org/rec/journals/iacr/AbdolmalekiBGGKRS25)
+- 2024: [Foundations of Adaptor Signatures.](https://dblp.org/rec/conf/eurocrypt/GerhartSST24)
+- 2024: [Foundations of Adaptor Signatures.](https://dblp.org/rec/journals/iacr/GerhartSST24)
+- 2024: [Measuring Conditional Anonymity - A Global Study.](https://dblp.org/rec/journals/popets/BerrangGS24)
+- 2024: [Measuring Conditional Anonymity - A Global Study.](https://dblp.org/rec/journals/iacr/BerrangGS24)
+- 2024: [SoK: Descriptive Statistics Under Local Differential Privacy.](https://dblp.org/rec/journals/iacr/RaabBGS24)
+- 2023: [Practical Schnorr Threshold Signatures Without the Algebraic Group Model.](https://dblp.org/rec/conf/crypto/ChuGRS23)
+- 2023: [Practical Schnorr Threshold Signatures Without the Algebraic Group Model.](https://dblp.org/rec/journals/iacr/ChuGRS23)
+- 2022: [Everlasting UC Commitments from Fully Malicious PUFs.](https://dblp.org/rec/journals/joc/MagriMSU22)
+- 2022: [Inner Product Functional Commitments with Constant-Size Public Parameters and Openings.](https://dblp.org/rec/conf/scn/ChuFKS22)
+- 2022: [Inner Product Functional Commitments with Constant-Size Public Parameters and Openings.](https://dblp.org/rec/journals/iacr/ChuFKS22)
+- 2022: [ROAST: Robust Asynchronous Schnorr Threshold Signatures.](https://dblp.org/rec/conf/ccs/RuffingRJSS22)
+- 2022: [ROAST: Robust Asynchronous Schnorr Threshold Signatures.](https://dblp.org/rec/journals/iacr/RuffingRJSS22)
+- 2022: [Verifiable Timed Linkable Ring Signatures for Scalable Payments for Monero.](https://dblp.org/rec/conf/esorics/ThyagarajanMSS22)
+- 2021: [A Security Framework for Distributed Ledgers.](https://dblp.org/rec/conf/ccs/00010R0KS21)
+- 2021: [A Security Framework for Distributed Ledgers.](https://dblp.org/rec/journals/iacr/EggerGKRRS21)
+- 2021: [CoinJoin in the Wild - An Empirical Analysis in Dash.](https://dblp.org/rec/conf/esorics/DeuberS21)
+- 2021: [Controlling my genome with my smartphone: first clinical experiences of the PROMISE system](https://doi.org/10.1007/s00392-021-01942-8)
+- 2021: [Everlasting UC Commitments from Fully Malicious PUFs.](https://dblp.org/rec/journals/iacr/MagriMSU21)
+- 2021: [Foundations of Ring Sampling.](https://dblp.org/rec/journals/popets/RongeELSY21)
+- 2021: [OpenSquare: Decentralized Repeated Modular Squaring Service.](https://dblp.org/rec/conf/ccs/ThyagarajanGBKS21)
+- 2021: [OpenSquare: Decentralized Repeated Modular Squaring Service.](https://dblp.org/rec/journals/iacr/ThyagarajanGBKS21)
+- 2020: [Feasibility and Infeasibility of Secure Computation with Malicious PUFs.](https://dblp.org/rec/journals/joc/Dachman-SoledFK20) [metadata conflict retained]
+- 2020: [Foundations of Ring Sampling.](https://dblp.org/rec/journals/iacr/RongeELSY20)
+- 2020: [PayMo: Payment Channels For Monero.](https://dblp.org/rec/journals/iacr/ThyagarajanMSS20)
+- 2020: [The Patient as Genomic Data Manager - Evaluation of the PROMISE App.](https://dblp.org/rec/conf/mie/GriebelHAMSD0KK20)
+- 2020: [Threshold Password-Hardened Encryption Services.](https://dblp.org/rec/conf/ccs/Brost0LSSZ20)
+- 2020: [Threshold Password-Hardened Encryption Services.](https://dblp.org/rec/journals/iacr/BrostELSSZ20)
+- 2020: [Verifiable Timed Signatures Made Practical.](https://dblp.org/rec/conf/ccs/ThyagarajanBMDK20)
+- 2020: [Verifiable Timed Signatures Made Practical.](https://dblp.org/rec/journals/iacr/ThyagarajanBMDK20)
+- 2019: [(Efficient) Universally Composable Oblivious Transfer Using a Minimal Number of Stateless Tokens.](https://dblp.org/rec/journals/joc/ChoiKSYZ19) [metadata conflict retained]
+- 2019: [Arithmetic Garbling from Bilinear Maps.](https://dblp.org/rec/conf/esorics/FleischhackerMS19)
+- 2019: [Arithmetic Garbling from Bilinear Maps.](https://dblp.org/rec/journals/iacr/FleischhackerMS19)
+- 2019: [Efficient Invisible and Unlinkable Sanitizable Signatures.](https://dblp.org/rec/conf/pkc/BultelLLMST19)
+- 2019: [Efficient Invisible and Unlinkable Sanitizable Signatures.](https://dblp.org/rec/journals/iacr/Bultel0LMST19)
+- 2019: [Feasibility and Infeasibility of Secure Computation with Malicious PUFs](https://doi.org/10.1007/s00145-019-09329-9) [metadata conflict retained]
+- 2019: [Group ORAM for privacy and access control in outsourced personal records.](https://dblp.org/rec/journals/jcs/MaffeiMRS19) [metadata conflict retained]
+- 2019: [My Genome Belongs to Me: Controlling Third Party Computation on Genomic Data.](https://dblp.org/rec/journals/popets/DeuberEFMSTBD19) [metadata conflict retained]
+- 2019: [Omniring: Scaling Private Payments Without Trusted Setup.](https://dblp.org/rec/conf/ccs/LaiRRSTW19)
+- 2019: [Omniring: Scaling Up Private Payments Without Trusted Setup - Formal Foundations and Constructions of Ring Confidential Transactions with Log-size Proofs.](https://dblp.org/rec/journals/iacr/LaiRRSTW19)
+- 2019: [On Tight Security Proofs for Schnorr Signatures.](https://dblp.org/rec/journals/joc/FleischhackerJS19)
+- 2018: [(Efficient) Universally Composable Oblivious Transfer Using a Minimal Number of Stateless Tokens](https://doi.org/10.1007/s00145-018-9288-x) [metadata conflict retained]
+- 2018: [(Short Paper) Burning Zerocoins for Fun and for Profit - A Cryptographic Denial-of-Spending Attack on the Zerocoin Protocol.](https://dblp.org/rec/conf/cvcbt/RuffingTRS18)
+- 2018: [Burning Zerocoins for Fun and for Profit: A Cryptographic Denial-of-Spending Attack on the Zerocoin Protocol.](https://dblp.org/rec/journals/iacr/RuffingTRS18)
+- 2018: [Delegatable functional signatures.](https://dblp.org/rec/journals/iet-ifs/MeiserS18)
+- 2018: [Efficient unlinkable sanitizable signatures from signatures with re-randomizable keys.](https://dblp.org/rec/journals/iet-ifs/FleischhackerKM18)
+- 2018: [Functional Credentials.](https://dblp.org/rec/journals/popets/DeuberMMRSS18)
+- 2018: [Group ORAM for privacy and access control in outsourced personal records](https://doi.org/10.3233/jcs-171030) [metadata conflict retained]
+- 2018: [Homomorphic Secret Sharing for Low Degree Polynomials.](https://dblp.org/rec/conf/asiacrypt/LaiMS18)
+- 2018: [Homomorphic Secret Sharing for Low Degree Polynomials.](https://dblp.org/rec/journals/iacr/LaiMS18)
+- 2018: [My Genome Belongs to Me: Controlling Third Party Computation on Genomic Data](https://doi.org/10.2478/popets-2019-0007) [metadata conflict retained]
+- 2018: [On the Security of Frequency-Hiding Order-Preserving Encryption](https://doi.org/10.1007/978-3-030-02641-7_3) [metadata conflict retained]
+- 2018: [Simple Password-Hardened Encryption Services.](https://dblp.org/rec/conf/uss/Lai0RCMS18)
+- 2018: [Subset Predicate Encryption and Its Applications](https://doi.org/10.1007/978-3-030-02641-7_6) [metadata conflict retained]
+- 2017: [Efficient Ring Signatures in the Standard Model.](https://dblp.org/rec/conf/asiacrypt/MalavoltaS17)
+- 2017: [Efficient Sanitizable Signatures without Random Oracles.](https://dblp.org/rec/journals/iacr/LaiZCS17)
+- 2017: [Maliciously Secure Multi-Client ORAM.](https://dblp.org/rec/conf/acns/MaffeiMRS17)
+- 2017: [Maliciously Secure Multi-Client ORAM.](https://dblp.org/rec/journals/iacr/MaffeiMRS17)
+- 2017: [On the Security of Frequency-Hiding Order-Preserving Encryption.](https://dblp.org/rec/conf/cans/MaffeiRS17) [metadata conflict retained]
+- 2017: [Phoenix: Rebirth of a Cryptographic Password-Hardening Service.](https://dblp.org/rec/conf/uss/Lai0SC17)
+- 2017: [Security of Blind Signatures Revisited.](https://dblp.org/rec/journals/joc/SchroderU17) [metadata conflict retained]
+- 2017: [Subset Predicate Encryption and Its Applications.](https://dblp.org/rec/conf/cans/KatzMMS17) [metadata conflict retained]
+- 2017: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](https://dblp.org/rec/journals/iacr/DottlingFKS17)
+- 2016: [Delegatable Functional Signatures.](https://dblp.org/rec/conf/pkc/BackesMS16) [provisional CISPA link]
+- 2016: [Efficient Cryptographic Password Hardening Services from Partially Oblivious Commitments.](https://dblp.org/rec/conf/ccs/SchneiderFS016)
+- 2016: [Efficient Sanitizable Signatures Without Random Oracles.](https://dblp.org/rec/conf/esorics/LaiZCS16)
+- 2016: [Efficient Unlinkable Sanitizable Signatures from Signatures with Re-randomizable Keys.](https://dblp.org/rec/conf/pkc/FleischhackerKM16) [provisional CISPA link]
+- 2016: [Nearly Optimal Verifiable Data Streaming.](https://dblp.org/rec/conf/pkc/KruppSSFAN16) [provisional CISPA link]
+- 2016: [Security of Blind Signatures Revisited](https://doi.org/10.1007/s00145-015-9225-1) [metadata conflict retained] [provisional CISPA link]
+- 2016: [Two-Message, Oblivious Evaluation of Cryptographic Functionalities.](https://dblp.org/rec/conf/crypto/DottlingFKS16) [provisional CISPA link]

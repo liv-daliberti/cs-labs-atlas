@@ -1,0 +1,455 @@
+# Mario Fritz
+
+Canonical PI: Mario Fritz.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/fritz](https://cispa.de/en/research/groups/fritz).
+
+- 2026: [A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive (Extended Abstract)](https://doi.org/10.24963/ijcai.2026/927) [provisional CISPA link]
+- 2026: [An Exploratory Survey Study Toward a Conceptual Framework for Structuring the Integration of Privacy-Enhancing Technologies in Federated Learning and Analytics.](https://dblp.org/rec/journals/access/AttiehHKRWRKZKOMFRP26) [provisional CISPA link]
+- 2026: [Automated Detection of Abnormalities in Zebrafish Development.](https://dblp.org/rec/journals/corr/abs-2605-10464)
+- 2026: [Certified Circuits: Stability Guarantees for Mechanistic Circuits](https://doi.org/10.60882/cispa.32780628) [provisional CISPA link]
+- 2026: [Certified Circuits: Stability Guarantees for Mechanistic Circuits.](https://dblp.org/rec/journals/corr/abs-2602-22968)
+- 2026: [Certified Circuits: Stability Guarantees for Mechanistic Circuits.](https://doi.org/10.60882/cispa.32780631)
+- 2026: [Deepfake Detection that Generalizes Across Benchmarks.](https://dblp.org/rec/conf/wacv/YermakovCMF26) [provisional CISPA link]
+- 2026: [Differentially private federated learning for localized control of infectious disease dynamics](https://doi.org/10.1038/s41598-026-60725-1) [provisional CISPA link]
+- 2026: [Does AI Help Cyber Attackers or Defenders? Evidence from Nonpublic Vulnerabilities and Subsequent Attacks](https://doi.org/10.48550/arxiv.2610.06584) [provisional CISPA link]
+- 2026: [Don’t Miss Out on Novelty: Importance of Novel Features for Deep Anomaly Detection](https://doi.org/10.1007/978-3-032-12840-9_14) [metadata conflict retained] [provisional CISPA link]
+- 2026: [Enhancing Cyber Attack Autonomy Through Multi-Agent Reinforcement Learning](https://doi.org/10.23919/cycon70911.2026.11609432) [provisional CISPA link]
+- 2026: [Functional rescue and AI analysis of a human inactivating GPCR mutation using a small molecule](https://doi.org/10.1038/s44321-025-00369-2) [provisional CISPA link]
+- 2026: [Functional rescue and AI analysis of a human inactivating GPCR mutation using a small molecule](https://doi.org/10.22028/d291-48064)
+- 2026: [Funny or Persuasive, but Not Both: Evaluating Fine-Grained Multi-Concept Control in LLMs](https://doi.org/10.48448/7vqh-7t11)
+- 2026: [Funny or Persuasive, but Not Both: Evaluating Fine-Grained Multi-Concept Control in LLMs](https://doi.org/10.60882/cispa.32780841)
+- 2026: [Funny or Persuasive, but Not Both: Evaluating Fine-Grained Multi-Concept Control in LLMs.](https://dblp.org/rec/conf/eacl/LabrooSRAF26) [provisional CISPA link]
+- 2026: [Funny or Persuasive, but Not Both: Evaluating Fine-Grained Multi-Concept Control in LLMs.](https://dblp.org/rec/journals/corr/abs-2601-18483)
+- 2026: [Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](https://doi.org/10.60882/cispa.32780871) [provisional CISPA link]
+- 2026: [Hidden in Memory: Sleeper Memory Poisoning in LLM Agents.](https://dblp.org/rec/journals/corr/abs-2605-15338)
+- 2026: [How foundation models will revolutionize robot swarms.](https://dblp.org/rec/journals/scirobotics/StrobelDF26) [provisional CISPA link]
+- 2026: [IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models](https://doi.org/10.1109/tdsc.2026.3755747)
+- 2026: [IV Co-Scientist: Multi-Agent LLM Framework for Causal Instrumental Variable Discovery](https://doi.org/10.60882/cispa.32780991) [provisional CISPA link]
+- 2026: [IV Co-Scientist: Multi-Agent LLM Framework for Causal Instrumental Variable Discovery.](https://dblp.org/rec/journals/corr/abs-2602-07943)
+- 2026: [Inspectable AI for Science: A Research Object Approach to Generative AI Governance.](https://dblp.org/rec/conf/sp/BinkyteAADFF26) [provisional CISPA link]
+- 2026: [Inspectable AI for Science: A Research Object Approach to Generative AI Governance.](https://dblp.org/rec/journals/corr/abs-2604-11261)
+- 2026: [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://doi.org/10.60882/cispa.32780838)
+- 2026: [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://doi.org/10.48448/0mtd-r612)
+- 2026: [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews.](https://dblp.org/rec/conf/acl/VasuSWBF26) [provisional CISPA link]
+- 2026: [MATRA: Modeling the Attack Surface of Agentic AI Systems - OpenClaw Case Study.](https://dblp.org/rec/journals/corr/abs-2605-10763) [provisional CISPA link]
+- 2026: [Navigating trustworthiness in machine learning systems: conceptual guidance with examples from medicine](https://doi.org/10.5281/zenodo.17591543) [provisional CISPA link]
+- 2026: [Operationalising Trust: From Human Participation to Living Benchmarks in Healthcare AI](https://doi.org/10.5281/zenodo.22896245) [provisional CISPA link]
+- 2026: [Position: Safety Must Precede the Deployment of Open-Ended AI Agents](https://doi.org/10.60882/cispa.32780832) [provisional CISPA link]
+- 2026: [Position: Trustworthy AI Suffers from Invariance Conflicts and Causality is The Solution](https://doi.org/10.60882/cispa.32780826) [provisional CISPA link]
+- 2026: [Predicting COVID-19 incidence from seroprevalence and population-based cohort data using interpretable machine learning with differential privacy analysis](https://doi.org/10.64898/2026.04.01.26349876) [provisional CISPA link]
+- 2026: [ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks.](https://dblp.org/rec/conf/acl/ZhuangNWF26) [provisional CISPA link]
+- 2026: [Scalable Delphi: Large Language Models for Structured Risk Estimation.](https://dblp.org/rec/journals/corr/abs-2602-08889)
+- 2026: [Scalable Delphi: Large Language Models for Structured Risk Estimation.](https://doi.org/10.60882/cispa.32780637) [provisional CISPA link]
+- 2026: [Self-Improving Tabular Language Models via Iterative Group Alignment](https://doi.org/10.60882/cispa.32790582) [provisional CISPA link]
+- 2026: [Self-Improving Tabular Language Models via Iterative Group Alignment.](https://dblp.org/rec/journals/corr/abs-2604-18966) [metadata conflict retained]
+- 2026: [Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents](https://doi.org/10.48550/arxiv.2609.35576) [provisional CISPA link]
+- 2026: [TabRSI: Recursive Self-Improvement of Tabular Language Models via Stratified Group Contrast Optimization](https://doi.org/10.48550/arxiv.2604.18966) [metadata conflict retained] [provisional CISPA link]
+- 2026: [The Alpha Blending Hypothesis: Compositing Shortcut in Deepfake Detection](https://doi.org/10.60882/cispa.32781258) [provisional CISPA link]
+- 2026: [The Alpha Blending Hypothesis: Compositing Shortcut in Deepfake Detection.](https://dblp.org/rec/journals/corr/abs-2605-10334)
+- 2026: [The Oracle's Gambit: A Game-Theoretic Framework for Responsible AI Release.](https://dblp.org/rec/journals/corr/abs-2607-05442)
+- 2026: [The Oracle’s Gambit: A Game-Theoretic Framework for Responsible AI Release](https://doi.org/10.1007/978-3-032-40367-4_22) [provisional CISPA link]
+- 2026: [The science and practice of proportionality in AI risk evaluations](https://doi.org/10.1126/science.aea3835) [provisional CISPA link]
+- 2026: [The science and practice of proportionality in AI risk evaluations.](https://dblp.org/rec/journals/corr/abs-2603-10017)
+- 2026: [Towards Useful and Private Synthetic Omics: Community Benchmarking of Generative Models for Transcriptomics Data](https://doi.org/10.64898/2026.03.02.707794) [provisional CISPA link]
+- 2026: [Trustworthy AI Suffers from Invariance Conflicts and Causality is The Solution](https://doi.org/10.60882/cispa.32781009) [provisional CISPA link]
+- 2026: [Trustworthy AI Suffers from Invariance Conflicts and Causality is The Solution.](https://dblp.org/rec/journals/corr/abs-2605-02640)
+- 2026: [What Survives Privatization? A Guide to Structure and Utility in Differentially Private Genome-Wide Association Studies.](https://dblp.org/rec/journals/tmlr/RahimianYF26)
+- 2025: [3D-Sec '25: The 1st ACM Workshop on Deepfake, Deception, and Disinformation Security.](https://dblp.org/rec/conf/ccs/WooTAMWVF25)
+- 2025: [A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive.](https://dblp.org/rec/conf/acl/SivaprasadKAF25) [provisional CISPA link]
+- 2025: [Accept or Deny? Evaluating LLM Fairness and Performance in Loan Approval across Table-to-Text Serialization Approaches.](https://dblp.org/rec/conf/emnlp/AzimeKAFVKS25) [provisional CISPA link]
+- 2025: [Accept or Deny? Evaluating LLM Fairness and Performance in Loan Approval across Table-to-Text Serialization Approaches.](https://dblp.org/rec/journals/corr/abs-2508-21512)
+- 2025: [Automated Detection of Abnormalities in Zebrafish Development.](https://dblp.org/rec/conf/miccai/SivaprasadWJBBHF25) [provisional CISPA link]
+- 2025: [Balancing Diversity and Risk in LLM Sampling: How to Select Your Method and Parameter for Open-Ended Text Generation.](https://dblp.org/rec/conf/acl/0004KF25) [provisional CISPA link]
+- 2025: [Beyond Steering: Evaluating Fine-Grained and Multi-Concept Control in LLMs Proceedings Article](https://doi.org/10.60882/cispa.32780856) [provisional CISPA link]
+- 2025: [COMIX: Compositional Explanations using Prototypes.](https://dblp.org/rec/journals/corr/abs-2501-06059) [provisional CISPA link]
+- 2025: [CSCS '25 - Cyber Security in CarS Workshop.](https://dblp.org/rec/conf/ccs/HofFK25) [provisional CISPA link]
+- 2025: [Can LLMs Propose Instrumental Variables for Causal Reasoning?](https://doi.org/10.60882/cispa.32780988) [provisional CISPA link]
+- 2025: [Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?](https://dblp.org/rec/conf/iclr/ZverevATFL25)
+- 2025: [Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?](https://doi.org/10.48550/arxiv.2403.06833) [metadata conflict retained] [provisional CISPA link]
+- 2025: [CausalGraph2LLM: Evaluating LLMs for Causal Queries.](https://dblp.org/rec/conf/naacl/ShethFF25) [provisional CISPA link]
+- 2025: [Causality Is Key to Understand and Balance Multiple Goals in Trustworthy ML and Foundation Models.](https://dblp.org/rec/journals/corr/abs-2502-21123) [provisional CISPA link]
+- 2025: [Certifiably Robust Malware Detectors by Design.](https://dblp.org/rec/conf/sec/GimenezSF25) [provisional CISPA link]
+- 2025: [Certifiably robust malware detectors by design.](https://dblp.org/rec/journals/corr/abs-2508-10038)
+- 2025: [Context-Aware Reasoning On Parametric Knowledge for Inferring Causal Variables.](https://dblp.org/rec/conf/emnlp/ShethAF25) [provisional CISPA link]
+- 2025: [DP-2Stage: Adapting Language Models as Differentially Private Tabular Data Generators](https://doi.org/10.48550/arxiv.2412.02467) [metadata conflict retained] [provisional CISPA link]
+- 2025: [DP-2Stage: Adapting Language Models as Differentially Private Tabular Data Generators.](https://dblp.org/rec/journals/tmlr/AfonjaWKF25)
+- 2025: [DP-SNP-TIHMM: Differentially Private, Time-Inhomogeneous Hidden Markov Models for Synthesizing Genome-Wide Association Datasets.](https://dblp.org/rec/journals/corr/abs-2510-05777) [provisional CISPA link]
+- 2025: [Deepfake Detection that Generalizes Across Benchmarks.](https://dblp.org/rec/journals/corr/abs-2508-06248)
+- 2025: [Differentially private federated learning for localized control of infectious disease dynamics.](https://dblp.org/rec/journals/corr/abs-2509-14024)
+- 2025: [DocMIA: Document-Level Membership Inference Attacks against DocVQA Models.](https://dblp.org/rec/conf/iclr/NguyenKFK25)
+- 2025: [DocMIA: Document-Level Membership Inference Attacks against DocVQA Models.](https://dblp.org/rec/journals/corr/abs-2502-03692) [provisional CISPA link]
+- 2025: [Don't Miss Out on Novelty: Importance of Novel Features for Deep Anomaly Detection.](https://dblp.org/rec/conf/dagm/SivaprasadF25) [metadata conflict retained]
+- 2025: [Exploring the Potential of LLMs for Code Deobfuscation.](https://dblp.org/rec/conf/dimva/BesteMHFCBHES25) [provisional CISPA link]
+- 2025: [FullCert: Deterministic End-to-End Certification for Training and Inference of Neural Networks](https://doi.org/10.1007/978-3-031-85181-0_5) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Fundamental Risks in the Current Deployment of General-Purpose AI Models: What Have We (Not) Learnt From Cybersecurity?](https://dblp.org/rec/journals/corr/abs-2501-01435) [metadata conflict retained]
+- 2025: [Get My Drift? Catching LLM Task Drift with Activation Deltas.](https://dblp.org/rec/conf/satml/AbdelnabiFC0FP25) [provisional CISPA link]
+- 2025: [Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews.](https://dblp.org/rec/journals/corr/abs-2509-13400)
+- 2025: [MIBP-Cert: Certified Training against Data Perturbations with Mixed-Integer Bilinear Programs](https://doi.org/10.52202/085713-3281) [provisional CISPA link]
+- 2025: [MIBP-Cert: Certified Training against Data Perturbations with Mixed-Integer Bilinear Programs](https://doi.org/10.60882/cispa.32780643)
+- 2025: [MIBP-Cert: Certified Training against Data Perturbations with Mixed-Integer Bilinear Programs.](https://dblp.org/rec/conf/nips/LorenzKF25)
+- 2025: [MaxSup: Overcoming Representation Collapse in Label Smoothing](https://doi.org/10.52202/085713-5385) [provisional CISPA link]
+- 2025: [MaxSup: Overcoming Representation Collapse in Label Smoothing.](https://dblp.org/rec/conf/nips/ZhouLCYDFK25)
+- 2025: [MaxSup: Overcoming Representation Collapse in Label Smoothing.](https://dblp.org/rec/journals/corr/abs-2502-15798)
+- 2025: [Medical Multimodal Model Stealing Attacks via Adversarial Domain Alignment.](https://dblp.org/rec/conf/aaai/ShenZYNNPF25) [provisional CISPA link]
+- 2025: [Medical Multimodal Model Stealing Attacks via Adversarial Domain Alignment.](https://dblp.org/rec/journals/corr/abs-2502-02438)
+- 2025: [NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA](https://doi.org/10.48550/arxiv.2411.03730) [metadata conflict retained] [provisional CISPA link]
+- 2025: [NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA.](https://dblp.org/rec/journals/tmlr/TobabenSTNKJJKB25)
+- 2025: [Pixel-level Certified Explanations via Randomized Smoothing.](https://dblp.org/rec/conf/icml/Anani0FS25)
+- 2025: [Pixel-level Certified Explanations via Randomized Smoothing.](https://dblp.org/rec/journals/corr/abs-2506-15499) [provisional CISPA link]
+- 2025: [Probe-based Fine-tuning for Reducing Toxicity.](https://dblp.org/rec/journals/corr/abs-2510-21531)
+- 2025: [ProtocolLLM: RTL Benchmark for SystemVerilog Generation of Communication Protocols.](https://dblp.org/rec/journals/corr/abs-2506-07945) [provisional CISPA link]
+- 2025: [ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks.](https://dblp.org/rec/journals/corr/abs-2505-11459)
+- 2025: [Safety Must Precede the Deployment of Open-Ended AI](https://doi.org/10.48550/arxiv.2502.04512) [metadata conflict retained]
+- 2025: [Safety is Essential for Responsible Open-Ended Systems.](https://dblp.org/rec/journals/corr/abs-2502-04512) [metadata conflict retained]
+- 2025: [Stealix: Model Stealing via Prompt Evolution.](https://dblp.org/rec/conf/icml/ZhuangWNF25)
+- 2025: [Stealix: Model Stealing via Prompt Evolution.](https://dblp.org/rec/journals/corr/abs-2506-05867)
+- 2025: [Taxonomy, Opportunities, and Challenges of Representation Engineering for Large Language Models.](https://dblp.org/rec/journals/tmlr/WehnerATKF25)
+- 2025: [Taxonomy, Opportunities, and Challenges of Representation Engineering for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-19649) [provisional CISPA link]
+- 2025: [Toward Quantitative Modeling of Cybersecurity Risks Due to AI Misuse](https://doi.org/10.60882/cispa.32781489) [provisional CISPA link]
+- 2025: [Toward Quantitative Modeling of Cybersecurity Risks Due to AI Misuse.](https://dblp.org/rec/journals/corr/abs-2512-08864)
+- 2024: [A Unified View of Differentially Private Deep Generative Modeling](https://doi.org/10.48550/arxiv.2309.15696) [metadata conflict retained] [provisional CISPA link]
+- 2024: [A Unified View of Differentially Private Deep Generative Modeling.](https://dblp.org/rec/journals/tmlr/ChenKF24)
+- 2024: [Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing](https://doi.org/10.60882/cispa.26310037) [provisional CISPA link]
+- 2024: [Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing.](https://dblp.org/rec/conf/icml/Anani0SF24)
+- 2024: [Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing.](https://dblp.org/rec/journals/corr/abs-2402-08400)
+- 2024: [Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing.](https://doi.org/10.60882/cispa.32780730)
+- 2024: [Are you still on track!? Catching LLM Task Drift with Activations.](https://dblp.org/rec/journals/corr/abs-2406-00799)
+- 2024: [B-Cos Alignment for Inherently Interpretable CNNs and Vision Transformers.](https://dblp.org/rec/journals/pami/BohleSFS24) [provisional CISPA link]
+- 2024: [Balancing Diversity and Risk in LLM Sampling: How to Select Your Method and Parameter for Open-Ended Text Generation.](https://dblp.org/rec/journals/corr/abs-2408-13586)
+- 2024: [BiCert: A Bilinear Mixed Integer Programming Formulation for Precise Certified Bounds Against Data Poisoning Attacks.](https://dblp.org/rec/journals/corr/abs-2412-10186) [provisional CISPA link]
+- 2024: [CSCS '24 - Cyber Security in CarS Workshop.](https://dblp.org/rec/conf/ccs/FritzKH24) [provisional CISPA link]
+- 2024: [Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?](https://dblp.org/rec/journals/corr/abs-2403-06833) [metadata conflict retained]
+- 2024: [CausalGraph2LLM: Evaluating LLMs for Causal Queries.](https://dblp.org/rec/journals/corr/abs-2410-15939)
+- 2024: [Certified Robust Models with Slack Control and Large Lipschitz Constants](https://doi.org/10.1007/978-3-031-54605-1_37) [metadata conflict retained] [provisional CISPA link]
+- 2024: [CodeLMSec Benchmark: Systematically Evaluating and Finding Security Vulnerabilities in Black-Box Code Language Models.](https://dblp.org/rec/conf/satml/HajipourHHSF24) [provisional CISPA link]
+- 2024: [Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation](https://doi.org/10.52202/079017-2658) [provisional CISPA link]
+- 2024: [Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation.](https://dblp.org/rec/conf/nips/AbdelnabiGSSF24)
+- 2024: [DP-2Stage: Adapting Language Models as Differentially Private Tabular Data Generators.](https://dblp.org/rec/journals/corr/abs-2412-02467) [metadata conflict retained]
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition](https://doi.org/10.52202/079017-1164) [provisional CISPA link]
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition.](https://dblp.org/rec/conf/nips/DebenedettiRPFA24)
+- 2024: [Dataset and Lessons Learned from the 2024 SaTML LLM Capture-the-Flag Competition.](https://dblp.org/rec/journals/corr/abs-2406-07954)
+- 2024: [Exploring Value Biases: How LLMs Deviate Towards the Ideal.](https://dblp.org/rec/journals/corr/abs-2402-11005)
+- 2024: [FedLAP-DP: Federated Learning by Sharing Differentially Private Loss Approximations.](https://dblp.org/rec/journals/popets/WangCKF24) [provisional CISPA link]
+- 2024: [FullCert: Deterministic End-to-End Certification for Training and Inference of Neural Networks.](https://dblp.org/rec/conf/dagm/LorenzKF22) [metadata conflict retained]
+- 2024: [FullCert: Deterministic End-to-End Certification for Training and Inference of Neural Networks.](https://dblp.org/rec/journals/corr/abs-2406-11522)
+- 2024: [Fundamental Risks in the Current Deployment of General-Purpose AI Models: What Have We (Not) Learnt From Cybersecurity?](https://doi.org/10.48550/arxiv.2501.01435) [metadata conflict retained] [provisional CISPA link]
+- 2024: [HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data.](https://dblp.org/rec/journals/corr/abs-2409-06446) [provisional CISPA link]
+- 2024: [Hypothesizing Missing Causal Variables with LLMs.](https://dblp.org/rec/journals/corr/abs-2409-02604)
+- 2024: [In-Context Experience Replay Facilitates Safety Red-Teaming of Text-to-Image Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2411-16769) [metadata conflict retained]
+- 2024: [Inside the Black Box: Detecting Data Leakage in Pre-Trained Language Encoders](https://doi.org/10.22028/d291-47283)
+- 2024: [Inside the Black Box: Detecting Data Leakage in Pre-Trained Language Encoders.](https://dblp.org/rec/conf/ecai/Xin0YCF0Z24) [provisional CISPA link]
+- 2024: [Inside the Black Box: Detecting Data Leakage in Pre-trained Language Encoders.](https://dblp.org/rec/journals/corr/abs-2408-11046)
+- 2024: [LLM Task Interference: An Initial Study on the Impact of Task-Switch in Conversational History.](https://dblp.org/rec/conf/emnlp/GuptaSRGF24) [provisional CISPA link]
+- 2024: [LLM Task Interference: An Initial Study on the Impact of Task-Switch in Conversational History.](https://dblp.org/rec/journals/corr/abs-2402-18216)
+- 2024: [LLM2Swarm: Robot Swarms that Responsively Reason, Plan, and Collaborate through LLMs.](https://dblp.org/rec/journals/corr/abs-2410-11387) [provisional CISPA link]
+- 2024: [LLM4GRN: Discovering Causal Gene Regulatory Networks with LLMs - Evaluation through Synthetic Data Generation.](https://dblp.org/rec/journals/corr/abs-2410-15828) [provisional CISPA link]
+- 2024: [Language Models as Zero-shot Lossless Gradient Compressors: Towards General Neural Parameter Prior Models](https://doi.org/10.52202/079017-2032)
+- 2024: [Language Models as Zero-shot Lossless Gradient Compressors: Towards General Neural Parameter Prior Models.](https://dblp.org/rec/conf/nips/WangF24)
+- 2024: [Language Models as Zero-shot Lossless Gradient Compressors: Towards General Neural Parameter Prior Models.](https://dblp.org/rec/journals/corr/abs-2409-17836)
+- 2024: [MIBP-Cert: Certified Training against Data Perturbations with Mixed-Integer Bilinear Programs](https://doi.org/10.60882/cispa.32780697)
+- 2024: [MargCTGAN: A “Marginally” Better CTGAN for the Low Sample Regime](https://doi.org/10.1007/978-3-031-54605-1_34) [metadata conflict retained] [provisional CISPA link]
+- 2024: [MultiMax: Sparse and Multi-Modal Attention Learning.](https://dblp.org/rec/conf/icml/0004FK24)
+- 2024: [MultiMax: Sparse and Multi-Modal Attention Learning.](https://dblp.org/rec/journals/corr/abs-2406-01189)
+- 2024: [NeurIPS 2023 Competition: Privacy Preserving Federated Learning Document VQA.](https://dblp.org/rec/journals/corr/abs-2411-03730) [metadata conflict retained]
+- 2024: [On Adversarial Training without Perturbing all Examples.](https://dblp.org/rec/conf/iclr/LoschOSFS24)
+- 2024: [PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics.](https://dblp.org/rec/conf/naacl/ZhuCLCMGF24) [provisional CISPA link]
+- 2024: [PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics.](https://dblp.org/rec/journals/corr/abs-2404-04722)
+- 2024: [Privacy-Aware Document Visual Question Answering.](https://dblp.org/rec/conf/icdar/TitoNTKSJJDJKVHFK24) [provisional CISPA link]
+- 2024: [Private and Collaborative Kaplan-Meier Estimators.](https://dblp.org/rec/conf/wpes/RahimianKKF24) [metadata conflict retained]
+- 2024: [Red-Teaming Text-to-Image Models via In-Context Experience Replay and Semantic-Preserving Prompt Rewriting](https://doi.org/10.48550/arxiv.2411.16769) [metadata conflict retained]
+- 2024: [SecurityNet: Assessing Machine Learning Vulnerabilities on Public Models](https://doi.org/10.22028/d291-47477) [metadata conflict retained] [provisional CISPA link]
+- 2024: [SecurityNet: Assessing Machine Learning Vulnerabilities on Public Models.](https://dblp.org/rec/conf/uss/Zhang00H0F024)
+- 2024: [SimSCOOD: Systematic Analysis of Out-of-Distribution Generalization in Fine-tuned Source Code Models.](https://dblp.org/rec/conf/naacl/HajipourYSF24) [provisional CISPA link]
+- 2024: [Stealthy Imitation: Reward-guided Environment-free Policy Stealing.](https://dblp.org/rec/conf/icml/ZhuangNF24)
+- 2024: [Stealthy Imitation: Reward-guided Environment-free Policy Stealing.](https://dblp.org/rec/journals/corr/abs-2405-07004)
+- 2024: [Tell Me What You Like and I Know What You Will Share: Topical Interest Influences Behavior Toward News From High and Low Credible Sources.](https://dblp.org/rec/conf/eurosp/WeilAFH24) [provisional CISPA link]
+- 2024: [Towards Biologically Plausible and Private Gene Expression Data Generation.](https://dblp.org/rec/journals/popets/ChenOAKBF24) [provisional CISPA link]
+- 2024: [Towards Biologically Plausible and Private Gene Expression Data Generation.](https://dblp.org/rec/journals/corr/abs-2402-04912)
+- 2023: [A Large-Scale Study of Phishing PDF Documents.](https://dblp.org/rec/journals/corr/abs-2308-01273)
+- 2023: [A Unified View of Differentially Private Deep Generative Modeling.](https://dblp.org/rec/journals/corr/abs-2309-15696) [metadata conflict retained]
+- 2023: [B-cos Alignment for Inherently Interpretable CNNs and Vision Transformers.](https://dblp.org/rec/journals/corr/abs-2306-10898)
+- 2023: [Certified Robust Models with Slack Control and Large Lipschitz Constants.](https://dblp.org/rec/conf/dagm/LoschSSF23) [metadata conflict retained]
+- 2023: [Certified Robust Models with Slack Control and Large Lipschitz Constants.](https://dblp.org/rec/journals/corr/abs-2309-06166)
+- 2023: [Certifiers Make Neural Networks Vulnerable to Availability Attacks.](https://dblp.org/rec/conf/ccs/0002KF23) [provisional CISPA link]
+- 2023: [Client-specific Property Inference against Secure Aggregation in Federated Learning.](https://dblp.org/rec/conf/wpes/KerkoucheAF23) [provisional CISPA link]
+- 2023: [Client-specific Property Inference against Secure Aggregation in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2303-03908)
+- 2023: [Data Forensics in Diffusion Models: A Systematic Analysis of Membership Privacy.](https://dblp.org/rec/journals/corr/abs-2302-07801) [provisional CISPA link]
+- 2023: [Fact-Saboteurs: A Taxonomy of Evidence Manipulation Attacks against Fact-Verification Systems](https://doi.org/10.48550/arxiv.2209.03755) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Fact-Saboteurs: A Taxonomy of Evidence Manipulation Attacks against Fact-Verification Systems.](https://dblp.org/rec/conf/uss/AbdelnabiF23)
+- 2023: [Fed-GLOSS-DP: Federated, Global Learning using Synthetic Sets with Record Level Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2302-01068)
+- 2023: [From Attachments to SEO: Click Here to Learn More about Clickbait PDFs!](https://dblp.org/rec/conf/acsac/StivalaAMGFP23) [provisional CISPA link]
+- 2023: [From Bad to Worse: Using Private Data to Propagate Disinformation on Online Platforms with a Greater Efficiency.](https://dblp.org/rec/journals/corr/abs-2306-04883) [provisional CISPA link]
+- 2023: [Going Beyond Familiar Features for Deep Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2310-00797)
+- 2023: [Holistically Explainable Vision Transformers.](https://dblp.org/rec/journals/corr/abs-2301-08669) [provisional CISPA link]
+- 2023: [LLM-Deliberation: Evaluating LLMs with Interactive Multi-Agent Negotiation Games.](https://dblp.org/rec/journals/corr/abs-2309-17234)
+- 2023: [MargCTGAN: A "Marginally" Better CTGAN for the Low Sample Regime.](https://dblp.org/rec/conf/dagm/AfonjaCF23) [metadata conflict retained]
+- 2023: [MargCTGAN: A "Marginally" Better CTGAN for the Low Sample Regime.](https://dblp.org/rec/journals/corr/abs-2307-07997)
+- 2023: [More than you've asked for: A Comprehensive Analysis of Novel Prompt Injection Threats to Application-Integrated Large Language Models.](https://dblp.org/rec/journals/corr/abs-2302-12173)
+- 2023: [Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.](https://dblp.org/rec/conf/ccs/AbdelnabiGMEHF23) [provisional CISPA link]
+- 2023: [Optimising for Interpretability: Convolutional Dynamic Alignment Networks.](https://dblp.org/rec/journals/pami/BohleFS23) [metadata conflict retained]
+- 2023: [Privacy-Aware Document Visual Question Answering.](https://dblp.org/rec/journals/corr/abs-2312-10108)
+- 2023: [Private and Collaborative Kaplan-Meier Estimators](https://doi.org/10.1145/3689943.3695039) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Private and Collaborative Kaplan-Meier Estimators.](https://dblp.org/rec/journals/corr/abs-2305-15359)
+- 2023: [SecurityNet: Assessing Machine Learning Vulnerabilities on Public Models](https://doi.org/10.22028/d291-47477) [metadata conflict retained]
+- 2023: [SecurityNet: Assessing Machine Learning Vulnerabilities on Public Models.](https://dblp.org/rec/journals/corr/abs-2310-12665)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://dblp.org/rec/journals/corr/abs-2302-04012)
+- 2023: [Systematically Finding Security Vulnerabilities in Black-Box Code Generation Models.](https://doi.org/10.60882/cispa.32772345) [provisional CISPA link]
+- 2023: [UnGANable: Defending Against GAN-based Face Manipulation](https://doi.org/10.60882/cispa.24614607) [provisional CISPA link]
+- 2023: [UnGANable: Defending Against GAN-based Face Manipulation.](https://dblp.org/rec/conf/uss/LiY00F023)
+- 2022: [B-cos Networks: Alignment is All We Need for Interpretability.](https://dblp.org/rec/conf/cvpr/BohleFS22) [provisional CISPA link]
+- 2022: [B-cos Networks: Alignment is All We Need for Interpretability.](https://dblp.org/rec/journals/corr/abs-2205-10268)
+- 2022: [Fact-Saboteurs: A Taxonomy of Evidence Manipulation Attacks against Fact-Verification Systems.](https://dblp.org/rec/journals/corr/abs-2209-03755) [metadata conflict retained]
+- 2022: [ML-Doctor: Holistic Risk Assessment of Inference Attacks Against Machine Learning Models](https://doi.org/10.48550/arxiv.2102.02551) [provisional CISPA link]
+- 2022: [ML-Doctor: Holistic Risk Assessment of Inference Attacks Against Machine Learning Models.](https://dblp.org/rec/conf/uss/LiuWH000CF022)
+- 2022: [Open-Domain, Content-based, Multi-modal Fact-checking of Out-of-Context Images via Online Resources.](https://dblp.org/rec/conf/cvpr/AbdelnabiHF22) [provisional CISPA link]
+- 2022: [Optimising for Interpretability: Convolutional Dynamic Alignment Networks](https://doi.org/10.1109/tpami.2022.3226041) [metadata conflict retained] [provisional CISPA link]
+- 2022: [Practical Challenges in Differentially-Private Federated Survival Analysis of Medical Data](https://doi.org/10.48550/arxiv.2202.03758) [provisional CISPA link]
+- 2022: [Practical Challenges in Differentially-Private Federated Survival Analysis of Medical Data.](https://dblp.org/rec/conf/chil/RahimianKKF22)
+- 2022: [Private Set Generation with Discriminative Information](https://doi.org/10.60882/cispa.24614499) [provisional CISPA link]
+- 2022: [Private Set Generation with Discriminative Information.](https://dblp.org/rec/conf/nips/ChenKF22)
+- 2022: [Private Set Generation with Discriminative Information.](https://dblp.org/rec/journals/corr/abs-2211-04446)
+- 2022: [ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training](https://doi.org/10.48550/arxiv.2110.05323) [provisional CISPA link]
+- 2022: [ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training.](https://dblp.org/rec/conf/icml/WangS0F22)
+- 2022: [RelaxLoss: Defending Membership Inference Attacks without Losing Utility.](https://dblp.org/rec/conf/iclr/ChenYF22)
+- 2022: [RelaxLoss: Defending Membership Inference Attacks without Losing Utility.](https://dblp.org/rec/journals/corr/abs-2207-05801) [provisional CISPA link]
+- 2022: [Responsible Disclosure of Generative Models Using Scalable Fingerprinting](https://doi.org/10.48550/arxiv.2012.08726) [provisional CISPA link]
+- 2022: [Responsible Disclosure of Generative Models Using Scalable Fingerprinting.](https://dblp.org/rec/conf/iclr/YuSCDF22)
+- 2022: [SimSCOOD: Systematic Analysis of Out-of-Distribution Behavior of Source Code Models.](https://dblp.org/rec/journals/corr/abs-2210-04802)
+- 2022: [UnGANable: Defending Against GAN-based Face Manipulation](https://doi.org/10.22028/d291-47502)
+- 2022: [UnGANable: Defending Against GAN-based Face Manipulation.](https://dblp.org/rec/journals/corr/abs-2210-00957)
+- 2022: [Understanding Utility and Privacy of Demographic Data in Education Technology by Causal Analysis and Adversarial-Censoring.](https://dblp.org/rec/journals/popets/HasanF22) [provisional CISPA link]
+- 2021: ["What's in the box?!": Deflecting Adversarial Attacks by Randomly Deploying Adversarially-Disjoint Models](https://doi.org/10.48550/arxiv.2102.05104) [provisional CISPA link]
+- 2021: ["What's in the box?!": Deflecting Adversarial Attacks by Randomly Deploying Adversarially-Disjoint Models.](https://dblp.org/rec/journals/corr/abs-2102-05104)
+- 2021: [Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding.](https://dblp.org/rec/conf/sp/AbdelnabiF21) [provisional CISPA link]
+- 2021: [Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data.](https://dblp.org/rec/conf/iccv/YuSAF21) [provisional CISPA link]
+- 2021: [Backdoor Attacks on Network Certification via Data Poisoning.](https://dblp.org/rec/journals/corr/abs-2108-11299)
+- 2021: [Beyond the Spectrum: Detecting Deepfakes via Re-Synthesis.](https://dblp.org/rec/conf/ijcai/0005YKF21) [provisional CISPA link]
+- 2021: [Beyond the Spectrum: Detecting Deepfakes via Re-Synthesis.](https://dblp.org/rec/journals/corr/abs-2105-14376)
+- 2021: [Convolutional Dynamic Alignment Networks for Interpretable Classifications.](https://dblp.org/rec/conf/cvpr/BohleFS21) [provisional CISPA link]
+- 2021: [Convolutional Dynamic Alignment Networks for Interpretable Classifications.](https://dblp.org/rec/journals/corr/abs-2104-00032)
+- 2021: [Differential Privacy Defenses and Sampling Attacks for Membership Inference.](https://dblp.org/rec/conf/ccs/RahimianOF21) [provisional CISPA link]
+- 2021: [Dual Contrastive Loss and Attention for GANs.](https://dblp.org/rec/conf/iccv/YuLDTC0F21) [provisional CISPA link]
+- 2021: [Dual Contrastive Loss and Attention for GANs.](https://dblp.org/rec/journals/corr/abs-2103-16748)
+- 2021: [Euro-PVI: Pedestrian Vehicle Interactions in Dense Urban Centers](https://doi.org/10.48550/arxiv.2106.12442)
+- 2021: [Euro-PVI: Pedestrian Vehicle Interactions in Dense Urban Centers.](https://dblp.org/rec/conf/cvpr/BhattacharyyaRF21) [provisional CISPA link]
+- 2021: [Euro-PVI: Pedestrian Vehicle Interactions in Dense Urban Centers.](https://dblp.org/rec/journals/corr/abs-2106-12442)
+- 2021: [Future Moment Assessment for Action Query.](https://dblp.org/rec/conf/wacv/KeFS21) [provisional CISPA link]
+- 2021: [Haar Wavelet Based Block Autoregressive Flows for Trajectories](https://doi.org/10.1007/978-3-030-71278-5_20) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Hijack-GAN: Unintended-Use of Pretrained, Black-Box GANs.](https://dblp.org/rec/conf/cvpr/WangYF21) [provisional CISPA link]
+- 2021: [IReEn: Reverse-Engineering of Black-Box Functions via Iterative Neural Program Synthesis.](https://dblp.org/rec/conf/pkdd/HajipourMF21) [provisional CISPA link]
+- 2021: [InfoScrub: Towards Attribute Privacy by Targeted Obfuscation.](https://dblp.org/rec/conf/cvpr/WangOF21) [provisional CISPA link]
+- 2021: [Long-Tailed Recognition Using Class-Balanced Experts](https://doi.org/10.1007/978-3-030-71278-5_7) [metadata conflict retained] [provisional CISPA link]
+- 2021: [ML-Doctor: Holistic Risk Assessment of Inference Attacks Against Machine Learning Models.](https://dblp.org/rec/journals/corr/abs-2102-02551)
+- 2021: [MLCapsule: Guarded Offline Deployment of Machine Learning as a Service.](https://dblp.org/rec/conf/cvpr/Hanzlik0G0A0F21) [provisional CISPA link]
+- 2021: [Open-Domain, Content-based, Multi-modal Fact-checking of Out-of-Context Images via Online Resources](https://doi.org/10.48550/arxiv.2112.00061)
+- 2021: [Open-Domain, Content-based, Multi-modal Fact-checking of Out-of-Context Images via Online Resources.](https://dblp.org/rec/journals/corr/abs-2112-00061)
+- 2021: [Optimising for Interpretability: Convolutional Dynamic Alignment Networks.](https://dblp.org/rec/journals/corr/abs-2109-13004)
+- 2021: [Privacy considerations for sharing genomics data](https://doi.org/10.17179/excli2021-4002) [provisional CISPA link]
+- 2021: [ProgFed: Effective, Communication, and Computation Efficient Federated Learning by Progressive Training.](https://dblp.org/rec/journals/corr/abs-2110-05323)
+- 2021: [SampleFix: Learning to Generate Functionally Diverse Fixes.](https://dblp.org/rec/conf/pkdd/HajipourBSF21) [provisional CISPA link]
+- 2021: [Semantic Bottlenecks: Quantifying and Improving Inspectability of Deep Representations](https://doi.org/10.1007/978-3-030-71278-5_2) [metadata conflict retained]
+- 2021: [Semantic Bottlenecks: Quantifying and Improving Inspectability of Deep Representations.](https://dblp.org/rec/journals/ijcv/LoschFS21) [provisional CISPA link]
+- 2021: [What's in the box](https://doi.org/10.1145/3474370.3485659) [metadata conflict retained] [provisional CISPA link]
+- 2021: [What's in the box: Deflecting Adversarial Attacks by Randomly Deploying Adversarially-Disjoint Models.](https://dblp.org/rec/conf/ccs/AbdelnabiF21) [metadata conflict retained]
+- 2020: [Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding.](https://dblp.org/rec/journals/corr/abs-2009-03015)
+- 2020: [Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data](https://doi.org/10.48550/arxiv.2007.08457)
+- 2020: [Automatically Detecting Bystanders in Photos to Reduce Privacy Risks.](https://dblp.org/rec/conf/sp/HasanCFK20) [provisional CISPA link]
+- 2020: [Black-Box Watermarking for Generative Adversarial Networks.](https://dblp.org/rec/journals/corr/abs-2007-08457)
+- 2020: [Body Shape Privacy in Images: Understanding Privacy and Preventing Automatic Shape Extraction.](https://dblp.org/rec/conf/eccv/SattarKPF20) [provisional CISPA link]
+- 2020: [CosSGD: Communication-Efficient Federated Learning with a Simple Cosine-Based Quantization](https://doi.org/10.48550/arxiv.2012.08241) [provisional CISPA link]
+- 2020: [CosSGD: Nonlinear Quantization for Communication-efficient Federated Learning.](https://dblp.org/rec/journals/corr/abs-2012-08241)
+- 2020: [Deep gaze pooling: Inferring and visually decoding search intents from human gaze fixations.](https://dblp.org/rec/journals/ijon/SattarFB20) [provisional CISPA link]
+- 2020: [Everything About You: A Multimodal Approach towards Friendship Inference in Online Social Networks](https://doi.org/10.48550/arxiv.2003.00996) [provisional CISPA link]
+- 2020: [Everything About You: A Multimodal Approach towards Friendship Inference in Online Social Networks.](https://dblp.org/rec/journals/corr/abs-2003-00996)
+- 2020: [GAN-Leaks: A Taxonomy of Membership Inference Attacks against Generative Models.](https://dblp.org/rec/conf/ccs/ChenYZF20) [provisional CISPA link]
+- 2020: [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators](https://doi.org/10.48550/arxiv.2006.08265) [provisional CISPA link]
+- 2020: [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators.](https://dblp.org/rec/conf/nips/ChenOF20)
+- 2020: [Haar Wavelet Based Block Autoregressive Flows for Trajectories.](https://dblp.org/rec/conf/dagm/BhattacharyyaSF20) [metadata conflict retained]
+- 2020: [Haar Wavelet based Block Autoregressive Flows for Trajectories.](https://dblp.org/rec/journals/corr/abs-2009-09878)
+- 2020: [Hijack-GAN: Unintended-Use of Pretrained, Black-Box GANs.](https://dblp.org/rec/journals/corr/abs-2011-14107)
+- 2020: [IReEn: Iterative Reverse-Engineering of Black-Box Functions via Neural Program Synthesis](https://doi.org/10.60882/cispa.24613272) [provisional CISPA link]
+- 2020: [IReEn: Iterative Reverse-Engineering of Black-Box Functions via Neural Program Synthesis.](https://dblp.org/rec/journals/corr/abs-2006-10720)
+- 2020: [Inclusive GAN: Improving Data and Minority Coverage in Generative Models.](https://dblp.org/rec/conf/eccv/YuLZMDF20) [provisional CISPA link]
+- 2020: [Inclusive GAN: Improving Data and Minority Coverage in Generative Models.](https://dblp.org/rec/journals/corr/abs-2004-03355)
+- 2020: [InfoScrub: Towards Attribute Privacy by Targeted Obfuscation.](https://dblp.org/rec/journals/corr/abs-2005-10329)
+- 2020: [Long-Tailed Recognition Using Class-Balanced Experts.](https://dblp.org/rec/conf/dagm/SharmaYFS20) [metadata conflict retained]
+- 2020: [Long-Tailed Recognition Using Class-Balanced Experts.](https://dblp.org/rec/journals/corr/abs-2004-03706)
+- 2020: [Normalizing Flows With Multi-Scale Autoregressive Priors.](https://dblp.org/rec/conf/cvpr/BhattacharyyaMF20) [provisional CISPA link]
+- 2020: [Normalizing Flows with Multi-Scale Autoregressive Priors.](https://dblp.org/rec/journals/corr/abs-2004-03891)
+- 2020: [Person Recognition in Personal Photo Collections.](https://dblp.org/rec/journals/pami/OhBFS20) [metadata conflict retained]
+- 2020: [Prediction Poisoning: Towards Defenses Against DNN Model Stealing Attacks](https://doi.org/10.48550/arxiv.1906.10908) [provisional CISPA link]
+- 2020: [Prediction Poisoning: Towards Defenses Against DNN Model Stealing Attacks.](https://dblp.org/rec/conf/iclr/OrekondySF20)
+- 2020: [Prediction Poisoning: Utility-Constrained Defenses Against Model Stealing Attacks](https://doi.org/10.60882/cispa.24613506) [provisional CISPA link]
+- 2020: [Responsible Disclosure of Generative Models Using Scalable Fingerprinting.](https://dblp.org/rec/journals/corr/abs-2012-08726)
+- 2020: [SampleFix: Learning to Correct Programs by Efficient Sampling of Diverse Fixes](https://openalex.org/W3173687593)
+- 2020: [SampleFix: Learning to Correct Programs by Sampling Diverse Fixes](https://doi.org/10.60882/cispa.24613485) [provisional CISPA link]
+- 2020: [Sampling Attacks: Amplification of Membership Inference Attacks by Repeated Queries](https://doi.org/10.48550/arxiv.2009.00395) [provisional CISPA link]
+- 2020: [Sampling Attacks: Amplification of Membership Inference Attacks by Repeated Queries.](https://dblp.org/rec/journals/corr/abs-2009-00395)
+- 2020: [Segmentations-Leak: Membership Inference Attacks and Defenses in Semantic Image Segmentation.](https://dblp.org/rec/conf/eccv/HeRSF20) [provisional CISPA link]
+- 2020: [Semantic Bottlenecks: Quantifying and Improving Inspectability of Deep Representations.](https://dblp.org/rec/conf/dagm/LoschFS20) [metadata conflict retained]
+- 2020: [Synthetic Convolutional Features for Improved Semantic Segmentation.](https://dblp.org/rec/conf/eccv/HeSF20) [provisional CISPA link]
+- 2020: [Synthetic Convolutional Features for Improved Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2009-08849)
+- 2020: [Towards Automated Testing and Robustification by Semantic Adversarial Data Generation.](https://dblp.org/rec/conf/eccv/ShettyFS20) [provisional CISPA link]
+- 2020: [Towards Causal VQA: Revealing and Reducing Spurious Correlations by Invariant and Covariant Semantic Editing.](https://dblp.org/rec/conf/cvpr/AgarwalSF20) [provisional CISPA link]
+- 2020: [Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning](https://doi.org/10.22028/d291-47370) [metadata conflict retained] [provisional CISPA link]
+- 2020: [Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning.](https://dblp.org/rec/conf/uss/0001B0F020)
+- 2020: [VisualPhishNet: Zero-Day Phishing Website Detection by Visual Similarity.](https://dblp.org/rec/conf/ccs/AbdelnabiKF20) [provisional CISPA link]
+- 2019: ["Best-of-Many-Samples" Distribution Matching](https://doi.org/10.48550/arxiv.1909.12598)
+- 2019: ["Best-of-Many-Samples" Distribution Matching.](https://dblp.org/rec/journals/corr/abs-1909-12598)
+- 2019: [Answering Visual What-If Questions: From Actions to Predicted Scene Descriptions](https://doi.org/10.1007/978-3-030-11009-3_32) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Attributing Fake Images to GANs: Learning and Analyzing GAN Fingerprints.](https://dblp.org/rec/conf/iccv/Yu0F19) [provisional CISPA link]
+- 2019: [Bayesian Prediction of Future Street Scenes using Synthetic Likelihoods.](https://dblp.org/rec/conf/iclr/BhattacharyyaFS19)
+- 2019: [Conditional Flow Variational Autoencoders for Structured Sequence Prediction](https://doi.org/10.48550/arxiv.1908.09008) [provisional CISPA link]
+- 2019: [Conditional Flow Variational Autoencoders for Structured Sequence Prediction.](https://dblp.org/rec/journals/corr/abs-1908-09008)
+- 2019: [Deep Appearance Maps.](https://dblp.org/rec/conf/iccv/Maximov0LF19) [provisional CISPA link]
+- 2019: [Fashion Is Taking Shape: Understanding Clothing Preference Based on Body Shape From Online Sources.](https://dblp.org/rec/conf/wacv/SattarPF19) [provisional CISPA link]
+- 2019: [GAN-Leaks: A Taxonomy of Membership Inference Attacks against GANs.](https://dblp.org/rec/journals/corr/abs-1909-03935)
+- 2019: [Gradient-Leaks: Understanding Deanonymization in Federated Learning](https://openalex.org/W3005783430)
+- 2019: [Interpretability Beyond Classification Output: Semantic Bottleneck Networks](https://doi.org/10.48550/arxiv.1907.10882) [provisional CISPA link]
+- 2019: [Interpretability Beyond Classification Output: Semantic Bottleneck Networks.](https://dblp.org/rec/journals/corr/abs-1907-10882)
+- 2019: [Knockoff Nets: Stealing Functionality of Black-Box Models.](https://dblp.org/rec/conf/cvpr/OrekondySF19) [provisional CISPA link]
+- 2019: [Learning Manipulation under Physics Constraints with Visual Perception](https://doi.org/10.48550/arxiv.1904.09860)
+- 2019: [Learning Manipulation under Physics Constraints with Visual Perception.](https://dblp.org/rec/journals/corr/abs-1904-09860)
+- 2019: [ML-Leaks: Model and Data Independent Membership Inference Attacks and Defenses on Machine Learning Models](https://doi.org/10.14722/ndss.2019.23119) [provisional CISPA link]
+- 2019: [ML-Leaks: Model and Data Independent Membership Inference Attacks and Defenses on Machine Learning Models.](https://dblp.org/rec/conf/ndss/Salem0HBF019)
+- 2019: [MPIIGaze: Real-World Dataset and Deep Appearance-Based Gaze Estimation](https://doi.org/10.60882/cispa.24612576) [provisional CISPA link]
+- 2019: [MPIIGaze: Real-World Dataset and Deep Appearance-Based Gaze Estimation.](https://dblp.org/rec/journals/pami/ZhangSFB19) [metadata conflict retained]
+- 2019: [Not Using the Car to See the Sidewalk - Quantifying and Controlling the Effects of Context in Classification and Segmentation.](https://dblp.org/rec/conf/cvpr/ShettySF19) [provisional CISPA link]
+- 2019: [Pattern Recognition: 40th German Conference, GCPR 2018, Stuttgart, Germany, October 9-12, 2018, Proceedings](https://doi.org/10.60882/cispa.24614919) [provisional CISPA link]
+- 2019: [Prediction Poisoning: Utility-Constrained Defenses Against Model Stealing Attacks.](https://dblp.org/rec/journals/corr/abs-1906-10908)
+- 2019: [SampleFix: Learning to Correct Programs by Sampling Diverse Fixes.](https://dblp.org/rec/journals/corr/abs-1906-10502)
+- 2019: [SampleFix: Learning to Generate Functionally Diverse Fixes](https://doi.org/10.48550/arxiv.1906.10502)
+- 2019: [Segmentations-Leak: Membership Inference Attacks and Defenses in Semantic Image Segmentation.](https://dblp.org/rec/journals/corr/abs-1912-09685)
+- 2019: [Shape Evasion: Preventing Body Shape Inference of Multi-Stage Approaches.](https://dblp.org/rec/journals/corr/abs-1905-11503)
+- 2019: [Time-Conditioned Action Anticipation in One Shot.](https://dblp.org/rec/conf/cvpr/KeFS19) [provisional CISPA link]
+- 2019: [Towards Causal VQA: Revealing and Reducing Spurious Correlations by Invariant and Covariant Semantic Editing.](https://dblp.org/rec/journals/corr/abs-1912-07538)
+- 2019: [Towards Reverse-Engineering Black-Box Neural Networks](https://doi.org/10.60882/cispa.24614901) [provisional CISPA link]
+- 2019: [Towards Reverse-Engineering Black-Box Neural Networks.](https://dblp.org/rec/series/lncs/OhSF19)
+- 2019: [Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning](https://doi.org/10.22028/d291-47370) [metadata conflict retained]
+- 2019: [Updates-Leak: Data Set Inference and Reconstruction Attacks in Online Learning.](https://dblp.org/rec/journals/corr/abs-1904-01067)
+- 2019: [WhiteNet: Phishing Website Detection by Visual Whitelists.](https://dblp.org/rec/journals/corr/abs-1909-00300)
+- 2018: [A Hybrid Model for Identity Obfuscation by Face Replacement](https://doi.org/10.48550/arxiv.1804.04779)
+- 2018: [A Hybrid Model for Identity Obfuscation by Face Replacement.](https://dblp.org/rec/conf/eccv/SunTXFTS18)
+- 2018: [A Hybrid Model for Identity Obfuscation by Face Replacement.](https://dblp.org/rec/journals/corr/abs-1804-04779)
+- 2018: [A4NT: Author Attribute Anonymity by Adversarial Training of Neural Machine Translation](https://doi.org/10.60882/cispa.24612720)
+- 2018: [A4NT: Author Attribute Anonymity by Adversarial Training of Neural Machine Translation.](https://dblp.org/rec/conf/uss/ShettySF18)
+- 2018: [Accurate and Diverse Sampling of Sequences Based on a "Best of Many" Sample Objective.](https://dblp.org/rec/conf/cvpr/BhattacharyyaSF18)
+- 2018: [Accurate and Diverse Sampling of Sequences based on a "Best of Many" Sample Objective.](https://dblp.org/rec/journals/corr/abs-1806-07772)
+- 2018: [Advanced Steel Microstructural Classification by Deep Learning Methods](https://doi.org/10.1038/s41598-018-20037-5)
+- 2018: [Adversarial Scene Editing: Automatic Object Removal from Weak Supervision](https://doi.org/10.48550/arxiv.1806.01911)
+- 2018: [Adversarial Scene Editing: Automatic Object Removal from Weak Supervision.](https://dblp.org/rec/conf/nips/ShettyFS18)
+- 2018: [Answering Visual What-If Questions: From Actions to Predicted Scene Descriptions](https://doi.org/10.48550/arxiv.1809.03707)
+- 2018: [Answering Visual What-If Questions: From Actions to Predicted Scene Descriptions.](https://dblp.org/rec/conf/eccv/WagnerBS0MFL18) [metadata conflict retained]
+- 2018: [Answering Visual What-If Questions: From Actions to Predicted Scene Descriptions.](https://dblp.org/rec/journals/corr/abs-1809-03707)
+- 2018: [Attributing Fake Images to GANs: Analyzing Fingerprints in Generated Images.](https://dblp.org/rec/journals/corr/abs-1811-08180)
+- 2018: [Bayesian Prediction of Future Street Scenes using Synthetic Likelihoods](https://doi.org/10.48550/arxiv.1810.00746)
+- 2018: [Bayesian Prediction of Future Street Scenes using Synthetic Likelihoods.](https://dblp.org/rec/journals/corr/abs-1810-00746)
+- 2018: [Connecting Pixels to Privacy and Utility: Automatic Redaction of Private Information in Images.](https://dblp.org/rec/conf/cvpr/OrekondyFS18)
+- 2018: [Deep Appearance Maps.](https://dblp.org/rec/journals/corr/abs-1804-00863)
+- 2018: [Disentangled Person Image Generation.](https://dblp.org/rec/conf/cvpr/MaSGGSF18)
+- 2018: [Diverse Conditional Image Generation by Stochastic Regression with Latent Drop-Out Codes.](https://dblp.org/rec/conf/eccv/HeSF18)
+- 2018: [Diverse Conditional Image Generation by Stochastic Regression with Latent Drop-Out Codes.](https://dblp.org/rec/journals/corr/abs-1808-01121)
+- 2018: [Fashion is Taking Shape: Understanding Clothing Preference Based on Body Shape From Online Sources.](https://dblp.org/rec/journals/corr/abs-1807-03235)
+- 2018: [Knockoff Nets: Stealing Functionality of Black-Box Models.](https://dblp.org/rec/journals/corr/abs-1812-02766)
+- 2018: [Learning GAN fingerprints towards Image Attribution](https://openalex.org/W2933518168)
+- 2018: [Long-Term Image Boundary Prediction.](https://dblp.org/rec/conf/aaai/BhattacharyyaMS18)
+- 2018: [Long-Term On-Board Prediction of People in Traffic Scenes Under Uncertainty.](https://dblp.org/rec/conf/cvpr/BhattacharyyaFS18)
+- 2018: [ML-Leaks: Model and Data Independent Membership Inference Attacks and Defenses on Machine Learning Models.](https://dblp.org/rec/journals/corr/abs-1806-01246)
+- 2018: [MLCapsule: Guarded Offline Deployment of Machine Learning as a Service.](https://dblp.org/rec/journals/corr/abs-1808-00590)
+- 2018: [Natural and Effective Obfuscation by Head Inpainting.](https://dblp.org/rec/conf/cvpr/SunMOGSF18)
+- 2018: [Not Using the Car to See the Sidewalk: Quantifying and Controlling the Effects of Context in Classification and Segmentation.](https://dblp.org/rec/journals/corr/abs-1812-06707)
+- 2018: [Person Recognition in Personal Photo Collections](https://doi.org/10.1109/tpami.2018.2877588) [metadata conflict retained]
+- 2018: [Reflectance and Natural Illumination from Single-Material Specular Objects Using Deep Learning.](https://dblp.org/rec/journals/pami/GeorgoulisRRGFG18) [metadata conflict retained]
+- 2018: [Sequential Attacks on Agents for Long-Term Adversarial Goals](https://doi.org/10.48550/arxiv.1805.12487)
+- 2018: [Sequential Attacks on Agents for Long-Term Adversarial Goals.](https://dblp.org/rec/journals/corr/abs-1805-12487)
+- 2018: [Towards Reverse-Engineering Black-Box Neural Networks.](https://dblp.org/rec/conf/iclr/OhAFS18)
+- 2018: [Understanding and Controlling User Linkability in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-1805-05838)
+- 2017: [$A^{4}NT$: Author Attribute Anonymity by Adversarial Training of Neural Machine Translation](https://doi.org/10.48550/arxiv.1711.01921)
+- 2017: [A Domain Based Approach to Social Relation Recognition.](https://dblp.org/rec/conf/cvpr/SunSF17)
+- 2017: [A Domain Based Approach to Social Relation Recognition.](https://dblp.org/rec/journals/corr/SunSF17)
+- 2017: [A4NT: Author Attribute Anonymity by Adversarial Training of Neural Machine Translation.](https://dblp.org/rec/journals/corr/abs-1711-01921)
+- 2017: [Acquiring Target Stacking Skills by Goal-Parameterized Deep Reinforcement Learning](https://doi.org/10.48550/arxiv.1711.00267)
+- 2017: [Acquiring Target Stacking Skills by Goal-Parameterized Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-1711-00267)
+- 2017: [Advanced Steel Microstructure Classification by Deep Learning Methods.](https://dblp.org/rec/journals/corr/AzimiBEFM17)
+- 2017: [Adversarial Image Perturbation for Privacy Protection - A Game Theory Perspective.](https://dblp.org/rec/journals/corr/OhFS17)
+- 2017: [Adversarial Image Perturbation for Privacy Protection A Game Theory Perspective.](https://dblp.org/rec/conf/iccv/OhFS17)
+- 2017: [Ask Your Neurons: A Deep Learning Approach to Visual Question Answering.](https://dblp.org/rec/journals/ijcv/MalinowskiRF17)
+- 2017: [Connecting Pixels to Privacy and Utility: Automatic Redaction of Private Information in Images.](https://dblp.org/rec/journals/corr/abs-1712-01066)
+- 2017: [Disentangled Person Image Generation](https://doi.org/10.48550/arxiv.1712.02621)
+- 2017: [Disentangled Person Image Generation.](https://dblp.org/rec/journals/corr/abs-1712-02621)
+- 2017: [Exploiting Saliency for Object Segmentation from Image Level Labels.](https://dblp.org/rec/conf/cvpr/OhBKAFS17)
+- 2017: [Exploiting saliency for object segmentation from image level labels.](https://dblp.org/rec/journals/corr/OhBKAFS17)
+- 2017: [It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation.](https://dblp.org/rec/conf/cvpr/ZhangSFB17)
+- 2017: [Learning Dilation Factors for Semantic Segmentation of Street Scenes.](https://dblp.org/rec/conf/dagm/HeKSF17)
+- 2017: [Learning Dilation Factors for Semantic Segmentation of Street Scenes.](https://dblp.org/rec/journals/corr/abs-1709-01956)
+- 2017: [Long-Term On-Board Prediction of Pedestrians in Traffic Scenes](https://openalex.org/W2898998103)
+- 2017: [Long-Term On-Board Prediction of People in Traffic Scenes under Uncertainty.](https://dblp.org/rec/journals/corr/abs-1711-09026)
+- 2017: [MPIIGaze: Real-World Dataset and Deep Appearance-Based Gaze Estimation](https://doi.org/10.1109/tpami.2017.2778103) [metadata conflict retained]
+- 2017: [MPIIGaze: Real-World Dataset and Deep Appearance-Based Gaze Estimation.](https://dblp.org/rec/journals/corr/abs-1711-09017)
+- 2017: [Natural and Effective Obfuscation by Head Inpainting](https://doi.org/10.48550/arxiv.1711.09001)
+- 2017: [Natural and Effective Obfuscation by Head Inpainting.](https://dblp.org/rec/journals/corr/abs-1711-09001)
+- 2017: [Novel Views of Objects from a Single Image.](https://dblp.org/rec/journals/pami/RematasNRFT17) [metadata conflict retained]
+- 2017: [Person Recognition in Social Media Photos.](https://dblp.org/rec/journals/corr/abs-1710-03224)
+- 2017: [Predicting the Category and Attributes of Visual Search Targets Using Deep Gaze Pooling.](https://dblp.org/rec/conf/iccvw/SattarBF17)
+- 2017: [Reflectance and Natural Illumination from Single-Material Specular Objects Using Deep Learning](https://doi.org/10.1109/tpami.2017.2742999) [metadata conflict retained]
+- 2017: [STD2P: RGBD Semantic Segmentation Using Spatio-Temporal Data-Driven Pooling.](https://dblp.org/rec/conf/cvpr/HeCKF17)
+- 2017: [Speaking the Same Language: Matching Machine to Human Captions by Adversarial Training](https://doi.org/10.1109/iccv.2017.445)
+- 2017: [Speaking the Same Language: Matching Machine to Human Captions by Adversarial Training](https://doi.org/10.48550/arxiv.1703.10476)
+- 2017: [Speaking the Same Language: Matching Machine to Human Captions by Adversarial Training.](https://dblp.org/rec/conf/iccv/ShettyRHFS17)
+- 2017: [Towards Reverse-Engineering Black-Box Neural Networks](https://doi.org/10.48550/arxiv.1711.01768)
+- 2017: [Towards Segmenting Consumer Stereo Videos: Benchmark, Baselines and Ensembles](https://doi.org/10.1007/978-3-319-54193-8_24) [metadata conflict retained]
+- 2017: [Towards a Visual Privacy Advisor: Understanding and Predicting Privacy Risks in Images.](https://dblp.org/rec/conf/iccv/OrekondySF17)
+- 2017: [Towards a Visual Privacy Advisor: Understanding and Predicting Privacy Risks in Images.](https://dblp.org/rec/journals/corr/OrekondySF17)
+- 2017: [Visual Decoding of Targets During Visual Search From Human Eye Fixations](https://doi.org/10.48550/arxiv.1706.05993)
+- 2017: [Visual Decoding of Targets During Visual Search From Human Eye Fixations.](https://dblp.org/rec/journals/corr/SattarFB17)
+- 2017: [Visual Stability Prediction and Its Application to Manipulation.](https://dblp.org/rec/conf/aaaiss/0003LF17)
+- 2017: [Visual stability prediction for robotic manipulation.](https://dblp.org/rec/conf/icra/0003LF17)
+- 2017: [What is Around the Camera?](https://dblp.org/rec/conf/iccv/GeorgoulisRRFTG17)
+- 2017: [Whitening Black-Box Neural Networks.](https://dblp.org/rec/journals/corr/abs-1711-01768)
+- 2016: [Advanced Microstructure Classification of Steel by Classic and Deep Learning Methods](https://openalex.org/W2591995148)
+- 2016: [Ask Your Neurons Again: Analysis of Deep Methods with Global Image Representation](https://openalex.org/W2589334552)
+- 2016: [Ask Your Neurons: A Deep Learning Approach to Visual Question Answering.](https://dblp.org/rec/journals/corr/MalinowskiRF16)
+- 2016: [Contextual Media Retrieval Using Natural Language Queries.](https://dblp.org/rec/journals/corr/ChowdhuryMBF16)
+- 2016: [DeLight-Net: Decomposing Reflectance Maps into Specular Materials and Natural Illumination](https://doi.org/10.48550/arxiv.1603.08240)
+- 2016: [DeLight-Net: Decomposing Reflectance Maps into Specular Materials and Natural Illumination.](https://dblp.org/rec/journals/corr/GeorgoulisRRFGT16)
+- 2016: [Deep Learning for Filling Blanks in Image Captions](https://openalex.org/W2582249980)
+- 2016: [Deep Reflectance Maps.](https://dblp.org/rec/conf/cvpr/RematasRFGT16)
+- 2016: [Demo: I-Pic: A Platform for Privacy-Compliant Image Capture.](https://dblp.org/rec/conf/mobisys/AdityaSDOBFSBW16a)
+- 2016: [Faceless Person Recognition: Privacy Implications in Social Media.](https://dblp.org/rec/conf/eccv/OhBFS16)
+- 2016: [Faceless Person Recognition; Privacy Implications in Social Media](https://doi.org/10.48550/arxiv.1607.08438)
+- 2016: [Faceless Person Recognition; Privacy Implications in Social Media.](https://dblp.org/rec/journals/corr/OhBFS16)
+- 2016: [I-Pic: A Platform for Privacy-Compliant Image Capture.](https://dblp.org/rec/conf/mobisys/AdityaSDOBFSBW16)
+- 2016: [It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation.](https://dblp.org/rec/journals/corr/ZhangSFB16)
+- 2016: [Learning to Detect Visual Grasp Affordance.](https://dblp.org/rec/journals/tase/SongFGD16)
+- 2016: [Learning to Select Long-Track Features for Structure-From-Motion and Visual SLAM.](https://dblp.org/rec/conf/dagm/ScheerFG16)
+- 2016: [Long Term Boundary Extrapolation for Deterministic Motion](https://openalex.org/W2589638599)
+- 2016: [Long-Term Image Boundary Extrapolation.](https://dblp.org/rec/journals/corr/BhattacharyyaMS16)
+- 2016: [Long-Term Image Boundary Prediction](https://doi.org/10.48550/arxiv.1611.08841)
+- 2016: [Mean Box Pooling: A Rich Image Representation and Output Embedding for the Visual Madlibs Task](https://doi.org/10.5244/c.30.111)
+- 2016: [Mean Box Pooling: A Rich Image Representation and Output Embedding for the Visual Madlibs Task.](https://dblp.org/rec/conf/bmvc/MalinowskiMF16)
+- 2016: [Multi-Cue Zero-Shot Learning with Strong Supervision](https://doi.org/10.48550/arxiv.1603.08754)
+- 2016: [Multi-Cue Zero-Shot Learning with Strong Supervision.](https://dblp.org/rec/journals/corr/AkataMFS16)
+- 2016: [Multi-cue Zero-Shot Learning with Strong Supervision.](https://dblp.org/rec/conf/cvpr/AkataMFS16)
+- 2016: [Natural Illumination from Multiple Materials Using Deep Learning.](https://dblp.org/rec/journals/corr/GeorgoulisRRFTG16)
+- 2016: [Novel Views of Objects from a Single Image](https://doi.org/10.1109/tpami.2016.2601093) [metadata conflict retained]
+- 2016: [Novel Views of Objects from a Single Image.](https://dblp.org/rec/journals/corr/RematasNRFT16)
+- 2016: [Predicting the Category and Attributes of Mental Pictures Using Deep Gaze Pooling.](https://dblp.org/rec/journals/corr/SattarBF16)
+- 2016: [RGBD Semantic Segmentation Using Spatio-Temporal Data-Driven Pooling.](https://dblp.org/rec/journals/corr/HeCKF16)
+- 2016: [Recognition of ongoing complex activities by sequence prediction over a hierarchical label space.](https://dblp.org/rec/conf/wacv/0003F16)
+- 2016: [Spatio-Temporal Image Boundary Extrapolation](https://doi.org/10.48550/arxiv.1605.07363)
+- 2016: [Spatio-Temporal Image Boundary Extrapolation.](https://dblp.org/rec/journals/corr/BhattacharyyaMF16)
+- 2016: [To Fall Or Not To Fall: A Visual Approach to Physical Stability Prediction](https://doi.org/10.48550/arxiv.1604.00066)
+- 2016: [To Fall Or Not To Fall: A Visual Approach to Physical Stability Prediction.](https://dblp.org/rec/journals/corr/0003ALF16)
+- 2016: [Towards Segmenting Consumer Stereo Videos: Benchmark, Baselines and Ensembles.](https://dblp.org/rec/conf/accv/ChiuGF16) [metadata conflict retained]
+- 2016: [Towards Segmenting Consumer Stereo Videos: Benchmark, Baselines and Ensembles.](https://dblp.org/rec/journals/corr/ChiuGF16)
+- 2016: [Tutorial on Answering Questions about Images with Deep Learning](https://doi.org/10.48550/arxiv.1610.01076)
+- 2016: [Tutorial on Answering Questions about Images with Deep Learning.](https://dblp.org/rec/journals/corr/MalinowskiF16)
+- 2016: [VConv-DAE: Deep Volumetric Shape Learning Without Object Labels](https://doi.org/10.48550/arxiv.1604.03755)
+- 2016: [VConv-DAE: Deep Volumetric Shape Learning Without Object Labels.](https://dblp.org/rec/conf/eccv/SharmaGF16)
+- 2016: [VConv-DAE: Deep Volumetric Shape Learning Without Object Labels.](https://dblp.org/rec/journals/corr/SharmaGF16)
+- 2016: [Visual Stability Prediction and Its Application to Manipulation](https://doi.org/10.48550/arxiv.1609.04861)
+- 2016: [Visual Stability Prediction and Its Application to Manipulation.](https://dblp.org/rec/journals/corr/0003LF16)
+- 2016: [Xplore-M-Ego: Contextual Media Retrieval Using Natural Language Queries.](https://dblp.org/rec/conf/mir/ChowdhuryMBF16)

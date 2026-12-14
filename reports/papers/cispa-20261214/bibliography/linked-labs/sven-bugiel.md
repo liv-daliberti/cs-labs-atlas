@@ -1,0 +1,81 @@
+# Sven Bugiel
+
+Canonical PI: Sven Bugiel.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/bugiel](https://cispa.de/en/research/groups/bugiel).
+
+- 2026: [A Systematic Review of Migration-Relevant Software Idioms and Their Interactions with Capability Systems](https://doi.org/10.5281/zenodo.21493252) [provisional CISPA link]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App](https://doi.org/10.60882/cispa.31125484) [metadata conflict retained] [provisional CISPA link]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App Users and Their Implications on Privacy](https://doi.org/10.60882/cispa.31125484) [metadata conflict retained]
+- 2026: [From Discovery to Decisions: Archetypal Journeys of Mobile App Users and Their Implications on Privacy.](https://dblp.org/rec/conf/chi/RiyadhBHHKB26) [provisional CISPA link]
+- 2026: [High Impedance: Analysis of Publicly Disclosed Vulnerabilities in FPGA IP Cores.](https://dblp.org/rec/conf/eurosp/ChowdhuryAB26) [provisional CISPA link]
+- 2026: [SoK: Capability Operating Systems: Is the Future Finally Here?](https://doi.org/10.60882/cispa.32771841) [provisional CISPA link]
+- 2026: [Trust Nothing: RTOS Security without Run-Time Software TCB](https://doi.org/10.60882/cispa.32771799) [provisional CISPA link]
+- 2026: [Trust Nothing: RTOS Security without Run-Time Software TCB (Extended Version).](https://dblp.org/rec/journals/corr/abs-2603-08400) [provisional CISPA link]
+- 2025: [Permission Rationales in the Web Ecosystem: An Exploration of Rationale Text and Design Patterns.](https://dblp.org/rec/conf/chi/ElbitarKHSEPB25) [provisional CISPA link]
+- 2025: [Stack Overflow Meets Replication: Security Research Amid Evolving Code Snippets](https://doi.org/10.5281/zenodo.14733195) [provisional CISPA link]
+- 2025: [Stack Overflow Meets Replication: Security Research Amid Evolving Code Snippets (Extended Version).](https://dblp.org/rec/journals/corr/abs-2501-16948) [provisional CISPA link]
+- 2025: [Stack Overflow Meets Replication: Security Research Amid Evolving Code Snippets.](https://dblp.org/rec/conf/uss/JallowB25)
+- 2025: [The Power of Words: A Comprehensive Analysis of Rationales and Their Effects on Users' Permission Decisions](https://doi.org/10.14722/ndss.2025.230544) [provisional CISPA link]
+- 2025: [The Power of Words: A Comprehensive Analysis of Rationales and Their Effects on Users' Permission Decisions.](https://dblp.org/rec/conf/ndss/ElbitarHB25)
+- 2024: [Measuring the Effects of Stack Overflow Code Snippet Evolution on Open-Source Software Security](https://doi.org/10.22028/d291-47267)
+- 2024: [Measuring the Effects of Stack Overflow Code Snippet Evolution on Open-Source Software Security.](https://dblp.org/rec/conf/sp/JallowSBB24) [provisional CISPA link]
+- 2024: [Work-in-Progress: Northcape: Embedded Real-Time Capability-Based Addressing.](https://dblp.org/rec/conf/eurosp/AckermannMB24) [provisional CISPA link]
+- 2023: [A Systematic Study of the Consistency of Two-Factor Authentication User Journeys on Top-Ranked Websites](https://doi.org/10.14722/ndss.2023.23362) [provisional CISPA link]
+- 2023: [A Systematic Study of the Consistency of Two-Factor Authentication User Journeys on Top-Ranked Websites](https://doi.org/10.22028/d291-47289)
+- 2023: [A Systematic Study of the Consistency of Two-Factor Authentication User Journeys on Top-Ranked Websites.](https://dblp.org/rec/conf/ndss/Lyastani0B23)
+- 2023: [TALUS: Reinforcing TEE Confidentiality with Cryptographic Coprocessors (Technical Report).](https://dblp.org/rec/journals/corr/abs-2306-03643) [provisional CISPA link]
+- 2023: [TALUS: Reinforcing TEE Confidentiality with Cryptographic Coprocessors.](https://dblp.org/rec/conf/fc/ChakrabortySB23) [provisional CISPA link]
+- 2022: [A Systematic Study of the Consistency of Two-Factor Authentication User Journeys on Top-Ranked Websites (Extended Version).](https://dblp.org/rec/journals/corr/abs-2210-09373)
+- 2021: [A11y and Privacy don't have to be mutually exclusive: Constraining Accessibility Service Misuse on Android](https://doi.org/10.22028/d291-47490) [provisional CISPA link]
+- 2021: [A11y and Privacy don't have to be mutually exclusive: Constraining Accessibility Service Misuse on Android.](https://dblp.org/rec/conf/uss/00100B21)
+- 2021: [Bringing Balance to the Force: Dynamic Analysis of the Android Application Framework](https://doi.org/10.14722/ndss.2021.23106) [provisional CISPA link]
+- 2021: [Bringing Balance to the Force: Dynamic Analysis of the Android Application Framework.](https://dblp.org/rec/conf/ndss/DawoudB21)
+- 2021: [Explanation Beats Context: The Effect of Timing & Rationales on Users' Runtime Permission Decisions](https://doi.org/10.22028/d291-47491)
+- 2021: [Explanation Beats Context: The Effect of Timing & Rationales on Users' Runtime Permission Decisions.](https://dblp.org/rec/conf/uss/Elbitar0N0B21) [provisional CISPA link]
+- 2021: [Explanation Beats Context: The Effect of Timing and Rationales on Users' Runtime Permission Decisions](https://doi.org/10.60882/cispa.24613785) [provisional CISPA link]
+- 2021: [Towards a Principled Approach for Dynamic Analysis of Android's Middleware](https://doi.org/10.48550/arxiv.2110.05619) [provisional CISPA link]
+- 2021: [Towards a Principled Approach for Dynamic Analysis of Android's Middleware.](https://dblp.org/rec/journals/corr/abs-2110-05619)
+- 2020: [Is FIDO2 the Kingslayer of User Authentication? A Comparative Usability Study of FIDO2 Passwordless Authentication](https://doi.org/10.22028/d291-47332)
+- 2020: [Is FIDO2 the Kingslayer of User Authentication? A Comparative Usability Study of FIDO2 Passwordless Authentication.](https://dblp.org/rec/conf/sp/LyastaniSN0B20) [provisional CISPA link]
+- 2020: [Up2Dep: Android Tool Support to Fix Insecure Code Dependencies](https://openalex.org/W3164619496)
+- 2020: [Up2Dep: Android Tool Support to Fix Insecure Code Dependencies](https://doi.org/10.22028/d291-47325)
+- 2020: [Up2Dep: Android Tool Support to Fix Insecure Code Dependencies.](https://dblp.org/rec/conf/acsac/NguyenD0B20) [provisional CISPA link]
+- 2019: [DroidCap: OS Support for Capability-based Permissions in Android](https://doi.org/10.14722/ndss.2019.23398) [provisional CISPA link]
+- 2019: [DroidCap: OS Support for Capability-based Permissions in Android.](https://dblp.org/rec/conf/ndss/DawoudB19)
+- 2019: [Let History not Repeat Itself (this Time) - Tackling WebAuthn Developer Issues Early On](https://doi.org/10.60882/cispa.24614541) [provisional CISPA link]
+- 2019: [Poster](https://doi.org/10.1145/3319535.3363283) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Poster: Let History not Repeat Itself (this Time) - Tackling WebAuthn Developer Issues Early On.](https://dblp.org/rec/conf/ccs/AlamKB19) [metadata conflict retained]
+- 2019: [Secure multi-execution in Android.](https://dblp.org/rec/conf/sac/Chakraborty0B19)
+- 2019: [Short Text, Large Effect: Measuring the Impact of User Reviews on Android App Security & Privacy.](https://dblp.org/rec/conf/sp/NguyenD0B19) [provisional CISPA link]
+- 2019: [Short Text, Large Effect: Measuring the Impact of User Reviews on Android App Security and Privacy](https://doi.org/10.60882/cispa.24612894) [provisional CISPA link]
+- 2019: [Up-To-Crash: Evaluating Third-Party Library Updatability on Android](https://doi.org/10.22028/d291-47351)
+- 2019: [Up-To-Crash: Evaluating Third-Party Library Updatability on Android.](https://dblp.org/rec/conf/eurosp/HuangBB019) [provisional CISPA link]
+- 2019: [simFIDO](https://doi.org/10.1145/3319535.3363258) [metadata conflict retained] [provisional CISPA link]
+- 2019: [simFIDO: FIDO2 User Authentication with simTPM](https://doi.org/10.60882/cispa.24614544) [provisional CISPA link]
+- 2019: [simFIDO: FIDO2 User Authentication with simTPM.](https://dblp.org/rec/conf/ccs/ChakrabortyB19) [metadata conflict retained]
+- 2019: [simTPM: User-centric TPM for Mobile Devices](https://doi.org/10.60882/cispa.24612963) [provisional CISPA link]
+- 2019: [simTPM: User-centric TPM for Mobile Devices (Technical Report)](https://doi.org/10.48550/arxiv.1905.08164) [provisional CISPA link]
+- 2019: [simTPM: User-centric TPM for Mobile Devices (Technical Report).](https://dblp.org/rec/journals/corr/abs-1905-08164)
+- 2019: [simTPM: User-centric TPM for Mobile Devices.](https://dblp.org/rec/conf/uss/ChakrabortyHB19)
+- 2018: [Better managed than memorized? Studying the Impact of Managers on Password Strength and Reuse](https://doi.org/10.22028/d291-47372)
+- 2018: [Better managed than memorized? Studying the Impact of Managers on Password Strength and Reuse.](https://dblp.org/rec/conf/uss/LyastaniSF0B18)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators](https://doi.org/10.22028/d291-47376)
+- 2018: [The Rise of the Citizen Developer: Assessing the Security Impact of Online App Generators.](https://dblp.org/rec/conf/sp/OltroggeDSAFRPB18)
+- 2017: [ARTist: The Android Runtime Instrumentation and Security Toolkit.](https://dblp.org/rec/conf/eurosp/0001BSSW17)
+- 2017: [Keep me Updated: An Empirical Study of Third-Party Library Updatability on Android.](https://dblp.org/rec/conf/ccs/DerrBFA017)
+- 2017: [Seamless In-App Ad Blocking on Stock Android.](https://dblp.org/rec/conf/sp/0001BSW17)
+- 2017: [Studying the Impact of Managers on Password Strength and Reuse](https://doi.org/10.48550/arxiv.1712.08940)
+- 2017: [Studying the Impact of Managers on Password Strength and Reuse.](https://dblp.org/rec/journals/corr/abs-1712-08940)
+- 2017: [The ART of App Compartmentalization: Compiler-based Library Privilege Separation on Stock Android.](https://dblp.org/rec/conf/ccs/HuangSB017)
+- 2016: [ARTist: The Android Runtime Instrumentation and Security Toolkit](https://doi.org/10.48550/arxiv.1607.06619)
+- 2016: [ARTist: The Android Runtime Instrumentation and Security Toolkit.](https://dblp.org/rec/journals/corr/0001BSSW16)
+- 2016: [Autonome Systeme.](https://dblp.org/rec/journals/dud/NurnbergerB16)
+- 2016: [Boxify: Bringing Full-Fledged App Sandboxing to Stock Android.](https://dblp.org/rec/journals/usenix-login/0001BSS16)
+- 2016: [On Demystifying the Android Application Framework: Re-Visiting Android Permission Specification Analysis.](https://dblp.org/rec/conf/uss/0001BDMOW16)
+- 2016: [POSTER: The ART of App Compartmentalization.](https://dblp.org/rec/conf/ccs/0001BHS16)
+- 2016: [R-Droid: Leveraging Android App Analysis with Static Slice Optimization.](https://dblp.org/rec/conf/ccs/0001BDG016)
+- 2016: [Reliable Third-Party Library Detection in Android and its Security Applications.](https://dblp.org/rec/conf/ccs/0001BD16)
+- 2016: [SoK: Lessons Learned from Android Security Research for Appified Software Platforms.](https://dblp.org/rec/conf/sp/Acar0BFM016)

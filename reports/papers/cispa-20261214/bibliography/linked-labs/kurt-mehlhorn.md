@@ -1,0 +1,125 @@
+# Kurt Mehlhorn
+
+Canonical PI: Kurt Mehlhorn.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Website review: The recorded HTTP status belongs to the cited robots document, not the candidate homepage. The retained policy reader could not grant permission, so the target body was not fetched in that check. Earlier source/archive observations remain history; no website or archive absence is asserted.
+
+- 2026: [$$\textsf {EFX}$$ allocations and orientations on bipartite multi-graphs: a complete picture](https://doi.org/10.1007/s10458-026-09754-8) [metadata conflict retained]
+- 2026: [A Counterexample to EFX; n ≥ 3 Agents, m ≥ n + 5 Items, Monotone Valuations; via SAT-Solving.](https://dblp.org/rec/journals/corr/abs-2604-18216)
+- 2026: [A Formal Correctness Proof of Edmonds' Blossom Shrinking Algorithm.](https://dblp.org/rec/journals/jar/AbdulazizM26)
+- 2026: [Achieving EF1 and Epistemic EFX Guarantees Simultaneously.](https://dblp.org/rec/journals/corr/abs-2602-11732) [metadata conflict retained]
+- 2026: [EFX Allocations Exist on Multi-Graphs.](https://dblp.org/rec/journals/corr/abs-2606-18665)
+- 2026: [EFX Allocations Exist on Triangle-Free Multi-Graphs](https://doi.org/10.65109/xyoa9688)
+- 2026: [Gabow's $O(\sqrt{n}m)$ Maximum Cardinality Matching Algorithm, Revisited](https://doi.org/10.48550/arxiv.2603.22909) [metadata conflict retained]
+- 2026: [Gabow's O(√nm) Maximum Cardinality Matching Algorithm, Revisited.](https://dblp.org/rec/journals/corr/abs-2603-22909) [metadata conflict retained]
+- 2026: [Improving order with queues.](https://dblp.org/rec/journals/jco/KarrenbauerMMRTHS26)
+- 2026: [Maximizing Nash Social Welfare in Two-Value Instances: Delineating Tractability.](https://dblp.org/rec/journals/mor/AkramiCHMSSVVW26) [metadata conflict retained]
+- 2026: [The Power of Share-Based Notions in Proving Envy-Based Fairness Guarantees](https://doi.org/10.48550/arxiv.2602.11732) [metadata conflict retained]
+- 2026: [sf EFX allocations and orientations on bipartite multi-graphs: a complete picture.](https://dblp.org/rec/journals/aamas/AfshinmehrDKMR26) [metadata conflict retained]
+- 2025: [EFX Allocations Exist on Triangle-Free Multi-Graphs.](https://dblp.org/rec/journals/corr/abs-2512-21644)
+- 2025: [EFX Allocations and Orientations on Bipartite Multi-graphs: A Complete Picture.](https://dblp.org/rec/conf/ifaamas/AfshinmehrDKMR25)
+- 2025: [EFX: A Simpler Approach and an (Almost) Optimal Guarantee via Rainbow Cycle Number.](https://dblp.org/rec/journals/ior/AkramiACGMM25) [metadata conflict retained]
+- 2025: [Maximizing Nash Social Welfare in Two-Value Instances: Delineating Tractability](https://doi.org/10.1287/moor.2023.0204) [metadata conflict retained]
+- 2025: [Optimizing Car Resequencing on Mixed-Model Assembly Lines: Algorithm Development and Deployment.](https://dblp.org/rec/journals/corr/abs-2507-17422)
+- 2025: [Welfare-Optimal Serial Dictatorships Have Polynomial Query Complexity.](https://dblp.org/rec/conf/aaai/CaragiannisMR25)
+- 2024: [Approximate EFX and Exact tEFX Allocations for Indivisible Chores: Improved Algorithms.](https://dblp.org/rec/journals/corr/abs-2410-18655)
+- 2024: [EFX Allocations and Orientations on Bipartite Multi-graphs: A Complete Picture.](https://dblp.org/rec/journals/corr/abs-2410-17002)
+- 2024: [EFX Exists for Three Agents.](https://dblp.org/rec/journals/jacm/ChaudhuryGM24)
+- 2024: [EFX: A Simpler Approach and an (Almost) Optimal Guarantee via Rainbow Cycle Number](https://doi.org/10.1287/opre.2023.0433) [metadata conflict retained]
+- 2024: [Gabow's Cardinality Matching Algorithm in General Graphs: Implementation and Experiments.](https://dblp.org/rec/journals/corr/abs-2409-14849)
+- 2024: [Improving Envy Freeness up to Any Good Guarantees Through Rainbow Cycle Number.](https://dblp.org/rec/journals/mor/ChaudhuryGMMM24) [metadata conflict retained]
+- 2024: [MMS Approximations Under Additive Leveled Valuations.](https://dblp.org/rec/journals/corr/abs-2410-02274)
+- 2024: [Maximizing Nash Social Welfare in 2-Value Instances: A Simpler Proof for the Half-Integer Case.](https://dblp.org/rec/journals/corr/abs-2411-06924)
+- 2024: [Satiation in Fisher Markets and Approximation of Nash Social Welfare.](https://dblp.org/rec/journals/mor/Garg0M24) [metadata conflict retained]
+- 2024: [Self-organized transport in noisy dynamic networks](https://doi.org/10.1103/physreve.110.044310)
+- 2024: [Welfare-Optimal Serial Dictatorships have Polynomial Query Complexity.](https://dblp.org/rec/journals/corr/abs-2407-04474)
+- 2023: [EFX: A Simpler Approach and an (Almost) Optimal Guarantee via Rainbow Cycle Number.](https://dblp.org/rec/conf/sigecom/AkramiACGMM23)
+- 2023: [Fair and Efficient Allocation of Indivisible Chores with Surplus.](https://dblp.org/rec/conf/ijcai/AkramiCGMM23)
+- 2023: [Fair and Efficient Allocation of Indivisible Chores with Surplus.](https://dblp.org/rec/journals/corr/abs-2305-04788)
+- 2023: [Improving Envy Freeness up to Any Good Guarantees Through Rainbow Cycle Number](https://doi.org/10.1287/moor.2021.0252) [metadata conflict retained]
+- 2023: [Noise-Induced Network Topologies](https://doi.org/10.1103/physrevlett.130.267401)
+- 2023: [Randomized and Deterministic Maximin-share Approximations for Fractionally Subadditive Valuations](https://doi.org/10.52202/075280-2565)
+- 2023: [Randomized and Deterministic Maximin-share Approximations for Fractionally Subadditive Valuations.](https://dblp.org/rec/conf/nips/AkramiMSS23)
+- 2023: [Randomized and Deterministic Maximin-share Approximations for Fractionally Subadditive Valuations.](https://dblp.org/rec/journals/corr/abs-2308-14545)
+- 2023: [Satiation in Fisher Markets and Approximation of Nash Social Welfare](https://doi.org/10.1287/moor.2019.0129) [metadata conflict retained]
+- 2023: [Symposium on Simplicity in Algorithms (SOSA)](https://doi.org/10.1137/1.9781611977585)
+- 2022: [EFX Allocations: Simplifications and Improvements.](https://dblp.org/rec/journals/corr/abs-2205-07638)
+- 2022: [Fair Division of Indivisible Goods for a Class of Concave Valuations.](https://dblp.org/rec/journals/jair/ChaudhuryCGGHM22)
+- 2022: [Improving Order with Queues.](https://dblp.org/rec/journals/corr/abs-2207-02476)
+- 2022: [Maximizing Nash Social Welfare in 2-Value Instances.](https://dblp.org/rec/conf/aaai/AkramiC0MSSVVW22)
+- 2022: [Maximizing Nash Social Welfare in 2-Value Instances: The Half-Integer Case.](https://dblp.org/rec/journals/corr/abs-2207-10949)
+- 2022: [Physarum-inspired multi-commodity flow dynamics.](https://dblp.org/rec/journals/tcs/BonifaciFFKKMMS22)
+- 2022: [The Maximum-Level Vertex in an Arrangement of Lines.](https://dblp.org/rec/journals/dcg/HalperinHMOS22)
+- 2021: [A Little Charity Guarantees Almost Envy-Freeness.](https://dblp.org/rec/journals/siamcomp/ChaudhuryKMS21) [metadata conflict retained]
+- 2021: [Improving EFX Guarantees through Rainbow Cycle Number.](https://dblp.org/rec/conf/sigecom/ChaudhuryGMMM21)
+- 2021: [Improving EFX Guarantees through Rainbow Cycle Number.](https://dblp.org/rec/journals/corr/abs-2103-01628)
+- 2021: [Interplay of periodic dynamics and noise: Insights from a simple adaptive system](https://doi.org/10.1103/physreve.104.054215)
+- 2021: [Nash Social Welfare for 2-value Instances](https://doi.org/10.48550/arxiv.2106.14816)
+- 2021: [Nash Social Welfare for 2-value Instances.](https://dblp.org/rec/journals/corr/abs-2106-14816)
+- 2020: [A Little Charity Guarantees Almost Envy-Freeness](https://doi.org/10.1137/20m1359134) [metadata conflict retained]
+- 2020: [A Little Charity Guarantees Almost Envy-Freeness.](https://dblp.org/rec/conf/soda/ChaudhuryKMS20)
+- 2020: [Convergence of the non-uniform Physarum dynamics.](https://dblp.org/rec/journals/tcs/KarrenbauerKM20)
+- 2020: [Convergence of the non-uniform directed Physarum model.](https://dblp.org/rec/journals/tcs/FaccaKKM20)
+- 2020: [EFX Exists for Three Agents.](https://dblp.org/rec/conf/sigecom/ChaudhuryGM20)
+- 2020: [EFX Exists for Three Agents.](https://dblp.org/rec/journals/corr/abs-2002-05119)
+- 2020: [Physarum Multi-Commodity Flow Dynamics.](https://dblp.org/rec/journals/corr/abs-2009-01498)
+- 2020: [The Maximum-Level Vertex in an Arrangement of Lines.](https://dblp.org/rec/journals/corr/abs-2003-00518)
+- 2019: [A Little Charity Guarantees Almost Envy-Freeness.](https://dblp.org/rec/journals/corr/abs-1907-04596)
+- 2019: [Appetizer: Integer Arithmetic](https://doi.org/10.1007/978-3-030-25209-0_1)
+- 2019: [Collective Communication and Computation](https://doi.org/10.1007/978-3-030-25209-0_13)
+- 2019: [Convergence of the Non-Uniform Directed Physarum Model.](https://dblp.org/rec/journals/corr/abs-1906-07781)
+- 2019: [Convergence of the Non-Uniform Physarum Dynamics.](https://dblp.org/rec/journals/corr/abs-1901-07231)
+- 2019: [Earning and Utility Limits in Fisher Markets.](https://dblp.org/rec/journals/teco/BeiGHM19)
+- 2019: [Generic Approaches to Optimization](https://doi.org/10.1007/978-3-030-25209-0_12)
+- 2019: [Graph Representation](https://doi.org/10.1007/978-3-030-25209-0_8)
+- 2019: [Graph Traversal](https://doi.org/10.1007/978-3-030-25209-0_9)
+- 2019: [Introduction](https://doi.org/10.1007/978-3-030-25209-0_2)
+- 2019: [Load Balancing](https://doi.org/10.1007/978-3-030-25209-0_14)
+- 2019: [Priority Queues](https://doi.org/10.1007/978-3-030-25209-0_6)
+- 2019: [Ratio-Balanced Maximum Flows.](https://dblp.org/rec/journals/corr/abs-1902-11047)
+- 2019: [Ratio-balanced maximum flows.](https://dblp.org/rec/journals/ipl/AkramiMO19)
+- 2019: [Sequential and Parallel Algorithms and Data Structures - The Basic Toolbox](https://dblp.org/rec/books/sp/SandersMDD19)
+- 2019: [Shortest Paths](https://doi.org/10.1007/978-3-030-25209-0_10)
+- 2019: [Sorted Sequences](https://doi.org/10.1007/978-3-030-25209-0_7)
+- 2019: [The query complexity of a permutation-based variant of Mastermind.](https://dblp.org/rec/journals/dam/AfshaniADDLM19)
+- 2019: [Trustworthy Graph Algorithms](https://doi.org/10.4230/lipics.mfcs.2019.1) [metadata conflict retained]
+- 2019: [Trustworthy Graph Algorithms (Invited Talk).](https://dblp.org/rec/conf/mfcs/AbdulazizMN19) [metadata conflict retained]
+- 2019: [Trustworthy Graph Algorithms.](https://dblp.org/rec/journals/corr/abs-1907-04065)
+- 2019: [Two results on slime mold computations.](https://dblp.org/rec/journals/tcs/BeckerBKKM19) [metadata conflict retained]
+- 2018: [Approximating the Nash Social Welfare with Budget-Additive Valuations.](https://dblp.org/rec/conf/soda/GargHM18)
+- 2018: [Combinatorial Algorithms for General Linear Arrow-Debreu Markets.](https://dblp.org/rec/conf/fsttcs/ChaudhuryM18)
+- 2018: [Combinatorial Algorithms for General Linear Arrow-Debreu Markets.](https://dblp.org/rec/journals/corr/abs-1810-01237)
+- 2018: [Multi-Finger Binary Search Trees.](https://dblp.org/rec/conf/isaac/ChalermsookG0MS18)
+- 2018: [Multi-finger binary search trees.](https://dblp.org/rec/journals/corr/abs-1809-01759)
+- 2018: [On Fair Division for Indivisible Items.](https://dblp.org/rec/conf/fsttcs/ChaudhuryCG0HM18)
+- 2018: [On Fair Division of Indivisible Items](https://doi.org/10.48550/arxiv.1805.06232)
+- 2018: [On Fair Division of Indivisible Items.](https://dblp.org/rec/journals/corr/abs-1805-06232)
+- 2018: [On testing substitutability.](https://dblp.org/rec/journals/ipl/CroitoruM18)
+- 2018: [On testing substitutability.](https://dblp.org/rec/journals/corr/abs-1805-07642)
+- 2018: [The Query Complexity of a Permutation-Based Variant of Mastermind.](https://dblp.org/rec/journals/corr/abs-1812-08480)
+- 2018: [Two results on slime mold computations](https://doi.org/10.1016/j.tcs.2018.08.027) [metadata conflict retained]
+- 2017: [Approximating the Nash Social Welfare with Budget-Additive Valuations.](https://dblp.org/rec/journals/corr/GargHM17)
+- 2017: [Certifying 3-Edge-Connectivity.](https://dblp.org/rec/journals/algorithmica/MehlhornNS17)
+- 2017: [Earning Limits in Fisher Markets with Spending-Constraint Utilities.](https://dblp.org/rec/conf/sagt/BeiGHM17)
+- 2017: [Engineering DFS-Based Graph Algorithms](https://doi.org/10.48550/arxiv.1703.10023)
+- 2017: [Engineering DFS-Based Graph Algorithms.](https://dblp.org/rec/journals/corr/MehlhornN017)
+- 2017: [Two Results on Slime Mold Computations.](https://dblp.org/rec/journals/corr/BeckerBKKM17)
+- 2016: [A Note On Spectral Clustering.](https://dblp.org/rec/conf/esa/KolevM16)
+- 2016: [A still simpler way of introducing interior-point method for linear programming.](https://dblp.org/rec/journals/csr/MehlhornS16)
+- 2016: [Algorithms and Programs](https://doi.org/10.1017/s1062798715000381)
+- 2016: [An Improved Combinatorial Polynomial Algorithm for the Linear Arrow-Debreu Market.](https://dblp.org/rec/conf/soda/DuanGM16)
+- 2016: [An Integer Interior Point Method for Min-Cost Flow Using Arc Contractions and Deletions](https://doi.org/10.48550/arxiv.1612.04689)
+- 2016: [An Integer Interior Point Method for Min-Cost Flow Using Arc Contractions and Deletions.](https://dblp.org/rec/journals/corr/BeckerKM16)
+- 2016: [Computing Equilibria in Markets with Budget-Additive Utilities.](https://dblp.org/rec/conf/esa/BeiGHM16)
+- 2016: [Computing Equilibria in Markets with Budget-Additive Utilities.](https://dblp.org/rec/journals/corr/BeiGHM16)
+- 2016: [Computing real roots of real polynomials.](https://dblp.org/rec/journals/jsc/SagraloffM16)
+- 2016: [Fair Matchings and Related Problems.](https://dblp.org/rec/journals/algorithmica/HuangKM016)
+- 2016: [Improved balanced flow computation using parametric flow.](https://dblp.org/rec/journals/ipl/DarwishM16)
+- 2016: [Opposition Frameworks.](https://dblp.org/rec/conf/jelia/CroitoruM16)
+- 2016: [P. polycephalum Can Compute Shortest Paths](https://doi.org/10.4108/eai.3-12-2015.2262470)
+- 2016: [The landscape of bounds for binary search trees](https://doi.org/10.48550/arxiv.1603.04892)
+- 2016: [The landscape of bounds for binary search trees.](https://dblp.org/rec/journals/corr/ChalermsookG0MS16)
+- 2016: [Towards More Practical Linear Programming-based Techniques for Algorithmic Mechanism Design.](https://dblp.org/rec/journals/mst/ElbassioniMR16)
+- 2016: [Towards an open online repository of P. polycephalum networks and their corresponding graph representations](https://doi.org/10.4108/eai.3-12-2015.2262469)

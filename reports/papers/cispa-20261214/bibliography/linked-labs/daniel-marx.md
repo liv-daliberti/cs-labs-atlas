@@ -1,0 +1,220 @@
+# Dániel Marx
+
+Canonical PI: Dániel Marx.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/marx](https://cispa.de/en/research/groups/marx).
+
+- 2026: [Approximate Monotone Local Search for Weighted Problems.](https://dblp.org/rec/journals/algorithmica/EsmerKMNS26) [provisional CISPA link]
+- 2026: [Approximation Schemes for Subset TSP and Steiner Tree on Geometric Intersection Graphs.](https://dblp.org/rec/conf/stoc/Kisfaludi-BakM26) [provisional CISPA link]
+- 2026: [Approximation Schemes for Subset TSP and Steiner Tree on Geometric Intersection Graphs.](https://dblp.org/rec/journals/corr/abs-2603-26397)
+- 2026: [Dielectric Interfaces Reshape Dynamic Single-Molecule Optical Fingerprints in Nanometer-Thick Polymer Films](https://doi.org/10.1021/acs.nanolett.6c04137)
+- 2026: [From Chinese Postman to Salesman and Beyond II: Inapproximability and Parameterized Complexity.](https://dblp.org/rec/journals/siamdm/FreiGHHM26) [provisional CISPA link]
+- 2026: [Independence and Domination on Bounded-Treewidth Graphs: Integer, Rational, and Irrational Distances.](https://dblp.org/rec/journals/corr/abs-2606-04572)
+- 2026: [Mapping Optical Chirality with Single Fluorescent Molecules](https://doi.org/10.1021/acs.nanolett.5c05316)
+- 2026: [Metal-induced energy transfer uncovers activation-induced axial reorganization of signaling complexes inside cells](https://doi.org/10.64898/2026.04.23.719849)
+- 2026: [Multicut Problems in Embedded Graphs: The Dependency of Complexity on the Demand Pattern.](https://dblp.org/rec/journals/dcg/FockeHLM26) [metadata conflict retained]
+- 2026: [Pattern-Sparse Tree Decompositions in H-Minor-Free Graphs.](https://dblp.org/rec/conf/stoc/MarxPP26) [provisional CISPA link]
+- 2026: [Pattern-Sparse Tree Decompositions in H-Minor-Free Graphs.](https://dblp.org/rec/journals/corr/abs-2603-29825)
+- 2026: [Steiner Forest for H-Subgraph-Free Graphs.](https://dblp.org/rec/journals/corr/abs-2602-21859) [provisional CISPA link]
+- 2026: [The Price of Being Partial: Complexity of Partial Generalized Dominating Set on Bounded-Treewidth Graphs.](https://dblp.org/rec/conf/esa/GreilhuberM26) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Anti-factor is FPT Parameterized by Treewidth and List Size (but Counting is Hard).](https://dblp.org/rec/journals/algorithmica/MarxSS25) [metadata conflict retained]
+- 2025: [From Chinese Postman to Salesman and Beyond II: Inapproximability and Parameterized Complexity.](https://dblp.org/rec/journals/corr/abs-2502-18541)
+- 2025: [From Graph Properties to Graph Parameters: Tight Bounds for Counting on Small Subgraphs.](https://dblp.org/rec/conf/soda/DoringMW25) [provisional CISPA link]
+- 2025: [Generalized Graph Packing Problems Parameterized by Treewidth.](https://dblp.org/rec/conf/esa/EsmerM25) [provisional CISPA link]
+- 2025: [Generalized Graph Packing Problems Parameterized by Treewidth.](https://dblp.org/rec/journals/corr/abs-2509-06091)
+- 2025: [Independence and Domination on Bounded-Treewidth Graphs: Integer, Rational, and Irrational Distances](https://doi.org/10.60882/cispa.32779926)
+- 2025: [Independence and Domination on Bounded-Treewidth Graphs: Integer, Rational, and Irrational Distances.](https://dblp.org/rec/conf/stacs/HartmannM25) [provisional CISPA link]
+- 2025: [Multicut Problems in Almost-Planar Graphs: The Dependency of Complexity on the Demand Pattern.](https://dblp.org/rec/journals/corr/abs-2504-21624)
+- 2025: [Multicut Problems in Almost-Planar Graphs: the Dependency of Complexity on the Demand Pattern.](https://dblp.org/rec/conf/esa/HorschM25) [provisional CISPA link]
+- 2025: [Multicut Problems in Embedded Graphs: The Dependency of Complexity on the Demand Pattern](https://doi.org/10.1007/s00454-025-00782-x) [metadata conflict retained] [provisional CISPA link]
+- 2025: [On Subexponential Parameterized Algorithms for Steiner Tree on Intersection Graphs of Geometric Objects.](https://dblp.org/rec/journals/corr/abs-2511-07346) [provisional CISPA link]
+- 2025: [Robust Contraction Decomposition for Minor-Free Graphs and Its Applications.](https://dblp.org/rec/conf/icalp/BandyapadhyayLL25) [metadata conflict retained] [provisional CISPA link]
+- 2025: [The Price of Being Partial: Complexity of Partial Generalized Dominating Set on Bounded-Treewidth Graphs](https://doi.org/10.4230/lipics.esa.2026.97) [metadata conflict retained]
+- 2025: [The Price of Being Partial: Complexity of Partial Generalized Dominating Set on Bounded-Treewidth Graphs.](https://dblp.org/rec/journals/corr/abs-2506-01645)
+- 2025: [Tight Complexity Bounds for Counting Generalized Dominating Sets in Bounded-Treewidth Graphs - Part I: Algorithmic Results.](https://dblp.org/rec/journals/talg/FockeMINSSW25) [provisional CISPA link]
+- 2025: [Tight Complexity Bounds for Counting Generalized Dominating Sets in Bounded-Treewidth Graphs Part II: Hardness Results.](https://dblp.org/rec/journals/toct/FockeMINSSW25) [provisional CISPA link]
+- 2024: [Anti-factor is FPT Parameterized by Treewidth and List Size (but Counting is Hard)](https://doi.org/10.1007/s00453-024-01265-w) [metadata conflict retained] [provisional CISPA link]
+- 2024: [Computing Generalized Convolutions Faster Than Brute Force.](https://dblp.org/rec/journals/algorithmica/EsmerKMSW24) [metadata conflict retained]
+- 2024: [Conditional lower bounds for sparse parameterized 2-CSP: A streamlined proof.](https://dblp.org/rec/conf/sosa/SMPS24) [provisional CISPA link]
+- 2024: [Counting List Homomorphisms from Graphs of Bounded Treewidth: Tight Complexity Bounds.](https://dblp.org/rec/journals/talg/FockeMR24) [provisional CISPA link]
+- 2024: [Counting Small Induced Subgraphs with Edge-Monotone Properties.](https://dblp.org/rec/conf/stoc/DoringMW24) [provisional CISPA link]
+- 2024: [Domination and Cut Problems on Chordal Graphs with Bounded Leafage.](https://dblp.org/rec/journals/algorithmica/GalbyMSST24) [metadata conflict retained]
+- 2024: [From Chinese Postman to Salesman and Beyond I: Approximating Shortest Tours $\delta$-Covering All Points on All Edges](https://doi.org/10.60882/cispa.32788725) [provisional CISPA link]
+- 2024: [From Chinese Postman to Salesman and Beyond I: Approximating Shortest Tours $δ$-Covering All Points on All Edges](https://doi.org/10.4230/lipics.isaac.2024.31) [metadata conflict retained] [provisional CISPA link]
+- 2024: [From Chinese Postman to Salesman and Beyond: Shortest Tour δ-Covering All Points on All Edges](https://doi.org/10.60882/cispa.27342927) [provisional CISPA link]
+- 2024: [From Chinese Postman to Salesman and Beyond: Shortest Tour δ-Covering All Points on All Edges.](https://dblp.org/rec/conf/isaac/FreiGHHM24) [metadata conflict retained]
+- 2024: [From Chinese Postman to Salesman and Beyond: Shortest Tour δ-Covering All Points on All Edges.](https://dblp.org/rec/journals/corr/abs-2410-10613)
+- 2024: [From Graph Properties to Graph Parameters: Tight Bounds for Counting on Small Subgraphs.](https://dblp.org/rec/journals/corr/abs-2407-06801)
+- 2024: [Fundamental Problems on Bounded-Treewidth Graphs: The Real Source of Hardness.](https://dblp.org/rec/conf/icalp/EsmerFMR24) [provisional CISPA link]
+- 2024: [Fundamental Problems on Bounded-Treewidth Graphs: The Real Source of Hardness.](https://dblp.org/rec/journals/corr/abs-2402-07331)
+- 2024: [Hitting Meets Packing: How Hard Can It Be?](https://dblp.org/rec/conf/esa/FockeF0MSSW24) [provisional CISPA link]
+- 2024: [Hitting Meets Packing: How Hard Can it Be?](https://dblp.org/rec/journals/corr/abs-2402-14927)
+- 2024: [List Homomorphisms by Deleting Edges and Vertices: Tight Complexity Bounds for Bounded-Treewidth Graphs.](https://dblp.org/rec/conf/esa/EsmerFMR24) [provisional CISPA link]
+- 2024: [Multicut Problems in Embedded Graphs: The Dependency of Complexity on the Demand Pattern.](https://dblp.org/rec/conf/compgeom/FockeH0M24) [metadata conflict retained]
+- 2024: [Optimally Repurposing Existing Algorithms to Obtain Exponential-Time Approximations.](https://dblp.org/rec/conf/soda/EsmerKMNS24) [provisional CISPA link]
+- 2024: [Parameterized Approximation For Robust Clustering in Discrete Geometric Spaces.](https://dblp.org/rec/conf/icalp/AbbasiBBCGKMSS24) [provisional CISPA link]
+- 2024: [Robust Contraction Decomposition for Minor-Free Graphs and Its Applications](https://doi.org/10.4230/lipics.icalp.2025.17) [metadata conflict retained]
+- 2024: [Robust Contraction Decomposition for Minor-Free Graphs and its Applications.](https://dblp.org/rec/journals/corr/abs-2412-04145)
+- 2024: [Subexponential Parameterized Directed Steiner Network Problems on Planar Graphs: A Complete Classification.](https://dblp.org/rec/conf/icalp/GalbyKMS24) [provisional CISPA link]
+- 2023: [Approximate Monotone Local Search for Weighted Problems](https://doi.org/10.26092/elib/4288)
+- 2023: [Approximate Monotone Local Search for Weighted Problems.](https://dblp.org/rec/conf/iwpec/EsmerKMNS23)
+- 2023: [Approximate Monotone Local Search for Weighted Problems.](https://dblp.org/rec/journals/corr/abs-2308-15306)
+- 2023: [Computing Generalized Convolutions Faster Than Brute Force](https://doi.org/10.1007/s00453-023-01176-2) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Computing Square Colorings on Bounded-Treewidth and Planar Graphs.](https://dblp.org/rec/conf/soda/AgrawalMNS23) [provisional CISPA link]
+- 2023: [Conditional lower bounds for sparse parameterized 2-CSP: A streamlined proof.](https://dblp.org/rec/journals/corr/abs-2311-05913)
+- 2023: [Counting Small Induced Subgraphs with Edge-monotone Properties.](https://dblp.org/rec/journals/corr/abs-2311-08988)
+- 2023: [Domination and Cut Problems on Chordal Graphs with Bounded Leafage](https://doi.org/10.1007/s00453-023-01196-y) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Multicut Problems in Embedded Graphs: The Dependency of Complexity on the Demand Pattern](https://doi.org/10.4230/lipics.socg.2024.57) [metadata conflict retained]
+- 2023: [Multicut Problems in Embedded Graphs: The Dependency of Complexity on the Demand Pattern.](https://dblp.org/rec/journals/corr/abs-2312-11086)
+- 2023: [Optimally Repurposing Existing Algorithms to Obtain Exponential-Time Approximations.](https://dblp.org/rec/journals/corr/abs-2306-15331)
+- 2023: [Parameterized Approximation Schemes for Clustering with General Norm Objectives.](https://dblp.org/rec/conf/focs/AbbasiBBCGKMSS23) [provisional CISPA link]
+- 2023: [Parameterized Approximation Schemes for Clustering with General Norm Objectives.](https://dblp.org/rec/journals/corr/abs-2304-03146)
+- 2023: [Parameterized Approximation for Robust Clustering in Discrete Geometric Spaces.](https://dblp.org/rec/journals/corr/abs-2305-07316)
+- 2023: [Parameterized complexity of multicut in weighted trees.](https://dblp.org/rec/journals/tcs/GalbyMSST23) [provisional CISPA link]
+- 2023: [The Complexity Landscape of Fixed-Parameter Directed Steiner Network Problems.](https://dblp.org/rec/journals/toct/FeldmannM23) [provisional CISPA link]
+- 2023: [Tight Complexity Bounds for Counting Generalized Dominating Sets in Bounded-Treewidth Graphs Part II: Hardness Results.](https://dblp.org/rec/journals/corr/abs-2306-03640)
+- 2023: [Tight Complexity Bounds for Counting Generalized Dominating Sets in Bounded-Treewidth Graphs.](https://dblp.org/rec/conf/soda/FockeMINSSW23) [provisional CISPA link]
+- 2022: [A Framework for Parameterized Subexponential Algorithms for Generalized Cycle Hitting Problems on Planar Graphs.](https://dblp.org/rec/conf/soda/MarxMNT22) [provisional CISPA link]
+- 2022: [A Subexponential Parameterized Algorithm for Directed Subset Traveling Salesman Problem on Planar Graphs.](https://dblp.org/rec/journals/siamcomp/MarxPP22) [provisional CISPA link]
+- 2022: [Anti-Factor Is FPT Parameterized by Treewidth and List Size (But Counting Is Hard).](https://dblp.org/rec/conf/iwpec/MarxSS22)
+- 2022: [Computing Generalized Convolutions Faster Than Brute Force.](https://dblp.org/rec/conf/iwpec/EsmerKMSW22)
+- 2022: [Computing Generalized Convolutions Faster Than Brute Force.](https://dblp.org/rec/journals/corr/abs-2209-01623)
+- 2022: [Computing Square Colorings on Bounded-Treewidth and Planar Graphs.](https://dblp.org/rec/journals/corr/abs-2211-04458)
+- 2022: [Counting list homomorphisms from graphs of bounded treewidth: tight complexity bounds.](https://dblp.org/rec/conf/soda/FockeMR22)
+- 2022: [Domination and Cut Problems on Chordal Graphs with Bounded Leafage.](https://dblp.org/rec/conf/iwpec/GalbyMSST22)
+- 2022: [Domination and Cut Problems on Chordal Graphs with Bounded Leafage.](https://dblp.org/rec/journals/corr/abs-2208-02850)
+- 2022: [Dynamic Time Warping Under Translation: Approximation Guided by Space-Filling Curves.](https://dblp.org/rec/conf/compgeom/BringmannKKMN22)
+- 2022: [Dynamic Time Warping Under Translation: Approximation Guided by Space-Filling Curves.](https://dblp.org/rec/journals/corr/abs-2203-07898)
+- 2022: [Dynamic time warping under translation: Approximation guided by space-filling curves.](https://dblp.org/rec/journals/jocg/BringmannKKMN22) [provisional CISPA link]
+- 2022: [Faster Exponential-Time Approximation Algorithms Using Approximate Monotone Local Search.](https://dblp.org/rec/conf/esa/EsmerKMNS22) [provisional CISPA link]
+- 2022: [Faster Exponential-Time Approximation Algorithms Using Approximate Monotone Local Search.](https://dblp.org/rec/journals/corr/abs-2206-13481)
+- 2022: [Incompressibility of H-free edge modification problems: Towards a dichotomy.](https://dblp.org/rec/journals/jcss/MarxS22) [metadata conflict retained]
+- 2022: [List homomorphisms by deleting edges and vertices: tight complexity bounds for bounded-treewidth graphs.](https://dblp.org/rec/journals/corr/abs-2210-10677)
+- 2022: [Modern Lower Bound Techniques in Database Theory and Constraint Satisfaction.](https://dblp.org/rec/journals/corr/abs-2203-07717)
+- 2022: [Optimal Parameterized Algorithms for Planar Facility Location Problems Using Voronoi Diagrams.](https://dblp.org/rec/journals/talg/MarxP22) [provisional CISPA link]
+- 2022: [Parameterized Complexity of Weighted Multicut in Trees.](https://dblp.org/rec/conf/wg/GalbyMSST22) [provisional CISPA link]
+- 2022: [Parameterized Complexity of Weighted Multicut in Trees.](https://dblp.org/rec/journals/corr/abs-2205-10105)
+- 2022: [Parameterized algorithms for generalizations of Directed Feedback Vertex Set.](https://dblp.org/rec/journals/disopt/GokeMM22) [provisional CISPA link]
+- 2022: [Subexponential Parameterized Algorithms for Planar and Apex-Minor-Free Graphs via Low Treewidth Pattern Covering.](https://dblp.org/rec/journals/siamcomp/FominLMPPS22) [provisional CISPA link]
+- 2022: [Subexponential Parameterized Directed Steiner Network Problems on Planar Graphs: a Complete Classification.](https://dblp.org/rec/journals/corr/abs-2208-06015)
+- 2022: [Tight Complexity Bounds for Counting Generalized Dominating Sets in Bounded-Treewidth Graphs Part I: Algorithmic Results.](https://dblp.org/rec/journals/corr/abs-2211-04278)
+- 2021: [A Framework for Parameterized Subexponential Algorithms for Generalized Cycle Hitting Problems on Planar Graphs](https://doi.org/10.48550/arxiv.2110.15098)
+- 2021: [A Framework for Parameterized Subexponential Algorithms for Generalized Cycle Hitting Problems on Planar Graphs.](https://dblp.org/rec/journals/corr/abs-2110-15098)
+- 2021: [Almost Tight Lower Bounds for Hard Cutting Problems in Embedded Graphs.](https://dblp.org/rec/journals/jacm/Cohen-AddadVMM21) [provisional CISPA link]
+- 2021: [Anti-Factor is FPT Parameterized by Treewidth and List Size (but Counting is Hard).](https://dblp.org/rec/journals/corr/abs-2110-09369)
+- 2021: [Counting list homomorphisms from graphs of bounded treewidth: tight complexity bounds.](https://dblp.org/rec/journals/corr/abs-2107-06889)
+- 2021: [Degrees and Gaps: Tight Complexity Results of General Factor Problems Parameterized by Treewidth and Cutwidth.](https://dblp.org/rec/conf/icalp/MarxSS21) [provisional CISPA link]
+- 2021: [Degrees and Gaps: Tight Complexity Results of General Factor Problems Parameterized by Treewidth and Cutwidth.](https://dblp.org/rec/journals/corr/abs-2105-08980)
+- 2021: [Finding and Counting Permutations via CSPs.](https://dblp.org/rec/journals/algorithmica/BerendsohnKM21)
+- 2021: [Incompressibility of H-free edge modification problems: Towards a dichotomy](https://doi.org/10.1016/j.jcss.2021.11.001) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Modern Lower Bound Techniques in Database Theory and Constraint Satisfaction.](https://dblp.org/rec/conf/pods/Marx21) [provisional CISPA link]
+- 2021: [On the Computational Tractability of a Geographic Clustering Problem Arising in Redistricting.](https://dblp.org/rec/conf/forc/Cohen-AddadKMWW21) [metadata conflict retained] [provisional CISPA link]
+- 2021: [Parameterized Intractability of Even Set and Shortest Vector Problem.](https://dblp.org/rec/journals/jacm/BhattacharyyaBE21) [provisional CISPA link]
+- 2020: [A Framework for Exponential-Time-Hypothesis-Tight Algorithms and Lower Bounds in Geometric Intersection Graphs.](https://dblp.org/rec/journals/siamcomp/BergBKMZ20) [provisional CISPA link]
+- 2020: [Chordless Cycle Packing Is Fixed-Parameter Tractable](https://doi.org/10.60882/cispa.24613419) [provisional CISPA link]
+- 2020: [Chordless Cycle Packing Is Fixed-Parameter Tractable.](https://dblp.org/rec/conf/esa/Marx20)
+- 2020: [Finding Small Satisfying Assignments Faster Than Brute Force: A Fine-Grained Perspective into Boolean Constraint Satisfaction.](https://dblp.org/rec/conf/coco/KunnemannM20)
+- 2020: [Finding Small Satisfying Assignments Faster Than Brute Force: A Fine-grained Perspective into Boolean Constraint Satisfaction.](https://dblp.org/rec/journals/corr/abs-2005-11541)
+- 2020: [Four Shorts Stories on Surprising Algorithmic Uses of Treewidth.](https://dblp.org/rec/conf/birthday/Marx20)
+- 2020: [Four short stories on surprising algorithmic uses of treewidth.](https://dblp.org/rec/journals/corr/abs-2008-07968)
+- 2020: [Hitting Long Directed Cycles Is Fixed-Parameter Tractable.](https://dblp.org/rec/conf/icalp/GokeMM20)
+- 2020: [Hitting Long Directed Cycles is Fixed-Parameter Tractable.](https://dblp.org/rec/journals/corr/abs-2003-05267)
+- 2020: [Incompressibility of H-Free Edge Modification Problems: Towards a Dichotomy.](https://dblp.org/rec/conf/esa/MarxS20)
+- 2020: [Incompressibility of H-free edge modification problems: Towards a dichotomy.](https://dblp.org/rec/journals/corr/abs-2004-11761)
+- 2020: [Multi-budgeted Directed Cuts.](https://dblp.org/rec/journals/algorithmica/KratschLMPW20) [metadata conflict retained]
+- 2020: [On the Computational Tractability of a Geographic Clustering Problem Arising in Redistricting](https://doi.org/10.4230/lipics.forc.2021.3) [metadata conflict retained]
+- 2020: [On the computational tractability of a geographic clustering problem arising in redistricting.](https://dblp.org/rec/journals/corr/abs-2009-00188)
+- 2020: [Parameterized Algorithms for Generalizations of Directed Feedback Vertex Set.](https://dblp.org/rec/journals/corr/abs-2003-02483)
+- 2020: [The Parameterized Hardness of the k-Center Problem in Transportation Networks.](https://dblp.org/rec/journals/algorithmica/FeldmannM20)
+- 2020: [Tight Bounds for Planar Strongly Connected Steiner Subgraph with Fixed Number of Terminals (and Extensions).](https://dblp.org/rec/journals/siamcomp/ChitnisFHM20)
+- 2019: [Almost Tight Lower Bounds for Hard Cutting Problems in Embedded Graphs.](https://dblp.org/rec/conf/compgeom/Cohen-AddadVMM19)
+- 2019: [Almost Tight Lower Bounds for Hard Cutting Problems in Embedded Graphs.](https://dblp.org/rec/journals/corr/abs-1903-08603)
+- 2019: [Covering a tree with rooted subtrees](https://doi.org/10.48550/arxiv.1902.08218)
+- 2019: [Covering a tree with rooted subtrees.](https://dblp.org/rec/journals/corr/abs-1902-08218)
+- 2019: [Finding and Counting Permutations via CSPs.](https://dblp.org/rec/conf/iwpec/Berendsohn0M19)
+- 2019: [Finding and counting permutations via CSPs.](https://dblp.org/rec/journals/corr/abs-1908-04673)
+- 2019: [Generalized Feedback Vertex Set Problems on Bounded-Treewidth Graphs: Chordality is the Key to Single-Exponential Parameterized Algorithms.](https://dblp.org/rec/journals/algorithmica/BonnetBKM19)
+- 2019: [How Does Object Fatness Impact the Complexity of Packing in d Dimensions?](https://dblp.org/rec/conf/isaac/Kisfaludi-BakMZ19)
+- 2019: [How does object fatness impact the complexity of packing in d dimensions?](https://dblp.org/rec/journals/corr/abs-1909-12044)
+- 2019: [Multi-Budgeted Directed Cuts](https://doi.org/10.4230/lipics.ipec.2018.18) [metadata conflict retained]
+- 2019: [Multi-budgeted Directed Cuts](https://doi.org/10.1007/s00453-019-00609-1) [metadata conflict retained]
+- 2019: [Parameterized Algorithms for Generalizations of Directed Feedback Vertex Set.](https://dblp.org/rec/conf/ciac/GokeMM19)
+- 2019: [Parameterized Intractability of Even Set and Shortest Vector Problem.](https://dblp.org/rec/journals/eccc/BhattacharyyaBE19)
+- 2019: [Parameterized Streaming Algorithms for Min-Ones d-SAT.](https://dblp.org/rec/conf/fsttcs/AgrawalBBBCMM0019)
+- 2019: [Proceedings of the Doctoral School of Computer Science and Information Technologies](https://openalex.org/W3165706430)
+- 2019: [Routing with congestion in acyclic digraphs.](https://dblp.org/rec/journals/ipl/AmiriKMR19)
+- 2019: [Slightly Superexponential Parameterized Problems.](https://dblp.org/rec/journals/corr/abs-1902-08723)
+- 2019: [Subexponential-Time Algorithms for Maximum Independent Set in $$P_t$$ P t -Free and Broom-Free Graphs.](https://dblp.org/rec/journals/algorithmica/BacsoLMPTL19) [metadata conflict retained]
+- 2019: [Tight Bounds for Planar Strongly Connected Steiner Subgraph with Fixed Number of Terminals (and Extensions).](https://dblp.org/rec/journals/corr/abs-1911-13161)
+- 2018: [A framework for ETH-tight algorithms and lower bounds in geometric intersection graphs.](https://dblp.org/rec/conf/stoc/BergBKMZ18)
+- 2018: [Covering a tree with rooted subtrees - parameterized and approximation algorithms.](https://dblp.org/rec/conf/soda/ChenM18)
+- 2018: [Finding List Homomorphisms from Bounded-treewidth Graphs to Reflexive Graphs: a Complete Complexity Characterization.](https://dblp.org/rec/conf/stacs/EgriMR18)
+- 2018: [Fine-grained complexity of coloring unit disks and balls.](https://dblp.org/rec/journals/jocg/BiroBMMR18) [metadata conflict retained]
+- 2018: [Framework for ETH-tight Algorithms and Lower Bounds in Geometric Intersection Graphs.](https://dblp.org/rec/journals/corr/abs-1803-10633)
+- 2018: [Generalized Feedback Vertex Set Problems on Bounded-Treewidth Graphs: Chordality Is the Key to Single-Exponential Parameterized Algorithms](https://doi.org/10.4230/lipics.ipec.2017.7) [metadata conflict retained]
+- 2018: [Kernelization of Packing Problems.](https://dblp.org/rec/journals/corr/abs-1812-03155)
+- 2018: [Known Algorithms on Graphs of Bounded Treewidth Are Probably Optimal.](https://dblp.org/rec/journals/talg/LokshtanovMS18)
+- 2018: [Longitudinal phase space reconstruction simulation studies using a novel X-band transverse deflecting structure at the SINBAD facility at DESY](https://doi.org/10.1016/j.nima.2018.02.037)
+- 2018: [Multi-Budgeted Directed Cuts.](https://dblp.org/rec/conf/iwpec/KratschLMPW18) [metadata conflict retained]
+- 2018: [Multi-budgeted directed cuts.](https://dblp.org/rec/journals/corr/abs-1810-06848)
+- 2018: [On Subexponential Parameterized Algorithms for Steiner Tree and Directed Subset TSP on Planar Graphs.](https://dblp.org/rec/conf/focs/MarxPP18)
+- 2018: [Slightly Superexponential Parameterized Problems.](https://dblp.org/rec/journals/siamcomp/LokshtanovMS18)
+- 2018: [Subexponential-Time Algorithms for Maximum Independent Set in $$P_t$$ P t -Free and Broom-Free Graphs](https://doi.org/10.1007/s00453-018-0479-5) [metadata conflict retained]
+- 2018: [Subexponential-time Algorithms for Maximum Independent Set in Pt-free and Broom-free Graphs.](https://dblp.org/rec/journals/corr/abs-1804-04077)
+- 2018: [The Parameterized Hardness of the k-Center Problem in Transportation Networks.](https://dblp.org/rec/conf/swat/FeldmannM18)
+- 2018: [The Parameterized Hardness of the k-Center Problem in Transportation Networks.](https://dblp.org/rec/journals/corr/abs-1802-08563)
+- 2017: [Clustering with Local Restrictions.](https://dblp.org/rec/journals/corr/abs-1711-03885)
+- 2017: [Coloring Graphs with Constraints on Connectivity.](https://dblp.org/rec/journals/jgt/AboulkerBHMT17) [metadata conflict retained]
+- 2017: [Completely inapproximable monotone and antimonotone parameterized problems.](https://dblp.org/rec/journals/corr/abs-1711-03886)
+- 2017: [Constraint Solving via Fractional Edge Covers.](https://dblp.org/rec/journals/corr/abs-1711-04506)
+- 2017: [Fine-Grained Complexity of Coloring Unit Disks and Balls](https://doi.org/10.20382/jocg.v9i2a4) [metadata conflict retained]
+- 2017: [Fine-Grained Complexity of Coloring Unit Disks and Balls.](https://dblp.org/rec/conf/compgeom/BiroBMMR17)
+- 2017: [Generalized Feedback Vertex Set Problems on Bounded-Treewidth Graphs: Chordality Is the Key to Single-Exponential Parameterized Algorithms.](https://dblp.org/rec/conf/iwpec/BonnetBKM17) [metadata conflict retained]
+- 2017: [Generalized feedback vertex set problems on bounded-treewidth graphs: chordality is the key to single-exponential parameterized algorithms.](https://dblp.org/rec/journals/corr/BonnetBKM17)
+- 2017: [Graphs, Hypergraphs, and the Complexity of Conjunctive Database Queries (Invited Talk).](https://dblp.org/rec/conf/icdt/Marx17)
+- 2017: [H-Free Graphs, Independent Sets, and Subexponential-Time Algorithms](https://doi.org/10.4230/lipics.ipec.2016.3) [metadata conflict retained]
+- 2017: [Hitting forbidden subgraphs in graphs of bounded treewidth.](https://dblp.org/rec/journals/iandc/CyganMPP17)
+- 2017: [Homomorphisms Are a Good Basis for Counting Small Subgraphs.](https://dblp.org/rec/journals/corr/CurticapeanDM17)
+- 2017: [Homomorphisms are a good basis for counting small subgraphs.](https://dblp.org/rec/conf/stoc/CurticapeanDM17)
+- 2017: [List H-Coloring a Graph by Removing Few Vertices.](https://dblp.org/rec/journals/algorithmica/ChitnisEM17) [metadata conflict retained]
+- 2017: [On subexponential parameterized algorithms for Steiner Tree and Directed Subset TSP on planar graphs.](https://dblp.org/rec/journals/corr/MarxPP17)
+- 2017: [On the hardness of losing weight.](https://dblp.org/rec/journals/corr/abs-1711-03894)
+- 2017: [Parameterized and Approximation Results for Scheduling with a Low Rank Processing Time Matrix.](https://dblp.org/rec/conf/stacs/0011MYZ17)
+- 2017: [Rooted grid minors.](https://dblp.org/rec/journals/jct/MarxSW17) [metadata conflict retained]
+- 2017: [Size bounds and query plans for relational joins.](https://dblp.org/rec/journals/corr/abs-1711-03860)
+- 2017: [Subexponential Parameterized Algorithms for Graphs of Polynomial Growth.](https://dblp.org/rec/conf/esa/MarxP17) [metadata conflict retained]
+- 2017: [The Complexity Landscape of Fixed-Parameter Directed Steiner Network Problems.](https://dblp.org/rec/journals/corr/FeldmannM17)
+- 2016: [A PTAS for Planar Group Steiner Tree via Bootstrapping Approximation](https://openalex.org/W2607667147)
+- 2016: [A PTAS for planar group Steiner tree via spanner bootstrapping and prize collecting.](https://dblp.org/rec/conf/stoc/BateniDHM16)
+- 2016: [Chordal Editing is Fixed-Parameter Tractable.](https://dblp.org/rec/journals/algorithmica/CaoM16)
+- 2016: [Coloring Graphs with Constraints on Connectivity](https://doi.org/10.1002/jgt.22109) [metadata conflict retained]
+- 2016: [Constant-Factor Approximations for Asymmetric TSP on Nearly-Embeddable Graphs.](https://dblp.org/rec/conf/approx/MarxSS16)
+- 2016: [Constant-factor approximations for asymmetric TSP on nearly-embeddable graphs.](https://dblp.org/rec/journals/corr/MarxSS16)
+- 2016: [Double-Exponential and Triple-Exponential Bounds for Choosability Problems Parameterized by Treewidth.](https://dblp.org/rec/conf/icalp/MarxM16)
+- 2016: [Fixed-Parameter Approximability of Boolean MinCSPs.](https://dblp.org/rec/conf/esa/BonnetEM16)
+- 2016: [Fixed-parameter Approximability of Boolean MinCSPs.](https://dblp.org/rec/journals/corr/BonnetEM16)
+- 2016: [H-Free Graphs, Independent Sets, and Subexponential-Time Algorithms.](https://dblp.org/rec/conf/iwpec/BacsoMT16) [metadata conflict retained]
+- 2016: [List H-Coloring a Graph by Removing Few Vertices](https://doi.org/10.1007/s00453-016-0139-6) [metadata conflict retained]
+- 2016: [On Problems as Hard as CNF-SAT.](https://dblp.org/rec/journals/talg/CyganDLMNOPSW16)
+- 2016: [Parameterized Complexity and Kernelizability of Max Ones and Exact Ones Problems.](https://dblp.org/rec/journals/toct/KratschMW16)
+- 2016: [Parameterized Vertex Deletion Problems for Hereditary Graph Classes with a Block Property.](https://dblp.org/rec/conf/wg/BonnetBKM16)
+- 2016: [Parameterized vertex deletion problems for hereditary graph classes with a block property](https://doi.org/10.48550/arxiv.1603.05945)
+- 2016: [Parameterized vertex deletion problems for hereditary graph classes with a block property.](https://dblp.org/rec/journals/corr/BonnetBKM16)
+- 2016: [Peeling and Nibbling the Cactus: Subexponential-Time Algorithms for Counting Triangulations and Related Problems](https://doi.org/10.48550/arxiv.1603.07340)
+- 2016: [Peeling and Nibbling the Cactus: Subexponential-Time Algorithms for Counting Triangulations and Related Problems.](https://dblp.org/rec/conf/compgeom/MarxM16)
+- 2016: [Peeling and Nibbling the Cactus: Subexponential-Time Algorithms for Counting Triangulations and Related Problems.](https://dblp.org/rec/journals/corr/MarxM16)
+- 2016: [Rooted grid minors](https://doi.org/10.1016/j.jctb.2016.07.003) [metadata conflict retained]
+- 2016: [Routing with Congestion in Acyclic Digraphs.](https://dblp.org/rec/conf/mfcs/AmiriKMR16)
+- 2016: [Routing with Congestion in Acyclic Digraphs.](https://dblp.org/rec/journals/corr/AmiriKMR16)
+- 2016: [Subexponential Parameterized Algorithms for Graphs of Polynomial Growth](https://doi.org/10.4230/lipics.esa.2017.59) [metadata conflict retained]
+- 2016: [Subexponential Parameterized Algorithms for Planar and Apex-Minor-Free Graphs via Low Treewidth Pattern Covering.](https://dblp.org/rec/conf/focs/FominLMPPS16)
+- 2016: [Subexponential parameterized algorithms for graphs of polynomial growth.](https://dblp.org/rec/journals/corr/MarxP16)
+- 2016: [Subexponential parameterized algorithms for planar and apex-minor-free graphs via low treewidth pattern covering.](https://dblp.org/rec/journals/corr/FominLMPPS16)
+- 2016: [The Complexity Landscape of Fixed-Parameter Directed Steiner Network Problems (Invited Talk).](https://dblp.org/rec/conf/swat/Marx16)
+- 2016: [The Complexity Landscape of Fixed-Parameter Directed Steiner Network Problems.](https://dblp.org/rec/conf/icalp/FeldmannM16)
+- 2016: [The limited blessing of low dimensionality: when $1-1/d$ is the best possible exponent for $d$-dimensional geometric problems](https://doi.org/10.48550/arxiv.1612.01171)
+- 2016: [The limited blessing of low dimensionality: when $1-1/d$ is the best possible exponent for $d$-dimensional geometric problems.](https://dblp.org/rec/journals/corr/MarxS16)
+- 2016: [Tight conditional lower bounds for counting perfect matchings on graphs of bounded treewidth, cliquewidth, and genus](https://openalex.org/W2261299644)
+- 2016: [Tight conditional lower bounds for counting perfect matchings on graphs of bounded treewidth, cliquewidth, and genus.](https://dblp.org/rec/conf/soda/CurticapeanM16)

@@ -1,0 +1,89 @@
+# Swen Jacobs
+
+Canonical PI: Swen Jacobs.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence. Native rows remain provisional.
+
+Lab / PI page: [https://cispa.de/en/research/groups/jacobs](https://cispa.de/en/research/groups/jacobs).
+
+- 2026: [Learning Broadcast Protocols (Extended Abstract)](https://doi.org/10.60882/cispa.33060734)
+- 2026: [On Learnability of Broadcast Protocols](https://doi.org/10.60882/cispa.34969270)
+- 2026: [Parametric Disjunctive Timed Networks.](https://dblp.org/rec/conf/csl/AndreJL26) [provisional CISPA link]
+- 2026: [TACO: A Toolsuite for the Verification of Threshold Automata.](https://dblp.org/rec/conf/cav/EichlerBSDVJ26) [provisional CISPA link]
+- 2026: [TACO: A Toolsuite for the Verification of Threshold Automata.](https://dblp.org/rec/journals/corr/abs-2605-06118)
+- 2025: [Automatic WSTS-based repair and deadlock detection of parameterized systems.](https://dblp.org/rec/journals/fmsd/BaumeisterJSV25) [provisional CISPA link]
+- 2025: [Insights into Learning Broadcast Protocols](https://doi.org/10.1007/978-3-032-10759-6_20) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Insights into Learning Broadcast Protocols (Short Paper)](https://doi.org/10.60882/cispa.32779623) [provisional CISPA link]
+- 2025: [Insights into Learning Broadcast Protocols - (Short Paper).](https://dblp.org/rec/conf/cscml/FismanIJ25) [metadata conflict retained]
+- 2025: [Learning Broadcast Protocols with LeoParDS](https://doi.org/10.1007/978-3-031-78709-6_11) [metadata conflict retained] [provisional CISPA link]
+- 2025: [Parameterized Verification of Systems with Precise (0,1)-Counter Abstraction.](https://dblp.org/rec/conf/vmcai/EichlerJW25) [provisional CISPA link]
+- 2025: [Parameterized Verification of Timed Networks with Clock Invariants](https://doi.org/10.60882/cispa.32779632) [provisional CISPA link]
+- 2025: [Parameterized Verification of Timed Networks with Clock Invariants](https://doi.org/10.60882/cispa.32779488)
+- 2025: [Parameterized Verification of Timed Networks with Clock Invariants.](https://dblp.org/rec/conf/fsttcs/AndreJKS25) [metadata conflict retained]
+- 2025: [Parametric disjunctive timed networks.](https://dblp.org/rec/journals/corr/abs-2512-04991)
+- 2024: [Automatic and Incremental Repair for Speculative Information Leaks.](https://dblp.org/rec/conf/vmcai/BardJV24) [metadata conflict retained]
+- 2024: [Learning Broadcast Protocols with LeoParDS.](https://dblp.org/rec/conf/atva/IzsakFJ24) [metadata conflict retained]
+- 2024: [Learning Broadcast Protocols.](https://dblp.org/rec/conf/aaai/FismanIJ24) [provisional CISPA link]
+- 2024: [Parameterized Verification of Disjunctive Timed Networks.](https://dblp.org/rec/conf/vmcai/AndreEJK24) [metadata conflict retained]
+- 2024: [Parameterized Verification of Round-Based Distributed Algorithms via Extended Threshold Automata.](https://dblp.org/rec/conf/fm/BaumeisterEJSV24) [provisional CISPA link]
+- 2024: [Parameterized Verification of Round-based Distributed Algorithms via Extended Threshold Automata.](https://dblp.org/rec/journals/corr/abs-2406-19880)
+- 2024: [Parameterized Verification of Systems with Precise (0,1)-Counter Abstraction.](https://dblp.org/rec/journals/corr/abs-2408-05954)
+- 2024: [Parameterized Verification of Timed Networks with Clock Invariants](https://doi.org/10.4230/lipics.fsttcs.2025.8) [metadata conflict retained]
+- 2024: [Parameterized Verification of Timed Networks with Clock Invariants.](https://dblp.org/rec/journals/corr/abs-2408-05190)
+- 2024: [The Reactive Synthesis Competition (SYNTCOMP): 2018-2021.](https://dblp.org/rec/journals/sttt/JacobsPABCCDDDFFKKLMMPR24) [provisional CISPA link]
+- 2023: [Automatic and Incremental Repair for Speculative Information Leaks](https://doi.org/10.1007/978-3-031-50521-8_14) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Automatic and Incremental Repair for Speculative Information Leaks.](https://dblp.org/rec/journals/corr/abs-2305-10092)
+- 2023: [Learning Broadcast Protocols.](https://dblp.org/rec/journals/corr/abs-2306-14284)
+- 2023: [Parameterized Verification of Disjunctive Timed Networks](https://doi.org/10.1007/978-3-031-50524-9_6) [metadata conflict retained] [provisional CISPA link]
+- 2023: [Parameterized Verification of Disjunctive Timed Networks.](https://dblp.org/rec/journals/corr/abs-2305-07295)
+- 2023: [Synthesis of Distributed Agreement-Based Systems with Efficiently-Decidable Verification.](https://dblp.org/rec/conf/tacas/JaberWJKS23) [provisional CISPA link]
+- 2023: [The Temporal Logic Synthesis Format TLSF v1.2.](https://dblp.org/rec/journals/corr/abs-2303-03839) [provisional CISPA link]
+- 2022: [Automatic Repair and Deadlock Detection for Parameterized Systems](https://doi.org/10.60882/cispa.24614505) [provisional CISPA link]
+- 2022: [Automatic Repair and Deadlock Detection for Parameterized Systems.](https://dblp.org/rec/conf/fmcad/JacobsSV22)
+- 2022: [Current Challenges in Reliable and Secure Clock Synchronization.](https://dblp.org/rec/journals/eatcs/Jacobs022)
+- 2022: [Current Challenges in Reliable and Secure Clock Synchronization.](https://doi.org/10.60882/cispa.32779578) [provisional CISPA link]
+- 2022: [Synthesis of Distributed Agreement-Based Systems with Efficiently-Decidable Parameterized Verification.](https://dblp.org/rec/journals/corr/abs-2208-12400) [metadata conflict retained]
+- 2022: [Synthesis of Distributed Agreement-Based Systems with Efficiently-Decidable Verification (Extended Version)](https://doi.org/10.48550/arxiv.2208.12400) [metadata conflict retained] [provisional CISPA link]
+- 2022: [The Reactive Synthesis Competition (SYNTCOMP): 2018-2021.](https://dblp.org/rec/journals/corr/abs-2206-00251)
+- 2021: [AIGEN: Random Generation of Symbolic Transition Systems.](https://dblp.org/rec/conf/cav/JacobsS20) [provisional CISPA link]
+- 2021: [Automatic Repair and Deadlock Detection for Parameterized Systems](https://doi.org/10.48550/arxiv.2111.03322)
+- 2021: [Parameterized Repair of Concurrent Systems.](https://dblp.org/rec/journals/corr/abs-2111-03322)
+- 2021: [QuickSilver: modeling and parameterized verification for distributed agreement-based systems.](https://dblp.org/rec/journals/pacmpl/JaberWJKS21) [provisional CISPA link]
+- 2020: [A symbolic algorithm for lazy synthesis of eager strategies.](https://dblp.org/rec/journals/acta/JacobsS20) [metadata conflict retained]
+- 2020: [Parameterized Reasoning for Distributed Systems with Consensus.](https://dblp.org/rec/journals/corr/abs-2004-04613) [provisional CISPA link]
+- 2020: [Parameterized Verification of Systems with Global Synchronization and Guards.](https://dblp.org/rec/conf/cav/JaberJW0S20) [provisional CISPA link]
+- 2020: [Parameterized Verification of Systems with Global Synchronization and Guards.](https://dblp.org/rec/journals/corr/abs-2004-04896)
+- 2020: [Parameterized synthesis of self-stabilizing protocols in symmetric networks.](https://dblp.org/rec/journals/acta/MirzaieFJB20) [metadata conflict retained]
+- 2020: [Promptness and Bounded Fairness in Concurrent and Parameterized Systems.](https://dblp.org/rec/conf/vmcai/JacobsSZ20) [provisional CISPA link]
+- 2020: [QuickSilver: A Modeling and Parameterized Verification Framework for Systems with Distributed Agreement](https://openalex.org/W3092094058) [provisional CISPA link]
+- 2020: [QuickSilver: A Modeling and Parameterized Verification Framework for Systems with Distributed Agreement (Extended Version)](https://doi.org/10.48550/arxiv.2004.04613) [provisional CISPA link]
+- 2020: [Validation of Abstract Side-Channel Models for Computer Architectures.](https://dblp.org/rec/conf/cav/NematiBLGJ20) [provisional CISPA link]
+- 2020: [Validation of Abstract Side-Channel Models for Computer Architectures.](https://dblp.org/rec/journals/corr/abs-2005-05254)
+- 2019: [A symbolic algorithm for lazy synthesis of eager strategies](https://doi.org/10.1007/s00236-019-00344-8) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Efficient Information-Flow Verification Under Speculative Execution.](https://dblp.org/rec/conf/atva/BloemJV19) [provisional CISPA link]
+- 2019: [Parameterized Synthesis of Self-Stabilizing Protocols in Symmetric Rings](https://doi.org/10.4230/lipics.opodis.2018.29) [metadata conflict retained]
+- 2019: [Parameterized synthesis of self-stabilizing protocols in symmetric networks](https://doi.org/10.1007/s00236-019-00361-7) [metadata conflict retained] [provisional CISPA link]
+- 2019: [Promptness and Bounded Fairness in Concurrent and Parameterized Systems.](https://dblp.org/rec/journals/corr/abs-1911-03122)
+- 2019: [The 5th Reactive Synthesis Competition (SYNTCOMP 2018): Benchmarks, Participants & Results](https://doi.org/10.48550/arxiv.1904.07736) [provisional CISPA link]
+- 2019: [The 5th Reactive Synthesis Competition (SYNTCOMP 2018): Benchmarks, Participants & Results.](https://dblp.org/rec/journals/corr/abs-1904-07736)
+- 2018: [A Symbolic Algorithm for Lazy Synthesis of Eager Strategies.](https://dblp.org/rec/conf/atva/JacobsS18)
+- 2018: [Analyzing Guarded Protocols: Better Cutoffs, More Systems, More Expressivity.](https://dblp.org/rec/conf/vmcai/JacobsS18) [metadata conflict retained]
+- 2018: [Design Understanding: From Logic to Specification*.](https://dblp.org/rec/conf/vlsi/FeyGJMRR18)
+- 2018: [Distributed synthesis for parameterized temporal logics.](https://dblp.org/rec/journals/iandc/JacobsTZ18)
+- 2018: [Parameterized Synthesis of Self-Stabilizing Protocols in Symmetric Rings.](https://dblp.org/rec/conf/opodis/MirzaieFJB18) [metadata conflict retained]
+- 2017: [Analyzing Guarded Protocols: Better Cutoffs, More Systems, More Expressivity](https://doi.org/10.1007/978-3-319-73721-8_12) [metadata conflict retained]
+- 2017: [Analyzing Guarded Protocols: Better Cutoffs, More Systems, More Expressivity.](https://dblp.org/rec/journals/corr/JacobsS17)
+- 2017: [Distributed Synthesis for Parameterized Temporal Logics.](https://dblp.org/rec/journals/corr/JacobsT017)
+- 2017: [The 4th Reactive Synthesis Competition (SYNTCOMP 2017): Benchmarks, Participants & Results.](https://dblp.org/rec/journals/corr/abs-1711-11439)
+- 2017: [The first reactive synthesis competition (SYNTCOMP 2014).](https://dblp.org/rec/journals/sttt/JacobsBBEHKPRRS17) [metadata conflict retained]
+- 2016: [A High-Level LTL Synthesis Format: TLSF v1.0.](https://dblp.org/rec/journals/corr/JacobsK16)
+- 2016: [A High-Level LTL Synthesis Format: TLSF v1.1.](https://dblp.org/rec/journals/corr/Jacobs016)
+- 2016: [Decidability in Parameterized Verification.](https://dblp.org/rec/journals/sigact/BloemJKKRVW16)
+- 2016: [Distributed PROMPT-LTL Synthesis.](https://dblp.org/rec/journals/corr/JacobsTZ15)
+- 2016: [Synthesis of Self-Stabilising and Byzantine-Resilient Distributed Systems.](https://dblp.org/rec/conf/cav/BloemBJ16)
+- 2016: [The 3rd Reactive Synthesis Competition (SYNTCOMP 2016): Benchmarks, Participants & Results.](https://dblp.org/rec/journals/corr/JacobsBBK0KKLNP16)
+- 2016: [The Reactive Synthesis Competition: SYNTCOMP 2016 and Beyond.](https://dblp.org/rec/journals/corr/JacobsB16)
+- 2016: [The Second Reactive Synthesis Competition (SYNTCOMP 2015)](https://doi.org/10.4204/eptcs.202.4)
+- 2016: [The first reactive synthesis competition (SYNTCOMP 2014)](https://doi.org/10.1007/s10009-016-0416-3) [metadata conflict retained]
+- 2016: [Tight Cutoffs for Guarded Protocols with Fairness.](https://dblp.org/rec/conf/vmcai/AusserlechnerJK16)
+- 2016: [Tight Cutoffs for Guarded Systems with Fairness](https://openalex.org/W3157385941)
