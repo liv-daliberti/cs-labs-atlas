@@ -1,0 +1,302 @@
+# Zhiqiang Shen
+
+Canonical PI: Zhiqiang Shen.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [http://zhiqiangshen.com/](http://zhiqiangshen.com/).
+
+- 2026: [ActiveSAM: Image-Conditional Class Pruning for Fast and Accurate Open-Vocabulary Segmentation.](https://dblp.org/rec/journals/corr/abs-2606-16996)
+- 2026: [Adaptive mix for semi-supervised medical image segmentation.](https://dblp.org/rec/journals/mia/ShenCSYZ26) [metadata conflict retained]
+- 2026: [BiGain: Unified Token Compression for Joint Generation and Classification.](https://dblp.org/rec/journals/corr/abs-2603-12240) [native school attribution held]
+- 2026: [Collaborative Learning of Augmentation and Disentanglement for Semi-Supervised Domain Generalized Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ShenCZYZ26) [metadata conflict retained]
+- 2026: [Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search.](https://dblp.org/rec/journals/corr/abs-2603-05105) [native school attribution held]
+- 2026: [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems.](https://dblp.org/rec/journals/corr/abs-2604-14228) [native school attribution held]
+- 2026: [Do Not Merge My Model! Safeguarding Open-Source LLMs Against Unauthorized Model Merging.](https://dblp.org/rec/conf/aaai/LiPCTSSPZ26)
+- 2026: [Duality Models: An Embarrassingly Simple One-step Generation Paradigm.](https://dblp.org/rec/journals/corr/abs-2602-17682)
+- 2026: [EvoESAP: Non-Uniform Expert Pruning for Sparse MoE.](https://dblp.org/rec/journals/corr/abs-2603-06003)
+- 2026: [Exploring 3D Dataset Pruning.](https://dblp.org/rec/journals/corr/abs-2603-00651)
+- 2026: [Fast and Scalable Analytical Diffusion.](https://dblp.org/rec/journals/corr/abs-2602-16498)
+- 2026: [From Masks to Pixels and Meaning: A New Taxonomy, Benchmark, and Metrics for VLM Image Tampering](https://doi.org/10.1007/978-3-032-37314-4_32) [native school attribution held]
+- 2026: [From Masks to Pixels and Meaning: A New Taxonomy, Benchmark, and Metrics for VLM Image Tampering.](https://dblp.org/rec/journals/corr/abs-2603-20193)
+- 2026: [Geometry-Aware Distillation for Prompt Tuning Biomedical Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2606-04922) [native school attribution held]
+- 2026: [HieraMAS: Optimizing Intra-Node LLM Mixtures and Inter-Node Topology for Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2602-20229)
+- 2026: [LLMSurgeon: Diagnosing Data Mixture of Large Language Models.](https://dblp.org/rec/conf/acl/LuoCZSLBLS26)
+- 2026: [LLMSurgeon: Diagnosing Data Mixture of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2605-30348)
+- 2026: [Language-Pretraining-Induced Bias: A Strong Foundation for General Vision Tasks.](https://dblp.org/rec/journals/tmlr/LuoS26)
+- 2026: [Language-Pretraining-Induced Bias: A Strong Foundation for General Vision Tasks.](https://dblp.org/rec/journals/corr/abs-2604-01833)
+- 2026: [Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark](https://doi.org/10.48550/arxiv.2503.20786) [metadata conflict retained] [native school attribution held]
+- 2026: [Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark.](https://dblp.org/rec/journals/dmlr/BsharatRMLGTLLS26)
+- 2026: [Multiscale Structure-Guided Latent Diffusion for Multimodal MRI Translation.](https://dblp.org/rec/journals/corr/abs-2603-12581)
+- 2026: [Next-Gen CAPTCHAs: Leveraging the Cognitive Gap for Scalable and Diverse GUI-Agent Defense.](https://dblp.org/rec/journals/corr/abs-2602-09012) [native school attribution held]
+- 2026: [On the Cultural Anachronism and Temporal Reasoning in Vision Language Models.](https://dblp.org/rec/conf/acl/RanjanJKS26) [native school attribution held]
+- 2026: [On the Cultural Anachronism and Temporal Reasoning in Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2605-15071)
+- 2026: [Operation-Guided Progressive Human-to-AI Text Transformation Benchmark for Multi-Granularity AI-Text Detection.](https://dblp.org/rec/journals/corr/abs-2606-06481) [native school attribution held]
+- 2026: [ParamMem: Augmenting Language Agents with Parametric Reflective Memory.](https://dblp.org/rec/journals/corr/abs-2602-23320)
+- 2026: [Prompting Test-Time Scaling Is A Strong LLM Reasoning Data Augmentation.](https://dblp.org/rec/conf/acl/BsharatS26)
+- 2026: [Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting.](https://dblp.org/rec/journals/corr/abs-2602-17645)
+- 2026: [RAGFort: Dual-Path Defense Against Proprietary Knowledge Base Extraction in Retrieval-Augmented Generation.](https://dblp.org/rec/conf/aaai/LiPXSSLSPZ26)
+- 2026: [Scaling Linear Mode Connectivity and Merging to Billion Parameter Pretrained Transformers.](https://dblp.org/rec/journals/corr/abs-2606-23607)
+- 2026: [Segmentation-synthesis co-training for semi-supervised domain generalizable medical image segmentation.](https://dblp.org/rec/journals/artmed/ShenHCYFZC26)
+- 2026: [ShapeCond: Fast Shapelet-Guided Dataset Condensation for Time Series Classification.](https://dblp.org/rec/journals/corr/abs-2602-09008) [native school attribution held]
+- 2026: [Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs.](https://dblp.org/rec/journals/corr/abs-2607-18230)
+- 2026: [Sink-Aware Pruning for Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2602-17664)
+- 2026: [SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training.](https://dblp.org/rec/journals/corr/abs-2605-08738)
+- 2026: [SynMatch: Rethinking consistency in medical image segmentation with sparse annotations](https://doi.org/10.1016/j.neunet.2026.109796)
+- 2025: [$γ-$MoD: Exploring Mixture-of-Depth Adaptation for Multimodal Large Language Models](https://doi.org/10.48550/arxiv.2410.13859) [metadata conflict retained] [native school attribution held]
+- 2025: [A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1](https://doi.org/10.52202/085713-1500) [native school attribution held]
+- 2025: [A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1.](https://dblp.org/rec/conf/nips/LiZWCS25)
+- 2025: [A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1.](https://dblp.org/rec/journals/corr/abs-2503-10635)
+- 2025: [A Survey on Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2508-10875)
+- 2025: [Adaptive mix for semi-supervised medical image segmentation](https://doi.org/10.1016/j.media.2025.103857) [metadata conflict retained]
+- 2025: [Attention Is All You Need for KV Cache in Diffusion LLMs.](https://dblp.org/rec/journals/corr/abs-2510-14973) [native school attribution held]
+- 2025: [Bi-Mamba: Towards Accurate 1-Bit State Space Model.](https://dblp.org/rec/journals/tmlr/TangMLSS25)
+- 2025: [Bi-Mamba: Towards Accurate 1-Bit State Space Models](https://doi.org/10.48550/arxiv.2411.11843) [metadata conflict retained]
+- 2025: [Collaborative Learning of Augmentation and Disentanglement for Semi-Supervised Domain Generalized Medical Image Segmentation](https://doi.org/10.1109/tmi.2025.3596247) [metadata conflict retained]
+- 2025: [ConStyX: Content Style Augmentation for Generalizable Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/ChenSCYZ25)
+- 2025: [ConStyX: Content Style Augmentation for Generalizable Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2506-10675)
+- 2025: [CoreGuard: Safeguarding Foundational Capabilities of LLMs Against Model Stealing in Edge Deployment](https://doi.org/10.52202/085713-2327) [native school attribution held]
+- 2025: [CoreGuard: Safeguarding Foundational Capabilities of LLMs Against Model Stealing in Edge Deployment.](https://dblp.org/rec/conf/nips/LiLZXSZJPZZY25)
+- 2025: [DELT: A Simple Diversity-driven EarlyLate Training for Dataset Distillation.](https://dblp.org/rec/conf/cvpr/ShenS0S25) [native school attribution held]
+- 2025: [DELTA: Robustly Training Label-Conditional Diffusion Models with Weak Annotations](https://doi.org/10.48550/arxiv.2510.03016) [metadata conflict retained] [native school attribution held]
+- 2025: [DRAG: Distilling RAG for SLMs from LLMs to Transfer Knowledge and Mitigate Hallucination via Evidence and Graph-based Distillation.](https://dblp.org/rec/conf/acl/ChenMLKBS25)
+- 2025: [DRAG: Distilling RAG for SLMs from LLMs to Transfer Knowledge and Mitigate Hallucination via Evidence and Graph-based Distillation.](https://dblp.org/rec/journals/corr/abs-2506-01954) [native school attribution held]
+- 2025: [DarwinLM: Evolutionary Structured Pruning of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-07780)
+- 2025: [Dataset Distillation via Committee Voting.](https://dblp.org/rec/journals/corr/abs-2501-07575)
+- 2025: [Do Not Merge My Model! Safeguarding Open-Source LLMs Against Unauthorized Model Merging.](https://dblp.org/rec/journals/corr/abs-2511-10712)
+- 2025: [FADRM: Fast and Accurate Data Residual Matching for Dataset Distillation](https://doi.org/10.52202/085713-2098) [native school attribution held]
+- 2025: [FADRM: Fast and Accurate Data Residual Matching for Dataset Distillation.](https://dblp.org/rec/conf/nips/CuiBLZLS25)
+- 2025: [FADRM: Fast and Accurate Data Residual Matching for Dataset Distillation.](https://dblp.org/rec/journals/corr/abs-2506-24125)
+- 2025: [Hard Labels In! Rethinking the Role of Hard Labels in Mitigating Local Semantic Drift.](https://dblp.org/rec/journals/corr/abs-2512-15647)
+- 2025: [Human Texts Are Outliers: Detecting LLM-generated Texts via Out-of-distribution Detection](https://doi.org/10.52202/085713-5457) [native school attribution held]
+- 2025: [Human Texts Are Outliers: Detecting LLM-generated Texts via Out-of-distribution Detection.](https://dblp.org/rec/conf/nips/ZengTCSYZCCX25)
+- 2025: [Human Texts Are Outliers: Detecting LLM-generated Texts via Out-of-distribution Detection.](https://dblp.org/rec/journals/corr/abs-2510-08602)
+- 2025: [KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding.](https://dblp.org/rec/conf/acl/HeaklSREAEMSK025)
+- 2025: [KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding.](https://dblp.org/rec/journals/corr/abs-2502-14949)
+- 2025: [Knowledge Consultation for Semi-Supervised Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2503-10693) [native school attribution held]
+- 2025: [LLM360 K2: Building a 65B 360-Open-Source Large Language Model from Scratch.](https://dblp.org/rec/journals/corr/abs-2501-07124)
+- 2025: [Learning Efficient and Generalizable Graph Retriever for Knowledge-Graph Question Answering.](https://dblp.org/rec/journals/corr/abs-2506-09645) [native school attribution held]
+- 2025: [Learning Graph Invariance by Harnessing Spuriosity.](https://dblp.org/rec/conf/iclr/Yao0HLZS25)
+- 2025: [Learning Robust Diffusion Models from Imprecise Supervision.](https://dblp.org/rec/journals/corr/abs-2510-03016) [metadata conflict retained]
+- 2025: [Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark.](https://dblp.org/rec/journals/corr/abs-2503-20786) [metadata conflict retained]
+- 2025: [MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics.](https://dblp.org/rec/conf/iccv/GuoTZS25) [native school attribution held]
+- 2025: [MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics.](https://dblp.org/rec/journals/corr/abs-2510-11962)
+- 2025: [OD3: Optimization-free Dataset Distillation for Object Detection.](https://dblp.org/rec/journals/corr/abs-2506-01942) [native school attribution held]
+- 2025: [One Last Attention for Your Vision-Language Model.](https://dblp.org/rec/conf/iccv/ChenAYLS25) [native school attribution held]
+- 2025: [One Last Attention for Your Vision-Language Model.](https://dblp.org/rec/journals/corr/abs-2507-15480)
+- 2025: [Open CaptchaWorld: A Comprehensive Web-based Platform for Testing and Benchmarking Multimodal LLM Agents](https://doi.org/10.52202/085713-3006) [native school attribution held]
+- 2025: [Open CaptchaWorld: A Comprehensive Web-based Platform for Testing and Benchmarking Multimodal LLM Agents.](https://dblp.org/rec/conf/nips/LuoLLCZS25)
+- 2025: [Open CaptchaWorld: A Comprehensive Web-based Platform for Testing and Benchmarking Multimodal LLM Agents.](https://dblp.org/rec/journals/corr/abs-2505-24878)
+- 2025: [PatchSegDet: Attack-Agnostic Detection of Physical Adversarial Patches in Face Recognition Systems.](https://dblp.org/rec/conf/icmcs/ShenLZCCAWL25)
+- 2025: [Prompting Test-Time Scaling Is A Strong LLM Reasoning Data Augmentation.](https://dblp.org/rec/journals/corr/abs-2510-09599)
+- 2025: [Pruning Spurious Subgraphs for Graph Out-of-Distribtuion Generalization.](https://dblp.org/rec/journals/corr/abs-2506-05957)
+- 2025: [Pruning Spurious Subgraphs for Graph Out-of-Distribution Generalization](https://doi.org/10.52202/085713-1208) [native school attribution held]
+- 2025: [Pruning Spurious Subgraphs for Graph Out-of-Distribution Generalization.](https://dblp.org/rec/conf/nips/YaoLCLSXS25)
+- 2025: [RAGFort: Dual-Path Defense Against Proprietary Knowledge Base Extraction in Retrieval-Augmented Generation.](https://dblp.org/rec/journals/corr/abs-2511-10128)
+- 2025: [Semantics-Aware Patch Encoding and Hierarchical Dependency Modeling for Long-Term Time Series Forecasting.](https://dblp.org/rec/conf/kdd/PengXZS25) [native school attribution held]
+- 2025: [Style Content Decomposition-based Data Augmentation for Domain Generalizable Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2502-20619)
+- 2025: [SynMatch: Rethinking Consistency in Medical Image Segmentation with Sparse Annotations.](https://dblp.org/rec/journals/corr/abs-2508-07298)
+- 2025: [Time Blindness: Why Video-Language Models Can't See What Humans Can?](https://dblp.org/rec/journals/corr/abs-2505-24867) [native school attribution held]
+- 2025: [Uni4D: A Unified Self-Supervised Learning Framework for Point Cloud Videos.](https://dblp.org/rec/journals/corr/abs-2504-04837)
+- 2025: [VideoMolmo: Spatio-Temporal Grounding Meets Pointing.](https://dblp.org/rec/journals/corr/abs-2506-05336) [native school attribution held]
+- 2025: [γ-MoD: Exploring Mixture-of-Depth Adaptation for Multimodal Large Language Models.](https://dblp.org/rec/conf/iclr/LuoLJZSSJ25)
+- 2024: [Adaptive Mix for Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-21586)
+- 2024: [Bi-Mamba: Towards Accurate 1-Bit State Space Models.](https://dblp.org/rec/journals/corr/abs-2411-11843) [metadata conflict retained] [native school attribution held]
+- 2024: [ConvNet vs Transformer, Supervised vs CLIP: Beyond ImageNet Accuracy](https://doi.org/10.48550/arxiv.2311.09215) [metadata conflict retained]
+- 2024: [ConvNet vs Transformer, Supervised vs CLIP: Beyond ImageNet Accuracy.](https://dblp.org/rec/conf/icml/VishniakovS024)
+- 2024: [CoreGuard: Safeguarding Foundational Capabilities of LLMs Against Model Stealing in Edge Deployment.](https://dblp.org/rec/journals/corr/abs-2410-13903)
+- 2024: [Cross-Cluster Shifting for Efficient and Effective 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/conf/icra/ChenPYSC24) [native school attribution held]
+- 2024: [Cross-Cluster Shifting for Efficient and Effective 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2403-06166)
+- 2024: [Crystal: Illuminating LLM Abilities on Language and Code.](https://dblp.org/rec/journals/corr/abs-2411-04156) [native school attribution held]
+- 2024: [DELT: A Simple Diversity-driven EarlyLate Training for Dataset Distillation.](https://dblp.org/rec/journals/corr/abs-2411-19946)
+- 2024: [Dataset Distillation via Curriculum Data Synthesis in Large Data Era](https://doi.org/10.48550/arxiv.2311.18838) [metadata conflict retained] [native school attribution held]
+- 2024: [Dataset Distillation via Curriculum Data Synthesis in Large Data Era.](https://dblp.org/rec/journals/tmlr/0001S24a)
+- 2024: [Efficient LLM Jailbreak via Adaptive Dense-to-sparse Constrained Optimization](https://doi.org/10.52202/079017-0731)
+- 2024: [Efficient LLM Jailbreak via Adaptive Dense-to-sparse Constrained Optimization.](https://dblp.org/rec/conf/nips/HuYLYLLYSCF24)
+- 2024: [Efficient LLM Jailbreak via Adaptive Dense-to-sparse Constrained Optimization.](https://dblp.org/rec/journals/corr/abs-2405-09113)
+- 2024: [Elucidating the Design Space of Dataset Condensation](https://doi.org/10.52202/079017-3146)
+- 2024: [Elucidating the Design Space of Dataset Condensation.](https://dblp.org/rec/conf/nips/ShaoZCS24)
+- 2024: [Elucidating the Design Space of Dataset Condensation.](https://dblp.org/rec/journals/corr/abs-2404-13733)
+- 2024: [Empowering Graph Invariance Learning with Deep Spurious Infomax.](https://dblp.org/rec/conf/icml/Yao0C0S024)
+- 2024: [Empowering Graph Invariance Learning with Deep Spurious Infomax.](https://dblp.org/rec/journals/corr/abs-2407-11083) [native school attribution held]
+- 2024: [FBI-LLM: Scaling Up Fully Binarized LLMs from Scratch via Autoregressive Distillation.](https://dblp.org/rec/journals/corr/abs-2407-07093)
+- 2024: [Generalized Large-Scale Data Condensation via Various Backbone and Statistical Matching.](https://dblp.org/rec/conf/cvpr/ShaoYZZS24) [native school attribution held]
+- 2024: [Initializing Models with Larger Ones](https://doi.org/10.48550/arxiv.2311.18823) [metadata conflict retained] [native school attribution held]
+- 2024: [Initializing Models with Larger Ones.](https://dblp.org/rec/conf/iclr/XuCVYSDL024)
+- 2024: [LFME: A Simple Framework for Learning from Multiple Experts in Domain Generalization.](https://dblp.org/rec/conf/nips/ChenZSSL24)
+- 2024: [LFME: A Simple Framework for Learning from Multiple Experts in Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2410-17020)
+- 2024: [Learning Invariant Features on Graphs by Disentangling Spurious Features.](https://dblp.org/rec/conf/icdm/YaoSSZ24) [native school attribution held]
+- 2024: [Mamba or Transformer for Time Series Forecasting? Mixture of Universals (MoU) Is All You Need.](https://dblp.org/rec/journals/corr/abs-2408-15997) [native school attribution held]
+- 2024: [MixMask: Revisiting Masking Strategy for Siamese ConvNets](https://doi.org/10.48550/arxiv.2210.11456) [metadata conflict retained] [native school attribution held]
+- 2024: [MixMask: Revisiting Masking Strategy for Siamese ConvNets.](https://dblp.org/rec/conf/bmvc/VishniakovXS24)
+- 2024: [Open-LLM-Leaderboard: From Multi-choice to Open-style Questions for LLMs Evaluation, Benchmark, and Arena.](https://dblp.org/rec/journals/corr/abs-2406-07545) [native school attribution held]
+- 2024: [Point Spatio-Temporal Pyramid Network for Point Cloud Video Understanding.](https://dblp.org/rec/journals/spl/ShenWGLZ24)
+- 2024: [PointSDA: Spatio-Temporal Deformable Attention Network for Point Cloud Video Modeling.](https://dblp.org/rec/journals/ral/ShengSX24)
+- 2024: [Precise Knowledge Transfer via Flow Matching.](https://dblp.org/rec/journals/corr/abs-2402-02012)
+- 2024: [Quantization Variation: A New Perspective on Training Transformers with Low-Bit Precision](https://doi.org/10.48550/arxiv.2307.00331) [metadata conflict retained] [native school attribution held]
+- 2024: [Quantization Variation: A New Perspective on Training Transformers with Low-Bit Precision.](https://dblp.org/rec/journals/tmlr/HuangSDC24)
+- 2024: [Rethinking Barely-Supervised Segmentation from an Unsupervised Domain Adaptation Perspective.](https://dblp.org/rec/journals/corr/abs-2405-09777) [metadata conflict retained]
+- 2024: [Rethinking Barely-Supervised Volumetric Medical Image Segmentation from an Unsupervised Domain Adaptation Perspective](https://doi.org/10.48550/arxiv.2405.09777) [metadata conflict retained]
+- 2024: [Rethinking the Vulnerabilities of Face Recognition Systems:From a Practical Perspective.](https://dblp.org/rec/journals/corr/abs-2405-12786)
+- 2024: [S3A: Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment.](https://dblp.org/rec/conf/aaai/ZhangNCS00K24) [native school attribution held]
+- 2024: [Self-Paced Sample Selection for Barely-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-05248)
+- 2024: [Self-paced Sample Selection for Barely-Supervised Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/SuSCYZ24)
+- 2024: [Self-supervised Dataset Distillation: A Good Compression Is All You Need.](https://dblp.org/rec/journals/corr/abs-2404-07976)
+- 2024: [TransLinkGuard: Safeguarding Transformer Models Against Model Stealing in Edge Deployment.](https://dblp.org/rec/conf/mm/LiSQX0DCWY24)
+- 2024: [TransLinkGuard: Safeguarding Transformer Models Against Model Stealing in Edge Deployment.](https://dblp.org/rec/journals/corr/abs-2404-11121)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs](https://doi.org/10.52202/079017-3560)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs.](https://dblp.org/rec/conf/nips/YunLTBWJDWTL0NB24)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs.](https://dblp.org/rec/journals/corr/abs-2406-20098)
+- 2024: [i-MAE: Are Latent Representations in Masked Autoencoders Linearly Separable?](https://dblp.org/rec/conf/cvpr/ZhangS22) [native school attribution held]
+- 2024: [γ-MoD: Exploring Mixture-of-Depth Adaptation for Multimodal Large Language Models.](https://dblp.org/rec/journals/corr/abs-2410-13859) [metadata conflict retained]
+- 2023: [A Progressive Difference Method for Capturing Visual Tempos on Action Recognition.](https://dblp.org/rec/journals/tcsv/ShengLSX23) [metadata conflict retained]
+- 2023: [Beyond Size: How Gradients Shape Pruning Decisions in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-04902)
+- 2023: [Co-training with High-Confidence Pseudo Labels for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/conf/ijcai/Shen0Y0YZ23)
+- 2023: [Co-training with High-Confidence Pseudo Labels for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2301-04465)
+- 2023: [Contrastive Predictive Autoencoders for Dynamic Point Cloud Self-Supervised Learning.](https://dblp.org/rec/conf/aaai/ShengS023)
+- 2023: [Contrastive Predictive Autoencoders for Dynamic Point Cloud Self-Supervised Learning.](https://dblp.org/rec/journals/corr/abs-2305-12959)
+- 2023: [ConvNet vs Transformer, Supervised vs CLIP: Beyond ImageNet Accuracy.](https://dblp.org/rec/journals/corr/abs-2311-09215) [metadata conflict retained]
+- 2023: [Dataset Distillation in Large Data Era.](https://dblp.org/rec/journals/corr/abs-2311-18838) [metadata conflict retained]
+- 2023: [Dropout Reduces Underfitting.](https://dblp.org/rec/conf/icml/0003XJSD23)
+- 2023: [Dropout Reduces Underfitting.](https://dblp.org/rec/journals/corr/abs-2303-01500)
+- 2023: [Effects of Temperature and Humidity on the Absorption Spectrum and Concentration of N2O Using an Open-Path Sensor System.](https://dblp.org/rec/journals/remotesensing/ChenZFZWSKL23)
+- 2023: [Exploring Simple and Transferable Recognition-Aware Image Processing.](https://dblp.org/rec/journals/pami/LiuWZSKSD23) [metadata conflict retained]
+- 2023: [FerKD: Surgical Label Adaptation for Efficient Distillation.](https://dblp.org/rec/conf/iccv/Shen23) [native school attribution held]
+- 2023: [FerKD: Surgical Label Adaptation for Efficient Distillation.](https://dblp.org/rec/journals/corr/abs-2312-17473)
+- 2023: [Generalized Large-Scale Data Condensation via Various Backbone and Statistical Matching.](https://dblp.org/rec/journals/corr/abs-2311-17950)
+- 2023: [Initializing Models with Larger Ones.](https://dblp.org/rec/journals/corr/abs-2311-18823) [metadata conflict retained]
+- 2023: [LLM360: Towards Fully Transparent Open-Source LLMs.](https://dblp.org/rec/journals/corr/abs-2312-06550) [native school attribution held]
+- 2023: [Learning multi-view and centerline topology connectivity information for pulmonary artery-vein separation.](https://dblp.org/rec/journals/cbm/PanLSLHYZZZ23)
+- 2023: [Masked Spatio-Temporal Structure Prediction for Self-supervised Learning on Point Cloud Videos.](https://dblp.org/rec/conf/iccv/ShenSFWGLWZ23)
+- 2023: [Masked Spatio-Temporal Structure Prediction for Self-supervised Learning on Point Cloud Videos.](https://dblp.org/rec/journals/corr/abs-2308-09245)
+- 2023: [One-for-All: Generalized LoRA for Parameter-Efficient Fine-tuning.](https://dblp.org/rec/journals/corr/abs-2306-07967) [native school attribution held]
+- 2023: [Point Contrastive Prediction with Semantic Clustering for Self-Supervised Learning on Point Cloud Videos.](https://dblp.org/rec/conf/iccv/ShengS0WGF23)
+- 2023: [Point Contrastive Prediction with Semantic Clustering for Self-Supervised Learning on Point Cloud Videos.](https://dblp.org/rec/journals/corr/abs-2308-09247)
+- 2023: [PointCMP: Contrastive Mask Prediction for Self-supervised Learning on Point Cloud Videos.](https://dblp.org/rec/conf/cvpr/ShenSWGLZ23)
+- 2023: [PointCMP: Contrastive Mask Prediction for Self-supervised Learning on Point Cloud Videos.](https://dblp.org/rec/journals/corr/abs-2305-04075)
+- 2023: [Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4.](https://dblp.org/rec/journals/corr/abs-2312-16171) [native school attribution held]
+- 2023: [PromptCAL: Contrastive Affinity Learning via Auxiliary Prompts for Generalized Novel Category Discovery.](https://dblp.org/rec/conf/cvpr/ZhangKSNCK23) [native school attribution held]
+- 2023: [RCV2023 Challenges: Benchmarking Model Training and Inference for Resource-Constrained Deep Learning.](https://dblp.org/rec/conf/iccvw/TiwariCGMGGSYZW23) [native school attribution held]
+- 2023: [SlimPajama-DC: Understanding Data Combinations for LLM Training.](https://dblp.org/rec/journals/corr/abs-2309-10818) [native school attribution held]
+- 2023: [Squeeze, Recover and Relabel: Dataset Condensation at ImageNet Scale From A New Perspective](https://doi.org/10.52202/075280-3219)
+- 2023: [Squeeze, Recover and Relabel: Dataset Condensation at ImageNet Scale From A New Perspective.](https://dblp.org/rec/conf/nips/YinXS23)
+- 2023: [Squeeze, Recover and Relabel: Dataset Condensation at ImageNet Scale From A New Perspective.](https://dblp.org/rec/journals/corr/abs-2306-13092)
+- 2023: [Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment.](https://dblp.org/rec/journals/corr/abs-2308-12960)
+- 2023: [Variation-aware Vision Transformer Quantization.](https://dblp.org/rec/journals/corr/abs-2307-00331) [metadata conflict retained]
+- 2023: [WS-LungNet: A two-stage weakly-supervised lung cancer detection and diagnosis network.](https://dblp.org/rec/journals/cbm/ShenCYZ23)
+- 2022: [A Fast Knowledge Distillation Framework for Visual Recognition.](https://dblp.org/rec/conf/eccv/ShenX22)
+- 2022: [A Progressive Difference Method for Capturing Visual Tempos on Action Recognition](https://doi.org/10.1109/tcsvt.2022.3207518) [metadata conflict retained]
+- 2022: [Automated Kidney Tumor Segmentation with Convolution and Transformer Network](https://doi.org/10.1007/978-3-030-98385-7_1) [metadata conflict retained]
+- 2022: [Automatic Brain Tumor Segmentation Using Multi-scale Features and Attention Mechanism](https://doi.org/10.1007/978-3-031-08999-2_17) [metadata conflict retained]
+- 2022: [Combining Global Information with Topological Prior for Brain Tumor Segmentation](https://doi.org/10.1007/978-3-031-08999-2_16) [metadata conflict retained]
+- 2022: [Data-Free Neural Architecture Search via Recursive Label Calibration.](https://dblp.org/rec/conf/eccv/LiuSLXCL22)
+- 2022: [Exploring Simple and Transferable Recognition-Aware Image Processing](https://doi.org/10.1109/tpami.2022.3183243) [metadata conflict retained]
+- 2022: [MixMask: Revisiting Masked Siamese Self-supervised Learning in Asymmetric Distance.](https://dblp.org/rec/journals/corr/abs-2210-11456) [metadata conflict retained]
+- 2022: [MixMask: Revisiting Masking Strategy for Siamese ConvNets](https://doi.org/10.48550/arxiv.2210.11456) [metadata conflict retained]
+- 2022: [Nonuniform-to-Uniform Quantization: Towards Accurate Quantization via Generalized Straight-Through Estimation.](https://dblp.org/rec/conf/cvpr/LiuCHXS22)
+- 2022: [PromptCAL: Contrastive Affinity Learning via Auxiliary Prompts for Generalized Novel Category Discovery.](https://dblp.org/rec/journals/corr/abs-2212-05590)
+- 2022: [SDQ: Stochastic Differentiable Quantization with Mixed Precision.](https://dblp.org/rec/conf/icml/HuangS0LHWXC22)
+- 2022: [SDQ: Stochastic Differentiable Quantization with Mixed Precision.](https://dblp.org/rec/journals/corr/abs-2206-04459)
+- 2022: [Sliced Recursive Transformer.](https://dblp.org/rec/conf/eccv/ShenLX22)
+- 2022: [Squeeze-and-Excitation Encoder-Decoder Network for Kidney and Kidney Tumor Segmentation in CT Images](https://doi.org/10.1007/978-3-030-98385-7_10) [metadata conflict retained]
+- 2022: [Stereo Neural Vernier Caliper.](https://dblp.org/rec/conf/aaai/0002LSC22)
+- 2022: [Stereo Neural Vernier Caliper.](https://dblp.org/rec/journals/corr/abs-2203-11018)
+- 2022: [Un-mix: Rethinking Image Mixtures for Unsupervised Visual Representation Learning.](https://dblp.org/rec/conf/aaai/ShenL0SDX22)
+- 2022: [Vision Transformer Slimming: Multi-Dimension Searching in Continuous Optimization Space.](https://dblp.org/rec/conf/cvpr/ChavanS0LCX22)
+- 2022: [Vision Transformer Slimming: Multi-Dimension Searching in Continuous Optimization Space.](https://dblp.org/rec/journals/corr/abs-2201-00814)
+- 2022: [i-MAE: Are Latent Representations in Masked Autoencoders Linearly Separable?](https://dblp.org/rec/journals/corr/abs-2210-11470)
+- 2021: ["BNN - BN = ?": Training Binary Neural Networks Without Batch Normalization.](https://dblp.org/rec/conf/cvpr/ChenZOLSW21)
+- 2021: ["BNN - BN = ?": Training Binary Neural Networks without Batch Normalization.](https://dblp.org/rec/journals/corr/abs-2104-08215)
+- 2021: [A Fast Knowledge Distillation Framework for Visual Recognition.](https://dblp.org/rec/journals/corr/abs-2112-01528)
+- 2021: [A dual-attention V-network for pulmonary lobe segmentation in CT scans.](https://dblp.org/rec/journals/iet-ipr/ZhengNPZSHPSC21)
+- 2021: [Automated Kidney Tumor Segmentation with Convolution and Transformer Network.](https://dblp.org/rec/conf/miccai/ShenYZZ21) [metadata conflict retained]
+- 2021: [Automatic Brain Tumor Segmentation Using Multi-scale Features and Attention Mechanism.](https://dblp.org/rec/conf/brainles-ws/LiSWHP21) [metadata conflict retained]
+- 2021: [CDTD: A Large-Scale Cross-Domain Benchmark for Instance-Level Image-to-Image Translation and Domain Adaptive Object Detection.](https://dblp.org/rec/journals/ijcv/ShenHSLMZXSH21) [metadata conflict retained]
+- 2021: [COTR: Convolution in Transformer Network for End to End Polyp Detection](https://doi.org/10.1109/iccc54389.2021.9674267)
+- 2021: [COTR: Convolution in Transformer Network for End to End Polyp Detection.](https://dblp.org/rec/journals/corr/abs-2105-10925)
+- 2021: [Combining Global Information with Topological Prior for Brain Tumor Segmentation.](https://dblp.org/rec/conf/brainles-ws/YangSLLX21) [metadata conflict retained]
+- 2021: [Conditional Link Prediction of Category-Implicit Keypoint Detection.](https://dblp.org/rec/conf/wacv/Yi-GeFLS21)
+- 2021: [Contrast and Order Representations for Video Self-supervised Learning.](https://dblp.org/rec/conf/iccv/HuSLRSS21)
+- 2021: [Data-Free Neural Architecture Search via Recursive Label Calibration.](https://dblp.org/rec/journals/corr/abs-2112-02086)
+- 2021: [How Do Adam and Training Strategies Help BNNs Optimization.](https://dblp.org/rec/conf/icml/LiuSLHHC21)
+- 2021: [How Do Adam and Training Strategies Help BNNs Optimization?](https://doi.org/10.48550/arxiv.2106.11309)
+- 2021: [Interpretative Computer-aided Lung Cancer Diagnosis: from Radiology Analysis to Malignancy Evaluation.](https://dblp.org/rec/journals/corr/abs-2102-10919)
+- 2021: [Interpretative computer-aided lung cancer diagnosis: From radiology analysis to malignancy evaluation.](https://dblp.org/rec/journals/cmpb/ZhengSPDLZPZH21)
+- 2021: [Is Label Smoothing Truly Incompatible with Knowledge Distillation: An Empirical Study](https://doi.org/10.48550/arxiv.2104.00676)
+- 2021: [Is Label Smoothing Truly Incompatible with Knowledge Distillation: An Empirical Study.](https://dblp.org/rec/conf/iclr/ShenLXCCS21)
+- 2021: [Joint Multi-Dimension Pruning via Numerical Gradient Update.](https://dblp.org/rec/journals/tip/LiuZSWCS21)
+- 2021: [Latent Memory-augmented Graph Transformer for Visual Storytelling.](https://dblp.org/rec/conf/mm/QiQ0S0L21)
+- 2021: [Multi-modal Self-supervised Pre-training for Regulatory Genome Across Cell Types](https://doi.org/10.48550/arxiv.2110.05231)
+- 2021: [Multi-modal Self-supervised Pre-training for Regulatory Genome Across Cell Types.](https://dblp.org/rec/journals/corr/abs-2110-05231)
+- 2021: [Nonuniform-to-Uniform Quantization: Towards Accurate Quantization via Generalized Straight-Through Estimation.](https://dblp.org/rec/journals/corr/abs-2111-14826)
+- 2021: [Partial Is Better Than All: Revisiting Fine-tuning Strategy for Few-shot Learning](https://doi.org/10.48550/arxiv.2102.03983)
+- 2021: [Partial Is Better Than All: Revisiting Fine-tuning Strategy for Few-shot Learning.](https://dblp.org/rec/conf/aaai/ShenLQSC21)
+- 2021: [Partial Is Better Than All: Revisiting Fine-tuning Strategy for Few-shot Learning.](https://dblp.org/rec/journals/corr/abs-2102-03983)
+- 2021: [S2-BNN: Bridging the Gap Between Self-Supervised Real and 1-Bit Neural Networks via Guided Distribution Calibration.](https://dblp.org/rec/conf/cvpr/ShenLQ0CS21)
+- 2021: [S2-BNN: Bridging the Gap Between Self-Supervised Real and 1-bit Neural Networks via Guided Distribution Calibration.](https://dblp.org/rec/journals/corr/abs-2102-08946)
+- 2021: [Semantic Relation Reasoning for Shot-Stable Few-Shot Object Detection.](https://dblp.org/rec/conf/cvpr/ZhuCASS21)
+- 2021: [Semantic Relation Reasoning for Shot-Stable Few-Shot Object Detection.](https://dblp.org/rec/journals/corr/abs-2103-01903)
+- 2021: [Sliced Recursive Transformer.](https://dblp.org/rec/journals/corr/abs-2111-05297)
+- 2021: [Squeeze-and-Excitation Encoder-Decoder Network for Kidney and Kidney Tumor Segmentation in CT Images.](https://dblp.org/rec/conf/miccai/WenLSZZ21) [metadata conflict retained]
+- 2021: [Unsupervised Disentanglement of Linear-Encoded Facial Semantics.](https://dblp.org/rec/conf/cvpr/ZhengHTSS21)
+- 2021: [Unsupervised Disentanglement of Linear-Encoded Facial Semantics.](https://dblp.org/rec/journals/corr/abs-2103-16605)
+- 2020: [Attentive CutMix: An Enhanced Data Augmentation Approach for Deep Learning Based Image Classification.](https://dblp.org/rec/journals/corr/abs-2003-13048)
+- 2020: [Attentive Cutmix: An Enhanced Data Augmentation Approach for Deep Learning Based Image Classification.](https://dblp.org/rec/conf/icassp/WalawalkarSLS20)
+- 2020: [Binarizing MobileNet via Evolution-Based Searching.](https://dblp.org/rec/conf/cvpr/PhanLHSCS20)
+- 2020: [Binarizing MobileNet via Evolution-based Searching.](https://dblp.org/rec/journals/corr/abs-2005-06305)
+- 2020: [CDTD: A Large-Scale Cross-Domain Benchmark for Instance-Level Image-to-Image Translation and Domain Adaptive Object Detection](https://doi.org/10.1007/s11263-020-01394-z) [metadata conflict retained]
+- 2020: [Channel-wise Alignment for Adaptive Object Detection](https://doi.org/10.48550/arxiv.2009.02862)
+- 2020: [Channel-wise Alignment for Adaptive Object Detection.](https://dblp.org/rec/journals/corr/abs-2009-02862)
+- 2020: [Conditional Link Prediction of Category-Implicit Keypoint Detection.](https://dblp.org/rec/journals/corr/abs-2011-14462)
+- 2020: [Cross-Supervised Object Detection](https://doi.org/10.48550/arxiv.2006.15056)
+- 2020: [Cross-Supervised Object Detection.](https://dblp.org/rec/journals/corr/abs-2006-15056)
+- 2020: [Joint Multi-Dimension Pruning.](https://dblp.org/rec/journals/corr/abs-2005-08931)
+- 2020: [MEAL V2: Boosting Vanilla ResNet-50 to 80%+ Top-1 Accuracy on ImageNet without Tricks](https://doi.org/10.48550/arxiv.2009.08453)
+- 2020: [MEAL V2: Boosting Vanilla ResNet-50 to 80%+ Top-1 Accuracy on ImageNet without Tricks.](https://dblp.org/rec/journals/corr/abs-2009-08453)
+- 2020: [MoBiNet: A Mobile Binary Network for Image Classification.](https://dblp.org/rec/conf/wacv/PhanHHSS20)
+- 2020: [NCMS: Towards accurate anchor free object detection through ℓ2 norm calibration and multi-feature selection.](https://dblp.org/rec/journals/cviu/ChenZSZS20)
+- 2020: [Object Detection from Scratch with Deep Supervision.](https://dblp.org/rec/journals/pami/ShenLLJCX20) [metadata conflict retained]
+- 2020: [Online Ensemble Model Compression Using Knowledge Distillation.](https://dblp.org/rec/conf/eccv/WalawalkarSS20)
+- 2020: [Online Ensemble Model Compression using Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2011-07449)
+- 2020: [OpenFSI: A highly efficient and portable fluid-structure simulation package based on immersed-boundary method.](https://dblp.org/rec/journals/cphysics/YeSXZTL20)
+- 2020: [ReActNet: Towards Precise Binary Neural Network with Generalized Activation Functions.](https://dblp.org/rec/conf/eccv/LiuSSC20)
+- 2020: [ReActNet: Towards Precise Binary Neural Network with Generalized Activation Functions.](https://dblp.org/rec/journals/corr/abs-2003-03488)
+- 2020: [Rethinking Image Mixture for Unsupervised Visual Representation Learning.](https://dblp.org/rec/journals/corr/abs-2003-05438)
+- 2020: [Soft Anchor-Point Object Detection.](https://dblp.org/rec/conf/eccv/ZhuCSS20)
+- 2020: [Solving Missing-Annotation Object Detection with Background Recalibration Loss.](https://dblp.org/rec/conf/icassp/ZhangCSHZS20)
+- 2020: [Solving Missing-Annotation Object Detection with Background Recalibration Loss.](https://dblp.org/rec/journals/corr/abs-2002-05274)
+- 2019: [Adversarial-Based Knowledge Distillation for Multi-Model Ensemble and Noisy Data Refinement](https://doi.org/10.48550/arxiv.1908.08520)
+- 2019: [Adversarial-Based Knowledge Distillation for Multi-Model Ensemble and Noisy Data Refinement.](https://dblp.org/rec/journals/corr/abs-1908-08520)
+- 2019: [Improving Object Detection from Scratch via Gated Feature Reuse.](https://dblp.org/rec/conf/bmvc/ShenSYPFCLWHS19)
+- 2019: [Landslide Detection Leveraging Spectral-Spatial Correlation Fusion in Aerospace Remote Sensing.](https://dblp.org/rec/conf/bigcom/ChenZKSZM19)
+- 2019: [MEAL: Multi-Model Ensemble via Adversarial Learning.](https://dblp.org/rec/conf/aaai/ShenHX19)
+- 2019: [MoBiNet: A Mobile Binary Network for Image Classification.](https://dblp.org/rec/journals/corr/abs-1907-12629)
+- 2019: [Object Detection from Scratch with Deep Supervision](https://doi.org/10.1109/tpami.2019.2922181) [metadata conflict retained]
+- 2019: [SCL: Towards Accurate Domain Adaptive Object Detection via Gradient Detach Based Stacked Complementary Losses](https://doi.org/10.48550/arxiv.1911.02559)
+- 2019: [SCL: Towards Accurate Domain Adaptive Object Detection via Gradient Detach Based Stacked Complementary Losses.](https://dblp.org/rec/journals/corr/abs-1911-02559)
+- 2019: [Soft Anchor-Point Object Detection.](https://dblp.org/rec/journals/corr/abs-1911-12448)
+- 2019: [Towards Instance-Level Image-To-Image Translation.](https://dblp.org/rec/conf/cvpr/ShenHSXH19)
+- 2019: [Towards Instance-level Image-to-Image Translation.](https://dblp.org/rec/journals/corr/abs-1905-01744)
+- 2019: [Transfer Learning for Sequences via Learning to Collocate](https://doi.org/10.48550/arxiv.1902.09092)
+- 2019: [Transfer Learning for Sequences via Learning to Collocate.](https://dblp.org/rec/conf/iclr/CuiZSJW19)
+- 2019: [Transferable Recognition-Aware Image Processing.](https://dblp.org/rec/journals/corr/abs-1910-09185)
+- 2018: [A Hybrid 3D Descriptor With Global Structural Frames and Local Signatures of Histograms.](https://dblp.org/rec/journals/access/ShenML18)
+- 2018: [Hybrid 3D Surface Description with Global Frames and Local Signatures of Histograms.](https://dblp.org/rec/conf/icpr/Shen0Z18)
+- 2018: [MEAL: Multi-Model Ensemble via Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-1812-02425)
+- 2018: [Object Detection from Scratch with Deep Supervision.](https://dblp.org/rec/journals/corr/abs-1809-09294)
+- 2018: [TS ^2 2 C: Tight Box Mining with Surrounding Segmentation Context for Weakly Supervised Object Detection.](https://dblp.org/rec/conf/eccv/WeiSCSXFH18) [metadata conflict retained]
+- 2018: [TS$$^{2}$$C: Tight Box Mining with Surrounding Segmentation Context for Weakly Supervised Object Detection](https://doi.org/10.1007/978-3-030-01252-6_27) [metadata conflict retained]
+- 2018: [TS2C: Tight Box Mining with Surrounding Segmentation Context for Weakly Supervised Object Detection.](https://dblp.org/rec/journals/corr/abs-1807-04897)
+- 2017: [DSOD: Learning Deeply Supervised Object Detectors from Scratch.](https://dblp.org/rec/conf/iccv/ShenLLJCX17)
+- 2017: [DSOD: Learning Deeply Supervised Object Detectors from Scratch.](https://dblp.org/rec/journals/corr/abs-1708-01241)
+- 2017: [Improving Object Detection from Scratch via Gated Feature Reuse](https://doi.org/10.48550/arxiv.1712.00886)
+- 2017: [Iterative Object and Part Transfer for Fine-Grained Recognition.](https://dblp.org/rec/journals/corr/ShenJWX17)
+- 2017: [Iterative object and part transfer for fine-grained recognition.](https://dblp.org/rec/conf/icmcs/ShenJWX17)
+- 2017: [Learning Efficient Convolutional Networks through Network Slimming.](https://dblp.org/rec/conf/iccv/LiuLSHYZ17)
+- 2017: [Learning Efficient Convolutional Networks through Network Slimming.](https://dblp.org/rec/journals/corr/abs-1708-06519)
+- 2017: [Learning Object Detectors from Scratch with Gated Recurrent Feature Pyramids.](https://dblp.org/rec/journals/corr/abs-1712-00886)
+- 2017: [Symmetric difference operators on fuzzy sets.](https://dblp.org/rec/journals/fss/ShenZ17)
+- 2017: [Weakly Supervised Dense Video Captioning.](https://dblp.org/rec/conf/cvpr/ShenLSLCJX17)
+- 2017: [Weakly Supervised Dense Video Captioning.](https://dblp.org/rec/journals/corr/ShenLSLCJX17)

@@ -1,0 +1,399 @@
+# Chun Jason Xue
+
+Canonical PI: Chun Jason Xue.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://mlab.hk/people/jasonxue/](https://mlab.hk/people/jasonxue/).
+
+- 2026: [Accelerating App Recompilation across Android System Updates by Code Reusing.](https://dblp.org/rec/conf/cgo/WuCXYYMFXL26) [native school attribution held]
+- 2026: [Achieving High-Performance Erasure Code Repair Through DPU Offloading](https://doi.org/10.1109/nvmsa71223.2026.11658874) [native school attribution held]
+- 2026: [Agentic Model Checking.](https://dblp.org/rec/journals/corr/abs-2605-21434)
+- 2026: [BAHOP: Similarity-Based Basin Hopping for A Fast Hyper-Parameter Search in WSI Classification](https://doi.org/10.1109/icassp55912.2026.11464884) [native school attribution held]
+- 2026: [Beyond Semantic Similarity: Learning Behavior-Aligned Retrieval for Tool-Augmented LLMs](https://doi.org/10.18653/2026.findings-emnlp.694)
+- 2026: [Breaking the I/O Bottleneck: I/O Coordination Optimization for Efficient Large-Scale LLM Fine-Tuning.](https://dblp.org/rec/conf/ispass/ShenDLWLLLX26) [native school attribution held]
+- 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance](https://doi.org/10.18653/2026.findings-emnlp.575)
+- 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance.](https://dblp.org/rec/journals/corr/abs-2604-01113) [native school attribution held]
+- 2026: [Characterize LSM-tree Compaction Performance via On-Device LLM Inference.](https://dblp.org/rec/journals/corr/abs-2602-12669) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/journals/corr/abs-2602-22942)
+- 2026: [ColdCode: Cold Data Encoding for Enhanced Reliability and Lifetime in 3D NAND Flash.](https://dblp.org/rec/conf/eurosys/LiWWCZX26) [native school attribution held]
+- 2026: [ContiguousKV: Accelerating LLM Prefill with Granularity-Aligned KV Cache Management.](https://dblp.org/rec/journals/corr/abs-2601-13631)
+- 2026: [ECM: Enhancing Compressibility of Quantized Vision Encoder and LLM for Large Vision-Language Models](https://doi.org/10.1109/icassp55912.2026.11460785) [native school attribution held]
+- 2026: [Edge-AdaptiveKG: Resource-Efficient Knowledge Graph Construction for RAG on Edge Devices](https://doi.org/10.1109/rtcsa71153.2026.00031) [native school attribution held]
+- 2026: [Efficient Block-Layer Parallel Inference for Vision-Language-Action on Hybrid Architectures](https://doi.org/10.48550/arxiv.2608.14586) [native school attribution held]
+- 2026: [Efficient Hash-Free Mobile Cloud Backup via Operation-Log Versioning](https://doi.org/10.1145/3789213) [native school attribution held]
+- 2026: [GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models](https://doi.org/10.1109/cvprf71909.2026.00276) [native school attribution held]
+- 2026: [LAPS: A Length-Aware-Prefill LLM Serving System.](https://dblp.org/rec/journals/corr/abs-2601-11589)
+- 2026: [LOONG: Utilizing Long-Stride Reprogramming to Enhance the Performance of SSDs.](https://dblp.org/rec/conf/isca/GaoZYLCRWLXYXS26) [native school attribution held]
+- 2026: [LaPOD: Latency Prediction for Real-Time LiDAR Object Detection.](https://dblp.org/rec/conf/aspdac/XieRWXG26) [native school attribution held]
+- 2026: [Learning from Delay Distributions: A New Representation for Delay-Aware Reinforcement Learning](https://doi.org/10.65109/xdqu6782) [native school attribution held]
+- 2026: [Mode-as-Sequence: Translating Multimodal Motion Prediction into Unified Sequential Mode Modeling.](https://dblp.org/rec/journals/corr/abs-2605-24037) [native school attribution held]
+- 2026: [Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving](https://doi.org/10.1109/rtcsa71153.2026.00019) [native school attribution held]
+- 2026: [On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices](https://doi.org/10.1145/3770743.3804262) [native school attribution held]
+- 2026: [Parallel-SA: Point Cloud Processing Acceleration via Parallel Set Abstraction.](https://dblp.org/rec/conf/date/TangWMXGKX26) [native school attribution held]
+- 2026: [QoS-aware Rendering Task Migration.](https://dblp.org/rec/conf/sac/HuLXG26) [native school attribution held]
+- 2026: [RAEE: A Robust Retrieval-Augmented Early Exit Framework for Efficient Inference](https://doi.org/10.48550/arxiv.2405.15198) [metadata conflict retained] [native school attribution held]
+- 2026: [REMUS: Efficient Multirequest Scheduling in Computational Storage Devices.](https://dblp.org/rec/journals/tcad/HuangBSYGKX26) [metadata conflict retained]
+- 2026: [ReFilter: Improving Robustness of Retrieval-Augmented Generation via Gated Filter.](https://dblp.org/rec/journals/corr/abs-2602-12709) [native school attribution held]
+- 2026: [Retrieval-augmented generation for natural language processing: a survey.](https://dblp.org/rec/journals/air/WuXCWCYHLKGX26) [native school attribution held]
+- 2026: [SuperPass: Fast-Tracking Blocking Threads to Mitigate Priority Inversion on Mobile Devices.](https://dblp.org/rec/journals/corr/abs-2607-18097) [native school attribution held]
+- 2026: [TSS: Target-Side Sparsification for Speculative Decoding in Domain-Specific Large Language Models](https://doi.org/10.48550/arxiv.2609.26100) [native school attribution held]
+- 2026: [Tetris: Lightweight Hyperparameter Auto-Tuning for Mitigating Performance Spikes in LSM-KVS.](https://dblp.org/rec/conf/icde/LvZLXGYWX26) [native school attribution held]
+- 2026: [The Evolution of LSM-Tree Key-Value Stores: A Tutorial on State-Of-The-Art and Future Directions.](https://dblp.org/rec/conf/icde/LvLXX26) [native school attribution held]
+- 2026: [Toward Pervasive WLAN Localization Leveraging Collaborative Mobile Sites: A Multi-Agent Deep Reinforcement Learning Approach.](https://dblp.org/rec/journals/tmc/NieZLLWDLXG26) [native school attribution held]
+- 2026: [UnICom: A Universally High-Performant I/O Completion Mechanism for Modern Computer Systems.](https://dblp.org/rec/conf/fast/Pan0NLGKX26) [native school attribution held]
+- 2026: [User Space Buffer Cache with the Bells and Whistles of a Kernel Page Cache](https://doi.org/10.1145/3837053.3837348) [native school attribution held]
+- 2026: [WILL: Write Invalidation Skipping for QLC NAND by Leveraging Data Lifespan and Latency Awareness](https://doi.org/10.1145/3770743.3804065)
+- 2025: [A Multiagent DRL-Based Method for Cooperatively Determining Coordination and Lane Change of Vehicles at Signal-Free Intersections With Free-Direction Lanes.](https://dblp.org/rec/journals/iotj/NieGLDLLXGS25) [native school attribution held]
+- 2025: [A2ATS: Retrieval-Based KV Cache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization.](https://dblp.org/rec/journals/corr/abs-2502-12665)
+- 2025: [ATER: Adaptive Task Execution Rate Regulation for Enhanced Real-Time Performance in ROS 2.](https://dblp.org/rec/conf/rtcsa/LiSLWXWG25) [native school attribution held]
+- 2025: [Accelerating point cloud analytics on resource-constrained edge devices.](https://dblp.org/rec/journals/cn/LiCLMXX25) [native school attribution held]
+- 2025: [Ariadne: A Hotness-Aware and Size-Adaptive Compressed Swap Technique for Fast Application Relaunch and Reduced CPU Usage on Mobile Devices.](https://dblp.org/rec/conf/hpca/0004SXPMMJNLASM25) [native school attribution held]
+- 2025: [Ariadne: A Hotness-Aware and Size-Adaptive Compressed Swap Technique for Fast Application Relaunch and Reduced CPU Usage on Mobile Devices.](https://dblp.org/rec/journals/corr/abs-2502-12826)
+- 2025: [ArtMem: Adaptive Migration in Reinforcement Learning-Enabled Tiered Memory.](https://dblp.org/rec/conf/isca/YiDWZLX25) [native school attribution held]
+- 2025: [Autoware.Flex: Human-Instructed Dynamically Reconfigurable Autonomous Driving Systems.](https://dblp.org/rec/conf/rtcsa/SongLRXWG25) [native school attribution held]
+- 2025: [A²ATS: Retrieval-Based KV Cache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization.](https://dblp.org/rec/conf/acl/HeXWXWZLXL25) [native school attribution held]
+- 2025: [Beyond Semantic Similarity: Reducing Unnecessary API Calls via Behavior-Aligned Retriever.](https://dblp.org/rec/journals/corr/abs-2508-14323) [native school attribution held]
+- 2025: [Calibro: Compilation-Assisted Linking-Time Binary Code Outlining for Code Size Reduction in Android Applications.](https://dblp.org/rec/conf/cgo/LiangSS0FMXL25) [native school attribution held]
+- 2025: [CoT-VLM4Tar: Chain-of-Thought Guided Vision-Language Models for Traffic Anomaly Resolution.](https://dblp.org/rec/journals/corr/abs-2503-01632) [native school attribution held]
+- 2025: [DAWN: Accelerating Point Cloud Object Detection via Object-Aware Partitioning and 3D Similarity-Based Filtering.](https://dblp.org/rec/conf/dac/TangMWGKX25) [native school attribution held]
+- 2025: [DeeAD: Dynamic Early Exit of Vision-Language Action for Efficient Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2511-20720) [native school attribution held]
+- 2025: [Device-Level Optimization Techniques for Solid-State Drives: A Survey.](https://dblp.org/rec/journals/corr/abs-2507-10573)
+- 2025: [Easz: An Agile Transformer-based Image Compression Framework for Resource-constrained IoTs.](https://dblp.org/rec/conf/dac/MaoLWXKGX25) [native school attribution held]
+- 2025: [Easz: An Agile Transformer-based Image Compression Framework for Resource-constrained IoTs.](https://dblp.org/rec/journals/corr/abs-2505-01742)
+- 2025: [EvoP: Robust LLM Inference via Evolutionary Pruning.](https://dblp.org/rec/conf/nlpcc/WuDXCKGX25) [native school attribution held]
+- 2025: [EvoP: Robust LLM Inference via Evolutionary Pruning.](https://dblp.org/rec/journals/corr/abs-2502-14910)
+- 2025: [Experimental Quantum Error Correction below the Surface Code Threshold via All-Microwave Leakage Suppression](https://doi.org/10.1103/rqkg-dw31)
+- 2025: [FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference.](https://dblp.org/rec/conf/euromlsys/DuWKGX25) [native school attribution held]
+- 2025: [FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference.](https://dblp.org/rec/journals/corr/abs-2503-03777)
+- 2025: [FlexPB: Achieving Flexible and Efficient Persistent User Buffers for Mobile Systems.](https://dblp.org/rec/conf/nvmsa/DuLCGX25) [native school attribution held]
+- 2025: [Freezing-based Memory and Process Co-design for User Experience on Resource-limited Mobile Devices.](https://dblp.org/rec/journals/tocs/LiZXLASZ25) [native school attribution held]
+- 2025: [GHPFL: Advancing Personalized Edge-Based Learning Through Optimized Bandwidth Utilization.](https://dblp.org/rec/journals/tcc/MoLLXSX25)
+- 2025: [GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2508-18227)
+- 2025: [GeneQuery: Generalized Gene Expression Prediction from Histology Images via Image-Gene QA.](https://dblp.org/rec/conf/bibm/XiongLCWLCX25) [native school attribution held]
+- 2025: [Grade Like a Human: Rethinking Automated Assessment with Large Language Models.](https://dblp.org/rec/conf/racs/XieNXG25) [native school attribution held]
+- 2025: [Inferring Likely Counting-related Atomicity Program Properties for Persistent Memory.](https://dblp.org/rec/conf/usenix/ZhangQ0X25)
+- 2025: [LLM-Driven Kernel Evolution: Automating Driver Updates in Linux.](https://dblp.org/rec/journals/corr/abs-2511-18924)
+- 2025: [LiDAR localization using position-encoded landmarks without point cloud maps.](https://dblp.org/rec/journals/jsa/XieRXWG25) [native school attribution held]
+- 2025: [Lightweight Code Outlining for Android Applications](https://doi.org/10.1145/3776753) [native school attribution held]
+- 2025: [LongliveSSD: Maximizing Lifetime Minimizing Tail-Latency for Multi-Mode SSDs.](https://dblp.org/rec/conf/nvmsa/RenLLYGX25) [native school attribution held]
+- 2025: [Lossless Compression of Large Language Model-Generated Text via Next-Token Prediction.](https://dblp.org/rec/journals/corr/abs-2505-06297) [native school attribution held]
+- 2025: [Low-Overhead Intra-Host Container Communication With Hardware Offloading.](https://dblp.org/rec/journals/ton/SuN00XHX025) [native school attribution held]
+- 2025: [MLWQ: Efficient Small Language Model Deployment via Multi-Level Weight Quantization.](https://dblp.org/rec/conf/emnlp/HuHWHXL25) [native school attribution held]
+- 2025: [MS-Loc: Toward Pervasive Indoor Localization Utilizing Mobile Single Site.](https://dblp.org/rec/journals/iotj/NieWLDLLNX25) [native school attribution held]
+- 2025: [MTE4JNI: A Memory Tagging Method to Protect Java Heap Memory from Illicit Native Code Access.](https://dblp.org/rec/conf/cgo/ChenMXL25) [native school attribution held]
+- 2025: [Memory-Optimized Offloading: Enabling LLM Fine-Tuning on Memory-Constrained Hardware.](https://dblp.org/rec/conf/nvmsa/LinDWLLLX25) [native school attribution held]
+- 2025: [Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2510-01795)
+- 2025: [On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices.](https://dblp.org/rec/journals/corr/abs-2511-19986)
+- 2025: [PIE: Enabling Fast and Scalable Incremental Evolving Graph Analytics on Persistent Memory.](https://dblp.org/rec/conf/ics/Zhang0YQ0X25) [native school attribution held]
+- 2025: [Pervasive Indoor User Identification Leveraging Mobile Single-Station Localization.](https://dblp.org/rec/journals/iotj/NieLWDLLNXG25) [native school attribution held]
+- 2025: [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning.](https://dblp.org/rec/conf/iros/ZuoHZCLWGWX25) [native school attribution held]
+- 2025: [RALAD: Bridging the Real-to-Sim Domain Gap in Autonomous Driving with Retrieval-Augmented Learning.](https://dblp.org/rec/journals/corr/abs-2501-12296)
+- 2025: [REMUS: Efficient Multi-Request Scheduling in Computational Storage Devices.](https://dblp.org/rec/conf/rtcsa/HuangBSYGKLX25)
+- 2025: [REMUS: Efficient Multirequest Scheduling in Computational Storage Devices](https://doi.org/10.1109/tcad.2025.3645196) [metadata conflict retained] [native school attribution held]
+- 2025: [Rabbitail: A Tail Latency-Aware Scheduler for Deep Learning Recommendation Systems with Hierarchical Embedding Storage.](https://dblp.org/rec/conf/sac/00010B0KX25) [native school attribution held]
+- 2025: [Rethinking LSM-tree based Key-Value Stores: A Survey.](https://dblp.org/rec/journals/corr/abs-2507-09642)
+- 2025: [SolFS: An Operation-Log Versioning File System for Hash-free Efficient Mobile Cloud Backup.](https://dblp.org/rec/conf/usenix/Pan0LDKX25)
+- 2025: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model.](https://dblp.org/rec/journals/corr/abs-2506-23635) [metadata conflict retained]
+- 2025: [VLM-C4L: Continual Core Dataset Learning with Corner Case Optimization via Vision-Language Models for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2503-23046) [native school attribution held]
+- 2025: [WISE: A Framework for Gigapixel Whole-Slide-Image Lossless Compression.](https://dblp.org/rec/conf/cvpr/0001WGX25) [native school attribution held]
+- 2025: [WISE: A Framework for Gigapixel Whole-Slide-Image Lossless Compression.](https://dblp.org/rec/journals/corr/abs-2503-18074)
+- 2025: [When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-15443)
+- 2024: [A Model-based Approach for Indoor Localization Leveraging Single Mobile Sensor.](https://dblp.org/rec/conf/msn/DuanHLZNLXS024)
+- 2024: [Achieving Near-Zero Read Retry for 3D NAND Flash Memory.](https://dblp.org/rec/conf/asplos/YeLLZRWKX24) [native school attribution held]
+- 2024: [Advances in Multiple Instance Learning for Whole Slide Image Analysis: Techniques, Challenges, and Future Directions.](https://dblp.org/rec/journals/corr/abs-2408-09476)
+- 2024: [An Online Auction Approach to UAV Scheduling and Trajectory Planning.](https://dblp.org/rec/conf/icc/MoLXL024) [native school attribution held]
+- 2024: [An auction approach to aircraft bandwidth scheduling in non-terrestrial networks.](https://dblp.org/rec/journals/cn/LiMHLXX24)
+- 2024: [Autoware.Flex: Human-Instructed Dynamically Reconfigurable Autonomous Driving Systems.](https://dblp.org/rec/journals/corr/abs-2412-16265)
+- 2024: [BehaviorGPT: Smart Agent Simulation for Autonomous Driving with Next-Patch Prediction](https://doi.org/10.52202/079017-2527)
+- 2024: [BehaviorGPT: Smart Agent Simulation for Autonomous Driving with Next-Patch Prediction.](https://dblp.org/rec/conf/nips/ZhouH0WG0LHX24)
+- 2024: [BehaviorGPT: Smart Agent Simulation for Autonomous Driving with Next-Patch Prediction.](https://dblp.org/rec/journals/corr/abs-2405-17372)
+- 2024: [Binary Folding Compression for Efficient Software Distribution.](https://dblp.org/rec/conf/sac/LiL0X24) [native school attribution held]
+- 2024: [Branch Predictor Design for Energy Harvesting Powered Nonvolatile Processors.](https://dblp.org/rec/journals/tc/ZhaoXDXYCJ24) [metadata conflict retained]
+- 2024: [CHESS: Optimizing LLM Inference via Channel-Wise Thresholding and Selective Sparsification.](https://dblp.org/rec/conf/emnlp/HeWWXL24) [native school attribution held]
+- 2024: [CHESS: Optimizing LLM Inference via Channel-Wise Thresholding and Selective Sparsification.](https://dblp.org/rec/journals/corr/abs-2409-01366)
+- 2024: [Characterizing and Optimizing LDPC Performance on 3D NAND Flash Memories.](https://dblp.org/rec/journals/taco/LiCWDYGZSSX24) [native school attribution held]
+- 2024: [Efficient Time-Series Data Delivery in IoT With Xender.](https://dblp.org/rec/journals/tmc/LiuLNZXX24) [metadata conflict retained]
+- 2024: [Extremely-Compressed SSDs with I/O Behavior Prediction.](https://dblp.org/rec/journals/tos/YaoLLGZGSXYX24) [native school attribution held]
+- 2024: [Flexible and Efficient Memory Swapping Across Mobile Devices With LegoSwap.](https://dblp.org/rec/journals/tpds/LiLSWXZ24) [metadata conflict retained]
+- 2024: [Fresh Data Retrieval With Speed-Adjustable Mobile Devices in Cyber-Physical Systems.](https://dblp.org/rec/journals/tkde/FuQCYXWLH24) [native school attribution held]
+- 2024: [GeneQuery: A General QA-based Framework for Spatial Gene Expression Predictions from Histology Images.](https://dblp.org/rec/journals/corr/abs-2411-18391) [native school attribution held]
+- 2024: [Ghostbuster: A Software Approach for Reducing Ghosting Effect on Electrophoretic Displays.](https://dblp.org/rec/journals/tcad/HuCLYZDXG24) [native school attribution held]
+- 2024: [Grade Like a Human: Rethinking Automated Assessment with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2405-19694)
+- 2024: [IHC Matters: Incorporating IHC analysis to H&E Whole Slide Image Analysis for Improved Cancer Grading via Two-stage Multimodal Bilinear Pooling Fusion.](https://dblp.org/rec/journals/corr/abs-2405-08197) [native school attribution held]
+- 2024: [Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion.](https://dblp.org/rec/journals/corr/abs-2401-02993) [metadata conflict retained]
+- 2024: [Is Low Similarity Threshold A Bad Idea in Delta Compression?](https://dblp.org/rec/conf/hotstorage/HuangXG024) [native school attribution held]
+- 2024: [LaVA: An Effective Layer Variation Aware Bad Block Management for 3D CT NAND Flash.](https://dblp.org/rec/conf/date/BaiZWXKX24) [native school attribution held]
+- 2024: [Midas Touch: Invalid-Data Assisted Reliability and Performance Boost for 3d High-Density Flash.](https://dblp.org/rec/conf/hpca/LiDWGYZKX24) [native school attribution held]
+- 2024: [Mixed-Criticality Federated Scheduling for Relaxed-Deadline DAG Tasks.](https://dblp.org/rec/conf/rtss/GuanLXWG24) [native school attribution held]
+- 2024: [More Apps, Faster Hot-Launch on Mobile Devices via Fore/Background-aware GC-Swap Co-design.](https://dblp.org/rec/conf/asplos/HuangZQLALX24) [native school attribution held]
+- 2024: [Near-Free Lifetime Extension for 3-D nand Flash via Opportunistic Self-Healing.](https://dblp.org/rec/journals/tcad/RenLLYGX24) [native school attribution held]
+- 2024: [On the Accurate and Robust Prediction of Optimal Read Voltages in 3D NAND via Data Augmentation](https://doi.org/10.1109/icites62688.2024.10777429) [native school attribution held]
+- 2024: [On the Compressibility of Quantized Large Language Models.](https://dblp.org/rec/journals/corr/abs-2403-01384) [native school attribution held]
+- 2024: [Palantir: Hierarchical Similarity Detection for Post-Deduplication Delta Compression.](https://dblp.org/rec/conf/asplos/HuangWSXXB24) [native school attribution held]
+- 2024: [Personalized Federated Learning with Auction-Based Client Selection and Edge-Enhanced Model Accuracy.](https://dblp.org/rec/conf/ijcnn/MoLLXLX24) [native school attribution held]
+- 2024: [Pre-processing matters: A segment search method for WSI classification.](https://dblp.org/rec/journals/corr/abs-2404-11161)
+- 2024: [RAEE: A Training-Free Retrieval-Augmented Early Exiting Framework for Efficient Inference.](https://dblp.org/rec/journals/corr/abs-2405-15198) [metadata conflict retained]
+- 2024: [RTiL: Real-Time Inference of Large Language Models on Memory-Constrained GPU Devices.](https://dblp.org/rec/conf/rtcsa/NiuZXG24) [native school attribution held]
+- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion](https://doi.org/10.48550/arxiv.2401.02993) [metadata conflict retained] [native school attribution held]
+- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion.](https://dblp.org/rec/conf/iclr/WuXCLTKX24)
+- 2024: [Reliability Impacts Among Neighboring Wordlines on 3D QLC NAND Flash.](https://dblp.org/rec/conf/nvmsa/ZhuWDZY0X24) [native school attribution held]
+- 2024: [Retrieval-Augmented Generation for Natural Language Processing: A Survey.](https://dblp.org/rec/journals/corr/abs-2407-13193)
+- 2024: [SHAP-CAT: A interpretable multi-modal framework enhancing WSI classification via virtual staining and shapley-value-based multimodal fusion.](https://dblp.org/rec/journals/corr/abs-2410-01408)
+- 2024: [STEM: Streaming-Based FPGA Acceleration for Large-Scale Compactions in LSM KV.](https://dblp.org/rec/conf/icde/TangWMYKX24) [native school attribution held]
+- 2024: [Timely Fusion of Surround Radar/Lidar for Object Detection in Autonomous Driving Systems.](https://dblp.org/rec/conf/rtcsa/XieHLXXG24) [native school attribution held]
+- 2024: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model](https://doi.org/10.48550/arxiv.2506.23635) [metadata conflict retained] [native school attribution held]
+- 2024: [Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model.](https://dblp.org/rec/conf/racs/ChenHKT0H24)
+- 2024: [When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models.](https://dblp.org/rec/conf/emnlp/WangMTDGX24) [native school attribution held]
+- 2024: [wearMeter: an Accurate Wear Metric for NAND Flash Memory.](https://dblp.org/rec/conf/aspdac/Ye0WKX24)
+- 2023: [2D-Empowered 3D Object Detection on the Edge.](https://dblp.org/rec/journals/corr/abs-2302-09221)
+- 2023: [ADOC: Automatically Harmonizing Dataflow Between Components in Log-Structured Key-Value Stores for Improved Performance.](https://dblp.org/rec/conf/fast/YuNCX23)
+- 2023: [Access Characteristic Guided Partition for Nand Flash-Based High-Density SSDs.](https://dblp.org/rec/journals/tcad/LvSSX23)
+- 2023: [Bayes-MIL: A New Probabilistic Perspective on Attention-based Multiple Instance Learning for Whole Slide Images.](https://dblp.org/rec/conf/iclr/CuiLL00KXC23)
+- 2023: [Branch Predictor Design for Energy Harvesting Powered Nonvolatile Processors](https://doi.org/10.1109/tc.2023.3339977) [metadata conflict retained]
+- 2023: [Cross-Camera Inference on the Constrained Edge.](https://dblp.org/rec/conf/infocom/LiLXWX23)
+- 2023: [Effective Stack Wear Leveling for NVM.](https://dblp.org/rec/journals/tcad/WuLWYXXL23)
+- 2023: [Efficient Real-time Video Conferencing with Adaptive Frame Delivery.](https://dblp.org/rec/journals/cn/LiuLXXX23)
+- 2023: [Efficient Time-Series Data Delivery in IoT With Xender](https://doi.org/10.1109/tmc.2023.3296608) [metadata conflict retained]
+- 2023: [Faster and Stronger Lossless Compression with Optimized Autoregressive Framework.](https://dblp.org/rec/conf/dac/MaoLCX23)
+- 2023: [Flexible and Efficient Memory Swapping Across Mobile Devices With LegoSwap](https://doi.org/10.1109/tpds.2023.3331703) [metadata conflict retained]
+- 2023: [ICE: Collaborating Memory and Process Management for User Experience on Resource-limited Mobile Devices.](https://dblp.org/rec/conf/eurosys/Li0AZSX23)
+- 2023: [Meili: Enabling SmartNIC as a Service in the Cloud.](https://dblp.org/rec/journals/corr/abs-2312-11871)
+- 2023: [Moby: Empowering 2D Models for Efficient Point Cloud Analytics on the Edge.](https://dblp.org/rec/conf/mm/LiC0MX023)
+- 2023: [Modeling and Property Analysis of the Message Synchronization Policy in ROS.](https://dblp.org/rec/conf/most/LiDWXG23)
+- 2023: [Multi-Granularity Shadow Paging with NVM Write Optimization for Crash-Consistent Memory-Mapped I/O.](https://dblp.org/rec/conf/hpca/DuLPKX23)
+- 2023: [Optimizing Worst Case Data Freshness in RF-Powered Networked Embedded Systems.](https://dblp.org/rec/journals/tcad/ZhouFXHZJ23)
+- 2023: [Pipette: Efficient Fine-Grained Reads for SSDs.](https://dblp.org/rec/journals/tcad/BaiWHSWXHKX23)
+- 2023: [Poster: Meili: Towards SmartNIC as a Service.](https://dblp.org/rec/conf/sigcomm/SuWN00XXL023)
+- 2023: [Read Disturb and Reliability: The Complete Story for 3D CT NAND Flash.](https://dblp.org/rec/conf/nvmsa/RenLYX23)
+- 2023: [Reliable and Efficient Parallel Checkpointing Framework for Nonvolatile Processor With Concurrent Peripherals.](https://dblp.org/rec/journals/tcasI/WuMHXLSYL23) [metadata conflict retained]
+- 2023: [Retrieval-Augmented Multiple Instance Learning](https://doi.org/10.52202/075280-1080)
+- 2023: [Retrieval-Augmented Multiple Instance Learning.](https://dblp.org/rec/conf/nips/CuiLCLYLKRXC23)
+- 2023: [SERICO: Scheduling Real-Time I/O Requests in Computational Storage Drives.](https://dblp.org/rec/conf/date/HuangGBKX23)
+- 2023: [Shared Dictionary Compression for Efficient Mobile Software Distribution.](https://dblp.org/rec/conf/rtcsa/LiLLX23)
+- 2023: [V-WAFA: An Endurance Variation Aware Fine-Grained Allocator for Persistent Memory.](https://dblp.org/rec/journals/tc/FengCZLSX23) [metadata conflict retained]
+- 2023: [Variational Nested Dropout.](https://dblp.org/rec/journals/pami/CuiMLLCLKX23)
+- 2023: [Work or Sleep: Freshness-Aware Energy Scheduling for Wireless Powered Communication Networks with Interference Consideration.](https://dblp.org/rec/conf/dac/LinJXZZZ23)
+- 2023: [Worst-Case Latency Analysis of Message Synchronization in ROS.](https://dblp.org/rec/conf/rtss/Li00WXG23)
+- 2022: [$p$LPAQ: Accelerating LPAQ Compression on FPGA.](https://dblp.org/rec/conf/fpt/Tang0GKX22)
+- 2022: [A Fast Transformer-based General-Purpose Lossless Compressor.](https://dblp.org/rec/journals/corr/abs-2203-16114)
+- 2022: [Accelerating General-purpose Lossless Compression via Simple and Scalable Parameterization.](https://dblp.org/rec/conf/mm/MaoCKX22)
+- 2022: [Accelerating Monte Carlo Bayesian Prediction via Approximating Predictive Uncertainty Over the Simplex.](https://dblp.org/rec/journals/tnn/CuiYLCX22) [metadata conflict retained]
+- 2022: [Alfie: Neural-Reinforced Adaptive Prefetching for Short Videos.](https://dblp.org/rec/conf/icmcs/Li0MYX22)
+- 2022: [Bits-Ensemble: Toward Light-Weight Robust Deep Ensemble by Bits-Sharing.](https://dblp.org/rec/journals/tcad/CuiWLCKX22)
+- 2022: [CacheSifter: Sifting Cache Files for Boosted Mobile Performance and Lifetime.](https://dblp.org/rec/conf/fast/0004PRCACLKX22)
+- 2022: [Lamina: Low Overhead Wear Leveling for NVM with Bounded Tail.](https://dblp.org/rec/conf/aspdac/HuangPWXL22)
+- 2022: [Message from ICESS 2022 General Chairs.](https://dblp.org/rec/conf/hpcc/DengHX22)
+- 2022: [NFL: Robust Learned Index via Distribution Transformation.](https://dblp.org/rec/journals/pvldb/WuCYSKX22)
+- 2022: [NFL: Robust Learned Index via Distribution Transformation.](https://dblp.org/rec/journals/corr/abs-2205-11807)
+- 2022: [NetKernel: Making Network Stack Part of the Virtualized Infrastructure.](https://dblp.org/rec/journals/ton/NiuSCXHWXX22) [metadata conflict retained]
+- 2022: [Online Rare Category Identification and Data Diversification for Edge Computing.](https://dblp.org/rec/journals/tcad/CuiLKX22) [metadata conflict retained]
+- 2022: [PipeDevice: a hardware-software co-design approach to intra-host container communication.](https://dblp.org/rec/conf/sigcomm/SuWN0CXHX022)
+- 2022: [PipeDevice: a hardware-software co-design approach to intra-host container communication.](https://dblp.org/rec/conf/conext/SuWN00XHX022)
+- 2022: [Pipette: efficient fine-grained reads for SSDs.](https://dblp.org/rec/conf/dac/Bai0H00XHKX22)
+- 2022: [Probabilistic Analysis of Network Availability.](https://dblp.org/rec/conf/icnp/ZhangXXK22)
+- 2022: [RM-SSD: In-Storage Computing for Large-Scale Recommendation Inference.](https://dblp.org/rec/conf/hpca/SunWLYKX22)
+- 2022: [Read latency variation aware performance optimization on high-density NAND flash based storage systems.](https://dblp.org/rec/journals/ccfthpc/ShiLLLXS22)
+- 2022: [Reliable and Efficient Parallel Checkpointing Framework for Nonvolatile Processor With Concurrent Peripherals](https://doi.org/10.1109/tcsi.2022.3208523) [metadata conflict retained]
+- 2022: [Reprogramming 3D TLC Flash Memory based Solid State Drives.](https://dblp.org/rec/journals/tos/GaoYXZSSY22)
+- 2022: [Resolving the Reliability Issues of Open Blocks for 3-D NAND Flash: Observations and Strategies.](https://dblp.org/rec/journals/tcad/LiYCRKX22)
+- 2022: [ScaleFlux: Efficient Stateful Scaling in NFV.](https://dblp.org/rec/journals/tpds/LiuXNLZWLXW22)
+- 2022: [Stop unnecessary refreshing: extending 3D NAND flash lifetime with ORBER.](https://dblp.org/rec/journals/ccfthpc/YeLGDKX22)
+- 2022: [TRACE: A Fast Transformer-based General-Purpose Lossless Compressor.](https://dblp.org/rec/conf/www/MaoCKX22)
+- 2022: [Tail Latency Optimization for LDPC-Based High-Density and Low-Cost Flash Memory Devices.](https://dblp.org/rec/journals/tcad/LvSLLXS22) [metadata conflict retained]
+- 2022: [Throughput Maximization in Wireless Communication Systems Powered by Hybrid Energy Harvesting.](https://dblp.org/rec/journals/tcad/FuLQSXWXH22)
+- 2022: [V-WAFA: An Endurance Variation Aware Fine-Grained Allocator for Persistent Memory](https://doi.org/10.1109/tc.2022.3197086) [metadata conflict retained]
+- 2021: [Accelerating data filtering for database using FPGA.](https://dblp.org/rec/journals/jsa/SunXYKL21) [metadata conflict retained]
+- 2021: [Bayesian Nested Neural Networks for Uncertainty Calibration and Adaptive Compression.](https://dblp.org/rec/conf/cvpr/CuiL0CX21)
+- 2021: [Bayesian Nested Neural Networks for Uncertainty Calibration and Adaptive Compression.](https://dblp.org/rec/journals/corr/abs-2101-11353)
+- 2021: [Composite Resource Scheduling for Networked Control Systems.](https://dblp.org/rec/conf/rtss/WuFWLZXH21)
+- 2021: [Composite Resource Scheduling for Networked Control Systems.](https://dblp.org/rec/journals/corr/abs-2109-13211)
+- 2021: [FlashEmbedding: storing embedding tables in SSD for large-scale recommender systems.](https://dblp.org/rec/conf/apsys/00010CYKX21)
+- 2021: [How the common retention acceleration method of 3D NAND flash memory goes wrong?](https://dblp.org/rec/conf/hotstorage/LiYKX21)
+- 2021: [Keep Fresh: Real-Time Data Retrieval with Speed Adaptation in Mobile Cyber-Physical Systems.](https://dblp.org/rec/conf/rtss/FuQYHWX21)
+- 2021: [MobileSwap: Cross-Device Memory Swapping for Mobile Devices.](https://dblp.org/rec/conf/dac/LiSX21)
+- 2021: [NetKernel: Making Network Stack Part of the Virtualized Infrastructure](https://doi.org/10.1109/tnet.2021.3129806) [metadata conflict retained]
+- 2021: [Online Rare Category Identification and Data Diversification for Edge Computing](https://doi.org/10.1109/tcad.2021.3083681) [metadata conflict retained]
+- 2021: [Pattern-Guided File Compression with User-Experience Enhancement for Log-Structured File System on Mobile Devices.](https://dblp.org/rec/conf/fast/JiCP0GSKX21)
+- 2021: [Read-Ahead Efficiency on Mobile Devices: Observation, Characterization, and Optimization.](https://dblp.org/rec/journals/tc/LiangPDFSKX21) [metadata conflict retained]
+- 2021: [SAC: A Stream Aware Write Cache Scheme for Multi-Streamed Solid State Drives.](https://dblp.org/rec/conf/aspdac/ZhouDLXZSS21)
+- 2021: [SFP: Smart File-Aware Prefetching for Flash based Storage Systems.](https://dblp.org/rec/conf/glvlsi/WangLSLXZS21)
+- 2021: [Tail Latency Optimization for LDPC-Based High-Density and Low-Cost Flash Memory Devices](https://doi.org/10.1109/tcad.2021.3062768) [metadata conflict retained]
+- 2021: [Two-Dimensional Learning Rate Decay: Towards Accurate Federated Learning with Non-IID Data.](https://dblp.org/rec/conf/ijcnn/MoCLXX21)
+- 2021: [iTRIM: I/O-Aware TRIM for Improving User Experience on Mobile Devices.](https://dblp.org/rec/journals/tcad/LiangJFALPCSKX21) [metadata conflict retained]
+- 2020: [A Simple and Practical Embedded Software System Architecture](https://doi.org/10.1016/j.procs.2020.02.021)
+- 2020: [A Zero-Energy Consumption Scheme for System Suspend to Limited NVM.](https://dblp.org/rec/conf/nvmsa/WangSXS20)
+- 2020: [Accelerating Monte Carlo Bayesian Prediction via Approximating Predictive Uncertainty Over the Simplex](https://doi.org/10.1109/tnnls.2020.3042525) [metadata conflict retained]
+- 2020: [Accelerating data filtering for database using FPGA](https://doi.org/10.1016/j.sysarc.2020.101908) [metadata conflict retained]
+- 2020: [Access Characteristic Guided Partition for Read Performance Improvement on Solid State Drives.](https://dblp.org/rec/conf/dac/LvS0XS20)
+- 2020: [Acclaim: Adaptive Memory Reclaim to Improve User Experience in Android Systems.](https://dblp.org/rec/conf/usenix/LiangLAPSKX20)
+- 2020: [Aging Capacitor Supported Cache Management Scheme for Solid-State Drives.](https://dblp.org/rec/journals/tcad/GaoSLLXYZ20) [metadata conflict retained]
+- 2020: [Applying Multiple Level Cell to Non-volatile FPGAs.](https://dblp.org/rec/journals/tecs/LiuZJJHX20)
+- 2020: [Boosting User Experience via Foreground-Aware Cache Management in UFS Mobile Devices.](https://dblp.org/rec/journals/tcad/WuLJKX20)
+- 2020: [Boosting the Performance of SSDs via Fully Exploiting the Plane Level Parallelism.](https://dblp.org/rec/journals/tpds/GaoSLXYZ20)
+- 2020: [Design Insights of Non-volatile Processors and Accelerators in Energy Harvesting Systems.](https://dblp.org/rec/conf/glvlsi/QiuZJHXMLLN20)
+- 2020: [Differentiating Cache Files for Fine-grain Management to Improve Mobile Performance and Lifetime.](https://dblp.org/rec/conf/hotstorage/LiangLCAPKX20)
+- 2020: [Energy-Constrained Data Freshness Optimization in Self-Powered Networked Embedded Systems.](https://dblp.org/rec/journals/tcad/ZhouFXH20) [metadata conflict retained]
+- 2020: [Exploiting Asymmetric Errors for LDPC Decoding Optimization on 3D NAND Flash Memory.](https://dblp.org/rec/journals/tc/LiSCX20) [metadata conflict retained]
+- 2020: [FPGA-based Compaction Engine for Accelerating LSM-tree Key-Value Stores.](https://dblp.org/rec/conf/icde/SunYZX20)
+- 2020: [Fully Nested Neural Network for Adaptive Compression and Quantization.](https://dblp.org/rec/conf/ijcai/CuiLY0CKX20)
+- 2020: [Inspection and Characterization of App File Usage in Mobile Devices.](https://dblp.org/rec/journals/tos/JiPCSZLKX20)
+- 2020: [Latency Variation Aware Read Performance Optimization on 3D High Density NAND Flash Memory.](https://dblp.org/rec/conf/glvlsi/LvSXZS20)
+- 2020: [Leveraging partial-refresh for performance and lifetime improvement of 3D NAND flash memory in cyber-physical systems.](https://dblp.org/rec/journals/jsa/CuiZSXYLY20) [metadata conflict retained]
+- 2020: [Loop2Recursion: Compiler-Assisted Wear Leveling for Non-Volatile Memory.](https://dblp.org/rec/conf/iccd/LiWYXXL20)
+- 2020: [Low Overhead Online Data Flow Tracking for Intermittently Powered Non-Volatile FPGAs.](https://dblp.org/rec/journals/jetc/ZhangPLYXH20)
+- 2020: [Low Overhead Online Data Flow Tracking for Intermittently Powered Non-volatile FPGAs.](https://dblp.org/rec/journals/corr/abs-2002-02094)
+- 2020: [Maintaining Real-Time Data Freshness in Wireless Powered Communication Networks.](https://dblp.org/rec/conf/rtss/ZhouYFX020)
+- 2020: [Maximizing I/O Throughput and Minimizing Performance Variation via Reinforcement Learning Based I/O Merging for SSDs.](https://dblp.org/rec/journals/tc/WuJLGPFSX20) [metadata conflict retained]
+- 2020: [Overcoming Memory Constraint for Improved Target Classification Performance on Embedded Deep Learning Systems.](https://dblp.org/rec/conf/hpcc/WuLZJX20)
+- 2020: [Position: Synergetic effects of Software and Hardware Parameters on the LSM system.](https://dblp.org/rec/conf/hotstorage/YuYNCX20)
+- 2020: [Process Variation Aware Read Performance Improvement for LDPC-Based nand Flash Memory.](https://dblp.org/rec/journals/tr/LiSDGJLX20) [metadata conflict retained]
+- 2020: [Pruning Deep Reinforcement Learning for Dual User Experience and Storage Lifetime Improvement on Mobile Devices.](https://dblp.org/rec/journals/tcad/WuCJKX20)
+- 2020: [Read-Ahead Efficiency on Mobile Devices: Observation, Characterization, and Optimization](https://doi.org/10.1109/tc.2020.2984755) [metadata conflict retained]
+- 2020: [SEAL: User Experience-Aware Two-Level Swap for Mobile Devices.](https://dblp.org/rec/journals/tcad/LiSLX20)
+- 2020: [Shaving Retries with Sentinels for Fast Read over High-Density 3D Flash.](https://dblp.org/rec/conf/micro/0001YCSLKX20)
+- 2020: [Uncovering Critical Data in Launching Mobile Applications to Improve User Experience at Low Cost](https://openalex.org/W3199658518)
+- 2020: [Valid Window: A New Metric to Measure the Reliability of NAND Flash Memory.](https://dblp.org/rec/conf/date/Ye0NKX20)
+- 2020: [Write Mode Aware Loop Tiling for High-Performance Low-Power Volatile PCM in Embedded Systems](https://doi.org/10.1007/978-3-030-42234-9_10)
+- 2020: [iTRIM: I/O-Aware TRIM for Improving User Experience on Mobile Devices](https://doi.org/10.1109/tcad.2020.3027656) [metadata conflict retained]
+- 2019: [1+1>2: variation-aware lifetime enhancement for embedded 3D NAND flash systems.](https://dblp.org/rec/conf/lctrts/DiSCXS19)
+- 2019: [A Hardware-Accelerated Solution for Hierarchical Index-Based Merge-Join(Extended Abstract).](https://dblp.org/rec/conf/icde/ZhouYNCFX19)
+- 2019: [A Hardware-Accelerated Solution for Hierarchical Index-Based Merge-Join.](https://dblp.org/rec/journals/tkde/ZhouYNCFX19) [metadata conflict retained]
+- 2019: [A Novel STT-RAM-Based Hybrid Cache for Intermittently Powered Processors in IoT Devices.](https://dblp.org/rec/journals/micro/XiePZHLX19) [metadata conflict retained]
+- 2019: [A Wear Leveling Aware Memory Allocator for Both Stack and Heap Management in PCM-based Main Memory Systems.](https://dblp.org/rec/conf/date/LiSXYL19)
+- 2019: [A Wear-Leveling-Aware Fine-Grained Allocator for Non-Volatile Memory.](https://dblp.org/rec/conf/dac/ChenZSSGYX19)
+- 2019: [Accelerating Monte Carlo Bayesian Inference via Approximating Predictive Uncertainty over Simplex.](https://dblp.org/rec/journals/corr/abs-1905-12194)
+- 2019: [Aging Capacitor Supported Cache Management Scheme for Solid-State Drives](https://doi.org/10.1109/tcad.2019.2949541) [metadata conflict retained]
+- 2019: [BRLoop: Constructing balanced retimed loop to architect STT-RAM-based hybrid cache for VLIW processors.](https://dblp.org/rec/journals/mj/QiuZXHX19) [metadata conflict retained]
+- 2019: [Boosting read-ahead efficiency for improved user experience on mobile devices.](https://dblp.org/rec/journals/sigbed/LiangDFPSX19)
+- 2019: [Checkpointing-Aware Loop Tiling for Energy Harvesting Powered Nonvolatile Processors.](https://dblp.org/rec/journals/tcad/LiQZHLGX19) [metadata conflict retained]
+- 2019: [Checkpointing-aware Data Allocation for Energy Harvesting Powered Non-volatile Processors.](https://dblp.org/rec/conf/nvmsa/LiLX19)
+- 2019: [Constructing Large, Durable and Fast SSD System via Reprogramming 3D TLC Flash Memory.](https://dblp.org/rec/conf/micro/GaoYLXZSY19)
+- 2019: [Data Rate Fingerprinting: A WLAN-Based Indoor Positioning Technique for Passive Localization](https://doi.org/10.1109/jsen.2019.2911690)
+- 2019: [EMC: Energy-Aware Morphable Cache Design for Non-Volatile Processors.](https://dblp.org/rec/journals/tc/SongZZJXJ19) [metadata conflict retained]
+- 2019: [Energy-Constrained Data Freshness Optimization in Self-Powered Networked Embedded Systems](https://doi.org/10.1109/tcad.2019.2948905) [metadata conflict retained]
+- 2019: [Exploiting Asymmetric Errors for LDPC Decoding Optimization on 3D NAND Flash Memory](https://doi.org/10.1109/tc.2019.2959318) [metadata conflict retained]
+- 2019: [Fair Down to the Device: A GC-Aware Fair Scheduler for SSD.](https://dblp.org/rec/conf/nvmsa/JiWLGSYX19)
+- 2019: [File Fragmentation in Mobile Devices: Measurement, Evaluation, and Treatment.](https://dblp.org/rec/journals/tmc/JiCHLPSKX19) [metadata conflict retained]
+- 2019: [Leveraging Approximate Data for Robust Flash Storage.](https://dblp.org/rec/conf/dac/LiSYZX19)
+- 2019: [Leveraging partial-refresh for performance and lifetime improvement of 3D NAND flash memory in cyber-physical systems](https://doi.org/10.1016/j.sysarc.2019.101685) [metadata conflict retained]
+- 2019: [Maximizing I/O Throughput and Minimizing Performance Variation via Reinforcement Learning Based I/O Merging for SSDs](https://doi.org/10.1109/tc.2019.2938956) [metadata conflict retained]
+- 2019: [Minimizing Retention Induced Refresh Through Exploiting Process Variation of Flash Memory.](https://dblp.org/rec/journals/tc/DiSGLXW19) [metadata conflict retained]
+- 2019: [Mismatched Memory Management of Android Smartphones.](https://dblp.org/rec/conf/hotstorage/LiangLX19)
+- 2019: [Online Rare Category Detection for Edge Computing.](https://dblp.org/rec/conf/date/CuiLNX19)
+- 2019: [Optimizing Tail Latency of LDPC based Flash Memory Storage Systems Via Smart Refresh.](https://dblp.org/rec/conf/nas/LvSLGXS19)
+- 2019: [Parallel all the time: Plane Level Parallelism Exploration for High Performance SSDs.](https://dblp.org/rec/conf/mss/GaoSXJYZ19)
+- 2019: [PreGC: Pre-migrating valid pages to relieve performance cliff of 3D solid-state drives: work-in-progress.](https://dblp.org/rec/conf/codes/DuLWZX19)
+- 2019: [Process Variation Aware Read Performance Improvement for LDPC-Based nand Flash Memory](https://doi.org/10.1109/tr.2019.2893287) [metadata conflict retained]
+- 2019: [Real-Time Data Retrieval in Cyber-Physical Systems with Temporal Validity and Data Availability Constraints.](https://dblp.org/rec/journals/tkde/FuL0LXZHH19) [metadata conflict retained]
+- 2019: [Reinforcement Learning based Background Segment Cleaning for Log-structured File System on Mobile Devices.](https://dblp.org/rec/conf/icess/WuJX19)
+- 2019: [Sentinel Cells Enabled Fast Read for NAND Flash.](https://dblp.org/rec/conf/hotstorage/LiYCSLX19)
+- 2019: [Transmit or Discard: Optimizing Data Freshness in Networked Embedded Systems with Energy Harvesting Sources.](https://dblp.org/rec/conf/dac/ZhouFXH19)
+- 2019: [luXbeacon - A Batteryless Beacon for Green IoT: Design, Modeling, and Field Tests.](https://dblp.org/rec/journals/iotj/JeonSXKP19)
+- 2018: [A Hardware-Accelerated Solution for Hierarchical Index-Based Merge-Join](https://doi.org/10.1109/tkde.2018.2822707) [metadata conflict retained]
+- 2018: [A Novel STT-RAM-Based Hybrid Cache for Intermittently Powered Processors in IoT Devices](https://doi.org/10.1109/mm.2018.2890257) [metadata conflict retained]
+- 2018: [Access Characteristic Guided Read and Write Regulation on Flash Based Storage Systems.](https://dblp.org/rec/journals/tc/LiSGDX18)
+- 2018: [An Efficient Cache Management Scheme for Capacitor Equipped Solid State Drives.](https://dblp.org/rec/conf/glvlsi/GaoSDLXS18)
+- 2018: [An I/O Scheduling Strategy for Embedded Flash Storage Devices With Mapping Cache.](https://dblp.org/rec/journals/tcad/JiCWSX18) [metadata conflict retained]
+- 2018: [ApproxFTL: On the Performance and Lifetime Improvement of 3-D NAND Flash-Based SSDs.](https://dblp.org/rec/journals/tcad/CuiZSXWY18) [metadata conflict retained]
+- 2018: [Avoiding Data Inconsistency in Energy Harvesting Powered Embedded Systems.](https://dblp.org/rec/journals/todaes/XiePZLXH18)
+- 2018: [BRLoop: Constructing balanced retimed loop to architect STT-RAM-based hybrid cache for VLIW processors](https://doi.org/10.1016/j.mejo.2018.11.011) [metadata conflict retained]
+- 2018: [Checkpointing-Aware Loop Tiling for Energy Harvesting Powered Nonvolatile Processors](https://doi.org/10.1109/tcad.2018.2803624) [metadata conflict retained]
+- 2018: [EMC: Energy-Aware Morphable Cache Design for Non-Volatile Processors](https://doi.org/10.1109/tc.2018.2879103) [metadata conflict retained]
+- 2018: [EasyConvPooling: Random Pooling with Easy Convolution for Accelerating Training and Testing](https://doi.org/10.48550/arxiv.1806.01729)
+- 2018: [EasyConvPooling: Random Pooling with Easy Convolution for Accelerating Training and Testing.](https://dblp.org/rec/journals/corr/abs-1806-01729)
+- 2018: [Energy Optimal Task Scheduling with Normally-Off Local Memory and Sleep-Aware Shared Memory with Access Conflict.](https://dblp.org/rec/journals/tc/CalinescuFLWX18)
+- 2018: [Energy, latency, and lifetime improvements in MLC NVM with enhanced WOM code.](https://dblp.org/rec/conf/aspdac/LuoSLXS18)
+- 2018: [Exploiting Chip Idleness for Minimizing Garbage Collection - Induced Chip Access Conflict on SSDs.](https://dblp.org/rec/journals/todaes/GaoSDLXWS18) [metadata conflict retained]
+- 2018: [Exploiting Parallelism for Access Conflict Minimization in Flash-Based Solid State Drives.](https://dblp.org/rec/journals/tcad/GaoSJDWXS18) [metadata conflict retained]
+- 2018: [F2FS Aware Mapping Cache Design on Solid State Drives.](https://dblp.org/rec/conf/nvmsa/GaoDDLJXS18)
+- 2018: [File Fragmentation in Mobile Devices: Measurement, Evaluation, and Treatment](https://doi.org/10.1109/tmc.2018.2869737) [metadata conflict retained]
+- 2018: [Loss is Gain: Shortening Data for Lifetime Improvement on Low-Cost ECC Enabled Consumer-Level Flash Memory.](https://dblp.org/rec/conf/glvlsi/DiSGL0X18)
+- 2018: [Low Overhead Online Checkpoint for Intermittently Powered Non-volatile FPGAs.](https://dblp.org/rec/conf/isvlsi/ZhangPLYXH18)
+- 2018: [Maximizing I/O throughput and minimizing performance variation via reinforcement learning based I/O merging for SSDs: work-in-progress.](https://dblp.org/rec/conf/cases/WuJLFX18)
+- 2018: [Minimizing Retention Induced Refresh Through Exploiting Process Variation of Flash Memory](https://doi.org/10.1109/tc.2018.2858771) [metadata conflict retained]
+- 2018: [NVLH: Crash-Consistent Linear Hashing for Non-Volatile Memory.](https://dblp.org/rec/conf/nvmsa/0001LZZLX18)
+- 2018: [NVM-Based FPGA Block RAM With Adaptive SLC-MLC Conversion.](https://dblp.org/rec/journals/tcad/JuSLZXHJ18)
+- 2018: [Near Data Filtering for Distributed Database Systems.](https://dblp.org/rec/conf/green/ZhouSYNX18)
+- 2018: [PATH: Performance-Aware Task Scheduling for Energy-Harvesting Nonvolatile Processors](https://doi.org/10.1109/tvlsi.2018.2825605)
+- 2018: [PATH: Performance-Aware Task Scheduling for Energy-Harvesting Nonvolatile Processors.](https://dblp.org/rec/journals/tvlsi/LiLLYFYFXHY18)
+- 2018: [Race to idle or not: balancing the memory sleep time with DVS for energy minimization.](https://dblp.org/rec/journals/jco/FuCLX18) [metadata conflict retained]
+- 2018: [Real-Time Data Retrieval With Multiple Availability Intervals in CPS Under Freshness Constraints.](https://dblp.org/rec/journals/tcad/FuWLXZH18)
+- 2018: [Real-Time Data Retrieval in Cyber-Physical Systems with Temporal Validity and Data Availability Constraints](https://doi.org/10.1109/tkde.2018.2866842) [metadata conflict retained]
+- 2018: [Revisiting wear leveling design on compression applied 3D NAND flash memory: work-in-progress.](https://dblp.org/rec/conf/codes/DiSGLX18) [metadata conflict retained]
+- 2018: [Selective Compression Scheme for Read Performance Improvement on Flash Devices.](https://dblp.org/rec/conf/iccd/LiSPJLX18)
+- 2018: [Shadow Block: Accelerating ORAM Accesses with Data Duplication.](https://dblp.org/rec/conf/micro/ZhangSXZLW0X18)
+- 2018: [Survey of Low-Power Electric Vehicles: A Design Automation Perspective.](https://dblp.org/rec/journals/dt/ChangFSXCB18)
+- 2018: [Work-in-Progress: Joint Network and Computing Resource Scheduling for Wireless Networked Control Systems.](https://dblp.org/rec/conf/rtss/0009FLZXH18)
+- 2018: [Work-in-Progress: Maximizing I/O throughput and Minimizing Performance Variation via Reinforcement Learning based I/O Merging for SSDs](https://doi.org/10.1109/cases.2018.8516832)
+- 2018: [Work-in-Progress: Revisiting Wear Leveling Design on Compression Applied 3D NAND Flash Memory](https://doi.org/10.1109/codesisss.2018.8525868) [metadata conflict retained]
+- 2017: [A PV aware data placement scheme for read performance improvement on LDPC based flash memory](https://doi.org/10.1145/3125502.3125549) [metadata conflict retained]
+- 2017: [A PV aware data placement scheme for read performance improvement on LDPC based flash memory: work-in-progress.](https://dblp.org/rec/conf/codes/LiSDD0XZS17) [metadata conflict retained]
+- 2017: [A lightweight progress maximization scheduler for non-volatile processor under unstable energy harvesting](https://doi.org/10.1145/3140582.3081038)
+- 2017: [A lightweight progress maximization scheduler for non-volatile processor under unstable energy harvesting.](https://dblp.org/rec/conf/lctrts/PanXLWXWCH17)
+- 2017: [An I/O Scheduling Strategy for Embedded Flash Storage Devices With Mapping Cache](https://doi.org/10.1109/tcad.2017.2729405) [metadata conflict retained]
+- 2017: [An empirical study of F2FS on mobile devices.](https://dblp.org/rec/conf/rtcsa/LiangFDDZSX17)
+- 2017: [ApproxFTL: On the Performance and Lifetime Improvement of 3-D NAND Flash-Based SSDs](https://doi.org/10.1109/tcad.2017.2782765) [metadata conflict retained]
+- 2017: [Asymmetric Error Rates of Cell States Exploration for Performance Improvement on Flash Memory Based Storage Systems.](https://dblp.org/rec/journals/tcad/ShaGSWZX17) [metadata conflict retained]
+- 2017: [CP-FPGA: Energy-Efficient Nonvolatile FPGA With Offline/Online Checkpointing Optimization.](https://dblp.org/rec/journals/tvlsi/YuanLLHXY17)
+- 2017: [DVFS-Based Long-Term Task Scheduling for Dual-Channel Solar-Powered Sensor Nodes.](https://dblp.org/rec/journals/tvlsi/WuLZLHXY17)
+- 2017: [Data Backup Optimization for Nonvolatile SRAM in Energy Harvesting Sensor Nodes.](https://dblp.org/rec/journals/tcad/LiuYLZZXSCY17)
+- 2017: [Data re-allocation enabled cache locking for embedded systems.](https://dblp.org/rec/journals/jsa/XueQZWXZ17) [metadata conflict retained]
+- 2017: [Design Exploration for Multiple Level Cell Based Non-Volatile FPGAs.](https://dblp.org/rec/conf/iccd/LiuZJJXH17)
+- 2017: [Design and Implementation of Sensor Nodes Based on OFDM for Underwater Sensor Networks](https://openalex.org/W2765122000)
+- 2017: [Emerging and Nonvolatile Memory.](https://dblp.org/rec/reference/hwswco/Xue17)
+- 2017: [Energy-aware morphable cache management for self-powered non-volatile processors.](https://dblp.org/rec/conf/rtcsa/ZhouZJXLJ17)
+- 2017: [Enhancing SSD performance with LDPC-aware garbage collection.](https://dblp.org/rec/conf/nvmsa/DuJZZX17)
+- 2017: [Exploiting Chip Idleness for Minimizing Garbage Collection—Induced Chip Access Conflict on SSDs](https://doi.org/10.1145/3131850) [metadata conflict retained]
+- 2017: [Exploiting Parallelism for Access Conflict Minimization in Flash-Based Solid State Drives](https://doi.org/10.1109/tcad.2017.2693281) [metadata conflict retained]
+- 2017: [Exploiting Process Variation for Read Performance Improvement on LDPC Based Flash Memory Storage Systems.](https://dblp.org/rec/conf/iccd/LiSDDXS17)
+- 2017: [Improving File System Performance of Mobile Storage Systems Using a Decoupled Defragmenter.](https://dblp.org/rec/conf/usenix/HahnLJCYSXK17)
+- 2017: [Improving LDPC performance via asymmetric sensing level placement on flash memory.](https://dblp.org/rec/conf/aspdac/LiSXZS17)
+- 2017: [Improving read performance via selective Vpass reduction on high density 3D NAND flash memory.](https://dblp.org/rec/conf/nvmsa/LiSDDXYZS17)
+- 2017: [Lightweight Data Compression for Mobile Flash Storage.](https://dblp.org/rec/journals/tecs/JiCSGWWX17)
+- 2017: [Maximizing Common Idle Time on Multicore Processors With Shared Memory.](https://dblp.org/rec/journals/tvlsi/FuZLX17)
+- 2017: [Maximizing Forward Progress with Cache-aware Backup for Self-powered Non-volatile Processors.](https://dblp.org/rec/conf/dac/LiZJXJ17)
+- 2017: [Memory-Aware Embedded Control Systems Design.](https://dblp.org/rec/journals/tcad/ChangGCJXA17) [metadata conflict retained]
+- 2017: [On efficient message passing in energy harvesting based distributed system.](https://dblp.org/rec/conf/aspdac/TianXX17)
+- 2017: [Race to idle or not: balancing the memory sleep time with DVS for energy minimization](https://doi.org/10.1007/s10878-017-0229-7) [metadata conflict retained]
+- 2017: [Redesigning Software and Systems for Nonvolatile Processors on Self-Powered Devices](https://doi.org/10.1007/978-3-319-55345-0_5)
+- 2017: [Reducing LDPC Soft Sensing Latency by Lightweight Data Refresh for Flash Read Performance Improvement.](https://dblp.org/rec/conf/dac/DuLSZJX17)
+- 2017: [Runtime and reconfiguration dual-aware placement for SRAM-NVM hybrid FPGAs.](https://dblp.org/rec/conf/nvmsa/LouZJXHJ17)
+- 2017: [Stack-Size Sensitive On-Chip Memory Backup for Self-Powered Nonvolatile Processors.](https://dblp.org/rec/journals/tcad/ZhaoFLLXLHJX17)
+- 2017: [State Asymmetry Driven State Remapping in Phase Change Memory.](https://dblp.org/rec/journals/tcad/ZhaoXHYLJX17) [metadata conflict retained]
+- 2017: [Thread Criticality Assisted Replication and Migration for Chip Multiprocessor Caches.](https://dblp.org/rec/journals/tc/LiLXOS17)
+- 2017: [Training neural-network-based controller on distributed machine learning platform for power electronics systems](https://doi.org/10.1109/ecce.2017.8096563)
+- 2016: [Access Characteristic Guided Read and Write Cost Regulation for Performance Improvement on Flash Memory.](https://dblp.org/rec/conf/fast/LiSXWJZS16)
+- 2016: [Accurate personal ultraviolet dose estimation with multiple wearable sensors.](https://dblp.org/rec/conf/bsn/LiLLHXLY16)
+- 2016: [An Empirical Study of File-System Fragmentation in Mobile Storage Systems.](https://dblp.org/rec/conf/hotstorage/JiCSWLX16)
+- 2016: [An adaptive Non-Uniform Loop Tiling for DMA-based bulk data transfers on many-core processor.](https://dblp.org/rec/conf/iccd/QiuNZWWXL16)
+- 2016: [Asymmetric Error Rates of Cell States Exploration for Performance Improvement on Flash Memory Based Storage Systems](https://doi.org/10.1109/tcad.2016.2626446) [metadata conflict retained]
+- 2016: [Balanced loop retiming to effectively architect STT-RAM-based hybrid cache for VLIW processors.](https://dblp.org/rec/conf/sac/QiuZWZWXX16)
+- 2016: [Checkpoint aware hybrid cache architecture for NV processor in energy harvesting powered systems.](https://dblp.org/rec/conf/codes/XieZPLLZXH16)
+- 2016: [Data re-allocation enabled cache locking for embedded systems](https://doi.org/10.1016/j.sysarc.2016.12.002) [metadata conflict retained]
+- 2016: [Dynamic merging/splitting for better responsiveness in mobile devices.](https://dblp.org/rec/conf/nvmsa/WuJSXHW16)
+- 2016: [Efficient Data Placement for Improving Data Access Performance on Domain-Wall Memory.](https://dblp.org/rec/journals/tvlsi/ChenSZXJW16)
+- 2016: [Emerging and Non-volatile Memory](https://doi.org/10.1007/978-94-017-7358-4_15-1)
+- 2016: [Energy-Aware Real-Time Task Scheduling on Local/Shared Memory Systems.](https://dblp.org/rec/conf/rtss/FuCWLX16)
+- 2016: [Exploiting Process Variation for Retention Induced Refresh Minimization on Flash Memory](https://doi.org/10.3850/9783981537079_0343)
+- 2016: [Exploiting Process Variation for Write Performance Improvement on NAND Flash Memory Storage Systems.](https://dblp.org/rec/journals/tvlsi/ShiDZXWS16)
+- 2016: [Exploiting process variation for retention induced refresh minimization on flash memory.](https://dblp.org/rec/conf/date/DiSWX16)
+- 2016: [HW/SW co-design of nonvolatile IO system in energy harvesting sensor nodes for optimal data acquisition.](https://dblp.org/rec/conf/dac/LiLZXWSSSY16)
+- 2016: [I/O scheduling with mapping cache awareness for flash based storage systems.](https://dblp.org/rec/conf/emsoft/JiWCSX16)
+- 2016: [Memory-Aware Embedded Control Systems Design](https://doi.org/10.1109/tcad.2016.2613933) [metadata conflict retained]
+- 2016: [Minimizing cell-to-cell interference by exploiting differential bit impact characteristics of scaled MLC NAND flash memories.](https://dblp.org/rec/conf/nvmsa/DiSG0XS16)
+- 2016: [Peak-to-average pumping efficiency improvement for charge pump in Phase Change Memories.](https://dblp.org/rec/conf/aspdac/LuoHSXZ16)
+- 2016: [Performance-aware task scheduling for energy harvesting nonvolatile processors considering power switching overhead.](https://dblp.org/rec/conf/dac/LiLFXXYLZHY16)
+- 2016: [Redesigning software and systems for non-volatile processors on self-powered devices.](https://dblp.org/rec/conf/vlsi/ZhaoQXHX16)
+- 2016: [Refresh-aware loop scheduling for high performance low power volatile STT-RAM.](https://dblp.org/rec/conf/iccd/QiuLGZWXLX16)
+- 2016: [Retention Trimming for Lifetime Improvement of Flash Memory Storage Systems.](https://dblp.org/rec/journals/tcad/ShiWZXLS16)
+- 2016: [SATS: An Ultra-Low Power Time Synchronization for Solar Energy Harvesting WSNs.](https://dblp.org/rec/conf/islped/WuLLXLY16)
+- 2016: [Solar Power Prediction Assisted Intra-task Scheduling for Nonvolatile Sensor Nodes.](https://dblp.org/rec/journals/tcad/ZhangLLXLWY16)
+- 2016: [State Asymmetry Driven State Remapping in Phase Change Memory](https://doi.org/10.1109/tcad.2016.2561408) [metadata conflict retained]
+- 2016: [Two-step state transition minimization for lifetime and performance improvement on MLC STT-RAM.](https://dblp.org/rec/conf/dac/LuoHSXZ16)
+- 2016: [Wear-Leveling Aware Page Management for Non-Volatile Main Memory on Embedded Systems.](https://dblp.org/rec/journals/tmscs/PanGXLXH16)
+- 2016: [Write Mode Aware Loop Tiling for High Performance Low Power Volatile PCM in Embedded Systems.](https://dblp.org/rec/journals/tc/QiuLHZX16)
+- 2016: [Write reconstruction for write throughput improvement on MLC PCM based main memory.](https://dblp.org/rec/journals/jsa/LuoDSXZS16)

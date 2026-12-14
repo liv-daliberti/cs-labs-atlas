@@ -1,0 +1,177 @@
+# Yoshihiko Nakamura
+
+Canonical PI: Yoshihiko Nakamura.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://hezepy.github.io/Nakamura-Lab/people.html](https://hezepy.github.io/Nakamura-Lab/people.html).
+
+- 2026: [3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning](https://doi.org/10.1109/iros61738.2026.11776079)
+- 2026: [Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy.](https://dblp.org/rec/journals/corr/abs-2603-07875) [metadata conflict retained]
+- 2026: [CoTaP: Compliant Task Pipeline and Reinforcement Learning of Its Controller with Compliance Modulation](https://doi.org/10.1109/icra57385.2026.11697327) [native school attribution held]
+- 2026: [Foundation and Small Models Coordination for Visuomotor Policy Learning](https://doi.org/10.48550/arxiv.2603.07875) [metadata conflict retained]
+- 2026: [Modeling and Analysis of a Coupled Human-Robot System With Walking Assistance by Exoskeletons.](https://dblp.org/rec/journals/ral/LiuWZWIHNH26) [native school attribution held]
+- 2026: [PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video](https://doi.org/10.3929/ethz-c-000810725) [native school attribution held]
+- 2026: [SMART: Sliding Manifold Action Rectification Technique for Safe Reinforcement Learning](https://doi.org/10.1109/tii.2026.3705631) [native school attribution held]
+- 2026: [Safe reinforcement learning with Langevin dynamics for robotics](https://doi.org/10.1016/j.aei.2026.104974) [native school attribution held]
+- 2026: [Seven-Year Activity to Introduce B-Method to Japanese Technical College Students.](https://dblp.org/rec/conf/tfm/OhnishiNY26)
+- 2026: [Task-Specified Compliance Bounds for Humanoids via Lipschitz-Constrained Policies.](https://dblp.org/rec/journals/corr/abs-2603-16180)
+- 2025: [3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning.](https://dblp.org/rec/journals/corr/abs-2510-03011)
+- 2025: [A Human-Prosthesis Coupled Musculoskeletal Model for Transtibial Amputees.](https://dblp.org/rec/journals/tbe/LuHYWINW25)
+- 2025: [CoTaP: Compliant Task Pipeline and Reinforcement Learning of Its Controller with Compliance Modulation.](https://dblp.org/rec/journals/corr/abs-2509-25443)
+- 2025: [Coordinate System Transformation Method for Comparing Different Types of Data in Different Dataset Using Singular Value Decomposition.](https://dblp.org/rec/journals/tcss/UchiyamaTNTIVHKYMNS25)
+- 2025: [Imagination at Inference: Synthesizing In-Hand Views for Robust Visuomotor Policy Inference.](https://dblp.org/rec/journals/corr/abs-2509-15717)
+- 2025: [Nested-structure gear pump with movable inner casing for electro-hydrostatic actuator.](https://dblp.org/rec/journals/ar/YamamotoKKN25) [native school attribution held]
+- 2025: [Towards Safe Imitation Learning via Potential Field-Guided Flow Matching.](https://dblp.org/rec/conf/iros/DingDSRJSN25) [native school attribution held]
+- 2025: [Towards Safe Imitation Learning via Potential Field-Guided Flow Matching.](https://dblp.org/rec/journals/corr/abs-2508-08707)
+- 2024: [Development of 6-DOF manipulator driven by ceramics reinforced hydrostatic actuators and its experimental evaluations on force control and payload abilities.](https://dblp.org/rec/journals/ar/KomagataISOYN24) [native school attribution held]
+- 2024: [Dynamic balance of circles with one support point on pommel horse exercise](https://doi.org/10.1038/s41598-024-70698-8) [native school attribution held]
+- 2024: [Head Shaking Test and Its Validity Considering from the Point of View of Muscle Activities.](https://dblp.org/rec/conf/embc/UchiyamaTNMIT24)
+- 2023: [Design of Gear Pump of Electro-Hydrostatic Actuator for Robots](https://doi.org/10.1007/978-3-031-47040-0_11)
+- 2023: [Design of Movable Casing for Friction Reduction of External Gear Pump for Hydraulic Actuators](https://doi.org/10.1007/978-3-031-45770-8_39)
+- 2023: [Development of compact revolute electro-hydrostatic actuator module and evaluation of its backdrivability and internal leakage.](https://dblp.org/rec/journals/ar/KomagataNYN23)
+- 2023: [Functional Drift Filtering of IMU for Long Term Wholebody Motion Capturing](https://doi.org/10.1007/978-3-031-45705-0_18)
+- 2022: [Compact, backdrivable, and efficient design of linear electro-hydrostatic actuator module.](https://dblp.org/rec/journals/ar/KomagataYN22)
+- 2022: [Compliance Optimization Considering Dynamics for Whole-Body Control of a Humanoid](https://doi.org/10.1007/978-3-030-95459-8_54) [metadata conflict retained]
+- 2022: [Experimental Study on Impact Resistance of Multi-DOF Electro-Hydrostatic Robot Systems Using Hydracer, a 6DOF Arm.](https://dblp.org/rec/conf/iros/KomagataISO0N22)
+- 2022: [Humanoid Motion Control by Compliance Optimization Explicitly Considering its Positive Definiteness.](https://dblp.org/rec/journals/trob/YamamotoIN22) [metadata conflict retained]
+- 2022: [Kinematic Differences Between the Dominant and Nondominant Legs During a Single-Leg Drop Vertical Jump in Female Soccer Players](https://doi.org/10.1177/03635465221107388)
+- 2022: [Learning Whole-body Effects for Biomechanics Analysis from Partial IMU Sensing.](https://dblp.org/rec/conf/biorob/TomabechiIYN22)
+- 2022: [On high stiffness of soft robots for compatibility of deformation and function.](https://dblp.org/rec/journals/ar/HagiwaraYSKN22)
+- 2022: [Resolved viscoelasticity control for robust walking of a humanoid with knee-stretched posture considering singularity.](https://dblp.org/rec/journals/ras/YamamotoMKN22)
+- 2022: [Transfer Learning of Deep Neural Network Human Pose Estimator by Domain-Specific Data for Video Motion Capturing.](https://dblp.org/rec/conf/arso/OokeIYN22)
+- 2022: [Transfer-training of Image Pose Estimator for Sports Analytics and Video Motion Capture Using It](https://doi.org/10.1299/jsmermd.2022.2a2-i02)
+- 2021: [3D Pose Estimation of Athlete by Integrating End-Joint and 2D Pose Estimator](https://doi.org/10.1299/jsmermd.2021.1p1-h07)
+- 2021: [Acoustic Determination of Contact on the Exterior Surface of the Robot](https://doi.org/10.1109/elconrus51938.2021.9396486)
+- 2021: [Characteristic analysis of upper body centroidal dynamics in running motion](https://doi.org/10.1299/jsmermd.2021.1p2-e04)
+- 2021: [Humanoid Motion Control by Compliance Optimization Explicitly Considering its Positive Definiteness](https://doi.org/10.1109/tro.2021.3119934) [metadata conflict retained]
+- 2021: [Muscle Activity Estimation at Drop Vertical Jump Landing Using Passive Muscle Mechanical Model.](https://dblp.org/rec/conf/embc/SuzukiMIUYYMKTN21)
+- 2021: [Preferred Oil and Ceramics Options for EHA Drive Systems and Computed Torque Control of an EHA-Driven Robot Manipulator.](https://dblp.org/rec/conf/ro-man/KomagataI0N21)
+- 2021: [Sex-Based Differences in the Drop Vertical Jump as Revealed by Video Motion Capture Analysis Using Artificial Intelligence](https://doi.org/10.1177/23259671211048188)
+- 2021: [Study on Fact-Finding Investigating of Falls using Interview Survey to The Hospitalized Patients Who Had Experienced Falls-Caused Hip Fractures](https://doi.org/10.7210/jrsj.39.189)
+- 2021: [Toward High Power-to-Weight Ratio Electro-hydrostatic Actuators for Robots](https://doi.org/10.1007/978-3-030-71151-1_11) [metadata conflict retained]
+- 2021: [Visualization of Human Motion via Virtual Reality Interface and Interaction based on It.](https://dblp.org/rec/conf/icsports/SakuraiINN021)
+- 2021: [Whole-Body Compliant Motion by Sensor Integration of an EHA-Driven Humanoid Hydra.](https://dblp.org/rec/journals/ijhr/KoMYN21)
+- 2020: [A data-driven approach to probabilistic impedance control for humanoid robots.](https://dblp.org/rec/journals/ras/TakanoKTMN20) [metadata conflict retained]
+- 2020: [An Embedded, Multi-Modal Sensor System for Scalable Robotic and Prosthetic Hand Fingers.](https://dblp.org/rec/journals/sensors/WeinerNSNA20) [metadata conflict retained]
+- 2020: [Comparative study of force control methods for bipedal walking using a force-sensitive hydraulic humanoid.](https://dblp.org/rec/journals/ar/MurotaniYIN20)
+- 2020: [Construction of the Control System for Electro-Hydrostatically-Driven Robotic Manipulator Hydracer](https://doi.org/10.1299/jsmermd.2020.2a2-k18)
+- 2020: [Developing and a Grasping Experiment of the Soft Gripper, Driven by the Hydraulic Pump](https://doi.org/10.1299/jsmermd.2020.1p1-l17)
+- 2020: [Development of 3-DOF wrist mechanism for electro-hydrostatically driven robot arm.](https://dblp.org/rec/journals/ar/SuzukiKKMKTYN20)
+- 2020: [Experimental Study on Critical Design of Electro-Hydrostatic Actuators Small in Size and Light in Weight.](https://dblp.org/rec/journals/jrm/KomagataKYN20)
+- 2020: [Experimental Validation of Resolved Viscoelasticity Control on Hydrostatically Driven Humanoid Hydra](https://doi.org/10.1007/978-3-030-33950-0_53) [metadata conflict retained]
+- 2020: [Expression of cooperative motions in team sports based on the motion data of each player](https://doi.org/10.1299/jsmermd.2020.1a1-m06)
+- 2020: [Extension of Lissajous Evaluation Method to Various Circling Performances on a Pommel Horse](https://doi.org/10.1299/jsmeshd.2020.a-2-2)
+- 2020: [FlowFusion: Dynamic Dense RGB-D SLAM Based on Optical Flow.](https://dblp.org/rec/conf/icra/ZhangZLNZ20)
+- 2020: [FlowFusion: Dynamic Dense RGB-D SLAM Based on Optical Flow.](https://dblp.org/rec/journals/corr/abs-2003-05102)
+- 2020: [Human motion capture from monocular video using generative adversarial method with keeping skeletal length constant](https://doi.org/10.1299/jsmermd.2020.1p2-m03)
+- 2020: [Humanoid Robot RGB-D SLAM in the Dynamic Human Environment.](https://dblp.org/rec/journals/ijhr/ZhangN20)
+- 2020: [Humanoids control subjected to disturbance by chance-constrained model predictive control](https://doi.org/10.1299/jsmermd.2020.2a2-g07)
+- 2020: [Maximal Output Admissible Set of Foot Position Control in Humanoid Walking](https://doi.org/10.1007/978-3-030-58380-4_6)
+- 2020: [Maximal output admissible set considering foot position control in biped humanoid walking](https://openalex.org/W3090722088)
+- 2020: [Modeling, prediction, and anomaly detection of manned-vehicle behavior in open field based on velocity vector and variance tensor fields.](https://dblp.org/rec/journals/ar/YamamotoKN20)
+- 2020: [Motion Analysis of Striking Sports by Synchronizing High Speed Camera and Video Camera](https://doi.org/10.1299/jsmermd.2020.1p2-g05)
+- 2020: [Motion and Muscle Activity of Synchronized Rolling-Type Double-Leg Circles on a Pommel Horse](https://doi.org/10.3390/proceedings2020049031)
+- 2020: [Muscles Cooperation Analysis Using Akaike Information Criteria for Anterior Cruciate Ligament Injury Prevention.](https://dblp.org/rec/conf/embc/UchiyamaSINTKMD20)
+- 2020: [Personal Authentication by 3D-Reconstruction of Body Shape and Motion Using Video Motion Capture](https://doi.org/10.1299/jsmermd.2020.1p1-o15)
+- 2020: [PoseFusion: Dense RGB-D SLAM in Dynamic Human Environments](https://doi.org/10.1007/978-3-030-33950-0_66) [metadata conflict retained]
+- 2020: [Prototype Design and Evaluation of Hydraulic Driven Soft Finger](https://doi.org/10.1299/jsmermd.2020.1p1-l15)
+- 2020: [Representation and classification of whole-body motion integrated with finger motion.](https://dblp.org/rec/journals/ras/TakanoMN20) [metadata conflict retained]
+- 2020: [Robot control by compliance distribution optimization on Riemannian manifolds](https://doi.org/10.1299/jsmermd.2020.2a2-g13)
+- 2020: [SplitFusion: Simultaneous Tracking and Mapping for Non-Rigid Scenes.](https://dblp.org/rec/conf/iros/LiZNH20)
+- 2020: [SplitFusion: Simultaneous Tracking and Mapping for Non-Rigid Scenes.](https://dblp.org/rec/journals/corr/abs-2007-02108)
+- 2020: [Study on muscle force time-series data analysis for sport injury prevention](https://doi.org/10.1299/jsmermd.2020.1p2-g12)
+- 2020: [Synergetic Reconstruction from 2D Pose and 3D Motion for Wide-Space Multi-Person Video Motion Capture in the Wild.](https://dblp.org/rec/journals/corr/abs-2001-05613)
+- 2020: [Synergetic reconstruction from 2D pose and 3D motion for wide-space multi-person video motion capture in the wild.](https://dblp.org/rec/journals/ivc/OhashiIN20)
+- 2020: [Toward High Power-to-Weight Ratio Electro-hydrostatic Actuators for Robots.](https://dblp.org/rec/conf/iser/NakanishiK0N20) [metadata conflict retained]
+- 2020: [Viscoelasticity Optimization Control of Electro-Hydrostatically-Driven Robotic Manipulator](https://doi.org/10.1299/jsmermd.2020.1p1-h07)
+- 2020: [Whole-Game Motion Capturing of Team Sports: System Architecture and Integrated Calibration.](https://dblp.org/rec/conf/iros/IkegamiNYZON20)
+- 2019: [A data-driven approach to probabilistic impedance control for humanoid robots](https://doi.org/10.1016/j.robot.2019.103353) [metadata conflict retained]
+- 2019: [A simple dynamical model of the circle on a pommel horse](https://doi.org/10.1299/jsmeshd.2019.c-30)
+- 2019: [A study for rolling type circle on a pommel horse](https://doi.org/10.1299/jsmeshd.2019.c-29)
+- 2019: [An Embedded, Multi-Modal Sensor System for Scalable Robotic and Prosthetic Hand Fingers](https://doi.org/10.3390/s20010101) [metadata conflict retained]
+- 2019: [Bicycle exercise training improves ambulation in patients with peripheral artery disease](https://doi.org/10.1016/j.jvs.2019.06.188)
+- 2019: [Compliance Optimization Considering Dynamics for Whole-Body Control of a Humanoid.](https://dblp.org/rec/conf/isrr/0001N19) [metadata conflict retained]
+- 2019: [Design and Development of Compact Ceramics Reinforced Pump with Low Internal Leakage for Electro-Hydrostatic Actuated Robots](https://doi.org/10.1007/978-3-030-20131-9_241)
+- 2019: [Development of Sport Training Method Interveneing by Sound Information Generated from Results of Motion Analysis](https://doi.org/10.1299/jsmermd.2019.1p1-r04)
+- 2019: [Dynamic environment reconstruction using a pitch-and-go laser scanner.](https://dblp.org/rec/journals/ar/ZhangN19)
+- 2019: [Dynamics Analysis of Artistic Gymnastics with Video Motion Capture: Pommel Horse and Vault.](https://dblp.org/rec/conf/sice/YamadaIHONH19)
+- 2019: [Enhanced Seed Finding for Scan-line Grouping Based LIDAR Plane Extraction](https://doi.org/10.1007/978-3-030-20131-9_216)
+- 2019: [HRPSlam: A Benchmark for RGB-D Dynamic SLAM and Humanoid Vision.](https://dblp.org/rec/conf/irc/ZhangN19)
+- 2019: [Linking human motions and objects to language for synthesizing action sentences.](https://dblp.org/rec/journals/arobots/TakanoYN19) [metadata conflict retained]
+- 2019: [Measurement and Analysis of Golf Swing Based on Video Motion Capture](https://doi.org/10.1299/jsmeshd.2019.b-26)
+- 2019: [Push Recovery by Angular Momentum Control during 3D Bipedal Walking based on Virtual-mass-ellipsoid Inverted Pendulum Model.](https://dblp.org/rec/conf/humanoids/GuanYN19)
+- 2019: [Realtime 3D reconstruction of human whole body motion using video motion capture](https://doi.org/10.1299/jsmermd.2019.2p1-l10)
+- 2019: [Representation and classification of whole-body motion integrated with finger motion](https://doi.org/10.1016/j.robot.2019.103378) [metadata conflict retained]
+- 2019: [Resolved Viscoelasticity Control Considering Singularity for Knee-stretched Walking of a Humanoid.](https://dblp.org/rec/conf/icra/MurotaniYKN19)
+- 2019: [Robot Arm with Electro Hydrostatic Drive Unit with Manifolded Flow Paths](https://doi.org/10.1299/jsmermd.2019.2a1-c09)
+- 2019: [Sequential Monte Carlo controller that integrates physical consistency and motion knowledge.](https://dblp.org/rec/journals/arobots/TakanoTN19) [metadata conflict retained]
+- 2019: [Study on Stumbles of the Elderly from a Depth Perception Dependency Test.](https://dblp.org/rec/conf/iros/UchiyamaMOTTNI19)
+- 2019: [Study on stumble risk assessment from the motion data of the elderly](https://doi.org/10.1007/978-3-030-20131-9_7)
+- 2019: [Synthesis of kinematically constrained full-body motion from stochastic motion model.](https://dblp.org/rec/journals/arobots/TakanoN19)
+- 2019: [The coordinate transform method for finding out frailty indices from mining of big data of the elderly](https://doi.org/10.1299/jsmermd.2019.2a2-a06)
+- 2019: [Video Motion Capture from the Part Confidence Maps of Multi-Camera Images by Spatiotemporal Filtering Using the Human Skeletal Model.](https://dblp.org/rec/journals/corr/abs-1912-03880)
+- 2019: [Virtual-mass-ellipsoid Inverted Pendulum Model and Its Applications to 3D Bipedal Locomotion on Uneven Terrains.](https://dblp.org/rec/conf/iros/Guan0N19)
+- 2019: [Whole-body Compliant Motion by Resolved Acceleration Control on Hydrostatically Driven Humanoid Hydra](https://doi.org/10.1299/jsmermd.2019.2a2-j02)
+- 2018: [A Study for Connecting Technique between Two Performances on a Pommel Horse](https://doi.org/10.1299/jsmeshd.2018.c-25)
+- 2018: [Bilateral remote teaching and autonomous task execution with task progress feedback.](https://dblp.org/rec/journals/ar/IshiguroTN18)
+- 2018: [Classification of Multi-class Daily Human Motion using Discriminative Body Parts and Sentence Descriptions.](https://dblp.org/rec/journals/ijcv/GoutsuTN18) [metadata conflict retained]
+- 2018: [Compact and High Pressure Design of Involute External Gear Pump for EHA](https://doi.org/10.1299/jsmermd.2018.2p1-e15)
+- 2018: [Comparison of the Manners of Body Uses for Double-Leg Circles on Pommel Horse: Waist and Chest](https://doi.org/10.1299/jsmeshd.2018.c-26)
+- 2018: [Compliant Biped Locomotion of Hydra, an Electro-Hydrostatically Driven Humanoid.](https://dblp.org/rec/conf/humanoids/KoYMN18)
+- 2018: [Current-pressure-position triple-loop feedback control of electro-hydrostatic actuators for humanoid robots.](https://dblp.org/rec/journals/ar/KoKN18a)
+- 2018: [Dense RGB-D SLAM for Humanoid Robots in the Dynamic Humans Environment.](https://dblp.org/rec/conf/humanoids/ZhangUN18)
+- 2018: [Experimental Validation of Resolved Viscoelasticity Control on Hydrostatically Driven Humanoid Hydra.](https://dblp.org/rec/conf/iser/0001KMN18) [metadata conflict retained]
+- 2018: [Exploration for EEG measurements to detect declining visuo-space perceptional abilities that leads to elderly people fallings](https://doi.org/10.1299/jsmermd.2018.2p2-l15)
+- 2018: [Extraction and evaluation of gait feature values from video motion capture](https://doi.org/10.1299/jsmermd.2018.1p1-d09)
+- 2018: [Golf Swing Quantification and Intervention Type Training](https://doi.org/10.1299/jsmermd.2018.2p2-e08)
+- 2018: [Integration of The Central Nervous Model and Musculoskeletal Model](https://doi.org/10.1299/jsmermd.2018.1a1-f12)
+- 2018: [Interspecies Retargeting of Homologous Body Posture Based on Skeletal Morphing.](https://dblp.org/rec/conf/iros/AyusawaIMYYON18)
+- 2018: [Key design parameters of a few types of electro-hydrostatic actuators for humanoid robots.](https://dblp.org/rec/journals/ar/KoKN18)
+- 2018: [Linguistic interpretation of human behavior by using motion symbol and corpus](https://doi.org/10.1299/jsmermd.2018.2p2-b18)
+- 2018: [Linking human motions and objects to language for synthesizing action sentences](https://doi.org/10.1007/s10514-018-9762-1) [metadata conflict retained]
+- 2018: [Mathematical Modeling of Human Body and Movements: On Muscle Fatigue and Recovery Based on Energy Supply Systems.](https://dblp.org/rec/conf/humanoids/HuangNIH18)
+- 2018: [Moving Humans Removal for Dynamic Environment Reconstruction from Slow-Scanning LIDAR Data.](https://dblp.org/rec/conf/urai/ZhangN18)
+- 2018: [Neurorobotic Approach to Study Huntington Disease Based on a Mouse Neuromusculoskeletal Model.](https://dblp.org/rec/conf/iros/OotaOAIMYN18)
+- 2018: [PoseFusion: Dense RGB-D SLAM in Dynamic Human Environments.](https://dblp.org/rec/conf/iser/ZhangN18) [metadata conflict retained]
+- 2018: [Sequential Monte Carlo controller that integrates physical consistency and motion knowledge](https://doi.org/10.1007/s10514-018-9815-5) [metadata conflict retained]
+- 2018: [Small Size Hydraulic Pumps with Low Heat Generation for Electro Hydrostatic Actuation of Humanoid Robots.](https://dblp.org/rec/conf/humanoids/KomagataKN18)
+- 2018: [Video Motion Capture based on Inverse Kinematics using the High-order Information Moments](https://doi.org/10.1299/jsmermd.2018.1p1-e08)
+- 2018: [Video Motion Capture from the Part Confidence Maps of Multi-Camera Images by Spatiotemporal Filtering Using the Human Skeletal Model.](https://dblp.org/rec/conf/iros/OhashiIYTN18)
+- 2017: [A Two-dimensional Underactuated Model of Double-leg Circle on Pommel Horse](https://doi.org/10.1299/jsmeshd.2017.c-25)
+- 2017: [Admissible velocity propagation: Beyond quasi-static path planning for high-dimensional robots.](https://dblp.org/rec/journals/ijrr/PhamCLN17) [metadata conflict retained]
+- 2017: [Classification of Multi-class Daily Human Motion using Discriminative Body Parts and Sentence Descriptions](https://doi.org/10.1007/s11263-017-1053-3) [metadata conflict retained]
+- 2017: [Comparing clinical evaluation method and machine learning method based on motion capture data for locomotive syndrome of elderly people](https://doi.org/10.1299/jsmermd.2017.2p2-l11)
+- 2017: [Completeness of randomized kinodynamic planners with state-based steering.](https://dblp.org/rec/journals/ras/CaronPN17) [metadata conflict retained]
+- 2017: [Cycle of Double-Leg Circle on a Pommel Horse and Its Kinematics](https://doi.org/10.1299/jsmeshd.2017.c-26)
+- 2017: [Generation of action description from classification of motion and object.](https://dblp.org/rec/journals/ras/TakanoYN17)
+- 2017: [Incorrect label detection using convolutional autoencoder in labeling task of optical motion capture data.](https://dblp.org/rec/conf/sii/KusajimaTN17)
+- 2017: [Influence of using 3D images and 3D-printed objects on spatial reasoning of experts and novices.](https://dblp.org/rec/conf/cogsci/MaehigashiMONMI17)
+- 2017: [Mechanism and Control of Whole-Body Electro-Hydrostatic Actuator Driven Humanoid Robot Hydra](https://doi.org/10.1007/978-3-319-50115-4_57) [metadata conflict retained]
+- 2017: [Multi-class grasping classifiers using EEG data and a common spatial pattern filter.](https://dblp.org/rec/journals/ar/UchiyamaTN17)
+- 2017: [Planning of goal-oriented motion from stochastic motion primitives and optimal controlling of joint torques in whole-body.](https://dblp.org/rec/journals/ras/TakanoN17)
+- 2017: [Specification of major muscles working in the performance of Stöckli on a pommel horse and an evaluation method for the performance](https://doi.org/10.1299/jsmeshd.2017.c-24)
+- 2017: [Supervoxel Plane Segmentation and Multi-Contact Motion Generation for Humanoid Stair Climbing.](https://dblp.org/rec/journals/ijhr/ZhangCN17)
+- 2017: [Underactuated four-fingered hand with five electro hydrostatic actuators in cluster.](https://dblp.org/rec/conf/icra/KoKN17)
+- 2017: [ZMP Support Areas for Multicontact Mobility Under Frictional Constraints.](https://dblp.org/rec/journals/trob/CaronPN17) [metadata conflict retained]
+- 2016: [AN EVALUATION OF PERFORMANCE OF A DOUBLE-LEG CIRCLE ON A POMMEL HORSE, AND A DESIRABLE PERFOMANCE PROPOSAL](https://openalex.org/W2555233814)
+- 2016: [Action recognition from only somatosensory information using spectral learning in a hidden Markov model.](https://dblp.org/rec/journals/ras/TakanoON16)
+- 2016: [Adaptive Edge Features Estimation for Humanoid Robot Visual Perception](https://doi.org/10.1007/978-3-319-33714-2_19)
+- 2016: [Admissible velocity propagation: Beyond quasi-static path planning for high-dimensional robots](https://doi.org/10.1177/0278364916675419) [metadata conflict retained]
+- 2016: [Comparing performance of multi-class classifiers for grasping patterns from EEG data](https://doi.org/10.1299/jsmermd.2016.1p1-12b3)
+- 2016: [Comparison of Performance of Circles and Their Relevant Techniques on a Pommel Horse, and Its Evaluation Method](https://doi.org/10.1299/jsmeshd.2016.c-10)
+- 2016: [Completeness of randomized kinodynamic planners with state-based steering](https://doi.org/10.1016/j.robot.2016.12.002) [metadata conflict retained]
+- 2016: [Computational Human Model as Robot Technology](https://doi.org/10.1007/978-3-319-29363-9_31)
+- 2016: [Enhancement of mechanical strength, computational power, and heat management for fieldwork humanoid robots.](https://dblp.org/rec/conf/humanoids/KaminagaKYSMKIM16)
+- 2016: [Ensemble lymph node detection from CT volumes combining local intensity structure analysis approach and appearance learning approach.](https://dblp.org/rec/conf/micad/NakamuraNOKFGFM16)
+- 2016: [Generating action descriptions from statistically integrated representations of human motions and sentences.](https://dblp.org/rec/journals/nn/TakanoKN16)
+- 2016: [Incremental statistical learning for integrating motion primitives and language in humanoid robots.](https://dblp.org/rec/journals/arobots/TakanoN16)
+- 2016: [Influence of 3D images and 3D-printed objects on spatial reasoning.](https://dblp.org/rec/conf/cogsci/MaehigashiMONMI16)
+- 2016: [Mechanism and Control of Whole-Body Electro-Hydrostatic Actuator Driven Humanoid Robot Hydra.](https://dblp.org/rec/conf/iser/KaminagaKMKSYN16) [metadata conflict retained]
+- 2016: [Precise renal artery segmentation for estimation of renal vascular dominant regions.](https://dblp.org/rec/conf/miip/WangKNOYYM16)
+- 2016: [Real-time Unsupervised Segmentation of human whole-body motion and its application to humanoid robot acquisition of motion symbols.](https://dblp.org/rec/journals/ras/TakanoN16)
+- 2016: [Spatial adaption of robot trajectories based on laplacian trajectory editing.](https://dblp.org/rec/journals/arobots/NierhoffHN16)
+- 2016: [Spatio-temporal structure of human motion primitives and its application to motion prediction.](https://dblp.org/rec/journals/ras/TakanoIN16)
+- 2016: [ZMP Support Areas for Multicontact Mobility Under Frictional Constraints](https://doi.org/10.1109/tro.2016.2623338) [metadata conflict retained]

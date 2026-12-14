@@ -1,0 +1,456 @@
+# Timothy Baldwin
+
+Canonical PI: Timothy Baldwin.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://eltimster.github.io/www/](https://eltimster.github.io/www/).
+
+- 2026: [A Multilingual Social Bias Benchmark Incorporating Thinking Processes.](https://dblp.org/rec/conf/acl/KanekoBB26)
+- 2026: [AI security beyond core domains: resume screening as a case study of adversarial vulnerabilities in specialized LLM applications](https://doi.org/10.1007/s13042-026-03260-9) [native school attribution held]
+- 2026: [Argument-Based Comparative Question Answering Evaluation Benchmark](https://doi.org/10.18653/v1/2026.argmining-1.6)
+- 2026: [Bayesian Control for Coding Agents](https://doi.org/10.18653/2026.emnlp-main.1548)
+- 2026: [Bayesian control for coding agents.](https://dblp.org/rec/journals/corr/abs-2606-24453)
+- 2026: [Beyond Memorization: Extending Reasoning Depth with Recurrence, Memory and Test-Time Compute Scaling](https://doi.org/10.48448/tdh4-e983)
+- 2026: [Beyond Memorization: Extending Reasoning Depth with Recurrence, Memory and Test-Time Compute Scaling.](https://dblp.org/rec/conf/acl/RodkinOSBEHKBNB26)
+- 2026: [Beyond the Resumé: A Rubric-Aware Automatic Interview System for Information Elicitation.](https://dblp.org/rec/journals/corr/abs-2603-01775) [native school attribution held]
+- 2026: [COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations](https://doi.org/10.48448/0gmv-6q42)
+- 2026: [COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations.](https://dblp.org/rec/conf/eacl/XingNBL26) [native school attribution held]
+- 2026: [Comparing Pathway-Informed Polygenic Risk Score Strategies: A multi-cohort evaluation of Amyloid-β](https://doi.org/10.64898/2026.05.25.26354071) [native school attribution held]
+- 2026: [Comparing pathway-informed polygenic risk score strategies on a multi-cohort evaluation of amyloid-β positivity](https://doi.org/10.1038/s41598-026-66621-y) [native school attribution held]
+- 2026: [Control Illusion: The Failure of Instruction Hierarchies in Large Language Models](https://doi.org/10.48448/0dj3-7f21)
+- 2026: [Control Illusion: The Failure of Instruction Hierarchies in Large Language Models.](https://dblp.org/rec/conf/aaai/GengLMHBAHF26) [native school attribution held]
+- 2026: [Controllable Reasoning Models Are Private Thinkers.](https://dblp.org/rec/journals/corr/abs-2602-24210) [metadata conflict retained]
+- 2026: [Do Diacritics Matter? Evaluating the Impact of Arabic Diacritics on Tokenization and LLM Benchmarks](https://doi.org/10.48448/qcjh-xz17)
+- 2026: [Do Diacritics Matter? Evaluating the Impact of Arabic Diacritics on Tokenization and LLM Benchmarks.](https://dblp.org/rec/conf/eacl/InoueAHB26)
+- 2026: [Does It Fail to See or Fail to Know? Attributing Errors in Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2607-04683) [metadata conflict retained]
+- 2026: [Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation.](https://dblp.org/rec/journals/corr/abs-2602-20816)
+- 2026: [Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads](https://doi.org/10.48550/arxiv.2505.20045) [metadata conflict retained] [native school attribution held]
+- 2026: [Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models](https://doi.org/10.48448/vxve-rf71)
+- 2026: [Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models.](https://dblp.org/rec/conf/acl/NiFWAZALBNSS26) [native school attribution held]
+- 2026: [Extending LLM Context via Associative Recurrent Memory.](https://dblp.org/rec/journals/corr/abs-2607-11614)
+- 2026: [Failing to See or Failing to Know? Attributing Errors in Vision-Language Models](https://doi.org/10.48550/arxiv.2607.04683) [metadata conflict retained] [native school attribution held]
+- 2026: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation](https://doi.org/10.48448/e6yb-sm71)
+- 2026: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation.](https://dblp.org/rec/conf/acl/FadeevaRPVDSBNS26) [native school attribution held]
+- 2026: [From Leaky Thoughts to Private Reasoning: Controlling What LRMs Say to Themselves](https://doi.org/10.48550/arxiv.2602.24210) [metadata conflict retained] [native school attribution held]
+- 2026: [In-Context Learning as Implicit Policy Gradient.](https://dblp.org/rec/journals/corr/abs-2607-23153)
+- 2026: [JailNewsBench: Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks.](https://dblp.org/rec/journals/corr/abs-2603-01291)
+- 2026: [On the Interplay between Human Label Variation and Model Fairness](https://doi.org/10.48448/xpe7-es19)
+- 2026: [On the Interplay between Human Label Variation and Model Fairness.](https://dblp.org/rec/conf/eacl/KurniawanMBL26) [native school attribution held]
+- 2026: [ReDAct: Uncertainty-Aware Deferral for LLM Agents.](https://dblp.org/rec/journals/corr/abs-2604-07036)
+- 2026: [SCALAR: Scientific Citation-based Live Assessment of Long-context Academic Reasoning.](https://dblp.org/rec/conf/eacl/WangMMLFBHL26)
+- 2026: [SimuScene: Training and Benchmarking Code Generation to Simulate Physical Scenarios.](https://dblp.org/rec/journals/corr/abs-2602-10840) [metadata conflict retained]
+- 2026: [Superminds Test: Actively Evaluating Collective Intelligence of Agent Society via Probing Agents.](https://dblp.org/rec/journals/corr/abs-2604-22452) [native school attribution held]
+- 2026: [ThinkBooster: A Unified Framework for Seamless Test-Time Scaling of LLM Reasoning](https://doi.org/10.3929/ethz-c-000808131)
+- 2026: [ThinkBooster: A Unified Framework for Seamless Test-Time Scaling of LLM Reasoning.](https://dblp.org/rec/conf/acl/SmirnovNSTFVGRM26) [native school attribution held]
+- 2026: [ThinkBooster: A Unified Framework for Seamless Test-Time Scaling of LLM Reasoning.](https://dblp.org/rec/journals/corr/abs-2606-06915)
+- 2026: [Training and Benchmarking Code Generation for Physics-Inspired Animations](https://doi.org/10.48550/arxiv.2602.10840) [metadata conflict retained] [native school attribution held]
+- 2026: [Training and Evaluating with Human Label Variation: An Empirical Study](https://doi.org/10.1162/coli.a.578) [metadata conflict retained]
+- 2026: [Training and Evaluating with Human Label Variation: An Empirical Study](https://doi.org/10.48448/10ka-2k37)
+- 2026: [Uncertainty Quantification for Large Language Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2605-14570) [native school attribution held]
+- 2026: [Uncertainty Quantification for Large Language Models.](https://dblp.org/rec/conf/ecir/PanovSVVFRB26) [native school attribution held]
+- 2025: [A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs](https://doi.org/10.48448/epf6-z722)
+- 2025: [A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs.](https://dblp.org/rec/conf/emnlp/ShelmanovFTTXKDZVSNB25)
+- 2025: [A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs.](https://dblp.org/rec/journals/corr/abs-2505-08200)
+- 2025: [AI Security Beyond Core Domains: Resume Screening as a Case Study of Adversarial Vulnerabilities in Specialized LLM Applications.](https://dblp.org/rec/journals/corr/abs-2512-20164)
+- 2025: [Against The Achilles' Heel: A Survey on Red Teaming for Generative Models.](https://dblp.org/rec/journals/jair/LinMZWWWGZCBHL25) [native school attribution held]
+- 2025: [AgentFly: Extensible and Scalable Reinforcement Learning for LM Agents.](https://dblp.org/rec/journals/corr/abs-2507-14897) [metadata conflict retained]
+- 2025: [AgentFly: Scaling Agentic Reinforcement Learning with Unified Resource System](https://doi.org/10.48550/arxiv.2507.14897) [metadata conflict retained] [native school attribution held]
+- 2025: [An Analytical Emotion Framework of Rumour Threads on Social Media](https://doi.org/10.48550/arxiv.2502.16560) [metadata conflict retained] [native school attribution held]
+- 2025: [An Ethical Dataset from Real-World Interactions Between Users and Large Language Models.](https://dblp.org/rec/conf/ijcai/KanekoBB25) [native school attribution held]
+- 2025: [Analysis of Emotion in Rumour Threads on Social Media.](https://dblp.org/rec/journals/corr/abs-2502-16560) [metadata conflict retained]
+- 2025: [Arabic Dataset for LLM Safeguard Evaluation.](https://dblp.org/rec/conf/naacl/AshrafWGNB25)
+- 2025: [Argument-Based Comparative Question Answering Evaluation Benchmark.](https://dblp.org/rec/journals/corr/abs-2502-14476)
+- 2025: [Balanced Multi-Factor In-Context Learning for Multilingual Large Language Models](https://doi.org/10.48448/x56h-a090)
+- 2025: [Balanced Multi-Factor In-Context Learning for Multilingual Large Language Models.](https://dblp.org/rec/conf/emnlp/KanekoAB25)
+- 2025: [Balanced Multi-Factor In-Context Learning for Multilingual Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-11495)
+- 2025: [Benchmarking Gender and Political Bias in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2509-06164) [native school attribution held]
+- 2025: [Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph.](https://dblp.org/rec/journals/tacl/VashurinFVRVTPXSGPBNPS25) [native school attribution held]
+- 2025: [Beyond Memorization: Extending Reasoning Depth with Recurrence, Memory and Test-Time Compute Scaling.](https://dblp.org/rec/journals/corr/abs-2508-16745)
+- 2025: [BiMediX2 : Bio-Medical EXpert LMM for Diverse Medical Modalities](https://doi.org/10.48448/rf0j-9169)
+- 2025: [BiMediX2 : Bio-Medical EXpert LMM for Diverse Medical Modalities.](https://dblp.org/rec/conf/emnlp/MullappillyKPACAKAKBC25) [native school attribution held]
+- 2025: [Bits Leaked per Query: Information-Theoretic Bounds for Adversarial Attacks on LLMs](https://doi.org/10.52202/085713-2680) [native school attribution held]
+- 2025: [Bits Leaked per Query: Information-Theoretic Bounds for Adversarial Attacks on LLMs.](https://dblp.org/rec/conf/nips/KanekoB25)
+- 2025: [Bits Leaked per Query: Information-Theoretic Bounds on Adversarial Attacks against LLMs.](https://dblp.org/rec/journals/corr/abs-2510-17000)
+- 2025: [COMMUNITYNOTES: A Dataset for Exploring the Helpfulness of Fact-Checking Explanations.](https://dblp.org/rec/journals/corr/abs-2510-24810)
+- 2025: [Control Illusion: The Failure of Instruction Hierarchies in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-15851)
+- 2025: [Creating Frameworks and Datasets at the Intersection of AI Safety and Elections](https://doi.org/10.1007/978-3-031-89853-2_9) [native school attribution held]
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World](https://doi.org/10.48448/5jca-0z97)
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World.](https://dblp.org/rec/conf/emnlp/AlmheiriEAWNBK25)
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World.](https://dblp.org/rec/journals/corr/abs-2509-19265)
+- 2025: [Demographics and Democracy: Benchmarking LLMs' Gender Bias and Political Leaning in European Parliament.](https://dblp.org/rec/conf/icnlsp/YangHB25)
+- 2025: [Discovering Unusual Word Usages with Masked Language Model via Pseudo-label Training.](https://dblp.org/rec/journals/jnlp/AokiLKTBO25) [native school attribution held]
+- 2025: [Does Vision Accelerate Hierarchical Generalization in Neural Language Learners?](https://dblp.org/rec/conf/coling/KuribayashiB25)
+- 2025: [Evaluating Evidence Attribution in Generated Fact Checking Explanations.](https://dblp.org/rec/conf/naacl/XingBL25) [native school attribution held]
+- 2025: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval Augmented Generation.](https://dblp.org/rec/journals/corr/abs-2505-21072)
+- 2025: [Human Interest Framing across Cultures: A Case Study on Climate Change.](https://dblp.org/rec/conf/coling/VallejoKBF25)
+- 2025: [Inference-Time Selective Debiasing to Enhance Fairness in Text Classification Models.](https://dblp.org/rec/conf/naacl/KuzminYSBS25)
+- 2025: [Investigating How Pre-training Data Leakage Affects Models' Reproduction and Detection Capabilities](https://doi.org/10.48448/ge5g-zd37)
+- 2025: [Investigating How Pre-training Data Leakage Affects Models' Reproduction and Detection Capabilities.](https://dblp.org/rec/conf/emnlp/KanekoB25)
+- 2025: [Language Bias in Information Retrieval: The Nature of the Beast and Mitigation Methods.](https://dblp.org/rec/journals/corr/abs-2509-06195) [native school attribution held]
+- 2025: [Large Language Models Are Human-Like Internally](https://doi.org/10.48448/khe7-ka02)
+- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/tacl/KuribayashiOTIB25) [native school attribution held]
+- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/corr/abs-2502-01615)
+- 2025: [Learning Robust Negation Text Representations.](https://dblp.org/rec/journals/corr/abs-2507-12782) [native school attribution held]
+- 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
+- 2025: [Loki: An Open-Source Tool for Fact Verification](https://doi.org/10.48550/arxiv.2410.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Loki: An Open-Source Tool for Fact Verification.](https://dblp.org/rec/conf/coling/0002HWWWXGZNB25)
+- 2025: [NAT: Enhancing Agent Tuning with Negative Samples.](https://dblp.org/rec/conf/naacl/WangHZBL25)
+- 2025: [On the Interplay between Human Label Variation and Model Fairness.](https://dblp.org/rec/journals/corr/abs-2510-12036)
+- 2025: [Online Learning Defense against Iterative Jailbreak Attacks via Prompt Optimization.](https://dblp.org/rec/conf/ijcnlp/KanekoTB25)
+- 2025: [Online Learning Defense against Iterative Jailbreak Attacks via Prompt Optimization.](https://dblp.org/rec/journals/corr/abs-2510-17006)
+- 2025: [Palo: A Polyglot Large Multimodal Model for 5B People.](https://dblp.org/rec/conf/wacv/Rasheed0S0CABFK25) [native school attribution held]
+- 2025: [Qorgau: Evaluating LLM Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/journals/corr/abs-2502-13640)
+- 2025: [Qorǵau: Evaluating Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/conf/acl/GoloburdaLTWTMS25)
+- 2025: [ReProbe: Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models](https://doi.org/10.48550/arxiv.2511.06209) [metadata conflict retained] [native school attribution held]
+- 2025: [Reasoning with Confidence: Efficient Verification of LLM Reasoning Steps via Uncertainty Heads.](https://dblp.org/rec/journals/corr/abs-2511-06209) [metadata conflict retained]
+- 2025: [RuozhiBench: Evaluating LLMs with Logical Fallacies and Misleading Premises.](https://dblp.org/rec/journals/corr/abs-2502-13125) [native school attribution held]
+- 2025: [SCALAR: Scientific Citation-based Live Assessment of Long-context Academic Reasoning.](https://dblp.org/rec/journals/corr/abs-2502-13753)
+- 2025: [Safety at Scale: A Comprehensive Survey of Large Model and Agent Safety.](https://dblp.org/rec/journals/ftsec/MaGWWWSDXCZHLWZZBLWQZHL25) [native school attribution held]
+- 2025: [The Gaps between Fine Tuning and In-context Learning in Bias Evaluation and Debiasing.](https://dblp.org/rec/conf/coling/KanekoBB25)
+- 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/conf/naacl/VazhentsevRLPPBS25)
+- 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-14427)
+- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation](https://doi.org/10.48550/arxiv.2410.03439) [metadata conflict retained] [native school attribution held]
+- 2025: [ToolGen: Unified Tool Retrieval and Calling via Generation.](https://dblp.org/rec/conf/iclr/WangHJWB025)
+- 2025: [Training and Evaluating with Human Label Variation: An Empirical Study](https://doi.org/10.1162/coli.a.578) [metadata conflict retained] [native school attribution held]
+- 2025: [Training and Evaluating with Human Label Variation: An Empirical Study.](https://dblp.org/rec/journals/corr/abs-2502-01891)
+- 2025: [Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs.](https://dblp.org/rec/journals/corr/abs-2505-20045) [metadata conflict retained]
+- 2025: [Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models](https://doi.org/10.48448/f9fz-xx24)
+- 2025: [Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models.](https://dblp.org/rec/conf/emnlp/VazhentsevFXKLPNBPS25)
+- 2024: [A Chinese Dataset for Evaluating the Safeguards in Large Language Models.](https://dblp.org/rec/conf/acl/WangZ0HLZZNB24)
+- 2024: [A Chinese Dataset for Evaluating the Safeguards in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2402-12193)
+- 2024: [A Little Leak Will Sink a Great Ship: Survey of Transparency for Large Language Models from Start to Finish.](https://dblp.org/rec/journals/corr/abs-2403-16139)
+- 2024: [Against The Achilles' Heel: A Survey on Red Teaming for Generative Models.](https://dblp.org/rec/journals/corr/abs-2404-00629)
+- 2024: [An Ethical Dataset from Real-World Interactions Between Users and Large Language Models](https://doi.org/10.24963/ijcai.2024/1082)
+- 2024: [Arabic Dataset for LLM Safeguard Evaluation.](https://dblp.org/rec/journals/corr/abs-2410-17040)
+- 2024: [ArabicMMLU: Assessing Massive Multitask Language Understanding in Arabic.](https://dblp.org/rec/conf/acl/Koto0SDSAAASSHN24) [native school attribution held]
+- 2024: [ArabicMMLU: Assessing Massive Multitask Language Understanding in Arabic.](https://dblp.org/rec/journals/corr/abs-2402-12840)
+- 2024: [Are Multilingual LLMs Culturally-Diverse Reasoners? An Investigation into Multicultural Proverbs and Sayings.](https://dblp.org/rec/conf/naacl/LiuKBG24) [native school attribution held]
+- 2024: [Automatic Language Identification in Texts](https://dblp.org/rec/series/synthesis/2024Jauhiainen) [native school attribution held]
+- 2024: [Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph.](https://dblp.org/rec/journals/corr/abs-2406-15627)
+- 2024: [BiMediX2: Bio-Medical EXpert LMM for Diverse Medical Modalities.](https://dblp.org/rec/journals/corr/abs-2412-07769)
+- 2024: [BiMediX: Bilingual Medical Mixture of Experts LLM.](https://dblp.org/rec/conf/emnlp/PieriMKAKBC24)
+- 2024: [BiMediX: Bilingual Medical Mixture of Experts LLM.](https://dblp.org/rec/journals/corr/abs-2402-13253)
+- 2024: [CMMLU: Measuring massive multitask language understanding in Chinese.](https://dblp.org/rec/conf/acl/0002ZKY0GDB24)
+- 2024: [Connecting the Dots in News Analysis: Bridging the Cross-Disciplinary Disparities in Media Bias and Framing](https://doi.org/10.18653/v1/2024.nlpcss-1.2) [native school attribution held]
+- 2024: [Demystifying Instruction Mixing for Fine-tuning Large Language Models.](https://dblp.org/rec/conf/acl/WangLWWHZB24)
+- 2024: [Do-Not-Answer: Evaluating Safeguards in LLMs.](https://dblp.org/rec/conf/eacl/WangLHNB24)
+- 2024: [Eagle: Ethical Dataset Given from Real Interactions.](https://dblp.org/rec/journals/corr/abs-2402-14258)
+- 2024: [Emergent Word Order Universals from Cognitively-Motivated Language Models.](https://dblp.org/rec/conf/acl/KuribayashiUYOB24)
+- 2024: [Emergent Word Order Universals from Cognitively-Motivated Language Models.](https://dblp.org/rec/journals/corr/abs-2402-12363)
+- 2024: [Evaluating Gender Bias in Large Language Models via Chain-of-Thought Prompting.](https://dblp.org/rec/journals/corr/abs-2401-15585) [native school attribution held]
+- 2024: [Evaluating Transparency of Machine Generated Fact Checking Explanations.](https://dblp.org/rec/journals/corr/abs-2406-12645)
+- 2024: [Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification.](https://dblp.org/rec/conf/acl/FadeevaRSPLMTKP24)
+- 2024: [Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification.](https://dblp.org/rec/journals/corr/abs-2403-04696)
+- 2024: [Factuality challenges in the era of large language models and opportunities for fact-checking.](https://dblp.org/rec/journals/natmi/AugensteinBCCCCDFHHHJMM24) [native school attribution held]
+- 2024: [IndoCulture: Exploring Geographically Influenced Cultural Commonsense Reasoning Across Eleven Indonesian Provinces.](https://dblp.org/rec/journals/tacl/KotoMAB24) [native school attribution held]
+- 2024: [IndoCulture: Exploring Geographically-Influenced Cultural Commonsense Reasoning Across Eleven Indonesian Provinces.](https://dblp.org/rec/journals/corr/abs-2404-01854)
+- 2024: [Inference-Time Selective Debiasing.](https://dblp.org/rec/journals/corr/abs-2407-19345)
+- 2024: [Language Bias in Multilingual Information Retrieval: The Nature of the Beast and Mitigation Methods](https://doi.org/10.18653/v1/2024.mrl-1.23) [native school attribution held]
+- 2024: [Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents.](https://dblp.org/rec/journals/corr/abs-2402-11651) [native school attribution held]
+- 2024: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/journals/corr/abs-2412-18551)
+- 2024: [Location Aware Modular Biencoder for Tourism Question Answering.](https://dblp.org/rec/journals/corr/abs-2401-02187)
+- 2024: [Loki: An Open-Source Tool for Fact Verification.](https://dblp.org/rec/journals/corr/abs-2410-01794) [metadata conflict retained]
+- 2024: [MobiLlama: Towards Accurate and Lightweight Fully Transparent GPT.](https://dblp.org/rec/journals/corr/abs-2402-16840) [native school attribution held]
+- 2024: [PALO: A Polyglot Large Multimodal Model for 5B People.](https://dblp.org/rec/journals/corr/abs-2402-14818)
+- 2024: [Psychometric Predictive Power of Large Language Models.](https://dblp.org/rec/conf/naacl/KuribayashiOB24)
+- 2024: [Revisiting subword tokenization: A case study on affixal negation in large language models.](https://dblp.org/rec/conf/naacl/Truong0VCB24) [native school attribution held]
+- 2024: [Revisiting subword tokenization: A case study on affixal negation in large language models.](https://dblp.org/rec/journals/corr/abs-2404-02421)
+- 2024: [The Gaps between Pre-train and Downstream Settings in Bias Evaluation and Debiasing.](https://dblp.org/rec/journals/corr/abs-2401-08511) [native school attribution held]
+- 2024: [To Aggregate or Not to Aggregate. That is the Question: A Case Study on Annotation Subjectivity in Span Prediction.](https://dblp.org/rec/conf/wassa/KurniawanMBL24) [native school attribution held]
+- 2024: [To Aggregate or Not to Aggregate. That is the Question: A Case Study on Annotation Subjectivity in Span Prediction.](https://dblp.org/rec/journals/corr/abs-2408-02257)
+- 2024: [ToolGen: Unified Tool Retrieval and Calling via Generation.](https://dblp.org/rec/journals/corr/abs-2410-03439) [metadata conflict retained]
+- 2024: [Unconditional Truthfulness: Learning Conditional Dependency for Uncertainty Quantification of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2408-10692)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs](https://doi.org/10.52202/079017-3560)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs.](https://dblp.org/rec/conf/nips/YunLTBWJDWTL0NB24)
+- 2024: [Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs.](https://dblp.org/rec/journals/corr/abs-2406-20098)
+- 2024: [Zero-shot Sentiment Analysis in Low-Resource Languages Using a Multilingual Sentiment Lexicon.](https://dblp.org/rec/conf/eacl/KotoBTGB24) [native school attribution held]
+- 2024: [Zero-shot Sentiment Analysis in Low-Resource Languages Using a Multilingual Sentiment Lexicon.](https://dblp.org/rec/journals/corr/abs-2402-02113)
+- 2024: [Zero‐ and few‐shot prompting of generative large language models provides weak assessment of risk of bias in clinical trials](https://doi.org/10.1002/jrsm.1749) [native school attribution held]
+- 2023: [Analysis of predictive performance and reliability of classifiers for quality assessment of medical evidence revealed important variation by medical area](https://doi.org/10.1016/j.jclinepi.2023.04.006) [native school attribution held]
+- 2023: [Are Multilingual LLMs Culturally-Diverse Reasoners? An Investigation into Multicultural Proverbs and Sayings.](https://dblp.org/rec/journals/corr/abs-2309-08591)
+- 2023: [Automating Quality Assessment of Medical Evidence in Systematic Reviews: Model Development and Validation Study](https://doi.org/10.2196/35568) [native school attribution held]
+- 2023: [Bactrian-X : A Multilingual Replicable Instruction-Following Model with Low-Rank Adaptation.](https://dblp.org/rec/journals/corr/abs-2305-15011) [metadata conflict retained]
+- 2023: [Bactrian-X: Multilingual Replicable Instruction-Following Models with Low-Rank Adaptation](https://doi.org/10.48550/arxiv.2305.15011) [metadata conflict retained] [native school attribution held]
+- 2023: [CMMLU: Measuring massive multitask language understanding in Chinese.](https://dblp.org/rec/journals/corr/abs-2306-09212)
+- 2023: [Collective Human Opinions in Semantic Textual Similarity.](https://dblp.org/rec/journals/tacl/WangTX0BV23) [native school attribution held]
+- 2023: [Collective Human Opinions in Semantic Textual Similarity.](https://dblp.org/rec/journals/corr/abs-2308-04114)
+- 2023: [Connecting the Dots in News Analysis: A Cross-Disciplinary Survey of Media Bias and Framing.](https://dblp.org/rec/journals/corr/abs-2309-08069)
+- 2023: [Cost-effective Distillation of Large Language Models.](https://dblp.org/rec/conf/acl/DasguptaCB23)
+- 2023: [Disease progression modelling of Alzheimer's disease using probabilistic principal components analysis.](https://dblp.org/rec/journals/neuroimage/SaintJalmesFBBFBFMG23) [native school attribution held]
+- 2023: [Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs.](https://dblp.org/rec/journals/corr/abs-2308-13387) [native school attribution held]
+- 2023: [Does Vision Accelerate Hierarchical Generalization in Neural Language Learners?](https://doi.org/10.48550/arxiv.2302.00667)
+- 2023: [Everybody Needs Good Neighbours: An Unsupervised Locality-based Method for Bias Mitigation.](https://dblp.org/rec/conf/iclr/HanBC23)
+- 2023: [Factuality Challenges in the Era of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2310-05189) [native school attribution held]
+- 2023: [Fair Enough: Standardizing Evaluation and Model Selection for Fairness Research in NLP.](https://dblp.org/rec/conf/eacl/HanBC23) [native school attribution held]
+- 2023: [Fair Enough: Standardizing Evaluation and Model Selection for Fairness Research in NLP.](https://dblp.org/rec/journals/corr/abs-2302-05711)
+- 2023: [It's not only What You Say, It's also Who It's Said to: Counterfactual Analysis of Interactive Behavior in the Courtroom.](https://dblp.org/rec/conf/ijcnlp/FangCBF23) [native school attribution held]
+- 2023: [Jais and Jais-chat: Arabic-Centric Foundation and Instruction-Tuned Open Generative Large Language Models.](https://dblp.org/rec/journals/corr/abs-2308-16149) [native school attribution held]
+- 2023: [LLM360: Towards Fully Transparent Open-Source LLMs.](https://dblp.org/rec/journals/corr/abs-2312-06550) [native school attribution held]
+- 2023: [LM-Polygraph: Uncertainty Estimation for Language Models.](https://dblp.org/rec/conf/emnlp/FadeevaVTVPFVGP23)
+- 2023: [LM-Polygraph: Uncertainty Estimation for Language Models.](https://dblp.org/rec/journals/corr/abs-2311-07383)
+- 2023: [Language models are not naysayers: An analysis of language models on negation benchmarks.](https://dblp.org/rec/journals/corr/abs-2306-08189)
+- 2023: [Language models are not naysayers: an analysis of language models on negation benchmarks.](https://dblp.org/rec/conf/starsem/TruongBVC23) [native school attribution held]
+- 2023: [Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU.](https://dblp.org/rec/conf/emnlp/KotoA0B23) [native school attribution held]
+- 2023: [Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU.](https://dblp.org/rec/journals/corr/abs-2310-04928)
+- 2023: [Location Aware Modular Biencoder for Tourism Question Answering.](https://dblp.org/rec/conf/ijcnlp/LiTB23) [native school attribution held]
+- 2023: [More than Votes? Voting and Language based Partisanship in the US Supreme Court.](https://dblp.org/rec/conf/emnlp/FangCBF23) [native school attribution held]
+- 2023: [Multi-EuP: The Multilingual European Parliament Dataset for Analysis of Bias in Information Retrieval](https://doi.org/10.18653/v1/2023.mrl-1.21) [native school attribution held]
+- 2023: [Multi-EuP: The Multilingual European Parliament Dataset for Analysis of Bias in Information Retrieval.](https://dblp.org/rec/journals/corr/abs-2311-01870)
+- 2023: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/conf/acl/CahyawijayaLAWW23) [native school attribution held]
+- 2023: [NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages](https://doi.org/10.18653/v1/2023.eacl-main.57)
+- 2023: [On the Effectiveness of Images in Multi-modal Text Classification: An Annotation Study.](https://dblp.org/rec/journals/talip/MaSYIBB23) [metadata conflict retained]
+- 2023: [Promoting Fairness in Classification of Quality of Medical Evidence.](https://dblp.org/rec/conf/bionlp/SusterBV23) [native school attribution held]
+- 2023: [Psychometric Predictive Power of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-07484)
+- 2023: [Robustness Tests for Automatic Machine Translation Metrics with Adversarial Attacks.](https://dblp.org/rec/conf/emnlp/HuangB23) [native school attribution held]
+- 2023: [Robustness Tests for Automatic Machine Translation Metrics with Adversarial Attacks.](https://dblp.org/rec/journals/corr/abs-2311-00508)
+- 2023: [Super-SCOTUS: A multi-sourced dataset for the Supreme Court of the US](https://doi.org/10.18653/v1/2023.nllp-1.20) [native school attribution held]
+- 2023: [Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?](https://dblp.org/rec/conf/ijcnlp/KuzminVSHSPPB23)
+- 2023: [Universals of Linguistic Idiosyncrasy in Multilingual Computational Linguistics](https://openalex.org/W7052981218) [native school attribution held]
+- 2023: [Unsupervised Lexical Simplification with Context Augmentation.](https://dblp.org/rec/conf/emnlp/0001BL23) [native school attribution held]
+- 2023: [Unsupervised Lexical Simplification with Context Augmentation.](https://dblp.org/rec/journals/corr/abs-2311-00310)
+- 2023: [Unsupervised Paraphrasing of Multiword Expressions.](https://dblp.org/rec/conf/acl/00010BL23) [native school attribution held]
+- 2023: [Unsupervised Paraphrasing of Multiword Expressions.](https://dblp.org/rec/journals/corr/abs-2306-01443)
+- 2023: [Using natural language processing and patient journey clustering for temporal phenotyping of antimicrobial therapies for cat bite abscesses](https://doi.org/10.1016/j.prevetmed.2023.106112) [native school attribution held]
+- 2022: [Automatic Explanation Generation For Climate Science Claims.](https://dblp.org/rec/conf/acl-alta/XingBBL22)
+- 2022: [Balancing out Bias: Achieving Fairness Through Balanced Training.](https://dblp.org/rec/conf/emnlp/HanBC22) [native school attribution held]
+- 2022: [CULG: Commercial Universal Language Generation.](https://dblp.org/rec/conf/naacl/0003HG0ZBD22) [native school attribution held]
+- 2022: [Can Pretrained Language Models Generate Persuasive, Faithful, and Informative Ad Text for Product Descriptions?](https://doi.org/10.18653/v1/2022.ecnlp-1.27) [native school attribution held]
+- 2022: [Cloze Evaluation for Deeper Understanding of Commonsense Stories in Indonesian](https://doi.org/10.18653/v1/2022.csrr-1.2) [native school attribution held]
+- 2022: [Does Representational Fairness Imply Empirical Fairness?](https://dblp.org/rec/conf/ijcnlp/ShenHCBF22)
+- 2022: [Evaluating the Examiner: The Perils of Pearson Correlation for Validating Text Similarity Metrics.](https://dblp.org/rec/conf/acl-alta/VallejoBF22)
+- 2022: [Extended Overview of ChEMU 2022 Evaluation Campaign: Information Extraction in Chemical Patents.](https://dblp.org/rec/conf/clef/LiF0YADTAZMYJSL22)
+- 2022: [FFCI: A Framework for Interpretable Automatic Evaluation of Summarization.](https://dblp.org/rec/journals/jair/KotoBL22)
+- 2022: [FairLib: A Unified Framework for Assessing and Improving Fairness.](https://dblp.org/rec/conf/emnlp/HanSLFBC22) [native school attribution held]
+- 2022: [ITTC @ TREC 2021 Clinical Trials Track](https://doi.org/10.48550/arxiv.2202.07858)
+- 2022: [ITTC @ TREC 2021 Clinical Trials Track.](https://dblp.org/rec/journals/corr/abs-2202-07858)
+- 2022: [Improving negation detection with negation-focused pre-training.](https://dblp.org/rec/conf/naacl/TruongBCV22) [native school attribution held]
+- 2022: [Improving negation detection with negation-focused pre-training.](https://dblp.org/rec/journals/corr/abs-2205-04012)
+- 2022: [Inferring Value: A Multiscalar Analysis of Landscape Character Assessments](https://doi.org/10.5334/bcs.i) [native school attribution held]
+- 2022: [LED down the rabbit hole: exploring the potential of global attention for biomedical multi-document summarisation.](https://dblp.org/rec/conf/coling/0001TBCVL22)
+- 2022: [LED down the rabbit hole: exploring the potential of global attention for biomedical multi-document summarisation.](https://dblp.org/rec/journals/corr/abs-2209-08698) [native school attribution held]
+- 2022: [LipKey: A Large-Scale News Dataset for Absent Keyphrases Generation and Abstractive Summarization.](https://dblp.org/rec/conf/coling/KotoBL22)
+- 2022: [M3: Multi-level dataset for Multi-document summarisation of Medical studies.](https://dblp.org/rec/conf/emnlp/0001VBJL22) [native school attribution held]
+- 2022: [MultiSpanQA: A Dataset for Multi-Span Question Answering.](https://dblp.org/rec/conf/naacl/0003TVB22)
+- 2022: [Noisy Label Regularisation for Textual Regression.](https://dblp.org/rec/conf/coling/WangBV22)
+- 2022: [Not another Negation Benchmark: The NaN-NLI Test Suite for Sub-clausal Negation.](https://dblp.org/rec/conf/ijcnlp/TruongOBCLV22) [native school attribution held]
+- 2022: [Not another Negation Benchmark: The NaN-NLI Test Suite for Sub-clausal Negation.](https://dblp.org/rec/journals/corr/abs-2210-03256)
+- 2022: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/journals/corr/abs-2212-09648)
+- 2022: [NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.](https://dblp.org/rec/journals/corr/abs-2205-15960)
+- 2022: [On the Effectiveness of Images in Multi-modal Text Classification: An Annotation Study](https://doi.org/10.1145/3565572) [metadata conflict retained] [native school attribution held]
+- 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/conf/acl/AjiWKCRMKMPBLR22) [native school attribution held]
+- 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/journals/corr/abs-2203-13357)
+- 2022: [Online Examinations in a Large Australian CS1 Course.](https://dblp.org/rec/conf/ace/JeffriesBZ22)
+- 2022: [Optimising Equal Opportunity Fairness in Model Training.](https://dblp.org/rec/conf/naacl/ShenHCBF22) [native school attribution held]
+- 2022: [Optimising Equal Opportunity Fairness in Model Training.](https://dblp.org/rec/journals/corr/abs-2205-02393)
+- 2022: [Overview of ChEMU 2022 Evaluation Campaign: Information Extraction in Chemical Patents.](https://dblp.org/rec/conf/clef/LiFHYADTAZBV22)
+- 2022: [Predicting Publication of Clinical Trials Using Structured and Unstructured Data: Model Development and Validation Study](https://doi.org/10.2196/38859) [native school attribution held]
+- 2022: [Systematic Evaluation of Predictive Fairness.](https://dblp.org/rec/conf/ijcnlp/HanSCBF22) [native school attribution held]
+- 2022: [Systematic Evaluation of Predictive Fairness.](https://dblp.org/rec/journals/corr/abs-2210-08758)
+- 2022: [The ChEMU 2022 Evaluation Campaign: Information Extraction in Chemical Patents.](https://dblp.org/rec/conf/ecir/LiFHYADTZACBV22)
+- 2022: [The patient is more dead than alive: exploring the current state of the multi-document summarisation of the biomedical literature.](https://dblp.org/rec/conf/acl/0001VBL22) [native school attribution held]
+- 2022: [Towards Equal Opportunity Fairness through Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-2203-06317) [native school attribution held]
+- 2022: [Towards Fair Dataset Distillation for Text Classification](https://doi.org/10.18653/v1/2022.sustainlp-1.13) [native school attribution held]
+- 2022: [Uncertainty Estimation and Reduction of Pre-trained Models for Text Regression.](https://dblp.org/rec/journals/tacl/WangBVB22)
+- 2022: [Unsupervised Lexical Substitution with Decontextualised Embeddings.](https://dblp.org/rec/conf/coling/0001B0L22)
+- 2022: [Unsupervised Lexical Substitution with Decontextualised Embeddings.](https://dblp.org/rec/journals/corr/abs-2209-08236) [native school attribution held]
+- 2022: [What does it take to bake a cake? The RecipeRef corpus and anaphora resolution in procedural text.](https://dblp.org/rec/conf/acl/FangBV22) [native school attribution held]
+- 2022: [fairlib: A Unified Framework for Assessing and Improving Classification Fairness.](https://dblp.org/rec/journals/corr/abs-2205-01876) [native school attribution held]
+- 2021: ['Just What do You Think You're Doing, Dave?' A Checklist for Responsible Data Use in NLP.](https://dblp.org/rec/conf/emnlp/RogersBL21)
+- 2021: [A Simple yet Effective Method for Sentence Ordering.](https://dblp.org/rec/conf/sigdial/ShenB21)
+- 2021: [Automatic Claim Review for Climate Science via Explanation Generation](https://doi.org/10.48550/arxiv.2107.14740)
+- 2021: [Automatic Claim Review for Climate Science via Explanation Generation.](https://dblp.org/rec/journals/corr/abs-2107-14740)
+- 2021: [Automatic Classification of Neutralization Techniques in the Narrative of Climate Change Scepticism.](https://dblp.org/rec/conf/naacl/BhatiaLB21)
+- 2021: [Automatic Resolution of Domain Name Disputes.](https://dblp.org/rec/conf/acl-nllp/VihikanMLCB21)
+- 2021: [Balancing out Bias: Achieving Fairness Through Training Reweighting.](https://dblp.org/rec/journals/corr/abs-2109-08253)
+- 2021: [Brief Description of COVID-SEE: The Scientific Evidence Explorer for COVID-19 Related Research.](https://dblp.org/rec/conf/ecir/VerspoorSOMZFLB21)
+- 2021: [ChEMU 2020: Natural Language Processing Methods Are Effective for Information Extraction From Chemical Patents.](https://dblp.org/rec/journals/frma/HeNADTHAZFYACCB21)
+- 2021: [ChEMU 2021: Reaction Reference Resolution and Anaphora Resolution in Chemical Patents.](https://dblp.org/rec/conf/ecir/HeFYLADTAZCCBV21)
+- 2021: [ChEMU-Ref: A Corpus for Modeling Anaphora Resolution in the Chemical Domain.](https://dblp.org/rec/conf/eacl/FangDAHBV21)
+- 2021: [Contrastive Learning for Fair Representations](https://doi.org/10.48550/arxiv.2109.10645)
+- 2021: [Contrastive Learning for Fair Representations.](https://dblp.org/rec/journals/corr/abs-2109-10645)
+- 2021: [Decoupling Adversarial Training for Fair NLP.](https://dblp.org/rec/conf/acl/HanBC21)
+- 2021: [Discourse Probing of Pretrained Language Models.](https://dblp.org/rec/conf/naacl/KotoLB21)
+- 2021: [Discourse Probing of Pretrained Language Models.](https://dblp.org/rec/journals/corr/abs-2104-05882)
+- 2021: [Diverse Adversaries for Mitigating Bias in Training.](https://dblp.org/rec/conf/eacl/HanBC21)
+- 2021: [Diverse Adversaries for Mitigating Bias in Training.](https://dblp.org/rec/journals/corr/abs-2101-10001)
+- 2021: [Evaluating Debiasing Techniques for Intersectional Biases.](https://dblp.org/rec/conf/emnlp/SubramanianHBCF21)
+- 2021: [Evaluating Debiasing Techniques for Intersectional Biases.](https://dblp.org/rec/journals/corr/abs-2109-10441)
+- 2021: [Evaluating Document Coherence Modeling](https://doi.org/10.1162/tacl_a_00388) [metadata conflict retained]
+- 2021: [Evaluating Document Coherence Modelling.](https://dblp.org/rec/journals/tacl/ShenMSLBQ21) [metadata conflict retained]
+- 2021: [Evaluating Document Coherence Modelling.](https://dblp.org/rec/journals/corr/abs-2103-10133)
+- 2021: [Evaluating Hierarchical Document Categorisation.](https://dblp.org/rec/conf/acl-alta/SunSYMBIB21)
+- 2021: [Evaluating the Efficacy of Summarization Evaluation across Languages.](https://dblp.org/rec/conf/acl/KotoLB21)
+- 2021: [Evaluating the Efficacy of Summarization Evaluation across Languages.](https://dblp.org/rec/journals/corr/abs-2106-01478)
+- 2021: [Extended Overview of ChEMU 2021: Reaction Reference Resolution and Anaphora Resolution in Chemical Patents.](https://dblp.org/rec/conf/clef/LiFHYADTAZBV21)
+- 2021: [Fairness-aware Class Imbalanced Learning.](https://dblp.org/rec/conf/emnlp/Subramanian0BCF21)
+- 2021: [Fairness-aware Class Imbalanced Learning.](https://dblp.org/rec/journals/corr/abs-2109-10444)
+- 2021: [ITTC @ TREC 2021 Clinical Trials Track.](https://dblp.org/rec/conf/trec/Truong0BLCVMCS21)
+- 2021: [Impact of detecting clinical trial elements in exploration of COVID-19 literature.](https://dblp.org/rec/conf/ichi/SusterVBLJIO21)
+- 2021: [Impact of detecting clinical trial elements in exploration of COVID-19 literature.](https://dblp.org/rec/journals/corr/abs-2105-12261)
+- 2021: [IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.](https://dblp.org/rec/conf/emnlp/KotoLB21)
+- 2021: [IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.](https://dblp.org/rec/journals/corr/abs-2109-04607)
+- 2021: [Information Extraction from Legal Documents: A Study in the Context of Common Law Court Judgements](https://openalex.org/W3133671674)
+- 2021: [Just What do You Think You're Doing, Dave?' A Checklist for Responsible Data Use in NLP.](https://dblp.org/rec/journals/corr/abs-2109-06598)
+- 2021: [KFCNet: Knowledge Filtering and Contrastive Learning Network for Generative Commonsense Reasoning.](https://dblp.org/rec/journals/corr/abs-2109-06704)
+- 2021: [KFCNet: Knowledge Filtering and Contrastive Learning for Generative Commonsense Reasoning.](https://dblp.org/rec/conf/emnlp/0003G0ZBD21)
+- 2021: [On the (In)Effectiveness of Images for Text Classification.](https://dblp.org/rec/conf/eacl/MaSYIBB21)
+- 2021: [Overview of ChEMU 2021: Reaction Reference Resolution and Anaphora Resolution in Chemical Patents](https://openalex.org/W3204592067)
+- 2021: [Overview of ChEMU 2021: Reaction Reference Resolution and Anaphora Resolution in Chemical Patents.](https://dblp.org/rec/conf/clef/LiFHYADTAZBV21a)
+- 2021: [Semi-automatic Triage of Requests for Free Legal Assistance.](https://dblp.org/rec/conf/acl-nllp/MisticaLMFB21)
+- 2021: [Spatial concepts in the conversation with a computer.](https://dblp.org/rec/journals/cacm/WinterBTRKV21)
+- 2021: [Top-down Discourse Parsing via Sequence Labelling.](https://dblp.org/rec/conf/eacl/KotoLB21)
+- 2021: [Top-down Discourse Parsing via Sequence Labelling.](https://dblp.org/rec/journals/corr/abs-2102-02080)
+- 2020: [A General Approach to Multimodal Document Quality Assessment.](https://dblp.org/rec/journals/jair/ShenSQB20)
+- 2020: [An Extended Overview of the CLEF 2020 ChEMU Lab: Information Extraction of Chemical Reactions from Patents.](https://dblp.org/rec/conf/clef/HeNADTHAZFYAWRZ20)
+- 2020: [COVID-SEE: Scientific Evidence Explorer for COVID-19 Related Research](https://doi.org/10.48550/arxiv.2008.07880)
+- 2020: [COVID-SEE: Scientific Evidence Explorer for COVID-19 Related Research.](https://dblp.org/rec/journals/corr/abs-2008-07880)
+- 2020: [ChEMU: Named Entity Recognition and Event Extraction of Chemical Reactions from Patents.](https://dblp.org/rec/conf/ecir/NguyenZYFDTHACB20)
+- 2020: [Domain Adaptation and Instance Selection for Disease Syndrome Classification over Veterinary Clinical Notes.](https://dblp.org/rec/conf/bionlp/HurBVHG20)
+- 2020: [Evaluating the Utility of Model Configurations and Data Augmentation on Clinical Semantic Textual Similarity.](https://dblp.org/rec/conf/bionlp/WangLVB20)
+- 2020: [FFCI: A Framework for Interpretable Automatic Evaluation of Summarization.](https://dblp.org/rec/journals/corr/abs-2011-13662)
+- 2020: [Give Me Convenience and Give Her Death: Who Should Decide What Uses of NLP are Appropriate, and on What Basis?](https://dblp.org/rec/conf/acl/LeinsLB20)
+- 2020: [Give Me Convenience and Give Her Death: Who Should Decide What Uses of NLP are Appropriate, and on What Basis?](https://dblp.org/rec/journals/corr/abs-2005-13213)
+- 2020: [Improved Topic Representations of Medical Documents to Assist COVID-19 Literature Exploration.](https://dblp.org/rec/conf/emnlp/OtmakhovaVBS20)
+- 2020: [IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP.](https://dblp.org/rec/conf/coling/KotoRLB20)
+- 2020: [IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP.](https://dblp.org/rec/journals/corr/abs-2011-00677)
+- 2020: [Information Extraction from Legal Documents: A Study in the Context of Common Law Court Judgements.](https://dblp.org/rec/conf/acl-alta/MisticaZCSGKPBB20)
+- 2020: [Learning Contextualised Cross-lingual Word Embeddings for Extremely Low-Resource Languages Using Parallel Corpora.](https://dblp.org/rec/journals/corr/abs-2010-14649)
+- 2020: [Learning from Unlabelled Data for Clinical Semantic Textual Similarity.](https://dblp.org/rec/conf/acl-clinicalnlp/WangVB20)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization](https://doi.org/10.48550/arxiv.2011.00679)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization.](https://dblp.org/rec/conf/ijcnlp/KotoLB20)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization.](https://dblp.org/rec/journals/corr/abs-2011-00679)
+- 2020: [Online Tutoring to Support Programming Exercises.](https://dblp.org/rec/conf/ace/JeffriesBZT20)
+- 2020: [Overview of ChEMU 2020: Named Entity Recognition and Event Extraction of Chemical Reactions from Patents.](https://dblp.org/rec/conf/clef/HeNADTHAZFYACCB20)
+- 2020: [Popularity Prediction of Online Petitions using a Multimodal DeepRegression Model.](https://dblp.org/rec/conf/acl-alta/KitayamaSB20)
+- 2020: [Tangled up in BLEU: Reevaluating the Evaluation of Automatic Machine Translation Evaluation Metrics.](https://dblp.org/rec/conf/acl/MathurBC20)
+- 2020: [Tangled up in BLEU: Reevaluating the Evaluation of Automatic Machine Translation Evaluation Metrics.](https://dblp.org/rec/journals/corr/abs-2006-06264)
+- 2020: [Target Word Masking for Location Metonymy Resolution.](https://dblp.org/rec/conf/coling/LiVTB20)
+- 2020: [Target Word Masking for Location Metonymy Resolution.](https://dblp.org/rec/journals/corr/abs-2010-16097)
+- 2020: [UOM-FJ at the NTCIR-15 SHINRA2020-ML Task.](https://dblp.org/rec/conf/ntcir/YoshikawaMSSHPM20)
+- 2020: [WikiUMLS: Aligning UMLS to Wikipedia via Cross-lingual Neural Ranking.](https://dblp.org/rec/conf/coling/RahimiBV20)
+- 2020: [WikiUMLS: Aligning UMLS to Wikipedia via Cross-lingual Neural Ranking.](https://dblp.org/rec/journals/corr/abs-2005-01281)
+- 2020: [You are right. I am ALARMED - But by Climate Change Counter Movement.](https://dblp.org/rec/journals/corr/abs-2004-14907)
+- 2020: [You are right. I am ALARMED -- But by Climate Change Counter Movement](https://doi.org/10.48550/arxiv.2004.14907)
+- 2019: [A Joint Model for Multimodal Document Quality Assessment.](https://dblp.org/rec/conf/jcdl/ShenSB019)
+- 2019: [A Joint Model for Multimodal Document Quality Assessment.](https://dblp.org/rec/journals/corr/abs-1901-01010)
+- 2019: [Automatic Language Identification in Texts: A Survey.](https://dblp.org/rec/journals/jair/JauhiainenLZBL19)
+- 2019: [Contextualization of Morphological Inflection.](https://dblp.org/rec/conf/naacl/VylomovaCCBE19)
+- 2019: [Contextualization of Morphological Inflection.](https://dblp.org/rec/journals/corr/abs-1905-01420)
+- 2019: [Deep Ordinal Regression for Pledge Specificity Prediction](https://doi.org/10.48550/arxiv.1909.00187)
+- 2019: [Deep Ordinal Regression for Pledge Specificity Prediction.](https://dblp.org/rec/conf/emnlp/SubramanianCB19)
+- 2019: [Deep Ordinal Regression for Pledge Specificity Prediction.](https://dblp.org/rec/journals/corr/abs-1909-00187)
+- 2019: [Detecting Chemical Reactions in Patents.](https://dblp.org/rec/conf/acl-alta/YoshikawaNZDTAB19)
+- 2019: [Differences in language use: Insights from job and talent search.](https://dblp.org/rec/conf/adcs/SalehiKB19)
+- 2019: [Does an LSTM forget more than a CNN? An empirical study of catastrophic forgetting in NLP.](https://dblp.org/rec/conf/acl-alta/AroraRB19)
+- 2019: [Evaluating the Utility of Document Embedding Vector Difference for Relation Learning](https://doi.org/10.48550/arxiv.1907.08184)
+- 2019: [Evaluating the Utility of Document Embedding Vector Difference for Relation Learning.](https://dblp.org/rec/journals/corr/abs-1907-08184)
+- 2019: [Feature-guided Neural Model Training for Supervised Document Representation Learning.](https://dblp.org/rec/conf/acl-alta/ShenSQB19)
+- 2019: [Improved Document Modelling with a Neural Discourse Parser](https://doi.org/10.48550/arxiv.1911.06919)
+- 2019: [Improved Document Modelling with a Neural Discourse Parser.](https://dblp.org/rec/conf/acl-alta/KotoLB19)
+- 2019: [Modelling Tibetan Verbal Morphology.](https://dblp.org/rec/conf/acl-alta/DiVB19)
+- 2019: [Modelling Uncertainty in Collaborative Document Quality Assessment.](https://dblp.org/rec/conf/aclnut/ShenBSQB19)
+- 2019: [Place Questions and Human-Generated Answers: A Data Analysis Approach.](https://dblp.org/rec/conf/agile/HamzeiLVB0T19)
+- 2019: [Putting Evaluation in Context: Contextual Embeddings Improve Machine Translation Evaluation.](https://dblp.org/rec/conf/acl/MathurBC19)
+- 2019: [Reevaluating Argument Component Extraction in Low Resource Settings.](https://dblp.org/rec/conf/acl-deeplo/JoshiBSP19)
+- 2019: [SemEval-2017 Task 3: Community Question Answering.](https://dblp.org/rec/journals/corr/abs-1912-00730)
+- 2019: [Semi-supervised Stochastic Multi-Domain Learning using Variational Inference.](https://dblp.org/rec/conf/acl/LiBC19)
+- 2019: [Semi-supervised Stochastic Multi-Domain Learning using Variational Inference.](https://dblp.org/rec/journals/corr/abs-1906-02897)
+- 2019: [Target Based Speech Act Classification in Political Campaign Text](https://doi.org/10.48550/arxiv.1905.07856)
+- 2019: [Target Based Speech Act Classification in Political Campaign Text.](https://dblp.org/rec/conf/starsem/SubramanianCB19)
+- 2019: [Target Based Speech Act Classification in Political Campaign Text.](https://dblp.org/rec/journals/corr/abs-1905-07856)
+- 2019: [UniMelb at SemEval-2019 Task 12: Multi-model combination for toponym resolution.](https://dblp.org/rec/conf/semeval/0003WBTV19)
+- 2018: [A Comparative Study of Embedding Models in Predicting the Compositionality of Multiword Expressions.](https://dblp.org/rec/conf/acl-alta/NandakumarSB18)
+- 2018: [A Living Lab Study of Query Amendment in Job Search.](https://dblp.org/rec/conf/sigir/SalehiSMSSBCSWZ18)
+- 2018: [A Preliminary Comparison of Job, Talent, and Web Search.](https://dblp.org/rec/conf/iir/SpinaMRSWBCMSSZ18)
+- 2018: [Automatic Language Identification in Texts: A Survey.](https://dblp.org/rec/journals/corr/abs-1804-08186)
+- 2018: [Content-based Popularity Prediction of Online Petitions Using a Deep Regression Model.](https://dblp.org/rec/conf/acl/SubramanianBC18)
+- 2018: [Content-based Popularity Prediction of Online Petitions Using a Deep Regression Model.](https://dblp.org/rec/journals/corr/abs-1805-06566)
+- 2018: [Deep-speare: A Joint Neural Model of Poetic Language, Meter and Rhyme](https://doi.org/10.48550/arxiv.1807.03491)
+- 2018: [Deep-speare: A Joint Neural Model of Poetic Language, Meter and Rhyme.](https://dblp.org/rec/journals/corr/abs-1807-03491)
+- 2018: [Deep-speare: A joint neural model of poetic language, meter and rhyme.](https://dblp.org/rec/conf/acl/BaldwinCBLH18)
+- 2018: [Detecting Misflagged Duplicate Questions in Community Question-Answering Archives](https://doi.org/10.1609/icwsm.v12i1.15011)
+- 2018: [Detecting Misflagged Duplicate Questions in Community Question-Answering Archives.](https://dblp.org/rec/conf/icwsm/HoogeveenBLVB18)
+- 2018: [Encoding Sentiment Information into Word Vectors for Sentiment Analysis.](https://dblp.org/rec/conf/coling/YeLB18)
+- 2018: [Hierarchical Structured Model for Fine-to-Coarse Manifesto Text Analysis.](https://dblp.org/rec/conf/naacl/SubramanianCB18)
+- 2018: [Hierarchical Structured Model for Fine-to-coarse Manifesto Text Analysis.](https://dblp.org/rec/journals/corr/abs-1805-02823)
+- 2018: [Language and the Shifting Sands of Domain, Space and Time (Invited Talk).](https://dblp.org/rec/conf/vardial/Baldwin18)
+- 2018: [Multitask Learning for Query Segmentation in Job Search.](https://dblp.org/rec/conf/ictir/SalehiLBW18)
+- 2018: [Narrative Modeling with Memory Chains and Semantic Supervision.](https://dblp.org/rec/conf/acl/LiuCB18)
+- 2018: [Narrative Modeling with Memory Chains and Semantic Supervision.](https://dblp.org/rec/journals/corr/abs-1805-06122)
+- 2018: [Predicting Online Islamophobic Behavior after #ParisAttacks.](https://dblp.org/rec/journals/jws/DarwishMRBA18)
+- 2018: [Preferred Answer Selection in Stack Overflow: Better Text Representations ... and Metadata, Metadata, Metadata.](https://dblp.org/rec/conf/aclnut/XuBHLB18)
+- 2018: [Recurrent Entity Networks with Delayed Memory Update for Targeted Aspect-Based Sentiment Analysis.](https://dblp.org/rec/conf/naacl/LiuCB18)
+- 2018: [Recurrent Entity Networks with Delayed Memory Update for Targeted Aspect-based Sentiment Analysis.](https://dblp.org/rec/journals/corr/abs-1804-11019)
+- 2018: [Semi-supervised User Geolocation via Graph Convolutional Networks.](https://dblp.org/rec/conf/acl/BaldwinCR18)
+- 2018: [Semi-supervised User Geolocation via Graph Convolutional Networks.](https://dblp.org/rec/journals/corr/abs-1804-08049)
+- 2018: [The Company They Keep: Extracting Japanese Neologisms Using Language Patterns.](https://dblp.org/rec/conf/wordnet/BreenBB18)
+- 2018: [Topic Intrusion for Automatic Topic Model Evaluation.](https://dblp.org/rec/conf/emnlp/BhatiaLB18)
+- 2018: [Towards Efficient Machine Translation Evaluation by Modelling Annotators.](https://dblp.org/rec/conf/acl-alta/MathurBC18)
+- 2018: [Towards Robust and Privacy-preserving Text Representations.](https://dblp.org/rec/conf/acl/LiBC18)
+- 2018: [Towards Robust and Privacy-preserving Text Representations.](https://dblp.org/rec/journals/corr/abs-1805-06093)
+- 2018: [Twitter Geolocation using Knowledge-Based Methods.](https://dblp.org/rec/conf/aclnut/MiyazakiRCB18)
+- 2018: [UniMelb at SemEval-2018 Task 12: Generative Implication using LSTMs, Siamese Networks and Semantic Representations with Synonym Fuzzing.](https://dblp.org/rec/conf/semeval/JoshiBSP18)
+- 2018: [Web Forum Retrieval and Text Analytics: A Survey](https://doi.org/10.1561/9781680833515)
+- 2018: [Web Forum Retrieval and Text Analytics: A Survey.](https://dblp.org/rec/journals/ftir/HoogeveenWBV18)
+- 2018: [What's in a Domain? Learning Domain-Robust Text Representations using Adversarial Training.](https://dblp.org/rec/conf/naacl/LiBC18)
+- 2018: [What's in a Domain? Learning Domain-Robust Text Representations using Adversarial Training.](https://dblp.org/rec/journals/corr/abs-1805-06088)
+- 2017: [A Hybrid Model for Quality Assessment of Wikipedia Articles.](https://dblp.org/rec/conf/acl-alta/ShenQB17)
+- 2017: [A Neural Model for User Geolocation and Lexical Dialectology.](https://dblp.org/rec/conf/acl/RahimiCB17)
+- 2017: [A Neural Model for User Geolocation and Lexical Dialectology.](https://dblp.org/rec/journals/corr/RahimiCB17)
+- 2017: [An Automatic Approach for Document-level Topic Model Evaluation](https://doi.org/10.48550/arxiv.1706.05140)
+- 2017: [An Automatic Approach for Document-level Topic Model Evaluation.](https://dblp.org/rec/conf/conll/BhatiaLB17)
+- 2017: [An Automatic Approach for Document-level Topic Model Evaluation.](https://dblp.org/rec/journals/corr/BhatiaLB17)
+- 2017: [Automatic Negation and Speculation Detection in Veterinary Clinical Text.](https://dblp.org/rec/conf/acl-alta/ChengBV17)
+- 2017: [Can machine translation systems be evaluated by the crowd alone.](https://dblp.org/rec/journals/nle/GrahamBMZ17)
+- 2017: [Capturing Long-range Contextual Dependencies with Memory-enhanced Conditional Random Fields](https://doi.org/10.48550/arxiv.1709.03637)
+- 2017: [Capturing Long-range Contextual Dependencies with Memory-enhanced Conditional Random Fields.](https://dblp.org/rec/conf/ijcnlp/LiuBC17)
+- 2017: [Context-Aware Prediction of Derivational Word-forms](https://doi.org/10.48550/arxiv.1702.06675)
+- 2017: [Context-Aware Prediction of Derivational Word-forms.](https://dblp.org/rec/conf/eacl/BaldwinCVC17)
+- 2017: [Context-Aware Prediction of Derivational Word-forms.](https://dblp.org/rec/journals/corr/VylomovaCBC17)
+- 2017: [Continuous Representation of Location for Geolocation and Lexical Dialectology using Mixture Density Networks.](https://dblp.org/rec/conf/emnlp/RahimiBC17)
+- 2017: [Continuous Representation of Location for Geolocation and Lexical Dialectology using Mixture Density Networks.](https://dblp.org/rec/journals/corr/abs-1708-04358)
+- 2017: [Decoupling Encoder and Decoder Networks for Abstractive Document Summarization.](https://dblp.org/rec/conf/acl-multiling/XuLBC17)
+- 2017: [Evaluating topic representations for exploring document collections.](https://dblp.org/rec/journals/jasis/AletrasBLS17)
+- 2017: [Further Investigation into Reference Bias in Monolingual Evaluation of Machine Translation.](https://dblp.org/rec/conf/emnlp/MaGBL17)
+- 2017: [Improving End-to-End Memory Networks with Unified Weight Tying.](https://dblp.org/rec/conf/acl-alta/LiuCB17)
+- 2017: [Improving Evaluation of Document-level Machine Translation Quality Estimation.](https://dblp.org/rec/conf/eacl/BaldwinLGSME17)
+- 2017: [Joint Sentence-Document Model for Manifesto Text Analysis.](https://dblp.org/rec/conf/acl-alta/SubramanianCBB17)
+- 2017: [Multimodal Topic Labelling.](https://dblp.org/rec/conf/eacl/BaldwinLAS17)
+- 2017: [Pairwise Webpage Coreference Classification Using Distant Supervision.](https://dblp.org/rec/conf/www/SubramanianBBC17)
+- 2017: [Robust Training under Linguistic Adversity.](https://dblp.org/rec/conf/eacl/BaldwinCL17)
+- 2017: [SemEval-2017 Task 3: Community Question Answering.](https://dblp.org/rec/conf/semeval/NakovHMMMBV17)
+- 2017: [Semi-Automated Resolution of Inconsistency for a Harmonized Multiword Expression and Dependency Parse Annotation.](https://dblp.org/rec/conf/mwe/ChanBB17)
+- 2017: [Sequence Effects in Crowdsourced Annotations.](https://dblp.org/rec/conf/emnlp/MathurBC17)
+- 2017: [Sub-character Neural Language Modelling in Japanese.](https://dblp.org/rec/conf/emnlp/NguyenBB17)
+- 2017: [Topically Driven Neural Language Model.](https://dblp.org/rec/conf/acl/LauBC17)
+- 2017: [Topically Driven Neural Language Model.](https://dblp.org/rec/journals/corr/LauBC17)
+- 2017: [Understanding User Behavior in Job and Talent Search: An Initial Investigation.](https://dblp.org/rec/conf/sigir/SpinaMRSWBCMSSZ17)
+- 2017: [Unsupervised Acquisition of Comprehensive Multiword Lexicons using Competition in an n-gram Lattice.](https://dblp.org/rec/journals/tacl/BrookeSB17)
+- 2016: [#ISISisNotIslam or #DeportAllMuslims?: predicting unspoken views.](https://dblp.org/rec/conf/websci/MagdyDARB16)
+- 2016: [An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation.](https://dblp.org/rec/conf/rep4nlp/LauB16)
+- 2016: [An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation.](https://dblp.org/rec/journals/corr/LauB16)
+- 2016: [Automatic Labelling of Topics with Neural Embeddings](https://doi.org/10.48550/arxiv.1612.05340)
+- 2016: [Automatic Labelling of Topics with Neural Embeddings.](https://dblp.org/rec/conf/coling/BhatiaLB16)
+- 2016: [Bootstrapped Text-level Named Entity Recognition for Literature.](https://dblp.org/rec/conf/acl/BrookeHB16)
+- 2016: [Determining the Multiword Expression Inventory of a Surprise Language.](https://dblp.org/rec/conf/coling/SalehiCB16)
+- 2016: [Evaluating a Topic Modelling Approach to Measuring Corpus Similarity](https://doi.org/10.63317/2z8qjf6d9e4t)
+- 2016: [Evaluating a Topic Modelling Approach to Measuring Corpus Similarity.](https://dblp.org/rec/conf/lrec/FothergillCB16)
+- 2016: [From Incremental Meaning to Semantic Unit (phrase by phrase).](https://dblp.org/rec/journals/corr/ScherbakovV0B16)
+- 2016: [Is all that Glitters in Machine Translation Quality Estimation really Gold?](https://dblp.org/rec/conf/coling/GrahamBDELT16)
+- 2016: [Learning Robust Representations of Text.](https://dblp.org/rec/conf/emnlp/LiCB16)
+- 2016: [Learning Robust Representations of Text.](https://dblp.org/rec/journals/corr/LiCB16a)
+- 2016: [LexSemTm: A Semantic Dataset Based on All-words Unsupervised Sense Distribution Learning.](https://dblp.org/rec/conf/acl/BennettBLMB16)
+- 2016: [Melbourne at SemEval 2016 Task 11: Classifying Type-level Word Complexity using Random Forests with Corpus and Word List Features.](https://dblp.org/rec/conf/semeval/BrookeUB16)
+- 2016: [Named Entity Recognition for Novel Types by Transfer Learning.](https://dblp.org/rec/conf/emnlp/QuFZHB16)
+- 2016: [Named Entity Recognition for Novel Types by Transfer Learning.](https://dblp.org/rec/journals/corr/QuFZHB16)
+- 2016: [Quit While Ahead: Evaluating Truncated Rankings.](https://dblp.org/rec/conf/sigir/0023MBZ16)
+- 2016: [Take and Took, Gaggle and Goose, Book and Read: Evaluating the Utility of Vector Differences for Lexical Relation Learning.](https://dblp.org/rec/conf/acl/VylomovaRCB16)
+- 2016: [The Sensitivity of Topic Coherence Evaluation to Topic Cardinality.](https://dblp.org/rec/conf/naacl/LauB16)
+- 2016: [Twitter Geolocation Prediction Shared Task of the 2016 Workshop on Noisy User-generated Text.](https://dblp.org/rec/conf/aclnut/HanRDB16)
+- 2016: [UNIMELB at SemEval-2016 Tasks 4A and 4B: An Ensemble of Neural Networks and a Word2Vec Based Model for Sentiment Classification.](https://dblp.org/rec/conf/semeval/XuLB16)
+- 2016: [UniMelb at SemEval-2016 Task 3: Identifying Similar Questions by combining a CNN with String Similarity Measures.](https://dblp.org/rec/conf/semeval/BaldwinLSHLD16)
+- 2016: [VectorWeavers at SemEval-2016 Task 10: From Incremental Meaning to Semantic Unit (phrase by phrase).](https://dblp.org/rec/conf/semeval/ScherbakovV0B16)
+- 2016: [pigeo: A Python Geotagging Tool.](https://dblp.org/rec/conf/acl/RahimiCB16)

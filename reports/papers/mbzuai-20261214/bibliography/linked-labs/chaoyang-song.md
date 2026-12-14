@@ -1,0 +1,134 @@
+# Chaoyang Song
+
+Canonical PI: Chaoyang Song.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://bionicdl.ancorasir.com](https://bionicdl.ancorasir.com).
+
+- 2026: [3D-Aware Semantic Alignment: Joint Global and Local Modeling for 3D Few-shot Anomaly Detection](https://doi.org/10.1109/icassp55912.2026.11462177)
+- 2026: [A dataset and benchmark for robotic cloth unfolding grasp selection: The ICRA 2024 Cloth Competition](https://doi.org/10.1177/02783649251414885) [native school attribution held]
+- 2026: [DDL-BIT*: An Improved Batch Informed Trees Algorithm Using Dual-Density Lock for Motion Planning](https://doi.org/10.1109/access.2026.3710692)
+- 2026: [Integrating mechanical cues in in vitro models of immune-related fibrotic diseases](https://doi.org/10.3389/fimmu.2026.1728712)
+- 2026: [Large-scale iontronic skins with neural-hierarchical processing architecture](https://doi.org/10.1038/s42256-026-01325-6)
+- 2026: [Multi-Layered Reasoning from a Single Viewpoint for Learning See-Through Grasping](https://doi.org/10.3724/ris-20260012)
+- 2026: [Multi-modal vision-based deformable perception for in-finger manipulation with soft active surfaces](https://doi.org/10.1016/j.birob.2026.100326) [native school attribution held]
+- 2026: [Multimodal Intention Recognition Combining Head Motion and Throat Vibration for Underwater Superlimbs.](https://dblp.org/rec/journals/tase/ZhangQQGDZYSAW26) [metadata conflict retained]
+- 2026: [One Fling to Goal: Environment-Aware Dynamics for Goal-Conditioned Fabric Flinging](https://doi.org/10.1007/978-3-032-09970-9_4) [native school attribution held]
+- 2026: [Soft Robot Learning with Vision](https://doi.org/10.1007/978-981-95-0934-8_4) [native school attribution held]
+- 2026: [Topology-Optimized, Dual-Phase Gripper With Force Estimation for Underwater Operation.](https://dblp.org/rec/journals/ral/ZhongZYWZSL26) [native school attribution held]
+- 2026: [asRoBallet: Closing the Sim2Real Gap via Friction-Aware Reinforcement Learning for Underactuated Spherical Dynamics](https://doi.org/10.15607/rss.2026.xxii.105) [native school attribution held]
+- 2026: [asRoBallet: Closing the Sim2Real Gap via Friction-Aware Reinforcement Learning for Underactuated Spherical Dynamics.](https://dblp.org/rec/journals/corr/abs-2604-24916)
+- 2025: [A Biomimetic Vertebraic Soft Robotic Tail for High-Speed, High-Force Dynamic Maneuvering.](https://dblp.org/rec/journals/corr/abs-2509-20219)
+- 2025: [A Dataset and Benchmark for Robotic Cloth Unfolding Grasp Selection: The ICRA 2024 Cloth Competition.](https://dblp.org/rec/journals/corr/abs-2508-16749)
+- 2025: [A Novel Post-processing Workflow for Improving the Intraoral Measurement for Complete Edentulism](https://doi.org/10.1007/s42235-025-00784-8)
+- 2025: [ActiveSPN: Active Soft Polyhedral Networks With Pose Estimation for In-Finger Object Manipulation.](https://dblp.org/rec/journals/ral/LiDSW25)
+- 2025: [Anchoring Morphological Representations Unlocks Latent Proprioception in Soft Robots.](https://dblp.org/rec/journals/aisy/HanGXWS25)
+- 2025: [Bio-inspired rigid-Soft interaction for robust picking underwater](https://doi.org/10.1016/j.oceaneng.2025.123774)
+- 2025: [Lessons Learned From the euROBIN Manipulation Skill Versatility Challenge At IROS 2024](https://doi.org/10.1109/rap.2025.3648290) [native school attribution held]
+- 2025: [MagiClaw: A Dual-Use, Vision-Based Soft Gripper for Bridging the Human Demonstration to Robotic Deployment Gap.](https://dblp.org/rec/journals/corr/abs-2509-19169)
+- 2025: [Micropillar-enabled tough adhesion and enhanced sensing](https://doi.org/10.1016/j.matt.2025.102221)
+- 2025: [Multimodal Intention Recognition Combining Head Motion and Throat Vibration for Underwater Superlimbs](https://doi.org/10.1109/tase.2025.3554036) [metadata conflict retained]
+- 2025: [One-DoF Robotic Design of Overconstrained Limbs with Energy-Efficient, Self-Collision-Free Motion.](https://dblp.org/rec/journals/corr/abs-2509-22002)
+- 2025: [One-DoF robotic design of overconstrained limbs with energy-efficient, self-collision-free motion](https://doi.org/10.1016/j.fmre.2025.09.023)
+- 2025: [Optimizing Robotic Manipulation With Decision-RWKV: A Recurrent Sequence Modeling Approach for Lifelong Learning.](https://dblp.org/rec/journals/jcise/DongWS25)
+- 2025: [Protocol for fabricating a vascularized bile duct-on-a-chip](https://doi.org/10.52601/bpr.2025.240069)
+- 2025: [Teaching oral care via vision-based deformation perception](https://doi.org/10.20517/ss.2025.14)
+- 2024: [Active Surface with Passive Omni-Directional Adaptation for In-Hand Manipulation](https://doi.org/10.1109/remar61031.2024.10619925)
+- 2024: [Autoencoding a Soft Touch to Learn Grasping from On-Land to Underwater.](https://dblp.org/rec/journals/aisy/GuoHLZZLDWS24)
+- 2024: [Autoencoding a Soft Touch to Learn Grasping from On-Land to Underwater.](https://dblp.org/rec/journals/aisy/GuoHLZZLDWS24a) [metadata conflict retained]
+- 2024: [Chitosan-coated electrospun PVDF-ZnO nanofibrous membranes for dye wastewater separation](https://doi.org/10.1016/j.dwt.2024.100281)
+- 2024: [Describing Robots from Design to Learning: Towards an Interactive Lifecycle Representation of Robots.](https://dblp.org/rec/conf/icarm/Qiu0024)
+- 2024: [Evolutionary Morphology Towards Overconstrained Locomotion via Large-Scale, Multi-Terrain Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2407-01050)
+- 2024: [On Flange-based 3D Hand-Eye Calibration for Soft Robotic Tactile Welding.](https://dblp.org/rec/journals/corr/abs-2407-16041)
+- 2024: [On flange-based 3D hand–eye calibration for soft robotic tactile welding](https://doi.org/10.1016/j.measurement.2024.115376)
+- 2024: [One Fling to Goal: Environment-aware Dynamics for Goal-conditioned Fabric Flinging.](https://dblp.org/rec/journals/corr/abs-2406-14136)
+- 2024: [Optimizing Robotic Manipulation with Decision-RWKV: A Recurrent Sequence Modeling Approach for Lifelong Learning.](https://dblp.org/rec/journals/corr/abs-2407-16306)
+- 2024: [Prediction of fracture toughness using small specimens based on machine learning](https://doi.org/10.1016/j.tafmec.2024.104493)
+- 2024: [Proprioceptive State Estimation for Amphibious Tactile Sensing.](https://dblp.org/rec/journals/trob/GuoHZZLDWS24)
+- 2024: [Proprioceptive learning with soft polyhedral networks.](https://dblp.org/rec/journals/ijrr/LiuHHWS24)
+- 2024: [Reconstructing Soft Robotic Touch via In-Finger Vision.](https://dblp.org/rec/journals/aisy/GuoHZZLWS24)
+- 2024: [Reconstructing Soft Robotic Touch via In-Finger Vision.](https://dblp.org/rec/journals/aisy/GuoHZZLWS24a)
+- 2024: [Vision-based tactile intelligence with soft robotic metamaterial](https://doi.org/10.1016/j.matdes.2024.112629)
+- 2024: [Vision-based, Low-cost, Soft Robotic Tongs for Shareable and Reproducible Tactile Learning.](https://dblp.org/rec/conf/icarm/WuDXW0024)
+- 2023: [A novel post-processing strategy to improve the accuracy of complete-arch intraoral scanning for implants: an in vitro study](https://doi.org/10.1016/j.jdent.2023.104761)
+- 2023: [Active Surface with Passive Omni-Directional Adaptation of Soft Polyhedral Fingers for In-Hand Manipulation.](https://dblp.org/rec/journals/corr/abs-2311-14974)
+- 2023: [Autoencoding a Soft Touch to Learn Grasping from On-land to Underwater.](https://dblp.org/rec/journals/corr/abs-2308-08510)
+- 2023: [Autoencoding a Soft Touch to Learn Grasping from On‐Land to Underwater](https://doi.org/10.1002/aisy.202300382) [metadata conflict retained]
+- 2023: [Bio-Inspired Proprioceptive Touch of a Soft Finger with Inner-Finger Kinesthetic Perception](https://doi.org/10.3390/biomimetics8060501)
+- 2023: [Bridging Locomotion and Manipulation Using Reconfigurable Robotic Limbs via Reinforcement Learning](https://doi.org/10.3390/biomimetics8040364)
+- 2023: [Calibrated analytical model for magnetic localization of wireless capsule endoscope based on onboard sensing.](https://dblp.org/rec/journals/robotica/LiHLJSH23)
+- 2023: [Computational design towards energy efficient optimization in overconstrained robotic limbs.](https://dblp.org/rec/journals/jcde/GuWFSLPWS23)
+- 2023: [Describing Robots from Design to Learning: Towards an Interactive Lifecycle Representation of Robots.](https://dblp.org/rec/journals/corr/abs-2312-12295)
+- 2023: [Jigsaw-Based Benchmarking for Learning Robotic Manipulation.](https://dblp.org/rec/conf/icarm/LiuWGWSS23)
+- 2023: [Jigsaw-based Benchmarking for Learning Robotic Manipulation.](https://dblp.org/rec/journals/corr/abs-2306-04932)
+- 2023: [Overconstrained Locomotion](https://doi.org/10.48550/arxiv.2310.09824) [metadata conflict retained]
+- 2023: [Overconstrained Robotic Limb with Energy-Efficient, Omni-directional Locomotion.](https://dblp.org/rec/journals/corr/abs-2310-09824) [metadata conflict retained]
+- 2023: [Proprioceptive Learning with Soft Polyhedral Networks.](https://dblp.org/rec/journals/corr/abs-2308-08538)
+- 2023: [Proprioceptive State Estimation for Amphibious Tactile Sensing.](https://dblp.org/rec/journals/corr/abs-2312-09863)
+- 2023: [Reconfigurable Design and Modeling of an Underwater Superlimb for Diving Assistance.](https://dblp.org/rec/journals/aisy/HuoWGQCAWS23)
+- 2023: [Reconfigurable Design and Modeling of an Underwater Superlimb for Diving Assistance.](https://dblp.org/rec/journals/aisy/HuoWGQCAWS23a)
+- 2023: [Sampling-Based Planning for Retrieving Near-Cylindrical Objects in Cluttered Scenes Using Hierarchical Graphs.](https://dblp.org/rec/journals/trob/TianSWZP23) [metadata conflict retained]
+- 2023: [SeeThruFinger: See and Grasp Anything with a Soft Touch.](https://dblp.org/rec/journals/corr/abs-2312-09822)
+- 2023: [TacGNN: Learning Tactile-Based In-Hand Manipulation With a Blind Robot Using Hierarchical Graph Neural Network.](https://dblp.org/rec/journals/ral/YangHLTLSP23)
+- 2023: [TacGNN: Learning Tactile-based In-hand Manipulation with a Blind Robot.](https://dblp.org/rec/journals/corr/abs-2304-00736)
+- 2023: [Underwater Intention Recognition using Head Motion and Throat Vibration for Supernumerary Robotic Assistance.](https://dblp.org/rec/conf/case/GuoZQAWS23)
+- 2023: [Underwater Intention Recognition using Head Motion and Throat Vibration for Supernumerary Robotic Assistance.](https://dblp.org/rec/journals/corr/abs-2306-04928)
+- 2023: [Vision-Based Tactile Sensing for an Omni-Adaptive Soft Finger.](https://dblp.org/rec/conf/icdl/HanLWS23)
+- 2022: [A Monolithic Optical Sensor for IoT Devices Proximity-Detection](https://doi.org/10.1109/ic2ecs57645.2022.10088091)
+- 2022: [A Soft Wearable Elbow Skeleton for Safe Motion Assistance by Variable Stiffness](https://doi.org/10.1115/detc2022-90320)
+- 2022: [Crowdfunding for Design Innovation: Prediction Model With Critical Factors.](https://dblp.org/rec/journals/tem/SongLHSO22) [metadata conflict retained]
+- 2022: [DeepClaw 2.0: A Data Collection Platform for Learning Human Manipulation.](https://dblp.org/rec/journals/firai/WangLQGWS22)
+- 2022: [Graphene bandgap opening by constructing superlattices with BN or MoO2 under pressure](https://doi.org/10.1088/1742-6596/2331/1/012001)
+- 2022: [Influence of Wind Turbine Structural Parameters on Wind Shear and Tower Shadow Effect](https://doi.org/10.32604/ee.2022.021423)
+- 2022: [Overconstrained coaxial design of robotic legs with omni-directional locomotion](https://doi.org/10.1016/j.mechmachtheory.2022.105018)
+- 2022: [Sampling-Based Planning for Retrieving Near-Cylindrical Objects in Cluttered Scenes Using Hierarchical Graphs](https://doi.org/10.1109/tro.2022.3191596) [metadata conflict retained]
+- 2022: [Tactile Super-Resolution Model for Soft Magnetic Skin.](https://dblp.org/rec/journals/ral/YanSSP22)
+- 2021: [An Overconstrained Robotic Leg with Coaxial Quasi-direct Drives for Omni-directional Ground Mobility.](https://dblp.org/rec/conf/icra/FengGGGWPS21)
+- 2021: [High-Payload Online Identification and Adaptive Control for an Electrically-actuated Quadruped Robot.](https://dblp.org/rec/journals/corr/abs-2107-12482)
+- 2021: [Learning-Based Optoelectronically Innervated Tactile Finger for Rigid-Soft Interactive Grasping.](https://dblp.org/rec/journals/ral/YangHGWPS21)
+- 2021: [Learning-based Optoelectronically Innervated Tactile Finger for Rigid-Soft Interactive Grasping.](https://dblp.org/rec/journals/corr/abs-2101-12379)
+- 2021: [Lobster-inspired Finger Surface Design for Grasping with Enhanced Robustness.](https://dblp.org/rec/conf/robosoft/JiangJGGWS21)
+- 2021: [Mapping Human Muscle Force to Supernumerary Robotics Device for Overhead Task Assistance.](https://dblp.org/rec/journals/corr/abs-2107-13799)
+- 2021: [Rigid-Soft Interactive Design of a Lobster-Inspired Finger Surface for Enhanced Grasping Underwater.](https://dblp.org/rec/journals/firai/JiangHJGWS21)
+- 2021: [Soft magnetic skin for super-resolution tactile sensing with force self-decoupling.](https://dblp.org/rec/journals/scirobotics/YanHYYSPS21)
+- 2021: [Visual Learning Towards Soft Robot Force Control using a 3D Metamaterial with Differential Stiffness.](https://dblp.org/rec/conf/corl/WanLGHTS21)
+- 2021: [Volumetrically Enhanced Soft Actuator With Proprioceptive Sensing.](https://dblp.org/rec/journals/ral/WangGFHWS21)
+- 2020: [A Lobster-inspired Hybrid Actuator With Rigid and Soft Components.](https://dblp.org/rec/journals/corr/abs-2003-00600)
+- 2020: [A Lobster-inspired Robotic Glove for Hand Rehabilitation.](https://dblp.org/rec/journals/corr/abs-2003-00577)
+- 2020: [A Reconfigurable Design for Omni-Adaptive Grasp Learning.](https://dblp.org/rec/journals/ral/WanWWLGS20)
+- 2020: [A Reconfigurable Hybrid Actuator with Rigid and Soft Components.](https://dblp.org/rec/journals/corr/abs-2003-00588)
+- 2020: [Crowdfunding for Design Innovation: Prediction Model With Critical Factors](https://doi.org/10.1109/tem.2020.3001764) [metadata conflict retained]
+- 2020: [Crowdfunding for Design Innovation: Prediction Model with Critical Factors.](https://dblp.org/rec/journals/corr/abs-2007-01404)
+- 2020: [DeepClaw: A Robotic Hardware Benchmarking Platform for Learning Object Manipulation*.](https://dblp.org/rec/conf/aimech/WanWLYS20)
+- 2020: [DeepClaw: A Robotic Hardware Benchmarking Platform for Learning Object Manipulation.](https://dblp.org/rec/journals/corr/abs-2005-02588)
+- 2020: [Design of an Optoelectronically Innervated Gripper for Rigid-Soft Interactive Grasping](https://doi.org/10.48550/arxiv.2012.03168)
+- 2020: [Design of an Optoelectronically Innervated Gripper for Rigid-Soft Interactive Grasping.](https://dblp.org/rec/journals/corr/abs-2012-03168)
+- 2020: [Flange-Based Hand-Eye Calibration Using a 3D Camera With High Resolution, Accuracy, and Frame Rate.](https://dblp.org/rec/journals/firai/WanS20)
+- 2020: [Hybrid Actuator Design for a Gait Augmentation Wearable.](https://dblp.org/rec/journals/corr/abs-2003-03586)
+- 2020: [Otariidae-Inspired Soft-Robotic Supernumerary Flippers by Fabric Kirigami and Origami](https://doi.org/10.1109/tmech.2020.3045476)
+- 2020: [Reconfigurable Design for Omni-adaptive Grasp Learning.](https://dblp.org/rec/journals/corr/abs-2003-01582)
+- 2020: [Rigid-Soft Interactive Learning for Robust Grasping.](https://dblp.org/rec/journals/ral/YangWWLLPS20)
+- 2020: [Rigid-Soft Interactive Learning for Robust Grasping.](https://dblp.org/rec/journals/corr/abs-2003-01584)
+- 2020: [Robotic Cane as a Soft SuperLimb for Elderly Sit-to-Stand Assistance.](https://dblp.org/rec/conf/robosoft/WuLLCW0AWS20)
+- 2020: [Robotic Cane as a Soft SuperLimb for Elderly Sit-to-Stand Assistance.](https://dblp.org/rec/journals/corr/abs-2003-02080)
+- 2020: [Scalable Tactile Sensing for an Omni-adaptive Soft Robot Finger.](https://dblp.org/rec/conf/robosoft/YangGWLS20)
+- 2020: [Scalable Tactile Sensing for an Omni-adaptive Soft Robot Finger.](https://dblp.org/rec/journals/corr/abs-2003-01583)
+- 2019: [An Ankle Based Soft Active Orthotic Device Powered by Pneumatic Artificial Muscle.](https://dblp.org/rec/conf/rcar/HuLLJSWQ19)
+- 2019: [Customizable Three-Dimensional-Printed Origami Soft Robotic Joint With Effective Behavior Shaping for Safe Interactions.](https://dblp.org/rec/journals/trob/YiCSZLLW19) [metadata conflict retained]
+- 2018: [A Neural Network With Logical Reasoning Based on Auxiliary Inputs.](https://dblp.org/rec/journals/firai/WanS18)
+- 2018: [Analytical Solution to Global Dynamic Balance Control of the Acrobot.](https://dblp.org/rec/conf/rcar/ChenHSW18)
+- 2018: [Customizable Three-Dimensional-Printed Origami Soft Robotic Joint With Effective Behavior Shaping for Safe Interactions](https://doi.org/10.1109/tro.2018.2871440) [metadata conflict retained]
+- 2018: [The Characteristics of Innovative, Mechanical Products—10 Years Later](https://doi.org/10.1115/1.4039851)
+- 2017: [A Lobster-Inspired Hybrid Actuator With Rigid and Soft Components](https://doi.org/10.1115/detc2017-68082)
+- 2017: [A lobster-inspired robotic glove for hand rehabilitation.](https://dblp.org/rec/conf/icra/ChenLTLWS17a)
+- 2017: [A reconfigurable hybrid actuator with rigid and soft components.](https://dblp.org/rec/conf/icra/ChenLTLWS17)
+- 2017: [Fiber-Reinforced Origamic Robotic Actuator](https://doi.org/10.1089/soro.2016.0079)
+- 2017: [Hybrid actuator design for a gait augmentation wearable.](https://dblp.org/rec/conf/robio/WanWFHSS17)
+- 2017: [Logical Learning Through a Hybrid Neural Network with Auxiliary Inputs.](https://dblp.org/rec/journals/corr/WanS17)
+- 2017: [Soft-rigid interaction mechanism towards a lobster-inspired hybrid actuator](https://doi.org/10.1088/1361-6439/aa9e25)
+- 2016: [27th International Conference on Design Theory and Methodology](https://openalex.org/W2916197096)
+- 2016: [A soft robotic glove for hand motion assistance.](https://dblp.org/rec/conf/rcar/YiSSW16)
+- 2016: [Lobster-inspired hybrid actuator](https://openalex.org/W2901514846)

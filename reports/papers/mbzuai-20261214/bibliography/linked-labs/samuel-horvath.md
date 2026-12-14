@@ -1,0 +1,181 @@
+# Samuel Horváth
+
+Canonical PI: Samuel Horváth.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://sites.google.com/view/samuelhorvath](https://sites.google.com/view/samuelhorvath).
+
+- 2026: [Beyond SGD, Without SVD: Proximal Subspace Iteration LoRA with Diagonal Fractional K-FAC.](https://dblp.org/rec/journals/corr/abs-2602-16456) [native school attribution held]
+- 2026: [Byzantine-Robust Optimization under $(L_0, L_1)$-Smoothness](https://openalex.org/W7138824308) [native school attribution held]
+- 2026: [Byzantine-Robust Optimization under (L0, L1)-Smoothness.](https://dblp.org/rec/journals/corr/abs-2603-12512)
+- 2026: [CacheMuon: Using Temporal Preconditioning To Approximate Polar Factor.](https://dblp.org/rec/journals/corr/abs-2606-16371) [native school attribution held]
+- 2026: [Can Muon Fine-tune Adam-Pretrained Models?](https://dblp.org/rec/journals/corr/abs-2605-10468) [native school attribution held]
+- 2026: [DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models](https://openalex.org/W7236540370)
+- 2026: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level](https://doi.org/10.48550/arxiv.2507.23512) [metadata conflict retained] [native school attribution held]
+- 2026: [FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment.](https://dblp.org/rec/journals/corr/abs-2602-02680) [native school attribution held]
+- 2026: [Learning in the Null Space: Small Singular Values for Continual Learning.](https://dblp.org/rec/journals/corr/abs-2602-21919) [native school attribution held]
+- 2026: [LionMuon: Alternating Spectral and Sign Descent for Efficient Training.](https://dblp.org/rec/journals/corr/abs-2605-19811) [native school attribution held]
+- 2026: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning](https://doi.org/10.48550/arxiv.2505.21289) [metadata conflict retained]
+- 2026: [MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates](https://doi.org/10.48550/arxiv.2510.05361) [metadata conflict retained] [native school attribution held]
+- 2026: [MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models.](https://dblp.org/rec/journals/corr/abs-2602-06154)
+- 2026: [Modulated learning for private and distributed regression with just a single sample per client device](https://doi.org/10.13140/rg.2.2.29710.93762)
+- 2026: [Modulated learning for private and distributed regression with just a single sample per client device.](https://dblp.org/rec/journals/corr/abs-2605-07233) [native school attribution held]
+- 2026: [NeuralZip: Reusable Setup for Fast Lossless Compression](https://doi.org/10.48550/arxiv.2610.09916) [native school attribution held]
+- 2026: [One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining.](https://dblp.org/rec/journals/corr/abs-2606-30634) [native school attribution held]
+- 2026: [PreLort: Prefix-Nested LoRA for Federated Fine-Tuning under Rank Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2606-15963)
+- 2026: [Response-Conditioned Parallel-to-Sequential Orchestration for Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2605-15573)
+- 2026: [Selective Collaboration for Robust Federated Learning](https://openalex.org/W7238641635)
+- 2026: [Stochastic Self-Organization in Multi-Agent Systems](https://doi.org/10.48550/arxiv.2510.00685) [metadata conflict retained]
+- 2026: [What Scalable Second-Order Information Knows for Pruning at Initialization](https://doi.org/10.48550/arxiv.2502.11450) [metadata conflict retained] [native school attribution held]
+- 2026: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained]
+- 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/conf/icml/TastanHN25)
+- 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/journals/corr/abs-2502-04850)
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/tmlr/TastanHN25)
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2501-12344)
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained] [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed.](https://dblp.org/rec/conf/icml/ChezhegovKSBGH025)
+- 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors](https://doi.org/10.48550/arxiv.2410.03497) [metadata conflict retained]
+- 2025: [Collaborative and Efficient Personalization with Mixtures of Adaptors.](https://dblp.org/rec/conf/cpal/AlmansooriHT25)
+- 2025: [Convergence of Clipped-SGD for Convex (L0,L1)-Smooth Optimization with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2505-20817) [metadata conflict retained]
+- 2025: [DES-LOC: Desynced Low Communication Adaptive Optimizers for Training Foundation Models.](https://dblp.org/rec/journals/corr/abs-2505-22549) [native school attribution held]
+- 2025: [DPFL: Decentralized Personalized Federated Learning.](https://dblp.org/rec/conf/aistats/KharratCH25)
+- 2025: [Decentralized Personalized Federated Learning](https://doi.org/10.48550/arxiv.2406.06520) [metadata conflict retained]
+- 2025: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level.](https://dblp.org/rec/journals/corr/abs-2507-23512) [metadata conflict retained]
+- 2025: [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2502-11682) [native school attribution held]
+- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training](https://doi.org/10.48550/arxiv.2411.07837) [metadata conflict retained] [native school attribution held]
+- 2025: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training.](https://dblp.org/rec/conf/icml/ZmushkoB0H25)
+- 2025: [Faster Than SVD, Smarter Than SGD: The OPLoRA Alternating Update.](https://dblp.org/rec/journals/corr/abs-2509-19977)
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained] [native school attribution held]
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/conf/cpal/TastanHTN25)
+- 2025: [Fishing For Cheap And Efficient Pruners At Initialization.](https://dblp.org/rec/journals/corr/abs-2502-11450) [metadata conflict retained]
+- 2025: [Flashback: Understanding and Mitigating Forgetting in Federated Learning](https://doi.org/10.1109/flta67013.2025.11336384) [native school attribution held]
+- 2025: [Global-QSGD: Allreduce-Compatible Quantization for Distributed Learning with Theoretical Guarantees.](https://dblp.org/rec/conf/euromlsys/XinCRH25) [native school attribution held]
+- 2025: [High-Probability Convergence of Clipped SGD under Heavy-Tailed Noise and $(L_0,L_1)$-Smoothness](https://doi.org/10.48550/arxiv.2505.20817) [metadata conflict retained] [native school attribution held]
+- 2025: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2505-21289) [metadata conflict retained] [native school attribution held]
+- 2025: [MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates.](https://dblp.org/rec/journals/corr/abs-2510-05361) [metadata conflict retained]
+- 2025: [Methods for Convex $(L_0,L_1)$-Smooth Optimization: Clipping, Acceleration, and Adaptivity](https://doi.org/10.48550/arxiv.2409.14989) [metadata conflict retained] [native school attribution held]
+- 2025: [Methods for Convex (L0, L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/conf/iclr/GorbunovTCARH025)
+- 2025: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization](https://doi.org/10.25781/kaust-h173q) [native school attribution held]
+- 2025: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/conf/iclr/DemidovichOMH0R25)
+- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity](https://doi.org/10.48550/arxiv.2305.18285) [metadata conflict retained]
+- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/tmlr/MishchenkoIGH25)
+- 2025: [Preconditioned Norms: A Unified Framework for Steepest Descent, Quasi-Newton and Adaptive Methods.](https://dblp.org/rec/journals/corr/abs-2510-10777) [native school attribution held]
+- 2025: [Quantize Once, Train Fast: Allreduce-Compatible Compression with Provable Guarantees.](https://dblp.org/rec/conf/ecai/XinCRH25) [native school attribution held]
+- 2025: [Revisiting LocalSGD and SCAFFOLD: Improved Rates and Missing Analysis.](https://dblp.org/rec/conf/aistats/LuoSHT25)
+- 2025: [Revisiting LocalSGD and SCAFFOLD: Improved Rates and Missing Analysis.](https://dblp.org/rec/journals/corr/abs-2501-04443) [native school attribution held]
+- 2025: [Simple Stepsize for Quasi-Newton Methods with Global Convergence Guarantees.](https://dblp.org/rec/journals/corr/abs-2508-19712)
+- 2025: [Stochastic Self-Organization in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2510-00685) [metadata conflict retained] [native school attribution held]
+- 2025: [Towards a Unified Framework for Split Learning.](https://dblp.org/rec/conf/euromlsys/RadovicCHPV25) [native school attribution held]
+- 2025: [Vanishing Feature: Diagnosing Model Merging and Beyond](https://doi.org/10.48550/arxiv.2402.05966) [metadata conflict retained] [native school attribution held]
+- 2025: [Vanishing Feature: Diagnosing Model Merging and Beyond.](https://dblp.org/rec/conf/cpal/QuH25)
+- 2025: [Who to Trust? Aggregating Client Knowledge in Logit-Based Federated Learning.](https://dblp.org/rec/journals/corr/abs-2509-15147) [metadata conflict retained]
+- 2025: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained] [native school attribution held]
+- 2024: [Balancing Privacy and Performance for Private Federated Learning Algorithms](https://doi.org/10.1109/flta63145.2024.10839934) [native school attribution held]
+- 2024: [Byzantine Robustness and Partial Participation Can Be Achieved at Once: Just Clip Gradient Differences](https://doi.org/10.52202/079017-1102)
+- 2024: [Byzantine Robustness and Partial Participation Can Be Achieved at Once: Just Clip Gradient Differences.](https://dblp.org/rec/conf/nips/MalinovskyRHG24)
+- 2024: [Collaborative and Efficient Personalization with Mixtures of Adaptors.](https://dblp.org/rec/journals/corr/abs-2410-03497) [metadata conflict retained]
+- 2024: [Decentralized Personalized Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-06520) [metadata conflict retained] [native school attribution held]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks](https://doi.org/10.24963/ijcai.2024/788) [native school attribution held]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/conf/ijcai/KotelevskiiHN0P24)
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity](https://doi.org/10.48550/arxiv.2312.15799) [metadata conflict retained]
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/conf/aistats/PlassierKRNVFH024)
+- 2024: [Enhancing Policy Gradient with the Polyak Step-Size Adaption.](https://dblp.org/rec/journals/corr/abs-2404-07525)
+- 2024: [FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training.](https://dblp.org/rec/journals/corr/abs-2411-07837) [metadata conflict retained]
+- 2024: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/journals/corr/abs-2410-03042) [metadata conflict retained]
+- 2024: [Federated Learning Can Find Friends That Are Advantageous](https://doi.org/10.48550/arxiv.2402.05050) [metadata conflict retained]
+- 2024: [Federated Learning Can Find Friends That Are Beneficial.](https://dblp.org/rec/journals/corr/abs-2402-05050) [metadata conflict retained]
+- 2024: [Flashback: Understanding and Mitigating Forgetting in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2402-05558)
+- 2024: [Generalising Battery Control in Net-Zero Buildings via Personalised Federated RL](https://doi.org/10.48550/arxiv.2412.20946) [metadata conflict retained]
+- 2024: [Generalized Policy Learning for Smart Grids: FL TRPO Approach.](https://dblp.org/rec/journals/corr/abs-2403-18439)
+- 2024: [Generalizing in Net-Zero Microgrids: A Study with Federated PPO and TRPO.](https://dblp.org/rec/journals/corr/abs-2412-20946) [metadata conflict retained]
+- 2024: [Gradient Clipping Improves AdaGrad when the Noise Is Heavy-Tailed.](https://dblp.org/rec/journals/corr/abs-2406-04443) [metadata conflict retained]
+- 2024: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise](https://doi.org/10.48550/arxiv.2310.01860) [metadata conflict retained]
+- 2024: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/conf/icml/GorbunovSDHGDGR24)
+- 2024: [Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2411-19557) [native school attribution held]
+- 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/conf/emnlp/MoskvoretskiiTB24)
+- 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-12564)
+- 2024: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition](https://doi.org/10.48550/arxiv.2308.14929) [metadata conflict retained] [native school attribution held]
+- 2024: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition.](https://dblp.org/rec/conf/icml/HorvathLR024)
+- 2024: [Methods for Convex (L0,L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/journals/corr/abs-2409-14989) [metadata conflict retained]
+- 2024: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2412-02781)
+- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs](https://doi.org/10.48550/arxiv.2212.03836) [metadata conflict retained] [native school attribution held]
+- 2024: [PaDPaF: Partial Disentanglement with Partially-Federated GANs.](https://dblp.org/rec/journals/tmlr/AlmansooriH024)
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning](https://doi.org/10.24963/ijcai.2024/554) [native school attribution held]
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/conf/ijcai/TastanFAHN24)
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-00569)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad](https://doi.org/10.52202/079017-1503)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad.](https://dblp.org/rec/conf/nips/ChoudhuryTLHTG24)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad.](https://dblp.org/rec/journals/corr/abs-2403-02648)
+- 2024: [Rethink Model Re-Basin and the Linear Mode Connectivity.](https://dblp.org/rec/journals/corr/abs-2402-05966) [metadata conflict retained]
+- 2023: [Accelerated Zeroth-order Method for Non-Smooth Stochastic Convex Optimization Problem with Infinite Variance](https://doi.org/10.52202/075280-2800)
+- 2023: [Accelerated Zeroth-order Method for Non-Smooth Stochastic Convex Optimization Problem with Infinite Variance.](https://dblp.org/rec/conf/nips/KornilovSLDGSGH23)
+- 2023: [Byzantine Robustness and Partial Participation Can Be Achieved Simultaneously: Just Clip Gradient Differences.](https://dblp.org/rec/journals/corr/abs-2311-14127)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities](https://doi.org/10.52202/075280-1235)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/conf/nips/TupitsaAW0NHG23)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2311-04611)
+- 2023: [Clip21: Error Feedback for Gradient Clipping.](https://dblp.org/rec/journals/corr/abs-2305-18929)
+- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity](https://doi.org/10.48550/arxiv.2210.13831) [native school attribution held]
+- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity.](https://dblp.org/rec/conf/icml/GorbunovTHG23)
+- 2023: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/journals/corr/abs-2312-11230)
+- 2023: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2312-15799) [metadata conflict retained]
+- 2023: [Federated Learning with Regularized Client Participation.](https://dblp.org/rec/journals/corr/abs-2302-03662) [native school attribution held]
+- 2023: [Global-QSGD: Practical Floatless Quantization for Distributed Learning with Theoretical Guarantees.](https://dblp.org/rec/journals/corr/abs-2305-18627)
+- 2023: [Handling Data Heterogeneity via Architectural Design for Federated Visual Recognition](https://doi.org/10.52202/075280-0180)
+- 2023: [Handling Data Heterogeneity via Architectural Design for Federated Visual Recognition.](https://dblp.org/rec/conf/nips/PieriRHC23)
+- 2023: [Handling Data Heterogeneity via Architectural Design for Federated Visual Recognition.](https://dblp.org/rec/journals/corr/abs-2310-15165)
+- 2023: [High-Probability Bounds for Stochastic Optimization and Variational Inequalities: the Case of Unbounded Variance.](https://dblp.org/rec/conf/icml/SadievDGHGDGR23)
+- 2023: [High-Probability Bounds for Stochastic Optimization and Variational Inequalities: the Case of Unbounded Variance.](https://dblp.org/rec/journals/corr/abs-2302-00999)
+- 2023: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2310-01860) [metadata conflict retained]
+- 2023: [Improving Performance of Private Federated Models in Medical Image Analysis.](https://dblp.org/rec/journals/corr/abs-2304-05127)
+- 2023: [Maestro: Uncovering Low-Rank Structures via Trainable Decomposition.](https://dblp.org/rec/journals/corr/abs-2308-14929) [metadata conflict retained]
+- 2023: [On Biased Compression for Distributed Learning](https://doi.org/10.48550/arxiv.2002.12410) [metadata conflict retained] [native school attribution held]
+- 2023: [On Biased Compression for Distributed Learning.](https://dblp.org/rec/journals/jmlr/BeznosikovHRS23)
+- 2023: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2305-18285) [metadata conflict retained]
+- 2023: [Stochastic distributed learning with gradient quantization and double-variance reduction.](https://dblp.org/rec/journals/oms/HorvathKMRS23) [metadata conflict retained]
+- 2023: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top](https://doi.org/10.48550/arxiv.2206.00529) [metadata conflict retained] [native school attribution held]
+- 2023: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.](https://dblp.org/rec/conf/iclr/GorbunovHRG23)
+- 2022: [Adaptive Learning Rates for Faster Stochastic Gradient Methods.](https://dblp.org/rec/journals/corr/abs-2208-05287) [native school attribution held]
+- 2022: [Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization.](https://dblp.org/rec/journals/simods/HorvathLRJ22)
+- 2022: [Artificial intelligence-driven design of fuel mixtures](https://doi.org/10.1038/s42004-022-00722-3) [native school attribution held]
+- 2022: [Better Methods and Theory for Federated Learning: Compression, Client Selection and Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2207-00392)
+- 2022: [FLIX: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning](https://doi.org/10.48550/arxiv.2111.11556)
+- 2022: [FLIX: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning.](https://dblp.org/rec/conf/aistats/Gasanov0HR22)
+- 2022: [FL_PyTorch: optimization research simulator for federated learning.](https://dblp.org/rec/journals/corr/abs-2202-03099)
+- 2022: [FedShuffle: Recipes for Better Use of Local Work in Federated Learning.](https://dblp.org/rec/journals/tmlr/HorvathSXRR22)
+- 2022: [FedShuffle: Recipes for Better Use of Local Work in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2204-13169) [native school attribution held]
+- 2022: [Granger Causality using Neural Networks.](https://dblp.org/rec/journals/corr/abs-2208-03703)
+- 2022: [Natural Compression for Distributed Deep Learning](https://doi.org/10.48550/arxiv.1905.10988) [metadata conflict retained] [native school attribution held]
+- 2022: [Natural Compression for Distributed Deep Learning.](https://dblp.org/rec/conf/msml/HorvathHHSCR22)
+- 2022: [Optimal Client Sampling for Federated Learning.](https://dblp.org/rec/journals/tmlr/ChenHR22)
+- 2022: [Partial Disentanglement with Partially-Federated GANs (PaDPaF).](https://dblp.org/rec/journals/corr/abs-2212-03836) [metadata conflict retained]
+- 2022: [Stochastic distributed learning with gradient quantization and double-variance reduction](https://doi.org/10.1080/10556788.2022.2117355) [metadata conflict retained]
+- 2022: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.](https://dblp.org/rec/journals/corr/abs-2206-00529) [metadata conflict retained]
+- 2021: [A Better Alternative to Error Feedback for Communication-Efficient Distributed Learning](https://doi.org/10.48550/arxiv.2006.11077)
+- 2021: [A Better Alternative to Error Feedback for Communication-Efficient Distributed Learning.](https://dblp.org/rec/conf/iclr/HorvathR21)
+- 2021: [A Field Guide to Federated Optimization](https://doi.org/10.48550/arxiv.2107.06917)
+- 2021: [A Field Guide to Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2107-06917)
+- 2021: [FLIX: A Simple and Communication-Efficient Alternative to Local Methods in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2111-11556)
+- 2021: [FL_PyTorch: optimization research simulator for federated learning.](https://dblp.org/rec/conf/conext/BurlachenkoHR21)
+- 2021: [FjORD: Fair and Accurate Federated Learning under heterogeneous targets with Ordered Dropout](https://doi.org/10.48550/arxiv.2102.13451)
+- 2021: [FjORD: Fair and Accurate Federated Learning under heterogeneous targets with Ordered Dropout.](https://dblp.org/rec/conf/nips/HorvathLALVL21)
+- 2021: [Hyperparameter Transfer Learning with Adaptive Complexity](https://doi.org/10.48550/arxiv.2102.12810)
+- 2021: [Hyperparameter Transfer Learning with Adaptive Complexity.](https://dblp.org/rec/conf/aistats/HorvathKRA21)
+- 2021: [Long-term outcome in patients with takotsubo syndrome: A single center study from Vienna](https://doi.org/10.1007/s00508-021-01925-9)
+- 2020: [A Better Alternative to Error Feedback for Communication-Efficient Distributed Learning.](https://dblp.org/rec/journals/corr/abs-2006-11077)
+- 2020: [Adaptivity of Stochastic Gradient Methods for Nonconvex Optimization.](https://dblp.org/rec/journals/corr/abs-2002-05359)
+- 2020: [Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop.](https://dblp.org/rec/conf/alt/KovalevHR20)
+- 2020: [Lower Bounds and Optimal Algorithms for Personalized Federated Learning](https://doi.org/10.48550/arxiv.2010.02372)
+- 2020: [Lower Bounds and Optimal Algorithms for Personalized Federated Learning.](https://dblp.org/rec/conf/nips/HanzelyHHR20)
+- 2020: [On Biased Compression for Distributed Learning](https://doi.org/10.48550/arxiv.2002.12410) [metadata conflict retained]
+- 2020: [On Biased Compression for Distributed Learning.](https://dblp.org/rec/journals/corr/abs-2002-12410)
+- 2020: [Optimal Client Sampling for Federated Learning.](https://dblp.org/rec/journals/corr/abs-2010-13723)
+- 2019: [Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop](https://doi.org/10.48550/arxiv.1901.08689)
+- 2019: [Don't Jump Through Hoops and Remove Those Loops: SVRG and Katyusha are Better Without the Outer Loop.](https://dblp.org/rec/journals/corr/abs-1901-08689)
+- 2019: [Learning to Optimize via Dual space Preconditioning](https://openalex.org/W3133287887)
+- 2019: [Natural Compression for Distributed Deep Learning](https://doi.org/10.48550/arxiv.1905.10988) [metadata conflict retained]
+- 2019: [Natural Compression for Distributed Deep Learning.](https://dblp.org/rec/journals/corr/abs-1905-10988)
+- 2019: [Nonconvex Variance Reduced Optimization with Arbitrary Sampling.](https://dblp.org/rec/conf/icml/HorvathR19)
+- 2018: [Nonconvex Variance Reduced Optimization with Arbitrary Sampling](https://doi.org/10.48550/arxiv.1809.04146)

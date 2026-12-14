@@ -1,0 +1,169 @@
+# Eduard Gorbunov
+
+Canonical PI: Eduard Gorbunov.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://eduardgorbunov.github.io](https://eduardgorbunov.github.io).
+
+- 2026: [Accelerated and Stable Convergence with Anchored Generalized Optimistic Method](https://doi.org/10.48550/arxiv.2606.21528) [metadata conflict retained]
+- 2026: [Accelerated and Stable Convergence with Anchored Optimistic Method.](https://dblp.org/rec/journals/corr/abs-2606-21528) [metadata conflict retained]
+- 2026: [Byzantine-Robust Optimization under $(L_0, L_1)$-Smoothness](https://openalex.org/W7138824308) [native school attribution held]
+- 2026: [Byzantine-Robust Optimization under (L0, L1)-Smoothness.](https://dblp.org/rec/journals/corr/abs-2603-12512)
+- 2026: [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions.](https://dblp.org/rec/journals/corr/abs-2603-23472) [native school attribution held]
+- 2026: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level](https://doi.org/10.48550/arxiv.2507.23512) [metadata conflict retained] [native school attribution held]
+- 2026: [Fast Initial Convergence under ( L 0 , L 1 )-Smoothness: Gradient and Coordinate Methods](https://doi.org/10.1109/access.2026.3741944) [native school attribution held]
+- 2026: [From Optimization to Generalization under Heavy-Tailed Data: The Role of Gradient Clipping](https://openalex.org/W7238639562)
+- 2026: [General Analysis of LMO-based Optimizers: Beyond Bounded Variance](https://openalex.org/W7238643240)
+- 2026: [High-Probability Bounds for the Last Iterate of Clipped SGD](https://openalex.org/W7236537531)
+- 2026: [Last Iterate Convergence of AdaGrad-Norm for Convex Non-smooth Optimization](https://doi.org/10.1007/978-3-032-31390-4_20) [native school attribution held]
+- 2026: [Last-Iterate Convergence Rate of Normalized Gradient Descent under Hölder Smoothness](https://doi.org/10.48550/arxiv.2610.06070) [native school attribution held]
+- 2026: [Median clipping for zeroth-order non-smooth optimization and multi-armed bandit](https://doi.org/10.4213/rm10343) [native school attribution held]
+- 2026: [On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach](https://doi.org/10.48550/arxiv.2506.00181) [metadata conflict retained]
+- 2026: [On the Role of Batch Size in Stochastic Conditional Gradient Methods.](https://dblp.org/rec/journals/corr/abs-2603-21191) [native school attribution held]
+- 2026: [Selective Collaboration for Robust Federated Learning](https://openalex.org/W7238641635)
+- 2026: [What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2607-14731) [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed](https://doi.org/10.48550/arxiv.2406.04443) [metadata conflict retained] [native school attribution held]
+- 2025: [Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed.](https://dblp.org/rec/conf/icml/ChezhegovKSBGH025)
+- 2025: [Convergence of Clipped-SGD for Convex (L0,L1)-Smooth Optimization with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2505-20817) [metadata conflict retained]
+- 2025: [Differentially Private Clipped-SGD: High-Probability Convergence with Arbitrary Clipping Level.](https://dblp.org/rec/journals/corr/abs-2507-23512) [metadata conflict retained]
+- 2025: [Distributed Learning with Compressed Gradient Differences](https://doi.org/10.48550/arxiv.1901.09269) [native school attribution held]
+- 2025: [Distributed learning with compressed gradient differences.](https://dblp.org/rec/journals/oms/MishchenkoGTR25) [metadata conflict retained]
+- 2025: [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2502-11682) [native school attribution held]
+- 2025: [EF21 with Bells & Whistles: Six Algorithmic Extensions of Modern Error Feedback.](https://dblp.org/rec/journals/jmlr/Fatkhullin0G0R25)
+- 2025: [Error Feedback under $(L_0,L_1)$-Smoothness: Normalization and Momentum](https://doi.org/10.52202/085713-5441) [native school attribution held]
+- 2025: [Error Feedback under (L0, L1)-Smoothness: Normalization and Momentum.](https://dblp.org/rec/conf/nips/KhiriratSRGR25)
+- 2025: [High-Probability Convergence of Clipped SGD under Heavy-Tailed Noise and $(L_0,L_1)$-Smoothness](https://doi.org/10.48550/arxiv.2505.20817) [metadata conflict retained] [native school attribution held]
+- 2025: [Intermediate Gradient Methods with Relative Inexactness.](https://dblp.org/rec/journals/jota/KornilovAGSDG25) [native school attribution held]
+- 2025: [Methods for Convex $(L_0,L_1)$-Smooth Optimization: Clipping, Acceleration, and Adaptivity](https://doi.org/10.48550/arxiv.2409.14989) [metadata conflict retained] [native school attribution held]
+- 2025: [Methods for Convex (L0, L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/conf/iclr/GorbunovTCARH025)
+- 2025: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization](https://doi.org/10.25781/kaust-h173q) [native school attribution held]
+- 2025: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/conf/iclr/DemidovichOMH0R25)
+- 2025: [On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach](https://doi.org/10.48550/arxiv.2506.00181) [metadata conflict retained] [native school attribution held]
+- 2025: [On the Interaction of Noise, Compression Role, and Adaptivity under (L0, L1)-Smoothness: An SDE-based Approach.](https://dblp.org/rec/journals/corr/abs-2506-00181) [metadata conflict retained]
+- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity](https://doi.org/10.48550/arxiv.2305.18285) [metadata conflict retained] [native school attribution held]
+- 2025: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/tmlr/MishchenkoIGH25)
+- 2025: [Unified Analysis of SGD-Type Methods](https://doi.org/10.1007/978-3-030-54621-2_863-1)
+- 2024: [Breaking the Heavy-Tailed Noise Barrier in Stochastic Optimization Problems](https://doi.org/10.48550/arxiv.2311.04161) [metadata conflict retained]
+- 2024: [Breaking the Heavy-Tailed Noise Barrier in Stochastic Optimization Problems.](https://dblp.org/rec/conf/aistats/PuchkinGKG24)
+- 2024: [Byzantine Robustness and Partial Participation Can Be Achieved at Once: Just Clip Gradient Differences](https://doi.org/10.52202/079017-1102)
+- 2024: [Byzantine Robustness and Partial Participation Can Be Achieved at Once: Just Clip Gradient Differences.](https://dblp.org/rec/conf/nips/MalinovskyRHG24)
+- 2024: [Communication Compression for Byzantine Robust Learning: New Efficient Algorithms and Improved Rates](https://doi.org/10.48550/arxiv.2310.09804) [metadata conflict retained]
+- 2024: [Communication Compression for Byzantine Robust Learning: New Efficient Algorithms and Improved Rates.](https://dblp.org/rec/conf/aistats/RammalGFGR24)
+- 2024: [Distributed learning with compressed gradient differences](https://doi.org/10.1080/10556788.2024.2358790) [metadata conflict retained]
+- 2024: [Don't Compress Gradients in Random Reshuffling: Compress Gradient Differences](https://doi.org/10.52202/079017-2685)
+- 2024: [Don't Compress Gradients in Random Reshuffling: Compress Gradient Differences.](https://dblp.org/rec/conf/nips/SadievMG00BR24)
+- 2024: [Error Feedback under (L0,L1)-Smoothness: Normalization and Momentum.](https://dblp.org/rec/journals/corr/abs-2410-16871)
+- 2024: [Exploring Jacobian Inexactness in Second-Order Methods for Variational Inequalities: Lower Bounds, Optimal Algorithms and Quasi-Newton Approximations](https://doi.org/10.52202/079017-3678)
+- 2024: [Exploring Jacobian Inexactness in Second-Order Methods for Variational Inequalities: Lower Bounds, Optimal Algorithms and Quasi-Newton Approximations.](https://dblp.org/rec/conf/nips/AgafonovOMYGTGK24)
+- 2024: [Federated Learning Can Find Friends That Are Advantageous](https://doi.org/10.48550/arxiv.2402.05050) [metadata conflict retained]
+- 2024: [Federated Learning Can Find Friends That Are Beneficial.](https://dblp.org/rec/journals/corr/abs-2402-05050) [metadata conflict retained]
+- 2024: [Gradient Clipping Improves AdaGrad when the Noise Is Heavy-Tailed.](https://dblp.org/rec/journals/corr/abs-2406-04443) [metadata conflict retained]
+- 2024: [High-Probability Complexity Bounds for Non-smooth Stochastic Convex Optimization with Heavy-Tailed Noise.](https://dblp.org/rec/journals/jota/GorbunovDSDG24)
+- 2024: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise](https://doi.org/10.48550/arxiv.2310.01860) [metadata conflict retained]
+- 2024: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/conf/icml/GorbunovSDHGDGR24)
+- 2024: [Implicitly normalized forecaster with clipping for linear and non-linear heavy-tailed multi-armed bandits.](https://dblp.org/rec/journals/cms/DornKKNGG24)
+- 2024: [Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2411-19557)
+- 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/conf/emnlp/MoskvoretskiiTB24)
+- 2024: [Low-Resource Machine Translation through the Lens of Personalized Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-12564)
+- 2024: [Methods for Convex (L0,L1)-Smooth Optimization: Clipping, Acceleration, and Adaptivity.](https://dblp.org/rec/journals/corr/abs-2409-14989) [metadata conflict retained]
+- 2024: [Methods with Local Steps and Random Reshuffling for Generally Smooth Non-Convex Federated Optimization.](https://dblp.org/rec/journals/corr/abs-2412-02781)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad](https://doi.org/10.52202/079017-1503)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad.](https://dblp.org/rec/conf/nips/ChoudhuryTLHTG24)
+- 2024: [Remove that Square Root: A New Efficient Scale-Invariant Version of AdaGrad.](https://dblp.org/rec/journals/corr/abs-2403-02648)
+- 2023: [Accelerated Zeroth-order Method for Non-Smooth Stochastic Convex Optimization Problem with Infinite Variance](https://doi.org/10.52202/075280-2800)
+- 2023: [Accelerated Zeroth-order Method for Non-Smooth Stochastic Convex Optimization Problem with Infinite Variance.](https://dblp.org/rec/conf/nips/KornilovSLDGSGH23)
+- 2023: [Breaking the Heavy-Tailed Noise Barrier in Stochastic Optimization Problems.](https://dblp.org/rec/journals/corr/abs-2311-04161) [metadata conflict retained]
+- 2023: [Byzantine Robustness and Partial Participation Can Be Achieved Simultaneously: Just Clip Gradient Differences.](https://dblp.org/rec/journals/corr/abs-2311-14127)
+- 2023: [Byzantine-Robust Loopless Stochastic Variance-Reduced Gradient](https://doi.org/10.1007/978-3-031-35305-5_3)
+- 2023: [Byzantine-Robust Loopless Stochastic Variance-Reduced Gradient.](https://dblp.org/rec/journals/corr/abs-2303-04560)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities](https://doi.org/10.52202/075280-1235)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/conf/nips/TupitsaAW0NHG23)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2311-04611)
+- 2023: [Clip21: Error Feedback for Gradient Clipping.](https://dblp.org/rec/journals/corr/abs-2305-18929)
+- 2023: [Communication Compression for Byzantine Robust Learning: New Efficient Algorithms and Improved Rates.](https://dblp.org/rec/journals/corr/abs-2310-09804) [metadata conflict retained]
+- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity](https://doi.org/10.48550/arxiv.2210.13831)
+- 2023: [Convergence of Proximal Point and Extragradient-Based Methods Beyond Monotonicity: the Case of Negative Comonotonicity.](https://dblp.org/rec/conf/icml/GorbunovTHG23)
+- 2023: [High-Probability Bounds for Stochastic Optimization and Variational Inequalities: the Case of Unbounded Variance.](https://dblp.org/rec/conf/icml/SadievDGHGDGR23)
+- 2023: [High-Probability Bounds for Stochastic Optimization and Variational Inequalities: the Case of Unbounded Variance.](https://dblp.org/rec/journals/corr/abs-2302-00999)
+- 2023: [High-Probability Convergence for Composite and Distributed Stochastic Minimization and Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2310-01860) [metadata conflict retained]
+- 2023: [Implicitly normalized forecaster with clipping for linear and non-linear heavy-tailed multi-armed bandits.](https://dblp.org/rec/journals/corr/abs-2305-06743)
+- 2023: [Partially Personalized Federated Learning: Breaking the Curse of Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2305-18285) [metadata conflict retained]
+- 2023: [Randomized Gradient-Free Methods in Convex Optimization](https://doi.org/10.1007/978-3-030-54621-2_859-1)
+- 2023: [Single-Call Stochastic Extragradient Methods for Structured Non-monotone Variational Inequalities: Improved Analysis under Weaker Conditions](https://doi.org/10.52202/075280-2833)
+- 2023: [Single-Call Stochastic Extragradient Methods for Structured Non-monotone Variational Inequalities: Improved Analysis under Weaker Conditions.](https://dblp.org/rec/conf/nips/ChoudhuryGL23)
+- 2023: [Single-Call Stochastic Extragradient Methods for Structured Non-monotone Variational Inequalities: Improved Analysis under Weaker Conditions.](https://dblp.org/rec/journals/corr/abs-2302-14043)
+- 2023: [Smooth monotone stochastic variational inequalities and saddle point problems: A survey](https://doi.org/10.4171/mag/112)
+- 2023: [Stochastic Gradient Descent-Ascent: Unified Theory and New Efficient Methods](https://doi.org/10.48550/arxiv.2202.07262)
+- 2023: [Stochastic Gradient Descent-Ascent: Unified Theory and New Efficient Methods.](https://dblp.org/rec/conf/aistats/BeznosikovGBL23)
+- 2023: [Unified analysis of SGD-type methods.](https://dblp.org/rec/journals/corr/abs-2303-16502)
+- 2023: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top](https://doi.org/10.48550/arxiv.2206.00529) [metadata conflict retained]
+- 2023: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.](https://dblp.org/rec/conf/iclr/GorbunovHRG23)
+- 2022: [3PC: Three Point Compressors for Communication-Efficient Distributed Training and a Better Theory for Lazy Aggregation](https://doi.org/10.48550/arxiv.2202.00998)
+- 2022: [3PC: Three Point Compressors for Communication-Efficient Distributed Training and a Better Theory for Lazy Aggregation.](https://dblp.org/rec/conf/icml/Richtarik0GFLG22)
+- 2022: [An Accelerated Method for Derivative-Free Smooth Stochastic Convex Optimization.](https://dblp.org/rec/journals/siamjo/GorbunovDG22)
+- 2022: [Clipped Stochastic Methods for Variational Inequalities with Heavy-Tailed Noise](https://doi.org/10.52202/068431-2271)
+- 2022: [Clipped Stochastic Methods for Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/conf/nips/GorbunovDDDGG22)
+- 2022: [Clipped Stochastic Methods for Variational Inequalities with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2206-01095)
+- 2022: [Distributed Methods with Absolute Compression and Error Compensation](https://doi.org/10.1007/978-3-031-16224-4_11)
+- 2022: [Distributed Methods with Absolute Compression and Error Compensation.](https://dblp.org/rec/journals/corr/abs-2203-02383)
+- 2022: [Extragradient Method: $O(1/K)$ Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity](https://doi.org/10.48550/arxiv.2110.04261)
+- 2022: [Extragradient Method: O(1/K) Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity.](https://dblp.org/rec/conf/aistats/GorbunovLG22)
+- 2022: [Federated Optimization Algorithms with Random Reshuffling and Gradient Compression.](https://dblp.org/rec/journals/corr/abs-2206-07021)
+- 2022: [Last-Iterate Convergence of Optimistic Gradient Method for Monotone Variational Inequalities](https://doi.org/10.52202/068431-1589)
+- 2022: [Last-Iterate Convergence of Optimistic Gradient Method for Monotone Variational Inequalities](https://doi.org/10.48550/arxiv.2205.08446)
+- 2022: [Last-Iterate Convergence of Optimistic Gradient Method for Monotone Variational Inequalities.](https://dblp.org/rec/conf/nips/GorbunovTG22)
+- 2022: [Recent Theoretical Advances in Decentralized Distributed Convex Optimization](https://doi.org/10.1007/978-3-031-00832-0_8)
+- 2022: [Recent Theoretical Advances in Non-Convex Optimization](https://doi.org/10.1007/978-3-031-00832-0_3)
+- 2022: [Secure Distributed Training at Scale](https://doi.org/10.48550/arxiv.2106.11257)
+- 2022: [Secure Distributed Training at Scale.](https://dblp.org/rec/conf/icml/GorbunovBDR22)
+- 2022: [Smooth Monotone Stochastic Variational Inequalities and Saddle Point Problems - Survey.](https://dblp.org/rec/journals/corr/abs-2208-13592)
+- 2022: [Stochastic Extragradient: General Analysis and Improved Rates](https://doi.org/10.48550/arxiv.2111.08611)
+- 2022: [Stochastic Extragradient: General Analysis and Improved Rates.](https://dblp.org/rec/conf/aistats/GorbunovBGL22)
+- 2022: [Stochastic Gradient Descent-Ascent: Unified Theory and New Efficient Methods.](https://dblp.org/rec/journals/corr/abs-2202-07262)
+- 2022: [Variance Reduction is an Antidote to Byzantines: Better Rates, Weaker Assumptions and Communication Compression as a Cherry on the Top.](https://dblp.org/rec/journals/corr/abs-2206-00529) [metadata conflict retained]
+- 2021: [An accelerated directional derivative method for smooth stochastic convex optimization.](https://dblp.org/rec/journals/eor/DvurechenskyGG21) [metadata conflict retained]
+- 2021: [Distributed and Stochastic Optimization Methods with Gradient Compression and Local Steps](https://doi.org/10.48550/arxiv.2112.10645)
+- 2021: [Distributed and Stochastic Optimization Methods with Gradient Compression and Local Steps.](https://dblp.org/rec/journals/corr/abs-2112-10645)
+- 2021: [EF21 with Bells & Whistles: Practical Algorithmic Extensions of Modern Error Feedback.](https://dblp.org/rec/journals/corr/abs-2110-03294)
+- 2021: [EF21 with Bells & Whistles: Six Algorithmic Extensions of Modern Error Feedback](https://doi.org/10.3929/ethz-c-000799272)
+- 2021: [Extragradient Method: O(1/K) Last-Iterate Convergence for Monotone Variational Inequalities and Connections With Cocoercivity.](https://dblp.org/rec/journals/corr/abs-2110-04261)
+- 2021: [Local SGD: Unified Theory and New Efficient Methods](https://doi.org/10.48550/arxiv.2011.02828)
+- 2021: [Local SGD: Unified Theory and New Efficient Methods.](https://dblp.org/rec/conf/aistats/GorbunovHR21)
+- 2021: [MARINA: Faster Non-Convex Distributed Learning with Compression](https://doi.org/10.48550/arxiv.2102.07845)
+- 2021: [MARINA: Faster Non-Convex Distributed Learning with Compression.](https://dblp.org/rec/conf/icml/GorbunovBLR21)
+- 2021: [Moshpit SGD: Communication-Efficient Decentralized Training on Heterogeneous Unreliable Devices](https://doi.org/10.48550/arxiv.2103.03239)
+- 2021: [Moshpit SGD: Communication-Efficient Decentralized Training on Heterogeneous Unreliable Devices.](https://dblp.org/rec/conf/nips/RyabininGPP21)
+- 2021: [Near-Optimal High Probability Complexity Bounds for Non-Smooth Stochastic Optimization with Heavy-Tailed Noise.](https://dblp.org/rec/journals/corr/abs-2106-05958)
+- 2021: [Secure Distributed Training at Scale.](https://dblp.org/rec/journals/corr/abs-2106-11257)
+- 2021: [Stochastic Extragradient: General Analysis and Improved Rates.](https://dblp.org/rec/journals/corr/abs-2111-08611)
+- 2020: [A Stochastic Derivative Free Optimization Method with Momentum](https://doi.org/10.48550/arxiv.1905.13278)
+- 2020: [A Stochastic Derivative Free Optimization Method with Momentum.](https://dblp.org/rec/conf/iclr/GorbunovBSBR20)
+- 2020: [A Unified Theory of SGD: Variance Reduction, Sampling, Quantization and Coordinate Descent](https://doi.org/10.48550/arxiv.1905.11261)
+- 2020: [A Unified Theory of SGD: Variance Reduction, Sampling, Quantization and Coordinate Descent.](https://dblp.org/rec/conf/aistats/GorbunovHR20)
+- 2020: [An accelerated directional derivative method for smooth stochastic convex optimization](https://doi.org/10.1016/j.ejor.2020.08.027) [metadata conflict retained]
+- 2020: [Derivative-Free Method For Composite Optimization With Applications To Decentralized Distributed Optimization](https://doi.org/10.1016/j.ifacol.2020.12.2272)
+- 2020: [Linearly Converging Error Compensated SGD](https://doi.org/10.48550/arxiv.2010.12292)
+- 2020: [Linearly Converging Error Compensated SGD.](https://dblp.org/rec/conf/nips/GorbunovKMR20)
+- 2020: [Local SGD: Unified Theory and New Efficient Methods.](https://dblp.org/rec/journals/corr/abs-2011-02828)
+- 2020: [Recent Theoretical Advances in Non-Convex Optimization.](https://dblp.org/rec/journals/corr/abs-2012-06188)
+- 2020: [Stochastic Optimization with Heavy-Tailed Noise via Accelerated Gradient Clipping](https://doi.org/10.48550/arxiv.2005.10785)
+- 2020: [Stochastic Optimization with Heavy-Tailed Noise via Accelerated Gradient Clipping.](https://dblp.org/rec/conf/nips/GorbunovDG20)
+- 2020: [Stochastic Three Points Method for Unconstrained Smooth Minimization.](https://dblp.org/rec/journals/siamjo/BergouGR20)
+- 2019: [A Unified Theory of SGD: Variance Reduction, Sampling, Quantization and Coordinate Descent.](https://dblp.org/rec/journals/corr/abs-1905-11261)
+- 2019: [Accelerated Directional Search with Non-Euclidean Prox-Structure.](https://dblp.org/rec/journals/aarc/VorontsovaGG19)
+- 2019: [Accelerated Gradient-Free Optimization Methods with a Non-Euclidean Proximal Operator.](https://dblp.org/rec/journals/aarc/VorontsovaGGD19)
+- 2019: [Distributed Learning with Compressed Gradient Differences.](https://dblp.org/rec/journals/corr/abs-1901-09269)
+- 2019: [Near Optimal Methods for Minimizing Convex Functions with Lipschitz $p$-th Derivatives.](https://dblp.org/rec/conf/colt/GasnikovDGVSU0W19)
+- 2019: [On Primal and Dual Approaches for Distributed Stochastic Convex Optimization over Networks.](https://dblp.org/rec/conf/cdc/DvinskikhGGDU19)
+- 2019: [Optimal Tensor Methods in Smooth Convex and Uniformly ConvexOptimization.](https://dblp.org/rec/conf/colt/GasnikovDGVSU19)
+- 2019: [Reachability of Optimal Convergence Rate Estimates for High-Order Numerical Convex Optimization Methods](https://doi.org/10.1134/s1064562419010289)
+- 2019: [Reachability of optimal convergence rate estimates for high-order numerical convex optimization methods](https://doi.org/10.31857/s0869-56524846667-671)
+- 2019: [О верхней оценке математического ожидания нормы равномерно распределенного на сфере вектора и явлении концентрации равномерной меры на сфере](https://doi.org/10.4213/mzm12041)
+- 2018: [An Accelerated Directional Derivative Method for Smooth Stochastic Convex Optimization.](https://dblp.org/rec/journals/corr/abs-1804-02394)
+- 2018: [An Accelerated Method for Derivative-Free Smooth Stochastic Convex Optimization.](https://dblp.org/rec/journals/corr/abs-1802-09022)
+- 2018: [Stochastic Spectral and Conjugate Descent Methods](https://doi.org/10.48550/arxiv.1802.03703)
+- 2018: [Stochastic Spectral and Conjugate Descent Methods.](https://dblp.org/rec/conf/nips/KovalevRGG18)
+- 2018: [The global rate of convergence for optimal tensor methods in smooth convex optimization](https://doi.org/10.20537/2076-7633-2018-10-6-737-753)

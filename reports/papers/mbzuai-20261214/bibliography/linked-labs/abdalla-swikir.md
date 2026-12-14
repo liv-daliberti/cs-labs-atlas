@@ -1,0 +1,113 @@
+# Abdalla Swikir
+
+Canonical PI: Abdalla Swikir.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://sites.google.com/view/swikir/home](https://sites.google.com/view/swikir/home).
+
+- 2026: [A Unified Multi-Dynamics Framework for Perception-Oriented Modeling in Tendon-Driven Continuum Robots.](https://dblp.org/rec/journals/ral/AlsarrajWSSSWW26) [native school attribution held]
+- 2026: [CSymPlan: Certified Symbolic Planning and Control for High-DOF Manipulators](https://doi.org/10.48550/arxiv.2608.22983) [native school attribution held]
+- 2026: [Density matrix-based dynamics for quantum robotic swarms.](https://dblp.org/rec/journals/ras/MannoneAFS26) [native school attribution held]
+- 2026: [Formal Methods for Robotic Manipulation: A Survey](https://openalex.org/W7140356106) [native school attribution held]
+- 2026: [Learning-Based Robust Control: Unifying Exploration and Distributional Robustness for Reliable Robotics via Free Energy](https://doi.org/10.1109/icra57385.2026.11696049) [native school attribution held]
+- 2026: [Learning-Based Robust Control: Unifying Exploration and Distributional Robustness for Reliable Robotics via Free Energy.](https://dblp.org/rec/journals/corr/abs-2603-06831)
+- 2026: [Peripherals](https://doi.org/10.1016/b978-0-44-330044-8.00020-8)
+- 2026: [Robotics](https://doi.org/10.1016/b978-0-44-330044-8.00021-x)
+- 2026: [Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning.](https://dblp.org/rec/journals/ral/BinnyAKCAAS26) [native school attribution held]
+- 2026: [Sensors and actuators – new materials and technologies](https://doi.org/10.1016/b978-0-44-330044-8.00032-4)
+- 2026: [Telecommunication-inspired network models of healthy and diseased brains](https://doi.org/10.1038/s41598-026-50758-x) [native school attribution held]
+- 2026: [The Robot Data Factory](https://doi.org/10.48550/arxiv.2609.16705) [native school attribution held]
+- 2026: [UNCLE-Grasp: A Task-Adapted Framework for Uncertainty-Aware Grasping of Leaf-Occluded Strawberries](https://doi.org/10.2139/ssrn.7507408) [native school attribution held]
+- 2026: [UNCLE-Grasp: Uncertainty-Aware Grasping of Leaf-Occluded Strawberries.](https://dblp.org/rec/journals/corr/abs-2601-14492)
+- 2025: [A Novel Theoretical Approach on Micro-Nano Robotic Networks Based on Density Matrices and Swarm Quantum Mechanics.](https://dblp.org/rec/journals/corr/abs-2509-08002)
+- 2025: [A Unified Multi-Dynamics Framework for Perception-Oriented Modeling in Tendon-Driven Continuum Robots.](https://dblp.org/rec/journals/corr/abs-2511-18088)
+- 2025: [DARKO-Nav: Hierarchical Risk and Context-Aware Robot Navigation in Complex Intralogistic Environments](https://doi.org/10.1007/978-3-031-89471-8_24)
+- 2025: [Enhanced Robotic Navigation in Deformable Environments using Learning from Demonstration and Dynamic Modulation.](https://dblp.org/rec/conf/iros/ChenZCWNSH25) [native school attribution held]
+- 2025: [Enhanced Robotic Navigation in Deformable Environments using Learning from Demonstration and Dynamic Modulation.](https://dblp.org/rec/journals/corr/abs-2506-20376)
+- 2025: [Evaluating Human-Robot Skill Gaps in Electrical Circuit Inspection: A New Electronic Task Board for Benchmarking Manipulation.](https://dblp.org/rec/conf/icra/SoSAH25) [native school attribution held]
+- 2025: [IBSA Joint: A Fully Integrated Bi-Stiffness Actuator Joint for Precise Energy Transfer Timing in Explosive Motion Tasks.](https://dblp.org/rec/conf/humanoids/YildirimFORSSMH25) [native school attribution held]
+- 2025: [LLM-as-BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning](https://doi.org/10.48550/arxiv.2409.10444) [metadata conflict retained] [native school attribution held]
+- 2025: [LLM-as-BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning.](https://dblp.org/rec/conf/icra/AoWWSH25)
+- 2025: [MonLog: MONotonic-Constrained LOGistic Regressions for Automated Safety Curve Design.](https://dblp.org/rec/conf/icra/MeloneKMSH25) [native school attribution held]
+- 2025: [Reinforcement Learning for Legged Robots: Truncated Quantile Critics with Path Following Tracking](https://doi.org/10.1007/978-3-031-89471-8_42) [native school attribution held]
+- 2025: [Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning.](https://dblp.org/rec/journals/corr/abs-2511-20593)
+- 2025: [Scalable Learning of High-Dimensional Demonstrations with Composition of Linear Parameter Varying Dynamical Systems.](https://dblp.org/rec/conf/iros/AgrawalKCBJHS25) [native school attribution held]
+- 2025: [Scalable Learning of High-Dimensional Demonstrations with Composition of Linear Parameter Varying Dynamical Systems.](https://dblp.org/rec/journals/corr/abs-2507-03992)
+- 2025: [Stable Robot Motions on Manifolds: Learning Lyapunov-Constrained Neural Manifold ODEs.](https://dblp.org/rec/journals/corr/abs-2510-05707)
+- 2025: [StreamAgent: Towards Anticipatory Agents for Streaming Video Understanding.](https://dblp.org/rec/journals/corr/abs-2508-01875)
+- 2025: [TacDiffusion: Force-Domain Diffusion Policy for Precise Tactile Manipulation.](https://dblp.org/rec/conf/icra/WuCWCZBSHK25) [native school attribution held]
+- 2025: [Task-Oriented Visual Object Pose Estimation for Robot Manipulation: A Modular Approach](https://doi.org/10.1007/978-3-031-89471-8_37) [native school attribution held]
+- 2024: [A Novel Variable Stiffness Suspension System for Improved Stability and Control of Tactile Mobile Manipulators.](https://dblp.org/rec/conf/iros/KuhnYFKSH24)
+- 2024: [Autonomous and Teleoperation Control of a Drawing Robot Avatar.](https://dblp.org/rec/conf/icra/ChenNSHH24)
+- 2024: [Autonomous and Teleoperation Control of a Drawing Robot Avatar.](https://dblp.org/rec/journals/corr/abs-2407-20156)
+- 2024: [CITR: A Coordinate-Invariant Task Representation for Robotic Manipulation.](https://dblp.org/rec/conf/icra/SoMKSFAH24)
+- 2024: [Compositional Construction of Barrier Functions for Switched Impulsive Systems.](https://dblp.org/rec/conf/cdc/BiekerK0JSHK24)
+- 2024: [Compositional Safety Verification of Infinite Networks: A Data-Driven Approach.](https://dblp.org/rec/conf/eucc/AminzadehSHL24)
+- 2024: [Finite Abstractions of Network of Impulsive Systems Using Dissipativity Approach.](https://dblp.org/rec/journals/corr/abs-2412-16180)
+- 2024: [LLM as BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning](https://doi.org/10.36227/techrxiv.172668596.65478744/v1)
+- 2024: [LLM as BT-Planner: Leveraging LLMs for Behavior Tree Generation in Robot Task Planning.](https://dblp.org/rec/journals/corr/abs-2409-10444) [metadata conflict retained]
+- 2024: [Learning Barrier-Certified Polynomial Dynamical Systems for Obstacle Avoidance with Robots.](https://dblp.org/rec/conf/icra/SchongerKCFSBH24)
+- 2024: [Learning Barrier-Certified Polynomial Dynamical Systems for Obstacle Avoidance with Robots.](https://dblp.org/rec/journals/corr/abs-2403-08178)
+- 2024: [OPENGRASP-LITE Version 1.0: A Tactile Artificial Hand with a Compliant Linkage Mechanism.](https://dblp.org/rec/conf/iros/GrossRWHCFGSH24)
+- 2024: [OPENGRASP-LITE Version 1.0: A Tactile Artificial Hand with a Compliant Linkage Mechanism.](https://dblp.org/rec/journals/corr/abs-2408-02293)
+- 2024: [Optimal Control for Clutched-Elastic Robots: A Contact-Implicit Approach.](https://dblp.org/rec/conf/icra/OssadnikRYFKSH24)
+- 2024: [Optimal Control for Clutched-Elastic Robots: A Contact-Implicit Approach.](https://dblp.org/rec/journals/corr/abs-2407-12655)
+- 2024: [Quantized Periodic Event-triggered Control for LTI Systems with 1-bit Data Transmission.](https://dblp.org/rec/conf/eucc/AbdelrahimAS24)
+- 2024: [TacDiffusion: Force-domain Diffusion Policy for Precise Tactile Manipulation.](https://dblp.org/rec/journals/corr/abs-2409-11047)
+- 2024: [Time-Optimized Trajectory Planning for Non-Prehensile Object Transportation in 3D.](https://dblp.org/rec/journals/corr/abs-2408-16420)
+- 2024: [Time-Optimized Trajectory Planning for Non-prehensile Object Transportation in 3D.](https://dblp.org/rec/conf/erf/ChenYNSH24)
+- 2024: [Towards Mastering Real-World Robot Benchmarking: Lessons Learned from the Robothon Grand Challenge.](https://dblp.org/rec/conf/erf/SoALSH24)
+- 2024: [Trajectory Planning for Non-Prehensile Object Transportation.](https://dblp.org/rec/conf/iros/ChenYZNSH24)
+- 2023: [A Task-Aware Lightweight Link Design Framework for Robots Under Dynamic Loading.](https://dblp.org/rec/conf/humanoids/YildirimPHMSH23)
+- 2023: [Automatic Gripper-Finger Design, Production, and Application: Toward Fast and Cost-Effective Small-Batch Production.](https://dblp.org/rec/journals/ram/RingwaldZSH23)
+- 2023: [Fast yet predictable braking manoeuvers for real-time robot control](https://doi.org/10.1016/j.ifacol.2023.10.711)
+- 2023: [Fast yet predictable braking manoeuvers for real-time robot control.](https://dblp.org/rec/journals/corr/abs-2306-06525)
+- 2023: [Learning optimal controllers: a dynamical motion primitive approach](https://doi.org/10.1016/j.ifacol.2023.10.1242)
+- 2023: [Learning optimal controllers: a dynamical motion primitive approach.](https://dblp.org/rec/journals/corr/abs-2306-06520)
+- 2023: [Optimally Controlling the Timing of Energy Transfer in Elastic Joints: Experimental Validation of the Bi-Stiffness Actuation Concept.](https://dblp.org/rec/journals/ral/FortunicYOSAH23)
+- 2023: [Optimally Controlling the Timing of Energy Transfer in Elastic Joints: Experimental Validation of the Bi-Stiffness Actuation Concept.](https://dblp.org/rec/journals/corr/abs-2309-07873)
+- 2023: [Symbolic Models for Interconnected Impulsive Systems.](https://dblp.org/rec/conf/cdc/AlaouiSJS23)
+- 2023: [Symbolic Models for Interconnected Impulsive Systems.](https://dblp.org/rec/journals/corr/abs-2312-17006)
+- 2023: [Towards Connecting Control to Perception: High-Performance Whole-Body Collision Avoidance Using Control-Compatible Obstacles.](https://dblp.org/rec/conf/iros/EckhoffKZSH23)
+- 2023: [Towards Connecting Control to Perception: High-Performance Whole-Body Collision Avoidance Using Control-Compatible Obstacles.](https://dblp.org/rec/journals/corr/abs-2309-06873)
+- 2023: [Towards Task-Specific Modular Gripper Fingers: Automatic Production of Fingertip Mechanics.](https://dblp.org/rec/journals/ral/RingwaldSCKJSH23)
+- 2022: [BSA - Bi-Stiffness Actuation for optimally exploiting intrinsic compliance and inertial coupling effects in elastic joint robots.](https://dblp.org/rec/conf/iros/OssadnikYWSKAH22)
+- 2022: [BSA - Bi-Stiffness Actuation for optimally exploiting intrinsic compliance and inertial coupling effects in elastic joint robots.](https://dblp.org/rec/journals/corr/abs-2212-14741)
+- 2022: [Comparing Digital Implementations of Torque Control for BLDC Motors with Trapezoidal Back-Emf.](https://dblp.org/rec/conf/amcc/FortunicSAH22)
+- 2022: [Compositional construction of abstractions for infinite networks of discrete-time switched systems](https://doi.org/10.1016/j.nahs.2022.101173)
+- 2022: [Development of a Collaborative Wheeled Mobile Robot: Design Considerations, Drive Unit Torque Control, and Preliminary Result.](https://dblp.org/rec/conf/icra/YildirimSGKJSSH22)
+- 2022: [Towards Task-Specific Modular Gripper Fingers: Automatic Production of Fingertip Mechanics.](https://dblp.org/rec/journals/corr/abs-2210-10015)
+- 2021: [A Lyapunov-Based Small-Gain Theorem for Infinite Networks.](https://dblp.org/rec/journals/tac/KawanMSNZ21) [metadata conflict retained]
+- 2021: [Compositional Abstractions of Interconnected Discrete-Time Switched Systems.](https://dblp.org/rec/journals/corr/abs-2109-13599)
+- 2021: [Compositional Construction of Abstractions for Infinite Networks of Discrete-Time Switched Systems.](https://dblp.org/rec/journals/corr/abs-2101-08873)
+- 2021: [Compositional Construction of Abstractions for Infinite Networks of Switched Systems.](https://dblp.org/rec/journals/corr/abs-2109-13832)
+- 2021: [Compositional Verification of Initial-State Opacity for Switched Systems.](https://dblp.org/rec/journals/corr/abs-2109-12024)
+- 2021: [Coordinated Motion Generation and Object Placement: A Reactive Planning and Landing Approach.](https://dblp.org/rec/conf/iros/LahaVFQSJH21)
+- 2021: [Drawing Elon Musk: A Robot Avatar for Remote Manipulation.](https://dblp.org/rec/conf/iros/ChenSH21)
+- 2021: [Reactive Cooperative Manipulation based on Set Primitives and Circular Fields.](https://dblp.org/rec/conf/icra/LahaFVSH21)
+- 2021: [Symbolic Models for a Class of Impulsive Systems.](https://dblp.org/rec/journals/csysl/SwikirGZ21) [metadata conflict retained]
+- 2021: [Verification of approximate opacity for switched systems: A compositional approach](https://doi.org/10.1016/j.nahs.2021.101084)
+- 2020: [A Lyapunov-Based Small-Gain Theorem for Infinite Networks](https://doi.org/10.1109/tac.2020.3042410) [metadata conflict retained]
+- 2020: [A spectral small-gain condition for input-to-state stability of infinite networks](https://doi.org/10.1016/j.ifacol.2020.12.1214)
+- 2020: [Compositional Construction of Abstractions for Infinite Networks of Switched Systems.](https://dblp.org/rec/conf/cdc/SharifiSNZ20)
+- 2020: [Compositional Construction of Control Barrier Functions for Interconnected Control Systems.](https://dblp.org/rec/journals/corr/abs-2002-00257)
+- 2020: [Compositional Synthesis of Symbolic Models for Infinite Networks](https://doi.org/10.1016/j.ifacol.2020.12.2356)
+- 2020: [Compositional Verification of Initial-State Opacity for Switched Systems.](https://dblp.org/rec/conf/cdc/LiuSZ20)
+- 2020: [Compositional construction of control barrier functions for interconnected control systems.](https://dblp.org/rec/conf/hybrid/JagtapSZ20)
+- 2020: [Construction of continuous abstractions for discrete-time time-delay systems.](https://dblp.org/rec/conf/cdc/ShahamatASNZ20)
+- 2020: [Symbolic Models for a Class of Impulsive Systems](https://doi.org/10.1109/lcsys.2020.3001501) [metadata conflict retained]
+- 2020: [Symbolic Models for a Class of Impulsive Systems.](https://dblp.org/rec/journals/corr/abs-2005-08409)
+- 2020: [Verification of Initial-State Opacity for Switched Systems: A Compositional Approach.](https://dblp.org/rec/journals/corr/abs-2006-16661)
+- 2019: [Compositional Abstractions of Interconnected Discrete-Time Switched Systems.](https://dblp.org/rec/conf/eucc/SwikirZ19)
+- 2019: [Compositional Synthesis of Symbolic Models for Networks of Switched Systems.](https://dblp.org/rec/journals/csysl/SwikirZ19)
+- 2019: [Compositional Synthesis of Symbolic Models for Networks of Switched Systems.](https://dblp.org/rec/journals/corr/abs-1905-12808)
+- 2019: [Compositional synthesis of finite abstractions for networks of systems: A small-gain approach.](https://dblp.org/rec/journals/automatica/SwikirZ19)
+- 2018: [Compositional Synthesis of Finite Abstractions for Networks of Systems: A Dissipativity Approach.](https://dblp.org/rec/conf/hybrid/SwikirGZ18)
+- 2018: [Compositional Synthesis of Finite Abstractions for Networks of Systems: A Small-Gain Approach.](https://dblp.org/rec/journals/corr/abs-1805-06271)
+- 2018: [Compositional construction of abstractions via relaxed small-gain conditions Part II: discrete case.](https://dblp.org/rec/conf/eucc/NorooziSWZ18)
+- 2018: [From dissipativity theory to compositional synthesis of symbolic models](https://doi.org/10.1109/indiancc.2018.8307949)
+- 2017: [From dissipativity theory to compositional synthesis of symbolic models.](https://dblp.org/rec/journals/corr/abs-1710-05585)
+- 2016: [Chattering analysis of conventional and super twisting sliding mode control algorithm.](https://dblp.org/rec/conf/vss/SwikirU16)

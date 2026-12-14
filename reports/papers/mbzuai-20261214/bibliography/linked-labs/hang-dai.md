@@ -1,0 +1,110 @@
+# Hang Dai
+
+Canonical PI: Hang Dai.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: The retained owned page describes the current Wuhan role and the MBZUAI assistant-professor role as previous. It does not establish an eligible current MBZUAI lab page; no departure date or absence of other sites is inferred.
+
+- 2026: [Bridging Day and Night: Unsupervised Cross-Domain Re-Identification with Synergistic Prompt and Prototype Learning.](https://dblp.org/rec/journals/corr/abs-2606-12258)
+- 2026: [FreeArtGS: Articulated Gaussian Splatting Under Free-moving Scenario.](https://dblp.org/rec/journals/corr/abs-2603-22102)
+- 2026: [Optimizing ID Consistency in Multimodal Large Models: Facial Restoration via Alignment, Entanglement, and Disentanglement.](https://dblp.org/rec/journals/corr/abs-2602-18752)
+- 2025: [Certainty-Guided Cross Contrastive Learning for Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/tbe/LiuGHDD25)
+- 2025: [IGAF: Incremental Guided Attention Fusion for Depth Super-Resolution.](https://dblp.org/rec/journals/corr/abs-2501-01723)
+- 2025: [Learning Semi-Supervised Medical Image Segmentation from Spatial Registration.](https://dblp.org/rec/conf/wacv/LiuH0DD25)
+- 2025: [Metering Automation System 3.0 Base Version Based on Machine Learning.](https://dblp.org/rec/journals/access/LiZDZAQC25)
+- 2025: [TwinAligner: Visual-Dynamic Alignment Empowers Physics-aware Real2Sim2Real for Robotic Manipulation.](https://dblp.org/rec/journals/corr/abs-2512-19390)
+- 2025: [VMG: Rethinking U-Net Architecture for Video Super-Resolution.](https://dblp.org/rec/journals/tbc/TangNLDD25) [metadata conflict retained]
+- 2025: [Waymo-3DSkelMo: A Multi-Agent 3D Skeletal Motion Dataset for Pedestrian Interaction Modeling in Autonomous Driving.](https://dblp.org/rec/conf/mm/ZhuFDH25)
+- 2025: [Waymo-3DSkelMo: A Multi-Agent 3D Skeletal Motion Dataset for Pedestrian Interaction Modeling in Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2508-09404)
+- 2024: [A study on the design method of multivariable control chalice-shaped columns considering horizontal forces based on multi-objective optimization.](https://dblp.org/rec/journals/cad/ZhangDR24)
+- 2024: [CTVSR: Collaborative Spatial-Temporal Transformer for Video Super-Resolution.](https://dblp.org/rec/journals/tcsv/TangLLLDD24) [metadata conflict retained]
+- 2024: [GLFNET: Global-Local (frequency) Filter Networks for efficient medical image segmentation.](https://dblp.org/rec/journals/corr/abs-2403-00396)
+- 2024: [Glfnet: Global-Local (Frequency) Filter Networks for Efficient Medical Image Segmentation.](https://dblp.org/rec/conf/isbi/TragakisLKRDDMF24)
+- 2024: [IGAF: Incremental Guided Attention Fusion for Depth Super-Resolution](https://doi.org/10.3390/s25010024)
+- 2024: [Improving Radial Imbalances with Hybrid Voxelization and RadialMix for LiDAR 3D Semantic Segmentation.](https://dblp.org/rec/conf/icra/LiDWCL024)
+- 2024: [Learning Semi-Supervised Medical Image Segmentation from Spatial Registration.](https://dblp.org/rec/journals/corr/abs-2409-10422)
+- 2024: [UniVision: A Unified Framework for Vision-Centric 3D Perception.](https://dblp.org/rec/journals/corr/abs-2401-06994)
+- 2024: [VMG: Rethinking U-Net Architecture for Video Super-Resolution](https://doi.org/10.1109/tbc.2024.3486967) [metadata conflict retained]
+- 2023: [A new design method for the openings of shell structures under the dual control of principal stress lines and stress contours.](https://dblp.org/rec/journals/aes/DaiY23)
+- 2023: [Automatic Detection of Tooth-Gingiva Trim Lines on Dental Surfaces.](https://dblp.org/rec/journals/tmi/ChenQAZDZHS23)
+- 2023: [Automatic Schelling Point Detection From Meshes.](https://dblp.org/rec/journals/tvcg/ChenDZSS23) [metadata conflict retained]
+- 2023: [CEAFFOD: Cross-Ensemble Attention-based Feature Fusion Architecture Towards a Robust and Real-time UAV-based Object Detection in Complex Scenarios.](https://dblp.org/rec/conf/icra/ElhagryDEGM23)
+- 2023: [CTVSR: Collaborative Spatial–Temporal Transformer for Video Super-Resolution](https://doi.org/10.1109/tcsvt.2023.3340439) [metadata conflict retained]
+- 2023: [Convolutional Point Transformer](https://doi.org/10.1007/978-3-031-27066-6_22) [metadata conflict retained]
+- 2023: [Feature Shrinkage Pyramid for Camouflaged Object Detection with Transformers.](https://dblp.org/rec/conf/cvpr/HuangDXWCQX23)
+- 2023: [Feature Shrinkage Pyramid for Camouflaged Object Detection with Transformers.](https://dblp.org/rec/journals/corr/abs-2303-14816)
+- 2023: [High-Resolution Iterative Feedback Network for Camouflaged Object Detection.](https://dblp.org/rec/conf/aaai/HuWQDRLT023)
+- 2023: [Laplacian ICP for Progressive Registration of 3D Human Head Meshes.](https://dblp.org/rec/conf/fgr/PearsDSS23)
+- 2023: [Laplacian ICP for Progressive Registration of 3D Human Head Meshes.](https://dblp.org/rec/journals/corr/abs-2302-02194)
+- 2023: [MSeg3D: Multi-Modal 3D Semantic Segmentation for Autonomous Driving.](https://dblp.org/rec/conf/cvpr/LiDH023)
+- 2023: [MSeg3D: Multi-modal 3D Semantic Segmentation for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2303-08600)
+- 2023: [Pseudo-Stereo++: Cycled Generative Pseudo-Stereo for Monocular 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/conf/iros/ElhagryDE23)
+- 2022: [Applications of 3D Photography in Craniofacial Surgery](https://doi.org/10.4103/jpn.jpn_48_22) [native school attribution held]
+- 2022: [Automatic Schelling Point Detection From Meshes](https://doi.org/10.1109/tvcg.2022.3144143) [metadata conflict retained] [native school attribution held]
+- 2022: [Convolutional Point Transformer.](https://dblp.org/rec/conf/accv/KaulMDM22) [metadata conflict retained]
+- 2022: [Cross-Modality Knowledge Distillation Network for Monocular 3D Object Detection.](https://dblp.org/rec/conf/eccv/HongD022) [native school attribution held]
+- 2022: [Cross-Modality Knowledge Distillation Network for Monocular 3D Object Detection.](https://dblp.org/rec/journals/corr/abs-2211-07171)
+- 2022: [Designing Truss in Architecture: Method and Applications Based on Clustering Algorithms and Principal Stress Lines.](https://dblp.org/rec/journals/cad/YuDS22)
+- 2022: [High-resolution Iterative Feedback Network for Camouflaged Object Detection.](https://dblp.org/rec/journals/corr/abs-2203-11624)
+- 2022: [Highly Accurate Dichotomous Image Segmentation](https://doi.org/10.3929/ethz-b-000583556)
+- 2022: [Highly Accurate Dichotomous Image Segmentation.](https://dblp.org/rec/conf/eccv/QinDHFSG22) [native school attribution held]
+- 2022: [Highly Accurate Dichotomous Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2203-03041)
+- 2022: [Preparation of a Flexible X-Band Radar-Wave-Absorbing Composite Material by Using Beta-Silicon Carbide and Polyurethane as Substrates and Multiwalled Carbon Nanotubes as Additives.](https://dblp.org/rec/journals/symmetry/HuYDLHT22)
+- 2022: [Pseudo-Stereo for Monocular 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/conf/cvpr/ChenD022) [native school attribution held]
+- 2022: [Pseudo-Stereo for Monocular 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2203-02112)
+- 2022: [Scribble-based Boundary-aware Network for Weakly Supervised Salient Object Detection in Remote Sensing Images.](https://dblp.org/rec/journals/corr/abs-2202-03501)
+- 2022: [Scribble-based boundary-aware network for weakly supervised salient object detection in remote sensing images](https://doi.org/10.1016/j.isprsjprs.2022.07.014) [native school attribution held]
+- 2022: [Self-Distillation for Robust LiDAR Semantic Segmentation in Autonomous Driving.](https://dblp.org/rec/conf/eccv/LiDD22) [native school attribution held]
+- 2022: [Semi-Supervised Cross-Modal Salient Object Detection with U-Structure Networks.](https://dblp.org/rec/journals/corr/abs-2208-04361)
+- 2022: [UAV-based Multi-scale Features Fusion Attention for Fire Detection in Smart City Ecosystems.](https://dblp.org/rec/conf/isc2/HussainDGSM22) [native school attribution held]
+- 2021: [A Human Ear Reconstruction Autoencoder.](https://dblp.org/rec/conf/visapp/SunPD21) [native school attribution held]
+- 2021: [Adversarially robust deepfake media detection using fused convolutional neural network predictions](https://doi.org/10.48550/arxiv.2102.05950) [native school attribution held]
+- 2021: [Adversarially robust deepfake media detection using fused convolutional neural network predictions.](https://dblp.org/rec/journals/corr/abs-2102-05950)
+- 2021: [Anchor-free 3D Single Stage Detector with Mask-Guided Attention for Point Cloud.](https://dblp.org/rec/conf/mm/LiD0021) [native school attribution held]
+- 2021: [Anchor-free 3D Single Stage Detector with Mask-Guided Attention for Point Cloud.](https://dblp.org/rec/journals/corr/abs-2108-03634)
+- 2021: [CpT: Convolutional Point Transformer for 3D Point Cloud Processing](https://doi.org/10.48550/arxiv.2111.10866) [native school attribution held]
+- 2021: [CpT: Convolutional Point Transformer for 3D Point Cloud Processing.](https://dblp.org/rec/journals/corr/abs-2111-10866)
+- 2021: [Focusnet++: Attentive Aggregated Transformations For Efficient And Accurate Medical Image Segmentation.](https://dblp.org/rec/conf/isbi/KaulPDMM21) [native school attribution held]
+- 2021: [From Voxel to Point: IoU-guided 3D Object Detection for Point Cloud with Voxel-to-Point Decoder.](https://dblp.org/rec/conf/mm/LiD0021a) [native school attribution held]
+- 2021: [From Voxel to Point: IoU-guided 3D Object Detection for Point Cloud with Voxel-to-Point Decoder.](https://dblp.org/rec/journals/corr/abs-2108-03648)
+- 2021: [M3DSSD: Monocular 3D Single Stage Object Detector.](https://dblp.org/rec/conf/cvpr/LuoD0021) [native school attribution held]
+- 2021: [M3DSSD: Monocular 3D Single Stage Object Detector.](https://dblp.org/rec/journals/corr/abs-2103-13164)
+- 2021: [P2V-RCNN: Point to Voxel Feature Learning for 3D Object Detection From Point Clouds.](https://dblp.org/rec/journals/access/LiSLZDKDS21) [native school attribution held]
+- 2021: [Penalizing Small Errors Using an Adaptive Logarithmic Loss](https://doi.org/10.1007/978-3-030-68763-2_28) [metadata conflict retained] [native school attribution held]
+- 2021: [Video Transformer for Deepfake Detection with Incremental Learning.](https://dblp.org/rec/conf/mm/KhanD21) [native school attribution held]
+- 2021: [Video Transformer for Deepfake Detection with Incremental Learning.](https://dblp.org/rec/journals/corr/abs-2108-05307)
+- 2021: [Ways to Promote Cross-cultural Adaptation of International Students from Medical Universities in Campus Activities under the Background of Big Data.](https://dblp.org/rec/conf/cipae/DaiZ21a)
+- 2020: [3D IoU-Net: IoU Guided 3D Object Detector for Point Clouds](https://doi.org/10.48550/arxiv.2004.04962) [native school attribution held]
+- 2020: [3D IoU-Net: IoU Guided 3D Object Detector for Point Clouds.](https://dblp.org/rec/journals/corr/abs-2004-04962)
+- 2020: [A Human Ear Reconstruction Autoencoder.](https://dblp.org/rec/journals/corr/abs-2010-03972)
+- 2020: [A Tri-Attention Neural Network Model-BasedRecommendation.](https://dblp.org/rec/journals/complexity/WangYZCMD20)
+- 2020: [C4AV: Learning Cross-Modal Representations from Transformers.](https://dblp.org/rec/conf/eccv/LuoDSD20) [native school attribution held]
+- 2020: [Commands for Autonomous Vehicles by Progressively Stacking Visual-Linguistic Representations.](https://dblp.org/rec/conf/eccv/DaiLDS20) [native school attribution held]
+- 2020: [Nubeam-dedup: a fast and RAM-efficient tool to de-duplicate sequencing reads without mapping.](https://dblp.org/rec/journals/bioinformatics/DaiG20)
+- 2020: [Penalizing Small Errors Using an Adaptive Logarithmic Loss.](https://dblp.org/rec/conf/icpr/KaulPDMM20) [metadata conflict retained]
+- 2020: [Statistical Modeling of Craniofacial Shape and Texture.](https://dblp.org/rec/journals/ijcv/DaiPSD20) [metadata conflict retained]
+- 2019: [Augmenting a 3D morphable model of the human head with high resolution ears.](https://dblp.org/rec/journals/prl/DaiPS19)
+- 2019: [ET-Net: A Generic Edge-aTtention Guidance Network for Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/ZhangFDSP019)
+- 2019: [ET-Net: A Generic Edge-aTtention Guidance Network for Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-1907-10936)
+- 2019: [Intelligent Modeling and Optimization for Smart Energy Hub.](https://dblp.org/rec/journals/tie/LiuZDW19)
+- 2019: [Non-rigid 3D Shape Registration Using an Adaptive Template](https://doi.org/10.1007/978-3-030-11018-5_5) [metadata conflict retained]
+- 2019: [PointAE: Point Auto-Encoder for 3D Statistical Shape and Texture Modelling.](https://dblp.org/rec/conf/iccv/Dai019)
+- 2019: [Statistical Modeling of Craniofacial Shape and Texture](https://doi.org/10.1007/s11263-019-01260-7) [metadata conflict retained]
+- 2018: [A Data-Augmented 3D Morphable Model of the Ear.](https://dblp.org/rec/conf/fgr/DaiPS18)
+- 2018: [A Fast Identification Method for Rotor Flux Density Harmonics and Resulting Rotor Iron Losses of Inverter-Fed Induction Motors.](https://dblp.org/rec/journals/tie/ZhangDZW18)
+- 2018: [A LSTM Based Model for Personalized Context-Aware Citation Recommendation.](https://dblp.org/rec/journals/access/YangZCDMGD18)
+- 2018: [A Novel Personalized Citation Recommendation Approach Based on GAN.](https://dblp.org/rec/conf/ismis/ZhangYCD18)
+- 2018: [Expede Herculem: Learning Multi Labels From Single Label.](https://dblp.org/rec/journals/access/MuDLDCG18)
+- 2018: [Non-rigid 3D Shape Registration Using an Adaptive Template.](https://dblp.org/rec/conf/eccv/DaiPS18) [metadata conflict retained]
+- 2018: [Non-rigid 3D Shape Registration using an Adaptive Template.](https://dblp.org/rec/journals/corr/abs-1803-07973)
+- 2018: [Symmetric Shape Morphing for 3D Face and Head Modelling.](https://dblp.org/rec/conf/fgr/DaiPSD18)
+- 2017: [A 2D Morphable Model of Craniofacial Profile and Its Application to Craniosynostosis.](https://dblp.org/rec/conf/miua/DaiPD17)
+- 2017: [A 3D Morphable Model of Craniofacial Shape and Texture Variation.](https://dblp.org/rec/conf/iccv/DaiPSD17)
+- 2017: [Image Quality Assessment Based on Multi-Order Local Features Description, Modeling and Quantification.](https://dblp.org/rec/journals/ieicet/DingZZD17)
+- 2017: [Modelling of Orthogonal Craniofacial Profiles.](https://dblp.org/rec/journals/jimaging/DaiPD17)
+- 2017: [Multi-document summarization based on sentence cluster using non-negative matrix factorization.](https://dblp.org/rec/journals/jifs/YangCPDM17)
+- 2017: [Symmetry-Factored Statistical Modelling of Craniofacial Shape.](https://dblp.org/rec/conf/iccvw/DaiSPD17)
+- 2016: [Functional Faces: Groupwise Dense Correspondence Using Functional Maps.](https://dblp.org/rec/conf/cvpr/ZhangSDPD16)

@@ -1,0 +1,168 @@
+# Fajri Koto
+
+Canonical PI: Fajri Koto.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.fajrikoto.com/](https://www.fajrikoto.com/).
+
+- 2026: [AMIR-GRPO: Inducing Implicit Preference Signals into GRPO](https://doi.org/10.18653/2026.mathnlp-main.6)
+- 2026: [AMIR-GRPO: Inducing Implicit Preference Signals into GRPO.](https://dblp.org/rec/journals/corr/abs-2601-03661) [native school attribution held]
+- 2026: [CULTURETALK-ID: A Multi-Task Dialogue Benchmark for Cultural Commonsense in Indonesian Local Languages](https://doi.org/10.18653/2026.findings-aacl.147)
+- 2026: [Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning](https://doi.org/10.48448/9g4y-9n16)
+- 2026: [Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning.](https://dblp.org/rec/conf/acl/JiangKDLFFK26) [native school attribution held]
+- 2026: [Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2604-05756)
+- 2026: [Cultural Benchmarking of LLMs in Standard and Dialectal Arabic Dialogues](https://doi.org/10.48448/fgss-7a87)
+- 2026: [Cultural Benchmarking of LLMs in Standard and Dialectal Arabic Dialogues.](https://dblp.org/rec/conf/acl/KautsarAAESAKHE26) [native school attribution held]
+- 2026: [Cultural Benchmarking of LLMs in Standard and Dialectal Arabic Dialogues.](https://dblp.org/rec/journals/corr/abs-2605-00119)
+- 2026: [CultureTalk-ID: A Multi-Task Dialogue Benchmark for Cultural Commonsense in Indonesian Local Languages.](https://dblp.org/rec/journals/corr/abs-2607-21016) [native school attribution held]
+- 2026: [Evaluating Vision-Language and Large Language Models for Automated Student Assessment in Indonesian Classrooms.](https://dblp.org/rec/conf/aied/AisyahKHCK26) [native school attribution held]
+- 2026: [Exploring Language-Agnosticity in Function Vectors: A Case Study in Machine Translation](https://doi.org/10.18653/2026.findings-emnlp.1126)
+- 2026: [Exploring Language-Agnosticity in Function Vectors: A Case Study in Machine Translation.](https://dblp.org/rec/journals/corr/abs-2604-19678)
+- 2026: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning](https://doi.org/10.48448/p301-e222)
+- 2026: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning.](https://dblp.org/rec/conf/acl/XieOTSMZBGPQHSS26)
+- 2026: [Grounding AI-in-Education Development in Teachers' Voices: Findings from a National Survey in Indonesia.](https://dblp.org/rec/journals/corr/abs-2604-01630) [native school attribution held]
+- 2026: [IndoBias: A Dual Track Culturally Grounded Benchmark for LLMs Bias Evaluation in Indonesian Languages.](https://dblp.org/rec/journals/corr/abs-2606-01260) [native school attribution held]
+- 2026: [IndoDialect: A Multi-Dialect Conversational Dataset for Indonesian Local Languages](https://doi.org/10.18653/2026.emnlp-main.978) [native school attribution held]
+- 2026: [Instruction-Guided Poetry Generation in Arabic and Its Dialects](https://doi.org/10.48448/5zjd-cr25)
+- 2026: [Instruction-Guided Poetry Generation in Arabic and Its Dialects.](https://dblp.org/rec/conf/acl/SadallahEAEAFNK26) [native school attribution held]
+- 2026: [Instruction-Guided Poetry Generation in Arabic and Its Dialects.](https://dblp.org/rec/journals/corr/abs-2604-27766)
+- 2026: [Jais 2: A Family of Arabic-Centric Open Large Language Models](https://doi.org/10.18653/2026.emnlp-main.657) [native school attribution held]
+- 2026: [LLMs as Cultural Archives: Cultural Commonsense Knowledge Graph Extraction](https://doi.org/10.48448/m2ty-sd10)
+- 2026: [LLMs as Cultural Archives: Cultural Commonsense Knowledge Graph Extraction.](https://dblp.org/rec/conf/eacl/TongaLGK26)
+- 2026: [LLMs as Cultural Archives: Cultural Commonsense Knowledge Graph Extraction.](https://dblp.org/rec/journals/corr/abs-2601-17971)
+- 2026: [Listen, Correct, and Feed Back: Spoken Pedagogical Feedback Generation.](https://dblp.org/rec/journals/corr/abs-2604-14177) [native school attribution held]
+- 2026: [Low-Resource Safety Failures Are Action Failures, Not Representation Failures](https://doi.org/10.18653/2026.findings-emnlp.287)
+- 2026: [Low-Resource Safety Failures Are Action Failures, Not Representation Failures.](https://dblp.org/rec/journals/corr/abs-2606-01196) [native school attribution held]
+- 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling](https://doi.org/10.48448/zgwe-3m56)
+- 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling.](https://dblp.org/rec/conf/acl/ElsetohyHWWWKA26)
+- 2026: [Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling.](https://dblp.org/rec/journals/corr/abs-2602-10732)
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages](https://doi.org/10.48448/ydr5-5a20)
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages.](https://dblp.org/rec/conf/acl/AlmheiriEPNRKAG26) [native school attribution held]
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2606-02147)
+- 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi](https://doi.org/10.48448/cshb-5w38)
+- 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi.](https://dblp.org/rec/conf/eacl/SinghBSCCDHLJACKBSGKPPP26) [native school attribution held]
+- 2026: [Preserving Fairness and Safety in Quantized LLMs Through Critical Weight Protection](https://doi.org/10.48448/e2ph-9b11)
+- 2026: [Preserving Fairness and Safety in Quantized LLMs Through Critical Weight Protection.](https://dblp.org/rec/conf/acl/HakimWK26) [native school attribution held]
+- 2026: [Preserving Fairness and Safety in Quantized LLMs Through Critical Weight Protection.](https://dblp.org/rec/journals/corr/abs-2601-12033)
+- 2026: [Revisiting Metric Reliability for Fine-grained Evaluation of Machine Translation and Summarization in Indian Languages](https://doi.org/10.48448/87k9-wb68)
+- 2026: [Revisiting Metric Reliability for Fine-grained Evaluation of Machine Translation and Summarization in Indian Languages.](https://dblp.org/rec/conf/acl/YariKKK26)
+- 2026: [Sci-Rho: A Multilingual Visually-Grounded Symbolic Benchmark for STEM Problems.](https://dblp.org/rec/journals/corr/abs-2606-08034) [native school attribution held]
+- 2026: [SeaDialogues: A Multilingual Culturally Grounded Multi-turn Dialogue Dataset on Southeast Asian Languages](https://doi.org/10.21437/wochat.2026-8) [native school attribution held]
+- 2026: [SimuScene: Training and Benchmarking Code Generation to Simulate Physical Scenarios.](https://dblp.org/rec/journals/corr/abs-2602-10840) [metadata conflict retained]
+- 2026: [Simulating Student-Tutor Interactions with LLMs for Multilingual Math Feedback](https://doi.org/10.18653/2026.mathnlp-main.16) [native school attribution held]
+- 2026: [Stereotype Bias in a Bilingual Setting: A Culturally Grounded Evaluation in Kazakhstan](https://doi.org/10.48448/hd8y-5005)
+- 2026: [Stereotype Bias in a Bilingual Setting: A Culturally Grounded Evaluation in Kazakhstan.](https://dblp.org/rec/conf/acl/LaiykOMGKGTNWK26)
+- 2026: [TextAlign: Preference Alignment for Text Rendering with Hierarchical Rewards.](https://dblp.org/rec/journals/corr/abs-2605-19320)
+- 2026: [Training and Benchmarking Code Generation for Physics-Inspired Animations](https://doi.org/10.48550/arxiv.2602.10840) [metadata conflict retained] [native school attribution held]
+- 2025: [AgentFly: Extensible and Scalable Reinforcement Learning for LM Agents.](https://dblp.org/rec/journals/corr/abs-2507-14897) [metadata conflict retained]
+- 2025: [AgentFly: Scaling Agentic Reinforcement Learning with Unified Resource System](https://doi.org/10.48550/arxiv.2507.14897) [metadata conflict retained] [native school attribution held]
+- 2025: [Commonsense Reasoning in Arab Culture.](https://dblp.org/rec/conf/acl/SadallahTAAAQKS25)
+- 2025: [Commonsense Reasoning in Arab Culture.](https://dblp.org/rec/journals/corr/abs-2502-12788)
+- 2025: [Cracking the Code: Multi-domain LLM Evaluation on Real-World Professional Exams in Indonesia.](https://dblp.org/rec/conf/naacl/Koto25) [native school attribution held]
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World](https://doi.org/10.48448/5jca-0z97)
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World.](https://dblp.org/rec/conf/emnlp/AlmheiriEAWNBK25)
+- 2025: [Cross-Cultural Transfer of Commonsense Reasoning in LLMs: Evidence from the Arab World.](https://dblp.org/rec/journals/corr/abs-2509-19265)
+- 2025: [Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia.](https://dblp.org/rec/conf/acl/CahyawijayaLMWF25)
+- 2025: [Crowdsource, Crawl, or Generate? Creating SEA-VL, a Multicultural Vision-Language Dataset for Southeast Asia.](https://dblp.org/rec/journals/corr/abs-2503-07920)
+- 2025: [Culturally-Nuanced Story Generation for Reasoning in Low-Resource Languages: The Case of Javanese and Sundanese](https://doi.org/10.18653/v1/2025.mrl-main.25) [native school attribution held]
+- 2025: [Entropy2Vec: Crosslingual Language Modeling Entropy as End-to-End Learnable Language Representations](https://doi.org/10.18653/v1/2025.mrl-main.29)
+- 2025: [Entropy2Vec: Crosslingual Language Modeling Entropy as End-to-End Learnable Language Representations.](https://dblp.org/rec/journals/corr/abs-2509-05060)
+- 2025: [Evaluating Vision-Language and Large Language Models for Automated Student Assessment in Indonesian Classrooms.](https://dblp.org/rec/journals/corr/abs-2506-04822)
+- 2025: [FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning.](https://dblp.org/rec/journals/corr/abs-2506-02515)
+- 2025: [INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge](https://doi.org/10.48550/arxiv.2411.19799) [metadata conflict retained]
+- 2025: [INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge.](https://dblp.org/rec/conf/iclr/RomanouFSNSMACH25)
+- 2025: [IndoSafety: Culturally Grounded Safety for LLMs in Indonesian Languages.](https://dblp.org/rec/conf/emnlp/AzmiKWK25) [native school attribution held]
+- 2025: [IndoSafety: Culturally Grounded Safety for LLMs in Indonesian Languages.](https://dblp.org/rec/journals/corr/abs-2506-02573)
+- 2025: [Instruction Tuning on Public Government and Cultural Data for Low-Resource Language: a Case Study in Kazakh.](https://dblp.org/rec/conf/acl/LaiykOJGWNK25) [native school attribution held]
+- 2025: [Instruction Tuning on Public Government and Cultural Data for Low-Resource Language: a Case Study in Kazakh.](https://dblp.org/rec/journals/corr/abs-2502-13647)
+- 2025: [KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan.](https://dblp.org/rec/conf/acl/TogmanovMTMGSXW25) [native school attribution held]
+- 2025: [KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan.](https://dblp.org/rec/journals/corr/abs-2502-12829)
+- 2025: [LLM360 K2: Building a 65B 360-Open-Source Large Language Model from Scratch.](https://dblp.org/rec/journals/corr/abs-2501-07124) [native school attribution held]
+- 2025: [Language Surgery in Multilingual Large Language Models](https://doi.org/10.18653/v1/2025.mrl-main.30) [native school attribution held]
+- 2025: [Language Surgery in Multilingual Large Language Models.](https://dblp.org/rec/journals/corr/abs-2506-12450)
+- 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
+- 2025: [Llama-3-Nanda-10B-Chat: An Open Generative Large Language Model for Hindi.](https://dblp.org/rec/journals/corr/abs-2504-06011) [native school attribution held]
+- 2025: [Llama-3.1-Sherkala-8B-Chat: An Open Large Language Model for Kazakh.](https://dblp.org/rec/journals/corr/abs-2503-01493) [metadata conflict retained]
+- 2025: [Parallel Tokenizers: Rethinking Vocabulary Design for Cross-Lingual Transfer.](https://dblp.org/rec/journals/corr/abs-2510-06128)
+- 2025: [Qorgau: Evaluating LLM Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/journals/corr/abs-2502-13640)
+- 2025: [Qorǵau: Evaluating Safety in Kazakh-Russian Bilingual Contexts.](https://dblp.org/rec/conf/acl/GoloburdaLTWTMS25) [native school attribution held]
+- 2025: [Revisiting Metric Reliability for Fine-grained Evaluation of Machine Translation and Summarization in Indian Languages.](https://dblp.org/rec/journals/corr/abs-2510-07061)
+- 2025: [Role-Aware Language Models for Secure and Contextualized Access Control in Organizations](https://doi.org/10.48448/c9dk-rb48)
+- 2025: [Role-Aware Language Models for Secure and Contextualized Access Control in Organizations.](https://dblp.org/rec/conf/ijcnlp/AlmheiriKSTVKK25)
+- 2025: [Role-Aware Language Models for Secure and Contextualized Access Control in Organizations.](https://dblp.org/rec/journals/corr/abs-2507-23465)
+- 2025: [SEADialogues: A Multilingual Culturally Grounded Multi-turn Dialogue Dataset on Southeast Asian Languages.](https://dblp.org/rec/journals/corr/abs-2508-07069)
+- 2025: [Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs.](https://dblp.org/rec/journals/corr/abs-2502-12982) [native school attribution held]
+- 2025: [Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting](https://doi.org/10.48550/arxiv.2503.01493) [metadata conflict retained] [native school attribution held]
+- 2025: [Simulating LLM-to-LLM Tutoring for Multilingual Math Feedback.](https://dblp.org/rec/journals/corr/abs-2506-04920)
+- 2025: [Simulating Training Data Leakage in Multiple-Choice Benchmarks for LLM Evaluation](https://doi.org/10.18653/v1/2025.eval4nlp-1.3) [native school attribution held]
+- 2025: [Simulating Training Data Leakage in Multiple-Choice Benchmarks for LLM Evaluation](https://doi.org/10.48448/gm9a-wf41)
+- 2025: [Simulating Training Data Leakage in Multiple-Choice Benchmarks for LLM Evaluation.](https://dblp.org/rec/journals/corr/abs-2505-24263)
+- 2025: [Synthetic Data Generation for Culturally Nuanced Commonsense Reasoning in Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2502-12932)
+- 2025: [Unveiling Cultural Blind Spots: Analyzing the Limitations of mLLMs in Procedural Text Comprehension.](https://dblp.org/rec/conf/acl/YariK25) [native school attribution held]
+- 2025: [Unveiling Cultural Blind Spots: Analyzing the Limitations of mLLMs in Procedural Text Comprehension.](https://dblp.org/rec/journals/corr/abs-2502-14315)
+- 2025: [Vision Language Models are Confused Tourists.](https://dblp.org/rec/journals/corr/abs-2511-17004)
+- 2025: [What Do Indonesians Really Need from Language Technology? A Nationwide Survey.](https://dblp.org/rec/conf/emnlp/KautsarSWK25) [native school attribution held]
+- 2025: [What Do Indonesians Really Need from Language Technology? A Nationwide Survey.](https://dblp.org/rec/journals/corr/abs-2506-07506)
+- 2024: [ArabicMMLU: Assessing Massive Multitask Language Understanding in Arabic.](https://dblp.org/rec/conf/acl/Koto0SDSAAASSHN24) [native school attribution held]
+- 2024: [ArabicMMLU: Assessing Massive Multitask Language Understanding in Arabic.](https://dblp.org/rec/journals/corr/abs-2402-12840)
+- 2024: [Are Multilingual LLMs Culturally-Diverse Reasoners? An Investigation into Multicultural Proverbs and Sayings.](https://dblp.org/rec/conf/naacl/LiuKBG24) [native school attribution held]
+- 2024: [CMMLU: Measuring massive multitask language understanding in Chinese.](https://dblp.org/rec/conf/acl/0002ZKY0GDB24)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark](https://doi.org/10.52202/079017-0366)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/conf/nips/RomeroLWGMPOVBJ24)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/journals/corr/abs-2406-05967)
+- 2024: [Cendol: Open Instruction-tuned Generative Large Language Models for Indonesian Languages.](https://dblp.org/rec/conf/acl/CahyawijayaLKPC24)
+- 2024: [Cendol: Open Instruction-tuned Generative Large Language Models for Indonesian Languages.](https://dblp.org/rec/journals/corr/abs-2404-06138)
+- 2024: [Cracking the Code: Multi-domain LLM Evaluation on Real-World Professional Exams in Indonesia.](https://dblp.org/rec/journals/corr/abs-2409-08564)
+- 2024: [INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge.](https://dblp.org/rec/journals/corr/abs-2411-19799) [metadata conflict retained]
+- 2024: [IndoCulture: Exploring Geographically Influenced Cultural Commonsense Reasoning Across Eleven Indonesian Provinces.](https://dblp.org/rec/journals/tacl/KotoMAB24) [native school attribution held]
+- 2024: [IndoCulture: Exploring Geographically-Influenced Cultural Commonsense Reasoning Across Eleven Indonesian Provinces.](https://dblp.org/rec/journals/corr/abs-2404-01854)
+- 2024: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/journals/corr/abs-2412-18551)
+- 2024: [SEACrowd: A Multilingual Multimodal Data Hub and Benchmark Suite for Southeast Asian Languages.](https://dblp.org/rec/conf/emnlp/LoveniaMAMSAFMI24) [native school attribution held]
+- 2024: [SEACrowd: A Multilingual Multimodal Data Hub and Benchmark Suite for Southeast Asian Languages.](https://dblp.org/rec/journals/corr/abs-2406-10118)
+- 2024: [Zero-shot Sentiment Analysis in Low-Resource Languages Using a Multilingual Sentiment Lexicon.](https://dblp.org/rec/conf/eacl/KotoBTGB24) [native school attribution held]
+- 2024: [Zero-shot Sentiment Analysis in Low-Resource Languages Using a Multilingual Sentiment Lexicon.](https://dblp.org/rec/journals/corr/abs-2402-02113)
+- 2023: [Are Multilingual LLMs Culturally-Diverse Reasoners? An Investigation into Multicultural Proverbs and Sayings.](https://dblp.org/rec/journals/corr/abs-2309-08591)
+- 2023: [Bactrian-X : A Multilingual Replicable Instruction-Following Model with Low-Rank Adaptation.](https://dblp.org/rec/journals/corr/abs-2305-15011) [metadata conflict retained]
+- 2023: [Bactrian-X: Multilingual Replicable Instruction-Following Models with Low-Rank Adaptation](https://doi.org/10.48550/arxiv.2305.15011) [metadata conflict retained]
+- 2023: [CMMLU: Measuring massive multitask language understanding in Chinese.](https://dblp.org/rec/journals/corr/abs-2306-09212)
+- 2023: [Jais and Jais-chat: Arabic-Centric Foundation and Instruction-Tuned Open Generative Large Language Models.](https://dblp.org/rec/journals/corr/abs-2308-16149)
+- 2023: [LLM360: Towards Fully Transparent Open-Source LLMs.](https://dblp.org/rec/journals/corr/abs-2312-06550)
+- 2023: [Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU.](https://dblp.org/rec/conf/emnlp/KotoA0B23)
+- 2023: [Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU.](https://dblp.org/rec/journals/corr/abs-2310-04928)
+- 2023: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/conf/acl/CahyawijayaLAWW23)
+- 2023: [NusaWrites: Constructing High-Quality Corpora for Underrepresented and Extremely Low-Resource Languages.](https://dblp.org/rec/conf/ijcnlp/CahyawijayaLKADOALSCLWMWMAPF23)
+- 2023: [NusaWrites: Constructing High-Quality Corpora for Underrepresented and Extremely Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2309-10661)
+- 2023: [NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.](https://dblp.org/rec/conf/eacl/WinataACMKRKMPF23)
+- 2022: [Context-Aware Sentence Classification in Evidence-Based Medicine.](https://dblp.org/rec/conf/acl-alta/FangK22)
+- 2022: [FFCI: A Framework for Interpretable Automatic Evaluation of Summarization.](https://dblp.org/rec/journals/jair/KotoBL22)
+- 2022: [LipKey: A Large-Scale News Dataset for Absent Keyphrases Generation and Abstractive Summarization.](https://dblp.org/rec/conf/coling/KotoBL22)
+- 2022: [NusaCrowd: A Call for Open and Reproducible NLP Research in Indonesian Languages.](https://dblp.org/rec/journals/corr/abs-2207-10524)
+- 2022: [NusaCrowd: Open Source Initiative for Indonesian NLP Resources.](https://dblp.org/rec/journals/corr/abs-2212-09648)
+- 2022: [NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages.](https://dblp.org/rec/journals/corr/abs-2205-15960)
+- 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/conf/acl/AjiWKCRMKMPBLR22)
+- 2022: [One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia.](https://dblp.org/rec/journals/corr/abs-2203-13357)
+- 2021: [Discourse Probing of Pretrained Language Models.](https://dblp.org/rec/conf/naacl/KotoLB21)
+- 2021: [Discourse Probing of Pretrained Language Models.](https://dblp.org/rec/journals/corr/abs-2104-05882)
+- 2021: [Evaluating the Efficacy of Summarization Evaluation across Languages.](https://dblp.org/rec/conf/acl/KotoLB21)
+- 2021: [Evaluating the Efficacy of Summarization Evaluation across Languages.](https://dblp.org/rec/journals/corr/abs-2106-01478)
+- 2021: [Handling Variance of Pretrained Language Models in Grading Evidence in the Medical Literature.](https://dblp.org/rec/conf/acl-alta/KotoF21)
+- 2021: [IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.](https://dblp.org/rec/conf/emnlp/KotoLB21)
+- 2021: [IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization.](https://dblp.org/rec/journals/corr/abs-2109-04607)
+- 2021: [Top-down Discourse Parsing via Sequence Labelling.](https://dblp.org/rec/conf/eacl/KotoLB21)
+- 2021: [Top-down Discourse Parsing via Sequence Labelling.](https://dblp.org/rec/journals/corr/abs-2102-02080)
+- 2020: [FFCI: A Framework for Interpretable Automatic Evaluation of Summarization.](https://dblp.org/rec/journals/corr/abs-2011-13662)
+- 2020: [IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP.](https://dblp.org/rec/conf/coling/KotoRLB20)
+- 2020: [IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP.](https://dblp.org/rec/journals/corr/abs-2011-00677)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization](https://doi.org/10.48550/arxiv.2011.00679)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization.](https://dblp.org/rec/conf/ijcnlp/KotoLB20)
+- 2020: [Liputan6: A Large-scale Indonesian Dataset for Text Summarization.](https://dblp.org/rec/journals/corr/abs-2011-00679)
+- 2020: [Towards Computational Linguistics in Minangkabau Language: Studies on Sentiment Analysis and Machine Translation](https://doi.org/10.48550/arxiv.2009.09309)
+- 2020: [Towards Computational Linguistics in Minangkabau Language: Studies on Sentiment Analysis and Machine Translation.](https://dblp.org/rec/conf/paclic/KotoK20)
+- 2019: [Improved Document Modelling with a Neural Discourse Parser](https://doi.org/10.48550/arxiv.1911.06919)
+- 2019: [Improved Document Modelling with a Neural Discourse Parser.](https://dblp.org/rec/conf/acl-alta/KotoLB19)
+- 2017: [Inset lexicon: Evaluation of a word list for Indonesian sentiment analysis in microblogs.](https://dblp.org/rec/conf/ialp/KotoR17)
+- 2016: [A Publicly Available Indonesian Corpora for Automatic Abstractive and Extractive Chat Summarization](https://doi.org/10.63317/2rsbv27jgyr7)
+- 2016: [A Publicly Available Indonesian Corpora for Automatic Abstractive and Extractive Chat Summarization.](https://dblp.org/rec/conf/lrec/Koto16)

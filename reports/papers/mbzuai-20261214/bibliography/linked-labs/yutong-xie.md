@@ -1,0 +1,236 @@
+# Yutong Xie
+
+Canonical PI: Yutong Xie.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://ytongxie.github.io/](https://ytongxie.github.io/).
+
+- 2026: [A High Magnifications Histopathology Image Dataset for Oral Squamous Cell Carcinoma Diagnosis and Prognosis](https://doi.org/10.1038/s41597-026-06736-z) [native school attribution held]
+- 2026: [A Machine Learning Approach to Predict Biological Age and Its Longitudinal Drivers](https://doi.org/10.5220/0014414500004070) [native school attribution held]
+- 2026: [A Machine Learning Approach to Predict Biological Age and Its Longitudinal Drivers.](https://dblp.org/rec/conf/biostec/DunbayevaLXR26)
+- 2026: [A Survey of Medical Vision-and-Language Applications and Their Techniques](https://doi.org/10.1007/s11263-026-02973-2)
+- 2026: [A comprehensive analysis of Mamba for 3D volumetric medical image segmentation.](https://dblp.org/rec/journals/pr/WangXCZW26) [metadata conflict retained]
+- 2026: [ARTEMIS: Agent-guided Reliability-aware Temporal Mask Evolution for Imperfectly Supervised Video Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2606-20161) [native school attribution held]
+- 2026: [AURORA: Adaptive Unified Representation for Robust Ultrasound Analysis.](https://dblp.org/rec/journals/corr/abs-2603-19364)
+- 2026: [An expert-level generalist AI for abdominal CT diagnosis](https://doi.org/10.1126/science.aec6129) [native school attribution held]
+- 2026: [Attention-Based Prototype Calibration for Multi-Rater Few-Shot Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2606-16325)
+- 2026: [Attention-Based Prototype Calibration for Multi-rater Few-Shot Medical Image Segmentation](https://doi.org/10.1007/978-3-032-38085-2_4) [native school attribution held]
+- 2026: [Aurora: Adaptive Unified Representation for Robust Ultrasound Analysis.](https://dblp.org/rec/conf/isbi/KhanTSSXBK26) [native school attribution held]
+- 2026: [Beyond the Foreground: FOV-Aware Polyp Image Synthesis via Lesion-Guided Adaptive Mucosal Context Propagation](https://doi.org/10.48550/arxiv.2609.19966) [native school attribution held]
+- 2026: [Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations.](https://dblp.org/rec/journals/corr/abs-2604-04863) [native school attribution held]
+- 2026: [Bidirectional Anatomy-Aware Post-Training for Longitudinal Chest X-Ray Progression Modeling](https://doi.org/10.1007/978-3-032-38172-9_8) [native school attribution held]
+- 2026: [CA-GCL: Cross-Anatomy Global-Local Contrastive Learning for Robust 3D Medical Image Understanding.](https://dblp.org/rec/journals/corr/abs-2605-13544) [native school attribution held]
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4) [native school attribution held]
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2602-22821)
+- 2026: [Can Experts Adapt Without Training? On Test-Time Modality Generalization in MVLMs](https://doi.org/10.1007/978-3-032-38072-2_7) [native school attribution held]
+- 2026: [Can Experts Adapt Without Training? On Test-Time Modality Generalization in MVLMs.](https://dblp.org/rec/journals/corr/abs-2607-16726)
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11) [native school attribution held]
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2603-01124)
+- 2026: [Contact sensitization to hair care allergens in scalp seborrheic dermatitis: associations with disease severity and microbiota profiles](https://doi.org/10.3389/falgy.2026.1862176)
+- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9) [native school attribution held]
+- 2026: [DoAtlas-1: A Causal Compilation Paradigm for Clinical AI.](https://dblp.org/rec/journals/corr/abs-2602-19158)
+- 2026: [Efficacy and Facial Microbiome Modulation of 30% Supramolecular Salicylic Acid versus Topical Fusidic Acid in Mild-to-Moderate Acne Vulgaris: A Randomized Comparative Study](https://doi.org/10.21203/rs.3.rs-10247435/v1)
+- 2026: [Geographic environment drives region-specific skin microbiome remodeling associated with seborrheic dermatitis between plateau and plain regions in China](https://doi.org/10.1016/j.jid.2026.09.334)
+- 2026: [Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?](https://doi.org/10.48550/arxiv.2608.23074) [native school attribution held]
+- 2026: [Harnessing Text Insights With Visual Alignment for Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZengLLXWZX26) [metadata conflict retained]
+- 2026: [Image-Guided Liver Tumor Synthesis](https://doi.org/10.1007/978-3-032-09513-8_59) [metadata conflict retained] [native school attribution held]
+- 2026: [MMCLIP: Cross-Modal Attention Masked Modelling for Medical Language-Image Pre-Training.](https://dblp.org/rec/conf/acl/WuXZPCCW26) [native school attribution held]
+- 2026: [MedCutMix: A Data-Centric Approach to Improve Radiology Vision-Language Pre-Training with Disease Awareness](https://doi.org/10.1109/icassp55912.2026.11462043) [native school attribution held]
+- 2026: [MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage.](https://dblp.org/rec/journals/corr/abs-2603-23501) [native school attribution held]
+- 2026: [MedObvious: Exposing the Medical Moravec’s Paradox in VLMs via Clinical Triage](https://doi.org/10.1007/978-3-032-38059-3_33)
+- 2026: [Medical Knowledge-Guided Fusion of Holistic Hospital Data for Tumor Survival Analysis](https://doi.org/10.1007/978-3-032-38172-9_41) [native school attribution held]
+- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32) [native school attribution held]
+- 2026: [SAM-Aware Test-Time Adaptation for Universal Medical Image Segmentation](https://doi.org/10.1109/tip.2026.3732647) [native school attribution held]
+- 2026: [See Fair, Speak Truth: Equitable Attention Improves Grounding and Reduces Hallucination in Vision-Language Alignment.](https://dblp.org/rec/journals/corr/abs-2604-09749) [native school attribution held]
+- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained] [native school attribution held]
+- 2026: [Super-Generalist: Towards Comprehensive and Accurate Medical Image Understanding via Generalist-Specialist Synergy.](https://dblp.org/rec/journals/corr/abs-2607-09135)
+- 2026: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/conf/acl/WuTLHXJGXR26) [native school attribution held]
+- 2026: [Time-Grounded Clinical Prediction from Longitudinal Multimodal Patient Histories](https://doi.org/10.1007/978-3-032-38172-9_61) [native school attribution held]
+- 2026: [Towards Generalizable Clinical Knowledge Discovery for Radiology Report Generation](https://doi.org/10.1007/978-3-032-09513-8_37) [metadata conflict retained] [native school attribution held]
+- 2026: [TriALS: Triphasic-Aided Liver Lesion Segmentation Benchmark in Non-Contrast CT.](https://dblp.org/rec/journals/corr/abs-2605-16572) [native school attribution held]
+- 2026: [Unpaired multi-modal multi-label learning for detecting endometriosis signs.](https://dblp.org/rec/journals/artmed/ZhangWXTKLCAHC26) [native school attribution held]
+- 2025: [A Comprehensive Analysis of Mamba for 3D Volumetric Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2503-19308)
+- 2025: [A High Magnifications Histopathology Image Dataset for Oral Squamous Cell Carcinoma Diagnosis and Prognosis.](https://dblp.org/rec/journals/corr/abs-2507-16360)
+- 2025: [A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making.](https://dblp.org/rec/conf/emnlp/WuHDQRX25) [native school attribution held]
+- 2025: [A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making.](https://dblp.org/rec/journals/corr/abs-2509-14998)
+- 2025: [A Machine Learning Approach to Predict Biological Age and its Longitudinal Drivers.](https://dblp.org/rec/journals/corr/abs-2508-09747)
+- 2025: [A Multimodal and Multi-centric Head and Neck Cancer Dataset for Segmentation, Diagnosis and Outcome Prediction.](https://dblp.org/rec/journals/corr/abs-2509-00367) [native school attribution held]
+- 2025: [A Novel Perspective for Multi-Modal Multi-Label Skin Lesion Classification.](https://dblp.org/rec/conf/wacv/Zhang00AH025)
+- 2025: [A Smart Rehabilitation Glove Based on Shape-Memory Alloys for Stroke Recovery](https://doi.org/10.3390/app15137266)
+- 2025: [A comprehensive analysis of Mamba for 3D volumetric medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112701) [metadata conflict retained] [native school attribution held]
+- 2025: [AI Behavioral Science](https://doi.org/10.2139/ssrn.5395006)
+- 2025: [ATR-Bench: A Federated Learning Benchmark for Adaptation, Trust, and Reasoning](https://doi.org/10.48550/arxiv.2505.16850) [native school attribution held]
+- 2025: [Advances in attention mechanisms for medical image segmentation.](https://dblp.org/rec/journals/csr/ZhangCYGCCWXX25)
+- 2025: [Angle Metric Learning for Discriminative Features on Vehicle Re‐Identification](https://doi.org/10.1049/cvi2.70015)
+- 2025: [Be.FM: Open Foundation Models for Human Behavior](https://doi.org/10.2139/ssrn.5274559)
+- 2025: [Brain organoids and genome editing: A new era in understanding human brain development and disorders](https://doi.org/10.4103/nrr.nrr-d-24-01546)
+- 2025: [Consistency-Guided Differential Decoding for Enhancing Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZengXLLZX25) [metadata conflict retained]
+- 2025: [Filling in the Missing Piece: Advancing Automated Radiology Report Generation with Clinical Insights.](https://dblp.org/rec/conf/dicta/WangCXW25) [native school attribution held]
+- 2025: [Geometric Imbalance in Semi-Supervised Node Classification.](https://dblp.org/rec/conf/nips/YanZLYYZDXH25)
+- 2025: [Harnessing Text Insights With Visual Alignment for Medical Image Segmentation](https://doi.org/10.1109/tmi.2025.3601359) [metadata conflict retained] [native school attribution held]
+- 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/conf/bibm/MenonFLAXAR25) [native school attribution held]
+- 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/journals/corr/abs-2508-07127)
+- 2025: [Image-Guided Liver Tumor Synthesis.](https://dblp.org/rec/conf/mlmi-ws/YeCCX25) [metadata conflict retained]
+- 2025: [In-store Features and Healthy Food Availability Among Small Corner and Convenience Stores Serving Urban and Rural Maryland Communities](https://doi.org/10.1007/s10900-025-01461-x)
+- 2025: [Instance-dependent Label Distribution Estimation for Learning with Label Noise.](https://dblp.org/rec/journals/ijcv/LiaoHXX25) [metadata conflict retained]
+- 2025: [Interpreting Chest X-rays Like a Radiologist: A Benchmark with Clinical Reasoning.](https://dblp.org/rec/journals/corr/abs-2505-23143) [native school attribution held]
+- 2025: [Lang2Morph: Language-Driven Morphological Design of Robotic Hands.](https://dblp.org/rec/journals/corr/abs-2509-18937)
+- 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/conf/acl/XueTHLHLLXZF0RG25)
+- 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/journals/corr/abs-2502-11903)
+- 2025: [MedCutMix: A Data-Centric Approach to Improve Radiology Vision-Language Pre-training with Disease Awareness.](https://dblp.org/rec/journals/corr/abs-2509-16673)
+- 2025: [MedMask: A Self-supervised Vision Foundation Model for Breast Cancer Detection Using Mammograms.](https://dblp.org/rec/conf/miccai/AshrafSPKXB25) [native school attribution held]
+- 2025: [Mixture of experts leveraging Informer and LSTM variants for enhanced daily streamflow forecasting](https://doi.org/10.1016/j.jhydrol.2025.132737)
+- 2025: [MoE-Enhanced-TTT: Advancing Medical Image Segmentation.](https://dblp.org/rec/conf/dicta/ChenWX25) [native school attribution held]
+- 2025: [NavBench: Probing Multimodal Large Language Models for Embodied Navigation](https://doi.org/10.52202/085713-3188)
+- 2025: [NavBench: Probing Multimodal Large Language Models for Embodied Navigation.](https://dblp.org/rec/conf/nips/QiaoHLAZXWW25)
+- 2025: [NavBench: Probing Multimodal Large Language Models for Embodied Navigation.](https://dblp.org/rec/journals/corr/abs-2506-01031)
+- 2025: [PICK: Predict and Mask for Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/journals/ijcv/ZengLXX25)
+- 2025: [PathoHR: Breast Cancer Survival Prediction on High-Resolution Pathological Images.](https://dblp.org/rec/journals/corr/abs-2503-17970)
+- 2025: [PedCLIP: A Vision-Language Model for Pediatric X-Rays with Mixture of Body Part Experts.](https://dblp.org/rec/conf/miccai/HuySTXCNGLPFLGTHVLP25) [native school attribution held]
+- 2025: [Process-Aware Digital Twins by Deep Learning for DUV Photolithography and Plasma Etch](https://doi.org/10.1109/tsm.2025.3582194)
+- 2025: [Process-Aware Digital Twins for Nanofabrication Processes](https://doi.org/10.1109/asmc64512.2025.11010332)
+- 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization](https://doi.org/10.5281/zenodo.17022556) [native school attribution held]
+- 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2510-22630)
+- 2025: [SAM-aware Test-time Adaptation for Universal Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2506-05221)
+- 2025: [Seeing the Trees for the Forest: Rethinking Weakly-Supervised Medical Visual Grounding.](https://dblp.org/rec/conf/iccv/HuyHXQCNTPHLTVP25) [native school attribution held]
+- 2025: [Seeing the Trees for the Forest: Rethinking Weakly-Supervised Medical Visual Grounding.](https://dblp.org/rec/journals/corr/abs-2505-15123)
+- 2025: [Segment Together: A Versatile Paradigm for Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZengXLLWX25)
+- 2025: [SelfAI: A self-directed framework for long-horizon scientific discovery](https://doi.org/10.48550/arxiv.2512.00403) [metadata conflict retained] [native school attribution held]
+- 2025: [SelfAI: Building a Self-Training AI System with LLM Agents.](https://dblp.org/rec/journals/corr/abs-2512-00403) [metadata conflict retained]
+- 2025: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification.](https://dblp.org/rec/conf/miccai/DukreDXR25) [metadata conflict retained]
+- 2025: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/journals/corr/abs-2505-18283)
+- 2025: [Towards Generalizable Clinical Knowledge Discovery for Radiology Report Generation.](https://dblp.org/rec/conf/mlmi-ws/ChenCPWCX25) [metadata conflict retained]
+- 2025: [TransPrune: Token Transition Pruning for Efficient Large Vision-Language Model.](https://dblp.org/rec/journals/corr/abs-2507-20630) [native school attribution held]
+- 2025: [UD-Mamba: A pixel-level uncertainty-driven Mamba model for medical image segmentation.](https://dblp.org/rec/journals/corr/abs-2502-02024) [native school attribution held]
+- 2025: [Unpaired multi-modal training and single-modal testing for detecting signs of endometriosis.](https://dblp.org/rec/journals/cmig/ZhangWBSXTKCLAHC25) [native school attribution held]
+- 2025: [X-Gen: Enhancing Radiology Report Generation via LLM-Driven Data Augmentation and Decoupled Training.](https://dblp.org/rec/conf/dicta/WangCTKYXW25) [native school attribution held]
+- 2024: [A Novel Perspective for Multi-modal Multi-label Skin Lesion Classification.](https://dblp.org/rec/journals/corr/abs-2409-12390)
+- 2024: [A Survey of Medical Vision-and-Language Applications and Their Techniques.](https://dblp.org/rec/journals/corr/abs-2411-12195)
+- 2024: [A Turing test of whether AI chatbots are behaviorally similar to humans](https://doi.org/10.1073/pnas.2313925121)
+- 2024: [A human-in-the-loop method for pulmonary nodule detection in CT scans.](https://dblp.org/rec/journals/visintelligence/ZengXLX24)
+- 2024: [A hybrid model for monthly runoff forecasting based on mixed signal processing and machine learning](https://doi.org/10.1007/s11356-024-35528-4)
+- 2024: [Act Like a Radiologist: Radiology Report Generation Across Anatomical Regions.](https://dblp.org/rec/conf/accv/ChenXWCATCW24)
+- 2024: [AdaCBM: An Adaptive Concept Bottleneck Model for Explainable and Accurate Diagnosis.](https://dblp.org/rec/conf/miccai/ChowdhuryPLTXHVL24)
+- 2024: [AdaCBM: An Adaptive Concept Bottleneck Model for Explainable and Accurate Diagnosis.](https://dblp.org/rec/journals/corr/abs-2408-02001)
+- 2024: [Associations Between the Food Retail Environment and Healthy Food Availability Among Urban Versus Rural Maryland Corner and Convenience Stores](https://doi.org/10.1016/j.cdnut.2024.102400)
+- 2024: [CAPE: CAM as a Probabilistic Ensemble for Enhanced DNN Interpretation.](https://dblp.org/rec/conf/cvpr/ChowdhuryLPTXHR24)
+- 2024: [CAPE: CAM as a Probabilistic Ensemble for Enhanced DNN Interpretation.](https://dblp.org/rec/journals/corr/abs-2404-02388)
+- 2024: [CR-IFSSL: Imbalanced Federated Semi-Supervised Learning with Class Rebalancing](https://doi.org/10.1007/978-981-97-4393-3_33)
+- 2024: [Consistency-Guided Differential Decoding for Enhancing Semi-Supervised Medical Image Segmentation](https://doi.org/10.1109/tmi.2024.3429340) [metadata conflict retained]
+- 2024: [Continual Self-Supervised Learning: Towards Universal Multi-Modal Medical Data Representation Learning.](https://dblp.org/rec/conf/cvpr/YeXZC0024)
+- 2024: [Dataset, Challenge, and Evaluation for Tumor Segmentation Variability.](https://dblp.org/rec/conf/mm/0001XLW024)
+- 2024: [Decomposing Disease Descriptions for Enhanced Pathology Detection: A Multi-Aspect Vision-Language Pre-Training Framework.](https://dblp.org/rec/conf/cvpr/PhanXQLL0L0TV24)
+- 2024: [Decomposing Disease Descriptions for Enhanced Pathology Detection: A Multi-Aspect Vision-Language Pre-training Framework.](https://dblp.org/rec/journals/corr/abs-2403-07636)
+- 2024: [Emotional Analysis of English Text Based on Deep Learning and Application of Emotional Education](https://doi.org/10.1007/978-981-97-5184-6_22)
+- 2024: [Inconsistent Monthly Runoff Prediction Models Using Mutation Tests and Machine Learning](https://doi.org/10.1007/s11269-024-03911-y)
+- 2024: [Instance-dependent Label Distribution Estimation for Learning with Label Noise](https://doi.org/10.1007/s11263-024-02299-x) [metadata conflict retained]
+- 2024: [MedUniSeg: 2D and 3D Medical Image Segmentation via a Prompt-driven Universal Model.](https://dblp.org/rec/journals/corr/abs-2410-05905)
+- 2024: [Modeling annotator preference and stochastic annotation error for medical image segmentation.](https://dblp.org/rec/journals/mia/LiaoHXX24) [metadata conflict retained]
+- 2024: [Optimal river basin water resources allocation considering multiple water sources joint scheduling: A bi-level multi-objective programming with copula-based interval-bistochastic information](https://doi.org/10.1016/j.cie.2024.110388)
+- 2024: [PairAug: What Can Augmented Image-Text Pairs Do for Radiology?](https://dblp.org/rec/conf/cvpr/XieCWTLKHKXW24)
+- 2024: [PairAug: What Can Augmented Image-Text Pairs Do for Radiology?](https://dblp.org/rec/journals/corr/abs-2404-04960)
+- 2024: [Quantitative Comparison of Simulation and Experiment Enabling a Lithography Digital Twin](https://doi.org/10.1109/tsm.2024.3427409)
+- 2024: [ReFs: A hybrid pre-training paradigm for 3D medical image segmentation.](https://dblp.org/rec/journals/mia/XieZLWYVX24) [metadata conflict retained]
+- 2024: [Reciprocal Collaboration for Semi-supervised Medical Image Classification.](https://dblp.org/rec/conf/miccai/ZengLXLMX24)
+- 2024: [Rethinking masked image modelling for medical image representation.](https://dblp.org/rec/journals/mia/XieGHZXW24)
+- 2024: [Robust semi-supervised learning with reciprocal weighted mixing distribution alignment](https://doi.org/10.1016/j.engappai.2024.109185)
+- 2024: [Spot the Difference: Difference Visual Question Answering with Residual Alignment.](https://dblp.org/rec/conf/miccai/LuXZLWX24)
+- 2024: [Structural Attention: Rethinking Transformer for Unpaired Medical Image Synthesis.](https://dblp.org/rec/conf/miccai/PhanXZQLPPVT24)
+- 2024: [Structural Attention: Rethinking Transformer for Unpaired Medical Image Synthesis.](https://dblp.org/rec/journals/corr/abs-2406-18967)
+- 2024: [Touchstone Benchmark: Are We on the Right Way for Evaluating AI Algorithms for Medical Segmentation?](https://dblp.org/rec/conf/nips/BassiLTIWCCKRHY24)
+- 2024: [Touchstone Benchmark: Are We on the Right Way for Evaluating AI Algorithms for Medical Segmentation?](https://dblp.org/rec/journals/corr/abs-2411-03670)
+- 2024: [Touchstone Benchmark: Are We on the Right Way for Evaluating AI Algorithms for Medical Segmentation?](https://doi.org/10.52202/079017-0485)
+- 2024: [TransUNet: Rethinking the U-Net architecture design for medical image segmentation through the lens of transformers.](https://dblp.org/rec/journals/mia/ChenMLLYWLXAWLZXLYZ24)
+- 2024: [UniMiSS+: Universal Medical Self-Supervised Learning From Cross-Dimensional Unpaired Data.](https://dblp.org/rec/journals/pami/XieZXW24)
+- 2024: [XLIP: Cross-modal Attention Masked Modelling for Medical Language-Image Pre-Training.](https://dblp.org/rec/journals/corr/abs-2407-19546)
+- 2023: [3D TransUNet: Advancing Medical Image Segmentation through Vision Transformers.](https://dblp.org/rec/journals/corr/abs-2310-07781)
+- 2023: [AR2PNET: an adversarially robust re-weighting prototypical network for few-shot learning](https://doi.org/10.1504/ijes.2023.136376)
+- 2023: [Attention Mechanisms in Medical Image Segmentation: A Survey.](https://dblp.org/rec/journals/corr/abs-2305-17937)
+- 2023: [BHSD: A 3D Multi-Class Brain Hemorrhage Segmentation Dataset.](https://dblp.org/rec/journals/corr/abs-2308-11298)
+- 2023: [BHSD: A 3D Multi-class Brain Hemorrhage Segmentation Dataset.](https://dblp.org/rec/conf/mlmi-ws/WuXZGYBWLT23)
+- 2023: [BinDev: a Metric of Geometric Accuracy for Plasma-etch 3D Modeling Using Computer Vision : YM: Yield Methodologies](https://doi.org/10.1109/asmc57536.2023.10121089)
+- 2023: [Computed tomography (CT) characteristics and pathologic basis of ciliated muconodular papillary tumors of the lung](https://doi.org/10.21037/qims-22-1258)
+- 2023: [Continual Self-supervised Learning: Towards Universal Multi-modal Medical Data Representation Learning.](https://dblp.org/rec/journals/corr/abs-2311-17597)
+- 2023: [Discrepancy Matters: Learning from Inconsistent Decoder Features for Consistent Semi-supervised Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2309-14819)
+- 2023: [Feature-Based Machine Learning for Predicting Resistances in Printed Electronics](https://doi.org/10.1109/fleps57599.2023.10220406)
+- 2023: [Improved Flexibility and Interpretability of Large Vessel Stroke Prognostication Using Image Synthesis and Multi-task Learning.](https://dblp.org/rec/conf/miccai/ZengXTOWBBSSKJPJ23)
+- 2023: [Learning From Partially Labeled Data for Multi-Organ and Tumor Segmentation.](https://dblp.org/rec/journals/pami/XieZXS23)
+- 2023: [MedIM: Boost Medical Image Representation via Radiology Report-Guided Masking.](https://dblp.org/rec/conf/miccai/XieGHZXW23)
+- 2023: [Modeling annotator preference and stochastic annotation error for medical image segmentation](https://doi.org/10.1016/j.media.2023.103028) [metadata conflict retained]
+- 2023: [Multi-Granularity Aggregation Transformer for Joint Video-Audio-Text Representation Learning.](https://dblp.org/rec/journals/tcsv/HeDWDXW23) [metadata conflict retained]
+- 2023: [Multi-modal Adapter for Medical Vision-and-Language Learning.](https://dblp.org/rec/conf/mlmi-ws/YuQXW23)
+- 2023: [PEFAT: Boosting Semi-Supervised Medical Image Classification via Pseudo-Loss Estimation and Feature Adversarial Training.](https://dblp.org/rec/conf/cvpr/ZengXL023)
+- 2023: [PLMVQA: Applying Pseudo Labels for Medical Visual Question Answering with Limited Data.](https://dblp.org/rec/conf/miccai/YuXXW23)
+- 2023: [Prediction of postoperative recurrence of oral cancer by artificial intelligence model: Multilayer perceptron](https://doi.org/10.1002/hed.27533)
+- 2023: [ReFs: A hybrid pre-training paradigm for 3D medical image segmentation](https://doi.org/10.1016/j.media.2023.103023) [metadata conflict retained]
+- 2023: [S4M: Generating Radiology Reports by A Single Model for Multiple Body Parts.](https://dblp.org/rec/journals/corr/abs-2305-16685)
+- 2023: [Segment Together: A Versatile Paradigm for Semi-Supervised Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2311-11686)
+- 2023: [TPRO: Text-Prompting-Based Weakly Supervised Histopathology Tissue Segmentation.](https://dblp.org/rec/conf/miccai/ZhangZXX23)
+- 2023: [Transformer-Based Annotation Bias-Aware Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/LiaoHXX23)
+- 2023: [Transformer-based Annotation Bias-aware Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2306-01340)
+- 2023: [UniSeg: A Prompt-Driven Universal Segmentation Model as Well as A Strong Representation Learner.](https://dblp.org/rec/conf/miccai/YeXZCX23)
+- 2023: [UniSeg: A Prompt-driven Universal Segmentation Model as well as A Strong Representation Learner.](https://dblp.org/rec/journals/corr/abs-2304-03493)
+- 2023: [Unpaired Cross-Modal Interaction Learning for COVID-19 Segmentation on Limited CT Images.](https://dblp.org/rec/conf/miccai/GuanXYZLWX23)
+- 2022: [ClusTR: Exploring Efficient Self-attention via Clustering for Vision Transformers.](https://dblp.org/rec/journals/corr/abs-2208-13138)
+- 2022: [Heat Supply Optimization Based On Machine Learning And Knowledge Graph](https://doi.org/10.1088/1742-6596/2181/1/012018)
+- 2022: [Instance-specific Label Distribution Regularization for Learning with Label Noise.](https://dblp.org/rec/journals/corr/abs-2212-08380)
+- 2022: [Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation.](https://dblp.org/rec/journals/tip/XieZLVSX22) [metadata conflict retained]
+- 2022: [Learning From Ambiguous Labels for Lung Nodule Malignancy Prediction.](https://dblp.org/rec/journals/tmi/LiaoXHX22)
+- 2022: [Learning from partially labeled data for multi-organ and tumor segmentation.](https://dblp.org/rec/journals/corr/abs-2211-06894)
+- 2022: [Multi-Granularity Aggregation Transformer for Joint Video-Audio-Text Representation Learning](https://doi.org/10.1109/tcsvt.2022.3225549) [metadata conflict retained]
+- 2022: [Siglec-9, a Putative Immune Checkpoint Marker for Cancer Progression Across Multiple Cancer Types](https://doi.org/10.3389/fmolb.2022.743515)
+- 2022: [Stacking ensemble learning models for daily runoff prediction using 1D and 2D CNNs](https://doi.org/10.1016/j.eswa.2022.119469)
+- 2022: [UniMiSS: Universal Medical Self-supervised Learning via Breaking Dimensionality Barrier.](https://dblp.org/rec/conf/eccv/XieZXW22)
+- 2021: [CoTr: Efficiently Bridging CNN and Transformer for 3D Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/XieZSX21)
+- 2021: [CoTr: Efficiently Bridging CNN and Transformer for 3D Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2103-03024)
+- 2021: [DoDNet: Learning To Segment Multi-Organ and Tumors From Multiple Partially Labeled Datasets.](https://dblp.org/rec/conf/cvpr/ZhangXXS21)
+- 2021: [GReS: Workshop on Graph Neural Networks for Recommendation and Search](https://doi.org/10.1145/3460231.3470937)
+- 2021: [Inter-Slice Context Residual Learning for 3D Medical Image Segmentation.](https://dblp.org/rec/journals/tmi/ZhangXWX21) [metadata conflict retained]
+- 2021: [Intra- and Inter-Pair Consistency for Semi-Supervised Gland Segmentation](https://doi.org/10.1109/tip.2021.3136716) [metadata conflict retained]
+- 2021: [Learning from Ambiguous Labels for Lung Nodule Malignancy Prediction.](https://dblp.org/rec/journals/corr/abs-2104-11436)
+- 2021: [Make Python Learning Vivid and Efficient Through a Variety of Methods](https://openalex.org/W3199899381)
+- 2021: [Modeling Human Preference and Stochastic Error for Medical Image Segmentation with Multiple Annotators.](https://dblp.org/rec/journals/corr/abs-2111-13410)
+- 2021: [SESV: Accurate Medical Image Segmentation by Predicting and Correcting Errors.](https://dblp.org/rec/journals/tmi/XieZLSX21) [metadata conflict retained]
+- 2021: [Unified 2D and 3D Pre-training for Medical Image classification and Segmentation.](https://dblp.org/rec/journals/corr/abs-2112-09356)
+- 2021: [Viral Pneumonia Screening on Chest X-Rays Using Confidence-Aware Anomaly Detection.](https://dblp.org/rec/journals/tmi/ZhangXPLVLSHLSX21) [metadata conflict retained]
+- 2020: [A Mutual Bootstrapping Model for Automated Skin Lesion Segmentation and Classification.](https://dblp.org/rec/journals/tmi/XieZXS20)
+- 2020: [COVID-19 Screening on Chest X-ray Images Using Deep Learning based Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2003-12338)
+- 2020: [DoDNet: Learning to segment multi-organ and tumors from multiple partially labeled datasets.](https://dblp.org/rec/journals/corr/abs-2011-10217)
+- 2020: [EfficientSeg: A Simple But Efficient Solution to Myocardial Pathology Segmentation Challenge.](https://dblp.org/rec/conf/miccai/ZhangXLVX20)
+- 2020: [Inter-Slice Context Residual Learning for 3D Medical Image Segmentation](https://doi.org/10.1109/tmi.2020.3034995) [metadata conflict retained]
+- 2020: [Inter-slice Context Residual Learning for 3D Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2011-14155)
+- 2020: [PGL: Prior-Guided Local Self-supervised Learning for 3D Medical Image Segmentation](https://doi.org/10.48550/arxiv.2011.12640)
+- 2020: [PGL: Prior-Guided Local Self-supervised Learning for 3D Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2011-12640)
+- 2020: [Pairwise Relation Learning for Semi-supervised Gland Segmentation.](https://dblp.org/rec/conf/miccai/XieZLVSX20)
+- 2020: [Pairwise Relation Learning for Semi-supervised Gland Segmentation.](https://dblp.org/rec/journals/corr/abs-2008-02699)
+- 2020: [SESV: Accurate Medical Image Segmentation by Predicting and Correcting Errors](https://doi.org/10.1109/tmi.2020.3025308) [metadata conflict retained]
+- 2020: [Viral Pneumonia Screening on Chest X-Rays Using Confidence-Aware Anomaly Detection](https://doi.org/10.1109/tmi.2020.3040950) [metadata conflict retained]
+- 2019: [A Pulmonary Nodule Detection Method Based on Residual Learning and Dense Connection.](https://dblp.org/rec/conf/miccai/ZhangXXZ19)
+- 2019: [Attention Residual Learning for Skin Lesion Classification.](https://dblp.org/rec/journals/tmi/ZhangXXS19)
+- 2019: [Deep Segmentation-Emendation Model for Gland Instance Segmentation.](https://dblp.org/rec/conf/miccai/XieLZSX19)
+- 2019: [Knowledge-based Collaborative Deep Learning for Benign-Malignant Lung Nodule Classification on Chest CT.](https://dblp.org/rec/journals/tmi/XieXZSFFC19) [metadata conflict retained]
+- 2019: [Light-Weight Hybrid Convolutional Network for Liver Tumor Segmentation.](https://dblp.org/rec/conf/ijcai/ZhangXZCXS19)
+- 2019: [Medical image classification using synergic deep learning.](https://dblp.org/rec/journals/mia/ZhangXWX19)
+- 2019: [Semi- and Weakly Supervised Directional Bootstrapping Model for Automated Skin Lesion Segmentation.](https://dblp.org/rec/journals/corr/abs-1903-03313)
+- 2019: [Semi-supervised adversarial model for benign-malignant lung nodule classification on chest CT.](https://dblp.org/rec/journals/mia/XieZX19)
+- 2019: [Visual Rhythm Prediction with Feature-Aligning Network](https://doi.org/10.23919/mva.2019.8757943)
+- 2018: [A Multi-Level Deep Ensemble Model for Skin Lesion Classification in Dermoscopy Images](https://doi.org/10.48550/arxiv.1807.08488)
+- 2018: [A Multi-Level Deep Ensemble Model for Skin Lesion Classification in Dermoscopy Images.](https://dblp.org/rec/journals/corr/abs-1807-08488)
+- 2018: [Classification of Medical Images in the Biomedical Literature by Jointly Using Deep and Handcrafted Visual Features.](https://dblp.org/rec/journals/titb/ZhangXXFF18) [metadata conflict retained]
+- 2018: [Fusing texture, shape and deep model-learned information at decision level for automated classification of lung nodules on chest CT.](https://dblp.org/rec/journals/inffus/XieZXFZ18) [metadata conflict retained]
+- 2018: [Knowledge-based Collaborative Deep Learning for Benign-Malignant Lung Nodule Classification on Chest CT](https://doi.org/10.1109/tmi.2018.2876510) [metadata conflict retained]
+- 2018: [Lidar-IMU Fusion for 2.5D Mapping](https://doi.org/10.1109/robio.2018.8665103)
+- 2018: [Skin Lesion Classification in Dermoscopy Images Using Synergic Deep Learning.](https://dblp.org/rec/conf/miccai/ZhangXWX18)
+- 2018: [Trajectory Tracking for Leader-Follower Vehicle System with Velocity Constraints](https://doi.org/10.1109/robio.2018.8665096)
+- 2018: [Trajectory Tracking of Unicycle-type Robots with Constraints](https://doi.org/10.1109/robio.2018.8665273)
+- 2017: [Classification of Medical Images and Illustrations in the Biomedical Literature Using Synergic Deep Learning](https://doi.org/10.48550/arxiv.1706.09092)
+- 2017: [Classification of Medical Images and Illustrations in the Biomedical Literature Using Synergic Deep Learning.](https://dblp.org/rec/journals/corr/ZhangXWX17)
+- 2017: [Classification of Medical Images in the Biomedical Literature by Jointly Using Deep and Handcrafted Visual Features](https://doi.org/10.1109/jbhi.2017.2775662) [metadata conflict retained]
+- 2017: [Fusing texture, shape and deep model-learned information at decision level for automated classification of lung nodules on chest CT](https://doi.org/10.1016/j.inffus.2017.10.005) [metadata conflict retained]
+- 2017: [GW28-e0564 Cluster analysis for investigation of risk factors for cardiovascular diseases in the Sleep Heart Health Study (SHHS)](https://doi.org/10.1016/j.jacc.2017.07.254)
+- 2017: [Lung Nodule Classification by Jointly Using Visual Descriptors and Deep Features](https://doi.org/10.1007/978-3-319-61188-4_11) [metadata conflict retained]
+- 2017: [Transferable Multi-model Ensemble for Benign-Malignant Lung Nodule Classification on Chest CT.](https://dblp.org/rec/conf/miccai/XieXZFFC17)
+- 2016: [Lung Nodule Classification by Jointly Using Visual Descriptors and Deep Features.](https://dblp.org/rec/conf/miccai/XieZLCX16) [metadata conflict retained]

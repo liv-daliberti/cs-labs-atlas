@@ -1,0 +1,104 @@
+# Jin Tian
+
+Canonical PI: Jin Tian.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://faculty.sites.iastate.edu/jtian/](https://faculty.sites.iastate.edu/jtian/).
+
+- 2026: [Potential Outcome Rankings for Counterfactual Decision Making](https://doi.org/10.1609/aaai.v40i43.40992) [native school attribution held]
+- 2025: [AlignFix: Fixing Adversarial Perturbations by Agreement Checking for Adversarial Robustness against Black-box Attacks.](https://dblp.org/rec/journals/tmlr/NiralaTFA25)
+- 2025: [Beyond Discriminant Patterns: On the Robustness of Decision Rule Ensembles](https://doi.org/10.1109/icdm65498.2025.00126) [native school attribution held]
+- 2025: [Causal Discovery over Clusters of Variables in Markovian Systems](https://doi.org/10.52202/085713-2904) [native school attribution held]
+- 2025: [Causal Discovery over Clusters of Variables in Markovian Systems.](https://dblp.org/rec/conf/nips/AnandRTHB25)
+- 2025: [Decomposition of Probabilities of Causation with Two Mediators](https://doi.org/10.48550/arxiv.2505.04983) [native school attribution held]
+- 2025: [Kernel-FFI: Transparent Foreign Function Interfaces for Interactive Notebooks](https://doi.org/10.48550/arxiv.2507.23205) [native school attribution held]
+- 2025: [Learning to Keep a Promise: Scaling Language Model Decoding Parallelism with Learned Asynchronous Decoding](https://doi.org/10.48550/arxiv.2502.11517)
+- 2025: [Mediation Analysis for Probabilities of Causation](https://doi.org/10.1609/aaai.v39i25.34886) [native school attribution held]
+- 2025: [Research and design implementation of payload interface testing equipment](https://doi.org/10.1117/12.3075784)
+- 2025: [S2A: A Unified Framework for Parameter and Memory Efficient Transfer Learning](https://doi.org/10.48550/arxiv.2503.08154)
+- 2025: [Scalable Tabular Dataset Labeling with Language Models.](https://dblp.org/rec/conf/ssdbm/HuFTV25) [native school attribution held]
+- 2025: [Testing Causal Models with Hidden Variables in Polynomial Delay via Conditional Independencies.](https://dblp.org/rec/conf/aaai/JeongE0B25) [native school attribution held]
+- 2025: [The Journey Matters: Average Parameter Count over Pre-training Unifies Sparse and Dense Scaling Laws](https://doi.org/10.48550/arxiv.2501.12486)
+- 2024: [AnnotatedTables: A Large Tabular Dataset with Language Model Annotations.](https://dblp.org/rec/journals/corr/abs-2406-16349)
+- 2024: [Estimating Causal Effects from Learned Causal Networks](https://doi.org/10.3233/faia240781)
+- 2024: [Highway Image Enhancement Method Based on Jade](https://doi.org/10.1007/978-3-031-70507-6_7)
+- 2024: [Self-Selected Attention Span for Accelerating Large Language Model Inference](https://doi.org/10.48550/arxiv.2404.09336)
+- 2024: [Standard-Deviation-Inspired Regularization for Improving Adversarial Robustness](https://doi.org/10.48550/arxiv.2412.19947) [native school attribution held]
+- 2024: [Testing Causal Models with Hidden Variables in Polynomial Delay via Conditional Independencies.](https://dblp.org/rec/journals/corr/abs-2409-14593)
+- 2024: [The Cost of Down-Scaling Language Models: Fact Recall Deteriorates before In-Context Learning](https://doi.org/10.48550/arxiv.2310.04680)
+- 2024: [Unified Covariate Adjustment for Causal Inference](https://doi.org/10.52202/079017-0208)
+- 2024: [Unified Covariate Adjustment for Causal Inference.](https://dblp.org/rec/conf/nips/Jung0B24)
+- 2023: [A Penalized Modified Huber Regularization to Improve Adversarial Robustness.](https://dblp.org/rec/conf/icip/AtsagueNFT23)
+- 2023: [A Predictive Deeponet Model of CO2 Plume Propagation in Geological Formations Based on Sparse Well Data](https://doi.org/10.3997/2214-4609.202321097)
+- 2023: [Causal Effect Identification in Cluster DAGs.](https://dblp.org/rec/conf/aaai/AnandR0B23)
+- 2023: [CodePod: A Language-Agnostic Hierarchical Scoping System for Interactive Development](https://doi.org/10.48550/arxiv.2301.02410) [metadata conflict retained]
+- 2023: [Codepod: A Namespace-Aware, Hierarchical Jupyter for Interactive Development at Scale.](https://dblp.org/rec/journals/corr/abs-2301-02410) [metadata conflict retained]
+- 2023: [Estimating Causal Effects Identifiable from a Combination of Observations and Experiments.](https://dblp.org/rec/conf/nips/JungD0B23)
+- 2023: [Estimating Joint Treatment Effects by Combining Multiple Experiments.](https://dblp.org/rec/conf/icml/Jung0B23)
+- 2023: [Improving Adversarial Robustness with Hypersphere Embedding and Angular-Based Regularizations.](https://dblp.org/rec/conf/icassp/FakoredeNAT23)
+- 2023: [Improving Adversarial Robustness with Hypersphere Embedding and Angular-based Regularizations.](https://dblp.org/rec/journals/corr/abs-2303-08289)
+- 2023: [I’m not a human: A comparison of bot and human self-presentation](https://doi.org/10.1109/uemcon59035.2023.10316069)
+- 2023: [PoeticAR: Reviving Traditional Poetry of the Heritage Site of Jichang Garden via Augmented Reality](https://doi.org/10.1080/10447318.2023.2176806)
+- 2023: [Shared-bicycle demand forecast using convolutional LSTM network](https://doi.org/10.1117/12.2686548)
+- 2023: [Striped Attention: Faster Ring Attention for Causal Transformers](https://doi.org/10.48550/arxiv.2311.09431)
+- 2023: [Vulnerability-Aware Instance Reweighting For Adversarial Training.](https://dblp.org/rec/journals/tmlr/FakoredeNAT23)
+- 2023: [Vulnerability-Aware Instance Reweighting For Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2307-07167)
+- 2022: [A Real‐Time Complex Road AI Perception Based on 5G‐V2X for Smart City Security](https://doi.org/10.1155/2022/4405242)
+- 2022: [Circuit Routing Using Monte Carlo Tree Search and Deep Reinforcement Learning.](https://dblp.org/rec/conf/vlsi-dat/HeLTB22)
+- 2022: [Effect Identification in Cluster Causal Diagrams.](https://dblp.org/rec/journals/corr/abs-2202-12263)
+- 2022: [Finding and Listing Front-Door Adjustment Sets](https://doi.org/10.52202/068431-2404)
+- 2022: [Finding and Listing Front-door Adjustment Sets.](https://dblp.org/rec/conf/nips/Jeong0B22)
+- 2022: [Finding and Listing Front-door Adjustment Sets.](https://dblp.org/rec/journals/corr/abs-2210-05816)
+- 2022: [Group-Wise Feature Selection for Supervised Learning.](https://dblp.org/rec/conf/icassp/XiaoLTW22)
+- 2022: [On Measuring Causal Contributions via do-interventions.](https://dblp.org/rec/conf/icml/JungK0JBB22)
+- 2022: [Partial Counterfactual Identification from Observational and Experimental Data](https://doi.org/10.48550/arxiv.2110.05690)
+- 2022: [Partial Counterfactual Identification from Observational and Experimental Data.](https://dblp.org/rec/conf/icml/Zhang0B22)
+- 2022: [Plant Disease Recognition Using Transfer Learning and Evolutionary Algorithms](https://doi.org/10.1109/tencon55691.2022.9978026)
+- 2022: [Recovering from Selection Bias in Causal and Statistical Inference.](https://dblp.org/rec/books/acm/22/Bareinboim0P22)
+- 2022: [Study on enzyme activity inhibition mechanism of Thiobacillus denitrification intracellular enzyme to sulfate-reducing bacteria intracellular enzyme](https://doi.org/10.1108/acmm-01-2021-2425)
+- 2022: [The Effect of Data Dimensionality on Neural Network Prunability](https://doi.org/10.48550/arxiv.2212.00291)
+- 2021: [An Improved (Adversarial) Reprogramming Technique for Neural Networks.](https://dblp.org/rec/conf/icann/KloberdanzTL21)
+- 2021: [BHDL: A Lucid, Expressive, and Embedded Programming Language and System for PCB Designs.](https://dblp.org/rec/conf/dac/LiHXTB21)
+- 2021: [Data Poisoning Attacks and Defenses to Crowdsourcing Systems.](https://dblp.org/rec/conf/www/FangSLGT021)
+- 2021: [Data Poisoning Attacks and Defenses to Crowdsourcing Systems.](https://dblp.org/rec/journals/corr/abs-2102-09171)
+- 2021: [Double Machine Learning Density Estimation for Local Treatment Effects with Instruments.](https://dblp.org/rec/conf/nips/JungTB21)
+- 2021: [Estimating Identifiable Causal Effects on Markov Equivalence Class through Double Machine Learning.](https://dblp.org/rec/conf/icml/Jung0B21)
+- 2021: [Estimating Identifiable Causal Effects through Double Machine Learning.](https://dblp.org/rec/conf/aaai/Jung0B21)
+- 2021: [Partial Counterfactual Identification from Observational and Experimental Data.](https://dblp.org/rec/journals/corr/abs-2110-05690)
+- 2020: [Adjustment Criteria for Recovering Causal Effects from Missing Data](https://doi.org/10.1007/978-3-030-46150-8_33) [metadata conflict retained]
+- 2020: [Compiling ONNX Neural Network Models Using MLIR](https://doi.org/10.48550/arxiv.2008.08272)
+- 2020: [Compiling ONNX Neural Network Models Using MLIR.](https://openalex.org/W3133652768)
+- 2020: [Estimating Causal Effects Using Weighting-Based Estimators.](https://dblp.org/rec/conf/aaai/Jung0B20)
+- 2020: [Learning Causal Effects via Weighted Empirical Risk Minimization.](https://dblp.org/rec/conf/nips/Jung0B20)
+- 2020: [Spatial Resolution Enhancement of Remote Sensing Hyperspectral Images With Localized Spatial-Spectral Dictionary Pair](https://doi.org/10.1109/access.2020.2981690)
+- 2020: [Supervised Whole DAG Causal Discovery](https://doi.org/10.48550/arxiv.2006.04697)
+- 2020: [Supervised Whole DAG Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2006-04697)
+- 2019: [Adjustment Criteria for Generalizing Experimental Findings.](https://dblp.org/rec/conf/icml/Correa0B19)
+- 2019: [Adjustment Criteria for Recovering Causal Effects from Missing Data](https://doi.org/10.48550/arxiv.1907.01654)
+- 2019: [Adjustment Criteria for Recovering Causal Effects from Missing Data.](https://dblp.org/rec/conf/pkdd/SaadatiT19) [metadata conflict retained]
+- 2019: [Adjustment Criteria for Recovering Causal Effects from Missing Data.](https://dblp.org/rec/journals/corr/abs-1907-01654)
+- 2019: [Clustering Bioactive Molecules in 3D Chemical Space with Unsupervised Deep Learning](https://doi.org/10.48550/arxiv.1902.03429)
+- 2019: [Event prediction algorithm using neural networks for the power management system of electric vehicles.](https://dblp.org/rec/journals/asc/KooGT19)
+- 2019: [From photos to 3D design: a product shape family design and modeling framework with image-based reconstruction and 3D convolutional neural networks](https://doi.org/10.7282/t3-peb1-4e81)
+- 2019: [Identification of Causal Effects in the Presence of Selection Bias.](https://dblp.org/rec/conf/aaai/Correa0B19)
+- 2019: [Local Sparse Representation Based Spatial Preprocessing For Endmember Extraction](https://doi.org/10.1109/igarss.2019.8898577)
+- 2019: [Purifying Adversarial Perturbation with Adversarially Trained Auto-encoders](https://doi.org/10.48550/arxiv.1905.10729)
+- 2019: [Purifying Adversarial Perturbation with Adversarially Trained Auto-encoders.](https://dblp.org/rec/journals/corr/abs-1905-10729)
+- 2019: [Spatial Constrained Hyperspectral Reconstruction from RGB Inputs Using Dictionary Representation](https://doi.org/10.1109/igarss.2019.8898871)
+- 2019: [Subspace Clustering Based on Self-organizing Map](https://doi.org/10.1007/978-981-13-3402-3_17)
+- 2019: [Towards Effective and Efficient Zero-shot Learning by Fine-tuning with Task Descriptions](https://openalex.org/W2990710504)
+- 2018: [Generalized Adjustment Under Confounding and Selection Biases.](https://dblp.org/rec/conf/aaai/CorreaTB18)
+- 2018: [Hyperspectral and Multispectral Image Fusion with Dual-Source Spatial-Spectral Dictionary](https://doi.org/10.1109/igarss.2018.8518809)
+- 2017: [Design of K-band single ridge waveguide slot antenna arrays](https://doi.org/10.1109/icam.2017.8242187)
+- 2017: [Learning Bayesian network structures under incremental construction curricula.](https://dblp.org/rec/journals/ijon/ZhaoCTT17)
+- 2017: [Recovering Probability Distributions from Missing Data.](https://dblp.org/rec/conf/acml/Tian17)
+- 2016: [Data Partitioning Strategy of GPU Heterogeneous Clusters Based on Learning](https://doi.org/10.14257/ijgdc.2016.9.9.34)
+- 2016: [Hybrid Static/Dynamic Schedules for Tiled Polyhedral Programs](https://doi.org/10.48550/arxiv.1610.07236)
+- 2016: [Joint Discovery of Skill Prerequisite Graphs and Student Models.](https://dblp.org/rec/conf/edm/ChenGT16)
+- 2016: [Offloading Support for OpenMP in Clang and LLVM](https://openalex.org/W2560960843)
+- 2016: [Recoverability of Joint Distribution from Missing Data](https://doi.org/10.48550/arxiv.1611.04709)
+- 2016: [Recoverability of Joint Distribution from Missing Data.](https://dblp.org/rec/journals/corr/Tian16c)
+- 2016: [Structure Learning in Bayesian Networks of a Moderate Size by Efficient Sampling.](https://dblp.org/rec/journals/jmlr/HeTW16)

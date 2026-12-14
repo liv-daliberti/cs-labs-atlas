@@ -1,0 +1,261 @@
+# Bin Gu
+
+Canonical PI: Bin Gu.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://jsgubin.github.io/](https://jsgubin.github.io/).
+
+- 2026: [Advancing Counterfactual Inference through Nonlinear Quantile Regression](https://doi.org/10.48550/arxiv.2306.05751) [metadata conflict retained]
+- 2026: [Advancing Counterfactual Prediction through Nonlinear Quantile Regression.](https://dblp.org/rec/journals/tmlr/XieHGLSZ26)
+- 2026: [Dynamic training of spiking neural networks with loss-based stochastic latency.](https://dblp.org/rec/journals/cviu/DuSZMCGW26)
+- 2026: [Fine-grained Analysis of Stability and Generalization for Stochastic Bilevel Optimization.](https://dblp.org/rec/journals/corr/abs-2604-04090)
+- 2026: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions.](https://dblp.org/rec/journals/corr/abs-2605-18035) [metadata conflict retained]
+- 2026: [Plug-and-Play Spiking Operators: Breaking the Nonlinearity Bottleneck in Spiking Transformers.](https://dblp.org/rec/journals/corr/abs-2605-20289)
+- 2026: [S2MAM: Semi-supervised Meta Additive Model for Robust Estimation and Variable Selection.](https://dblp.org/rec/journals/corr/abs-2604-19072)
+- 2025: [Accelerated Vertical Federated Adversarial Learning through Decoupling Layer-Wise Dependencies](https://doi.org/10.52202/085713-4934)
+- 2025: [Accelerated Vertical Federated Adversarial Learning through Decoupling Layer-Wise Dependencies.](https://dblp.org/rec/conf/nips/ManBWFFGC25)
+- 2025: [Arabic Dataset for LLM Safeguard Evaluation.](https://dblp.org/rec/conf/naacl/AshrafWGNB25)
+- 2025: [Collaborative Discrete-Continuous Black-Box Prompt Learning for Language Models.](https://dblp.org/rec/conf/iclr/ZhangZL0025)
+- 2025: [Enhancing Black-Box Adversarial Attacks on Discrete Sequential Data via Bilevel Bayesian Optimization in Hybrid Spaces.](https://dblp.org/rec/conf/kdd/ManLLZ0025)
+- 2025: [Error Analysis Affected by Heavy-Tailed Gradients for Non-Convex Pairwise Stochastic Gradient Descent.](https://dblp.org/rec/conf/aaai/ChenC0L0L25)
+- 2025: [Event-Driven Online Vertical Federated Learning.](https://dblp.org/rec/conf/iclr/Wang00025)
+- 2025: [Event-Driven Online Vertical Federated Learning.](https://dblp.org/rec/journals/corr/abs-2506-14911)
+- 2025: [FedOne: Query-Efficient Federated Learning for Black-box Discrete Prompt Learning.](https://dblp.org/rec/conf/icml/WangFY0000025)
+- 2025: [FedOne: Query-Efficient Federated Learning for Black-box Discrete Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2506-14929)
+- 2025: [Generalization Bounds of Deep Neural Networks With τ-Mixing Samples.](https://dblp.org/rec/journals/tnn/LiuCLWGZC25)
+- 2025: [Global Model Selection for Semi-Supervised Support Vector Machine via Solution Paths.](https://dblp.org/rec/journals/tnn/FanYGXZHC25) [metadata conflict retained]
+- 2025: [Global Model Selection via Solution Paths for Robust Support Vector Machine.](https://dblp.org/rec/journals/pami/ZhaiGDH25) [metadata conflict retained]
+- 2025: [Improving Generalization and Robustness in SNNs Through Signed Rate Encoding and Sparse Encoding Attacks.](https://dblp.org/rec/conf/iclr/MukhotyA025)
+- 2025: [Learning Compact Discriminant Representation via Low-Rank Bilinear Pooling.](https://dblp.org/rec/journals/pami/SongLCHNGK25)
+- 2025: [Leveraging First and Zeroth-Order Gradient to Address Imbalanced Black-Box Prompt Tuning via Minimax Optimization.](https://dblp.org/rec/conf/aaai/ZhangL0025)
+- 2025: [Optimization over Sparse Support-Preserving Sets: Two-Step Projection with Global Optimality Guarantees.](https://dblp.org/rec/conf/icml/VazelhesY025)
+- 2025: [Optimization over Sparse Support-Preserving Sets: Two-Step Projection with Global Optimality Guarantees.](https://dblp.org/rec/journals/corr/abs-2506-08558)
+- 2025: [Query Efficient Black-Box Visual Prompting with Subspace Learning.](https://dblp.org/rec/conf/cvpr/LiuZZLS0025)
+- 2025: [SPACT18: Spiking Human Action Recognition Benchmark Dataset with Complementary RGB and Thermal Modalities.](https://dblp.org/rec/journals/corr/abs-2507-16151)
+- 2025: [Stagewise Training With Exponentially Growing Training Sets.](https://dblp.org/rec/journals/tnn/GuAVHH25) [metadata conflict retained]
+- 2025: [Temporal Misalignment in ANN-SNN Conversion and Its Mitigation via Probabilistic Spiking Neurons.](https://dblp.org/rec/journals/corr/abs-2502-14487)
+- 2025: [Temporal Misalignment in ANN-SNN Conversion and its Mitigation via Probabilistic Spiking Neurons.](https://dblp.org/rec/conf/icml/Bojkovic0025)
+- 2024: [Arabic Dataset for LLM Safeguard Evaluation.](https://dblp.org/rec/journals/corr/abs-2410-17040)
+- 2024: [Asynchronous Parallel Large-Scale Gaussian Process Regression.](https://dblp.org/rec/journals/tnn/DangGDH24) [native school attribution held]
+- 2024: [Asynchronous Vertical Federated Learning for Kernelized AUC Maximization.](https://dblp.org/rec/conf/kdd/ZhangWLWCG24) [native school attribution held]
+- 2024: [Certified Adversarial Robustness for Rate Encoded Spiking Neural Networks.](https://dblp.org/rec/conf/iclr/MukhotyAMX024)
+- 2024: [Continuous Spiking Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2404-01897)
+- 2024: [DREAM: Dual Structured Exploration with Mixup for Open-set Graph Domain Adaption.](https://dblp.org/rec/conf/iclr/YinWC0X0024)
+- 2024: [Data Driven Threshold and Potential Initialization for Spiking Neural Networks.](https://dblp.org/rec/conf/aistats/BojkovicAMGX24)
+- 2024: [Double Momentum Method for Lower-Level Constrained Bilevel Optimization.](https://dblp.org/rec/conf/icml/ShiC024)
+- 2024: [Double Momentum Method for Lower-Level Constrained Bilevel Optimization.](https://dblp.org/rec/journals/corr/abs-2406-17386) [native school attribution held]
+- 2024: [Dynamic Spiking Graph Neural Networks.](https://dblp.org/rec/conf/aaai/YinWCMX024) [native school attribution held]
+- 2024: [Dynamic Spiking Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2401-05373)
+- 2024: [Enhancing Training of Spiking Neural Network with Stochastic Latency.](https://dblp.org/rec/conf/aaai/AnumasaMBMX024) [native school attribution held]
+- 2024: [Error Density-dependent Empirical Risk Minimization.](https://dblp.org/rec/journals/eswa/ChenZGGZ24) [native school attribution held]
+- 2024: [Exploring Vulnerabilities in Spiking Neural Networks: Direct Adversarial Attacks on Raw Event Data.](https://dblp.org/rec/conf/eccv/YaoZG24) [native school attribution held]
+- 2024: [FTBC: Forward Temporal Bias Correction for Optimizing ANN-SNN Conversion.](https://dblp.org/rec/conf/eccv/WuBGSZ24) [native school attribution held]
+- 2024: [FTBC: Forward Temporal Bias Correction for Optimizing ANN-SNN Conversion.](https://dblp.org/rec/journals/corr/abs-2403-18388)
+- 2024: [Fast and Adversarial Robust Kernelized SDU Learning.](https://dblp.org/rec/conf/aistats/FanSC024)
+- 2024: [Federated Causal Discovery from Heterogeneous Data.](https://dblp.org/rec/conf/iclr/LiNLH0L0024)
+- 2024: [Federated Causal Discovery from Heterogeneous Data.](https://dblp.org/rec/journals/corr/abs-2402-13241)
+- 2024: [Fine-grained Analysis of Stability and Generalization for Stochastic Bilevel Optimization.](https://dblp.org/rec/conf/ijcai/Zhang00GZ24)
+- 2024: [General Stability Analysis for Zeroth-Order Optimization Algorithms.](https://dblp.org/rec/conf/iclr/LiuZ0024)
+- 2024: [Global Model Selection for Semi-Supervised Support Vector Machine via Solution Paths](https://doi.org/10.1109/tnnls.2024.3354978) [metadata conflict retained]
+- 2024: [Gradient-Free Method for Heavily Constrained Nonconvex Optimization.](https://dblp.org/rec/journals/corr/abs-2409-00459)
+- 2024: [Hard-Thresholding Meets Evolution Strategies in Reinforcement Learning](https://doi.org/10.24963/ijcai.2024/441) [native school attribution held]
+- 2024: [Hard-Thresholding Meets Evolution Strategies in Reinforcement Learning.](https://dblp.org/rec/conf/ijcai/GaoVZ0X24)
+- 2024: [Hard-Thresholding Meets Evolution Strategies in Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2405-01615)
+- 2024: [How Does Black-Box Impact the Learning Guarantee of Stochastic Compositional Optimization?](https://dblp.org/rec/conf/nips/Chen0024)
+- 2024: [How Does Black-Box Impact the Learning Guarantee of Stochastic Compositional Optimization?](https://doi.org/10.52202/079017-3422)
+- 2024: [Inter-feature Relationship Certifies Robust Generalization of Adversarial Training.](https://dblp.org/rec/journals/ijcv/ZhangQHWGXY24) [native school attribution held]
+- 2024: [Is Next Token Prediction Sufficient for GPT? Exploration on Code Logic Comprehension.](https://dblp.org/rec/journals/corr/abs-2404-08885) [native school attribution held]
+- 2024: [Iterative Regularization with k-Support Norm: An Important Complement to Sparse Recovery.](https://dblp.org/rec/journals/corr/abs-2401-05394)
+- 2024: [Iterative Regularization with k-support Norm: An Important Complement to Sparse Recovery.](https://dblp.org/rec/conf/aaai/VazelhesMY024) [native school attribution held]
+- 2024: [Kernel Path for Semisupervised Support Vector Machine.](https://dblp.org/rec/journals/tnn/ZhaiHG24) [metadata conflict retained]
+- 2024: [Learning No-Regret Sparse Generalized Linear Models with Varying Observation(s).](https://dblp.org/rec/conf/iclr/Li0XX024)
+- 2024: [Learning Sampling Policy to Achieve Fewer Queries for Zeroth-Order Optimization.](https://dblp.org/rec/conf/aistats/ZhaiSHC024)
+- 2024: [Limited Memory Online Gradient Descent for Kernelized Pairwise Learning with Dynamic Averaging.](https://dblp.org/rec/conf/aaai/AlQuabehV024) [native school attribution held]
+- 2024: [Limited Memory Online Gradient Descent for Kernelized Pairwise Learning with Dynamic Averaging.](https://dblp.org/rec/journals/corr/abs-2402-01146)
+- 2024: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting.](https://dblp.org/rec/journals/pami/YinSXGCHLL24) [metadata conflict retained]
+- 2024: [NDOT: Neuronal Dynamics-based Online Training for Spiking Neural Networks.](https://dblp.org/rec/conf/icml/JiangMX024)
+- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions](https://doi.org/10.48550/arxiv.2605.18035) [metadata conflict retained] [native school attribution held]
+- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions.](https://dblp.org/rec/conf/iclr/YuanV0X24)
+- 2024: [New Scalable and Efficient Online Pairwise Learning Algorithm.](https://dblp.org/rec/journals/tnn/GuBZH24) [metadata conflict retained]
+- 2024: [Obtaining Lower Query Complexities Through Lightweight Zeroth-Order Proximal Gradient Algorithms.](https://dblp.org/rec/journals/neco/GuWZCH24) [native school attribution held]
+- 2024: [Obtaining Lower Query Complexities through Lightweight Zeroth-Order Proximal Gradient Algorithms.](https://dblp.org/rec/journals/corr/abs-2410-02559)
+- 2024: [On the Intrinsic Structures of Spiking Neural Networks.](https://dblp.org/rec/journals/jmlr/ZhangCWZX0Z24)
+- 2024: [On the Number of Linear Regions of Convolutional Neural Networks With Piecewise Linear Activations.](https://dblp.org/rec/journals/pami/Xiong0ZZX0S24) [native school attribution held]
+- 2024: [Perturbation diversity certificates robust generalization.](https://dblp.org/rec/journals/nn/QianZHWYGX24) [native school attribution held]
+- 2024: [Secure and fast asynchronous Vertical Federated Learning via cascaded hybrid optimization.](https://dblp.org/rec/journals/ml/WangZLWGL24) [native school attribution held]
+- 2024: [Stagewise Training With Exponentially Growing Training Sets](https://doi.org/10.1109/tnnls.2024.3402108) [metadata conflict retained] [native school attribution held]
+- 2024: [Subspace Selection based Prompt Tuning with Nonconvex Nonsmooth Black-Box Optimization.](https://dblp.org/rec/conf/kdd/ZhangZ0C24) [native school attribution held]
+- 2024: [TAB: Temporal Accumulated Batch Normalization in Spiking Neural Networks.](https://dblp.org/rec/conf/iclr/JiangZM0X24)
+- 2024: [Tackle balancing constraints in semi-supervised ordinal regression.](https://dblp.org/rec/journals/ml/ZhangHG24) [native school attribution held]
+- 2024: [Variance Reduced Online Gradient Descent for Kernelized Pairwise Learning with Limited Memory](https://doi.org/10.48550/arxiv.2310.06483) [metadata conflict retained]
+- 2023: [A Unified Optimization Framework of ANN-SNN Conversion: Towards Optimal Mapping from Activation Values to Firing Rates.](https://dblp.org/rec/conf/icml/JiangAMX023)
+- 2023: [A Unified Solution for Privacy and Communication Efficiency in Vertical Federated Learning.](https://dblp.org/rec/conf/nips/Wang0ZLWL23)
+- 2023: [A new large-scale learning algorithm for generalized additive models.](https://dblp.org/rec/journals/ml/GuZHH23) [native school attribution held]
+- 2023: [Accelerated On-Device Forward Neural Network Training with Module-Wise Descending Asynchronism.](https://dblp.org/rec/conf/nips/ZhaoZH023)
+- 2023: [Advancing Counterfactual Inference through Nonlinear Quantile Regression](https://doi.org/10.48550/arxiv.2306.05751) [metadata conflict retained] [native school attribution held]
+- 2023: [Advancing Counterfactual Inference through Quantile Regression.](https://dblp.org/rec/journals/corr/abs-2306-05751) [metadata conflict retained]
+- 2023: [Denoising Multi-Similarity Formulation: A Self-Paced Curriculum-Driven Approach for Robust Metric Learning.](https://dblp.org/rec/conf/aaai/ZhangLG23) [native school attribution held]
+- 2023: [Direct Training of SNN using Local Zeroth Order Method](https://doi.org/10.52202/075280-0832)
+- 2023: [Direct Training of SNN using Local Zeroth Order Method.](https://dblp.org/rec/conf/nips/MukhotyBVZMX023)
+- 2023: [Doubly Robust AUC Optimization against Noisy and Adversarial Samples.](https://dblp.org/rec/conf/kdd/ZhangSLG23) [native school attribution held]
+- 2023: [Energy Efficient Training of SNN using Local Zeroth Order Method.](https://dblp.org/rec/journals/corr/abs-2302-00910) [native school attribution held]
+- 2023: [Faster Fair Machine via Transferring Fairness Constraints to Virtual Samples.](https://dblp.org/rec/conf/aaai/ZhaiLHG23) [native school attribution held]
+- 2023: [Faster Gradient-Free Methods for Escaping Saddle Points.](https://dblp.org/rec/conf/iclr/Zhang023)
+- 2023: [Fine-Grained Theoretical Analysis of Federated Zeroth-Order Optimization.](https://dblp.org/rec/conf/nips/Chen00D23)
+- 2023: [Global Model Selection via Solution Paths for Robust Support Vector Machine](https://doi.org/10.1109/tpami.2023.3346765) [metadata conflict retained] [native school attribution held]
+- 2023: [Incremental learning for transductive support vector machine.](https://dblp.org/rec/journals/pr/ChenYJG23) [metadata conflict retained]
+- 2023: [Kernel Error Path Algorithm.](https://dblp.org/rec/journals/tnn/XiongLG23) [metadata conflict retained]
+- 2023: [Kernel Path for ν-Support Vector Classification.](https://dblp.org/rec/journals/tnn/GuXLZZ23) [metadata conflict retained]
+- 2023: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting](https://doi.org/10.1109/tpami.2023.3331389) [metadata conflict retained] [native school attribution held]
+- 2023: [New Scalable and Efficient Online Pairwise Learning Algorithm](https://doi.org/10.1109/tnnls.2023.3299756) [metadata conflict retained] [native school attribution held]
+- 2023: [On the Convergence of Distributed Stochastic Bilevel Optimization Algorithms over a Network](https://doi.org/10.48550/arxiv.2206.15025) [metadata conflict retained] [native school attribution held]
+- 2023: [On the Convergence of Distributed Stochastic Bilevel Optimization Algorithms over a Network.](https://dblp.org/rec/conf/aistats/Gao0T23)
+- 2023: [On the Stability and Generalization of Triplet Learning.](https://dblp.org/rec/conf/aaai/Chen0JGLGZ23) [native school attribution held]
+- 2023: [On the Stability and Generalization of Triplet Learning.](https://dblp.org/rec/journals/corr/abs-2302-09815)
+- 2023: [Program Translation via Code Distillation.](https://dblp.org/rec/conf/emnlp/HuangQYWGCS23) [native school attribution held]
+- 2023: [Program Translation via Code Distillation.](https://dblp.org/rec/journals/corr/abs-2310-11476)
+- 2023: [Rethinking the Instruction Quality: LIFT is What You Need.](https://dblp.org/rec/journals/corr/abs-2312-11508) [native school attribution held]
+- 2023: [SUT: Active Defects Probing for Transcompiler Models.](https://dblp.org/rec/conf/emnlp/QiHWYLGCS23) [native school attribution held]
+- 2023: [SUT: Active Defects Probing for Transcompiler Models.](https://dblp.org/rec/journals/corr/abs-2310-14209)
+- 2023: [Secure and Fast Asynchronous Vertical Federated Learning via Cascaded Hybrid Optimization.](https://dblp.org/rec/journals/corr/abs-2306-16077)
+- 2023: [Self-Adaptive Perturbation Radii for Adversarial Training.](https://dblp.org/rec/conf/kdd/WuSZ023) [native school attribution held]
+- 2023: [Stability-Based Generalization Analysis for Mixtures of Pointwise and Pairwise Learning.](https://dblp.org/rec/conf/aaai/WangCCGLT23) [native school attribution held]
+- 2023: [Stability-based Generalization Analysis for Mixtures of Pointwise and Pairwise Learning.](https://dblp.org/rec/journals/corr/abs-2302-09967)
+- 2023: [Variance Reduced Online Gradient Descent for Kernelized Pairwise Learning with Limited Memory.](https://dblp.org/rec/conf/acml/AlQuabehM023)
+- 2023: [Variance Reduced Online Gradient Descent for Kernelized Pairwise Learning with Limited Memory.](https://dblp.org/rec/journals/corr/abs-2310-06483) [metadata conflict retained] [native school attribution held]
+- 2023: [When Online Learning Meets ODE: Learning without Forgetting on Variable Feature Space.](https://dblp.org/rec/conf/aaai/Li023) [native school attribution held]
+- 2022: [A Fully Single Loop Algorithm for Bilevel Optimization without Hessian Inverse.](https://dblp.org/rec/conf/aaai/Li0H22) [native school attribution held]
+- 2022: [An Accelerated Doubly Stochastic Gradient Method with Faster Explicit Model Identification.](https://dblp.org/rec/conf/cikm/Bao0H22) [native school attribution held]
+- 2022: [An Accelerated Doubly Stochastic Gradient Method with Faster Explicit Model Identification.](https://dblp.org/rec/journals/corr/abs-2208-06058)
+- 2022: [Balanced Self-Paced Learning for AUC Maximization.](https://dblp.org/rec/conf/aaai/0001ZXH22) [native school attribution held]
+- 2022: [Balanced Self-Paced Learning for AUC Maximization.](https://dblp.org/rec/journals/corr/abs-2207-03650)
+- 2022: [Chunk Dynamic Updating for Group Lasso with ODEs.](https://dblp.org/rec/conf/aaai/LiG22) [native school attribution held]
+- 2022: [Denoising Multi-Similarity Formulation: A Self-paced Curriculum-Driven Approach for Robust Metric Learning.](https://dblp.org/rec/journals/corr/abs-2211-11751)
+- 2022: [Desirable Companion for Vertical Federated Learning: New Zeroth-Order Gradient Based Algorithm.](https://dblp.org/rec/journals/corr/abs-2203-10329)
+- 2022: [Efficient Semi-Supervised Adversarial Training without Guessing Labels.](https://dblp.org/rec/conf/icdm/WuV022) [native school attribution held]
+- 2022: [End-to-End Semi-Supervised Ordinal Regression AUC Maximization with Convolutional Kernel Networks.](https://dblp.org/rec/conf/kdd/XiongS022) [native school attribution held]
+- 2022: [GAGA: Deciphering Age-path of Generalized Self-paced Regularizer.](https://dblp.org/rec/conf/nips/QuLZ022)
+- 2022: [GAGA: Deciphering Age-path of Generalized Self-paced Regularizer.](https://dblp.org/rec/journals/corr/abs-2209-07063)
+- 2022: [Gradient-Free Method for Heavily Constrained Nonconvex Optimization.](https://dblp.org/rec/conf/icml/ShiG022)
+- 2022: [Incremental learning algorithm for large-scale semi-supervised ordinal regression.](https://dblp.org/rec/journals/nn/ChenJGG22)
+- 2022: [Incremental learning for transductive support vector machine](https://doi.org/10.1016/j.patcog.2022.108982) [metadata conflict retained] [native school attribution held]
+- 2022: [Kernel Error Path Algorithm](https://doi.org/10.1109/tnnls.2022.3153953) [metadata conflict retained]
+- 2022: [Kernel Path for Semisupervised Support Vector Machine](https://doi.org/10.1109/tnnls.2022.3183825) [metadata conflict retained] [native school attribution held]
+- 2022: [Large-Scale Nonlinear AUC Maximization via Triply Stochastic Gradients.](https://dblp.org/rec/journals/pami/DangLGDH22) [metadata conflict retained]
+- 2022: [Learning to Control under Time-Varying Environment.](https://dblp.org/rec/journals/corr/abs-2206-02507) [native school attribution held]
+- 2022: [On the Intrinsic Structures of Spiking Neural Networks](https://doi.org/10.48550/arxiv.2207.04876)
+- 2022: [Privacy-Preserving Asynchronous Vertical Federated Learning Algorithms for Multiparty Collaborative Learning.](https://dblp.org/rec/journals/tnn/GuXHDH22) [metadata conflict retained]
+- 2022: [Scaling Up Generalized Kernel Methods.](https://dblp.org/rec/journals/pami/GuDHDH22) [metadata conflict retained]
+- 2022: [Stochastic Bilevel Distributed Optimization over a Network.](https://dblp.org/rec/journals/corr/abs-2206-15025) [metadata conflict retained]
+- 2022: [The Power of First-Order Smooth Optimization for Black-Box Non-Smooth Problems](https://doi.org/10.48550/arxiv.2201.12289) [native school attribution held]
+- 2022: [The power of first-order smooth optimization for black-box non-smooth problems.](https://dblp.org/rec/conf/icml/GasnikovNNAKBTD22)
+- 2022: [Towards Fairer Classifier via True Fairness Score Path.](https://dblp.org/rec/conf/cikm/0001Z0H22) [native school attribution held]
+- 2022: [Towards Practical Large Scale Non-Linear Semi-Supervised Learning with Balancing Constraints.](https://dblp.org/rec/conf/cikm/GaoWT022) [native school attribution held]
+- 2022: [Zeroth-Order Hard-Thresholding: Gradient Error vs. Expansivity.](https://dblp.org/rec/conf/nips/VazelhesZWY022)
+- 2022: [Zeroth-Order Hard-Thresholding: Gradient Error vs. Expansivity.](https://dblp.org/rec/journals/corr/abs-2210-05279)
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points Without Gradients](https://doi.org/10.52202/068431-2777)
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/conf/nips/ZhangX022)
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/journals/corr/abs-2210-01496)
+- 2021: [A Fully Single Loop Algorithm for Bilevel Optimization without Hessian Inverse.](https://dblp.org/rec/journals/corr/abs-2112-04660)
+- 2021: [A kernel path algorithm for general parametric quadratic programming problem.](https://dblp.org/rec/journals/pr/GuXYZ21) [native school attribution held]
+- 2021: [Accelerating Sequential Minimal Optimization via Stochastic Subgradient Descent.](https://dblp.org/rec/journals/tcyb/GuSQZ21) [metadata conflict retained]
+- 2021: [An Accelerated Variance-Reduced Conditional Gradient Sliding Algorithm for First-order and Zeroth-order Optimization](https://doi.org/10.48550/arxiv.2109.08858) [native school attribution held]
+- 2021: [An Accelerated Variance-Reduced Conditional Gradient Sliding Algorithm for First-order and Zeroth-order Optimization.](https://dblp.org/rec/journals/corr/abs-2109-08858)
+- 2021: [AsySQN: Faster Vertical Federated Learning Algorithms with Better Computation Resource Utilization.](https://dblp.org/rec/conf/kdd/ZhangGDGBPH21)
+- 2021: [AsySQN: Faster Vertical Federated Learning Algorithms with Better Computation Resource Utilization.](https://dblp.org/rec/journals/corr/abs-2109-12519)
+- 2021: [Black-Box Reductions for Zeroth-Order Gradient Algorithms to Achieve Lower Query Complexity.](https://dblp.org/rec/journals/jmlr/GuWGXDH21)
+- 2021: [Desirable Companion for Vertical Federated Learning](https://doi.org/10.1145/3459637.3482249) [metadata conflict retained] [native school attribution held]
+- 2021: [Desirable Companion for Vertical Federated Learning: New Zeroth-Order Gradient Based Algorithm.](https://dblp.org/rec/conf/cikm/ZhangGDDH21) [metadata conflict retained]
+- 2021: [Efficient Active Learning by Querying Discriminative and Representative Samples and Fully Exploiting Unlabeled Data.](https://dblp.org/rec/journals/tnn/GuZDH21) [metadata conflict retained]
+- 2021: [Fast and Scalable Adversarial Training of Kernel SVM via Doubly Stochastic Gradients.](https://dblp.org/rec/conf/aaai/WuHG21) [native school attribution held]
+- 2021: [Fast and Scalable Adversarial Training of Kernel SVM via Doubly Stochastic Gradients.](https://dblp.org/rec/journals/corr/abs-2107-09937)
+- 2021: [Finding Age Path of Self-Paced Learning.](https://dblp.org/rec/conf/icdm/0001ZLH21) [native school attribution held]
+- 2021: [Generalized error path algorithm.](https://dblp.org/rec/journals/pr/GuL21) [native school attribution held]
+- 2021: [Improved Penalty Method via Doubly Stochastic Gradients for Bilevel Hyperparameter Optimization.](https://dblp.org/rec/conf/aaai/ShiG21) [native school attribution held]
+- 2021: [Kernel Path for ν-Support Vector Classification](https://doi.org/10.1109/tnnls.2021.3097248) [metadata conflict retained] [native school attribution held]
+- 2021: [Large Batch Optimization for Deep Learning Using New Complete Layer-Wise Adaptive Rate Scaling.](https://dblp.org/rec/conf/aaai/HuoGH21) [native school attribution held]
+- 2021: [Learning Sampling Policy for Faster Derivative Free Optimization](https://doi.org/10.48550/arxiv.2104.04405)
+- 2021: [Learning Sampling Policy for Faster Derivative Free Optimization.](https://dblp.org/rec/journals/corr/abs-2104-04405)
+- 2021: [Optimizing Large-Scale Hyperparameters via Automated Learning Algorithm](https://doi.org/10.48550/arxiv.2102.09026) [native school attribution held]
+- 2021: [Optimizing Large-Scale Hyperparameters via Automated Learning Algorithm.](https://dblp.org/rec/journals/corr/abs-2102-09026)
+- 2021: [Privacy-Preserving Asynchronous Vertical Federated Learning Algorithms for Multiparty Collaborative Learning](https://doi.org/10.1109/tnnls.2021.3072238) [metadata conflict retained] [native school attribution held]
+- 2021: [Scalable Kernel Ordinal Regression via Doubly Stochastic Gradients.](https://dblp.org/rec/journals/tnn/GuGLSZDH21) [metadata conflict retained]
+- 2021: [Scaling Up Generalized Kernel Methods](https://doi.org/10.1109/tpami.2021.3059702) [metadata conflict retained]
+- 2021: [Secure Bilevel Asynchronous Vertical Federated Learning with Backward Updating.](https://dblp.org/rec/conf/aaai/ZhangGDH21) [native school attribution held]
+- 2021: [Secure Bilevel Asynchronous Vertical Federated Learning with Backward Updating.](https://dblp.org/rec/journals/corr/abs-2103-00958)
+- 2021: [Solving large-scale support vector ordinal regression with asynchronous parallel coordinate descent algorithms.](https://dblp.org/rec/journals/pr/GuGSSHWZ21) [metadata conflict retained]
+- 2021: [Triply stochastic gradient method for large-scale nonlinear similar unlabeled classification.](https://dblp.org/rec/journals/ml/ShiGLDH21) [native school attribution held]
+- 2020: [A Unified q-Memorization Framework for Asynchronous Stochastic Optimization.](https://dblp.org/rec/journals/jmlr/GuXHDH20)
+- 2020: [Efficient Active Learning by Querying Discriminative and Representative Samples and Fully Exploiting Unlabeled Data](https://doi.org/10.1109/tnnls.2020.3016928) [metadata conflict retained]
+- 2020: [Fast OSCAR and OWL Regression via Safe Screening Rules](https://doi.org/10.48550/arxiv.2006.16433)
+- 2020: [Fast OSCAR and OWL Regression via Safe Screening Rules.](https://dblp.org/rec/conf/icml/BaoGH20)
+- 2020: [Faster On-Device Training Using New Federated Momentum Algorithm](https://doi.org/10.48550/arxiv.2002.02090)
+- 2020: [Faster On-Device Training Using New Federated Momentum Algorithm.](https://dblp.org/rec/journals/corr/abs-2002-02090)
+- 2020: [Federated Doubly Stochastic Kernel Learning for Vertically Partitioned Data.](https://dblp.org/rec/conf/kdd/GuDLH20)
+- 2020: [Federated Doubly Stochastic Kernel Learning for Vertically Partitioned Data.](https://dblp.org/rec/journals/corr/abs-2008-06197)
+- 2020: [Graph-based Aspect Representation Learning for Entity Resolution](https://doi.org/10.18653/v1/2020.textgraphs-1.2) [native school attribution held]
+- 2020: [Improved Bilevel Model: Fast and Optimal Algorithm with Theoretical Guarantee](https://doi.org/10.48550/arxiv.2009.00690)
+- 2020: [Improved Bilevel Model: Fast and Optimal Algorithm with Theoretical Guarantee.](https://dblp.org/rec/journals/corr/abs-2009-00690)
+- 2020: [Large Batch Training Does Not Need Warmup](https://doi.org/10.48550/arxiv.2002.01576)
+- 2020: [Large Batch Training Does Not Need Warmup.](https://dblp.org/rec/journals/corr/abs-2002-01576)
+- 2020: [Large-Scale Kernel Method for Vertical Federated Learning.](https://dblp.org/rec/series/lncs/DangGH20)
+- 2020: [Large-Scale Nonlinear AUC Maximization via Triply Stochastic Gradients](https://doi.org/10.1109/tpami.2020.3024987) [metadata conflict retained] [native school attribution held]
+- 2020: [Privacy-Preserving Asynchronous Federated Learning Algorithms for Multi-Party Vertically Collaborative Learning.](https://dblp.org/rec/journals/corr/abs-2008-06233)
+- 2020: [Quadruply Stochastic Gradient Method for Large Scale Nonlinear Semi-Supervised Ordinal Regression AUC Optimization.](https://dblp.org/rec/conf/aaai/ShiG0H20)
+- 2020: [Safe Sample Screening for Robust Support Vector Machine.](https://dblp.org/rec/conf/aaai/ZhaiGLH20)
+- 2020: [Scalable Kernel Ordinal Regression via Doubly Stochastic Gradients](https://doi.org/10.1109/tnnls.2020.3015937) [metadata conflict retained]
+- 2020: [Semi-Supervised Multi-Label Learning from Crowds via Deep Sequential Generative Model.](https://dblp.org/rec/conf/kdd/ShiSLG20)
+- 2020: [Solving large-scale support vector ordinal regression with asynchronous parallel coordinate descent algorithms](https://doi.org/10.1016/j.patcog.2020.107592) [metadata conflict retained]
+- 2019: [Accelerating Sequential Minimal Optimization via Stochastic Subgradient Descent](https://doi.org/10.1109/tcyb.2019.2893289) [metadata conflict retained]
+- 2019: [Asynchronous Stochastic Frank-Wolfe Algorithms for Non-Convex Optimization.](https://dblp.org/rec/conf/ijcai/GuXH19)
+- 2019: [Efficient Approximate Solution Path Algorithm for Order Weight L_1-Norm with Accuracy Guarantee.](https://dblp.org/rec/conf/icdm/BaoGH19)
+- 2019: [Efficient inexact proximal gradient algorithms for structured sparsity-inducing norm.](https://dblp.org/rec/journals/nn/GuGLZ19)
+- 2019: [Faster Gradient-Free Proximal Stochastic Methods for Nonconvex Nonsmooth Optimization.](https://dblp.org/rec/conf/aaai/HuangGHCH19)
+- 2019: [Faster Gradient-Free Proximal Stochastic Methods for Nonconvex Nonsmooth Optimization.](https://dblp.org/rec/journals/corr/abs-1902-06158)
+- 2019: [Majority Voting and Pairing with Multiple Noisy Labeling.](https://dblp.org/rec/journals/tkde/ShengZGW19) [metadata conflict retained]
+- 2019: [Quadruply Stochastic Gradient Method for Large Scale Nonlinear Semi-Supervised Ordinal Regression AUC Optimization.](https://dblp.org/rec/journals/corr/abs-1912-11193)
+- 2019: [Quadruply Stochastic Gradients for Large Scale Nonlinear Semi-Supervised AUC Optimization.](https://dblp.org/rec/conf/ijcai/ShiGLGH19)
+- 2019: [Quadruply Stochastic Gradients for Large Scale Nonlinear Semi-Supervised AUC Optimization.](https://dblp.org/rec/journals/corr/abs-1907-12416)
+- 2019: [Safe Sample Screening for Robust Support Vector Machine.](https://dblp.org/rec/journals/corr/abs-1912-11217)
+- 2019: [Scalable Semi-Supervised SVM via Triply Stochastic Gradients](https://doi.org/10.48550/arxiv.1907.11584)
+- 2019: [Scalable Semi-Supervised SVM via Triply Stochastic Gradients.](https://dblp.org/rec/conf/ijcai/GengG0SZH19)
+- 2019: [Scalable Semi-Supervised SVM via Triply Stochastic Gradients.](https://dblp.org/rec/journals/corr/abs-1907-11584)
+- 2019: [Scalable and Efficient Pairwise Learning to Achieve Statistical Accuracy.](https://dblp.org/rec/conf/aaai/GuHH19)
+- 2019: [Tackle Balancing Constraint for Incremental Semi-Supervised Support Vector Learning.](https://dblp.org/rec/conf/kdd/YuGNCPH19)
+- 2018: [A Solution Path Algorithm for General Parametric Quadratic Programming Problem.](https://dblp.org/rec/journals/tnn/GuS18) [metadata conflict retained]
+- 2018: [A regularization path algorithm for support vector ordinal regression.](https://dblp.org/rec/journals/nn/Gu18) [metadata conflict retained]
+- 2018: [Accelerated Asynchronous Greedy Coordinate Descent Algorithm for SVMs.](https://dblp.org/rec/conf/ijcai/GuSGZ18)
+- 2018: [Accelerated Method for Stochastic Composition Optimization With Nonsmooth Regularization.](https://dblp.org/rec/conf/aaai/HuoGLH18)
+- 2018: [Asynchronous Doubly Stochastic Group Regularized Learning.](https://dblp.org/rec/conf/aistats/GuHH18)
+- 2018: [Asynchronous Doubly Stochastic Sparse Kernel Learning.](https://dblp.org/rec/conf/aaai/GuXHH18)
+- 2018: [Chunk incremental learning for cost-sensitive hinge loss support vector machine.](https://dblp.org/rec/journals/pr/GuQGSZ18)
+- 2018: [Decoupled Parallel Backpropagation with Convergence Guarantee](https://doi.org/10.48550/arxiv.1804.10574)
+- 2018: [Decoupled Parallel Backpropagation with Convergence Guarantee.](https://dblp.org/rec/conf/icml/HuoGYH18)
+- 2018: [Faster Derivative-Free Stochastic Algorithm for Shared Memory Machines.](https://dblp.org/rec/conf/icml/GuHDH18)
+- 2018: [Faster Training Algorithms for Structured Sparsity-Inducing Norm.](https://dblp.org/rec/conf/ijcai/GuJLZ18)
+- 2018: [Inexact Proximal Gradient Methods for Non-Convex and Non-Smooth Optimization.](https://dblp.org/rec/conf/aaai/GuWHH18)
+- 2018: [New Incremental Learning Algorithm for Semi-Supervised Support Vector Machine.](https://dblp.org/rec/conf/kdd/GuYCH18)
+- 2018: [Sparse regression with output correlation for cardiac ejection fraction estimation.](https://dblp.org/rec/journals/isci/GuSSZL18)
+- 2018: [The convergence of linear classifiers on large sparse data.](https://dblp.org/rec/journals/ijon/LiWGL18) [metadata conflict retained]
+- 2018: [Training Neural Networks Using Features Replay](https://doi.org/10.48550/arxiv.1807.04511)
+- 2018: [Training Neural Networks Using Features Replay.](https://dblp.org/rec/conf/nips/HuoGH18)
+- 2017: [A Robust Regularization Path Algorithm for ν-Support Vector Classification.](https://dblp.org/rec/journals/tnn/GuS17)
+- 2017: [A Solution Path Algorithm for General Parametric Quadratic Programming Problem](https://doi.org/10.1109/tnnls.2017.2771456) [metadata conflict retained]
+- 2017: [A regularization path algorithm for support vector ordinal regression](https://doi.org/10.1016/j.neunet.2017.11.008) [metadata conflict retained]
+- 2017: [Accelerated Method for Stochastic Composition Optimization with Nonsmooth Regularization.](https://dblp.org/rec/journals/corr/abs-1711-03937)
+- 2017: [Cross Validation Through Two-Dimensional Solution Surface for Cost-Sensitive SVM.](https://dblp.org/rec/journals/pami/GuSTRL17)
+- 2017: [Groups-Keeping Solution Path Algorithm for Sparse Regression with Automatic Feature Grouping.](https://dblp.org/rec/conf/kdd/GuLH17)
+- 2017: [Majority Voting and Pairing with Multiple Noisy Labeling](https://doi.org/10.1109/tkde.2017.2659740) [metadata conflict retained]
+- 2017: [Structural Minimax Probability Machine.](https://dblp.org/rec/journals/tnn/GuSS17) [metadata conflict retained]
+- 2017: [The convergence of linear classifiers on large sparse data](https://doi.org/10.1016/j.neucom.2017.08.045) [metadata conflict retained]
+- 2017: [Triply Stochastic Gradients on Multiple Kernel Learning.](https://dblp.org/rec/conf/uai/LiGAWL17)
+- 2016: [Asynchronous Doubly Stochastic Proximal Optimization with Variance Reduction.](https://dblp.org/rec/journals/corr/GuHH16)
+- 2016: [Decoupled Asynchronous Proximal Stochastic Gradient Descent with Variance Reduction](https://doi.org/10.48550/arxiv.1609.06804)
+- 2016: [Decoupled Asynchronous Proximal Stochastic Gradient Descent with Variance Reduction.](https://dblp.org/rec/journals/corr/HuoGH16)
+- 2016: [Inexact Proximal Gradient Methods for Non-convex and Non-smooth Optimization.](https://dblp.org/rec/journals/corr/GuHH16b)
+- 2016: [Structural Minimax Probability Machine](https://doi.org/10.1109/tnnls.2016.2544779) [metadata conflict retained]
+- 2016: [Zeroth-order Asynchronous Doubly Stochastic Algorithm with Variance Reduction](https://doi.org/10.48550/arxiv.1612.01425)
+- 2016: [Zeroth-order Asynchronous Doubly Stochastic Algorithm with Variance Reduction.](https://dblp.org/rec/journals/corr/GuHH16a)

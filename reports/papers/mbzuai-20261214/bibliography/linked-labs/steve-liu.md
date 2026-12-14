@@ -1,0 +1,588 @@
+# Steve Liu
+
+Canonical PI: Steve Liu.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://cpil-lab.github.io/](https://cpil-lab.github.io/).
+
+- 2026: [98⨉ Faster LLM Routing Without a Dedicated GPU: Flash Attention, Prompt Compression, and Near-Streaming for the vLLM Semantic Router.](https://dblp.org/rec/journals/corr/abs-2603-12646)
+- 2026: [Adaptive Vision-Language Model Routing for Computer Use Agents.](https://dblp.org/rec/journals/corr/abs-2603-12823)
+- 2026: [AegisPath: Privacy-Preserving Interdomain Data-Plane Verification with Versioned Verifiable Evidence.](https://dblp.org/rec/conf/apnet/FangZLZSYSTFYXL26)
+- 2026: [Beyond Document Grounding: Span-Level Hallucination Detection over Code, Tool Output, and Documents](https://doi.org/10.18653/2026.groundlm-1.44)
+- 2026: [Beyond Document Grounding: Span-Level Hallucination Detection over Code, Tool Output, and Documents.](https://dblp.org/rec/journals/corr/abs-2607-00895)
+- 2026: [Beyond Length Scaling: Synergizing Breadth and Depth for Generative Reward Models.](https://dblp.org/rec/conf/acl/ZhangWWXSZLM26)
+- 2026: [Beyond Length Scaling: Synergizing Breadth and Depth for Generative Reward Models.](https://dblp.org/rec/journals/corr/abs-2603-01571)
+- 2026: [Beyond Message Passing: A Semantic View of Agent Communication Protocols.](https://dblp.org/rec/journals/corr/abs-2604-02369)
+- 2026: [Beyond Semantic Similarity: Learning Behavior-Aligned Retrieval for Tool-Augmented LLMs](https://doi.org/10.18653/2026.findings-emnlp.694)
+- 2026: [Braid: Sybil-Resistant Decentralized Identity with Trustless Key Recovery and Non-Transferable Anonymous Credentials](https://doi.org/10.1145/3830454.3832631)
+- 2026: [Branching Policy Optimization: Sandbox-Native Language Agent Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2607-14171) [native school attribution held]
+- 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance](https://doi.org/10.18653/2026.findings-emnlp.575)
+- 2026: [CARE: Privacy-Compliant Agentic Reasoning with Evidence Discordance.](https://dblp.org/rec/journals/corr/abs-2604-01113)
+- 2026: [Can LLM Agents Be CFOs? A Benchmark for Resource Allocation in Dynamic Enterprise Environments.](https://dblp.org/rec/journals/corr/abs-2603-23638) [metadata conflict retained]
+- 2026: [Can LLM Agents Be CFOs? Benchmarking Long-Horizon Resource Allocation in an Uncertain Enterprise Environment](https://doi.org/10.48550/arxiv.2603.23638) [metadata conflict retained] [native school attribution held]
+- 2026: [CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification.](https://dblp.org/rec/journals/corr/abs-2604-01687)
+- 2026: [Conflict-Free Policy Languages for Probabilistic ML Predicates: A Framework and Case Study with the Semantic Router DSL.](https://dblp.org/rec/journals/corr/abs-2603-18174) [native school attribution held]
+- 2026: [Conv-FinRe: A Conversational and Longitudinal Benchmark for Utility-Grounded Financial Recommendation.](https://dblp.org/rec/journals/corr/abs-2602-16990)
+- 2026: [Decoding RWA Tokenized U.S. Treasuries: Functional Dissection and Address Role Inference.](https://dblp.org/rec/conf/icbc2/LuoTDWL26)
+- 2026: [Development and Deployment of Jami: Experiences With a Mobile Distributed Communication Platform](https://doi.org/10.1109/tmc.2026.3680258) [native school attribution held]
+- 2026: [Diffusion Large Language Models for Black-Box Optimization.](https://dblp.org/rec/journals/corr/abs-2601-14446)
+- 2026: [Discrete Diffusion Models: A Unified Framework from Tokenization to Generation.](https://dblp.org/rec/journals/corr/abs-2607-13431)
+- 2026: [Distributionally Robust Set Representation Learning Under Inference-Time Element Corruption.](https://dblp.org/rec/journals/corr/abs-2605-30089) [native school attribution held]
+- 2026: [Dual-Pool Token-Budget Routing for Cost-Efficient and Reliable LLM Serving.](https://dblp.org/rec/journals/corr/abs-2604-08075)
+- 2026: [Enhancing Large Language Models (LLMs) for Telecom Using Dynamic Knowledge Graphs and Explainable Retrieval-Augmented Generation](https://doi.org/10.1109/mwc.2026.3667495)
+- 2026: [Exploring Test-time Scaling via Prediction Merging on Large-Scale Recommendation.](https://dblp.org/rec/conf/sigir/LyuCJLTHL26)
+- 2026: [Fast and Faithful: Real-Time Verification for Long-Document Retrieval-Augmented Generation Systems.](https://dblp.org/rec/conf/sigir/LiuHLZC26) [native school attribution held]
+- 2026: [Fast and Faithful: Real-Time Verification for Long-Document Retrieval-Augmented Generation Systems.](https://dblp.org/rec/journals/corr/abs-2603-23508)
+- 2026: [FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents.](https://dblp.org/rec/journals/corr/abs-2606-31522)
+- 2026: [FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosure.](https://dblp.org/rec/conf/acl/ZhangSECWZZHDGG26)
+- 2026: [FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures.](https://dblp.org/rec/journals/corr/abs-2604-05966)
+- 2026: [FleetOpt: Analytical Fleet Provisioning for LLM Inference with Compress-and-Route as Implementation Mechanism.](https://dblp.org/rec/journals/corr/abs-2603-16514) [native school attribution held]
+- 2026: [From Inference Routing to Agent Orchestration: Declarative Policy Compilation with Cross-Layer Verification.](https://dblp.org/rec/journals/corr/abs-2603-27299)
+- 2026: [GAM: Hierarchical Graph-based Agentic Memory for LLM Agents.](https://dblp.org/rec/conf/acl/WuZLXXCZCZLYW26) [native school attribution held]
+- 2026: [GAM: Hierarchical Graph-based Agentic Memory for LLM Agents.](https://dblp.org/rec/journals/corr/abs-2604-12285)
+- 2026: [GSAlign: Optical Alignment for Photorealistic Dynamic 3D Reconstruction from UGC in Web3](https://doi.org/10.1145/3820054) [native school attribution held]
+- 2026: [Give Users the Wheel: Towards Promptable Recommendation Paradigm.](https://dblp.org/rec/journals/corr/abs-2602-18929) [native school attribution held]
+- 2026: [HAS-Bench: Evaluating LLM-Based Human-Agent Systems under Configurable Human Participation.](https://dblp.org/rec/journals/corr/abs-2607-04329) [native school attribution held]
+- 2026: [Herculean: An Agentic Benchmark for Financial Intelligence.](https://dblp.org/rec/journals/corr/abs-2605-14355) [native school attribution held]
+- 2026: [Image Prompt Reconstruction Attacks on Distributed MLLM Inference Frameworks.](https://dblp.org/rec/journals/corr/abs-2606-18710) [native school attribution held]
+- 2026: [Imagine Before You Act: A Self-Evolving Industrial Agent with a Physics-Grounded World Model](https://doi.org/10.1145/3841560.3841567)
+- 2026: [Innovation Discovery System for Networking Research.](https://dblp.org/rec/journals/corr/abs-2603-26496)
+- 2026: [Knowledge Access Beats Model Size: Memory Augmented Routing for Persistent AI Agents.](https://dblp.org/rec/journals/corr/abs-2603-23013)
+- 2026: [Learning Quantised Structure-Preserving Motion Representations for Dance Fingerprinting.](https://dblp.org/rec/journals/corr/abs-2604-00927) [native school attribution held]
+- 2026: [Locally Confident, Globally Stuck: The Quality-Exploration Dilemma in Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2604-00375)
+- 2026: [M3-Mix: A Multi-Coin, Memory-Light, Mixer Architecture for Privacy-Preserving Embedded Devices.](https://dblp.org/rec/journals/tches/LiZLXL26) [native school attribution held]
+- 2026: [MINER: Mining Multimodal Internal Representation for Efficient Retrieval.](https://dblp.org/rec/journals/corr/abs-2605-06460)
+- 2026: [Natural-Language to Operational Policies: LLM-Driven Costmaps for Industrial AMRs](https://doi.org/10.2139/ssrn.6052857) [native school attribution held]
+- 2026: [Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization.](https://dblp.org/rec/conf/acl/DuYZLPCSKCLW26)
+- 2026: [Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization.](https://dblp.org/rec/journals/corr/abs-2601-12078)
+- 2026: [Outcome-Aware Tool Selection for Semantic Routers: Latency-Constrained Learning Without LLM Inference.](https://dblp.org/rec/journals/corr/abs-2603-13426) [native school attribution held]
+- 2026: [Overview of FinMMEval 2026 Task 1: Multilingual Financial Multiple-Choice Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19856)
+- 2026: [Overview of FinMMEval 2026 Task 2: Multilingual Financial Short-Answer Question Answering.](https://dblp.org/rec/journals/corr/abs-2607-19867)
+- 2026: [Overview of FinMMEval 2026: Multilingual and Multimodal Financial Evaluation](https://doi.org/10.1007/978-3-032-39150-6_27) [native school attribution held]
+- 2026: [Pedagogically-Inspired Data Synthesis for Language Model Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2602-12172)
+- 2026: [Pixel-Level Tiling With End-to-End Neural Compression for Tile-Based Video Streaming](https://doi.org/10.1109/tcsvt.2026.3690578) [native school attribution held]
+- 2026: [Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization](https://doi.org/10.18653/v1/2026.acl-long.2205)
+- 2026: [Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization.](https://dblp.org/rec/journals/corr/abs-2604-22345)
+- 2026: [Privis: Towards Content-Aware Secure Volumetric Video Delivery](https://doi.org/10.48550/arxiv.2511.14005) [native school attribution held]
+- 2026: [Privis: Towards Content-Aware Secure Volumetric Video Delivery.](https://dblp.org/rec/conf/icc/HuKJLHWL26)
+- 2026: [QUACK: Questioning, Understanding, and Auditing Communicated Knowledge in Multimodal Social Deduction Agents](https://doi.org/10.18653/2026.emnlp-main.687)
+- 2026: [QUACK: Questioning, Understanding, and Auditing Communicated Knowledge in Multimodal Social Deduction Agents.](https://dblp.org/rec/journals/corr/abs-2605-27068)
+- 2026: [RAEE: A Robust Retrieval-Augmented Early Exit Framework for Efficient Inference](https://doi.org/10.48550/arxiv.2405.15198) [metadata conflict retained]
+- 2026: [Restoring Collaborative Signals in Semantic-ID Generative Recommendation via Personalized Natural Language.](https://dblp.org/rec/journals/corr/abs-2607-27682)
+- 2026: [Retrieval-augmented generation for natural language processing: a survey.](https://dblp.org/rec/journals/air/WuXCWCYHLKGX26) [native school attribution held]
+- 2026: [RubricBench: Aligning Model-Generated Rubrics with Human Standards.](https://dblp.org/rec/conf/acl/ZhouZWLMXSZKLM26)
+- 2026: [RubricBench: Aligning Model-Generated Rubrics with Human Standards.](https://dblp.org/rec/journals/corr/abs-2603-01562)
+- 2026: [Same Claim, Different Judgment: Benchmarking Scenario-Induced Bias in Multilingual Financial Misinformation Detection.](https://dblp.org/rec/conf/acl/LiuCJKGXXZTPWQP26) [native school attribution held]
+- 2026: [Same Claim, Different Judgment: Benchmarking Scenario-Induced Bias in Multilingual Financial Misinformation Detection.](https://dblp.org/rec/journals/corr/abs-2601-05403)
+- 2026: [Search-R2: Enhancing Search-Integrated Reasoning via Actor-Refiner Collaboration.](https://dblp.org/rec/journals/corr/abs-2602-03647)
+- 2026: [Self-Refined Generative Foundation Models for Wireless Traffic Prediction.](https://dblp.org/rec/journals/tvt/HuZWCYL26) [metadata conflict retained]
+- 2026: [SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability](https://doi.org/10.48550/arxiv.2604.06608) [native school attribution held]
+- 2026: [SoK of RWA Tokenization: A Systematization of Concepts, Architectures, and Legal Interoperability.](https://dblp.org/rec/conf/icbc2/LuoXLKLKT26)
+- 2026: [Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization.](https://dblp.org/rec/journals/corr/abs-2605-11246)
+- 2026: [The 1/W Law: An Analytical Study of Context-Length Routing Topology and GPU Generation Gains for LLM Inference Energy Efficiency.](https://dblp.org/rec/journals/corr/abs-2603-17280) [native school attribution held]
+- 2026: [The Golden Rule of Big Memory: Persistence Is Not Harmful.](https://dblp.org/rec/journals/cacm/HuaLS26) [native school attribution held]
+- 2026: [The Workload-Router-Pool Architecture for LLM Inference Optimization: A Vision Paper from the vLLM Semantic Router Project.](https://dblp.org/rec/journals/corr/abs-2603-21354)
+- 2026: [Training Diffusion Language Models for Black-Box Optimization.](https://dblp.org/rec/journals/corr/abs-2603-17919) [native school attribution held]
+- 2026: [Visual Confused Deputy: Exploiting and Defending Perception Failures in Computer-Using Agents.](https://dblp.org/rec/journals/corr/abs-2603-14707)
+- 2026: [When Users Change Their Mind: Evaluating Interruptible Agents in Long-Horizon Web Navigation.](https://dblp.org/rec/journals/corr/abs-2604-00892)
+- 2026: [inference-fleet-sim: A Queueing-Theory-Grounded Fleet Capacity Planner for LLM Inference](https://openalex.org/W7139144021) [native school attribution held]
+- 2026: [inference-fleet-sim: A Queueing-Theory-Grounded Fleet Capacity Planner for LLM Inference.](https://dblp.org/rec/journals/corr/abs-2603-16054)
+- 2025: [12C+12C fusion reaction at astrophysical energies using HOPG target](https://doi.org/10.1007/s41365-025-01714-3)
+- 2025: [3D Video Conferencing via On-Hand Devices.](https://dblp.org/rec/journals/tcsv/JinDHWL25) [metadata conflict retained]
+- 2025: [3DMolFormer: A Dual-channel Framework for Structure-based Drug Discovery.](https://dblp.org/rec/conf/iclr/HuLCZZL25)
+- 2025: [3DMolFormer: A Dual-channel Framework for Structure-based Drug Discovery.](https://dblp.org/rec/journals/corr/abs-2502-05107)
+- 2025: [A Blockchain Framework for Equitable and Secure Task Allocation in Robot Swarms.](https://dblp.org/rec/journals/ral/ZhaoPBLDD25)
+- 2025: [A Survey on Large Language Model based Human-Agent Systems](https://doi.org/10.36227/techrxiv.174612962.26131807/v1) [native school attribution held]
+- 2025: [A Survey on Large Language Model based Human-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2505-00753)
+- 2025: [A clinical prediction model for postoperative delirium following surgical treatment of femoral fractures in older adult patients: development and validation study](https://doi.org/10.1186/s12871-025-03465-5)
+- 2025: [A deep image segmentation method with deep parameterized priors](https://doi.org/10.1117/12.3062361)
+- 2025: [AIoT Smart Home via Autonomous LLM Agents.](https://dblp.org/rec/journals/iotj/RivkinHFKSLD25) [metadata conflict retained]
+- 2025: [Beyond Semantic Similarity: Reducing Unnecessary API Calls via Behavior-Aligned Retriever.](https://dblp.org/rec/journals/corr/abs-2508-14323) [native school attribution held]
+- 2025: [Binary pyroptosis-amplified self-assembling prodrug nanomedicine enhances immunogenicity and inhibits abdominal metastasis in ovarian cancer](https://doi.org/10.1016/j.apsb.2025.10.042)
+- 2025: [CPSL: Representing Volumetric Video via Content-Promoted Scene Layers.](https://dblp.org/rec/journals/corr/abs-2511-14927)
+- 2025: [CSPO: Cross-Market Synergistic Stock Price Movement Forecasting with Pseudo-volatility Optimization.](https://dblp.org/rec/conf/www/Lin0Q0CZLG25)
+- 2025: [CSPO: Cross-Market Synergistic Stock Price Movement Forecasting with Pseudo-volatility Optimization.](https://dblp.org/rec/journals/corr/abs-2503-22740)
+- 2025: [Coil-assisted N-butyl cyanoacrylate embolization vs covered stent implantation for delayed hemorrhage in hepatobiliary and pancreatic surgery](https://doi.org/10.4240/wjgs.v17.i10.109260)
+- 2025: [Decoding SEC Actions: Enforcement Trends through Analyzing Blockchain Litigation using LLM-based Thematic Factor Mapping.](https://dblp.org/rec/conf/icail/LuoXK025) [native school attribution held]
+- 2025: [Deep learning-based data centre energy efficiency analysis and optimisation research](https://doi.org/10.1109/icesep66633.2025.11155658)
+- 2025: [Deep learning-based discovery of tetrahydrocarbazoles as broad-spectrum antitumor agents and click-activated strategy for targeted cancer therapy](https://doi.org/10.1016/j.apsb.2025.10.005)
+- 2025: [Design Editing for Offline Model-based Optimization.](https://dblp.org/rec/journals/tmlr/YuanZCWLLC025)
+- 2025: [Efficient prediction of unsteady piston winds in subway tunnels based on machine learning](https://doi.org/10.1016/j.jweia.2025.106111)
+- 2025: [Elevation-Aware Map Matching Model Leveraging Transfer Learning in Sparse Data Conditions.](https://dblp.org/rec/journals/tits/TangZYL25)
+- 2025: [Embracing Trustworthy Brain-Agent Collaboration as Paradigm Extension for Intelligent Assistive Technologies](https://doi.org/10.52202/085713-4888) [native school attribution held]
+- 2025: [Embracing Trustworthy Brain-Agent Collaboration as Paradigm Extension for Intelligent Assistive Technologies.](https://dblp.org/rec/journals/corr/abs-2510-22095)
+- 2025: [Exploring Multimodal Foundation AI and Expert-in-the-Loop for Sustainable Management of Wild Salmon Fisheries in Indigenous Rivers.](https://dblp.org/rec/conf/ijcai/Xu0MQ0LLNACS25)
+- 2025: [Exploring Multimodal Foundation AI and Expert-in-the-Loop for Sustainable Management of Wild Salmon Fisheries in Indigenous Rivers.](https://dblp.org/rec/journals/corr/abs-2505-06637)
+- 2025: [Exploring Test-time Scaling via Prediction Merging on Large-Scale Recommendation.](https://dblp.org/rec/journals/corr/abs-2512-07650)
+- 2025: [Fusion Matters: Learning Fusion in Deep Click-through Rate Prediction Models.](https://dblp.org/rec/conf/wsdm/0007L0L0D0L25)
+- 2025: [GeneQuery: Generalized Gene Expression Prediction from Histology Images via Image-Gene QA.](https://dblp.org/rec/conf/bibm/XiongLCWLCX25) [native school attribution held]
+- 2025: [Generative AI as a Service in 6G Edge-Cloud: Generation Task Offloading by In-Context Learning.](https://dblp.org/rec/journals/wcl/ZhouHYYWLHZ25) [metadata conflict retained]
+- 2025: [Generative AI for Multimedia Communication: Recent Advances, An Information-Theoretic Framework, and Future Opportunities.](https://dblp.org/rec/conf/mm/00010L25) [native school attribution held]
+- 2025: [Generative Flow Networks for Personalized Multimedia Systems: A Case Study on Short Video Feeds.](https://dblp.org/rec/conf/mm/0001PZL025) [native school attribution held]
+- 2025: [How to Train Your LLM Web Agent: A Statistical Diagnosis](https://doi.org/10.52202/085713-1774) [native school attribution held]
+- 2025: [How to Train Your LLM Web Agent: A Statistical Diagnosis.](https://dblp.org/rec/journals/corr/abs-2507-04103)
+- 2025: [Hurricane Mixer: The Eye in the Storm - Embedding Regulatory Oversight into Cryptocurrency Mixing Services.](https://dblp.org/rec/journals/iacr/LiNZLSCLZQR25)
+- 2025: [Hybrid LLM-DDQN-Based Joint Optimization of V2I Communication and Autonomous Driving.](https://dblp.org/rec/journals/wcl/YanZTL25)
+- 2025: [LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization.](https://dblp.org/rec/conf/iwqos/FangDSZYXKSL25)
+- 2025: [LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey](https://doi.org/10.36227/techrxiv.174612962.26131807/v4) [native school attribution held]
+- 2025: [Large Language Model (LLM) for Telecommunications: A Comprehensive Survey on Principles, Key Techniques, and Opportunities.](https://dblp.org/rec/journals/comsur/ZhouHYCJCWYJWLZWL25) [metadata conflict retained]
+- 2025: [Linking Facial Recognition of Emotions and Socially Shared Regulation in Medical Simulation.](https://dblp.org/rec/conf/cscw/HuangZWWCLS25)
+- 2025: [Linking Facial Recognition of Emotions and Socially Shared Regulation in Medical Simulation.](https://dblp.org/rec/journals/corr/abs-2510-16633)
+- 2025: [Methodological and Clinical Perspectives on a Study of Electroacupuncture After Laparoscopic Gastrectomy for Gastric Cancer](https://doi.org/10.1053/j.gastro.2025.04.049)
+- 2025: [Modeling multivariable high-resolution 3D urban microclimate using localized Fourier neural operator](https://doi.org/10.1016/j.buildenv.2025.112668)
+- 2025: [Multimodal fusion for severity detection of tomato bacterial wilt using hyperspectral and RGB imaging data](https://doi.org/10.1117/12.3067729)
+- 2025: [NMRMind: A Transformer-Based Model Enabling the Elucidation from Multidimensional NMR to Structures](https://doi.org/10.1021/acs.analchem.5c03783)
+- 2025: [Opportunity-Cost-Driven Reward Mechanisms for Crowd-Sourced Computing Platforms.](https://dblp.org/rec/conf/icbc2/ZhengXLL25)
+- 2025: [Opportunity-Cost-Driven Reward Mechanisms for Crowd-Sourced Computing Platforms.](https://dblp.org/rec/journals/corr/abs-2504-07435)
+- 2025: [Optimizing Blockchain Analysis: Tackling Temporality and Scalability with an Incremental Approach with Metropolis-Hastings Random Walks.](https://dblp.org/rec/conf/wsdm/LuoL25)
+- 2025: [Optimizing Blockchain Analysis: Tackling Temporality and Scalability with an Incremental Approach with Metropolis-Hastings Random Walks.](https://dblp.org/rec/journals/corr/abs-2501-12491)
+- 2025: [ParetoFlow: Guided Flows in Multi-Objective Optimization.](https://dblp.org/rec/conf/iclr/00170P025)
+- 2025: [RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback.](https://dblp.org/rec/journals/corr/abs-2510-06186) [native school attribution held]
+- 2025: [REMUS: Efficient Multi-Request Scheduling in Computational Storage Devices.](https://dblp.org/rec/conf/rtcsa/HuangBSYGKLX25) [native school attribution held]
+- 2025: [REMUS: Efficient Multirequest Scheduling in Computational Storage Devices](https://doi.org/10.1109/tcad.2025.3645196)
+- 2025: [Research on Task Allocation Method of Multi-Platform and Multi-Sensor Collaborative Airspace Search for Engineering](https://doi.org/10.1007/978-981-96-3576-4_50)
+- 2025: [Robust Integrated Parallel Covariance Intersection Fusion Estimator for Uncertain AR Signal Systems with Unknown Cross-Covariances](https://doi.org/10.22541/au.173952579.97098615/v1)
+- 2025: [Robust integrated parallel covariance intersection fusion predictor for AR signal systems with mixed uncertainties](https://doi.org/10.1117/12.3061751)
+- 2025: [Self-Refined Generative Foundation Models for Wireless Traffic Prediction](https://doi.org/10.1109/tvt.2025.3637245) [metadata conflict retained]
+- 2025: [Soteria: A Formal Digital-Twin-Enabled Framework for Safety-Assurance of Latency-Aware Cyber-Physical Systems.](https://dblp.org/rec/conf/hybrid/WilsonABYLG25)
+- 2025: [Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation.](https://dblp.org/rec/journals/corr/abs-2510-03863)
+- 2025: [Toward Edge General Intelligence via Large Language Models: Opportunities and Challenges.](https://dblp.org/rec/journals/network/ChenDYXJNLL25)
+- 2025: [Toward Resilient Airdrop Mechanisms: Empirical Measurement of Hunter Profits and Airdrop Game Theory Modeling.](https://dblp.org/rec/conf/icbc2/LuoKZL25)
+- 2025: [Toward Resilient Airdrop Mechanisms: Empirical Measurement of Hunter Profits and Airdrop Game Theory Modeling.](https://dblp.org/rec/journals/corr/abs-2503-14316)
+- 2025: [TransDiffSBDD: Causality-Aware Multi-Modal Structure-Based Drug Design.](https://dblp.org/rec/journals/corr/abs-2503-20913)
+- 2025: [Transaction Profiling and Address Role Inference in Tokenized U.S. Treasuries.](https://dblp.org/rec/journals/corr/abs-2507-14808)
+- 2025: [UltraMixer: A Compliant Zero-Knowledge Privacy Layer for Tokenized Real-World Assets.](https://dblp.org/rec/journals/iacr/LiKL25)
+- 2025: [Understanding 6G through Language Models: A Case Study on LLM-aided Structured Entity Extraction in Telecom Domain.](https://dblp.org/rec/conf/globecom/YuanWZLCXZ25)
+- 2025: [Understanding 6G through Language Models: A Case Study on LLM-aided Structured Entity Extraction in Telecom Domain.](https://dblp.org/rec/journals/corr/abs-2505-14906)
+- 2025: [Video Conferencing With Predictive Generation and Collaborative Computation Across Mobile Headsets.](https://dblp.org/rec/journals/tmc/JinDHWLL25) [native school attribution held]
+- 2025: [What Makes Teamwork Work? A Multimodal Case Study on Emotions and Diagnostic Expertise in an Intelligent Tutoring System.](https://dblp.org/rec/conf/aied/HuangWLL25)
+- 2025: [What Makes Teamwork Work? A Multimodal Case Study on Emotions and Diagnostic Expertise in an Intelligent Tutoring System.](https://dblp.org/rec/journals/corr/abs-2505-00948)
+- 2025: [What, How, Where, and How Well? A Survey on Test-Time Scaling in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2503-24235)
+- 2024: [3-D Line Matching Network Based on Matching Existence Guidance and Knowledge Distillation.](https://dblp.org/rec/journals/iotj/TangLYL24)
+- 2024: [3D Video Conferencing via On-Hand Devices](https://doi.org/10.1109/tcsvt.2024.3465848) [metadata conflict retained]
+- 2024: [A Novel Hybrid Model Based on Rule Learning and Dilated Convolution for Vehicle Collision Prediction](https://doi.org/10.55085/aas.2024.720)
+- 2024: [A vision chip with complementary pathways for open-world sensing](https://doi.org/10.1038/s41586-024-07358-4)
+- 2024: [AI Clinics on Mobile (AICOM): Universal AI Doctors for the Underserved and Hard-to-Reach](https://doi.org/10.21203/rs.3.rs-3863603/v1)
+- 2024: [AICOM-MP: an AI-based monkeypox detector for resource-constrained environments.](https://dblp.org/rec/journals/connection/YangYLAL024)
+- 2024: [AIoT Smart Home via Autonomous LLM Agents](https://doi.org/10.1109/jiot.2024.3471904) [metadata conflict retained]
+- 2024: [Accelerating Digital Twin Calibration with Warm-Start Bayesian Optimization](https://doi.org/10.1109/icc51166.2024.10622967)
+- 2024: [Adaptive Dynamic Programming for Energy-Efficient Base Station Cell Switching](https://doi.org/10.1109/iccworkshops59551.2024.10615533)
+- 2024: [Advancing Web 3.0: Making Smart Contracts Smarter on Blockchain.](https://dblp.org/rec/conf/www/HuangKCXCH024)
+- 2024: [An Autocollimator Axial Measurement Method Based on the Strapdown Inertial Navigation System.](https://dblp.org/rec/journals/sensors/MaLLHLWJ24)
+- 2024: [An Overview of Machine Learning-Enabled Optimization for Reconfigurable Intelligent Surfaces-Aided 6G Networks: From Reinforcement Learning to Large Language Models.](https://dblp.org/rec/journals/corr/abs-2405-17439)
+- 2024: [Anomaly Detection for Scalable Task Grouping in Reinforcement Learning-Based RAN Optimization](https://doi.org/10.1109/iccworkshops59551.2024.10615617)
+- 2024: [ArguteDUB: Deep Learning Based Distributed Uplink Beamforming in 6G-Based IoV.](https://dblp.org/rec/journals/tmc/YiLLKSCLMR24) [metadata conflict retained]
+- 2024: [BlockSense: Towards Trustworthy Mobile Crowdsensing via Proof-of-Data Blockchain.](https://dblp.org/rec/journals/tmc/HuangKCDQCLH24) [metadata conflict retained]
+- 2024: [Collaborative Performance Prediction for Large Language Models.](https://dblp.org/rec/conf/emnlp/ZhangLL024)
+- 2024: [Collaborative Performance Prediction for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2407-01300)
+- 2024: [Cross-Modal Retrieval Between 13C NMR Spectra and Structures Based on Focused Libraries](https://doi.org/10.1021/acs.analchem.3c04294)
+- 2024: [Decoding SEC Actions: Enforcement Trends through Analyzing Blockchain litigation using LLM-based Thematic Factor Mapping.](https://dblp.org/rec/journals/corr/abs-2408-11961)
+- 2024: [Density-based User Representation using Gaussian Process Regression for Multi-interest Personalized Retrieval](https://doi.org/10.52202/079017-1666)
+- 2024: [Density-based User Representation using Gaussian Process Regression for Multi-interest Personalized Retrieval.](https://dblp.org/rec/conf/nips/WuMZ0LBK24)
+- 2024: [Design Editing for Offline Model-based Optimization.](https://dblp.org/rec/journals/corr/abs-2405-13964)
+- 2024: [Do Dynamic Signals Affect High-Quality Solvers’ Participation Behavior? Evidence from the Crowdsourcing Platform](https://doi.org/10.3390/jtaer19010030)
+- 2024: [Dual-space Hierarchical Learning for Goal-guided Conversational Recommendation.](https://dblp.org/rec/journals/ijon/ChenLLLD24)
+- 2024: [Dual-space Hierarchical Learning for Goal-guided Conversational Recommendation.](https://dblp.org/rec/journals/corr/abs-2401-00272)
+- 2024: [Enhanced RACH optimization in IoT networks: A DQN approach for balancing H2H and M2M communications](https://doi.org/10.1016/j.iot.2024.101433)
+- 2024: [Examining the Role of Peer Acknowledgements on Social Annotations: Unraveling the Psychological Underpinnings.](https://dblp.org/rec/conf/chi/HuangWLL24)
+- 2024: [Examining the Role of Peer Acknowledgements on Social Annotations: Unraveling the Psychological Underpinnings.](https://dblp.org/rec/journals/corr/abs-2401-12956)
+- 2024: [FedSwarm: An Adaptive Federated Learning Framework for Scalable AIoT.](https://dblp.org/rec/journals/iotj/DuNCX0024) [metadata conflict retained]
+- 2024: [Fusion Matters: Learning Fusion in Deep Click-through Rate Prediction Models.](https://dblp.org/rec/journals/corr/abs-2411-15731)
+- 2024: [GeneQuery: A General QA-based Framework for Spatial Gene Expression Predictions from Histology Images.](https://dblp.org/rec/journals/corr/abs-2411-18391)
+- 2024: [Generative AI as a Service in 6G Edge-Cloud: Generation Task Offloading by In-Context Learning](https://doi.org/10.1109/lwc.2024.3520995) [metadata conflict retained]
+- 2024: [Geological disaster information sharing based on Internet of Things standardization](https://doi.org/10.1007/s12665-023-11353-9)
+- 2024: [Harmonic detection algorithm based on dual window full phase FFT dual spectral line in construction site power grid](https://doi.org/10.1109/imcec59810.2024.10575065)
+- 2024: [HeadsetOff: Enabling Photorealistic Video Conferencing on Economical VR Headsets.](https://dblp.org/rec/conf/mm/JinD0024)
+- 2024: [HeadsetOff: Enabling Photorealistic Video Conferencing on Economical VR Headsets.](https://dblp.org/rec/journals/corr/abs-2407-19988)
+- 2024: [Health satisfaction outcome from integrated autonomous mobile clinics](https://doi.org/10.1038/s41598-024-75611-x)
+- 2024: [Hybrid LLM-DDQN based Joint Optimization of V2I Communication and Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-2410-08854)
+- 2024: [ICE-SEARCH: A Language Model-Driven Feature Selection Approach.](https://dblp.org/rec/journals/corr/abs-2402-18609)
+- 2024: [IDEA-DAC: Integrity-Driven Editing for Accountable Decentralized Anonymous Credentials via ZK-JSON.](https://dblp.org/rec/conf/www/ZhengLLXL24)
+- 2024: [IDEA-DAC: Integrity-Driven Editing for Accountable Decentralized Anonymous Credentials via ZK-JSON.](https://dblp.org/rec/journals/iacr/ZhengLLXL24)
+- 2024: [Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion.](https://dblp.org/rec/journals/corr/abs-2401-02993) [metadata conflict retained]
+- 2024: [Incentive Temperature Control for Green Colocation Data Centers via Reinforcement Learning.](https://dblp.org/rec/conf/iwqos/WangLKTL24)
+- 2024: [Keep Your Paths Free: Toward Scalable Learning-Based Traffic Engineering.](https://dblp.org/rec/conf/apnet/LiuHQYYX024)
+- 2024: [Large Language Model (LLM) for Telecommunications: A Comprehensive Survey on Principles, Key Techniques, and Opportunities](https://doi.org/10.1109/comst.2024.3465447) [metadata conflict retained]
+- 2024: [Large Language Models (LLMs) for Wireless Networks: An Overview from the Prompt Engineering Perspective.](https://dblp.org/rec/journals/corr/abs-2411-04136)
+- 2024: [Learning to Extract Structured Entities Using Language Models](https://doi.org/10.18653/v1/2024.emnlp-main.388)
+- 2024: [Less or More From Teacher: Exploiting Trilateral Geometry For Knowledge Distillation](https://doi.org/10.48550/arxiv.2312.15112) [metadata conflict retained]
+- 2024: [Less or More From Teacher: Exploiting Trilateral Geometry For Knowledge Distillation.](https://dblp.org/rec/conf/iclr/HuWL00W0024)
+- 2024: [Mixed-Precision Embeddings for Large-Scale Recommendation Models.](https://dblp.org/rec/journals/corr/abs-2409-20305)
+- 2024: [Modality-adaptive Network Learning for Brain Tumor Segmentation with Incomplete Multi-modal MRI Data](https://doi.org/10.58530/2023/3308)
+- 2024: [Modeling Multivariable High-resolution 3D Urban Microclimate Using Localized Fourier Neural Operator.](https://dblp.org/rec/journals/corr/abs-2411-11348)
+- 2024: [Multi-task Conditional Attention Network for Conversion Prediction in Logistics Advertising.](https://dblp.org/rec/conf/kdd/GuoSW00L24)
+- 2024: [Neutron-image super-resolution based on convolutional neural networks and novel parallel transformer](https://doi.org/10.1016/j.net.2024.103357)
+- 2024: [Noise reduction method for mine wind speed sensor data based on CEEMDAN-wavelet threshold](https://doi.org/10.1038/s41598-024-75288-2)
+- 2024: [Optimal Configuration of Energy Storage Capacity of Regional Power Grid Considering New Energy Consumption](https://doi.org/10.1109/iceeps62542.2024.10693147)
+- 2024: [Optimal Energy Configuration of Integrated Energy Community Considering Carbon Emission](https://doi.org/10.3390/su16020728)
+- 2024: [Optimizing Energy Saving for Wireless Networks Via Offline Decision Transformer](https://doi.org/10.1109/icc51166.2024.10622786)
+- 2024: [PEOPLEx: PEdestrian Opportunistic Positioning LEveraging IMU, UWB, BLE and WiFi](https://doi.org/10.1109/icc51166.2024.10622566)
+- 2024: [ParetoFlow: Guided Flows in Multi-Objective Optimization.](https://dblp.org/rec/journals/corr/abs-2412-03718)
+- 2024: [Peering the Edge: Enabling Low-Latency Interdomain Edge Communication via Collaborative Transmission.](https://dblp.org/rec/conf/iwqos/WangLSHQLXKLSL24)
+- 2024: [PoUDR: Proof of Unified Data Retrieval in Decentralized Storage Networks.](https://dblp.org/rec/journals/iacr/LiZLXYGYXL24)
+- 2024: [Privacy-Preserving Gaze-Assisted Immersive Video Streaming.](https://dblp.org/rec/journals/tmc/JinZXWL24)
+- 2024: [Probabilistic Mobility Load Balancing for Multi-Band 5G and Beyond Networks](https://doi.org/10.1109/iccworkshops59551.2024.10615828)
+- 2024: [RAEE: A Training-Free Retrieval-Augmented Early Exiting Framework for Efficient Inference.](https://dblp.org/rec/journals/corr/abs-2405-15198) [metadata conflict retained]
+- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion](https://doi.org/10.48550/arxiv.2401.02993) [metadata conflict retained]
+- 2024: [ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion.](https://dblp.org/rec/conf/iclr/WuXCLTKX24)
+- 2024: [Result Diversification in Search and Recommendation: A Survey.](https://dblp.org/rec/journals/tkde/WuZMLHML24)
+- 2024: [Retrieval-Augmented Generation for Natural Language Processing: A Survey.](https://dblp.org/rec/journals/corr/abs-2407-13193)
+- 2024: [Robust Guided Diffusion for Offline Black-Box Optimization.](https://dblp.org/rec/journals/tmlr/ChenB00P24)
+- 2024: [Robust Guided Diffusion for Offline Black-Box Optimization.](https://dblp.org/rec/journals/corr/abs-2410-00983)
+- 2024: [Self-Refined Generative Foundation Models for Wireless Traffic Prediction.](https://dblp.org/rec/journals/corr/abs-2408-10390)
+- 2024: [Stepping forward: T-cell redirecting bispecific antibodies in cancer therapy](https://doi.org/10.1016/j.apsb.2024.03.027)
+- 2024: [Structured Entity Extraction Using Large Language Models.](https://dblp.org/rec/journals/corr/abs-2402-04437)
+- 2024: [The Pitfalls and Promise of Conformal Inference Under Adversarial Attacks.](https://dblp.org/rec/conf/icml/LiuCY0J0C24)
+- 2024: [The Pitfalls and Promise of Conformal Inference Under Adversarial Attacks.](https://dblp.org/rec/journals/corr/abs-2405-08886)
+- 2024: [Think Before You Act: Decision Transformers with Working Memory](https://doi.org/10.48550/arxiv.2305.16338)
+- 2024: [Think Before You Act: Decision Transformers with Working Memory.](https://dblp.org/rec/conf/icml/KangLYT0F24)
+- 2024: [Toward a Better Understanding of Fourier Neural Operators: Analysis and Improvement from a Spectral Perspective.](https://dblp.org/rec/journals/corr/abs-2404-07200)
+- 2024: [Towards Edge General Intelligence via Large Language Models: Opportunities and Challenges.](https://dblp.org/rec/journals/corr/abs-2410-18125)
+- 2024: [Unlocking the potential of bispecific ADCs for targeted cancer therapy](https://doi.org/10.1007/s11684-024-1072-8)
+- 2024: [Vehicle and Pedestrian Detection Based on Improved YOLOv5s](https://doi.org/10.5890/jvtsd.2024.06.003)
+- 2023: [A Distributed Pricing Strategy for Edge Computation Offloading Optimization in Autonomous Driving.](https://dblp.org/rec/journals/network/TangZLLL23) [metadata conflict retained]
+- 2023: [A Generic Framework for Byzantine-Tolerant Consensus Achievement in Robot Swarms.](https://dblp.org/rec/conf/iros/ZhaoPSRLDD23)
+- 2023: [A Multi-Objective Optimization Framework for Multi-Stakeholder Fairness-Aware Recommendation.](https://dblp.org/rec/journals/tois/WuMMDL23) [metadata conflict retained]
+- 2023: [AI Clinics on Mobile (AICOM): Universal AI Doctors for the Underserved and Hard-to-Reach.](https://dblp.org/rec/journals/corr/abs-2306-10324)
+- 2023: [ANSEL Photobot: A Robot Event Photographer with Semantic Intelligence](https://doi.org/10.1109/icra48891.2023.10161403)
+- 2023: [Acheiving United Nations' SDG3 Through Empowering Health Artificial Intelligence on Resource-Constrained Mobile Devices Without Connectivity.](https://dblp.org/rec/journals/sigcas/YangYLL23)
+- 2023: [AdaTeacher: Adaptive Multi-Teacher Weighting for Communication Load Forecasting](https://doi.org/10.1109/globecom54140.2023.10437499)
+- 2023: [An Incentive-Compatible Frequency Regulation Market for Flexible Resources in Microgrid](https://doi.org/10.1109/access.2023.3248219)
+- 2023: [ArguteDUB: Deep Learning Based Distributed Uplink Beamforming in 6G-Based IoV](https://doi.org/10.1109/tmc.2023.3262320) [metadata conflict retained]
+- 2023: [Auslagerung von Sozialdienstleistungen und die Entwicklung von Nichtregierungsorganisationen in China](https://doi.org/10.1007/978-981-19-5974-5_8)
+- 2023: [Bayes-MIL: A New Probabilistic Perspective on Attention-based Multiple Instance Learning for Whole Slide Images.](https://dblp.org/rec/conf/iclr/CuiLL00KXC23)
+- 2023: [Bidirectional Learning for Offline Model-based Biological Sequence Design.](https://dblp.org/rec/conf/icml/Chen0LC23)
+- 2023: [Bidirectional Learning for Offline Model-based Biological Sequence Design.](https://dblp.org/rec/journals/corr/abs-2301-02931)
+- 2023: [Blockchain-Based Federated Learning: A Systematic Survey.](https://dblp.org/rec/journals/network/HuangKCXCL23) [metadata conflict retained]
+- 2023: [CATS: A Computation-Aware Transaction Processing System with Proactive Unlocking.](https://dblp.org/rec/conf/iwqos/ZhuHLL23)
+- 2023: [CMGN: a conditional molecular generation net to design target-specific molecules with desired properties](https://doi.org/10.1093/bib/bbad185)
+- 2023: [Conditional Molecular Generation Net Enables Automated Structure Elucidation Based on 13 C NMR Spectra and Prior Knowledge](https://doi.org/10.1021/acs.analchem.2c05817)
+- 2023: [Deep Neural Forest for Out-of-Distribution Detection of Skin Lesion Images.](https://dblp.org/rec/journals/titb/LiDL23) [metadata conflict retained]
+- 2023: [Density-based User Representation through Gaussian Process Regression for Multi-interest Personalized Retrieval.](https://dblp.org/rec/journals/corr/abs-2310-20091)
+- 2023: [Design and Implementation of Smooth Renewable Power in Cloud Data Centers.](https://dblp.org/rec/journals/tcc/LiuHLYS23) [metadata conflict retained]
+- 2023: [Design of LoRa-based power consumption monitoring management system](https://doi.org/10.1109/iciba56860.2023.10165238)
+- 2023: [Dynamic Consolidation for Continual Learning.](https://dblp.org/rec/journals/neco/LiMCL23)
+- 2023: [Eliminating Space Scanning: Fast mmWave Beam Alignment with UWB Radios.](https://dblp.org/rec/journals/tosn/WangCLD23)
+- 2023: [Embracing Channel Estimation in Multi-Packet Reception of ZigBee.](https://dblp.org/rec/journals/tmc/WangKLC23) [metadata conflict retained]
+- 2023: [Energy Saving in Cellular Wireless Networks via Transfer Deep Reinforcement Learning](https://doi.org/10.1109/globecom54140.2023.10437744)
+- 2023: [Feature Representation Learning for Click-through Rate Prediction: A Review and New Perspectives.](https://dblp.org/rec/journals/corr/abs-2302-02241)
+- 2023: [FedSwarm: An Adaptive Federated Learning Framework for Scalable AIoT](https://doi.org/10.1109/jiot.2023.3321325) [metadata conflict retained]
+- 2023: [Fourier neural operator for real-time simulation of 3D dynamic urban microclimate](https://doi.org/10.1016/j.buildenv.2023.111063)
+- 2023: [Fourier neural operator for real-time simulation of 3D dynamic urban microclimate.](https://dblp.org/rec/journals/corr/abs-2308-03985)
+- 2023: [Fp_Ainet: Fusion Prototype with Adaptive Induction Network for Few-Shot Learning](https://doi.org/10.2139/ssrn.4507871)
+- 2023: [From Capture to Display: A Survey on Volumetric Video.](https://dblp.org/rec/journals/corr/abs-2309-05658)
+- 2023: [Hyperspherical Quantization: Toward Smaller and More Accurate Models.](https://dblp.org/rec/conf/wacv/LiuCML23)
+- 2023: [Importance-aware Co-teaching for Offline Model-based Optimization.](https://dblp.org/rec/conf/nips/YuanCLNL23)
+- 2023: [Importance-aware Co-teaching for Offline Model-based Optimization.](https://dblp.org/rec/journals/corr/abs-2309-11600)
+- 2023: [Intent-aware Multi-source Contrastive Alignment for Tag-enhanced Recommendation.](https://dblp.org/rec/conf/icde/Wu00GTLC23)
+- 2023: [Learning From FM Communications: Toward Accurate, Efficient, All-Terrain Vehicle Localization.](https://dblp.org/rec/journals/ton/ChenXKXL23) [metadata conflict retained]
+- 2023: [Learning Multi-Objective Curricula for Robotic Policy Learning](https://doi.org/10.48550/arxiv.2110.03032)
+- 2023: [Learning to Adapt: Communication Load Balancing via Adaptive Deep Reinforcement Learning](https://doi.org/10.1109/globecom54140.2023.10437528)
+- 2023: [Less or More From Teacher: Exploiting Trilateral Geometry For Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2312-15112) [metadata conflict retained]
+- 2023: [Lock-Free High-performance Hashing for Persistent Memory via PM-aware Holistic Optimization.](https://dblp.org/rec/journals/taco/ChenHDDZL23) [metadata conflict retained]
+- 2023: [Mixed-Variable PSO with Fairness on Multi-Objective Field Data Replication in Wireless Networks](https://doi.org/10.1109/icc45041.2023.10279642)
+- 2023: [Multi-Agent Attention Actor-Critic Algorithm for Load Balancing in Cellular Networks](https://doi.org/10.1109/icc45041.2023.10279452)
+- 2023: [Optimizing Feature Set for Click-Through Rate Prediction.](https://dblp.org/rec/conf/www/LyuTLC0L23)
+- 2023: [Optimizing Feature Set for Click-Through Rate Prediction.](https://dblp.org/rec/journals/corr/abs-2301-10909)
+- 2023: [Parallel-mentoring for Offline Model-based Optimization.](https://dblp.org/rec/conf/nips/ChenBLLP23)
+- 2023: [Parallel-mentoring for Offline Model-based Optimization.](https://dblp.org/rec/journals/corr/abs-2309-11592)
+- 2023: [Policy Reuse for Communication Load Balancing in Unseen Traffic Scenarios](https://doi.org/10.1109/icc45041.2023.10278806)
+- 2023: [Reinforcement Learning-Based Adaptive Feature Boosting for Smart Grid Intrusion Detection.](https://dblp.org/rec/journals/tsg/HuYL23) [metadata conflict retained]
+- 2023: [Reinforcement learning for communication load balancing: approaches and challenges](https://doi.org/10.3389/fcomp.2023.1156064)
+- 2023: [Retrieval-Augmented Multiple Instance Learning](https://doi.org/10.52202/075280-1080)
+- 2023: [Retrieval-Augmented Multiple Instance Learning.](https://dblp.org/rec/conf/nips/CuiLCLYLKRXC23)
+- 2023: [Robust Parallel Covariance Intersection Fusion Estimators for Uncertain AR signal Systems](https://doi.org/10.1109/itaic58329.2023.10408895)
+- 2023: [Self-Supervised Transformer Architecture for Change Detection in Radio Access Networks](https://doi.org/10.1109/icc45041.2023.10278818)
+- 2023: [Single-image super-resolution based on an improved asymmetric Laplacian pyramid structure](https://doi.org/10.1016/j.dsp.2023.104321)
+- 2023: [Structure-aware protein self-supervised learning.](https://dblp.org/rec/journals/bioinformatics/ChenZWLD23)
+- 2023: [Target Recognition Method of Sonar Image Based on Deep Learning](https://doi.org/10.1109/icspcc59353.2023.10400377)
+- 2023: [Teacher-Student Architecture for Knowledge Distillation: A Survey.](https://dblp.org/rec/journals/corr/abs-2308-04268)
+- 2023: [The role of radiomics in computed tomography, magnetic resonance imaging, and ultrasound for renal tumors’ diagnoses: A systematic review](https://doi.org/10.1016/j.jrras.2023.100769)
+- 2023: [Towards Automated Negative Sampling in Implicit Recommendation.](https://dblp.org/rec/journals/corr/abs-2311-03526)
+- 2023: [Towards Hybrid-grained Feature Interaction Selection for Deep Sparse Network.](https://dblp.org/rec/conf/nips/Lyu0LMLC0L23)
+- 2023: [Towards Hybrid-grained Feature Interaction Selection for Deep Sparse Network.](https://dblp.org/rec/journals/corr/abs-2310-15342)
+- 2023: [Towards Improved Illicit Node Detection with Positive-Unlabelled Learning.](https://dblp.org/rec/conf/icbc2/LuoPL23)
+- 2023: [Towards Improved Illicit Node Detection with Positive-Unlabelled Learning.](https://dblp.org/rec/journals/corr/abs-2303-02462)
+- 2023: [Understanding NFT Price Moves through Tweets Keywords Analysis.](https://dblp.org/rec/conf/goodit/LuoJL23)
+- 2023: [Underwater Passive Target Tracking Based On CNN-LSTM-Attention](https://doi.org/10.1109/icspcc59353.2023.10400294)
+- 2023: [Unveiling social aggregation in the Decentraland metaverse platform.](https://dblp.org/rec/conf/goodit/LuoCGML23)
+- 2023: [Variational Nested Dropout.](https://dblp.org/rec/journals/pami/CuiMLLCLKX23)
+- 2023: [What Appears Suboptimal May Surprise You: A Fixed-Rate Scheduling Policy for Geo-Distributed CoFlows.](https://dblp.org/rec/conf/icpads/LiuDWXSDKL23)
+- 2023: [Zero-Shot Fault Detection for Manipulators Through Bayesian Inverse Reinforcement Learning.](https://dblp.org/rec/conf/iros/ZhaoLD23)
+- 2022: [6G Intelligent Distributed Uplink Beamforming for Transport System in Highly Dynamic Environments.](https://dblp.org/rec/conf/globecom/YiLKCLMR22)
+- 2022: [A Distributed Pricing Strategy for Edge Computation Offloading Optimization in Autonomous Driving](https://doi.org/10.1109/mnet.122.2200119) [metadata conflict retained]
+- 2022: [A Generalized Load Balancing Policy With Multi-Teacher Reinforcement Learning](https://doi.org/10.1109/globecom48099.2022.10001096)
+- 2022: [A Multi-Objective Optimization Framework for Multi-Stakeholder Fairness-Aware Recommendation](https://doi.org/10.1145/3564285) [metadata conflict retained]
+- 2022: [A Real-Time Anomaly Monitoring Method based on GLRT for Satellite Clock Offsets](https://doi.org/10.33012/2022.18427)
+- 2022: [A Survey of Diversification Techniques in Search and Recommendation.](https://dblp.org/rec/journals/corr/abs-2212-14464)
+- 2022: [A Survey on Deep Learning for Human Activity Recognition.](https://dblp.org/rec/journals/csur/GuCCVZL22)
+- 2022: [AICOM-MP: an AI-based Monkeypox Detector for Resource-Constrained Environments.](https://dblp.org/rec/journals/corr/abs-2211-14313)
+- 2022: [Active Deep Multi-task Learning for Forecasting Short-Term Loads](https://doi.org/10.1109/icc45855.2022.9838341)
+- 2022: [Adapting Triplet Importance of Implicit Feedback for Personalized Recommendation.](https://dblp.org/rec/conf/cikm/Wu00LTC22)
+- 2022: [Adapting Triplet Importance of Implicit Feedback for Personalized Recommendation.](https://dblp.org/rec/journals/corr/abs-2208-01709)
+- 2022: [Attentive Knowledge Transfer for Short-term Load Forecasting](https://doi.org/10.1109/globecom48099.2022.10001524)
+- 2022: [Behaviour Learning with Adaptive Motif Discovery and Interacting Multiple Model](https://doi.org/10.1109/iros47612.2022.9981588)
+- 2022: [Bidirectional Learning for Offline Infinite-width Model-based Optimization.](https://dblp.org/rec/conf/nips/Chen0FLC22)
+- 2022: [Bidirectional Learning for Offline Infinite-width Model-based Optimization.](https://dblp.org/rec/journals/corr/abs-2209-07507)
+- 2022: [BlockSense: Towards Trustworthy Mobile Crowdsensing via Proof-of-Data Blockchain](https://doi.org/10.1109/tmc.2022.3230758) [metadata conflict retained]
+- 2022: [Blockchain-Based Federated Learning: A Systematic Survey](https://doi.org/10.1109/mnet.129.2200346) [metadata conflict retained]
+- 2022: [Coarse-to-Fine Retriever for Better Open-Domain Question Answering](https://doi.org/10.1007/978-3-031-17120-8_31)
+- 2022: [Communication Challenges in Infrastructure-Vehicle Cooperative Autonomous Driving: A Field Deployment Perspective.](https://dblp.org/rec/journals/wc/LiuYTZL22)
+- 2022: [Contracting Out Social Services and the Development of Non-governmental Organizations in China](https://doi.org/10.1007/978-981-16-9531-5_8)
+- 2022: [Coordinated Load Balancing in Mobile Edge Computing Network: a Multi-Agent DRL Approach](https://doi.org/10.1109/icc45855.2022.9838615)
+- 2022: [Deep Neural Forest for Out-of-Distribution Detection of Skin Lesion Images](https://doi.org/10.1109/jbhi.2022.3171582) [metadata conflict retained]
+- 2022: [Design of Engineering Cost Database Software for Nuclear Power Plants](https://doi.org/10.1007/978-981-19-4775-9_95)
+- 2022: [Detection and Location of High Voltage Power Switchgear Operating Equipment based on Iterative Segmentation](https://doi.org/10.1016/j.procs.2022.11.346)
+- 2022: [Efficient Neural Data Compression for Machine Type Communications via Knowledge Distillation](https://doi.org/10.1109/globecom48099.2022.10001332)
+- 2022: [Encoder-Decoder Architecture for Supervised Dynamic Graph Learning: A Survey.](https://dblp.org/rec/journals/corr/abs-2203-10480)
+- 2022: [FIAT: Fine-grained Information Audit for Trustless Transborder Data Flow](https://doi.org/10.48550/arxiv.2209.11451) [metadata conflict retained]
+- 2022: [Fidora: Robust WiFi-Based Indoor Localization via Unsupervised Domain Adaptation](https://doi.org/10.1109/jiot.2022.3163391)
+- 2022: [Gradient-based Bi-level Optimization for Deep Learning: A Survey.](https://dblp.org/rec/journals/corr/abs-2207-11719)
+- 2022: [Hyperspherical Quantization: Toward Smaller and More Accurate Models.](https://dblp.org/rec/journals/corr/abs-2212-12653)
+- 2022: [Intent-aware Multi-source Contrastive Alignment for Tag-enhanced Recommendation.](https://dblp.org/rec/journals/corr/abs-2211-06370)
+- 2022: [Joint Multisided Exposure Fairness for Recommendation.](https://dblp.org/rec/conf/sigir/Wu00DL22)
+- 2022: [Joint Multisided Exposure Fairness for Recommendation.](https://dblp.org/rec/journals/corr/abs-2205-00048)
+- 2022: [Learning From FM Communications: Toward Accurate, Efficient, All-Terrain Vehicle Localization](https://doi.org/10.1109/tnet.2022.3187885) [metadata conflict retained]
+- 2022: [Learning Multi-Objective Curricula for Robotic Policy Learning.](https://dblp.org/rec/conf/corl/KangL0PLF22)
+- 2022: [Lock-Free High-performance Hashing for Persistent Memory via PM-aware Holistic Optimization](https://doi.org/10.1145/3561651) [metadata conflict retained]
+- 2022: [Measurement and analysis of the dynamic response of a double-liquid lens driven by sinusoidal signals](https://doi.org/10.1364/josab.463610)
+- 2022: [Memorize, Factorize, or be Naive: Learning Optimal Feature Interaction Methods for CTR Prediction.](https://dblp.org/rec/conf/icde/LyuTGTHZL22)
+- 2022: [Multiobjective Load Balancing for Multiband Downlink Cellular Networks: A Meta- Reinforcement Learning Approach](https://doi.org/10.1109/jsac.2022.3191114)
+- 2022: [OptEmbed: Learning Optimal Embedding Table for Click-through Rate Prediction.](https://dblp.org/rec/conf/cikm/Lyu0ZG0TL22)
+- 2022: [OptEmbed: Learning Optimal Embedding Table for Click-through Rate Prediction.](https://dblp.org/rec/journals/corr/abs-2208-04482)
+- 2022: [Pandemic policy assessment by artificial intelligence](https://doi.org/10.1038/s41598-022-17892-8)
+- 2022: [Peer-to-Peer Energy Trading and Energy Conversion in Interconnected Multi-Energy Microgrids Using Multi-Agent Deep Reinforcement Learning.](https://dblp.org/rec/journals/tsg/ChenBLKYH22) [metadata conflict retained]
+- 2022: [Peplau’s interpersonal relationship theory combined with bladder function training on patients with prostate cancer](https://doi.org/10.12998/wjcc.v10.i9.2792)
+- 2022: [Reinforcement Learning-Based Adaptive Feature Boosting for Smart Grid Intrusion Detection](https://doi.org/10.1109/tsg.2022.3230730) [metadata conflict retained]
+- 2022: [Rethinking the Interactivity of OS and Device Layers in Memory Management.](https://dblp.org/rec/journals/tecs/WangWTCKL22)
+- 2022: [Rise of the Automotive Health-Domain Controllers: Empowering Healthcare Services in Intelligent Vehicles.](https://dblp.org/rec/journals/iotj/LiuHK0022)
+- 2022: [SPENDER: A Platform for Secure and Privacy-Preserving Decentralized P2P E-Commerce.](https://dblp.org/rec/journals/corr/abs-2206-07215)
+- 2022: [SafePath: Exploiting Ubiquitous Smartphones to Avoid Vehicle-Pedestrian Collision.](https://dblp.org/rec/journals/iotj/GuNJLH22) [metadata conflict retained]
+- 2022: [Short-term Load Forecasting with Deep Boosting Transfer Regression](https://doi.org/10.1109/icc45855.2022.9838983)
+- 2022: [Smart Futures Based Resource Trading and Coalition Formation for Real-Time Mobile Data Processing.](https://dblp.org/rec/journals/tsc/ChenWL22) [metadata conflict retained]
+- 2022: [Structure-aware Protein Self-supervised Learning.](https://dblp.org/rec/journals/corr/abs-2204-04213)
+- 2022: [Symmetric Contrastive Loss for Out-of-Distribution Skin Lesion Detection.](https://dblp.org/rec/conf/isbi/LiDL22)
+- 2022: [Teacher-Student Architecture for Knowledge Distillation: A Survey](https://doi.org/10.48550/arxiv.2210.17332)
+- 2022: [Towards Auditing the Sensitive Information Leakage During Data Trading and Data Computing.](https://dblp.org/rec/journals/corr/abs-2209-11451) [metadata conflict retained]
+- 2022: [Traffic Scenario Clustering and Load Balancing with Distilled Reinforcement Learning Policies](https://doi.org/10.1109/icc45855.2022.9838370)
+- 2022: [Unbiased Implicit Feedback via Bi-level Optimization.](https://dblp.org/rec/journals/corr/abs-2206-00147)
+- 2022: [Understanding NFT Price Moves through Social Media Keywords Analysis.](https://dblp.org/rec/journals/corr/abs-2209-07706)
+- 2022: [Weakly supervised road network extraction for remote sensing image based scribble annotation and adversarial learning](https://doi.org/10.1016/j.jksuci.2022.05.020)
+- 2021: [2021 Strategies for "Socially Distant" University-Company Collaborations.](https://dblp.org/rec/conf/serip-ws/FraserBKLMP21)
+- 2021: [A Cost-Efficient Metadata Scheme for High-Performance Deduplication Systems.](https://dblp.org/rec/conf/hpcc/MoHLCL21)
+- 2021: [AFB: Improving Communication Load Forecasting Accuracy with Adaptive Feature Boosting](https://doi.org/10.1109/globecom46510.2021.9685424)
+- 2021: [Accelerating data filtering for database using FPGA.](https://dblp.org/rec/journals/jsa/SunXYKL21) [metadata conflict retained]
+- 2021: [AdSherlock: Efficient and Deployable Click Fraud Detection for Mobile Applications.](https://dblp.org/rec/journals/tmc/CaoGLXDCL21) [metadata conflict retained]
+- 2021: [Anomaly Detection in Power Grid IoT System based on Isolated Forest](https://doi.org/10.1145/3498851.3498922)
+- 2021: [Artificial Intelligence Based Distribution Networks Fault Detectation Method](https://doi.org/10.1109/ispec53008.2021.9735839)
+- 2021: [Artificial intelligence for hepatitis evaluation](https://doi.org/10.3748/wjg.v27.i34.5715)
+- 2021: [CE-Dedup: Cost-Effective Convolutional Neural Nets Training based on Image Deduplication.](https://dblp.org/rec/conf/ispa/LiCL21)
+- 2021: [CE-Dedup: Cost-Effective Convolutional Neural Nets Training based on Image Deduplication.](https://dblp.org/rec/journals/corr/abs-2109-00899)
+- 2021: [Compressed Imaging Reconstruction with Sparse Random Projection.](https://dblp.org/rec/journals/tomccap/YangKQLC21)
+- 2021: [DAFI: WiFi-based Device-free Indoor Localization via Domain Adaptation.](https://dblp.org/rec/journals/imwut/LiCWWL21)
+- 2021: [Design and Implementation of Smooth Renewable Power in Cloud Data Centers](https://doi.org/10.1109/tcc.2021.3076978) [metadata conflict retained]
+- 2021: [Efficient and Effective Dimension Control in Automotive Applications.](https://dblp.org/rec/journals/tii/MaCLYLCZ21)
+- 2021: [Embracing Channel Estimation in Multi-Packet Reception of ZigBee](https://doi.org/10.1109/tmc.2021.3131472) [metadata conflict retained]
+- 2021: [Endovascular therapy choices for different sites of delayed postoperative arterial hemorrhage after hepatobiliary pancreatic surgery: a retrospective study](https://doi.org/10.21037/gs-21-521)
+- 2021: [Generalized Data Weighting via Class-level Gradient Manipulation](https://doi.org/10.48550/arxiv.2111.00056)
+- 2021: [Generalized DataWeighting via Class-Level Gradient Manipulation.](https://dblp.org/rec/conf/nips/ChenZCDLLD21)
+- 2021: [HPKS: High Performance Kubernetes Scheduling for Dynamic Blockchain Workloads in Cloud Computing.](https://dblp.org/rec/conf/IEEEcloud/ShiJJL21)
+- 2021: [Hierarchical Policy Learning for Hybrid Communication Load Balancing](https://doi.org/10.1109/icc42927.2021.9500379)
+- 2021: [Impact Patterns of Combining Model Pruning and Continual Learning on Model Performance.](https://dblp.org/rec/conf/cogmi/ZhangLCL21)
+- 2021: [Knowledge-Enhanced Top-K Recommendation in Poincaré Ball.](https://dblp.org/rec/conf/aaai/MaMZWLC21)
+- 2021: [Knowledge-Enhanced Top-K Recommendation in Poincaré Ball.](https://dblp.org/rec/journals/corr/abs-2101-04852)
+- 2021: [Learning Multi-Objective Curricula for Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2110-03032)
+- 2021: [Load Balancing for Communication Networks via Data-Efficient Deep Reinforcement Learning](https://doi.org/10.1109/globecom46510.2021.9685294)
+- 2021: [Memorize, Factorize, or be Naïve: Learning Optimal Feature Interaction Methods for CTR Prediction](https://doi.org/10.48550/arxiv.2108.01265)
+- 2021: [Memorize, Factorize, or be Naïve: Learning Optimal Feature Interaction Methods for CTR Prediction.](https://dblp.org/rec/journals/corr/abs-2108-01265)
+- 2021: [Mining Express Service Innovation Opportunity From Online Reviews.](https://dblp.org/rec/journals/joeuc/ZhangZPLZ21)
+- 2021: [Multi-FR: A Multi-Objective Optimization Method for Achieving Two-sided Fairness in E-commerce Recommendation.](https://dblp.org/rec/journals/corr/abs-2105-02951)
+- 2021: [Neoadjuvant hormone therapy for patients with high-risk prostate cancer: a systematic review and meta-analysis](https://doi.org/10.4103/aja.aja_96_20)
+- 2021: [Optimizing Cellular Networks via Continuously Moving Base Stations on Road Networks](https://doi.org/10.1109/icra48506.2021.9561052)
+- 2021: [Out-of-Distribution Detection using Vision Transformers](https://openalex.org/W3177932343)
+- 2021: [Partitioning-Based Scheduling of OpenMP Task Systems With Tied Tasks.](https://dblp.org/rec/journals/tpds/WangJGGLY21) [metadata conflict retained]
+- 2021: [Peer-to-Peer Energy Trading and Energy Conversion in Interconnected Multi-Energy Microgrids Using Multi-Agent Deep Reinforcement Learning](https://doi.org/10.1109/tsg.2021.3124465) [metadata conflict retained]
+- 2021: [Probabilistic Metric Learning with Adaptive Margin for Top-K Recommendation.](https://dblp.org/rec/journals/corr/abs-2101-04849)
+- 2021: [QHash: An efficient hashing algorithm for low-variance image deduplication.](https://dblp.org/rec/conf/hpcc/LiCL21)
+- 2021: [Real-time Super High Resolution Light Field Rendering with Multi-GPU Scheduling](https://doi.org/10.1109/acctcs52002.2021.00029)
+- 2021: [SafePath: Exploiting Ubiquitous Smartphones to Avoid Vehicle–Pedestrian Collision](https://doi.org/10.1109/jiot.2021.3113003) [metadata conflict retained]
+- 2021: [Smart Futures Based Resource Trading and Coalition Formation for Real-Time Mobile Data Processing](https://doi.org/10.1109/tsc.2021.3060343) [metadata conflict retained]
+- 2021: [UWB-Assisted Fast mmWave Beam Alignment](https://doi.org/10.1109/icc42927.2021.9500352)
+- 2021: [Wi-Fruit: See Through Fruits with Smart Devices.](https://dblp.org/rec/journals/imwut/LiuJKX0C21)
+- 2021: [gRemote: Cloud rendering on GPU resource pool based on API-forwarding.](https://dblp.org/rec/journals/jsa/TangLMLQG21)
+- 2020: [A Deep Neural Network Pruning Method Based on Gradient L1-norm](https://doi.org/10.1109/iccc51575.2020.9345039)
+- 2020: [A Retrospective Exploration of Targeted Maintenance Therapy in Advanced Colorectal Cancer: Based on the Background of Chinese Patient Assistance Program](https://doi.org/10.3389/fonc.2020.00522)
+- 2020: [Accelerating Deep Learning Systems via Critical Set Identification and Model Compression.](https://dblp.org/rec/journals/tc/HanLLWL20)
+- 2020: [Accelerating data filtering for database using FPGA](https://doi.org/10.1016/j.sysarc.2020.101908) [metadata conflict retained]
+- 2020: [Accelerometer-based smartphone eavesdropping.](https://dblp.org/rec/conf/mobicom/BaZQYLLLR20)
+- 2020: [AdSherlock: Efficient and Deployable Click Fraud Detection for Mobile Applications](https://doi.org/10.1109/tmc.2020.2966991) [metadata conflict retained]
+- 2020: [Adaptive TQWT Feature Enhancement Method for Transient Vibration Signals](https://doi.org/10.1109/icct50939.2020.9295718)
+- 2020: [Adversarial Attacks and Defenses in Deep Learning](https://doi.org/10.1016/j.eng.2019.12.012)
+- 2020: [An Ensemble Learning-Based Vehicle Steering Detector Using Smartphones.](https://dblp.org/rec/journals/tits/OuyangNLL20) [metadata conflict retained]
+- 2020: [Boyi: A Systematic Framework for Automatically Deciding the Right Execution Model of OpenCL Applications on FPGAs](https://doi.org/10.1145/3373087.3375313)
+- 2020: [Bulk Savings for Bulk Transfers: Minimizing the Energy-Cost for Geo-Distributed Data Centers.](https://dblp.org/rec/journals/tcc/LuKLYXY20) [metadata conflict retained]
+- 2020: [DeepFood: Food Image Analysis and Dietary Assessment via Deep Model.](https://dblp.org/rec/journals/access/JiangQLHL20)
+- 2020: [Efficient drone hijacking detection using two-step GA-XGBoost.](https://dblp.org/rec/journals/jsa/FengGLLDLY20) [metadata conflict retained]
+- 2020: [Exploiting Link Diversity for Performance-Aware and Repeatable Simulation in Low-Power Wireless Networks.](https://dblp.org/rec/journals/ton/ZhaoMDLGGY20)
+- 2020: [Feature Statistics Guided Efficient Filter Pruning.](https://dblp.org/rec/conf/ijcai/LiMXL20)
+- 2020: [Feature Statistics Guided Efficient Filter Pruning.](https://dblp.org/rec/journals/corr/abs-2005-12193)
+- 2020: [FiDo: Ubiquitous Fine-Grained WiFi-based Localization for Unlabelled Users via Domain Adaptation.](https://dblp.org/rec/conf/www/ChenLZLWD20)
+- 2020: [Givs: Fine-Grained Gesture Control for Mobile Devices in Driving Environments.](https://dblp.org/rec/journals/access/JiangXLB20)
+- 2020: [Learning-based Practical Smartphone Eavesdropping with Built-in Accelerometer.](https://dblp.org/rec/conf/ndss/BaZZQLL020)
+- 2020: [Memory Augmented Graph Neural Networks for Sequential Recommendation.](https://dblp.org/rec/conf/aaai/MaMZSLC20)
+- 2020: [Out-of-Distribution Detection for Skin Lesion Images with Deep Isolation Forest.](https://dblp.org/rec/conf/miccai/LiLDL20)
+- 2020: [Out-of-Distribution Detection for Skin Lesion Images with Deep Isolation Forest.](https://dblp.org/rec/journals/corr/abs-2003-09365)
+- 2020: [Overheating-Avoidance Remapping Scheme for Reliability Enhancement of 3D PCM Storage Systems.](https://dblp.org/rec/conf/racs/LinWTCCLK20)
+- 2020: [Partitioning-Based Scheduling of OpenMP Task Systems With Tied Tasks](https://doi.org/10.1109/tpds.2020.3048373) [metadata conflict retained]
+- 2020: [PresSense: Passive Respiration Sensing via Ambient WiFi Signals in Noisy Environments](https://doi.org/10.1109/iros45743.2020.9341474)
+- 2020: [Probabilistic Metric Learning with Adaptive Margin for Top-K Recommendation.](https://dblp.org/rec/conf/kdd/MaMZTLC20)
+- 2020: [Recommendation of PHM algorithms based on fuzzy information fusion](https://doi.org/10.1016/j.ifacol.2020.11.006)
+- 2020: [SafeWatch: A Wearable Hand Motion Tracking System for Improving Driving Safety.](https://dblp.org/rec/journals/tcps/BiHXJLC20) [metadata conflict retained]
+- 2020: [Sensitive Feature Extraction of Telemetry Vibration Signal Based on Referenced Manifold Spatial Fusion Learning](https://doi.org/10.1109/tim.2020.2974540)
+- 2020: [Shapley Homology: Topological Analysis of Sample Influence for Neural Networks.](https://dblp.org/rec/journals/neco/ZhangWLG20)
+- 2020: [Survey of the low power wide area network technologies.](https://dblp.org/rec/journals/jnca/GuNJLA20) [metadata conflict retained]
+- 2020: [TimelyRep: Timing deterministic replay for Android web applications.](https://dblp.org/rec/journals/stvr/LiuYXQL20)
+- 2020: [gRemote: API-Forwarding Powered Cloud Rendering.](https://dblp.org/rec/conf/hpdc/TangWLMLQG20)
+- 2020: [mSIMPAD: Efficient and Robust Mining of Successive Similar Patterns of Multiple Lengths in Time Series.](https://dblp.org/rec/journals/health/LiCLS20)
+- 2019: [An Efficient UAV Hijacking Detection Method Using Onboard Inertial Measurement Unit.](https://dblp.org/rec/journals/tecs/FengGLLDLY19) [metadata conflict retained]
+- 2019: [An Ensemble Learning-Based Vehicle Steering Detector Using Smartphones](https://doi.org/10.1109/tits.2019.2909107) [metadata conflict retained]
+- 2019: [Anomaly Detection of Vibration Signals based on Wavelet Modulus Maximal Multifractal Analysis](https://doi.org/10.1109/iceict.2019.8846448)
+- 2019: [Applications of Artificial Intelligence in Wireless Communications.](https://dblp.org/rec/journals/cm/GeTLLZC19)
+- 2019: [B-IoT: Blockchain Driven Internet of Things with Credit-Based Consensus Mechanism.](https://dblp.org/rec/conf/icdcs/HuangKC0WL19)
+- 2019: [Backgrounds of Searchable Storage](https://doi.org/10.1007/978-981-13-2721-6_1)
+- 2019: [Bandwidth and Energy Efficient Image Sharing for Situation Awareness in Disasters.](https://dblp.org/rec/journals/tpds/ZuoHSLWGXCF19) [metadata conflict retained]
+- 2019: [Boosting Image Recognition with Non-differentiable Constraints](https://doi.org/10.48550/arxiv.1910.00736)
+- 2019: [Boosting Image Recognition with Non-differentiable Constraints.](https://dblp.org/rec/journals/corr/abs-1910-00736)
+- 2019: [Connecting First and Second Order Recurrent Networks with Deterministic Finite Automata](https://doi.org/10.48550/arxiv.1911.04644)
+- 2019: [Connecting First and Second Order Recurrent Networks with Deterministic Finite Automata.](https://dblp.org/rec/journals/corr/abs-1911-04644)
+- 2019: [Cross-Domain Noise Impact Evaluation for Black Box Two-Level Control CPS.](https://dblp.org/rec/journals/tcps/TanLWWSBPLP19) [metadata conflict retained]
+- 2019: [Customer Baseline Load Estimation for Incentive-Based Demand Response Using Long Short-Term Memory Recurrent Neural Network.](https://dblp.org/rec/conf/isgteurope/OyedokunBHL19)
+- 2019: [Data Similarity-Aware Computation Infrastructure for the Cloud](https://doi.org/10.1007/978-981-13-2721-6_7)
+- 2019: [Defensive Quantization Layer For Convolutional Network Against Adversarial Attack](https://openalex.org/W3011711767)
+- 2019: [Distributed Data Center Bandwidth Allocation for Cloud-Based Streaming.](https://dblp.org/rec/journals/tsusc/KongLL19) [metadata conflict retained]
+- 2019: [Efficient drone hijacking detection using two-step GA-XGBoost](https://doi.org/10.1016/j.sysarc.2019.101694) [metadata conflict retained]
+- 2019: [Evaluating Combinations of Sentinel-2 Data and Machine-Learning Algorithms for Mangrove Mapping in West Africa](https://doi.org/10.3390/rs11242928)
+- 2019: [Gated Attentive-Autoencoder for Content-Aware Recommendation.](https://dblp.org/rec/conf/wsdm/MaKWWL19)
+- 2019: [GreenBroker: Optimal Electric Vehicle Park-and-Charge Control via Vehicle-to-Infrastructure Communication.](https://dblp.org/rec/conf/blackseecom/XiangKCWRL19)
+- 2019: [Hashing Computation for Scalable Metadata](https://doi.org/10.1007/978-981-13-2721-6_2)
+- 2019: [Hierarchical Gating Networks for Sequential Recommendation.](https://dblp.org/rec/conf/kdd/MaKL19)
+- 2019: [Hierarchical Gating Networks for Sequential Recommendation.](https://dblp.org/rec/journals/corr/abs-1906-09217)
+- 2019: [HyperCo: Optimizing Network Performance in ARM-Based Mobile Virtualization.](https://dblp.org/rec/journals/tsc/YaoDLJG19) [metadata conflict retained]
+- 2019: [Improved Particle Filter Based on the Grey Wolf optimizer](https://doi.org/10.23919/chicc.2019.8865410)
+- 2019: [Improving Viability of Electric Taxis by Taxi Service Strategy Optimization: A Big Data Study of New York City.](https://dblp.org/rec/journals/tits/TsengCL19)
+- 2019: [Indoor Localization Based on Channel State Information.](https://dblp.org/rec/conf/wisnet/SamadhLLGA19)
+- 2019: [Leaking your engine speed by spectrum analysis of real-Time scheduling sequences.](https://dblp.org/rec/journals/jsa/LiuGJLLY19)
+- 2019: [Locality-Sensitive Bloom Filter for Approximate Membership Query](https://doi.org/10.1007/978-981-13-2721-6_5)
+- 2019: [Memory Augmented Graph Neural Networks for Sequential Recommendation.](https://dblp.org/rec/journals/corr/abs-1912-11730)
+- 2019: [Multi-Channel Based Sybil Attack Detection in Vehicular Ad Hoc Networks Using RSSI.](https://dblp.org/rec/journals/tmc/YaoXWLYZZ19)
+- 2019: [Multi-scale Principle Manifold Learning Noise Reduction Method for Telemetry Vibration Signal](https://doi.org/10.1109/iceict.2019.8846300)
+- 2019: [Near Real-Time Searchable Analytics for Images](https://doi.org/10.1007/978-981-13-2721-6_6)
+- 2019: [No Place to Hide: Catching Fraudulent Entities in Tensors.](https://dblp.org/rec/conf/www/BanLHDLX19)
+- 2019: [RadioLoc: Learning Vehicle Locations with FM Signal in All-Terrain Environments.](https://dblp.org/rec/conf/mass/0009XKL19)
+- 2019: [Reconfigurable Battery Systems: A Survey on Hardware Architecture and Research Challenges.](https://dblp.org/rec/journals/todaes/MuhammadRLSWL19)
+- 2019: [Research on Economic Development Management of Poor Villages](https://openalex.org/W2954538093)
+- 2019: [SafeWatch: A Wearable Hand Motion Tracking System for Improving Driving Safety](https://doi.org/10.1145/3360323) [metadata conflict retained]
+- 2019: [Searchable Storage in Cloud Computing](https://dblp.org/rec/books/sp/HuaL19)
+- 2019: [Semantic-Aware Data Cube for Cloud Networks](https://doi.org/10.1007/978-981-13-2721-6_8)
+- 2019: [Semantic-Aware Metadata Organization for Exact-Matching Queries](https://doi.org/10.1007/978-981-13-2721-6_4)
+- 2019: [Shapley Homology: Topological Analysis of Sample Influence for Neural Networks.](https://dblp.org/rec/journals/corr/abs-1910-06509)
+- 2019: [Smoother: A Smooth Renewable Power-Aware Middleware.](https://dblp.org/rec/conf/icdcs/Liu0LYS19)
+- 2019: [Survey of the low power wide area network technologies](https://doi.org/10.1016/j.jnca.2019.102459) [metadata conflict retained]
+- 2019: [Telemetry Vibration Signal Analysis and Fault Detection based on Multi-scale Permutation Entropy](https://doi.org/10.1109/iceict.2019.8846312)
+- 2019: [The Component of Searchable Storage: Semantic-Aware Namespace](https://doi.org/10.1007/978-981-13-2721-6_3)
+- 2019: [Towards Secure Industrial IoT: Blockchain System With Credit-Based Consensus Mechanism.](https://dblp.org/rec/journals/tii/HuangKCWLZ19)
+- 2019: [Understanding Software Developer Activity via Windows 10 Telemetry](https://openalex.org/W3021932993)
+- 2018: [A Comparison of Rule Extraction for Different Recurrent Neural Network Models and Grammatical Complexity.](https://dblp.org/rec/journals/corr/abs-1801-05420)
+- 2018: [An Efficient UAV Hijacking Detection Method Using Onboard Inertial Measurement Unit](https://doi.org/10.1145/3289390) [metadata conflict retained]
+- 2018: [An Empirical Evaluation of Rule Extraction from Recurrent Neural Networks.](https://dblp.org/rec/journals/neco/WangZOXLG18)
+- 2018: [Bandwidth and Energy Efficient Image Sharing for Situation Awareness in Disasters](https://doi.org/10.1109/tpds.2018.2859930) [metadata conflict retained]
+- 2018: [Cross-Domain Noise Impact Evaluation for Black Box Two-Level Control CPS](https://doi.org/10.1145/3226029) [metadata conflict retained]
+- 2018: [Cylindrical roller bearing fault diagnosis based on VMD-SVD and Adaboost classifier method](https://doi.org/10.21595/vp.2018.19806)
+- 2018: [Defending Against Adversarial Samples Without Security through Obscurity.](https://dblp.org/rec/conf/icdm/GuoWZOHLGLX18)
+- 2018: [Efficient and deterministic replay for web-enabled Android apps.](https://dblp.org/rec/conf/icse/YanQXL18)
+- 2018: [Gated Attentive-Autoencoder for Content-Aware Recommendation.](https://dblp.org/rec/journals/corr/abs-1812-02869)
+- 2018: [Joint Rate Control and Demand Balancing for Electric Vehicle Charging.](https://dblp.org/rec/conf/iotdi/KongLL18)
+- 2018: [No Place to Hide: Catching Fraudulent Entities in Tensors](https://doi.org/10.48550/arxiv.1810.06230)
+- 2018: [Point-of-Interest Recommendation: Exploiting Self-Attentive Autoencoders with Neighbor-Aware Influence](https://doi.org/10.48550/arxiv.1809.10770)
+- 2018: [Point-of-Interest Recommendation: Exploiting Self-Attentive Autoencoders with Neighbor-Aware Influence.](https://dblp.org/rec/conf/cikm/MaZWL18)
+- 2018: [Point-of-Interest Recommendation: Exploiting Self-Attentive Autoencoders with Neighbor-Aware Influence.](https://dblp.org/rec/journals/corr/abs-1809-10770)
+- 2018: [Prevention and management of pure-NOTES transanal total mesorectal excision for rectal cancer with postoperative anastomotic complications](https://doi.org/10.3760/cma.j.issn.1673-4203.2018.08.005)
+- 2018: [Proactive Doppler Shift Compensation in Vehicular Cyber-Physical Systems](https://doi.org/10.1109/tnet.2018.2797107)
+- 2018: [Proactive Doppler Shift Compensation in Vehicular Cyber-Physical Systems.](https://dblp.org/rec/journals/ton/DuLR18)
+- 2018: [SHOW: Smart Handwriting on Watches](https://doi.org/10.1145/3161412)
+- 2018: [SafeDrive: Detecting Distracted Driving Behaviors Using Wrist-Worn Devices](https://doi.org/10.1145/3161179) [metadata conflict retained]
+- 2018: [Sentiment topic mining based on comment tags](https://doi.org/10.1088/1757-899x/322/5/052048)
+- 2018: [State assessment for bearing rotor static unbalance based on Welch-PSD and SAE](https://doi.org/10.21595/vp.2018.20169)
+- 2018: [Towards Quality Aware Information Integration in Distributed Sensing Systems.](https://dblp.org/rec/journals/tpds/JiangMSLHWGLAHL18)
+- 2018: [Verification of Recurrent Neural Networks Through Rule Extraction.](https://dblp.org/rec/journals/corr/abs-1811-06029)
+- 2018: [When Online Dating Meets Nash Social Welfare: Achieving Efficiency and Fairness.](https://dblp.org/rec/conf/www/JiaLX18)
+- 2017: [A First Look at Information Entropy-Based Data Pricing.](https://dblp.org/rec/conf/icdcs/LiYLG17)
+- 2017: [A High-Performance Deeply Pipelined Architecture for Elementary Transcendental Function Evaluation](https://doi.org/10.1109/iccd.2017.39)
+- 2017: [A fast and accurate logarithm accelerator for scientific applications](https://doi.org/10.1109/asap.2017.7995283)
+- 2017: [A multiple vehicle sensing approach for collision avoidance in progressively deployed vehicle networks.](https://dblp.org/rec/conf/icnp/Gao0017)
+- 2017: [Accurate Per-Packet Delay Tomography in Wireless Ad Hoc Networks.](https://dblp.org/rec/journals/ton/GaoDCZBL17) [metadata conflict retained]
+- 2017: [AdaSharing: Adaptive Data Sharing in Collaborative Robots.](https://dblp.org/rec/journals/tie/KongCLXGBC17)
+- 2017: [Adversary Resistant Deep Neural Networks with an Application to Malware Detection.](https://dblp.org/rec/conf/kdd/WangGZOXLG17)
+- 2017: [An Empirical Evaluation of Recurrent Neural Network Rule Extraction.](https://dblp.org/rec/journals/corr/abs-1709-10380)
+- 2017: [An Optimization Framework for Online Ride-Sharing Markets.](https://dblp.org/rec/conf/icdcs/JiaXL17)
+- 2017: [BEES: Bandwidth- and Energy- Efficient Image Sharing for Real-Time Situation Awareness.](https://dblp.org/rec/conf/icdcs/ZuoHLFXCWSG17)
+- 2017: [Bulk Savings for Bulk Transfers: Minimizing the Energy-Cost for Geo-Distributed Data Centers](https://doi.org/10.1109/tcc.2017.2739160) [metadata conflict retained]
+- 2017: [CrowdNavi: Demystifying Last Mile Navigation With Crowdsourced Driving Information.](https://dblp.org/rec/journals/tii/FanLWJL17)
+- 2017: [Crowdsourced Road Navigation: Concept, Design, and Implementation.](https://dblp.org/rec/journals/cm/FanLWJL17)
+- 2017: [DLSH: a distribution-aware LSH scheme for approximate nearest neighbor query in cloud computing.](https://dblp.org/rec/conf/cloud/SunHLCZ17)
+- 2017: [Distributed Data Center Bandwidth Allocation for Cloud-Based Streaming](https://doi.org/10.1109/tsusc.2017.2722427) [metadata conflict retained]
+- 2017: [Drone privacy shield: A WiFi based defense.](https://dblp.org/rec/conf/pimrc/SunGSLLW17)
+- 2017: [Efficient drone hijacking detection using onboard motion sensors.](https://dblp.org/rec/conf/date/FengGLLDL017)
+- 2017: [Every pixel counts: Fine-grained UI rendering analysis for mobile applications.](https://dblp.org/rec/conf/infocom/GaoLCHDXLB17)
+- 2017: [GBooster: Towards Acceleration of GPU-Intensive Mobile Applications.](https://dblp.org/rec/conf/icdcs/WenSNLCL17)
+- 2017: [Joint adaptation framework in mobile ad hoc networks: A control theory perspective.](https://dblp.org/rec/journals/ijon/KongWCLLYXC17)
+- 2017: [LORA: Loss Differentiation Rate Adaptation Scheme for Vehicle-to-Vehicle Safety Communications.](https://dblp.org/rec/journals/tvt/YaoCRLZ17) [metadata conflict retained]
+- 2017: [LocMe: Human locomotion and map exploitation based indoor localization](https://doi.org/10.1109/percom.2017.7917859)
+- 2017: [Proactive Doppler Shift Compensation in Vehicular Cyber-Physical Systems.](https://dblp.org/rec/journals/corr/abs-1710-00778)
+- 2017: [Rapid: A Multimodal and Device-free Approach Using Noise Estimation for Robust Person Identification.](https://dblp.org/rec/journals/imwut/ChenDGLG17)
+- 2017: [SafeDrive: Detecting Distracted Driving Behaviors Using Wrist-Worn Devices.](https://dblp.org/rec/journals/imwut/JiangLLBX17) [metadata conflict retained]
+- 2017: [SafeWatch: A Wearable Hand Motion Tracking System for Improving Driving Safety.](https://dblp.org/rec/conf/iotdi/BiHXJLC17)
+- 2017: [SunChase: Energy-Efficient Route Planning for Solar-Powered EVs.](https://dblp.org/rec/conf/icdcs/JiangHML17)
+- 2017: [Taming the inconsistency of Wi-Fi fingerprints for device-free passive indoor localization.](https://dblp.org/rec/conf/infocom/ChenMAL17)
+- 2017: [Voiceprint: A Novel Sybil Attack Detection Method Based on RSSI for VANETs.](https://dblp.org/rec/conf/dsn/Yao0WLYZZ17)
+- 2017: [When Traffic Flow Meets Power Flow: On Charging Station Deployment With Budget Constraints.](https://dblp.org/rec/journals/tvt/SunZDL17)
+- 2017: [Whom to Blame? Automatic Diagnosis of Performance Bottlenecks on Smartphones.](https://dblp.org/rec/journals/tmc/GaoDHBCXL17) [metadata conflict retained]
+- 2016: [Accurate Per-Packet Delay Tomography in Wireless Ad Hoc Networks](https://doi.org/10.1109/tnet.2016.2594188) [metadata conflict retained]
+- 2016: [An Efficient Control-Driven Period Optimization Algorithm for Distributed Real-Time Systems.](https://dblp.org/rec/journals/tc/DengZDMLN16)
+- 2016: [An On-Site Elastic Autonomous Service Network with Efficient Task Assignment](https://doi.org/10.1109/lcn.2016.027)
+- 2016: [An Optimization Framework For Online Ride-sharing Markets.](https://dblp.org/rec/journals/corr/JiaXL16)
+- 2016: [Auc2Reserve: A Differentially Private Auction for Electric Vehicle Fast Charging Reservation (Invited Paper).](https://dblp.org/rec/conf/rtcsa/XiangKLXW16)
+- 2016: [CCDN: Content-Centric Data Center Networks.](https://dblp.org/rec/journals/ton/ZhuLWLRLWZL16)
+- 2016: [Cost-Efficient Remote Backup Services for Enterprise Clouds.](https://dblp.org/rec/journals/tii/HuaLF16)
+- 2016: [DRIMUX: Dynamic Rumor Influence Minimization with User Experience in Social Networks.](https://dblp.org/rec/conf/aaai/WangCFSWL16)
+- 2016: [DRIVING: Distributed Scheduling for Video Streaming in Vehicular Wi-Fi Systems.](https://dblp.org/rec/conf/mm/ChenRXLB16)
+- 2016: [Efficiently Estimating Statistics of Points of Interests on Maps.](https://dblp.org/rec/journals/tkde/WangHL16)
+- 2016: [Enabling Energy Storage in Internet Datacenters: Requirements, Standards, and Opportunities.](https://dblp.org/rec/journals/internet/ZhouYLG16)
+- 2016: [GreenPlanning: Optimal Energy Source Selection and Capacity Planning for Green Datacenters.](https://dblp.org/rec/conf/iccps/KongL16)
+- 2016: [How cars talk louder, clearer and fairer: Optimizing the communication performance of connected vehicles via online synchronous control.](https://dblp.org/rec/conf/infocom/ChenKLRBX16)
+- 2016: [HyperCo: Optimizing Network Performance in ARM-Based Mobile Virtualization](https://doi.org/10.1109/tsc.2016.2594760) [metadata conflict retained]
+- 2016: [ICP: Instantaneous clustering protocol for wireless sensor networks.](https://dblp.org/rec/journals/cn/KongXLLGCW16)
+- 2016: [LORA: Loss Differentiation Rate Adaptation Scheme for Vehicle-to-Vehicle Safety Communications](https://doi.org/10.1109/tvt.2016.2573924) [metadata conflict retained]
+- 2016: [Learning Adversary-Resistant Deep Neural Networks](https://doi.org/10.48550/arxiv.1612.01401)
+- 2016: [Learning Adversary-Resistant Deep Neural Networks.](https://dblp.org/rec/journals/corr/WangGZOXGL16)
+- 2016: [MixCPS: Mixed Time/Event-Triggered Architecture of Cyber-Physical Systems.](https://dblp.org/rec/journals/pieee/YaoXL16)
+- 2016: [Mosaic: A low-cost mobile sensing system for urban air quality monitoring.](https://dblp.org/rec/conf/infocom/GaoDGLCLBC16)
+- 2016: [On-Line Event-Driven Scheduling for Electric Vehicle Charging via Park-and-Charge.](https://dblp.org/rec/conf/rtss/KongXKL16)
+- 2016: [PFO: A Parallel Friendly High Performance System for Online Query and Update of Nearest Neighbors](https://doi.org/10.48550/arxiv.1604.06984)
+- 2016: [PFO: A ParallelFriendly High Performance System for Online Query and Update of Nearest Neighbors.](https://dblp.org/rec/journals/corr/ZhuHLH16)
+- 2016: [Post-Deployment Anomaly Detection and Diagnosis in Networked Embedded Systems by Program Profiling and Symptom Mining.](https://dblp.org/rec/journals/tpds/DongLCBLL16)
+- 2016: [Random Feature Nullification for Adversary Resistant Deep Architecture.](https://dblp.org/rec/journals/corr/WangGZXGL16)
+- 2016: [Second Chance works out better: Saving more for data center operator in open energy market.](https://dblp.org/rec/conf/ciss/WangZDCL16)
+- 2016: [Smart Charging for Electric Vehicles: A Survey From the Algorithmic Perspective.](https://dblp.org/rec/journals/comsur/WangLDK16)
+- 2016: [Smart Charging for Electric Vehicles: A Survey From the Algorithmic Perspective.](https://dblp.org/rec/journals/corr/WangLDK16)
+- 2016: [Smart Rate Control and Demand Balancing for Electric Vehicle Charging.](https://dblp.org/rec/conf/iccps/KongLSW16)
+- 2016: [Software Reliability Analysis Using Weakest Preconditions in Linear Assignment Programs.](https://dblp.org/rec/journals/tse/LuoLCLJ16)
+- 2016: [Spatiotemporal Segmentation of Metro Trips Using Smart Card Data.](https://dblp.org/rec/journals/tvt/ZhangZTXLR16)
+- 2016: [Speed planning for solar-powered electric vehicles.](https://dblp.org/rec/conf/eenergy/LvGMJKL016)
+- 2016: [Towards Reconstructing Routing Paths in Large Scale Sensor Networks.](https://dblp.org/rec/journals/tc/GaoDCBL16)
+- 2016: [Using Non-invertible Data Transformations to Build Adversary-Resistant Deep Neural Networks.](https://dblp.org/rec/journals/corr/WangGOXLGLLX16)
+- 2016: [Whom to Blame? Automatic Diagnosis of Performance Bottlenecks on Smartphones](https://doi.org/10.1109/tmc.2016.2604258) [metadata conflict retained]
+- 2016: [iPath: Path Inference in Wireless Sensor Networks.](https://dblp.org/rec/journals/ton/GaoDCBWL16)

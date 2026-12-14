@@ -1,0 +1,591 @@
+# Imran Razzak
+
+Canonical PI: Imran Razzak.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://imranrazzak.github.io/](https://imranrazzak.github.io/).
+
+- 2026: [A Comprehensive Survey of Multimodal LLMs for Scientific Discovery](https://doi.org/10.20944/preprints202602.1847.v1)
+- 2026: [A Dual Edge Spatial Jacobian Image Graph for Interpretable Diabetic Retinopathy Grading.](https://dblp.org/rec/journals/corr/abs-2606-24168) [native school attribution held]
+- 2026: [A Machine Learning Approach to Predict Biological Age and Its Longitudinal Drivers](https://doi.org/10.5220/0014414500004070) [native school attribution held]
+- 2026: [A Machine Learning Approach to Predict Biological Age and Its Longitudinal Drivers.](https://dblp.org/rec/conf/biostec/DunbayevaLXR26)
+- 2026: [A Smartphone Rip-Detection Tool to Improve Rip Current Awareness in Australia](https://doi.org/10.1007/978-3-032-15473-6_109)
+- 2026: [AMO: Adaptive Muon Orthogonalization.](https://dblp.org/rec/journals/corr/abs-2605-17806) [metadata conflict retained]
+- 2026: [AMO: Operator-level Adaptive Muon Orthogonalization](https://doi.org/10.48550/arxiv.2605.17806) [metadata conflict retained] [native school attribution held]
+- 2026: [Advancing Metaverse-Based Healthcare With Multimodal Neuroimaging Fusion via Multi-Task Adversarial Variational Autoencoder for Brain Age Estimation.](https://dblp.org/rec/journals/titb/UsmanRSRGLKR26) [metadata conflict retained]
+- 2026: [An Annotated Rip Current Image Dataset for Benchmarking Rip Current Detection](https://doi.org/10.1038/s41597-026-08503-6) [native school attribution held]
+- 2026: [Asthma identification through multimodal data fusion: towards reliable clinical decision support](https://doi.org/10.1117/12.3096589) [native school attribution held]
+- 2026: [AsyTO: Asymmetric Temporal Operator for Parameter-Efficient Multivariate Time Series Forecasting](https://doi.org/10.48550/arxiv.2608.16098) [native school attribution held]
+- 2026: [Attention-Driven Framework for Non-Rigid Medical Image Registration](https://doi.org/10.1109/jbhi.2026.3730918)
+- 2026: [Attention-Driven Framework for Non-Rigid Medical Image Registration.](https://dblp.org/rec/journals/corr/abs-2602-07088)
+- 2026: [BARRAC: Adaptation of an English Aspect-based Sentiment Analysis Approach for Classification Tasks in Arabic Dialects](https://doi.org/10.48550/arxiv.2609.38820) [native school attribution held]
+- 2026: [Beyond Single Pass, Looping Through Time: KG-IRAG with Iterative Knowledge Retrieval.](https://dblp.org/rec/conf/www/YangXRS26) [native school attribution held]
+- 2026: [Building Production LLM Agents: An Evaluation-Driven Playbook](https://doi.org/10.1145/3799682.3839275)
+- 2026: [CALM: Culturally Self-Aware Language Models.](https://dblp.org/rec/journals/corr/abs-2601-03483)
+- 2026: [CARL: Preserving Causal Structure in Representation Learning](https://openalex.org/W7236555735)
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation](https://doi.org/10.1007/978-3-032-38082-1_4) [native school attribution held]
+- 2026: [CMSA-Net: Causal Multi-scale Aggregation with Adaptive Multi-source Reference for Video Polyp Segmentation.](https://dblp.org/rec/journals/corr/abs-2602-22821)
+- 2026: [CNText2Sign and CNSign: Unified Chinese Sign Language Datasets for Bidirectional Accessibility.](https://dblp.org/rec/conf/kdd/LiZTHLXWCZDLWRS26) [native school attribution held]
+- 2026: [Causal-RetiGraph: Cross-Cohort Retinal Support and Same-Subject Pathway Analysis for Diabetic Retinopathy.](https://dblp.org/rec/journals/corr/abs-2607-05204) [native school attribution held]
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models](https://doi.org/10.1007/978-3-032-38062-3_11) [native school attribution held]
+- 2026: [ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models.](https://dblp.org/rec/journals/corr/abs-2603-01124)
+- 2026: [Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models](https://doi.org/10.1016/j.media.2026.104411)
+- 2026: [Cluster-SCP: Similarity and Contrastive Learning to Enhance Pseudo Labels for Fine Tuning under Few Labels.](https://dblp.org/rec/journals/www/AlsuhaibaniARJWX26) [native school attribution held]
+- 2026: [CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning](https://doi.org/10.1145/3767308.3836231) [native school attribution held]
+- 2026: [CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning.](https://dblp.org/rec/journals/corr/abs-2604-03231)
+- 2026: [Counterfactual Anatomy-Guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs](https://doi.org/10.1007/978-3-032-38059-3_9) [native school attribution held]
+- 2026: [Cross-task Calibration for Asynchronous Federated Continual Learning](https://openalex.org/W7238664112)
+- 2026: [Data-Centric Sequential Recommendation with Relation-Augmented Generation.](https://dblp.org/rec/conf/aaai/LiTSWZRL26) [native school attribution held]
+- 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning](https://doi.org/10.48448/2shc-4s18)
+- 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning.](https://dblp.org/rec/conf/aaai/LiuLTR26) [native school attribution held]
+- 2026: [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning.](https://dblp.org/rec/journals/corr/abs-2603-01632)
+- 2026: [Decoding Multimodal Causality: End-to-End Multimodal Mediation Pathways Inference](https://doi.org/10.1007/978-3-032-37520-9_3) [native school attribution held]
+- 2026: [Deep Spatiotemporal Convolutional Network for Brain Reperfusion Prediction using Multiphase Computed Tomographic Angiography and Clinical Data](https://doi.org/10.37394/232014.2026.22.6) [native school attribution held]
+- 2026: [Depth-wise dense neural network for automatic COVID19 infection detection and diagnosis.](https://dblp.org/rec/journals/anor/QayyumRTK26) [metadata conflict retained]
+- 2026: [Divide by Question, Conquer by Agent: SPLIT-RAG with Question-driven graph partitioning](https://doi.org/10.18653/2026.emnlp-main.2110)
+- 2026: [DoAtlas-1: A Causal Compilation Paradigm for Clinical AI.](https://dblp.org/rec/journals/corr/abs-2602-19158)
+- 2026: [DoAtlas-2: A Foundation for Self-Evolving Causal Biomedical Discovery](https://doi.org/10.48550/arxiv.2609.35107) [native school attribution held]
+- 2026: [DocAtlas: Multilingual Document Understanding Across 80+ Languages.](https://dblp.org/rec/journals/corr/abs-2605-12623)
+- 2026: [EmoCaustics: A Large-Scale Multi-Party Dialogue Benchmark for Large Language Models in Emotional Causality Reasoning](https://doi.org/10.1109/icme66108.2026.11790396)
+- 2026: [EnTrust: Modeling Inter-Modal Conflict for Trustworthy Multimodal Medical Image Analysis.](https://dblp.org/rec/journals/corr/abs-2606-21384) [native school attribution held]
+- 2026: [Enhancing Large Language Models for Arabic Dialects Using Knowledge-Based Rethinking and Contrastive Learning](https://doi.org/10.1007/978-3-032-14107-1_11) [metadata conflict retained] [native school attribution held]
+- 2026: [Ethical Risks and Lifecycle Governance of Large Language Models: A Cross-Domain Review of Responsible Deployment](https://doi.org/10.21203/rs.3.rs-11114525/v1)
+- 2026: [Evaluating LLM Personalization via Semantic Constraint Verification.](https://dblp.org/rec/journals/corr/abs-2606-16368) [native school attribution held]
+- 2026: [Exploring the Influence of Lifestyle, Social Health, and Demographic Factors on Psychological Well-being and Engagement Levels.](https://dblp.org/rec/conf/www/MenonIBJSR26) [native school attribution held]
+- 2026: [FedCD: Towards Consolidated Distillation for Heterogeneous Federated Learning.](https://dblp.org/rec/conf/aaai/LiSLYZXWR26) [native school attribution held]
+- 2026: [GatorSC: multi-scale cell and gene graphs with mixture-of-experts fusion for single-cell transcriptomics.](https://dblp.org/rec/journals/bib/LiuZQWSSCRLB26) [native school attribution held]
+- 2026: [Graph-of-Differences: Anatomy-Structured Difference Alignment for Medical Image Re-Identification.](https://dblp.org/rec/journals/corr/abs-2606-21368)
+- 2026: [Graph-of-Differences: Anatomy-Structured Difference Alignment for Medical Image Re-identification](https://doi.org/10.1007/978-3-032-38186-6_10) [native school attribution held]
+- 2026: [Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?](https://doi.org/10.48550/arxiv.2608.23074) [native school attribution held]
+- 2026: [HiCAP: Hierarchical Cultural Adaptation via Personality for Dialogue Generation](https://doi.org/10.18653/2026.findings-aacl.46)
+- 2026: [Integrated oculomics and lipidomics characterise cross-sectional retinal–lipidomic associations in a generally healthy biobank population](https://doi.org/10.1038/s41598-026-74898-2) [native school attribution held]
+- 2026: [Knowledge Graph Enhanced Memory-Augmented Retrieval for Long Context Modeling.](https://dblp.org/rec/journals/corr/abs-2606-14047) [native school attribution held]
+- 2026: [LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs.](https://dblp.org/rec/journals/corr/abs-2602-17535) [native school attribution held]
+- 2026: [LEG-DINO: Local-Evidence-Governed DINO Fusion for Reliable Dense Prediction in Medical Image Segmentation](https://doi.org/10.2139/ssrn.7299983) [native school attribution held]
+- 2026: [LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision–Language Models](https://doi.org/10.18653/2026.emnlp-main.88)
+- 2026: [LLM as GNN: Graph Vocabulary Learning for Text-Attributed Graph Foundation Models](https://doi.org/10.18653/2026.emnlp-main.929) [native school attribution held]
+- 2026: [Lightweight Cross-Lingual Federated Prompt Tuning for Low-Resource Languages.](https://dblp.org/rec/conf/lrec/AzamRJ26) [native school attribution held]
+- 2026: [Lightweight Federated Incremental Learning via Decoupled Replay](https://openalex.org/W7238710258)
+- 2026: [Long Context Modeling with Ranked Memory-Augmented Retrieval](https://doi.org/10.48448/f7yj-q050)
+- 2026: [Long Context Modeling with Ranked Memory-Augmented Retrieval.](https://dblp.org/rec/conf/acl/AlselwiXJSSR26) [native school attribution held]
+- 2026: [M-to-M: A Discipline-Mismatch Theory of Multimodal Fact-Checking](https://doi.org/10.1145/3799682.3841115)
+- 2026: [MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs.](https://dblp.org/rec/journals/corr/abs-2605-10064) [native school attribution held]
+- 2026: [MS-DKC: A Dataset Knowledge Card Framework for Designing and Adapting Medical Image Segmentation Models.](https://dblp.org/rec/journals/corr/abs-2606-06103) [native school attribution held]
+- 2026: [MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models](https://doi.org/10.18653/2026.findings-emnlp.1691)
+- 2026: [MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images.](https://dblp.org/rec/journals/corr/abs-2602-06965) [native school attribution held]
+- 2026: [MedRoundsQA: A Persona and Difficulty Aware Evaluation for Multi-Turn Medical Consultations](https://doi.org/10.18653/2026.emnlp-main.103)
+- 2026: [MedTriage-LM: Anatomically Grounded Visual Phenotype Synthesis for Interpretable ED Triage](https://doi.org/10.1007/978-3-032-38059-3_36) [native school attribution held]
+- 2026: [Mitigating Preference Leakage via Strict Estimator Separation for Normative Generative Ranking.](https://dblp.org/rec/journals/corr/abs-2602-20800)
+- 2026: [Mitosis Detection in the Wild: Multi-Tumor and Context-Aware Generalization in the MIDOG 2025 Challenge.](https://dblp.org/rec/journals/corr/abs-2606-07368)
+- 2026: [On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos](https://doi.org/10.1007/978-3-032-38233-7_32) [native school attribution held]
+- 2026: [PROCS: Uncertainty-Aware Knowledge Graph Embeddings via Conceptual Spaces](https://doi.org/10.1145/3799682.3839959)
+- 2026: [PROTON: Prototype-Based Test-Time Online OOD Detection for Medical VLMs](https://doi.org/10.1007/978-3-032-38062-3_49) [native school attribution held]
+- 2026: [PROTON: Prototype-Based Test-Time Online OOD Detection for Medical VLMs.](https://dblp.org/rec/journals/corr/abs-2606-20913)
+- 2026: [Population-scale characterization of the oral microbiome and associations with metabolic health](https://doi.org/10.1038/s41467-026-72748-3) [native school attribution held]
+- 2026: [Population-scale dietary signatures of the oral microbiome](https://doi.org/10.64898/2026.10.28.762516)
+- 2026: [Prompt and Probe: Data-Efficient Adaptation of Black-Box Foundation Models via Unified Active Visual Prompting](https://doi.org/10.1007/978-3-032-38062-3_46)
+- 2026: [Proximity-Constrained Counterfactual Decoding for Hallucination-Robust Medical VQA](https://doi.org/10.1007/978-3-032-37335-9_23) [native school attribution held]
+- 2026: [RC-FCL: Combating Asynchronous Concept Drift in Federated Continual Learning via Retrospective Calibration](https://openalex.org/W7238693782)
+- 2026: [RELOOP: Recursive Retrieval with Multi-Hop Reasoner and Planners for Heterogeneous QA](https://doi.org/10.18653/2026.findings-emnlp.1736)
+- 2026: [RetiSEM: Generalising Causal Models for Fragmented Biomedical Data.](https://dblp.org/rec/journals/corr/abs-2606-24488) [native school attribution held]
+- 2026: [RetiSEM: Pathway-Aware Causal Modeling for Retinal-Mediated Vascular Mechanisms](https://doi.org/10.2139/ssrn.6752708)
+- 2026: [Retinal–Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health](https://doi.org/10.1007/978-981-95-7425-4_50) [native school attribution held]
+- 2026: [Rhythm of Opinion: Interpretable Hawkes-Graph Networks for Hierarchical Opinion Propagation.](https://dblp.org/rec/conf/www/LiLGLZXLLWTZLRL26) [native school attribution held]
+- 2026: [S2D-PCR: Invertible Shape-Spatial Disentanglement for Unsupervised Point Cloud Registration](https://doi.org/10.1109/tmm.2026.3744090)
+- 2026: [SA-AVAE: A sex-Aware adversarial variational autoencoder network for biological brain age estimation in IoMT-Enabled multimodal neuroimages.](https://dblp.org/rec/journals/iot/RehmanRFLKRGLCU26) [native school attribution held]
+- 2026: [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia.](https://dblp.org/rec/conf/www/LuZLSNRSJ26)
+- 2026: [SAGE: Sustainable Agent-Guided Expert-tuning for Culturally Attuned Translation in Low-Resource Southeast Asia.](https://dblp.org/rec/journals/corr/abs-2603-19931) [native school attribution held]
+- 2026: [SAM-Aware Test-Time Adaptation for Universal Medical Image Segmentation](https://doi.org/10.1109/tip.2026.3732647) [native school attribution held]
+- 2026: [SAMAC: Collaborating with Multi-Disciplinary Team for Adaptive Medical Decision-Making](https://doi.org/10.18653/2026.findings-emnlp.874)
+- 2026: [See Fair, Speak Truth: Equitable Attention Improves Grounding and Reduces Hallucination in Vision-Language Alignment.](https://dblp.org/rec/journals/corr/abs-2604-09749) [native school attribution held]
+- 2026: [Seeing the Journey: Progressive Multi-modal Fusion Across the Clinical Timeline for Head-and-neck Cancer Prognosis](https://openalex.org/W7241685158)
+- 2026: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification](https://doi.org/10.1007/978-3-032-25180-0_19) [metadata conflict retained] [native school attribution held]
+- 2026: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/conf/acl/WuTLHXJGXR26) [native school attribution held]
+- 2026: [TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation](https://doi.org/10.1007/978-3-032-38059-3_57) [native school attribution held]
+- 2026: [TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation.](https://dblp.org/rec/journals/corr/abs-2606-26874)
+- 2026: [TopoBrick: Agentic Topology Sampling of Exogenous Variables for Zero-Shot Building IoT Forecasting.](https://dblp.org/rec/journals/corr/abs-2607-06349) [native school attribution held]
+- 2026: [Towards Robust Heterogeneous Graph Explanations under Structural Perturbations.](https://dblp.org/rec/conf/www/LuJGZWGWR26) [native school attribution held]
+- 2026: [Towards Robust Visual Continual Learning with Multi-Prototype Supervision](https://doi.org/10.1109/icassp55912.2026.11464372) [native school attribution held]
+- 2026: [TriALS: Triphasic-Aided Liver Lesion Segmentation Benchmark in Non-Contrast CT.](https://dblp.org/rec/journals/corr/abs-2605-16572) [native school attribution held]
+- 2026: [TuLaBM: Tumor-Biased Latent Bridge Matching for Contrast-Enhanced MRI Synthesis.](https://dblp.org/rec/journals/corr/abs-2603-19386) [native school attribution held]
+- 2026: [Two-Stage Self-Supervised Contrastive Learning Aided Transformer for Real-Time Medical Image Segmentation.](https://dblp.org/rec/journals/titb/QayyumRMKDN26) [metadata conflict retained]
+- 2026: [UWFound, A domain-adapted foundation model for hierarchical posterior uveitis diagnosis from ultra-widefield fundus images](https://doi.org/10.21203/rs.3.rs-10143846/v1) [native school attribution held]
+- 2026: [VALIANT: Prompt Instability for Active Learning in Black-Box Medical Imaging](https://doi.org/10.48448/fqkv-ks56)
+- 2026: [VALIANT: Prompt Instability for Active Learning in Black-Box Medical Imaging.](https://dblp.org/rec/conf/aaai/MahapatraBRRR26) [native school attribution held]
+- 2026: [VGS-Decoding: Visual Grounding Score Guided Decoding for Hallucination Mitigation in Medical VLMs.](https://dblp.org/rec/journals/corr/abs-2603-20314) [native school attribution held]
+- 2026: [Vision-driven collaborative path planning for autonomous multi-UAV swarms in maritime and coastal environments using deep reinforcement learning.](https://dblp.org/rec/journals/ras/AliDRHYAM26)
+- 2026: [What Makes Recurrence Effective in Looped Language Models?](https://doi.org/10.48550/arxiv.2609.36636) [native school attribution held]
+- 2025: [A Gap in Time: The Challenge of Processing Heterogeneous IoT Data in Digitalized Buildings.](https://dblp.org/rec/journals/pervasive/LinPRXABS25) [native school attribution held]
+- 2025: [A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making.](https://dblp.org/rec/conf/emnlp/WuHDQRX25) [native school attribution held]
+- 2025: [A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making.](https://dblp.org/rec/journals/corr/abs-2509-14998)
+- 2025: [A Machine Learning Approach to Predict Biological Age and its Longitudinal Drivers.](https://dblp.org/rec/journals/corr/abs-2508-09747)
+- 2025: [A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers.](https://dblp.org/rec/journals/corr/abs-2508-21148) [native school attribution held]
+- 2025: [A cross population study of retinal aging biomarkers with longitudinal pre-training and label distribution learning.](https://dblp.org/rec/journals/npjdm/YuCGWRAZSZYYHLWHZG25) [native school attribution held]
+- 2025: [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report.](https://dblp.org/rec/conf/iccv/DumitriuMTITRVQHRSLLXCZ25)
+- 2025: [AIM 2025 Rip Current Segmentation (RipSeg) Challenge Report.](https://dblp.org/rec/journals/corr/abs-2508-13401)
+- 2025: [Addressing the Challenges of Mental Health Conversations with Large Language Models.](https://dblp.org/rec/conf/www/ShiwakotiSRTN25) [native school attribution held]
+- 2025: [BAKER: Bayesian Kernel Uncertainty in Domain-Specific Document Modelling.](https://dblp.org/rec/conf/wsdm/AzamRVHZJ25) [native school attribution held]
+- 2025: [BEAST: Leveraging Contrastive Learning and Unsupervised Sentence Embeddings for Improved Drug Abuse Detection.](https://dblp.org/rec/conf/www/ShiwakotiS0TRN25) [native school attribution held]
+- 2025: [Brick-by-Brick: Cyber-Physical Building Data Classification Challenge.](https://dblp.org/rec/conf/www/PrabowoLR0AWS25)
+- 2025: [CALM: Culturally Self-Aware Language Models](https://doi.org/10.52202/085713-3937) [native school attribution held]
+- 2025: [CALM: Culturally Self-Aware Language Models.](https://dblp.org/rec/conf/nips/ShenCLRCJ25)
+- 2025: [CBRCL: A CLIP-BERT with Retrieval-Guided Contrastive Learning Multimodal Approach for Crisis-Driven Hate Speech Detection.](https://dblp.org/rec/conf/www/StepanovR0NR25) [native school attribution held]
+- 2025: [CG-SSL: Concept-Guided Self-Supervised Learning](https://doi.org/10.52202/085713-4823) [native school attribution held]
+- 2025: [CG-SSL: Concept-Guided Self-Supervised Learning.](https://dblp.org/rec/conf/nips/AtitoKRA25)
+- 2025: [CHIPS: Efficient CLIP Adaptation via Curvature-aware Hybrid Influence-based Data Selection.](https://dblp.org/rec/journals/corr/abs-2511-18519) [native school attribution held]
+- 2025: [Cross Platform MultiModal Retrieval Augmented Distillation for Code-Switched Content Understanding.](https://dblp.org/rec/conf/www/ThapaVRLN25) [native school attribution held]
+- 2025: [DSRS: DELIGHT sequential recommender system.](https://dblp.org/rec/journals/eaai/ShahKYAGR25)
+- 2025: [Decoding Causal Structure: End-to-End Mediation Pathways Inference](https://doi.org/10.52202/085713-4164) [native school attribution held]
+- 2025: [Decoding Causal Structure: End-to-End Mediation Pathways Inference.](https://dblp.org/rec/conf/nips/LiLTHSGRS25)
+- 2025: [Decoding the Flow: CauseMotion for Emotional Causality Analysis in Long-form Conversations.](https://dblp.org/rec/conf/avss/ZhangLTYHLXWDRS25) [native school attribution held]
+- 2025: [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-Ray Classification.](https://dblp.org/rec/conf/bigdataconf/MohamedMAT0JRZ25) [native school attribution held]
+- 2025: [DeepChest: Dynamic Gradient-Free Task Weighting for Effective Multi-Task Learning in Chest X-ray Classification.](https://dblp.org/rec/journals/corr/abs-2505-23595)
+- 2025: [Divide by Question, Conquer by Agent: SPLIT-RAG with Question-Driven Graph Partitioning.](https://dblp.org/rec/journals/corr/abs-2505-13994) [native school attribution held]
+- 2025: [Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning](https://doi.org/10.52202/085713-0376) [native school attribution held]
+- 2025: [Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning.](https://dblp.org/rec/conf/nips/DeriaDTARAKR25)
+- 2025: [Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning.](https://dblp.org/rec/journals/corr/abs-2506-15649)
+- 2025: [EUIS-Net: A Convolutional Neural Network for Efficient Ultrasound Image Segmentation](https://doi.org/10.1007/978-981-96-6960-8_27)
+- 2025: [Effectiveness of Privacy-preserving Algorithms in LLMs: A Benchmark and Empirical Analysis.](https://dblp.org/rec/conf/www/SunSUR25)
+- 2025: [Efficient Deep Learning Models for Evaluating the Progression of Age-Related Macular Degeneration Through Optical Coherence Tomography](https://doi.org/10.1007/978-3-031-86651-7_13) [metadata conflict retained]
+- 2025: [Electric Vehicle Charging Load Modeling: A Survey, Trends, Challenges and Opportunities.](https://dblp.org/rec/journals/corr/abs-2511-03741)
+- 2025: [EmoPerso: Enhancing Personality Detection with Self-Supervised Emotion-Aware Modelling.](https://dblp.org/rec/conf/cikm/ShenCLRCJ25) [native school attribution held]
+- 2025: [EmoPerso: Enhancing Personality Detection with Self-Supervised Emotion-Aware Modelling.](https://dblp.org/rec/journals/corr/abs-2509-02450)
+- 2025: [Enforcing Consistency and Fairness in Multi-level Hierarchical Classification with a Mask-based Output Layer.](https://dblp.org/rec/journals/corr/abs-2503-15566) [native school attribution held]
+- 2025: [Enhancing Large Language Models for Arabic Dialects Using Knowledge-Based Rethinking and Contrastive Learning.](https://dblp.org/rec/conf/asunam/AlharbiJSR25) [metadata conflict retained]
+- 2025: [Evaluating Large Language Models on Health-Related Claims Across Arabic Dialects.](https://dblp.org/rec/conf/coling/AlharbiAANJKR25)
+- 2025: [Few Labels with Active Learning: From Weak to Strong Labels for Misinformation Detection.](https://dblp.org/rec/conf/www/AlalawiANSJR25) [native school attribution held]
+- 2025: [Few-Label Multimodal Modeling of SNP Variants and ECG Phenotypes Using Large Language Models for Cardiovascular Risk Stratification.](https://dblp.org/rec/journals/corr/abs-2510-16536) [native school attribution held]
+- 2025: [Flick: Few Labels Text Classification using K-Aware Intermediate Learning in Multi-Task Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2506-10292) [native school attribution held]
+- 2025: [Focal Modulation and Bidirectional Feature Fusion Network for Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2510-20933)
+- 2025: [From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation.](https://dblp.org/rec/conf/emnlp/ZhangZZHRNN25) [native school attribution held]
+- 2025: [From Generation to Detection: A Multimodal Multi-Task Dataset for Benchmarking Health Misinformation.](https://dblp.org/rec/journals/corr/abs-2505-18685)
+- 2025: [GAMED: Knowledge Adaptive Multi-Experts Decoupling for Multimodal Fake News Detection.](https://dblp.org/rec/conf/wsdm/ShenLCRCLJ25) [native school attribution held]
+- 2025: [Genesis: A Large-Scale Benchmark for Multimodal Large Language Model in Emotional Causality Analysis.](https://dblp.org/rec/conf/mm/0002ZCTLH0XZLSR25) [native school attribution held]
+- 2025: [HIPPD: Brain-Inspired Hierarchical Information Processing for Personality Detection.](https://dblp.org/rec/journals/corr/abs-2510-09893)
+- 2025: [Hate Speech Classification in Text-Embedded Images: Integrating Ontology, Contextual Semantics, and Vision-Language Representations](https://doi.org/10.1007/978-3-031-78538-2_29) [metadata conflict retained]
+- 2025: [HeSRN: Representation Learning On Heterogeneous Graphs via Slot-Aware Retentive Network](https://doi.org/10.48550/arxiv.2510.09767) [native school attribution held]
+- 2025: [Hierarchical Sequence Iteration for Heterogeneous Question Answering.](https://dblp.org/rec/journals/corr/abs-2510-20505) [metadata conflict retained]
+- 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/conf/bibm/MenonFLAXAR25) [native school attribution held]
+- 2025: [How Effectively Can Large Language Models Connect SNP Variants and ECG Phenotypes for Cardiovascular Risk Prediction?](https://dblp.org/rec/journals/corr/abs-2508-07127)
+- 2025: [Integrated Oculomics and Lipidomics Reveal Microvascular Metabolic Signatures Associated with Cardiovascular Health in a Healthy Cohort.](https://dblp.org/rec/journals/corr/abs-2507-12663)
+- 2025: [Integrated Oculomics and Lipidomics Reveal Microvascular-Metabolic Signatures Associated with Cardiovascular Health in a Healthy Cohort](https://doi.org/10.2139/ssrn.5357917) [native school attribution held]
+- 2025: [KG-IRAG: A Knowledge Graph-Based Iterative Retrieval-Augmented Generation Framework for Temporal Reasoning.](https://dblp.org/rec/journals/corr/abs-2503-14234)
+- 2025: [KG-UQ: Knowledge Graph-Based Uncertainty Quantification for Long Text in Large Language Models.](https://dblp.org/rec/conf/www/YuanTLKRDYN25) [native school attribution held]
+- 2025: [LL4G: Self-Supervised Dynamic Optimization for Graph-Based Personality Detection.](https://dblp.org/rec/conf/icmcs/ShenLCCWRJ25) [native school attribution held]
+- 2025: [LL4G: Self-Supervised Dynamic Optimization for Graph-Based Personality Detection.](https://dblp.org/rec/journals/corr/abs-2504-02146)
+- 2025: [Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection.](https://dblp.org/rec/conf/ijcnn/ShenLCCRJ25) [native school attribution held]
+- 2025: [Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection.](https://dblp.org/rec/journals/corr/abs-2504-05411)
+- 2025: [Leveraging Taxonomy and LLMs for Improved Multimodal Hierarchical Classification.](https://dblp.org/rec/conf/coling/ChenBNSJSHR25)
+- 2025: [Leveraging Taxonomy and LLMs for Improved Multimodal Hierarchical Classification.](https://dblp.org/rec/journals/corr/abs-2501-06827)
+- 2025: [Long Context Modeling with Ranked Memory-Augmented Retrieval.](https://dblp.org/rec/journals/corr/abs-2503-14800)
+- 2025: [MERCI: A Multimodal Dataset for Personalised and Emotionally-Aware Dialogues.](https://dblp.org/rec/conf/cbmi/AlthubyaniMXCRPSK25) [native school attribution held]
+- 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/conf/acl/XueTHLHLLXZF0RG25)
+- 2025: [MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation.](https://dblp.org/rec/journals/corr/abs-2502-11903)
+- 2025: [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset.](https://dblp.org/rec/conf/miccai/WuZHLXJSWRGHQZTDS25) [native school attribution held]
+- 2025: [MSWAL: 3D Multi-class Segmentation of Whole Abdominal Lesions Dataset.](https://dblp.org/rec/journals/corr/abs-2503-13560)
+- 2025: [Machine Learning Approaches for Vulnerability Detection in Smart Contracts](https://doi.org/10.21203/rs.3.rs-6691317/v1)
+- 2025: [Multi-encoder self-adaptive hard attention network with maximum intensity projections for lung nodule segmentation.](https://dblp.org/rec/journals/cbm/UsmanRRSKRCS25) [native school attribution held]
+- 2025: [Multi-modality guided cross-attention for visual question answering.](https://dblp.org/rec/journals/mta/KhanNNGR25)
+- 2025: [Multiscale Recursive Graph Transformer for Retinal Vessel Segmentation](https://doi.org/10.1007/978-981-95-4100-3_13)
+- 2025: [Navigating loss manifolds via rigid body dynamics: A promising avenue for robustness and generalisation.](https://dblp.org/rec/journals/corr/abs-2505-19527) [metadata conflict retained]
+- 2025: [PAL: Probing Audio Encoders via LLMs - A Study of Information Transfer from Audio Encoders to LLMs.](https://dblp.org/rec/journals/corr/abs-2506-10423) [metadata conflict retained]
+- 2025: [PAL: Probing Audio Encoders via LLMs -- Audio Information Transfer into LLMs](https://doi.org/10.48550/arxiv.2506.10423) [metadata conflict retained] [native school attribution held]
+- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/conf/ausai/MengAXRSBC25) [native school attribution held]
+- 2025: [PERCY: Personal Emotional Robotic Conversational System.](https://dblp.org/rec/journals/corr/abs-2503-16473)
+- 2025: [PG-SAM: A Fine-Grained Prior-Guided SAM Framework for Prompt-Free Medical Image Segmentation.](https://dblp.org/rec/conf/bibm/ZhongLLTHPHSGR25) [native school attribution held]
+- 2025: [PG-SAM: Prior-Guided SAM with Medical for Multi-organ Segmentation.](https://dblp.org/rec/journals/corr/abs-2503-18227)
+- 2025: [PRISM: A Personality-Driven Multi-Agent Framework for Social Media Simulation.](https://dblp.org/rec/journals/corr/abs-2512-19933) [native school attribution held]
+- 2025: [Phenome-Wide Multi-Omics Integration Uncovers Distinct Archetypes of Human Aging.](https://dblp.org/rec/journals/corr/abs-2510-12384) [native school attribution held]
+- 2025: [PitVis-2023 challenge: Workflow recognition in videos of endoscopic pituitary surgery.](https://dblp.org/rec/journals/mia/DasKPZHVPCWZZQMRLYHPKYJ25)
+- 2025: [PoliMeme: Exploring Offensive Meme Propagation in the Israel-Palestine Conflict.](https://dblp.org/rec/conf/www/GroverGGVSJTRN25) [native school attribution held]
+- 2025: [Probing the Limits of Multilingual Language Understanding: Low-Resource Language Proverbs as LLM Benchmark for AI Wisdom](https://doi.org/10.18653/v1/2025.codi-1.11) [native school attribution held]
+- 2025: [Probing the Limits of Multilingual Language Understanding: Low-Resource Language Proverbs as LLM Benchmark for AI Wisdom](https://doi.org/10.48448/63e9-nm18)
+- 2025: [QuAnTS: Question Answering on Time Series.](https://dblp.org/rec/journals/corr/abs-2511-05124) [native school attribution held]
+- 2025: [RELOOP: Recursive Retrieval with Multi-Hop Reasoner and Planners for Heterogeneous QA](https://doi.org/10.48550/arxiv.2510.20505) [metadata conflict retained] [native school attribution held]
+- 2025: [Retinal Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health.](https://dblp.org/rec/journals/corr/abs-2508-03538)
+- 2025: [Rhythm of Opinion: A Hawkes-Graph Framework for Dynamic Propagation Analysis.](https://dblp.org/rec/journals/corr/abs-2504-15072) [native school attribution held]
+- 2025: [RipGAN: A GAN-Based Rip Current Data Augmentation Method.](https://dblp.org/rec/conf/icra/QianHRS25) [native school attribution held]
+- 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization](https://doi.org/10.5281/zenodo.17022556) [native school attribution held]
+- 2025: [Robust Atypical Mitosis Classification with DenseNet121: Stain-Aware Augmentation and Hybrid Loss for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2510-22630)
+- 2025: [Robust Multimodal Learning for Ophthalmic Disease Grading via Disentangled Representation.](https://dblp.org/rec/conf/miccai/WangWLTLHHHGR25) [native school attribution held]
+- 2025: [Robust Multimodal Learning for Ophthalmic Disease Grading via Disentangled Representation.](https://dblp.org/rec/journals/corr/abs-2503-05319)
+- 2025: [Rolling Ball Optimizer: Learning by ironing out loss landscape wrinkles](https://doi.org/10.48550/arxiv.2505.19527) [metadata conflict retained]
+- 2025: [SAM-DCE: Addressing Token Uniformity and Semantic Over-Smoothing in Medical Segmentation.](https://dblp.org/rec/journals/corr/abs-2509-16886)
+- 2025: [SAM-aware Test-time Adaptation for Universal Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2506-05221)
+- 2025: [SVLA: A Unified Speech-Vision-Language Assistant with Multimodal Reasoning and Speech Generation.](https://dblp.org/rec/journals/corr/abs-2503-24164) [native school attribution held]
+- 2025: [ScalingNoise: Scaling Inference-Time Search for Generating Infinite Videos.](https://dblp.org/rec/journals/corr/abs-2503-16400) [native school attribution held]
+- 2025: [Seeing Beyond the Airways: Asthma Prediction via Cross-Attention on Dual Retinal Modalities](https://doi.org/10.1109/ivcnz67716.2025.11281841) [native school attribution held]
+- 2025: [Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding.](https://dblp.org/rec/conf/cvpr/TangLXHHX0PYZLL25) [native school attribution held]
+- 2025: [Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding.](https://dblp.org/rec/journals/corr/abs-2505-16652)
+- 2025: [SelfAI: A self-directed framework for long-horizon scientific discovery](https://doi.org/10.48550/arxiv.2512.00403) [metadata conflict retained] [native school attribution held]
+- 2025: [SelfAI: Building a Self-Training AI System with LLM Agents.](https://dblp.org/rec/journals/corr/abs-2512-00403) [metadata conflict retained]
+- 2025: [Stain-Aware Augmentation and Hybrid Loss for Domain-Generalized Atypical Mitosis Classification.](https://dblp.org/rec/conf/miccai/DukreDXR25) [metadata conflict retained]
+- 2025: [StreamAgent: Towards Anticipatory Agents for Streaming Video Understanding.](https://dblp.org/rec/journals/corr/abs-2508-01875)
+- 2025: [TAGS: A Test-Time Generalist-Specialist Framework with Retrieval-Augmented Reasoning and Verification.](https://dblp.org/rec/journals/corr/abs-2505-18283)
+- 2025: [TIME 2025: 1st International Workshop on Transformative Insights in Multi-faceted Evaluation.](https://dblp.org/rec/conf/www/0108HIGAYBZNHJR25)
+- 2025: [Task Allocation for Autonomous Machines using Computational Intelligence and Deep Reinforcement Learning.](https://dblp.org/rec/conf/smc/NguyenNKRNN25) [native school attribution held]
+- 2025: [Task Allocation for Autonomous Machines using Computational Intelligence and Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2508-20688)
+- 2025: [The Emergence of Deep Reinforcement Learning for Path Planning.](https://dblp.org/rec/conf/smc/NguyenNRNPN25) [native school attribution held]
+- 2025: [The Emergence of Deep Reinforcement Learning for Path Planning.](https://dblp.org/rec/journals/corr/abs-2507-15469)
+- 2025: [The Eye as a Window to Systemic Health: A Survey of Retinal Imaging from Classical Techniques to Oculomics.](https://dblp.org/rec/journals/corr/abs-2505-04006)
+- 2025: [The Role of AI in Early Detection of Life-Threatening Diseases: A Retinal Imaging Perspective.](https://dblp.org/rec/journals/corr/abs-2505-20810) [native school attribution held]
+- 2025: [The eye as a window to systemic health: A survey of retinal imaging from classical techniques to oculomics](https://doi.org/10.1016/j.premed.2025.100023) [native school attribution held]
+- 2025: [Tmlr2025: Improving Visual Question Answering Through a Topic-Aware Selection Layer](https://doi.org/10.2139/ssrn.5385867) [native school attribution held]
+- 2025: [Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery](https://doi.org/10.52202/085713-1757) [native school attribution held]
+- 2025: [Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery.](https://dblp.org/rec/conf/nips/HuYTCLRHBZG25)
+- 2025: [Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery.](https://dblp.org/rec/journals/corr/abs-2505-17677)
+- 2025: [Towards Efficient Medical Reasoning with Minimal Fine-Tuning Data.](https://dblp.org/rec/journals/corr/abs-2508-01450) [native school attribution held]
+- 2025: [Towards Robust Visual Continual Learning with Multi-Prototype Supervision.](https://dblp.org/rec/journals/corr/abs-2509-16011)
+- 2025: [Uncertainty Modelling in Under-Represented Languages with Bayesian Deep Gaussian Processes.](https://dblp.org/rec/conf/coling/AzamRVJ25) [native school attribution held]
+- 2025: [UniViT: Unifying Image and Video Understanding in One Vision Encoder](https://doi.org/10.52202/085713-2447) [native school attribution held]
+- 2025: [UniViT: Unifying Image and Video Understanding in One Vision Encoder.](https://dblp.org/rec/conf/nips/TangAYXYHCZRRFB25)
+- 2025: [Visual question answering: from early developments to recent advances - a survey.](https://dblp.org/rec/journals/corr/abs-2501-03939) [native school attribution held]
+- 2025: [scAGC: Learning Adaptive Cell Graphs with Contrastive Guidance for Single-Cell Clustering.](https://dblp.org/rec/journals/corr/abs-2508-09180)
+- 2024: [3D-IncNet: Head and Neck (H&N) Primary Tumors Segmentation and Survival Prediction.](https://dblp.org/rec/journals/titb/QayyumBRMNPV24) [metadata conflict retained]
+- 2024: [A Cascaded Mutliresolution Ensemble Deep Learning Framework for Large Scale Alzheimer's Disease Detection Using Brain MRIs.](https://dblp.org/rec/journals/tcbb/RazzakNANK24) [metadata conflict retained]
+- 2024: [A Gap in Time: The Challenge of Processing Heterogeneous IoT Point Data in Buildings.](https://dblp.org/rec/journals/corr/abs-2405-14267)
+- 2024: [A Novel Collaborative SRU Network With Dynamic Behaviour Aggregation, Reduced Communication Overhead and Explainable Features.](https://dblp.org/rec/journals/titb/KhanRPZKH24)
+- 2024: [A Robust Algorithm for Contactless Fingerprint Enhancement and Matching.](https://dblp.org/rec/conf/dicta/SiddiquiIAAKR24)
+- 2024: [A Robust Algorithm for Contactless Fingerprint Enhancement and Matching.](https://dblp.org/rec/journals/corr/abs-2408-09426)
+- 2024: [AIROGS: Artificial Intelligence for Robust Glaucoma Screening Challenge.](https://dblp.org/rec/journals/tmi/VenteVJWSKTAZLGBCGSPLYKKWDHZAABALCC24) [metadata conflict retained]
+- 2024: [Adenocarcinoma Segmentation Using Pre-trained Swin-UNet with Parallel Cross-Attention for Multi-Domain Imaging.](https://dblp.org/rec/journals/corr/abs-2409-15501)
+- 2024: [Advancing Medical Image Segmentation with Mini-Net: A Lightweight Solution Tailored for Efficient Segmentation of Medical Images.](https://dblp.org/rec/journals/corr/abs-2405-17520)
+- 2024: [Advancing Metaverse-Based Healthcare With Multimodal Neuroimaging Fusion via Multi-Task Adversarial Variational Autoencoder for Brain Age Estimation](https://doi.org/10.1109/jbhi.2024.3505421) [metadata conflict retained]
+- 2024: [Assessment of Left Atrium Motion Deformation Through Full Cardiac Cycle.](https://dblp.org/rec/conf/ausai/QayyumMLSRN24)
+- 2024: [Assessment of Left Atrium Motion Deformation Through Full Cardiac Cycle.](https://dblp.org/rec/journals/corr/abs-2405-17518)
+- 2024: [Automated Detection and Segmentation of Glioblastoma in MRI Using Multi-Level Diffusion Transformer U-Net.](https://dblp.org/rec/conf/isbi/MasoodNRR24)
+- 2024: [BTS: Building Timeseries Dataset: Empowering Large-Scale Building Analytics.](https://dblp.org/rec/journals/corr/abs-2406-08990)
+- 2024: [BayesJudge: Bayesian Kernel Language Modelling with Confidence Uncertainty in Legal Judgment Prediction.](https://dblp.org/rec/journals/corr/abs-2404-10481)
+- 2024: [Better to Ask in English: Evaluation of Large Language Models on English, Low-resource and Cross-Lingual Settings.](https://dblp.org/rec/journals/corr/abs-2410-13153)
+- 2024: [BiTSA: Leveraging Time Series Foundation Model for Building Energy Analytics.](https://dblp.org/rec/conf/icdm/LinPRXABS24)
+- 2024: [BiTSA: Leveraging Time Series Foundation Model for Building Energy Analytics.](https://dblp.org/rec/journals/corr/abs-2412-14175)
+- 2024: [Biological Brain Age Estimation using Sex-Aware Adversarial Variational Autoencoder with Multimodal Neuroimages.](https://dblp.org/rec/journals/corr/abs-2412-05632)
+- 2024: [Building Timeseries Dataset: Empowering Large-Scale Building Analytics](https://doi.org/10.52202/079017-4232)
+- 2024: [Building Timeseries Dataset: Empowering Large-Scale Building Analytics.](https://dblp.org/rec/conf/nips/PrabowoLR0YAS24)
+- 2024: [ByteScience: Bridging Unstructured Scientific Literature and Structured Data with Auto Fine-tuned Large Language Model in Token Granularity.](https://dblp.org/rec/conf/icdm/XieZWWRK0H24)
+- 2024: [ByteScience: Bridging Unstructured Scientific Literature and Structured Data with Auto Fine-tuned Large Language Model in Token Granularity.](https://dblp.org/rec/journals/corr/abs-2411-12000)
+- 2024: [CLIMB: Imbalanced Data Modelling Using Contrastive Learning with Limited Labels.](https://dblp.org/rec/conf/wise/AlsuhaibaniRJWX24)
+- 2024: [Construction and Application of Materials Knowledge Graph in Multidisciplinary Materials Science via Large Language Model.](https://dblp.org/rec/conf/nips/YeRWWRHWX024)
+- 2024: [Construction of Functional Materials Knowledge Graph in Multidisciplinary Materials Science via Large Language Model.](https://dblp.org/rec/journals/corr/abs-2404-03080)
+- 2024: [Contrastive Learning with Self-reconstruction for 3D Intracranial Aneurysm Detection.](https://dblp.org/rec/conf/mchm/Shao0RWL24)
+- 2024: [DHGCN: Dynamic Hop Graph Convolution Network for Self-Supervised Point Cloud Learning.](https://dblp.org/rec/conf/aaai/JiangZLHRW24)
+- 2024: [DHGCN: Dynamic Hop Graph Convolution Network for Self-Supervised Point Cloud Learning.](https://dblp.org/rec/journals/corr/abs-2401-02610)
+- 2024: [Did You Tell a Deadly Lie? Evaluating Large Language Models for Health Misinformation Identification.](https://dblp.org/rec/conf/wise/ThapaRVSRN24)
+- 2024: [Discriminating retinal microvascular and neuronal differences related to migraines: Deep Learning based Crossectional Study.](https://dblp.org/rec/journals/corr/abs-2408-07293)
+- 2024: [Distributed Optimization of Graph Convolutional Network Using Subgraph Variance.](https://dblp.org/rec/journals/tnn/ZhaoSLLLR24) [metadata conflict retained]
+- 2024: [Do Large Language Models Speak All Languages Equally? A Comparative Study in Low-Resource Settings.](https://dblp.org/rec/journals/corr/abs-2408-02237)
+- 2024: [Dynamic Hypersphere Embedding Scale Against Adversarial Attacks.](https://dblp.org/rec/journals/tem/HassaninMRTOS24) [metadata conflict retained]
+- 2024: [EUIS-Net: A Convolutional Neural Network for Efficient Ultrasound Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2408-12323)
+- 2024: [Efficient Deep Learning Models for Evaluating the Progression of Age-Related Macular Degeneration Through Optical Coherence Tomography.](https://dblp.org/rec/conf/miccai/QayyumMRN24) [metadata conflict retained]
+- 2024: [Exploring Capabilities of Time Series Foundation Models in Building Analytics.](https://dblp.org/rec/journals/corr/abs-2411-08888)
+- 2024: [Exploring the impact of SEO-based ranking factors for voice queries through machine learning.](https://dblp.org/rec/journals/air/SaeedAGUR24)
+- 2024: [Fed-Inforce-Fusion: A federated reinforcement-based fusion model for security and privacy protection of IoMT networks against cyber-attacks.](https://dblp.org/rec/journals/inffus/KhanRPKHLK24) [metadata conflict retained]
+- 2024: [Federated Focal Modulated UNet for Cardiovascular Image Segmentation.](https://dblp.org/rec/conf/bigdataconf/AsjadQMNKNR24)
+- 2024: [GAMED: Knowledge Adaptive Multi-Experts Decoupling for Multimodal Fake News Detection.](https://dblp.org/rec/journals/corr/abs-2412-12164)
+- 2024: [GRA: Graph Representation Alignment for Semi-Supervised Action Recognition.](https://dblp.org/rec/journals/tnn/HuangHLHTLR24)
+- 2024: [Hate Speech Classification in Text-Embedded Images: Integrating Ontology, Contextual Semantics, and Vision-Language Representations.](https://dblp.org/rec/conf/asunam/ThapaARLN24) [metadata conflict retained]
+- 2024: [Hierarchical Convolutional Attention Network for Depression Detection on Social Media and Its Impact During Pandemic.](https://dblp.org/rec/journals/titb/ZoganRJX24) [metadata conflict retained]
+- 2024: [How Can LLMs and Knowledge Graphs Contribute to Robot Safety? A Few-Shot Learning Approach.](https://dblp.org/rec/journals/corr/abs-2412-11387)
+- 2024: [Hybrid unsupervised paradigm based deformable image fusion for 4D CT lung image modality.](https://dblp.org/rec/journals/inffus/IqbalRQNTS24) [metadata conflict retained]
+- 2024: [IDoFew: Intermediate Training Using Dual-Clustering in Language Models for Few Labels Text Classification.](https://dblp.org/rec/conf/wsdm/AlsuhaibaniZRJX24)
+- 2024: [IDoFew: Intermediate Training Using Dual-Clustering in Language Models for Few Labels Text Classification.](https://dblp.org/rec/journals/corr/abs-2401-04025)
+- 2024: [LDMRes-Net: A Lightweight Neural Network for Efficient Medical Image Segmentation on IoT and Edge Devices.](https://dblp.org/rec/journals/titb/IqbalKNNUKR24) [metadata conflict retained]
+- 2024: [LMBF-Net: A Lightweight Multipath Bidirectional Focal Attention Network For Multifeatures Segmentation.](https://dblp.org/rec/conf/icip/KhanINRM24)
+- 2024: [LMBF-Net: A Lightweight Multipath Bidirectional Focal Attention Network for Multifeatures Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-02871)
+- 2024: [LSSF-Net: Lightweight Segmentation with Self-Awareness, Spatial Attention, and Focal Modulation.](https://dblp.org/rec/journals/corr/abs-2409-01572)
+- 2024: [LSSF-Net: Lightweight segmentation with self-awareness, spatial attention, and focal modulation.](https://dblp.org/rec/journals/artmed/FarooqZSKIR24)
+- 2024: [Latent fingerprint enhancement for accurate minutiae detection.](https://dblp.org/rec/conf/kes/WahabKIAAR24)
+- 2024: [Latent fingerprint enhancement for accurate minutiae detection.](https://dblp.org/rec/journals/corr/abs-2409-11802)
+- 2024: [MCHM '24: The 1st International Workshop on Multimedia Computing for Health and Medicine.](https://dblp.org/rec/conf/mchm/LuYRHLZHWL024)
+- 2024: [MERCI: Multimodal Emotional and peRsonal Conversational Interactions Dataset](https://doi.org/10.48550/arxiv.2412.04908) [metadata conflict retained]
+- 2024: [MLT-Trans: Multi-level Token Transformer for Hierarchical Image Classification.](https://dblp.org/rec/conf/pakdd/BooneSifuentesNBR24)
+- 2024: [Magnetic Resonance Spectroscopy (MRS) Reconstruction Using Style Transfer Deep Depth wise Framework](https://doi.org/10.5954/icarob.2024.os7-2)
+- 2024: [Multi-Task Adversarial Variational Autoencoder for Estimating Biological Brain Age with Multimodal Neuroimaging.](https://dblp.org/rec/journals/corr/abs-2411-10100)
+- 2024: [NarrationDep: Narratives on Social Media For Automatic Depression Detection.](https://dblp.org/rec/journals/corr/abs-2407-17174)
+- 2024: [Natural language interactions enhanced by data visualization to explore insurance claims and manage risk.](https://dblp.org/rec/journals/anor/IslamRWTX24) [metadata conflict retained]
+- 2024: [PCA: Progressive class-wise attention for skin lesions diagnosis.](https://dblp.org/rec/journals/eaai/NaveedNKR24) [metadata conflict retained]
+- 2024: [PERCY: A Multimodal Dataset and Conversational System for Personalized and Emotionally Aware Human-Robot Interaction.](https://dblp.org/rec/journals/corr/abs-2412-04908) [metadata conflict retained]
+- 2024: [Parallel Cross Window Attention Transformer and CNN Model for Segmentation of Instrument during Surgery](https://doi.org/10.5954/icarob.2024.os7-1)
+- 2024: [PitVis-2023 Challenge: Workflow Recognition in videos of Endoscopic Pituitary Surgery.](https://dblp.org/rec/journals/corr/abs-2409-01184)
+- 2024: [Privacy-preserved learning from non-i.i.d data in fog-assisted IoT: A federated learning approach.](https://dblp.org/rec/journals/dcan/AbdelBassetHMRE24) [metadata conflict retained]
+- 2024: [RA-Net: Region-Aware Attention Network for Skin Lesion Segmentation.](https://dblp.org/rec/journals/cogcom/NaveedNIRKK24)
+- 2024: [Region Guided Attention Network for Retinal Vessel Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-18970)
+- 2024: [Review on enhancing clinical decision support system using machine learning](https://doi.org/10.1049/cit2.12286)
+- 2024: [SAFENet: Towards a Robust Suicide Assessment in Social Media Using Selective Prediction Framework.](https://dblp.org/rec/conf/bigdataconf/ThapaSSZR0RN24)
+- 2024: [SMILE-UHURA Challenge - Small Vessel Segmentation at Mesoscopic Scale from Ultra-High Resolution 7T Magnetic Resonance Angiograms.](https://dblp.org/rec/journals/corr/abs-2411-09593)
+- 2024: [Self-supervised spatial-temporal transformer fusion based federated framework for 4D cardiovascular image segmentation.](https://dblp.org/rec/journals/inffus/MazherRQTBKN24)
+- 2024: [ShadowNets: Efficient and Accurate Face Recognition for Resource-Constrained Devices.](https://dblp.org/rec/conf/dicta/MirzaIAAKR24)
+- 2024: [SimpsonsVQA: Enhancing Inquiry-Based Learning with a Tailored Dataset.](https://dblp.org/rec/journals/corr/abs-2410-22648)
+- 2024: [Spontaneous Facial Behavior Analysis Using Deep Transformer-based Framework for Child-computer Interaction.](https://dblp.org/rec/journals/tomccap/QayyumRTM24) [metadata conflict retained]
+- 2024: [Strategies for evaluating visual analytics systems: A systematic review and new perspectives.](https://dblp.org/rec/journals/ivs/IslamAIRWX24) [metadata conflict retained]
+- 2024: [Support Matrix Machine via Joint ℓ2,1 and Nuclear Norm Minimization Under Matrix Completion Framework for Classification of Corrupted Data.](https://dblp.org/rec/journals/tnn/RazzakBAD24) [metadata conflict retained]
+- 2024: [TESL-Net: A Transformer-Enhanced CNN for Accurate Skin Lesion Segmentation.](https://dblp.org/rec/conf/dicta/IqbalZMKR24)
+- 2024: [TESL-Net: A Transformer-Enhanced CNN for Accurate Skin Lesion Segmentation.](https://dblp.org/rec/journals/corr/abs-2408-09687)
+- 2024: [THYMES: A Framework for Detecting Suicidal Ideation from Social Media Posts Using Hyperbolic Learning.](https://dblp.org/rec/conf/bigdataconf/ThapaSSSZHRN24)
+- 2024: [The STOIC2021 COVID-19 AI challenge: Applying reusable training methodologies to private data.](https://dblp.org/rec/journals/mia/BoulogneLKSLLJLCWSMMMSHEDBBMVSDGHRB24)
+- 2024: [Unsupervised Nonlinear Deformable Registration Network for 4D CT Lung Imaging.](https://dblp.org/rec/conf/dicta/IqbalUR24)
+- 2024: [Unsupervised unpaired multiple fusion adaptation aided with self-attention generative adversarial network for scar tissues segmentation framework.](https://dblp.org/rec/journals/inffus/QayyumRMLN24)
+- 2024: [Unveiling Misogyny Memes: A Multimodal Analysis of Modality Effects on Identification.](https://dblp.org/rec/conf/www/ChenNRS24)
+- 2024: [Vulnerability Detection in Smart Contracts: A Comprehensive Survey.](https://dblp.org/rec/journals/corr/abs-2407-07922)
+- 2024: [Would You Trust an AI Doctor? Building Reliable Medical Predictions with Kernel Dropout Uncertainty.](https://dblp.org/rec/conf/wise/AzamRVHZJ24)
+- 2024: [Would You Trust an AI Doctor? Building Reliable Medical Predictions with Kernel Dropout Uncertainty.](https://dblp.org/rec/journals/corr/abs-2404-10483)
+- 2023: [3D shallow deep neural network for fast and precise segmentation of left atrium.](https://dblp.org/rec/journals/mms/KausarRSB23) [metadata conflict retained]
+- 2023: [A novel uncertainty-aware deep learning technique with an application on skin cancer diagnosis.](https://dblp.org/rec/journals/nca/JokandanABJSWRAMA23)
+- 2023: [A smart healthcare framework for detection and monitoring of COVID-19 using IoT and cloud computing.](https://dblp.org/rec/journals/nca/NasserEIARA23) [metadata conflict retained]
+- 2023: [AIROGS: Artificial Intelligence for RObust Glaucoma Screening Challenge.](https://dblp.org/rec/journals/corr/abs-2302-01738)
+- 2023: [AIROGS: Artificial Intelligence for Robust Glaucoma Screening Challenge](https://doi.org/10.1109/tmi.2023.3313786) [metadata conflict retained]
+- 2023: [ASBiNE: Dynamic Bipartite Network Embedding for incorporating structural and attribute information.](https://dblp.org/rec/journals/www/AtharASSRS23)
+- 2023: [Adaptive and Priority-Based Resource Allocation for Efficient Resources Utilization in Mobile-Edge Computing.](https://dblp.org/rec/journals/iotj/SharifJRA23) [metadata conflict retained]
+- 2023: [Anatomical Landmarks Localization for 3D Foot Point Clouds](https://doi.org/10.1007/978-3-031-30111-7_53) [metadata conflict retained]
+- 2023: [Assessment of physiological states from contactless face video: a sparse representation approach.](https://dblp.org/rec/journals/computing/QayyumMNBMR23) [metadata conflict retained]
+- 2023: [Automated methods for diagnosis of Parkinson's disease and predicting severity level.](https://dblp.org/rec/journals/nca/AyazNKRI23) [metadata conflict retained]
+- 2023: [Conv-eRVFL: Convolutional Neural Network Based Ensemble RVFL Classifier for Alzheimer's Disease Diagnosis.](https://dblp.org/rec/journals/titb/SharmaGTSRM23) [metadata conflict retained]
+- 2023: [DARWIN Series: Domain Specific Large Language Models for Natural Science.](https://dblp.org/rec/journals/corr/abs-2308-13565)
+- 2023: [Debunking Biases in Attention](https://doi.org/10.18653/v1/2023.trustnlp-1.13)
+- 2023: [DeepCog: A Trustworthy Deep Learning-Based Human Cognitive Privacy Framework in Industrial Policing.](https://dblp.org/rec/journals/tits/SchiliroMRB23) [metadata conflict retained]
+- 2023: [Depression Detection From Social Networks Data Based on Machine Learning and Deep Learning Techniques: An Interrogative Survey.](https://dblp.org/rec/journals/tcss/HasibISARA23)
+- 2023: [Distributed Optimization of Graph Convolutional Network Using Subgraph Variance](https://doi.org/10.1109/tnnls.2023.3243904) [metadata conflict retained]
+- 2023: [Feature Enhancer Segmentation Network (FES-Net) for Vessel Segmentation.](https://dblp.org/rec/journals/corr/abs-2309-03535)
+- 2023: [Feature Enhancer Segmentation Network (FES-Net)for Vessel Segmentation.](https://dblp.org/rec/conf/dicta/KhanAIRM23)
+- 2023: [Fed-Inforce-Fusion: A federated reinforcement-based fusion model for security and privacy protection of IoMT networks against cyber-attacks](https://doi.org/10.1016/j.inffus.2023.102002) [metadata conflict retained]
+- 2023: [Federated Learning for Privacy Preservation of Healthcare Data From Smartphone-Based Side-Channel Attacks.](https://dblp.org/rec/journals/titb/JavedRX23) [metadata conflict retained]
+- 2023: [GAN‐LSTM‐3D: An efficient method for lung tumour 3D reconstruction enhanced by attention‐based LSTM](https://doi.org/10.1049/cit2.12223)
+- 2023: [GLAN: GAN Assisted Lightweight Attention Network for Biomedical Imaging Based Diagnostics.](https://dblp.org/rec/journals/cogcom/NaqviLKKBRK23)
+- 2023: [Hierarchical Convolutional Attention Network for Depression Detection on Social Media and Its Impact During Pandemic](https://doi.org/10.1109/jbhi.2023.3243249) [metadata conflict retained]
+- 2023: [High-Density Electroencephalography and Speech Signal Based Deep Framework for Clinical Depression Diagnosis.](https://dblp.org/rec/journals/tcbb/QayyumRTMA23)
+- 2023: [Histone-Net: a multi-paradigm computational framework for histone occupancy and modification prediction.](https://dblp.org/rec/journals/comintsys/AsimIMRDA23) [metadata conflict retained]
+- 2023: [Hybrid Unsupervised Deformable Image Registration for 4D CT Lung Image Intra-modalities.](https://dblp.org/rec/conf/dicta/IqbalRQKS23)
+- 2023: [Hybrid unsupervised paradigm based deformable image fusion for 4D CT lung image modality](https://doi.org/10.1016/j.inffus.2023.102061) [metadata conflict retained]
+- 2023: [Identifying Rising Stars via Supervised Machine Learning.](https://dblp.org/rec/journals/tcss/DaudILRH23) [metadata conflict retained]
+- 2023: [Intelligent Anomaly Detection of Trajectories for IoT Empowered Maritime Transportation Systems.](https://dblp.org/rec/journals/tits/HuKLWHRH23) [metadata conflict retained]
+- 2023: [IoT-Enabled Multimodal Biometric Recognition System in Secure Environment.](https://dblp.org/rec/journals/iotj/UmerSRTR23)
+- 2023: [LDMRes-Net: A Lightweight Neural Network for Efficient Medical Image Segmentation on IoT and Edge Devices](https://doi.org/10.1109/jbhi.2023.3331278) [metadata conflict retained]
+- 2023: [Multi-Classification of Retinal Diseases Using a Pyramidal Ensemble Deep Framework.](https://dblp.org/rec/conf/icip/AkinniyiRRSEK23)
+- 2023: [Multi-Scale Swin Transformer Enabled Automatic Detection and Segmentation of Lung Metastases Using CT Images.](https://dblp.org/rec/conf/isbi/MasoodNR23)
+- 2023: [Multi-objective flower pollination algorithm: a new technique for EEG signal denoising.](https://dblp.org/rec/journals/nca/AlyasseriKAYMAKR23) [metadata conflict retained]
+- 2023: [Multilevel depth-wise context attention network with atrous mechanism for segmentation of COVID19 affected regions.](https://dblp.org/rec/journals/nca/QayyumMRB23) [metadata conflict retained]
+- 2023: [Multiscale Kernel Atrous Convolution Network for Segmentation of Myocardium.](https://dblp.org/rec/conf/dicta/QayyumMRN23)
+- 2023: [PCA: Progressive class-wise attention for skin lesions diagnosis](https://doi.org/10.1016/j.engappai.2023.107417) [metadata conflict retained]
+- 2023: [Performance Comparison of Transformer-Based Models on Twitter Health Mention Classification.](https://dblp.org/rec/journals/tcss/KhanR0A23) [metadata conflict retained]
+- 2023: [Progressive Class-Wise Attention (PCA) Approach for Diagnosing Skin Lesions.](https://dblp.org/rec/journals/corr/abs-2306-07300)
+- 2023: [Prompt Deep Light-Weight Vessel Segmentation Network (PLVS-Net).](https://dblp.org/rec/journals/tcbb/ArsalanKNNR23) [metadata conflict retained]
+- 2023: [Restricted Boltzmann Machine Assisted Secure Serverless Edge System for Internet of Medical Things.](https://dblp.org/rec/journals/titb/LakhanMRKANMR23) [metadata conflict retained]
+- 2023: [Retinal Vessel Segmentation via a Multi-resolution Contextual Network and Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-2304-12856)
+- 2023: [Retinal vessel segmentation via a Multi-resolution Contextual Network and adversarial learning.](https://dblp.org/rec/journals/nn/KhanNRR23)
+- 2023: [Review on chest pathogies detection systems using deep learning techniques.](https://dblp.org/rec/journals/air/RehmanKFNR23)
+- 2023: [Segmentation of Intra-operative Ultrasound Using Self-supervised Learning Based 3D-ResUnet Model with Deep Supervision](https://doi.org/10.1007/978-3-031-27324-7_7) [metadata conflict retained]
+- 2023: [Simple and robust depth-wise cascaded network for polyp segmentation.](https://dblp.org/rec/journals/eaai/KhanARM23)
+- 2023: [Social responses to the COVID-19 pandemic.](https://dblp.org/rec/journals/behaviourIT/HeXR23)
+- 2023: [Solving Complex Sequential Decision-Making Problems by Deep Reinforcement Learning with Heuristic Rules.](https://dblp.org/rec/conf/iccS/NguyenNHPNRR23)
+- 2023: [Spontaneous Facial Behavior Analysis Using Deep Transformer-based Framework for Child–computer Interaction](https://doi.org/10.1145/3539577) [metadata conflict retained]
+- 2023: [Strategies for evaluating visual analytics systems: A systematic review and new perspectives](https://doi.org/10.1177/14738716231212568) [metadata conflict retained]
+- 2023: [Support Matrix Machine via Joint ℓ 2,1 and Nuclear Norm Minimization Under Matrix Completion Framework for Classification of Corrupted Data](https://doi.org/10.1109/tnnls.2023.3293888) [metadata conflict retained]
+- 2023: [The STOIC2021 COVID-19 AI challenge: applying reusable training methodologies to private data.](https://dblp.org/rec/journals/corr/abs-2306-10484)
+- 2023: [Trustworthy and Reliable Deep-Learning-Based Cyberattack Detection in Industrial IoT.](https://dblp.org/rec/journals/tii/KhanARMRS23) [metadata conflict retained]
+- 2023: [Two-Stage Self-Supervised Contrastive Learning Aided Transformer for Real-Time Medical Image Segmentation](https://doi.org/10.1109/jbhi.2023.3340956) [metadata conflict retained]
+- 2023: [Uncovering Political Hate Speech During Indian Election Campaign: A New Low-Resource Dataset and Baselines.](https://dblp.org/rec/journals/corr/abs-2306-14764)
+- 2023: [Usability of Privacy Controls in Top Health Websites.](https://dblp.org/rec/journals/corr/abs-2303-01838)
+- 2022: [3D-IncNet: Head and Neck (H&N) Primary Tumors Segmentation and Survival Prediction](https://doi.org/10.1109/jbhi.2022.3219445) [metadata conflict retained]
+- 2022: [A Blockchain-Based Emergency Message Transmission Protocol for Cooperative VANET.](https://dblp.org/rec/journals/tits/AhmedMARSASZ22) [metadata conflict retained]
+- 2022: [A Cascaded Mutliresolution Ensemble Deep Learning Framework for Large Scale Alzheimer's Disease Detection Using Brain MRIs](https://doi.org/10.1109/tcbb.2022.3219032) [metadata conflict retained]
+- 2022: [A Convolutional Attention Network for Unifying General and Sequential Recommenders.](https://dblp.org/rec/journals/ipm/YakhchiBGROE22) [metadata conflict retained]
+- 2022: [A Counter-Eavesdropping Technique for Optimized Privacy of Wireless Industrial IoT Communications.](https://dblp.org/rec/journals/tii/AnajembaIRAO22)
+- 2022: [A Fine-Grained Access Control and Security Approach for Intelligent Vehicular Transport in 6G Communication System.](https://dblp.org/rec/journals/tits/ZhouGGLR22) [metadata conflict retained]
+- 2022: [A Mask-based Output Layer for Multi-level Hierarchical Classification.](https://dblp.org/rec/conf/cikm/Boone-Sifuentes22)
+- 2022: [A Multi-Modal Dataset for Hate Speech Detection on Social Media: Case-study of Russia-Ukraine Conflict.](https://dblp.org/rec/conf/case-ws/ThapaSJNR22)
+- 2022: [A Novel Approach to Train Diverse Types of Language Models for Health Mention Classification of Tweets.](https://dblp.org/rec/conf/icann/KhanRDA22)
+- 2022: [A Novel Approach to Train Diverse Types of Language Models for Health Mention Classification of Tweets.](https://dblp.org/rec/journals/corr/abs-2204-06337)
+- 2022: [A Secure and Intelligent Framework for Vehicle Health Monitoring Exploiting Big-Data Analytics.](https://dblp.org/rec/journals/tits/RahmanRRMRAP22)
+- 2022: [Adversarial Attacks on Speech Recognition Systems for Mission-Critical Applications: A Survey](https://doi.org/10.48550/arxiv.2202.10594)
+- 2022: [Adversarial Attacks on Speech Recognition Systems for Mission-Critical Applications: A Survey.](https://dblp.org/rec/journals/corr/abs-2202-10594)
+- 2022: [An Intelligent Risk Management Framework for Monitoring Vehicular Engine Health.](https://dblp.org/rec/journals/tgcn/RahimRRZMR22)
+- 2022: [An intelligent and efficient network intrusion detection system using deep learning.](https://dblp.org/rec/journals/cee/QaziIHSR22)
+- 2022: [Anatomical Landmarks Localization for 3D Foot Point Clouds.](https://dblp.org/rec/conf/iconip/FungLMRKO22) [metadata conflict retained]
+- 2022: [Assessment of physiological states from contactless face video: a sparse representation approach](https://doi.org/10.1007/s00607-021-01028-3) [metadata conflict retained]
+- 2022: [Automated methods for diagnosis of Parkinson’s disease and predicting severity level](https://doi.org/10.1007/s00521-021-06626-y) [metadata conflict retained]
+- 2022: [Automatic Cardiac Magnetic Resonance Respiratory Motions Assessment and Segmentation.](https://dblp.org/rec/conf/stacom-ws/QayyumMNMR22)
+- 2022: [Classification of Alzheimer's Disease Using Ensemble of Deep Neural Networks Trained Through Transfer Learning.](https://dblp.org/rec/journals/titb/TanveerRGRRH22) [metadata conflict retained]
+- 2022: [Conv-eRVFL: Convolutional Neural Network Based Ensemble RVFL Classifier for Alzheimer's Disease Diagnosis](https://doi.org/10.1109/jbhi.2022.3215533) [metadata conflict retained]
+- 2022: [DFSat: Deep Federated Learning for Identifying Cyber Threats in IoT-based Satellite Networks](https://doi.org/10.1109/tii.2022.3214652)
+- 2022: [DeepCog: A Trustworthy Deep Learning-Based Human Cognitive Privacy Framework in Industrial Policing](https://doi.org/10.1109/tits.2022.3166631) [metadata conflict retained]
+- 2022: [Dynamic Hypersphere Embedding Scale Against Adversarial Attacks](https://doi.org/10.1109/tem.2022.3194487) [metadata conflict retained]
+- 2022: [Edge Intelligence: Federated Learning-Based Privacy Protection Framework for Smart Healthcare Systems.](https://dblp.org/rec/journals/titb/AkterMLR22)
+- 2022: [Explainable depression detection with multi-aspect features using a hybrid deep learning model on social media.](https://dblp.org/rec/journals/www/ZoganR0JX22)
+- 2022: [Federated Intrusion Detection in Blockchain-Based Smart Transportation Systems.](https://dblp.org/rec/journals/tits/Abdel-BassetMHR22) [metadata conflict retained]
+- 2022: [Federated Learning for Privacy Preservation of Healthcare Data From Smartphone-Based Side-Channel Attacks](https://doi.org/10.1109/jbhi.2022.3171852) [metadata conflict retained]
+- 2022: [Future smart cities: requirements, emerging technologies, applications, challenges, and future aspects](https://doi.org/10.1016/j.cities.2022.103794)
+- 2022: [Histone-Net: a multi-paradigm computational framework for histone occupancy and modification prediction](https://doi.org/10.1007/s40747-022-00802-w) [metadata conflict retained]
+- 2022: [Identifying Rising Stars via Supervised Machine Learning](https://doi.org/10.1109/tcss.2022.3178070) [metadata conflict retained]
+- 2022: [Improving Coronavirus (COVID-19) Diagnosis Using Deep Transfer Learning](https://doi.org/10.1007/978-981-16-7618-5_3)
+- 2022: [Improving Health Mention Classification of Social Media Content Using Contrastive Adversarial Training.](https://dblp.org/rec/journals/access/KhanSRDA22)
+- 2022: [Improving Health Mentioning Classification of Tweets using Contrastive Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2203-01895)
+- 2022: [Improving healthcare outcomes using multimedia big data analytics.](https://dblp.org/rec/journals/nca/RazzakEX22)
+- 2022: [Intelligent Anomaly Detection of Trajectories for IoT Empowered Maritime Transportation Systems](https://doi.org/10.1109/tits.2022.3162491) [metadata conflict retained]
+- 2022: [Jarvis: A Voice-based Context-as-a-Service Mobile Tool for a Smart Home Environment.](https://dblp.org/rec/conf/mdm/HuynhBHRLAZ22)
+- 2022: [Late-Ensemble of Convolutional Neural Networks with Test Time Augmentation for Chest XR COVID-19 Detection](https://doi.org/10.1101/2022.02.25.22271520)
+- 2022: [Leveraging big data analytics in healthcare enhancement: trends, challenges and opportunities.](https://dblp.org/rec/journals/mms/RehmanNR22) [metadata conflict retained]
+- 2022: [Lightweight Face Anti-Spoofing Network for Telehealth Applications.](https://dblp.org/rec/journals/titb/LinLDCTRH22) [metadata conflict retained]
+- 2022: [Marine-tree:  A Large-scale Marine Organisms Dataset for Hierarchical Image Classification.](https://dblp.org/rec/conf/cikm/Boone-Sifuentes22a)
+- 2022: [ModelOps for enhanced decision-making and governance in emergency control rooms](https://doi.org/10.1007/s10669-022-09855-1)
+- 2022: [Multi-objective flower pollination algorithm: a new technique for EEG signal denoising](https://doi.org/10.1007/s00521-021-06757-2) [metadata conflict retained]
+- 2022: [Mutliresolutional ensemble PartialNet for Alzheimer detection using magnetic resonance imaging data.](https://dblp.org/rec/journals/ijis/RazzakNAKBM22)
+- 2022: [NLP-SEA 2021 Workshop Summary.](https://dblp.org/rec/journals/sigsoft/AnwarRRRS22)
+- 2022: [Natural language interactions enhanced by data visualization to explore insurance claims and manage risk](https://doi.org/10.1007/s10479-021-04465-7) [metadata conflict retained]
+- 2022: [One-class tensor machine with randomized projection for large-scale anomaly detection in high-dimensional and noisy data.](https://dblp.org/rec/journals/ijis/RazzakMMX22) [metadata conflict retained]
+- 2022: [Performance Comparison of Transformer-Based Models on Twitter Health Mention Classification](https://doi.org/10.1109/tcss.2022.3143768) [metadata conflict retained]
+- 2022: [Perturbation-enabled Deep Federated Learning for Preserving Internet of Things-based Social Networks.](https://dblp.org/rec/journals/tomccap/SalimMTR22)
+- 2022: [Predicting Brain Age Using Machine Learning Algorithms: A Comprehensive Evaluation.](https://dblp.org/rec/journals/titb/BeheshtiGPRRT22) [metadata conflict retained]
+- 2022: [Privacy-preserved learning from non-i.i.d data in fog-assisted IoT: A federated learning approach](https://doi.org/10.1016/j.dcan.2022.12.013) [metadata conflict retained]
+- 2022: [Progressive ShallowNet for large scale dynamic and spontaneous facial behaviour analysis in children.](https://dblp.org/rec/journals/ivc/QayyumRMM22)
+- 2022: [Prompt Deep Light-Weight Vessel Segmentation Network (PLVS-Net)](https://doi.org/10.1109/tcbb.2022.3211936) [metadata conflict retained]
+- 2022: [Reducing rip current drowning: An improved residual based lightweight deep architecture for rip detection](https://doi.org/10.1016/j.isatra.2022.05.015)
+- 2022: [Renewable Energy Re-Distribution via Multiscale IoT for 6G-Oriented Green Highway Management.](https://dblp.org/rec/journals/tits/RahmanMAMPYRG22)
+- 2022: [Restricted Boltzmann Machine Assisted Secure Serverless Edge System for Internet of Medical Things](https://doi.org/10.1109/jbhi.2022.3178660) [metadata conflict retained]
+- 2022: [Segmentation of Intra-operative Ultrasound Using Self-supervised Learning Based 3D-ResUnet Model with Deep Supervision.](https://dblp.org/rec/conf/miccai/QayyumMNR22) [metadata conflict retained]
+- 2022: [Semi-supervised 3D-InceptionNet for segmentation and survival prediction of head and neck primary cancers](https://doi.org/10.1016/j.engappai.2022.105590)
+- 2022: [Sensor Data Fusion Based on Deep Learning for Computer Vision Applications and Medical Applications.](https://dblp.org/rec/journals/sensors/NaqviAQKR22)
+- 2022: [Tracking Anti-Vax Social Movement Using AI-Based Social Media Monitoring](https://doi.org/10.1109/tts.2022.3192757)
+- 2022: [Trustworthy and Reliable Deep-Learning-Based Cyberattack Detection in Industrial IoT](https://doi.org/10.1109/tii.2022.3190352) [metadata conflict retained]
+- 2022: [Unit-Vise: Deep Shallow Unit-Vise Residual Neural Networks With Transition Layer For Expert Level Skin Cancer Classification.](https://dblp.org/rec/journals/tcbb/RazzakN22) [metadata conflict retained]
+- 2022: [Width-wise vessel bifurcation for improved retinal vessel segmentation.](https://dblp.org/rec/journals/bspc/KhanKRNANR22) [metadata conflict retained]
+- 2022: [XSRU-IoMT: Explainable simple recurrent units for threat detection in Internet of Medical Things networks.](https://dblp.org/rec/journals/fgcs/KhanMRTPPA22) [metadata conflict retained]
+- 2022: [You can try without visiting: a comprehensive survey on virtually try-on outfits.](https://dblp.org/rec/journals/mta/GhodhbaniNRA22)
+- 2021: [3D shallow deep neural network for fast and precise segmentation of left atrium](https://doi.org/10.1007/s00530-021-00776-8) [metadata conflict retained]
+- 2021: [A Blockchain-Based Emergency Message Transmission Protocol for Cooperative VANET](https://doi.org/10.1109/tits.2021.3115245) [metadata conflict retained]
+- 2021: [A Comprehensive Survey on Word Representation Models: From Classical to State-of-the-Art Word Representation Language Models.](https://dblp.org/rec/journals/talip/NaseemRKP21)
+- 2021: [A Convolutional Attention Network for Unifying General and Sequential Recommenders](https://doi.org/10.1016/j.ipm.2021.102755) [metadata conflict retained]
+- 2021: [A Fine-Grained Access Control and Security Approach for Intelligent Vehicular Transport in 6G Communication System](https://doi.org/10.1109/tits.2021.3106825) [metadata conflict retained]
+- 2021: [A novel approach for phishing URLs detection using lexical based machine learning in a real-time environment.](https://dblp.org/rec/journals/comcom/GuptaYRPCC21)
+- 2021: [A smart healthcare framework for detection and monitoring of COVID-19 using IoT and cloud computing](https://doi.org/10.1007/s00521-021-06396-7) [metadata conflict retained]
+- 2021: [A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter.](https://dblp.org/rec/journals/mta/NaseemRE21) [metadata conflict retained]
+- 2021: [Adaptive and Priority-Based Resource Allocation for Efficient Resources Utilization in Mobile-Edge Computing](https://doi.org/10.1109/jiot.2021.3111838) [metadata conflict retained]
+- 2021: [An Improved Dense V-Network for Fast and Precise Segmentation of Left Atrium.](https://dblp.org/rec/conf/ijcnn/KausarRSA21)
+- 2021: [An efficient secure data compression technique based on chaos and adaptive Huffman coding.](https://dblp.org/rec/journals/ppna/UsamaMZRI21) [metadata conflict retained]
+- 2021: [Anomaly detection framework to prevent DDoS attack in fog empowered IoT networks.](https://dblp.org/rec/journals/adhoc/SharmaDASGNR21)
+- 2021: [Applying deep neural networks for user intention identification.](https://dblp.org/rec/journals/soco/KhattakHASRH21) [metadata conflict retained]
+- 2021: [BioALBERT: A Simple and Effective Pre-trained Language Model for Biomedical Named Entity Recognition.](https://dblp.org/rec/conf/ijcnn/NaseemKRRRK21)
+- 2021: [COVIDSenti: A Large-Scale Benchmark Twitter Data Set for COVID-19 Sentiment Analysis.](https://dblp.org/rec/journals/tcss/NaseemRKEK21)
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management](https://doi.org/10.1089/big.2021.29047.cfp2) [metadata conflict retained]
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management](https://doi.org/10.1089/big.2021.29047.cfp3) [metadata conflict retained]
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management](https://doi.org/10.1089/big.2021.29047.cfp) [metadata conflict retained]
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management: Deadline for Manuscript Submission: February 26, 2022.](https://dblp.org/rec/journals/bigdata/RazzakPE21b) [metadata conflict retained]
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management: Deadline for Manuscript Submission: February 26, 2022.](https://dblp.org/rec/journals/bigdata/RazzakPE21) [metadata conflict retained]
+- 2021: [Call for Special Issue Papers: Levering Emerging Technologies in Supply Chain Management: Deadline for Manuscript Submission: February 26, 2022.](https://dblp.org/rec/journals/bigdata/RazzakPE21a) [metadata conflict retained]
+- 2021: [Classification of Alzheimer’s Disease Using Ensemble of Deep Neural Networks Trained Through Transfer Learning](https://doi.org/10.1109/jbhi.2021.3083274) [metadata conflict retained]
+- 2021: [Cloud-connected flying edge computing for smart agriculture.](https://dblp.org/rec/journals/ppna/UddinAMASR21)
+- 2021: [DAAB: Deep Authorship Attribution in Bengali.](https://dblp.org/rec/conf/ijcnn/DipongkorIKHARR21)
+- 2021: [Deep Residual Neural Network for Child’s Spontaneous Facial Expressions Recognition](https://doi.org/10.1007/978-3-030-73973-7_27) [metadata conflict retained]
+- 2021: [Deep transfer learning for alzheimer neurological disorder detection.](https://dblp.org/rec/journals/mta/AshrafNSRP21)
+- 2021: [DepressionNet: A Novel Summarization Boosted Deep Framework for Depression Detection on Social Media.](https://dblp.org/rec/journals/corr/abs-2105-10878)
+- 2021: [DepressionNet: Learning Multi-modalities with User Post Summarization for Depression Detection on Social Media.](https://dblp.org/rec/conf/sigir/ZoganRJX21)
+- 2021: [Depth-wise dense neural network for automatic COVID19 infection detection and diagnosis](https://doi.org/10.1007/s10479-021-04154-5) [metadata conflict retained]
+- 2021: [Distributed Optimization of Graph Convolutional Network using Subgraph Variance.](https://dblp.org/rec/journals/corr/abs-2110-02987)
+- 2021: [Efficient skew detection and correction in scanned document images through clustering of probabilistic hough transforms.](https://dblp.org/rec/journals/prl/AhmadNR21)
+- 2021: [ExVis: Explainable Visual Decision Support System for Risk Management.](https://dblp.org/rec/conf/besc/IslamZARZWX21)
+- 2021: [Federated Intrusion Detection in Blockchain-Based Smart Transportation Systems](https://doi.org/10.1109/tits.2021.3119968) [metadata conflict retained]
+- 2021: [Fusion of CNN and sparse representation for threat estimation near power lines and poles infrastructure using aerial stereo imagery](https://doi.org/10.1016/j.techfore.2021.120762)
+- 2021: [Ground target finding mechanism for unmanned aerial vehicles to secure crop field data.](https://dblp.org/rec/journals/ett/UddinAMAFR21)
+- 2021: [Handwriting dynamics assessment using deep neural network for early identification of Parkinson's disease.](https://dblp.org/rec/journals/fgcs/KamranNRI21) [metadata conflict retained]
+- 2021: [Hot-Spot Zone Detection to Tackle Covid19 Spread by Fusing the Traditional Machine Learning and Deep Learning Approaches of Computer Vision.](https://dblp.org/rec/journals/access/KhanKSRRB21)
+- 2021: [Identifying DNS Exfiltration based on Lexical Attributes of Query Name.](https://dblp.org/rec/conf/ijcnn/JawadARD21)
+- 2021: [Leveraging big data analytics in healthcare enhancement: trends, challenges and opportunities](https://doi.org/10.1007/s00530-020-00736-8) [metadata conflict retained]
+- 2021: [Lightweight Face Anti-Spoofing Network for Telehealth Applications](https://doi.org/10.1109/jbhi.2021.3107735) [metadata conflict retained]
+- 2021: [Machine learning for 5G security: Architecture, recent advances, and challenges.](https://dblp.org/rec/journals/adhoc/AfaqHBKIR21)
+- 2021: [Multilevel depth-wise context attention network with atrous mechanism for segmentation of COVID19 affected regions](https://doi.org/10.1007/s00521-021-06636-w) [metadata conflict retained]
+- 2021: [One‐class tensor machine with randomized projection for large‐scale anomaly detection in high‐dimensional and noisy data](https://doi.org/10.1002/int.22729) [metadata conflict retained]
+- 2021: [Patch-CNN: Deep learning for logo detection and brand recognition.](https://dblp.org/rec/journals/jifs/YousafUSKRZ21)
+- 2021: [Predicting Brain Age Using Machine Learning Algorithms: A Comprehensive Evaluation](https://doi.org/10.1109/jbhi.2021.3083187) [metadata conflict retained]
+- 2021: [RipDet: A Fast and Lightweight Deep Neural Network for Rip Currents Detection.](https://dblp.org/rec/conf/ijcnn/RashidRTR21)
+- 2021: [SPAD+: An Improved Probabilistic Anomaly Detector based on One-dimensional Histograms.](https://dblp.org/rec/conf/ijcnn/AryalBRS21)
+- 2021: [The role of unmanned aerial vehicles and mmWave in 5G: Recent advances and challenges.](https://dblp.org/rec/journals/ett/KhanNSRI21)
+- 2021: [UCBVis: Understanding Customer Behavior Sequences with Visual Interactive System.](https://dblp.org/rec/conf/ijcnn/IslamRWTX21)
+- 2021: [Understanding Information Spreading Mechanisms During COVID-19 Pandemic by Analyzing the Impact of Tweet Text and User Features for Retweet Prediction](https://doi.org/10.48550/arxiv.2106.07344)
+- 2021: [Understanding Information Spreading Mechanisms During COVID-19 Pandemic by Analyzing the Impact of Tweet Text and User Features for Retweet Prediction.](https://dblp.org/rec/journals/corr/abs-2106-07344)
+- 2021: [Width-wise vessel bifurcation for improved retinal vessel segmentation](https://doi.org/10.1016/j.bspc.2021.103169) [metadata conflict retained]
+- 2021: [XSRU-IoMT: Explainable simple recurrent units for threat detection in Internet of Medical Things networks](https://doi.org/10.1016/j.future.2021.09.010) [metadata conflict retained]
+- 2020: [A Comprehensive Survey on Word Representation Models: From Classical to State-Of-The-Art Word Representation Language Models.](https://dblp.org/rec/journals/corr/abs-2010-15036)
+- 2020: [A Deep Learning-Based Framework for Automatic Brain Tumors Classification Using Transfer Learning.](https://dblp.org/rec/journals/cssp/RehmanNRAI20) [metadata conflict retained]
+- 2020: [A Two-Phase Approach for Semi-Supervised Feature Selection.](https://dblp.org/rec/journals/algorithms/SaxenaPMGGRLP20)
+- 2020: [A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter](https://doi.org/10.1007/s11042-020-10082-6) [metadata conflict retained]
+- 2020: [An efficient secure data compression technique based on chaos and adaptive Huffman coding](https://doi.org/10.1007/s12083-020-00981-8) [metadata conflict retained]
+- 2020: [Applying deep neural networks for user intention identification](https://doi.org/10.1007/s00500-020-05290-z) [metadata conflict retained]
+- 2020: [Big data analytics for preventive medicine.](https://dblp.org/rec/journals/nca/RazzakIX20) [metadata conflict retained]
+- 2020: [BioALBERT: A Simple and Effective Pre-trained Language Model for Biomedical Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2009-09223)
+- 2020: [Cooperative Evolution Multiclass Support Matrix Machines.](https://dblp.org/rec/conf/ijcnn/Razzak20)
+- 2020: [Cursive Script Text Recognition in Natural Scene Images - Arabic Text Complexities](https://dblp.org/rec/books/sp/AhmedRY20) [metadata conflict retained]
+- 2020: [Deep Analysis of Handwritten Notes for Early Diagnosis of Neurological Disorders.](https://dblp.org/rec/conf/ijcnn/RazzakKN20)
+- 2020: [Deep OCR for Arabic script-based language like Pastho.](https://dblp.org/rec/journals/es/NazKZR20)
+- 2020: [Deep Residual Neural Network for Child's Spontaneous Facial Expressions Recognition.](https://dblp.org/rec/conf/sspr/QayyumR20) [metadata conflict retained]
+- 2020: [Deep optical character recognition: a case of Pashto language.](https://dblp.org/rec/journals/jei/ZahoorNKR20)
+- 2020: [Discovering dynamic adverse behavior of policyholders in the life insurance industry](https://doi.org/10.1016/j.techfore.2020.120486)
+- 2020: [End-to-End Analysis for Text Detection and Recognition in Natural Scene Images.](https://dblp.org/rec/conf/ijcnn/AlnefaieGBRGP20)
+- 2020: [EveSense: What Can You Sense from Twitter?](https://dblp.org/rec/conf/ecir/SaeedAR20)
+- 2020: [Handwriting dynamics assessment using deep neural network for early identification of Parkinson’s disease](https://doi.org/10.1016/j.future.2020.11.020) [metadata conflict retained]
+- 2020: [Hybrid Deep Shallow Network for Assessment of Depression Using Electroencephalogram Signals.](https://dblp.org/rec/conf/iconip/QayyumRM20)
+- 2020: [Improving Coronavirus (COVID-19) Diagnosis using Deep Transfer Learning](https://doi.org/10.1101/2020.04.11.20054643)
+- 2020: [Improving Personal Health Mention Detection on Twitter Using Permutation Based Word Representation Learning.](https://dblp.org/rec/conf/iconip/KhanR0A20)
+- 2020: [Integrating joint feature selection into subspace learning: A formulation of 2DPCA for outliers robust feature selection.](https://dblp.org/rec/journals/nn/RazzakABX20) [metadata conflict retained]
+- 2020: [Leveraging Big Data Analytics in Healthcare Enhancement: Trends, Challenges and Opportunities.](https://dblp.org/rec/journals/corr/abs-2004-09010)
+- 2020: [MHIVis: Visual Analytics for Exploring Mental Illness of Policyholders in Life Insurance Industry.](https://dblp.org/rec/conf/besc/0004LRK0TX20)
+- 2020: [Multipath Deep Shallow Convolutional Networks for Large Scale Plant Species Identification in Wild Image.](https://dblp.org/rec/conf/ijcnn/RiazNR20)
+- 2020: [One-Class Support Tensor Machines with Bounded Hinge Loss Function for Anomaly Detection.](https://dblp.org/rec/conf/ijcnn/RazzakK20)
+- 2020: [Randomized nonlinear one-class support vector machines with bounded loss function to detect of outliers for large scale IoT data.](https://dblp.org/rec/journals/fgcs/RazzakZIX20)
+- 2020: [RipNet: A Lightweight One-Class Deep Neural Network for the Identification of RIP Currents.](https://dblp.org/rec/conf/iconip/RashidRTR20)
+- 2020: [Skin Lesion Analysis Toward Accurate Detection of Melanoma using Multistage Fully Connected Residual Network.](https://dblp.org/rec/conf/ijcnn/RazzakSNK20)
+- 2020: [Towards Improved Deep Contextual Embedding for the identification of Irony and Sarcasm.](https://dblp.org/rec/conf/ijcnn/NaseemREM20)
+- 2020: [Transformer based Deep Intelligent Contextual Embedding for Twitter sentiment analysis.](https://dblp.org/rec/journals/fgcs/NaseemRMI20)
+- 2020: [Unconstrained Arabic Scene Text Analysis using Concurrent Invariant Points.](https://dblp.org/rec/conf/ijcnn/AhmedNRP20)
+- 2020: [Unit-Vise: Deep Shallow Unit-Vise Residual Neural Networks With Transition Layer For Expert Level Skin Cancer Classification](https://doi.org/10.1109/tcbb.2020.3039358) [metadata conflict retained]
+- 2019: [A Deep Learning-Based Framework for Automatic Brain Tumors Classification Using Transfer Learning](https://doi.org/10.1007/s00034-019-01246-3) [metadata conflict retained]
+- 2019: [A Novel Dataset for English-Arabic Scene Text Recognition (EASTR)-42K and Its Evaluation Using Invariant Feature Extraction on Detected Extremal Regions.](https://dblp.org/rec/journals/access/AhmedNRY19)
+- 2019: [A Special Section on Social Computing in Health Informatics.](https://dblp.org/rec/journals/jmihi/AsgharRV19)
+- 2019: [An Application of Deep Learning in Character Recognition: An Overview.](https://dblp.org/rec/books/sp/19/SaeedNR19)
+- 2019: [Automatic Visual Features for Writer Identification: A Deep Learning Approach.](https://dblp.org/rec/journals/access/RehmanNRH19)
+- 2019: [Big data analytics for preventive medicine](https://doi.org/10.1007/s00521-019-04095-y) [metadata conflict retained]
+- 2019: [Cursive Script Text Recognition in Natural Scene Images: Arabic Text Complexities](https://doi.org/10.1007/978-981-15-1297-1) [metadata conflict retained]
+- 2019: [Deep AutoEncoder-Decoder Framework for Semantic Segmentation of Brain Tumor.](https://dblp.org/rec/journals/ajiips/RehmanNNRH19)
+- 2019: [Deep Context-Aware Embedding for Abusive and Hate Speech detection on Twitter.](https://dblp.org/rec/journals/ajiips/NaseemRH19)
+- 2019: [Efficient Brain Tumor Segmentation With Multiscale Two-Pathway-Group Conventional Neural Networks.](https://dblp.org/rec/journals/titb/RazzakIX19) [metadata conflict retained]
+- 2019: [Enhanced Heartbeat Graph for emerging event detection on Twitter using time series networks.](https://dblp.org/rec/journals/eswa/SaeedARMSX19)
+- 2019: [Evaluation of Handwritten Urdu Text by Integration of MNIST Dataset Learning Experience.](https://dblp.org/rec/journals/access/AhmedHNRY19)
+- 2019: [Event Detection in Twitter Stream Using Weighted Dynamic Heartbeat Graph Approach \[Application Notes\].](https://dblp.org/rec/journals/cim/SaeedARX19)
+- 2019: [Event Detection in Twitter Stream using Weighted Dynamic Heartbeat Graph Approach.](https://dblp.org/rec/journals/corr/abs-1902-08522)
+- 2019: [Handwritten Urdu character recognition using one-dimensional BLSTM classifier.](https://dblp.org/rec/journals/nca/AhmedNSR19) [metadata conflict retained]
+- 2019: [Hybrid Words Representation for Airlines Sentiment Analysis.](https://dblp.org/rec/conf/ausai/NaseemKRH19)
+- 2019: [Integrating joint feature selection into subspace learning: A formulation of 2DPCA for outliers robust feature selection](https://doi.org/10.1016/j.neunet.2019.08.030) [metadata conflict retained]
+- 2019: [Multiclass Support Matrix Machines by Maximizing the Inter-Class Margin for Single Trial EEG Classification](https://doi.org/10.1109/tnsre.2019.2913142)
+- 2019: [Nuclear Norm Minimization in Frequency Domain for Complex Noise.](https://dblp.org/rec/journals/ajiips/RazzakNNH19)
+- 2019: [Robust Sparse Representation and Multiclass Support Matrix Machines for the Classification of Motor Imagery EEG Signals](https://doi.org/10.1109/jtehm.2019.2942017)
+- 2019: [What's Happening Around the World? A Survey and Framework on Event Detection Techniques on Twitter.](https://dblp.org/rec/journals/grid/SaeedAMSRDAX19)
+- 2019: [Writer identification using machine learning approaches: a comprehensive review.](https://dblp.org/rec/journals/mta/RehmanNR19) [metadata conflict retained]
+- 2018: [Cursive Scene Text Analysis by Deep Convolutional Linear Pyramids](https://doi.org/10.48550/arxiv.1809.10792)
+- 2018: [Cursive Scene Text Analysis by Deep Convolutional Linear Pyramids.](https://dblp.org/rec/conf/iconip/AhmedNRY18)
+- 2018: [Cursive Scene Text Analysis by Deep Convolutional Linear Pyramids.](https://dblp.org/rec/journals/corr/abs-1809-10792)
+- 2018: [Efficient Brain Tumor Segmentation With Multiscale Two-Pathway-Group Conventional Neural Networks](https://doi.org/10.1109/jbhi.2018.2874033) [metadata conflict retained]
+- 2018: [Extreme learning machine based microscopic red blood cells classification.](https://dblp.org/rec/journals/cluster/ShiraziUHNRZ18) [metadata conflict retained]
+- 2018: [Robust 2D Joint Sparse Principal Component Analysis With F-Norm Minimization For Sparse Modelling: 2D-RJSPCA.](https://dblp.org/rec/conf/ijcnn/RazzakSBX18)
+- 2018: [Statistical features extraction for character recognition using recurrent neural network](https://openalex.org/W2995772634)
+- 2018: [Text Stream to Temporal Network - A Dynamic Heartbeat Graph to Detect Emerging Events on Twitter.](https://dblp.org/rec/conf/pakdd/SaeedASRX18)
+- 2018: [Writer identification using machine learning approaches: a comprehensive review](https://doi.org/10.1007/s11042-018-6577-1) [metadata conflict retained]
+- 2017: [Deep Learning based Isolated Arabic Scene Character Recognition](https://doi.org/10.48550/arxiv.1704.06821)
+- 2017: [Deep Learning based Isolated Arabic Scene Character Recognition.](https://dblp.org/rec/journals/corr/AhmedNRY17)
+- 2017: [Deep Learning for Medical Image Processing: Overview, Challenges and Future](https://doi.org/10.48550/arxiv.1704.06825)
+- 2017: [Deep Learning for Medical Image Processing: Overview, Challenges and Future.](https://dblp.org/rec/journals/corr/RazzakNZ17)
+- 2017: [Deep learning based isolated Arabic scene character recognition.](https://dblp.org/rec/conf/asar/AhmedNRY17)
+- 2017: [Extreme learning machine based microscopic red blood cells classification](https://doi.org/10.1007/s10586-017-0978-1) [metadata conflict retained]
+- 2017: [Handwritten Urdu Character Recognition using 1-Dimensional BLSTM Classifier.](https://dblp.org/rec/journals/corr/AhmedNSR17)
+- 2017: [Handwritten Urdu character recognition using one-dimensional BLSTM classifier](https://doi.org/10.1007/s00521-017-3146-x) [metadata conflict retained]
+- 2017: [Microscopic Blood Smear Segmentation and Classification Using Deep Contour Aware CNN and Extreme Machine Learning.](https://dblp.org/rec/conf/cvpr/RazzakN17)
+- 2017: [UCOM offline dataset-an urdu handwritten dataset generation.](https://dblp.org/rec/journals/iajit/AhmedNSRU17)
+- 2017: [Urdu Nasta'liq text recognition system based on multi-dimensional recurrent neural network and statistical features.](https://dblp.org/rec/journals/nca/NazUAASR17)
+- 2017: [Urdu Nastaliq recognition using convolutional-recursive deep learning.](https://dblp.org/rec/journals/ijon/NazUASARS17)
+- 2016: [An Ontology-based Framework Aiming to Support Cardiac Rehabilitation Program.](https://dblp.org/rec/conf/kes/WaqiallaR16)
+- 2016: [Development of Ontology for Penicillin-Related Adverse Events](https://doi.org/10.1166/jmihi.2016.1724)
+- 2016: [Evaluation of cursive and non-cursive scripts using recurrent neural networks.](https://dblp.org/rec/journals/nca/AhmedNRRAB16)
+- 2016: [Offline cursive Urdu-Nastaliq script recognition using multidimensional recurrent neural networks.](https://dblp.org/rec/journals/ijon/NazUAASSR16)
+- 2016: [Segmentation techniques for recognition of Arabic-like scripts: A comprehensive survey.](https://dblp.org/rec/journals/eait/NazUSARS16)
+- 2016: [The Minutiae Based Latent Fingerprint Recognition System.](https://dblp.org/rec/conf/iotdcc/AhmedRA16)
+- 2016: [Zoning Features and 2DLSTM for Urdu Text-line Recognition.](https://dblp.org/rec/conf/kes/NazAAR16)

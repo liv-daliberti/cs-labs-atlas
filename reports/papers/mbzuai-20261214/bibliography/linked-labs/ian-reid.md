@@ -1,0 +1,431 @@
+# Ian Reid
+
+Canonical PI: Ian Reid.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
+
+- 2026: [CalibAnyView: Beyond Single-View Camera Calibration in the Wild.](https://dblp.org/rec/journals/corr/abs-2605-14615) [native school attribution held]
+- 2026: [Exo2EgoHOI: Hand-Object-Interaction Aware Exocentric-to-Egocentric Video Generation](https://doi.org/10.48550/arxiv.2609.38615) [native school attribution held]
+- 2026: [GeoWorld: Geometric World Models.](https://dblp.org/rec/journals/corr/abs-2602-23058)
+- 2026: [Indexing Multimodal Language Models for Large-scale Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2604-13268)
+- 2026: [ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation.](https://dblp.org/rec/journals/corr/abs-2603-28545) [native school attribution held]
+- 2026: [Meta-Learned Modality-Weighted Knowledge Distillation for Robust Multi-Modal Learning with Missing Data](https://doi.org/10.53941/tgina.2026.100008)
+- 2026: [Mobile-O: Unified Multimodal Understanding and Generation on Mobile Device.](https://dblp.org/rec/journals/corr/abs-2602-20161)
+- 2026: [Motion Anything: Condition Guided Masking for Motion Generation](https://doi.org/10.1145/3829339.3847866) [native school attribution held]
+- 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos](https://doi.org/10.13140/rg.2.2.31495.25764) [native school attribution held]
+- 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos.](https://dblp.org/rec/journals/tmlr/CaoTZHLSCRL26)
+- 2026: [Order from Chaos: Physical World Understanding from Glitchy Gameplay Videos.](https://dblp.org/rec/journals/corr/abs-2601-16471)
+- 2026: [Self-supervised Video Depth Adaptation for Efficient Sparse-view NeRF](https://doi.org/10.1007/s11633-025-1592-y) [native school attribution held]
+- 2026: [SpatialDreamer: Incentivizing Spatial Reasoning via Active Mental Imagery](https://doi.org/10.1109/cvprf71909.2026.00689) [native school attribution held]
+- 2026: [The Robot Data Factory](https://doi.org/10.48550/arxiv.2609.16705) [native school attribution held]
+- 2026: [UniMo: Unifying Human and Animal Motion Generation](https://doi.org/10.1145/3829333.3847912) [native school attribution held]
+- 2026: [Video SimpleQA: Towards Factuality Evaluation in Large Video Language Models.](https://dblp.org/rec/conf/aaai/CaoHWGTZWDYZLRL26) [native school attribution held]
+- 2026: [World2Act: Latent Action Post-Training from World Model Dynamics](https://doi.org/10.48550/arxiv.2603.10422) [metadata conflict retained]
+- 2026: [World2Act: Latent Action Post-Training via Skill-Compositional World Models.](https://dblp.org/rec/journals/corr/abs-2603-10422) [metadata conflict retained]
+- 2025: [3D-LLaVA: Towards Generalist 3D LMMs with Omni Superpoint Transformer.](https://dblp.org/rec/conf/cvpr/DengHJWDR25)
+- 2025: [3D-LLaVA: Towards Generalist 3D LMMs with Omni Superpoint Transformer.](https://dblp.org/rec/journals/corr/abs-2501-01163)
+- 2025: [Action Tokenizer Matters in In-Context Imitation Learning.](https://dblp.org/rec/conf/iros/VuongVAR25) [native school attribution held]
+- 2025: [Action Tokenizer Matters in In-Context Imitation Learning.](https://dblp.org/rec/journals/corr/abs-2503-01206)
+- 2025: [Constraint-Aware Zero-Shot Vision-Language Navigation in Continuous Environments.](https://dblp.org/rec/journals/pami/ChenAHXSLRW25) [native school attribution held]
+- 2025: [FlashMo: Geometric Interpolants and Frequency-Aware Sparsity for Scalable Efficient Motion Generation](https://doi.org/10.52202/085713-1129) [native school attribution held]
+- 2025: [FlashMo: Geometric Interpolants and Frequency-Aware Sparsity for Scalable Efficient Motion Generation.](https://dblp.org/rec/conf/nips/ZhangWLGRH25)
+- 2025: [G3Splat: Geometrically Consistent Generalizable Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2512-17547)
+- 2025: [GraspMamba: A Mamba-based Language-driven Grasp Detection Framework with Hierarchical Feature Learning.](https://dblp.org/rec/conf/iros/NguyenVNRV25) [native school attribution held]
+- 2025: [Ground-R1: Incentivizing Grounded Visual Reasoning via Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2505-20272)
+- 2025: [Hier-SLAM++: Neuro-Symbolic Semantic SLAM with a Hierarchically Categorical Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2502-14931)
+- 2025: [Hier-SLAM: Scaling-Up Semantics in SLAM with a Hierarchically Categorical Gaussian Splatting.](https://dblp.org/rec/conf/icra/LiCLRR25) [native school attribution held]
+- 2025: [Improving Robotic Manipulation with Efficient Geometry-Aware Vision Encoder.](https://dblp.org/rec/journals/corr/abs-2509-15880)
+- 2025: [Kalman Filter Enhanced GRPO for Reinforcement Learning-Based Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2505-07527) [native school attribution held]
+- 2025: [Language and Planning in Robotic Navigation: A Multilingual Evaluation of State-of-the-Art Models.](https://dblp.org/rec/journals/corr/abs-2501-05478) [native school attribution held]
+- 2025: [Latent Action Pretraining Through World Modeling.](https://dblp.org/rec/journals/corr/abs-2509-18428) [native school attribution held]
+- 2025: [Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames](https://doi.org/10.48550/arxiv.2410.12124) [metadata conflict retained]
+- 2025: [Motion Anything: Any to Motion Generation.](https://dblp.org/rec/journals/corr/abs-2503-06955)
+- 2025: [ObjectReact: Learning Object-Relative Control for Visual Navigation.](https://dblp.org/rec/journals/corr/abs-2509-09594) [native school attribution held]
+- 2025: [Seeing through Imagination: Learning Scene Geometry via Implicit Spatial World Modeling.](https://dblp.org/rec/journals/corr/abs-2512-01821)
+- 2025: [Simultaneous Diffusion Sampling for Conditional LiDAR generation.](https://dblp.org/rec/conf/dicta/FaulknerDRHRC25)
+- 2025: [Social-MAE: Social Masked Autoencoder for Multi-Person Motion Representation Learning.](https://dblp.org/rec/conf/icra/EhsanpourRR25)
+- 2025: [SpatialDreamer: Incentivizing Spatial Reasoning via Active Mental Imagery.](https://dblp.org/rec/journals/corr/abs-2512-07733)
+- 2025: [TANGO: Traversability-Aware Navigation with Local Metric Control for Topological Goals.](https://dblp.org/rec/conf/icra/PodgorskiGHMDR25) [native school attribution held]
+- 2025: [TANGO: Traversability-Aware Navigation with Local Metric Control for Topological Goals.](https://dblp.org/rec/journals/corr/abs-2509-08699)
+- 2025: [Video SimpleQA: Towards Factuality Evaluation in Large Video Language Models.](https://dblp.org/rec/journals/corr/abs-2503-18923)
+- 2024: [Affordance-Centric Policy Learning: Sample Efficient and Generalisable Robot Policy Learning using Affordance-Centric Task Frames.](https://dblp.org/rec/journals/corr/abs-2410-12124) [metadata conflict retained]
+- 2024: [Assessing domain gap for continual domain adaptation in object detection.](https://dblp.org/rec/journals/cviu/DoanNGRWC24) [metadata conflict retained]
+- 2024: [BEVPose: Unveiling Scene Semantics through Pose-Guided Multi-Modal BEV Alignment.](https://dblp.org/rec/conf/iros/0003024) [native school attribution held]
+- 2024: [BEVPose: Unveiling Scene Semantics through Pose-Guided Multi-Modal BEV Alignment.](https://dblp.org/rec/journals/corr/abs-2410-20969)
+- 2024: [Category Level 6D Object Pose Estimation from a Single RGB Image using Diffusion.](https://dblp.org/rec/journals/corr/abs-2412-11420)
+- 2024: [Constraint-Aware Zero-Shot Vision-Language Navigation in Continuous Environments.](https://dblp.org/rec/journals/corr/abs-2412-10137)
+- 2024: [Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2411-02564) [native school attribution held]
+- 2024: [Few and Fewer: Learning Better from Few Examples Using Fewer Base Classes.](https://dblp.org/rec/journals/corr/abs-2401-15834) [native school attribution held]
+- 2024: [GaussCtrl: Multi-View Consistent Text-Driven 3D Gaussian Splatting Editing.](https://dblp.org/rec/journals/corr/abs-2403-08733)
+- 2024: [GaussCtrl: Multi-view Consistent Text-Driven 3D Gaussian Splatting Editing.](https://dblp.org/rec/conf/eccv/WuBLWRTP24) [native school attribution held]
+- 2024: [GraspMamba: A Mamba-based Language-driven Grasp Detection Framework with Hierarchical Feature Learning.](https://dblp.org/rec/journals/corr/abs-2409-14403)
+- 2024: [Hi-SLAM: Scaling-up Semantics in SLAM with a Hierarchically Categorical Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2409-12518)
+- 2024: [InfiniMotion: Mamba Boosts Memory in Transformer for Arbitrary Long Motion Generation.](https://dblp.org/rec/journals/corr/abs-2407-10061) [native school attribution held]
+- 2024: [ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation.](https://dblp.org/rec/conf/eccv/LiuCWBRC24) [native school attribution held]
+- 2024: [ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-07171)
+- 2024: [JRDB-PanoTrack: An Open-World Panoptic Segmentation and Tracking Robotic Dataset in Crowded Human Environments.](https://dblp.org/rec/conf/cvpr/LeGDS00R24) [native school attribution held]
+- 2024: [JRDB-PanoTrack: An Open-world Panoptic Segmentation and Tracking Robotic Dataset in Crowded Human Environments.](https://dblp.org/rec/journals/corr/abs-2404-01686)
+- 2024: [Learn 2 Rage: Experiencing The Emotional Roller Coaster That Is Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2410-18462)
+- 2024: [Motion Mamba: Efficient and Long Sequence Motion Generation with Hierarchical and Bidirectional Selective SSM.](https://dblp.org/rec/journals/corr/abs-2403-07487)
+- 2024: [Motion Mamba: Efficient and Long Sequence Motion Generation.](https://dblp.org/rec/conf/eccv/ZhangLRHZT24) [native school attribution held]
+- 2024: [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning.](https://dblp.org/rec/journals/tmlr/LafargueSVL0VG24)
+- 2024: [Oops, I Sampled it Again: Reinterpreting Confidence Intervals in Few-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2409-02850) [native school attribution held]
+- 2024: [PhysGame: Uncovering Physical Commonsense Violations in Gameplay Videos.](https://dblp.org/rec/journals/corr/abs-2412-01800)
+- 2024: [PoIFusion: Multi-Modal 3D Object Detection via Fusion at Points of Interest.](https://dblp.org/rec/journals/corr/abs-2403-09212) [native school attribution held]
+- 2024: [Rethinking Weight-Averaged Model-merging.](https://dblp.org/rec/journals/corr/abs-2411-09263) [native school attribution held]
+- 2024: [RoboHop: Segment-based Topological Map Representation for Open-World Visual Navigation.](https://dblp.org/rec/conf/icra/GargR0MSDR24) [native school attribution held]
+- 2024: [RoboHop: Segment-based Topological Map Representation for Open-World Visual Navigation.](https://dblp.org/rec/journals/corr/abs-2405-05792)
+- 2024: [SC-DepthV3: Robust Self-Supervised Monocular Depth Estimation for Dynamic Scenes.](https://dblp.org/rec/journals/pami/SunBZYRS24) [metadata conflict retained]
+- 2024: [Sensor Allocation and Online-Learning-Based Path Planning for Maritime Situational Awareness Enhancement: A Multi-Agent Approach.](https://dblp.org/rec/journals/tits/NguyenDCGGPRW24) [native school attribution held]
+- 2024: [Simultaneous Diffusion Sampling for Conditional LiDAR Generation.](https://dblp.org/rec/journals/corr/abs-2410-11628)
+- 2024: [Social-MAE: Social Masked Autoencoder for Multi-person Motion Representation Learning.](https://dblp.org/rec/journals/corr/abs-2404-05578)
+- 2024: [Symmetry-Breaking Augmentations for Ad Hoc Teamwork.](https://dblp.org/rec/journals/corr/abs-2402-09984) [native school attribution held]
+- 2024: [TC-PDM: Temporally Consistent Patch Diffusion Models for Infrared-to-Visible Video Translation.](https://dblp.org/rec/journals/corr/abs-2408-14227)
+- 2024: [Weakly Supervised Test-Time Domain Adaptation for Object Detection.](https://dblp.org/rec/journals/corr/abs-2407-05607)
+- 2024: [When LLMs step into the 3D World: A Survey and Meta-Analysis of 3D Tasks via Multi-modal Large Language Models.](https://dblp.org/rec/journals/corr/abs-2405-10255) [native school attribution held]
+- 2023: [Assessing Domain Gap for Continual Domain Adaptation in Object Detection.](https://dblp.org/rec/journals/corr/abs-2302-10396)
+- 2023: [Assessing domain gap for continual domain adaptation in object detection](https://doi.org/10.1016/j.cviu.2023.103885) [metadata conflict retained]
+- 2023: [Ball Detection for a Lightweight Mobile Platform.](https://dblp.org/rec/conf/dicta/PrattERW23)
+- 2023: [Globally Optimal Event-Based Divergence Estimation for Ventral Landing](https://doi.org/10.1007/978-3-031-25056-9_1) [metadata conflict retained]
+- 2023: [How Trustworthy are Performance Evaluations for Basic Vision Tasks?](https://dblp.org/rec/journals/pami/NguyenRVVSR23) [metadata conflict retained]
+- 2023: [LongReMix: Robust learning with high confidence samples in a noisy label environment.](https://dblp.org/rec/journals/pr/CordeiroSBRC23) [metadata conflict retained]
+- 2023: [Looking Beyond Two Frames: End-to-End Multi-Object Tracking Using Spatial and Temporal Transformers.](https://dblp.org/rec/journals/pami/ZhuHEMDRR23) [metadata conflict retained]
+- 2023: [Residual Pattern Learning for Pixel-wise Out-of-Distribution Detection in Semantic Segmentation.](https://dblp.org/rec/conf/iccv/LiuD0PB0023)
+- 2023: [SC-DepthV3: Robust Self-Supervised Monocular Depth Estimation for Dynamic Scenes](https://doi.org/10.1109/tpami.2023.3322549) [metadata conflict retained]
+- 2023: [SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning](https://doi.org/10.48550/arxiv.2307.06135) [metadata conflict retained]
+- 2023: [SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning.](https://dblp.org/rec/conf/corl/RanaHGA0S23)
+- 2023: [SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Task Planning.](https://dblp.org/rec/journals/corr/abs-2307-06135) [metadata conflict retained]
+- 2023: [ScanMix: Learning from Severe Label Noise via Semantic Clustering and Semi-Supervised Learning.](https://dblp.org/rec/journals/pr/SachdevaCBRC23) [metadata conflict retained]
+- 2023: [Semantic Segmentation on 3D Point Clouds with High Density Variations.](https://dblp.org/rec/conf/dicta/FaulknerHRRC23)
+- 2023: [Semantic Segmentation on 3D Point Clouds with High Density Variations.](https://dblp.org/rec/journals/corr/abs-2307-01489)
+- 2023: [Sensor Allocation and Online-Learning-based Path Planning for Maritime Situational Awareness Enhancement: A Multi-Agent Approach.](https://dblp.org/rec/journals/corr/abs-2307-02790)
+- 2022: [ActiveRMAP: Radiance Field for Active Mapping And Planning.](https://dblp.org/rec/journals/corr/abs-2211-12656)
+- 2022: [Asynchronous Optimisation for Event-based Visual Odometry.](https://dblp.org/rec/conf/icra/Liu0L0C022)
+- 2022: [Asynchronous Optimisation for Event-based Visual Odometry.](https://dblp.org/rec/journals/corr/abs-2203-01037)
+- 2022: [Auto-Rectify Network for Unsupervised Indoor Depth Estimation.](https://dblp.org/rec/journals/pami/BianZWCSR22) [metadata conflict retained]
+- 2022: [Autonomy and Perception for Space Mining.](https://dblp.org/rec/conf/icra/SachdevaHBASCDR22)
+- 2022: [CropMix: Sampling a Rich Input Distribution via Multi-Scale Cropping.](https://dblp.org/rec/journals/corr/abs-2205-15955)
+- 2022: [Deep Object Tracking With Shrinkage Loss.](https://dblp.org/rec/journals/pami/LuMSYRY22) [metadata conflict retained]
+- 2022: [Dual-Attention-Guided Network for Ghost-Free High Dynamic Range Imaging.](https://dblp.org/rec/journals/ijcv/YanGSHSRZ22) [metadata conflict retained]
+- 2022: [Effective Training of Convolutional Neural Networks With Low-Bitwidth Weights and Activations.](https://dblp.org/rec/journals/pami/ZhuangTLLRS22) [metadata conflict retained]
+- 2022: [Globally Optimal Event-Based Divergence Estimation for Ventral Landing.](https://dblp.org/rec/conf/eccv/McLeodMIMLLRC22) [metadata conflict retained]
+- 2022: [Globally Optimal Event-Based Divergence Estimation for Ventral Landing.](https://dblp.org/rec/journals/corr/abs-2209-13168)
+- 2022: [How Trustworthy are Performance Evaluations for Basic Vision Tasks?](https://doi.org/10.1109/tpami.2022.3227571) [metadata conflict retained]
+- 2022: [JRDB-Act: A Large-scale Dataset for Spatio-temporal Action, Social Group and Activity Detection.](https://dblp.org/rec/conf/cvpr/EhsanpourSS0R22)
+- 2022: [Learn to Predict Sets Using Feed-Forward Neural Networks.](https://dblp.org/rec/journals/pami/RezatofighiZKMS22) [metadata conflict retained]
+- 2022: [LongReMix: Robust learning with high confidence samples in a noisy label environment](https://doi.org/10.1016/j.patcog.2022.109013) [metadata conflict retained]
+- 2022: [Looking Beyond Two Frames: End-to-End Multi-Object Tracking Using Spatial and Temporal Transformers](https://doi.org/10.1109/tpami.2022.3213073) [metadata conflict retained]
+- 2022: [Predicting Topological Maps for Visual Navigation in Unexplored Environments.](https://dblp.org/rec/journals/corr/abs-2211-12649)
+- 2022: [Residual Pattern Learning for Pixel-wise Out-of-Distribution Detection in Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2211-14512)
+- 2022: [SC-DepthV3: Robust Self-supervised Monocular Depth Estimation for Dynamic Scenes.](https://dblp.org/rec/journals/corr/abs-2211-03660)
+- 2022: [ScanMix: Learning from Severe Label Noise via Semantic Clustering and Semi-Supervised Learning](https://doi.org/10.1016/j.patcog.2022.109121) [metadata conflict retained]
+- 2022: [Structured Binary Neural Networks for Image Recognition.](https://dblp.org/rec/journals/ijcv/ZhuangSTCLR22)
+- 2022: [The Edge of Disaster: A Battle Between Autonomous Racing and Safety.](https://dblp.org/rec/journals/corr/abs-2206-15012)
+- 2022: [What Images are More Memorable to Machines?](https://dblp.org/rec/journals/corr/abs-2211-07625)
+- 2022: [You Only Cut Once: Boosting Data Augmentation with a Single Cut](https://doi.org/10.48550/arxiv.2201.12078)
+- 2022: [You Only Cut Once: Boosting Data Augmentation with a Single Cut.](https://dblp.org/rec/conf/icml/HanFLHARPL22)
+- 2021: [Augmentation Network for Generalised Zero-Shot Learning](https://doi.org/10.1007/978-3-030-69538-5_27) [metadata conflict retained]
+- 2021: [Auto-Rectify Network for Unsupervised Indoor Depth Estimation](https://doi.org/10.1109/tpami.2021.3136220) [metadata conflict retained]
+- 2021: [DF-VO: What Should Be Learnt for Visual Odometry?](https://dblp.org/rec/journals/corr/abs-2103-00933)
+- 2021: [DF-VO: What Should Be Learnt for Visual Odometry?](https://doi.org/10.48550/arxiv.2103.00933)
+- 2021: [Dual-Attention-Guided Network for Ghost-Free High Dynamic Range Imaging](https://doi.org/10.1007/s11263-021-01535-y) [metadata conflict retained]
+- 2021: [Effective Training of Convolutional Neural Networks With Low-Bitwidth Weights and Activations](https://doi.org/10.1109/tpami.2021.3088904) [metadata conflict retained]
+- 2021: [EvidentialMix: Learning with Combined Open-set and Closed-set Noisy Labels.](https://dblp.org/rec/conf/wacv/SachdevaCBRC21)
+- 2021: [HM⁴: Hidden Markov Model With Memory Management for Visual Place Recognition.](https://dblp.org/rec/journals/ral/DoanLCR21) [metadata conflict retained]
+- 2021: [Improved Visual Localization via Graph Filtering.](https://dblp.org/rec/journals/jimaging/LassanceLGGR21)
+- 2021: [JRDB-Act: A Large-scale Multi-modal Dataset for Spatio-temporal Action, Social Group and Activity Detection.](https://dblp.org/rec/journals/corr/abs-2106-08827)
+- 2021: [Learn to Predict Sets Using Feed-Forward Neural Networks](https://doi.org/10.1109/tpami.2021.3122970) [metadata conflict retained]
+- 2021: [LongReMix: Robust Learning with High Confidence Samples in a Noisy Label Environment.](https://dblp.org/rec/journals/corr/abs-2103-04173)
+- 2021: [MOLTR: Multiple Object Localization, Tracking and Reconstruction From Monocular RGB Videos.](https://dblp.org/rec/journals/ral/LiRR21)
+- 2021: [MOTChallenge: A Benchmark for Single-Camera Multiple Target Tracking.](https://dblp.org/rec/journals/ijcv/DendorferOMSCRR21) [metadata conflict retained]
+- 2021: [NVSS: High-quality Novel View Selfie Synthesis.](https://dblp.org/rec/conf/3dim/BianZR21)
+- 2021: [Noisy Label Learning for Large-scale Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2103-04053)
+- 2021: [ODAM: Object Detection, Association, and Mapping using Posed RGB Video.](https://dblp.org/rec/conf/iccv/LiDCV0RSSN21)
+- 2021: [ODAM: Object Detection, Association, and Mapping using Posed RGB Video.](https://dblp.org/rec/journals/corr/abs-2108-10165)
+- 2021: [PropMix: Hard Sample Filtering and Proportional MixUp for Learning with Noisy Labels](https://doi.org/10.5244/c.35.264)
+- 2021: [PropMix: Hard Sample Filtering and Proportional MixUp for Learning with Noisy Labels.](https://dblp.org/rec/conf/bmvc/CordeiroB0C21)
+- 2021: [Robotic Vision for Space Mining.](https://dblp.org/rec/journals/corr/abs-2109-12109)
+- 2021: [Rotation Coordinate Descent for Fast Globally Optimal Rotation Averaging.](https://dblp.org/rec/conf/cvpr/0001CCE021)
+- 2021: [Rotation Coordinate Descent for Fast Globally Optimal Rotation Averaging.](https://dblp.org/rec/journals/corr/abs-2103-08292)
+- 2021: [ScanMix: Learning from Severe Label Noise via Semantic Clustering and Semi-Supervised Learning.](https://dblp.org/rec/journals/corr/abs-2103-11395)
+- 2021: [Self-supervised Mean Teacher for Semi-supervised Chest X-Ray Classification.](https://dblp.org/rec/conf/miccai/LiuTCBRC21)
+- 2021: [Self-supervised Mean Teacher for Semi-supervised Chest X-ray Classification.](https://dblp.org/rec/journals/corr/abs-2103-03629)
+- 2021: [Semantics for Robotic Mapping, Perception and Interaction: A Survey.](https://dblp.org/rec/journals/corr/abs-2101-00443)
+- 2021: [TRiPOD: Human Trajectory and Pose Dynamics Forecasting in the Wild.](https://dblp.org/rec/conf/iccv/AdeliE0NS0R21)
+- 2021: [TRiPOD: Human Trajectory and Pose Dynamics Forecasting in the Wild.](https://dblp.org/rec/journals/corr/abs-2104-04029)
+- 2021: [Unsupervised Scale-Consistent Depth Learning from Video.](https://dblp.org/rec/journals/ijcv/BianZWLZSCR21)
+- 2021: [Unsupervised Scale-consistent Depth Learning from Video.](https://dblp.org/rec/journals/corr/abs-2105-11610)
+- 2021: [Visual localization under appearance change: filtering approaches.](https://dblp.org/rec/journals/nca/DoanLCLCDR21) [metadata conflict retained]
+- 2021: [Weakly Supervised Training of Monocular 3D Object Detectors Using Wide Baseline Multi-view Traffic Camera Data](https://doi.org/10.5244/c.35.269)
+- 2021: [Weakly Supervised Training of Monocular 3D Object Detectors Using Wide Baseline Multi-view Traffic Camera Data.](https://dblp.org/rec/conf/bmvc/Howe0M21)
+- 2020: [3D Gated Recurrent Fusion for Semantic Scene Completion](https://doi.org/10.48550/arxiv.2002.07269)
+- 2020: [3D Gated Recurrent Fusion for Semantic Scene Completion.](https://dblp.org/rec/journals/corr/abs-2002-07269)
+- 2020: [A Generalized Framework for Edge-Preserving and Structure-Preserving Image Smoothing.](https://dblp.org/rec/conf/aaai/LiuZLHY020)
+- 2020: [Approximate Fisher Information Matrix to Characterize the Training of Deep Neural Networks.](https://dblp.org/rec/journals/pami/LiaoDRC20) [metadata conflict retained]
+- 2020: [Architecture Search of Dynamic Cells for Semantic Video Segmentation.](https://dblp.org/rec/conf/wacv/Nekrasov0S020)
+- 2020: [Augmentation Network for Generalised Zero-Shot Learning.](https://dblp.org/rec/conf/accv/FelixSRC20) [metadata conflict retained]
+- 2020: [Automatic Pruning for Quantized Neural Networks.](https://dblp.org/rec/journals/corr/abs-2002-00523)
+- 2020: [Deep Object Tracking with Shrinkage Loss](https://doi.org/10.1109/tpami.2020.3041332) [metadata conflict retained]
+- 2020: [Depth Based Semantic Scene Completion With Position Importance Aware Loss.](https://dblp.org/rec/journals/ral/LiLYZSRC20) [metadata conflict retained]
+- 2020: [Depth Based Semantic Scene Completion with Position Importance Aware Loss.](https://dblp.org/rec/journals/corr/abs-2001-10709)
+- 2020: [EvidentialMix: Learning with Combined Open-set and Closed-set Noisy Labels.](https://dblp.org/rec/journals/corr/abs-2011-05704)
+- 2020: [FroDO: From Detections to 3D Objects.](https://dblp.org/rec/conf/cvpr/RunzLTMKS0ASLN20)
+- 2020: [FroDO: From Detections to 3D Objects.](https://dblp.org/rec/journals/corr/abs-2005-05125)
+- 2020: [GMS: Grid-Based Motion Statistics for Fast, Ultra-robust Feature Correspondence.](https://dblp.org/rec/journals/ijcv/BianLLZYCR20) [metadata conflict retained]
+- 2020: [HM$^4$: Hidden Markov Model With Memory Management for Visual Place Recognition](https://doi.org/10.1109/lra.2020.3036615) [metadata conflict retained]
+- 2020: [HM4: Hidden Markov Model with Memory Management for Visual Place Recognition.](https://dblp.org/rec/journals/corr/abs-2011-00450)
+- 2020: [How Trustworthy are the Existing Performance Evaluations for Basic Vision Tasks?](https://dblp.org/rec/journals/corr/abs-2008-03533)
+- 2020: [Hyperspectral Classification Based on 3D Asymmetric Inception Network with Data Fusion Transfer Learning.](https://dblp.org/rec/journals/corr/abs-2002-04227)
+- 2020: [Joint Learning of Social Groups, Individuals Action and Sub-group Activities in Videos.](https://dblp.org/rec/conf/eccv/EhsanpourASSRR20)
+- 2020: [Joint Learning of Social Groups, Individuals Action and Sub-group Activities in Videos.](https://dblp.org/rec/journals/corr/abs-2007-02632)
+- 2020: [Learn to Predict Sets Using Feed-Forward Neural Networks.](https://dblp.org/rec/journals/corr/abs-2001-11845)
+- 2020: [MO-LTR: Multiple Object Localization, Tracking, and Reconstruction from Monocular RGB Videos.](https://dblp.org/rec/journals/corr/abs-2012-05360)
+- 2020: [MOT20: A benchmark for multi object tracking in crowded scenes](https://doi.org/10.48550/arxiv.2003.09003)
+- 2020: [MOT20: A benchmark for multi object tracking in crowded scenes.](https://dblp.org/rec/journals/corr/abs-2003-09003)
+- 2020: [MOTChallenge: A Benchmark for Single-Camera Multiple Target Tracking](https://doi.org/10.1007/s11263-020-01393-0) [metadata conflict retained]
+- 2020: [MOTChallenge: A Benchmark for Single-camera Multiple Target Tracking.](https://dblp.org/rec/journals/corr/abs-2010-07548)
+- 2020: [Meta Learning with Differentiable Closed-form Solver for Fast Video Object Segmentation.](https://dblp.org/rec/conf/iros/0029LZRY020)
+- 2020: [Model-Free Tracker for Multiple Objects Using Joint Appearance and Motion Inference.](https://dblp.org/rec/journals/tip/LiuYR0S20) [metadata conflict retained]
+- 2020: [NeuRoRA: Neural Robust Rotation Averaging.](https://dblp.org/rec/conf/eccv/PurkaitCR20)
+- 2020: [Real-time Image Smoothing via Iterative Least Squares.](https://dblp.org/rec/journals/tog/LiuZHYSR20)
+- 2020: [Real-time Image Smoothing via Iterative Least Squares.](https://dblp.org/rec/journals/corr/abs-2003-07504)
+- 2020: [Reconstruct Locally, Localize Globally: A Model Free Method for Object Pose Estimation.](https://dblp.org/rec/conf/cvpr/CaiR20)
+- 2020: [Recurrent Motion Neural Network for Low Resolution Drone Detection.](https://dblp.org/rec/conf/dicta/PrattER0W20)
+- 2020: [RefineNet: Multi-Path Refinement Networks for Dense Prediction.](https://dblp.org/rec/journals/pami/LinLMSR20) [metadata conflict retained]
+- 2020: [SG-VAE: Scene Grammar Variational Autoencoder to Generate New Indoor Scenes.](https://dblp.org/rec/conf/eccv/PurkaitZR20)
+- 2020: [SPRINT: Subgraph Place Recognition for INtelligent Transportation.](https://dblp.org/rec/conf/icra/LatifDC020)
+- 2020: [Semantics for Robotic Mapping, Perception and Interaction: A Survey](https://doi.org/10.1561/9781680837698)
+- 2020: [Semantics for Robotic Mapping, Perception and Interaction: A Survey.](https://dblp.org/rec/journals/ftrob/GargSDMCCWCRGCM20)
+- 2020: [Socially and Contextually Aware Human Motion and Pose Forecasting.](https://dblp.org/rec/journals/ral/AdeliARNR20)
+- 2020: [Socially and Contextually Aware Human Motion and Pose Forecasting.](https://dblp.org/rec/journals/corr/abs-2007-06843)
+- 2020: [Switchable Precision Neural Networks](https://doi.org/10.48550/arxiv.2002.02815)
+- 2020: [Switchable Precision Neural Networks.](https://dblp.org/rec/journals/corr/abs-2002-02815)
+- 2020: [Template-Based Automatic Search of Compact Semantic Segmentation Architectures.](https://dblp.org/rec/conf/wacv/NekrasovS020)
+- 2020: [Training Quantized Neural Networks With a Full-Precision Auxiliary Module.](https://dblp.org/rec/conf/cvpr/ZhuangLTSR20)
+- 2020: [Unsupervised Depth Learning in Challenging Indoor Video: Weak Rectification to Rescue.](https://dblp.org/rec/journals/corr/abs-2006-02708)
+- 2020: [Visual Odometry Revisited: What Should Be Learnt?](https://dblp.org/rec/conf/icra/ZhanWB020)
+- 2020: [Visual localization under appearance change: filtering approaches](https://doi.org/10.1007/s00521-020-05339-y) [metadata conflict retained]
+- 2019: [A Generalized Framework for Edge-preserving and Structure-preserving Image Smoothing.](https://dblp.org/rec/journals/corr/abs-1907-09642)
+- 2019: [A Theoretically Sound Upper Bound on the Triplet Loss for Improving the Efficiency of Deep Distance Metric Learning.](https://dblp.org/rec/conf/cvpr/DoT0KHC19)
+- 2019: [A Theoretically Sound Upper Bound on the Triplet Loss for Improving the Efficiency of Deep Distance Metric Learning.](https://dblp.org/rec/journals/corr/abs-1904-08720)
+- 2019: [An Evaluation of Feature Matchers for Fundamental Matrix Estimation](https://doi.org/10.48550/arxiv.1908.09474)
+- 2019: [An Evaluation of Feature Matchers for Fundamental Matrix Estimation.](https://dblp.org/rec/conf/bmvc/BianWZLZCR19)
+- 2019: [Architecture Search of Dynamic Cells for Semantic Video Segmentation.](https://dblp.org/rec/journals/corr/abs-1904-02371)
+- 2019: [Attention-Guided Network for Ghost-Free High Dynamic Range Imaging.](https://dblp.org/rec/conf/cvpr/YanGSHS0Z19)
+- 2019: [Attention-guided Network for Ghost-free High Dynamic Range Imaging.](https://dblp.org/rec/journals/corr/abs-1904-10293)
+- 2019: [Bayesian Generative Active Deep Learning](https://doi.org/10.48550/arxiv.1904.11643)
+- 2019: [Bayesian Generative Active Deep Learning.](https://dblp.org/rec/conf/icml/TranDRC19)
+- 2019: [Binary Constrained Deep Hashing Network for Image Retrieval Without Manual Annotation.](https://dblp.org/rec/conf/wacv/DoHTPLC019)
+- 2019: [CVPR19 Tracking and Detection Challenge: How crowded can it get?](https://dblp.org/rec/journals/corr/abs-1906-04567)
+- 2019: [CVPR19 Tracking and Detection Challenge: How crowded can it get?](https://doi.org/10.48550/arxiv.1906.04567)
+- 2019: [Camera Relocalization by Exploiting Multi-View Constraints for Scene Coordinates Regression.](https://dblp.org/rec/conf/iccvw/CaiZWLR19)
+- 2019: [Deep Reinforcement Learning for Detecting Breast Lesions from DCE-MRI.](https://dblp.org/rec/books/sp/19/MaicasBN0C19)
+- 2019: [Depth Based Semantic Scene Completion With Position Importance Aware Loss](https://doi.org/10.1109/lra.2019.2953639) [metadata conflict retained]
+- 2019: [Effective Training of Convolutional Neural Networks with Low-bitwidth Weights and Activations.](https://dblp.org/rec/journals/corr/abs-1908-04680)
+- 2019: [Fast Neural Architecture Search of Compact Semantic Segmentation Models via Auxiliary Cells.](https://dblp.org/rec/conf/cvpr/NekrasovCS019)
+- 2019: [GMS: Grid-Based Motion Statistics for Fast, Ultra-robust Feature Correspondence](https://doi.org/10.1007/s11263-019-01280-3) [metadata conflict retained]
+- 2019: [Generalized Intersection Over Union: A Metric and a Loss for Bounding Box Regression.](https://dblp.org/rec/conf/cvpr/RezatofighiTGS019)
+- 2019: [Generalized Intersection over Union: A Metric and A Loss for Bounding Box Regression.](https://dblp.org/rec/journals/corr/abs-1902-09630)
+- 2019: [Improved Visual Localization via Graph Smoothing.](https://dblp.org/rec/journals/corr/abs-1911-02961)
+- 2019: [In defense of OSVOS.](https://dblp.org/rec/journals/corr/abs-1908-06692)
+- 2019: [Learning Deeply Supervised Good Features to Match for Dense Monocular Reconstruction](https://doi.org/10.1007/978-3-030-20873-8_39) [metadata conflict retained]
+- 2019: [Learning Pairwise Relationship for Multi-object Detection in Crowded Scenes](https://doi.org/10.48550/arxiv.1901.03796)
+- 2019: [Learning Pairwise Relationship for Multi-object Detection in Crowded Scenes.](https://dblp.org/rec/journals/corr/abs-1901-03796)
+- 2019: [Learning to generate new indoor scenes.](https://dblp.org/rec/journals/corr/abs-1912-04554)
+- 2019: [Meta Learning with Differentiable Closed-form Solver for Fast Video Object Segmentation.](https://dblp.org/rec/journals/corr/abs-1909-13046)
+- 2019: [Model Agnostic Saliency For Weakly Supervised Lesion Detection From Breast DCE-MRI.](https://dblp.org/rec/conf/isbi/MaicasSB0C19)
+- 2019: [Model-Free Tracker for Multiple Objects Using Joint Appearance and Motion Inference](https://doi.org/10.1109/tip.2019.2928123) [metadata conflict retained]
+- 2019: [Multi-Scale Dense Networks for Deep High Dynamic Range Imaging.](https://dblp.org/rec/conf/wacv/YanGZSSRZ19)
+- 2019: [Multi-Task Structure-Aware Context Modeling for Robust Keypoint-Based Object Tracking.](https://dblp.org/rec/journals/pami/LiZJWWYTR19) [metadata conflict retained]
+- 2019: [Multi-modal Ensemble Classification for Generalized Zero Shot Learning](https://doi.org/10.48550/arxiv.1901.04623)
+- 2019: [Multi-modal Ensemble Classification for Generalized Zero Shot Learning.](https://dblp.org/rec/journals/corr/abs-1901-04623)
+- 2019: [NeuRoRA: Neural Robust Rotation Averaging.](https://dblp.org/rec/journals/corr/abs-1912-04485)
+- 2019: [Object Captioning and Retrieval with Natural Language.](https://dblp.org/rec/conf/iccvw/NguyenTDRCT19)
+- 2019: [Practical Robot Learning from Demonstrations using Deep End-to-End Training](https://doi.org/10.48550/arxiv.1905.09025)
+- 2019: [Practical Robot Learning from Demonstrations using Deep End-to-End Training.](https://dblp.org/rec/journals/corr/abs-1905-09025)
+- 2019: [Pre and post-hoc diagnosis and interpretation of malignancy from breast DCE-MRI.](https://dblp.org/rec/journals/mia/MaicasBNRC19)
+- 2019: [RGBD Based Dimensional Decomposition Residual Network for 3D Semantic Scene Completion.](https://dblp.org/rec/conf/cvpr/LiLGSYZ019)
+- 2019: [RGBD Based Dimensional Decomposition Residual Network for 3D Semantic Scene Completion.](https://dblp.org/rec/journals/corr/abs-1903-00620)
+- 2019: [Real-Time Human Gaze Estimation.](https://dblp.org/rec/conf/dicta/RowntreeP019)
+- 2019: [Real-Time Joint Semantic Segmentation and Depth Estimation Using Asymmetric Annotations.](https://dblp.org/rec/conf/icra/NekrasovDSDS019)
+- 2019: [Real-Time Monocular Object-Model Aware Sparse SLAM.](https://dblp.org/rec/conf/icra/HosseinzadehLLR19)
+- 2019: [RefineNet: Multi-Path Refinement Networks for Dense Prediction](https://doi.org/10.1109/tpami.2019.2893630) [metadata conflict retained]
+- 2019: [Scalable Deep k-Subspace Clustering](https://doi.org/10.1007/978-3-030-20873-8_30) [metadata conflict retained]
+- 2019: [Scalable Place Recognition Under Appearance Change for Autonomous Driving.](https://dblp.org/rec/conf/iccv/DoanLC0D019)
+- 2019: [Scalable Place Recognition Under Appearance Change for Autonomous Driving.](https://dblp.org/rec/journals/corr/abs-1908-00178)
+- 2019: [Seeing Behind Things: Extending Semantic Segmentation to Occluded Regions.](https://dblp.org/rec/conf/iros/PurkaitZ019)
+- 2019: [Seeing Behind Things: Extending Semantic Segmentation to Occluded Regions.](https://dblp.org/rec/journals/corr/abs-1906-02885)
+- 2019: [Self-supervised Learning for Single View Depth and Surface Normal Estimation.](https://dblp.org/rec/conf/icra/ZhanWGR19)
+- 2019: [Self-supervised Learning for Single View Depth and Surface Normal Estimation.](https://dblp.org/rec/journals/corr/abs-1903-00112)
+- 2019: [Single-view Object Shape Reconstruction Using Deep Shape Prior and Silhouette.](https://dblp.org/rec/conf/bmvc/LiGCR19)
+- 2019: [Social-BiGAT: Multimodal Trajectory Forecasting using Bicycle-GAN and Graph Attention Networks](https://doi.org/10.48550/arxiv.1907.03395)
+- 2019: [Social-BiGAT: Multimodal Trajectory Forecasting using Bicycle-GAN and Graph Attention Networks.](https://dblp.org/rec/conf/nips/KosarajuSM0RS19)
+- 2019: [Structure Aware SLAM Using Quadrics and Planes](https://doi.org/10.1007/978-3-030-20893-6_26) [metadata conflict retained]
+- 2019: [Structured Binary Neural Networks for Accurate Image Classification and Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/ZhuangSTL019)
+- 2019: [Structured Binary Neural Networks for Image Recognition.](https://dblp.org/rec/journals/corr/abs-1909-09934)
+- 2019: [Template-Based Automatic Search of Compact Semantic Segmentation Architectures.](https://dblp.org/rec/journals/corr/abs-1904-02365)
+- 2019: [TopNet: Structural Point Cloud Decoder.](https://dblp.org/rec/conf/cvpr/TchapmiKR0S19)
+- 2019: [Training Quantized Network with Auxiliary Gradient Module.](https://dblp.org/rec/journals/corr/abs-1903-11236)
+- 2019: [Unsupervised Scale-consistent Depth and Ego-motion Learning from Monocular Video](https://doi.org/10.48550/arxiv.1908.10553)
+- 2019: [Unsupervised Scale-consistent Depth and Ego-motion Learning from Monocular Video.](https://dblp.org/rec/conf/nips/BianLWZSC019)
+- 2019: [V2CNet: A Deep Learning Framework to Translate Videos to Commands for Robotic Manipulation](https://doi.org/10.48550/arxiv.1903.10869)
+- 2019: [V2CNet: A Deep Learning Framework to Translate Videos to Commands for Robotic Manipulation.](https://dblp.org/rec/journals/corr/abs-1903-10869)
+- 2019: [Visual Localization under Appearance Change: A Filtering Approach.](https://dblp.org/rec/conf/dicta/DoanLCLCD019)
+- 2019: [Visual Odometry Revisited: What Should Be Learnt?](https://dblp.org/rec/journals/corr/abs-1909-09803)
+- 2019: [Visual SLAM: Why Bundle Adjust?](https://dblp.org/rec/conf/icra/BustosCE019)
+- 2019: [Visual SLAM: Why Bundle Adjust?](https://dblp.org/rec/journals/corr/abs-1902-03747)
+- 2018: [A Hybrid Probabilistic Model for Camera Relocalization.](https://dblp.org/rec/conf/bmvc/CaiS018)
+- 2018: [Addressing Challenging Place Recognition Tasks Using Generative Adversarial Networks.](https://dblp.org/rec/conf/icra/LatifGM018)
+- 2018: [AffordanceNet: An End-to-End Deep Learning Approach for Object Affordance Detection.](https://dblp.org/rec/conf/icra/DoN018)
+- 2018: [Approximate Fisher Information Matrix to Characterise the Training of Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-1810-06767)
+- 2018: [Approximate Fisher Information Matrix to Characterize the Training of Deep Neural Networks](https://doi.org/10.1109/tpami.2018.2876413) [metadata conflict retained]
+- 2018: [Are You Talking to Me? Reasoned Visual Dialog Generation Through Adversarial Learning.](https://dblp.org/rec/conf/cvpr/Wu0S0H18)
+- 2018: [Bayesian Semantic Instance Segmentation in Open Set World](https://doi.org/10.48550/arxiv.1806.00911)
+- 2018: [Bayesian Semantic Instance Segmentation in Open Set World.](https://dblp.org/rec/conf/eccv/PhamKDCR18)
+- 2018: [Bayesian Semantic Instance Segmentation in Open Set World.](https://dblp.org/rec/journals/corr/abs-1806-00911)
+- 2018: [Bootstrapping the Performance of Webly Supervised Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/ShenLS018)
+- 2018: [Cartman: The Low-Cost Cartesian Manipulator that Won the Amazon Robotics Challenge.](https://dblp.org/rec/conf/icra/MorrisonTMSKWEG18)
+- 2018: [Deep Perm-Set Net: Learn to predict sets with unknown permutation and cardinality using deep neural networks](https://doi.org/10.48550/arxiv.1805.00613)
+- 2018: [Deep Perm-Set Net: Learn to predict sets with unknown permutation and cardinality using deep neural networks.](https://dblp.org/rec/journals/corr/abs-1805-00613)
+- 2018: [Deep Regression Tracking with Shrinkage Loss.](https://dblp.org/rec/conf/eccv/LuMNYRY18)
+- 2018: [Deep-6DPose: Recovering 6D Object Pose from a Single RGB Image](https://doi.org/10.48550/arxiv.1802.10367)
+- 2018: [Deep-6DPose: Recovering 6D Object Pose from a Single RGB Image.](https://dblp.org/rec/journals/corr/abs-1802-10367)
+- 2018: [Dense 3D Face Correspondence.](https://dblp.org/rec/journals/pami/GilaniMSR18) [metadata conflict retained]
+- 2018: [Diagnostics in Semantic Segmentation](https://doi.org/10.48550/arxiv.1809.10328)
+- 2018: [Diagnostics in Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-1809-10328)
+- 2018: [Drones count wildlife more accurately and precisely than humans](https://doi.org/10.1111/2041-210x.12974)
+- 2018: [Efficient Dense Point Cloud Object Reconstruction Using Deformation Vector Fields.](https://dblp.org/rec/conf/eccv/LiPZR18)
+- 2018: [Exploring Context with Deep Structured Models for Semantic Segmentation.](https://dblp.org/rec/journals/pami/LinSH018) [metadata conflict retained]
+- 2018: [Fast Neural Architecture Search of Compact Semantic Segmentation Models via Auxiliary Cells.](https://dblp.org/rec/journals/corr/abs-1810-10804)
+- 2018: [HCVRD: A Benchmark for Large-Scale Human-Centered Visual Relationship Detection.](https://dblp.org/rec/conf/aaai/ZhuangWSRH18)
+- 2018: [Joint Learning of Set Cardinality and State Distribution.](https://dblp.org/rec/conf/aaai/RezatofighiMSD018)
+- 2018: [Just-in-Time Reconstruction: Inpainting Sparse Maps Using Single View Depth Predictors as Priors.](https://dblp.org/rec/conf/icra/WeerasekeraDGD018)
+- 2018: [Just-in-Time Reconstruction: Inpainting Sparse Maps using Single View Depth Predictors as Priors.](https://dblp.org/rec/journals/corr/abs-1805-04239)
+- 2018: [Learning Deeply Supervised Good Features to Match for Dense Monocular Reconstruction.](https://dblp.org/rec/conf/accv/WeerasekeraGL018) [metadata conflict retained]
+- 2018: [LieNet: Real-time Monocular Object Instance 6D Pose Estimation.](https://dblp.org/rec/conf/bmvc/DoPC018)
+- 2018: [Light-Weight RefineNet for Real-Time Semantic Segmentation](https://doi.org/10.48550/arxiv.1810.03272)
+- 2018: [Light-Weight RefineNet for Real-Time Semantic Segmentation.](https://dblp.org/rec/conf/bmvc/NekrasovS018)
+- 2018: [MatchBench: An Evaluation of Feature Matchers](https://doi.org/10.48550/arxiv.1808.02267)
+- 2018: [MatchBench: An Evaluation of Feature Matchers.](https://dblp.org/rec/journals/corr/abs-1808-02267)
+- 2018: [Model Agnostic Saliency for Weakly Supervised Lesion Detection from Breast DCE-MRI.](https://dblp.org/rec/journals/corr/abs-1807-07784)
+- 2018: [Multi-Task Structure-Aware Context Modeling for Robust Keypoint-Based Object Tracking](https://doi.org/10.1109/tpami.2018.2818132) [metadata conflict retained]
+- 2018: [Multi-modal Cycle-Consistent Generalized Zero-Shot Learning.](https://dblp.org/rec/conf/eccv/FelixKRC18)
+- 2018: [Multi-modal Cycle-consistent Generalized Zero-Shot Learning](https://doi.org/10.48550/arxiv.1808.00136)
+- 2018: [Multi-modal Cycle-consistent Generalized Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-1808-00136)
+- 2018: [Object Captioning and Retrieval with Natural Language.](https://dblp.org/rec/journals/corr/abs-1803-06152)
+- 2018: [Optimizable Object Reconstruction from a Single View.](https://dblp.org/rec/journals/corr/abs-1811-11921)
+- 2018: [Parallel Attention: A Unified Framework for Visual Object Discovery Through Dialogs and Queries.](https://dblp.org/rec/conf/cvpr/ZhuangWS0H18)
+- 2018: [Practical Visual Localization for Autonomous Driving: Why Not Filter?](https://dblp.org/rec/journals/corr/abs-1811-08063)
+- 2018: [Pre and Post-hoc Diagnosis and Interpretation of Malignancy from Breast DCE-MRI.](https://dblp.org/rec/journals/corr/abs-1809-09404)
+- 2018: [Real-Time Joint Semantic Segmentation and Depth Estimation Using Asymmetric Annotations.](https://dblp.org/rec/journals/corr/abs-1809-04766)
+- 2018: [Real-Time Monocular Object-Model Aware Sparse SLAM.](https://dblp.org/rec/journals/corr/abs-1809-09149)
+- 2018: [Scalable Deep k-Subspace Clustering.](https://dblp.org/rec/conf/accv/ZhangJHH018) [metadata conflict retained]
+- 2018: [Scalable Deep k-Subspace Clustering.](https://dblp.org/rec/journals/corr/abs-1811-01045)
+- 2018: [SceneCut: Joint Geometric and Object Segmentation for Indoor Scenes.](https://dblp.org/rec/conf/icra/PhamDS018)
+- 2018: [Semantic Segmentation from Limited Training Data.](https://dblp.org/rec/conf/icra/MilanPVMTLEGGHK18)
+- 2018: [Single-view Object Shape Reconstruction Using Deep Shape Prior and Silhouette](https://doi.org/10.48550/arxiv.1811.11921)
+- 2018: [Structure Aware SLAM Using Quadrics and Planes.](https://dblp.org/rec/conf/accv/HosseinzadehLPS18) [metadata conflict retained]
+- 2018: [Structure Aware SLAM using Quadrics and Planes](https://doi.org/10.48550/arxiv.1804.09111)
+- 2018: [Structured Binary Neural Networks for Accurate Image Classification and Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-1811-10413)
+- 2018: [Towards Effective Low-Bitwidth Convolutional Neural Networks.](https://dblp.org/rec/conf/cvpr/ZhuangSTL018)
+- 2018: [Towards Semantic SLAM: Points, Planes and Objects.](https://dblp.org/rec/journals/corr/abs-1804-09111)
+- 2018: [Training Compact Neural Networks with Binary Weights and Low Precision Activations](https://doi.org/10.48550/arxiv.1808.02631)
+- 2018: [Training Compact Neural Networks with Binary Weights and Low Precision Activations.](https://dblp.org/rec/journals/corr/abs-1808-02631)
+- 2018: [Training Medical Image Analysis Systems like Radiologists.](https://dblp.org/rec/conf/miccai/MaicasBNRC18)
+- 2018: [Training Medical Image Analysis Systems like Radiologists.](https://dblp.org/rec/journals/corr/abs-1805-10884)
+- 2018: [Unsupervised Learning of Monocular Depth Estimation and Visual Odometry With Deep Feature Reconstruction.](https://dblp.org/rec/conf/cvpr/ZhanGWLA018)
+- 2018: [Unsupervised Learning of Monocular Depth Estimation and Visual Odometry with Deep Feature Reconstruction.](https://dblp.org/rec/journals/corr/abs-1803-03893)
+- 2018: [Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments.](https://dblp.org/rec/conf/cvpr/AndersonWTB0S0G18)
+- 2018: [Visual Question Answering With Memory-Augmented Networks.](https://dblp.org/rec/conf/cvpr/0004SDW0H018)
+- 2017: ["Maximizing Rigidity" Revisited: A Convex Programming Approach for Generic 3D Shape Reconstruction from Multiple Perspective Views.](https://dblp.org/rec/conf/iccv/JiLD017)
+- 2017: ["Maximizing rigidity" revisited: a convex programming approach for generic 3D shape reconstruction from multiple perspective views.](https://dblp.org/rec/journals/corr/JiLDR17)
+- 2017: [A Bayesian Data Augmentation Approach for Learning Deep Models](https://doi.org/10.48550/arxiv.1710.10564)
+- 2017: [A Bayesian Data Augmentation Approach for Learning Deep Models.](https://dblp.org/rec/conf/nips/TranPCP017)
+- 2017: [A Branch-and-Bound Algorithm for Checkerboard Extraction in Camera-Laser Calibration.](https://dblp.org/rec/journals/corr/KhosravianCR17)
+- 2017: [A Discrete-Time Attitude Observer on SO(3) for Vision and GPS Fusion.](https://dblp.org/rec/journals/corr/KhosravianCRM17)
+- 2017: [A branch-and-bound algorithm for checkerboard extraction in camera-laser calibration.](https://dblp.org/rec/conf/icra/KhosravianC017)
+- 2017: [A discrete-time attitude observer on SO(3) for vision and GPS fusion.](https://dblp.org/rec/conf/icra/KhosravianC0M17)
+- 2017: [Addressing Challenging Place Recognition Tasks using Generative Adversarial Networks.](https://dblp.org/rec/journals/corr/abs-1709-08810)
+- 2017: [AffordanceNet: An End-to-End Deep Learning Approach for Object Affordance Detection.](https://dblp.org/rec/journals/corr/abs-1709-07326)
+- 2017: [Are You Talking to Me? Reasoned Visual Dialog Generation through Adversarial Learning.](https://dblp.org/rec/journals/corr/abs-1711-07613)
+- 2017: [Attend in Groups: A Weakly-Supervised Deep Learning Framework for Learning from Web Data.](https://dblp.org/rec/conf/cvpr/ZhuangLLSR17)
+- 2017: [Auxiliary tasks to improve trip hazard affordance detection on construction sites](https://openalex.org/W3033581747)
+- 2017: [Care about you: towards large-scale human-centric visual relationship detection](https://doi.org/10.48550/arxiv.1705.09892)
+- 2017: [Care about you: towards large-scale human-centric visual relationship detection.](https://dblp.org/rec/journals/corr/ZhuangWSRH17)
+- 2017: [Cartman: Cartesian Manipulator for Warehouse Automation in Cluttered Environments.](https://dblp.org/rec/journals/corr/abs-1710-00967)
+- 2017: [Cartman: The low-cost Cartesian Manipulator that won the Amazon Robotics Challenge.](https://dblp.org/rec/journals/corr/abs-1709-06283)
+- 2017: [Data-Driven Approximations to NP-Hard Problems.](https://dblp.org/rec/conf/aaai/MilanRGD017)
+- 2017: [Deep Learning Features at Scale for Visual Place Recognition.](https://dblp.org/rec/journals/corr/ChenJSULS0M17)
+- 2017: [Deep Reinforcement Learning for Active Breast Lesion Detection from DCE-MRI.](https://dblp.org/rec/conf/miccai/MaicasCBNR17)
+- 2017: [Deep Subspace Clustering Networks](https://doi.org/10.48550/arxiv.1709.02508)
+- 2017: [Deep Subspace Clustering Networks.](https://dblp.org/rec/conf/nips/JiZLSR17)
+- 2017: [Deep learning features at scale for visual place recognition.](https://dblp.org/rec/conf/icra/ChenJSULSRM17)
+- 2017: [Deep learning for 2D scan matching and loop closure.](https://dblp.org/rec/conf/iros/LiZCRL17)
+- 2017: [DeepSetNet: Predicting Sets with Deep Neural Networks.](https://dblp.org/rec/conf/iccv/RezatofighiGMAD17)
+- 2017: [Dense 3D Face Correspondence](https://doi.org/10.1109/tpami.2017.2725279) [metadata conflict retained]
+- 2017: [Dense monocular reconstruction using surface normals.](https://dblp.org/rec/conf/icra/WeerasekeraLGR17)
+- 2017: [Design of a Multi-Modal End-Effector and Grasping System: How Integrated Design helped win the Amazon Robotics Challenge](https://doi.org/10.48550/arxiv.1710.01439)
+- 2017: [Design of a Multi-Modal End-Effector and Grasping System: How Integrated Design helped win the Amazon Robotics Challenge.](https://dblp.org/rec/journals/corr/abs-1710-01439)
+- 2017: [Exploring Context with Deep Structured Models for Semantic Segmentation](https://doi.org/10.1109/tpami.2017.2708714) [metadata conflict retained]
+- 2017: [From Motion Blur to Motion Flow: A Deep Learning Solution for Removing Heterogeneous Motion Blur.](https://dblp.org/rec/conf/cvpr/GongYLZRSHS17)
+- 2017: [Joint Learning of Set Cardinality and State Distribution](https://doi.org/10.48550/arxiv.1709.04093)
+- 2017: [Joint Learning of Set Cardinality and State Distribution.](https://dblp.org/rec/journals/corr/abs-1709-04093)
+- 2017: [Learning Deeply Supervised Visual Descriptors for Dense Monocular Reconstruction.](https://dblp.org/rec/journals/corr/abs-1711-05919)
+- 2017: [Learning Multi-level Region Consistency with Dense Multi-label Networks for Semantic Segmentation.](https://dblp.org/rec/conf/ijcai/ShenLS017)
+- 2017: [Learning Multi-level Region Consistency with Dense Multi-label Networks for Semantic Segmentation.](https://dblp.org/rec/journals/corr/ShenLSR17)
+- 2017: [Low-Rank Kernel Subspace Clustering.](https://dblp.org/rec/journals/corr/JiRGLS17)
+- 2017: [Meaningful maps with object-oriented semantic mapping.](https://dblp.org/rec/conf/iros/SunderhaufPLM017)
+- 2017: [Multi-Object Model-Free Tracking with Joint Appearance and Motion Inference.](https://dblp.org/rec/conf/dicta/LiuYR0S17)
+- 2017: [Online Multi-Target Tracking Using Recurrent Neural Networks](https://openalex.org/W2963063317)
+- 2017: [Online Multi-Target Tracking Using Recurrent Neural Networks.](https://dblp.org/rec/conf/aaai/MilanRD0S17)
+- 2017: [Parallel Attention: A Unified Framework for Visual Object Discovery through Dialogs and Queries.](https://dblp.org/rec/journals/corr/abs-1711-06370)
+- 2017: [RRD-SLAM: Radial-distorted rolling-shutter direct SLAM.](https://dblp.org/rec/conf/icra/KimL017)
+- 2017: [Real-Time Tracking of Single and Multiple Objects from Depth-Colour Imagery Using 3D Signed Distance Functions.](https://dblp.org/rec/journals/ijcv/RenPKRM17)
+- 2017: [RefineNet: Multi-path Refinement Networks for High-Resolution Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/LinMSR17)
+- 2017: [Scaling CNNs for High Resolution Volumetric Reconstruction from a Single Image.](https://dblp.org/rec/conf/iccvw/JohnstonGCR17)
+- 2017: [SceneCut: Joint Geometric and Object Segmentation for Indoor Scenes.](https://dblp.org/rec/journals/corr/abs-1709-07158)
+- 2017: [Semantic Segmentation from Limited Training Data.](https://dblp.org/rec/journals/corr/abs-1709-07665)
+- 2017: [Smart Mining for Deep Metric Learning.](https://dblp.org/rec/conf/iccv/HarwoodGCRD17)
+- 2017: [Smart Mining for Deep Metric Learning.](https://dblp.org/rec/journals/corr/KumarHC0D17)
+- 2017: [Towards Context-Aware Interaction Recognition for Visual Relationship Detection.](https://dblp.org/rec/conf/iccv/ZhuangLS017)
+- 2017: [Towards Context-aware Interaction Recognition.](https://dblp.org/rec/journals/corr/ZhuangLS017)
+- 2017: [Towards Effective Low-bitwidth Convolutional Neural Networks.](https://dblp.org/rec/journals/corr/abs-1711-00205)
+- 2017: [Tracking the Trackers: An Analysis of the State of the Art in Multiple Object Tracking](https://doi.org/10.48550/arxiv.1704.02781)
+- 2017: [Tracking the Trackers: An Analysis of the State of the Art in Multiple Object Tracking.](https://dblp.org/rec/journals/corr/Leal-TaixeMSC0R17)
+- 2017: [Vision-and-Language Navigation: Interpreting visually-grounded navigation instructions in real environments.](https://dblp.org/rec/journals/corr/abs-1711-07280)
+- 2017: [Weakly Supervised Semantic Segmentation Based on Co-segmentation](https://doi.org/10.5244/c.31.17)
+- 2017: [Weakly Supervised Semantic Segmentation Based on Co-segmentation.](https://dblp.org/rec/conf/bmvc/ShenLLS017)
+- 2016: [12th Asian conference on computer vision.](https://dblp.org/rec/journals/cviu/Reid16)
+- 2016: [Attend in groups: a weakly-supervised deep learning framework for learning from web data.](https://dblp.org/rec/journals/corr/ZhuangLLSR16)
+- 2016: [DeepSetNet: Predicting Sets with Deep Neural Networks.](https://dblp.org/rec/journals/corr/RezatofighiGMAD16)
+- 2016: [Direct semi-dense SLAM for rolling shutter cameras.](https://dblp.org/rec/conf/icra/KimCR16)
+- 2016: [Efficient Piecewise Training of Deep Structured Models for Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/LinSHR16)
+- 2016: [Efficient Point Process Inference for Large-Scale Object Detection.](https://dblp.org/rec/conf/cvpr/PhamR0C16)
+- 2016: [Exploiting Temporal Information for DCNN-Based Fine-Grained Object Classification.](https://dblp.org/rec/conf/dicta/GeMSWLRC16)
+- 2016: [Exploiting Temporal Information for DCNN-based Fine-Grained Object Classification.](https://dblp.org/rec/journals/corr/GeMSWLRC16)
+- 2016: [Exploring Context with Deep Structured models for Semantic Segmentation.](https://dblp.org/rec/journals/corr/LinSHR16)
+- 2016: [Fast Training of Triplet-Based Deep Binary Embedding Networks.](https://dblp.org/rec/conf/cvpr/ZhuangLSR16)
+- 2016: [Fast Training of Triplet-based Deep Binary Embedding Networks.](https://dblp.org/rec/journals/corr/ZhuangLSR16)
+- 2016: [From Motion Blur to Motion Flow: a Deep Learning Solution for Removing Heterogeneous Motion Blur.](https://dblp.org/rec/journals/corr/Gong0LZ0SHS16)
+- 2016: [Geometrically consistent plane extraction for dense indoor 3D maps segmentation.](https://dblp.org/rec/conf/iros/PhamERW16)
+- 2016: [Joint Probabilistic Matching Using m-Best Solutions.](https://dblp.org/rec/conf/cvpr/RezatofighiMZSD16)
+- 2016: [Learning Depth from Single Monocular Images Using Deep Convolutional Neural Fields.](https://dblp.org/rec/journals/pami/LiuSL016)
+- 2016: [Learning Local Image Descriptors with Deep Siamese and Triplet Convolutional Networks by Minimizing Global Loss Functions.](https://dblp.org/rec/conf/cvpr/GC016)
+- 2016: [MOT16: A Benchmark for Multi-Object Tracking](https://doi.org/10.48550/arxiv.1603.00831)
+- 2016: [MOT16: A Benchmark for Multi-Object Tracking.](https://dblp.org/rec/journals/corr/MilanL0RS16)
+- 2016: [Meaningful Maps - Object-Oriented Semantic Mapping.](https://dblp.org/rec/journals/corr/SunderhaufPLM016)
+- 2016: [Measuring the performance of single image depth estimation methods.](https://dblp.org/rec/conf/iros/CadenaL016)
+- 2016: [Multi-modal Auto-Encoders as Joint Estimators for Robotics Scene Understanding.](https://dblp.org/rec/conf/rss/CadenaDR16)
+- 2016: [Non-linear Dimensionality Regularizer for Solving Inverse Problems](https://doi.org/10.48550/arxiv.1603.05015)
+- 2016: [Non-linear Dimensionality Regularizer for Solving Inverse Problems.](https://dblp.org/rec/journals/corr/GargER16)
+- 2016: [Online Multi-target Tracking using Recurrent Neural Networks.](https://dblp.org/rec/journals/corr/MilanRDSR16)
+- 2016: [Online unsupervised feature learning for visual tracking.](https://dblp.org/rec/journals/ivc/LiuSRH16)
+- 2016: [Past, Present, and Future of Simultaneous Localization and Mapping: Toward the Robust-Perception Age.](https://dblp.org/rec/journals/trob/CadenaCCLSN0L16)
+- 2016: [RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation.](https://dblp.org/rec/journals/corr/LinMS016)
+- 2016: [Simultaneous Localization And Mapping: Present, Future, and the Robust-Perception Age.](https://dblp.org/rec/journals/corr/CadenaCCLSN0L16)
+- 2016: [Unsupervised CNN for Single View Depth Estimation: Geometry to the Rescue.](https://dblp.org/rec/conf/eccv/GargKC016)
+- 2016: [Unsupervised CNN for Single View Depth Estimation: Geometry to the Rescue.](https://dblp.org/rec/journals/corr/GargBR16)

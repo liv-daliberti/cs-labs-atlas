@@ -1,0 +1,138 @@
+# Lingqi Yan
+
+Canonical PI: Lingqi Yan.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://lingqiyan.github.io/](https://lingqiyan.github.io/).
+
+- 2026: [A Multi-Scale Yarn Appearance Model with Fiber Details.](https://dblp.org/rec/journals/cvm/KhattarZAPDYM26)
+- 2026: [A Real-time, Multiscale and Procedural Feather Appearance Model.](https://dblp.org/rec/journals/tog/ChenCWMYWZ26) [native school attribution held]
+- 2026: [A Texture-Free Multi-Scale Model for Surface-Based Rendering of Knitted Fabrics.](https://dblp.org/rec/journals/cgf/KhattarAYM26) [native school attribution held]
+- 2026: [Asiagraphics Workshop on Neural Graphics Processing](https://doi.org/10.1145/3799828.3811421) [native school attribution held]
+- 2026: [Bounding Stratified Bernoulli Impulses for Ray Marching Gaussian Process Implicit Surfaces.](https://dblp.org/rec/journals/tog/ChenFYZGZG26) [native school attribution held]
+- 2026: [Curvature-Aware Multi-Scale Gaussian Appearance Model for Fabric Flyaways](https://doi.org/10.1145/3829340.3842342)
+- 2026: [Efficient Fur and Hair Multiple Scattering Using Volumetric Approximation.](https://dblp.org/rec/journals/tog/HuZLZWGGY26) [native school attribution held]
+- 2026: [Fiber-level Woven Fabric Capture from a Single Microscopic Image](https://doi.org/10.1145/3816036) [native school attribution held]
+- 2026: [Generalized Spherical Harmonics Products using Spherical Grids.](https://dblp.org/rec/journals/tog/AnWXYX26) [native school attribution held]
+- 2026: [Macrofacet Theory for Gaussian Process Statistical Surfaces](https://doi.org/10.1145/3842571)
+- 2026: [Macrofacet Theory for Gaussian Process Statistical Surfaces.](https://dblp.org/rec/journals/corr/abs-2603-00280)
+- 2026: [Neural Image Space Tessellation effect](https://doi.org/10.48550/arxiv.2602.23754) [metadata conflict retained] [native school attribution held]
+- 2026: [Neural Image Space Tessellation.](https://dblp.org/rec/journals/corr/abs-2602-23754) [metadata conflict retained]
+- 2026: [Real-Time Neural Materials on Mobile VR.](https://dblp.org/rec/journals/cgf/XuZLCYM26) [native school attribution held]
+- 2026: [Spatial Multiple Importance Sampling for Real-Time Irradiance Probes.](https://dblp.org/rec/journals/tvcg/ChenZYH26) [native school attribution held]
+- 2026: [Unified Gaussian Primitives for Scene Representation and Rendering](https://doi.org/10.1145/3829352) [native school attribution held]
+- 2025: [A Texture-Free Practical Model for Realistic Surface-Based Rendering of Woven Fabrics.](https://dblp.org/rec/journals/cgf/KhattarZYM25)
+- 2025: [Appearance-Preserving Scene Aggregation for Level-of-Detail Rendering.](https://dblp.org/rec/journals/tog/ZhouHRSY25)
+- 2025: [Automatic Reconstruction of Woven Cloth from a Single Close-up Image.](https://dblp.org/rec/journals/cgf/WuKZPYM25) [native school attribution held]
+- 2025: [BRDF Importance Baking: A Lightweight Neural Solution to Importance Sampling General Parametric BRDFs](https://doi.org/10.1111/cgf.70286)
+- 2025: [Bernstein Bounds for Caustics.](https://dblp.org/rec/journals/tog/FanWWLGYGG25)
+- 2025: [Bernstein Bounds for Caustics.](https://dblp.org/rec/journals/corr/abs-2504-19163)
+- 2025: [Improving Angular Parameterization for Compact Neural Materials.](https://dblp.org/rec/conf/siggrapha/XuL0ZM25) [native school attribution held]
+- 2025: [Lightweight, Edge-Aware, and Temporally Consistent Supersampling for Mobile Real-Time Rendering.](https://dblp.org/rec/journals/tog/YangJZZQLYWYJ25) [native school attribution held]
+- 2025: [Monocular Online Reconstruction with Enhanced Detail Preservation.](https://dblp.org/rec/conf/siggraph/WuLZFL0RN025)
+- 2025: [Monocular Online Reconstruction with Enhanced Detail Preservation.](https://dblp.org/rec/journals/corr/abs-2505-07887)
+- 2025: [Multiple Importance Reweighting for Path Guiding.](https://dblp.org/rec/journals/tog/FanWZYGG25)
+- 2025: [ReSTIR PG: Path Guiding with Spatiotemporally Resampled Paths.](https://dblp.org/rec/conf/siggrapha/00050WWR0L25)
+- 2025: [Real-time Level-of-detail Strand-based Rendering.](https://dblp.org/rec/journals/cgf/HuangZLZYW25)
+- 2025: [Research on Behavior Modeling of Computer Generated Forces Based on Improved DDQN](https://doi.org/10.1109/cisat66811.2025.11181718)
+- 2025: [Towards Comprehensive Neural Materials: Dynamic Structure-Preserving Synthesis with Accurate Silhouette at Instant Inference Speed.](https://dblp.org/rec/conf/siggraph/XuCL0WM025)
+- 2024: [A Dynamic By-example BTF Synthesis Scheme.](https://dblp.org/rec/conf/siggrapha/XuM0Y24)
+- 2024: [A Dynamic By-example BTF Synthesis Scheme.](https://dblp.org/rec/journals/corr/abs-2405-14025)
+- 2024: [A Generalized Ray Formulation For Wave-Optical Light Transport.](https://dblp.org/rec/journals/tog/SteinbergRBdYP24)
+- 2024: [A Multi-scale Yarn Appearance Model with Fiber Details.](https://dblp.org/rec/journals/corr/abs-2401-12724)
+- 2024: [A Realistic Multi-scale Surface-based Cloth Appearance Model.](https://dblp.org/rec/conf/siggraph/ZhuHBAJYC24)
+- 2024: [Efficient Scene Appearance Aggregation for Level-of-Detail Rendering.](https://dblp.org/rec/journals/corr/abs-2409-03761)
+- 2024: [Efficient participating media rendering with differentiable regularization.](https://dblp.org/rec/journals/cvm/WuWHZJY24)
+- 2024: [Fiber-level Woven Fabric Capture from a Single Photo.](https://dblp.org/rec/journals/corr/abs-2409-06368)
+- 2024: [Filtering-Based Reconstruction for Gradient-Domain Rendering.](https://dblp.org/rec/conf/siggrapha/YanZY024)
+- 2024: [GFFE: G-buffer Free Frame Extrapolation for Low-latency Real-time Rendering.](https://dblp.org/rec/journals/tog/WuVSPKKY24)
+- 2024: [GFFE: G-buffer Free Frame Extrapolation for Low-latency Real-time Rendering.](https://dblp.org/rec/journals/corr/abs-2406-18551)
+- 2024: [GPU Coroutines for Flexible Splitting and Scheduling of Rendering Tasks.](https://dblp.org/rec/journals/tog/ZhengCSYX24)
+- 2024: [Mob-FGSR: Frame Generation and Super Resolution for Mobile Real-Time Rendering.](https://dblp.org/rec/conf/siggraph/YangZZQLYXY024)
+- 2024: [NU-NeRF: Neural Reconstruction of Nested Transparent Objects with Uncontrolled Capture Environment.](https://dblp.org/rec/journals/tog/SunWYG24)
+- 2024: [Precomputed Dynamic Appearance Synthesis and Rendering.](https://dblp.org/rec/conf/rt/BaiH024)
+- 2024: [RGB↔X: Image decomposition and synthesis using material- and lighting-aware diffusion models.](https://dblp.org/rec/conf/siggraph/0005DGHHLYH24)
+- 2024: [RGB↔X: Image decomposition and synthesis using material- and lighting-aware diffusion models.](https://dblp.org/rec/journals/corr/abs-2405-00666)
+- 2024: [Real-time Level-of-Detail Strand-based Hair Rendering.](https://dblp.org/rec/journals/corr/abs-2405-10565)
+- 2024: [Recent Advances in 3D Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2403-11134)
+- 2024: [Recent advances in 3D Gaussian splatting.](https://dblp.org/rec/journals/cvm/WuYZYCYG24)
+- 2024: [Specular Polynomials.](https://dblp.org/rec/journals/tog/FanGWXZZCHGY24)
+- 2024: [Specular Polynomials.](https://dblp.org/rec/journals/corr/abs-2405-13409)
+- 2024: [Unified Gaussian Primitives for Scene Representation and Rendering.](https://dblp.org/rec/journals/corr/abs-2406-09733)
+- 2023: [A Generalized Ray Formulation For Wave-Optics Rendering.](https://dblp.org/rec/journals/corr/abs-2303-15762)
+- 2023: [A Realistic Surface-based Cloth Rendering Model.](https://dblp.org/rec/conf/siggraph/ZhuJAYC23)
+- 2023: [Deep Real-time Volumetric Rendering Using Multi-feature Fusion.](https://dblp.org/rec/conf/siggraph/HuY0YW023)
+- 2023: [Efficient Specular Glints Rendering With Differentiable Regularization.](https://dblp.org/rec/journals/tvcg/FanWWHYY23) [metadata conflict retained]
+- 2023: [Extended Path Space Manifolds for Physically Based Differentiable Rendering.](https://dblp.org/rec/conf/siggrapha/XingHL0023)
+- 2023: [ExtraSS: A Framework for Joint Spatial Super Sampling and Frame Extrapolation.](https://dblp.org/rec/conf/siggrapha/WuK0VJK023)
+- 2023: [Manifold Path Guiding for Importance Sampling Specular Chains.](https://dblp.org/rec/journals/tog/FanHGZGY23)
+- 2023: [Manifold Path Guiding for Importance Sampling Specular Chains.](https://dblp.org/rec/journals/corr/abs-2311-12818)
+- 2023: [MetaLayer: A Meta-Learned BSDF Model for Layered Materials.](https://dblp.org/rec/journals/tog/GuoLHWLGY23)
+- 2023: [Multiple-bounce Smith Microfacet BRDFs using the Invariance Principle.](https://dblp.org/rec/conf/siggrapha/CuiPYZYW23)
+- 2023: [Multiple-bounce Smith Microfacet BRDFs: A Height-free Formulation using the Invariance Principle.](https://dblp.org/rec/journals/corr/abs-2302-03408)
+- 2023: [Neural Biplane Representation for BTF Rendering and Acquisition.](https://dblp.org/rec/conf/siggraph/Fan0H0Y23)
+- 2023: [Neural Prefiltering for Correlation-Aware Levels of Detail.](https://dblp.org/rec/journals/tog/WeierZKYS23)
+- 2023: [Ray-aligned Occupancy Map Array for Fast Approximate Ray Tracing.](https://dblp.org/rec/journals/cgf/ZengXWWY23)
+- 2023: [SpongeCake: A Layered Microflake Surface Appearance Model.](https://dblp.org/rec/journals/tog/WangJHY23) [metadata conflict retained]
+- 2022: [A survey on rendering homogeneous participating media.](https://dblp.org/rec/journals/cvm/WuWY22) [metadata conflict retained]
+- 2022: [BSDF Importance Baking: A Lightweight Neural Solution to Importance Sampling Parametric BSDFs.](https://dblp.org/rec/journals/corr/abs-2210-13681)
+- 2022: [Constant-Cost Spatio-Angular Prefiltering of Glinty Appearance Using Tensor Decomposition.](https://dblp.org/rec/journals/tog/DengLWYMHY22)
+- 2022: [Differentiable Rendering Using RGBXY Derivatives and Optimal Transport.](https://dblp.org/rec/journals/tog/XingLYHQX22)
+- 2022: [Efficient Light Probes for Real-Time Global Illumination.](https://dblp.org/rec/journals/tog/GuoZSFTGY22)
+- 2022: [Efficient Specular Glints Rendering With Differentiable Regularization](https://doi.org/10.1109/tvcg.2022.3144479) [metadata conflict retained]
+- 2022: [Lightweight Bilateral Convolutional Neural Networks for Interactive Single-Bounce Diffuse Indirect Illumination.](https://dblp.org/rec/journals/tvcg/XinZXY22) [metadata conflict retained]
+- 2022: [Lightweight Neural Basis Functions for All-Frequency Shading.](https://dblp.org/rec/conf/siggrapha/XuZW0Y22)
+- 2022: [Neural Layered BRDFs.](https://dblp.org/rec/conf/siggraph/Fan0HYY22)
+- 2022: [Position-free multiple-bounce computations for smith microfacet BSDFs.](https://dblp.org/rec/journals/tog/WangJFYHY22)
+- 2022: [Practical level-of-detail aggregation of fur appearance.](https://dblp.org/rec/journals/tog/ZhuZWXY22)
+- 2022: [Real-Time Microstructure Rendering with MIP-Mapped Normal Map Samples.](https://dblp.org/rec/journals/cgf/TanZXMWY22)
+- 2022: [Recent advances in glinty appearance rendering.](https://dblp.org/rec/journals/cvm/ZhuZXM0Y22)
+- 2022: [Rendering discrete participating media using geometrical optics approximation.](https://dblp.org/rec/journals/cvm/GuoHCLGY22)
+- 2022: [Rendering of Subjective Speckle Formed by Rough Statistical Surfaces.](https://dblp.org/rec/journals/tog/SteinbergY22)
+- 2022: [SpongeCake: A Layered Microflake Surface Appearance Model](https://doi.org/10.1145/3546940) [metadata conflict retained]
+- 2022: [Towards practical physical-optics rendering.](https://dblp.org/rec/journals/tog/SteinbergSY22)
+- 2022: [Unbiased Caustics Rendering Guided by Representative Specular Paths.](https://dblp.org/rec/conf/siggrapha/Li0T0HY22)
+- 2022: [Woven Fabric Capture from a Single Photo.](https://dblp.org/rec/conf/siggrapha/Jin0H0MY22)
+- 2021: [A generic framework for physical light transport.](https://dblp.org/rec/journals/tog/SteinbergY21)
+- 2021: [A survey on rendering homogeneous participating media](https://doi.org/10.1007/s41095-021-0249-1) [metadata conflict retained]
+- 2021: [Constant-Cost Spatio-Angular Prefiltering of Glinty Appearance Using Tensor Decomposition.](https://dblp.org/rec/journals/corr/abs-2109-14807)
+- 2021: [Ensemble denoising for Monte Carlo renderings.](https://dblp.org/rec/journals/tog/ZhengZXY21)
+- 2021: [ExtraNet: real-time extrapolated rendering for low-latency temporal supersampling.](https://dblp.org/rec/journals/tog/GuoFLMGLY21)
+- 2021: [Fast and accurate spherical harmonics products.](https://dblp.org/rec/journals/tog/XinZAYXHY21)
+- 2021: [Foveated Photon Mapping.](https://dblp.org/rec/journals/tvcg/ShiWWY21)
+- 2021: [Highlight-aware two-stream network for single-image SVBRDF acquisition.](https://dblp.org/rec/journals/tog/0001LTCWGY21)
+- 2021: [Neural BRDFs: Representation and Operations](https://doi.org/10.48550/arxiv.2111.03797)
+- 2021: [Neural BRDFs: Representation and Operations.](https://dblp.org/rec/journals/corr/abs-2111-03797)
+- 2021: [Neural complex luminaires: representation and rendering.](https://dblp.org/rec/journals/tog/ZhuBXBV0SHY21)
+- 2021: [Path-based Monte Carlo Denoising Using a Three-Scale Neural Network.](https://dblp.org/rec/journals/cgf/Lin000Y21) [metadata conflict retained]
+- 2021: [Physical light-matter interaction in hermite-gauss space.](https://dblp.org/rec/journals/tog/SteinbergY21a)
+- 2021: [Position-free Multiple-bounce Computations for Smith Microfacet BSDFs.](https://dblp.org/rec/journals/corr/abs-2109-14398)
+- 2021: [Realistic Rendering in "Details".](https://dblp.org/rec/journals/cga/YanF21)
+- 2021: [Rendering Discrete Participating Media with Geometrical Optics Approximation.](https://dblp.org/rec/journals/corr/abs-2102-12285)
+- 2021: [SpongeCake: A Layered Microflake Surface Appearance Model.](https://dblp.org/rec/journals/corr/abs-2110-07145)
+- 2021: [Temporally Reliable Motion Vectors for Real-time Ray Tracing.](https://dblp.org/rec/journals/cgf/ZengLYWY21)
+- 2021: [Vectorization for Fast, Analytic, and Differentiable Visibility.](https://dblp.org/rec/journals/tog/ZhouWRY21)
+- 2021: [Volumetric appearance stylization with stylizing kernel prediction network.](https://dblp.org/rec/journals/tog/0001LZLH0Y21)
+- 2020: [A Bayesian Inference Framework for Procedural Material Parameter Estimation.](https://dblp.org/rec/journals/cgf/GuoHYZ20)
+- 2020: [Example-Based Microstructure Rendering with Constant Storage.](https://dblp.org/rec/journals/tog/WangHHY20)
+- 2020: [Foveated Instant Radiosity.](https://dblp.org/rec/conf/ismar/WangLSYL20)
+- 2020: [Lightweight Bilateral Convolutional Neural Networks for Interactive Single-Bounce Diffuse Indirect Illumination](https://doi.org/10.1109/tvcg.2020.3023129) [metadata conflict retained]
+- 2020: [Path cuts: efficient rendering of pure specular light transport.](https://dblp.org/rec/journals/tog/0002HY20)
+- 2020: [Path‐based Monte Carlo Denoising Using a Three‐Scale Neural Network](https://doi.org/10.1111/cgf.14194) [metadata conflict retained]
+- 2019: [A Bayesian Inference Framework for Procedural Material Parameter Estimation.](https://dblp.org/rec/journals/corr/abs-1912-01067)
+- 2019: [Accurate appearance preserving prefiltering for rendering displacement-mapped surfaces.](https://dblp.org/rec/journals/tog/WuZYR19)
+- 2019: [Adaptive BRDF-Oriented Multiple Importance Sampling of Many Lights.](https://dblp.org/rec/journals/cgf/LiuXY19)
+- 2019: [Fractional gaussian fields for modeling and rendering of spatially-correlated media.](https://dblp.org/rec/journals/tog/0001CHYGL19)
+- 2019: [GradNet: unsupervised deep screened poisson reconstruction for gradient-domain rendering.](https://dblp.org/rec/journals/tog/GuoLLQHGY19)
+- 2019: [Learning generative models for rendering specular microgeometry.](https://dblp.org/rec/journals/tog/KuznetsovHXYWKM19)
+- 2018: [Rendering specular microgeometry with wave optics.](https://dblp.org/rec/journals/tog/YanHWMR18)
+- 2017: [A BSSRDF model for efficient rendering of fur with global illumination.](https://dblp.org/rec/journals/tog/YanSJR17)
+- 2017: [An efficient and practical near and far field fur reflectance model.](https://dblp.org/rec/journals/tog/YanJR17)
+- 2017: [Antialiasing Complex Global Illumination Effects in Path-Space](https://doi.org/10.1145/3072959.2990495)
+- 2017: [Antialiasing Complex Global Illumination Effects in Path-Space.](https://dblp.org/rec/journals/tog/BelcourYRN17)
+- 2017: [Antialiasing complex global illumination effects in path-space](https://doi.org/10.1145/3072959.3126812)
+- 2017: [Multiple Axis-Aligned Filters for Rendering of Combined Distribution Effects.](https://dblp.org/rec/journals/cgf/WuYKR17)
+- 2016: [Position-normal distributions for efficient rendering of specular microstructure.](https://dblp.org/rec/journals/tog/Marschner16)

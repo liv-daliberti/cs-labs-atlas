@@ -1,0 +1,157 @@
+# Dezhen Song
+
+Canonical PI: Dezhen Song.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://people.engr.tamu.edu/dzsong/index.html](https://people.engr.tamu.edu/dzsong/index.html).
+
+- 2026: [3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning](https://doi.org/10.1109/iros61738.2026.11776079)
+- 2026: [A Unified Multi-Dynamics Framework for Perception-Oriented Modeling in Tendon-Driven Continuum Robots.](https://dblp.org/rec/journals/ral/AlsarrajWSSSWW26) [native school attribution held]
+- 2026: [CSR-Net: Crack-Aware Style Recomposition Network for Airport Runways.](https://dblp.org/rec/conf/icic/LiWLGS26) [native school attribution held]
+- 2026: [Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy.](https://dblp.org/rec/journals/corr/abs-2603-07875) [metadata conflict retained]
+- 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using A Feed-Forward 3D Model](https://doi.org/10.15607/rss.2026.xxii.047)
+- 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using a Feed-Forward 3D Model.](https://dblp.org/rec/journals/corr/abs-2605-17327)
+- 2026: [Energy-efficient precision weed elimination using a quadruped robot](https://doi.org/10.1177/02783649261487695)
+- 2026: [Foundation and Small Models Coordination for Visuomotor Policy Learning](https://doi.org/10.48550/arxiv.2603.07875) [metadata conflict retained]
+- 2026: [Learning Orientation Field for OSM-Guided Autonomous Navigation.](https://dblp.org/rec/journals/jfr/HuangGZGSXK26) [metadata conflict retained]
+- 2026: [Orientation learning and adaptation towards simultaneous incorporation of multiple local constraints](https://doi.org/10.1177/02783649261505480) [native school attribution held]
+- 2026: [Physics-Informed Policy Learning for Floating-Base Robots](https://doi.org/10.1109/iros61738.2026.11776629)
+- 2026: [Safe reinforcement learning with Langevin dynamics for robotics](https://doi.org/10.1016/j.aei.2026.104974) [native school attribution held]
+- 2026: [Super LiDAR Intensity for Robotic Perception.](https://dblp.org/rec/journals/ral/GaoZZZKGSXK26) [native school attribution held]
+- 2026: [UNCLE-Grasp: A Task-Adapted Framework for Uncertainty-Aware Grasping of Leaf-Occluded Strawberries](https://doi.org/10.2139/ssrn.7507408)
+- 2026: [UNCLE-Grasp: Uncertainty-Aware Grasping of Leaf-Occluded Strawberries.](https://dblp.org/rec/journals/corr/abs-2601-14492)
+- 2026: [Virtual In-Hand View Synthesis for Robust Visuomotor Policies](https://doi.org/10.1109/iros61738.2026.11777511)
+- 2025: [3D-CovDiffusion: 3D-Aware Diffusion Policy for Coverage Path Planning.](https://dblp.org/rec/journals/corr/abs-2510-03011)
+- 2025: [A Full-Optical Pretouch Dual-Modal and Dual-Mechanism (PDM2) Sensor for Robotic Grasping.](https://dblp.org/rec/conf/icra/FangYGLSZ25) [native school attribution held]
+- 2025: [A Hybrid Hinge-Beam Continuum Robot with Passive Safety Capping for Real-Time Fatigue Awareness.](https://dblp.org/rec/journals/corr/abs-2509-09404)
+- 2025: [A Miniaturized and Low-Cost Fingertip Optoacoustic Pretouch Sensor for Near-Distance Ranging and Material/Structure Classification](https://doi.org/10.1109/jsen.2025.3613561) [native school attribution held]
+- 2025: [A Point Cloud Completion Approach for the Grasping of Partially Occluded Objects and Its Applications in Robotic Strawberry Harvesting.](https://dblp.org/rec/journals/corr/abs-2506-14066)
+- 2025: [A Unified Multi-Dynamics Framework for Perception-Oriented Modeling in Tendon-Driven Continuum Robots.](https://dblp.org/rec/journals/corr/abs-2511-18088)
+- 2025: [An electromagnetic indirect-driving scanning mirror for wide-field coaxial LiDAR applications](https://doi.org/10.1117/12.3039809)
+- 2025: [AuSoScan: Automatic Scoliosis Assessment by Ultrasound Scanning With Soft Contact Control](https://doi.org/10.1109/tmech.2025.3583041) [native school attribution held]
+- 2025: [Can Large Vision Language Models Read Maps Like a Human?](https://dblp.org/rec/journals/corr/abs-2503-14607)
+- 2025: [Energy Efficient Planning for Repetitive Heterogeneous Tasks in Precision Agriculture.](https://dblp.org/rec/conf/icra/XieGS25) [native school attribution held]
+- 2025: [Energy Efficient Planning for Repetitive Heterogeneous Tasks in Precision Agriculture.](https://dblp.org/rec/journals/corr/abs-2504-03938)
+- 2025: [GPR-OdomNet: Difference and Similarity-Driven Odometry Estimation Network for Ground Penetrating Radar-Based Localization.](https://dblp.org/rec/journals/corr/abs-2511-17457) [native school attribution held]
+- 2025: [GeoAware-VLA: Implicit Geometry Aware Vision-Language-Action Model.](https://dblp.org/rec/journals/corr/abs-2509-14117)
+- 2025: [Ground Penetrating Radar-Assisted Multimodal Robot Odometry Using Subsurface Feature Matrix.](https://dblp.org/rec/conf/ictai/LiGFWLKS25) [native school attribution held]
+- 2025: [Ground Penetrating Radar-Assisted Multimodal Robot Odometry Using Subsurface Feature Matrix.](https://dblp.org/rec/journals/corr/abs-2503-18301)
+- 2025: [Heterogeneous Sensor Fusion and Active Perception for Transparent Object Reconstruction with a PDM2 Sensor and a Camera.](https://dblp.org/rec/conf/icra/GuoXWFZS25) [native school attribution held]
+- 2025: [Imagination at Inference: Synthesizing In-Hand Views for Robust Visuomotor Policy Inference.](https://dblp.org/rec/journals/corr/abs-2509-15717)
+- 2025: [LAVQA: A Latency-Aware Visual Question Answering Framework for Shared Autonomy in Self-Driving Vehicles.](https://dblp.org/rec/journals/corr/abs-2511-11840) [native school attribution held]
+- 2025: [Learning Orientation Field for OSM-Guided Autonomous Navigation.](https://dblp.org/rec/journals/corr/abs-2503-18276)
+- 2025: [Learning Orientation Field for OSM‐Guided Autonomous Navigation](https://doi.org/10.1002/rob.70060) [metadata conflict retained] [native school attribution held]
+- 2025: [Networked, Cloud and Fog Robotics](https://doi.org/10.1007/978-3-319-77270-7_8) [native school attribution held]
+- 2025: [Orientation Learning and Adaptation towards Simultaneous Incorporation of Multiple Local Constraints.](https://dblp.org/rec/journals/corr/abs-2510-07986)
+- 2025: [Simulating Automotive Radar with Lidar and Camera Inputs.](https://dblp.org/rec/conf/iros/SongSYLL25) [native school attribution held]
+- 2025: [Simulating Automotive Radar with Lidar and Camera Inputs.](https://dblp.org/rec/journals/corr/abs-2503-08068)
+- 2025: [SmallPlan: Leverage Small Language Models for Sequential Path Planning with Simulation-Powered, LLM-Guided Distillation.](https://dblp.org/rec/journals/corr/abs-2505-00831)
+- 2025: [Super LiDAR Reflectance for Robotic Perception.](https://dblp.org/rec/journals/corr/abs-2508-10398)
+- 2025: [TESGNN: Temporal Equivariant Scene Graph Neural Networks for Efficient and Robust Multi-View 3D Scene Understanding](https://doi.org/10.48550/arxiv.2411.10509) [metadata conflict retained]
+- 2025: [TESGNN: Temporal Equivariant Scene Graph Neural Networks for Efficient and Robust Multi-View 3D Scene Understanding.](https://dblp.org/rec/journals/tmlr/PhamKNTSH25)
+- 2025: [TIGNet: Text–Image Guided Network for Airport Runway Subsurface Defect Detection](https://doi.org/10.1109/tgrs.2025.3620993) [native school attribution held]
+- 2025: [Towards Safe Imitation Learning via Potential Field-Guided Flow Matching.](https://dblp.org/rec/conf/iros/DingDSRJSN25) [native school attribution held]
+- 2025: [Towards Safe Imitation Learning via Potential Field-Guided Flow Matching.](https://dblp.org/rec/journals/corr/abs-2508-08707)
+- 2024: [AR-Classroom Usability: Implications for UX Research on AR-Enabled Educational Technologies for 3D Matrix Algebra Learning.](https://dblp.org/rec/conf/fie/AguilarQMBLQYSY24)
+- 2024: [AR-Classroom: Integrating Conversational Artificial Intelligence with Augmented Reality Technology for Learning Spatial Transformations and Their Matrix Representation.](https://dblp.org/rec/conf/fie/MonjoreeAQHYTDS24)
+- 2024: [An Electromagnetic Indirect-Driving Scanning Mirror for Wide-Field Coaxial Lidar Applications](https://doi.org/10.1016/j.sna.2024.115941)
+- 2024: [An augmented reality application and experiment for understanding and learning spatial transformation matrices.](https://dblp.org/rec/journals/vr/ShaghaghianBSY24)
+- 2024: [Calibration System and Algorithm Design for a Soft Hinged Micro Scanning Mirror With a Triaxial Hall Effect Sensor.](https://dblp.org/rec/journals/ral/0020DYZS24) [native school attribution held]
+- 2024: [Coupled Active Perception and Manipulation Planning for a Mobile Manipulator in Precision Agriculture Applications.](https://dblp.org/rec/conf/icra/XieH0JBS24) [native school attribution held]
+- 2024: [Dynamic Intrinsic Parameter Rectification Network for Cameras with Optical Image Stabilization in Desktop Augmented Reality Applications.](https://dblp.org/rec/conf/case/Xie0YYS24) [native school attribution held]
+- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Qualitative Analysis of the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/AguilarBSMQMYLSY24) [native school attribution held]
+- 2024: [Learning 3D Matrix Algebra Using Virtual and Physical Manipulatives: Statistical Analysis of Quantitative Data Evaluating the Efficacy of the AR-Classroom.](https://dblp.org/rec/conf/hci/BurteASMQMYLSY24) [native school attribution held]
+- 2024: [Road Boundary Estimation Using Sparse Automotive Radar Inputs.](https://dblp.org/rec/conf/iros/KingeryS24) [native school attribution held]
+- 2024: [Subsurface Feature-based Ground Robot/Vehicle Localization Using a Ground Penetrating Radar.](https://dblp.org/rec/conf/icra/0008GS24) [native school attribution held]
+- 2024: [TESGNN: Temporal Equivariant Scene Graph Neural Networks for Efficient and Robust Multi-View 3D Scene Understanding.](https://dblp.org/rec/journals/corr/abs-2411-10509) [metadata conflict retained]
+- 2024: [Toward Precise Robotic Weed Flaming Using a Mobile Manipulator with a Blowtorch.](https://dblp.org/rec/conf/iros/0020HXJJJBS24) [native school attribution held]
+- 2024: [Toward Precise Robotic Weed Flaming Using a Mobile Manipulator with a Flamethrower.](https://dblp.org/rec/journals/corr/abs-2407-04929)
+- 2023: [A Fingertip Sensor and Algorithms for Pre-touch Distance Ranging and Material Detection in Robotic Grasping.](https://dblp.org/rec/journals/corr/abs-2311-10453)
+- 2023: [A Low-Cost Handheld Photoacoustic (PA) Probe for Rapid and Non-Destructive Detection of Watermelon Ripeness](https://doi.org/10.1109/jsen.2023.3315136)
+- 2023: [A Pretouch Perception Algorithm for Object Material and Structure Mapping to Assist Grasp and Manipulation Using a DMDSM Sensor.](https://dblp.org/rec/conf/iros/GuoXWFZS23)
+- 2023: [AR-Classroom: Augmented Reality Technology for Learning 3D Spatial Transformations and Their Matrix Representation.](https://dblp.org/rec/conf/fie/YehQSABYASMY23)
+- 2023: [AR-Classroom: Investigating User-App-Interactions to Enhance Usability of AR Technology for Learning Two and Three Dimensional Rotations](https://doi.org/10.1007/978-3-031-49212-9_31)
+- 2023: [AR-Classroom: Usability of AR Educational Technology for Learning Rotations Using Three-Dimensional Matrix Algebra.](https://dblp.org/rec/conf/fie/AguilarBYLYQSMY23)
+- 2023: [Calibration System and Algorithm Design for a Soft Hinged Micro Scanning Mirror with a Triaxial Hall Effect Sensor.](https://dblp.org/rec/journals/corr/abs-2311-12778)
+- 2023: [Coupled Active Perception and Manipulation Planning for a Mobile Manipulator in Precision Agriculture Applications.](https://dblp.org/rec/journals/corr/abs-2309-16778)
+- 2023: [DIME-Net: Neural Network-Based Dynamic Intrinsic Parameter Rectification for Cameras with Optical Image Stabilization System.](https://dblp.org/rec/journals/corr/abs-2303-11307)
+- 2023: [Deep learning techniques for in-crop weed recognition in large-scale grain production systems: a review](https://doi.org/10.1007/s11119-023-10073-1)
+- 2023: [Gaussian-Process-Based Control of Underactuated Balance Robots With Guaranteed Performance.](https://dblp.org/rec/journals/trob/ChenYS23) [metadata conflict retained]
+- 2023: [M2FNet: Multimodal Fusion Network for Airport Runway Subsurface Defect Detection Using GPR Data.](https://dblp.org/rec/journals/tgrs/LiWLWGS23)
+- 2023: [On Perpendicular Curve-Based Task Space Trajectory Tracking Control With Incomplete Orientation Constraint.](https://dblp.org/rec/journals/tase/LiXSCSLT23) [metadata conflict retained]
+- 2023: [Road Boundary Estimation Using Sparse Automotive Radar Inputs.](https://dblp.org/rec/journals/corr/abs-2309-08341)
+- 2023: [The Third Generation (G3) Dual-Modal and Dual Sensing Mechanisms (DMDSM) Pretouch Sensor for Robotic Grasping.](https://dblp.org/rec/conf/icra/FangLWGSZ23)
+- 2023: [Vision-Based Camera/Robot Pose Estimation Using Both Semantic and Geometric Features on LEGO Baseplates.](https://dblp.org/rec/conf/case/YehXYS23)
+- 2022: [AggCrack: An Aggregated Attention Model for Robotic Crack Detection in Challenging Airport Runway Environment.](https://dblp.org/rec/conf/case/LiZHGS22)
+- 2022: [Algorithm and System Development for Robotic Micro-Volume Herbicide Spray Towards Precision Weed Management.](https://dblp.org/rec/journals/ral/HuXSTHB22)
+- 2022: [An Augmented Reality Application and User Study for Understanding and Learning Spatial Transformation Matrices.](https://dblp.org/rec/journals/corr/abs-2212-00110)
+- 2022: [Design and Evaluation of an Augmented Reality App for Learning Spatial Transformations and their Mathematical Representations.](https://dblp.org/rec/conf/vr/ShaghaghianBSY22)
+- 2022: [Design of an Object Scanning System and a Calibration Method for a Fingertip-Mounted Dual-Modal and Dual Sensing Mechanisms (DMDSM)-based Pretouch Sensor for Grasping.](https://dblp.org/rec/conf/case/WangGFZS22)
+- 2022: [Detection of Camera Model Inconsistency and the Existence of Optical Image Stabilization System.](https://dblp.org/rec/conf/case/YehWYS22)
+- 2022: [Gaussian-Process-Based Control of Underactuated Balance Robots With Guaranteed Performance](https://doi.org/10.1109/tro.2022.3203625) [metadata conflict retained]
+- 2022: [Improving Ego-Velocity Estimation of Low-Cost Doppler Radars for Vehicles.](https://dblp.org/rec/journals/ral/KingeryS22)
+- 2022: [Learning Geometric Transformations for Parametric Design: An Augmented Reality (AR)-Powered Approach](https://doi.org/10.1007/978-981-19-1280-1_31) [metadata conflict retained]
+- 2022: [Learning Spatial Transformations and their Math Representations through Embodied Learning in Augmented Reality.](https://dblp.org/rec/conf/hci/ShaghaghianBSY22)
+- 2022: [MV-GPRNet: Multi-View Subsurface Defect Detection Network for Airport Runway Inspection Based on GPR.](https://dblp.org/rec/journals/remotesensing/LiWLWGS22)
+- 2022: [On Perpendicular Curve-Based Task Space Trajectory Tracking Control With Incomplete Orientation Constraint](https://doi.org/10.1109/tase.2022.3183079) [metadata conflict retained]
+- 2022: [The Second Generation (G2) Fingertip Sensor for Near-Distance Ranging and Material Sensing in Robotic Grasping.](https://dblp.org/rec/conf/icra/FangWSZ22)
+- 2021: [Deep Learning Techniques for In-Crop Weed Identification: A Review.](https://dblp.org/rec/journals/corr/abs-2103-14872)
+- 2021: [Device Design and System Integration of a Two-Axis Water-immersible Micro Scanning Mirror (WIMSM) to Enable Dual-modal Optical and Acoustic Communication and Ranging for Underwater Vehicles.](https://dblp.org/rec/conf/icra/DuanWSZ21)
+- 2021: [Encoder-Camera-Ground Penetrating Radar Sensor Fusion: Bimodal Calibration and Subsurface Mapping.](https://dblp.org/rec/journals/trob/ChouLS21) [metadata conflict retained]
+- 2021: [Fingertip Pulse-Echo Ultrasound and Optoacoustic Dual-Modal and Dual Sensing Mechanisms Near-Distance Sensor for Ranging and Material Sensing in Robotic Grasping.](https://dblp.org/rec/conf/icra/FangWSZ21)
+- 2021: [GPR-RCNN: An Algorithm of Subsurface Defect Detection for Airport Runway Based on GPR.](https://dblp.org/rec/journals/ral/LiLWWGS21)
+- 2021: [Graph-Based Proprioceptive Localization Using a Discrete Heading-Length Feature Sequence Matching Approach.](https://dblp.org/rec/journals/trob/ChengS21)
+- 2021: [Learning Geometric Transformations for Parametric Design: An Augmented Reality (AR)-Powered Approach.](https://dblp.org/rec/conf/caad-futures/ShaghaghianBSY21) [metadata conflict retained]
+- 2021: [Learning Geometric Transformations for Parametric Design: An Augmented Reality (AR)-Powered Approach.](https://dblp.org/rec/journals/corr/abs-2109-10899)
+- 2021: [STA-VPR: Spatio-Temporal Alignment for Visual Place Recognition.](https://dblp.org/rec/journals/ral/LuCZS21)
+- 2021: [STA-VPR: Spatio-temporal Alignment for Visual Place Recognition.](https://dblp.org/rec/journals/corr/abs-2103-13580)
+- 2021: [Static Force-Based Modeling and Parameter Estimation for a Deformable Link Composed of Passive Spherical Joints With Preload Forces.](https://dblp.org/rec/journals/ieeejas/LiS0XWL21) [metadata conflict retained]
+- 2021: [Toward Robotic Weed Control: Detection of Nutsedge Weed in Bermudagrass Turf Using Inaccurate and Insufficient Training Data.](https://dblp.org/rec/journals/ral/XieHBS21)
+- 2021: [Toward Robotic Weed Control: Detection of Nutsedge Weed in Bermudagrass Turf Using Inaccurate and Insufficient Training Data.](https://dblp.org/rec/journals/corr/abs-2106-08897)
+- 2021: [Towards Learning Geometric Transformations through Play: : An AR-powered approach.](https://dblp.org/rec/conf/icvars/ShaghaghianYS21)
+- 2021: [Towards Learning Geometric Transformations through Play: An AR-powered approach.](https://dblp.org/rec/journals/corr/abs-2106-03988)
+- 2021: [Vehicle-to-Vehicle Collaborative Graph-Based Proprioceptive Localization.](https://dblp.org/rec/journals/ral/ChengCS21)
+- 2020: [Encoder-Camera-Ground Penetrating Radar Sensor Fusion: Bimodal Calibration and Subsurface Mapping](https://doi.org/10.1109/tro.2020.3010640) [metadata conflict retained]
+- 2020: [Fingertip Non-Contact Optoacoustic Sensor for Near-Distance Ranging and Thickness Differentiation for Robotic Grasping*.](https://dblp.org/rec/conf/iros/FangWSZ20)
+- 2020: [Gaussian Processes Model-based Control of Underactuated Balance Robots.](https://dblp.org/rec/journals/corr/abs-2010-15320)
+- 2020: [Graph-based Proprioceptive Localization Using a Discrete Heading-Length Feature Sequence Matching Approach.](https://dblp.org/rec/journals/corr/abs-2005-13704)
+- 2020: [Lane Marking Verification for High Definition Map Maintenance Using Crowdsourced Images.](https://dblp.org/rec/conf/iros/LiSKZXG20)
+- 2020: [Model Quality Aware RANSAC: A Robust Camera Motion Estimator.](https://dblp.org/rec/conf/iros/YehLS20)
+- 2020: [On Perpendicular Curve-Based Model-Less Control Considering Incomplete Orientation Constraint](https://doi.org/10.1109/tmech.2020.3021905)
+- 2020: [Toward Automatic Subsurface Pipeline Mapping by Fusing a Ground-Penetrating Radar and a Camera.](https://dblp.org/rec/journals/tase/LiCFLWS20) [metadata conflict retained]
+- 2019: [A Hybrid Model and Model-Free Position Control for a Reconfigurable Manipulator](https://doi.org/10.1109/tmech.2019.2893227)
+- 2019: [Automatic Pavement Crack Detection by Multi-Scale Image Fusion.](https://dblp.org/rec/journals/tits/LiSLL19) [metadata conflict retained]
+- 2019: [Gaussian Processes Model-Based Control of Underactuated Balance Robots.](https://dblp.org/rec/conf/icra/ChenYS19)
+- 2019: [Localization in Inconsistent WiFi Environments](https://doi.org/10.1007/978-3-030-28619-4_47) [metadata conflict retained]
+- 2019: [Model Quality Aware RANSAC: A Robust Camera Motion Estimator.](https://dblp.org/rec/journals/corr/abs-1911-11884)
+- 2019: [On the Tunable Sparse Graph Solver for Pose Graph Optimization in Visual SLAM Problems.](https://dblp.org/rec/conf/iros/ChouWSD19)
+- 2019: [Probabilistic Boundary Coverage for Unknown Target Fields with Large Perception Uncertainty and Limited Sensing Range](https://doi.org/10.1007/978-3-030-28619-4_50) [metadata conflict retained]
+- 2019: [Proprioceptive Localization Assisted by Magnetoreception: A Minimalist Intermittent Heading Based Approach.](https://dblp.org/rec/journals/ral/ChengSALY19)
+- 2019: [Semi-semantic Line-Cluster Assisted Monocular SLAM for Indoor Environments.](https://dblp.org/rec/conf/icvs/SunSYL19)
+- 2019: [Sharing Heterogeneous Spatial Knowledge: Map Fusion Between Asynchronous Monocular Vision and Lidar or Other Prior Inputs](https://doi.org/10.1007/978-3-030-28619-4_51) [metadata conflict retained]
+- 2019: [Static Force-Based Modeling and Parameter Estimation for a Deformable Link Composed of Passive Spherical Joints With Preload Forces](https://doi.org/10.1109/jas.2019.1911549) [metadata conflict retained]
+- 2019: [Steering Co-centered and Co-directional Optical and Acoustic Beams with a Water-immersible MEMS Scanning Mirror for Underwater Ranging and Communication.](https://dblp.org/rec/conf/icra/DuanSZ19)
+- 2019: [Toward Automatic Subsurface Pipeline Mapping by Fusing a Ground-Penetrating Radar and a Camera](https://doi.org/10.1109/tase.2019.2941848) [metadata conflict retained]
+- 2019: [Toward Fingertip Non-Contact Material Recognition and Near-Distance Ranging for Robotic Grasping.](https://dblp.org/rec/conf/icra/FangWSZ19)
+- 2019: [Virtual Lane Boundary Generation for Human-Compatible Autonomous Driving: A Tight Coupling between Perception and Planning.](https://dblp.org/rec/conf/iros/LiSRCWXC19)
+- 2018: [Automatic Pavement Crack Detection by Multi-Scale Image Fusion](https://doi.org/10.1109/tits.2018.2856928) [metadata conflict retained]
+- 2018: [Encoder-Camera-Ground Penetrating Radar Tri-Sensor Mapping for Surface and Subsurface Transportation Infrastructure Inspection.](https://dblp.org/rec/conf/icra/ChouKWLS18)
+- 2018: [Kinematic-Free Orientation Control for a Deformable Manipulator Based on the Geodesic in Rotation Group SO(3).](https://dblp.org/rec/journals/ral/LiSXSL18)
+- 2018: [Lane Marking Quality Assessment for Autonomous Driving.](https://dblp.org/rec/conf/iros/LiSLPC18)
+- 2018: [Networking Humans, Robots, and Environments](https://openalex.org/W145227375)
+- 2018: [Real-time Shape Recognition of a Deformable Link by Using Self-Organizing Map.](https://dblp.org/rec/conf/case/XuLS0L18)
+- 2018: [Robotic Subsurface Pipeline Mapping with a Ground-penetrating Radar and a Camera.](https://dblp.org/rec/conf/iros/LiCFLWS18)
+- 2018: [Semi-Semantic Line-Cluster Assisted Monocular SLAM for Indoor Environments.](https://dblp.org/rec/journals/corr/abs-1811-01592)
+- 2017: [Localization in Inconsistent WiFi Environments.](https://dblp.org/rec/conf/isrr/ChengS17) [metadata conflict retained]
+- 2017: [Mirror-assisted calibration of a multi-modal sensing array with a ground penetrating radar and a camera.](https://dblp.org/rec/conf/iros/ChouYS17)
+- 2017: [Probabilistic Boundary Coverage for Unknown Target Fields with Large Perception Uncertainty and Limited Sensing Range.](https://dblp.org/rec/conf/isrr/LiS17) [metadata conflict retained]
+- 2017: [Sharing Heterogeneous Spatial Knowledge: Map Fusion Between Asynchronous Monocular Vision and Lidar or Other Prior Inputs.](https://dblp.org/rec/conf/isrr/LuLYCCS17) [metadata conflict retained]
+- 2016: [A hybrid model and kinematic-free control framework for a low-cost deformable manipulator using in home service.](https://dblp.org/rec/conf/case/LiSXSL16)
+- 2016: [Extrinsic calibration of a ground penetrating radar.](https://dblp.org/rec/conf/case/ChouYYS16)
+- 2016: [MAKER: From 2-D Projective Geometry to 3-D Object Recognition and 3-D Printing Processes for High School Students](https://doi.org/10.18260/p.25621)
+- 2016: [Motion planning for aggressive autonomous vehicle maneuvers.](https://dblp.org/rec/conf/case/ArabYYS16)
+- 2016: [Networked Robots.](https://dblp.org/rec/reference/robo/SongGC16)
+- 2016: [Visual programming for mobile robot navigation using high-level landmarks.](https://dblp.org/rec/conf/iros/LeeLXS16)

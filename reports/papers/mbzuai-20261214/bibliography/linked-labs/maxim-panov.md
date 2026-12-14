@@ -1,0 +1,149 @@
+# Maxim Panov
+
+Canonical PI: Maxim Panov.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
+
+- 2026: [Adaptive Conformal Prediction for Improving Factuality of Generations by Large Language Models.](https://dblp.org/rec/journals/corr/abs-2604-13991) [native school attribution held]
+- 2026: [Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search](https://doi.org/10.48550/arxiv.2512.09538) [metadata conflict retained]
+- 2026: [Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads](https://doi.org/10.48550/arxiv.2505.20045) [metadata conflict retained]
+- 2026: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation](https://doi.org/10.48448/e6yb-sm71)
+- 2026: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation.](https://dblp.org/rec/conf/acl/FadeevaRPVDSBNS26) [native school attribution held]
+- 2026: [IDLM: Inverse-distilled Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2602-19066) [native school attribution held]
+- 2026: [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://openalex.org/W7220748483) [native school attribution held]
+- 2026: [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://doi.org/10.48550/arxiv.2610.03641)
+- 2026: [MIRAGE: Defending Long-Form RAG Against Misinformation Pollution.](https://dblp.org/rec/journals/corr/abs-2607-05069) [native school attribution held]
+- 2026: [One-Step Generation via Riemannian Wasserstein Gradient Flows](https://doi.org/10.48550/arxiv.2610.04454) [native school attribution held]
+- 2026: [Optimizers for Diffusion Models: A Controlled Benchmark](https://doi.org/10.48550/arxiv.2609.23055) [native school attribution held]
+- 2026: [Position: Agentic AI Orchestration Should Be Bayes-Consistent](https://openalex.org/W7245672029)
+- 2026: [Position: Agentic AI Systems should be making Bayes-Consistent Decisions](https://doi.org/10.2139/ssrn.6143772) [native school attribution held]
+- 2026: [Position: agentic AI orchestration should be Bayes-consistent.](https://dblp.org/rec/journals/corr/abs-2605-00742) [native school attribution held]
+- 2026: [ReDAct: Uncertainty-Aware Deferral for LLM Agents.](https://dblp.org/rec/journals/corr/abs-2604-07036) [native school attribution held]
+- 2026: [The Aleatoric-Epistemic Dichotomy of Uncertainty is Meaningful and Indispensable for Machine Learning](https://doi.org/10.2139/ssrn.6783338) [native school attribution held]
+- 2026: [Uncertainty Quantification for Large Language Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2605-14570) [native school attribution held]
+- 2026: [Uncertainty Quantification for Large Language Models.](https://dblp.org/rec/conf/ecir/PanovSVVFRB26) [native school attribution held]
+- 2026: [Uncertainty-aware abstention in medical diagnosis based on medical texts](https://doi.org/10.1038/s44387-026-00097-z) [native school attribution held]
+- 2026: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained]
+- 2026: [Why Don't You Know? Evaluating the Impact of Uncertainty Sources on Uncertainty Quantification in LLMs](https://doi.org/10.48448/scav-9q18) [native school attribution held]
+- 2026: [Why Don't You Know? Evaluating the Impact of Uncertainty Sources on Uncertainty Quantification in LLMs.](https://dblp.org/rec/journals/corr/abs-2604-10495)
+- 2025: [Accuracy of Gaussian approximation for high-dimensional posterior distributions](https://doi.org/10.3150/21-bej1412) [native school attribution held]
+- 2025: [Adaptive Cumulative Mass Calibration with Conformal Prediction](https://doi.org/10.48550/arxiv.2505.15437) [metadata conflict retained] [native school attribution held]
+- 2025: [Adaptive Temperature Scaling with Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2505-15437) [metadata conflict retained]
+- 2025: [Automatic Adaptive Conformal Inference for Time Series Forecasting](https://doi.org/10.1007/978-3-031-88036-0_16) [metadata conflict retained] [native school attribution held]
+- 2025: [Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph.](https://dblp.org/rec/journals/tacl/VashurinFVRVTPXSGPBNPS25) [native school attribution held]
+- 2025: [CoCoA: A Generalized Approach to Uncertainty Quantification by Integrating Confidence and Consistency of LLM Outputs.](https://dblp.org/rec/journals/corr/abs-2502-04964) [metadata conflict retained]
+- 2025: [CoCoA: A Minimum Bayes Risk Framework Bridging Confidence and Consistency for Uncertainty Quantification in LLMs](https://doi.org/10.52202/085713-3546)
+- 2025: [CoCoA: A Minimum Bayes Risk Framework Bridging Confidence and Consistency for Uncertainty Quantification in LLMs.](https://dblp.org/rec/conf/nips/VashurinGIRNSP25)
+- 2025: [Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search.](https://dblp.org/rec/journals/corr/abs-2512-09538) [metadata conflict retained] [native school attribution held]
+- 2025: [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval Augmented Generation.](https://dblp.org/rec/journals/corr/abs-2505-21072)
+- 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation](https://doi.org/10.48550/arxiv.2402.10727) [metadata conflict retained] [native school attribution held]
+- 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation.](https://dblp.org/rec/conf/iclr/KotelevskiiK0MP25)
+- 2025: [Learning Confident Classifiers in the Presence of Label Noise.](https://dblp.org/rec/conf/sdm/HashmiZKAYP025) [native school attribution held]
+- 2025: [Multidimensional Uncertainty Quantification via Optimal Transport.](https://dblp.org/rec/journals/corr/abs-2509-22380)
+- 2025: [Neural Optimal Transport Meets Multivariate Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2509-25444)
+- 2025: [Probabilistic Conformal Prediction with Approximate Conditional Validity](https://doi.org/10.48550/arxiv.2407.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Probabilistic Conformal Prediction with Approximate Conditional Validity.](https://dblp.org/rec/conf/iclr/PlassierFGPM25)
+- 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/conf/icml/PlassierFDGTPM25)
+- 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/journals/corr/abs-2502-16336)
+- 2025: [Screener: Self-supervised Pathology Segmentation Model for 3D Medical Images.](https://dblp.org/rec/journals/corr/abs-2502-08321)
+- 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/conf/naacl/VazhentsevRLPPBS25)
+- 2025: [Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-14427)
+- 2025: [UNCERTAINTY-LINE: Length-Invariant Estimation of Uncertainty for Large Language Models.](https://dblp.org/rec/conf/emnlp/VashurinGNP25) [native school attribution held]
+- 2025: [UNCERTAINTY-LINE: Length-Invariant Estimation of Uncertainty for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2505-19060)
+- 2025: [Uncertainty Quantification for LLMs through Minimum Bayes Risk: Bridging Confidence and Consistency](https://doi.org/10.48550/arxiv.2502.04964) [metadata conflict retained] [native school attribution held]
+- 2025: [Uncertainty Quantification for Regression using Proper Scoring Rules.](https://dblp.org/rec/journals/corr/abs-2509-26610) [native school attribution held]
+- 2025: [Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs.](https://dblp.org/rec/journals/corr/abs-2505-20045) [metadata conflict retained]
+- 2025: [Uncertainty-aware abstention in medical diagnosis based on medical texts.](https://dblp.org/rec/journals/corr/abs-2502-18050)
+- 2025: [Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models](https://doi.org/10.48448/f9fz-xx24)
+- 2025: [Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models.](https://dblp.org/rec/conf/emnlp/VazhentsevFXKLPNBPS25)
+- 2025: [Who to Trust? Aggregating Client Knowledge in Logit-Based Federated Learning.](https://dblp.org/rec/journals/corr/abs-2509-15147) [metadata conflict retained]
+- 2025: [Who to Trust? Aggregating Client Predictions in Federated Distillation](https://doi.org/10.48550/arxiv.2509.15147) [metadata conflict retained] [native school attribution held]
+- 2024: [Automatic Adaptive Conformal Inference for Time Series Forecasting.](https://dblp.org/rec/conf/aist/MakhinP24) [metadata conflict retained]
+- 2024: [Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph.](https://dblp.org/rec/journals/corr/abs-2406-15627)
+- 2024: [Conditionally valid Probabilistic Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2407-01794) [metadata conflict retained]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks](https://doi.org/10.24963/ijcai.2024/788) [native school attribution held]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/conf/ijcai/KotelevskiiHN0P24)
+- 2024: [Distributed Bayesian Coresets](https://doi.org/10.1007/978-3-031-67008-4_21) [metadata conflict retained] [native school attribution held]
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity](https://doi.org/10.48550/arxiv.2312.15799) [metadata conflict retained]
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/conf/aistats/PlassierKRNVFH024)
+- 2024: [Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification.](https://dblp.org/rec/conf/acl/FadeevaRSPLMTKP24)
+- 2024: [Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification.](https://dblp.org/rec/journals/corr/abs-2403-04696)
+- 2024: [Generalization error of spectral algorithms.](https://dblp.org/rec/conf/iclr/VelikanovPY24)
+- 2024: [Generalization error of spectral algorithms.](https://dblp.org/rec/journals/corr/abs-2403-11696)
+- 2024: [Predictive Uncertainty Quantification via Risk Decompositions for Strictly Proper Scoring Rules.](https://dblp.org/rec/journals/corr/abs-2402-10727) [metadata conflict retained]
+- 2024: [Reference-free Hallucination Detection for Large Vision-Language Models.](https://dblp.org/rec/conf/emnlp/0038GLZPK24) [native school attribution held]
+- 2024: [Reference-free Hallucination Detection for Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2408-05767)
+- 2024: [Selective Nonparametric Regression via Testing](https://doi.org/10.48550/arxiv.2309.16412) [metadata conflict retained]
+- 2024: [Unconditional Truthfulness: Learning Conditional Dependency for Uncertainty Quantification of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2408-10692)
+- 2023: [Active Learning for Abstractive Text Summarization.](https://dblp.org/rec/journals/corr/abs-2301-03252)
+- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/conf/icml/PlassierMRMP23)
+- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/journals/corr/abs-2306-05131)
+- 2023: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/journals/corr/abs-2312-11230)
+- 2023: [Distributed Bayesian Coresets.](https://dblp.org/rec/conf/aist/OmelyusikP23) [metadata conflict retained]
+- 2023: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2312-15799) [metadata conflict retained]
+- 2023: [Efficient Out-of-Domain Detection for Sequence to Sequence Models.](https://dblp.org/rec/conf/acl/VazhentsevTVPVP23)
+- 2023: [Hybrid Uncertainty Quantification for Selective Text Classification in Ambiguous Tasks.](https://dblp.org/rec/conf/acl/VazhentsevKTPPB23)
+- 2023: [LM-Polygraph: Uncertainty Estimation for Language Models.](https://dblp.org/rec/conf/emnlp/FadeevaVTVPFVGP23)
+- 2023: [LM-Polygraph: Uncertainty Estimation for Language Models.](https://dblp.org/rec/journals/corr/abs-2311-07383)
+- 2023: [Learning from Low Rank Tensor Data: A Random Tensor Theory Perspective.](https://dblp.org/rec/conf/uai/SeddikTDPG23)
+- 2023: [Optimal Estimation in Mixed-Membership Stochastic Block Models.](https://dblp.org/rec/journals/corr/abs-2307-14530) [metadata conflict retained]
+- 2023: [Optimal Noise Reduction in Dense Mixed-Membership Stochastic Block Models under Diverging Spiked Eigenvalues Condition](https://doi.org/10.48550/arxiv.2307.14530) [metadata conflict retained]
+- 2023: [Real-Time Reconstruction of Complex Flow in Nanoporous Media: Linear vs Non-linear Decoding.](https://dblp.org/rec/conf/iccS/AkewejeOAVP23)
+- 2023: [Scalable Batch Acquisition for Deep Bayesian Active Learning.](https://dblp.org/rec/conf/sdm/RubashevskiiKP23)
+- 2023: [Scalable Batch Acquisition for Deep Bayesian Active Learning.](https://dblp.org/rec/journals/corr/abs-2301-05490)
+- 2023: [ScaleFace: Uncertainty-aware Deep Metric Learning.](https://dblp.org/rec/conf/dsaa/KailFMZP23)
+- 2023: [Selective Nonparametric Regression via Testing.](https://dblp.org/rec/conf/acml/NoskovFP23)
+- 2023: [Selective Nonparametric Regression via Testing.](https://dblp.org/rec/journals/corr/abs-2309-16412) [metadata conflict retained]
+- 2023: [Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?](https://dblp.org/rec/conf/ijcnlp/KuzminVSHSPPB23)
+- 2022: [Active Learning for Abstractive Text Summarization.](https://dblp.org/rec/conf/emnlp/TsvigunLSLDKBSP22)
+- 2022: [Dropout Strikes Back: Improved Uncertainty Estimation via Diversity Sampling](https://doi.org/10.1007/978-3-031-15168-2_11) [metadata conflict retained]
+- 2022: [Embedded Ensembles: infinite width limit and operating regimes.](https://dblp.org/rec/conf/aistats/VelikanovKAVP0Y22)
+- 2022: [NUQ: Nonparametric Uncertainty Quantification for Deterministic Neural Networks.](https://dblp.org/rec/journals/corr/abs-2202-03101)
+- 2022: [Nonparametric Uncertainty Quantification for Single Deterministic Neural Network](https://doi.org/10.52202/068431-2631)
+- 2022: [Nonparametric Uncertainty Quantification for Single Deterministic Neural Network.](https://dblp.org/rec/conf/nips/KotelevskiiAFNF22)
+- 2022: [Retrospective on the SENSORIUM 2022 competition](https://openalex.org/W7238720759)
+- 2022: [Scalable Computation of Prediction Intervals for Neural Networks via Matrix Sketching](https://doi.org/10.1007/978-3-031-16500-9_19) [metadata conflict retained]
+- 2022: [Scalable computation of prediction intervals for neural networks via matrix sketching.](https://dblp.org/rec/journals/corr/abs-2205-03194)
+- 2022: [ScaleFace: Uncertainty-aware Deep Metric Learning.](https://dblp.org/rec/journals/corr/abs-2209-01880)
+- 2022: [Towards OOD Detection in Graph Classification from Uncertainty Estimation Perspective.](https://dblp.org/rec/journals/corr/abs-2206-10691)
+- 2022: [Uncertainty Estimation of Transformer Predictions for Misclassification Detection.](https://dblp.org/rec/conf/acl/VazhentsevKSTTF22)
+- 2021: [Dropout Strikes Back: Improved Uncertainty Estimation via Diversity Sampling.](https://dblp.org/rec/conf/aist/FedyaninTP21) [metadata conflict retained]
+- 2021: [Ex2MCMC: Sampling through Exploration Exploitation.](https://dblp.org/rec/journals/corr/abs-2111-02702)
+- 2021: [How Certain is Your Transformer?](https://dblp.org/rec/conf/eacl/ShelmanovTPFPP21)
+- 2021: [Linking bank clients using graph neural networks powered by rich transactional data.](https://dblp.org/rec/journals/ijdsa/ShumovskaiaFSBP21)
+- 2021: [Monte Carlo Variational Auto-Encoders](https://doi.org/10.48550/arxiv.2106.15921)
+- 2021: [Monte Carlo Variational Auto-Encoders.](https://dblp.org/rec/conf/icml/ThinKDDMP21)
+- 2021: [Retrospective on the SENSORIUM 2022 competition.](https://dblp.org/rec/conf/nips/WillekeFBHBLBCDPMPDGZXHAFNMHFVPPNNETS21)
+- 2021: [Scalable Computation of Prediction Intervals for Neural Networks via Matrix Sketching.](https://dblp.org/rec/conf/aist/FishkovP21) [metadata conflict retained]
+- 2021: [Tensor-train density estimation.](https://dblp.org/rec/conf/uai/NovikovPO21)
+- 2020: [Dropout Strikes Back: Improved Uncertainty Estimation via Diversity Sampled Implicit Ensembles.](https://dblp.org/rec/journals/corr/abs-2003-03274)
+- 2020: [EWS-GCN: Edge Weight-Shared Graph Convolutional Network for Transactional Banking Data.](https://dblp.org/rec/conf/icdm/SukharevSFPB20)
+- 2020: [EWS-GCN: Edge Weight-Shared Graph Convolutional Network for Transactional Banking Data.](https://dblp.org/rec/journals/corr/abs-2009-14588)
+- 2020: [Linking Bank Clients using Graph Neural Networks Powered by Rich Transactional Data.](https://dblp.org/rec/journals/corr/abs-2001-08427)
+- 2020: [Linking Bank Clients using Graph Neural Networks Powered by Rich Transactional Data: Extended Abstract.](https://dblp.org/rec/conf/dsaa/ShumovskaiaFSBP20)
+- 2020: [MetFlow: A New Efficient Method for Bridging the Gap between Markov Chain Monte Carlo and Variational Inference](https://doi.org/10.48550/arxiv.2002.12253)
+- 2020: [MetFlow: A New Efficient Method for Bridging the Gap between Markov Chain Monte Carlo and Variational Inference.](https://dblp.org/rec/journals/corr/abs-2002-12253)
+- 2020: [NCVis: Noise Contrastive Approach for Scalable Visualization.](https://dblp.org/rec/conf/www/ArtemenkovP20)
+- 2020: [NCVis: Noise Contrastive Approach for Scalable Visualization.](https://dblp.org/rec/journals/corr/abs-2001-11411)
+- 2019: [Data-Driven Body-Machine Interface for Drone Intuitive Control through Voice and Gestures.](https://dblp.org/rec/conf/iecon/MenshchikovEDKP19)
+- 2019: [Deeper Connections between Neural Networks and Gaussian Processes Speed-up Active Learning.](https://dblp.org/rec/conf/ijcai/TsymbalovMSP19)
+- 2019: [Deeper Connections between Neural Networks and Gaussian Processes Speed-up Active Learning.](https://dblp.org/rec/journals/corr/abs-1902-10350)
+- 2019: [Geometry-Aware Maximum Likelihood Estimation of Intrinsic Dimension](https://doi.org/10.48550/arxiv.1904.06151)
+- 2019: [Geometry-Aware Maximum Likelihood Estimation of Intrinsic Dimension.](https://dblp.org/rec/conf/acml/GomtsyanMPY19)
+- 2019: [Overlapping Community Detection in Weighted Graphs: Matrix Factorization Approach](https://doi.org/10.1007/978-3-030-35400-8_1) [metadata conflict retained]
+- 2018: [Constructing Graph Node Embeddings via Discrimination of Similarity Distributions.](https://dblp.org/rec/conf/icdm/PanovT18)
+- 2018: [Constructing Graph Node Embeddings via Discrimination of Similarity Distributions.](https://dblp.org/rec/journals/corr/abs-1810-03032)
+- 2018: [Dropout-Based Active Learning for Regression.](https://dblp.org/rec/conf/aist/TsymbalovPS18)
+- 2018: [Dropout-based Active Learning for Regression.](https://dblp.org/rec/journals/corr/abs-1806-09856)
+- 2018: [Sparse Group Inductive Matrix Completion](https://doi.org/10.48550/arxiv.1804.10653)
+- 2018: [Sparse Group Inductive Matrix Completion.](https://dblp.org/rec/journals/corr/abs-1804-10653)
+- 2017: [Automatic Bitcoin Address Clustering.](https://dblp.org/rec/conf/icmla/ErmilovPY17)
+- 2017: [Consistent Estimation of Mixed Memberships with Successive Projections.](https://dblp.org/rec/conf/complexnetworks/PanovSU17)
+- 2017: [Simultaneous Matrix Diagonalization for Structural Brain Networks Classification.](https://dblp.org/rec/conf/complexnetworks/MokrovPGFJT17)
+- 2016: [GTApprox: Surrogate modeling for industrial design.](https://dblp.org/rec/journals/aes/BelyaevBKPPVY16)
+- 2016: [GTApprox: surrogate modeling for industrial design.](https://dblp.org/rec/journals/corr/BelyaevBKPPVY16)
+- 2016: [Overlapping Community Detection in Weighted Graphs: Matrix Factorization Approach.](https://dblp.org/rec/conf/idp/SlavnovP16) [metadata conflict retained]

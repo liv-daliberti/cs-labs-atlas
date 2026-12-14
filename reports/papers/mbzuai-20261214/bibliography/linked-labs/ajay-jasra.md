@@ -1,0 +1,114 @@
+# Ajay Jasra
+
+Canonical PI: Ajay Jasra.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://sites.google.com/site/ajayjasra0/biography](https://sites.google.com/site/ajayjasra0/biography).
+
+- 2026: [Asymptotic variance in the central limit theorem for multilevel Markovian stochastic approximation](https://doi.org/10.1080/07362994.2026.2617358)
+- 2026: [Bayesian Inference for Non-synchronously Observed Diffusions.](https://dblp.org/rec/journals/juq/JasraKW26)
+- 2026: [Multilevel particle filters for partially observed McKean–Vlasov stochastic differential equations](https://doi.org/10.1017/jpr.2025.10060)
+- 2026: [New Trends in the Stability of Sinkhorn Semigroups](https://doi.org/10.1007/s10959-026-01540-2) [native school attribution held]
+- 2026: [New Trends in the Stability of Sinkhorn Semigroups.](https://dblp.org/rec/journals/corr/abs-2601-12633)
+- 2026: [Parameter Estimation for Partially Observed Time-Changed SDEs.](https://dblp.org/rec/journals/corr/abs-2605-09880)
+- 2026: [Unbiased Approximations for Stationary Distributions of McKean-Vlasov SDEs.](https://dblp.org/rec/journals/juq/AwadelkarimCJ26)
+- 2026: [Unbiased Gradients for a Class of Conditional Stochastic Optimization Problems.](https://dblp.org/rec/journals/corr/abs-2605-18786)
+- 2026: [Unbiased Parameter Estimation of Partially Observed Diffusions Using Diffusion Bridges](https://doi.org/10.1137/25m1803292)
+- 2026: [Unbiased parameter estimation for bayesian inverse problems.](https://dblp.org/rec/journals/sac/ChadaJMT26) [metadata conflict retained]
+- 2025: [Antithetic Multilevel Methods for Elliptic and Hypoelliptic Diffusions with Applications.](https://dblp.org/rec/journals/juq/IguchiJMB25)
+- 2025: [Asymptotic Variance in the Central Limit Theorem for Multilevel Markovian Stochastic Approximation.](https://dblp.org/rec/journals/corr/abs-2504-06603)
+- 2025: [Bayesian Deep Learning with Multilevel Trace-Class Neural Networks.](https://dblp.org/rec/journals/simods/ChadaJLS25)
+- 2025: [Bayesian Parameter Estimation for Partially Observed McKean-Vlasov Diffusions Using Multilevel Markov chain Monte Carlo.](https://dblp.org/rec/journals/corr/abs-2504-15588)
+- 2025: [Bayesian parameter estimation for partially observed McKean-Vlasov diffusions using multilevel Markov chain Monte Carlo.](https://dblp.org/rec/journals/sac/JasraW25)
+- 2025: [On time uniform Wong-Zakai approximation theorems.](https://dblp.org/rec/journals/moc/MoralHJRW25)
+- 2025: [Parameter estimation for partially observed McKean–Vlasov diffusions](https://doi.org/10.1098/rsos.251918)
+- 2025: [Unbiased Parameter Estimation of Partially Observed Diffusions using Diffusion Bridges.](https://dblp.org/rec/journals/corr/abs-2509-21015)
+- 2025: [Unbiased parameter estimation for bayesian inverse problems](https://doi.org/10.1007/s11222-025-10768-7) [metadata conflict retained]
+- 2024: [An improved unbiased particle filter.](https://dblp.org/rec/journals/mcma/JasraMO24) [metadata conflict retained]
+- 2024: [Antithetic Multilevel Methods for Elliptic and Hypo-Elliptic Diffusions with Applications.](https://dblp.org/rec/journals/corr/abs-2403-13489)
+- 2024: [Antithetic multilevel particle filters](https://doi.org/10.1017/apr.2024.12)
+- 2024: [BAYESIAN PARAMETER INFERENCE FOR PARTIALLY OBSERVED DIFFUSIONS USING MULTILEVEL STOCHASTIC RUNGE-KUTTA METHODS](https://doi.org/10.1615/int.j.uncertaintyquantification.2024051131)
+- 2024: [Bayesian parameter inference for partially observed stochastic volterra equations.](https://dblp.org/rec/journals/sac/JasraRW24)
+- 2024: [Multi-index Sequential Monte Carlo Ratio Estimators for Bayesian Inverse problems.](https://dblp.org/rec/journals/focm/JasraLWY24) [metadata conflict retained]
+- 2024: [Multilevel Particle Filters for Partially Observed McKean-Vlasov Stochastic Differential Equations.](https://dblp.org/rec/journals/corr/abs-2404-15606)
+- 2024: [Multilevel Particle Filters for a Class of Partially Observed Piecewise Deterministic Markov Processes.](https://dblp.org/rec/journals/siamsc/JasraKM24)
+- 2024: [On Unbiased Estimation for Partially Observed Diffusions.](https://dblp.org/rec/journals/jmlr/HengHJ24)
+- 2024: [Parameter Estimation for Partially Observed McKean-Vlasov Diffusions.](https://dblp.org/rec/journals/corr/abs-2411-06716)
+- 2024: [Unbiased Approximations for Stationary Distributions of McKean-Vlasov SDEs.](https://dblp.org/rec/journals/corr/abs-2411-11270)
+- 2024: [Unbiased Parameter Estimation for Partially Observed Diffusions.](https://dblp.org/rec/journals/siamco/AwadelkarimJR24)
+- 2024: [Unbiased and multilevel methods for a class of diffusions partially observed via marked point processes.](https://dblp.org/rec/journals/sac/AlvarezJR24)
+- 2023: [An Improved Unbiased Particle Filter.](https://dblp.org/rec/journals/corr/abs-2302-09978)
+- 2023: [An improved unbiased particle filter](https://doi.org/10.1515/mcma-2023-2024) [metadata conflict retained]
+- 2023: [Antithetic Multilevel Particle Filters.](https://dblp.org/rec/journals/corr/abs-2301-12371)
+- 2023: [Bayesian Parameter Inference for Partially Observed Diffusions using Multilevel Stochastic Runge-Kutta Methods.](https://dblp.org/rec/journals/corr/abs-2309-13557)
+- 2023: [Bayesian parameter inference for partially observed stochastic differential equations driven by fractional Brownian motion.](https://dblp.org/rec/journals/sac/MaamaJO23) [metadata conflict retained]
+- 2023: [Multi-index Sequential Monte Carlo Ratio Estimators for Bayesian Inverse problems](https://doi.org/10.1007/s10208-023-09612-z) [metadata conflict retained]
+- 2023: [On Unbiased Estimation for Discretized Models.](https://dblp.org/rec/journals/juq/HengJLT23)
+- 2023: [UNBIASED ESTIMATION OF THE VANILLA AND DETERMINISTIC ENSEMBLE KALMAN-BUCY FILTERS](https://doi.org/10.1615/int.j.uncertaintyquantification.2023045369)
+- 2023: [Unbiased Estimation Using Underdamped Langevin Dynamics.](https://dblp.org/rec/journals/siamsc/RuzayqatCJ23)
+- 2023: [Unbiased Parameter Estimation for Partially Observed Diffusions.](https://dblp.org/rec/journals/corr/abs-2309-10589)
+- 2023: [Unbiased and Multilevel Methods for a Class of Diffusions Partially Observed via Marked Point Processes.](https://dblp.org/rec/journals/corr/abs-2311-09875)
+- 2023: [Unbiased estimation using a class of diffusion processes.](https://dblp.org/rec/journals/jcphy/RuzayqatBCJK23) [metadata conflict retained]
+- 2022: [A 4D-Var method with flow-dependent background covariances for the shallow-water equations.](https://dblp.org/rec/journals/sac/PaulinJBC22)
+- 2022: [A Lagged Particle Filter for Stable Filtering of Certain High-Dimensional State-Space Models.](https://dblp.org/rec/journals/juq/RuzayqatEBCJK22)
+- 2022: [A Wasserstein coupled particle filter for multilevel estimation](https://doi.org/10.1080/07362994.2022.2081181)
+- 2022: [A multilevel approach for stochastic nonlinear optimal control.](https://dblp.org/rec/journals/ijcon/JasraHXB22) [metadata conflict retained]
+- 2022: [Bayesian Parameter Inference for Partially Observed SDEs driven by Fractional Brownian Motion.](https://dblp.org/rec/journals/corr/abs-2211-00296)
+- 2022: [Bayesian parameter inference for partially observed stochastic differential equations driven by fractional Brownian motion](https://doi.org/10.1007/s11222-022-10193-0) [metadata conflict retained]
+- 2022: [Improved Efficiency of Multilevel Monte Carlo for Stochastic PDE through Strong Pairwise Coupling.](https://dblp.org/rec/journals/jscic/ChadaHJZ22)
+- 2022: [Multi-index Sequential Monte Carlo ratio estimators for Bayesian Inverse problems.](https://dblp.org/rec/journals/corr/abs-2203-05351)
+- 2022: [Multilevel Bayesian Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-2203-12961)
+- 2022: [Multilevel Ensemble Kalman-Bucy Filters.](https://dblp.org/rec/journals/juq/ChadaJY22)
+- 2022: [Multilevel estimation of normalization constants using ensemble Kalman-Bucy filters.](https://dblp.org/rec/journals/sac/RuzayqatCJ22)
+- 2022: [Randomized Multilevel Monte Carlo for Embarrassingly Parallel Inference](https://doi.org/10.1007/978-3-030-96498-6_1) [metadata conflict retained]
+- 2022: [Unbiased Estimation of the Vanilla and Deterministic Ensemble Kalman-Bucy Filters.](https://dblp.org/rec/journals/corr/abs-2208-03947)
+- 2022: [Unbiased Estimation using a Class of Diffusion Processes.](https://dblp.org/rec/journals/corr/abs-2203-03013)
+- 2022: [Unbiased approximation of posteriors via coupled particle Markov chain Monte Carlo.](https://dblp.org/rec/journals/sac/BoomJIBE22)
+- 2022: [Unbiased estimation of the Hessian for partially observed diffusions](https://doi.org/10.1098/rspa.2021.0710)
+- 2022: [Unbiased estimation of the gradient of the log-likelihood for a class of continuous-time state-space models.](https://dblp.org/rec/journals/mcma/BallesioJ22)
+- 2022: [Unbiased estimation using a class of diffusion processes](https://doi.org/10.1016/j.jcp.2022.111643) [metadata conflict retained]
+- 2022: [Unbiased filtering of a class of partially observed diffusions](https://doi.org/10.1017/apr.2021.50)
+- 2022: [Unbiased parameter inference for a class of partially observed Lévy-process models](https://doi.org/10.3934/fods.2022008)
+- 2021: [A Lagged Particle Filter for Stable Filtering of certain High-Dimensional State-Space Models.](https://dblp.org/rec/journals/corr/abs-2110-00884)
+- 2021: [Improved efficiency of multilevel Monte Carlo for stochastic PDE through strong pairwise coupling.](https://dblp.org/rec/journals/corr/abs-2108-00794)
+- 2021: [Multilevel Estimation of Normalization Constants Using the Ensemble Kalman-Bucy Filter.](https://dblp.org/rec/journals/corr/abs-2108-03935)
+- 2021: [On Unbiased Estimation for Discretized Models.](https://dblp.org/rec/journals/corr/abs-2102-12230)
+- 2021: [Randomized Multilevel Monte Carlo for Embarrassingly Parallel Inference.](https://dblp.org/rec/conf/smc2/JasraLTY21) [metadata conflict retained]
+- 2021: [Randomized multilevel Monte Carlo for embarrassingly parallel inference.](https://dblp.org/rec/journals/corr/abs-2107-01913)
+- 2021: [Score-Based Parameter Estimation for a Class of Continuous-Time State Space Models.](https://dblp.org/rec/journals/siamsc/BeskosCJKR21)
+- 2021: [Unbiased Estimation of the Gradient of the Log-Likelihood for a Class of Continuous-Time State-Space Models.](https://dblp.org/rec/journals/corr/abs-2105-11522)
+- 2021: [Unbiased Estimation of the Hessian for Partially Observed Diffusions.](https://dblp.org/rec/journals/corr/abs-2109-02371)
+- 2021: [Unbiased Inference for Discretely Observed Hidden Markov Model Diffusions.](https://dblp.org/rec/journals/juq/ChadaFJLV21)
+- 2021: [Unbiased Parameter Inference for a Class of Partially Observed Lévy-Process Models.](https://dblp.org/rec/journals/corr/abs-2112-13874)
+- 2021: [Unbiased estimation of the gradient of the log-likelihood in inverse problems.](https://dblp.org/rec/journals/sac/JasraLL21)
+- 2021: [Uncertainty modelling and computational aspects of data association.](https://dblp.org/rec/journals/sac/HoussineauZJ21)
+- 2020: [A Wasserstein Coupled Particle Filter for Multilevel Estimation.](https://dblp.org/rec/journals/corr/abs-2004-03981)
+- 2020: [A multilevel approach for stochastic nonlinear optimal control](https://doi.org/10.1080/00207179.2020.1849805) [metadata conflict retained]
+- 2020: [Multilevel Ensemble Kalman-Bucy Filters.](https://dblp.org/rec/journals/corr/abs-2011-04342)
+- 2020: [Multilevel particle filters for the non-linear filtering problem in continuous time.](https://dblp.org/rec/journals/sac/JasraYH20)
+- 2020: [Score-Based Parameter Estimation for a Class of Continuous-Time State Space Models.](https://dblp.org/rec/journals/corr/abs-2008-07803)
+- 2020: [Unbiased Estimation of the Solution to Zakai's Equation.](https://dblp.org/rec/journals/corr/abs-2002-01270)
+- 2020: [Unbiased Filtering of a Class of Partially Observed Diffusions.](https://dblp.org/rec/journals/corr/abs-2002-03747)
+- 2020: [Unbiased estimation of the solution to Zakai's equation.](https://dblp.org/rec/journals/mcma/RuzayqatJ20)
+- 2019: [Identification of MultiObject Dynamical Systems: Consistency and Fisher Information.](https://dblp.org/rec/journals/siamco/HoussineauSJ19)
+- 2019: [Multilevel Particle Filters for the Non-Linear Filtering Problem in Continuous Time.](https://dblp.org/rec/journals/corr/abs-1907-06328)
+- 2019: [Multilevel particle filters for Lévy-driven stochastic differential equations.](https://dblp.org/rec/journals/sac/JasraLO19) [metadata conflict retained]
+- 2019: [On Large Lag Smoothing for Hidden Markov Models.](https://dblp.org/rec/journals/siamnum/HoussineauJS19)
+- 2019: [Optimization Based Methods for Partially Observed Chaotic Systems.](https://dblp.org/rec/journals/focm/PaulinJCB19) [metadata conflict retained]
+- 2018: [Bayesian Static Parameter Estimation for Partially Observed Diffusions via Multilevel Monte Carlo.](https://dblp.org/rec/journals/siamsc/JasraKLZ18)
+- 2018: [Multilevel Monte Carlo for Smoothing via Transport Methods.](https://dblp.org/rec/journals/siamsc/HoussineauJS18)
+- 2018: [Multilevel Sequential Monte Carlo with Dimension-Independent Likelihood-Informed Proposals.](https://dblp.org/rec/journals/juq/BeskosJLMZ18)
+- 2018: [Multilevel particle filters for Lévy-driven stochastic differential equations](https://doi.org/10.1007/s11222-018-9837-z) [metadata conflict retained]
+- 2018: [Multilevel particle filters: normalizing constant estimation.](https://dblp.org/rec/journals/sac/JasraKOZ18) [metadata conflict retained]
+- 2018: [On coupling particle filter trajectories.](https://dblp.org/rec/journals/sac/SenTJ18) [metadata conflict retained]
+- 2018: [Optimization Based Methods for Partially Observed Chaotic Systems](https://doi.org/10.1007/s10208-018-9388-x) [metadata conflict retained]
+- 2018: [Particle Filtering for Stochastic Navier-Stokes Signal Observed with Linear Additive Noise.](https://dblp.org/rec/journals/siamsc/LlopisKBJ18)
+- 2017: [Multilevel Particle Filters.](https://dblp.org/rec/journals/siamnum/JasraKLZ17)
+- 2017: [Multilevel Sequential Monte Carlo Samplers for Normalizing Constants.](https://dblp.org/rec/journals/tomacs/MoralJLZ17)
+- 2017: [On coupling particle filter trajectories](https://doi.org/10.1007/s11222-017-9740-z) [metadata conflict retained]
+- 2016: [Monte Carlo algorithms for computing α-permanents.](https://dblp.org/rec/journals/sac/WangJ16)
+- 2016: [Multilevel particle filters: normalizing constant estimation](https://doi.org/10.1007/s11222-016-9715-5) [metadata conflict retained]
+- 2016: [Variational inference for sparse spectrum Gaussian process regression.](https://dblp.org/rec/journals/sac/TanONJ16)

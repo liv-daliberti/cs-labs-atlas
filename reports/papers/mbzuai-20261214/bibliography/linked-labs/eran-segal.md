@@ -1,0 +1,269 @@
+# Eran Segal
+
+Canonical PI: Eran Segal.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: The retained robots permission check belongs to the cited robots document, not a candidate-page response. It did not grant permission for the target body. The separate Weizmann archive has no MBZUAI tie. Only these bounded observations are asserted; other archive availability and website absence remain unknown.
+
+- 2026: [2783-LB: The Diabetes Telemedicine Mediterranean Diet (DiaTeleMed) Study: A Six-Month, Fully Remote, Randomized Clinical Trial Evaluating Personalized Dietary Management in Individuals with Type 2 Diabetes](https://doi.org/10.2337/db26-2783-lb)
+- 2026: [A Deep Learning-Based Predictive Algorithm for Metabolic Syndrome Detection in the U.S. Population](https://doi.org/10.64898/2026.05.24.26354007) [native school attribution held]
+- 2026: [A Gait Foundation Model Predicts Multi-System Health Phenotypes from 3D Skeletal Motion.](https://dblp.org/rec/journals/corr/abs-2603-25283)
+- 2026: [A foundation model for continuous glucose monitoring data](https://doi.org/10.1038/s41586-025-09925-9) [native school attribution held]
+- 2026: [A foundation model of wearable pulse oximetry reveals physiological signatures of health and cardiometabolic risk](https://doi.org/10.64898/2026.07.01.26356992) [native school attribution held]
+- 2026: [A gait foundation model for prediction of multisystem health phenotypes from 3D skeletal motion](https://doi.org/10.1038/s41591-026-04724-9) [native school attribution held]
+- 2026: [AI and Big Data in Obstetrics](https://doi.org/10.1007/978-3-032-23479-7_20) [native school attribution held]
+- 2026: [Analysis of biomarkers in the Human Phenotype Project using disease models from UK Biobank](https://doi.org/10.1016/j.medj.2025.100993) [native school attribution held]
+- 2026: [Associations between the gut microbiome and diet, body composition, and glycemic profiles: a cross-sectional post-hoc analysis of the Personal Diet Study](https://doi.org/10.3389/fnut.2026.1851439)
+- 2026: [Automatic Ordinary Differential Equations Discovery For Biological Systems Using Large Language Model Powered Agentic System.](https://dblp.org/rec/journals/corr/abs-2607-13608) [native school attribution held]
+- 2026: [CARL: Preserving Causal Structure in Representation Learning](https://openalex.org/W7236555735)
+- 2026: [Co-Biotics - Dual modulation of the host and the microbiota](https://doi.org/10.1016/j.tifs.2026.105561)
+- 2026: [Day-to-day dietary variation shapes overnight sleep physiology: a target-trial emulation in 4.8 thousand person-nights](https://doi.org/10.64898/2026.02.17.26346471) [native school attribution held]
+- 2026: [Decoding the diet-gut-liver axis: links between dietary pattern adherence, gut microbiome, and hepatic health](https://doi.org/10.64898/2026.05.04.26352208) [native school attribution held]
+- 2026: [Diet–microbiome associations in 10,068 individuals from the Human Phenotype Project to guide personalized nutrition](https://doi.org/10.1038/s41591-026-04312-x) [native school attribution held]
+- 2026: [DoAtlas-1: A Causal Compilation Paradigm for Clinical AI.](https://dblp.org/rec/journals/corr/abs-2602-19158)
+- 2026: [DoAtlas-2: A Foundation for Self-Evolving Causal Biomedical Discovery](https://doi.org/10.48550/arxiv.2609.35107) [native school attribution held]
+- 2026: [Exploring the Influence of Lifestyle, Social Health, and Demographic Factors on Psychological Well-being and Engagement Levels.](https://dblp.org/rec/conf/www/MenonIBJSR26) [native school attribution held]
+- 2026: [Fecal microbiota transplantation combined with anti-PD-1 therapy in refractory microsatellite-stable gastric cancer: a phase I feasibility and safety study](https://doi.org/10.1136/jitc-2025-013823)
+- 2026: [GlucoPRISM: Protocol-Supervised Pretraining for Cross-Cohort Glucose Transfer](https://doi.org/10.48550/arxiv.2610.12528) [native school attribution held]
+- 2026: [Grounding Health AI: Architecture and Evaluation of a Domain-Expert Metabolic Health Agent](https://doi.org/10.64898/2026.08.11.26359946) [native school attribution held]
+- 2026: [Gut microbiome dysbiosis and distinct inflammatory cytokine profiles in patients with left ventricular assist devices (LVAD)](https://doi.org/10.1016/j.ijcha.2026.102053)
+- 2026: [Heart rate rises most during REM sleep after semaglutide initiation: a matched longitudinal cohort study](https://doi.org/10.64898/2026.10.18.26365823)
+- 2026: [Heterogeneity of Insulin Resistance Surrogates in Thousands of Non-Diabetic Adults: Multi-Modal Data Reveals Discordant Metabolic Phenotypes](https://doi.org/10.64898/2026.05.02.26352290) [native school attribution held]
+- 2026: [High-throughput antibody epitope repertoire profiling links NOD2 risk-variants to specific antibody responses in Crohn’s disease](https://doi.org/10.1093/ecco-jcc/jjaf231.064)
+- 2026: [How to build an AI-driven digital organism](https://doi.org/10.1038/s41591-026-04595-0) [native school attribution held]
+- 2026: [Image-Conditioned Diffusion Preserves Latent Physiological Signals and Enables Cross-Site Transfer of Synthetic Medical Images](https://doi.org/10.64898/2026.05.04.722524) [metadata conflict retained]
+- 2026: [Image-Conditioned Diffusion for Privacy-Preserving Synthetic Medical Images](https://doi.org/10.64898/2026.05.04.722524) [metadata conflict retained] [native school attribution held]
+- 2026: [Impact of daily diet on sleep quality](https://doi.org/10.1038/s44360-026-00182-2) [native school attribution held]
+- 2026: [Importance of faecal sample collection in prospective cohort studies to evaluate the effect of the gut microbiome on cancer development](https://doi.org/10.1016/j.lanmic.2026.101525)
+- 2026: [Investigating the Spectrum of Normoglycemia: Time in Glycemic Ranges and Their Association With Metabolic Outcomes in Individuals Without Diabetes](https://doi.org/10.2337/dc25-2154) [native school attribution held]
+- 2026: [Investigating the Spectrum of Normoglycemia: Time in Glycemic Ranges and Their Association with Metabolic Outcomes in Individuals Without Diabetes](https://doi.org/10.2337/figshare.31151770.v1)
+- 2026: [Investigating the Spectrum of Normoglycemia: Time in Glycemic Ranges and Their Association with Metabolic Outcomes in Individuals Without Diabetes](https://doi.org/10.2337/figshare.31151770)
+- 2026: [Long-term comparative efficacy and safety of direct oral anticoagulants versus warfarin in patients with atrial fibrillation and chronic kidney disease: A nationwide observational study](https://doi.org/10.1016/j.hrthm.2026.06.020)
+- 2026: [MOLAR: Learning Multimodal Molecular Representations from Noisy Labels.](https://dblp.org/rec/journals/corr/abs-2606-18390) [native school attribution held]
+- 2026: [Mapping the Dawn Phenomenon in Over 6,000 Adults Without Diabetes : A Continuous Glucose Monitoring Study](https://doi.org/10.64898/2026.11.30.26369250)
+- 2026: [MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images.](https://dblp.org/rec/journals/corr/abs-2602-06965) [native school attribution held]
+- 2026: [Menstrual cycle-related dynamics of glycemic variability in women without diabetes](https://doi.org/10.64898/2026.10.14.26365513)
+- 2026: [Metabolic and gut microbiome responses to personalized nutrition during metformin therapy in prediabetes and early‑stage type 2 diabetes: a randomized clinical trial](https://doi.org/10.1038/s43856-026-02009-3)
+- 2026: [Metagenomic analysis of antimicrobial resistance genes in domestic canines](https://doi.org/10.1016/j.onehlt.2026.101380) [native school attribution held]
+- 2026: [MoHETS: Long-term Time Series Forecasting with Mixture-of-Heterogeneous-Experts.](https://dblp.org/rec/journals/corr/abs-2601-21866) [native school attribution held]
+- 2026: [Multi-Omics characterization of biological pathways linking healthy dietary patterns to cardiometabolic disease risk across diverse populations](https://doi.org/10.64898/2026.02.23.26346874)
+- 2026: [NutriMatch: harmonizing food composition databases with large language models for enhanced nutritional prediction](https://doi.org/10.1038/s44482-025-00001-7) [native school attribution held]
+- 2026: [Optimizing metabolic health through deep-phenotyping-based personalized nutrition](https://doi.org/10.1038/s41574-026-01308-y)
+- 2026: [Personalized Dietary Feedback Mediates the Association of Dietary Self-Monitoring Adherence and Weight Loss: A Post Hoc Analysis of the Personal Diet Study](https://doi.org/10.1016/j.tjnut.2026.101364)
+- 2026: [Phage-Display Immunoprecipitation Sequencing Reveals Distinct Antibody Signatures Against Bacterial Flagellins Associated With Treatment Response in Crohn's Disease](https://doi.org/10.14309/ctg.0000000000001030)
+- 2026: [PhenoBench: Mapping What a Deeply Phenotyped Human Cohort Can Tell Us](https://doi.org/10.48550/arxiv.2609.06080) [native school attribution held]
+- 2026: [Population-scale characterization of the oral microbiome and associations with metabolic health](https://doi.org/10.1038/s41467-026-72748-3) [native school attribution held]
+- 2026: [Population-scale dietary signatures of the oral microbiome](https://doi.org/10.64898/2026.10.28.762516)
+- 2026: [Pre-activity glycemic prediction prioritizes post-meal movement](https://doi.org/10.64898/2026.06.22.26356272) [native school attribution held]
+- 2026: [Quantification of beta-cell carrying capacity in prediabetes](https://doi.org/10.1371/journal.pcbi.1014589)
+- 2026: [RetiMap](https://doi.org/10.1016/j.jacbts.2026.101596) [native school attribution held]
+- 2026: [RobPicker: a meta-learning framework for robust identification of macromolecules in cryo-electron tomograms](https://doi.org/10.1038/s41592-026-03250-3)
+- 2026: [SGAC: a graph neural network framework for imbalanced and structure-aware AMP classification](https://doi.org/10.1093/bib/bbag038) [native school attribution held]
+- 2026: [Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers.](https://dblp.org/rec/journals/corr/abs-2601-21641)
+- 2026: [Self-supervised DXA representations encode multi-system disease risk, biological aging and heritability](https://doi.org/10.48550/arxiv.2608.02208) [native school attribution held]
+- 2026: [Simulating clinical interventions with a generative multimodal model of human physiology.](https://dblp.org/rec/journals/corr/abs-2604-27899) [native school attribution held]
+- 2026: [Sleep physiology and glucose dynamics across thousands of nights](https://doi.org/10.64898/2026.12.02.26369521)
+- 2026: [Sound of aging: large-scale evidence for a voice-based biological clock](https://doi.org/10.1038/s41514-026-00519-x) [native school attribution held]
+- 2026: [Systemic antibody responses against bacterial and viral antigens associate with fatigue in patients with inflammatory bowel disease](https://doi.org/10.1016/j.isci.2026.116828)
+- 2026: [Systemic antibody responses against herpesviruses and Bacteroides associate with disease progression in Inflammatory Bowel Disease](https://doi.org/10.1093/ecco-jcc/jjaf231.050)
+- 2026: [The promise of adaptive health in the United Arab Emirates and beyond](https://doi.org/10.1038/s41588-026-02630-x) [native school attribution held]
+- 2026: [VoxKnesset: A Large-Scale Longitudinal Hebrew Speech Dataset for Aging Speaker Modeling.](https://dblp.org/rec/journals/corr/abs-2603-01270)
+- 2025: [Accurate estimation of intraspecific microbial gene content variation in metagenomic data with MIDAS v3 and StrainPGC](https://doi.org/10.1101/gr.279543.124)
+- 2025: [Artificial intelligence in metabolic research](https://doi.org/10.1038/s42255-025-01395-7) [native school attribution held]
+- 2025: [Bacterial strains in the human gut associate with host physiology](https://doi.org/10.1101/2025.11.30.691432)
+- 2025: [Baseline Characteristics of Weight-Loss Success in a Personalized Nutrition Intervention: A Secondary Analysis](https://doi.org/10.3390/nu17132178)
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25) [native school attribution held]
+- 2025: [Characterizing the metabolome of children with growth hormone deficiency](https://doi.org/10.1515/jpem-2025-0098)
+- 2025: [Clinical translation of microbiome research](https://doi.org/10.1038/s41591-025-03615-9)
+- 2025: [Comprehensive Survey of Gut Microbiome Associations with Health Conditions in the Human Phenotype Project](https://doi.org/10.1101/2025.06.26.661672) [native school attribution held]
+- 2025: [Crohn’s disease and ulcerative colitis exhibit prediagnostic antibody signatures with shared and divergent changes towards disease onset](https://doi.org/10.1136/gutjnl-2024-334362)
+- 2025: [Decoding Causal Structure: End-to-End Mediation Pathways Inference](https://doi.org/10.52202/085713-4164)
+- 2025: [Decoding Causal Structure: End-to-End Mediation Pathways Inference.](https://dblp.org/rec/conf/nips/LiLTHSGRS25)
+- 2025: [Deep phenotyping of health–disease continuum in the Human Phenotype Project](https://doi.org/10.1038/s41591-025-03790-9) [native school attribution held]
+- 2025: [Development of antibiotic resistome in premature infants](https://doi.org/10.1016/j.celrep.2025.115515)
+- 2025: [Fibro predict a machine learning risk score for advanced liver fibrosis in the general population using Israeli electronic health records](https://doi.org/10.1038/s41598-025-17534-9)
+- 2025: [Generative AI enables medical image segmentation in ultra low-data regimes](https://doi.org/10.1038/s41467-025-61754-6)
+- 2025: [Improving Diseases Predictions Utilizing External Bio-Banks.](https://dblp.org/rec/journals/corr/abs-2504-00036) [native school attribution held]
+- 2025: [Multimodal AI correlates of glucose spikes in people with normal glucose regulation, pre-diabetes and type 2 diabetes](https://doi.org/10.1038/s41591-025-03849-7)
+- 2025: [Phenome-Wide Multi-Omics Integration Uncovers Distinct Archetypes of Human Aging.](https://dblp.org/rec/journals/corr/abs-2510-12384) [native school attribution held]
+- 2025: [Phenome-wide associations of sleep characteristics in the Human Phenotype Project](https://doi.org/10.1038/s41591-024-03481-x) [native school attribution held]
+- 2025: [Precision nutrition for cardiometabolic diseases](https://doi.org/10.1038/s41591-025-03669-9)
+- 2025: [Proliferating Microglia Exhibit Unique Transcriptional and Functional Alterations in Alzheimer’s Disease](https://doi.org/10.1080/17590914.2025.2506406)
+- 2025: [ProtoMol: Enhancing Molecular Property Prediction via Prototype-Guided Multimodal Learning.](https://dblp.org/rec/journals/corr/abs-2510-16824)
+- 2025: [ProtoMol: enhancing molecular property prediction via prototype-guided multimodal learning.](https://dblp.org/rec/journals/bib/WangZHYLS25) [native school attribution held]
+- 2025: [Psychological stress and eating behaviors as interacting influences on patient–reported disease activity in Italian patients with inflammatory bowel disease](https://doi.org/10.1038/s41598-025-29573-3)
+- 2025: [Response to biologic treatment in patients with Crohn’s disease is associated with consistent decreased antibody response to bacterial flagellins](https://doi.org/10.1093/ecco-jcc/jjae190.1520)
+- 2025: [Self-supervised learning enables robust microbiome predictions in data-limited and cross-cohort settings](https://doi.org/10.1101/2025.10.19.683269)
+- 2025: [Supplementation with short-chain fatty acids and a prebiotic improves clinical outcome in Parkinson’s disease: a randomized double-blind prospective study](https://doi.org/10.1038/s41598-025-29692-x)
+- 2025: [Untargeted Metabolomics Dominates Multi-Omic Signatures of Dietary Intake](https://doi.org/10.2139/ssrn.5378927)
+- 2024: [1907-LB: Estimating Optimal CGM Wear Time for Individuals with Type 2 Diabetes Not on Insulin](https://doi.org/10.2337/db24-1907-lb)
+- 2024: [Abstract PO2-02-02: BREAst Cancer Personalized NuTrition (BREACPNT): dietary intervention in HR+ breast cancer patients treated with endocrine therapy](https://doi.org/10.1158/1538-7445.sabcs23-po2-02-02)
+- 2024: [CHANGES IN SYSTEMIC ANTIBODY EPITOPE REPERTOIRES FROM PRECLINICAL TO ESTABLISHED INFLAMMATORY BOWEL DISEASE](https://doi.org/10.1016/s0016-5085(24)00568-7)
+- 2024: [COMPRER: A Multimodal Multi-Objective Pretraining Framework for Enhanced Medical Image Representation](https://doi.org/10.1101/2024.03.17.24304415)
+- 2024: [COMPRER: A Multimodal Multi-Objective Pretraining Framework for Enhanced Medical Image Representation.](https://dblp.org/rec/journals/corr/abs-2403-09672)
+- 2024: [Causal Representation Learning from Multimodal Biological Observations.](https://dblp.org/rec/journals/corr/abs-2411-06518) [metadata conflict retained]
+- 2024: [Changes in systemic antibody epitope repertoires from preclinical to established Inflammatory Bowel Disease](https://doi.org/10.1093/ecco-jcc/jjad212.0060)
+- 2024: [Cohort profile: study design and baseline characteristics of an observational longitudinal weight loss cohort and biorepository of patients undergoing sleeve gastrectomy in the USA](https://doi.org/10.1136/bmjopen-2023-081201)
+- 2024: [Competitive fungal commensalism mitigates candidiasis pathology](https://doi.org/10.1084/jem.20231686)
+- 2024: [Continuous glucose monitoring and intrapersonal variability in fasting glucose](https://doi.org/10.1038/s41591-024-02908-9)
+- 2024: [Diabetes Telemedicine Mediterranean Diet (DiaTeleMed) Study: study protocol for a fully remote randomized clinical trial evaluating personalized dietary management in individuals with type 2 diabetes](https://doi.org/10.1186/s13063-024-08337-w)
+- 2024: [Fatigued patients with Inflammatory Bowel Disease exhibit distinct systemic antibody epitope repertoires](https://doi.org/10.1093/ecco-jcc/jjad212.0323)
+- 2024: [Fibro-Predict risk score for liver cirrhosis from nationwide electronic health records](https://doi.org/10.1016/s0168-8278(24)01864-6)
+- 2024: [From Glucose Patterns to Health Outcomes: A Generalizable Foundation Model for Continuous Glucose Monitor Data Analysis.](https://dblp.org/rec/journals/corr/abs-2408-11876)
+- 2024: [Generative AI Enables Medical Image Segmentation in Ultra Low-Data Regimes.](https://dblp.org/rec/journals/corr/abs-2408-17421)
+- 2024: [Genetic underpinnings of predicted changes in cardiovascular function using self supervised learning](https://doi.org/10.1101/2024.08.15.608061)
+- 2024: [Identification of gut microbiome features associated with host metabolic health in a large population-based cohort](https://doi.org/10.1038/s41467-024-53832-y)
+- 2024: [International consensus statement on microbiome testing in clinical practice](https://doi.org/10.1016/s2468-1253(24)00311-x)
+- 2024: [Molecular and Physiological Profile of Women with a History of Gestational Diabetes Mellitus](https://doi.org/10.1016/j.ajog.2023.11.822)
+- 2024: [Pangenomes of human gut microbiota uncover links between genetic diversity and stress response](https://doi.org/10.1016/j.chom.2024.08.017)
+- 2024: [Phenome-wide associations of human aging uncover sex-specific dynamics](https://doi.org/10.1038/s43587-024-00734-9)
+- 2024: [Photo Biomodulation treatment in patients with Ulcerative Colitis](https://doi.org/10.1093/ecco-jcc/jjad212.0663)
+- 2024: [SGAC: A Graph Neural Network Framework for Imbalanced and Structure-Aware AMP Classification.](https://dblp.org/rec/journals/corr/abs-2412-16276)
+- 2024: [Sex-specific dietary habits and their association with weight change in healthy adults](https://doi.org/10.1186/s12916-024-03730-3)
+- 2024: [Subclinical Cardiovascular Alterations and Molecular Signatures in Women with History of Hypertensive Disorders in Pregnancy](https://doi.org/10.1016/j.ajog.2023.11.066)
+- 2024: [Toward AI-Driven Digital Organism: Multiscale Foundation Models for Predicting, Simulating and Programming Biology at All Levels.](https://dblp.org/rec/journals/corr/abs-2412-06993) [native school attribution held]
+- 2024: [Unveiling Associations Between Retinal Microvascular Architecture and Phenotypes Across Thousands of Healthy Subjects](https://doi.org/10.1101/2024.04.05.24305164)
+- 2023: [113-LB: Daytime Time in Range Is Associated with Weight Loss Success in Patients with Prediabetes or Moderately Controlled Type 2 Diabetes](https://doi.org/10.2337/db23-113-lb)
+- 2023: [A Multimodal Dataset of 21, 412 Recorded Nights for Sleep and Respiratory Research.](https://dblp.org/rec/journals/corr/abs-2311-08979)
+- 2023: [A randomized clinical trial comparing low-fat with precision nutrition–based diets for weight loss: impact on glycemic variability and HbA1c](https://doi.org/10.1016/j.ajcnut.2023.05.026)
+- 2023: [Bacterial SNPs in the human gut microbiome associate with host BMI](https://doi.org/10.1038/s41591-023-02599-8)
+- 2023: [CGMap: Characterizing continuous glucose monitor data in thousands of non-diabetic individuals](https://doi.org/10.1016/j.cmet.2023.04.002)
+- 2023: [Dietary Self-Monitoring Adherence Is Associated With Increased Time in Recommended Glucose Range in Prediabetes and Moderately Controlled Type 2 Diabetes](https://doi.org/10.1016/j.cdnut.2023.101671)
+- 2023: [Endocrinology in the multi-omics era](https://doi.org/10.1038/s41574-023-00931-3)
+- 2023: [Genome-wide association studies and polygenic risk score phenome-wide association studies across complex phenotypes in the human phenotype project](https://doi.org/10.1016/j.medj.2023.12.001)
+- 2023: [Gut microbiome modulates the effects of a personalised postprandial-targeting (PPT) diet on cardiometabolic markers: a diet intervention in pre-diabetes](https://doi.org/10.1136/gutjnl-2022-329201)
+- 2023: [Impact of dietary interventions on pre-diabetic oral and gut microbiome, metabolites and cytokines](https://doi.org/10.1038/s41467-023-41042-x)
+- 2023: [Melanoma and microbiota: Current understanding and future directions](https://doi.org/10.1016/j.ccell.2023.12.003)
+- 2023: [Phage display sequencing reveals that genetic, environmental, and intrinsic factors influence variation of human antibody epitope repertoire](https://doi.org/10.1016/j.immuni.2023.04.003)
+- 2023: [Phage-display immunoprecipitation sequencing of the antibody epitope repertoire in inflammatory bowel disease reveals distinct antibody signatures](https://doi.org/10.1016/j.immuni.2023.04.017)
+- 2023: [Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies](https://doi.org/10.1038/s41586-022-05546-8)
+- 2023: [Wearable and digital devices to monitor and treat metabolic diseases](https://doi.org/10.1038/s42255-023-00778-y)
+- 2022: [Allergenic food protein consumption is associated with systemic IgG antibody responses in non-allergic individuals](https://doi.org/10.1016/j.immuni.2022.11.004)
+- 2022: [An atlas of robust microbiome associations with phenotypic traits based on large-scale cohorts from two continents](https://doi.org/10.1371/journal.pone.0265756)
+- 2022: [An expanded reference map of the human gut microbiome reveals hundreds of previously unknown species](https://doi.org/10.1038/s41467-022-31502-1)
+- 2022: [Antibody signatures in inflammatory bowel disease: current developments and future applications](https://doi.org/10.1016/j.molmed.2022.05.004)
+- 2022: [Author response: Prediction of type 2 diabetes mellitus onset using logistic regression-based scorecards](https://doi.org/10.7554/elife.71862.sa2)
+- 2022: [BIPS - A code base for designing and coding of a Phage ImmunoPrecipitation Oligo Library.](https://dblp.org/rec/journals/ploscb/LeviatanKVKWS22)
+- 2022: [BREAst Cancer Personalised NuTrition (BREACPNT): dietary intervention in breast cancer survivors treated with endocrine therapy – a protocol for a randomised clinical trial](https://doi.org/10.1136/bmjopen-2022-062498)
+- 2022: [Effect of a Personalized Diet to Reduce Postprandial Glycemic Response vs a Low-fat Diet on Weight Loss in Adults With Abnormal Glucose Metabolism and Obesity: A Randomized Clinical Trial](https://doi.org/10.1001/jamanetworkopen.2022.33760)
+- 2022: [Effects of personalized diets by prediction of glycemic responses on glycemic control and metabolic health in newly diagnosed T2DM: a randomized dietary intervention pilot trial](https://doi.org/10.1186/s12916-022-02254-y)
+- 2022: [Estimating the effect of cesarean delivery on long-term childhood health across two countries](https://doi.org/10.1371/journal.pone.0268103)
+- 2022: [Genome-Wide Association Analysis of Over 170,000 Individuals from the UK Biobank Identifies Seven Loci Associated with Dietary Approaches to Stop Hypertension (DASH) Diet](https://doi.org/10.3390/nu14204431)
+- 2022: [Head-to-head efficacy and safety of rivaroxaban, apixaban, and dabigatran in an observational nationwide targeted trial](https://doi.org/10.1093/ehjcvp/pvac063)
+- 2022: [In-depth characterisation of the serum antibody epitope repertoire in Inflammatory Bowel Disease by high-throughput phage-displayed immunoprecipitation sequencing](https://doi.org/10.1093/ecco-jcc/jjab232.092)
+- 2022: [Metabolomic and microbiome profiling reveals personalized risk factors for coronary artery disease](https://doi.org/10.1038/s41591-022-01686-6)
+- 2022: [Microbiome and metabolome features of the cardiometabolic disease spectrum](https://doi.org/10.1038/s41591-022-01688-4)
+- 2022: [New Approaches to Profile the Microbiome for Treatment of Neurodegenerative Disease](https://doi.org/10.3233/aiad220008)
+- 2022: [Personalized microbiome-driven effects of non-nutritive sweeteners on human glucose tolerance](https://doi.org/10.1016/j.cell.2022.07.016)
+- 2022: [Phenotypic correlates of the working dog microbiome](https://doi.org/10.1038/s41522-022-00329-5)
+- 2022: [Prediction of type 2 diabetes mellitus onset using logistic regression-based scorecards](https://doi.org/10.7554/elife.71862)
+- 2022: [Recording bacterial responses to changes in the gut environment](https://doi.org/10.1126/science.abq1455)
+- 2022: [Research gaps and opportunities in precision nutrition: an NIH workshop report](https://doi.org/10.1093/ajcn/nqac237)
+- 2022: [Soluble Receptor for Advanced Glycation End Products (sRAGE) Isoforms Predict Changes in Resting Energy Expenditure in Adults with Obesity during Weight Loss](https://doi.org/10.1093/cdn/nzac046)
+- 2022: [Systemic antibody responses against human microbiota flagellins are overrepresented in chronic fatigue syndrome patients](https://doi.org/10.1126/sciadv.abq2422)
+- 2022: [The Gut Microbiome of Adults With Type 1 Diabetes and Its Association With the Host Glycemic Control](https://doi.org/10.2337/dc21-1656)
+- 2022: [The Gut Microbiome of Adults With Type 1 Diabetes and Its Association With the Host Glycemic Control](https://doi.org/10.2337/figshare.17430323.v1)
+- 2022: [The Gut Microbiome of Adults With Type 1 Diabetes and Its Association With the Host Glycemic Control](https://doi.org/10.2337/figshare.17430323)
+- 2022: [Whole-genome sequencing reveals that variants in the Interleukin 18 Receptor Accessory Protein 3′UTR protect against ALS](https://doi.org/10.1038/s41593-022-01040-6)
+- 2021: [10 K: a large‐scale prospective longitudinal study in Israel](https://doi.org/10.1007/s10654-021-00753-5)
+- 2021: [9-OR: Personalized Diets by Prediction of Glycemic Responses Improve Glycemic Control in Subjects with Newly Diagnosed T2D](https://doi.org/10.2337/db21-9-or)
+- 2021: [Anosmia, ageusia, and other COVID-19-like symptoms in association with a positive SARS-CoV-2 test, across six national digital surveillance platforms: an observational study](https://doi.org/10.1016/s2589-7500(21)00115-1)
+- 2021: [COVID-19 dynamics after a national immunization program in Israel](https://doi.org/10.1038/s41591-021-01337-2)
+- 2021: [Challenges of conducting a remote behavioral weight loss study: Lessons learned and a practical guide](https://doi.org/10.1016/j.cct.2021.106522)
+- 2021: [Clinical efficacy of fecal microbial transplantation treatment in adults with moderate‐to‐severe atopic dermatitis](https://doi.org/10.1002/iid3.570)
+- 2021: [Cross-reactive antibodies against human coronaviruses and the animal coronavirome suggest diagnostics for future zoonotic spillovers](https://doi.org/10.1126/sciimmunol.abe9950)
+- 2021: [Diversity and functional landscapes in the microbiota of animals in the wild](https://doi.org/10.1126/science.abb5352)
+- 2021: [Estimating heritability of glycaemic response to metformin using nationwide electronic health records and population-sized pedigree](https://doi.org/10.1038/s43856-021-00058-4)
+- 2021: [Evidence for cutaneous dysbiosis in dystrophic epidermolysis bullosa](https://doi.org/10.1111/ced.14592)
+- 2021: [Harnessing Big Data for Personalized Medicine.](https://dblp.org/rec/conf/wsdm/Segal21)
+- 2021: [Hospital load and increased COVID-19 related mortality in Israel](https://doi.org/10.1038/s41467-021-22214-z)
+- 2021: [Identification of bacteria-derived HLA-bound peptides in melanoma](https://doi.org/10.1038/s41586-021-03368-8)
+- 2021: [Large-scale association analyses identify host factors influencing human gut microbiome composition](https://doi.org/10.1038/s41588-020-00763-1)
+- 2021: [New Approaches to Profile the Microbiome for Treatment of Neurodegenerative Disease](https://doi.org/10.3233/jad-210198)
+- 2021: [Nowcasting the spread of SARS-CoV-2](https://doi.org/10.1038/s41564-021-01035-2)
+- 2021: [Personalized Postprandial Glucose Response–Targeting Diet Versus Mediterranean Diet for Glycemic Control in Prediabetes](https://doi.org/10.2337/dc21-0162)
+- 2021: [Population-wide diversity and stability of serum antibody epitope repertoires against human microbiota](https://doi.org/10.1038/s41591-021-01409-3)
+- 2021: [Potential role of indolelactate and butyrate in multiple sclerosis revealed by integrated microbiome-metabolome analysis](https://doi.org/10.1016/j.xcrm.2021.100246)
+- 2021: [Prediction of Childhood Obesity from Nationwide Health Records](https://doi.org/10.1016/j.jpeds.2021.02.010)
+- 2021: [Prediction of Personal Glycemic Responses to Food for Individuals With Type 1 Diabetes Through Integration of Clinical and Microbial Data](https://doi.org/10.2337/dc21-1048)
+- 2021: [Prediction of Personal Glycemic Responses to Food for Individuals With Type 1 Diabetes Through Integration of Clinical and Microbial Data](https://doi.org/10.2337/figshare.16649266)
+- 2021: [Proliferating microglia exhibit unique transcriptomal and functional alterations in Alzheimer’s disease](https://doi.org/10.1002/alz.050403)
+- 2021: [Reporting guidelines for human microbiome research: the STORMS checklist](https://doi.org/10.1038/s41591-021-01552-x)
+- 2021: [SARS-CoV-2 antibody testing for estimating COVID-19 prevalence in the population](https://doi.org/10.1016/j.xcrm.2021.100191)
+- 2021: [Signals of hope: gauging the impact of a rapid national vaccination campaign](https://doi.org/10.1038/s41577-021-00531-0)
+- 2021: [Stress-related emotional and behavioural impact following the first COVID-19 outbreak peak](https://doi.org/10.1038/s41380-021-01219-6)
+- 2021: [Structured elements drive extensive circular RNA translation](https://doi.org/10.1016/j.molcel.2021.07.042)
+- 2021: [The gut microbiome: a key player in the complexity of amyotrophic lateral sclerosis (ALS)](https://doi.org/10.1186/s12916-020-01885-3)
+- 2021: [The long-term genetic stability and individual specificity of the human gut microbiome](https://doi.org/10.1016/j.cell.2021.03.024)
+- 2021: [Unified platform for genetic and serological detection of COVID-19 with single-molecule technology](https://doi.org/10.1371/journal.pone.0255096)
+- 2020: [230-OR: Personalized Nutrition for Prediabetes by Prediction of Glycemic Responses](https://doi.org/10.2337/db20-230-or)
+- 2020: [A Prediction Model to Prioritize Individuals for a SARS-CoV-2 Test Built from National Symptom Surveys](https://doi.org/10.1016/j.medj.2020.10.002)
+- 2020: [A framework for identifying regional outbreak and spread of COVID-19 from one-minute population-wide surveys](https://doi.org/10.1038/s41591-020-0857-9)
+- 2020: [Axes of a revolution: challenges and promises of big data in healthcare](https://doi.org/10.1038/s41591-019-0727-5)
+- 2020: [Building an international consortium for tracking coronavirus health status](https://doi.org/10.1038/s41591-020-0929-x)
+- 2020: [COVID-19 and beyond: a call for action and audacious solidarity to all the citizens and nations, it is humanity’s fight](https://doi.org/10.12688/f1000research.26098.1)
+- 2020: [Clinically Accurate Prediction of Glucose Levels in Patients with Type 1 Diabetes](https://doi.org/10.1089/dia.2019.0435)
+- 2020: [Cross-reactive antibody responses against SARS-CoV-2 and seasonal common cold coronaviruses](https://doi.org/10.1101/2020.09.01.20182220)
+- 2020: [Gene Architecture and Sequence Composition Underpin Selective Dependency of Nuclear Export of Long RNAs on NXF1 and the TREX Complex](https://doi.org/10.1016/j.molcel.2020.05.013)
+- 2020: [High-throughput interrogation of programmed ribosomal frameshifting in human cells](https://doi.org/10.1038/s41467-020-16961-8)
+- 2020: [Identifying gut microbes that affect human health](https://doi.org/10.1038/d41586-020-03069-8)
+- 2020: [Large-scale association analyses identify host factors influencing human gut microbiome composition](https://doi.org/10.1101/2020.06.26.173724)
+- 2020: [Longitudinal Multi-omics Reveals Subset-Specific Mechanisms Underlying Irritable Bowel Syndrome](https://doi.org/10.1016/j.cell.2020.08.007)
+- 2020: [Longitudinal Multi-omics Reveals Subset-Specific Mechanisms Underlying Irritable Bowel Syndrome](https://doi.org/10.1016/j.cell.2020.10.040)
+- 2020: [Longitudinal symptom dynamics of COVID-19 infection](https://doi.org/10.1038/s41467-020-20053-y)
+- 2020: [Prediction of gestational diabetes based on nationwide electronic health records](https://doi.org/10.1038/s41591-019-0724-8)
+- 2020: [Rationale and design of a randomised controlled trial testing the effect of personalised diet in individuals with pre-diabetes or type 2 diabetes mellitus treated with metformin](https://doi.org/10.1136/bmjopen-2020-037859)
+- 2020: [Rich data sets could end costly drug discovery](https://doi.org/10.1038/d41586-020-00200-7)
+- 2020: [The Gut Microbiome and Individual-Specific Responses to Diet](https://doi.org/10.1128/msystems.00665-20)
+- 2020: [The effect of a national lockdown in response to COVID-19 pandemic on the prevalence of clinical symptoms in the population](https://doi.org/10.1101/2020.04.27.20076000)
+- 2020: [The human tumor microbiome is composed of tumor type–specific intracellular bacteria](https://doi.org/10.1126/science.aay9189)
+- 2020: [The predictive power of the microbiome exceeds that of genome-wide association studies in the discrimination of complex human disease](https://doi.org/10.1101/2019.12.31.891978)
+- 2020: [The road ahead in genetics and genomics](https://doi.org/10.1038/s41576-020-0272-6)
+- 2020: [Visualizing the structure and motion of the long noncoding RNA HOTAIR](https://doi.org/10.1261/rna.074633.120)
+- 2019: [A Significant Expansion of Our Understanding of the Composition of the Human Microbiome](https://doi.org/10.1128/msystems.00010-19)
+- 2019: [Dissecting splicing decisions and cell-to-cell variability with designed sequence libraries](https://doi.org/10.1038/s41467-019-12642-3)
+- 2019: [Potential roles of gut microbiome and metabolites in modulating ALS in mice](https://doi.org/10.1038/s41586-019-1443-5)
+- 2019: [Sequence determinants of polyadenylation-mediated regulation](https://doi.org/10.1101/gr.247312.118)
+- 2019: [Structural variation in the gut microbiome associates with host health.](https://dblp.org/rec/journals/nature/ZeeviKGBKLWFWZS19)
+- 2019: [Systematic interrogation of human promoters](https://doi.org/10.1101/gr.236075.118)
+- 2019: [The pros, cons, and many unknowns of probiotics](https://doi.org/10.1038/s41591-019-0439-x)
+- 2019: [The rationale and design of the personal diet study, a randomized clinical trial evaluating a personalized approach to weight loss in individuals with pre-diabetes and early-stage type 2 diabetes](https://doi.org/10.1016/j.cct.2019.03.001)
+- 2019: [The role of 3 ' UTR variants in Amyotrophic Lateral Sclerosis (ALS) etiology](https://openalex.org/W3120609644)
+- 2018: [A Systematic p53 Mutation Library Links Differential Functional Impact to Cancer Mutation Pattern and Evolutionary Conservation](https://doi.org/10.1016/j.molcel.2018.06.012)
+- 2018: [A Systematic p53 Mutation Library Links Differential Functional Impact to Cancer Mutation Pattern and Evolutionary Conservation](https://doi.org/10.1016/j.molcel.2018.08.013)
+- 2018: [Environment dominates over host genetics in shaping human gut microbiota](https://doi.org/10.1038/nature25973)
+- 2018: [Functional characterization of the p53 “mutome”](https://doi.org/10.1080/23723556.2018.1511207)
+- 2018: [Host genetics and microbiome associations through the lens of genome wide association studies](https://doi.org/10.1016/j.mib.2018.05.003)
+- 2018: [Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features](https://doi.org/10.1016/j.cell.2018.08.041)
+- 2018: [Personalizing Treatments Using Microbiome and Clinical Data](https://openalex.org/W2899652223)
+- 2018: [Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT](https://doi.org/10.1016/j.cell.2018.08.047)
+- 2018: [Prediction of acute myeloid leukaemia risk in healthy individuals](https://doi.org/10.1038/s41586-018-0317-6)
+- 2018: [Regularization Learning Networks.](https://dblp.org/rec/journals/corr/abs-1805-06440)
+- 2018: [Regularization Learning Networks: Deep Learning for Tabular Datasets](https://doi.org/10.48550/arxiv.1805.06440)
+- 2018: [Regularization Learning Networks: Deep Learning for Tabular Datasets.](https://dblp.org/rec/conf/nips/ShavittS18)
+- 2018: [Role of the gut microbiota in nutrition and health](https://doi.org/10.1136/bmj.k2179)
+- 2018: [Specific detection of cell-free DNA derived from intestinal epithelial cells using methylation patterns](https://doi.org/10.1101/409219)
+- 2018: [The Helix Twist: Damage and Repair Follows the DNA Minor Groove](https://doi.org/10.1016/j.cell.2018.10.034)
+- 2018: [Unraveling the determinants of microRNA mediated regulation using a massively parallel reporter assay](https://doi.org/10.1038/s41467-018-02980-z)
+- 2017: [Bread Affects Clinical Parameters and Induces Gut Microbiome-Associated Personal Glycemic Responses](https://doi.org/10.1016/j.cmet.2017.05.002)
+- 2017: [Involvement of a gut–retina axis in protection against dietary glycemia-induced age-related macular degeneration](https://doi.org/10.1073/pnas.1702302114)
+- 2017: [Microbiome at the Frontier of Personalized Medicine](https://doi.org/10.1016/j.mayocp.2017.10.004)
+- 2017: [Probiotics administration following sleeve gastrectomy surgery: a randomized double-blind trial](https://doi.org/10.1038/ijo.2017.210)
+- 2017: [Sequence features of viral and human Internal Ribosome Entry Sites predictive of their activity.](https://dblp.org/rec/journals/ploscb/GritsenkoWENRS17)
+- 2017: [Systematic Investigation of Transcription Factor Activity in the Context of Chromatin Using Massively Parallel Binding and Expression Assays](https://doi.org/10.1016/j.molcel.2017.01.007)
+- 2017: [Towards utilization of the human genome and microbiome for personalized nutrition](https://doi.org/10.1016/j.copbio.2017.11.013)
+- 2016: [A Minimalistic Resource Allocation Model to Explain Ubiquitous Increase in Protein Expression with Growth Rate](https://doi.org/10.1371/journal.pone.0153344)
+- 2016: [Integrative genomic analysis by interoperation of bioinformatics tools in GenomeSpace](https://doi.org/10.1038/nmeth.3732)
+- 2016: [Interaction of Metabolome and Microbiome Contributes to Dietary Glycemia-induced Age-related Macular Degeneration in Aged C57BL/6J Mice](https://openalex.org/W2572341672)
+- 2016: [Large-scale mapping of gene regulatory logic reveals context-dependent repression by transcriptional activators](https://doi.org/10.1101/gr.212316.116)
+- 2016: [Massively Parallel Interrogation of the Effects of Gene Expression Levels on Fitness](https://doi.org/10.1016/j.cell.2016.07.024)
+- 2016: [Microbiota Diurnal Rhythmicity Programs Host Transcriptome Oscillations](https://doi.org/10.1016/j.cell.2016.11.003)
+- 2016: [Persistent microbiome alterations modulate the rate of post-dieting weight regain](https://doi.org/10.1038/nature20796)
+- 2016: [Systematic discovery of cap-independent translation sequences in human and viral genomes](https://doi.org/10.1126/science.aad4939)
+- 2016: [Taking it Personally: Personalized Utilization of the Human Microbiome in Health and Disease](https://doi.org/10.1016/j.chom.2015.12.016)
+- 2016: [Talking about cross-talk: the immune system and the microbiome](https://doi.org/10.1186/s13059-016-0921-4)
+- 2016: [Toward a systematic understanding of translational regulatory elements in human and viruses](https://doi.org/10.1080/15476286.2016.1212802)

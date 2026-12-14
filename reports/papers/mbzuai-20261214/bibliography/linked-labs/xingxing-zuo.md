@@ -1,0 +1,112 @@
+# Xingxing Zuo
+
+Canonical PI: Xingxing Zuo.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://xingxingzuo.github.io/](https://xingxingzuo.github.io/).
+
+- 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using A Feed-Forward 3D Model](https://doi.org/10.15607/rss.2026.xxii.047)
+- 2026: [Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using a Feed-Forward 3D Model.](https://dblp.org/rec/journals/corr/abs-2605-17327)
+- 2026: [EgoFlow: Gradient-Guided Flow Matching for Egocentric 6DoF Object Motion Generation.](https://dblp.org/rec/journals/corr/abs-2604-01421) [native school attribution held]
+- 2026: [Enhancing Vision-Language Navigation with Multimodal Event Knowledge from Real-World Indoor Tour Videos.](https://dblp.org/rec/journals/corr/abs-2602-23937)
+- 2026: [Exo2EgoHOI: Hand-Object-Interaction Aware Exocentric-to-Egocentric Video Generation](https://doi.org/10.48550/arxiv.2609.38615) [native school attribution held]
+- 2026: [FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation.](https://dblp.org/rec/journals/corr/abs-2602-13444) [native school attribution held]
+- 2026: [Flying Co-Stereo: Enabling Long-Range Aerial Dense Mapping via Collaborative Stereo Vision of Dynamic-Baseline.](https://dblp.org/rec/journals/trob/WangZD26) [native school attribution held]
+- 2026: [FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction](https://doi.org/10.15607/rss.2026.xxii.166) [native school attribution held]
+- 2026: [FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction.](https://dblp.org/rec/journals/corr/abs-2604-28115)
+- 2026: [Gaussian-LIC2: LiDAR-Inertial-Camera Gaussian Splatting SLAM](https://doi.org/10.1177/02783649261479363) [native school attribution held]
+- 2026: [LooperMuscle: Fast and Stable Learning of Humanoid Whole-Body Tracking via Structured Mixture-of-Experts](https://doi.org/10.1109/iros61738.2026.11776737) [native school attribution held]
+- 2026: [M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking.](https://dblp.org/rec/journals/ral/LuZLLZLYSZL26) [native school attribution held]
+- 2026: [M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking.](https://dblp.org/rec/journals/corr/abs-2606-04829)
+- 2026: [MAC-I$^2$: Learned Metrics-Aware Covariance for Robust Visual-Inertial Fusion in Initialization and Calibration](https://doi.org/10.48550/arxiv.2609.07116) [native school attribution held]
+- 2026: [StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video.](https://dblp.org/rec/journals/corr/abs-2605-18553) [native school attribution held]
+- 2026: [The Robot Data Factory](https://doi.org/10.48550/arxiv.2609.16705) [native school attribution held]
+- 2026: [Unraveling cellular and molecular mechanisms of relapse in CD19/CD22 dual-targeting chimeric antigen receptor T-cell therapy for B-cell acute lymphoblastic leukemia](https://doi.org/10.1038/s41375-026-02978-3)
+- 2026: [VAG: Dual-Stream Video-Action Generation for Embodied Data Synthesis.](https://dblp.org/rec/journals/corr/abs-2604-09330) [native school attribution held]
+- 2026: [World-Action Models for Robot Learning and Control: A Survey](https://doi.org/10.48550/arxiv.2609.16074) [native school attribution held]
+- 2025: [FMGS: Foundation Model Embedded 3D Gaussian Splatting for Holistic 3D Scene Understanding.](https://dblp.org/rec/journals/ijcv/ZuoSZDL25) [metadata conflict retained]
+- 2025: [Flying Co-Stereo: Enabling Long-Range Aerial Dense Mapping via Collaborative Stereo Vision of Dynamic-Baseline.](https://dblp.org/rec/journals/corr/abs-2506-00546)
+- 2025: [Gaussian-LIC2: LiDAR-Inertial-Camera Gaussian Splatting SLAM.](https://dblp.org/rec/journals/corr/abs-2507-04004)
+- 2025: [Gaussian-LIC: Real-Time Photo-Realistic SLAM with Gaussian Splatting and LiDAR-Inertial-Camera Fusion.](https://dblp.org/rec/conf/icra/LangLWZLLLZ25)
+- 2025: [L2COcc: Lightweight Camera-Centric Semantic Scene Completion via Distillation of LiDAR Model.](https://dblp.org/rec/conf/iros/WangMYTLZLZ25) [native school attribution held]
+- 2025: [L2COcc: Lightweight Camera-Centric Semantic Scene Completion via Distillation of LiDAR Model.](https://dblp.org/rec/journals/corr/abs-2503-12369)
+- 2025: [LiCROcc: Teach Radar for Accurate Semantic Occupancy Prediction Using LiDAR and Camera.](https://dblp.org/rec/journals/ral/MaMYWXZZSL25) [metadata conflict retained]
+- 2025: [MonoTher-Depth: Enhancing Thermal Depth Estimation via Confidence-Aware Distillation.](https://dblp.org/rec/journals/ral/ZuoRLGC25)
+- 2025: [MonoTher-Depth: Enhancing Thermal Depth Estimation via Confidence-Aware Distillation.](https://dblp.org/rec/journals/corr/abs-2504-16127)
+- 2025: [PG-SLAM: Photorealistic and Geometry-Aware RGB-D SLAM in Dynamic Environments](https://doi.org/10.1109/tro.2025.3619073) [native school attribution held]
+- 2025: [ROEVO: Robust Organized Edge Feature-Based Visual Odometry Using RGB-D Cameras.](https://dblp.org/rec/journals/trob/LiuZHZCL25) [native school attribution held]
+- 2025: [SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2508-14120) [native school attribution held]
+- 2024: [A Multimodal, Multi-Task Adapting Framework for Video Action Recognition.](https://dblp.org/rec/conf/aaai/WangXJ0MZD0024)
+- 2024: [CART: Caltech Aerial RGB-Thermal Dataset in the Wild.](https://dblp.org/rec/journals/corr/abs-2403-08997)
+- 2024: [Caltech Aerial RGB-Thermal Dataset in the Wild.](https://dblp.org/rec/conf/eccv/LeeARZDGC24)
+- 2024: [Dynamic LiDAR Re-Simulation Using Compositional Neural Fields.](https://dblp.org/rec/conf/cvpr/WuZLLSH24)
+- 2024: [FMGS: Foundation Model Embedded 3D Gaussian Splatting for Holistic 3D Scene Understanding](https://doi.org/10.1007/s11263-024-02183-8) [metadata conflict retained]
+- 2024: [FMGS: Foundation Model Embedded 3D Gaussian Splatting for Holistic 3D Scene Understanding.](https://dblp.org/rec/journals/corr/abs-2401-01970)
+- 2024: [Gaussian-LIC: Photo-realistic LiDAR-Inertial-Camera SLAM with 3D Gaussian Splatting.](https://dblp.org/rec/journals/corr/abs-2404-06926)
+- 2024: [LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation.](https://dblp.org/rec/conf/eccv/ZhangHWZDZTJ24)
+- 2024: [LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation.](https://dblp.org/rec/journals/corr/abs-2409-15727)
+- 2024: [LiCROcc: Teach Radar for Accurate Semantic Occupancy Prediction Using LiDAR and Camera](https://doi.org/10.1109/lra.2024.3511427) [metadata conflict retained]
+- 2024: [LiCROcc: Teach Radar for Accurate Semantic Occupancy Prediction using LiDAR and Camera.](https://dblp.org/rec/journals/corr/abs-2407-16197)
+- 2024: [M2-CLIP: A Multimodal, Multi-task Adapting Framework for Video Action Recognition.](https://dblp.org/rec/journals/corr/abs-2401-11649)
+- 2024: [NeRF-VO: Real-Time Sparse Visual Odometry With Neural Radiance Fields.](https://dblp.org/rec/journals/ral/NaumannXLZ24)
+- 2024: [PG-SLAM: Photo-realistic and Geometry-aware RGB-D SLAM in Dynamic Environments.](https://dblp.org/rec/journals/corr/abs-2411-15800)
+- 2024: [RIDERS: Radar-Infrared Depth Estimation for Robust Sensing.](https://dblp.org/rec/journals/tits/LiMHGXLZ24)
+- 2024: [RIDERS: Radar-Infrared Depth Estimation for Robust Sensing.](https://dblp.org/rec/journals/corr/abs-2402-02067)
+- 2024: [RadarCam-Depth: Radar-Camera Fusion for Depth Estimation with Learned Metric Scale.](https://dblp.org/rec/conf/icra/LiMGHLZ24)
+- 2024: [RadarCam-Depth: Radar-Camera Fusion for Depth Estimation with Learned Metric Scale.](https://dblp.org/rec/journals/corr/abs-2401-04325)
+- 2024: [SC-Diff: 3D Shape Completion with Latent Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2403-12470)
+- 2024: [Visual-Based Kinematics and Pose Estimation for Skid-Steering Robots.](https://dblp.org/rec/journals/tase/ZuoZWCHLL24) [metadata conflict retained]
+- 2023: [Coco-LIC: Continuous-Time Tightly-Coupled LiDAR-Inertial-Camera Odometry Using Non-Uniform B-Spline.](https://dblp.org/rec/journals/ral/LangCTMLLZ23)
+- 2023: [Coco-LIC: Continuous-Time Tightly-Coupled LiDAR-Inertial-Camera Odometry using Non-Uniform B-spline.](https://dblp.org/rec/journals/corr/abs-2309-09808)
+- 2023: [Continuous-Time Fixed-Lag Smoothing for LiDAR-Inertial-Camera SLAM](https://doi.org/10.1109/tmech.2023.3241398)
+- 2023: [Continuous-Time Fixed-Lag Smoothing for LiDAR-Inertial-Camera SLAM.](https://dblp.org/rec/journals/corr/abs-2302-07456)
+- 2023: [Correlation Pyramid Network for 3D Single Object Tracking.](https://dblp.org/rec/conf/cvpr/WangMZLL23)
+- 2023: [Correlation Pyramid Network for 3D Single Object Tracking.](https://dblp.org/rec/journals/corr/abs-2305-09195)
+- 2023: [Dynamic LiDAR Re-simulation using Compositional Neural Fields.](https://dblp.org/rec/journals/corr/abs-2312-05247)
+- 2023: [Efficient Intelligence with Applications in Embedded Sensing.](https://dblp.org/rec/journals/sensors/Zuo023)
+- 2023: [High-Quality RGB-D Reconstruction via Multi-View Uncalibrated Photometric Stereo and Gradient-SDF.](https://dblp.org/rec/conf/wacv/SangHZC23)
+- 2023: [Incremental Dense Reconstruction From Monocular Video With Guided Sparse Feature Volume Fusion.](https://dblp.org/rec/journals/ral/ZuoYMXL23)
+- 2023: [Incremental Dense Reconstruction from Monocular Video with Guided Sparse Feature Volume Fusion.](https://dblp.org/rec/journals/corr/abs-2305-14918)
+- 2023: [NeRF-VO: Real-Time Sparse Visual Odometry with Neural Radiance Fields.](https://dblp.org/rec/journals/corr/abs-2312-13471)
+- 2023: [Online Self-Calibration for Visual-Inertial Navigation: Models, Analysis, and Degeneracy.](https://dblp.org/rec/journals/trob/YangGZH23)
+- 2023: [P3-LINS: Tightly Coupled PPP-GNSS/INS/LiDAR Navigation System With Effective Initialization.](https://dblp.org/rec/journals/tim/LiPXZYT23)
+- 2023: [SimpleMapping: Real-Time Visual-Inertial Dense Mapping with Deep Multi-View Stereo.](https://dblp.org/rec/conf/ismar/XinZLL23)
+- 2023: [SimpleMapping: Real-Time Visual-Inertial Dense Mapping with Deep Multi-View Stereo.](https://dblp.org/rec/journals/corr/abs-2306-08648)
+- 2022: [Ctrl-VIO: Continuous-Time Visual-Inertial Odometry for Rolling Shutter Cameras.](https://dblp.org/rec/journals/ral/LangLHMLZ22)
+- 2022: [Ctrl-VIO: Continuous-Time Visual-Inertial Odometry for Rolling Shutter Cameras.](https://dblp.org/rec/journals/corr/abs-2208-12008)
+- 2022: [High-Quality RGB-D Reconstruction via Multi-View Uncalibrated Photometric Stereo and Gradient-SDF.](https://dblp.org/rec/journals/corr/abs-2210-12202)
+- 2022: [Observability-Aware Intrinsic and Extrinsic Calibration of LiDAR-IMU Systems.](https://dblp.org/rec/journals/trob/LvZHXHL22)
+- 2022: [Observability-Aware Intrinsic and Extrinsic Calibration of LiDAR-IMU Systems.](https://dblp.org/rec/journals/corr/abs-2205-03276)
+- 2022: [Online Self-Calibration for Visual-Inertial Navigation Systems: Models, Analysis and Degeneracy.](https://dblp.org/rec/journals/corr/abs-2201-09170)
+- 2022: [Symmetry and Uncertainty-Aware Object SLAM for 6DoF Object Pose Estimation.](https://dblp.org/rec/conf/cvpr/MerrillGZ0LPR022)
+- 2022: [Symmetry and Uncertainty-Aware Object SLAM for 6DoF Object Pose Estimation.](https://dblp.org/rec/journals/corr/abs-2205-01823)
+- 2022: [Visual-Based Kinematics and Pose Estimation for Skid-Steering Robots](https://doi.org/10.1109/tase.2022.3214984) [metadata conflict retained]
+- 2022: [Visual-Inertial Localization for Skid-Steering Robots with Kinematic Constraints](https://doi.org/10.1007/978-3-030-95459-8_45) [metadata conflict retained]
+- 2022: [Visual-Inertial SLAM with Tightly-Coupled Dropout-Tolerant GPS Fusion.](https://dblp.org/rec/conf/iros/BocheZSL22)
+- 2022: [Visual-Inertial SLAM with Tightly-Coupled Dropout-Tolerant GPS Fusion.](https://dblp.org/rec/journals/corr/abs-2208-00709)
+- 2021: [CLINS: Continuous-Time Trajectory Estimation for LiDAR-Inertial System.](https://dblp.org/rec/conf/iros/LvHXLMZ21)
+- 2021: [CLINS: Continuous-Time Trajectory Estimation for LiDAR-Inertial System.](https://dblp.org/rec/journals/corr/abs-2109-04687)
+- 2021: [CodeVIO: Visual-Inertial Odometry with Learned Optimizable Dense Depth.](https://dblp.org/rec/conf/icra/ZuoMLLP021)
+- 2021: [MBA-VO: Motion Blur Aware Visual Odometry.](https://dblp.org/rec/conf/iccv/LiuZLP21)
+- 2021: [MBA-VO: Motion Blur Aware Visual Odometry.](https://dblp.org/rec/journals/corr/abs-2103-13684)
+- 2021: [Pose Estimation for Ground Robots: On Manifold Representation, Integration, Reparameterization, and Optimization.](https://dblp.org/rec/journals/trob/ZhangZCLL21)
+- 2020: [CodeVIO: Visual-Inertial Odometry with Learned Optimizable Dense Depth.](https://dblp.org/rec/journals/corr/abs-2012-10133)
+- 2020: [Kinematics Based Visual Localization for Skid-Steering Robots: Algorithm and Theory.](https://dblp.org/rec/journals/corr/abs-2006-04335)
+- 2020: [LIC-Fusion 2.0: LiDAR-Inertial-Camera Odometry with Sliding-Window Plane-Feature Tracking.](https://dblp.org/rec/conf/iros/ZuoYGLLHP20)
+- 2020: [LIC-Fusion 2.0: LiDAR-Inertial-Camera Odometry with Sliding-Window Plane-Feature Tracking.](https://dblp.org/rec/journals/corr/abs-2008-07196)
+- 2020: [Multimodal localization: Stereo over LiDAR map.](https://dblp.org/rec/journals/jfr/ZuoYYZVHL20)
+- 2020: [Online IMU Intrinsic Calibration: Is It Necessary?](https://dblp.org/rec/conf/rss/YangGZ020)
+- 2020: [Targetless Calibration of LiDAR-IMU System Based on Continuous-time Batch Estimation.](https://dblp.org/rec/conf/iros/LvXHLZ20)
+- 2020: [Targetless Calibration of LiDAR-IMU System Based on Continuous-time Batch Estimation.](https://dblp.org/rec/journals/corr/abs-2007-14759)
+- 2019: [LIC-Fusion: LiDAR-Inertial-Camera Odometry.](https://dblp.org/rec/conf/iros/ZuoG00H19)
+- 2019: [LIC-Fusion: LiDAR-Inertial-Camera Odometry.](https://dblp.org/rec/journals/corr/abs-1909-04102)
+- 2019: [Localization for Ground Robots: On Manifold Representation, Integration, Re-Parameterization, and Optimization.](https://dblp.org/rec/journals/corr/abs-1909-03423)
+- 2019: [Tightly-Coupled Aided Inertial Navigation with Point and Plane Features.](https://dblp.org/rec/conf/icra/YangGZE0H19)
+- 2019: [Visual-Inertial Localization With Prior LiDAR Map Constraints.](https://dblp.org/rec/journals/ral/ZuoGYYLH19)
+- 2019: [Visual-Inertial Localization for Skid-Steering Robots with Kinematic Constraints.](https://dblp.org/rec/conf/isrr/ZuoZCL0L19) [metadata conflict retained]
+- 2019: [Visual-Inertial Localization for Skid-Steering Robots with Kinematic Constraints.](https://dblp.org/rec/journals/corr/abs-1911-05787)
+- 2017: [Robust Visual SLAM with Point and Line Features.](https://dblp.org/rec/journals/corr/abs-1711-08654)
+- 2017: [Robust visual SLAM with point and line features.](https://dblp.org/rec/conf/iros/ZuoX0H17)

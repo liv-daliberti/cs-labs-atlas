@@ -1,0 +1,154 @@
+# Hao Li
+
+Canonical PI: Hao Li.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.hao-li.com/Hao_Li/Hao_Li_-_about_me.html](https://www.hao-li.com/Hao_Li/Hao_Li_-_about_me.html).
+
+- 2026: [AnyCrowd: Instance-Isolated Identity-Pose Binding for Arbitrary Multi-Character Animation](https://doi.org/10.48550/arxiv.2603.15415) [native school attribution held]
+- 2026: [FFAvatar: Few-Shot, Feed-Forward, and Generalizable Avatar Reconstruction](https://doi.org/10.48550/arxiv.2605.15320) [native school attribution held]
+- 2026: [From Masks to Pixels and Meaning: A New Taxonomy, Benchmark, and Metrics for VLM Image Tampering](https://doi.org/10.1007/978-3-032-37314-4_32) [native school attribution held]
+- 2026: [HairOrbit: Multi-View Aware 3D Hair Modeling from Single Portraits](https://doi.org/10.1007/978-3-032-37314-4_28) [native school attribution held]
+- 2026: [HairOrbit: Multi-view Aware 3D Hair Modeling from Single Portraits.](https://dblp.org/rec/journals/corr/abs-2604-02867)
+- 2026: [InverseDraping: Recovering Sewing Patterns From 3D Garment Surfaces via BoxMesh Bridging.](https://dblp.org/rec/journals/tvcg/JinJYPHZL26) [native school attribution held]
+- 2026: [InverseDraping: Recovering Sewing Patterns from 3D Garment Surfaces via BoxMesh Bridging.](https://dblp.org/rec/journals/corr/abs-2604-02764)
+- 2026: [Learned Universal Interoperable Virtual Try-ON.](https://dblp.org/rec/journals/tog/CaoCLZLLCL26) [native school attribution held]
+- 2026: [Learning Sewing Patterns via Latent Flow Matching of Implicit Fields.](https://dblp.org/rec/conf/siggraph/CaoLDL26) [native school attribution held]
+- 2026: [Learning Sewing Patterns via Latent Flow Matching of Implicit Fields.](https://dblp.org/rec/journals/corr/abs-2601-17740)
+- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13) [native school attribution held]
+- 2026: [Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs](https://doi.org/10.48550/arxiv.2607.18230) [native school attribution held]
+- 2026: [Spatio-Temporal Garment Reconstruction Using Diffusion Mapping via Pattern Coordinates](https://doi.org/10.1109/tpami.2026.3728211) [native school attribution held]
+- 2026: [Spatio-Temporal Garment Reconstruction Using Diffusion Mapping via Pattern Coordinates.](https://dblp.org/rec/journals/corr/abs-2602-24043)
+- 2025: [DiffPortrait360: Consistent Portrait Diffusion for 360 View Synthesis.](https://dblp.org/rec/conf/cvpr/GuTZXLK025) [native school attribution held]
+- 2025: [DiffPortrait360: Consistent Portrait Diffusion for 360 View Synthesis.](https://dblp.org/rec/journals/corr/abs-2503-15667)
+- 2025: [Envision: Embodied Visual Planning via Goal-Imagery Video Diffusion](https://doi.org/10.48550/arxiv.2512.22626) [native school attribution held]
+- 2025: [SOAP: Style-Omniscient Animatable Portraits.](https://dblp.org/rec/conf/siggraph/LiaoZXK00025) [native school attribution held]
+- 2025: [SOAP: Style-Omniscient Animatable Portraits.](https://dblp.org/rec/journals/corr/abs-2505-05022)
+- 2025: [Single View Garment Reconstruction Using Diffusion Mapping Via Pattern Coordinates.](https://dblp.org/rec/conf/siggraph/LiCDYLF25) [native school attribution held]
+- 2025: [Single View Garment Reconstruction Using Diffusion Mapping Via Pattern Coordinates.](https://dblp.org/rec/journals/corr/abs-2504-08353)
+- 2025: [Strands2Cards: Automatic Generation of Hair Cards from Strands.](https://dblp.org/rec/conf/siggrapha/Tojo0U025) [native school attribution held]
+- 2024: [VOODOO 3D: Volumetric Portrait Disentanglement for One-Shot 3D Head Reenactment.](https://dblp.org/rec/conf/cvpr/TranZHTHL24) [native school attribution held]
+- 2024: [VOODOO XP: Expressive One-Shot Head Reenactment for VR Telepresence.](https://dblp.org/rec/journals/tog/TranZHKVGAHTL24) [native school attribution held]
+- 2024: [VOODOO XP: Expressive One-Shot Head Reenactment for VR Telepresence.](https://dblp.org/rec/journals/corr/abs-2405-16204)
+- 2023: [VOODOO 3D: Volumetric Portrait Disentanglement for One-Shot 3D Head Reenactment.](https://dblp.org/rec/journals/corr/abs-2312-04651)
+- 2023: [Watch Those Words: Video Falsification Detection Using Word-Conditioned Facial Motion.](https://dblp.org/rec/conf/wacv/AgarwalHNDLR23)
+- 2023: [XMem++: Production-level Video Segmentation From Few Annotated Frames.](https://dblp.org/rec/conf/iccv/BekuzarovBL023) [native school attribution held]
+- 2023: [XMem++: Production-level Video Segmentation From Few Annotated Frames.](https://dblp.org/rec/journals/corr/abs-2307-15958)
+- 2022: [A General Differentiable Mesh Renderer for Image-Based 3D Reasoning.](https://dblp.org/rec/journals/pami/LiuLCL22) [metadata conflict retained]
+- 2022: [DLME: Deep Local-Flatness Manifold Embedding](https://doi.org/10.1007/978-3-031-19803-8_34)
+- 2022: [Learning to Listen: Modeling Non-Deterministic Dyadic Facial Motion.](https://dblp.org/rec/conf/cvpr/NgJH0DKG22)
+- 2022: [Learning to Listen: Modeling Non-Deterministic Dyadic Facial Motion.](https://dblp.org/rec/journals/corr/abs-2204-08451)
+- 2022: [The Champion : Neural Render Case Study](https://doi.org/10.1145/3512749.3520237)
+- 2021: [DisUnknown: Distilling Unknown Factors for Disentanglement Learning.](https://dblp.org/rec/conf/iccv/XiangGXC0ZH21)
+- 2021: [DisUnknown: Distilling Unknown Factors for Disentanglement Learning.](https://dblp.org/rec/journals/corr/abs-2109-08090)
+- 2021: [Equivariant Point Network for 3D Point Cloud Analysis.](https://dblp.org/rec/conf/cvpr/ChenL00H21)
+- 2021: [Equivariant Point Network for 3D Point Cloud Analysis.](https://dblp.org/rec/journals/corr/abs-2103-14147)
+- 2021: [Normalized Avatar Synthesis Using StyleGAN and Perceptual Refinement.](https://dblp.org/rec/conf/cvpr/LuoNKXWWH021)
+- 2021: [Normalized Avatar Synthesis Using StyleGAN and Perceptual Refinement.](https://dblp.org/rec/journals/corr/abs-2106-11423)
+- 2021: [PlenOctrees for Real-time Rendering of Neural Radiance Fields](https://doi.org/10.48550/arxiv.2103.14024)
+- 2021: [PlenOctrees for Real-time Rendering of Neural Radiance Fields.](https://dblp.org/rec/conf/iccv/YuLT0NK21)
+- 2021: [PlenOctrees for Real-time Rendering of Neural Radiance Fields.](https://dblp.org/rec/journals/corr/abs-2103-14024)
+- 2021: [Task-Generic Hierarchical Human Motion Prior using VAEs.](https://dblp.org/rec/conf/3dim/LiVCYKLZ21)
+- 2021: [Task-Generic Hierarchical Human Motion Prior using VAEs.](https://dblp.org/rec/journals/corr/abs-2106-04004)
+- 2021: [Topologically Consistent Multi-View Face Inference Using Volumetric Sampling.](https://dblp.org/rec/conf/iccv/LiLBL0Z21)
+- 2021: [Topologically Consistent Multi-View Face Inference Using Volumetric Sampling.](https://dblp.org/rec/journals/corr/abs-2110-02948)
+- 2021: [Watch Those Words: Video Falsification Detection Using Word-Conditioned Facial Motion.](https://dblp.org/rec/journals/corr/abs-2112-10936)
+- 2020: [A General Differentiable Mesh Renderer for Image-Based 3D Reasoning](https://doi.org/10.1109/tpami.2020.3007759) [metadata conflict retained]
+- 2020: [AI-synthesized avatars: from real-time deepfakes to virtual AI companions](https://doi.org/10.1145/3407662.3415279)
+- 2020: [ARCH: Animatable Reconstruction of Clothed Humans.](https://dblp.org/rec/conf/cvpr/HuangXL0T20)
+- 2020: [ARCH: Animatable Reconstruction of Clothed Humans.](https://dblp.org/rec/journals/corr/abs-2004-04572)
+- 2020: [DoubleFusion: Real-Time Capture of Human Performances with Inner Body Shapes from a Single Depth Sensor.](https://dblp.org/rec/journals/pami/YuZZGDLPL20) [metadata conflict retained]
+- 2020: [Dynamic Facial Asset and Rig Generation from a Single Scan.](https://dblp.org/rec/journals/corr/abs-2010-00560)
+- 2020: [Dynamic facial asset and rig generation from a single scan.](https://dblp.org/rec/journals/tog/LiKZHB020)
+- 2020: [Fully Convolutional Mesh Autoencoder using Efficient Spatially Varying Kernels](https://doi.org/10.48550/arxiv.2006.04325)
+- 2020: [Fully Convolutional Mesh Autoencoder using Efficient Spatially Varying Kernels.](https://dblp.org/rec/conf/nips/ZhouWLCYSLS20)
+- 2020: [Generative Tweening: Long-term Inbetweening of 3D Human Motions](https://doi.org/10.48550/arxiv.2005.08891)
+- 2020: [Generative Tweening: Long-term Inbetweening of 3D Human Motions.](https://dblp.org/rec/journals/corr/abs-2005-08891)
+- 2020: [Intuitive, Interactive Beard and Hair Synthesis With Generative Models.](https://dblp.org/rec/conf/cvpr/OlszewskiCXEC0L20)
+- 2020: [Intuitive, Interactive Beard and Hair Synthesis with Generative Models.](https://dblp.org/rec/journals/corr/abs-2004-06848)
+- 2020: [Learning Formation of Physically-Based Face Attributes.](https://dblp.org/rec/conf/cvpr/LiBZCIXRPKXL20)
+- 2020: [Learning Formation of Physically-Based Face Attributes.](https://dblp.org/rec/journals/corr/abs-2004-03458)
+- 2020: [Learning to Generate Diverse Dance Motions with Transformer](https://doi.org/10.48550/arxiv.2008.08171)
+- 2020: [Learning to Generate Diverse Dance Motions with Transformer.](https://dblp.org/rec/journals/corr/abs-2008-08171)
+- 2020: [Monocular Real-Time Volumetric Performance Capture.](https://dblp.org/rec/conf/eccv/LiXSHOL20)
+- 2020: [Monocular Real-Time Volumetric Performance Capture.](https://dblp.org/rec/journals/corr/abs-2007-13988)
+- 2020: [One-Shot Identity-Preserving Portrait Reenactment](https://doi.org/10.48550/arxiv.2004.12452)
+- 2020: [One-Shot Identity-Preserving Portrait Reenactment.](https://dblp.org/rec/journals/corr/abs-2004-12452)
+- 2020: [Volumetric human teleportation](https://doi.org/10.1145/3407662.3407756)
+- 2019: [Deep face normalization.](https://dblp.org/rec/journals/tog/NaganoLWSXHWL19)
+- 2019: [DoubleFusion: Real-Time Capture of Human Performances with Inner Body Shapes from a Single Depth Sensor](https://doi.org/10.1109/tpami.2019.2928296) [metadata conflict retained]
+- 2019: [HairBrush for Immersive Data-Driven Hair Modeling.](https://dblp.org/rec/conf/uist/XingN0XWZLKL19)
+- 2019: [Img2Motion: Learning to Drive 3D Avatars using Videos](https://openalex.org/W2979900746)
+- 2019: [Learning Perspective Undistortion of Portraits.](https://dblp.org/rec/conf/iccv/ZhaoHL0LRSL19)
+- 2019: [Learning Perspective Undistortion of Portraits.](https://dblp.org/rec/journals/corr/abs-1905-07515)
+- 2019: [Learning to Infer Implicit Surfaces without 3D Supervision](https://doi.org/10.48550/arxiv.1911.00767)
+- 2019: [Learning to Infer Implicit Surfaces without 3D Supervision.](https://dblp.org/rec/conf/nips/LiuS0L19)
+- 2019: [On the Continuity of Rotation Representations in Neural Networks.](https://dblp.org/rec/conf/cvpr/ZhouBLYL19)
+- 2019: [PIFu: Pixel-Aligned Implicit Function for High-Resolution Clothed Human Digitization.](https://dblp.org/rec/conf/iccv/SaitoHNMLK19)
+- 2019: [PIFu: Pixel-Aligned Implicit Function for High-Resolution Clothed Human Digitization.](https://dblp.org/rec/journals/corr/abs-1905-05172)
+- 2019: [Personalized Avatars for Realtime Virtual Try-on](https://doi.org/10.1145/3355066.3366447)
+- 2019: [Protecting World Leaders Against Deep Fakes.](https://dblp.org/rec/conf/cvpr/AgarwalFGHN019)
+- 2019: [SiCloPe: Silhouette-Based Clothed People.](https://dblp.org/rec/conf/cvpr/NatsumeSH0MLM19)
+- 2019: [SiCloPe: Silhouette-Based Clothed People.](https://dblp.org/rec/journals/corr/abs-1901-00049)
+- 2019: [Soft Rasterizer: A Differentiable Renderer for Image-Based 3D Reasoning.](https://dblp.org/rec/conf/iccv/Liu0LL19)
+- 2019: [Soft Rasterizer: A Differentiable Renderer for Image-based 3D Reasoning.](https://dblp.org/rec/journals/corr/abs-1904-01786)
+- 2019: [Soft Rasterizer: Differentiable Rendering for Unsupervised Single-View Mesh Reconstruction.](https://dblp.org/rec/journals/corr/abs-1901-05567)
+- 2019: [Transformable Bottleneck Networks.](https://dblp.org/rec/conf/iccv/OlszewskiTWLL19)
+- 2019: [Transformable Bottleneck Networks.](https://dblp.org/rec/journals/corr/abs-1904-06458)
+- 2019: [VR hair salon for avatars](https://doi.org/10.1145/3306305.3333568)
+- 2018: [3D Face Reconstruction With Geometry Details From a Single Image](https://doi.org/10.1109/tip.2018.2845697)
+- 2018: [3D hair synthesis using volumetric variational autoencoders.](https://dblp.org/rec/journals/tog/SaitoHMILL18)
+- 2018: [Auto-Conditioned Recurrent Networks for Extended Complex Human Motion Synthesis.](https://dblp.org/rec/conf/iclr/ZhouLXHH018)
+- 2018: [Contextual-Based Image Inpainting: Infer, Match, and Translate.](https://dblp.org/rec/conf/eccv/SongYLLHLK18)
+- 2018: [Deep RBFNet: Point Cloud Feature Learning using Radial Basis Functions](https://doi.org/10.48550/arxiv.1812.04302)
+- 2018: [Deep RBFNet: Point Cloud Feature Learning using Radial Basis Functions.](https://dblp.org/rec/journals/corr/abs-1812-04302)
+- 2018: [Deep Volumetric Video From Very Sparse Multi-view Performance Capture.](https://dblp.org/rec/conf/eccv/HuangLCZXLLML18)
+- 2018: [Deep learning-based photoreal avatars for online virtual worlds in iOS](https://doi.org/10.1145/3229227.3229237)
+- 2018: [DoubleFusion: Real-Time Capture of Human Performances With Inner Body Shapes From a Single Depth Sensor.](https://dblp.org/rec/conf/cvpr/YuZGZDLPL18)
+- 2018: [DoubleFusion: Real-time Capture of Human Performances with Inner Body Shapes from a Single Depth Sensor.](https://dblp.org/rec/journals/corr/abs-1804-06023)
+- 2018: [HairNet: Single-View Hair Reconstruction Using Convolutional Neural Networks.](https://dblp.org/rec/conf/eccv/ZhouHXCKTL18)
+- 2018: [High-fidelity facial reflectance and geometry inference from an unconstrained image.](https://dblp.org/rec/journals/tog/YamaguchiSNZ0OM18)
+- 2018: [HybridFusion: Real-Time Performance Capture Using a Single Depth Sensor and Sparse IMUs.](https://dblp.org/rec/conf/eccv/ZhengYLGDFL18)
+- 2018: [Mesoscopic Facial Geometry Inference Using Deep Neural Networks.](https://dblp.org/rec/conf/cvpr/Huynh0SXN0DL18)
+- 2018: [On the Continuity of Rotation Representations in Neural Networks.](https://dblp.org/rec/journals/corr/abs-1812-07035)
+- 2018: [Pinscreen avatars in your pocket: mobile paGAN engine and personalized gaming](https://doi.org/10.1145/3289160.3289162)
+- 2018: [Real-Time Hair Rendering Using Sequential Adversarial Networks.](https://dblp.org/rec/conf/eccv/WeiHKYL18)
+- 2018: [Session details: Faces, faces, faces](https://doi.org/10.1145/3295677)
+- 2018: [Session details: Faces, faces, faces](https://doi.org/10.1145/3272127.3295677)
+- 2018: [Single-View Hair Reconstruction using Convolutional Neural Networks.](https://dblp.org/rec/journals/corr/abs-1806-07467)
+- 2018: [paGAN: real-time avatars using dynamic textures.](https://dblp.org/rec/journals/tog/NaganoSXWLSAFL18)
+- 2017: [Auto-Conditioned LSTM Network for Extended Complex Human Motion Synthesis.](https://dblp.org/rec/journals/corr/LiZXHL17)
+- 2017: [Auto-Conditioned Recurrent Networks for Extended Complex Human Motion Synthesis](https://doi.org/10.48550/arxiv.1707.05363)
+- 2017: [Avatar digitization from a single image for real-time rendering.](https://dblp.org/rec/journals/tog/HuSWNSFSSCL17)
+- 2017: [High-Resolution Image Inpainting Using Multi-scale Neural Patch Synthesis](https://doi.org/10.1109/cvpr.2017.434)
+- 2017: [High-Resolution Image Inpainting Using Multi-scale Neural Patch Synthesis.](https://dblp.org/rec/conf/cvpr/YangLLSWL17)
+- 2017: [Image Inpainting using Multi-Scale Feature Image Translation.](https://dblp.org/rec/journals/corr/abs-1711-08590)
+- 2017: [Learning Dense Facial Correspondences in Unconstrained Images.](https://dblp.org/rec/conf/iccv/YuSLCL17)
+- 2017: [Learning Dense Facial Correspondences in Unconstrained Images.](https://dblp.org/rec/journals/corr/abs-1709-00536)
+- 2017: [Learning Detail Transfer based on Geometric Features.](https://dblp.org/rec/journals/cgf/BerkitenHSMLR17)
+- 2017: [Learning a model of facial shape and expression from 4D scans.](https://dblp.org/rec/journals/tog/LiBBL017)
+- 2017: [Multi-View Stereo on Consistent Face Topology.](https://dblp.org/rec/journals/cgf/FyffeNHSBJLD17)
+- 2017: [Photorealistic Facial Texture Inference Using Deep Neural Networks.](https://dblp.org/rec/conf/cvpr/SaitoWHNL17)
+- 2017: [Pinscreen: creating performance-driven avatars in seconds.](https://dblp.org/rec/conf/siggraph/0015SWSHSNFCC17)
+- 2017: [Production-level facial performance capture using deep convolutional neural networks.](https://dblp.org/rec/conf/sca/LaineKAHSYLL17)
+- 2017: [Realistic Dynamic Facial Textures from a Single Image Using GANs.](https://dblp.org/rec/conf/iccv/OlszewskiLYZYHX17)
+- 2017: [Simulation-Ready Hair Capture.](https://dblp.org/rec/journals/cgf/HuBLB17)
+- 2016: [Capturing Dynamic Textured Surfaces of Moving Targets.](https://dblp.org/rec/conf/eccv/WangWVHCML16)
+- 2016: [Capturing Dynamic Textured Surfaces of Moving Targets.](https://dblp.org/rec/journals/corr/WangWVHCML16)
+- 2016: [Capturing the human body: from VR, consumer, to health applications.](https://dblp.org/rec/conf/siggraph/LiWDSSR16)
+- 2016: [Dense Human Body Correspondences Using Convolutional Networks.](https://dblp.org/rec/conf/cvpr/WeiHCVL16)
+- 2016: [Geometric deep learning.](https://dblp.org/rec/conf/siggraph/MasciRBBL16)
+- 2016: [High-Resolution Image Inpainting using Multi-Scale Neural Patch Synthesis.](https://dblp.org/rec/journals/corr/YangLLSWL16)
+- 2016: [High-fidelity facial and speech animation for VR HMDs.](https://dblp.org/rec/journals/tog/OlszewskiLSL16)
+- 2016: [Mobility Fitting using 4D RANSAC.](https://dblp.org/rec/journals/cgf/LiWLSXC16)
+- 2016: [Modern techniques and applications for real-time non-rigid registration.](https://dblp.org/rec/conf/siggraph/TagliasacchiBPL16)
+- 2016: [Patient‐specific assessment of dysmorphism of the femoral head–neck junction: a statistical shape model approach](https://doi.org/10.1002/rcs.1726)
+- 2016: [Photorealistic Facial Texture Inference Using Deep Neural Networks.](https://dblp.org/rec/journals/corr/SaitoWHNL16)
+- 2016: [Pinscreen: 3D avatar from a single image.](https://dblp.org/rec/conf/siggraph/SaitoWFHYYOCBCL16)
+- 2016: [Rapid Photorealistic Blendshape Modeling from RGB-D Sensors.](https://dblp.org/rec/conf/ca/CasasFAFDILOSS16)
+- 2016: [Real-Time Facial Segmentation and Performance Capture from RGB Input.](https://dblp.org/rec/conf/eccv/SaitoLL16)
+- 2016: [Real-Time Facial Segmentation and Performance Capture from RGB Input.](https://dblp.org/rec/journals/corr/SaitoLL16)
+- 2016: [Session details: Camera control & VR](https://doi.org/10.1145/3261425)

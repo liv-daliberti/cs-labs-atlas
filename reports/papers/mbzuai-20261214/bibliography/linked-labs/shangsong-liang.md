@@ -1,0 +1,171 @@
+# Shangsong Liang
+
+Canonical PI: Shangsong Liang.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: The retained candidate body is an HTTP200 Google Drive sign-in page, not a named scholarly page. This establishes a content-access wall only; ownership, institution, website absence and other archive availability remain unasserted.
+
+- 2026: [Cross-Resolution Semantic Learning for Graph Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2607-29365)
+- 2026: [DenoiseRank: Learning to Rank by Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2604-20852)
+- 2026: [DuSEGO: Dual Second-Order Equivariant Graph Ordinary Differential Equation.](https://dblp.org/rec/journals/tkdd/WangYXYLL26) [metadata conflict retained]
+- 2026: [Intrinsic Mutual Information as a Modulator for Preference Optimization.](https://dblp.org/rec/conf/acl/LiaoZLLC26)
+- 2026: [Intrinsic Mutual Information as a Modulator for Preference Optimization.](https://dblp.org/rec/journals/corr/abs-2604-24804)
+- 2026: [Modular Retrieval-Augmented Generalization for Human Action Recognition](https://doi.org/10.1109/icme66108.2026.11791996)
+- 2026: [Modular Retrieval-Augmented Generalization for Human Action Recognition.](https://dblp.org/rec/journals/corr/abs-2605-08117)
+- 2026: [Remedying Coarsening-Based GNN Training under Heterophily via Adaptive Complementary Enhancement.](https://dblp.org/rec/journals/corr/abs-2607-21885)
+- 2025: [D-SCoRE: Document-Centric Segmentation and CoT Reasoning with Structured Export for QA-CoT Data Generation.](https://dblp.org/rec/journals/corr/abs-2508-01309)
+- 2025: [DuSEGO: Dual Second-Order Equivariant Graph Ordinary Differential Equation](https://doi.org/10.1145/3774321) [metadata conflict retained]
+- 2025: [ERGNN: Spectral Graph Neural Network With Explicitly-Optimized Rational Graph Filters.](https://dblp.org/rec/conf/icassp/Li0L25)
+- 2025: [Improving human activity recognition via graph attention network with linear discriminant analysis and residual learning.](https://dblp.org/rec/journals/bspc/HuZLLW25) [metadata conflict retained]
+- 2025: [L4: Mutual Learning Helps Lifelong Language Learning](https://doi.org/10.48448/w128-5035)
+- 2025: [L4: Mutual Learning Helps Lifelong Language Learning.](https://dblp.org/rec/conf/emnlp/LiAL25)
+- 2025: [LETToT: Label-Free Evaluation of Large Language Models On Tourism Using Expert Tree-of-Thought.](https://dblp.org/rec/journals/corr/abs-2508-11280)
+- 2025: [MGM: Global Understanding of Audience Overlap Graphs for Predicting the Factuality and the Bias of News Media.](https://dblp.org/rec/conf/naacl/ManzoorZANL25)
+- 2025: [MolRAG: Unlocking the Power of Large Language Models for Molecular Property Prediction.](https://dblp.org/rec/conf/acl/XianGLL25)
+- 2025: [Polynomial Selection in Spectral Graph Neural Networks: An Error-Sum of Function Slices Approach.](https://dblp.org/rec/conf/www/LiYLL25)
+- 2025: [SimPER: A Minimalist Approach to Preference Alignment without Hyperparameters.](https://dblp.org/rec/conf/iclr/XiaoYCLLRH25)
+- 2025: [SimPER: A Minimalist Approach to Preference Alignment without Hyperparameters.](https://dblp.org/rec/journals/corr/abs-2502-00883)
+- 2025: [Speculative Reward Model Boosts Decision Making Ability of LLMs Cost-Effectively.](https://dblp.org/rec/conf/acl/GuL25)
+- 2025: [Speculative Reward Model Boosts Decision Making Ability of LLMs Cost-Effectively.](https://dblp.org/rec/journals/corr/abs-2506-00396)
+- 2025: [Time-aware graph flashback network for next location recommendation.](https://dblp.org/rec/journals/jiis/GaoLL25)
+- 2025: [Variational Kernel Density Estimation Recommendation Algorithm for Users with Diverse Activity Levels](https://doi.org/10.1007/978-981-97-5779-4_1) [metadata conflict retained]
+- 2024: [A Decade of Deep Learning: A Survey on The Magnificent Seven.](https://dblp.org/rec/journals/corr/abs-2412-16188)
+- 2024: [A Property-Guided Diffusion Model For Generating Molecular Graphs.](https://dblp.org/rec/conf/icassp/MaG0C0LC024) [native school attribution held]
+- 2024: [A Survey on Variational Autoencoders in Recommender Systems.](https://dblp.org/rec/journals/csur/LiangPLYR24)
+- 2024: [ACTOR: Adapting CLIP for Fully Transformer-based Open-vocabulary Detection.](https://dblp.org/rec/conf/gaiis/YangHL24)
+- 2024: [Active Learning for Multi-Class Drug-Drug Interactions Prediction.](https://dblp.org/rec/conf/bibm/LiuHWLL24)
+- 2024: [Bayesian Domain Adaptation with Gaussian Mixture Domain-Indexing](https://doi.org/10.52202/079017-2768)
+- 2024: [Bayesian Domain Adaptation with Gaussian Mixture Domain-Indexing.](https://dblp.org/rec/conf/nips/LingLLL24)
+- 2024: [CLEX: Continuous Length Extrapolation for Large Language Models](https://doi.org/10.48550/arxiv.2310.16450) [metadata conflict retained] [native school attribution held]
+- 2024: [CLEX: Continuous Length Extrapolation for Large Language Models.](https://dblp.org/rec/conf/iclr/Chen0MLB24)
+- 2024: [Contrastive Continual Learning with Importance Sampling and Prototype-Instance Relation Distillation.](https://dblp.org/rec/conf/aaai/LiALL24) [native school attribution held]
+- 2024: [Contrastive Continual Learning with Importance Sampling and Prototype-Instance Relation Distillation.](https://dblp.org/rec/journals/corr/abs-2403-04599)
+- 2024: [Degree Distribution based Spiking Graph Networks for Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2410-06883)
+- 2024: [DuSEGO: Dual Second-order Equivariant Graph Ordinary Differential Equation.](https://dblp.org/rec/journals/corr/abs-2411-10000)
+- 2024: [Dynamic Co-Embedding Model for Temporal Attributed Networks.](https://dblp.org/rec/journals/tnn/TangML24) [metadata conflict retained]
+- 2024: [ERGNN: Spectral Graph Neural Network with Explicitly-optimized Rational Graph Filters.](https://dblp.org/rec/journals/corr/abs-2412-19106)
+- 2024: [Elevating Spectral GNNs through Enhanced Band-pass Filter Approximation.](https://dblp.org/rec/journals/corr/abs-2404-15354)
+- 2024: [Enhancing Graph Neural Networks via Memorized Global Information.](https://dblp.org/rec/journals/tweb/ZengFLML24)
+- 2024: [Heterogeneous Graph Contrastive Learning With Metapath-Based Augmentations.](https://dblp.org/rec/journals/tetci/ChenWFML24) [metadata conflict retained]
+- 2024: [Heterogeneous biomedical entity representation learning for gene-disease association prediction.](https://dblp.org/rec/journals/bib/MengLLJM24) [native school attribution held]
+- 2024: [Improving human activity recognition via graph attention network with linear discriminant analysis and residual learning](https://doi.org/10.1016/j.bspc.2024.107053) [metadata conflict retained] [native school attribution held]
+- 2024: [Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information.](https://dblp.org/rec/journals/corr/abs-2406-19244)
+- 2024: [KEIR @ ECIR 2024: The First Workshop on Knowledge-Enhanced Information Retrieval.](https://dblp.org/rec/conf/ecir/MengLXMKY24)
+- 2024: [Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.](https://dblp.org/rec/journals/csur/CaoFML24) [native school attribution held]
+- 2024: [Local and Global: Text Matching Via Syntax Graph Calibration.](https://dblp.org/rec/conf/icassp/LiLLLL24) [native school attribution held]
+- 2024: [MGM: Global Understanding of Audience Overlap Graphs for Predicting the Factuality and the Bias of News Media.](https://dblp.org/rec/journals/corr/abs-2412-10467)
+- 2024: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications.](https://dblp.org/rec/journals/tomccap/ManzoorAXMNL24) [metadata conflict retained]
+- 2024: [PASCL: Supervised Contrastive Learning with Perturbative Augmentation for Particle Decay Reconstruction.](https://dblp.org/rec/journals/corr/abs-2402-11538)
+- 2024: [PASCL: supervised contrastive learning with perturbative augmentation for particle decay reconstruction.](https://dblp.org/rec/journals/mlst/LuLKDGL24) [native school attribution held]
+- 2024: [ProTeM: Unifying Protein Function Prediction via Text Matching.](https://dblp.org/rec/conf/icann/QinLWLYWGLZD24) [native school attribution held]
+- 2024: [SAFARI: Cross-lingual Bias and Factuality Detection in News Media and News Articles.](https://dblp.org/rec/conf/emnlp/AzizovMANL24) [native school attribution held]
+- 2024: [Spatial-Aware Multi-Directional Autoencoder For Pre-Training.](https://dblp.org/rec/journals/cj/YangLY24) [metadata conflict retained]
+- 2024: [Spectral GNN via Two-dimensional (2-D) Graph Convolution.](https://dblp.org/rec/journals/corr/abs-2404-04559)
+- 2024: [Towards Deep Generative Backmapping of Coarse-Grained Molecular Systems.](https://dblp.org/rec/conf/cvippr/LiML24)
+- 2024: [VAE*: A Novel Variational Autoencoder via Revisiting Positive and Negative Samples for Top-N Recommendation.](https://dblp.org/rec/journals/tkdd/LiuULZYLY24) [native school attribution held]
+- 2024: [Variational Kernel Density Estimation Recommendation Algorithm for Users with Diverse Activity Levels.](https://dblp.org/rec/conf/dasfaa/LiuLZUYLY24) [metadata conflict retained]
+- 2024: [Weakly Supervised Deep Hyperspherical Quantization for Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2404-04998)
+- 2023: [A Distribution Preserving Model for Molecular Graph Generation.](https://dblp.org/rec/conf/bibm/MaYLG23) [native school attribution held]
+- 2023: [Adaptive Compositional Continual Meta-Learning.](https://dblp.org/rec/conf/icml/WuFZL023)
+- 2023: [Advanced NLP Techniques for Summarizing Multilingual Financial Narratives from Global Annual Reports.](https://dblp.org/rec/conf/bigdataconf/AzizovLAL23) [native school attribution held]
+- 2023: [CLEX: Continuous Length Extrapolation for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2310-16450) [metadata conflict retained]
+- 2023: [Cross-Temporal Snapshot Alignment for Dynamic Networks.](https://dblp.org/rec/journals/tkde/LiangTMZ23) [metadata conflict retained]
+- 2023: [Dynamic Bayesian Contrastive Predictive Coding Model for Personalized Product Search.](https://dblp.org/rec/journals/tweb/WuML23) [native school attribution held]
+- 2023: [Enhancing Conversational Recommendation Systems with Representation Fusion.](https://dblp.org/rec/journals/tweb/WangCFML23) [native school attribution held]
+- 2023: [Frank at ArAIEval Shared Task: Arabic Persuasion and Disinformation: The Power of Pretrained Models.](https://dblp.org/rec/conf/wanlp/AzizovLL23)
+- 2023: [Frank at CheckThat!-2023: Detecting the Political Bias of News Articles and News Media.](https://dblp.org/rec/conf/clef/AzizovNL23)
+- 2023: [Frank at NADI 2023 Shared Task: Trio-Based Ensemble Approach for Arabic Dialect Identification.](https://dblp.org/rec/conf/wanlp/AzizovLL23a)
+- 2023: [HMCDA: a novel method based on the heterogeneous graph neural network and metapath for circRNA-disease associations prediction.](https://dblp.org/rec/journals/bmcbi/LiangLSLZLLLW23) [native school attribution held]
+- 2023: [Heterogeneous Graph Contrastive Learning With Metapath-Based Augmentations](https://doi.org/10.1109/tetci.2023.3322341) [metadata conflict retained] [native school attribution held]
+- 2023: [Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information.](https://dblp.org/rec/conf/kdd/YaoWZL23) [native school attribution held]
+- 2023: [Leveraging Relational Graph Neural Network for Transductive Model Ensemble.](https://dblp.org/rec/conf/kdd/HuZW0L23) [native school attribution held]
+- 2023: [Lotus at WojoodNER Shared Task: Multilingual Transformers: Unveiling Flat and Nested Entity Recognition.](https://dblp.org/rec/conf/wanlp/LiAAL23) [native school attribution held]
+- 2023: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications](https://doi.org/10.1145/3617833) [metadata conflict retained] [native school attribution held]
+- 2023: [Multimodality Representation Learning: A Survey on Evolution, Pretraining and Its Applications.](https://dblp.org/rec/journals/corr/abs-2302-00389)
+- 2023: [Revisiting Positive and Negative Samples in Variational Autoencoders for Top-N Recommendation.](https://dblp.org/rec/conf/dasfaa/LiuULZYLY23) [native school attribution held]
+- 2023: [Sequence pre-training-based graph neural network for predicting lncRNA-miRNA associations.](https://dblp.org/rec/journals/bib/WangLLMWL23) [native school attribution held]
+- 2023: [Spatial-Aware Multi-Directional Autoencoder For Pre-Training](https://doi.org/10.1093/comjnl/bxad063) [metadata conflict retained]
+- 2023: [Wasserstein Topology Transfer for Joint Distilling Embeddings of Knowledge Graph Entities and Relations.](https://dblp.org/rec/conf/acai2/YuWL23)
+- 2022: [A Normalizing Flow-Based Co-Embedding Model for Attributed Networks.](https://dblp.org/rec/journals/tkdd/LiangOM22) [metadata conflict retained]
+- 2022: [BotSpot++: A Hierarchical Deep Ensemble Model for Bots Install Fraud Detection in Mobile Advertising.](https://dblp.org/rec/journals/tois/ZhuWLYL22) [metadata conflict retained]
+- 2022: [Cross-Temporal Snapshot Alignment for Dynamic Multi-Relational Networks](https://doi.org/10.1088/1742-6596/2253/1/012038) [native school attribution held]
+- 2022: [Data-Hungry Issue in Personalized Product Search](https://doi.org/10.1007/978-3-030-96772-7_45) [metadata conflict retained] [native school attribution held]
+- 2022: [Design Demand Trend Acquisition Method Based on Short Text Mining of User Comments in Shopping Websites.](https://dblp.org/rec/journals/information/XiongYYL22) [native school attribution held]
+- 2022: [Dynamic Co-Embedding Model for Temporal Attributed Networks](https://doi.org/10.1109/tnnls.2022.3193564) [metadata conflict retained] [native school attribution held]
+- 2022: [Hyperspherical Variational Co-embedding for Attributed Networks.](https://dblp.org/rec/journals/tois/FangLMR22) [metadata conflict retained]
+- 2022: [Knowledge Graph Embedding: A Survey from the Perspective of Representation Spaces.](https://dblp.org/rec/journals/corr/abs-2211-03536)
+- 2022: [Latent Multi-view Subspace Clustering Based on Schatten-P Norm](https://doi.org/10.1007/978-3-030-96772-7_48) [metadata conflict retained]
+- 2022: [Learning to Co-Embed Queries and Documents](https://doi.org/10.3390/electronics11223694) [native school attribution held]
+- 2022: [Meta-Learning Helps Personalized Product Search.](https://dblp.org/rec/conf/www/WuMZL22) [native school attribution held]
+- 2022: [Multi-Relational Graph Representation Learning with Bayesian Gaussian Process Network.](https://dblp.org/rec/conf/aaai/ChenFMZL22) [native school attribution held]
+- 2022: [Personalized, Sequential, Attentive, Metric-Aware Product Search.](https://dblp.org/rec/journals/tois/PanLRMZ22) [metadata conflict retained]
+- 2022: [Profiling Users for Question Answering Communities via Flow-Based Constrained Co-Embedding Model.](https://dblp.org/rec/journals/tois/LiangLM22) [metadata conflict retained]
+- 2022: [Revisiting Parameter-Efficient Tuning: Are We Really There Yet?](https://dblp.org/rec/conf/emnlp/Chen0ML22) [native school attribution held]
+- 2022: [Revisiting Parameter-Efficient Tuning: Are We Really There Yet?](https://dblp.org/rec/journals/corr/abs-2202-07962)
+- 2021: [A Normalizing Flow-Based Co-Embedding Model for Attributed Networks](https://doi.org/10.1145/3477049) [metadata conflict retained] [native school attribution held]
+- 2021: [A Novel Distributed Reinforcement Learning Method for Classical Chinese Poetry Generation](https://doi.org/10.1007/978-3-030-69244-5_3) [metadata conflict retained]
+- 2021: [BotSpot++: A Hierarchical Deep Ensemble Model for Bots Install Fraud Detection in Mobile Advertising](https://doi.org/10.1145/3476107) [metadata conflict retained]
+- 2021: [Constrained Generative Adversarial Networks.](https://dblp.org/rec/journals/access/ChaoCLDL21)
+- 2021: [Cross-Temporal Snapshot Alignment for Dynamic Networks](https://doi.org/10.1109/tkde.2021.3115669) [metadata conflict retained]
+- 2021: [Data-Hungry Issue in Personalized Product Search.](https://dblp.org/rec/conf/pdcat/WuWL21) [metadata conflict retained]
+- 2021: [GL-GCN: Global and Local Dependency Guided Graph Convolutional Networks for aspect-based sentiment classification.](https://dblp.org/rec/journals/eswa/ZhuZGLD21)
+- 2021: [Gaussian Process with Graph Convolutional Kernel for Relational Learning.](https://dblp.org/rec/conf/kdd/FangLMZ21)
+- 2021: [Hyperspherical Variational Co-embedding for Attributed Networks](https://doi.org/10.1145/3478284) [metadata conflict retained] [native school attribution held]
+- 2021: [Latent Multi-view Subspace Clustering Based on Schatten-P Norm.](https://dblp.org/rec/conf/pdcat/LuFCLL21) [metadata conflict retained]
+- 2021: [Learning Dynamic Embeddings for Temporal Knowledge Graphs.](https://dblp.org/rec/conf/wsdm/LiaoLMZ21)
+- 2021: [Learning to Detect Few-Shot-Few-Clue Misinformation](https://doi.org/10.48550/arxiv.2108.03805)
+- 2021: [Learning to Detect Few-Shot-Few-Clue Misinformation.](https://dblp.org/rec/journals/corr/abs-2108-03805)
+- 2021: [Personalized, Sequential, Attentive, Metric-Aware Product Search](https://doi.org/10.1145/3473337) [metadata conflict retained] [native school attribution held]
+- 2021: [Profiling Users for Question Answering Communities via Flow-Based Constrained Co-Embedding Model](https://doi.org/10.1145/3470565) [metadata conflict retained]
+- 2021: [Semi-Supervised Multi-View Clustering with Weighted Anchor Graph Embedding.](https://dblp.org/rec/journals/cin/WangCLDLL21)
+- 2021: [Structure-Aware Random Fourier Kernel for Graphs.](https://dblp.org/rec/conf/nips/FangZML21)
+- 2021: [Variational Continual Bayesian Meta-Learning.](https://dblp.org/rec/conf/nips/ZhangFMLY21)
+- 2021: [Weakly Supervised Deep Hyperspherical Quantization for Image Retrieval.](https://dblp.org/rec/conf/aaai/WangCZMLX21)
+- 2020: [A Novel Distributed Reinforcement Learning Method for Classical Chinese Poetry Generation.](https://dblp.org/rec/conf/pdcat/Ma0L20) [metadata conflict retained]
+- 2020: [Addressing Class-Imbalance Problem in Personalized Ranking](https://doi.org/10.48550/arxiv.2005.09272)
+- 2020: [Addressing Class-Imbalance Problem in Personalized Ranking.](https://dblp.org/rec/journals/corr/abs-2005-09272)
+- 2020: [BETA-Rec: Build, Evaluate and Tune Automated Recommender Systems.](https://dblp.org/rec/conf/recsys/MengMMOLWWLLZLZ20)
+- 2020: [BotSpot: A Hybrid Learning Framework to Uncover Bot Install Fraud in Mobile Advertising.](https://dblp.org/rec/conf/cikm/YaoLLZ20)
+- 2020: [Jointly Learning Representations of Nodes and Attributes for Attributed Networks.](https://dblp.org/rec/journals/tois/MengLZMO20)
+- 2020: [Recurrent neural variational model for follower-based influence maximization.](https://dblp.org/rec/journals/isci/HuangML20)
+- 2019: [Bayesian Deep Collaborative Matrix Factorization.](https://dblp.org/rec/conf/aaai/XiaoLSM19)
+- 2019: [Co-Embedding Attributed Networks.](https://dblp.org/rec/conf/wsdm/MengLBZ19)
+- 2019: [Collaborative, Dynamic and Diversified User Profiling.](https://dblp.org/rec/conf/aaai/Liang19)
+- 2019: [Collaboratively Tracking Interests for User Clustering in Streams of Short Texts.](https://dblp.org/rec/journals/tkde/LiangYK19) [metadata conflict retained]
+- 2019: [Constrained Co-embedding Model for User Profiling in Question Answering Communities.](https://dblp.org/rec/conf/cikm/LuoLM19)
+- 2019: [Dynamic Bayesian Metric Learning for Personalized Product Search.](https://dblp.org/rec/conf/cikm/XiaoRMSL19)
+- 2019: [Dynamic Collaborative Recurrent Learning.](https://dblp.org/rec/conf/cikm/XiaoLM19)
+- 2019: [From Stances' Imbalance to Their HierarchicalRepresentation and Detection.](https://dblp.org/rec/conf/www/ZhangLLRY19)
+- 2019: [Hierarchical Neural Variational Model for Personalized Sequential Recommendation.](https://dblp.org/rec/conf/www/XiaoLM19)
+- 2019: [ISLF: Interest Shift and Latent Factors Combination Model for Session-based Recommendation.](https://dblp.org/rec/conf/ijcai/Song0OZXL19)
+- 2019: [Multi-Order Attentive Ranking Model for Sequential Recommendation.](https://dblp.org/rec/conf/aaai/YuZLZ19)
+- 2019: [Reply-Aided Detection of Misinformation via Bayesian Deep Learning.](https://dblp.org/rec/conf/www/ZhangLLY19)
+- 2019: [Semi-supervisedly Co-embedding Attributed Networks](https://doi.org/10.48550/arxiv.1910.14491)
+- 2019: [Semi-supervisedly Co-embedding Attributed Networks.](https://dblp.org/rec/conf/nips/MengLFX19)
+- 2019: [Unsupervised Semantic Generative Adversarial Networks for Expert Retrieval.](https://dblp.org/rec/conf/www/Liang19)
+- 2018: [Collaboratively Tracking Interests for User Clustering in Streams of Short Texts](https://doi.org/10.1109/tkde.2018.2832211) [metadata conflict retained]
+- 2018: [Dynamic Embeddings for User Profiling in Twitter.](https://dblp.org/rec/conf/kdd/LiangZRK18)
+- 2018: [Dynamic User Profiling for Streams of Short Texts.](https://dblp.org/rec/conf/aaai/Liang18)
+- 2018: [Explicit State Tracking with Semi-Supervision for Neural Dialogue Generation.](https://dblp.org/rec/journals/corr/abs-1808-10596)
+- 2018: [Explicit State Tracking with Semi-Supervisionfor Neural Dialogue Generation.](https://dblp.org/rec/conf/cikm/JinLRCLZY18)
+- 2018: [Manifold Learning for Rank Aggregation.](https://dblp.org/rec/conf/www/LiangMRR18)
+- 2018: [Neural Variational Hybrid Collaborative Filtering](https://doi.org/10.48550/arxiv.1810.05376)
+- 2018: [Neural Variational Hybrid Collaborative Filtering.](https://dblp.org/rec/journals/corr/abs-1810-05376)
+- 2018: [Ranking-based Method for News Stance Detection.](https://dblp.org/rec/conf/www/ZhangYL18)
+- 2018: [Variational Self-attention Model for Sentence Representation](https://doi.org/10.48550/arxiv.1812.11559)
+- 2018: [Variational Self-attention Model for Sentence Representation.](https://dblp.org/rec/journals/corr/abs-1812-11559)
+- 2017: [A Concept Language Model for Ad-hoc Retrieval.](https://dblp.org/rec/conf/www/ZouLLRYC17)
+- 2017: [Collaborative User Clustering for Short Text Streams.](https://dblp.org/rec/conf/aaai/LiangRYK17)
+- 2017: [Inferring Dynamic User Interests in Streams of Short Texts for User Clustering.](https://dblp.org/rec/journals/tois/LiangRZMYR17)
+- 2017: [Search Result Diversification in Short Text Streams.](https://dblp.org/rec/journals/tois/LiangYSRC17)
+- 2017: [Social Collaborative Viewpoint Regression with Explainable Recommendations.](https://dblp.org/rec/conf/wsdm/RenLLWR17)
+- 2017: [Summarizing Answers in Non-Factoid Community Question-Answering.](https://dblp.org/rec/conf/wsdm/SongRLLMR17)
+- 2016: [Dynamic Clustering of Streaming Short Documents.](https://dblp.org/rec/conf/kdd/LiangYK16)
+- 2016: [Efficient Structured Learning for Personalized Diversification.](https://dblp.org/rec/journals/tkde/LiangCRR16)
+- 2016: [Explainable User Clustering in Short Text Streams.](https://dblp.org/rec/conf/sigir/ZhaoLRMYR16)
+- 2016: [Formal language models for finding groups of experts.](https://dblp.org/rec/journals/ipm/LiangR16)
+- 2016: [Personalized Re-ranking of Tweets.](https://dblp.org/rec/conf/wise/ZhaoLM16)
+- 2016: [Prefix-Adaptive and Time-Sensitive Personalized Query Auto Completion.](https://dblp.org/rec/journals/tkde/CaiLR16)

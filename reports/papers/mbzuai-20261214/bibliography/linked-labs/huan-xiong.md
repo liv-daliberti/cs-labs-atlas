@@ -1,0 +1,109 @@
+# Huan Xiong
+
+Canonical PI: Huan Xiong.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
+
+- 2026: [A self-conjugate partition analog of ( t , t + 1 ) -core partitions with distinct parts.](https://dblp.org/rec/journals/ejc/XiongY26) [metadata conflict retained]
+- 2026: [An efficient algorithm for vertex enumeration of arrangement.](https://dblp.org/rec/journals/dam/DongFXZ26) [metadata conflict retained]
+- 2026: [Descents in the Grand Dyck paths and the Chung-Feller property.](https://dblp.org/rec/journals/ajc/XinX26)
+- 2026: [Improving cell localization with attention-guided diffusion models.](https://dblp.org/rec/journals/eaai/LiuXYYXQGLLX26)
+- 2026: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions.](https://dblp.org/rec/journals/corr/abs-2605-18035) [metadata conflict retained]
+- 2026: [On Expressivity of Height in Neural Networks.](https://dblp.org/rec/journals/tai/FanLXZ26) [metadata conflict retained]
+- 2026: [On self-conjugate (t,t + 1,...,t + p)-core partitions into distinct parts.](https://dblp.org/rec/journals/dm/XiongY26)
+- 2026: [Plug-and-Play Spiking Operators: Breaking the Nonlinearity Bottleneck in Spiking Transformers.](https://dblp.org/rec/journals/corr/abs-2605-20289)
+- 2026: [Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery.](https://dblp.org/rec/journals/corr/abs-2605-17976)
+- 2026: [VideoExpert: Augmented LLM for Temporal-Sensitive Video Understanding.](https://dblp.org/rec/journals/tcsv/ZhaoJYXL26)
+- 2025: [A self-conjugate partition analog of (t, t + 1) -core partitions with distinct parts](https://doi.org/10.1016/j.ejc.2025.104322) [metadata conflict retained]
+- 2025: [An efficient algorithm for vertex enumeration of arrangement](https://doi.org/10.1016/j.dam.2025.10.042) [metadata conflict retained]
+- 2025: [Deep ReLU Networks Have Surprisingly Simple Polytopes](https://doi.org/10.1109/cac67268.2025.11487002)
+- 2025: [Deep Underwater Image Quality Assessment With Explicit Degradation Awareness Embedding.](https://dblp.org/rec/journals/tip/JiangGWLXSW25)
+- 2025: [Diffusion-Enhanced Test-Time Adaptation with Text and Image Augmentation.](https://dblp.org/rec/journals/ijcv/FengHZKXLZGL25)
+- 2025: [FDphormer: Beyond Homophily with Feature-Difference Position Encoding.](https://dblp.org/rec/journals/tkdd/LiZXQG25)
+- 2025: [Generalized Narayana Polynomials and Dyck Paths with Coloured Ascents.](https://dblp.org/rec/journals/gc/XinX25)
+- 2025: [Mixture-attention Siamese transformer for video polyp segmentation.](https://dblp.org/rec/journals/artmed/0001YPJXPC025)
+- 2025: [On Expressivity of Height in Neural Networks](https://doi.org/10.1109/tai.2025.3592162) [metadata conflict retained]
+- 2025: [VideoExpert: Augmented LLM for Temporal-Sensitive Video Understanding.](https://dblp.org/rec/journals/corr/abs-2504-07519)
+- 2024: [Certified Adversarial Robustness for Rate Encoded Spiking Neural Networks.](https://dblp.org/rec/conf/iclr/MukhotyAMX024)
+- 2024: [Continuous Spiking Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2404-01897)
+- 2024: [DREAM: Dual Structured Exploration with Mixup for Open-set Graph Domain Adaption.](https://dblp.org/rec/conf/iclr/YinWC0X0024)
+- 2024: [Data Driven Threshold and Potential Initialization for Spiking Neural Networks.](https://dblp.org/rec/conf/aistats/BojkovicAMGX24)
+- 2024: [Diffusion-Enhanced Test-time Adaptation with Text and Image Augmentation.](https://dblp.org/rec/journals/corr/abs-2412-09706)
+- 2024: [Dynamic Spiking Graph Neural Networks.](https://dblp.org/rec/conf/aaai/YinWCMX024) [native school attribution held]
+- 2024: [Dynamic Spiking Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2401-05373)
+- 2024: [Effectiveness Assessment of Recent Large Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2403-04306)
+- 2024: [Effectiveness assessment of recent large vision-language models.](https://dblp.org/rec/journals/visintelligence/JiangYJFSXFK24) [native school attribution held]
+- 2024: [Enhancing Training of Spiking Neural Network with Stochastic Latency.](https://dblp.org/rec/conf/aaai/AnumasaMBMX024) [native school attribution held]
+- 2024: [Inter-feature Relationship Certifies Robust Generalization of Adversarial Training.](https://dblp.org/rec/journals/ijcv/ZhangQHWGXY24) [native school attribution held]
+- 2024: [Learning No-Regret Sparse Generalized Linear Models with Varying Observation(s).](https://dblp.org/rec/conf/iclr/Li0XX024)
+- 2024: [MAST: Video Polyp Segmentation with a Mixture-Attention Siamese Transformer.](https://dblp.org/rec/journals/corr/abs-2401-12439) [native school attribution held]
+- 2024: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting.](https://dblp.org/rec/journals/pami/YinSXGCHLL24) [metadata conflict retained]
+- 2024: [NDOT: Neuronal Dynamics-based Online Training for Spiking Neural Networks.](https://dblp.org/rec/conf/icml/JiangMX024)
+- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions](https://doi.org/10.48550/arxiv.2605.18035) [metadata conflict retained] [native school attribution held]
+- 2024: [New Insight of Variance reduce in Zero-Order Hard-Thresholding: Mitigating Gradient Error and Expansivity Contradictions.](https://dblp.org/rec/conf/iclr/YuanV0X24)
+- 2024: [On the Intrinsic Structures of Spiking Neural Networks](https://doi.org/10.48550/arxiv.2207.04876) [metadata conflict retained] [native school attribution held]
+- 2024: [On the Intrinsic Structures of Spiking Neural Networks.](https://dblp.org/rec/journals/jmlr/ZhangCWZX0Z24)
+- 2024: [On the Number of Linear Regions of Convolutional Neural Networks With Piecewise Linear Activations.](https://dblp.org/rec/journals/pami/Xiong0ZZX0S24) [native school attribution held]
+- 2024: [Perturbation diversity certificates robust generalization.](https://dblp.org/rec/journals/nn/QianZHWYGX24) [native school attribution held]
+- 2024: [Proof of a Conjecture of Nath and Sellers on Simultaneous Core Partitions.](https://dblp.org/rec/journals/combinatorics/ShaX24)
+- 2024: [Rethinking Polyp Segmentation From An Out-of-distribution Perspective.](https://dblp.org/rec/journals/ijautcomp/JiZCXB24) [native school attribution held]
+- 2024: [TAB: Temporal Accumulated Batch Normalization in Spiking Neural Networks.](https://dblp.org/rec/conf/iclr/JiangZM0X24)
+- 2023: [A Unified Optimization Framework of ANN-SNN Conversion: Towards Optimal Mapping from Activation Values to Firing Rates.](https://dblp.org/rec/conf/icml/JiangAMX023)
+- 2023: [A Unified Query-based Paradigm for Camouflaged Instance Segmentation.](https://dblp.org/rec/conf/mm/DongPGXWX23) [native school attribution held]
+- 2023: [A Unified Query-based Paradigm for Camouflaged Instance Segmentation.](https://dblp.org/rec/journals/corr/abs-2308-07392)
+- 2023: [Analysis of factors and trend prediction of China45s new energy vehicle development based on data analysis.](https://dblp.org/rec/conf/bdeim/NingLBXWLGCLS23)
+- 2023: [Combinatorics of integer partitions with prescribed perimeter.](https://dblp.org/rec/journals/jcta/LinXY23)
+- 2023: [Deep ReLU Networks Have Surprisingly Simple Polytopes.](https://dblp.org/rec/journals/corr/abs-2305-09145)
+- 2023: [Direct Training of SNN using Local Zeroth Order Method](https://doi.org/10.52202/075280-0832)
+- 2023: [Direct Training of SNN using Local Zeroth Order Method.](https://dblp.org/rec/conf/nips/MukhotyBVZMX023)
+- 2023: [Energy Efficient Training of SNN using Local Zeroth Order Method.](https://dblp.org/rec/journals/corr/abs-2302-00910) [native school attribution held]
+- 2023: [Feature Shrinkage Pyramid for Camouflaged Object Detection with Transformers.](https://dblp.org/rec/conf/cvpr/HuangDXWCQX23) [native school attribution held]
+- 2023: [Feature Shrinkage Pyramid for Camouflaged Object Detection with Transformers.](https://dblp.org/rec/journals/corr/abs-2303-14816)
+- 2023: [Forecasting Analysis of Logistics Freight Volume Based on ARIMA Model.](https://dblp.org/rec/conf/bdeim/PanLWXLG23)
+- 2023: [Lower and upper bounds for numbers of linear regions of graph convolutional networks.](https://dblp.org/rec/journals/nn/ChenWX23)
+- 2023: [Memory-Aided Contrastive Consensus Learning for Co-salient Object Detection.](https://dblp.org/rec/conf/aaai/ZhengQWXX23) [native school attribution held]
+- 2023: [Memory-aided Contrastive Consensus Learning for Co-salient Object Detection.](https://dblp.org/rec/journals/corr/abs-2302-14485)
+- 2023: [Messages are Never Propagated Alone: Collaborative Hypergraph Neural Network for Time-Series Forecasting](https://doi.org/10.1109/tpami.2023.3331389) [metadata conflict retained] [native school attribution held]
+- 2023: [Rethink Depth Separation with Intra-layer Links.](https://dblp.org/rec/journals/corr/abs-2305-07037)
+- 2023: [Rethinking Polyp Segmentation from an Out-of-Distribution Perspective.](https://dblp.org/rec/journals/corr/abs-2306-07792)
+- 2023: [Towards Zero-Shot Learning: A Brief Review and an Attention-Based Embedding Network.](https://dblp.org/rec/journals/tcsv/XieZXSL23) [metadata conflict retained]
+- 2022: [A Generalized Method for Binary Optimization: Convergence Analysis and Applications.](https://dblp.org/rec/journals/pami/XiongYLZQSS22) [metadata conflict retained]
+- 2022: [An Artificial Bee Colony with Adaptive Competition for the Unrelated Parallel Machine Scheduling Problem with Additional Resources and Maintenance.](https://dblp.org/rec/journals/symmetry/LiXL22)
+- 2022: [Balanced Self-Paced Learning for AUC Maximization.](https://dblp.org/rec/conf/aaai/0001ZXH22) [native school attribution held]
+- 2022: [Balanced Self-Paced Learning for AUC Maximization.](https://dblp.org/rec/journals/corr/abs-2207-03650)
+- 2022: [DPCD: Discrete Principal Coordinate Descent for Binary Variable Problems.](https://dblp.org/rec/conf/aaai/Xiong22) [native school attribution held]
+- 2022: [Dynamic Prototype Convolution Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/LiuBXXSG22) [native school attribution held]
+- 2022: [Dynamic Prototype Convolution Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2204-10638)
+- 2022: [Face Attribute Analysis Method Based on Self-Supervised Siamese Network.](https://dblp.org/rec/conf/icmlc2/XiongDZ22)
+- 2022: [Fast and Low-GPU-memory abdomen CT organ segmentation: The FLARE challenge.](https://dblp.org/rec/journals/mia/MaZGAWGWZWXGTPS22) [native school attribution held]
+- 2022: [Implicit Motion Handling for Video Camouflaged Object Detection.](https://dblp.org/rec/conf/cvpr/ChengXFZHDG22) [native school attribution held]
+- 2022: [Implicit Motion Handling for Video Camouflaged Object Detection.](https://dblp.org/rec/journals/corr/abs-2203-07363)
+- 2022: [Lower and Upper Bounds for Numbers of Linear Regions of Graph Convolutional Networks.](https://dblp.org/rec/journals/corr/abs-2206-00228)
+- 2022: [On the Intrinsic Structures of Spiking Neural Networks](https://doi.org/10.48550/arxiv.2207.04876) [metadata conflict retained]
+- 2022: [Towards Zero-Shot Learning: A Brief Review and an Attention-Based Embedding Network](https://doi.org/10.1109/tcsvt.2022.3208071) [metadata conflict retained]
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points Without Gradients](https://doi.org/10.52202/068431-2777)
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/conf/nips/ZhangX022)
+- 2022: [Zeroth-Order Negative Curvature Finding: Escaping Saddle Points without Gradients.](https://dblp.org/rec/journals/corr/abs-2210-01496)
+- 2021: [A Generalized Method for Binary Optimization: Convergence Analysis and Applications](https://doi.org/10.1109/tpami.2021.3070753) [metadata conflict retained] [native school attribution held]
+- 2021: [Dictionary-Based Classical Chinese Word Segmentation and Its Application on Imperial Edicts of Jin Dynasties.](https://dblp.org/rec/conf/hucc/XiongWXLZ21)
+- 2021: [Few-Shot Semantic Segmentation with Cyclic Memory Network.](https://dblp.org/rec/conf/iccv/XieXLY021)
+- 2021: [Scale-Aware Graph Neural Network for Few-Shot Semantic Segmentation.](https://dblp.org/rec/conf/cvpr/XieLX021) [native school attribution held]
+- 2020: [Learning to Learn Variational Semantic Memory](https://doi.org/10.48550/arxiv.2010.10341) [native school attribution held]
+- 2020: [Learning to Learn Variational Semantic Memory.](https://dblp.org/rec/conf/nips/ZhenDXQS020)
+- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/conf/eccv/DuXXQZS020) [native school attribution held]
+- 2020: [Learning to Learn with Variational Information Bottleneck for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2007-07645)
+- 2020: [On the Number of Linear Regions of Convolutional Neural Networks](https://doi.org/10.48550/arxiv.2006.00978) [native school attribution held]
+- 2020: [On the Number of Linear Regions of Convolutional Neural Networks.](https://dblp.org/rec/conf/icml/XiongHY00020)
+- 2019: [Dynamic hypersphere SVDD without describing boundary for one-class classification.](https://dblp.org/rec/journals/nca/WangLQXZ19)
+- 2019: [Fast Large-Scale Discrete Optimization Based on Principal Coordinate Descent](https://doi.org/10.48550/arxiv.1909.07079)
+- 2019: [Fast Large-Scale Discrete Optimization Based on Principal Coordinate Descent.](https://dblp.org/rec/journals/corr/abs-1909-07079)
+- 2019: [Polynomiality of Plancherel averages of hook-content summations for strict, doubled distinct and self-conjugate partitions.](https://dblp.org/rec/journals/jct/HanX19)
+- 2018: [Core Partitions with Distinct Parts.](https://dblp.org/rec/journals/combinatorics/Xiong18)
+- 2018: [On the largest sizes of certain simultaneous core partitions with distinct parts.](https://dblp.org/rec/journals/ejc/Xiong18)
+- 2018: [Polynomiality of Certain Average Weights for Oscillating Tableaux.](https://dblp.org/rec/journals/combinatorics/HanX18)
+- 2018: [Some useful theorems for asymptotic formulas and their applications to skew plane partitions and cylindric partitions.](https://dblp.org/rec/journals/aam/HanX18)
+- 2016: [On the largest size of (t, t+1, ..., t+p)-core partitions.](https://dblp.org/rec/journals/dm/Xiong16)

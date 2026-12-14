@@ -1,0 +1,148 @@
+# Youcheng Sun
+
+Canonical PI: Youcheng Sun.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://theyoucheng.github.io/](https://theyoucheng.github.io/).
+
+- 2026: [AIALIB: A Threat Library for AI-Generated Code](https://doi.org/10.1145/3832783.3834655) [native school attribution held]
+- 2026: [Agentic Model Checking.](https://dblp.org/rec/journals/corr/abs-2605-21434)
+- 2026: [Agentic Planning for Symbolic Execution](https://doi.org/10.48550/arxiv.2608.06397) [native school attribution held]
+- 2026: [CAAI-ST: Constraint-Aware AI-Guided Seed Generation and Mutation for CPS-UAV System Testing.](https://dblp.org/rec/conf/sbst/RiazZS26) [native school attribution held]
+- 2026: [Causal Explanations for Image Classifiers.](https://dblp.org/rec/journals/jair/ChocklerKKS26) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/conf/euromlsys/DuWLPLSX26) [native school attribution held]
+- 2026: [ClawMobile: Rethinking Smartphone-Native Agentic Systems.](https://dblp.org/rec/journals/corr/abs-2602-22942)
+- 2026: [Compartmentalization-Aware Automated Program Repair.](https://dblp.org/rec/journals/corr/abs-2603-09544) [native school attribution held]
+- 2026: [Exposing Hidden Interfaces: LLM-Guided Type Inference for Reverse Engineering macOS Private Frameworks.](https://dblp.org/rec/journals/corr/abs-2601-01673) [native school attribution held]
+- 2026: [How Do Agentic LLMs Decide to Call Tools? A Tool-Call Vector Shaped by Suppression](https://doi.org/10.48550/arxiv.2610.09624) [native school attribution held]
+- 2026: [Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage](https://doi.org/10.48448/3d04-3n47)
+- 2026: [Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage.](https://dblp.org/rec/conf/acl/HuHSDH26)
+- 2026: [Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage.](https://dblp.org/rec/journals/corr/abs-2601-01685)
+- 2026: [Partial Contracts Suffice: Sound, LLM-Inferred Regression Verification.](https://dblp.org/rec/journals/corr/abs-2607-10291)
+- 2026: [Responsible Agentic AI Requires Explicit Provenance.](https://dblp.org/rec/journals/corr/abs-2605-17169) [native school attribution held]
+- 2026: [SWE-Manager: Selecting and Synthesizing Golden Proposals Before Coding.](https://dblp.org/rec/journals/corr/abs-2601-22956) [native school attribution held]
+- 2026: [SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?](https://dblp.org/rec/journals/corr/abs-2603-15401) [native school attribution held]
+- 2026: [Skill Coverage: A Test Adequacy Metric for Agent Skills.](https://dblp.org/rec/journals/corr/abs-2606-20659) [native school attribution held]
+- 2026: [Skill Use or Skill Theater? Evaluating the Reasoning Backroom in Skill-Augmented Language Agents.](https://dblp.org/rec/journals/corr/abs-2607-27484) [native school attribution held]
+- 2026: [SkillFuzz: Fuzzing Skill Composition for Implicit Intents Discovery in Open Skill Marketplaces.](https://dblp.org/rec/journals/corr/abs-2607-02345) [native school attribution held]
+- 2026: [Specification Vibing for Automated Program Repair.](https://dblp.org/rec/journals/corr/abs-2602-08263) [native school attribution held]
+- 2026: [SuperPass: Fast-Tracking Blocking Threads to Mitigate Priority Inversion on Mobile Devices.](https://dblp.org/rec/journals/corr/abs-2607-18097)
+- 2026: [Tapas Are Free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments](https://doi.org/10.48448/kdaw-7x73)
+- 2026: [Tapas Are Free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments.](https://dblp.org/rec/conf/aaai/HuDSH26) [native school attribution held]
+- 2026: [VeRe : Verification Guided Fault Localization and Repair Synthesis of Deep Neural Networks](https://doi.org/10.1145/3839236) [native school attribution held]
+- 2026: [VulReaD: Knowledge-Graph-guided Software Vulnerability Reasoning and Detection.](https://dblp.org/rec/journals/corr/abs-2602-10787) [native school attribution held]
+- 2025: [BEDAA: Bayesian Enhanced DeBERTa for Uncertainty-Aware Authorship Attribution.](https://dblp.org/rec/conf/acl/ZahidSB25)
+- 2025: [Defending the Edge: Representative-Attention Defense against Backdoor Attacks in Federated Learning](https://doi.org/10.48550/arxiv.2505.10297) [metadata conflict retained]
+- 2025: [Defending the Edge: Representative-Attention for Mitigating Backdoor Attacks in Federated Learning.](https://dblp.org/rec/journals/corr/abs-2505-10297) [metadata conflict retained]
+- 2025: [GPT, But Backwards: Exactly Inverting Language Model Outputs.](https://dblp.org/rec/journals/corr/abs-2507-01693) [native school attribution held]
+- 2025: [GRADA: Graph-based Reranker against Adversarial Documents Attack.](https://dblp.org/rec/journals/corr/abs-2505-07546)
+- 2025: [GRADA: Graph-based Reranking against Adversarial Documents Attack](https://doi.org/10.48448/jhwe-4m58)
+- 2025: [GRADA: Graph-based Reranking against Adversarial Documents Attack.](https://dblp.org/rec/conf/emnlp/ZhengGHHMSX25) [native school attribution held]
+- 2025: [KG4RecEval: Does Knowledge Graph Really Matter for Recommender Systems?](https://dblp.org/rec/journals/tois/ZhangWSLSLW25)
+- 2025: [LLM-Driven Kernel Evolution: Automating Driver Updates in Linux.](https://dblp.org/rec/journals/corr/abs-2511-18924) [native school attribution held]
+- 2025: [Mitigating Backdoor Attacks in Federated IoT Systems via Representative-Attention Mechanism](https://doi.org/10.5281/zenodo.16740602) [native school attribution held]
+- 2025: [QuantiVA: quantitative verification of autonomous driving.](https://dblp.org/rec/journals/rdcps/LiQYHSZ25) [metadata conflict retained]
+- 2025: [ReqInOne: A Large Language Model-Based Agent for Software Requirements Specification Generation.](https://dblp.org/rec/conf/re/ZhuCS25) [native school attribution held]
+- 2025: [ReqInOne: A Large Language Model-Based Agent for Software Requirements Specification Generation.](https://dblp.org/rec/journals/corr/abs-2508-09648)
+- 2025: [SaFliTe: Fuzzing Autonomous Systems via Large Language Models.](https://dblp.org/rec/conf/taros/ZhuSMKNES25) [native school attribution held]
+- 2025: [Tapas are free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments.](https://dblp.org/rec/journals/corr/abs-2508-11425)
+- 2025: [The 4/δ Bound: Designing Predictable LLM-Verifier Systems for Formal Method Guarantee.](https://dblp.org/rec/journals/corr/abs-2512-02080)
+- 2025: [Towards Large Language Model Guided Kernel Direct Fuzzing.](https://dblp.org/rec/conf/fase/LiYZSZ25) [native school attribution held]
+- 2025: [Towards Large Language Model Guided Kernel Direct Fuzzing.](https://dblp.org/rec/journals/corr/abs-2503-02301)
+- 2025: [Worst-Case Symbolic Constraints Analysis and Generalisation with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2506-08171)
+- 2024: [Causal Explanations for Image Classifiers.](https://dblp.org/rec/journals/corr/abs-2411-08875)
+- 2024: [Does Knowledge Graph Really Matter for Recommender Systems?](https://dblp.org/rec/journals/corr/abs-2404-03164)
+- 2024: [ESBMC-Python: A Bounded Model Checker for Python Programs.](https://dblp.org/rec/conf/issta/0001MFSC24)
+- 2024: [ESBMC-Python: A Bounded Model Checker for Python Programs.](https://dblp.org/rec/journals/corr/abs-2407-03472)
+- 2024: [FAST: Boosting Uncertainty-based Test Prioritization Methods for Neural Networks via Feature Selection.](https://dblp.org/rec/conf/kbse/Chen0ZSK0024)
+- 2024: [FAST: Boosting Uncertainty-based Test Prioritization Methods for Neural Networks via Feature Selection.](https://dblp.org/rec/journals/corr/abs-2409-09130)
+- 2024: [Formal verification of robustness and resilience of learning-enabled state estimation systems.](https://dblp.org/rec/journals/ijon/HuangZJSMZH24)
+- 2024: [Interpretability Based Neural Network Repair.](https://dblp.org/rec/conf/issta/ChenZSWXY24)
+- 2024: [Isolation-Based Debugging for Neural Networks.](https://dblp.org/rec/conf/issta/ChenWS0024)
+- 2024: [Multi-Loss Fusion: Angular and Contrastive Integration for Machine-Generated Text Detection.](https://dblp.org/rec/conf/emnlp/ZahidCMSB24)
+- 2024: [Privacy-Preserving Load-Shaping Strategies for Smart Meters using Deep Reinforcement Learning.](https://dblp.org/rec/conf/isgteurope/ZhangWSM24)
+- 2024: [Proactive Load-Shaping Strategies with Privacy-Cost Trade-offs in Residential Households based on Deep Reinforcement Learning.](https://dblp.org/rec/conf/smartgridcomm/ZhangSM24)
+- 2024: [Proactive Load-Shaping Strategies with Privacy-Cost Trade-offs in Residential Households based on Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2405-18888)
+- 2024: [Probing the Uniquely Identifiable Linguistic Patterns of Conversational AI Agents.](https://dblp.org/rec/conf/acl/ZahidMBS24)
+- 2024: [Q uanti VA: quantitative verification of autonomous driving](https://doi.org/10.1017/cbp.2024.7) [metadata conflict retained]
+- 2024: [SAFLITE: Fuzzing Autonomous Systems via Large Language Models.](https://dblp.org/rec/journals/corr/abs-2412-18727)
+- 2024: [TAIiST CPS-UAV at the SBFT Tool Competition 2024.](https://dblp.org/rec/conf/sbst/ZhuNES24)
+- 2024: [VeRe: Verification Guided Synthesis for Repairing Deep Neural Networks.](https://dblp.org/rec/conf/icse/MaYWSHW24)
+- 2024: [VeriFi: Towards Verifiable Federated Unlearning.](https://dblp.org/rec/journals/tdsc/GaoMWSLJCC24)
+- 2024: [Was it Slander? Towards Exact Inversion of Generative Language Models.](https://dblp.org/rec/journals/corr/abs-2407-11059)
+- 2023: [A New Era in Software Security: Towards Self-Healing Software via Large Language Models and Formal Verification.](https://dblp.org/rec/journals/corr/abs-2305-14752)
+- 2023: [AIREPAIR: A Repair Platform for Neural Networks.](https://dblp.org/rec/conf/icse/SongSMC23)
+- 2023: [An overview of structural coverage metrics for testing neural networks.](https://dblp.org/rec/journals/sttt/UsmanSGDMP23) [metadata conflict retained]
+- 2023: [DEEPJUDGE: A Testing Framework for Copyright Protection of Deep Learning Models.](https://dblp.org/rec/conf/icse/ChenS00M23)
+- 2023: [From FMTV to WATERS: Lessons Learned from the First Verification Challenge at ECRTS (Artifact).](https://dblp.org/rec/journals/darts/AltmeyerADFHGGH23)
+- 2023: [From FMTV to WATERS: Lessons Learned from the First Verification Challenge at ECRTS (Invited Paper).](https://dblp.org/rec/conf/ecrts/AltmeyerADFHGGH23)
+- 2023: [QNNRepair: Quantized Neural Network Repair.](https://dblp.org/rec/conf/sefm/SongSMC23)
+- 2023: [QNNRepair: Quantized Neural Network Repair.](https://dblp.org/rec/journals/corr/abs-2306-13793)
+- 2023: [QuoTe: Quality-oriented Testing for Deep Learning Systems.](https://dblp.org/rec/journals/tosem/ChenWMSSZC23)
+- 2023: [Rule-Based Testing of Neural Networks.](https://dblp.org/rec/conf/se4safeml/0024SGP23)
+- 2022: [AIREPAIR: A Repair Platform for Neural Networks.](https://dblp.org/rec/journals/corr/abs-2211-15387)
+- 2022: [An Overview of Structural Coverage Metrics for Testing Neural Networks.](https://dblp.org/rec/journals/corr/abs-2208-03407)
+- 2022: [An overview of structural coverage metrics for testing neural networks](https://doi.org/10.1007/s10009-022-00683-x) [metadata conflict retained]
+- 2022: [AntidoteRT: Run-time Detection and Correction of Poison Attacks on Neural Networks](https://doi.org/10.48550/arxiv.2202.01179)
+- 2022: [AntidoteRT: Run-time Detection and Correction of Poison Attacks on Neural Networks.](https://dblp.org/rec/journals/corr/abs-2202-01179)
+- 2022: [Copy, Right? A Testing Framework for Copyright Protection of Deep Learning Models.](https://dblp.org/rec/conf/sp/ChenWPS0JM0S22)
+- 2022: [Coverage-Guided Testing for Recurrent Neural Networks.](https://dblp.org/rec/journals/tr/HuangSZSRMH22) [metadata conflict retained]
+- 2022: [Rule-Based Runtime Mitigation Against Poison Attacks on Neural Networks.](https://dblp.org/rec/conf/rv/UsmanGSP22)
+- 2022: [Safety Analysis of Autonomous Driving Systems Based on Model Learning.](https://dblp.org/rec/journals/corr/abs-2211-12733)
+- 2022: [Towards Practical Robustness Analysis for DNNs based on PAC-Model Learning.](https://dblp.org/rec/conf/icse/LiYHS0Z22)
+- 2022: [VPN: Verification of Poisoning in Neural Networks.](https://dblp.org/rec/conf/cav/Sun0GP22)
+- 2022: [VPN: Verification of Poisoning in Neural Networks.](https://dblp.org/rec/journals/corr/abs-2205-03894)
+- 2022: [VeriFi: Towards Verifiable Federated Unlearning.](https://dblp.org/rec/journals/corr/abs-2205-12709)
+- 2021: [Compositional Explanations for Image Classifiers.](https://dblp.org/rec/journals/corr/abs-2103-03622)
+- 2021: [Copy, Right? A Testing Framework for Copyright Protection of Deep Learning Models.](https://dblp.org/rec/journals/corr/abs-2112-05588)
+- 2021: [Coverage-Guided Testing for Recurrent Neural Networks](https://doi.org/10.1109/tr.2021.3080664) [metadata conflict retained]
+- 2021: [Explanations for Occluded Images.](https://dblp.org/rec/conf/iccv/ChocklerKS21)
+- 2021: [Generalized Weakly Hard Schedulability Analysis for Real-Time Periodic Tasks.](https://dblp.org/rec/journals/tecs/PazzagliaSN21) [metadata conflict retained]
+- 2021: [NEUROSPF: A Tool for the Symbolic Analysis of Neural Networks.](https://dblp.org/rec/conf/icse/0024NPSG21)
+- 2021: [NEUROSPF: A tool for the Symbolic Analysis of Neural Networks](https://doi.org/10.48550/arxiv.2103.00124)
+- 2021: [NEUROSPF: A tool for the Symbolic Analysis of Neural Networks.](https://dblp.org/rec/journals/corr/abs-2103-00124)
+- 2021: [NNrepair: Constraint-Based Repair of Neural Network Classifiers.](https://dblp.org/rec/conf/cav/UsmanGSNP21)
+- 2021: [NNrepair: Constraint-based Repair of Neural Network Classifiers.](https://dblp.org/rec/journals/corr/abs-2103-12535)
+- 2021: [Ranking Policy Decisions.](https://dblp.org/rec/conf/nips/PougetCSK21)
+- 2021: [RobOT: Robustness-Oriented Testing for Deep Learning Systems.](https://dblp.org/rec/conf/icse/WangCSMWSC21)
+- 2021: [RobOT: Robustness-Oriented Testing for Deep Learning Systems.](https://dblp.org/rec/journals/corr/abs-2102-05913)
+- 2021: [Tutorials on Testing Neural Networks](https://doi.org/10.48550/arxiv.2108.01734)
+- 2021: [Tutorials on Testing Neural Networks.](https://dblp.org/rec/journals/corr/abs-2108-01734)
+- 2020: [A survey of safety and trustworthiness of deep neural networks: Verification, testing, adversarial attack and defence, and interpretability.](https://dblp.org/rec/journals/csr/HuangKRSSTWY20)
+- 2020: [Explaining Image Classifiers Using Statistical Fault Localization.](https://dblp.org/rec/conf/eccv/SunCHK20)
+- 2020: [Formal Verification of Robustness and Resilience of Learning-Enabled State Estimation Systems for Robotics.](https://dblp.org/rec/journals/corr/abs-2010-08311)
+- 2020: [Generalized Weakly Hard Schedulability Analysis for Real-Time Periodic Tasks](https://doi.org/10.1145/3404888) [metadata conflict retained]
+- 2020: [HyDiff: hybrid differential software analysis.](https://dblp.org/rec/conf/icse/NollerPBSNG20)
+- 2020: [Practical Verification of Neural Network Enabled State Estimation System for Robotics.](https://dblp.org/rec/conf/iros/HuangZSSM020)
+- 2020: [Ranking Policy Decisions.](https://dblp.org/rec/journals/corr/abs-2008-13607)
+- 2020: [Reliability Validation of Learning Enabled Vehicle Tracking.](https://dblp.org/rec/conf/icra/SunZMS020)
+- 2020: [Reliability Validation of Learning Enabled Vehicle Tracking.](https://dblp.org/rec/journals/corr/abs-2002-02424)
+- 2019: [Building Better Bit-Blasting for Floating-Point Problems.](https://dblp.org/rec/conf/tacas/BrainSS19)
+- 2019: [DeepConcolic: testing and debugging deep neural networks.](https://dblp.org/rec/conf/icse/SunHKSHA19)
+- 2019: [Explaining Deep Neural Networks Using Spectrum-Based Fault Localization.](https://dblp.org/rec/journals/corr/abs-1908-02374)
+- 2019: [Global Robustness Evaluation of Deep Neural Networks with Provable Guarantees for the Hamming Distance.](https://dblp.org/rec/conf/ijcai/RuanWSHKK19)
+- 2019: [Partitioning and Selection of Data Consistency Mechanisms for Multicore Real-Time Systems.](https://dblp.org/rec/journals/tecs/Al-bayatiSZNZM19)
+- 2019: [Pessimism in multicore global schedulability analysis.](https://dblp.org/rec/journals/jsa/SunN19) [metadata conflict retained]
+- 2019: [Structural Test Coverage Criteria for Deep Neural Networks.](https://dblp.org/rec/journals/tecs/SunHKSHA19)
+- 2019: [Structural test coverage criteria for deep neural networks.](https://dblp.org/rec/conf/icse/SunHKSHA19a)
+- 2019: [Test Metrics for Recurrent Neural Networks.](https://dblp.org/rec/journals/corr/abs-1911-01952)
+- 2019: [testRNN: Coverage-guided Testing on Recurrent Neural Networks](https://doi.org/10.48550/arxiv.1906.08557)
+- 2019: [testRNN: Coverage-guided Testing on Recurrent Neural Networks.](https://dblp.org/rec/journals/corr/abs-1906-08557)
+- 2018: [Assessing the pessimism of current multicore global fixed-priority schedulability analysis.](https://dblp.org/rec/conf/sac/SunN18)
+- 2018: [Concolic Testing for Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-1805-00089)
+- 2018: [Concolic testing for deep neural networks.](https://dblp.org/rec/conf/kbse/SunWRHKK18)
+- 2018: [Global Robustness Evaluation of Deep Neural Networks with Provable Guarantees for L0 Norm.](https://dblp.org/rec/journals/corr/abs-1804-05805)
+- 2018: [On the ineffectiveness of 1/m-based interference bounds in the analysis of global EDF and FIFO scheduling.](https://dblp.org/rec/journals/rts/BiondiS18)
+- 2018: [Optimising Spectrum Based Fault Localisation for Single Fault Programs Using Specifications.](https://dblp.org/rec/conf/fase/LandsbergSK18)
+- 2018: [Pessimism in multicore global schedulability analysis](https://doi.org/10.1016/j.sysarc.2018.12.006) [metadata conflict retained]
+- 2018: [Safety and Trustworthiness of Deep Neural Networks: A Survey](https://openalex.org/W2904076963)
+- 2018: [Testing Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-1803-04792)
+- 2017: [Functional Requirements-Based Automated Testing for Avionics.](https://dblp.org/rec/conf/iceccs/SunBKHWSJDBB17)
+- 2017: [Functional Requirements-Based Automated Testing for Avionics.](https://dblp.org/rec/journals/corr/SunBKHWSJDBB17)
+- 2017: [Weakly Hard Schedulability Analysis for Fixed Priority Scheduling of Periodic Real-Time Tasks.](https://dblp.org/rec/journals/tecs/SunN17)
+- 2016: [A pre-order relation for exact schedulability test of sporadic tasks on multiprocessor Global Fixed-Priority scheduling.](https://dblp.org/rec/journals/rts/SunL16)
+- 2016: [Moving from Single-Core to Multicore: Initial Findings on a Fuel Injection Case Study](https://doi.org/10.4271/2016-01-0017)
+- 2016: [Multicore CPU reclaiming: parallel or sequential?](https://dblp.org/rec/conf/sac/AbeniLPS16)

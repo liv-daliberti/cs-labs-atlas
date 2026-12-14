@@ -1,0 +1,126 @@
+# Ekaterina Kochmar
+
+Canonical PI: Ekaterina Kochmar.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://ekochmar.github.io/about/](https://ekochmar.github.io/about/).
+
+- 2026: [AITutor-EvalKit: Exploring the Capabilities of AI Tutors.](https://dblp.org/rec/conf/eacl/NaeemMPK26) [native school attribution held]
+- 2026: [ComplexityMT: Benchmarking the Interaction Between Text Complexity and Machine Translation](https://doi.org/10.18653/2026.findings-emnlp.442)
+- 2026: [ComplexityMT: Benchmarking the Interaction Between Text Complexity and Machine Translation](https://doi.org/10.48448/gzhz-x120)
+- 2026: [ComplexityMT: Benchmarking the Interaction Between Text Complexity and Machine Translation.](https://dblp.org/rec/journals/corr/abs-2606-05421) [native school attribution held]
+- 2026: [Listen, Correct, and Feed Back: Spoken Pedagogical Feedback Generation.](https://dblp.org/rec/journals/corr/abs-2604-14177) [native school attribution held]
+- 2026: [Opportunities and Challenges of LLMs in Education: An NLP Perspective.](https://dblp.org/rec/conf/bea/VajjalaABMK26) [native school attribution held]
+- 2026: [Simulating Student-Tutor Interactions with LLMs for Multilingual Math Feedback](https://doi.org/10.18653/2026.mathnlp-main.16)
+- 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation](https://doi.org/10.48448/yjav-2d60)
+- 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation.](https://dblp.org/rec/conf/bea/BarakatK26)
+- 2026: [Teaching Through Analogies: A Modular Pipeline for Educational Analogy Generation.](https://dblp.org/rec/journals/corr/abs-2605-24211) [native school attribution held]
+- 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation](https://doi.org/10.48448/7w3w-rd97)
+- 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation.](https://dblp.org/rec/conf/bea/PetukhovaNK26) [native school attribution held]
+- 2026: [Towards Pedagogically Aligned LLM Tutors for Math Mistake Remediation.](https://dblp.org/rec/journals/corr/abs-2606-21502)
+- 2026: [Towards Reward Modeling for AI Tutors in Math Mistake Remediation.](https://dblp.org/rec/conf/lrec/PetukhovaK26)
+- 2026: [Towards Reward Modeling for AI Tutors in Math Mistake Remediation.](https://dblp.org/rec/journals/corr/abs-2603-24375)
+- 2025: [A Fully Automated Pipeline for Conversational Discourse Annotation: Tree Scheme Generation and Labeling with Large Language Models.](https://dblp.org/rec/conf/acl/PetukhovaK25)
+- 2025: [A Fully Automated Pipeline for Conversational Discourse Annotation: Tree Scheme Generation and Labeling with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2504-08961)
+- 2025: [AITutor-EvalKit: Exploring the Capabilities of AI Tutors.](https://dblp.org/rec/journals/corr/abs-2512-03688)
+- 2025: [Can LLMs Reliably Simulate Real Students' Abilities in Mathematics and Reading Comprehension?](https://dblp.org/rec/conf/bea/SrivatsaMK25) [native school attribution held]
+- 2025: [Can LLMs Reliably Simulate Real Students' Abilities in Mathematics and Reading Comprehension?](https://dblp.org/rec/journals/corr/abs-2507-08232)
+- 2025: [Findings of the BEA 2025 Shared Task on Pedagogical Ability Assessment of AI-powered Tutors.](https://dblp.org/rec/conf/bea/KochmarMPSTV25) [native school attribution held]
+- 2025: [Findings of the BEA 2025 Shared Task on Pedagogical Ability Assessment of AI-powered Tutors.](https://dblp.org/rec/journals/corr/abs-2507-10579)
+- 2025: [Generative AI for Early Grade Story Generation Using a Self-Reflective Approach.](https://dblp.org/rec/conf/icalt/SyedSKSZK25) [native school attribution held]
+- 2025: [Intent Matters: Enhancing AI Tutoring with Fine-Grained Pedagogical Intent Annotation.](https://dblp.org/rec/conf/bea/PetukhovaK25)
+- 2025: [Intent Matters: Enhancing AI Tutoring with Fine-Grained Pedagogical Intent Annotation.](https://dblp.org/rec/journals/corr/abs-2506-07626)
+- 2025: [KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan.](https://dblp.org/rec/conf/acl/TogmanovMTMGSXW25) [native school attribution held]
+- 2025: [KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan.](https://dblp.org/rec/journals/corr/abs-2502-12829)
+- 2025: [LLMs cannot spot math errors, even when allowed to peek into the solution](https://doi.org/10.48448/fzqd-bx48)
+- 2025: [LLMs cannot spot math errors, even when allowed to peek into the solution.](https://dblp.org/rec/conf/emnlp/SrivatsaMK25) [native school attribution held]
+- 2025: [LLMs cannot spot math errors, even when allowed to peek into the solution.](https://dblp.org/rec/journals/corr/abs-2509-01395)
+- 2025: [Large Language Models for Education: Understanding the Needs of Stakeholders, Current Capabilities and the Path Forward.](https://dblp.org/rec/conf/bea/ChowdhuryDKMRSS25) [native school attribution held]
+- 2025: [Llama-3.1-Sherkala-8B-Chat: An Open Large Language Model for Kazakh.](https://dblp.org/rec/journals/corr/abs-2503-01493) [metadata conflict retained]
+- 2025: [Opportunities and Challenges of LLMs in Education: An NLP Perspective.](https://dblp.org/rec/journals/corr/abs-2507-22753)
+- 2025: [Pedagogy-Driven Evaluation of Generative AI-Powered Intelligent Tutoring Systems.](https://dblp.org/rec/conf/aied/MauryaK25) [native school attribution held]
+- 2025: [Pedagogy-driven Evaluation of Generative AI-powered Intelligent Tutoring Systems.](https://dblp.org/rec/journals/corr/abs-2510-22581)
+- 2025: [SelectLLM: Query-Aware Efficient Selection Algorithm for Large Language Models.](https://dblp.org/rec/conf/acl/MauryaSK25) [native school attribution held]
+- 2025: [Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting](https://doi.org/10.48550/arxiv.2503.01493) [metadata conflict retained] [native school attribution held]
+- 2025: [Simulating LLM-to-LLM Tutoring for Multilingual Math Feedback.](https://dblp.org/rec/journals/corr/abs-2506-04920)
+- 2025: [Tailored Tales: Enhancing Children's Reading Comprehension with Preference-Tuned Automatic Story Generation.](https://dblp.org/rec/conf/iccai/Shankarnarayanan25) [native school attribution held]
+- 2025: [Tales from the Algorithm: Enhancing Reading Comprehension Assessments with AI-Generated Arabic Stories](https://doi.org/10.1007/978-981-96-6935-6_24) [native school attribution held]
+- 2025: [UNVEILING: What Makes Linguistics Olympiad Puzzles Tricky for LLMs?](https://dblp.org/rec/journals/corr/abs-2508-11260)
+- 2025: [Unifying AI Tutor Evaluation: An Evaluation Taxonomy for Pedagogical Ability Assessment of LLM-Powered AI Tutors.](https://dblp.org/rec/conf/naacl/MauryaSPK25)
+- 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment](https://doi.org/10.48448/d4f4-p385)
+- 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment.](https://dblp.org/rec/conf/emnlp/ImperialBSWSGTKFJKRRSVV25) [native school attribution held]
+- 2025: [UniversalCEFR: Enabling Open Multilingual Research on Language Proficiency Assessment.](https://dblp.org/rec/journals/corr/abs-2506-01419)
+- 2025: [What Makes Cryptic Crosswords Challenging for LLMs?](https://dblp.org/rec/conf/coling/SadallahKK25)
+- 2025: [What Makes Cryptic Crosswords Challenging for LLMs?](https://doi.org/10.48550/arxiv.2412.09012) [metadata conflict retained] [native school attribution held]
+- 2024: [Are LLMs Good Cryptic Crossword Solvers?](https://dblp.org/rec/journals/corr/abs-2403-12094) [native school attribution held]
+- 2024: [Harnessing the Power of Multiple Minds: Lessons Learned from LLM Routing](https://doi.org/10.18653/v1/2024.insights-1.15) [native school attribution held]
+- 2024: [Harnessing the Power of Multiple Minds: Lessons Learned from LLM Routing.](https://dblp.org/rec/journals/corr/abs-2405-00467)
+- 2024: [How Teachers Can Use Large Language Models and Bloom's Taxonomy to Create Educational Quizzes.](https://dblp.org/rec/conf/aaai/ElkinsKCS24) [native school attribution held]
+- 2024: [How Teachers Can Use Large Language Models and Bloom's Taxonomy to Create Educational Quizzes.](https://dblp.org/rec/journals/corr/abs-2401-05914)
+- 2024: [LLMs in Education: Novel Perspectives, Challenges, and Opportunities.](https://dblp.org/rec/journals/corr/abs-2409-11917) [native school attribution held]
+- 2024: [PetKaz at SemEval-2024 Task 3: Advancing Emotion Classification with an LLM for Emotion-Cause Pair Extraction in Conversations.](https://dblp.org/rec/conf/semeval/KazakovPK24)
+- 2024: [PetKaz at SemEval-2024 Task 3: Advancing Emotion Classification with an LLM for Emotion-Cause Pair Extraction in Conversations.](https://dblp.org/rec/journals/corr/abs-2404-05502)
+- 2024: [PetKaz at SemEval-2024 Task 8: Can Linguistics Capture the Specifics of LLM-generated Text?](https://dblp.org/rec/conf/semeval/PetukhovaKK24)
+- 2024: [PetKaz at SemEval-2024 Task 8: Can Linguistics Capture the Specifics of LLM-generated Text?](https://dblp.org/rec/journals/corr/abs-2404-05483)
+- 2024: [REFeREE: A REference-FREE Model-Based Metric for Text Simplification](https://doi.org/10.63317/4khei8kmb8vt)
+- 2024: [REFeREE: A REference-FREE Model-Based Metric for Text Simplification.](https://dblp.org/rec/conf/coling/HuangK24)
+- 2024: [REFeREE: A REference-FREE Model-Based Metric for Text Simplification.](https://dblp.org/rec/journals/corr/abs-2403-17640)
+- 2024: [SelectLLM: Query-Aware Efficient Selection Algorithm for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2408-08545)
+- 2024: [Unifying AI Tutor Evaluation: An Evaluation Taxonomy for Pedagogical Ability Assessment of LLM-Powered AI Tutors.](https://dblp.org/rec/journals/corr/abs-2412-09416)
+- 2024: [What Makes Cryptic Crosswords Challenging for LLMs?](https://dblp.org/rec/journals/corr/abs-2412-09012) [metadata conflict retained]
+- 2024: [What Makes Math Word Problems Challenging for LLMs?](https://dblp.org/rec/conf/naacl/SrivatsaK24)
+- 2024: [What Makes Math Word Problems Challenging for LLMs?](https://dblp.org/rec/journals/corr/abs-2403-11369)
+- 2023: [Automatic Readability Assessment for Closely Related Languages.](https://dblp.org/rec/conf/acl/ImperialK23) [native school attribution held]
+- 2023: [Automatic Readability Assessment for Closely Related Languages.](https://dblp.org/rec/journals/corr/abs-2305-13478)
+- 2023: [BasahaCorpus: An Expanded Linguistic Resource for Readability Assessment in Central Philippine Languages.](https://dblp.org/rec/conf/emnlp/ImperialK23) [native school attribution held]
+- 2023: [BasahaCorpus: An Expanded Linguistic Resource for Readability Assessment in Central Philippine Languages.](https://dblp.org/rec/journals/corr/abs-2310-11584)
+- 2023: [How Useful Are Educational Questions Generated by Large Language Models?](https://dblp.org/rec/conf/aied/ElkinsKSC23) [native school attribution held]
+- 2023: [How Useful are Educational Questions Generated by Large Language Models?](https://dblp.org/rec/journals/corr/abs-2304-06638)
+- 2023: [The BEA 2023 Shared Task on Generating AI Teacher Responses in Educational Dialogues.](https://dblp.org/rec/conf/bea/TackK0BP23)
+- 2023: [The BEA 2023 Shared Task on Generating AI Teacher Responses in Educational Dialogues.](https://dblp.org/rec/journals/corr/abs-2306-06941)
+- 2022: [A New Era: Intelligent Tutoring Systems Will Transform Online Learning for Millions.](https://dblp.org/rec/journals/corr/abs-2203-03724)
+- 2022: [Automated Data-Driven Generation of Personalized Pedagogical Interventions in Intelligent Tutoring Systems.](https://dblp.org/rec/journals/aiedu/KochmarVBGSP22) [metadata conflict retained]
+- 2022: [Few-Shot Question Generation for Personalized Feedback in Intelligent Tutoring Systems.](https://dblp.org/rec/conf/ecai/KulshreshthaSBR22)
+- 2022: [Few-shot Question Generation for Personalized Feedback in Intelligent Tutoring Systems.](https://dblp.org/rec/journals/corr/abs-2206-04187)
+- 2022: [Question Personalization in an Intelligent Tutoring System.](https://dblp.org/rec/conf/aied/ElkinsKBSC22)
+- 2022: [Question Personalization in an Intelligent Tutoring System.](https://dblp.org/rec/journals/corr/abs-2206-14145)
+- 2022: [Raising Student Completion Rates with Adaptive Curriculum and Contextual Bandits.](https://dblp.org/rec/conf/aied/BelferKS22)
+- 2022: [Raising Student Completion Rates with Adaptive Curriculum and Contextual Bandits.](https://dblp.org/rec/journals/corr/abs-2207-14003)
+- 2021: [A Comparative Study of Learning Outcomes for Online Learning Platforms.](https://dblp.org/rec/conf/aied/St-HilaireBBSSV21)
+- 2021: [A New Readability Assessment Tool.](https://dblp.org/rec/conf/edm/WatsonK21)
+- 2021: [Automated Data-Driven Generation of Personalized Pedagogical Interventions in Intelligent Tutoring Systems](https://doi.org/10.1007/s40593-021-00267-x) [metadata conflict retained]
+- 2021: [Comparative Study of Learning Outcomes for Online Learning Platforms.](https://dblp.org/rec/journals/corr/abs-2104-07763)
+- 2021: [Deep Discourse Analysis for Generating Personalized Feedback in Intelligent Tutor Systems](https://doi.org/10.48550/arxiv.2103.07785)
+- 2021: [Deep Discourse Analysis for Generating Personalized Feedback in Intelligent Tutor Systems.](https://dblp.org/rec/conf/aaai/GrenanderBKSSC21)
+- 2021: [Deep Discourse Analysis for Generating Personalized Feedback in Intelligent Tutor Systems.](https://dblp.org/rec/journals/corr/abs-2103-07785)
+- 2021: [Word Complexity is in the Eye of the Beholder.](https://dblp.org/rec/conf/naacl/GoodingKYB21)
+- 2020: [A Large-Scale, Open-Domain, Mixed-Interface Dialogue-Based ITS for STEM](https://doi.org/10.17863/cam.53793)
+- 2020: [A Large-Scale, Open-Domain, Mixed-Interface Dialogue-Based ITS for STEM.](https://dblp.org/rec/conf/aied/SerbanGKVBPCCB20)
+- 2020: [A Large-Scale, Open-Domain, Mixed-Interface Dialogue-Based ITS for STEM.](https://dblp.org/rec/journals/corr/abs-2005-06616)
+- 2020: [Automated Personalized Feedback Improves Learning Gains in An Intelligent Tutoring System.](https://dblp.org/rec/conf/aied/KochmarVBGSP20)
+- 2020: [Automated Personalized Feedback Improves Learning Gains in an Intelligent Tutoring System.](https://dblp.org/rec/journals/corr/abs-2005-02431)
+- 2020: [Detecting Multiword Expression Type Helps Lexical Complexity Assessment](https://doi.org/10.48550/arxiv.2005.05692)
+- 2020: [Detecting Multiword Expression Type Helps Lexical Complexity Assessment.](https://dblp.org/rec/conf/lrec/KochmarGS20)
+- 2020: [Incorporating Multiword Expressions in Phrase Complexity Estimation.](https://dblp.org/rec/conf/lrec/GoodingTK20)
+- 2020: [Introduction](https://openalex.org/W7239286390)
+- 2020: [MTLB-STRUCT @PARSEME 2020: Capturing Unseen Multiword Expressions Using Multi-task Learning and Pre-trained Masked Language Models](https://doi.org/10.48550/arxiv.2011.02541)
+- 2020: [MTLB-STRUCT @Parseme 2020: Capturing Unseen Multiword Expressions Using Multi-task Learning and Pre-trained Masked Language Models.](https://dblp.org/rec/conf/mwe/TaslimipoorBK20)
+- 2020: [SeCoDa: Sense Complexity Dataset.](https://dblp.org/rec/conf/lrec/StrohmaierGTK20)
+- 2019: [Automatic learner summary assessment for reading comprehension](https://doi.org/10.48550/arxiv.1906.07555)
+- 2019: [Automatic learner summary assessment for reading comprehension.](https://dblp.org/rec/conf/naacl/XiaKB19)
+- 2019: [Automatic learner summary assessment for reading comprehension.](https://dblp.org/rec/journals/corr/abs-1906-07555)
+- 2019: [Comparative judgments are more consistent than binary classification for labelling word complexity.](https://dblp.org/rec/conf/acllaw/GoodingKSB19)
+- 2019: [Complex Word Identification as a Sequence Labelling Task.](https://dblp.org/rec/conf/acl/GoodingK19)
+- 2019: [Recursive Context-Aware Lexical Simplification.](https://dblp.org/rec/conf/emnlp/GoodingK19)
+- 2019: [Text Readability Assessment for Second Language Learners.](https://dblp.org/rec/journals/corr/abs-1906-07580)
+- 2018: [CAMB at CWI Shared Task 2018: Complex Word Identification with Ensemble-Based Voting.](https://dblp.org/rec/conf/bea/GoodingK18)
+- 2017: [Classification of Twitter Accounts into Automated Agents and Human Users.](https://dblp.org/rec/conf/asunam/GilaniKC17)
+- 2017: [Modelling semantic acquisition in second language learning.](https://dblp.org/rec/conf/bea/KochmarS17)
+- 2016: ['Calling on the classical phone': a distributional model of adjective-noun errors in learners' English.](https://dblp.org/rec/conf/coling/HerbelotK16)
+- 2016: [Cross-Lingual Lexico-Semantic Transfer in Language Learning.](https://dblp.org/rec/conf/acl/KochmarS16)
+- 2016: [Error detection in content word combinations](https://doi.org/10.48456/tr-886)
+- 2016: [Text Readability Assessment for Second Language Learners.](https://dblp.org/rec/conf/bea/XiaKB16)
+- 2016: [‘Calling on the classical phone’: a distributional model of adjective-noun errors in learners’ English](https://doi.org/10.17863/cam.9931)

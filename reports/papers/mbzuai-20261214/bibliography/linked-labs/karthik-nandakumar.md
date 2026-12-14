@@ -1,0 +1,194 @@
+# Karthik Nandakumar
+
+Canonical PI: Karthik Nandakumar.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.cse.msu.edu/~nandakum/](https://www.cse.msu.edu/~nandakum/).
+
+- 2026: [Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models](https://doi.org/10.48550/arxiv.2610.01944) [native school attribution held]
+- 2026: [Class-Wise Contribution Estimation via Logit Maximization for Federated Learning](https://doi.org/10.1007/978-3-032-37196-6_8) [native school attribution held]
+- 2026: [Continual Few-Shot Adaptation for Synthetic Fingerprint Detection.](https://dblp.org/rec/conf/iwbf/BenjaminJN26)
+- 2026: [Continual Few-shot Adaptation for Synthetic Fingerprint Detection.](https://dblp.org/rec/journals/corr/abs-2603-14632)
+- 2026: [Data-Free Client Contribution Estimation via Logit Maximization for Federated Learning.](https://dblp.org/rec/journals/corr/abs-2605-18892)
+- 2026: [Data-Free Contribution Estimation in Federated Learning using Gradient von Neumann Entropy.](https://dblp.org/rec/journals/corr/abs-2604-22562) [native school attribution held]
+- 2026: [GenMix: Effective data augmentation with generative diffusion model image editing.](https://dblp.org/rec/journals/eswa/IslamZMNA26) [native school attribution held]
+- 2026: [Intra-finger Variability of Diffusion-based Latent Fingerprint Generation.](https://dblp.org/rec/journals/corr/abs-2604-10040) [native school attribution held]
+- 2026: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning](https://doi.org/10.48550/arxiv.2505.21289) [metadata conflict retained]
+- 2026: [MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models.](https://dblp.org/rec/journals/corr/abs-2602-06154)
+- 2026: [Modality-Invariant Multimodal Learning to Handle Missing Modalities: A Single-Branch Approach](https://doi.org/10.1145/3840749.3841575) [native school attribution held]
+- 2026: [PreLort: Prefix-Nested LoRA for Federated Fine-Tuning under Rank Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2606-15963) [native school attribution held]
+- 2026: [Protecting Facial Biometrics from Malicious Generative Editing via Latent Optimization](https://doi.org/10.1109/satml68715.2026.00054) [native school attribution held]
+- 2026: [RAVEN: Erasing Invisible Watermarks via Novel View Synthesis.](https://dblp.org/rec/journals/corr/abs-2601-08832) [native school attribution held]
+- 2026: [Response-Conditioned Parallel-to-Sequential Orchestration for Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2605-15573) [native school attribution held]
+- 2026: [RobustA: Robust Anomaly Detection in Multimodal Data](https://doi.org/10.1145/3840749.3841576) [native school attribution held]
+- 2026: [SafeDiffusion-R1: Online Reward Steering for Safe Diffusion Post-Training.](https://dblp.org/rec/journals/corr/abs-2605-18719) [native school attribution held]
+- 2026: [Self-Adapting Group of Experts for Multi-Agent Reasoning](https://doi.org/10.48550/arxiv.2609.35412) [native school attribution held]
+- 2026: [Stochastic Self-Organization in Multi-Agent Systems](https://doi.org/10.48550/arxiv.2510.00685) [metadata conflict retained]
+- 2026: [Towards Calibrating Prompt Tuning of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2602-19024) [native school attribution held]
+- 2026: [VFace: A Training-Free Approach for Diffusion-Based Video Face Swapping.](https://dblp.org/rec/conf/wacv/BaliahATMDNK26) [native school attribution held]
+- 2026: [VFace: A Training-Free Approach for Diffusion-Based Video Face Swapping.](https://dblp.org/rec/journals/corr/abs-2602-07835)
+- 2025: [A Federated Learning-Friendly Approach for Parameter-Efficient Fine-Tuning of SAM in 3D Segmentation](https://doi.org/10.1007/978-3-031-77610-6_21) [metadata conflict retained] [native school attribution held]
+- 2025: [A Framework for Double-Blind Federated Adaptation of Foundation Models.](https://dblp.org/rec/conf/iccv/TastanN25) [native school attribution held]
+- 2025: [A Framework for Double-Blind Federated Adaptation of Foundation Models.](https://dblp.org/rec/journals/corr/abs-2502-01289)
+- 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/conf/icml/TastanHN25)
+- 2025: [Aequa: Fair Model Rewards in Collaborative Learning via Slimmable Networks.](https://dblp.org/rec/journals/corr/abs-2502-04850)
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/tmlr/TastanHN25)
+- 2025: [CYCle: Choosing Your Collaborators Wisely to Enhance Collaborative Fairness in Decentralized Learning.](https://dblp.org/rec/journals/corr/abs-2501-12344) [native school attribution held]
+- 2025: [Calibration-Aware Prompt Learning for Medical Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2509-15226) [native school attribution held]
+- 2025: [Chameleon: A Multimodal Learning Framework Robust to Missing Modalities.](https://dblp.org/rec/journals/ijmir/LiaqatNZSSSNKGS25) [native school attribution held]
+- 2025: [Efficient Parameter Adaptation for Multi-Modal Medical Image Segmentation and Prognosis.](https://dblp.org/rec/journals/corr/abs-2504-13645)
+- 2025: [FIVA: Federated Inverse Variance Averaging for Universal CT Segmentation with Uncertainty Estimation.](https://dblp.org/rec/conf/mlhc/UkayeSN25)
+- 2025: [FIVA: Federated Inverse Variance Averaging for Universal CT Segmentation with Uncertainty Estimation.](https://dblp.org/rec/journals/corr/abs-2508-09196)
+- 2025: [FaceAnonyMixer: Cancelable Faces via Identity Consistent Latent Space Mixing.](https://dblp.org/rec/conf/icb/AlamSKN25) [native school attribution held]
+- 2025: [FaceAnonyMixer: Cancelable Faces via Identity Consistent Latent Space Mixing.](https://dblp.org/rec/journals/corr/abs-2508-05636)
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning](https://doi.org/10.48550/arxiv.2410.03042) [metadata conflict retained]
+- 2025: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/conf/cpal/TastanHTN25)
+- 2025: [FedSECA: Sign Election and Coordinate-Wise Aggregation of Gradients for Byzantine Tolerant Federated Learning](https://doi.org/10.1109/cvprw67362.2025.00165)
+- 2025: [FedSECA: Sign Election and Coordinate-wise Aggregation of Gradients for Byzantine Tolerant Federated Learning.](https://dblp.org/rec/conf/cvpr/BenjaminAYN25)
+- 2025: [First-Place Solution to NeurIPS 2024 Invisible Watermark Removal Challenge.](https://dblp.org/rec/journals/corr/abs-2508-21072)
+- 2025: [Forget-MI: Machine Unlearning for Forgetting Multimodal Information in Healthcare Settings.](https://dblp.org/rec/conf/miccai/HardanTENY25) [native school attribution held]
+- 2025: [Forget-MI: Machine Unlearning for Forgetting Multimodal Information in Healthcare Settings.](https://dblp.org/rec/journals/corr/abs-2506-23145)
+- 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-World Surveillance Videos](https://doi.org/10.1109/cvprw67362.2025.00388)
+- 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-world Surveillance Videos.](https://dblp.org/rec/conf/cvpr/DawoudZ0NEK25)
+- 2025: [LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2505-21289) [metadata conflict retained] [native school attribution held]
+- 2025: [MOLM: Mixture of LoRA Markers.](https://dblp.org/rec/journals/corr/abs-2510-00293)
+- 2025: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors](https://doi.org/10.1007/978-3-031-92089-9_15) [metadata conflict retained] [native school attribution held]
+- 2025: [Mitigating Watermark Forgery in Generative Models via Randomized Key Selection](https://doi.org/10.48550/arxiv.2507.07871) [metadata conflict retained]
+- 2025: [Mitigating Watermark Stealing Attacks in Generative Models via Multi-Key Watermarking.](https://dblp.org/rec/journals/corr/abs-2507-07871) [metadata conflict retained]
+- 2025: [Parameter-Efficient Multimodal Adaptation for Certified Robustness of Medical Vision-Language Models.](https://dblp.org/rec/conf/miua/ShamshadHN25) [native school attribution held]
+- 2025: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification](https://doi.org/10.1007/978-3-031-77610-6_22) [metadata conflict retained] [native school attribution held]
+- 2025: [Robust-LLaVA: On the Effectiveness of Large-Scale Robust Image Encoders for Multi-modal Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-01576)
+- 2025: [RobustA: Robust Anomaly Detection in Multimodal Data.](https://dblp.org/rec/journals/corr/abs-2511-07276)
+- 2025: [SPDMark: Selective Parameter Displacement for Robust Video Watermarking.](https://dblp.org/rec/journals/corr/abs-2512-12090) [native school attribution held]
+- 2025: [SPQR: A Standardized Benchmark for Modern Safety Alignment Methods in Text-to-Image Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2511-19558)
+- 2025: [STEREO: A Two-Stage Framework for Adversarially Robust Concept Erasing from Text-to-Image Diffusion Models.](https://dblp.org/rec/conf/cvpr/SrivatsanSNPN25) [native school attribution held]
+- 2025: [Stochastic Self-Organization in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2510-00685) [metadata conflict retained] [native school attribution held]
+- 2025: [Test-Time Low Rank Adaptation via Confidence Maximization for Zero-Shot Generalization of Vision-Language Models.](https://dblp.org/rec/conf/wacv/ImamGHN25) [native school attribution held]
+- 2025: [Towards Evaluating the Robustness of Visual State Space Models](https://doi.org/10.1109/cvprw67362.2025.00339)
+- 2025: [Towards Evaluating the Robustness of Visual State Space Models.](https://dblp.org/rec/conf/cvpr/MalikSNNK025)
+- 2025: [TrojanWave: Exploiting Prompt Learning for Stealthy Backdoor Attacks on Large Audio-Language Models.](https://dblp.org/rec/conf/emnlp/HanifASN25) [native school attribution held]
+- 2024: [A Coarse-to-Fine Pseudo-Labeling (C2FPL) Framework for Unsupervised Video Anomaly Detection.](https://dblp.org/rec/conf/wacv/Al-LahhamTZN24) [native school attribution held]
+- 2024: [A Federated Learning-Friendly Approach for Parameter-Efficient Fine-Tuning of SAM in 3D Segmentation.](https://dblp.org/rec/conf/miccai/AsokanBYN24) [metadata conflict retained]
+- 2024: [A Federated Learning-Friendly Approach for Parameter-Efficient Fine-Tuning of SAM in 3D Segmentation.](https://dblp.org/rec/journals/corr/abs-2407-21739)
+- 2024: [A Multi-Head Approach with Shuffled Segments for Weakly-Supervised Video Anomaly Detection.](https://dblp.org/rec/conf/wacv/AlMarriZN24) [native school attribution held]
+- 2024: [A Synopsis of FAME 2024 Challenge: Associating Faces with Voices in Multilingual Environments.](https://dblp.org/rec/conf/mm/SaeedNMDTZLKNYS24) [native school attribution held]
+- 2024: [Attack To Defend: Exploiting Adversarial Attacks for Detecting Poisoned Models.](https://dblp.org/rec/conf/cvpr/FaresN24) [native school attribution held]
+- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models Using Prompt Learning.](https://dblp.org/rec/conf/miccai/HanifSANKNKA24) [native school attribution held]
+- 2024: [BAPLe: Backdoor Attacks on Medical Foundational Models using Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2408-07440)
+- 2024: [Chameleon: Images Are What You Need For Multimodal Learning Robust To Missing Modalities.](https://dblp.org/rec/journals/corr/abs-2407-16243)
+- 2024: [Collaborative Learning of Anomalies with Privacy (CLAP) for Unsupervised Video Anomaly Detection: A New Baseline.](https://dblp.org/rec/conf/cvpr/Al-lahhamZTN24) [native school attribution held]
+- 2024: [Collaborative Learning of Anomalies with Privacy (CLAP) for Unsupervised Video Anomaly Detection: A New Baseline.](https://dblp.org/rec/journals/corr/abs-2404-00847)
+- 2024: [DiffuseMix: Label-Preserving Data Augmentation with Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2405-14881)
+- 2024: [Diffusemix: Label-Preserving Data Augmentation with Diffusion Models.](https://dblp.org/rec/conf/cvpr/IslamZMN24) [native school attribution held]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks](https://doi.org/10.24963/ijcai.2024/788) [native school attribution held]
+- 2024: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/conf/ijcai/KotelevskiiHN0P24)
+- 2024: [Face-voice Association in Multilingual Environments (FAME) Challenge 2024 Evaluation Plan.](https://dblp.org/rec/journals/corr/abs-2404-09342) [native school attribution held]
+- 2024: [Feature Map Purification for Enhancing Adversarial Robustness of Deep Timeseries Classifiers.](https://dblp.org/rec/conf/icdm/Abdu-AguyeZN24) [native school attribution held]
+- 2024: [FedPeWS: Personalized Warmup via Subnetworks for Enhanced Heterogeneous Federated Learning.](https://dblp.org/rec/journals/corr/abs-2410-03042) [metadata conflict retained]
+- 2024: [FedRISE: Rating Induced Sign Election of Gradients for Byzantine Tolerant Federated Aggregation.](https://dblp.org/rec/journals/corr/abs-2411-03861)
+- 2024: [GenMix: Effective Data Augmentation with Generative Diffusion Model Image Editing.](https://dblp.org/rec/journals/corr/abs-2412-02366)
+- 2024: [Introducing SDICE: An Index for Assessing Diversity of Synthetic Medical Datasets.](https://dblp.org/rec/conf/bmvc/AlamIQUN24)
+- 2024: [Introducing SDICE: An Index for Assessing Diversity of Synthetic Medical Datasets.](https://dblp.org/rec/journals/corr/abs-2409-19436) [native school attribution held]
+- 2024: [Introduction to Biometrics](https://doi.org/10.1007/978-3-031-61675-4) [native school attribution held]
+- 2024: [Leveraging Self-Supervised Learning for Fetal Cardiac Planes Classification using Ultrasound Scan Videos.](https://dblp.org/rec/journals/corr/abs-2407-21738)
+- 2024: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors.](https://dblp.org/rec/conf/eccv/ShamshadNN24) [metadata conflict retained]
+- 2024: [Makeup-Guided Facial Privacy Protection via Untrained Neural Network Priors.](https://dblp.org/rec/journals/corr/abs-2408-12387)
+- 2024: [MirrorCheck: Efficient Adversarial Defense for Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2406-09250) [native school attribution held]
+- 2024: [Modality Invariant Multimodal Learning to Handle Missing Modalities: A Single-Branch Approach.](https://dblp.org/rec/journals/corr/abs-2408-07445)
+- 2024: [Multi-Attribute Vision Transformers are Efficient and Robust Learners.](https://dblp.org/rec/conf/icip/GaniSHN24) [native school attribution held]
+- 2024: [Multi-Attribute Vision Transformers are Efficient and Robust Learners.](https://dblp.org/rec/journals/corr/abs-2402-08070)
+- 2024: [PEMMA: Parameter-Efficient Multi-Modal Adaptation for Medical Image Segmentation.](https://dblp.org/rec/conf/miccai/SaadiSYN24) [native school attribution held]
+- 2024: [PEMMA: Parameter-Efficient Multi-Modal Adaptation for Medical Image Segmentation.](https://dblp.org/rec/journals/corr/abs-2404-13704)
+- 2024: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification.](https://dblp.org/rec/conf/miccai/AlkhunaiziAANN24) [metadata conflict retained]
+- 2024: [Probing the Efficacy of Federated Parameter-Efficient Fine-Tuning of Vision Transformers for Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2407-11573)
+- 2024: [PromptSmooth: Certifying Robustness of Medical Vision-Language Models via Prompt Learning.](https://dblp.org/rec/conf/miccai/HusseinSNN24) [native school attribution held]
+- 2024: [PromptSmooth: Certifying Robustness of Medical Vision-Language Models via Prompt Learning.](https://dblp.org/rec/journals/corr/abs-2408-16769)
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning](https://doi.org/10.24963/ijcai.2024/554) [native school attribution held]
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/conf/ijcai/TastanFAHN24)
+- 2024: [Redefining Contributions: Shapley-Driven Federated Learning.](https://dblp.org/rec/journals/corr/abs-2406-00569)
+- 2024: [STEREO: Towards Adversarially Robust Concept Erasing from Text-to-Image Generation Models.](https://dblp.org/rec/journals/corr/abs-2408-16807)
+- 2024: [SurvCORN: Survival Analysis with Conditional Ordinal Ranking Neural Network.](https://dblp.org/rec/conf/miccai/RidzuanSMNY24) [native school attribution held]
+- 2024: [SurvCORN: Survival Analysis with Conditional Ordinal Ranking Neural Network.](https://dblp.org/rec/journals/corr/abs-2409-19901)
+- 2024: [SurvRNC: Learning Ordered Representations for Survival Prediction Using Rank-N-Contrast.](https://dblp.org/rec/conf/miccai/SaeedRMANY24) [native school attribution held]
+- 2024: [SurvRNC: Learning Ordered Representations for Survival Prediction using Rank-N-Contrast.](https://dblp.org/rec/journals/corr/abs-2403-10603)
+- 2024: [Test-Time Low Rank Adaptation via Confidence Maximization for Zero-Shot Generalization of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2407-15913)
+- 2024: [Towards Evaluating the Robustness of Visual State Space Models.](https://dblp.org/rec/journals/corr/abs-2406-09407)
+- 2023: [A Coarse-to-Fine Pseudo-Labeling (C2FPL) Framework for Unsupervised Video Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2310-17650)
+- 2023: [A Unified Model for Face Matching and Presentation Attack Detection using an Ensemble of Vision Transformer Features.](https://dblp.org/rec/conf/wacv/AlRefaiN23) [native school attribution held]
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities](https://doi.org/10.52202/075280-1235)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/conf/nips/TupitsaAW0NHG23)
+- 2023: [Byzantine-Tolerant Methods for Distributed Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2311-04611)
+- 2023: [CLIP2Protect: Protecting Facial Privacy Using Text-Guided Makeup via Adversarial Latent Search.](https://dblp.org/rec/conf/cvpr/ShamshadNN23) [native school attribution held]
+- 2023: [CLIP2Protect: Protecting Facial Privacy using Text-Guided Makeup via Adversarial Latent Search.](https://dblp.org/rec/journals/corr/abs-2306-10008)
+- 2023: [CaPriDe Learning: Confidential and Private Decentralized Learning Based on Encryption-Friendly Distillation Loss.](https://dblp.org/rec/conf/cvpr/TastanN23) [native school attribution held]
+- 2023: [DCTM: Dilated Convolutional Transformer Model for Multimodal Engagement Estimation in Conversation.](https://dblp.org/rec/conf/mm/TuHYKNNZ23) [native school attribution held]
+- 2023: [DCTM: Dilated Convolutional Transformer Model for Multimodal Engagement Estimation in Conversation.](https://dblp.org/rec/journals/corr/abs-2308-01966)
+- 2023: [Dirichlet-based Uncertainty Quantification for Personalized Federated Learning with Improved Posterior Networks.](https://dblp.org/rec/journals/corr/abs-2312-11230)
+- 2023: [Evading Forensic Classifiers with Attribute-Conditioned Adversarial Faces.](https://dblp.org/rec/conf/cvpr/ShamshadSN23) [native school attribution held]
+- 2023: [Evading Forensic Classifiers with Attribute-Conditioned Adversarial Faces.](https://dblp.org/rec/journals/corr/abs-2306-13091)
+- 2023: [FLIP: Cross-domain Face Anti-spoofing with Language Guidance.](https://dblp.org/rec/conf/iccv/SrivatsanNN23) [native school attribution held]
+- 2023: [FLIP: Cross-domain Face Anti-spoofing with Language Guidance.](https://dblp.org/rec/journals/corr/abs-2309-16649)
+- 2023: [FeSViBS: Federated Split Learning of Vision Transformer with Block Sampling.](https://dblp.org/rec/conf/miccai/AlmalikAAN23) [native school attribution held]
+- 2023: [FeSViBS: Federated Split Learning of Vision Transformer with Block Sampling.](https://dblp.org/rec/journals/corr/abs-2306-14638)
+- 2023: [FedSIS: Federated Split Learning with Intermediate Representation Sampling for Privacy-preserving Generalized Face Presentation Attack Detection.](https://dblp.org/rec/conf/icb/AlkhunaiziSAAN23) [native school attribution held]
+- 2023: [FedSIS: Federated Split Learning with Intermediate Representation Sampling for Privacy-preserving Generalized Face Presentation Attack Detection.](https://dblp.org/rec/journals/corr/abs-2308-10236)
+- 2023: [Leveraging Self-supervised Learning for Fetal Cardiac Planes Classification Using Ultrasound Scan Videos.](https://dblp.org/rec/conf/miccai/BenjaminAAADBNY23) [native school attribution held]
+- 2023: [Lifelong Learning of Task-Parameter Relationships for Knowledge Transfer.](https://dblp.org/rec/conf/cvpr/SrivastavaYN23) [native school attribution held]
+- 2023: [On Self-Supervised Learning and Prompt Tuning of Vision Transformers for Cross-sensor Fingerprint Presentation Attack Detection.](https://dblp.org/rec/conf/icb/NadeemN23) [native school attribution held]
+- 2023: [On the Effects of Filtering Methods on Adversarial Timeseries Data.](https://dblp.org/rec/conf/geoprivacy/Abdu-AguyeN23) [native school attribution held]
+- 2023: [PolyKervNets: Activation-free Neural Networks For Efficient Private Inference.](https://dblp.org/rec/conf/satml/AremuN23) [native school attribution held]
+- 2023: [Recurrence-Based Disentanglement for Detecting Adversarial Attacks on Timeseries Classifiers.](https://dblp.org/rec/conf/eusipco/Abdu-AguyeN23) [native school attribution held]
+- 2023: [Single-branch Network for Multimodal Training.](https://dblp.org/rec/conf/icassp/SaeedNKZNYM23) [native school attribution held]
+- 2023: [Single-branch Network for Multimodal Training.](https://dblp.org/rec/journals/corr/abs-2303-06129)
+- 2023: [Towards Building Text-to-Speech Systems for the Next Billion Users.](https://dblp.org/rec/conf/icassp/KumarVKKN23) [native school attribution held]
+- 2022: [Hate-CLIPper: Multimodal Hateful Meme Classification based on Cross-modal Interaction of CLIP Features](https://doi.org/10.18653/v1/2022.nlp4pi-1.20) [native school attribution held]
+- 2022: [Hate-CLIPper: Multimodal Hateful Meme Classification based on Cross-modal Interaction of CLIP Features.](https://dblp.org/rec/journals/corr/abs-2210-05916)
+- 2022: [How to Democratise and Protect AI: Fair and Differentially Private Decentralised Deep Learning.](https://dblp.org/rec/journals/tdsc/LyuLNYM22) [metadata conflict retained]
+- 2022: [Learning an Ensemble of Deep Fingerprint Representations.](https://dblp.org/rec/journals/corr/abs-2209-02425)
+- 2022: [MuCoT: Multilingual Contrastive Training for Question-Answering in Low-resource Languages](https://doi.org/10.18653/v1/2022.dravidianlangtech-1.3) [native school attribution held]
+- 2022: [MuCoT: Multilingual Contrastive Training for Question-Answering in Low-resource Languages.](https://dblp.org/rec/journals/corr/abs-2204-05814)
+- 2022: [On Demographic Bias in Fingerprint Recognition.](https://dblp.org/rec/conf/icb/GodboleGNJ22) [native school attribution held]
+- 2022: [On Demographic Bias in Fingerprint Recognition.](https://dblp.org/rec/journals/corr/abs-2205-09318)
+- 2022: [On the Importance of Image Encoding in Automated Chest X-Ray Report Generation.](https://dblp.org/rec/conf/bmvc/NazarovYN22)
+- 2022: [On the Importance of Image Encoding in Automated Chest X-Ray Report Generation.](https://dblp.org/rec/journals/corr/abs-2211-13465)
+- 2022: [PPDL - Privacy Preserving Deep Learning Using Homomorphic Encryption.](https://dblp.org/rec/conf/comad/JainNRPK22) [native school attribution held]
+- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/conf/miccai/AlmalikYN22) [native school attribution held]
+- 2022: [Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification.](https://dblp.org/rec/journals/corr/abs-2208-02851)
+- 2022: [Self-omics: A Self-supervised Learning Framework for Multi-omics Cancer Data](https://doi.org/10.1142/9789811270611_0025) [native school attribution held]
+- 2022: [Self-omics: A Self-supervised Learning Framework for Multi-omics Cancer Data.](https://dblp.org/rec/journals/corr/abs-2210-00825)
+- 2022: [SubOmiEmbed: Self-supervised Representation Learning of Multi-omics Data for Cancer Type Classification](https://doi.org/10.1109/icbcb55259.2022.9802478) [native school attribution held]
+- 2022: [SubOmiEmbed: Self-supervised Representation Learning of Multi-omics Data for Cancer Type Classification.](https://dblp.org/rec/journals/corr/abs-2202-01672)
+- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/conf/miccai/AlkhunaiziKTN22) [native school attribution held]
+- 2022: [Suppressing Poisoning Attacks on Federated Learning for Medical Imaging.](https://dblp.org/rec/journals/corr/abs-2207-10804)
+- 2022: [Towards Building Text-To-Speech Systems for the Next Billion Users.](https://dblp.org/rec/journals/corr/abs-2211-09536)
+- 2021: [Cancelable Biometrics Vault: A Secure Key-Binding Biometric Cryptosystem based on Chaffing and Winnowing](https://doi.org/10.1109/icpr48806.2021.9412957) [metadata conflict retained] [native school attribution held]
+- 2021: [Continual Domain Incremental Learning for Chest X-Ray Classification in Low-Resource Clinical Settings.](https://dblp.org/rec/conf/miccai/SrivastavaYNGM21) [native school attribution held]
+- 2021: [CryptInfer: Enabling Encrypted Inference on Skin Lesion Images for Melanoma Detection.](https://dblp.org/rec/conf/aiml2/JainNRPK21) [native school attribution held]
+- 2021: [Discovering Spatial Relationships by Transformers for Domain Generalization](https://doi.org/10.48550/arxiv.2108.10046)
+- 2021: [Discovering Spatial Relationships by Transformers for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2108-10046)
+- 2021: [Dynamically Decoding Source Domain Knowledge For Unseen Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2110-03027)
+- 2021: [Dynamically Decoding Source Domain Knowledge for Domain Generalization](https://doi.org/10.48550/arxiv.2110.03027) [native school attribution held]
+- 2021: [Efficient CNN Building Blocks for Encrypted Data](https://doi.org/10.48550/arxiv.2102.00319) [native school attribution held]
+- 2021: [Efficient CNN Building Blocks for Encrypted Data.](https://dblp.org/rec/journals/corr/abs-2102-00319)
+- 2021: [Efficient Encrypted Inference on Ensembles of Decision Trees](https://doi.org/10.48550/arxiv.2103.03411)
+- 2021: [Efficient Encrypted Inference on Ensembles of Decision Trees.](https://dblp.org/rec/journals/corr/abs-2103-03411)
+- 2021: [Optimizing Homomorphic Encryption based Secure Image Analytics.](https://dblp.org/rec/conf/mmsp/JainNRPK21) [native school attribution held]
+- 2020: [Blockchain: From Technology to Marketplaces.](https://dblp.org/rec/journals/computer/NandakumarRPPH20)
+- 2020: [Cancelable Biometrics Vault: A Secure Key-Binding Biometric Cryptosystem based on Chaffing and Winnowing.](https://dblp.org/rec/conf/icpr/OudaNR20) [metadata conflict retained]
+- 2020: [Decentralized Privacy-Preserving Netting Protocol on Blockchain for Payment Systems.](https://dblp.org/rec/conf/fc/CaoYCNEH20)
+- 2020: [How to Democratise and Protect AI: Fair and Differentially Private Decentralised Deep Learning](https://doi.org/10.1109/tdsc.2020.3006287) [metadata conflict retained]
+- 2020: [How to Democratise and Protect AI: Fair and Differentially Private Decentralised Deep Learning.](https://dblp.org/rec/journals/corr/abs-2007-09370)
+- 2020: [Privacy Enhanced Decision Tree Inference.](https://dblp.org/rec/conf/cvpr/SarpatwarRNSRPV20)
+- 2020: [Towards Fair and Privacy-Preserving Federated Deep Models.](https://dblp.org/rec/journals/tpds/LyuYNLMJYN20)
+- 2019: [High-frequency crowd insights for public safety and congestion control](https://doi.org/10.48550/arxiv.1904.10180)
+- 2019: [High-frequency crowd insights for public safety and congestion control.](https://dblp.org/rec/journals/corr/abs-1904-10180)
+- 2019: [Proving Multimedia Integrity using Sanitizable Signatures Recorded on Blockchain.](https://dblp.org/rec/conf/ih/NandakumarRP19)
+- 2019: [Towards Deep Neural Network Training on Encrypted Data.](https://dblp.org/rec/conf/cvpr/NandakumarRPH19)
+- 2019: [Towards Fair and Decentralized Privacy-Preserving Deep Learning with Blockchain.](https://dblp.org/rec/journals/corr/abs-1906-01167)
+- 2018: [Double-Blind Consent-Driven Data Sharing on Blockchain.](https://dblp.org/rec/conf/ic2e/BhaskaranILVJKL18)
+- 2018: [PPFA: Privacy Preserving Fog-Enabled Aggregation in Smart Grid.](https://dblp.org/rec/journals/tii/LyuNRJBP18)
+- 2017: [Secure one-time biometrie tokens for non-repudiable multi-party transactions.](https://dblp.org/rec/conf/wifs/NandakumarRPD17)
+- 2016: [50 years of biometric research: Accomplishments, challenges, and opportunities.](https://dblp.org/rec/journals/prl/JainNR16)

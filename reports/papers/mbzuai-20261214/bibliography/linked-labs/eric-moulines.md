@@ -1,0 +1,319 @@
+# Eric Moulines
+
+Canonical PI: Eric Moulines.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
+
+- 2026: [A novel machine learning-based framework for integrating scheduling and control in continuous multiproduct chemical process operations.](https://dblp.org/rec/journals/cce/QassimeSEM26a)
+- 2026: [Accelerating Nash learning from human feedback via Mirror Prox](https://openalex.org/W7149884807)
+- 2026: [Bayesian Rain Field Reconstruction using Commercial Microwave Links and Diffusion Model Priors.](https://dblp.org/rec/journals/corr/abs-2605-05520) [native school attribution held]
+- 2026: [Best of Both Worlds in Federated LSA: Speedup When Possible, Personalization Always](https://doi.org/10.48550/arxiv.2610.11555) [native school attribution held]
+- 2026: [Beyond Marginal Validity: Finite-Sample Guarantees for Localized Conformal Prediction](https://doi.org/10.48550/arxiv.2608.06206) [native school attribution held]
+- 2026: [Beyond Softmax and Entropy: Convergence Rates of Policy Gradients with f-SoftArgmax Parameterization & Coupled Regularization](https://doi.org/10.48550/arxiv.2601.12604) [metadata conflict retained] [native school attribution held]
+- 2026: [Beyond Softmax and Entropy: Improving Convergence Guarantees of Policy Gradients by f-SoftArgmax Parameterization with Coupled Regularization.](https://dblp.org/rec/journals/corr/abs-2601-12604) [metadata conflict retained]
+- 2026: [Categorical Reparameterization with Denoising Diffusion models.](https://dblp.org/rec/journals/corr/abs-2601-00781)
+- 2026: [Central limit theorem for bayesian neural network trained with variational inference](https://doi.org/10.1007/s40072-025-00399-4)
+- 2026: [Conformalized Quantile Regression and Minimax Limits of Fixed-Score Calibration under Known Covariate Shift](https://doi.org/10.48550/arxiv.2609.24929) [native school attribution held]
+- 2026: [Development of approximate scheduling-adaptive controllers for multi-products continuous chemical processes using deep learning techniques and model predictive control.](https://dblp.org/rec/journals/cce/QassimeSEM26) [metadata conflict retained]
+- 2026: [Efficient Zero-Shot Inpainting with Decoupled Diffusion Guidance](https://doi.org/10.48550/arxiv.2512.18365) [metadata conflict retained] [native school attribution held]
+- 2026: [Fast and Robust Likelihood-Guided Diffusion Posterior Sampling with Amortized Variational Inference.](https://dblp.org/rec/journals/corr/abs-2602-07102) [native school attribution held]
+- 2026: [Finite-Time Concentration and Convergence Rates for Projected Two-Time-Scale Stochastic Approximation with Markov Noise](https://doi.org/10.48550/arxiv.2609.34791) [native school attribution held]
+- 2026: [Gaussian Approximation and Multiplier Bootstrap for Federated Linear Stochastic Approximation.](https://dblp.org/rec/journals/corr/abs-2605-19629) [native school attribution held]
+- 2026: [Gaussian Approximation and Multiplier Bootstrap for Stochastic Gradient Descent](https://doi.org/10.48550/arxiv.2502.06719) [metadata conflict retained]
+- 2026: [Geometric Conformal Prediction with Spatial Ranks and Multivariate Quantiles](https://openalex.org/W7172365527) [native school attribution held]
+- 2026: [Guess & Guide: Gradient-Free Zero-Shot Diffusion Guidance](https://openalex.org/W7213964313)
+- 2026: [Guess & Guide: Gradient-Free Zero-Shot Diffusion Guidance.](https://dblp.org/rec/journals/corr/abs-2603-07860) [metadata conflict retained]
+- 2026: [High-Probability Bounds for SGD under the Polyak-Lojasiewicz Condition with Markovian Noise.](https://dblp.org/rec/journals/corr/abs-2603-14514)
+- 2026: [IDLM: Inverse-distilled Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2602-19066) [native school attribution held]
+- 2026: [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://openalex.org/W7220748483) [native school attribution held]
+- 2026: [IDRF: Inverse-Distilled Reward Fine-tuning of Masked Discrete Diffusion Models](https://doi.org/10.48550/arxiv.2610.03641)
+- 2026: [Iterating Consistency Models: Stability, Error Bounds and Noise Schedules](https://doi.org/10.48550/arxiv.2610.03414) [native school attribution held]
+- 2026: [Loss-Guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets](https://doi.org/10.48448/fbrz-h452)
+- 2026: [Loss-Guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets.](https://dblp.org/rec/conf/aaai/MalekLSML26) [native school attribution held]
+- 2026: [On Gaussian approximation for entropy-regularized Q-learning with function approximation.](https://dblp.org/rec/journals/corr/abs-2605-17678) [native school attribution held]
+- 2026: [On Global Convergence Rates for Federated Softmax Policy Gradient under Heterogeneous Environments](https://doi.org/10.48550/arxiv.2505.23459) [metadata conflict retained]
+- 2026: [One-Step Generation via Riemannian Wasserstein Gradient Flows](https://doi.org/10.48550/arxiv.2610.04454) [native school attribution held]
+- 2026: [Online Decision-Focused Learning](https://doi.org/10.48550/arxiv.2505.13564) [metadata conflict retained] [native school attribution held]
+- 2026: [Optimizers for Diffusion Models: A Controlled Benchmark](https://doi.org/10.48550/arxiv.2609.23055) [native school attribution held]
+- 2026: [Policy Gradient Methods for Non-Markovian Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2605-10816)
+- 2026: [Refined Analysis of Entropy-Regularized Actor-Critic.](https://dblp.org/rec/journals/corr/abs-2605-24357)
+- 2026: [Regret and Sample Complexity of Online Q-Learning via Concentration of Stochastic Approximation with Time-Inhomogeneous Markov Chains.](https://dblp.org/rec/journals/corr/abs-2602-16274) [native school attribution held]
+- 2026: [Sparse Scheduled Diffusion Guidance for Inverse Problems](https://doi.org/10.48550/arxiv.2603.07860) [metadata conflict retained] [native school attribution held]
+- 2026: [Twisted Schrödinger Bridge Matching.](https://dblp.org/rec/journals/corr/abs-2607-16987) [native school attribution held]
+- 2026: [Uniform Diffusion Models Revisited: Leave-One-Out Denoiser and Absorbing State Reformulation.](https://dblp.org/rec/journals/corr/abs-2605-22765) [native school attribution held]
+- 2026: [When Test-Time Guidance Is Enough: Fast Image and Video Editing with Diffusion Guidance.](https://dblp.org/rec/journals/corr/abs-2602-14157) [native school attribution held]
+- 2025: [A Mixture-Based Framework for Guiding Diffusion Models.](https://dblp.org/rec/conf/icml/JanatiMQDMO25)
+- 2025: [A Mixture-Based Framework for Guiding Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2502-03332)
+- 2025: [A Sharper Analysis of Scaffold on Quadratics](https://doi.org/10.1109/flta67013.2025.11336626) [native school attribution held]
+- 2025: [A hybrid approach for steady-state production optimization of a real oil and gas platform: Integrating physics-based models, machine learning techniques, and field monitoring signals.](https://dblp.org/rec/journals/cce/TrevisanSMMZ25)
+- 2025: [Accelerating Nash Learning from Human Feedback via Mirror Prox.](https://dblp.org/rec/journals/corr/abs-2505-19731) [metadata conflict retained]
+- 2025: [Adaptive Cumulative Mass Calibration with Conformal Prediction](https://doi.org/10.48550/arxiv.2505.15437) [metadata conflict retained] [native school attribution held]
+- 2025: [Adaptive Temperature Scaling with Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2505-15437) [metadata conflict retained]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
+- 2025: [Briding Diffusion Posterior Sampling and Monte Carlo methods: a survey.](https://dblp.org/rec/journals/corr/abs-2510-14114)
+- 2025: [Conditional Diffusion Models with Classifier-Free Gibbs-like Guidance.](https://dblp.org/rec/journals/corr/abs-2505-21101) [native school attribution held]
+- 2025: [Convergence Guarantees for Federated SARSA with Local Training and Heterogeneous Agents.](https://dblp.org/rec/journals/corr/abs-2512-17688)
+- 2025: [Curriculum-Augmented GFlowNets For mRNA Sequence Generation.](https://dblp.org/rec/journals/corr/abs-2510-03811)
+- 2025: [Development of approximate scheduling-adaptive controllers for multi-products continuous chemical processes using deep learning techniques and model predictive control](https://doi.org/10.1016/j.compchemeng.2025.109359) [metadata conflict retained]
+- 2025: [Efficient Zero-Shot Inpainting with Decoupled Diffusion Guidance.](https://dblp.org/rec/journals/corr/abs-2512-18365) [metadata conflict retained]
+- 2025: [Federated UCBVI: Communication-Efficient Federated Regret Minimization with Heterogeneous Agents](https://doi.org/10.48550/arxiv.2410.22908) [metadata conflict retained] [native school attribution held]
+- 2025: [Federated UCBVI: Communication-Efficient Federated Regret Minimization with Heterogeneous Agents.](https://dblp.org/rec/conf/aistats/LabbiTMMM25)
+- 2025: [Finite-Sample Convergence Bounds for Trust Region Policy Optimization in Mean Field Games.](https://dblp.org/rec/conf/icml/OcelloTMLM25)
+- 2025: [Finite-Sample Convergence Bounds for Trust Region Policy Optimization in Mean-Field Games.](https://dblp.org/rec/journals/corr/abs-2505-22781) [native school attribution held]
+- 2025: [Finite-Time High-Probability Bounds for Polyak-Ruppert Averaged Iterates of Linear Stochastic Approximation.](https://dblp.org/rec/journals/mor/DurmusMNS25) [metadata conflict retained]
+- 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation](https://doi.org/10.48550/arxiv.2402.10727) [native school attribution held]
+- 2025: [From Risk to Uncertainty: Generating Predictive Uncertainty Measures via Bayesian Estimation.](https://dblp.org/rec/conf/iclr/KotelevskiiK0MP25)
+- 2025: [Gaussian Approximation and Multiplier Bootstrap for Stochastic Gradient Descent.](https://dblp.org/rec/journals/corr/abs-2502-06719) [metadata conflict retained] [native school attribution held]
+- 2025: [Health-aware optimal charging of lithium-ion batteries using deep-neural networks-based explicit constrained model predictive control.](https://dblp.org/rec/journals/cce/ShokryQEM25)
+- 2025: [Improved Central Limit Theorem and Bootstrap Approximations for Linear Stochastic Approximation.](https://dblp.org/rec/journals/corr/abs-2510-12375)
+- 2025: [Improving French Synthetic Speech Quality via SSML Prosody Control.](https://dblp.org/rec/conf/icnlsp/OualiSBDHM25)
+- 2025: [Improving French Synthetic Speech Quality via SSML Prosody Control.](https://dblp.org/rec/journals/corr/abs-2508-17494)
+- 2025: [Inexact subgradient methods for semialgebraic functions](https://doi.org/10.1007/s10107-025-02245-w) [native school attribution held]
+- 2025: [Integrating FedDRL for Efficient Vehicular Communication in Smart Cities](https://doi.org/10.1007/978-3-031-72959-1_19) [native school attribution held]
+- 2025: [Learning Contracts in Hierarchical Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2501-19388) [metadata conflict retained]
+- 2025: [Multidimensional Uncertainty Quantification via Optimal Transport.](https://dblp.org/rec/journals/corr/abs-2509-22380)
+- 2025: [Neural Optimal Transport Meets Multivariate Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2509-25444)
+- 2025: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation](https://doi.org/10.48550/arxiv.2410.05106) [metadata conflict retained] [native school attribution held]
+- 2025: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation.](https://dblp.org/rec/conf/iclr/SheshukovaBDMNS25)
+- 2025: [On Global Convergence Rates for Federated Policy Gradient under Heterogeneous Environment.](https://dblp.org/rec/journals/corr/abs-2505-23459) [metadata conflict retained]
+- 2025: [On Global Convergence Rates for Federated Softmax Policy Gradient under Heterogeneous Environments](https://doi.org/10.48550/arxiv.2505.23459) [metadata conflict retained] [native school attribution held]
+- 2025: [Online Decision-Focused Learning.](https://dblp.org/rec/journals/corr/abs-2505-13564) [metadata conflict retained]
+- 2025: [Online Decision-Making in Tree-Like Multi-Agent Games with Transfers](https://doi.org/10.48550/arxiv.2501.19388) [metadata conflict retained]
+- 2025: [Optimizing Asynchronous Federated Learning: A Delicate Trade-Off Between Model-Parameter Staleness and Update Frequency.](https://dblp.org/rec/conf/ecai/AlahyaneCJM25)
+- 2025: [Optimizing Asynchronous Federated Learning: A Delicate Trade-Off Between Model-Parameter Staleness and Update Frequency.](https://dblp.org/rec/journals/corr/abs-2502-08206)
+- 2025: [Prediction-Aware Learning in Multi-Agent Systems.](https://dblp.org/rec/conf/icml/CapitaineBMJD25)
+- 2025: [Prediction-Aware Learning in Multi-Agent Systems.](https://dblp.org/rec/journals/corr/abs-2501-19144)
+- 2025: [Probabilistic Conformal Prediction with Approximate Conditional Validity](https://doi.org/10.48550/arxiv.2407.01794) [metadata conflict retained] [native school attribution held]
+- 2025: [Probabilistic Conformal Prediction with Approximate Conditional Validity.](https://dblp.org/rec/conf/iclr/PlassierFGPM25)
+- 2025: [Proximal Point Nash Learning from Human Feedback](https://doi.org/10.48550/arxiv.2505.19731) [metadata conflict retained] [native school attribution held]
+- 2025: [ReALLM: A General Framework for LLM Compression and Fine-Tuning](https://openalex.org/W7213992946)
+- 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/conf/icml/PlassierFDGTPM25)
+- 2025: [Rectifying Conformity Scores for Better Conditional Coverage.](https://dblp.org/rec/journals/corr/abs-2502-16336)
+- 2025: [Refined Analysis of Constant Step Size Federated Averaging and Federated Richardson-Romberg Extrapolation.](https://dblp.org/rec/conf/aistats/MangoldDDSM25)
+- 2025: [Refined Analysis of Federated Averaging and Federated Richardson-Romberg](https://doi.org/10.48550/arxiv.2412.01389) [metadata conflict retained] [native school attribution held]
+- 2025: [Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up.](https://dblp.org/rec/conf/icml/MangoldDDM25)
+- 2025: [Scaffold with Stochastic Gradients: New Analysis with Linear Speed-Up.](https://dblp.org/rec/journals/corr/abs-2503-07594) [native school attribution held]
+- 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise](https://doi.org/10.52202/085713-5807) [native school attribution held]
+- 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise.](https://dblp.org/rec/conf/nips/SamsonovSMN25)
+- 2025: [Statistical inference for Linear Stochastic Approximation with Markovian Noise.](https://dblp.org/rec/journals/corr/abs-2505-19102)
+- 2025: [Uniform minorization condition and convergence bounds for discretizations of kinetic Langevin dynamics](https://doi.org/10.1214/23-aihp1442)
+- 2025: [Variational Diffusion Posterior Sampling with Midpoint Guidance](https://doi.org/10.48550/arxiv.2410.09945) [metadata conflict retained]
+- 2025: [Variational Diffusion Posterior Sampling with Midpoint Guidance.](https://dblp.org/rec/conf/iclr/MoufadJBDDMO25)
+- 2025: [Y-shaped Generative Flows.](https://dblp.org/rec/journals/corr/abs-2510-11955)
+- 2025: [torchsom: The Reference PyTorch Library for Self-Organizing Maps.](https://dblp.org/rec/journals/corr/abs-2510-11147)
+- 2024: [A New Bound on the Cumulant Generating Function of Dirichlet Processes.](https://dblp.org/rec/journals/corr/abs-2409-18621)
+- 2024: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/journals/corr/abs-2409-17912) [metadata conflict retained]
+- 2024: [Bayesian ECG reconstruction using denoising diffusion generative models.](https://dblp.org/rec/journals/corr/abs-2401-05388)
+- 2024: [Central Limit Theorem for Bayesian Neural Network trained with Variational Inference.](https://dblp.org/rec/journals/corr/abs-2406-09048)
+- 2024: [Conditionally valid Probabilistic Conformal Prediction.](https://dblp.org/rec/journals/corr/abs-2407-01794) [metadata conflict retained]
+- 2024: [Deep Reinforcement Learning Algorithms for Hybrid V2X Communication: A Benchmarking Study.](https://dblp.org/rec/conf/icc/BoukhalfaAAMBL24)
+- 2024: [Demonstration-Regularized RL](https://doi.org/10.48550/arxiv.2310.17303) [metadata conflict retained] [native school attribution held]
+- 2024: [Demonstration-Regularized RL.](https://dblp.org/rec/conf/iclr/TiapkinBCMNPVM24)
+- 2024: [Diffusion Approximations and Control Variates for MCMC](https://doi.org/10.1134/s0965542524700167) [native school attribution held]
+- 2024: [Divide-and-Conquer Posterior Sampling for Denoising Diffusion Priors.](https://dblp.org/rec/journals/corr/abs-2403-11407)
+- 2024: [Divide-and-Conquer Posterior Sampling for Denoising Diffusion priors](https://doi.org/10.52202/079017-3090)
+- 2024: [Divide-and-Conquer Posterior Sampling for Denoising Diffusion priors.](https://dblp.org/rec/conf/nips/JanatiMDMO24)
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity](https://doi.org/10.48550/arxiv.2312.15799) [metadata conflict retained]
+- 2024: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/conf/aistats/PlassierKRNVFH024)
+- 2024: [FAVANO: Federated Averaging with Asynchronous Nodes.](https://dblp.org/rec/conf/icassp/LeconteNM24)
+- 2024: [Federated UCBVI: Communication-Efficient Federated Regret Minimization with Heterogeneous Agents.](https://dblp.org/rec/journals/corr/abs-2410-22908) [metadata conflict retained]
+- 2024: [Finite-Time High-Probability Bounds for Polyak–Ruppert Averaged Iterates of Linear Stochastic Approximation](https://doi.org/10.1287/moor.2022.0179) [metadata conflict retained]
+- 2024: [Gaussian Approximation and Multiplier Bootstrap for Polyak-Ruppert Averaged Linear Stochastic Approximation with Applications to TD Learning](https://doi.org/10.52202/079017-0396)
+- 2024: [Gaussian Approximation and Multiplier Bootstrap for Polyak-Ruppert Averaged Linear Stochastic Approximation with Applications to TD Learning.](https://dblp.org/rec/conf/nips/SamsonovMSZN24)
+- 2024: [Gaussian Approximation and Multiplier Bootstrap for Polyak-Ruppert Averaged Linear Stochastic Approximation with Applications to TD Learning.](https://dblp.org/rec/journals/corr/abs-2405-16644)
+- 2024: [Improved High-Probability Bounds for the Temporal Difference Learning Algorithm via Exponential Stability](https://doi.org/10.48550/arxiv.2310.14286) [metadata conflict retained] [native school attribution held]
+- 2024: [Improved High-Probability Bounds for the Temporal Difference Learning Algorithm via Exponential Stability.](https://dblp.org/rec/conf/colt/SamsonovTNM24)
+- 2024: [Incentivized Learning in Principal-Agent Bandit Games.](https://dblp.org/rec/conf/icml/ScheidTBCMJED24)
+- 2024: [Incentivized Learning in Principal-Agent Bandit Games.](https://dblp.org/rec/journals/corr/abs-2403-03811)
+- 2024: [Joint Channel Selection using FedDRL in V2X](https://doi.org/10.1109/mecom61498.2024.10881343)
+- 2024: [Joint Channel Selection using FedDRL in V2X.](https://dblp.org/rec/journals/corr/abs-2410-20687)
+- 2024: [Learning to Mitigate Externalities: the Coase Theorem with Hindsight Rationality](https://doi.org/10.52202/079017-0484)
+- 2024: [Learning to Mitigate Externalities: the Coase Theorem with Hindsight Rationality.](https://dblp.org/rec/conf/nips/ScheidCBMJD24)
+- 2024: [Leveraging an ECG Beat Diffusion Model for Morphological Reconstruction from Indirect Signals](https://doi.org/10.52202/079017-2682)
+- 2024: [Leveraging an ECG Beat Diffusion Model for Morphological Reconstruction from Indirect Signals.](https://dblp.org/rec/conf/nips/Bedin0DDM24)
+- 2024: [Mitigating Externalities while Learning: an Online Version of the Coase Theorem.](https://dblp.org/rec/journals/corr/abs-2406-19824)
+- 2024: [Monte Carlo guided Denoising Diffusion models for Bayesian linear inverse problems.](https://dblp.org/rec/conf/iclr/0001ICM24)
+- 2024: [Monte Carlo guided Diffusion for Bayesian linear inverse problems](https://doi.org/10.48550/arxiv.2308.07983) [metadata conflict retained]
+- 2024: [Nonasymptotic Analysis of Stochastic Gradient Descent with the Richardson-Romberg Extrapolation.](https://dblp.org/rec/journals/corr/abs-2410-05106) [metadata conflict retained]
+- 2024: [Object Detection Models Sensitivity & Robustness to Satellite-based Adversarial Attacks.](https://dblp.org/rec/conf/igarss/GuisianoBMLS24)
+- 2024: [Optimal Design for Reward Modeling in RLHF.](https://dblp.org/rec/journals/corr/abs-2410-17055)
+- 2024: [Piecewise deterministic generative models](https://doi.org/10.52202/079017-2961) [native school attribution held]
+- 2024: [Piecewise deterministic generative models.](https://dblp.org/rec/conf/nips/BertazziSSMD24)
+- 2024: [Piecewise deterministic generative models.](https://dblp.org/rec/journals/corr/abs-2407-19448)
+- 2024: [Queuing dynamics of asynchronous Federated Learning.](https://dblp.org/rec/conf/aistats/LeconteJSM24)
+- 2024: [Queuing dynamics of asynchronous Federated Learning.](https://dblp.org/rec/journals/corr/abs-2405-00017)
+- 2024: [Rates of convergence for density estimation with generative adversarial networks](https://doi.org/10.48550/arxiv.2102.00199) [metadata conflict retained] [native school attribution held]
+- 2024: [Rates of convergence for density estimation with generative adversarial networks.](https://dblp.org/rec/journals/jmlr/PuchkinSBMN24)
+- 2024: [ReALLM: A general framework for LLM compression and fine-tuning.](https://dblp.org/rec/journals/corr/abs-2405-13155)
+- 2024: [Refined Analysis of Federated Averaging's Bias and Federated Richardson-Romberg Extrapolation.](https://dblp.org/rec/journals/corr/abs-2412-01389) [metadata conflict retained]
+- 2024: [SCAFFLSA: Quantifying and Eliminating Heterogeneity Bias in Federated Linear Stochastic Approximation and Temporal Difference Learning.](https://dblp.org/rec/journals/corr/abs-2402-04114)
+- 2024: [SCAFFLSA: Taming Heterogeneity in Federated Linear Stochastic Approximation and TD Learning](https://doi.org/10.52202/079017-0447)
+- 2024: [SCAFFLSA: Taming Heterogeneity in Federated Linear Stochastic Approximation and TD Learning.](https://dblp.org/rec/conf/nips/MangoldSLLANM24)
+- 2024: [Theoretical Guarantees for Variational Inference with Fixed-Variance Mixture of Gaussians.](https://dblp.org/rec/conf/icml/HuixKDM24)
+- 2024: [Theoretical Guarantees for Variational Inference with Fixed-Variance Mixture of Gaussians.](https://dblp.org/rec/journals/corr/abs-2406-04012)
+- 2024: [Unravelling in Collaborative Learning](https://doi.org/10.52202/079017-3084)
+- 2024: [Unravelling in Collaborative Learning.](https://dblp.org/rec/conf/nips/CapitaineBSMJED24)
+- 2024: [Unravelling in Collaborative Learning.](https://dblp.org/rec/journals/corr/abs-2407-14332)
+- 2024: [Variational Diffusion Posterior Sampling with Midpoint Guidance.](https://dblp.org/rec/journals/corr/abs-2410-09945) [metadata conflict retained]
+- 2023: [ASkewSGD : An Annealed interval-constrained Optimisation method to train Quantized Neural Networks.](https://dblp.org/rec/conf/aistats/LeconteSM23)
+- 2023: [AskewSGD : An Annealed interval-constrained Optimisation method to train Quantized Neural Networks](https://doi.org/10.48550/arxiv.2211.03741) [metadata conflict retained]
+- 2023: [Balanced Training of Energy-Based Models with Adaptive Flow Sampling.](https://dblp.org/rec/journals/corr/abs-2306-00684)
+- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/conf/icml/PlassierMRMP23)
+- 2023: [Conformal Prediction for Federated Uncertainty Quantification Under Label Shift.](https://dblp.org/rec/journals/corr/abs-2306-05131) [native school attribution held]
+- 2023: [Deep Reinforcement Learning Algorithms for Hybrid V2X Communication: A Benchmarking Study.](https://dblp.org/rec/journals/corr/abs-2310-03767)
+- 2023: [Demonstration-Regularized RL.](https://dblp.org/rec/journals/corr/abs-2310-17303) [metadata conflict retained]
+- 2023: [Efficient Conformal Prediction under Data Heterogeneity.](https://dblp.org/rec/journals/corr/abs-2312-15799) [metadata conflict retained]
+- 2023: [FAVAS: Federated AVeraging with ASynchronous clients.](https://dblp.org/rec/journals/corr/abs-2305-16099)
+- 2023: [Fast Rates for Maximum Entropy Exploration.](https://dblp.org/rec/conf/icml/TiapkinBCMMNPTV23)
+- 2023: [Fast Rates for Maximum Entropy Exploration.](https://dblp.org/rec/journals/corr/abs-2303-08059) [native school attribution held]
+- 2023: [Federated Averaging Langevin Dynamics: Toward a unified theory and new algorithms](https://doi.org/10.48550/arxiv.2211.00100) [metadata conflict retained]
+- 2023: [Federated Averaging Langevin Dynamics: Toward a unified theory and new algorithms.](https://dblp.org/rec/conf/aistats/PlassierMD23)
+- 2023: [Federated Boolean Neural Networks Learning.](https://dblp.org/rec/conf/fmec/LeconteNM23)
+- 2023: [Finite-Sample Analysis of the Temporal Difference Learning.](https://dblp.org/rec/journals/corr/abs-2310-14286) [metadata conflict retained]
+- 2023: [First Order Methods with Markovian Noise: from Acceleration to Variational Inequalities](https://doi.org/10.52202/075280-1941)
+- 2023: [First Order Methods with Markovian Noise: from Acceleration to Variational Inequalities.](https://dblp.org/rec/conf/nips/BeznosikovSSGNM23)
+- 2023: [First Order Methods with Markovian Noise: from Acceleration to Variational Inequalities.](https://dblp.org/rec/journals/corr/abs-2305-15938)
+- 2023: [Law of Large Numbers for Bayesian two-layer Neural Network trained with Variational Inference](https://doi.org/10.48550/arxiv.2307.04779)
+- 2023: [Law of Large Numbers for Bayesian two-layer Neural Network trained with Variational Inference.](https://dblp.org/rec/conf/colt/DescoursHGMMN23)
+- 2023: [Model-free Posterior Sampling via Learning Rate Randomization](https://doi.org/10.52202/075280-3225) [native school attribution held]
+- 2023: [Model-free Posterior Sampling via Learning Rate Randomization.](https://dblp.org/rec/conf/nips/TiapkinBCMMNPVM23)
+- 2023: [Model-free Posterior Sampling via Learning Rate Randomization.](https://dblp.org/rec/journals/corr/abs-2310-18186)
+- 2023: [Monte Carlo guided Diffusion for Bayesian linear inverse problems.](https://dblp.org/rec/journals/corr/abs-2308-07983) [metadata conflict retained]
+- 2023: [Oil and Gas Automatic Infrastructure Mapping: Leveraging High-Resolution Satellite Imagery Through Fine-Tuning of Object Detection Models.](https://dblp.org/rec/conf/iconip/GuisianoMLS23)
+- 2023: [On Sampling with Approximate Transport Maps.](https://dblp.org/rec/conf/icml/GreniouxDMG23)
+- 2023: [On Sampling with Approximate Transport Maps.](https://dblp.org/rec/journals/corr/abs-2302-04763)
+- 2023: [One-Step Distributional Reinforcement Learning.](https://dblp.org/rec/journals/tmlr/AchabADFM23)
+- 2023: [One-Step Distributional Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2304-14421)
+- 2023: [Orthogonal Directions Constrained Gradient Method: from non-linear equality constraints to Stiefel manifold](https://doi.org/10.48550/arxiv.2303.09261)
+- 2023: [Orthogonal Directions Constrained Gradient Method: from non-linear equality constraints to Stiefel manifold.](https://dblp.org/rec/conf/colt/SchechtmanTMM23)
+- 2023: [Quantile Credit Assignment.](https://dblp.org/rec/conf/icml/MesnardCSTRWLGV23)
+- 2023: [Restarted Bayesian Online Change-point Detection for Non-Stationary Markov Decision Processes.](https://dblp.org/rec/conf/collas/AlamiMM23)
+- 2023: [Restarted Bayesian Online Change-point Detection for Non-Stationary Markov Decision Processes.](https://dblp.org/rec/journals/corr/abs-2304-00232)
+- 2023: [State and parameter learning with PARIS particle Gibbs.](https://dblp.org/rec/conf/icml/0001ICMO23)
+- 2023: [State and parameter learning with PaRIS particle Gibbs](https://doi.org/10.48550/arxiv.2301.00900)
+- 2023: [Stochastic Approximation Beyond Gradient for Signal Processing and Machine Learning.](https://dblp.org/rec/journals/tsp/DieuleveutFMW23)
+- 2023: [Stochastic Variable Metric Proximal Gradient with variance reduction for non-convex composite optimization.](https://dblp.org/rec/journals/corr/abs-2301-00631)
+- 2023: [Stochastic variable metric proximal gradient with variance reduction for non-convex composite optimization.](https://dblp.org/rec/journals/sac/FortM23)
+- 2023: [Unifying mirror descent and dual averaging.](https://dblp.org/rec/journals/mp/JuditskyKM23) [metadata conflict retained]
+- 2022: [A Patient-Specific Single Equivalent Dipole Model.](https://dblp.org/rec/conf/cinc/CardosoRAPHMD22)
+- 2022: [A Proximal Markov Chain Monte Carlo Method for Bayesian Inference in Imaging Inverse Problems: When Langevin Meets Moreau.](https://dblp.org/rec/journals/siamrev/DurmusMP22)
+- 2022: [AskewSGD : An Annealed interval-constrained Optimisation method to train Quantized Neural Networks.](https://dblp.org/rec/journals/corr/abs-2211-03741) [metadata conflict retained]
+- 2022: [BR-SNIS: Bias Reduced Self-Normalized Importance Sampling](https://doi.org/10.52202/068431-0052)
+- 2022: [BR-SNIS: Bias Reduced Self-Normalized Importance Sampling.](https://dblp.org/rec/conf/nips/0001STMO22)
+- 2022: [BR-SNIS: Bias Reduced Self-Normalized Importance Sampling.](https://dblp.org/rec/journals/corr/abs-2207-06364)
+- 2022: [Diffusion bridges vector quantized Variational AutoEncoders](https://doi.org/10.48550/arxiv.2202.04895)
+- 2022: [Diffusion bridges vector quantized variational autoencoders.](https://dblp.org/rec/conf/icml/CohenQCOM22)
+- 2022: [FedPop: A Bayesian Approach for Personalised Federated Learning](https://doi.org/10.52202/068431-0632)
+- 2022: [FedPop: A Bayesian Approach for Personalised Federated Learning.](https://dblp.org/rec/conf/nips/KotelevskiiVDM22)
+- 2022: [FedPop: A Bayesian Approach for Personalised Federated Learning.](https://dblp.org/rec/journals/corr/abs-2206-03611)
+- 2022: [Federated Averaging Langevin Dynamics: Toward a unified theory and new algorithms.](https://dblp.org/rec/journals/corr/abs-2211-00100) [metadata conflict retained]
+- 2022: [Finite-time High-probability Bounds for Polyak-Ruppert Averaged Iterates of Linear Stochastic Approximation.](https://dblp.org/rec/journals/corr/abs-2207-04475)
+- 2022: [From Dirichlet to Rubin: Optimistic Exploration in RL without Bonuses.](https://dblp.org/rec/conf/icml/TiapkinBMNSTVM22)
+- 2022: [From Dirichlet to Rubin: Optimistic Exploration in RL without Bonuses.](https://dblp.org/rec/journals/corr/abs-2205-07704)
+- 2022: [Local-Global MCMC Kernels: The Best of Both Worlds](https://doi.org/10.52202/068431-0374)
+- 2022: [Local-Global MCMC kernels: the best of both worlds.](https://dblp.org/rec/conf/nips/SamsonovLGDNM22)
+- 2022: [Minimization by Incremental Stochastic Surrogate Optimization for Large Scale Nonconvex Problems.](https://dblp.org/rec/conf/alt/KarimiWM022)
+- 2022: [On the geometric convergence for MALA under verifiable conditions.](https://dblp.org/rec/journals/corr/abs-2201-01951)
+- 2022: [Optimistic Posterior Sampling for Reinforcement Learning with Few Samples and Tight Guarantees](https://doi.org/10.52202/068431-0780)
+- 2022: [Optimistic Posterior Sampling for Reinforcement Learning with Few Samples and Tight Guarantees.](https://dblp.org/rec/conf/nips/TiapkinBCMMNRVM22)
+- 2022: [Optimistic Posterior Sampling for Reinforcement Learning with Few Samples and Tight Guarantees.](https://dblp.org/rec/journals/corr/abs-2209-14414)
+- 2022: [QLSD: Quantised Langevin Stochastic Dynamics for Bayesian Federated Learning.](https://dblp.org/rec/conf/aistats/VonoPDDM22)
+- 2022: [QLSD: Quantised Langevin stochastic dynamics for Bayesian federated learning](https://doi.org/10.48550/arxiv.2106.00797)
+- 2022: [Unifying mirror descent and dual averaging](https://doi.org/10.1007/s10107-022-01850-3) [metadata conflict retained]
+- 2022: [Variance reduction for additive functionals of Markov chains via martingale representations.](https://dblp.org/rec/journals/sac/BelomestnyMS22)
+- 2022: [Variational Inference of overparameterized Bayesian Neural Networks: a theoretical and empirical study.](https://dblp.org/rec/journals/corr/abs-2207-03859)
+- 2021: [Counterfactual Credit Assignment in Model-Free Reinforcement Learning.](https://dblp.org/rec/conf/icml/MesnardWVTSHDSH21)
+- 2021: [DG-LMC: A Turn-key and Scalable Synchronous Distributed MCMC Algorithm via Langevin Monte Carlo within Gibbs](https://doi.org/10.48550/arxiv.2106.06300)
+- 2021: [DG-LMC: A Turn-key and Scalable Synchronous Distributed MCMC Algorithm via Langevin Monte Carlo within Gibbs.](https://dblp.org/rec/conf/icml/PlassierVDM21)
+- 2021: [DG-LMC: A Turn-key and Scalable Synchronous Distributed MCMC Algorithm.](https://dblp.org/rec/journals/corr/abs-2106-06300)
+- 2021: [Ex2MCMC: Sampling through Exploration Exploitation.](https://dblp.org/rec/journals/corr/abs-2111-02702)
+- 2021: [Fast incremental expectation maximization for finite-sum optimization: nonasymptotic convergence.](https://dblp.org/rec/journals/sac/FortGM21)
+- 2021: [Federated Expectation Maximization with heterogeneity mitigation and variance reduction](https://doi.org/10.48550/arxiv.2111.02083)
+- 2021: [Federated Expectation Maximization with heterogeneity mitigation and variance reduction.](https://dblp.org/rec/journals/corr/abs-2111-02083)
+- 2021: [Federated-EM with heterogeneity mitigation and variance reduction.](https://dblp.org/rec/conf/nips/DieuleveutFMR21)
+- 2021: [Geom-Spider-EM: Faster Variance Reduced Stochastic Expectation Maximization for Nonconvex Finite-Sum Optimization.](https://dblp.org/rec/conf/icassp/FortMW21)
+- 2021: [Model-free policy evaluation in Reinforcement Learning via upper solutions.](https://dblp.org/rec/journals/corr/abs-2105-02135)
+- 2021: [Monte Carlo Variational Auto-Encoders](https://doi.org/10.48550/arxiv.2106.15921)
+- 2021: [Monte Carlo Variational Auto-Encoders.](https://dblp.org/rec/conf/icml/ThinKDDMP21)
+- 2021: [NEO : non equilibrium sampling on the orbits of a deterministic transform](https://doi.org/10.82444/warw.33902317)
+- 2021: [NEO: Non Equilibrium Sampling on the Orbits of a Deterministic Transform.](https://dblp.org/rec/conf/nips/ThinICOMDDR21)
+- 2021: [On Riemannian Stochastic Approximation Schemes with Fixed Step-Size](https://doi.org/10.48550/arxiv.2102.07586)
+- 2021: [On Riemannian Stochastic Approximation Schemes with Fixed Step-Size.](https://dblp.org/rec/conf/aistats/DurmusJMS21)
+- 2021: [On Stochastic Gradient Langevin Dynamics with Dependent Data Streams: The Fully Nonconvex Case.](https://dblp.org/rec/journals/simods/ChauMRSZ21)
+- 2021: [On the Stability of Random Matrix Product with Markovian Noise: Application to Linear Stochastic Approximation and TD Learning](https://doi.org/10.48550/arxiv.2102.00185)
+- 2021: [On the Stability of Random Matrix Product with Markovian Noise: Application to Linear Stochastic Approximation and TD Learning.](https://dblp.org/rec/conf/colt/DurmusMNSW21)
+- 2021: [QLSD: Quantised Langevin stochastic dynamics for Bayesian federated learning.](https://dblp.org/rec/journals/corr/abs-2106-00797)
+- 2021: [Rates of convergence for density estimation with generative adversarial networks](https://doi.org/10.48550/arxiv.2102.00199) [metadata conflict retained]
+- 2021: [The Perturbed Prox-Preconditioned SPIDER algorithm for EM-based large scale learning.](https://dblp.org/rec/journals/corr/abs-2105-11732)
+- 2021: [The Perturbed Prox-Preconditioned Spider Algorithm for EM-Based Large Scale Learning.](https://dblp.org/rec/conf/ssp/FortM21a)
+- 2021: [The Perturbed Prox-Preconditioned Spider Algorithm: Non-Asymptotic Convergence Bounds.](https://dblp.org/rec/conf/ssp/FortM21)
+- 2021: [Tight High Probability Bounds for Linear Stochastic Approximation with Fixed Stepsize](https://doi.org/10.48550/arxiv.2106.01257)
+- 2021: [Tight High Probability Bounds for Linear Stochastic Approximation with Fixed Stepsize.](https://dblp.org/rec/conf/nips/DurmusMNSSW21)
+- 2021: [Uniform minorization condition and convergence bounds for discretizations of kinetic Langevin dynamics](https://doi.org/10.48550/arxiv.2107.14542)
+- 2021: [Uniform minorization condition and convergence bounds for discretizations of kinetic Langevin dynamics.](https://dblp.org/rec/journals/corr/abs-2107-14542)
+- 2021: [Variance Reduction for Dependent Sequences with Applications to Stochastic Gradient MCMC.](https://dblp.org/rec/journals/juq/BelomestnyIMNS21)
+- 2020: [A Stochastic Path Integral Differential EstimatoR Expectation Maximization Algorithm.](https://dblp.org/rec/conf/nips/FortMW20)
+- 2020: [A Stochastic Path-Integrated Differential EstimatoR Expectation Maximization Algorithm](https://doi.org/10.48550/arxiv.2012.01929)
+- 2020: [A Stochastic Path-Integrated Differential EstimatoR Expectation Maximization Algorithm.](https://dblp.org/rec/journals/corr/abs-2012-01929)
+- 2020: [Convergence Analysis of Riemannian Stochastic Approximation Schemes](https://doi.org/10.48550/arxiv.2005.13284)
+- 2020: [Convergence Analysis of Riemannian Stochastic Approximation Schemes.](https://dblp.org/rec/journals/corr/abs-2005-13284)
+- 2020: [Counterfactual Credit Assignment in Model-Free Reinforcement Learning](https://doi.org/10.48550/arxiv.2011.09464)
+- 2020: [Fast Incremental Expectation Maximization for finite-sum optimization: nonasymptotic convergence.](https://dblp.org/rec/journals/corr/abs-2012-14670)
+- 2020: [Fast and Consistent Learning of Hidden Markov Models by Incorporating Non-Consecutive Correlations.](https://dblp.org/rec/conf/icml/MattilaRMKW20)
+- 2020: [Finite Time Analysis of Linear Two-timescale Stochastic Approximation with Markovian Noise](https://doi.org/10.48550/arxiv.2002.01268)
+- 2020: [Finite Time Analysis of Linear Two-timescale Stochastic Approximation with Markovian Noise.](https://dblp.org/rec/conf/colt/KaledinMNTW20)
+- 2020: [Geom-SPIDER-EM: Faster Variance Reduced Stochastic Expectation Maximization for Nonconvex Finite-Sum Optimization.](https://dblp.org/rec/journals/corr/abs-2011-12392)
+- 2020: [MetFlow: A New Efficient Method for Bridging the Gap between Markov Chain Monte Carlo and Variational Inference](https://doi.org/10.48550/arxiv.2002.12253)
+- 2020: [MetFlow: A New Efficient Method for Bridging the Gap between Markov Chain Monte Carlo and Variational Inference.](https://dblp.org/rec/journals/corr/abs-2002-12253)
+- 2020: [On Last-Layer Algorithms for Classification: Decoupling Representation from Uncertainty Estimation](https://doi.org/10.48550/arxiv.2001.08049)
+- 2020: [On Last-Layer Algorithms for Classification: Decoupling Representation from Uncertainty Estimation.](https://dblp.org/rec/journals/corr/abs-2001-08049)
+- 2020: [On Stability of a Class of Filters for Nonlinear Stochastic Systems.](https://dblp.org/rec/journals/siamco/KarvonenBMS20)
+- 2020: [Variance reduction for Markov chains with application to MCMC.](https://dblp.org/rec/journals/sac/BelomestnyIMNS20)
+- 2020: [f-SAEM: A fast stochastic approximation of the EM algorithm for nonlinear mixed effects models.](https://dblp.org/rec/journals/csda/KarimiLM20) [metadata conflict retained]
+- 2019: [Low-rank model with covariates for count data with missing values.](https://dblp.org/rec/journals/ma/RobinJMS19)
+- 2019: [Non-asymptotic Analysis of Biased Stochastic Approximation Scheme](https://doi.org/10.48550/arxiv.1902.00629)
+- 2019: [Non-asymptotic Analysis of Biased Stochastic Approximation Scheme.](https://dblp.org/rec/conf/colt/KarimiMMW19)
+- 2019: [On the Global Convergence of (Fast) Incremental Expectation Maximization Methods](https://doi.org/10.48550/arxiv.1910.12521)
+- 2019: [On the Global Convergence of (Fast) Incremental Expectation Maximization Methods.](https://dblp.org/rec/conf/nips/KarimiWML19)
+- 2019: [Unifying mirror descent and dual averaging.](https://dblp.org/rec/journals/corr/abs-1910-13742)
+- 2019: [Variance reduction for Markov chains with application to MCMC.](https://dblp.org/rec/journals/corr/abs-1910-03643)
+- 2019: [f-SAEM: A fast stochastic approximation of the EM algorithm for nonlinear mixed effects models](https://doi.org/10.1016/j.csda.2019.07.001) [metadata conflict retained]
+- 2018: [Bounds on the Covariance Matrix of a Class of Kalman-Bucy Filters for Systems with Non-Linear Dynamics.](https://dblp.org/rec/conf/cdc/KarvonenBMS18)
+- 2018: [Efficient Bayesian Computation by Proximal Markov Chain Monte Carlo: When Langevin Meets Moreau.](https://dblp.org/rec/journals/siamis/DurmusMP18)
+- 2018: [Low-rank Interaction with Sparse Additive Effects Model for Large Data Frames](https://doi.org/10.48550/arxiv.1812.08398)
+- 2018: [Low-rank Interaction with Sparse Additive Effects Model for Large Data Frames.](https://dblp.org/rec/conf/nips/RobinWJKM18)
+- 2018: [MONK - Outlier-Robust Mean Embedding Estimation by Median-of-Means.](https://dblp.org/rec/journals/corr/abs-1802-04784)
+- 2018: [Optimizing Thermal Comfort and Energy Consumption in a Large Building without Renovation Work.](https://dblp.org/rec/conf/dsw/CorffCCNM18)
+- 2018: [Stochastic Fista Algorithms: So Fast ?](https://dblp.org/rec/conf/ssp/FortRAM18)
+- 2018: [The promises and pitfalls of Stochastic Gradient Langevin Dynamics](https://doi.org/10.48550/arxiv.1811.10072)
+- 2018: [The promises and pitfalls of Stochastic Gradient Langevin Dynamics.](https://dblp.org/rec/conf/nips/BrosseDM18)
+- 2017: [Decentralized Frank-Wolfe Algorithm for Convex and Nonconvex Problems.](https://dblp.org/rec/journals/tac/WaiLSM17)
+- 2017: [Fast and privacy preserving distributed low-rank regression.](https://dblp.org/rec/conf/icassp/WaiSLM17)
+- 2017: [Fixed Rank Kriging for Cellular Coverage Analysis.](https://dblp.org/rec/journals/tvt/BrahamJFMS17) [metadata conflict retained]
+- 2017: [MCMC design-based non-parametric regression for rare event. Application to nested risk computations.](https://dblp.org/rec/journals/mcma/FortGM17)
+- 2017: [On Perturbed Proximal Gradient Algorithms.](https://dblp.org/rec/journals/jmlr/AtchadeFM17)
+- 2017: [Online EM for functional data.](https://dblp.org/rec/journals/csda/MaireML17)
+- 2017: [Optimal scaling of the random walk Metropolis algorithm under L p mean differentiability.](https://dblp.org/rec/journals/jap/DurmusCMR17)
+- 2017: [Parallelized Stochastic Gradient Markov Chain Monte Carlo algorithms for non-negative matrix factorization.](https://dblp.org/rec/conf/icassp/SimsekliDBRMC17)
+- 2017: [Particle rejuvenation of Rao-Blackwellized sequential Monte Carlo smoothers for conditionally linear and Gaussian models.](https://dblp.org/rec/journals/ejasp/NguyenCM17)
+- 2017: [Sampling from a log-concave distribution with compact support with proximal Langevin Monte Carlo](https://doi.org/10.48550/arxiv.1705.08964)
+- 2017: [Sampling from a log-concave distribution with compact support with proximal Langevin Monte Carlo.](https://dblp.org/rec/conf/colt/BrosseDMP17)
+- 2016: [A Shrinkage-Thresholding Metropolis Adjusted Langevin Algorithm for Bayesian Variable Selection.](https://dblp.org/rec/journals/jstsp/SchreckFCM16)
+- 2016: [A projection-free decentralized algorithm for non-convex optimization.](https://dblp.org/rec/conf/globalsip/WaiSLM16)
+- 2016: [Considering spatial information to improve anomaly detection in heterogeneous hyperspectral images.](https://dblp.org/rec/conf/whispers/WeberLMBR16)
+- 2016: [Convergence of Markovian Stochastic Approximation with Discontinuous Dynamics.](https://dblp.org/rec/journals/siamco/FortMSV16)
+- 2016: [D-FW: Communication efficient distributed algorithms for high-dimensional sparse optimization.](https://dblp.org/rec/conf/icassp/LafondWM16)
+- 2016: [Decentralized Projection-free Optimization for Convex and Non-convex Problems.](https://dblp.org/rec/journals/corr/WaiLSM16)
+- 2016: [Efficient Bayesian computation by proximal Markov chain Monte Carlo: when Langevin meets Moreau](https://doi.org/10.48550/arxiv.1612.07471)
+- 2016: [Fixed Rank Kriging for Cellular Coverage Analysis](https://doi.org/10.1109/tvt.2016.2599842) [metadata conflict retained]
+- 2016: [Maximum likelihood estimation of a low-order building model.](https://dblp.org/rec/conf/eusipco/NabilMRJG16)
+- 2016: [Nonparametric estimation of a shot-noise process.](https://dblp.org/rec/conf/ssp/IlheRMS16)
+- 2016: [On the LP-convergence of a Girsanov theorem based particle filter.](https://dblp.org/rec/conf/icassp/SarkkaM16)
+- 2016: [Sequential Design of Computer Experiments for the Assessment of Fetus Exposure to Electromagnetic Fields.](https://dblp.org/rec/journals/technometrics/JalaLMCW16)
+- 2016: [Spatial Prediction Under Location Uncertainty in Cellular Networks.](https://dblp.org/rec/journals/twc/BrahamJFMS16)
+- 2016: [Stochastic Gradient Richardson-Romberg Markov Chain Monte Carlo.](https://dblp.org/rec/conf/nips/DurmusSMBR16)

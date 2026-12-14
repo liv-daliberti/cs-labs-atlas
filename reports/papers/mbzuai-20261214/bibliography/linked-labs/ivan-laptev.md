@@ -1,0 +1,258 @@
+# Ivan Laptev
+
+Canonical PI: Ivan Laptev.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.di.ens.fr/~laptev/](https://www.di.ens.fr/~laptev/).
+
+- 2026: [$A_{1}$: Adaptive Truncated Vision-Language-Action Model From Affordance to Action](https://doi.org/10.1109/cvprf71909.2026.00149) [native school attribution held]
+- 2026: [A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model.](https://dblp.org/rec/journals/corr/abs-2604-05672)
+- 2026: [ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation.](https://dblp.org/rec/conf/siggraph/KhalifiRFFMTLPB26) [native school attribution held]
+- 2026: [ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation.](https://dblp.org/rec/journals/corr/abs-2605-06667)
+- 2026: [Choose What to Observe: Task-Aware Semantic-Geometric Representations for Visuomotor Policy.](https://dblp.org/rec/journals/corr/abs-2603-07875) [metadata conflict retained]
+- 2026: [DenseFace: Bias Mitigation in Face Recognition via Density-Aware Probabilistic Matching](https://doi.org/10.48550/arxiv.2609.16149) [native school attribution held]
+- 2026: [Foundation and Small Models Coordination for Visuomotor Policy Learning](https://doi.org/10.48550/arxiv.2603.07875) [metadata conflict retained]
+- 2026: [GEOPHYS: The Geometry of Physical Plausibility.](https://dblp.org/rec/journals/corr/abs-2606-20707) [native school attribution held]
+- 2026: [Implicit Geometry Representations for Vision-and-Language Navigation from Web Videos.](https://dblp.org/rec/journals/corr/abs-2603-09259) [native school attribution held]
+- 2026: [InterPose: Learning to Generate Human-Object Interactions from Large-Scale Web Videos.](https://dblp.org/rec/conf/3dim/ZhangBVL26) [native school attribution held]
+- 2026: [Learning Skills from Historical Action Trajectories: Action Experience Dictionary for World Action Models](https://doi.org/10.48550/arxiv.2609.40219) [native school attribution held]
+- 2026: [Learning to Generate Rigid Body Interactions with Video Diffusion Models](https://doi.org/10.1007/978-3-032-37324-3_13) [native school attribution held]
+- 2026: [Long Story Short: Story-level Video Understanding from 20K Short Films](https://doi.org/10.1007/s11263-026-02940-x) [native school attribution held]
+- 2026: [LongCoT: Benchmarking Long-Horizon Chain-of-Thought Reasoning.](https://dblp.org/rec/journals/corr/abs-2604-14140)
+- 2026: [ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation.](https://dblp.org/rec/journals/corr/abs-2603-28545) [native school attribution held]
+- 2026: [MessyKitchens: Contact-Rich Object-Level 3D Scene Reconstruction](https://doi.org/10.1007/978-3-032-37574-2_29) [native school attribution held]
+- 2026: [MessyKitchens: Contact-rich object-level 3D scene reconstruction.](https://dblp.org/rec/journals/corr/abs-2603-16868)
+- 2026: [Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation](https://doi.org/10.48550/arxiv.2610.02148) [native school attribution held]
+- 2026: [Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation](https://doi.org/10.18653/2026.findings-emnlp.2470)
+- 2026: [One Basis to Animate Them All: Gaussian Blendshape Distillation for Real-Time Avatars](https://doi.org/10.48550/arxiv.2610.02207) [native school attribution held]
+- 2026: [PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video](https://doi.org/10.3929/ethz-c-000810725) [native school attribution held]
+- 2026: [PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization.](https://dblp.org/rec/journals/corr/abs-2603-13228) [native school attribution held]
+- 2026: [PixelVLA: Advancing Pixel-level Understanding in Vision-Language-Action Model](https://doi.org/10.48550/arxiv.2511.01571) [metadata conflict retained]
+- 2026: [SF20K Competition 2025: Summary and findings.](https://dblp.org/rec/journals/corr/abs-2605-01496)
+- 2026: [Streaming Multi-Track Timeline Control for 3D Human Motion Generation](https://doi.org/10.48550/arxiv.2610.03873) [native school attribution held]
+- 2026: [The Robot Data Factory](https://doi.org/10.48550/arxiv.2609.16705) [native school attribution held]
+- 2026: [UnfoldArt: Zero-Shot Recovery of Full Articulated 3D Objects from Text or Image.](https://dblp.org/rec/journals/corr/abs-2606-30608) [native school attribution held]
+- 2026: [World-Action Models for Robot Learning and Control: A Survey](https://doi.org/10.48550/arxiv.2609.16074) [native school attribution held]
+- 2026: [World2Act: Latent Action Post-Training from World Model Dynamics](https://doi.org/10.48550/arxiv.2603.10422) [metadata conflict retained]
+- 2026: [World2Act: Latent Action Post-Training via Skill-Compositional World Models.](https://dblp.org/rec/journals/corr/abs-2603-10422) [metadata conflict retained]
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model](https://doi.org/10.48448/vth7-cq04)
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/conf/emnlp/ShafiqueVMRDKHILRQFVMMB25) [native school attribution held]
+- 2025: [A Culturally-diverse Multilingual Multimodal Video Benchmark & Model.](https://dblp.org/rec/journals/corr/abs-2506-07032)
+- 2025: [AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars.](https://dblp.org/rec/journals/corr/abs-2512-06438) [native school attribution held]
+- 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
+- 2025: [BLAZER: Bootstrapping LLM-based Manipulation Agents with Zero-Shot Data Generation.](https://dblp.org/rec/journals/corr/abs-2510-08572) [native school attribution held]
+- 2025: [DEFT: Decompositional Efficient Fine-Tuning for Text-to-Image Models](https://doi.org/10.52202/085713-3413) [native school attribution held]
+- 2025: [DEFT: Decompositional Efficient Fine-Tuning for Text-to-Image Models.](https://dblp.org/rec/conf/nips/KumarAKKLC25)
+- 2025: [DEFT: Decompositional Efficient Fine-Tuning for Text-to-Image Models.](https://dblp.org/rec/journals/corr/abs-2509-22793)
+- 2025: [DriveLMM-o1: A Step-by-Step Reasoning Dataset and Large Multimodal Model for Driving Scenario Understanding.](https://dblp.org/rec/conf/iros/IshaqLMTTDALKCLAK25) [native school attribution held]
+- 2025: [DriveLMM-o1: A Step-by-Step Reasoning Dataset and Large Multimodal Model for Driving Scenario Understanding.](https://dblp.org/rec/journals/corr/abs-2503-10621)
+- 2025: [GLaD: Geometric Latent Distillation for Vision-Language-Action Models.](https://dblp.org/rec/journals/corr/abs-2512-09619)
+- 2025: [How Good are Foundation Models in Step-by-Step Embodied Reasoning?](https://dblp.org/rec/journals/corr/abs-2509-15293) [native school attribution held]
+- 2025: [InterPose: Learning to Generate Human-Object Interactions from Large-Scale Web Videos.](https://dblp.org/rec/journals/corr/abs-2509-00767)
+- 2025: [Learning Feasible Transitions for Efficient Contact Planning.](https://dblp.org/rec/conf/l4dc/AkizhanovDKL25)
+- 2025: [Learning to Answer Visual Questions From Web Videos.](https://dblp.org/rec/journals/pami/YangMSLS25) [metadata conflict retained]
+- 2025: [Learning to Generate Object Interactions with Physics-Guided Video Diffusion.](https://dblp.org/rec/journals/corr/abs-2510-02284)
+- 2025: [LikePhys: Evaluating Intuitive Physics Understanding in Video Diffusion Models via Likelihood Preference.](https://dblp.org/rec/journals/corr/abs-2510-11512)
+- 2025: [LlamaV-o1: Rethinking Step-by-step Visual Reasoning in LLMs.](https://dblp.org/rec/conf/acl/ThawakarDMTHALZ25) [native school attribution held]
+- 2025: [LlamaV-o1: Rethinking Step-by-step Visual Reasoning in LLMs.](https://dblp.org/rec/journals/corr/abs-2501-06186)
+- 2025: [MALMM: Multi-Agent Large Language Models for Zero-Shot Robotic Manipulation.](https://dblp.org/rec/conf/iros/SinghDHNL25) [native school attribution held]
+- 2025: [PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly](https://doi.org/10.52202/085713-3670) [native school attribution held]
+- 2025: [PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly.](https://dblp.org/rec/conf/nips/MaWLXLLMWWLHCCL25)
+- 2025: [PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly.](https://dblp.org/rec/journals/corr/abs-2506-08708)
+- 2025: [PixelVLA: Advancing Pixel-level Understanding in Vision-Language-Action Model.](https://dblp.org/rec/journals/corr/abs-2511-01571) [metadata conflict retained] [native school attribution held]
+- 2025: [RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation.](https://dblp.org/rec/conf/cvpr/0002MZRZCLL25) [native school attribution held]
+- 2025: [ScanEdit: Hierarchically-Guided Functional 3D Scan Editing.](https://dblp.org/rec/conf/iccv/BoudjoghraLD25) [native school attribution held]
+- 2025: [ScanEdit: Hierarchically-Guided Functional 3D Scan Editing.](https://dblp.org/rec/journals/corr/abs-2504-15049)
+- 2025: [ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions.](https://dblp.org/rec/conf/cvpr/SoucekGWLDS25) [native school attribution held]
+- 2025: [Towards Reliable Identification of Diffusion-based Image Manipulations](https://doi.org/10.52202/085713-1270) [native school attribution held]
+- 2025: [Towards Reliable Identification of Diffusion-based Image Manipulations.](https://dblp.org/rec/conf/nips/CostanzinoBSBHL25)
+- 2025: [Towards Reliable Identification of Diffusion-based Image Manipulations.](https://dblp.org/rec/journals/corr/abs-2506-05466)
+- 2025: [ViViDex: Learning Vision-Based Dexterous Manipulation from Human Videos.](https://dblp.org/rec/conf/icra/ChenCALS25) [native school attribution held]
+- 2024: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/journals/corr/abs-2411-16508)
+- 2024: [Contact Models in Robotics: A Comparative Analysis.](https://dblp.org/rec/journals/trob/LidecJMLSC24)
+- 2024: [GenHowTo: Learning to Generate Actions and State Transformations from Instructional Videos.](https://dblp.org/rec/conf/cvpr/SoucekDWLS24) [native school attribution held]
+- 2024: [Learning feasible transitions for efficient contact planning.](https://dblp.org/rec/journals/corr/abs-2407-11788)
+- 2024: [Leveraging randomized smoothing for optimal control of nonsmooth dynamical systems](https://doi.org/10.1016/j.nahs.2024.101468)
+- 2024: [MALMM: Multi-Agent Large Language Models for Zero-Shot Robotics Manipulation.](https://dblp.org/rec/journals/corr/abs-2411-17636)
+- 2024: [MALT: Improving Reasoning with Multi-Agent LLM Training.](https://dblp.org/rec/journals/corr/abs-2412-01928) [native school attribution held]
+- 2024: [MirrorCheck: Efficient Adversarial Defense for Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2406-09250) [native school attribution held]
+- 2024: [Mitigating Object Hallucination via Concentric Causal Attention](https://doi.org/10.52202/079017-2920)
+- 2024: [Mitigating Object Hallucination via Concentric Causal Attention.](https://dblp.org/rec/conf/nips/XingLLL24)
+- 2024: [Mitigating Object Hallucination via Concentric Causal Attention.](https://dblp.org/rec/journals/corr/abs-2410-15926)
+- 2024: [Multi-Task Learning of Object States and State-Modifying Actions From Web Videos.](https://dblp.org/rec/journals/pami/SoucekAMLS24)
+- 2024: [PairDETR : Joint Detection and Association of Human Bodies and Faces.](https://dblp.org/rec/conf/cvpr/AliGRCLZ24) [native school attribution held]
+- 2024: [RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation.](https://dblp.org/rec/journals/corr/abs-2412-08591)
+- 2024: [SUGAR : Pre-training 3D Visual Representations for Robotics.](https://dblp.org/rec/conf/cvpr/ChenPLS24) [native school attribution held]
+- 2024: [SUGAR: Pre-training 3D Visual Representations for Robotics.](https://dblp.org/rec/journals/corr/abs-2404-01491)
+- 2024: [Short Film Dataset (SFD): A Benchmark for Story-Level Video Understanding.](https://dblp.org/rec/journals/corr/abs-2406-10221)
+- 2024: [ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions.](https://dblp.org/rec/journals/corr/abs-2412-01987)
+- 2024: [ViViDex: Learning Vision-based Dexterous Manipulation from Human Videos.](https://dblp.org/rec/journals/corr/abs-2404-15709)
+- 2023: [Contact Models in Robotics: a Comparative Analysis.](https://dblp.org/rec/journals/corr/abs-2304-06372)
+- 2023: [Enforcing the consensus between Trajectory Optimization and Policy Learning for precise robot control.](https://dblp.org/rec/conf/icra/LidecJLSC23)
+- 2023: [GenHowTo: Learning to Generate Actions and State Transformations from Instructional Videos.](https://dblp.org/rec/journals/corr/abs-2312-07322)
+- 2023: [Image Compression with Product Quantized Masked Image Modeling](https://doi.org/10.48550/arxiv.2212.07372) [metadata conflict retained]
+- 2023: [Image Compression with Product Quantized Masked Image Modeling.](https://dblp.org/rec/journals/tmlr/ElNoubyMULVJ23)
+- 2023: [Instruction-driven history-aware policies for robotic manipulations](https://doi.org/10.48550/arxiv.2209.04899) [metadata conflict retained]
+- 2023: [Learning Video-Conditioned Policies for Unseen Manipulation Tasks.](https://dblp.org/rec/conf/icra/ChaneSaneSL23)
+- 2023: [Learning Video-Conditioned Policies for Unseen Manipulation Tasks.](https://dblp.org/rec/journals/corr/abs-2305-06289)
+- 2023: [Object Goal Navigation with Recursive Implicit Maps.](https://dblp.org/rec/conf/iros/ChenCLS23)
+- 2023: [Object Goal Navigation with Recursive Implicit Maps.](https://dblp.org/rec/journals/corr/abs-2308-05602)
+- 2023: [PolarNet: 3D Point Clouds for Language-Guided Robotic Manipulation.](https://dblp.org/rec/conf/corl/ChenPSL23)
+- 2023: [PolarNet: 3D Point Clouds for Language-Guided Robotic Manipulation.](https://dblp.org/rec/journals/corr/abs-2309-15596)
+- 2023: [Robust Visual Sim-to-Real Transfer for Robotic Manipulation.](https://dblp.org/rec/conf/iros/PinelSCALS23)
+- 2023: [Robust Visual Sim-to-Real Transfer for Robotic Manipulation.](https://dblp.org/rec/journals/corr/abs-2307-15320)
+- 2023: [Tackling Ambiguity with Images: Improved Multimodal Machine Translation and Contrastive Evaluation.](https://dblp.org/rec/conf/acl/FuteralSLSB23)
+- 2023: [Vid2Seq: Large-Scale Pretraining of a Visual Language Model for Dense Video Captioning.](https://dblp.org/rec/conf/cvpr/YangNSMPLSS23)
+- 2023: [Vid2Seq: Large-Scale Pretraining of a Visual Language Model for Dense Video Captioning.](https://dblp.org/rec/journals/corr/abs-2302-14115)
+- 2023: [VidChapters-7M: Video Chapters at Scale](https://doi.org/10.52202/075280-2151)
+- 2023: [VidChapters-7M: Video Chapters at Scale.](https://dblp.org/rec/conf/nips/YangNLSS23)
+- 2023: [VidChapters-7M: Video Chapters at Scale.](https://dblp.org/rec/journals/corr/abs-2309-13952)
+- 2023: [gSDF: Geometry-Driven Signed Distance Functions for 3D Hand-Object Reconstruction.](https://dblp.org/rec/conf/cvpr/ChenCSL23)
+- 2023: [gSDF: Geometry-Driven Signed Distance Functions for 3D Hand-Object Reconstruction.](https://dblp.org/rec/journals/corr/abs-2304-11970)
+- 2022: [AlignSDF: Pose-Aligned Signed Distance Fields for Hand-Object Reconstruction.](https://dblp.org/rec/conf/eccv/ChenHSL22)
+- 2022: [AlignSDF: Pose-Aligned Signed Distance Fields for Hand-Object Reconstruction.](https://dblp.org/rec/journals/corr/abs-2207-12909)
+- 2022: [Augmenting differentiable physics with randomized smoothing](https://openalex.org/W4283453351)
+- 2022: [Augmenting differentiable physics with randomized smoothing.](https://dblp.org/rec/journals/corr/abs-2206-11884)
+- 2022: [Enforcing the consensus between Trajectory Optimization and Policy Learning for precise robot control.](https://dblp.org/rec/journals/corr/abs-2209-09006)
+- 2022: [Estimating 3D Motion and Forces of Human-Object Interactions from Internet Videos.](https://dblp.org/rec/journals/ijcv/LiSCLMS22)
+- 2022: [Image Compression with Product Quantized Masked Image Modeling.](https://dblp.org/rec/journals/corr/abs-2212-07372) [metadata conflict retained]
+- 2022: [Instruction-driven history-aware policies for robotic manipulations.](https://dblp.org/rec/conf/corl/GuhurCPTLS22)
+- 2022: [Instruction-driven history-aware policies for robotic manipulations.](https://dblp.org/rec/journals/corr/abs-2209-04899) [metadata conflict retained]
+- 2022: [Language Conditioned Spatial Relation Reasoning for 3D Object Grounding.](https://dblp.org/rec/conf/nips/ChenGTSL22)
+- 2022: [Language Conditioned Spatial Relation Reasoning for 3D Object Grounding.](https://dblp.org/rec/journals/corr/abs-2211-09646)
+- 2022: [Learning from Unlabeled 3D Environments for Vision-and-Language Navigation.](https://dblp.org/rec/conf/eccv/ChenGTSL22)
+- 2022: [Learning from Unlabeled 3D Environments for Vision-and-Language Navigation.](https://dblp.org/rec/journals/corr/abs-2208-11781)
+- 2022: [Learning to Answer Visual Questions From Web Videos](https://doi.org/10.1109/tpami.2022.3173208) [metadata conflict retained]
+- 2022: [Learning to Answer Visual Questions from Web Videos.](https://dblp.org/rec/journals/corr/abs-2205-05019)
+- 2022: [Leveraging Randomized Smoothing for Optimal Control of Nonsmooth Dynamical Systems.](https://dblp.org/rec/journals/corr/abs-2203-03986)
+- 2022: [Look for the Change: Learning Object States and State-Modifying Actions from Untrimmed Web Videos.](https://dblp.org/rec/conf/cvpr/SoucekAMLS22)
+- 2022: [Look for the Change: Learning Object States and State-Modifying Actions from Untrimmed Web Videos.](https://dblp.org/rec/journals/corr/abs-2203-11637)
+- 2022: [Multi-Task Learning of Object State Changes from Uncurated Videos.](https://dblp.org/rec/journals/corr/abs-2211-13500)
+- 2022: [Tackling Ambiguity with Images: Improved Multimodal Machine Translation and Contrastive Evaluation.](https://dblp.org/rec/journals/corr/abs-2212-10140)
+- 2022: [Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation.](https://dblp.org/rec/conf/cvpr/ChenGTSL22)
+- 2022: [Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation.](https://dblp.org/rec/journals/corr/abs-2202-11742)
+- 2022: [TubeDETR: Spatio-Temporal Video Grounding with Transformers.](https://dblp.org/rec/conf/cvpr/YangMSLS22)
+- 2022: [TubeDETR: Spatio-Temporal Video Grounding with Transformers.](https://dblp.org/rec/journals/corr/abs-2203-16434)
+- 2022: [Weakly-supervised segmentation of referring expressions.](https://dblp.org/rec/journals/corr/abs-2205-04725)
+- 2022: [Zero-Shot Video Question Answering Via Frozen Bidirectional Language Models](https://doi.org/10.52202/068431-0010)
+- 2022: [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models.](https://dblp.org/rec/conf/nips/YangMSLS22)
+- 2022: [Zero-Shot Video Question Answering via Frozen Bidirectional Language Models.](https://dblp.org/rec/journals/corr/abs-2206-08155)
+- 2021: [Airbert: In-domain Pretraining for Vision-and-Language Navigation.](https://dblp.org/rec/conf/iccv/GuhurTCLS21)
+- 2021: [Airbert: In-domain Pretraining for Vision-and-Language Navigation.](https://dblp.org/rec/journals/corr/abs-2108-09105)
+- 2021: [Are Large-scale Datasets Necessary for Self-Supervised Pre-training?](https://dblp.org/rec/journals/corr/abs-2112-10740)
+- 2021: [Are Large-scale Datasets Necessary for Self-Supervised Pre-training?](https://doi.org/10.48550/arxiv.2112.10740)
+- 2021: [Differentiable Rendering with Perturbed Optimizers](https://doi.org/10.48550/arxiv.2110.09107)
+- 2021: [Differentiable Simulation for Physical System Identification.](https://dblp.org/rec/journals/ral/LidecKLSC21)
+- 2021: [Differentiable rendering with perturbed optimizers.](https://dblp.org/rec/conf/nips/LidecLSC21)
+- 2021: [Estimating 3D Motion and Forces of Human-Object Interactions from Internet Videos.](https://dblp.org/rec/journals/corr/abs-2111-01591)
+- 2021: [Goal-Conditioned Reinforcement Learning with Imagined Subgoals](https://doi.org/10.48550/arxiv.2107.00541)
+- 2021: [Goal-Conditioned Reinforcement Learning with Imagined Subgoals.](https://dblp.org/rec/conf/icml/Chane-SaneSL21)
+- 2021: [History Aware Multimodal Transformer for Vision-and-Language Navigation](https://doi.org/10.48550/arxiv.2110.13309)
+- 2021: [History Aware Multimodal Transformer for Vision-and-Language Navigation.](https://dblp.org/rec/conf/nips/ChenGSL21)
+- 2021: [Just Ask: Learning to Answer Questions from Millions of Narrated Videos.](https://dblp.org/rec/conf/iccv/YangMSLS21)
+- 2021: [Learning Object Manipulation Skills via Approximate State Estimation from Real Videos](https://doi.org/10.48550/arxiv.2011.06813)
+- 2021: [Learning Obstacle Representations for Neural Motion Planning](https://doi.org/10.48550/arxiv.2008.11174)
+- 2021: [Long term spatio-temporal modeling for action detection.](https://dblp.org/rec/journals/cviu/TapaswiKL21)
+- 2021: [Reconstructing and grounding narrated instructional videos in 3D](https://doi.org/10.48550/arxiv.2109.04409)
+- 2021: [Reconstructing and grounding narrated instructional videos in 3D.](https://dblp.org/rec/journals/corr/abs-2109-04409)
+- 2021: [Segmenter: Transformer for Semantic Segmentation.](https://dblp.org/rec/conf/iccv/StrudelPLS21)
+- 2021: [Segmenter: Transformer for Semantic Segmentation.](https://dblp.org/rec/journals/corr/abs-2105-05633)
+- 2021: [Synthetic Humans for Action Recognition from Unseen Viewpoints.](https://dblp.org/rec/journals/ijcv/VarolLSZ21)
+- 2021: [Thinking Fast and Slow: Efficient Text-to-Visual Retrieval With Transformers.](https://dblp.org/rec/conf/cvpr/MiechALSZ21)
+- 2021: [Thinking Fast and Slow: Efficient Text-to-Visual Retrieval with Transformers.](https://dblp.org/rec/journals/corr/abs-2103-16553)
+- 2021: [Towards Unconstrained Joint Hand-Object Reconstruction From RGB Videos.](https://dblp.org/rec/conf/3dim/HassonVSL21)
+- 2021: [Towards unconstrained joint hand-object reconstruction from RGB videos.](https://dblp.org/rec/journals/corr/abs-2108-07044)
+- 2021: [Training Vision Transformers for Image Retrieval](https://doi.org/10.48550/arxiv.2102.05644)
+- 2021: [Training Vision Transformers for Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2102-05644)
+- 2021: [XCiT: Cross-Covariance Image Transformers](https://doi.org/10.48550/arxiv.2106.09681)
+- 2021: [XCiT: Cross-Covariance Image Transformers.](https://dblp.org/rec/conf/nips/AliTCBDJLNSVJ21)
+- 2020: [Action Modifiers: Learning From Adverbs in Instructional Videos.](https://dblp.org/rec/conf/cvpr/DoughtyLMD20)
+- 2020: [End-to-End Learning of Visual Representations From Uncurated Instructional Videos.](https://dblp.org/rec/conf/cvpr/MiechASLSZ20)
+- 2020: [Just Ask: Learning to Answer Questions from Millions of Narrated Videos.](https://dblp.org/rec/journals/corr/abs-2012-00451)
+- 2020: [Learning Actionness via Long-Range Temporal Order Verification.](https://dblp.org/rec/conf/eccv/ZhukovALS20)
+- 2020: [Learning Interactions and Relationships Between Movie Characters.](https://dblp.org/rec/conf/cvpr/KuklevaTL20)
+- 2020: [Learning Interactions and Relationships between Movie Characters.](https://dblp.org/rec/journals/corr/abs-2003-13158)
+- 2020: [Learning Object Manipulation Skills via Approximate State Estimation from Real Videos.](https://dblp.org/rec/conf/corl/PetrikTLS20)
+- 2020: [Learning Obstacle Representations for Neural Motion Planning.](https://dblp.org/rec/conf/corl/StrudelPCLLS20)
+- 2020: [Learning to combine primitive skills: A step towards versatile robotic manipulation §.](https://dblp.org/rec/conf/icra/StrudelPKLSS20)
+- 2020: [Learning visual policies for building 3D shape categories.](https://dblp.org/rec/conf/iros/PashevichKLS20)
+- 2020: [Learning visual policies for building 3D shape categories.](https://dblp.org/rec/journals/corr/abs-2004-07950)
+- 2020: [Leveraging Photometric Consistency Over Time for Sparsely Supervised Hand-Object Reconstruction.](https://dblp.org/rec/conf/cvpr/HassonTBLPS20)
+- 2020: [Leveraging Photometric Consistency over Time for Sparsely Supervised Hand-Object Reconstruction.](https://dblp.org/rec/journals/corr/abs-2004-13449)
+- 2020: [Margin based knowledge distillation for mobile face recognition](https://doi.org/10.1117/12.2557244) [metadata conflict retained]
+- 2020: [Margin based knowledge distillation for mobile face recognition](https://openalex.org/W3213118840)
+- 2020: [Monte-Carlo Tree Search for Efficient Visually Guided Rearrangement Planning.](https://dblp.org/rec/journals/ral/LabbeZKLCAS20)
+- 2020: [Occlusion resistant learning of intuitive physics from videos](https://doi.org/10.48550/arxiv.2005.00069)
+- 2020: [Occlusion resistant learning of intuitive physics from videos.](https://dblp.org/rec/journals/corr/abs-2005-00069)
+- 2020: [RareAct: A video dataset of unusual interactions](https://doi.org/10.48550/arxiv.2008.01018)
+- 2020: [RareAct: A video dataset of unusual interactions.](https://dblp.org/rec/journals/corr/abs-2008-01018)
+- 2020: [The End-of-End-to-End: A Video Understanding Pentathlon Challenge (2020)](https://doi.org/10.48550/arxiv.2008.00744)
+- 2020: [The End-of-End-to-End: A Video Understanding Pentathlon Challenge (2020).](https://dblp.org/rec/journals/corr/abs-2008-00744)
+- 2019: [Action Modifiers: Learning from Adverbs in Instructional Videos.](https://dblp.org/rec/journals/corr/abs-1912-06617)
+- 2019: [Combining learned skills and reinforcement learning for robotic manipulations.](https://dblp.org/rec/journals/corr/abs-1908-00722)
+- 2019: [Cross-Task Weakly Supervised Learning From Instructional Videos.](https://dblp.org/rec/conf/cvpr/ZhukovACFLS19)
+- 2019: [Cross-task weakly supervised learning from instructional videos.](https://dblp.org/rec/journals/corr/abs-1903-08225)
+- 2019: [Deep Metric Learning Beyond Binary Supervision.](https://dblp.org/rec/conf/cvpr/KimSLCK19)
+- 2019: [Deep Metric Learning Beyond Binary Supervision.](https://dblp.org/rec/journals/corr/abs-1904-09626)
+- 2019: [Detecting Unseen Visual Relations Using Analogies.](https://dblp.org/rec/conf/iccv/PeyreSLS19)
+- 2019: [End-to-End Learning of Visual Representations from Uncurated Instructional Videos](https://doi.org/10.48550/arxiv.1912.06430)
+- 2019: [End-to-End Learning of Visual Representations from Uncurated Instructional Videos.](https://dblp.org/rec/journals/corr/abs-1912-06430)
+- 2019: [Estimating 3D Motion and Forces of Person-Object Interactions From Monocular Video.](https://dblp.org/rec/conf/cvpr/LiSCLMS19)
+- 2019: [Estimating 3D Motion and Forces of Person-Object Interactions from Monocular Video.](https://dblp.org/rec/journals/corr/abs-1904-02683)
+- 2019: [HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips.](https://dblp.org/rec/conf/iccv/MiechZATLS19)
+- 2019: [HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips.](https://dblp.org/rec/journals/corr/abs-1906-03327)
+- 2019: [Learning Joint Reconstruction of Hands and Manipulated Objects.](https://dblp.org/rec/conf/cvpr/HassonVTKBLS19)
+- 2019: [Learning joint reconstruction of hands and manipulated objects.](https://dblp.org/rec/journals/corr/abs-1904-05767)
+- 2019: [Learning to Augment Synthetic Images for Sim2Real Policy Transfer.](https://dblp.org/rec/conf/iros/PashevichSKLS19)
+- 2019: [Learning to Augment Synthetic Images for Sim2Real Policy Transfer.](https://dblp.org/rec/journals/corr/abs-1903-07740)
+- 2019: [Leveraging the Present to Anticipate the Future in Videos.](https://dblp.org/rec/conf/cvpr/MiechLSWTT19)
+- 2019: [Margin based knowledge distillation for mobile face recognition.](https://dblp.org/rec/conf/icmv/NekhaevML19) [metadata conflict retained]
+- 2019: [MobileFace: 3D Face Reconstruction with Efficient CNN Regression](https://doi.org/10.1007/978-3-030-11018-5_3) [metadata conflict retained]
+- 2019: [Monte-Carlo Tree Search for Efficient Visually Guided Rearrangement Planning.](https://dblp.org/rec/journals/corr/abs-1904-10348)
+- 2019: [Synthetic Humans for Action Recognition from Unseen Viewpoints.](https://dblp.org/rec/journals/corr/abs-1912-04070)
+- 2018: [A flexible model for training action localization with varying levels of supervision](https://doi.org/10.48550/arxiv.1806.11328)
+- 2018: [A flexible model for training action localization with varying levels of supervision.](https://dblp.org/rec/conf/nips/CheronALS18)
+- 2018: [BodyNet: Volumetric Inference of 3D Human Body Shapes.](https://dblp.org/rec/conf/eccv/VarolCRYYLS18)
+- 2018: [BodyNet: Volumetric Inference of 3D Human Body Shapes.](https://dblp.org/rec/journals/corr/abs-1804-04875)
+- 2018: [Detecting rare visual relations using analogies.](https://dblp.org/rec/journals/corr/abs-1812-05736)
+- 2018: [Learning a Text-Video Embedding from Incomplete and Heterogeneous Data](https://doi.org/10.48550/arxiv.1804.02516)
+- 2018: [Learning a Text-Video Embedding from Incomplete and Heterogeneous Data.](https://dblp.org/rec/journals/corr/abs-1804-02516)
+- 2018: [Learning from Narrated Instruction Videos.](https://dblp.org/rec/journals/pami/AlayracBASLL18) [metadata conflict retained]
+- 2018: [Learning to Localize and Align Fine-Grained Actions to Sparse Instructions](https://doi.org/10.48550/arxiv.1809.08381)
+- 2018: [Learning to Localize and Align Fine-Grained Actions to Sparse Instructions.](https://dblp.org/rec/journals/corr/abs-1809-08381)
+- 2018: [Long-Term Temporal Convolutions for Action Recognition.](https://dblp.org/rec/journals/pami/VarolLS18) [metadata conflict retained]
+- 2018: [MobileFace: 3D Face Reconstruction with Efficient CNN Regression.](https://dblp.org/rec/conf/eccv/ChinaevCL18) [metadata conflict retained]
+- 2018: [MobileFace: 3D Face Reconstruction with Efficient CNN Regression.](https://dblp.org/rec/journals/corr/abs-1809-08809)
+- 2018: [Modeling Spatio-Temporal Human Track Structure for Action Localization](https://doi.org/10.48550/arxiv.1806.11008)
+- 2018: [Modeling Spatio-Temporal Human Track Structure for Action Localization.](https://dblp.org/rec/journals/corr/abs-1806-11008)
+- 2018: [Tube-CNN: Modeling temporal evolution of appearance for object detection in video](https://doi.org/10.48550/arxiv.1812.02619)
+- 2018: [Tube-CNN: Modeling temporal evolution of appearance for object detection in video.](https://dblp.org/rec/journals/corr/abs-1812-02619)
+- 2017: [Joint Discovery of Object States and Manipulating Actions.](https://dblp.org/rec/journals/corr/AlayracSLL17)
+- 2017: [Joint Discovery of Object States and Manipulation Actions.](https://dblp.org/rec/conf/iccv/AlayracSLL17)
+- 2017: [Learnable pooling with Context Gating for video classification](https://doi.org/10.48550/arxiv.1706.06905)
+- 2017: [Learnable pooling with Context Gating for video classification.](https://dblp.org/rec/journals/corr/MiechLS17)
+- 2017: [Learning from Narrated Instruction Videos](https://doi.org/10.1109/tpami.2017.2749223) [metadata conflict retained]
+- 2017: [Learning from Synthetic Humans.](https://dblp.org/rec/conf/cvpr/Varol0MMBLS17)
+- 2017: [Learning from Synthetic Humans.](https://dblp.org/rec/journals/corr/Varol0MMBLS17)
+- 2017: [Learning from Video and Text via Large-Scale Discriminative Clustering.](https://dblp.org/rec/conf/iccv/MiechABLS17)
+- 2017: [Learning from Video and Text via Large-Scale Discriminative Clustering.](https://dblp.org/rec/journals/corr/MiechABLS17)
+- 2017: [Long-Term Temporal Convolutions for Action Recognition](https://doi.org/10.1109/tpami.2017.2712608) [metadata conflict retained]
+- 2017: [The Analysis of High Density Crowds in Videos.](https://dblp.org/rec/books/el/17/RodriguezSL17)
+- 2017: [The THUMOS challenge on action recognition for videos "in the wild".](https://dblp.org/rec/journals/cviu/IdreesZJGLSS17) [metadata conflict retained]
+- 2017: [Weakly-Supervised Learning of Visual Relations.](https://dblp.org/rec/conf/iccv/PeyreLSS17)
+- 2017: [Weakly-supervised learning of visual relations.](https://dblp.org/rec/journals/corr/PeyreLSS17)
+- 2016: [ContextLocNet: Context-Aware Deep Network Models for Weakly Supervised Localization.](https://dblp.org/rec/conf/eccv/KantorovOCL16)
+- 2016: [ContextLocNet: Context-Aware Deep Network Models for Weakly Supervised Localization.](https://dblp.org/rec/journals/corr/KantorovOCL16)
+- 2016: [Hollywood in Homes: Crowdsourcing Data Collection for Activity Understanding.](https://dblp.org/rec/conf/eccv/SigurdssonVWFLG16)
+- 2016: [Hollywood in Homes: Crowdsourcing Data Collection for Activity Understanding.](https://dblp.org/rec/journals/corr/SigurdssonVWFLG16)
+- 2016: [Instance-Level Video Segmentation from Object Tracks.](https://dblp.org/rec/conf/cvpr/SeguinBLL16)
+- 2016: [Long-term Temporal Convolutions for Action Recognition.](https://dblp.org/rec/journals/corr/VarolLS16)
+- 2016: [Much Ado About Time: Exhaustive Annotation of Temporal Data.](https://dblp.org/rec/conf/hcomp/SigurdssonRFLG16)
+- 2016: [Much Ado About Time: Exhaustive Annotation of Temporal Data.](https://dblp.org/rec/journals/corr/SigurdssonRFLG16)
+- 2016: [The THUMOS Challenge on Action Recognition for Videos "in the Wild".](https://dblp.org/rec/journals/corr/IdreesZJGLSS16)
+- 2016: [The THUMOS challenge on action recognition for videos “in the wild”](https://doi.org/10.1016/j.cviu.2016.10.018) [metadata conflict retained]
+- 2016: [Thin-Slicing for Pose: Learning to Understand Pose without Explicit Pose Estimation.](https://dblp.org/rec/conf/cvpr/KwakCL16)
+- 2016: [Unsupervised Learning from Narrated Instruction Videos.](https://dblp.org/rec/conf/cvpr/AlayracBASLL16)

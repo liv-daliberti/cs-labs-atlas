@@ -1,0 +1,124 @@
+# Praneeth Vepakomma
+
+Canonical PI: Praneeth Vepakomma.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://praneeth.mit.edu/](https://praneeth.mit.edu/).
+
+- 2026: [ABBA-Adapters: Efficient and Expressive Fine-Tuning of Foundation Models](https://doi.org/10.48550/arxiv.2505.14238) [metadata conflict retained]
+- 2026: [AdvSim2Real : Training Web Agents Against Adaptive Prompt Injection in a Web World Model](https://doi.org/10.48550/arxiv.2610.08773) [native school attribution held]
+- 2026: [ClickShield: A Firewall for Multimodal Computer-use Agents Against Dual Prompt Injection](https://doi.org/10.13140/rg.2.2.25026.75207)
+- 2026: [Combinatorial Privacy: Private Multi-Party Bitstream Grand Sum by Hiding in Birkhoff Polytopes.](https://dblp.org/rec/journals/corr/abs-2603-22808) [native school attribution held]
+- 2026: [DP-Fusion: Token-Level Differentially Private Inference for Large Language Models](https://doi.org/10.48550/arxiv.2507.04531) [metadata conflict retained] [native school attribution held]
+- 2026: [Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning.](https://dblp.org/rec/journals/tmlr/SinghalPVVV26)
+- 2026: [HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models](https://doi.org/10.1109/tmc.2026.3680521) [native school attribution held]
+- 2026: [Learning in the Null Space: Small Singular Values for Continual Learning.](https://dblp.org/rec/journals/corr/abs-2602-21919)
+- 2026: [Modulated learning for private and distributed regression with just a single sample per client device](https://doi.org/10.13140/rg.2.2.29710.93762)
+- 2026: [Modulated learning for private and distributed regression with just a single sample per client device.](https://dblp.org/rec/journals/corr/abs-2605-07233) [native school attribution held]
+- 2026: [Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study](https://doi.org/10.48550/arxiv.2505.14185) [metadata conflict retained] [native school attribution held]
+- 2025: [A Modular Federated Suite for Low-Rank, Expressive, and Efficient LLM Fine-Tuning](https://openalex.org/W7220774048) [native school attribution held]
+- 2025: [ABBA-Adapters: Efficient and Expressive Fine-Tuning of Foundation Models](https://doi.org/10.48550/arxiv.2505.14238) [metadata conflict retained] [native school attribution held]
+- 2025: [ABBA: Highly Expressive Hadamard Product Adaptation for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2505-14238) [metadata conflict retained]
+- 2025: [Convergence of Mean Shift Algorithms for Large Bandwidths and Simultaneous Accurate Clustering.](https://dblp.org/rec/journals/corr/abs-2506-19837)
+- 2025: [DP-Fusion: Token-Level Differentially Private Inference for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2507-04531) [metadata conflict retained]
+- 2025: [Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2502-15436)
+- 2025: [FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models.](https://dblp.org/rec/conf/acl/SinghalPV25)
+- 2025: [HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2505-02795)
+- 2025: [Offline and Online KL-Regularized RLHF under Differential Privacy.](https://dblp.org/rec/journals/corr/abs-2510-13512) [native school attribution held]
+- 2025: [Power Mechanism: Private Tabular Representation Release for Model Agnostic Consumption.](https://dblp.org/rec/journals/corr/abs-2510-05581)
+- 2025: [Safety Subspaces are Not Distinct: A Fine-Tuning Case Study.](https://dblp.org/rec/journals/corr/abs-2505-14185) [metadata conflict retained]
+- 2025: [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach.](https://dblp.org/rec/journals/tmlr/IssaidVB25)
+- 2025: [Tackling Feature and Sample Heterogeneity in Decentralized Multi-Task Learning: A Sheaf-Theoretic Approach.](https://dblp.org/rec/journals/corr/abs-2502-01145) [native school attribution held]
+- 2025: [Towards a Unified Framework for Split Learning.](https://dblp.org/rec/conf/euromlsys/RadovicCHPV25) [native school attribution held]
+- 2024: [A Roadmap for End-to-End Privacy and Security in Generative AI](https://doi.org/10.21428/e4baedd9.9af67664)
+- 2024: [DAVED: Data Acquisition via Experimental Design for Data Markets](https://doi.org/10.48550/arxiv.2403.13893) [metadata conflict retained] [native school attribution held]
+- 2024: [Data Acquisition via Experimental Design for Data Markets](https://doi.org/10.52202/079017-3750)
+- 2024: [Data Acquisition via Experimental Design for Data Markets.](https://dblp.org/rec/conf/nips/0001HKVJR24)
+- 2024: [Data Acquisition via Experimental Design for Decentralized Data Markets.](https://dblp.org/rec/journals/corr/abs-2403-13893) [metadata conflict retained]
+- 2024: [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images.](https://dblp.org/rec/conf/eccv/TasneemDSTVVR24) [native school attribution held]
+- 2024: [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images.](https://dblp.org/rec/journals/corr/abs-2403-13199)
+- 2024: [Effects of Privacy-Inducing Noise on Welfare and Influence of Referendum Systems.](https://dblp.org/rec/conf/forc/EvrenV24) [metadata conflict retained] [native school attribution held]
+- 2024: [Exact Aggregation for Federated and Efficient Fine-Tuning of Foundation Models.](https://dblp.org/rec/journals/corr/abs-2410-09432) [metadata conflict retained]
+- 2024: [FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Foundation Models](https://doi.org/10.48550/arxiv.2410.09432) [metadata conflict retained] [native school attribution held]
+- 2024: [Initialization using Update Approximation is a Silver Bullet for Extremely Efficient Low-Rank Fine-Tuning.](https://dblp.org/rec/journals/corr/abs-2411-19557) [native school attribution held]
+- 2024: [Mix2SFL: Two-Way Mixup for Scalable, Accurate, and Communication-Efficient Split Federated Learning.](https://dblp.org/rec/journals/tbd/OhNPVRBK24) [metadata conflict retained]
+- 2024: [Predicting Survival of Hemodialysis Patients using Federated Learning.](https://dblp.org/rec/journals/corr/abs-2412-10919)
+- 2024: [Predicting Survival of Hemodialysis Patients using Federated Learning: A Nation-wide Study](https://doi.org/10.1109/urtc65039.2024.10937595) [native school attribution held]
+- 2024: [Privacy-Preserving Split Learning with Vision Transformers using Patch-Wise Random and Noisy CutMix.](https://dblp.org/rec/journals/tmlr/OhBPNVRBK24)
+- 2024: [Privacy-Preserving Split Learning with Vision Transformers using Patch-Wise Random and Noisy CutMix.](https://dblp.org/rec/journals/corr/abs-2408-01040)
+- 2024: [SplitLoRA: A Split Parameter-Efficient Fine-Tuning Framework for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2407-00952) [native school attribution held]
+- 2023: [Differentially Private Fréchet Mean on the Manifold of Symmetric Positive Definite (SPD) Matrices with log-Euclidean Metric](https://doi.org/10.48550/arxiv.2208.04245)
+- 2023: [Differentially Private Fréchet Mean on the Manifold of Symmetric Positive Definite (SPD) Matrices with log-Euclidean Metric.](https://dblp.org/rec/journals/tmlr/UtpalaVM23)
+- 2023: [Mix2SFL: Two-Way Mixup for Scalable, Accurate, and Communication-Efficient Split Federated Learning](https://doi.org/10.1109/tbdata.2023.3328424) [metadata conflict retained]
+- 2023: [Parallel Quasi-Concave Set Function Optimization for Scalability Even Without Submodularity.](https://dblp.org/rec/conf/hpec/VepakommaKAR23)
+- 2023: [Posthoc privacy guarantees for collaborative inference with modified Propose-Test-Release](https://doi.org/10.52202/075280-1150)
+- 2023: [Posthoc privacy guarantees for collaborative inference with modified Propose-Test-Release.](https://dblp.org/rec/conf/nips/0005V0R23)
+- 2022: [An Automated Framework for Distributed Deep Learning-A Tool Demo.](https://dblp.org/rec/conf/icdcs/GharibiPKGVRPSD22)
+- 2022: [Blind Inference: An Automated Privacy-Preserving Prediction Service using Secure Multi-Party Computation for Medical Applications.](https://dblp.org/rec/conf/amia/GharibiGVADKR22)
+- 2022: [Decouple-and-Sample: Protecting Sensitive Information in Task Agnostic Data Release.](https://dblp.org/rec/conf/eccv/SinghGCVSR22)
+- 2022: [Decouple-and-Sample: Protecting sensitive information in task agnostic data release.](https://dblp.org/rec/journals/corr/abs-2203-13204)
+- 2022: [Differentially Private CutMix for Split Learning with Vision Transformer.](https://dblp.org/rec/journals/corr/abs-2210-15986)
+- 2022: [Effects of Privacy-Inducing Noise on Welfare and Influence of Referendum Systems](https://doi.org/10.4230/lipics.forc.2024.1) [metadata conflict retained]
+- 2022: [LocFedMix-SL: Localize, Federate, and Mix for Improved Scalability, Convergence, and Latency in Split Learning.](https://dblp.org/rec/conf/www/OhPVBRBK22)
+- 2022: [Private independence testing across two parties.](https://dblp.org/rec/journals/corr/abs-2207-03652)
+- 2022: [PrivateMail: Supervised Manifold Learning of Deep Features with Privacy for Image Retrieval.](https://dblp.org/rec/conf/aaai/VepakommaBR22)
+- 2022: [Split Learning: A Resource Efficient Model and Data Parallel Approach for Distributed Deep Learning.](https://dblp.org/rec/books/sp/22/VepakommaR22)
+- 2022: [The Privacy-Welfare Trade-off: Effects of Differential Privacy on Influence & Welfare in Social Choice.](https://dblp.org/rec/journals/corr/abs-2201-10115)
+- 2022: [Visual Transformer Meets CutMix for Improved Accuracy, Communication Efficiency, and Data Privacy in Split Learning.](https://dblp.org/rec/journals/corr/abs-2207-00234)
+- 2021: [AdaSplit: Adaptive Trade-offs for Resource-constrained Distributed Deep Learning](https://doi.org/10.48550/arxiv.2112.01637)
+- 2021: [AdaSplit: Adaptive Trade-offs for Resource-constrained Distributed Deep Learning.](https://dblp.org/rec/journals/corr/abs-2112-01637)
+- 2021: [Advances and Open Problems in Federated Learning.](https://dblp.org/rec/journals/ftml/KairouzMABBBBCC21)
+- 2021: [AirMixML: Over-the-Air Data Mixup for Inherently Privacy-Preserving Edge Machine Learning.](https://dblp.org/rec/conf/globecom/KodaPBVR21)
+- 2021: [AirMixML: Over-the-Air Data Mixup for Inherently Privacy-Preserving Edge Machine Learning.](https://dblp.org/rec/journals/corr/abs-2105-00395)
+- 2021: [DISCO: Dynamic and Invariant Sensitive Channel Obfuscation for Deep Neural Networks.](https://dblp.org/rec/conf/cvpr/0005CGZV0R21)
+- 2021: [Differentially Private Supervised Manifold Learning with Applications like Private Image Retrieval.](https://dblp.org/rec/journals/corr/abs-2102-10802)
+- 2021: [NoPeek-Infer: Preventing face reconstruction attacks in distributed inference after on-premise training.](https://dblp.org/rec/conf/fgr/VepakommaSZGR21)
+- 2021: [Parallel Quasi-concave set optimization: A new frontier that scales without needing submodularity](https://doi.org/10.48550/arxiv.2108.08758)
+- 2021: [Parallel Quasi-concave set optimization: A new frontier that scales without needing submodularity.](https://dblp.org/rec/journals/corr/abs-2108-08758)
+- 2021: [Private measurement of nonlinear correlations between data hosted across multiple parties](https://doi.org/10.48550/arxiv.2110.09670)
+- 2021: [Private measurement of nonlinear correlations between data hosted across multiple parties.](https://dblp.org/rec/journals/corr/abs-2110-09670)
+- 2021: [Server-Side Local Gradient Averaging and Learning Rate Acceleration for Scalable Split Learning](https://doi.org/10.48550/arxiv.2112.05929)
+- 2021: [Server-Side Local Gradient Averaging and Learning Rate Acceleration for Scalable Split Learning.](https://dblp.org/rec/journals/corr/abs-2112-05929)
+- 2020: [Apps Gone Rogue: Maintaining Personal Privacy in an Epidemic](https://doi.org/10.48550/arxiv.2003.08567)
+- 2020: [Apps Gone Rogue: Maintaining Personal Privacy in an Epidemic.](https://dblp.org/rec/journals/corr/abs-2003-08567)
+- 2020: [Assessing Disease Exposure Risk With Location Histories And Protecting Privacy: A Cryptographic Approach In Response To A Global Pandemic.](https://dblp.org/rec/journals/corr/abs-2003-14412)
+- 2020: [COVID-19 Contact-Tracing Mobile Apps: Evaluation and Assessment for Decision Makers](https://doi.org/10.48550/arxiv.2006.05812)
+- 2020: [COVID-19 Contact-Tracing Mobile Apps: Evaluation and Assessment for Decision Makers.](https://dblp.org/rec/journals/corr/abs-2006-05812)
+- 2020: [DISCO: Dynamic and Invariant Sensitive Channel Obfuscation for deep neural networks.](https://dblp.org/rec/journals/corr/abs-2012-11025)
+- 2020: [FedML: A Research Library and Benchmark for Federated Machine Learning](https://doi.org/10.48550/arxiv.2007.13518)
+- 2020: [FedML: A Research Library and Benchmark for Federated Machine Learning.](https://dblp.org/rec/journals/corr/abs-2007-13518)
+- 2020: [NoPeek: Information leakage reduction to share activations in distributed deep learning.](https://dblp.org/rec/conf/icdm/Vepakomma0GR20)
+- 2020: [NoPeek: Information leakage reduction to share activations in distributed deep learning.](https://dblp.org/rec/journals/corr/abs-2008-09161)
+- 2020: [PPContactTracing: A Privacy-Preserving Contact Tracing Protocol for COVID-19 Pandemic](https://doi.org/10.48550/arxiv.2008.06648)
+- 2020: [PPContactTracing: A Privacy-Preserving Contact Tracing Protocol for COVID-19 Pandemic.](https://dblp.org/rec/journals/corr/abs-2008-06648)
+- 2020: [Privacy in Deep Learning: A Survey.](https://dblp.org/rec/journals/corr/abs-2004-12254)
+- 2020: [Privacy-preserving collaborative deep learning methods for multiinstitutional training without sharing patient data](https://doi.org/10.1016/b978-0-12-821259-2.00006-5)
+- 2020: [SplitNN-driven Vertical Partitioning](https://doi.org/10.48550/arxiv.2008.04137)
+- 2020: [SplitNN-driven Vertical Partitioning.](https://dblp.org/rec/journals/corr/abs-2008-04137)
+- 2019: [Advances and Open Problems in Federated Learning.](https://dblp.org/rec/journals/corr/abs-1912-04977)
+- 2019: [Data Markets to support AI for All: Pricing, Valuation and Governance](https://doi.org/10.48550/arxiv.1905.06462)
+- 2019: [Data Markets to support AI for All: Pricing, Valuation and Governance.](https://dblp.org/rec/journals/corr/abs-1905-06462)
+- 2019: [Detailed comparison of communication efficiency of split learning and federated learning](https://doi.org/10.48550/arxiv.1909.09145)
+- 2019: [Detailed comparison of communication efficiency of split learning and federated learning.](https://dblp.org/rec/journals/corr/abs-1909-09145)
+- 2019: [Diverse data selection via combinatorial quasi-concavity of distance covariance: A polynomial time global minimax algorithm.](https://dblp.org/rec/journals/dam/VepakommaK19)
+- 2019: [ExpertMatcher: Automating ML Model Selection for Clients using Hidden Representations](https://doi.org/10.48550/arxiv.1910.03731)
+- 2019: [ExpertMatcher: Automating ML Model Selection for Clients using Hidden Representations.](https://dblp.org/rec/journals/corr/abs-1910-03731)
+- 2019: [ExpertMatcher: Automating ML Model Selection for Users in Resource Constrained Countries](https://doi.org/10.48550/arxiv.1910.02312)
+- 2019: [ExpertMatcher: Automating ML Model Selection for Users in Resource Constrained Countries.](https://dblp.org/rec/journals/corr/abs-1910-02312)
+- 2019: [Maximal adversarial perturbations for obfuscation: Hiding certain attributes while preserving rest](https://doi.org/10.48550/arxiv.1909.12734)
+- 2019: [Maximal adversarial perturbations for obfuscation: Hiding certain attributes while preserving rest.](https://dblp.org/rec/journals/corr/abs-1909-12734)
+- 2019: [Split Learning for collaborative deep learning in healthcare](https://doi.org/10.48550/arxiv.1912.12115)
+- 2019: [Split Learning for collaborative deep learning in healthcare.](https://dblp.org/rec/journals/corr/abs-1912-12115)
+- 2018: [A Review of Homomorphic Encryption Libraries for Secure Computation](https://doi.org/10.48550/arxiv.1812.02428)
+- 2018: [A Review of Homomorphic Encryption Libraries for Secure Computation.](https://dblp.org/rec/journals/corr/abs-1812-02428)
+- 2018: [No Peek: A Survey of private distributed deep learning](https://doi.org/10.48550/arxiv.1812.03288)
+- 2018: [No Peek: A Survey of private distributed deep learning.](https://dblp.org/rec/journals/corr/abs-1812-03288)
+- 2018: [Split learning for health: Distributed deep learning without sharing raw patient data](https://doi.org/10.48550/arxiv.1812.00564)
+- 2018: [Split learning for health: Distributed deep learning without sharing raw patient data.](https://dblp.org/rec/journals/corr/abs-1812-00564)
+- 2018: [Supervised dimensionality reduction via distance correlation maximization](https://doi.org/10.1214/18-ejs1403)
+- 2017: [A survey of nature-inspired algorithms for feature selection to identify Parkinson's disease.](https://dblp.org/rec/journals/cmpb/ShrivastavaSVBV17) [metadata conflict retained]
+- 2016: [A survey of nature-inspired algorithms for feature selection to identify Parkinson's disease](https://doi.org/10.1016/j.cmpb.2016.07.029) [metadata conflict retained]
+- 2016: [Supervised Dimensionality Reduction via Distance Correlation Maximization.](https://dblp.org/rec/journals/corr/VepakommaTE16)

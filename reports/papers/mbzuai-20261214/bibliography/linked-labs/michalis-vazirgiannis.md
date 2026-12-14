@@ -1,0 +1,358 @@
+# Michalis Vazirgiannis
+
+Canonical PI: Michalis Vazirgiannis.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/](https://www.lix.polytechnique.fr/Labo/Michalis.Vazirgiannis/).
+
+- 2026: [A Kinetic-Energy Perspective of Flow Matching.](https://dblp.org/rec/journals/corr/abs-2602-07928) [native school attribution held]
+- 2026: [Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning](https://doi.org/10.48448/nvss-ax65)
+- 2026: [Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning.](https://dblp.org/rec/conf/eacl/ZhangMASV26) [native school attribution held]
+- 2026: [CARTE: A Benchmark for Mapping Language Model Knowledge Across France.](https://dblp.org/rec/journals/corr/abs-2606-01995) [native school attribution held]
+- 2026: [Centrality Graph Shift Operators for Graph Neural Networks](https://doi.org/10.48550/arxiv.2411.04655) [metadata conflict retained]
+- 2026: [Efficient Data Selection for Training Genomic Perturbation Models](https://doi.org/10.48550/arxiv.2503.14571) [metadata conflict retained]
+- 2026: [Every Wrong Answer Counts: Option-Level Psychometrics for LLM Multiple-Choice Benchmarks](https://doi.org/10.48550/arxiv.2608.02966) [native school attribution held]
+- 2026: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules](https://doi.org/10.48448/2mgf-p728)
+- 2026: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules.](https://dblp.org/rec/conf/acl/MohamedZVS26a)
+- 2026: [Geometric Self-supervised Pretraining on 3D Protein Structures Using Subgraphs](https://doi.org/10.1007/978-3-032-38410-2_49) [native school attribution held]
+- 2026: [GraViti: Graph-Level Variational Autoencoders with Relaxed Permutation Invariance.](https://dblp.org/rec/journals/corr/abs-2605-16668) [native school attribution held]
+- 2026: [GreekMMLU: A Native-Sourced Multitask Benchmark for Evaluating Language Models in Greek](https://doi.org/10.48448/ts1p-va74)
+- 2026: [GreekMMLU: A Native-Sourced Multitask Benchmark for Evaluating Language Models in Greek.](https://dblp.org/rec/conf/acl/ZhangKXDSNSSV26) [native school attribution held]
+- 2026: [GreekMMLU: A Native-Sourced Multitask Benchmark for Evaluating Language Models in Greek.](https://dblp.org/rec/journals/corr/abs-2602-05150)
+- 2026: [Jais 2: A Family of Arabic-Centric Open Large Language Models](https://doi.org/10.18653/2026.emnlp-main.657) [native school attribution held]
+- 2026: [Json-SysML: A Bidirectional JSON-Based Representation for SysML Models Enabling LLM-Augmented Model-Based Systems Engineering](https://doi.org/10.1145/3822455.3830325)
+- 2026: [LESS Is More: Mutual-Stability Sampling for Diffusion Language Models.](https://dblp.org/rec/journals/corr/abs-2606-16908) [native school attribution held]
+- 2026: [Latent Flow Matching for Molecular Graph Generation](https://doi.org/10.48550/arxiv.2610.06468) [native school attribution held]
+- 2026: [Lost in the Mix: Evaluating LLM Understanding of Code-Switched Text](https://doi.org/10.48448/t1sh-1b61)
+- 2026: [Lost in the Mix: Evaluating LLM Understanding of Code-Switched Text.](https://dblp.org/rec/conf/acl/MohamedZVS26)
+- 2026: [Markovian Generation Chains in Large Language Models](https://doi.org/10.18653/2026.findings-emnlp.2188) [native school attribution held]
+- 2026: [Markovian Generation Chains in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2603-11228)
+- 2026: [On the theoretical expressive power of graph transformers for solving graph problems.](https://dblp.org/rec/journals/nn/NikolentzosKV26) [metadata conflict retained]
+- 2026: [PPI2Text: Captioning Protein-Protein Interactions with Coordinate-Aligned Pair-Map Decoding.](https://dblp.org/rec/journals/corr/abs-2605-08924) [native school attribution held]
+- 2026: [Refining Heuristic-Based Bitcoin Address Clustering with Graph Neural Networks](https://doi.org/10.2139/ssrn.7583173) [native school attribution held]
+- 2026: [The Masked Advantage: Uncovering Local-Language Access to Cultural Knowledge in LLMs](https://doi.org/10.18653/2026.emnlp-main.1754) [native school attribution held]
+- 2026: [The Masked Advantage: Uncovering Local-Language Access to Cultural Knowledge in LLMs.](https://dblp.org/rec/journals/corr/abs-2606-07422)
+- 2026: [YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation](https://doi.org/10.18653/2026.findings-aacl.240)
+- 2026: [YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2601-08441)
+- 2025: [A Greek Government Decisions Dataset for Public-Sector Analysis and Insight.](https://dblp.org/rec/journals/corr/abs-2512-05647)
+- 2025: [ADMP-GNN: Adaptive Depth Message Passing GNN.](https://dblp.org/rec/conf/cikm/AbbahaddouMLV25)
+- 2025: [ADMP-GNN: Adaptive Depth Message Passing GNN.](https://dblp.org/rec/journals/corr/abs-2509-01170)
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect](https://doi.org/10.48550/arxiv.2409.17912) [metadata conflict retained] [native school attribution held]
+- 2025: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/conf/coling/ShangAK0AEMRMNV25)
+- 2025: [Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning.](https://dblp.org/rec/journals/corr/abs-2506-11300)
+- 2025: [Bias in the Mirror : Are LLMs opinions robust to their own adversarial attacks.](https://dblp.org/rec/conf/acl/RennardXV25) [native school attribution held]
+- 2025: [Bitcoin research with a transaction graph dataset](https://doi.org/10.1038/s41597-025-04684-8) [native school attribution held]
+- 2025: [Cell2Text: Multimodal LLM for Generating Single-Cell Descriptions from RNA-Seq Data.](https://dblp.org/rec/journals/corr/abs-2509-24840) [native school attribution held]
+- 2025: [Efficient Data Selection for Training Genomic Perturbation Models.](https://dblp.org/rec/journals/corr/abs-2503-14571) [metadata conflict retained]
+- 2025: [Fast-Decoding Diffusion Language Models via Progress-Aware Confidence Schedules.](https://dblp.org/rec/journals/corr/abs-2512-02892)
+- 2025: [Graph Neural Network Generalization With Gaussian Mixture Model Based Augmentation.](https://dblp.org/rec/conf/icml/AbbahaddouMLAV25)
+- 2025: [Graph Neural Network Generalization with Gaussian Mixture Model Based Augmentation](https://doi.org/10.48550/arxiv.2411.08638) [metadata conflict retained] [native school attribution held]
+- 2025: [Graph-Based Factor Models for Interpretable Credit Spread Decomposition](https://doi.org/10.3905/jfds.2025.1.194)
+- 2025: [If You Want to Be Robust, Be Wary of Initialization.](https://dblp.org/rec/journals/corr/abs-2510-22652)
+- 2025: [KAGNNs: Kolmogorov-Arnold Networks meet Graph Learning](https://doi.org/10.48550/arxiv.2406.18380) [metadata conflict retained]
+- 2025: [KAGNNs: Kolmogorov-Arnold Networks meet Graph Learning.](https://dblp.org/rec/journals/tmlr/BressonNPC0V25)
+- 2025: [LLM as a Broken Telephone: Iterative Generation Distorts Information.](https://dblp.org/rec/conf/acl/0005GVS25)
+- 2025: [LLM as a Broken Telephone: Iterative Generation Distorts Information.](https://dblp.org/rec/journals/corr/abs-2502-20258)
+- 2025: [Lost in the Mix: Evaluating LLM Understanding of Code-Switched Text.](https://dblp.org/rec/journals/corr/abs-2506-14012)
+- 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts](https://doi.org/10.18653/v1/2025.arabicnlp-main.25)
+- 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts.](https://dblp.org/rec/conf/wanlp/ShangACMABHNVX25)
+- 2025: [Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts.](https://dblp.org/rec/journals/corr/abs-2507-04569)
+- 2025: [Obtaining Example-Based Explanations from Deep Neural Networks.](https://dblp.org/rec/conf/ida/DongBVB25)
+- 2025: [Obtaining Example-Based Explanations from Deep Neural Networks.](https://dblp.org/rec/journals/corr/abs-2502-19768)
+- 2025: [On the theoretical expressive power of graph transformers for solving graph problems](https://doi.org/10.1016/j.neunet.2025.108112) [metadata conflict retained] [native school attribution held]
+- 2025: [Prediction via Shapley Value Regression.](https://dblp.org/rec/conf/icml/AlkhatibBBV25)
+- 2025: [Prediction via Shapley Value Regression.](https://dblp.org/rec/journals/corr/abs-2505-04775)
+- 2025: [Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment](https://doi.org/10.52202/085713-0883)
+- 2025: [Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment.](https://dblp.org/rec/conf/nips/FeiCCAPV25)
+- 2025: [Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment.](https://dblp.org/rec/journals/corr/abs-2505-11194)
+- 2025: [Rolling Forward: Enhancing LightGCN with Causal Graph Convolution for Credit Bond Recommendation.](https://dblp.org/rec/journals/corr/abs-2503-14213)
+- 2025: [Shorter but not Worse: Frugal Reasoning via Easy Samples as Length Regularizers in Math RLVR.](https://dblp.org/rec/journals/corr/abs-2511-01937) [native school attribution held]
+- 2025: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings](https://doi.org/10.48550/arxiv.2409.10452) [metadata conflict retained] [native school attribution held]
+- 2025: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings.](https://dblp.org/rec/conf/aistats/NakisKNCEV25)
+- 2025: [The Signed Two-Space Proximity Model for Learning Representations in Protein-Protein Interaction Networks.](https://dblp.org/rec/journals/corr/abs-2503-03904)
+- 2025: [The signed two-space proximity model for learning representations in protein-protein interaction networks.](https://dblp.org/rec/journals/bioinformatics/NakisKBCEV25) [native school attribution held]
+- 2025: [What Do GNNs Actually Learn? Towards Understanding their Representations](https://doi.org/10.48550/arxiv.2304.10851) [metadata conflict retained]
+- 2024: [A Simple and Yet Fairly Effective Defense for Graph Neural Networks.](https://dblp.org/rec/conf/aaai/EnnadirALVB24)
+- 2024: [A Simple and Yet Fairly Effective Defense for Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2402-13987)
+- 2024: [Assessing the Efficacy of Heuristic-Based Address Clustering for Bitcoin.](https://dblp.org/rec/journals/corr/abs-2403-00523)
+- 2024: [Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect.](https://dblp.org/rec/journals/corr/abs-2409-17912) [metadata conflict retained]
+- 2024: [Bias in the Mirror : Are LLMs opinions robust to their own adversarial attacks ?](https://dblp.org/rec/journals/corr/abs-2410-13517)
+- 2024: [Bitcoin Research with a Transaction Graph Dataset.](https://dblp.org/rec/journals/corr/abs-2411-10325)
+- 2024: [Bounding the Expected Robustness of Graph Neural Networks Subject to Node Feature Attacks.](https://dblp.org/rec/conf/iclr/AbbahaddouELVB24)
+- 2024: [Bounding the Expected Robustness of Graph Neural Networks Subject to Node Feature Attacks.](https://dblp.org/rec/journals/corr/abs-2404-17947)
+- 2024: [Centrality Graph Shift Operators for Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2411-04655) [metadata conflict retained]
+- 2024: [Explaining Predictions by Characteristic Rules.](https://dblp.org/rec/journals/corr/abs-2405-21003)
+- 2024: [Gaussian Mixture Models Based Augmentation Enhances GNN Generalization.](https://dblp.org/rec/journals/corr/abs-2411-08638) [metadata conflict retained]
+- 2024: [Generating graph perturbations to enhance the generalization of GNNs.](https://dblp.org/rec/journals/aiopen/EnnadirNVB24)
+- 2024: [Generative AI Day.](https://dblp.org/rec/conf/kdd/0001DV24) [native school attribution held]
+- 2024: [Geometric Self-Supervised Pretraining on 3D Protein Structures using Subgraphs.](https://dblp.org/rec/journals/corr/abs-2406-14142)
+- 2024: [Graph Linearization Methods for Reasoning on Graphs with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2410-19494) [native school attribution held]
+- 2024: [Graph Neural Machine: A New Model for Learning with Tabular Data.](https://dblp.org/rec/journals/corr/abs-2402-02862)
+- 2024: [Graph Neural Networks on Discriminative Graphs of Words.](https://dblp.org/rec/journals/corr/abs-2410-20469)
+- 2024: [Graph Reasoning with Large Language Models via Pseudo-code Prompting.](https://dblp.org/rec/journals/corr/abs-2409-17906)
+- 2024: [GreekBART: The First Pretrained Greek Sequence-to-Sequence Model](https://doi.org/10.63317/46tmgqjr7twb)
+- 2024: [GreekBART: The First Pretrained Greek Sequence-to-Sequence Model.](https://dblp.org/rec/conf/coling/EvdaimonAXOVS24)
+- 2024: [If You Want to Be Robust, Be Wary of Initialization](https://doi.org/10.52202/079017-0750)
+- 2024: [If You Want to Be Robust, Be Wary of Initialization.](https://dblp.org/rec/conf/nips/EnnadirLVB24)
+- 2024: [Interpretable Graph Neural Networks for Tabular Data.](https://dblp.org/rec/conf/ecai/AlkhatibEBV24)
+- 2024: [KAGNNs: Kolmogorov-Arnold Networks meet Graph Learning.](https://dblp.org/rec/journals/corr/abs-2406-18380) [metadata conflict retained]
+- 2024: [Learning graph representations for influence maximization.](https://dblp.org/rec/journals/snam/PanagopoulosTVPM24)
+- 2024: [Leveraging Discourse Structure for Extractive Meeting Summarization.](https://dblp.org/rec/journals/corr/abs-2405-11055) [native school attribution held]
+- 2024: [Metrics to Detect Small-Scale and Large-Scale Citation Orchestration.](https://dblp.org/rec/journals/corr/abs-2406-19219) [native school attribution held]
+- 2024: [Neural Graph Generator: Feature-Conditioned Graph Generation using Latent Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2403-01535) [native school attribution held]
+- 2024: [Post-Hoc Robustness Enhancement in Graph Neural Networks with Conditional Random Fields.](https://dblp.org/rec/journals/corr/abs-2411-05399)
+- 2024: [Prot2Text: Multimodal Protein's Function Generation with GNNs and Transformers.](https://dblp.org/rec/conf/aaai/AbdineCBV24)
+- 2024: [Rolling Forward: Enhancing LightGCN with Causal Graph Convolution for Credit Bond Recommendation.](https://dblp.org/rec/conf/icaif/GhiyeBCV24)
+- 2024: [Signed Graph Autoencoder for Explainable and Polarization-Aware Network Embeddings.](https://dblp.org/rec/journals/corr/abs-2409-10452) [metadata conflict retained]
+- 2024: [The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text.](https://dblp.org/rec/conf/naacl/GuoSVC24) [native school attribution held]
+- 2024: [TimeGNN: Temporal Dynamic Graph Learning for Time Series Forecasting](https://doi.org/10.1007/978-3-031-53468-3_8) [metadata conflict retained]
+- 2024: [UnboundAttack: Generating Unbounded Adversarial Attacks to Graph Neural Networks](https://doi.org/10.1007/978-3-031-53468-3_9) [metadata conflict retained]
+- 2024: [What Do GNNs Actually Learn? Towards Understanding Their Representations.](https://dblp.org/rec/conf/log/NikolentzosCV24)
+- 2023: [Abstractive Meeting Summarization: A Survey.](https://dblp.org/rec/journals/tacl/RennardSHV23)
+- 2023: [Adaptive Collaborative Filtering with Personalized Time Decay Functions for Financial Product Recommendation.](https://dblp.org/rec/conf/recsys/GhiyeBCV23)
+- 2023: [Adaptive Collaborative Filtering with Personalized Time Decay Functions for Financial Product Recommendation.](https://dblp.org/rec/journals/corr/abs-2308-01208)
+- 2023: [Automatic Analysis of Substantiation in Scientific Peer Reviews.](https://dblp.org/rec/conf/emnlp/GuoSRVC23)
+- 2023: [Automatic Analysis of Substantiation in Scientific Peer Reviews.](https://dblp.org/rec/journals/corr/abs-2311-11967)
+- 2023: [Conformalized Adversarial Attack Detection for Graph Neural Networks.](https://dblp.org/rec/conf/copa/EnnadirABV23)
+- 2023: [DATScore: Evaluating Translation with Data Augmented Translations.](https://dblp.org/rec/conf/eacl/EddineSV23)
+- 2023: [Explainable Multilayer Graph Neural Network for Cancer Gene Prediction.](https://dblp.org/rec/journals/corr/abs-2301-08831)
+- 2023: [Explainable Multilayer Graph Neural Network for cancer gene prediction.](https://dblp.org/rec/journals/bioinformatics/ChatzianastasisVZ23)
+- 2023: [Explaining Predictions by Characteristic Rules](https://doi.org/10.1007/978-3-031-26387-3_24) [metadata conflict retained]
+- 2023: [FREDSum: A Dialogue Summarization Corpus for French Political Debates.](https://dblp.org/rec/conf/emnlp/RennardSGHV23)
+- 2023: [FREDSum: A Dialogue Summarization Corpus for French Political Debates.](https://dblp.org/rec/journals/corr/abs-2312-04843)
+- 2023: [GNNs and Graph Generative models for biomedical applications.](https://dblp.org/rec/conf/www/Vazirgiannis23)
+- 2023: [Geometric Random Walk Graph Neural Networks via Implicit Layers.](https://dblp.org/rec/conf/aistats/NikolentzosV23a)
+- 2023: [Graph Alignment Kernels using Weisfeiler and Leman Hierarchies.](https://dblp.org/rec/conf/aistats/NikolentzosV23)
+- 2023: [Graph Ordering Attention Networks.](https://dblp.org/rec/conf/aaai/Chatzianastasis23)
+- 2023: [GreekBART: The First Pretrained Greek Sequence-to-Sequence Model.](https://dblp.org/rec/journals/corr/abs-2304-00869)
+- 2023: [Heuristics for Detecting CoinJoin Transactions on the Bitcoin Blockchain.](https://dblp.org/rec/journals/corr/abs-2311-12491)
+- 2023: [Interpretable Graph Neural Networks for Tabular Data.](https://dblp.org/rec/journals/corr/abs-2308-08945)
+- 2023: [Maximizing Influence with Graph Neural Networks.](https://dblp.org/rec/conf/asunam/PanagopoulosTVM23)
+- 2023: [Neural Architecture Search with Multimodal Fusion Methods for Diagnosing Dementia.](https://dblp.org/rec/conf/icassp/ChatzianastasisIAV23)
+- 2023: [Neural Architecture Search with Multimodal Fusion Methods for Diagnosing Dementia.](https://dblp.org/rec/journals/corr/abs-2302-05894)
+- 2023: [Neural Ordinary Differential Equations for Modeling Epidemic Spreading.](https://dblp.org/rec/journals/tmlr/KosmaNPSV23)
+- 2023: [Path Neural Networks: Expressive and Accurate Graph Neural Networks.](https://dblp.org/rec/conf/icml/MichelNLV23)
+- 2023: [Path Neural Networks: Expressive and Accurate Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2306-05955)
+- 2023: [Permute Me Softly: Learning Soft Permutations for Graph Representations.](https://dblp.org/rec/journals/pami/NikolentzosDV23) [metadata conflict retained]
+- 2023: [Prot2Text: Multimodal Protein's Function Generation with GNNs and Transformers.](https://dblp.org/rec/journals/corr/abs-2307-14367)
+- 2023: [Supervised Attention Using Homophily in Graph Neural Networks.](https://dblp.org/rec/conf/icann/ChatzianastasisNV23)
+- 2023: [Supervised Attention Using Homophily in Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2307-05217)
+- 2023: [Synthetic electronic health records generated with variational graph autoencoders.](https://dblp.org/rec/journals/npjdm/NikolentzosVXLB23)
+- 2023: [The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text.](https://dblp.org/rec/journals/corr/abs-2311-09807)
+- 2023: [Time-Parameterized Convolutional Neural Networks for Irregularly Sampled Time Series.](https://dblp.org/rec/journals/corr/abs-2308-03210)
+- 2023: [TimeGNN: Temporal Dynamic Graph Learning for Time Series Forecasting.](https://dblp.org/rec/conf/complexnetworks/XuKV23) [metadata conflict retained]
+- 2023: [TimeGNN: Temporal Dynamic Graph Learning for Time Series Forecasting.](https://dblp.org/rec/journals/corr/abs-2307-14680)
+- 2023: [UnboundAttack: Generating Unbounded Adversarial Attacks to Graph Neural Networks.](https://dblp.org/rec/conf/complexnetworks/EnnadirANVB23) [metadata conflict retained]
+- 2023: [Weisfeiler and Leman go Hyperbolic: Learning Distance Preserving Node Representations](https://doi.org/10.48550/arxiv.2211.02501) [metadata conflict retained]
+- 2023: [Weisfeiler and Leman go Hyperbolic: Learning Distance Preserving Node Representations.](https://dblp.org/rec/conf/aistats/NikolentzosCV23)
+- 2023: [What Do GNNs Actually Learn? Towards Understanding their Representations.](https://dblp.org/rec/journals/corr/abs-2304-10851) [metadata conflict retained]
+- 2023: [Word sense induction with agglomerative clustering and mutual information maximization.](https://dblp.org/rec/journals/aiopen/AbdineEBV23)
+- 2022: [Abstractive Meeting Summarization: A Survey.](https://dblp.org/rec/journals/corr/abs-2208-04163)
+- 2022: [Advancing Antibiotic Resistance Classification with Deep Learning Using Protein Sequence and Structure](https://doi.org/10.1101/2022.10.06.511103)
+- 2022: [AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization.](https://dblp.org/rec/conf/wanlp/EddineTHRV22)
+- 2022: [AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization.](https://dblp.org/rec/journals/corr/abs-2203-10945)
+- 2022: [DATScore: Evaluating Translation with Data Augmented Translations.](https://dblp.org/rec/journals/corr/abs-2210-06576)
+- 2022: [DGraph: A Large-Scale Financial Dataset for Graph Anomaly Detection](https://doi.org/10.52202/068431-1654)
+- 2022: [DGraph: A Large-Scale Financial Dataset for Graph Anomaly Detection.](https://dblp.org/rec/conf/nips/Huang0W0ZXCV22)
+- 2022: [Explaining Predictions by Characteristic Rules.](https://dblp.org/rec/conf/pkdd/AlkhatibBV22) [metadata conflict retained]
+- 2022: [Exploratory Analysis of Academic Collaborations between French and US](https://doi.org/10.48550/arxiv.2201.01346)
+- 2022: [Exploratory Analysis of Academic Collaborations between French and US.](https://dblp.org/rec/journals/corr/abs-2201-01346)
+- 2022: [FrugalScore: Learning Cheaper, Lighter and Faster Evaluation Metrics for Automatic Text Generation.](https://dblp.org/rec/conf/acl/EddineSTV22)
+- 2022: [Graph Ordering Attention Networks.](https://dblp.org/rec/journals/corr/abs-2204-05351)
+- 2022: [Image Keypoint Matching Using Graph Neural Networks](https://doi.org/10.1007/978-3-030-93413-2_37) [metadata conflict retained]
+- 2022: [Image Keypoint Matching using Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2205-14275)
+- 2022: [Improving Graph Neural Networks at Scale: Combining Approximate PageRank and CoreRank.](https://dblp.org/rec/journals/corr/abs-2211-04248)
+- 2022: [Mass Enhanced Node Embeddings for Drug Repurposing.](https://dblp.org/rec/conf/setn/Chatzianastasis22)
+- 2022: [Modularity-Aware Graph Autoencoders for Joint Community Detection and Link Prediction.](https://dblp.org/rec/journals/corr/abs-2202-00961)
+- 2022: [Modularity-aware graph autoencoders for joint community detection and link prediction.](https://dblp.org/rec/journals/nn/Salha-GalvanLDH22)
+- 2022: [Multi-Task Learning for Influence Estimation and Maximization.](https://dblp.org/rec/journals/tkde/PanagopoulosMV22) [metadata conflict retained]
+- 2022: [New Frontiers in Graph Autoencoders: Joint Community Detection and Link Prediction.](https://dblp.org/rec/journals/corr/abs-2211-08972)
+- 2022: [Node Feature Kernels Increase Graph Convolutional Network Robustness](https://doi.org/10.48550/arxiv.2109.01785)
+- 2022: [Node Feature Kernels Increase Graph Convolutional Network Robustness.](https://dblp.org/rec/conf/aistats/SeddikWLV22)
+- 2022: [Permute Me Softly: Learning Soft Permutations for Graph Representations](https://doi.org/10.1109/tpami.2022.3188911) [metadata conflict retained]
+- 2022: [Political Communities on Twitter: Case Study of the 2022 French Presidential Election.](https://dblp.org/rec/conf/lrec/AbdineGRV22)
+- 2022: [Political Communities on Twitter: Case Study of the 2022 French Presidential Election.](https://dblp.org/rec/journals/corr/abs-2204-07436)
+- 2022: [Questioning the Validity of Summarization Datasets and Improving Their Factual Consistency.](https://dblp.org/rec/conf/emnlp/GuoCEV22)
+- 2022: [Questioning the Validity of Summarization Datasets and Improving Their Factual Consistency.](https://dblp.org/rec/journals/corr/abs-2210-17378)
+- 2022: [Sparsifying the Update Step in Graph Neural Networks](https://doi.org/10.48550/arxiv.2109.00909)
+- 2022: [Sparsifying the Update Step in Graph Neural Networks.](https://dblp.org/rec/conf/tagml/LutzeyerWV22)
+- 2022: [Time Series Forecasting Models Copy the Past: How to Mitigate.](https://dblp.org/rec/conf/icann/KosmaNXV22)
+- 2022: [Time Series Forecasting Models Copy the Past: How to Mitigate.](https://dblp.org/rec/journals/corr/abs-2207-13441)
+- 2022: [Weisfeiler and Leman go Hyperbolic: Learning Distance Preserving Node Representations.](https://dblp.org/rec/journals/corr/abs-2211-02501) [metadata conflict retained]
+- 2022: [Word Sense Induction with Hierarchical Clustering and Mutual Information Maximization.](https://dblp.org/rec/journals/corr/abs-2210-05422)
+- 2021: [An Empirical Study of the Expressiveness of Graph Kernels and Graph Neural Networks.](https://dblp.org/rec/conf/icann/NikolentzosPV21)
+- 2021: [Analysing the Update step in Graph Neural Networks via Sparsification](https://openalex.org/W3123852002)
+- 2021: [Audience expansion based on user browsing history.](https://dblp.org/rec/conf/ijcnn/TziortziotisQHV21)
+- 2021: [BARThez: a Skilled Pretrained French Sequence-to-Sequence Model.](https://dblp.org/rec/conf/emnlp/EddineTV21)
+- 2021: [BERTweetFR : Domain Adaptation of Pre-Trained Language Models for French Tweets.](https://dblp.org/rec/conf/aclnut/GuoRXV21)
+- 2021: [BERTweetFR : Domain Adaptation of Pre-Trained Language Models for French Tweets.](https://dblp.org/rec/journals/corr/abs-2109-10234)
+- 2021: [Can Author Collaboration Reveal Impact? The Case of h-index.](https://dblp.org/rec/journals/corr/abs-2104-05562)
+- 2021: [Can Author Collaboration Reveal Impact? The Case of h-index.](https://dblp.org/rec/books/sp/21/NikolentzosPEV21)
+- 2021: [Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders.](https://dblp.org/rec/conf/recsys/Salha-GalvanHCT21)
+- 2021: [Cold Start Similar Artists Ranking with Gravity-Inspired Graph Autoencoders.](https://dblp.org/rec/journals/corr/abs-2108-01053)
+- 2021: [Degeneracy-Based Real-Time Sub-Event Detection in Twitter Stream](https://doi.org/10.1609/icwsm.v9i1.14597)
+- 2021: [Ego-Based Entropy Measures for Structural Representations on Graphs.](https://dblp.org/rec/conf/icassp/DasoulasNSVV21)
+- 2021: [Ego-based Entropy Measures for Structural Representations on Graphs.](https://dblp.org/rec/journals/corr/abs-2102-08735)
+- 2021: [Enriching Graph Representations of Text: Application to Medical Text Classification](https://doi.org/10.1007/978-3-030-65351-4_8) [metadata conflict retained]
+- 2021: [Evaluation Of Word Embeddings From Large-Scale French Web Content](https://doi.org/10.48550/arxiv.2105.01990)
+- 2021: [Evaluation Of Word Embeddings From Large-Scale French Web Content.](https://dblp.org/rec/journals/corr/abs-2105-01990)
+- 2021: [FastGAE: Scalable graph autoencoders with stochastic subgraph decoding.](https://dblp.org/rec/journals/nn/SalhaHRMV21)
+- 2021: [FrugalScore: Learning Cheaper, Lighter and Faster Evaluation Metricsfor Automatic Text Generation.](https://dblp.org/rec/journals/corr/abs-2110-08559)
+- 2021: [Graph Auto-Encoders for Learning Edge Representations](https://doi.org/10.1007/978-3-030-65351-4_10) [metadata conflict retained]
+- 2021: [Graph Kernels: A Survey.](https://dblp.org/rec/journals/jair/NikolentzosSV21)
+- 2021: [Graph-based Neural Architecture Search with Operation Embeddings.](https://dblp.org/rec/conf/iccvw/Chatzianastasis21)
+- 2021: [Hcore-Init: Neural Network Initialization based on Graph Degeneracy](https://doi.org/10.1109/icpr48806.2021.9412940) [metadata conflict retained]
+- 2021: [How COVID-19 Is Changing Our Language : Detecting Semantic Shift in Twitter Word Embeddings](https://doi.org/10.48550/arxiv.2102.07836)
+- 2021: [How COVID-19 Is Changing Our Language : Detecting Semantic Shift in Twitter Word Embeddings.](https://dblp.org/rec/journals/corr/abs-2102-07836)
+- 2021: [Image Classification Using Graph-Based Representations and Graph Neural Networks](https://doi.org/10.1007/978-3-030-65351-4_12) [metadata conflict retained]
+- 2021: [Image Keypoint Matching Using Graph Neural Networks.](https://dblp.org/rec/conf/complexnetworks/XuNVB21) [metadata conflict retained]
+- 2021: [JuriBERT: A Masked-Language Model Adaptation for French Legal Text.](https://dblp.org/rec/conf/acl-nllp/DoukaAVHA21)
+- 2021: [JuriBERT: A Masked-Language Model Adaptation for French Legal Text.](https://dblp.org/rec/journals/corr/abs-2110-01485)
+- 2021: [Learning Parametrised Graph Shift Operators](https://doi.org/10.48550/arxiv.2101.10050)
+- 2021: [Learning Parametrised Graph Shift Operators.](https://dblp.org/rec/conf/iclr/DasoulasLV21)
+- 2021: [Learning Structural Node Representations Using Graph Kernels.](https://dblp.org/rec/journals/tkde/NikolentzosV21) [metadata conflict retained]
+- 2021: [Learning to Maximize Influence.](https://dblp.org/rec/journals/corr/abs-2108-04623)
+- 2021: [NLP Research and Resources at DaSciM, Ecole Polytechnique](https://doi.org/10.48550/arxiv.2112.00566)
+- 2021: [NLP Research and Resources at DaSciM, Ecole Polytechnique.](https://dblp.org/rec/journals/corr/abs-2112-00566)
+- 2021: [Node Feature Kernels Increase Graph Convolutional Network Robustness.](https://dblp.org/rec/journals/corr/abs-2109-01785)
+- 2021: [Operation Embeddings for Neural Architecture Search.](https://dblp.org/rec/journals/corr/abs-2105-04885)
+- 2021: [Permute Me Softly: Learning Soft Permutations for Graph Representations.](https://dblp.org/rec/journals/corr/abs-2110-01872)
+- 2021: [Simple and Effective Graph Autoencoders with One-Hop Linear Models](https://doi.org/10.1007/978-3-030-67658-2_19) [metadata conflict retained]
+- 2021: [Sparsifying the Update Step in Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2109-00909)
+- 2021: [Structure and influence in a global capital-ownership network.](https://dblp.org/rec/journals/ans/KhalifeRV21)
+- 2021: [Transfer Graph Neural Networks for Pandemic Forecasting.](https://dblp.org/rec/conf/aaai/PanagopoulosNV21)
+- 2021: [Unsupervised Word Polysemy Quantification with Multiresolution Grids of Contextual Embeddings.](https://dblp.org/rec/conf/eacl/XypolopoulosTV21)
+- 2020: [An Ensemble Method for Producing Word Representations focusing on the Greek Language](https://doi.org/10.18653/v1/2020.loresmt-1.13)
+- 2020: [Artificial Intelligence: Challenges for the future](https://doi.org/10.3917/ennu.010.0032)
+- 2020: [BARThez: a Skilled Pretrained French Sequence-to-Sequence Model.](https://dblp.org/rec/journals/corr/abs-2010-12321)
+- 2020: [Boosting Tricks for Word Mover's Distance.](https://dblp.org/rec/conf/icann/SkianisMTV20)
+- 2020: [Ego-based Entropy Measures for Structural Representations](https://doi.org/10.48550/arxiv.2003.00553)
+- 2020: [Ego-based Entropy Measures for Structural Representations.](https://dblp.org/rec/journals/corr/abs-2003-00553)
+- 2020: [Energy-based Self-attentive Learning of Abstractive Communities for Spoken Language Understanding.](https://dblp.org/rec/conf/ijcnlp/ShangTVL20)
+- 2020: [Enriching Graph Representations of Text: Application to Medical Text Classification.](https://dblp.org/rec/conf/complexnetworks/MandaliosCSV20) [metadata conflict retained]
+- 2020: [Evaluation of Greek Word Embeddings.](https://dblp.org/rec/conf/lrec/OutsiosKSV20)
+- 2020: [EvoNet: A Neural Network for Predicting the Evolution of Dynamic Graphs.](https://dblp.org/rec/conf/icann/WuNV20)
+- 2020: [EvoNet: A Neural Network for Predicting the Evolution of Dynamic Graphs.](https://dblp.org/rec/journals/corr/abs-2003-00842)
+- 2020: [FastGAE: Fast, Scalable and Effective Graph Autoencoders with Stochastic Subgraph Decoding.](https://dblp.org/rec/journals/corr/abs-2002-01910)
+- 2020: [GraKeL: A Graph Kernel Library in Python.](https://dblp.org/rec/journals/jmlr/SiglidisNLGSV20)
+- 2020: [Graph Auto-Encoders for Learning Edge Representations.](https://dblp.org/rec/conf/complexnetworks/RennardNV20) [metadata conflict retained]
+- 2020: [Hcore-Init: Neural Network Initialization based on Graph Degeneracy.](https://dblp.org/rec/conf/icpr/LimniosDTV20) [metadata conflict retained]
+- 2020: [Hcore-Init: Neural Network Initialization based on Graph Degeneracy.](https://dblp.org/rec/journals/corr/abs-2004-07636)
+- 2020: [Image Classification Using Graph-Based Representations and Graph Neural Networks.](https://dblp.org/rec/conf/complexnetworks/NikolentzosTRV20) [metadata conflict retained]
+- 2020: [Influence Maximization Using Influence and Susceptibility Embeddings.](https://dblp.org/rec/conf/icwsm/PanagopoulosMV20)
+- 2020: [Message Passing Attention Networks for Document Understanding](https://openalex.org/W2998436975)
+- 2020: [Message Passing Attention Networks for Document Understanding.](https://dblp.org/rec/conf/aaai/NikolentzosTV20)
+- 2020: [Multi-Task Learning for Influence Estimation and Maximization](https://doi.org/10.1109/tkde.2020.3040028) [metadata conflict retained]
+- 2020: [Performance in the Courtroom: Automated Processing and Visualization of Appeal Court Decisions in France](https://doi.org/10.48550/arxiv.2006.06251)
+- 2020: [Performance in the Courtroom: Automated Processing and Visualization of Appeal Court Decisions in France.](https://dblp.org/rec/conf/kdd/BoniolPXHAV20)
+- 2020: [Predicting conversions in display advertising based on URL embeddings](https://doi.org/10.48550/arxiv.2008.12003)
+- 2020: [Predicting conversions in display advertising based on URL embeddings.](https://dblp.org/rec/journals/corr/abs-2008-12003)
+- 2020: [Random Walk Graph Neural Networks.](https://dblp.org/rec/conf/nips/NikolentzosV20)
+- 2020: [Rep the Set: Neural Networks for Learning Set Representations.](https://dblp.org/rec/conf/aistats/SkianisNLV20)
+- 2020: [Simple and Effective Graph Autoencoders with One-Hop Linear Models.](https://dblp.org/rec/conf/pkdd/SalhaHV20) [metadata conflict retained]
+- 2020: [Simple and Effective Graph Autoencoders with One-Hop Linear Models.](https://dblp.org/rec/journals/corr/abs-2001-07614)
+- 2020: [Speaker-change Aware CRF for Dialogue Act Classification.](https://dblp.org/rec/conf/coling/ShangTVL20)
+- 2020: [Speaker-change Aware CRF for Dialogue Act Classification.](https://dblp.org/rec/journals/corr/abs-2004-02913)
+- 2020: [The core decomposition of networks: theory, algorithms and applications.](https://dblp.org/rec/journals/vldb/MalliarosGPV20) [metadata conflict retained]
+- 2020: [United We Stand: Transfer Graph Neural Networks for Pandemic Forecasting.](https://dblp.org/rec/journals/corr/abs-2009-08388)
+- 2020: [Unsupervised Word Polysemy Quantification with Multiresolution Grids of Contextual Embeddings.](https://dblp.org/rec/journals/corr/abs-2003-10224)
+- 2020: [k-hop graph neural networks.](https://dblp.org/rec/journals/nn/NikolentzosDV20)
+- 2019: [A Degeneracy Framework for Scalable Graph Autoencoders.](https://dblp.org/rec/conf/ijcai/SalhaHTV19)
+- 2019: [A Degeneracy Framework for Scalable Graph Autoencoders.](https://dblp.org/rec/journals/corr/abs-1902-08813)
+- 2019: [An Ensemble Method for Producing Word Representations for the Greek Language.](https://dblp.org/rec/journals/corr/abs-1912-04965)
+- 2019: [Bidirectional Context-Aware Hierarchical Attention Network for Document Understanding](https://doi.org/10.48550/arxiv.1908.06006)
+- 2019: [Bidirectional Context-Aware Hierarchical Attention Network for Document Understanding.](https://dblp.org/rec/journals/corr/abs-1908-06006)
+- 2019: [Empirical Analysis of a Global Capital-Ownership Network.](https://dblp.org/rec/conf/complexnetworks/KhalifeRV19)
+- 2019: [Energy-based Self-attentive Learning of Abstractive Communities for Spoken Language Understanding.](https://dblp.org/rec/journals/corr/abs-1904-09491)
+- 2019: [Error-space representations for multi-dimensional data streams with temporal dependence.](https://dblp.org/rec/journals/paa/ReadTV19) [metadata conflict retained]
+- 2019: [Evaluation of Greek Word Embeddings](https://doi.org/10.48550/arxiv.1904.04032)
+- 2019: [Evaluation of Greek Word Embeddings.](https://dblp.org/rec/journals/corr/abs-1904-04032)
+- 2019: [Geometry and Analogies: A Study and Propagation Method for Word Representations.](https://dblp.org/rec/conf/slsp/KhalifeLV19)
+- 2019: [Graph Classification with 2D Convolutional Neural Networks.](https://dblp.org/rec/conf/icann/TixierNMV19)
+- 2019: [Graph Kernels: A Survey.](https://dblp.org/rec/journals/corr/abs-1904-12218)
+- 2019: [Gravity-Inspired Graph Autoencoders for Directed Link Prediction.](https://dblp.org/rec/conf/cikm/SalhaLHTV19)
+- 2019: [Gravity-Inspired Graph Autoencoders for Directed Link Prediction.](https://dblp.org/rec/journals/corr/abs-1905-09570)
+- 2019: [Influence Maximization via Representation Learning.](https://dblp.org/rec/journals/corr/abs-1904-08804)
+- 2019: [Keep It Simple: Graph Autoencoders Without Graph Convolutional Networks](https://doi.org/10.48550/arxiv.1910.00942)
+- 2019: [Keep It Simple: Graph Autoencoders Without Graph Convolutional Networks.](https://dblp.org/rec/journals/corr/abs-1910-00942)
+- 2019: [Learning Structural Node Representations using Graph Kernels](https://doi.org/10.1109/tkde.2019.2947478) [metadata conflict retained]
+- 2019: [LinTO : Assistant vocal open-source respectueux des données personnelles pour les réunions d'entreprise](https://doi.org/10.48550/arxiv.1907.09334)
+- 2019: [LinTO : Assistant vocal open-source respectueux des données personnelles pour les réunions d'entreprise.](https://dblp.org/rec/journals/corr/abs-1907-09334)
+- 2019: [Machine Learning on Graphs with Kernels.](https://dblp.org/rec/conf/cikm/VazirgiannisNS19)
+- 2019: [Matching Node Embeddings Using Valid Assignment Kernels.](https://dblp.org/rec/conf/complexnetworks/WuNV19)
+- 2019: [Message Passing Attention Networks for Document Understanding.](https://dblp.org/rec/journals/corr/abs-1908-06267)
+- 2019: [Perturb and combine to identify influential spreaders in real-world networks.](https://dblp.org/rec/conf/asunam/TixierRMRV19)
+- 2019: [Randomised Bayesian Least-Squares Policy Iteration](https://doi.org/10.48550/arxiv.1904.03535)
+- 2019: [Randomised Bayesian Least-Squares Policy Iteration.](https://dblp.org/rec/journals/corr/abs-1904-03535)
+- 2019: [Rep the Set: Neural Networks for Learning Set Representations](https://doi.org/10.48550/arxiv.1904.01962)
+- 2019: [Rep the Set: Neural Networks for Learning Set Representations.](https://dblp.org/rec/journals/corr/abs-1904-01962)
+- 2019: [Revisiting the Graph Isomorphism Problem with Semidefinite Programming](https://doi.org/10.48550/arxiv.1908.06320)
+- 2019: [Revisiting the Graph Isomorphism Problem with Semidefinite Programming.](https://dblp.org/rec/journals/corr/abs-1908-06320)
+- 2019: [Rooted citation graphs density metrics for research papers influence evaluation.](https://dblp.org/rec/journals/joi/GiatsidisNZTV19)
+- 2019: [Scalable graph-based method for individual named entity identification.](https://dblp.org/rec/conf/textgraphs/KhalifeV19)
+- 2019: [Scientometrics for Success and Influence in the Microsoft Academic Graph.](https://dblp.org/rec/conf/complexnetworks/PanagopoulosXSG19)
+- 2019: [The core decomposition of networks: theory, algorithms and applications](https://doi.org/10.1007/s00778-019-00587-4) [metadata conflict retained]
+- 2019: [k-Degree anonymity on directed networks.](https://dblp.org/rec/journals/kais/Casas-RomaSMV19) [metadata conflict retained]
+- 2019: [k-hop Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-1907-06051)
+- 2018: [A Degeneracy Framework for Graph Similarity.](https://dblp.org/rec/conf/ijcai/NikolentzosMLV18)
+- 2018: [Adaptive Submodular Influence Maximization with Myopic Feedback.](https://dblp.org/rec/conf/asunam/SalhaTV18)
+- 2018: [An Optimization Approach for Sub-event Detection and Summarization in Twitter.](https://dblp.org/rec/conf/ecir/MeladianosXNV18)
+- 2018: [BigNet 2018 Chairs' Welcome & Organization.](https://dblp.org/rec/conf/www/0001VDMCKR18)
+- 2018: [Clustering Validity.](https://dblp.org/rec/reference/db/Vazirgiannis18)
+- 2018: [Community-preserving anonymization of graphs.](https://dblp.org/rec/journals/kais/RousseauCV18) [metadata conflict retained]
+- 2018: [DiffuGreedy: An Influence Maximization Algorithm Based on Diffusion Cascades.](https://dblp.org/rec/conf/complexnetworks/PanagopoulosMV18)
+- 2018: [Enhancing Graph Kernels via Successive Embeddings.](https://dblp.org/rec/conf/cikm/NikolentzosV18)
+- 2018: [Error-space representations for multi-dimensional data streams with temporal dependence](https://doi.org/10.1007/s10044-018-0739-7) [metadata conflict retained]
+- 2018: [Fusing Document, Collection and Label Graph-based Representations with Word Embeddings for Text Classification.](https://dblp.org/rec/conf/textgraphs/SkianisMV18)
+- 2018: [GraKeL: A Graph Kernel Library in Python](https://doi.org/10.48550/arxiv.1806.02193)
+- 2018: [GraKeL: A Graph Kernel Library in Python.](https://dblp.org/rec/journals/corr/abs-1806-02193)
+- 2018: [GraphRep: Boosting Text Mining, NLP and Information Retrieval with Graphs.](https://dblp.org/rec/conf/cikm/VazirgiannisMN18)
+- 2018: [Kernel Graph Convolutional Neural Networks.](https://dblp.org/rec/conf/icann/NikolentzosMTSV18)
+- 2018: [Learning Structural Node Representations on Directed Graphs.](https://dblp.org/rec/conf/complexnetworks/SteenfattNVZ18)
+- 2018: [MATI: An efficient algorithm for influence maximization in social networks](https://doi.org/10.1371/journal.pone.0206318)
+- 2018: [Message Passing Graph Kernels.](https://dblp.org/rec/journals/corr/abs-1808-02510)
+- 2018: [Orthogonal Matching Pursuit for Text Classification.](https://dblp.org/rec/conf/aclnut/SkianisTV18)
+- 2018: [Orthogonal Matching Pursuit for Text Classification.](https://dblp.org/rec/journals/corr/abs-1807-04715)
+- 2018: [Perturb and Combine to Identify Influential Spreaders in Real-World Networks.](https://dblp.org/rec/journals/corr/abs-1807-09586)
+- 2018: [Predictive Maintenance in Aviation: Failure Prediction from Post-Flight Reports.](https://dblp.org/rec/conf/icde/KorvesisBV18)
+- 2018: [Scalable graph-based individual named entity identification](https://doi.org/10.48550/arxiv.1811.10547)
+- 2018: [Scalable graph-based individual named entity identification.](https://dblp.org/rec/journals/corr/abs-1811-10547)
+- 2018: [Unsupervised Abstractive Meeting Summarization with Multi-Sentence Compression and Budgeted Submodular Maximization.](https://dblp.org/rec/conf/acl/VazirgiannisTMS18)
+- 2018: [Unsupervised Abstractive Meeting Summarization with Multi-Sentence Compression and Budgeted Submodular Maximization.](https://dblp.org/rec/journals/corr/abs-1805-05271)
+- 2018: [Word Embeddings from Large-Scale Greek Web Content](https://doi.org/10.48550/arxiv.1810.06694)
+- 2018: [Word Embeddings from Large-Scale Greek Web Content.](https://dblp.org/rec/journals/corr/abs-1810-06694)
+- 2018: [k-Degree anonymity on directed networks](https://doi.org/10.1007/s10115-018-1251-5) [metadata conflict retained]
+- 2017: [Adaptive Submodular Influence Maximization with Myopic Feedback.](https://dblp.org/rec/journals/corr/SalhaTV17)
+- 2017: [Classifying Graphs as Images with Convolutional Neural Networks.](https://dblp.org/rec/journals/corr/abs-1708-02218)
+- 2017: [Combining Graph Degeneracy and Submodularity for Unsupervised Extractive Summarization.](https://dblp.org/rec/conf/emnlp/TixierMV17)
+- 2017: [Community-preserving anonymization of graphs](https://doi.org/10.1007/s10115-017-1064-y) [metadata conflict retained]
+- 2017: [Graph of Words: Boosting Text Mining Tasks with Graphs.](https://dblp.org/rec/conf/www/Vazirgiannis17)
+- 2017: [Graph-based Text Representations: Boosting Text Mining, NLP and Information Retrieval with Graphs](https://openalex.org/W3088286051)
+- 2017: [Introduction to Special Issue on Social Media Processing (TIST-SMP).](https://dblp.org/rec/journals/tist/BurtTVY17)
+- 2017: [K-Clique-Graphs for Dense Subgraph Discovery.](https://dblp.org/rec/conf/pkdd/NikolentzosMSV17)
+- 2017: [Kernel Graph Convolutional Neural Networks.](https://dblp.org/rec/journals/corr/abs-1710-10689)
+- 2017: [Matching Node Embeddings for Graph Similarity.](https://dblp.org/rec/conf/aaai/NikolentzosMV17)
+- 2017: [Multivariate Gaussian Document Representation from Word Embeddings for Text Categorization.](https://dblp.org/rec/conf/eacl/RousseauVNMS17)
+- 2017: [Real-Time Keyword Extraction from Conversations.](https://dblp.org/rec/conf/eacl/VazirgiannisTMN17)
+- 2017: [Sensitivity of Community Structure to Network Uncertainty.](https://dblp.org/rec/conf/sdm/MitriMV17)
+- 2017: [Session details: BigNet'17 Keynote Talk 3](https://openalex.org/W3137409991)
+- 2017: [Session details: BigNet'17 Session 2](https://openalex.org/W3138661336)
+- 2017: [Session details: BigNet'17: 2nd International Workshop on Big Network Analytics](https://openalex.org/W3138603492)
+- 2017: [Shortest-Path Graph Kernels for Document Similarity.](https://dblp.org/rec/conf/emnlp/NikolentzosMRSV17)
+- 2017: [Special focus on natural language processing and social computing.](https://dblp.org/rec/journals/chinaf/TangTV17)
+- 2016: [A Graph Degeneracy-based Approach to Keyword Extraction.](https://dblp.org/rec/conf/emnlp/TixierMV16)
+- 2016: [A k-core Decomposition Framework for Graph Clustering](https://doi.org/10.48550/arxiv.1607.02096)
+- 2016: [A k-core Decomposition Framework for Graph Clustering.](https://dblp.org/rec/journals/corr/GiatsidisMTDKTV16)
+- 2016: [BigNet 2016: First Workshop on Big Network Analytics.](https://dblp.org/rec/conf/cikm/TangCSTV016)
+- 2016: [Clustering Validity](https://doi.org/10.1007/978-1-4899-7993-3_616-2)
+- 2016: [Core Decomposition in Graphs: Concepts, Algorithms and Applications.](https://dblp.org/rec/conf/edbt/MalliarosPV16)
+- 2016: [GoWvis: A Web Application for Graph-of-Words-based Text Visualization and Summarization.](https://dblp.org/rec/conf/acl/TixierSV16)
+- 2016: [K-clique-graphs for Dense Subgraph Discovery.](https://dblp.org/rec/journals/corr/NikolentzosMSV16)
+- 2016: [Locating influential nodes in complex networks](https://doi.org/10.1038/srep19307)
+- 2016: [Regularizing Text Categorization with Clusters of Words.](https://dblp.org/rec/conf/emnlp/Skianis0V16)
+- 2016: [SpreadViz: Analytics and Visualization of Spreading Processes in Social Networks.](https://dblp.org/rec/conf/icdm/SkianisRMV16)
+- 2016: [Word Embeddings for the Construction Domain](https://doi.org/10.48550/arxiv.1610.09333)
+- 2016: [Word Embeddings for the Construction Domain.](https://dblp.org/rec/journals/corr/TixierVH16)

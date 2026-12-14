@@ -1,0 +1,700 @@
+# Kun Zhang
+
+Canonical PI: Kun Zhang.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://www.andrew.cmu.edu/user/kunz1/index.html](https://www.andrew.cmu.edu/user/kunz1/index.html).
+
+- 2026: [A Dialogue between Causal and Traditional Representation Learning: Toward Mutual Benefits in a Unified Formulation.](https://dblp.org/rec/journals/corr/abs-2605-21058) [native school attribution held]
+- 2026: [A General Representation-Based Approach to Multi-Source Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2604-23790) [metadata conflict retained]
+- 2026: [Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making.](https://dblp.org/rec/journals/corr/abs-2605-16054)
+- 2026: [Advancing Counterfactual Inference through Nonlinear Quantile Regression](https://doi.org/10.48550/arxiv.2306.05751) [metadata conflict retained]
+- 2026: [Advancing Counterfactual Prediction through Nonlinear Quantile Regression.](https://dblp.org/rec/journals/tmlr/XieHGLSZ26)
+- 2026: [Advancing Reasoning in Diffusion Language Models with Denoising Process Rewards.](https://dblp.org/rec/conf/acl/XieKSDCXZ26) [native school attribution held]
+- 2026: [Bandwidth enhancement of cellular polypropylene-based ferroelectret ultrasonic transducers via backing layer](https://doi.org/10.1016/j.sna.2026.118227)
+- 2026: [Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning](https://doi.org/10.48550/arxiv.2402.06223) [metadata conflict retained]
+- 2026: [Beyond Perplexity: A Behavioral Evaluation Framework for Deployment-Memory Claims in LLM Test-Time Training.](https://dblp.org/rec/journals/corr/abs-2607-00368) [native school attribution held]
+- 2026: [Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality](https://doi.org/10.1007/978-3-032-37592-6_5) [native school attribution held]
+- 2026: [CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?](https://dblp.org/rec/journals/corr/abs-2605-16679)
+- 2026: [Causal Discovery in the Era of Agents.](https://dblp.org/rec/journals/corr/abs-2606-23608) [native school attribution held]
+- 2026: [Causal Ensemble Agent: Hierarchical Causal Discovery with LLM-guided Expert Reweighting.](https://dblp.org/rec/journals/corr/abs-2606-10607) [native school attribution held]
+- 2026: [Causal Modeling of Selection in Evolution.](https://dblp.org/rec/journals/corr/abs-2606-05689)
+- 2026: [Causal Representation Learning from General Environments under Nonparametric Mixing.](https://dblp.org/rec/journals/corr/abs-2604-23800) [metadata conflict retained]
+- 2026: [Causal intervention with topology augmentation for node-level out-of-distribution generalization on graphs](https://doi.org/10.1016/j.patcog.2026.114616) [native school attribution held]
+- 2026: [Causal modeling reveals cell–cell communication dynamics in the tumor microenvironment during anti-PD-1 therapy in breast cancer patients](https://doi.org/10.1093/bib/bbag139) [native school attribution held]
+- 2026: [CausalEvolve: Towards Open-Ended Discovery with Causal Scratchpad.](https://dblp.org/rec/journals/corr/abs-2603-14575) [native school attribution held]
+- 2026: [CausalGame: Benchmarking Causal Thinking of LLM Agents in Games.](https://dblp.org/rec/journals/corr/abs-2607-04293)
+- 2026: [Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data](https://doi.org/10.48550/arxiv.2509.25800) [metadata conflict retained] [native school attribution held]
+- 2026: [Concept Concentration for Faithful Representation Intervention](https://doi.org/10.48550/arxiv.2505.18672) [metadata conflict retained]
+- 2026: [Continual Learning across multiple domains via a Dynamic Expandable and Mergeable Model](https://doi.org/10.1016/j.engappai.2026.114971) [native school attribution held]
+- 2026: [Controllable Video Generation with Provable Disentanglement](https://doi.org/10.48550/arxiv.2502.02690) [metadata conflict retained]
+- 2026: [DMG: Dual-Stream multiple instance learning network for hunting vulnerable smart contracts via adaptive granularity fusion](https://doi.org/10.1007/s10515-026-00687-w)
+- 2026: [Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models: Characterization and Learning.](https://dblp.org/rec/journals/corr/abs-2603-04780)
+- 2026: [Diverse Dictionary Learning.](https://dblp.org/rec/journals/corr/abs-2604-17568)
+- 2026: [Emerging Synergies in Causality and Deep Generative Models: A Survey.](https://dblp.org/rec/journals/tai/ZhouXHCHXWZYZ26) [metadata conflict retained]
+- 2026: [From Generalist to Specialist Representation.](https://dblp.org/rec/journals/corr/abs-2605-12733)
+- 2026: [From Reasoning Traces to Reusable Modules: Understanding Compositional Generalization in Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2606-18089) [native school attribution held]
+- 2026: [Higher Order Cumulants-Based Method for Direct and Efficient Causal Discovery.](https://dblp.org/rec/journals/tnn/ChenPHCHZ26) [metadata conflict retained]
+- 2026: [Horizontal and Vertical Federated Causal Structure Learning via Higher-order Cumulants.](https://dblp.org/rec/conf/aaai/ChenGPYCHZ26) [native school attribution held]
+- 2026: [Identifying Partially Observed Causal Models from Heterogeneous/Nonstationary Data](https://openalex.org/W7238587060)
+- 2026: [Identifying Weight-Variant Latent Causal Models.](https://dblp.org/rec/journals/jmlr/LiuZGGHHZS26)
+- 2026: [Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis](https://doi.org/10.48550/arxiv.2501.12500) [metadata conflict retained] [native school attribution held]
+- 2026: [Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling.](https://dblp.org/rec/journals/corr/abs-2607-04409)
+- 2026: [Local Causal Structure Learning in the Presence of Latent Variables and Selection Bias.](https://dblp.org/rec/journals/corr/abs-2607-19866) [native school attribution held]
+- 2026: [Local Covariate Selection for Average Causal Effect Estimation without Pretreatment and Causal Sufficiency Assumptions.](https://dblp.org/rec/journals/corr/abs-2605-21548) [native school attribution held]
+- 2026: [Mechanistic Interpretability Should Prioritize Feature Consistency in Sparse Autoencoders.](https://dblp.org/rec/conf/acl/SongMZKTDSZ26)
+- 2026: [Mirage2Matter: A Physically Grounded Gaussian World Model from Video.](https://dblp.org/rec/journals/corr/abs-2602-00096)
+- 2026: [MoRe: Modular Representations for Principled Continual Representation Learning on Sequential Data.](https://dblp.org/rec/journals/corr/abs-2605-14364) [native school attribution held]
+- 2026: [MoVA: Learning Asymmetric Dual Projections for Modular Long Video-Text Alignment.](https://dblp.org/rec/journals/corr/abs-2607-00858)
+- 2026: [MoVA: Learning Asymmetric Dual Projections for Modular Long Video–Text Alignment](https://doi.org/10.1007/978-3-032-37044-0_21) [native school attribution held]
+- 2026: [Multimodal LLMs under Pairwise Modalities.](https://dblp.org/rec/journals/corr/abs-2605-21059) [native school attribution held]
+- 2026: [On the Recoverability of Causal Relations from Bulk Gene Expression Data.](https://dblp.org/rec/journals/corr/abs-2606-00568)
+- 2026: [On the Thinking-Language Modeling Gap in Large Language Models](https://doi.org/10.48550/arxiv.2505.12896) [metadata conflict retained]
+- 2026: [PI-TransUNet: A Physics-Informed TransUNet Model for Steel Plate Defect Detection in Electromagnetic Tomography](https://doi.org/10.1007/s10921-026-01446-3)
+- 2026: [ParamMem: Augmenting Language Agents with Parametric Reflective Memory.](https://dblp.org/rec/journals/corr/abs-2602-23320)
+- 2026: [PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits](https://doi.org/10.48550/arxiv.2509.11362) [metadata conflict retained] [native school attribution held]
+- 2026: [Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data.](https://dblp.org/rec/journals/corr/abs-2607-11883)
+- 2026: [Revisiting Differentiable Structure Learning: Inconsistency of L1 Penalty and Beyond.](https://dblp.org/rec/conf/aaai/JinNZH26) [native school attribution held]
+- 2026: [RoadVGGT: Road-Structure-Aware Feed-Forward Road Surface Reconstruction.](https://dblp.org/rec/journals/corr/abs-2607-23758)
+- 2026: [SEDGE: Structural Extrapolated Data Generation.](https://dblp.org/rec/journals/corr/abs-2604-02482)
+- 2026: [Score-Based Causal Discovery of Latent Variable Causal Models.](https://dblp.org/rec/journals/corr/abs-2605-20396) [metadata conflict retained]
+- 2026: [Score-based Greedy Search for Structure Identification of Partially Observed Linear Causal Models](https://doi.org/10.48550/arxiv.2510.04378) [metadata conflict retained]
+- 2026: [Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens](https://doi.org/10.48550/arxiv.2510.08222) [metadata conflict retained]
+- 2026: [Text Embedding as Treatment: A Meta Causal Approach for Robust Sentiment Classification.](https://dblp.org/rec/conf/acl/ChengZLLWCGZ26) [native school attribution held]
+- 2026: [The Power of Order: Fooling LLMs with Adversarial Table Permutations.](https://dblp.org/rec/journals/corr/abs-2605-00445)
+- 2026: [Treatment Responder Classification with Abstention](https://openalex.org/W7238692225)
+- 2026: [Unsupervised Synthetic Image Attribution: Alignment and Disentanglement.](https://dblp.org/rec/journals/corr/abs-2601-22663)
+- 2026: [World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry.](https://dblp.org/rec/journals/corr/abs-2604-01985)
+- 2026: [scDRP: disentangled representation learning for predicting single-cell responses to perturbations and estimating individual treatment effects](https://doi.org/10.1093/bib/bbag482)
+- 2025: [A Conditional Independence Test in the Presence of Discretization](https://doi.org/10.48550/arxiv.2404.17644) [native school attribution held]
+- 2025: [A General Representation-Based Approach to Multi-Source Domain Adaptation](https://doi.org/10.48550/arxiv.2604.23790) [metadata conflict retained]
+- 2025: [A General Representation-Based Approach to Multi-Source Domain Adaptation.](https://dblp.org/rec/conf/icml/Ng0000025)
+- 2025: [A Robust Method to Discover Causal or Anticausal Relation.](https://dblp.org/rec/conf/iclr/YaoZHGZL25)
+- 2025: [A Sample Efficient Conditional Independence Test in the Presence of Discretization.](https://dblp.org/rec/conf/icml/Sun0DLLQ025)
+- 2025: [A Sample Efficient Conditional Independence Test in the Presence of Discretization.](https://dblp.org/rec/journals/corr/abs-2506-08747)
+- 2025: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery](https://doi.org/10.48550/arxiv.2410.06407) [metadata conflict retained] [native school attribution held]
+- 2025: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery.](https://dblp.org/rec/conf/iclr/LinHLDN0GMH25)
+- 2025: [AFR: An image-aided diagnostic approach for ulcerative colitis](https://doi.org/10.1016/j.bspc.2025.107542)
+- 2025: [Algorithmic Fairness amid Social Determinants: Reflection, Characterization, and Approach.](https://dblp.org/rec/journals/corr/abs-2508-08337)
+- 2025: [Alignclip: navigating the misalignments for robust vision-language generalization.](https://dblp.org/rec/journals/ml/HanLSLHGZL25) [native school attribution held]
+- 2025: [Alzheimer’s disease digital biomarkers multidimensional landscape and AI model scoping review](https://doi.org/10.1038/s41746-025-01640-z)
+- 2025: [Analytic DAG Constraints for Differentiable DAG Learning.](https://dblp.org/rec/conf/iclr/0008NGLGHZHS25)
+- 2025: [Analytic DAG Constraints for Differentiable DAG Learning.](https://dblp.org/rec/journals/corr/abs-2503-19218)
+- 2025: [Beyond the Black Box: Identifiable Interpretation and Control in Generative Models via Causal Minimality.](https://dblp.org/rec/journals/corr/abs-2512-10720)
+- 2025: [Can Large Language Models Help Experimental Design for Causal Discovery?](https://dblp.org/rec/journals/corr/abs-2503-01139)
+- 2025: [Causal Discovery and Counterfactual Reasoning to Optimize Persuasive Dialogue Policies.](https://dblp.org/rec/journals/corr/abs-2503-16544)
+- 2025: [Causal Graph Transformer for Treatment Effect Estimation Under Unknown Interference.](https://dblp.org/rec/conf/iclr/WuQC0X0025)
+- 2025: [Causal Representation Learning from General Environments under Nonparametric Mixing](https://doi.org/10.48550/arxiv.2604.23800) [metadata conflict retained] [native school attribution held]
+- 2025: [Causal Representation Learning from General Environments under Nonparametric Mixing.](https://dblp.org/rec/conf/aistats/NgXDSZ25)
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations](https://doi.org/10.48550/arxiv.2411.06518) [metadata conflict retained]
+- 2025: [Causal Representation Learning from Multimodal Biomedical Observations.](https://dblp.org/rec/conf/iclr/SunK0LL0ZZYSSXZ25) [native school attribution held]
+- 2025: [Causal evidence for the primordiality of colours in trans-Neptunian objects](https://doi.org/10.1093/mnrasl/slaf089) [native school attribution held]
+- 2025: [CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations](https://doi.org/10.52202/085713-0130) [native school attribution held]
+- 2025: [CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations.](https://dblp.org/rec/conf/nips/ChenDZLSLZ25)
+- 2025: [CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations.](https://dblp.org/rec/journals/corr/abs-2510-14049)
+- 2025: [Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data.](https://dblp.org/rec/journals/corr/abs-2509-25800) [metadata conflict retained]
+- 2025: [Classifying Treatment Responders: Bounds and Algorithms.](https://dblp.org/rec/conf/kdd/WuLZKZ25) [native school attribution held]
+- 2025: [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://doi.org/10.1609/aaai.v39i21.34362) [native school attribution held]
+- 2025: [Controllable Video Generation with Provable Disentanglement.](https://dblp.org/rec/journals/corr/abs-2502-02690) [metadata conflict retained]
+- 2025: [DPWE: Unified NER Model Based on Dependency Parsing and Word-Word Label Expansion](https://doi.org/10.1109/ialp68296.2024.11156311)
+- 2025: [Detecting Generated Images by Fitting Natural Image Distributions](https://doi.org/10.52202/085713-1052) [native school attribution held]
+- 2025: [Detecting Generated Images by Fitting Natural Image Distributions.](https://dblp.org/rec/conf/nips/ZhangNTGZH25)
+- 2025: [Detecting Generated Images by Fitting Natural Image Distributions.](https://dblp.org/rec/journals/corr/abs-2511-01293)
+- 2025: [Differentiable Causal Discovery For Latent Hierarchical Causal Models](https://doi.org/10.48550/arxiv.2411.19556) [metadata conflict retained] [native school attribution held]
+- 2025: [Differentiable Causal Discovery for Latent Hierarchical Causal Models.](https://dblp.org/rec/conf/iclr/PrashantN0H25)
+- 2025: [Does Representation Intervention Really Identify Desired Concepts and Elicit Alignment?](https://dblp.org/rec/journals/corr/abs-2505-18672) [metadata conflict retained]
+- 2025: [Dynamic Expansion Diffusion Learning for Lifelong Generative Modelling](https://doi.org/10.1609/aaai.v39i21.34363) [native school attribution held]
+- 2025: [Emerging Synergies in Causality and Deep Generative Models: A Survey](https://doi.org/10.1109/tai.2025.3646958) [metadata conflict retained]
+- 2025: [Empowering LLMs with Logical Reasoning: A Comprehensive Survey.](https://dblp.org/rec/conf/ijcai/ChengLLRZL25) [native school attribution held]
+- 2025: [Empowering LLMs with Logical Reasoning: A Comprehensive Survey.](https://dblp.org/rec/journals/corr/abs-2502-15652)
+- 2025: [Extracting Rare Dependence Patterns via Adaptive Sample Reweighting.](https://dblp.org/rec/conf/icml/LiXW0PG025)
+- 2025: [Fairness on Principal Stratum: A New Perspective on Counterfactual Fairness.](https://dblp.org/rec/conf/icml/Li0JFLG025)
+- 2025: [Flow: A Modular Approach to Automated Agentic Workflow Generation.](https://dblp.org/rec/journals/corr/abs-2501-07834) [metadata conflict retained]
+- 2025: [Flow: Modularized Agentic Workflow Automation](https://doi.org/10.48550/arxiv.2501.07834) [metadata conflict retained] [native school attribution held]
+- 2025: [Flow: Modularized Agentic Workflow Automation.](https://dblp.org/rec/conf/iclr/NiuSLS00L25)
+- 2025: [Gene Regulatory Network Inference in the Presence of Selection Bias and Latent Confounders](https://doi.org/10.52202/085713-0633) [native school attribution held]
+- 2025: [Gene Regulatory Network Inference in the Presence of Selection Bias and Latent Confounders.](https://dblp.org/rec/conf/nips/LuoDLGSZ25)
+- 2025: [Gene Regulatory Network Inference in the Presence of Selection Bias and Latent Confounders.](https://dblp.org/rec/journals/corr/abs-2501-10124)
+- 2025: [Generative Framework for Personalized Persuasion: Inferring Causal, Counterfactual, and Latent Knowledge.](https://dblp.org/rec/conf/um/ZengLSDIS025)
+- 2025: [Generative Framework for Personalized Persuasion: Inferring Causal, Counterfactual, and Latent Knowledge.](https://dblp.org/rec/journals/corr/abs-2504-13904)
+- 2025: [HALO: hierarchical causal modeling for single cell multi-omics data](https://doi.org/10.1038/s41467-025-63921-1)
+- 2025: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization.](https://dblp.org/rec/journals/tmm/ZhouHCHZLYZ25) [metadata conflict retained]
+- 2025: [Higher Order Cumulants-Based Method for Direct and Efficient Causal Discovery](https://doi.org/10.1109/tnnls.2025.3622148) [metadata conflict retained] [native school attribution held]
+- 2025: [Higher-Order Causal Structure Learning with Additive Models.](https://dblp.org/rec/journals/corr/abs-2511-03831) [native school attribution held]
+- 2025: [Horizontal and Vertical Federated Causal Structure Learning via Higher-order Cumulants.](https://dblp.org/rec/journals/corr/abs-2507-06888)
+- 2025: [How AI Empowers Management Research? – A Discussion Based on Domain-Specific Large Models](https://doi.org/10.5465/amproc.2025.14436abstract)
+- 2025: [Identification of Causal Direction under an Arbitrary Number of Latent Confounders.](https://dblp.org/rec/journals/corr/abs-2510-22711)
+- 2025: [Identification of Intermittent Temporal Latent Process.](https://dblp.org/rec/conf/iclr/Li000H25)
+- 2025: [Identification of Latent Confounders via Investigating the Tensor Ranks of the Nonlinear Observations.](https://dblp.org/rec/conf/icml/0002X0QHC025)
+- 2025: [Identification of Nonparametric Dynamic Causal Structure and Latent Process in Climate System.](https://dblp.org/rec/journals/corr/abs-2501-12500) [metadata conflict retained]
+- 2025: [Identifying Semantic Component for Robust Molecular Property Prediction.](https://dblp.org/rec/journals/pami/LiXCYYHCZ25)
+- 2025: [Infant Cry Detection Using Causal Temporal Representation.](https://dblp.org/rec/conf/icassp/0002LGLABETJ0A25) [native school attribution held]
+- 2025: [Infant Cry Detection Using Causal Temporal Representation.](https://dblp.org/rec/journals/corr/abs-2503-06247)
+- 2025: [LLM Interpretability with Identifiable Temporal-Instantaneous Representation](https://doi.org/10.52202/085713-3472) [native school attribution held]
+- 2025: [LLM Interpretability with Identifiable Temporal-Instantaneous Representation.](https://dblp.org/rec/conf/nips/SongSLZZ25)
+- 2025: [LLM Interpretability with Identifiable Temporal-Instantaneous Representation.](https://dblp.org/rec/journals/corr/abs-2509-23323)
+- 2025: [Latent Covariate Shift: Unlocking Partial Identifiability for Multi-Source Domain Adaptation](https://doi.org/10.48550/arxiv.2208.14161) [metadata conflict retained]
+- 2025: [Latent Covariate Shift: Unlocking Partial Identifiability for Multi-Source Domain Adaptation.](https://dblp.org/rec/journals/tmlr/00020GGHH0S25)
+- 2025: [Latent Variable Causal Discovery under Selection Bias.](https://dblp.org/rec/conf/icml/DaiQNDS025)
+- 2025: [Latent Variable Causal Discovery under Selection Bias.](https://dblp.org/rec/journals/corr/abs-2512-11219)
+- 2025: [Learning Counterfactual Outcomes Under Rank Preservation](https://doi.org/10.52202/085713-4955) [native school attribution held]
+- 2025: [Learning Counterfactual Outcomes Under Rank Preservation.](https://dblp.org/rec/conf/nips/WuLZZCLGZ25)
+- 2025: [Learning Counterfactual Outcomes Under Rank Preservation.](https://dblp.org/rec/journals/corr/abs-2502-06398)
+- 2025: [Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals.](https://dblp.org/rec/conf/www/CaiJZ0CCS0H025) [native school attribution held]
+- 2025: [Learning Efficient and Generalizable Graph Retriever for Knowledge-Graph Question Answering.](https://dblp.org/rec/journals/corr/abs-2506-09645)
+- 2025: [Learning Graph Invariance by Harnessing Spuriosity.](https://dblp.org/rec/conf/iclr/Yao0HLZS25)
+- 2025: [Learning Hidden Causal Factors from Psychometrics Data Using Distributional Information.](https://dblp.org/rec/conf/cogsci/LegaspiDZSIS025)
+- 2025: [Learning Vision and Language Concepts for Controllable Image Generation.](https://dblp.org/rec/conf/icml/XieK00X0025)
+- 2025: [Learning by Analogy: A Causal Framework for Composition Generalization.](https://dblp.org/rec/journals/corr/abs-2512-10669) [native school attribution held]
+- 2025: [Long-Term Fairness Inquiries and Pursuits in Machine Learning: A Survey of Notions, Methods, and Challenges](https://doi.org/10.48550/arxiv.2406.06736) [metadata conflict retained] [native school attribution held]
+- 2025: [Long-Term Fairness Inquiries and Pursuits in Machine Learning: A Survey of Notions, Methods, and Challenges.](https://dblp.org/rec/journals/tmlr/GoharTWZSLC25)
+- 2025: [MixAR: Mixture Autoregressive Image Generation](https://doi.org/10.48550/arxiv.2511.12181) [native school attribution held]
+- 2025: [Multi-attribute fusion generation via text-to-image customization](https://doi.org/10.1117/12.3057935)
+- 2025: [Noisy Test-Time Adaptation in Vision-Language Models.](https://dblp.org/rec/conf/iclr/CaoZZLLZH25)
+- 2025: [Noisy Test-Time Adaptation in Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2502-14604) [native school attribution held]
+- 2025: [Nonparametric Factor Analysis and Beyond.](https://dblp.org/rec/conf/aistats/ZhengLYHZ25)
+- 2025: [Nonparametric Factor Analysis and Beyond.](https://dblp.org/rec/journals/corr/abs-2503-16865) [native school attribution held]
+- 2025: [Nonparametric Identification of Latent Concepts.](https://dblp.org/rec/conf/icml/0001X025)
+- 2025: [Nonparametric Identification of Latent Concepts.](https://dblp.org/rec/journals/corr/abs-2510-00136)
+- 2025: [OCRT: Boosting Foundation Models in the Open World with Object-Concept-Relation Triad.](https://dblp.org/rec/conf/cvpr/TangYCZ0Z25) [native school attribution held]
+- 2025: [OCRT: Boosting Foundation Models in the Open World with Object-Concept-Relation Triad.](https://dblp.org/rec/journals/corr/abs-2503-18695)
+- 2025: [Offline model-based reinforcement learning with causal structured world models.](https://dblp.org/rec/journals/fcsc/ZhuTCZY25)
+- 2025: [On the Identification of Temporal Causal Representation with Instantaneous Dependence.](https://dblp.org/rec/conf/iclr/0001SZCSG0025)
+- 2025: [On the Identification of Temporally Causal Representation with Instantaneous Dependence](https://doi.org/10.48550/arxiv.2405.15325) [metadata conflict retained]
+- 2025: [On the Thinking-Language Modeling Gap in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2505-12896) [metadata conflict retained] [native school attribution held]
+- 2025: [Online Time Series Forecasting with Theoretical Guarantees](https://doi.org/10.52202/085713-4480) [native school attribution held]
+- 2025: [Online Time Series Forecasting with Theoretical Guarantees.](https://dblp.org/rec/conf/nips/LiZFMFCHCZ25)
+- 2025: [Online Time Series Forecasting with Theoretical Guarantees.](https://dblp.org/rec/journals/corr/abs-2510-18281)
+- 2025: [Permutation-Based Rank Test in the Presence of Discretization and Application in Causal Discovery with Mixed Data.](https://dblp.org/rec/journals/corr/abs-2501-18990)
+- 2025: [Permutation-based Rank Test in the Presence of Discretization and Application in Causal Discovery with Mixed Data.](https://dblp.org/rec/conf/icml/DongNSDHFSQ025)
+- 2025: [PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits.](https://dblp.org/rec/journals/corr/abs-2509-11362) [metadata conflict retained]
+- 2025: [Photocatalytic and straightforward olefination of alkyl aldehydes with alkynylphosphonates enabled by Cu(i)-photosensitizers](https://doi.org/10.1039/d4cc06771a)
+- 2025: [Position: Mechanistic Interpretability Should Prioritize Feature Consistency in SAEs.](https://dblp.org/rec/journals/corr/abs-2505-20254)
+- 2025: [Practical Kernel Selection for Kernel-based Conditional Independence Test](https://doi.org/10.52202/085713-1650) [native school attribution held]
+- 2025: [Practical Kernel Selection for Kernel-based Conditional Independence Test.](https://dblp.org/rec/conf/nips/WangGHBHZL25)
+- 2025: [Prompting Fairness: Integrating Causality to Debias Large Language Models](https://doi.org/10.48550/arxiv.2403.08743) [metadata conflict retained] [native school attribution held]
+- 2025: [Prompting Fairness: Integrating Causality to Debias Large Language Models.](https://dblp.org/rec/conf/iclr/Li0LSZLL25)
+- 2025: [ProtoGS: Efficient and High-Quality Rendering with 3D Gaussian Prototypes.](https://dblp.org/rec/journals/corr/abs-2503-17486)
+- 2025: [Reflection-Window Decoding: Text Generation with Selective Refinement.](https://dblp.org/rec/conf/icml/0002CSLD00S025)
+- 2025: [Reflection-Window Decoding: Text Generation with Selective Refinement.](https://dblp.org/rec/journals/corr/abs-2502-03678)
+- 2025: [Research on Power Material Inspection Scheduling Method Based on Reinforcement Learning](https://doi.org/10.1109/icpst65050.2025.11088995)
+- 2025: [Research on integrated positioning and monitoring system of roadheader based on inertial navigation /laser perception](https://doi.org/10.1016/j.measurement.2025.116718)
+- 2025: [Scalable integration and prediction of unpaired single-cell and spatial multi-omics via regularized disentanglement](https://doi.org/10.1101/2025.11.25.689803) [native school attribution held]
+- 2025: [Score-based Greedy Search for Structure Identification of Partially Observed Linear Causal Models.](https://dblp.org/rec/journals/corr/abs-2510-04378) [metadata conflict retained] [native school attribution held]
+- 2025: [Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens.](https://dblp.org/rec/journals/corr/abs-2510-08222) [metadata conflict retained]
+- 2025: [Should Bias Always be Eliminated? A Principled Framework to Use Data Bias for OOD Generation.](https://dblp.org/rec/journals/corr/abs-2507-17001) [metadata conflict retained]
+- 2025: [Should Bias be Eliminated? A General Framework to Use Bias for OOD Generalization](https://doi.org/10.48550/arxiv.2507.17001) [metadata conflict retained]
+- 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees.](https://dblp.org/rec/conf/cvpr/XieL0Y0X0Z25)
+- 2025: [SmartCLIP: Modular Vision-language Alignment with Identification Guarantees.](https://dblp.org/rec/journals/corr/abs-2507-22264) [native school attribution held]
+- 2025: [Step-Aware Policy Optimization for Reasoning in Diffusion Large Language Models.](https://dblp.org/rec/journals/corr/abs-2510-01544)
+- 2025: [Synergy Between Sufficient Changes and Sparse Mixing Procedure for Disentangled Representation Learning.](https://dblp.org/rec/conf/iclr/0001F0NX0DCZ25)
+- 2025: [Synergy Between Sufficient Changes and Sparse Mixing Procedure for Disentangled Representation Learning.](https://dblp.org/rec/journals/corr/abs-2503-00639) [native school attribution held]
+- 2025: [The Third Pillar of Causal Analysis? A Measurement Perspective on Causal Representations.](https://dblp.org/rec/journals/corr/abs-2505-17708)
+- 2025: [The third pillar of causal analysis? A measurement perspective on causal representations](https://doi.org/10.52202/085713-1444) [native school attribution held]
+- 2025: [The third pillar of causal analysis? A measurement perspective on causal representations.](https://dblp.org/rec/conf/nips/YaoHCZL25)
+- 2025: [Thought Communication in Multiagent Collaboration](https://doi.org/10.52202/085713-4113) [native school attribution held]
+- 2025: [Thought Communication in Multiagent Collaboration.](https://dblp.org/rec/conf/nips/ZhengZLXGZZ25)
+- 2025: [Thought Communication in Multiagent Collaboration.](https://dblp.org/rec/journals/corr/abs-2510-20733)
+- 2025: [Towards Accurate Time Series Forecasting via Implicit Decoding](https://doi.org/10.52202/085713-0337) [native school attribution held]
+- 2025: [Towards Accurate Time Series Forecasting via Implicit Decoding.](https://dblp.org/rec/conf/nips/LiLWLPLGZG25)
+- 2025: [Towards Identifiability of Hierarchical Temporal Causal Representation Learning](https://doi.org/10.52202/085713-0662) [native school attribution held]
+- 2025: [Towards Identifiability of Hierarchical Temporal Causal Representation Learning.](https://dblp.org/rec/conf/nips/LiFHSCSCZ25)
+- 2025: [Towards Identifiability of Hierarchical Temporal Causal Representation Learning.](https://dblp.org/rec/journals/corr/abs-2510-18310)
+- 2025: [Towards Self-Refinement of Vision-Language Models with Triangular Consistency](https://doi.org/10.52202/085713-0862) [native school attribution held]
+- 2025: [Towards Self-Refinement of Vision-Language Models with Triangular Consistency.](https://dblp.org/rec/conf/nips/DengCGKLTZ25)
+- 2025: [Towards Self-Refinement of Vision-Language Models with Triangular Consistency.](https://dblp.org/rec/journals/corr/abs-2510-10487)
+- 2025: [Towards Understanding Extrapolation: a Causal Lens.](https://dblp.org/rec/journals/corr/abs-2501-09163)
+- 2025: [Type Information-Assisted Self-Supervised Knowledge Graph Denoising.](https://dblp.org/rec/conf/aistats/SunZDDZ25)
+- 2025: [Type Information-Assisted Self-Supervised Knowledge Graph Denoising.](https://dblp.org/rec/journals/corr/abs-2503-09916)
+- 2025: [When Selection Meets Intervention: Additional Complexities in Causal Discovery.](https://dblp.org/rec/conf/iclr/DaiNS0LDSZ25)
+- 2025: [When Selection Meets Intervention: Additional Complexities in Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2503-07302)
+- 2025: [scDRP: Disentangled representation learning for predicting single-cell responses to perturbations and estimating individual treatment effects](https://doi.org/10.1101/2025.11.21.689783) [native school attribution held]
+- 2024: [A Covariance Adaptive Student’s t-Based Kalman Filter](https://doi.org/10.1007/s00034-024-02960-3)
+- 2024: [A Custom GAN-Based Robust Algorithm for Medical Image Watermarking](https://doi.org/10.1007/978-3-031-53305-1_33)
+- 2024: [A Randomized Controlled Trial on Anonymizing Reviewers to Each Other in Peer Review Discussions.](https://dblp.org/rec/journals/corr/abs-2403-01015)
+- 2024: [A Skewness-Based Criterion for Addressing Heteroscedastic Noise in Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2410-06407) [metadata conflict retained]
+- 2024: [A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables](https://doi.org/10.48550/arxiv.2312.11001) [metadata conflict retained] [native school attribution held]
+- 2024: [A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables.](https://dblp.org/rec/conf/iclr/DongHNSZJLS024)
+- 2024: [ACAMDA: Improving Data Efficiency in Reinforcement Learning through Guided Counterfactual Data Augmentation.](https://dblp.org/rec/conf/aaai/SunWHLFS024) [native school attribution held]
+- 2024: [Ada-FFL: Adaptive computing fairness federated learning.](https://dblp.org/rec/journals/caaitrit/CongQZFGST24) [metadata conflict retained]
+- 2024: [Adjusting Pretrained Backbones for Performativity.](https://dblp.org/rec/journals/corr/abs-2410-04499) [native school attribution held]
+- 2024: [CT4D: Consistent Text-to-4D Generation with Animatable Meshes.](https://dblp.org/rec/journals/corr/abs-2408-08342)
+- 2024: [CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process.](https://dblp.org/rec/conf/icml/0002SCSSYL024)
+- 2024: [CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process.](https://dblp.org/rec/journals/corr/abs-2401-14535) [native school attribution held]
+- 2024: [Calibration-then-Calculation: A Variance Reduced Metric Framework in Deep Click-Through Rate Prediction Models.](https://dblp.org/rec/journals/corr/abs-2401-16692) [native school attribution held]
+- 2024: [Causal Discovery in Linear Models with Unobserved Variables and Measurement Error.](https://dblp.org/rec/journals/corr/abs-2407-19426)
+- 2024: [Causal Representation Learning from Multimodal Biological Observations.](https://dblp.org/rec/journals/corr/abs-2411-06518) [metadata conflict retained]
+- 2024: [Causal Representation Learning from Multiple Distributions: A General Setting.](https://dblp.org/rec/conf/icml/0001XNZ24)
+- 2024: [Causal Representation Learning from Multiple Distributions: A General Setting.](https://dblp.org/rec/journals/corr/abs-2402-05052)
+- 2024: [Causal Structure Recovery with Latent Variables under Milder Distributional and Graphical Assumptions.](https://dblp.org/rec/conf/iclr/LiZL24)
+- 2024: [Causal Temporal Representation Learning with Nonstationary Sparse Transition](https://doi.org/10.52202/079017-2453)
+- 2024: [Causal Temporal Representation Learning with Nonstationary Sparse Transition.](https://dblp.org/rec/conf/nips/Song000FDZ24)
+- 2024: [Causal Temporal Representation Learning with Nonstationary Sparse Transition.](https://dblp.org/rec/journals/corr/abs-2409-03142)
+- 2024: [Causal-learn: Causal Discovery in Python](https://doi.org/10.48550/arxiv.2307.16405) [metadata conflict retained] [native school attribution held]
+- 2024: [Causal-learn: Causal Discovery in Python.](https://dblp.org/rec/journals/jmlr/ZhengH0RGCSS024)
+- 2024: [Causality for Large Language Models.](https://dblp.org/rec/journals/corr/abs-2410-15319) [native school attribution held]
+- 2024: [Cloud Atlas: Efficient Fault Localization for Cloud Systems using Language Models and Causal Insight.](https://dblp.org/rec/journals/corr/abs-2407-08694)
+- 2024: [Confidence Matters: Revisiting Intrinsic Self-Correction Capabilities of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2402-12563) [native school attribution held]
+- 2024: [Continual Learning of Nonlinear Independent Representations.](https://dblp.org/rec/journals/corr/abs-2408-05788)
+- 2024: [Correlations among positive psychological capital, research motivation, and research ability by master's degree nursing students: A structural equation modeling](https://doi.org/10.1016/j.nedt.2024.106218)
+- 2024: [Counterfactual Generation with Identifiability Guarantees.](https://dblp.org/rec/journals/corr/abs-2402-15309)
+- 2024: [Counterfactual Reasoning Using Predicted Latent Personality Dimensions for Optimizing Persuasion Outcome.](https://dblp.org/rec/conf/persuasive/ZengLSDISZ24)
+- 2024: [Counterfactual Reasoning Using Predicted Latent Personality Dimensions for Optimizing Persuasion Outcome.](https://dblp.org/rec/journals/corr/abs-2404-13792)
+- 2024: [Delving Into Important Samples of Semi-Supervised Old Photo Restoration: A New Dataset and Method.](https://dblp.org/rec/journals/tmm/CaiZXXZH24)
+- 2024: [Design and application of coal gangue sorting system based on deep learning](https://doi.org/10.1038/s41598-024-67323-z)
+- 2024: [Detecting and Identifying Selection Structure in Sequential Data.](https://dblp.org/rec/conf/icml/ZhengTQS024)
+- 2024: [Detecting and Identifying Selection Structure in Sequential Data.](https://dblp.org/rec/journals/corr/abs-2407-00529)
+- 2024: [Detection Method of Abnormal Operation State of Power Metering Equipment Based on Extended Kalman Filter](https://doi.org/10.1109/icpre62586.2024.10768502)
+- 2024: [Differentiable Causal Discovery For Latent Hierarchical Causal Models.](https://dblp.org/rec/journals/corr/abs-2411-19556) [metadata conflict retained]
+- 2024: [Discovering and Reasoning of Causality in the Hidden World with Large Language Models](https://doi.org/10.48550/arxiv.2402.03941) [metadata conflict retained] [native school attribution held]
+- 2024: [Discovery of the Hidden World with Large Language Models](https://doi.org/10.52202/079017-3249)
+- 2024: [Discovery of the Hidden World with Large Language Models.](https://dblp.org/rec/conf/nips/LiuCLGCHZ24)
+- 2024: [Discovery of the Hidden World with Large Language Models.](https://dblp.org/rec/journals/corr/abs-2402-03941) [metadata conflict retained]
+- 2024: [Empowering Graph Invariance Learning with Deep Spurious Infomax.](https://dblp.org/rec/conf/icml/Yao0C0S024)
+- 2024: [Empowering Graph Invariance Learning with Deep Spurious Infomax.](https://dblp.org/rec/journals/corr/abs-2407-11083) [native school attribution held]
+- 2024: [Enhancing Learning Efficiency: Strategies for High School and College Students](https://doi.org/10.54097/srf4xq35)
+- 2024: [Explainable Recommender With Geometric Information Bottleneck.](https://dblp.org/rec/journals/tkde/YanGWZH24)
+- 2024: [Federated Causal Discovery from Heterogeneous Data.](https://dblp.org/rec/conf/iclr/LiNLH0L0024)
+- 2024: [Federated Causal Discovery from Heterogeneous Data.](https://dblp.org/rec/journals/corr/abs-2402-13241)
+- 2024: [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals.](https://dblp.org/rec/journals/corr/abs-2405-16083) [native school attribution held]
+- 2024: [Fully Deformable Network for Multiview Face Image Synthesis.](https://dblp.org/rec/journals/tnn/XuLLXHZ24) [metadata conflict retained]
+- 2024: [Functional linear non-Gaussian acyclic model for causal discovery](https://doi.org/10.1007/s41237-024-00226-5) [native school attribution held]
+- 2024: [Gene Regulatory Network Inference in the Presence of Dropouts: a Causal View.](https://dblp.org/rec/conf/iclr/DaiNLSS024)
+- 2024: [Gene Regulatory Network Inference in the Presence of Dropouts: a Causal View.](https://dblp.org/rec/journals/corr/abs-2403-15500) [native school attribution held]
+- 2024: [Generalized Encouragement-Based Instrumental Variables for Counterfactual Regression.](https://dblp.org/rec/journals/corr/abs-2408-05428)
+- 2024: [Generalized Independent Noise Condition for Estimating Causal Structure with Latent Variables.](https://dblp.org/rec/journals/jmlr/0002HCCGG024)
+- 2024: [Graph Domain Adaptation: A Generative View.](https://dblp.org/rec/journals/tkdd/CaiWLWYZ24)
+- 2024: [Graph-based minimum error entropy Kalman filtering](https://doi.org/10.1016/j.sigpro.2024.109535)
+- 2024: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization](https://doi.org/10.1109/tmm.2024.3521719) [metadata conflict retained] [native school attribution held]
+- 2024: [HCVP: Leveraging Hierarchical Contrastive Visual Prompt for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2401-09716)
+- 2024: [Hierarchical damage correlations for old photo restoration.](https://dblp.org/rec/journals/inffus/CaiXXZYZH24)
+- 2024: [IEEE Transactions on Neural Networks and Learning Systems Special Issue on Causal Discovery and Causality-Inspired Machine Learning.](https://dblp.org/rec/journals/tnn/ZhangSMBWZS24)
+- 2024: [Identifiability and Asymptotics in Learning Homogeneous Linear ODE Systems from Discrete Observations](https://doi.org/10.48550/arxiv.2210.05955) [metadata conflict retained] [native school attribution held]
+- 2024: [Identifiability and Asymptotics in Learning Homogeneous Linear ODE Systems from Discrete Observations.](https://dblp.org/rec/journals/jmlr/WangHGGL0T24)
+- 2024: [Identifiable Latent Neural Causal Models.](https://dblp.org/rec/journals/corr/abs-2403-15711) [metadata conflict retained]
+- 2024: [Identifiable Latent Polynomial Causal Models Through the Lens of Change](https://doi.org/10.48550/arxiv.2310.15580) [metadata conflict retained] [native school attribution held]
+- 2024: [Identifiable Latent Polynomial Causal Models through the Lens of Change.](https://dblp.org/rec/conf/iclr/Liu0GGHH0S24)
+- 2024: [Identification of Causal Structure with Latent Variables Based on Higher Order Cumulants.](https://dblp.org/rec/conf/aaai/01030CH024) [native school attribution held]
+- 2024: [Identifying Latent State-Transition Processes for Individualized Reinforcement Learning.](https://dblp.org/rec/conf/nips/SunHYZDJSLISZ24)
+- 2024: [Identifying Selections for Unsupervised Subtask Discovery.](https://dblp.org/rec/conf/nips/QiuZ024)
+- 2024: [Identifying Selections for Unsupervised Subtask Discovery.](https://dblp.org/rec/journals/corr/abs-2410-21616)
+- 2024: [Image reconstruction for electrostatic tomography with deep convolutional neural network](https://doi.org/10.1016/j.flowmeasinst.2024.102633)
+- 2024: [Image reconstruction of electrostatic tomography based on the improved residual network](https://doi.org/10.1063/5.0207985)
+- 2024: [LLCP: Learning Latent Causal Processes for Reasoning-based Video Question Answer.](https://dblp.org/rec/conf/iclr/0002LLLS0024)
+- 2024: [Learning Discrete Concepts in Latent Hierarchical Models](https://doi.org/10.52202/079017-1165)
+- 2024: [Learning Discrete Concepts in Latent Hierarchical Models.](https://dblp.org/rec/conf/nips/Kong0HXC024)
+- 2024: [Learning Discrete Concepts in Latent Hierarchical Models.](https://dblp.org/rec/journals/corr/abs-2406-00519)
+- 2024: [Learning Discrete Latent Variable Structures with Tensor Rank Conditions.](https://dblp.org/rec/conf/nips/ChenC0QWLH024)
+- 2024: [Learning Discrete Latent Variable Structures with Tensor Rank Conditions.](https://dblp.org/rec/journals/corr/abs-2406-07020)
+- 2024: [Learning Invariant Features on Graphs by Disentangling Spurious Features](https://doi.org/10.1109/icdmw65004.2024.00113) [native school attribution held]
+- 2024: [Learning Socio-Temporal Graphs for Multi-Agent Trajectory Prediction.](https://dblp.org/rec/conf/hcma/LiC0C0A024) [native school attribution held]
+- 2024: [Local Causal Discovery with Linear non-Gaussian Cyclic Models.](https://dblp.org/rec/conf/aistats/DaiNZG024)
+- 2024: [Local Causal Discovery with Linear non-Gaussian Cyclic Models.](https://dblp.org/rec/journals/corr/abs-2403-14843) [native school attribution held]
+- 2024: [Long-Term Fairness Inquiries and Pursuits in Machine Learning: A Survey of Notions, Methods, and Challenges.](https://dblp.org/rec/journals/corr/abs-2406-06736) [metadata conflict retained]
+- 2024: [MRIShift: Disentangled Representation Learning for 3D MRI Lesion Segmentation Under Distributional Shifts.](https://dblp.org/rec/conf/euvip/RahmanCZ24) [native school attribution held]
+- 2024: [MuGSI: Distilling GNNs with Multi-Granularity Structural Information for Graph Classification.](https://dblp.org/rec/conf/www/YaoSC0024) [native school attribution held]
+- 2024: [MuGSI: Distilling GNNs with Multi-Granularity Structural Information for Graph Classification.](https://dblp.org/rec/journals/corr/abs-2406-19832)
+- 2024: [Natural Counterfactuals With Necessary Backtracking.](https://dblp.org/rec/conf/nips/HaoZHWZ24)
+- 2024: [Natural Counterfactuals With Necessary Backtracking.](https://dblp.org/rec/journals/corr/abs-2402-01607)
+- 2024: [Neural Collapse Inspired Feature Alignment for Out-of-Distribution Generalization](https://doi.org/10.52202/079017-2970)
+- 2024: [Neural Collapse Inspired Feature Alignment for Out-of-Distribution Generalization.](https://dblp.org/rec/conf/nips/ChenZCLNGZZ24)
+- 2024: [Nonstationary Time Series Forecasting via Unknown Distribution Adaptation](https://doi.org/10.48550/arxiv.2402.12767) [metadata conflict retained]
+- 2024: [On Causal Discovery in the Presence of Deterministic Relations](https://doi.org/10.52202/079017-4161)
+- 2024: [On Causal Discovery in the Presence of Deterministic Relations.](https://dblp.org/rec/conf/nips/LiDGHZHB0024)
+- 2024: [On the Identifiability of Sparse ICA without Assuming Non-Gaussianity.](https://dblp.org/rec/journals/corr/abs-2408-10353)
+- 2024: [On the Identification of Temporally Causal Representation with Instantaneous Dependence.](https://dblp.org/rec/journals/corr/abs-2405-15325) [metadata conflict retained] [native school attribution held]
+- 2024: [On the Parameter Identifiability of Partially Observed Linear Causal Models](https://doi.org/10.52202/079017-0968)
+- 2024: [On the Parameter Identifiability of Partially Observed Linear Causal Models.](https://dblp.org/rec/conf/nips/DongNHSJLSZ24)
+- 2024: [On the Parameter Identifiability of Partially Observed Linear Causal Models.](https://dblp.org/rec/journals/corr/abs-2407-16975) [native school attribution held]
+- 2024: [On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data.](https://dblp.org/rec/conf/icml/FanG024)
+- 2024: [On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data.](https://dblp.org/rec/journals/corr/abs-2406-02191) [native school attribution held]
+- 2024: [On the Three Demons in Causality in Finance: Time Resolution, Nonstationarity, and Latent Factors.](https://dblp.org/rec/journals/corr/abs-2401-05414)
+- 2024: [Optimal Kernel Choice for Score Function-based Causal Discovery.](https://dblp.org/rec/conf/icml/WangH0YL0G24)
+- 2024: [Optimal Kernel Choice for Score Function-based Causal Discovery.](https://dblp.org/rec/journals/corr/abs-2407-10132) [native school attribution held]
+- 2024: [Ozone as an environmental driver of influenza](https://doi.org/10.1038/s41467-024-48199-z) [native school attribution held]
+- 2024: [Procedural Fairness Through Decoupling Objectionable Data Generating Components](https://doi.org/10.48550/arxiv.2311.14688) [metadata conflict retained] [native school attribution held]
+- 2024: [Procedural Fairness Through Decoupling Objectionable Data Generating Components.](https://dblp.org/rec/conf/iclr/TangWLS024)
+- 2024: [Reducing Hyperparameter Tuning Costs in ML, Vision and Language Model Training Pipelines via Memoization-Awareness.](https://dblp.org/rec/journals/corr/abs-2411-03731) [native school attribution held]
+- 2024: [Refinement of Trimap for Portrait Matting](https://doi.org/10.3233/faia240138)
+- 2024: [Research on Intelligent Visual Detection Methods for Human Physiological Parameters](https://doi.org/10.1007/978-981-96-0313-8_11)
+- 2024: [Revealing Multimodal Contrastive Representation Learning through Latent Partial Causal Models.](https://dblp.org/rec/journals/corr/abs-2402-06223) [metadata conflict retained]
+- 2024: [Revisiting Differentiable Structure Learning: Inconsistency of $\ell_1$ Penalty and Beyond](https://doi.org/10.48550/arxiv.2410.18396) [metadata conflict retained] [native school attribution held]
+- 2024: [Revisiting Differentiable Structure Learning: Inconsistency of ℓ1 Penalty and Beyond.](https://dblp.org/rec/journals/corr/abs-2410-18396) [metadata conflict retained]
+- 2024: [S3A: Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment.](https://dblp.org/rec/conf/aaai/ZhangNCS00K24) [native school attribution held]
+- 2024: [Score-Based Causal Discovery of Latent Variable Causal Models](https://doi.org/10.48550/arxiv.2605.20396) [metadata conflict retained]
+- 2024: [Score-Based Causal Discovery of Latent Variable Causal Models.](https://dblp.org/rec/conf/icml/NgDDHS024)
+- 2024: [Steering LLMs Towards Unbiased Responses: A Causality-Guided Debiasing Framework.](https://dblp.org/rec/journals/corr/abs-2403-08743) [metadata conflict retained]
+- 2024: [Structural Estimation of Partially Observed Linear Non-Gaussian Acyclic Model: A Practical Approach with Identifiability.](https://dblp.org/rec/conf/iclr/Jin00HCD024)
+- 2024: [Structure Learning with Continuous Optimization: A Sober Look and Beyond.](https://dblp.org/rec/conf/clear2/NgH024)
+- 2024: [Towards Identifiable Latent Additive Noise Models](https://doi.org/10.48550/arxiv.2403.15711) [metadata conflict retained]
+- 2024: [Towards Understanding Extrapolation: a Causal Lens](https://doi.org/10.52202/079017-3927)
+- 2024: [Towards Understanding Extrapolation: a Causal Lens.](https://dblp.org/rec/conf/nips/Kong0SLX024)
+- 2024: [Transferable Time-Series Forecasting Under Causal Conditional Shift.](https://dblp.org/rec/journals/pami/LiCFHZ24) [metadata conflict retained]
+- 2024: [What is a Proper Face Registration for Face Recognition?](https://doi.org/10.1007/978-981-99-9109-9_48)
+- 2024: [When and How: Learning Identifiable Latent States for Nonstationary Time Series Forecasting.](https://dblp.org/rec/journals/corr/abs-2402-12767) [metadata conflict retained]
+- 2024: [ψDAG: Projected Stochastic Approximation Iteration for DAG Structure Learning.](https://dblp.org/rec/journals/corr/abs-2410-23862) [native school attribution held]
+- 2023: [A New Minimality Condition for Boolean Accounts of Causal Regularities](https://doi.org/10.1007/s10670-023-00685-4) [native school attribution held]
+- 2023: [A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables.](https://dblp.org/rec/journals/corr/abs-2312-11001) [metadata conflict retained]
+- 2023: [Ada‐FFL: Adaptive computing fairness federated learning](https://doi.org/10.1049/cit2.12232) [metadata conflict retained] [native school attribution held]
+- 2023: [Advancing Counterfactual Inference through Nonlinear Quantile Regression](https://doi.org/10.48550/arxiv.2306.05751) [metadata conflict retained] [native school attribution held]
+- 2023: [Advancing Counterfactual Inference through Quantile Regression.](https://dblp.org/rec/journals/corr/abs-2306-05751) [metadata conflict retained]
+- 2023: [Ambient carbon monoxide and sepsis risk: Triangulation of evidence in Hong Kong](https://doi.org/10.1289/isee.2023.op-101)
+- 2023: [Beware of Instantaneous Dependence in Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2303-05458)
+- 2023: [Calibration Matters: Tackling Maximization Bias in Large-scale Advertising Recommendation Systems](https://doi.org/10.48550/arxiv.2205.09809) [metadata conflict retained] [native school attribution held]
+- 2023: [Calibration Matters: Tackling Maximization Bias in Large-scale Advertising Recommendation Systems.](https://dblp.org/rec/conf/iclr/FanS023)
+- 2023: [Causal Balancing for Domain Generalization](https://doi.org/10.48550/arxiv.2206.05263) [metadata conflict retained] [native school attribution held]
+- 2023: [Causal Balancing for Domain Generalization.](https://dblp.org/rec/conf/iclr/WangSL00W23)
+- 2023: [Causal Discovery with Latent Confounders Based on Higher-Order Cumulants.](https://dblp.org/rec/conf/icml/Cai00H023)
+- 2023: [Causal Discovery with Latent Confounders Based on Higher-Order Cumulants.](https://dblp.org/rec/journals/corr/abs-2305-19582) [native school attribution held]
+- 2023: [Causal Discovery with Score Matching on Additive Models with Arbitrary Noise.](https://dblp.org/rec/conf/clear2/MontagnaNR0L23)
+- 2023: [Causal Discovery with Score Matching on Additive Models with Arbitrary Noise.](https://dblp.org/rec/journals/corr/abs-2304-03265)
+- 2023: [Causal discovery of 1-factor measurement models in linear latent variable models with arbitrary noise distributions.](https://dblp.org/rec/journals/ijon/XieZCHGZ23) [native school attribution held]
+- 2023: [Causal-learn: Causal Discovery in Python.](https://dblp.org/rec/journals/corr/abs-2307-16405) [metadata conflict retained]
+- 2023: [Causality Encourages the Identifiability of Instance-Dependent Label Noise](https://doi.org/10.1007/978-3-031-35051-1_11)
+- 2023: [Conditional Independence Test Based on Residual Similarity.](https://dblp.org/rec/journals/tkdd/0079X0ZG23)
+- 2023: [Contextual-Assisted Scratched Photo Restoration.](https://dblp.org/rec/journals/tcsv/CaiZXHZQ23)
+- 2023: [Counterfactual Generation with Identifiability Guarantees](https://doi.org/10.52202/075280-2454)
+- 2023: [Counterfactual Generation with Identifiability Guarantees.](https://dblp.org/rec/conf/nips/YanK0CX0023)
+- 2023: [Deep Dag Learning of Effective Brain Connectivity for FMRI Analysis.](https://dblp.org/rec/conf/isbi/YuKCXZSZZNGZY23)
+- 2023: [Defending the Graph Reconstruction Attacks for Simplicial Neural Networks](https://doi.org/10.1109/dsaa60987.2023.10302529)
+- 2023: [DreamInpainter: Text-Guided Subject-Driven Image Inpainting with Diffusion Models.](https://dblp.org/rec/journals/corr/abs-2312-03771)
+- 2023: [Evolving Semantic Prototype Improves Generative Zero-Shot Learning.](https://dblp.org/rec/conf/icml/0002HHDSYLZ23)
+- 2023: [Evolving Semantic Prototype Improves Generative Zero-Shot Learning.](https://dblp.org/rec/journals/corr/abs-2306-06931) [native school attribution held]
+- 2023: [Explainable Recommender with Geometric Information Bottleneck.](https://dblp.org/rec/journals/corr/abs-2305-05331)
+- 2023: [Exploration of artificial intelligence to enhance after-school services in the context of double reduction policy](https://doi.org/10.4108/eai.23-12-2022.2329103)
+- 2023: [Fair Representation Learning for Recommendation: A Mutual Information Perspective](https://doi.org/10.1609/aaai.v37i4.25617)
+- 2023: [Feature Expansion for Graph Neural Networks.](https://dblp.org/rec/conf/icml/SunZCXZY23)
+- 2023: [Feature Expansion for Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2305-06142) [native school attribution held]
+- 2023: [FedADP: Communication-Efficient by Model Pruning for Federated Learning](https://doi.org/10.1109/globecom54140.2023.10437081)
+- 2023: [GAIN: On the Generalization of Instructional Action Understanding.](https://dblp.org/rec/conf/iclr/Li0TBZ0L23)
+- 2023: [Generalized Independent Noise Condition for Estimating Causal Structure with Latent Variables.](https://dblp.org/rec/journals/corr/abs-2308-06718)
+- 2023: [Generalized Precision Matrix for Scalable Estimation of Nonparametric Markov Networks.](https://dblp.org/rec/conf/iclr/ZhengNF023)
+- 2023: [Generalized Precision Matrix for Scalable Estimation of Nonparametric Markov Networks.](https://dblp.org/rec/journals/corr/abs-2305-11379) [native school attribution held]
+- 2023: [Generalizing Nonlinear ICA Beyond Structural Sparsity.](https://dblp.org/rec/conf/nips/ZhengZ23)
+- 2023: [Generalizing Nonlinear ICA Beyond Structural Sparsity.](https://dblp.org/rec/journals/corr/abs-2311-00866)
+- 2023: [How Well Does GPT-4V(ision) Adapt to Distribution Shifts? A Preliminary Investigation.](https://dblp.org/rec/journals/corr/abs-2312-07424) [native school attribution held]
+- 2023: [Identifiability of Label Noise Transition Matrix](https://doi.org/10.48550/arxiv.2202.02016) [native school attribution held]
+- 2023: [Identifiability of Label Noise Transition Matrix.](https://dblp.org/rec/conf/icml/LiuCZ23)
+- 2023: [Identifiable Latent Polynomial Causal Models Through the Lens of Change.](https://dblp.org/rec/journals/corr/abs-2310-15580) [metadata conflict retained]
+- 2023: [Identification of Causal Structure with Latent Variables Based on Higher Order Cumulants.](https://dblp.org/rec/journals/corr/abs-2312-11934)
+- 2023: [Identification of Nonlinear Latent Hierarchical Models](https://doi.org/10.52202/075280-0097)
+- 2023: [Identification of Nonlinear Latent Hierarchical Models.](https://dblp.org/rec/conf/nips/KongH0XC023)
+- 2023: [Identification of Nonlinear Latent Hierarchical Models.](https://dblp.org/rec/journals/corr/abs-2306-07916)
+- 2023: [Identifying Semantic Component for Robust Molecular Property Prediction.](https://dblp.org/rec/journals/corr/abs-2311-04837)
+- 2023: [Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information.](https://dblp.org/rec/conf/kdd/YaoWZL23)
+- 2023: [Increasing Fairness in Compromise on Accuracy via Weighted Vote with Learning Guarantees.](https://dblp.org/rec/journals/corr/abs-2301-10813)
+- 2023: [Knee Injury Diagnosis with Data and Feature Fusion-Enhanced Multi-Label Classification Network](https://doi.org/10.1109/isbi53787.2023.10230702) [native school attribution held]
+- 2023: [Learning Socio-Temporal Graphs for Multi-Agent Trajectory Prediction.](https://dblp.org/rec/journals/corr/abs-2312-14373)
+- 2023: [Learning World Models with Identifiable Factorization](https://doi.org/10.52202/075280-1381)
+- 2023: [Learning World Models with Identifiable Factorization.](https://dblp.org/rec/conf/nips/LiuHZTG0023)
+- 2023: [Learning World Models with Identifiable Factorization.](https://dblp.org/rec/journals/corr/abs-2306-06561)
+- 2023: [Measuring the Privacy Leakage via Graph Reconstruction Attacks on Simplicial Neural Networks (Student Abstract)](https://doi.org/10.1609/aaai.v37i13.27050)
+- 2023: [Membership Inference Attacks Against Medical Databases](https://doi.org/10.1007/978-981-99-8138-0_2)
+- 2023: [Model Transferability With Responsive Decision Subjects](https://doi.org/10.48550/arxiv.2107.05911)
+- 2023: [Model Transferability with Responsive Decision Subjects.](https://dblp.org/rec/conf/icml/ChenTZL23)
+- 2023: [Model-Based Transfer Reinforcement Learning Based on Graphical Model Representations.](https://dblp.org/rec/journals/tnn/SunZS23) [metadata conflict retained]
+- 2023: [Multi-domain image generation and translation with identifiability guarantees.](https://dblp.org/rec/conf/iclr/XieKG023)
+- 2023: [On the Identifiability of Sparse ICA without Assuming Non-Gaussianity.](https://dblp.org/rec/conf/nips/NgZD023)
+- 2023: [On the Opportunity of Causal Deep Generative Models: A Survey and Future Directions.](https://dblp.org/rec/journals/corr/abs-2301-12351)
+- 2023: [Outdoor Position Recovery From Heterogeneous Telco Cellular Data.](https://dblp.org/rec/journals/tkde/ZhangRZC23) [metadata conflict retained]
+- 2023: [PLOT: Prompt Learning with Optimal Transport for Vision-Language Models](https://doi.org/10.48550/arxiv.2210.01253) [metadata conflict retained] [native school attribution held]
+- 2023: [PLOT: Prompt Learning with Optimal Transport for Vision-Language Models.](https://dblp.org/rec/conf/iclr/0002YSLR023)
+- 2023: [Partial Identifiability for Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2306-06510) [metadata conflict retained]
+- 2023: [Procedural Fairness Through Decoupling Objectionable Data Generating Components.](https://dblp.org/rec/journals/corr/abs-2311-14688) [metadata conflict retained]
+- 2023: [Quantum multi-programming for Grover’s search](https://doi.org/10.1007/s11128-022-03793-2)
+- 2023: [Research on Spam Detection with a Hybrid Machine Learning Model](https://doi.org/10.1007/978-981-99-1230-8_20)
+- 2023: [Salesforce CausalAI Library: A Fast and Scalable Framework for Causal Analysis of Time Series and Tabular Data.](https://dblp.org/rec/journals/corr/abs-2301-10859)
+- 2023: [Scalable Causal Discovery with Score Matching.](https://dblp.org/rec/conf/clear2/MontagnaNR0L23a)
+- 2023: [Scalable Causal Discovery with Score Matching.](https://dblp.org/rec/journals/corr/abs-2304-03382) [native school attribution held]
+- 2023: [SmartBrush: Text and Shape Guided Object Inpainting with Diffusion Model.](https://dblp.org/rec/conf/cvpr/XieZ0H023) [native school attribution held]
+- 2023: [Spatiotemporal Hotspot Pattern Analysis of Air Travel Passengers with Long Short-Term Memory Networks](https://doi.org/10.1109/iccbd-ai62252.2023.00125)
+- 2023: [Structure Learning with Continuous Optimization: A Sober Look and Beyond.](https://dblp.org/rec/journals/corr/abs-2304-02146)
+- 2023: [Study of Modern Martial Arts Education Thought and Contemporary Values](https://doi.org/10.55060/s.atssh.230306.014)
+- 2023: [Subspace Identification for Multi-Source Domain Adaptation.](https://dblp.org/rec/conf/nips/0001C0SH023)
+- 2023: [Subspace Identification for Multi-Source Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2310-04723)
+- 2023: [Tem-adapter: Adapting Image-Text Pretraining for Video Question Answer.](https://dblp.org/rec/conf/iccv/ChenLW0TZT23) [native school attribution held]
+- 2023: [Tem-adapter: Adapting Image-Text Pretraining for Video Question Answer.](https://dblp.org/rec/journals/corr/abs-2308-08414)
+- 2023: [Temporally Disentangled Representation Learning under Unknown Nonstationarity](https://doi.org/10.52202/075280-0355)
+- 2023: [Temporally Disentangled Representation Learning under Unknown Nonstationarity.](https://dblp.org/rec/conf/nips/SongYFD0NX023)
+- 2023: [Temporally Disentangled Representation Learning under Unknown Nonstationarity.](https://dblp.org/rec/journals/corr/abs-2310-18615)
+- 2023: [Tier Balancing: Towards Dynamic Fairness over Underlying Causal Factors.](https://dblp.org/rec/conf/iclr/TangCL023)
+- 2023: [Tier Balancing: Towards Dynamic Fairness over Underlying Causal Factors.](https://dblp.org/rec/journals/corr/abs-2301-08987) [native school attribution held]
+- 2023: [Towards Realistic Zero-Shot Classification via Self Structural Semantic Alignment.](https://dblp.org/rec/journals/corr/abs-2308-12960)
+- 2023: [Transferable Time-Series Forecasting Under Causal Conditional Shift](https://doi.org/10.1109/tpami.2023.3304354) [metadata conflict retained]
+- 2023: [Understanding Breast Cancer Survival: Using Causality and Language Models on Multi-omics Data.](https://dblp.org/rec/journals/corr/abs-2305-18410) [native school attribution held]
+- 2023: [Understanding Masked Autoencoders via Hierarchical Latent Variable Models.](https://dblp.org/rec/conf/cvpr/KongM0XCM023) [native school attribution held]
+- 2023: [Understanding Masked Autoencoders via Hierarchical Latent Variable Models.](https://dblp.org/rec/journals/corr/abs-2306-04898)
+- 2023: [Unpaired Image-to-Image Translation with Shortest Path Regularization.](https://dblp.org/rec/conf/cvpr/XieXG023) [native school attribution held]
+- 2023: [Unsupervised Sampling Promoting for Stochastic Human Trajectory Prediction.](https://dblp.org/rec/conf/cvpr/ChenCFZ23) [native school attribution held]
+- 2023: [Unsupervised Sampling Promoting for Stochastic Human Trajectory Prediction.](https://dblp.org/rec/journals/corr/abs-2304-04298)
+- 2023: [Voices of Her: Analyzing Gender Differences in the AI Publication World.](https://dblp.org/rec/journals/corr/abs-2305-14597)
+- 2023: [What-is and How-to for Fairness in Machine Learning: A Survey, Reflection, and Perspective.](https://dblp.org/rec/journals/csur/TangZ023)
+- 2023: [Which is Better for Learning with Noisy Labels: The Semi-supervised Method or Modeling Label Noise?](https://dblp.org/rec/conf/icml/YaoGDYHZL23)
+- 2022: [A Causal Approach to Detecting Multivariate Time-series Anomalies and Root Causes](https://doi.org/10.48550/arxiv.2206.15033) [metadata conflict retained]
+- 2022: [A Software/Hardware Co-design Local Irregular Sparsity Method for Accelerating CNNs on FPGA](https://doi.org/10.1145/3547276.3548521)
+- 2022: [Action-Sufficient State Representation Learning for Control with Structural Constraints](https://doi.org/10.48550/arxiv.2110.05721) [native school attribution held]
+- 2022: [Action-Sufficient State Representation Learning for Control with Structural Constraints.](https://dblp.org/rec/conf/icml/HuangLLHGS022)
+- 2022: [AdaRL: What, Where, and How to Adapt in Transfer Reinforcement Learning](https://doi.org/10.48550/arxiv.2107.02729)
+- 2022: [AdaRL: What, Where, and How to Adapt in Transfer Reinforcement Learning.](https://dblp.org/rec/conf/iclr/HuangFLM022)
+- 2022: [Adversarial Robustness Through the Lens of Causality.](https://dblp.org/rec/conf/iclr/ZhangGL000S022)
+- 2022: [Alleviating Semantics Distortion in Unsupervised Low-Level Image-to-Image Translation via Structure Consistency Constraint.](https://dblp.org/rec/conf/cvpr/GuoLFG0T22) [native school attribution held]
+- 2022: [An Online Diagnosis Method for Sensor Intermittent Fault Based on Data-Driven Model](https://doi.org/10.1109/tpel.2022.3223138)
+- 2022: [Attainability and Optimality: The Equalized Odds Fairness Revisited](https://doi.org/10.48550/arxiv.2202.11853) [native school attribution held]
+- 2022: [Attainability and Optimality: The Equalized Odds Fairness Revisited.](https://dblp.org/rec/conf/clear2/TangZ22)
+- 2022: [Calibration Matters: Tackling Maximization Bias in Large-scale Advertising Recommendation Systems.](https://dblp.org/rec/journals/corr/abs-2205-09809) [metadata conflict retained]
+- 2022: [Causal Balancing for Domain Generalization.](https://dblp.org/rec/journals/corr/abs-2206-05263) [metadata conflict retained]
+- 2022: [Causal Discovery in Linear Latent Variable Models Subject to Measurement Error.](https://dblp.org/rec/conf/nips/YangGNK0S22)
+- 2022: [Causal Discovery in Linear Latent Variable Models Subject to Measurement Error.](https://dblp.org/rec/journals/corr/abs-2211-03984)
+- 2022: [Causal Discovery in Linear Non-Gaussian Acyclic Model With Multiple Latent Confounders.](https://dblp.org/rec/journals/tnn/ChenC0H22) [metadata conflict retained]
+- 2022: [Causality-Based Multivariate Time Series Anomaly Detection.](https://dblp.org/rec/journals/corr/abs-2206-15033) [metadata conflict retained]
+- 2022: [Clustering-XGB Based Dynamic Time Series Prediction](https://doi.org/10.1007/978-3-030-94182-6_25)
+- 2022: [Computational causal discovery: Advantages and assumptions](https://doi.org/10.1387/theoria.22904)
+- 2022: [Conditional Contrastive Learning with Kernel](https://doi.org/10.48550/arxiv.2202.05458) [native school attribution held]
+- 2022: [Conditional Contrastive Learning with Kernel.](https://dblp.org/rec/conf/iclr/TsaiLM00MS22)
+- 2022: [Counterfactual Fairness with Partially Known Causal Graph](https://doi.org/10.52202/068431-0091)
+- 2022: [Counterfactual Fairness with Partially Known Causal Graph.](https://dblp.org/rec/conf/nips/ZuoWL00G22)
+- 2022: [Counterfactual Fairness with Partially Known Causal Graph.](https://dblp.org/rec/journals/corr/abs-2205-13972)
+- 2022: [Dense subgraph mining kmax-truss optimization algorithm](https://doi.org/10.1117/12.2641426)
+- 2022: [Design of Domain-driven Microservices-based Software Talent Evaluation and Recommendation System](https://doi.org/10.1109/icekim55072.2022.00076)
+- 2022: [Dynamic Time Warping Based Clustering for Time Series Analysis](https://doi.org/10.1007/978-3-030-94182-6_29)
+- 2022: [Efficient Object Detection in SAR Images Based on Computation-Aware Neural Architecture Search](https://doi.org/10.3390/app122110978)
+- 2022: [Factored Adaptation for Non-Stationary Reinforcement Learning.](https://dblp.org/rec/conf/nips/FengH0M22)
+- 2022: [Factored Adaptation for Non-Stationary Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2203-16582)
+- 2022: [Fully Deformable Network for Multiview Face Image Synthesis](https://doi.org/10.1109/tnnls.2022.3216018) [metadata conflict retained] [native school attribution held]
+- 2022: [GRE: A GAT-Based Relation Embedding Model of Knowledge Graph for Recommendation](https://doi.org/10.1007/978-981-19-4549-6_7)
+- 2022: [Identifiability and Asymptotics in Learning Homogeneous Linear ODE Systems from Discrete Observations.](https://dblp.org/rec/journals/corr/abs-2210-05955) [metadata conflict retained]
+- 2022: [Identification of Linear Latent Variable Model with Arbitrary Distribution.](https://dblp.org/rec/conf/aaai/ChenXQH0C22)
+- 2022: [Identification of Linear Non-Gaussian Latent Hierarchical Structure.](https://dblp.org/rec/conf/icml/XieHCHG022)
+- 2022: [Identifying Latent Causal Content for Multi-Source Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2208-14161) [metadata conflict retained]
+- 2022: [Identifying Weight-Variant Latent Causal Models](https://doi.org/10.48550/arxiv.2208.14153) [metadata conflict retained]
+- 2022: [Independence Testing-Based Approach to Causal Discovery under Measurement Error and Linear Non-Gaussian Models.](https://dblp.org/rec/conf/nips/DaiS022)
+- 2022: [Independence Testing-Based Approach to Causal Discovery under Measurement Error and Linear Non-Gaussian Models.](https://dblp.org/rec/journals/corr/abs-2210-11021)
+- 2022: [Internet Use, Social Networks, and Loneliness Among the Older Population in China](https://doi.org/10.3389/fpsyg.2022.895141)
+- 2022: [Invariant Action Effect Model for Reinforcement Learning.](https://dblp.org/rec/conf/aaai/ZhuJL0Z22)
+- 2022: [Latent Hierarchical Causal Structure Discovery with Rank Constraints.](https://dblp.org/rec/conf/nips/HuangL0G022)
+- 2022: [Latent Hierarchical Causal Structure Discovery with Rank Constraints.](https://dblp.org/rec/journals/corr/abs-2210-01798)
+- 2022: [Learning Latent Causal Dynamics.](https://dblp.org/rec/journals/corr/abs-2202-04828)
+- 2022: [Learning Task-Aware Effective Brain Connectivity for fMRI Analysis with Graph Neural Networks (Extended Abstract).](https://dblp.org/rec/conf/bigdataconf/YuKCXZSZZNGZY22)
+- 2022: [Learning Task-Aware Effective Brain Connectivity for fMRI Analysis with Graph Neural Networks.](https://dblp.org/rec/journals/corr/abs-2211-00261)
+- 2022: [Learning Temporally Causal Latent Processes from General Temporal Data](https://doi.org/10.48550/arxiv.2110.05428)
+- 2022: [Learning Temporally Causal Latent Processes from General Temporal Data.](https://dblp.org/rec/conf/iclr/YaoSHS022)
+- 2022: [Maximum Spatial Perturbation Consistency for Unpaired Image-to-Image Translation.](https://dblp.org/rec/conf/cvpr/0003XW0GB22) [native school attribution held]
+- 2022: [Maximum Spatial Perturbation Consistency for Unpaired Image-to-Image Translation.](https://dblp.org/rec/journals/corr/abs-2203-12707)
+- 2022: [MissDAG: Causal Discovery in the Presence of Missing Data with Continuous Additive Noise Models](https://doi.org/10.52202/068431-0363)
+- 2022: [MissDAG: Causal Discovery in the Presence of Missing Data with Continuous Additive Noise Models.](https://dblp.org/rec/conf/nips/GaoNGSHLZB22)
+- 2022: [MissDAG: Causal Discovery in the Presence of Missing Data with Continuous Additive Noise Models.](https://dblp.org/rec/journals/corr/abs-2205-13869)
+- 2022: [Multi-Relational Cognitive Diagnosis for Intelligent Education](https://doi.org/10.1007/978-3-031-20500-2_35)
+- 2022: [Offline Reinforcement Learning with Causal Structured World Models.](https://dblp.org/rec/journals/corr/abs-2206-01474) [native school attribution held]
+- 2022: [On the Convergence of Continuous Constrained Optimization for Structure Learning.](https://dblp.org/rec/conf/aistats/NgLKL022)
+- 2022: [On the Identifiability of Nonlinear ICA: Sparsity and Beyond](https://doi.org/10.52202/068431-1194)
+- 2022: [On the Identifiability of Nonlinear ICA: Sparsity and Beyond.](https://dblp.org/rec/conf/nips/ZhengN022)
+- 2022: [On the Identifiability of Nonlinear ICA: Sparsity and Beyond.](https://dblp.org/rec/journals/corr/abs-2206-07751)
+- 2022: [On the distribution alignment of propagation in graph neural networks](https://doi.org/10.1016/j.aiopen.2022.11.006)
+- 2022: [Optimal Transport for Causal Discovery.](https://dblp.org/rec/conf/iclr/TuZK022)
+- 2022: [Optimal transport for causal discovery](https://doi.org/10.48550/arxiv.2201.09366) [native school attribution held]
+- 2022: [Outdoor Position Recovery From Heterogeneous Telco Cellular Data](https://doi.org/10.1109/tkde.2022.3232361) [metadata conflict retained] [native school attribution held]
+- 2022: [Partial Identifiability for Domain Adaptation](https://doi.org/10.48550/arxiv.2306.06510) [metadata conflict retained]
+- 2022: [Partial disentanglement for domain adaptation.](https://dblp.org/rec/conf/icml/KongXYZCSA022)
+- 2022: [Prompt Learning with Optimal Transport for Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2210-01253) [metadata conflict retained]
+- 2022: [Region-aware network: Model human’s Top-Down visual perception mechanism for crowd counting](https://doi.org/10.1016/j.neunet.2022.01.015)
+- 2022: [Relevance attack on detectors.](https://dblp.org/rec/journals/pr/ChenHHZ22) [metadata conflict retained]
+- 2022: [Reliable Causal Discovery with Improved Exact Search and Weaker Assumptions.](https://dblp.org/rec/journals/corr/abs-2201-05666)
+- 2022: [Research on the Application of Professional Smart Classroom in Radar Equipment Teaching](https://doi.org/10.2991/978-94-6463-034-3_89)
+- 2022: [Residual Similarity Based Conditional Independence Test and Its Application in Causal Discovery.](https://dblp.org/rec/conf/aaai/0079Z0G22) [native school attribution held]
+- 2022: [SmartBrush: Text and Shape Guided Object Inpainting with Diffusion Model.](https://dblp.org/rec/journals/corr/abs-2212-05034)
+- 2022: [Temporally Disentangled Representation Learning.](https://dblp.org/rec/conf/nips/Yao0022)
+- 2022: [Temporally Disentangled Representation Learning.](https://dblp.org/rec/journals/corr/abs-2210-13647)
+- 2022: [Testability of Instrumental Variables in Linear Non-Gaussian Acyclic Causal Models.](https://dblp.org/rec/journals/entropy/XieHGCHZ22) [native school attribution held]
+- 2022: [Towards Federated Bayesian Network Structure Learning with Continuous Optimization](https://doi.org/10.48550/arxiv.2110.09356) [native school attribution held]
+- 2022: [Towards Federated Bayesian Network Structure Learning with Continuous Optimization.](https://dblp.org/rec/conf/aistats/Ng022)
+- 2022: [Transfer-Learning-Based Gaussian Mixture Model for Distributed Clustering](https://doi.org/10.1109/tcyb.2022.3177242)
+- 2022: [Truncated Matrix Power Iteration for Differentiable DAG Learning](https://doi.org/10.52202/068431-1336)
+- 2022: [Truncated Matrix Power Iteration for Differentiable DAG Learning.](https://dblp.org/rec/conf/nips/0008NGLAG0S22)
+- 2022: [Truncated Matrix Power Iteration for Differentiable DAG Learning.](https://dblp.org/rec/journals/corr/abs-2208-14571)
+- 2022: [Unsupervised Image-To-Image Translation with Density Changing Regularization](https://doi.org/10.52202/068431-2069)
+- 2022: [Unsupervised Image-to-Image Translation with Density Changing Regularization.](https://dblp.org/rec/conf/nips/XieH022)
+- 2022: [Weight-variant Latent Causal Models.](https://dblp.org/rec/journals/corr/abs-2208-14153) [metadata conflict retained]
+- 2022: [What-Is and How-To for Fairness in Machine Learning: A Survey, Reflection, and Perspective.](https://dblp.org/rec/journals/corr/abs-2206-04101)
+- 2021: [$K^2$-GNN: Multiple Users’ Comments Integration with Probabilistic K-Hop Knowledge Graph Neural Networks](https://openalex.org/W7238573138)
+- 2021: [A Fast PC Algorithm with Reversed-order Pruning and A Parallelization Strategy](https://doi.org/10.48550/arxiv.2109.04626)
+- 2021: [A Fast PC Algorithm with Reversed-order Pruning and A Parallelization Strategy.](https://dblp.org/rec/journals/corr/abs-2109-04626)
+- 2021: [Action-Sufficient State Representation Learning for Control with Structural Constraints.](https://dblp.org/rec/journals/corr/abs-2110-05721)
+- 2021: [AdaRL: What, Where, and How to Adapt in Transfer Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2107-02729)
+- 2021: [Adversarial Robustness through the Lens of Causality.](https://dblp.org/rec/journals/corr/abs-2106-06196)
+- 2021: [Adversarial orthogonal regression: Two non-linear regressions for causal inference.](https://dblp.org/rec/journals/nn/HeydariSZ21)
+- 2021: [Analysis on the Promotion Effect of New Financ e and Economic s Education Reform on the Quality of Undergraduate Education: Quasi Natural Experimental Evidence f rom On Ca mpus Students](https://openalex.org/W3204597544)
+- 2021: [Causal Discovery in Linear Non-Gaussian Acyclic Model With Multiple Latent Confounders](https://doi.org/10.1109/tnnls.2020.3045812) [metadata conflict retained]
+- 2021: [Causal Discovery with Confounding Cascade Nonlinear Additive Noise Models.](https://dblp.org/rec/journals/tist/QiaoCZZH21)
+- 2021: [Conditional Contrastive Learning: Removing Undesirable Information in Self-Supervised Representations.](https://dblp.org/rec/journals/corr/abs-2106-02866)
+- 2021: [DeepTrader: A Deep Reinforcement Learning Approach for Risk-Return Balanced Portfolio Management with Market Conditions Embedding.](https://dblp.org/rec/conf/aaai/WangHTZX21)
+- 2021: [Domain Adaptation with Invariant Representation Learning: What Transformations to Learn?](https://dblp.org/rec/conf/nips/StojanovLGCCZ21)
+- 2021: [FRITL: A Hybrid Method for Causal Discovery in the Presence of Latent Confounders](https://doi.org/10.48550/arxiv.2103.14238)
+- 2021: [FRITL: A Hybrid Method for Causal Discovery in the Presence of Latent Confounders.](https://dblp.org/rec/journals/corr/abs-2103-14238)
+- 2021: [Forecasting Model of Shanghai Stock Index based on ALSTM](https://doi.org/10.1109/cisai54367.2021.00032)
+- 2021: [GGATB-LSTM: Grouping and Global Attention-based Time-aware Bidirectional LSTM Medical Treatment Behavior Prediction](https://doi.org/10.1145/3441454)
+- 2021: [Graph Domain Adaptation: A Generative View.](https://dblp.org/rec/journals/corr/abs-2106-07482)
+- 2021: [Hyperspectral image classification with enhanced class separability](https://doi.org/10.11834/jig.210029)
+- 2021: [Identification of Partially Observed Linear Causal Models: Graphical Conditions for the Non-Gaussian and Heterogeneous Cases.](https://dblp.org/rec/conf/nips/AdamsHZ21)
+- 2021: [Improving Causal Discovery By Optimal Bayesian Network Learning.](https://dblp.org/rec/conf/aaai/LuZY21)
+- 2021: [Instance-dependent Label-noise Learning under a Structural Causal Model](https://doi.org/10.48550/arxiv.2109.02986)
+- 2021: [Instance-dependent Label-noise Learning under a Structural Causal Model.](https://dblp.org/rec/conf/nips/YaoLGHNZ21)
+- 2021: [Joint extraction of entities and overlapping relations by improved graph convolutional networks](https://doi.org/10.1007/s10489-021-02667-x)
+- 2021: [Learning Temporally Causal Latent Processes from General Temporal Data.](https://dblp.org/rec/journals/corr/abs-2110-05428)
+- 2021: [Localized Meta-Learning: A PAC-Bayes Analysis for Meta-Learning Beyond Global Prior](https://openalex.org/W3004975050)
+- 2021: [Model-Based Transfer Reinforcement Learning Based on Graphical Model Representations](https://doi.org/10.1109/tnnls.2021.3107375) [metadata conflict retained]
+- 2021: [Outdoor Position Recovery from HeterogeneousTelco Cellular Data.](https://dblp.org/rec/journals/corr/abs-2108-10613)
+- 2021: [Progressive Open-Domain Response Generation with Multiple Controllable Attributes.](https://dblp.org/rec/conf/ijcai/YangYDSZZ21)
+- 2021: [Progressive Open-Domain Response Generation with Multiple Controllable Attributes.](https://dblp.org/rec/journals/corr/abs-2106-14614)
+- 2021: [Relevance attack on detectors](https://doi.org/10.1016/j.patcog.2021.108491) [metadata conflict retained]
+- 2021: [Reliable Causal Discovery with Improved Exact Search and Weaker Assumptions.](https://dblp.org/rec/conf/nips/NgZZZ21)
+- 2021: [Score-based Causal Discovery from Heterogeneous Data](https://openalex.org/W3127083662)
+- 2021: [Sensor Fault Diagnosis Method based on One Dimensional Local Ternary Pattern](https://doi.org/10.1109/iaeac50856.2021.9390691)
+- 2021: [Testing Independence Between Linear Combinations for Causal Discovery.](https://dblp.org/rec/conf/aaai/ZhangZZGZ21)
+- 2021: [Towards Federated Bayesian Network Structure Learning with Continuous Optimization.](https://dblp.org/rec/journals/corr/abs-2110-09356)
+- 2021: [Transfer Learning-Based Outdoor Position Recovery With Cellular Data.](https://dblp.org/rec/journals/tmc/ZhangDOYZZR21) [metadata conflict retained]
+- 2021: [Transferable Time-Series Forecasting under Causal Conditional Shift.](https://dblp.org/rec/journals/corr/abs-2111-03422)
+- 2021: [Unaligned Image-to-Image Translation by Learning to Reweight.](https://dblp.org/rec/conf/iccv/XieG0021)
+- 2021: [Unaligned Image-to-Image Translation by Learning to Reweight.](https://dblp.org/rec/journals/corr/abs-2109-11736)
+- 2021: [Unpaired data empowers association tests.](https://dblp.org/rec/journals/bioinformatics/GongLSSTTZB21) [metadata conflict retained]
+- 2020: [A Causal View on Robustness of Neural Networks](https://doi.org/10.48550/arxiv.2005.01095)
+- 2020: [A Causal View on Robustness of Neural Networks.](https://dblp.org/rec/conf/nips/0005ZL20)
+- 2020: [Adaptive Task Sampling for Meta-Learning.](https://dblp.org/rec/journals/corr/abs-2007-08735)
+- 2020: [Adaptive Task Sampling for Meta-learning.](https://dblp.org/rec/conf/eccv/LiuWSFZH20)
+- 2020: [Attack on Multi-Node Attention for Object Detection.](https://dblp.org/rec/journals/corr/abs-2008-06822)
+- 2020: [Causal Discovery from Heterogeneous/Nonstationary Data.](https://dblp.org/rec/journals/jmlr/Huang0ZRSGS20)
+- 2020: [Causal Discovery from Multiple Data Sets with Non-Identical Variable Sets.](https://dblp.org/rec/conf/aaai/HuangZGG20)
+- 2020: [Causal Discovery with General Non-Linear Relationships Using Non-Linear ICA](https://doi.org/10.48550/arxiv.1904.09096)
+- 2020: [Characterizing Distribution Equivalence and Structure Learning for Cyclic and Acyclic Directed Graphs](https://doi.org/10.48550/arxiv.1910.12993)
+- 2020: [Characterizing Distribution Equivalence and Structure Learning for Cyclic and Acyclic Directed Graphs.](https://dblp.org/rec/conf/icml/GhassamiYKZ20)
+- 2020: [Compressed Self-Attention for Deep Metric Learning.](https://dblp.org/rec/conf/aaai/ChenGXWZD20)
+- 2020: [Deep State-Space Generative Model For Correlated Time-to-Event Predictions](https://doi.org/10.1145/3394486.3403206)
+- 2020: [Domain Adaptation as a Problem of Inference on Graphical Models](https://doi.org/10.48550/arxiv.2002.03278)
+- 2020: [Domain Adaptation as a Problem of Inference on Graphical Models.](https://dblp.org/rec/conf/nips/0001GSHLG20)
+- 2020: [Domain Generalization via Multidomain Discriminant Analysis](https://doi.org/10.48550/arxiv.1907.11216)
+- 2020: [Generalized Independent Noise Condition for Estimating Latent Variable Causal Graphs](https://doi.org/10.48550/arxiv.2010.04917)
+- 2020: [Generalized Independent Noise Condition for Estimating Latent Variable Causal Graphs.](https://dblp.org/rec/conf/nips/0002CHGH020)
+- 2020: [Generalized Independent Noise Condition for Estimating Linear Non-Gaussian Latent Variable Graphs.](https://dblp.org/rec/journals/corr/abs-2010-04917)
+- 2020: [Generative-Discriminative Complementary Learning.](https://dblp.org/rec/conf/aaai/XuGCLZB20)
+- 2020: [How do fair decisions fare in long-term qualification?](https://dblp.org/rec/conf/nips/ZhangTLLK0020)
+- 2020: [LTF: A Label Transformation Framework for Correcting Label Shift.](https://dblp.org/rec/conf/icml/GuoGL0T20)
+- 2020: [Label-Noise Robust Domain Adaptation.](https://dblp.org/rec/conf/icml/YuLG0BT20)
+- 2020: [Learning Disentangled Semantic Representation for Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2012-11807)
+- 2020: [Learning Linear Non-Gaussian Causal Models in the Presence of Latent Variables.](https://dblp.org/rec/journals/jmlr/SalehkaleybarGK20)
+- 2020: [Learning from Positive and Unlabeled Data by Identifying the Annotation Process](https://doi.org/10.48550/arxiv.2003.01067)
+- 2020: [Learning from Positive and Unlabeled Data by Identifying the Annotation Process.](https://dblp.org/rec/journals/corr/abs-2003-01067)
+- 2020: [Multi-Object Detection and Tracking on Mobile Device Based on DeepLearning](https://doi.org/10.1299/jsmermd.2020.2p1-n08)
+- 2020: [Multiple player tracking in basketball court videos.](https://dblp.org/rec/journals/jrtip/FuZWF20)
+- 2020: [On the Role of Sparsity and DAG Constraints for Learning Linear DAGs](https://doi.org/10.48550/arxiv.2006.10201)
+- 2020: [On the Role of Sparsity and DAG Constraints for Learning Linear DAGs.](https://dblp.org/rec/conf/nips/NgG020)
+- 2020: [Partial Least Squares regression load forecasting model based on the combination of grey Verhulst and equal-dimension and new-information model](https://doi.org/10.1109/ifeea51475.2020.00192)
+- 2020: [Sample-Efficient Reinforcement Learning via Counterfactual-Based Data Augmentation](https://doi.org/10.48550/arxiv.2012.09092)
+- 2020: [Sample-Efficient Reinforcement Learning via Counterfactual-Based Data Augmentation.](https://dblp.org/rec/journals/corr/abs-2012-09092)
+- 2020: [Simple Online and Realtime Multi-Object Tracking on Mobile Device](https://openalex.org/W3159912485)
+- 2020: [Transfer Learning-Based Outdoor Position Recovery With Cellular Data](https://doi.org/10.1109/tmc.2020.2968899) [metadata conflict retained]
+- 2020: [Unpaired data empowers association tests](https://doi.org/10.1093/bioinformatics/btaa886) [metadata conflict retained]
+- 2019: [Adversarial Orthogonal Regression: Two non-Linear Regressions for Causal Inference.](https://dblp.org/rec/journals/corr/abs-1909-04454)
+- 2019: [Causal Discovery and Forecasting in Nonstationary Environments with State-Space Models](https://doi.org/10.48550/arxiv.1905.10857)
+- 2019: [Causal Discovery and Forecasting in Nonstationary Environments with State-Space Models.](https://dblp.org/rec/conf/icml/Huang0GG19)
+- 2019: [Causal Discovery from Heterogeneous/Nonstationary Data.](https://dblp.org/rec/journals/corr/abs-1903-01672)
+- 2019: [Causal Discovery in the Presence of Missing Data.](https://dblp.org/rec/conf/aistats/TuZAMKZ19)
+- 2019: [Causal Discovery with Cascade Nonlinear Additive Noise Model.](https://dblp.org/rec/conf/ijcai/CaiQZZH19)
+- 2019: [Causal Discovery with Cascade Nonlinear Additive Noise Models.](https://dblp.org/rec/journals/corr/abs-1905-09442)
+- 2019: [Causal Discovery with General Non-Linear Relationships using Non-Linear ICA.](https://dblp.org/rec/conf/uai/Monti0H19)
+- 2019: [Characterizing Distribution Equivalence for Cyclic and Acyclic Directed Graphs.](https://dblp.org/rec/journals/corr/abs-1910-12993)
+- 2019: [Counting and Sampling from Markov Equivalent DAGs Using Clique Trees.](https://dblp.org/rec/conf/aaai/GhassamiSK019)
+- 2019: [Data-Driven Approach to Multiple-Source Domain Adaptation.](https://dblp.org/rec/conf/aistats/StojanovGC019a)
+- 2019: [Diagnosis of Autism Spectrum Disorder by Causal Influence Strength Learned from Resting-State fMRI Data.](https://dblp.org/rec/journals/corr/abs-1902-10073)
+- 2019: [Disentanglement Challenge: From Regularization to Reconstruction](https://doi.org/10.48550/arxiv.1912.00155)
+- 2019: [Disentanglement Challenge: From Regularization to Reconstruction.](https://dblp.org/rec/journals/corr/abs-1912-00155)
+- 2019: [Domain Generalization via Multidomain Discriminant Analysis.](https://dblp.org/rec/conf/uai/Hu0CC19)
+- 2019: [Factorizing and Reconstituting Large-Kernel MBConv for Lightweight Face Recognition](https://doi.org/10.1109/iccvw.2019.00329)
+- 2019: [Generative-Discriminative Complementary Learning.](https://dblp.org/rec/journals/corr/abs-1904-01612)
+- 2019: [Geometry-Consistent Generative Adversarial Networks for One-Sided Unsupervised Domain Mapping.](https://dblp.org/rec/conf/cvpr/FuGWB0T19)
+- 2019: [ICTNET at Trec 2019 Incident Streams Track.](https://openalex.org/W3013737394)
+- 2019: [Identification of Effective Connectivity Subregions](https://doi.org/10.48550/arxiv.1908.03264)
+- 2019: [Identification of Effective Connectivity Subregions.](https://dblp.org/rec/journals/corr/abs-1908-03264)
+- 2019: [Inferring causation from time series in Earth system sciences](https://doi.org/10.1038/s41467-019-10105-3)
+- 2019: [Learning Depth from Monocular Videos Using Synthetic Data: A Temporally-Consistent Domain Adaptation Approach](https://doi.org/10.48550/arxiv.1907.06882)
+- 2019: [Learning Depth from Monocular Videos Using Synthetic Data: A Temporally-Consistent Domain Adaptation Approach.](https://dblp.org/rec/journals/corr/abs-1907-06882)
+- 2019: [Learning Disentangled Semantic Representation for Domain Adaptation.](https://dblp.org/rec/conf/ijcai/CaiLWQ0H19)
+- 2019: [Learning Linear Non-Gaussian Causal Models in the Presence of Latent Variables](https://doi.org/10.48550/arxiv.1908.03932)
+- 2019: [Learning Linear Non-Gaussian Causal Models in the Presence of Latent Variables.](https://dblp.org/rec/journals/corr/abs-1908-03932)
+- 2019: [Likelihood-Free Overcomplete ICA and Applications In Causal Discovery.](https://dblp.org/rec/conf/nips/DingGZT19)
+- 2019: [Likelihood-Free Overcomplete ICA and Applications in Causal Discovery](https://doi.org/10.48550/arxiv.1909.01525)
+- 2019: [Low-Dimensional Density Ratio Estimation for Covariate Shift Correction.](https://dblp.org/rec/conf/aistats/StojanovGC019)
+- 2019: [Multi-scale Masked 3-D U-Net for Brain Tumor Segmentation](https://doi.org/10.1007/978-3-030-11726-9_20) [metadata conflict retained]
+- 2019: [Neuropathic Pain Diagnosis Simulator for Causal Discovery Algorithm Evaluation](https://doi.org/10.48550/arxiv.1906.01732)
+- 2019: [Neuropathic Pain Diagnosis Simulator for Causal Discovery Algorithm Evaluation.](https://dblp.org/rec/conf/nips/Tu0BK019)
+- 2019: [On Learning Invariant Representation for Domain Adaptation](https://doi.org/10.48550/arxiv.1901.09453)
+- 2019: [On Learning Invariant Representation for Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-1901-09453)
+- 2019: [On Learning Invariant Representations for Domain Adaptation.](https://dblp.org/rec/conf/icml/0002CZG19)
+- 2019: [PRNet: Outdoor Position Recovery for Heterogenous Telco Data by Deep Neural Network.](https://dblp.org/rec/conf/cikm/ZhangRZYZ19)
+- 2019: [Power load prediction method based on kernel extreme learning machine with t-distribution variation bat algorithm](https://doi.org/10.1088/1757-899x/631/4/042064)
+- 2019: [Query-by-Example Spoken Term Detection using Attentive Pooling Networks](https://doi.org/10.1109/apsipaasc47483.2019.9023023)
+- 2019: [Relevant Comments and Prospects of Feedback-seeking Behaviors Research](https://doi.org/10.2991/edmi-19.2019.37)
+- 2019: [Research on ROI Algorithm of Ship Image Based on Improved YOLO](https://doi.org/10.1109/aiam48774.2019.00033)
+- 2019: [Review of Causal Discovery Methods Based on Graphical Models](https://doi.org/10.3389/fgene.2019.00524)
+- 2019: [Reviewer Assignment Strategy of Peer Assessment: Towards Managing Collusion in Self-assignment](https://doi.org/10.2991/ssphe-18.2019.75)
+- 2019: [SAR Image Urban Scene Classification based on an Optimized Conditional Generative Adversarial Network](https://doi.org/10.1109/bigsardata.2019.8858163)
+- 2019: [Sparse Discriminant Preserving Projections for Face Recognition](https://doi.org/10.12783/dtcse/iciti2018/29151)
+- 2019: [Specific and Shared Causal Relation Modeling and Mechanism-Based Clustering.](https://dblp.org/rec/conf/nips/Huang0XGXG19)
+- 2019: [The Evaluation of Discovery: Models, Simulation and Search through “Big Data”](https://doi.org/10.1515/opphil-2019-0005)
+- 2019: [Tracing the Propagation Path: A Flow Perspective of Representation Learning on Graphs.](https://dblp.org/rec/journals/corr/abs-1912-05977)
+- 2019: [Transfer Learning-Based Outdoor Position Recovery with Telco Data.](https://dblp.org/rec/journals/corr/abs-1912-04521)
+- 2019: [Triad Constraints for Learning Causal Structure of Latent Variables.](https://dblp.org/rec/conf/nips/CaiXGH019)
+- 2019: [Twin Auxilary Classifiers GAN.](https://dblp.org/rec/conf/nips/GongXL0B19)
+- 2019: [Twin Auxiliary Classifiers GAN.](https://dblp.org/rec/journals/corr/abs-1907-02690)
+- 2018: [Approximate Kernel-Based Conditional Independence Tests for Fast Non-Parametric Causal Discovery](https://doi.org/10.1515/jci-2018-0017)
+- 2018: [Causal Discovery from Discrete Data using Hidden Compact Representation.](https://dblp.org/rec/conf/nips/CaiQZZH18)
+- 2018: [Causal Discovery in the Presence of Missing Data](https://doi.org/10.48550/arxiv.1807.04010)
+- 2018: [Causal Discovery with Linear Non-Gaussian Models under Measurement Error: Structural Identifiability Results.](https://dblp.org/rec/conf/uai/0001GRBSG18)
+- 2018: [Causal Generative Domain Adaptation Networks](https://doi.org/10.48550/arxiv.1804.04333)
+- 2018: [Causal Generative Domain Adaptation Networks.](https://dblp.org/rec/journals/corr/abs-1804-04333)
+- 2018: [Causal discovery in the presence of missing data.](https://dblp.org/rec/journals/corr/abs-1807-04010)
+- 2018: [Collaborative Filtering With Social Exposure: A Modular Approach to Social Recommendation.](https://dblp.org/rec/conf/aaai/WangZYZ18)
+- 2018: [Deep Domain Generalization via Conditional Invariant Adversarial Networks.](https://dblp.org/rec/conf/eccv/LiTGLLZT18)
+- 2018: [Generalized Score Functions for Causal Discovery.](https://dblp.org/rec/conf/kdd/Huang0LSG18)
+- 2018: [Geometry-Consistent Adversarial Networks for One-Sided Unsupervised Domain Mapping.](https://dblp.org/rec/journals/corr/abs-1809-05852)
+- 2018: [Learning Vector Autoregressive Models With Latent Processes.](https://dblp.org/rec/conf/aaai/SalehkaleybarEK18)
+- 2018: [Modeling Dynamic Missingness of Implicit Feedback for Recommendation.](https://dblp.org/rec/conf/nips/WangGZZ18)
+- 2018: [Multi-domain Causal Structure Learning in Linear Systems.](https://dblp.org/rec/conf/nips/GhassamiKHZ18)
+- 2018: [Multi-scale Masked 3-D U-Net for Brain Tumor Segmentation.](https://dblp.org/rec/conf/miccai/XuGFTZB18) [metadata conflict retained]
+- 2018: [Outcome-based school-enterprise cooperative software engineering training](https://doi.org/10.1145/3210713.3210722)
+- 2018: [Preference-driven yield-and-quality optimization for high-sulfur gas sweetening process by extreme learning machine model](https://doi.org/10.1007/s10586-018-2136-9)
+- 2018: [Search for Causal Models](https://doi.org/10.1201/9780429463976-18)
+- 2018: [Unmixing for Causal Inference: Thoughts on McCaffrey and Danks](https://doi.org/10.1093/bjps/axy040)
+- 2018: [User-Sensitive Recommendation Ensemble with Clustered Multi-Task Learning](https://doi.org/10.48550/arxiv.1804.10795)
+- 2018: [User-Sensitive Recommendation Ensemble with Clustered Multi-Task Learning.](https://dblp.org/rec/journals/corr/abs-1804-10795)
+- 2017: [A New Measure of Conditional Dependence for Causal Structural Learning.](https://dblp.org/rec/journals/corr/EtesamiZK17)
+- 2017: [Behind Distribution Shift: Mining Driving Forces of Changes and Causal Arrows.](https://dblp.org/rec/conf/icdm/Huang0ZSGS17)
+- 2017: [Causal Discovery Using Regression-Based Conditional Independence Tests.](https://dblp.org/rec/conf/aaai/ZhangZZG17)
+- 2017: [Causal Discovery from Nonstationary/Heterogeneous Data: Skeleton Estimation and Orientation Determination.](https://dblp.org/rec/conf/ijcai/ZhangHZGS17)
+- 2017: [Causal Discovery from Temporally Aggregated Time Series.](https://dblp.org/rec/conf/uai/GongZSGT17)
+- 2017: [Causal Discovery in the Presence of Measurement Error: Identifiability Conditions](https://doi.org/10.48550/arxiv.1706.03768)
+- 2017: [Causal Discovery in the Presence of Measurement Error: Identifiability Conditions.](https://dblp.org/rec/journals/corr/ZhangGRBSG17)
+- 2017: [Causal Learning and Machine Learning.](https://dblp.org/rec/conf/ambn/Zhang17)
+- 2017: [Causality Refined Diagnostic Prediction](https://doi.org/10.48550/arxiv.1711.10915)
+- 2017: [Causality Refined Diagnostic Prediction.](https://dblp.org/rec/journals/corr/abs-1711-10915)
+- 2017: [Collaborative Filtering with Social Exposure: A Modular Approach to Social Recommendation.](https://dblp.org/rec/journals/corr/abs-1711-11458)
+- 2017: [Learning Causal Structures Using Regression Invariance](https://doi.org/10.48550/arxiv.1705.09644)
+- 2017: [Learning Causal Structures Using Regression Invariance.](https://dblp.org/rec/conf/nips/GhassamiSKZ17)
+- 2017: [Learning causality and causality-related learning: some recent progress](https://doi.org/10.1093/nsr/nwx137)
+- 2017: [Mining High-Utility Itemsets Based on Multiple Minimum Support and Multiple Minimum Utility Thresholds](https://doi.org/10.14257/ijdta.2017.10.3.03)
+- 2017: [Real-time face detection during the night](https://doi.org/10.1109/icsai.2017.8248358)
+- 2017: [Time density oriented clustering mechanism](https://doi.org/10.1109/iccss.2017.8091387)
+- 2016: [Application of F5 (0.000001) in Forecasting Tourist Quantity of Sanya](https://doi.org/10.2991/icmmct-16.2016.379)
+- 2016: [Causal discovery and inference: concepts and recent methodological advances](https://doi.org/10.1186/s40535-016-0018-x)
+- 2016: [Domain Adaptation with Conditional Transferable Components.](https://dblp.org/rec/conf/icml/GongZLTGS16)
+- 2016: [Exploring model-driven engineering method for teaching software engineering](https://doi.org/10.1504/ijceell.2016.078448)
+- 2016: [Forecast of Tourism Revenues in Sanya Using F6(0.004)](https://doi.org/10.2991/icmmct-16.2016.380)
+- 2016: [Image Encryption Algorithm Based on Unified Chaotic System and Lifting Wavelet Transformation](https://doi.org/10.1142/9789813146426_0047)
+- 2016: [Learning Network of Multivariate Hawkes Processes: A Time Series Approach](https://doi.org/10.48550/arxiv.1603.04319)
+- 2016: [Learning Network of Multivariate Hawkes Processes: A Time Series Approach.](https://dblp.org/rec/conf/uai/EtesamiKZS16)
+- 2016: [On Estimation of Functional Causal Models: General Results and Application to the Post-Nonlinear Causal Model.](https://dblp.org/rec/journals/tist/ZhangWZS16)
+- 2016: [On the Identifiability and Estimation of Functional Causal Models in the Presence of Outcome-Dependent Selection.](https://dblp.org/rec/conf/uai/ZhangZHSG16)
+- 2016: [Real-Time Feature-Based Video Stabilization on FPGA](https://doi.org/10.1109/tcsvt.2016.2515238)
+- 2016: [‘It’s more foreign than a foreign country’: adaptation and experience of Mainland Chinese students in Hong Kong](https://doi.org/10.1080/13583883.2016.1226944)
+- 2016: [一种基于活性顺序图的运行时验证研究 (Research of Runtime Verification Based on Live Sequence Chart).](https://openalex.org/W3013467702)

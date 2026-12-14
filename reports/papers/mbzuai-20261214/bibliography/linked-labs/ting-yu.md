@@ -1,0 +1,126 @@
+# Ting Yu
+
+Canonical PI: Ting Yu.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://tingyu-tyu.github.io](https://tingyu-tyu.github.io).
+
+- 2026: [BetweenCut: Private Heavy-Node Classification with Doubly Logarithmic Error in Tree Height](https://doi.org/10.48550/arxiv.2610.10075) [native school attribution held]
+- 2026: [Blocking at the Boundary: Auditing Long-Horizon Agents against Staged Prompt Injection](https://doi.org/10.48550/arxiv.2610.05163) [native school attribution held]
+- 2026: [Conformal Privacy Auditing: Calibrated Re-identification Attacks with Statistical Guarantees](https://doi.org/10.48550/arxiv.2609.21340) [native school attribution held]
+- 2026: [Distributed and Private Textual Data Synthesis from Embeddings](https://doi.org/10.48550/arxiv.2609.10104) [native school attribution held]
+- 2026: [HistCore: Scalable $k$-Core Decomposition on GPUs with Locality-Aware Computation](https://doi.org/10.1109/icde65706.2026.00207)
+- 2026: [Image Prompt Reconstruction Attacks on Distributed MLLM Inference Frameworks](https://doi.org/10.48550/arxiv.2606.18710) [native school attribution held]
+- 2026: [Large Language Models for Cyber Security: A Systematic Literature Review](https://doi.org/10.1145/3769676)
+- 2026: [PhyCheck: Fine-Grained Evidence-Grounded Dataset for Physical Law Understanding in Video-LLMs](https://doi.org/10.48550/arxiv.2608.02150) [native school attribution held]
+- 2026: [Poison with Style: A Practical Poisoning Attack on Code Large Language Models.](https://dblp.org/rec/journals/corr/abs-2605-27631) [native school attribution held]
+- 2026: [SaGD: A Node-Level Differentially Private Graph Learning Framework with Sensitivity-Aware Gradient Descent.](https://dblp.org/rec/conf/www/WeiBXY26) [native school attribution held]
+- 2026: [Shedding Light on Shadows: Automatically Tracing Illicit Money Flows on EVM-Compatible Blockchains.](https://dblp.org/rec/conf/sigmetrics/HuoHZYWW26)
+- 2025: [Aspect-based Sentiment Analysis for COVID-19: A Heterogeneous Graph Convolutional Network Approach](https://doi.org/10.1145/3731758)
+- 2025: [DeBackdoor: A Deductive Framework for Detecting Backdoor Attacks on Deep Models with Limited Data.](https://dblp.org/rec/conf/uss/PopovicS0CK25)
+- 2025: [DeBackdoor: A Deductive Framework for Detecting Backdoor Attacks on Deep Models with Limited Data.](https://dblp.org/rec/journals/corr/abs-2503-21305) [native school attribution held]
+- 2025: [From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction.](https://dblp.org/rec/conf/raid/LekssaysSY25) [native school attribution held]
+- 2025: [From Text to Actionable Intelligence: Automating STIX Entity and Relationship Extraction.](https://dblp.org/rec/journals/corr/abs-2507-16576)
+- 2025: [LLM for Efficient Ontology Construction in Petroleum Source Rock Evaluation](https://doi.org/10.1130/abs/2025am-9708)
+- 2025: [LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models.](https://dblp.org/rec/conf/uss/LekssaysMT0K25)
+- 2025: [LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models.](https://dblp.org/rec/journals/corr/abs-2507-16585) [native school attribution held]
+- 2025: [Large Language Models in Geoscience Research: Emerging Tools, Geological Applications, and Future Directions](https://doi.org/10.1130/abs/2025am-7751)
+- 2025: [MANTIS: Detection of Zero-Day Malicious Domains Leveraging Low Reputed Hosting Infrastructure.](https://dblp.org/rec/conf/sp/DenizN0K25) [native school attribution held]
+- 2025: [MANTIS: Detection of Zero-Day Malicious Domains Leveraging Low Reputed Hosting Infrastructure.](https://dblp.org/rec/journals/corr/abs-2502-09788)
+- 2025: [Ontology-Guided Construction of Geoscience Knowledge Graphs Using Large Language Models](https://doi.org/10.1130/abs/2025am-11110)
+- 2025: [Phishing Tactics Are Evolving: An Empirical Study of Phishing Contracts on Ethereum](https://doi.org/10.1145/3744970.3727305)
+- 2025: [Phishing Tactics Are Evolving: An Empirical Study of Phishing Contracts on Ethereum.](https://dblp.org/rec/conf/sigmetrics/HeHHYC0Z25) [native school attribution held]
+- 2025: [Phishing Tactics Are Evolving: An Empirical Study of Phishing Contracts on Ethereum.](https://dblp.org/rec/journals/pomacs/HeHHYCWZ25)
+- 2025: [Prompt Inference Attack on Distributed Large Language Model Inference Frameworks.](https://dblp.org/rec/conf/ccs/Luo0X25) [native school attribution held]
+- 2025: [Prompt Inference Attack on Distributed Large Language Model Inference Frameworks.](https://dblp.org/rec/journals/corr/abs-2503-09291)
+- 2025: [Shedding Light on Shadows: Automatically Tracing Illicit Money Flows on EVM-Compatible Blockchains](https://doi.org/10.1145/3820171.3806844)
+- 2025: [Shedding Light on Shadows: Automatically Tracing Illicit Money Flows on EVM-Compatible Blockchains.](https://dblp.org/rec/journals/pomacs/HuoHZYWW25) [native school attribution held]
+- 2025: [Unmasking the Shadow Economy: A Deep Dive into Drainer-as-a-Service Phishing on Ethereum.](https://dblp.org/rec/conf/imc/HeHCC0C0Z25) [native school attribution held]
+- 2024: [A Large Scale Study and Classification of VirusTotal Reports on Phishing and Malware URLs](https://doi.org/10.1145/3673660.3655042)
+- 2024: [A Large Scale Study and Classification of VirusTotal Reports on Phishing and Malware URLs.](https://dblp.org/rec/conf/sigmetrics/ChooNKS0K24)
+- 2024: [A Novel Multi-scale Spatiotemporal Graph Neural Network for Epidemic Prediction](https://doi.org/10.1007/978-3-031-68312-1_21)
+- 2024: [Attribute Diversity Aware Community Detection on Attributed Graphs Using Three-View Graph Attention Neural Networks](https://doi.org/10.1145/3672081)
+- 2024: [Detecting and Mitigating Sampling Bias in Cybersecurity with Unlabeled Data.](https://dblp.org/rec/conf/uss/Thirumuruganathan24)
+- 2024: [Epidemic Source Identification Based on Infection Graph Learning](https://doi.org/10.1007/978-981-97-2303-4_16)
+- 2024: [Equivariant Diffusion-Based Sequential Hypergraph Neural Networks with Co-attention Fusion for Information Diffusion Prediction](https://doi.org/10.1007/978-981-96-0573-6_6)
+- 2024: [Large Language Models for Cyber Security: A Systematic Literature Review.](https://dblp.org/rec/journals/corr/abs-2405-04760)
+- 2024: [PICO: Accelerating All k-Core Paradigms on GPU](https://doi.org/10.1145/3663408.3665825)
+- 2024: [Publishing Common Neighbors Histograms of Social Networks under Edge Differential Privacy.](https://dblp.org/rec/conf/asiaccs/LvX0Y24)
+- 2024: [Querying Cohesive Subgraph Regarding Span-Constrained Triangles on Temporal Graphs](https://doi.org/10.1109/icde60146.2024.00258)
+- 2024: [SpeedCore: Space-efficient and Dependency-aware GPU Parallel Framework for Core Decomposition](https://doi.org/10.1145/3673038.3673111)
+- 2024: [Tapered Optical Fiber Enabled Distributed Sensors with High Spatial Resolution by Deep Learning](https://doi.org/10.1002/adom.202303118)
+- 2023: [A Dataset for Entity Recognition of COVID-19 Public Opinion in Social Media](https://doi.org/10.1109/besc59560.2023.10386310)
+- 2023: [A Large Scale Study and Classification of VirusTotal Reports on Phishing and Malware URLs.](https://dblp.org/rec/journals/pomacs/ChooNKSYK23)
+- 2023: [A fast approximate method for k-edge connected component detection in graphs with high accuracy](https://doi.org/10.1016/j.ins.2023.03.009)
+- 2023: [An Efficient Embedding Framework for Uncertain Attribute Graph](https://doi.org/10.1007/978-3-031-39821-6_18)
+- 2023: [DeviceWatch: A Data-Driven Network Analysis Approach to Identifying Compromised Mobile Devices with Graph-Inference.](https://dblp.org/rec/journals/tissec/ChooNAKYW23) [metadata conflict retained]
+- 2023: [EventsVista: Enhancing Event Visualization and Interpretation](https://doi.org/10.1109/besc59560.2023.10386648)
+- 2023: [High-Order Correlation-Guided Slide-Level Histology Retrieval With Self-Supervised Hashing](https://doi.org/10.1109/tpami.2023.3269810)
+- 2023: [Incremental Maximal Clique Enumeration for Hybrid Edge Changes in Large Dynamic Graphs](https://doi.org/10.1109/tkde.2023.3311398)
+- 2023: [Intelligent Computing: The Latest Advances, Challenges, and Future](https://doi.org/10.34133/icomputing.0006)
+- 2023: [Penalized Flow Hypergraph Local Clustering](https://doi.org/10.1109/tkde.2023.3319019)
+- 2023: [SARW: Similarity-Aware Random Walk for GCN](https://doi.org/10.3233/ida-227085)
+- 2023: [TPMDP: Threshold Personalized Multi-party Differential Privacy via Optimal Gaussian Mechanism](https://doi.org/10.1109/mass58611.2023.00027)
+- 2023: [TPMDP: Threshold Personalized Multi-party Differential Privacy via Optimal Gaussian Mechanism.](https://dblp.org/rec/journals/corr/abs-2305-11192)
+- 2023: [Ten years after ImageNet: a 360° perspective on artificial intelligence](https://doi.org/10.1098/rsos.221414)
+- 2023: [Towards Cross-Lingual Multi-Modal Misinformation Detection for E-Commerce Management](https://doi.org/10.1109/tnsm.2023.3234114)
+- 2022: [A Generative Adversarial Active Learning Method for Effective Outlier Detection](https://doi.org/10.1109/ictai56018.2022.00027)
+- 2022: [A Large Scale Study and Classification of VirusTotal Reports on Phishing and Malware URLs.](https://dblp.org/rec/journals/corr/abs-2205-13155)
+- 2022: [A Parallel Framework for Streaming Graphs Computing](https://doi.org/10.1109/bigdata55660.2022.10020995)
+- 2022: [A Survey on Contact Tracing: The Latest Advancements and Challenges](https://doi.org/10.1145/3494529)
+- 2022: [DeviceWatch: A Data-Driven Network Analysis Approach to Identifying Compromised Mobile Devices with Graph-Inference](https://doi.org/10.1145/3558767) [metadata conflict retained]
+- 2022: [Event Detection from Web Data in Chinese Based on Bi-LSTM with Attention](https://doi.org/10.1007/978-3-031-22064-7_8)
+- 2022: [Exploration of Enterprise Server Data to Assess Ease of Modeling System Behavior.](https://dblp.org/rec/journals/corr/abs-2206-05679)
+- 2022: [Finding MNEMON: Reviving Memories of Node Embeddings](https://doi.org/10.22028/d291-47305)
+- 2022: [Finding MNEMON: Reviving Memories of Node Embeddings.](https://dblp.org/rec/conf/ccs/ShenH0CY0ZS22)
+- 2022: [Finding MNEMON: Reviving Memories of Node Embeddings.](https://dblp.org/rec/journals/corr/abs-2204-06963)
+- 2022: [IDGMS: a One-Stop Graph Mining System for Infectious Diseases](https://doi.org/10.1109/bigdata55660.2022.10020537)
+- 2022: [Knowledge Tracing Based on Gated Heterogeneous Graph Convolutional Networks](https://doi.org/10.1109/bigdata55660.2022.10020547)
+- 2022: [SIRAJ: A Unified Framework for Aggregation of Malicious Entity Detectors.](https://dblp.org/rec/conf/sp/Thirumuruganathan22)
+- 2022: [Ten Years after ImageNet: A 360° Perspective on AI.](https://dblp.org/rec/journals/corr/abs-2210-01797)
+- 2021: [An Effective Algorithm for Classification of Text with Weak Sequential Relationships](https://doi.org/10.1007/978-3-030-86475-0_28)
+- 2021: [CADUE: Content-Agnostic Detection of Unwanted Emails for Enterprise Security.](https://dblp.org/rec/conf/raid/NabeelASKWY21)
+- 2021: [Compromised or Attacker-Owned: A Large Scale Classification and Study of Hosting Domains of Malicious URLs.](https://dblp.org/rec/conf/uss/SilvaNEKYK21)
+- 2021: [EOSAFE: Security Analysis of EOSIO Smart Contracts.](https://dblp.org/rec/conf/uss/HeZ00L0YJ21)
+- 2021: [Identifying and Characterizing COVID-19 Themed Malicious Domain Campaigns.](https://dblp.org/rec/conf/codaspy/XiaNK0Y21)
+- 2021: [Log representation as an interface for log processing applications](https://openalex.org/W3131210591)
+- 2021: [Method and dataset entity mining in scientific literature: A CNN + BiLSTM model with self-attention](https://doi.org/10.1016/j.knosys.2021.107621)
+- 2021: [Permutation-Invariant Subgraph Discovery](https://doi.org/10.48550/arxiv.2104.01063)
+- 2021: [Permutation-Invariant Subgraph Discovery.](https://dblp.org/rec/journals/corr/abs-2104-01063)
+- 2021: [TARA-Net: A Fusion Network for Detecting Takeaway Rider Accidents](https://doi.org/10.1145/3457218)
+- 2021: [Time-Window Based Group-Behavior Supported Method for Accurate Detection of Anomalous Users.](https://dblp.org/rec/conf/dsn/YuanCYKZ21)
+- 2020: [Following Passive DNS Traces to Detect Stealthy Malicious Domains Via Graph Inference.](https://dblp.org/rec/journals/tissec/NabeelKGY20)
+- 2020: [Mobile Device Usage Recommendation based on User Context Inference Using Embedded Sensors.](https://dblp.org/rec/conf/icccn/0004GY0XL20)
+- 2020: [Security Analysis of EOSIO Smart Contracts](https://doi.org/10.48550/arxiv.2003.06568)
+- 2020: [Security Analysis of EOSIO Smart Contracts.](https://dblp.org/rec/journals/corr/abs-2003-06568)
+- 2020: [Time-Window Group-Correlation Support vs. Individual Features: A Detection of Abnormal Users.](https://dblp.org/rec/journals/corr/abs-2012-13971)
+- 2019: [Analyzing Subgraph Statistics from Extended Local Views with Decentralized Differential Privacy.](https://dblp.org/rec/conf/ccs/SunXKYQWY19)
+- 2019: [DeviceWatch: Identifying Compromised Mobile Devices through Network Traffic Analysis and Graph Inference.](https://dblp.org/rec/journals/corr/abs-1911-12080)
+- 2019: [Towards Large-Scale Hunting for Android Negative-Day Malware.](https://dblp.org/rec/conf/raid/YuanHY0Z19)
+- 2018: [A Domain is only as Good as its Buddies: Detecting Stealthy Malicious Domains via Graph Inference.](https://dblp.org/rec/conf/codaspy/KhalilGNY18)
+- 2018: [A Survey on Malicious Domains Detection through DNS Data Analysis.](https://dblp.org/rec/journals/csur/ZhauniarovichKY18)
+- 2018: [A Survey on Malicious Domains Detection through DNS Data Analysis.](https://dblp.org/rec/journals/corr/abs-1805-08426)
+- 2018: [Truth Inference on Sparse Crowdsourcing Data with Local Differential Privacy.](https://dblp.org/rec/conf/bigdataconf/SunDWYQ18)
+- 2018: [Truth Inference on Sparse Crowdsourcing Data with Local Differential Privacy.](https://dblp.org/rec/journals/corr/abs-1808-08181)
+- 2018: [XML Access Control.](https://dblp.org/rec/reference/db/LeeY18)
+- 2018: [k-Skyband query answering with differential privacy.](https://dblp.org/rec/journals/jcs/ChenYC18)
+- 2017: [A versatile prototyping platform for monitoring and control applications using IPv6 over WSN](https://doi.org/10.1109/ccnc.2017.7983178)
+- 2017: [Detecting opinion spammer groups and spam targets through community discovery and sentiment analysis.](https://dblp.org/rec/journals/jcs/ChooYC17)
+- 2017: [Differentially Private K-Skyband Query Answering Through Adaptive Spatial Decomposition.](https://dblp.org/rec/conf/dbsec/ChenYC17)
+- 2017: [Distributed Cardinality Estimation of Set Operations with Differential Privacy](https://doi.org/10.1109/pac.2017.43)
+- 2017: [Distributed Cardinality Estimation of Set Operations with Differential Privacy.](https://dblp.org/rec/conf/pac/StanojevicNY17)
+- 2017: [Exact Detection of Information Leakage: Decidability and Complexity.](https://dblp.org/rec/journals/tlsdkcs/ChirkovaY17)
+- 2017: [Generating Synthetic Decentralized Social Graphs with Local Differential Privacy.](https://dblp.org/rec/conf/ccs/QinYYKX017)
+- 2017: [Killing Two Birds with One Stone: Malicious Domain Detection with High Accuracy and Coverage](https://doi.org/10.48550/arxiv.1711.00300)
+- 2017: [Killing Two Birds with One Stone: Malicious Domain Detection with High Accuracy and Coverage.](https://dblp.org/rec/journals/corr/abs-1711-00300)
+- 2016: [DPcode: Privacy-Preserving Frequent Visual Patterns Publication on Cloud.](https://dblp.org/rec/journals/tmm/QinRYW16)
+- 2016: [Discovering Malicious Domains through Passive DNS Data Graph Analysis.](https://dblp.org/rec/conf/ccs/KhalilYG16)
+- 2016: [Dynamic and Efficient Private Keyword Search over Inverted Index-Based Encrypted Data.](https://dblp.org/rec/journals/toit/0016XYL16)
+- 2016: [Heavy Hitter Estimation over Set-Valued Data with Local Differential Privacy.](https://dblp.org/rec/conf/ccs/QinYYKXR16)
+- 2016: [PVSAE: A Public Verifiable Searchable Encryption Service Framework for Outsourced Encrypted Data.](https://dblp.org/rec/conf/icws/0016XYL16)
+- 2016: [Privacy-Preserving Two-Party Skyline Queries Over Horizontally Partitioned Data.](https://dblp.org/rec/conf/wistp/ChenYC16)
+- 2016: [Publishing Attributed Social Graphs with Formal Privacy Guarantees.](https://dblp.org/rec/conf/sigmod/JorgensenYC16)
+- 2016: [XML Access Control](https://doi.org/10.1007/978-1-4899-7993-3_790-2)

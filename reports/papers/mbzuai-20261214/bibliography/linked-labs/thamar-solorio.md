@@ -1,0 +1,217 @@
+# Thamar Solorio
+
+Canonical PI: Thamar Solorio.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://ritual-mbzuai.github.io/web/team/](https://ritual-mbzuai.github.io/web/team/).
+
+- 2026: [A Scalable Framework for Automated NER Annotation Correction in Low-Resource Languages](https://doi.org/10.48448/9vfm-fe22)
+- 2026: [A Scalable Framework for Automated NER Annotation Correction in Low-Resource Languages.](https://dblp.org/rec/conf/eacl/EhsanS26) [native school attribution held]
+- 2026: [ARR-Dv2: New Data from ACL Rolling Review and its Potential to Improve Reviewing in the ACL Community](https://doi.org/10.18653/2026.aacl-long.17)
+- 2026: [Afri-MCQA: Multimodal Cultural Question Answering for African Languages](https://doi.org/10.48448/9tw9-e625)
+- 2026: [Afri-MCQA: Multimodal Cultural Question Answering for African Languages.](https://dblp.org/rec/conf/acl/TonjaAVAAMYAOOA26)
+- 2026: [Afri-MCQA: Multimodal Cultural Question Answering for African Languages.](https://dblp.org/rec/journals/corr/abs-2601-05699)
+- 2026: [Benchmarking Arabic Authorship Attribution and Style Transfer with Large Language Models.](https://dblp.org/rec/conf/lrec/HamedAHS26)
+- 2026: [Beyond Understanding: Evaluating the Pragmatic Gap in LLMs' Cultural Processing of Figurative Language](https://doi.org/10.48448/wndm-3y76)
+- 2026: [Beyond Understanding: Evaluating the Pragmatic Gap in LLMs' Cultural Processing of Figurative Language.](https://dblp.org/rec/conf/eacl/AttiaMASD26) [native school attribution held]
+- 2026: [Building expert learners through goal setting and formative feedback](https://doi.org/10.4337/9781035337859.00030)
+- 2026: [Code-Switching for Multilingual LLMs](https://doi.org/10.18653/2026.aacl-tutorials.1)
+- 2026: [Deep and shallow biases in language models](https://doi.org/10.18653/2026.emnlp-main.430) [native school attribution held]
+- 2026: [Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning](https://doi.org/10.48550/arxiv.2608.18361) [native school attribution held]
+- 2026: [IndoDialect: A Multi-Dialect Conversational Dataset for Indonesian Local Languages](https://doi.org/10.18653/2026.emnlp-main.978) [native school attribution held]
+- 2026: [RelUNet: Relative Channel Fusion U-Net for Multichannel Speech Enhancement](https://doi.org/10.1109/icassp55912.2026.11461436) [native school attribution held]
+- 2026: [Tell me Habibi, is it Real or Fake?](https://doi.org/10.48550/arxiv.2505.22581) [metadata conflict retained] [native school attribution held]
+- 2026: [Towards Fast and Accurate Modeling for Cross-Lingual Label Projection](https://doi.org/10.48448/dv2c-rh58)
+- 2026: [Towards Fast and Accurate Modeling for Cross-Lingual Label Projection.](https://dblp.org/rec/conf/acl/LeNLSN26)
+- 2026: [VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark](https://doi.org/10.18653/2026.findings-aacl.44) [native school attribution held]
+- 2025: [A Survey of Code-switched Arabic NLP: Progress, Challenges, and Future Directions.](https://dblp.org/rec/conf/coling/HamedSAVSH25)
+- 2025: [A Survey of Code-switched Arabic NLP: Progress, Challenges, and Future Directions.](https://dblp.org/rec/journals/corr/abs-2501-13419) [native school attribution held]
+- 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
+- 2025: [Beyond Understanding: Evaluating the Pragmatic Gap in LLMs' Cultural Processing of Figurative Language.](https://dblp.org/rec/journals/corr/abs-2510-23828)
+- 2025: [CS-FLEURS: A Massively Multilingual and Code-Switched Speech Dataset.](https://dblp.org/rec/conf/interspeech/YanHSLCITHPCKAP25)
+- 2025: [CS-FLEURS: A Massively Multilingual and Code-Switched Speech Dataset.](https://dblp.org/rec/journals/corr/abs-2509-14161)
+- 2025: [CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation](https://doi.org/10.48448/1ckv-2z38)
+- 2025: [CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation.](https://dblp.org/rec/conf/emnlp/VillaCuevaBTEAAAABBCCDD25)
+- 2025: [CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation.](https://dblp.org/rec/journals/corr/abs-2505-24456)
+- 2025: [Emotion Train at SemEval-2025 Task 11: Comparing Generative and Discriminative Models in Emotion Recognition.](https://dblp.org/rec/conf/semeval/DemidovaHLS25)
+- 2025: [Enhancing Depression Detection via Question-wise Modality Fusion](https://doi.org/10.18653/v1/2025.clpsych-1.4)
+- 2025: [Enhancing Depression Detection via Question-wise Modality Fusion.](https://dblp.org/rec/journals/corr/abs-2503-20496)
+- 2025: [Enhancing NER Performance in Low-Resource Pakistani Languages using Cross-Lingual Data Augmentation](https://doi.org/10.18653/v1/2025.wnut-1.13) [native school attribution held]
+- 2025: [Enhancing NER Performance in Low-Resource Pakistani Languages using Cross-Lingual Data Augmentation.](https://dblp.org/rec/journals/corr/abs-2504-08792)
+- 2025: [Exploring a Digital Educational Escape Room Game to Support Artificial Intelligence Literacy and Team Building in an Online Environment](https://doi.org/10.70725/289203mcnjuf)
+- 2025: [How Individual Traits and Language Styles Shape Preferences In Open-ended User-LLM Interaction: A Preliminary Study.](https://dblp.org/rec/journals/corr/abs-2504-17083)
+- 2025: [MOMENTS: A Comprehensive Multimodal Benchmark for Theory of Mind.](https://dblp.org/rec/journals/corr/abs-2507-04415)
+- 2025: [MoMentS: A Comprehensive Multimodal Benchmark for Theory of Mind](https://doi.org/10.48448/3tep-c829)
+- 2025: [MoMentS: A Comprehensive Multimodal Benchmark for Theory of Mind.](https://dblp.org/rec/conf/emnlp/VillaCuevaACCECAWMS25) [native school attribution held]
+- 2025: [ProverbEval: Exploring LLM Evaluation Challenges for Low-resource Language Understanding.](https://dblp.org/rec/conf/naacl/AzimeTBCBAANYGtSSK25)
+- 2025: [Tell me Habibi, is it Real or Fake?](https://dblp.org/rec/journals/corr/abs-2505-22581) [metadata conflict retained]
+- 2025: [Why AI Is WEIRD and Shouldn't Be This Way: Towards AI for Everyone, with Everyone, by Everyone.](https://dblp.org/rec/conf/aaai/MihalceaIBBC0KN25) [native school attribution held]
+- 2024: [Adaptive Cross-lingual Text Classification through In-Context One-Shot Demonstrations.](https://dblp.org/rec/conf/naacl/Villa-CuevaLSS24) [native school attribution held]
+- 2024: [Adaptive Cross-lingual Text Classification through In-Context One-Shot Demonstrations.](https://dblp.org/rec/journals/corr/abs-2404-02452)
+- 2024: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/journals/corr/abs-2411-16508)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark](https://doi.org/10.52202/079017-0366)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/conf/nips/RomeroLWGMPOVBJ24)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/journals/corr/abs-2406-05967)
+- 2024: [Context-aware Adversarial Attack on Named Entity Recognition](https://doi.org/10.18653/v1/2024.wnut-1.2) [native school attribution held]
+- 2024: [Enhancing lecture video navigation with AI generated summaries.](https://dblp.org/rec/journals/eait/RahmanKSSS24) [metadata conflict retained]
+- 2024: [HyperLoader: Integrating Hypernetwork-Based LoRA and Adapter Layers into Multi-Task Transformers for Sequence Labelling.](https://dblp.org/rec/journals/corr/abs-2407-01411)
+- 2024: [Interpreting Themes from Educational Stories](https://doi.org/10.63317/2pzjkujgo4ue)
+- 2024: [Interpreting Themes from Educational Stories.](https://dblp.org/rec/conf/coling/Zhang0S24)
+- 2024: [Interpreting Themes from Educational Stories.](https://dblp.org/rec/journals/corr/abs-2404-05250)
+- 2024: [Labeling Comic Mischief Content in Online Videos with a Multimodal Hierarchical-Cross-Attention Model](https://doi.org/10.63317/23xhw4h8y8u3) [native school attribution held]
+- 2024: [Labeling Comic Mischief Content in Online Videos with a Multimodal Hierarchical-Cross-Attention Model.](https://dblp.org/rec/conf/coling/BaharloueiSZES24)
+- 2024: [Labeling Comic Mischief Content in Online Videos with a Multimodal Hierarchical-Cross-Attention Model.](https://dblp.org/rec/journals/corr/abs-2406-07841)
+- 2024: [Multimodal-Attention Fusion for the Detection of Questionable Content in Videos.](https://dblp.org/rec/conf/mcpr2/MoralesBSE24)
+- 2024: [NLP Progress in Indigenous Latin American Languages.](https://dblp.org/rec/conf/naacl/TonjaBBKCGS24)
+- 2024: [NLP Progress in Indigenous Latin American Languages.](https://dblp.org/rec/journals/corr/abs-2404-05365)
+- 2024: [OATS: A Challenge Dataset for Opinion Aspect Target Sentiment Joint Detection for Aspect-Based Sentiment Analysis](https://doi.org/10.63317/3jphhaf4ivee) [native school attribution held]
+- 2024: [OATS: A Challenge Dataset for Opinion Aspect Target Sentiment Joint Detection for Aspect-Based Sentiment Analysis.](https://dblp.org/rec/conf/coling/CheboluDLS24)
+- 2024: [Positive and Risky Message Assessment for Music Products](https://doi.org/10.63317/3fmuqq4ubv8k)
+- 2024: [Positive and Risky Message Assessment for Music Products.](https://dblp.org/rec/conf/coling/ZhangSGS24)
+- 2024: [ProverbEval: Exploring LLM Evaluation Challenges for Low-resource Language Understanding.](https://dblp.org/rec/journals/corr/abs-2411-05049)
+- 2024: [Question-Instructed Visual Descriptions for Zero-Shot Video Answering.](https://dblp.org/rec/conf/acl/MogrovejoS24)
+- 2024: [Question-Instructed Visual Descriptions for Zero-Shot Video Question Answering.](https://dblp.org/rec/journals/corr/abs-2402-10698)
+- 2024: [ROAST: Review-level Opinion Aspect Sentiment Target Joint Detection for ABSA](https://doi.org/10.48550/arxiv.2405.20274) [metadata conflict retained] [native school attribution held]
+- 2024: [ROAST: Review-level Opinion Aspect Sentiment Target Joint Detection.](https://dblp.org/rec/journals/corr/abs-2405-20274) [metadata conflict retained]
+- 2024: [RelUNet: Relative Channel Fusion U-Net for Multichannel Speech Enhancement.](https://dblp.org/rec/journals/corr/abs-2410-05019)
+- 2024: [SemEval Task 1: Semantic Textual Relatedness for African and Asian Languages.](https://dblp.org/rec/conf/semeval/OusidhoumMAAAAAABKHSSSV24)
+- 2024: [SemEval Task 1: Semantic Textual Relatedness for African and Asian Languages.](https://dblp.org/rec/journals/corr/abs-2403-18933) [metadata conflict retained]
+- 2024: [SemEval-2024 Task 1: Semantic Textual Relatedness for African and Asian Languages](https://doi.org/10.48550/arxiv.2403.18933) [metadata conflict retained] [native school attribution held]
+- 2024: [SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages](https://doi.org/10.48550/arxiv.2402.08638) [metadata conflict retained]
+- 2024: [SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages.](https://dblp.org/rec/conf/acl/OusidhoumMAAAAA24) [native school attribution held]
+- 2024: [SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 14 Languages.](https://dblp.org/rec/journals/corr/abs-2402-08638) [metadata conflict retained]
+- 2024: [The Privileged Students: On the Value of Initialization in Multilingual Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2406-16524)
+- 2024: [The Zeno's Paradox of 'Low-Resource' Languages.](https://dblp.org/rec/conf/emnlp/NigatuTRSC24) [native school attribution held]
+- 2024: [The Zeno's Paradox of 'Low-Resource' Languages.](https://dblp.org/rec/journals/corr/abs-2410-20817)
+- 2024: [What Can Natural Language Processing Do for Peer Review?](https://dblp.org/rec/journals/corr/abs-2405-06563) [native school attribution held]
+- 2024: [Why AI Is WEIRD and Should Not Be This Way: Towards AI For Everyone, With Everyone, By Everyone.](https://dblp.org/rec/journals/corr/abs-2410-16315)
+- 2023: [A Review of Datasets for Aspect-based Sentiment Analysis.](https://dblp.org/rec/conf/ijcnlp/CheboluDLS23)
+- 2023: [Context-aware Adversarial Attack on Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2309-08999)
+- 2023: [Distillation of encoder-decoder transformers for sequence labelling.](https://dblp.org/rec/conf/eacl/FarinaPGHIS23)
+- 2023: [Distillation of encoder-decoder transformers for sequence labelling.](https://dblp.org/rec/journals/corr/abs-2302-05454)
+- 2023: [Enhancing lecture video navigation with AI generated summaries](https://doi.org/10.1007/s10639-023-11866-7) [metadata conflict retained]
+- 2023: [OATS: Opinion Aspect Target Sentiment Quadruple Extraction Dataset for Aspect-Based Sentiment Analysis.](https://dblp.org/rec/journals/corr/abs-2309-13297)
+- 2023: [Overview of GUA-SPA at IberLEF 2023: Guarani-Spanish Code Switching Analysis.](https://dblp.org/rec/journals/pdln/ChiruzzoALARGSZK23)
+- 2023: [Overview of GUA-SPA at IberLEF 2023: Guarani-Spanish Code Switching Analysis.](https://dblp.org/rec/journals/corr/abs-2309-06163)
+- 2023: [Positive and Risky Message Assessment for Music Products.](https://dblp.org/rec/journals/corr/abs-2309-10182)
+- 2023: [Prompting Multilingual Large Language Models to Generate Code-Mixed Texts: The Case of South East Asian Languages](https://doi.org/10.18653/v1/2023.calcs-1.5)
+- 2023: [SafeWebUH at SemEval-2023 Task 11: Learning Annotator Disagreement in Derogatory Text: Comparison of Direct Training vs Aggregation.](https://dblp.org/rec/conf/semeval/ShahriarS23)
+- 2023: [SafeWebUH at SemEval-2023 Task 11: Learning Annotator Disagreement in Derogatory Text: Comparison of Direct Training vs Aggregation.](https://dblp.org/rec/journals/corr/abs-2305-01050)
+- 2023: [Survey on Aspect Category Detection.](https://dblp.org/rec/journals/csur/CheboluRKS23) [metadata conflict retained]
+- 2023: [The Decades Progress on Code-Switching Research in NLP: A Systematic Survey on Trends and Challenges.](https://dblp.org/rec/conf/acl/WinataAYS23)
+- 2022: [CALCS 2021 Shared Task: Machine Translation for Code-Switched Data](https://doi.org/10.48550/arxiv.2202.09625)
+- 2022: [CALCS 2021 Shared Task: Machine Translation for Code-Switched Data.](https://dblp.org/rec/journals/corr/abs-2202-09625)
+- 2022: [Cross-lingual Few-Shot Learning on Unseen Languages.](https://dblp.org/rec/conf/ijcnlp/WinataWKSP22)
+- 2022: [Hierarchical attention and transformers for automatic movie rating.](https://dblp.org/rec/journals/eswa/Pardo-SixtosLSS22)
+- 2022: [Style Transfer as Data Augmentation: A Case Study on Named Entity Recognition.](https://dblp.org/rec/conf/emnlp/ChenNS22)
+- 2022: [Style Transfer as Data Augmentation: A Case Study on Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2210-07916)
+- 2022: [Survey of Aspect-based Sentiment Analysis Datasets.](https://dblp.org/rec/journals/corr/abs-2204-05232)
+- 2022: [Survey on Aspect Category Detection](https://doi.org/10.1145/3544557) [metadata conflict retained]
+- 2022: [The Decades Progress on Code-Switching Research in NLP: A Systematic Survey on Trends and Challenges.](https://dblp.org/rec/journals/corr/abs-2212-09660)
+- 2021: [A Case Study of Deep Learning Based Multi-Modal Methods for Predicting the Age-Suitability Rating of Movie Trailers.](https://dblp.org/rec/journals/corr/abs-2101-11704)
+- 2021: [A Case Study of Deep Learning-Based Multi-Modal Methods for Labeling the Presence of Questionable Content in Movie Trailers](https://doi.org/10.26615/978-954-452-072-4_146)
+- 2021: [A Case Study of Deep Learning-Based Multi-Modal Methods for Labeling the Presence of Questionable Content in Movie Trailers.](https://dblp.org/rec/conf/ranlp/ShafaeiSKS21)
+- 2021: [A Human-Centered Systematic Literature Review of the Computational Approaches for Online Sexual Risk Detection.](https://dblp.org/rec/journals/pacmhci/RaziKASSCW21)
+- 2021: [Can images help recognize entities? A study of the role of images for Multimodal NER.](https://dblp.org/rec/conf/aclnut/ChenANS21)
+- 2021: [Char2Subword: Extending the Subword Embedding Space Using Robust Character Compositionality.](https://dblp.org/rec/conf/emnlp/AguilarMNRKS21)
+- 2021: [Data Augmentation for Cross-Domain Named Entity Recognition.](https://dblp.org/rec/conf/emnlp/ChenANS21)
+- 2021: [Data Augmentation for Cross-Domain Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2109-01758)
+- 2021: [End-to-End Fine-Grained Neural Entity Recognition of Patients, Interventions, Outcomes.](https://dblp.org/rec/conf/clef/DhrangadhariyaA21)
+- 2021: [Exploring Conditional Text Generation for Aspect-Based Sentiment Analysis](https://doi.org/10.48550/arxiv.2110.02334)
+- 2021: [Exploring Conditional Text Generation for Aspect-Based Sentiment Analysis.](https://dblp.org/rec/conf/paclic/CheboluDLS21)
+- 2021: [From None to Severe: Predicting Severity in Movie Scripts.](https://dblp.org/rec/conf/emnlp/ZhangSGS21)
+- 2021: [From None to Severe: Predicting Severity in Movie Scripts.](https://dblp.org/rec/journals/corr/abs-2109-09276)
+- 2021: [Identifying Keyword Predictors in Lecture Video Screen Text.](https://dblp.org/rec/conf/ism/ChowdhuryKRSS21)
+- 2021: [Learning to Emphasize: Dataset and Shared Task Models for Selecting Emphasis in Presentation Slides](https://doi.org/10.48550/arxiv.2101.03237)
+- 2021: [Learning to Emphasize: Dataset and Shared Task Models for Selecting Emphasis in Presentation Slides.](https://dblp.org/rec/journals/corr/abs-2101-03237)
+- 2021: [Mitigating Temporal-Drift: A Simple Approach to Keep NER Models Crisp.](https://dblp.org/rec/conf/acl-socialnlp/ChenNS21)
+- 2021: [Mitigating Temporal-Drift: A Simple Approach to Keep NER Models Crisp.](https://dblp.org/rec/journals/corr/abs-2104-09742)
+- 2021: [Normalization and Back-Transliteration for Code-Switched Data.](https://dblp.org/rec/conf/acl-codeswitch/ParikhS21)
+- 2021: [PSED: A Dataset for Selecting Emphasis in Presentation Slides.](https://dblp.org/rec/conf/acl/ShiraniTTDLESA21)
+- 2021: [White Paper - Objectionable Online Content: What is harmful, to whom, and why.](https://dblp.org/rec/journals/corr/abs-2104-03903)
+- 2021: [White Paper -- Objectionable Online Content: What is harmful, to whom, and why](https://doi.org/10.48550/arxiv.2104.03903)
+- 2021: [White Paper: Challenges and Considerations for the Creation of a Large Labelled Repository of Online Videos with Questionable Content](https://doi.org/10.48550/arxiv.2101.10894)
+- 2021: [White Paper: Challenges and Considerations for the Creation of a Large Labelled Repository of Online Videos with Questionable Content.](https://dblp.org/rec/journals/corr/abs-2101-10894)
+- 2020: [A Caption Is Worth A Thousand Images: Investigating Image Captions for Multimodal Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2010-12712)
+- 2020: [Age Suitability Rating: Predicting the MPAA Rating Based on Movie Dialogues.](https://dblp.org/rec/conf/lrec/ShafaeiSKS20)
+- 2020: [Aggression and Misogyny Detection using BERT: A Multi-Task Approach.](https://dblp.org/rec/conf/acl-trac/SamghabadiPSMDS20)
+- 2020: [Attending the Emotions to Detect Online Abusive Language.](https://dblp.org/rec/conf/acl-alw/SamghabadiHSKS20)
+- 2020: [Automatic Identification of Keywords in Lecture Video Segments.](https://dblp.org/rec/conf/ism/KokaCRSS20)
+- 2020: [Char2Subword: Extending the Subword Embedding Space from Pre-trained Models Using Robust Character Compositionality.](https://dblp.org/rec/journals/corr/abs-2010-12730)
+- 2020: [Detecting Early Signs of Cyberbullying in Social Media.](https://dblp.org/rec/conf/acl-trac/SamghabadiLS20)
+- 2020: [Early author profiling on Twitter using profile features with multi-resolution.](https://dblp.org/rec/journals/eswa/Lopez-MonroyGS20) [metadata conflict retained]
+- 2020: [From English to Code-Switching: Transfer Learning with Strong Morphological Clues.](https://dblp.org/rec/conf/acl/AguilarS20)
+- 2020: [Gated multimodal networks.](https://dblp.org/rec/journals/nca/OvalleSMG20)
+- 2020: [Let Me Choose: From Verbal Context to Font Selection.](https://dblp.org/rec/conf/acl/ShiraniDEALS20)
+- 2020: [Let Me Choose: From Verbal Context to Font Selection.](https://dblp.org/rec/journals/corr/abs-2005-01151)
+- 2020: [LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation](https://doi.org/10.48550/arxiv.2005.04322)
+- 2020: [LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation.](https://dblp.org/rec/conf/lrec/AguilarKS20)
+- 2020: [Multi-view Story Characterization from Movie Plot Synopses and Reviews.](https://dblp.org/rec/conf/emnlp/KarALS20)
+- 2020: [SemEval-2020 Task 10: Emphasis Selection for Written Text in Visual Media.](https://dblp.org/rec/conf/semeval/ShiraniDLAES20)
+- 2020: [SemEval-2020 Task 10: Emphasis Selection for Written Text in Visual Media.](https://dblp.org/rec/journals/corr/abs-2008-03274)
+- 2020: [SemEval-2020 Task 9: Overview of Sentiment Analysis of Code-Mixed Tweets](https://doi.org/10.48550/arxiv.2008.04277)
+- 2020: [SemEval-2020 Task 9: Overview of Sentiment Analysis of Code-Mixed Tweets.](https://dblp.org/rec/conf/semeval/PatwaAKPSGCSD20)
+- 2020: [SemEval-2020 Task 9: Overview of Sentiment Analysis of Code-Mixed Tweets.](https://dblp.org/rec/journals/corr/abs-2008-04277)
+- 2019: [A Multi-task Approach for Named Entity Recognition in Social Media Data.](https://dblp.org/rec/journals/corr/abs-1906-04135)
+- 2019: [Attending the Emotions to Detect Online Abusive Language.](https://dblp.org/rec/journals/corr/abs-1909-03100)
+- 2019: [Dependency-Aware Named Entity Recognition with Relative and Global Attentions](https://doi.org/10.48550/arxiv.1909.05166)
+- 2019: [Dependency-Aware Named Entity Recognition with Relative and Global Attentions.](https://dblp.org/rec/journals/corr/abs-1909-05166)
+- 2019: [Early author profiling on Twitter using profile features with multi-resolution](https://doi.org/10.1016/j.eswa.2019.112909) [metadata conflict retained]
+- 2019: [Exploiting Textual, Visual, and Product Features for Predicting the Likeability of Movies.](https://dblp.org/rec/conf/flairs/ShafaeiLS19)
+- 2019: [From English to Code-Switching: Transfer Learning with Strong Morphological Clues.](https://dblp.org/rec/journals/corr/abs-1909-05158)
+- 2019: [Jointly Learning Author and Annotated Character N-gram Embeddings: A Case Study in Literary Text.](https://dblp.org/rec/conf/ranlp/MaharjanMSMOS19)
+- 2019: [Learning Emphasis Selection for Written Text in Visual Media from Crowd-Sourced Label Distributions.](https://dblp.org/rec/conf/acl/ShiraniDALKES19)
+- 2019: [Modeling Noisiness to Recognize Named Entities using Multitask Neural Networks on Social Media.](https://dblp.org/rec/journals/corr/abs-1906-04129)
+- 2019: [Multi-view Characterization of Stories from Narratives and Reviews using Multi-label Ranking.](https://dblp.org/rec/journals/corr/abs-1908-09083)
+- 2019: [Named Entity Recognition on Code-Switched Data: Overview of the CALCS 2018 Shared Task.](https://dblp.org/rec/journals/corr/abs-1906-04138)
+- 2019: [Overview for the Second Shared Task on Language Identification in Code-Switched Data](https://doi.org/10.48550/arxiv.1909.13016)
+- 2019: [Overview for the Second Shared Task on Language Identification in Code-Switched Data.](https://dblp.org/rec/journals/corr/abs-1909-13016)
+- 2019: [Part of speech tagging for code switched data.](https://dblp.org/rec/journals/corr/abs-1909-13006)
+- 2019: [Question Relatedness on Stack Overflow: The Task, Dataset, and Corpus-inspired Models](https://doi.org/10.48550/arxiv.1905.01966)
+- 2019: [Question Relatedness on Stack Overflow: The Task, Dataset, and Corpus-inspired Models.](https://dblp.org/rec/journals/corr/abs-1905-01966)
+- 2019: [Rating for Parents: Predicting Children Suitability Rating for Movies Based on Language of the Movies](https://doi.org/10.48550/arxiv.1908.07819)
+- 2019: [Rating for Parents: Predicting Children Suitability Rating for Movies Based on Language of the Movies.](https://dblp.org/rec/journals/corr/abs-1908-07819)
+- 2018: [A Genre-Aware Attention Model to Improve the Likability Prediction of Books.](https://dblp.org/rec/conf/emnlp/MaharjanMGS18)
+- 2018: [CUILESS2016: a clinical corpus applying compositional normalization of text mentions.](https://dblp.org/rec/journals/biomedsem/OsborneNDSB18)
+- 2018: [Early Text Classification Using Multi-Resolution Concept Representations.](https://dblp.org/rec/conf/naacl/Lopez-MonroyGME18)
+- 2018: [Evaluation of Type Inference with Textual Cues.](https://dblp.org/rec/conf/aaai/ShiraniLGSA18)
+- 2018: [Folksonomication: Predicting Tags for Movies from Plot Synopses Using Emotion Flow Encoded Neural Network](https://doi.org/10.48550/arxiv.1808.04943)
+- 2018: [Folksonomication: Predicting Tags for Movies from Plot Synopses using Emotion Flow Encoded Neural Network.](https://dblp.org/rec/conf/coling/KarMS18)
+- 2018: [Language Identification and Analysis of Code-Switched Social Media Text.](https://dblp.org/rec/conf/acl-codeswitch/MaveMS18)
+- 2018: [Large Scale Authorship Attribution of Online Reviews](https://doi.org/10.1007/978-3-319-75487-1_17) [metadata conflict retained]
+- 2018: [Letting Emotions Flow: Success Prediction by Modeling the Flow of Emotions in Books.](https://dblp.org/rec/conf/naacl/MaharjanKMGS18)
+- 2018: [Letting Emotions Flow: Success Prediction by Modeling the Flow of Emotions in Books.](https://dblp.org/rec/journals/corr/abs-1805-09746)
+- 2018: [MPST: A Corpus of Movie Plot Synopses with Tags](https://doi.org/10.63317/3wi3hsv4xp6j)
+- 2018: [MPST: A Corpus of Movie Plot Synopses with Tags.](https://dblp.org/rec/conf/lrec/KarMLS18)
+- 2018: [Modeling Noisiness to Recognize Named Entities using Multitask Neural Networks on Social Media.](https://dblp.org/rec/conf/naacl/AguilarLOS18)
+- 2018: [Named Entity Recognition on Code-Switched Data: Overview of the CALCS 2018 Shared Task.](https://dblp.org/rec/conf/acl-codeswitch/AguilarASDHS18)
+- 2018: [RiTUAL-UH at TRAC 2018 Shared Task: Aggression Identification](https://doi.org/10.48550/arxiv.1807.11712)
+- 2018: [RiTUAL-UH at TRAC 2018 Shared Task: Aggression Identification.](https://dblp.org/rec/conf/coling/SamghabadiMKS18)
+- 2018: [Towards Translating Mixed-Code Comments from Social Media](https://doi.org/10.1007/978-3-319-77116-8_34) [metadata conflict retained]
+- 2018: [UH-PRHLT at SemEval-2016 Task 3: Combining Lexical and Semantic-based Features for Community Question Answering.](https://dblp.org/rec/journals/corr/abs-1807-11584)
+- 2017: [A Multi-task Approach for Named Entity Recognition in Social Media Data.](https://dblp.org/rec/conf/aclnut/AguilarMLS17)
+- 2017: [A Multi-task Approach to Predict Likability of Books.](https://dblp.org/rec/conf/eacl/SolorioMMOG17)
+- 2017: [Convolutional Neural Networks for Author Profiling in PAN 2017.](https://dblp.org/rec/conf/clef/SierraMSG17)
+- 2017: [Convolutional Neural Networks for Authorship Attribution of Short Texts.](https://dblp.org/rec/conf/eacl/SolorioRMSSG17)
+- 2017: [Detecting Nastiness in Social Media.](https://dblp.org/rec/conf/acl-alw/SamghabadiMSDS17)
+- 2017: [Gated Multimodal Units for Information Fusion](https://doi.org/10.48550/arxiv.1702.01992)
+- 2017: [Gated Multimodal Units for Information Fusion.](https://dblp.org/rec/conf/iclr/OvalleSMG17)
+- 2017: [RiTUAL-UH at SemEval-2017 Task 5: Sentiment Analysis on Financial Data Using Neural Networks.](https://dblp.org/rec/conf/semeval/KarMS17)
+- 2017: [Social-Media Users can be profiled by their Similarity with other Users.](https://dblp.org/rec/conf/clef/Lopez-MonroyMEP17)
+- 2017: [Towards Translating Mixed-Code Comments from Social Media.](https://dblp.org/rec/conf/cicling/SinghS17) [metadata conflict retained]
+- 2016: [Age and Gender Prediction on Health Forum Data](https://doi.org/10.63317/4fd2s2dy33rv)
+- 2016: [Age and Gender Prediction on Health Forum Data.](https://dblp.org/rec/conf/lrec/ShresthaRSPBS16)
+- 2016: [Analysis of Anxious Word Usage on Online Health Forums.](https://dblp.org/rec/conf/acl-louhi/Rey-VillamizarS16)
+- 2016: [CogALex-V Shared Task: GHHH - Detecting Semantic Relations via Word Embeddings.](https://dblp.org/rec/conf/cogalex/AttiaMSKS16)
+- 2016: [Computational Approaches to Linguistic Code Switching.](https://dblp.org/rec/conf/interspeech/DiabFHS16)
+- 2016: [Domain Adaptation for Authorship Attribution: Improved Structural Correspondence Learning.](https://dblp.org/rec/conf/acl/SapkotaSMB16)
+- 2016: [Large Scale Authorship Attribution of Online Reviews.](https://dblp.org/rec/conf/cicling/ShresthaMS16) [metadata conflict retained]
+- 2016: [Multilingual Code-switching Identification via LSTM Recurrent Neural Networks.](https://dblp.org/rec/conf/acl-codeswitch/SamihMAKS16)
+- 2016: [Overview for the Second Shared Task on Language Identification in Code-Switched Data.](https://dblp.org/rec/conf/acl-codeswitch/MolinaAGHRDS16)
+- 2016: [Part of Speech Tagging for Code Switched Data.](https://dblp.org/rec/conf/acl-codeswitch/AlGhamdiMDSHSH16)
+- 2016: [Semi-supervised CLPsych 2016 Shared Task System Submission.](https://dblp.org/rec/conf/naacl/Rey-VillamizarS16)
+- 2016: [UH-PRHLT at SemEval-2016 Task 3: Combining Lexical and Semantic-based Features for Community Question Answering.](https://dblp.org/rec/conf/semeval/Franco-Salvador16)
+- 2016: [Why Do They Leave: Modeling Participation in Online Depression Forums.](https://dblp.org/rec/conf/acl-socialnlp/SadequePSSRB16)

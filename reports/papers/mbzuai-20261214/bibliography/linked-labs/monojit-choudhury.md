@@ -1,0 +1,206 @@
+# Monojit Choudhury
+
+Canonical PI: Monojit Choudhury.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: reviewed (claude-s3-1212-websites, 2026-12-12): Read the official MBZUAI faculty profile (Wayback copy) and its links, searched the web for the name with MBZUAI (2026-12-12) and checked the person's likely own domain; no homepage or led-group site naming MBZUAI was found, only profile cards, repository profile pages and news.
+
+- 2026: [Cognitive Digital Twins: Ethical Risks and Governance for AI Systems That Model the Mind](https://doi.org/10.1609/aies.v9i1.43155) [native school attribution held]
+- 2026: [Cognitive Digital Twins: Ethical Risks and Governance for AI Systems That Model the Mind.](https://dblp.org/rec/journals/corr/abs-2606-23094)
+- 2026: [Do LLMs model human linguistic variation? A case study in Hindi-English Verb code-mixing.](https://dblp.org/rec/conf/eacl/ChoudharyJAC26)
+- 2026: [ETHICA-MT: Introducing a Framework and Dataset for Studying Ethical Orientations in LLM-based Machine Translation.](https://dblp.org/rec/conf/acl/AsscherAAC26) [native school attribution held]
+- 2026: [Litmus (Re)Agent: A Benchmark and Agentic System for Predictive Evaluation of Multilingual Models](https://doi.org/10.18653/2026.emnlp-main.1766)
+- 2026: [Litmus (Re)Agent: A Benchmark and Agentic System for Predictive Evaluation of Multilingual Models.](https://dblp.org/rec/journals/corr/abs-2604-08970) [native school attribution held]
+- 2026: [Missing Melodies: AI Music Generation and Its “Nearly” Complete Omission of the Global South](https://doi.org/10.1609/aies.v9i3.43269) [native school attribution held]
+- 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi](https://doi.org/10.48448/cshb-5w38)
+- 2026: [Nanda Family: Open-Weights Generative Large Language Models for Hindi.](https://dblp.org/rec/conf/eacl/SinghBSCCDHLJACKBSGKPPP26) [native school attribution held]
+- 2026: [SurakshaEval: An Indic Safety Benchmark for Multilingual LLMs](https://doi.org/10.1609/aies.v9i1.43143) [native school attribution held]
+- 2026: [The Anthropology of Food: How NLP can Help us Unravel the Food cultures of the World](https://doi.org/10.18653/v1/2026.mme-main.6) [native school attribution held]
+- 2026: [The Failure Happens Before the Drift: The Social Dynamics of Values in LLM Agent Societies](https://doi.org/10.1609/aies.v9i1.43141) [native school attribution held]
+- 2026: [To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment in LLMs.](https://dblp.org/rec/journals/corr/abs-2601-02858)
+- 2026: [VAP-GameController at SemEval-2026 Task 2: Lexical-based and Emotion-Aware Approaches for Longtitudinal Emotion Prediction.](https://dblp.org/rec/conf/semeval/LePTNC26)
+- 2025: [Adapting Multilingual Models to Code-Mixed Tasks via Model Merging.](https://dblp.org/rec/conf/cods/KodaliSJCKS25) [native school attribution held]
+- 2025: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/conf/cvpr/VayaniDWASTAHKK25) [native school attribution held]
+- 2025: [An Interdisciplinary Approach to Human-Centered Machine Translation.](https://dblp.org/rec/conf/emnlp/CarpuatABBBBCDDGGKKLMNO25) [native school attribution held]
+- 2025: [An Interdisciplinary Approach to Human-Centered Machine Translation.](https://dblp.org/rec/journals/corr/abs-2506-13468)
+- 2025: [CULTURALLY YOURS: A Reading Assistant for Cross-Cultural Content.](https://dblp.org/rec/conf/coling/PandeyBSC25)
+- 2025: [Datasheets Aren't Enough: DataRubrics for Automated Quality Metrics and Accountability.](https://dblp.org/rec/journals/corr/abs-2506-01789) [native school attribution held]
+- 2025: [Exploring Adapter Design Tradeoffs for Low Resource Music Generation.](https://dblp.org/rec/conf/mm/MehtaCC25) [native school attribution held]
+- 2025: [Exploring Adapter Design Tradeoffs for Low Resource Music Generation.](https://dblp.org/rec/journals/corr/abs-2506-21298)
+- 2025: [From Human Judgements to Predictive Models: Unravelling Acceptability in Code-Mixed Sentences.](https://dblp.org/rec/journals/talip/KodaliGABGCKS25) [native school attribution held]
+- 2025: [Fusionista2.0: Efficiency Retrieval System for Large-Scale Datasets.](https://dblp.org/rec/journals/corr/abs-2511-12255)
+- 2025: [How Deep Is Representational Bias in LLMs? The Cases of Caste and Religion.](https://dblp.org/rec/conf/aies/SethCSTVB25) [native school attribution held]
+- 2025: [LITMUS++ : An Agentic System for Predictive Analysis of Low-Resource Languages Across Tasks and Models](https://doi.org/10.18653/v1/2025.ijcnlp-demo.6) [native school attribution held]
+- 2025: [LITMUS++ : An Agentic System for Predictive Analysis of Low-Resource Languages Across Tasks and Models](https://doi.org/10.48448/32qn-e747)
+- 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
+- 2025: [Llama-3-Nanda-10B-Chat: An Open Generative Large Language Model for Hindi.](https://dblp.org/rec/journals/corr/abs-2504-06011) [native school attribution held]
+- 2025: [Llama-3.1-Sherkala-8B-Chat: An Open Large Language Model for Kazakh.](https://dblp.org/rec/journals/corr/abs-2503-01493) [metadata conflict retained]
+- 2025: [Lost in Transcription, Found in Distribution Shift: Demystifying Hallucination in Speech Foundation Models.](https://dblp.org/rec/conf/acl/AtwanyWSCR25) [native school attribution held]
+- 2025: [Lost in Transcription, Found in Distribution Shift: Demystifying Hallucination in Speech Foundation Models.](https://dblp.org/rec/journals/corr/abs-2502-12414)
+- 2025: [Meta-Cultural Competence: Climbing the Right Hill of Cultural Awareness.](https://dblp.org/rec/conf/naacl/SahaPC25)
+- 2025: [Meta-Cultural Competence: Climbing the Right Hill of Cultural Awareness.](https://dblp.org/rec/journals/corr/abs-2502-09637)
+- 2025: [Music for All: Exploring Multicultural Representations in Music Generation Models.](https://dblp.org/rec/journals/corr/abs-2502-07328)
+- 2025: [Music for All: Representational Bias and Cross-Cultural Adaptability of Music Generation Models.](https://dblp.org/rec/conf/naacl/MehtaCDKXC25)
+- 2025: [Reading between the Lines: Can LLMs Identify Cross-Cultural Communication Gaps?](https://dblp.org/rec/conf/naacl/SahaPGC25) [native school attribution held]
+- 2025: [Reading between the Lines: Can LLMs Identify Cross-Cultural Communication Gaps?](https://dblp.org/rec/journals/corr/abs-2502-09636)
+- 2025: [SMAB: MAB based word Sensitivity Estimation Framework and its Applications in Adversarial Text Generation.](https://dblp.org/rec/conf/naacl/PandeyVDAC25)
+- 2025: [SMAB: MAB based word Sensitivity Estimation Framework and its Applications in Adversarial Text Generation.](https://dblp.org/rec/journals/corr/abs-2502-07101)
+- 2025: [Sacred or Synthetic? Evaluating LLM Reliability and Abstention for Religious Questions.](https://dblp.org/rec/conf/aies/AtifADC25) [native school attribution held]
+- 2025: [Sacred or Synthetic? Evaluating LLM Reliability and Abstention for Religious Questions.](https://dblp.org/rec/journals/corr/abs-2508-08287)
+- 2025: [Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting](https://doi.org/10.48550/arxiv.2503.01493) [metadata conflict retained] [native school attribution held]
+- 2025: [The promise and pitfalls of generative AI](https://doi.org/10.1038/s44159-024-00402-0) [native school attribution held]
+- 2025: [To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment in LLMs](https://doi.org/10.48448/40d4-3082)
+- 2025: [To Generate or Discriminate? Methodological Considerations for Measuring Cultural Alignment in LLMs.](https://dblp.org/rec/conf/ijcnlp/PandeySC25)
+- 2025: [UNVEILING: What Makes Linguistics Olympiad Puzzles Tricky for LLMs?](https://dblp.org/rec/journals/corr/abs-2508-11260)
+- 2025: [User Behavior Prediction as a Generic, Robust, Scalable, and Low-Cost Evaluation Strategy for Estimating Generalization in LLMs.](https://dblp.org/rec/conf/acl/SahaC25)
+- 2025: [User Behavior Prediction as a Generic, Robust, Scalable, and Low-Cost Evaluation Strategy for Estimating Generalization in LLMs.](https://dblp.org/rec/journals/corr/abs-2507-05266)
+- 2025: [Viability of Machine Translation for Healthcare in Low-Resourced Languages.](https://dblp.org/rec/conf/emnlp/NigatuMAGAC25) [native school attribution held]
+- 2025: [Who Gets Heard? Rethinking Fairness in AI for Music Systems.](https://dblp.org/rec/journals/corr/abs-2511-05953) [native school attribution held]
+- 2025: [Women, Infamous, and Exotic Beings: A Comparative Study of Honorific Usages in Wikipedia and LLMs for Bengali and Hindi.](https://dblp.org/rec/conf/emnlp/MukherjeeMSAC25) [native school attribution held]
+- 2025: [Women, Infamous, and Exotic Beings: What Honorific Usages in Wikipedia Reveal about the Socio-Cultural Norms.](https://dblp.org/rec/journals/corr/abs-2501-03479)
+- 2024: ["They are uncultured": Unveiling Covert Harms and Social Threats in LLM Generated Conversations.](https://dblp.org/rec/conf/emnlp/DammuJSCM24) [native school attribution held]
+- 2024: ["They are uncultured": Unveiling Covert Harms and Social Threats in LLM Generated Conversations.](https://dblp.org/rec/journals/corr/abs-2405-05378)
+- 2024: [All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages.](https://dblp.org/rec/journals/corr/abs-2411-16508)
+- 2024: [Are Large Language Model-based Evaluators the Solution to Scaling Up Multilingual Evaluation?](https://dblp.org/rec/conf/eacl/HadaGWDACBS24) [native school attribution held]
+- 2024: [Benchmark Underestimates the Readiness of Multi-lingual Dialogue Agents.](https://dblp.org/rec/journals/corr/abs-2405-17840) [metadata conflict retained]
+- 2024: [Benchmarks Underestimate the Readiness of Multi-lingual Dialogue Agents](https://doi.org/10.48550/arxiv.2405.17840) [metadata conflict retained] [native school attribution held]
+- 2024: [Cultural Conditioning or Placebo? On the Effectiveness of Socio-Demographic Prompting.](https://dblp.org/rec/conf/emnlp/MukherjeeASBAC24)
+- 2024: [Cultural Conditioning or Placebo? On the Effectiveness of Socio-Demographic Prompting.](https://dblp.org/rec/journals/corr/abs-2406-11661)
+- 2024: [Do Moral Judgment and Reasoning Capability of LLMs Change with Language? A Study using the Multilingual Defining Issues Test.](https://dblp.org/rec/conf/eacl/KhandelwalATC24) [native school attribution held]
+- 2024: [Do Moral Judgment and Reasoning Capability of LLMs Change with Language? A Study using the Multilingual Defining Issues Test.](https://dblp.org/rec/journals/corr/abs-2402-02135)
+- 2024: [Ethical Reasoning and Moral Value Alignment of LLMs Depend on the Language We Prompt Them in.](https://dblp.org/rec/conf/coling/AgarwalTKC24)
+- 2024: [Ethical Reasoning and Moral Value Alignment of LLMs Depend on the Language we Prompt them in.](https://dblp.org/rec/journals/corr/abs-2404-18460)
+- 2024: [Evaluating Large Language Models for Health-related Queries with Presuppositions.](https://dblp.org/rec/conf/acl/KaurCP24) [native school attribution held]
+- 2024: [From Human Judgements to Predictive Models: Unravelling Acceptability in Code-Mixed Sentences.](https://dblp.org/rec/journals/corr/abs-2405-05572)
+- 2024: [INMT-Lite: Accelerating Low-Resource Language Data Collection via Offline Interactive Neural Machine Translation](https://doi.org/10.63317/37i3ng5idwmp)
+- 2024: [INMT-Lite: Accelerating Low-Resource Language Data Collection via Offline Interactive Neural Machine Translation.](https://dblp.org/rec/conf/coling/DiddeeSGSDCB24)
+- 2024: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/journals/corr/abs-2412-18551)
+- 2024: [LoNLI: An Extensible Framework for Testing Diverse Logical Reasoning Capabilities for NLI.](https://dblp.org/rec/journals/lre/TaruneshAC24) [metadata conflict retained]
+- 2024: [Missing Melodies: AI Music Generation and its "Nearly" Complete Omission of the Global South.](https://dblp.org/rec/journals/corr/abs-2412-04100)
+- 2024: [The Zeno's Paradox of 'Low-Resource' Languages.](https://dblp.org/rec/conf/emnlp/NigatuTRSC24) [native school attribution held]
+- 2024: [The Zeno's Paradox of 'Low-Resource' Languages.](https://dblp.org/rec/journals/corr/abs-2410-20817)
+- 2024: [Towards Measuring and Modeling "Culture" in LLMs: A Survey.](https://dblp.org/rec/conf/emnlp/AdilazuardaMLSA24)
+- 2024: [Towards Measuring and Modeling "Culture" in LLMs: A Survey.](https://dblp.org/rec/journals/corr/abs-2403-15412)
+- 2024: [Tricking LLMs into Disobedience: Formalizing, Analyzing, and Detecting Jailbreaks](https://doi.org/10.63317/2ivv5y3ufu9y)
+- 2024: [Tricking LLMs into Disobedience: Formalizing, Analyzing, and Detecting Jailbreaks.](https://dblp.org/rec/conf/coling/RaoNVAC24)
+- 2024: [\[WIP\] Jailbreak Paradox: The Achilles' Heel of LLMs.](https://dblp.org/rec/journals/corr/abs-2406-12702) [native school attribution held]
+- 2023: [Are Large Language Model-based Evaluators the Solution to Scaling Up Multilingual Evaluation?](https://dblp.org/rec/journals/corr/abs-2309-07462)
+- 2023: [Conceptualizing Indigeneity in Social Computing.](https://dblp.org/rec/conf/cscw/DasRTAVC0AS23)
+- 2023: [DUBLIN - Document Understanding By Language-Image Network.](https://dblp.org/rec/journals/corr/abs-2305-14218)
+- 2023: [DUBLIN: Visual Document Understanding By Language-Image Network.](https://dblp.org/rec/conf/emnlp/AggarwalKTMLCCS23)
+- 2023: [DiTTO: A Feature Representation Imitation Approach for Improving Cross-Lingual Transfer.](https://dblp.org/rec/conf/eacl/KumarSDSC23)
+- 2023: [DiTTO: A Feature Representation Imitation Approach for Improving Cross-Lingual Transfer.](https://dblp.org/rec/journals/corr/abs-2303-02357)
+- 2023: [Ethical Reasoning over Moral Alignment: A Case and Framework for In-Context Ethical Policies in LLMs.](https://dblp.org/rec/conf/emnlp/RaoKTAC23)
+- 2023: [Ethical Reasoning over Moral Alignment: A Case and Framework for In-Context Ethical Policies in LLMs.](https://dblp.org/rec/journals/corr/abs-2310-07251)
+- 2023: [Evaluating Large Language Models for Health-related Queries with Presuppositions.](https://dblp.org/rec/journals/corr/abs-2312-08800)
+- 2023: [Fairness in Language Models Beyond English: Gaps and Challenges.](https://dblp.org/rec/conf/eacl/RameshSC23)
+- 2023: [Fairness in Language Models Beyond English: Gaps and Challenges.](https://dblp.org/rec/journals/corr/abs-2302-12578)
+- 2023: [LLM-powered Data Augmentation for Enhanced Cross-lingual Performance.](https://dblp.org/rec/conf/emnlp/WhitehouseCA23)
+- 2023: [LLM-powered Data Augmentation for Enhanced Crosslingual Performance.](https://dblp.org/rec/journals/corr/abs-2305-14288)
+- 2023: [LoNLI: An Extensible Framework for Testing Diverse Logical Reasoning Capabilities for NLI](https://doi.org/10.1007/s10579-023-09691-y) [metadata conflict retained]
+- 2023: [Performance and Risk Trade-offs for Multi-word Text Prediction at Scale.](https://dblp.org/rec/conf/eacl/VashishthaPBCCDSC23)
+- 2023: [Probing the Moral Development of Large Language Models through Defining Issues Test.](https://dblp.org/rec/journals/corr/abs-2309-13356)
+- 2023: [Prover: Generating Intermediate Steps for NLI with Commonsense Knowledge Retrieval and Next-Step Prediction.](https://dblp.org/rec/conf/ijcnlp/GhosalAC23)
+- 2023: [Tricking LLMs into Disobedience: Understanding, Analyzing, and Preventing Jailbreaks.](https://dblp.org/rec/journals/corr/abs-2305-14965)
+- 2023: [X-RiSAWOZ: High-Quality End-to-End Multilingual Dialogue Datasets and Few-shot Agents.](https://dblp.org/rec/conf/acl/MoradshahiSBCCG23)
+- 2023: [X-RiSAWOZ: High-Quality End-to-End Multilingual Dialogue Datasets and Few-shot Agents.](https://dblp.org/rec/journals/corr/abs-2306-17674)
+- 2022: ["Diversity and Uncertainty in Moderation" are the Key to Data Selection for Multilingual Few-shot Transfer.](https://dblp.org/rec/conf/naacl/KumarDC22)
+- 2022: ["Diversity and Uncertainty in Moderation" are the Key to Data Selection for Multilingual Few-shot Transfer.](https://dblp.org/rec/journals/corr/abs-2206-15010)
+- 2022: [Beyond Static Models and Test Sets: Benchmarking the Potential of Pre-trained Models Across Tasks and Languages.](https://dblp.org/rec/journals/corr/abs-2205-06356)
+- 2022: [Beyond Static models and test sets: Benchmarking the potential of pre-trained models across tasks and languages](https://doi.org/10.18653/v1/2022.nlppower-1.7)
+- 2022: [Generating Intermediate Steps for NLI with Next-Step Supervision.](https://dblp.org/rec/journals/corr/abs-2208-14641)
+- 2022: [Global Readiness of Language Technology for Healthcare: What Would It Take to Combat the Next Pandemic?](https://dblp.org/rec/conf/coling/MondalAJOBC22)
+- 2022: [Global Readiness of Language Technology for Healthcare: What would it Take to Combat the Next Pandemic?](https://dblp.org/rec/journals/corr/abs-2204-02790)
+- 2022: [LITMUS Predictor: An AI Assistant for Building Reliable, High-Performing and Fair Multilingual NLP Systems.](https://dblp.org/rec/conf/aaai/SrinivasanKKGDS22)
+- 2022: [Language Patterns and Behaviour of the Peer Supporters in Multilingual Healthcare Conversational Forums.](https://dblp.org/rec/conf/lrec/MondalBJCOOAR22)
+- 2022: [Multi Task Learning For Zero Shot Performance Prediction of Multilingual Models.](https://dblp.org/rec/conf/acl/AhujaKDC22)
+- 2022: [Multi Task Learning For Zero Shot Performance Prediction of Multilingual Models.](https://dblp.org/rec/journals/corr/abs-2205-06130)
+- 2022: [Multilingual CheckList: Generation and Evaluation.](https://dblp.org/rec/conf/ijcnlp/KBSADSC22)
+- 2022: [Multilingual CheckList: Generation and Evaluation.](https://dblp.org/rec/journals/corr/abs-2203-12865)
+- 2022: [NaijaSenti: A Nigerian Twitter Sentiment Corpus for Multilingual Sentiment Analysis](https://doi.org/10.63317/2anx3vqhsxdm)
+- 2022: [NaijaSenti: A Nigerian Twitter Sentiment Corpus for Multilingual Sentiment Analysis.](https://dblp.org/rec/journals/corr/abs-2201-08277)
+- 2022: [On the Calibration of Massively Multilingual Language Models.](https://dblp.org/rec/conf/emnlp/AhujaSDC22)
+- 2022: [On the Calibration of Massively Multilingual Language Models.](https://dblp.org/rec/journals/corr/abs-2210-12265)
+- 2022: [On the Economics of Multilingual Few-shot Learning: Modeling the Cost-Performance Trade-offs of Machine Translated and Manual Data.](https://dblp.org/rec/conf/naacl/AhujaCD22)
+- 2022: [On the Economics of Multilingual Few-shot Learning: Modeling the Cost-Performance Trade-offs of Machine Translated and Manual Data.](https://dblp.org/rec/journals/corr/abs-2205-06350)
+- 2022: [SyMCoM - Syntactic Measure of Code Mixing A Study Of English-Hindi Code-Mixing.](https://dblp.org/rec/conf/acl/KodaliGC0K22)
+- 2022: [The Six Conundrums of Building and Deploying Language Technologies for Social Good.](https://dblp.org/rec/conf/dev/DiddeeBCM22)
+- 2022: [Too Brittle To Touch: Comparing the Stability of Quantization and Distillation Towards Developing Lightweight Low-Resource MT Models.](https://dblp.org/rec/journals/corr/abs-2210-15184)
+- 2022: [Too Brittle to Touch: Comparing the Stability of Quantization and Distillation towards Developing Low-Resource MT Models.](https://dblp.org/rec/conf/wmt/DiddeeDCGB22)
+- 2022: [Vector Space Interpolation for Query Expansion.](https://dblp.org/rec/conf/ijcnlp/GhosalADC22)
+- 2021: [American Politicians Diverge Systematically, Indian Politicians do so Chaotically: Text Embeddings as a Window into Party Polarization](https://doi.org/10.1609/icwsm.v15i1.18129)
+- 2021: [American Politicians Diverge Systematically, Indian Politicians do so Chaotically: Text Embeddings as a Window into Party Polarization.](https://dblp.org/rec/conf/icwsm/BudhirajaSACP21)
+- 2021: [Analyzing the Effects of Reasoning Types on Cross-Lingual Transfer Performance](https://doi.org/10.18653/v1/2021.mrl-1.8)
+- 2021: [Analyzing the Effects of Reasoning Types on Cross-Lingual Transfer Performance.](https://dblp.org/rec/journals/corr/abs-2110-02386)
+- 2021: [Comparing Grammatical Theories of Code-Mixing.](https://dblp.org/rec/conf/aclnut/PratapaC21)
+- 2021: [Designing Language Technologies for Social Good: The Road not Taken](https://doi.org/10.48550/arxiv.2110.07444)
+- 2021: [Designing Language Technologies for Social Good: The Road not Taken.](https://dblp.org/rec/journals/corr/abs-2110-07444)
+- 2021: [GCM: A Toolkit for Generating Synthetic Code-mixed Text.](https://dblp.org/rec/conf/eacl/RizviSGCS21)
+- 2021: [How Linguistically Fair Are Multilingual Pre-Trained Language Models?](https://dblp.org/rec/conf/aaai/ChoudhuryD21)
+- 2021: [Language Translation as a Socio-Technical System: Case-Studies of Mixed-Initiative Interactions.](https://dblp.org/rec/conf/dev/SantyBCDGSSS21)
+- 2021: [LoNLI: An Extensible Framework for Testing Diverse Logical Reasoning Capabilities for NLI.](https://dblp.org/rec/journals/corr/abs-2112-02333)
+- 2021: [On the Universality of Deep Contextual Language Models](https://doi.org/10.48550/arxiv.2109.07140)
+- 2021: [On the Universality of Deep Contextual Language Models.](https://dblp.org/rec/conf/icon-nlp/BhattGDCS21)
+- 2021: [Predicting the Performance of Multilingual NLP Models](https://doi.org/10.48550/arxiv.2110.08875)
+- 2021: [Predicting the Performance of Multilingual NLP Models.](https://dblp.org/rec/journals/corr/abs-2110-08875)
+- 2021: [Sample-efficient Linguistic Generalizations through Program Synthesis: Experiments with Phonology Problems](https://doi.org/10.18653/v1/2021.sigmorphon-1.7)
+- 2021: [Sample-efficient Linguistic Generalizations through Program Synthesis: Experiments with Phonology Problems.](https://dblp.org/rec/journals/corr/abs-2106-06566)
+- 2021: [Stress Rules from Surface Forms: Experiments with Program Synthesis.](https://dblp.org/rec/conf/icon-nlp/VaduguruSCS21)
+- 2021: [Trusting RoBERTa over BERT: Insights from CheckListing the Natural Language Inference Task](https://doi.org/10.48550/arxiv.2107.07229)
+- 2021: [Trusting RoBERTa over BERT: Insights from CheckListing the Natural Language Inference Task.](https://dblp.org/rec/journals/corr/abs-2107-07229)
+- 2021: [Use of Formal Ethical Reviews in NLP Literature: Historical Trends and Current Practices.](https://dblp.org/rec/conf/acl/SantyRC21)
+- 2021: [Use of Formal Ethical Reviews in NLP Literature: Historical Trends and Current Practices.](https://dblp.org/rec/journals/corr/abs-2106-01105)
+- 2020: [A New Dataset for Natural Language Inference from Code-mixed Conversations](https://doi.org/10.48550/arxiv.2004.05051)
+- 2020: [A New Dataset for Natural Language Inference from Code-mixed Conversations.](https://dblp.org/rec/conf/acl-codeswitch/KhanujaDSC20)
+- 2020: [Code-mixed parse trees and how to find them.](https://dblp.org/rec/conf/acl-codeswitch/SrinivasanDC20)
+- 2020: [Crowdsourcing Speech Data for Low-Resource Languages from Low-Income Workers.](https://dblp.org/rec/conf/lrec/AbrahamGSBCCJJS20)
+- 2020: [Do Multilingual Users Prefer Chat-bots that Code-mix? Let's Nudge and Find Out!](https://dblp.org/rec/journals/pacmhci/BawaKJBC20)
+- 2020: [Engagement Patterns of Peer-to-Peer Interactions on Mental Health Platforms](https://doi.org/10.1609/icwsm.v14i1.7328)
+- 2020: [Engagement Patterns of Peer-to-Peer Interactions on Mental Health Platforms.](https://dblp.org/rec/conf/icwsm/SharmaCAS20)
+- 2020: [GLUECoS : An Evaluation Benchmark for Code-Switched NLP.](https://dblp.org/rec/journals/corr/abs-2004-12376)
+- 2020: [GLUECoS: An Evaluation Benchmark for Code-Switched NLP.](https://dblp.org/rec/conf/acl/KhanujaDSSC20)
+- 2020: [MSIR@FIRE: A Comprehensive Report from 2013 to 2016.](https://dblp.org/rec/journals/sncs/BanerjeeCCNDBR20)
+- 2020: [TaxiNLI: Taking a Ride up the NLU Hill.](https://dblp.org/rec/conf/conll/JoshiASC20)
+- 2020: [TaxiNLI: Taking a Ride up the NLU Hill.](https://dblp.org/rec/journals/corr/abs-2009-14505)
+- 2020: [The State and Fate of Linguistic Diversity and Inclusion in the NLP World.](https://dblp.org/rec/conf/acl/JoshiSBBC20)
+- 2020: [The State and Fate of Linguistic Diversity and Inclusion in the NLP World.](https://dblp.org/rec/journals/corr/abs-2004-09095)
+- 2020: [Topical Focus of Political Campaigns and its Impact: Findings from Politicians' Hashtag Use during the 2019 Indian Elections.](https://dblp.org/rec/journals/pacmhci/PandaMCBP20)
+- 2020: [Understanding Script-Mixing: A Case Study of Hindi-English Bilingual Twitter Users.](https://dblp.org/rec/conf/acl-codeswitch/SrivastavaBC20)
+- 2019: [Characterizing the Spread of Exaggerated Health News Content over Social Media.](https://dblp.org/rec/conf/ht/PatroBGCG019)
+- 2019: [INMT: Interactive Neural Machine Translation Prediction.](https://dblp.org/rec/conf/emnlp/SantyDCB19)
+- 2019: [Identifying and Analyzing Different Aspects of English-Hindi Code-Switching in Twitter.](https://dblp.org/rec/journals/talip/RudraSBCG19)
+- 2019: [Processing and Understanding Mixed Language Data.](https://dblp.org/rec/conf/emnlp/ChoudhurySD19)
+- 2019: [Unsung Challenges of Building and Deploying Language Technologies for Low Resource Language Communities](https://doi.org/10.48550/arxiv.1912.03457)
+- 2019: [Unsung Challenges of Building and Deploying Language Technologies for Low Resource Language Communities.](https://dblp.org/rec/journals/corr/abs-1912-03457)
+- 2018: [Accommodation of Conversational Code-Choice.](https://dblp.org/rec/conf/acl-codeswitch/BawaCB18)
+- 2018: [An Integrated Representation of Linguistic and Social Functions of Code-Switching](https://doi.org/10.63317/38abmzhkyrxq)
+- 2018: [An Integrated Representation of Linguistic and Social Functions of Code-Switching.](https://dblp.org/rec/conf/lrec/HartmannCB18)
+- 2018: [Characterizing the spread of exaggerated news content over social media.](https://dblp.org/rec/journals/corr/abs-1811-07853)
+- 2018: [Discovering Canonical Indian English Accents: A Crowdsourcing-based Approach](https://doi.org/10.63317/2r92dmgdmnua)
+- 2018: [Discovering Canonical Indian English Accents: A Crowdsourcing-based Approach.](https://dblp.org/rec/conf/lrec/SitaramMBCBT18)
+- 2018: [Language Modeling for Code-Mixing: The Role of Linguistic Theory based Synthetic Data.](https://dblp.org/rec/conf/acl/ChoudhuryDBSPB18)
+- 2018: [Overview of the FIRE 2017 track: Information Retrieval from Microblogs during Disasters (IRMiDis)](https://openalex.org/W7239671991)
+- 2018: [Overview of the Mixed Script Information Retrieval (MSIR) at FIRE-2016](https://doi.org/10.1007/978-3-319-73606-8_3) [metadata conflict retained]
+- 2018: [Phone Merging For Code-Switched Speech Recognition.](https://dblp.org/rec/conf/acl-codeswitch/SivasankaranSSB18)
+- 2018: [User Perception of Code-Switching Dialog Systems.](https://dblp.org/rec/conf/icon-nlp/BawaCB18)
+- 2018: [Word Embeddings for Code-Mixed Language Processing.](https://dblp.org/rec/conf/emnlp/PratapaCS18)
+- 2017: [All that is English may be Hindi: Enhancing language identification through automatic ranking of likeliness of word borrowing in social media.](https://dblp.org/rec/journals/corr/PatroSSBMCM17)
+- 2017: [All that is English may be Hindi: Enhancing language identification through automatic ranking of the likeliness of word borrowing in social media.](https://dblp.org/rec/conf/emnlp/PatroSSBMCM17)
+- 2017: [Curriculum Design for Code-switching: Experiments with Language Identification and Language Modeling with Deep Neural Networks.](https://dblp.org/rec/conf/icon-nlp/ChoudhuryBSB17)
+- 2017: [Estimating Code-Switching on Twitter with a Novel Generalized Word-Level Language Detection Technique.](https://dblp.org/rec/conf/acl/RijhwaniSCBM17)
+- 2017: [I may talk in English but gaali toh Hindi mein hi denge : A study of English-Hindi code-switching and swearing pattern on social networks.](https://dblp.org/rec/conf/comsnets/AgarwalSGSRC17)
+- 2017: [Is this word borrowed? An automatic approach to quantify the likeliness of borrowing in social media.](https://dblp.org/rec/journals/corr/PatroSSMCM17)
+- 2017: [Overview of the FIRE 2017 track: Information Retrieval from Microblogs during Disasters (IRMiDis).](https://dblp.org/rec/conf/fire/BasuGGC17)
+- 2017: [Quantitative Characterization of Code Switching Patterns in Complex Multi-Party Conversations: A Case Study on Hindi Movie Scripts.](https://dblp.org/rec/conf/icon-nlp/PratapaC17)
+- 2016: [Functions of Code-Switching in Tweets: An Annotation Framework and Some Initial Experiments](https://doi.org/10.63317/4k7y3e9amc35)
+- 2016: [Functions of Code-Switching in Tweets: An Annotation Framework and Some Initial Experiments.](https://dblp.org/rec/conf/lrec/BegumBCRG16)
+- 2016: [Grammatical Constraints on Intra-sentential Code-Switching: From Theories to Working Models](https://doi.org/10.48550/arxiv.1612.04538)
+- 2016: [Grammatical Constraints on Intra-sentential Code-Switching: From Theories to Working Models.](https://dblp.org/rec/journals/corr/BhatCB16)
+- 2016: [Improving Document Ranking for Long Queries with Nested Query Segmentation.](https://dblp.org/rec/conf/ecir/RoySGC16)
+- 2016: [Overview of the Mixed Script Information Retrieval (MSIR) at FIRE-2016.](https://dblp.org/rec/conf/fire/BanerjeeCNDRBC16a) [metadata conflict retained]
+- 2016: [Overview of the Mixed Script Information Retrieval (MSIR) at FIRE-2016.](https://dblp.org/rec/conf/fire/BanerjeeCNDRBC16)
+- 2016: [Syntactic complexity of Web search queries through the lenses of language models, networks and users.](https://dblp.org/rec/journals/ipm/RoyAGC16)
+- 2016: [Understanding Language Preference for Expression of Opinion and Sentiment: What do Hindi-English Speakers do on Twitter?](https://dblp.org/rec/conf/emnlp/RudraRBBCG16)

@@ -1,0 +1,132 @@
+# Elizabeth Churchill
+
+Canonical PI: Elizabeth Churchill.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://elizabethchurchill.com/](https://elizabethchurchill.com/).
+
+- 2026: [AI, Sensemaking, and Decision-Making in Crisis Contexts.](https://dblp.org/rec/conf/ACMdis/FredericksPYTSV26) [native school attribution held]
+- 2026: [Against the Frictionless: Refusal, Tactile Craft, and the Labor of Care](https://doi.org/10.1145/3859289)
+- 2026: [Algorithms, Aprons, Accountability: The Edges of HCI's Big Tent.](https://dblp.org/rec/journals/interactions/ChurchillW26a)
+- 2026: [Can LLMs Automate Fact-Checking Article Writing?](https://doi.org/10.1162/tacl.a.644) [native school attribution held]
+- 2026: [Can LLMs Automate Fact-Checking Article Writing?](https://doi.org/10.48448/qknh-pj85)
+- 2026: [Crossing the Academia-Practice Divide in Interaction Design.](https://dblp.org/rec/conf/chi/Abdelnour-Nocera26) [native school attribution held]
+- 2026: [Designing with and Through Uncertainties: Staying with and Looking Forward.](https://dblp.org/rec/journals/interactions/WibergC26)
+- 2026: [Ethics, Joy, and the Challenge of Meaningful AI Design.](https://dblp.org/rec/journals/interactions/ChurchillW26) [metadata conflict retained]
+- 2026: [Friction by Design: Reclaiming Human Agency](https://doi.org/10.1145/3837855)
+- 2026: [Human-Centred AI or AI-Enabled HCI?](https://dblp.org/rec/conf/chi/RogersCJTS26) [native school attribution held]
+- 2026: [Inbody Interactions.](https://dblp.org/rec/conf/aughuman2/NanayakkaraIKCC26) [native school attribution held]
+- 2026: [Mechanics of Disruption: What Can HCI Learn from Avant-Garde Art?](https://dblp.org/rec/journals/interactions/ChurchillW26b)
+- 2026: [Modernizing Research Ethics: From Jordan Hall to the Sociotechnical AI Frontier](https://doi.org/10.1177/29776481261505122)
+- 2026: [PuppetAI: A Customizable Platform for Designing Tactile-Rich Affective Robot Interaction.](https://dblp.org/rec/journals/corr/abs-2602-04787) [native school attribution held]
+- 2026: [Remembering Vicki L. Hanson: A Legacy of Curiosity and Leadership.](https://dblp.org/rec/journals/interactions/QuigleyC26) [native school attribution held]
+- 2026: [The Role of AI in HCI Education.](https://dblp.org/rec/conf/chi/KristenssonCHOS26) [native school attribution held]
+- 2026: [Void Technologies: In Memory of Margaret Tedesco](https://doi.org/10.1145/3833437) [native school attribution held]
+- 2026: [What does Generative UI mean for HCI Practice?](https://dblp.org/rec/conf/chi/LindleyWCXCSNK26) [native school attribution held]
+- 2025: [Can LLMs Automate Fact-Checking Article Writing?](https://dblp.org/rec/journals/corr/abs-2503-17684)
+- 2025: [Defining a UX Research Point of View (POV).](https://dblp.org/rec/conf/chi/DoganBGDC25) [native school attribution held]
+- 2025: [Ethics, Joy, and the Challenge of Meaningful AI Design](https://doi.org/10.1145/3784986) [metadata conflict retained]
+- 2025: [Generations and Generative AI - From 2025 to 2035.](https://dblp.org/rec/journals/interactions/WibergC25)
+- 2025: [Human Augmentation: A Paradigm Shift for HCI?](https://dblp.org/rec/journals/interactions/ChurchillW25)
+- 2025: [Integrating Co-Creation Principles in a Delphi Process to Address “Fit” for WIC Online Shopping in a Rural Indian Tribal Organization](https://doi.org/10.1177/15248399251363152)
+- 2025: [Open, Mediated, and Ergonomic Interactions.](https://dblp.org/rec/journals/interactions/ChurchillW25d)
+- 2025: [Spatiality, Deepfakes, and Life.](https://dblp.org/rec/journals/interactions/ChurchillW25b)
+- 2025: [Sustaining, Changing, and Refining: HCI in Evolution.](https://dblp.org/rec/journals/interactions/ChurchillW25c)
+- 2025: [Tapping Into AI - Why HCI Is Critical.](https://dblp.org/rec/journals/interactions/ChurchillW25a)
+- 2025: [The Churns and Turns of HCI: Which CHI Papers Make the Most Impact in an Ever-growing Sea of HCI Publications.](https://dblp.org/rec/conf/chi/KaltenhauserSC025)
+- 2025: [Transforming Human-AI Collaboration using "Large Whatever Models" (LWMs).](https://dblp.org/rec/conf/chi/AgroudyVLOBGCM025) [native school attribution held]
+- 2024: [Design for All, Design by All.](https://dblp.org/rec/journals/interactions/ChurchillW24c)
+- 2024: [From Humans to AI: A Timely Debate on Human-AI Relations.](https://dblp.org/rec/journals/interactions/ChurchillW24)
+- 2024: [Global, Green, and Generative Design.](https://dblp.org/rec/journals/interactions/WibergC24a)
+- 2024: [Infrastructures for Interactions.](https://dblp.org/rec/journals/interactions/ChurchillW24a)
+- 2024: [Speaking Human - Beyond Humanizing AI.](https://dblp.org/rec/journals/interactions/ChurchillW24b)
+- 2024: [Sustaining Scalable Sustainability: Human-Centered Green Technology for Community-wide Carbon Reduction.](https://dblp.org/rec/conf/chi/MohantyFLASPCWS24)
+- 2024: [Transforming HCI Research Cycles using Generative AI and "Large Whatever Models" (LWMs).](https://dblp.org/rec/conf/chi/ElagroudyLVLIMC24)
+- 2024: [UX for RAI: User Experience Meets Responsible AI.](https://dblp.org/rec/journals/interactions/WibergC24)
+- 2023: [Crafting a Career in HCI: Three Decades of Work.](https://dblp.org/rec/journals/crossroads/Churchill23)
+- 2023: [Feminist Ecologies.](https://dblp.org/rec/journals/interactions/ChurchillW23)
+- 2023: [So, There's an AI Revolution? and Other Stories.](https://dblp.org/rec/journals/interactions/ChurchillW23a)
+- 2023: [Some Food for Thought and Some (Digital) Things to Digest.](https://dblp.org/rec/journals/interactions/ChurchillW23b)
+- 2023: [Supporting Workers in Developing Effective Collaboration Skills for Complex Work.](https://dblp.org/rec/conf/cscw/HuangGGH0MCG23)
+- 2023: [T Cell Receptor Sequences Amplified during Severe COVID-19 and Multisystem Inflammatory Syndrome in Children Mimic SARS-CoV-2, Its Bacterial Co-Infections and Host Autoantigens](https://doi.org/10.3390/ijms24021335)
+- 2023: [Throwing Spaghetti against the Wall: Why Technology Leaders Need to Invest More in HCI and UX.](https://dblp.org/rec/journals/interactions/Churchill23)
+- 2023: [Understanding and Evaluating UX Outcomes at Scale.](https://dblp.org/rec/conf/cscw/HillmanJMCPKO23)
+- 2023: [Undoing Data Worlds.](https://dblp.org/rec/journals/interactions/TaylorRWC23)
+- 2022: [InContext: Futuring User-Experience Design Tools.](https://dblp.org/rec/conf/chi/CarterSDRASMC22)
+- 2022: [Platform urbanism, urban HCI, and digital civics: an open landscape for opportunity.](https://dblp.org/rec/journals/interactions/Churchill22)
+- 2022: [SIGCHI at 40: celebrations and aspirations.](https://dblp.org/rec/journals/interactions/KunCCGHLRRTD22)
+- 2021: [Confronting racial (in)justice: Charlie Levin's immersive performance art approach.](https://dblp.org/rec/journals/interactions/Churchill21b)
+- 2021: [EduCHI 2021: 3rd Annual Symposium on HCI Education.](https://dblp.org/rec/conf/chi/MacDonaldSGPSVC21)
+- 2021: [On the future of computer science.](https://dblp.org/rec/journals/crossroads/ChurchillA21)
+- 2021: [Refactoring design to reframe (dis)ability.](https://dblp.org/rec/journals/interactions/Churchill21a)
+- 2021: [Reflecting on AI activism.](https://dblp.org/rec/journals/interactions/Churchill21) [metadata conflict retained]
+- 2021: [Viral Actions: Predicting Video View Counts Using Synchronous Sharing Behaviors](https://doi.org/10.1609/icwsm.v5i1.14154)
+- 2021: [Women on the web: challenges, persistence, and resilience.](https://dblp.org/rec/journals/crossroads/AhmedC21)
+- 2020: [Adapting User Experience Research Methods for AI-Driven Experiences.](https://dblp.org/rec/conf/chi/Kliman-SilverSA20)
+- 2020: [Design Systems: A Community Case Study.](https://dblp.org/rec/conf/chi/YewCHC20)
+- 2020: [Designing for digital well-being.](https://dblp.org/rec/journals/interactions/Churchill20) [metadata conflict retained]
+- 2020: [EduCHI 2020: 2nd Annual Symposium on HCI Education.](https://dblp.org/rec/conf/chi/St-CyrMGPVSC20)
+- 2020: [From Human-Human Collaboration to Human-AI Collaboration: Designing AI Systems That Can Work Together with People.](https://dblp.org/rec/conf/chi/WangCMFSSW20)
+- 2020: [From Information to Assistance.](https://dblp.org/rec/conf/sigir/Churchill20)
+- 2020: [Gender-Inclusive HCI Research and Design: A Conceptual Review.](https://dblp.org/rec/journals/fthci/StumpfPBBBCC20)
+- 2020: [HCI and UX as translational research.](https://dblp.org/rec/journals/interactions/Churchill20a)
+- 2020: [Reflecting on AI activism](https://doi.org/10.1145/3441563) [metadata conflict retained]
+- 2020: [Understanding the Problem of API Usability and Correctness Misalignment.](https://dblp.org/rec/conf/ppig/DongC20)
+- 2019: ["I Kept Browsing and Browsing, But Still Couldn't Find the One": Salient Factors and Challenges in Online Typeface Selection.](https://dblp.org/rec/conf/interact/WuGC19)
+- 2019: ["They Don't Leave Us Alone Anywhere We Go": Gender and Digital Abuse in South Asia.](https://dblp.org/rec/conf/chi/SambasivanBAMTG19)
+- 2019: [Careers in HCI and UX: The Digital Transformation from Craft to Strategy.](https://dblp.org/rec/conf/chi/KreitzbergRSCG19)
+- 2019: [Designing for digital well-being](https://doi.org/10.1145/3373362) [metadata conflict retained]
+- 2019: [Designing recommendations.](https://dblp.org/rec/journals/interactions/Churchill19) [metadata conflict retained]
+- 2019: [EduCHI 2019 Symposium: Global Perspectives on HCI Education.](https://dblp.org/rec/conf/chi/St-CyrMC19)
+- 2019: [Human-building interaction: sketches and grounds for a research program.](https://dblp.org/rec/journals/interactions/AlaviCWLDSR19)
+- 2019: [Impostor syndrome and burnout: some reflections.](https://dblp.org/rec/journals/interactions/Churchill19a)
+- 2019: [Introduction to Human-Building Interaction (HBI): Interfacing HCI with Architecture and Urban Design.](https://dblp.org/rec/journals/tochi/AlaviCWLDSR19)
+- 2019: [Patron or Poison?: Industry Funding of HCI Research.](https://dblp.org/rec/conf/cscw/GroupISPMCN19)
+- 2019: [Scaling UX with design systems.](https://dblp.org/rec/journals/interactions/Churchill19b)
+- 2019: [Toward Gender-Equitable Privacy and Security in South Asia.](https://dblp.org/rec/journals/ieeesp/SambasivanABBCG19)
+- 2019: [Understanding Embodied State Using Speculative Artifacts.](https://dblp.org/rec/conf/ACMdis/DArceyHC19)
+- 2018: ["Privacy is not for me, it's for those rich women": Performative Privacy Practices on Mobile Phones by Women in South Asia.](https://dblp.org/rec/conf/soups/SambasivanCBANG18)
+- 2018: [Data, design, and ethnography.](https://dblp.org/rec/journals/interactions/Churchill18) [metadata conflict retained]
+- 2018: [Designing recommendations](https://doi.org/10.1145/3292029) [metadata conflict retained]
+- 2018: [Developing a Community of Practice to Support Global HCI Education.](https://dblp.org/rec/conf/chi/St-CyrMCPB18)
+- 2018: [Five E's: reflecting on the design of recommendations.](https://dblp.org/rec/conf/recsys/Churchill18)
+- 2018: [From Artifacts to Architecture.](https://dblp.org/rec/conf/ACMdis/AlaviCKBVLS18)
+- 2018: [Introduction.](https://dblp.org/rec/journals/interactions/ChurchillAK18)
+- 2018: [Is there a fix for impostor syndrome?](https://dblp.org/rec/journals/interactions/Churchill18a)
+- 2018: [Putting accessibility first.](https://dblp.org/rec/journals/interactions/Churchill18b)
+- 2018: [Reports on the 2018 AAAI Spring Symposium Series.](https://dblp.org/rec/journals/aim/AmatoBCKKKLRO0T18)
+- 2018: [The HCI living curriculum as a community of practice.](https://dblp.org/rec/journals/interactions/St-CyrJCMC18)
+- 2017: ["Context" from the human perspective: dispositions and practice.](https://dblp.org/rec/conf/huc/GilbertHCCGVORR17)
+- 2017: [Data, design, and ethnography](https://doi.org/10.1145/3172893) [metadata conflict retained]
+- 2017: [Designing with Data: Improving the User Experience with A/B Testing](https://openalex.org/W2778353693)
+- 2017: [How the CHI Community Got its Groove: and Changed the World!](https://dblp.org/rec/conf/chi/ShneidermansCJL17)
+- 2017: [Human-Agent Collaboration: Can an Agent be a Partner?](https://dblp.org/rec/conf/chi/BellamyABCE17)
+- 2017: [Introduction to This Special Issue on the Lived Experience of Personal Informatics.](https://dblp.org/rec/journals/hhci/CosleyCFM17)
+- 2017: [Making the field of computing more inclusive.](https://dblp.org/rec/journals/cacm/LazarCGVPMM17)
+- 2017: [Material Experience Research: Evidentiary Encounters with Creativity.](https://dblp.org/rec/conf/candc/Churchill17)
+- 2017: [People, Personal Data and the Built Environment.](https://dblp.org/rec/conf/ACMdis/SchnadelbachJND17)
+- 2017: [Planning time: HCI's project-management challenges.](https://dblp.org/rec/journals/interactions/Churchill17a)
+- 2017: [Privacy and security experiences and practices of survivors of intimate partner abuse](https://openalex.org/W2763022155)
+- 2017: [Reports on the 2017 AAAI Spring Symposium Series.](https://dblp.org/rec/journals/aim/BohgBCCCFFGKLMO17)
+- 2017: [Security and Privacy Experiences and Practices of Survivors of Intimate Partner Abuse.](https://dblp.org/rec/journals/ieeesp/MatthewsOTSWSMC17)
+- 2017: [Stories from Survivors: Privacy & Security Practices when Coping with Intimate Partner Abuse.](https://dblp.org/rec/conf/chi/MatthewsOTSWSMC17)
+- 2017: [The Evolution of Human-Building Interaction: An HCI Perspective PREFACE](https://openalex.org/W2786049197)
+- 2017: [The Future of Human-Building Interaction: An HCI Perspective](https://doi.org/10.55612/s-5002-032-001psi)
+- 2017: [The Moving Context Kit: Designing for Context Shifts in Multi-Device Experiences.](https://dblp.org/rec/conf/ACMdis/OLearyDHGCN17)
+- 2017: [The ROI of HCI.](https://dblp.org/rec/journals/interactions/Churchill17)
+- 2016: [Brigitte (Gitti) Jordan](https://doi.org/10.1145/2983389) [metadata conflict retained]
+- 2016: [Brigitte (Gitti) Jordan: in memoriam.](https://dblp.org/rec/journals/interactions/ChurchillCSBS16) [metadata conflict retained]
+- 2016: [Deconstructing human-building interaction.](https://dblp.org/rec/journals/interactions/AlaviCKNL16)
+- 2016: [Designing data practices.](https://dblp.org/rec/journals/interactions/Churchill16a)
+- 2016: [Everyday Surveillance.](https://dblp.org/rec/conf/chi/BriggsCLNPO16)
+- 2016: [Future of Human-Building Interaction.](https://dblp.org/rec/conf/chi/AlaviLNCKM16)
+- 2016: [Human-Computer Interaction and International Public Policymaking: A Framework for Understanding and Taking Future Actions](https://doi.org/10.1561/9781680831115)
+- 2016: [Human-Computer Interaction and International Public Policymaking: A Framework for Understanding and Taking Future Actions.](https://dblp.org/rec/journals/fthci/LazarABBFGGJMNM16)
+- 2016: [Teaching HCI: A Living Curriculum?](https://dblp.org/rec/conf/africhi/PetersJMRAVDPC16)
+- 2016: [The Making of Cross-Device Experiences: A Hands-on Workshop.](https://dblp.org/rec/conf/ACMdis/DongNACNGCLW16)
+- 2016: [The future of HCI education: a flexible, global, living curriculum.](https://dblp.org/rec/journals/interactions/ChurchillBP16)
+- 2016: [Trying to see the world with new eyes.](https://dblp.org/rec/journals/interactions/Churchill16)
+- 2016: [Understanding the Challenges of Designing and Developing Multi-Device Experiences.](https://dblp.org/rec/conf/ACMdis/DongCN16)

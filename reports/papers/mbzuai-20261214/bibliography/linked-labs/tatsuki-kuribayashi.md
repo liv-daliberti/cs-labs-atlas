@@ -1,0 +1,114 @@
+# Tatsuki Kuribayashi
+
+Canonical PI: Tatsuki Kuribayashi.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Lab / PI page: [https://palm-mbzuai.github.io/](https://palm-mbzuai.github.io/).
+
+- 2026: [An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal](https://doi.org/10.48448/zd2x-h521)
+- 2026: [An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal.](https://dblp.org/rec/conf/acl/YoshidaISOK26) [native school attribution held]
+- 2026: [An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal.](https://dblp.org/rec/journals/corr/abs-2604-18293)
+- 2026: [Are Linguistic and Arithmetic Circuits Dissociated in LLMs?](https://doi.org/10.18653/2026.aacl-long.8)
+- 2026: [Can Language Models Learn Typologically Implausible Languages?](https://dblp.org/rec/journals/tacl/XuKOCW26) [native school attribution held]
+- 2026: [Dual Alignment Between Language Model Layers and Human Sentence Processing](https://doi.org/10.48448/5mnq-cq29)
+- 2026: [Dual Alignment Between Language Model Layers and Human Sentence Processing.](https://dblp.org/rec/conf/acl/KuribayashiWOW26)
+- 2026: [Dual Alignment Between Language Model Layers and Human Sentence Processing.](https://dblp.org/rec/journals/corr/abs-2604-18563)
+- 2026: [Fairness in Prompting: How Demographic Variations Affect Language Model Outputs](https://doi.org/10.18653/2026.aacl-short.10)
+- 2026: [LLMs Faithfully and Iteratively Compute Answers During CoT: A Systematic Analysis With Multi-step Arithmetics.](https://dblp.org/rec/conf/eacl/KudoAKSTBSI26) [native school attribution held]
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages](https://doi.org/10.48448/ydr5-5a20)
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages.](https://dblp.org/rec/conf/acl/AlmheiriEPNRKAG26) [native school attribution held]
+- 2026: [Multilingual Idioms in Sentences and Conversations Across High-, Medium-, and Low-Resource Languages.](https://dblp.org/rec/journals/corr/abs-2606-02147)
+- 2026: [On the Effect of Hyperparameters in Language Modeling for Computational Linguistics](https://doi.org/10.48448/qw64-qz17)
+- 2026: [On the Effect of Hyperparameters in Language Modeling for Computational Linguistics.](https://dblp.org/rec/conf/acl/NingZZKS26) [native school attribution held]
+- 2026: [Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Generalization in Language Models](https://doi.org/10.18653/2026.emnlp-main.2682)
+- 2026: [Reading Time Modeling with Pixel-Based Language Models](https://doi.org/10.18653/2026.emnlp-main.1201)
+- 2026: [Typological Alignment of Stack-Based Language Models on Mildly Context-Sensitive Artificial Languages](https://doi.org/10.18653/2026.emnlp-main.1632)
+- 2026: [Using LMs to Model the Effects of Context and Coreference during Sentence Comprehension](https://doi.org/10.18653/2026.emnlp-main.871) [native school attribution held]
+- 2026: [What Kind of Language is Easy to Language-Model Under Curriculum Learning?](https://dblp.org/rec/journals/corr/abs-2604-26844)
+- 2026: [What Kind of Language is Easy to Language-Model Under Curriculum Learning?](https://doi.org/10.63317/3bux4hskbgcg)
+- 2025: [Can Input Attributions Explain Inductive Reasoning in In-Context Learning?](https://dblp.org/rec/conf/acl/YeKK025) [native school attribution held]
+- 2025: [Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases.](https://dblp.org/rec/conf/acl/GaoWKYQR0YL25) [native school attribution held]
+- 2025: [Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases.](https://dblp.org/rec/journals/corr/abs-2502-14507)
+- 2025: [Can Language Models Learn Typologically Implausible Languages?](https://dblp.org/rec/journals/corr/abs-2502-12317)
+- 2025: [Does Vision Accelerate Hierarchical Generalization in Neural Language Learners?](https://dblp.org/rec/conf/coling/KuribayashiB25)
+- 2025: [GCG-Based Artificial Languages for Evaluating Inductive Biases of Neural Language Models](https://doi.org/10.18653/v1/2025.conll-1.35)
+- 2025: [Large Language Models Are Human-Like Internally](https://doi.org/10.48448/khe7-ka02)
+- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/tacl/KuribayashiOTIB25) [native school attribution held]
+- 2025: [Large Language Models Are Human-Like Internally.](https://dblp.org/rec/journals/corr/abs-2502-01615)
+- 2025: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/conf/naacl/LiHZMWZGLWSQWHY25)
+- 2025: [On Representational Dissociation of Language and Arithmetic in Large Language Models.](https://dblp.org/rec/journals/corr/abs-2502-11932) [native school attribution held]
+- 2025: [Syntactic Learnability of Echo State Neural Language Models at Scale.](https://dblp.org/rec/journals/corr/abs-2503-01724) [native school attribution held]
+- 2025: [Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders](https://doi.org/10.52202/085713-5724) [native school attribution held]
+- 2025: [Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders.](https://dblp.org/rec/conf/nips/YeSIK25)
+- 2025: [Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders.](https://dblp.org/rec/journals/corr/abs-2510-22332)
+- 2025: [Which Word Orders Facilitate Length Generalization in LMs? An Investigation with GCG-Based Artificial Languages](https://doi.org/10.48448/kynk-3w72)
+- 2025: [Which Word Orders Facilitate Length Generalization in LMs? An Investigation with GCG-Based Artificial Languages.](https://dblp.org/rec/conf/emnlp/ElNaggarKB25)
+- 2025: [Which Word Orders Facilitate Length Generalization in LMs? An Investigation with GCG-Based Artificial Languages.](https://dblp.org/rec/journals/corr/abs-2510-12722)
+- 2024: [Analyzing Feed-Forward Blocks in Transformers through the Lens of Attention Maps](https://doi.org/10.48550/arxiv.2302.00456) [metadata conflict retained]
+- 2024: [Analyzing Feed-Forward Blocks in Transformers through the Lens of Attention Maps.](https://dblp.org/rec/conf/iclr/KobayashiKYI24)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark](https://doi.org/10.52202/079017-0366)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/conf/nips/RomeroLWGMPOVBJ24)
+- 2024: [CVQA: Culturally-diverse Multilingual Visual Question Answering Benchmark.](https://dblp.org/rec/journals/corr/abs-2406-05967)
+- 2024: [Can Input Attributions Interpret the Inductive Reasoning Process Elicited in In-Context Learning?](https://dblp.org/rec/journals/corr/abs-2412-15628)
+- 2024: [Emergent Word Order Universals from Cognitively-Motivated Language Models.](https://dblp.org/rec/conf/acl/KuribayashiUYOB24)
+- 2024: [Emergent Word Order Universals from Cognitively-Motivated Language Models.](https://dblp.org/rec/journals/corr/abs-2402-12363)
+- 2024: [Event Report on The 13th edition of the Workshop on Cognitive Modeling and Computational Linguistics (CMCL 2024).](https://dblp.org/rec/journals/jnlp/KuribayashiO24)
+- 2024: [First Heuristic Then Rational: Dynamic Use of Heuristics in Language Model Reasoning.](https://dblp.org/rec/conf/emnlp/AokiKKSTSI24)
+- 2024: [First Heuristic Then Rational: Dynamic Use of Heuristics in Language Model Reasoning.](https://dblp.org/rec/journals/corr/abs-2406-16078)
+- 2024: [Libra-Leaderboard: Towards Responsible AI through a Balanced Leaderboard of Safety and Capability.](https://dblp.org/rec/journals/corr/abs-2412-18551)
+- 2024: [Memoir: Emergent Word Order Universals from Cognitively-Motivated Language Models.](https://dblp.org/rec/journals/jnlp/Kuribayashi24)
+- 2024: [Psychometric Predictive Power of Large Language Models.](https://dblp.org/rec/conf/naacl/KuribayashiOB24)
+- 2024: [Second Language Acquisition of Neural Language Models.](https://dblp.org/rec/journals/jnlp/ObaKOW24)
+- 2024: [Think-to-Talk or Talk-to-Think? When LLMs Come Up with an Answer in Multi-Step Reasoning.](https://dblp.org/rec/journals/corr/abs-2412-01113)
+- 2024: [To Drop or Not to Drop? Predicting Argument Ellipsis Judgments: A Case Study in Japanese](https://doi.org/10.63317/288rybxij6hi)
+- 2024: [To Drop or Not to Drop? Predicting Argument Ellipsis Judgments: A Case Study in Japanese.](https://dblp.org/rec/conf/coling/IshizukiKMSI24)
+- 2024: [To Drop or Not to Drop? Predicting Argument Ellipsis Judgments: A Case Study in Japanese.](https://dblp.org/rec/journals/corr/abs-2404-11315)
+- 2023: [Assessing Step-by-Step Reasoning against Lexical Negation: A Case Study on Syllogism.](https://dblp.org/rec/conf/emnlp/YeKSKF23)
+- 2023: [Assessing Step-by-Step Reasoning against Lexical Negation: A Case Study on Syllogism.](https://dblp.org/rec/journals/corr/abs-2310-14868)
+- 2023: [Do Deep Neural Networks Capture Compositionality in Arithmetic Reasoning?](https://dblp.org/rec/conf/eacl/KudoAKBYSI23)
+- 2023: [Do Deep Neural Networks Capture Compositionality in Arithmetic Reasoning?](https://dblp.org/rec/journals/corr/abs-2302-07866)
+- 2023: [Does Vision Accelerate Hierarchical Generalization in Neural Language Learners?](https://doi.org/10.48550/arxiv.2302.00667) [metadata conflict retained]
+- 2023: [Does Vision Accelerate Hierarchical Generalization of Neural Language Learners?](https://dblp.org/rec/journals/corr/abs-2302-00667) [metadata conflict retained]
+- 2023: [Empirical Investigation of Neural Symbolic Reasoning Strategies.](https://dblp.org/rec/conf/eacl/AokiKKBYSI23)
+- 2023: [Empirical Investigation of Neural Symbolic Reasoning Strategies.](https://dblp.org/rec/journals/corr/abs-2302-08148)
+- 2023: [Feed-Forward Blocks Control Contextualization in Masked Language Models.](https://dblp.org/rec/journals/corr/abs-2302-00456) [metadata conflict retained]
+- 2023: [Psychometric Predictive Power of Large Language Models.](https://dblp.org/rec/journals/corr/abs-2311-07484)
+- 2023: [Second Language Acquisition of Neural Language Models.](https://dblp.org/rec/conf/acl/ObaKOW23)
+- 2023: [Second Language Acquisition of Neural Language Models.](https://dblp.org/rec/journals/corr/abs-2306-02920)
+- 2023: [Transformer Language Models Handle Word Frequency in Prediction Head.](https://dblp.org/rec/conf/acl/KobayashiKYI23)
+- 2023: [Transformer Language Models Handle Word Frequency in Prediction Head.](https://dblp.org/rec/journals/corr/abs-2305-18294)
+- 2023: [Use of an AI-powered Rewriting Support Software in Context with Other Tools: A Study of Non-Native English Speakers.](https://dblp.org/rec/conf/uist/ItoYKHSGJI23)
+- 2022: [Context Limitations Make Neural Language Models More Human-Like.](https://dblp.org/rec/conf/emnlp/KuribayashiOBI22)
+- 2022: [Context Limitations Make Neural Language Models More Human-Like.](https://dblp.org/rec/journals/corr/abs-2205-11463)
+- 2022: [Topicalization in Language Models: A Case Study on Japanese.](https://dblp.org/rec/conf/coling/FujiharaKATI22)
+- 2021: [Incorporating Residual and Normalization Layers into Analysis of Masked Language Models.](https://dblp.org/rec/conf/emnlp/KobayashiKYI21)
+- 2021: [Incorporating Residual and Normalization Layers into Analysis of Masked Language Models.](https://dblp.org/rec/journals/corr/abs-2109-07152)
+- 2021: [Instance-Based Neural Dependency Parsing.](https://dblp.org/rec/journals/tacl/OuchiSKYKYI21)
+- 2021: [Instance-Based Neural Dependency Parsing.](https://dblp.org/rec/journals/corr/abs-2109-13497)
+- 2021: [Introducing “An Empirical Study of Span Representations in Argumentation Structure Parsing”](https://doi.org/10.5715/jnlp.28.677)
+- 2021: [Lower Perplexity is Not Always Human-Like.](https://dblp.org/rec/conf/acl/KuribayashiOIYA20)
+- 2021: [Lower Perplexity is Not Always Human-Like.](https://dblp.org/rec/journals/corr/abs-2106-01229)
+- 2020: [An Empirical Study of Span Representations in Argumentation Structure Parsing](https://doi.org/10.5715/jnlp.27.753)
+- 2020: [Assisting Authors to Convert Raw Products into Polished Prose](https://doi.org/10.17791/jcs.2020.21.1.103)
+- 2020: [Attention Module is Not Only a Weight: Analyzing Transformers with Vector Norms.](https://dblp.org/rec/journals/corr/abs-2004-10102)
+- 2020: [Attention is Not Only a Weight: Analyzing Transformers with Vector Norms.](https://dblp.org/rec/conf/emnlp/KobayashiKYI20)
+- 2020: [Instance-Based Learning of Span Representations: A Case Study through Named Entity Recognition.](https://dblp.org/rec/conf/acl/OuchiSKYKKI20)
+- 2020: [Instance-Based Learning of Span Representations: A Case Study through Named Entity Recognition.](https://dblp.org/rec/journals/corr/abs-2004-14514)
+- 2020: [Langsmith: An Interactive Academic Text Revision System.](https://dblp.org/rec/conf/emnlp/ItoKHSI20)
+- 2020: [Langsmith: An Interactive Academic Text Revision System.](https://dblp.org/rec/journals/corr/abs-2010-04332)
+- 2020: [Language Models as an Alternative Evaluator of Word Order Hypotheses: A Case Study in Japanese](https://doi.org/10.5715/jnlp.27.671)
+- 2020: [Language Models as an Alternative Evaluator of Word Order Hypotheses: A Case Study in Japanese.](https://dblp.org/rec/conf/acl/KuribayashiISI20)
+- 2020: [Language Models as an Alternative Evaluator of Word Order Hypotheses: A Case Study in Japanese.](https://dblp.org/rec/journals/corr/abs-2005-00842)
+- 2020: [Modeling Event Salience in Narratives via Barthes' Cardinal Functions.](https://dblp.org/rec/conf/coling/OtakeYITKI20)
+- 2020: [Modeling Event Salience in Narratives via Barthes' Cardinal Functions.](https://dblp.org/rec/journals/corr/abs-2011-01785)
+- 2020: [Self-Attention is Not Only a Weight: Analyzing BERT with Vector Norms](https://openalex.org/W3141155294)
+- 2019: [An Empirical Study of Span Representations in Argumentation Structure Parsing.](https://dblp.org/rec/conf/acl/KuribayashiOIRM19)
+- 2019: [Diamonds in the Rough: Generating Fluent Sentences from Early-Stage Drafts for Academic Writing Assistance.](https://dblp.org/rec/conf/inlg/ItoKKBHSI19)
+- 2019: [Diamonds in the Rough: Generating Fluent Sentences from Early-Stage Drafts for Academic Writing Assistance.](https://dblp.org/rec/journals/corr/abs-1910-09180)
+- 2019: [TEASPN: Framework and Protocol for Integrated Writing Assistance Environments](https://doi.org/10.48550/arxiv.1909.02621)
+- 2019: [TEASPN: Framework and Protocol for Integrated Writing Assistance Environments.](https://dblp.org/rec/conf/emnlp/HagiwaraIKSI19)
+- 2019: [TEASPN: Framework and Protocol for Integrated Writing Assistance Environments.](https://dblp.org/rec/journals/corr/abs-1909-02621)
+- 2018: [Feasible Annotation Scheme for Capturing Policy Argument Reasoning using Argument Templates.](https://dblp.org/rec/conf/argmining/ReisertIKI18)

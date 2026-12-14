@@ -1,0 +1,545 @@
+# Abdulmotaleb El Saddik
+
+Canonical PI: Abdulmotaleb El Saddik.
+
+Source-bound author citations; school affiliation and appointment years require separate evidence.
+
+Native school-attribution batch held: independent paper20 weighted error 8.5 exceeds 1. [Failed accuracy audit](../../independent-review/paper-round1.md).
+
+Website review: The retained robots permission check belongs to the cited robots document, not a candidate-page response. It did not grant permission for the target body. The metaverse target is a prior discovery lead; no literal link from the cited faculty-profile original is claimed. Only these bounded observations are asserted; other archive availability and website absence remain unknown.
+
+- 2026: [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing](https://doi.org/10.1109/tim.2026.3660422)
+- 2026: [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing.](https://dblp.org/rec/journals/corr/abs-2602-13340)
+- 2026: [A Collaborative Thing-Edge-Cloud Architecture for the Agentic AI-Enabled Metaverse](https://doi.org/10.1109/jiot.2026.3750729)
+- 2026: [A Step Closer Towards the Digital Twin of the Plant.](https://dblp.org/rec/journals/tomccap/SinghSS26)
+- 2026: [A Tutorial on Physical AI from a Multimedia Perspective: Part I Isaac Sim Simulation Platform](https://doi.org/10.1145/3847667)
+- 2026: [A Tutorial on Physical AI from a Multimedia Perspective: Part II Cosmos Foundation Model](https://doi.org/10.1145/3862336)
+- 2026: [AG-CLIP: Attribute-Guided CLIP for Zero-Shot Fine-Grained Recognition.](https://dblp.org/rec/journals/ojcomps/AhmadKGEMK26)
+- 2026: [AI-based multimodal Quality of Experience modeling for Internet of Skills delivery in Metaverse environments](https://doi.org/10.1016/j.array.2026.101439)
+- 2026: [Benchmarking the Physical Fidelity of Feed-Forward 3D Reconstruction for Physical AI](https://doi.org/10.1145/3841560.3841563)
+- 2026: [CP-Diffusion: Conditional Prompt-Based Diffusion Models for Video Generation.](https://dblp.org/rec/journals/tomccap/SaeedKSRGS26)
+- 2026: [Causal Distillation Prompt for Few-Shot Object Detection in Remote Sensing Images](https://doi.org/10.1109/jstars.2026.3677388)
+- 2026: [Causal Unbiased Feature Intervention for Open World Object Detection](https://doi.org/10.1109/tmm.2026.3705513)
+- 2026: [Characterizing continual learning scenarios and strategies for audio analysis](https://doi.org/10.1186/s13636-026-00452-7)
+- 2026: [DIA: A Deep Reinforcement Learning-Based Interest-Aware ABR Scheme for Cloud Gaming](https://doi.org/10.1109/tmc.2026.3733816)
+- 2026: [DefectTwin: When LLM Meets Digital Twin for Railway Defect Inspection](https://doi.org/10.1109/access.2026.3681818)
+- 2026: [Digital Twin Ethics and Governance Framework (DTEGF)](https://doi.org/10.68480/lxwl6965)
+- 2026: [Digital Twin-Enhanced Smart Environments: An IoT-AI Framework for Contextual Personalization](https://doi.org/10.1109/acdsa67686.2026.11467934)
+- 2026: [Distilling Knowledge to Efficient Transformer for Semi-Supervised Citrus Maturity Detection Using Consumer UAVs.](https://dblp.org/rec/journals/tce/AhmadKGSMK26)
+- 2026: [Double Auction Mechanism for Decentralized Exchange Aggregators Using Smart Contract-as-a-Service](https://doi.org/10.1109/smc63593.2026.11788893)
+- 2026: [Dynamic Prompt Memory Network for video shadow detection.](https://dblp.org/rec/journals/pr/YaoLZSZSS26)
+- 2026: [Emergent Region-Level Facial Correspondence in Frozen Vision Foundation Models.](https://dblp.org/rec/journals/corr/abs-2607-14423)
+- 2026: [Empirical Studies of Large-Scale Environment Scanning by Consumer Electronics.](https://dblp.org/rec/journals/cem/WangLWDS26) [metadata conflict retained]
+- 2026: [Enhancing multimodal emotion recognition with dynamic fuzzy membership and attention fusion.](https://dblp.org/rec/journals/eaai/NguyenNNTPLOED26) [metadata conflict retained]
+- 2026: [Graph-Based Event and Sub-Event Grouping in User-Generated Videos with Distortion-Aware Keyframe Clustering.](https://dblp.org/rec/journals/tomccap/SinghOSS26)
+- 2026: [Grounded Representation Measurement: Characterizing the Internal State of Frozen Vision Foundation Models Before Action](https://doi.org/10.1145/3806096.3844891)
+- 2026: [HPCS: Edge-Assisted AR Interface for Real-Time Vibrotactile Feedback in Ergonomic Training.](https://dblp.org/rec/conf/iccel/FaisalBKJLS26)
+- 2026: [Introducing WARM-VR: A Benchmark Dataset for Multimodal Wearable Affect Recognition in Virtual Reality](https://doi.org/10.1145/3836767)
+- 2026: [Introducing WARM-VR: Benchmark Dataset for Multimodal Wearable Affect Recognition in Virtual Reality.](https://dblp.org/rec/journals/corr/abs-2605-00184)
+- 2026: [LOD-Net: Locality-Aware 3D Object Detection Using Multi-Scale Transformer Network.](https://dblp.org/rec/journals/corr/abs-2604-16696)
+- 2026: [Leveraging model explainability and fine-grained cutmix augmentation for robust detection of apricot diseases in UAV images.](https://dblp.org/rec/journals/eswa/AhmadGEMK26) [metadata conflict retained]
+- 2026: [Mobiflip: Information-Bottleneck-Guided Minimal Federated Adaptation for Cross-Modal Models.](https://dblp.org/rec/journals/tomccap/XuZCLXWS26)
+- 2026: [Multi-domain Fusion Paradigm and Pseudo-exposure Generation for Low-Light Image Enhancement and Extended Detection Applications](https://doi.org/10.1145/3862334)
+- 2026: [Multimodal Interaction through Embodied Agents: An Intelligent Assistant for Immersive Virtual Environments.](https://dblp.org/rec/conf/saxr/SaadSLS26)
+- 2026: [Offline Malaria RAG: Safe Knowledge Synthesis with Small Language Models](https://doi.org/10.1109/bats72111.2026.11802679)
+- 2026: [PPG-Based Affect Recognition with Long-Range Deep Models: A Measurement-Driven Comparison of CNN, Transformer, and Mamba Architectures.](https://dblp.org/rec/journals/corr/abs-2604-26078)
+- 2026: [Person search with deep learning.](https://dblp.org/rec/journals/eaai/LvXQE26)
+- 2026: [Personalization in smart urban environments: a taxonomy and survey of recommender systems](https://doi.org/10.1007/s43762-026-00239-8)
+- 2026: [PhysScene: A Scene Graph Dataset for Scientific Visual Reasoning in Physics Experiments](https://doi.org/10.1145/3767308.3838663)
+- 2026: [PhysScene: A Scene Graph Dataset for Scientific Visual Reasoning in Physics Experiments.](https://dblp.org/rec/journals/corr/abs-2606-09368)
+- 2026: [Physical Artificial Intelligence Labeling](https://doi.org/10.1109/mce.2026.3688814)
+- 2026: [Real-Time Oriented Object Detection Transformer in Remote Sensing Images](https://doi.org/10.1109/tgrs.2026.3671683)
+- 2026: [Real-Time Oriented Object Detection Transformer in Remote Sensing Images.](https://dblp.org/rec/journals/corr/abs-2603-15497)
+- 2026: [Rethinking Feature Conditioning for Robust Forged Media Detection in Edge AI Sensing Systems.](https://dblp.org/rec/conf/iwcmc/AlZyoudS26)
+- 2026: [Robust Deep Reinforcement Learning Based Coordinated Wide-Area Damping Control for Multimode Inter-Area Oscillations With Randomly Delayed PMU Measurements](https://doi.org/10.1109/tpwrs.2026.3670916)
+- 2026: [Segmentation-Guided Spatial Indexing for Generalizable and Explainable Deepfake Detection.](https://dblp.org/rec/journals/corr/abs-2606-00098)
+- 2026: [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation.](https://dblp.org/rec/journals/corr/abs-2607-17668)
+- 2026: [Skeleton-Based Exercise Quality Assessment Under Domain Shift: A Benchmark Study of Cross-Domain Failure Modes](https://doi.org/10.1145/3840471.3842592)
+- 2026: [SpaceFormer: Spatial Position Contextual Semantics Embedding for Multi-View 3D Object Detection.](https://dblp.org/rec/journals/tits/ZhaoHDZSYS26) [metadata conflict retained]
+- 2026: [TRACER: A Multimodal Multi-agent Workflow for Transparent Chest X-ray Assistance](https://doi.org/10.1007/s10278-026-02469-y)
+- 2026: [The Potential of Haptic Foundation Models](https://doi.org/10.1109/mce.2026.3723054)
+- 2026: [UbiMyTherapist: A Digital Twin MultiModal LLM-based System with Emotion Detection.](https://dblp.org/rec/conf/iccel/AlghoulSOS26)
+- 2026: [Vision-Language Guided Hyperspectral Object Tracking via Semantics Fusion and Contextual Template Updating](https://doi.org/10.1109/tmm.2026.3724728)
+- 2026: [Vision-Language Guided Hyperspectral Object Tracking via Semantics Fusion and Contextual Template Updating.](https://dblp.org/rec/journals/corr/abs-2606-09167)
+- 2026: [Visual-to-Haptic Augmentation in XR: A Wearable Glove for Perceptual Grounding in Multimodal Interaction](https://doi.org/10.48550/arxiv.2608.10368)
+- 2026: [Visual-to-Haptic Augmentation in XR: A Wearable Glove for Perceptual Grounding in Multimodal Interaction.](https://dblp.org/rec/conf/saxr/FaisalEOZLS26)
+- 2026: [Welcome Message from the SIGMM Executives](https://doi.org/10.1145/3811013.3811014)
+- 2025: [A Multi-Agent Digital Twin Framework for AI-Driven Fitness Coaching.](https://dblp.org/rec/conf/tvx/VahdatiHLE25)
+- 2025: [A Multidimensional Contract Design for Smart Contract-as-a-Service.](https://dblp.org/rec/journals/tcss/SunLKFEC25)
+- 2025: [AI-Enhanced Creation of Digital Twins from iPhone LiDAR for Immersive XR Experiences in NVIDIA Omniverse](https://doi.org/10.1145/3728487.3759232)
+- 2025: [ARNet: Enhanced Tracking and Optimization for Video-Based Affect Recognition.](https://dblp.org/rec/conf/ivsp/Othmani0SC25)
+- 2025: [ASTAnet: Transformer-based Siamese Network for Robust Audio-to-Audio Alignment in Amateur User Generated Audio Clips.](https://dblp.org/rec/conf/icmcs/SinghCES25)
+- 2025: [ASimp: Automatic High-Poly 3D Mesh Simplification for Preprocessing Based on QoE.](https://dblp.org/rec/conf/icmcs/LinKSDEC25)
+- 2025: [Adaptive Social Metaverse Streaming Based on Federated Multiagent Deep Reinforcement Learning.](https://dblp.org/rec/journals/tcss/LongWDE25)
+- 2025: [Adaptive Social Metaverse Streaming based on Federated Multi-Agent Deep Reinforcement Learning.](https://dblp.org/rec/journals/corr/abs-2506-17342)
+- 2025: [Advancing Urban Intelligence Through Digital Twins in Smart Cities](https://doi.org/10.1109/smartnets65254.2025.11106802)
+- 2025: [Adversarial Geometric Attacks for 3D Point Cloud Object Tracking.](https://dblp.org/rec/journals/tmm/YaoZZZLE25)
+- 2025: [Agent-to-Agent (A2A) Protocol Integrated Digital Twin System with AgentIQ for Multimodal AI Fitness Coaching and Personalized Well-Being.](https://dblp.org/rec/conf/mm/HamlAbadiVLE25)
+- 2025: [Bioinformation metaverse: Current status, challenges, and future research themes](https://doi.org/10.54517/m2721)
+- 2025: [Blockchain-Based Integrated Sensing and Communication Services in 6G Networks.](https://dblp.org/rec/journals/network/DuanEH25) [metadata conflict retained]
+- 2025: [Bringing Robots Home: The Rise of AI Robots in Consumer Electronics.](https://dblp.org/rec/journals/cem/DongLCE25) [metadata conflict retained]
+- 2025: [Content-Adaptive Image Retouching Guided by Attribute-Based Text Representation.](https://dblp.org/rec/journals/corr/abs-2512-09580)
+- 2025: [DC-Net: Divide-and-conquer for salient object detection.](https://dblp.org/rec/journals/pr/ZhuQE25) [metadata conflict retained]
+- 2025: [DDCI: Unsupervised Domain Adaptation for Remote Sensing Images Based on Diffusion Causal Distillation.](https://dblp.org/rec/journals/tgrs/ZhaoLZDLYE25)
+- 2025: [Decentralized Web3 Non-Fungible Token Community for Societal Prosperity? A Social Capital Perspective.](https://dblp.org/rec/journals/pacmhci/ChenZEC25)
+- 2025: [Digital Twin AI Fitness Coach: An Intelligent Multi-Agent System for Personalized Exercise Guidance](https://doi.org/10.1145/3728485.3759171)
+- 2025: [Electric Vehicles: Frontier of Consumer Electronics.](https://dblp.org/rec/journals/cem/DongYZE25)
+- 2025: [Empirical Studies of Large Scale Environment Scanning by Consumer Electronics.](https://dblp.org/rec/journals/corr/abs-2506-14771)
+- 2025: [Empirical Studies of Large-Scale Environment Scanning by Consumer Electronics](https://doi.org/10.1109/mce.2025.3549585) [metadata conflict retained]
+- 2025: [Enhancing Generalization in PPG-Based Emotion Measurement with a CNN-TCN-LSTM Model.](https://dblp.org/rec/conf/i2mtc/AlghoulOE25)
+- 2025: [Enhancing Generalization in PPG-Based Emotion Measurement with a CNN-TCN-LSTM Model.](https://dblp.org/rec/journals/corr/abs-2507-14173)
+- 2025: [Enhancing multimodal emotion recognition with dynamic fuzzy membership and attention fusion](https://doi.org/10.1016/j.engappai.2025.113396) [metadata conflict retained]
+- 2025: [Experimental Studies of Metaverse Streaming.](https://dblp.org/rec/journals/cem/WangMDE25) [metadata conflict retained]
+- 2025: [From ChatGPT to DeepSeek AI: A Comprehensive Analysis of Evolution, Deviation, and Future Implications in AI-Language Models.](https://dblp.org/rec/journals/corr/abs-2504-03219)
+- 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-World Surveillance Videos](https://doi.org/10.1109/cvprw67362.2025.00388)
+- 2025: [FusedVision: A Knowledge-Infusing Approach for Practical Anomaly Detection in Real-world Surveillance Videos.](https://dblp.org/rec/conf/cvpr/DawoudZ0NEK25)
+- 2025: [GLFRNet: Global-Local Feature Refusion Network for Remote Sensing Image Instance Segmentation.](https://dblp.org/rec/journals/tgrs/ZhaoWZDYE25)
+- 2025: [Graph-Based Knowledge Driven Approach for Violence Detection.](https://dblp.org/rec/journals/cem/KhanGEMK25) [metadata conflict retained]
+- 2025: [GroMo25: ACM Multimedia 2025 Grand Challenge for Plant Growth Modeling with Multiview Images.](https://dblp.org/rec/conf/mm/BansalBCKSKES25)
+- 2025: [GroMo: Plant Growth Modeling with Multiview Images.](https://dblp.org/rec/journals/corr/abs-2503-06608)
+- 2025: [Haptic Network Protocols: A Comprehensive Review and Directions for Next-Gen Metaverse Applications.](https://dblp.org/rec/journals/tomccap/FaisalVLOE25)
+- 2025: [Immersive Multimedia Communication: State-of-the-Art on Extended Reality Streaming.](https://dblp.org/rec/journals/tomccap/WangDE25)
+- 2025: [Immersive Multimedia Communication: State-of-the-Art on eXtended Reality Streaming.](https://dblp.org/rec/journals/corr/abs-2506-10004)
+- 2025: [Integrating Generative AI for Enhanced Fitness Coaching: From Exercise form to Posture and Body Composition Analysis.](https://dblp.org/rec/conf/memea/LiAE25)
+- 2025: [Intrinsic Consistency Preservation With Adaptively Reliable Samples for Source-Free Domain Adaptation.](https://dblp.org/rec/journals/tnn/TianEXLCS25) [metadata conflict retained]
+- 2025: [Joint Multi-Scale Multimodal Transformer for Emotion Using Consumer Devices.](https://dblp.org/rec/journals/tce/KhanAGMKE25)
+- 2025: [LOD-Net: Locality-Aware 3D Object Detection Using Multi-Scale Transformer Network](https://doi.org/10.1109/aixset65682.2025.00011)
+- 2025: [Leveraging LLMs to Create a Haptic Devices' Recommendation System.](https://dblp.org/rec/journals/corr/abs-2501-12573)
+- 2025: [Leveraging model explainability and fine-grained cutmix augmentation for robust detection of apricot diseases in UAV images](https://doi.org/10.1016/j.eswa.2025.128946) [metadata conflict retained]
+- 2025: [MDSN: Multi-stage Context-Aware Nuclei Detection-Segmentation Network](https://doi.org/10.1007/978-3-031-77786-8_13) [metadata conflict retained]
+- 2025: [MedVLM: Medical Vision-Language Model for Consumer Devices.](https://dblp.org/rec/journals/cem/AyazMSKSE25) [metadata conflict retained]
+- 2025: [MemoCMT: multimodal emotion recognition using cross-modal transformer-based feature fusion](https://doi.org/10.1038/s41598-025-89202-x)
+- 2025: [Meta-Review of Wearable Devices for Healthcare in the Metaverse.](https://dblp.org/rec/journals/tomccap/VahdatiLE25)
+- 2025: [Multi-object tracking with scale-aware transformer and enhanced association strategy.](https://dblp.org/rec/journals/mms/XiangZWZE25)
+- 2025: [MuralAgent: Enhancing Ancient Mural Outpainting with RAG-Based Texts and Multimodal Integration.](https://dblp.org/rec/journals/tomccap/XuZYCLXWE25)
+- 2025: [On the reliability of Large Language Models to misinformed and demographically informed prompts.](https://dblp.org/rec/journals/aim/AremuANAOAE25)
+- 2025: [PLA4MS: Curated Georeferenced Dataset for Cloud Removal in Remote Sensing.](https://dblp.org/rec/journals/staeors/GhildiyalKGSE25)
+- 2025: [PlasmoStage: A Hierarchical Deep Learning Framework for Plasmodium Parasite Staging in Malaria.](https://dblp.org/rec/conf/memea/SalemAGEY25)
+- 2025: [Political Leanings in Web3 Betting: Decoding the Interplay of Political and Profitable Motives.](https://dblp.org/rec/conf/websci/ChenDE025)
+- 2025: [RQFormer: Rotated Query Transformer for end-to-end oriented object detection.](https://dblp.org/rec/journals/eswa/ZhaoDZZDYE25) [metadata conflict retained]
+- 2025: [Real-Time 2D-to-3D LiDAR Reconstruction and Omniverse-Based Visualization for Scalable Point Cloud Applications](https://doi.org/10.1145/3728486.3759213)
+- 2025: [Realistic Avatar Reconstruction and Animation from Monocular Video for the Metaverse](https://doi.org/10.1109/isemv67326.2025.00015)
+- 2025: [Robosurg: Resilience of Vision-Language Models Against Adversarial Attacks in Robotic Surgery.](https://dblp.org/rec/conf/dicta/KhanNKS25)
+- 2025: [S2Match: Self-paced sampling for data-limited semi-supervised learning.](https://dblp.org/rec/journals/pr/GuanXHXEL25) [metadata conflict retained]
+- 2025: [ST-Mamba: Spatio-Temporal Synergistic Model for Remote Sensing Change Detection.](https://dblp.org/rec/journals/tgrs/ZhaoXZDYE25)
+- 2025: [Similarity Regulation and Calibration Alignment for Weakly Supervised Text-Based Person Re-Identification.](https://dblp.org/rec/journals/tomccap/FuZZDYE25)
+- 2025: [Smart Contract as a Service: A Paradigm of Reusing Smart Contract in Web3 Ecosystem.](https://dblp.org/rec/journals/cem/SunEC25) [metadata conflict retained]
+- 2025: [SmartSync: Revolutionizing Remote Work with AIoT Virtual Office Interactivity](https://doi.org/10.1007/978-3-032-07742-4_4)
+- 2025: [Smartphone Video-Based Monocular 3D Reconstruction.](https://dblp.org/rec/journals/cem/AzzuniKEG25) [metadata conflict retained]
+- 2025: [SpaceFormer: Spatial Position Contextual Semantics Embedding for Multi-View 3D Object Detection](https://doi.org/10.1109/tits.2025.3639680) [metadata conflict retained]
+- 2025: [TextureMeDefect: LLM-based Synthetic Railway Defect Texture on Mobile Devices.](https://dblp.org/rec/conf/iccel/Ferdousi0E25)
+- 2025: [The Potential of Olfactory Stimuli in Stress Reduction Through Virtual Reality.](https://dblp.org/rec/conf/memea/ValdiviesoFAVHL25)
+- 2025: [The Potential of Olfactory Stimuli in Stress Reduction through Virtual Reality.](https://dblp.org/rec/journals/corr/abs-2507-07911)
+- 2025: [Unleashing Creativity in the Metaverse: Generative AI and Multimodal Content.](https://dblp.org/rec/journals/tomccap/ElSaddikAMAG25)
+- 2025: [Voice Cloning: Comprehensive Survey.](https://dblp.org/rec/journals/corr/abs-2505-00579)
+- 2025: [Wakeup-Darkness: When Multimodal Meets Unsupervised Low-Light Image Enhancement.](https://dblp.org/rec/journals/tomccap/ZhangXTGCE25)
+- 2024: [3D hand pose estimation and reconstruction based on multi-feature fusion.](https://dblp.org/rec/journals/jvcir/WangXDE24)
+- 2024: [A Dual Channel Cyber-Physical Transportation Network for Detecting Traffic Incidents and Driver Emotion.](https://dblp.org/rec/journals/tce/ZhangHCTEH24) [metadata conflict retained]
+- 2024: [A GCN and Transformer complementary network for skeleton-based action recognition.](https://dblp.org/rec/journals/cviu/XiangLLQE24)
+- 2024: [A Haptic Glove for Immersive VR Texture and Dynamic Event Simulation](https://doi.org/10.1109/icir64558.2024.10976841)
+- 2024: [A Multi-Modal ELMo Model for Image Sentiment Recognition of Consumer Data.](https://dblp.org/rec/journals/tce/RongDWEH24)
+- 2024: [A Survey on Decentralized Metaverse Using Blockchain and Web 3.0 Technologies, Applications, and More.](https://dblp.org/rec/journals/access/GhoshLHCE24)
+- 2024: [A reusable AI-enabled defect detection system for railway using ensembled CNN.](https://dblp.org/rec/journals/apin/FerdousiLYE24)
+- 2024: [Action Knowledge Graph for Violence Detection Using Audiovisual Features.](https://dblp.org/rec/conf/iccel/MustaqeemSKGEMK24)
+- 2024: [An effective Federated Learning system for Industrial IoT data streaming](https://doi.org/10.1016/j.aej.2024.07.040)
+- 2024: [Black-box Attack against Self-supervised Video Object Segmentation Models with Contrastive Loss.](https://dblp.org/rec/journals/tomccap/ChenYZZLE24) [metadata conflict retained]
+- 2024: [Blockchain-Based Integrated Sensing and Communication Services in 6G Networks](https://doi.org/10.1109/mnet.2024.3516140) [metadata conflict retained]
+- 2024: [Bringing Robots Home: The Rise of AI Robots in Consumer Electronics](https://doi.org/10.1109/mce.2024.3381573) [metadata conflict retained]
+- 2024: [Bringing Robots Home: The Rise of AI Robots in Consumer Electronics.](https://dblp.org/rec/journals/corr/abs-2403-14449)
+- 2024: [CamoFocus: Enhancing Camouflage Object Detection with Split-Feature Focal Modulation and Context Refinement.](https://dblp.org/rec/conf/wacv/KhanKGEMK24)
+- 2024: [Characterizing Continual Learning Scenarios and Strategies for Audio Analysis.](https://dblp.org/rec/journals/corr/abs-2407-00465)
+- 2024: [Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.](https://dblp.org/rec/conf/eccv/LiLQLCEC24)
+- 2024: [Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.](https://dblp.org/rec/journals/corr/abs-2407-14474)
+- 2024: [DBMHT: A double-branch multi-hypothesis transformer for 3D human pose estimation in video.](https://dblp.org/rec/journals/cviu/XiangLBQE24)
+- 2024: [DC-Net: Divide-and-conquer for salient object detection](https://doi.org/10.1016/j.patcog.2024.110903) [metadata conflict retained]
+- 2024: [Deep Scene Flow Learning: From 2D Images to 3D Point Clouds.](https://dblp.org/rec/journals/pami/XiangALE24) [metadata conflict retained]
+- 2024: [Deepskinformer: Skin Lesion Segmentation Using Hierarchical Transformers And Edge Enhancement.](https://dblp.org/rec/conf/icip/KhanNKGE24)
+- 2024: [DefectTwin: When LLM Meets Digital Twin for Railway Defect Inspection.](https://dblp.org/rec/journals/corr/abs-2409-06725)
+- 2024: [Dialogue System for Early Mental Illness Detection: Toward a Digital Twin Solution.](https://dblp.org/rec/journals/access/AbilkaiyrkyzyLHE24)
+- 2024: [Drone-HAT: Hybrid Attention Transformer for Complex Action Recognition in Drone Surveillance Videos.](https://dblp.org/rec/conf/cvpr/KhanAEGMK22)
+- 2024: [Dual-Branch Hybrid Learning Network for Unbiased Scene Graph Generation.](https://dblp.org/rec/journals/tcsv/ZhengGLZES24) [metadata conflict retained]
+- 2024: [Duopoly Competition in Blockchain Game with Interoperability.](https://dblp.org/rec/conf/smc/SunZE024)
+- 2024: [Dynamic Dashboard for Malaria Control: Integrating Climate Factors for Comprehensive Monitoring.](https://dblp.org/rec/conf/memea/AbouzahirJEYG24)
+- 2024: [EVOKE: Emotion Enabled Virtual Avatar Mapping Using Optimized Knowledge Distillation.](https://dblp.org/rec/conf/iccel/NadeemIACHE24)
+- 2024: [EVOKE: Emotion Enabled Virtual Avatar Mapping Using Optimized Knowledge Distillation.](https://dblp.org/rec/journals/corr/abs-2401-06957)
+- 2024: [Edge Intelligence Empowered Vehicular Metaverse: Key Design Aspects and Future Directions.](https://dblp.org/rec/journals/iotm/KhanEGE24)
+- 2024: [Edge of Tomorrow: Evaluating Misinformation and Bias in LLM-Powered Chatbots on Climate Change and Mental Health](https://doi.org/10.21203/rs.3.rs-5258646/v1)
+- 2024: [Efficient Test-Time Adaptation of Vision-Language Models.](https://dblp.org/rec/conf/cvpr/KarmanovGLEX24)
+- 2024: [Efficient Test-Time Adaptation of Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2403-18293)
+- 2024: [Enabling Consumer UAVs for Precision Agriculture Applications: A Case Study of Yield Estimation.](https://dblp.org/rec/conf/iccel/AhmadGEMK24)
+- 2024: [Experimental Studies of Metaverse Streaming](https://doi.org/10.1109/mce.2024.3364118) [metadata conflict retained]
+- 2024: [Experimental Studies of Metaverse Streaming.](https://dblp.org/rec/journals/corr/abs-2403-15256)
+- 2024: [Exploring User Perceptions of Virtual Reality Scene Design in Metaverse Learning Environments.](https://dblp.org/rec/conf/iccel/FerdousiFLYE24)
+- 2024: [Exploring the Potential and Technical Challenges of Metaverse for University Education](https://doi.org/10.1109/icir64558.2024.10976880)
+- 2024: [FETR: A Weakly Self-Supervised Approach for Fetal Ultrasound Anatomical Detection.](https://dblp.org/rec/conf/memea/KhanNKEG24)
+- 2024: [FedITD: A Federated Parameter-Efficient Tuning With Pre-Trained Large Language Models and Transfer Learning Framework for Insider Threat Detection.](https://dblp.org/rec/journals/access/WangWE24)
+- 2024: [Generative Model-Driven Synthetic Training Image Generation: An Approach to Cognition in Rail Defect Detection.](https://dblp.org/rec/journals/corr/abs-2401-00393) [metadata conflict retained]
+- 2024: [Generative Model-Driven Synthetic Training Image Generation: An Approach to Cognition in Railway Defect Detection.](https://dblp.org/rec/journals/cogcom/FerdousiYHLHE24)
+- 2024: [GloFP-MSF: monocular scene flow estimation with global feature perception.](https://dblp.org/rec/journals/mms/XiangCWZS24)
+- 2024: [Graph-Based Knowledge Driven Approach for Violence Detection](https://doi.org/10.1109/mce.2024.3446192) [metadata conflict retained]
+- 2024: [How to Cache Important Contents for Multi-Modal Service in Dynamic Networks: A DRL-Based Caching Scheme.](https://dblp.org/rec/journals/tmm/ZhangSWDE24)
+- 2024: [How to Cache Important Contents for Multi-modal Service in Dynamic Networks: A DRL-based Caching Scheme.](https://dblp.org/rec/journals/corr/abs-2403-18323)
+- 2024: [HuBERT-CLAP: Contrastive Learning-Based Multimodal Emotion Recognition using Self-Alignment Approach.](https://dblp.org/rec/conf/mmasia/NguyenPKOE24)
+- 2024: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training](https://doi.org/10.48550/arxiv.2304.11445) [metadata conflict retained]
+- 2024: [Incentive Mechanism Design Toward a Win-Win Situation for Generative Art Trainers and Artists.](https://dblp.org/rec/journals/tcss/DuanEC24)
+- 2024: [Intrinsic Consistency Preservation With Adaptively Reliable Samples for Source-Free Domain Adaptation](https://doi.org/10.1109/tnnls.2024.3362948) [metadata conflict retained]
+- 2024: [InvFlow: Involution and multi-scale interaction for unsupervised learning of optical flow.](https://dblp.org/rec/journals/pr/XiangALE24) [metadata conflict retained]
+- 2024: [Knowledge-Infused Learning for Fine-Grained Plant Disease Recognition.](https://dblp.org/rec/conf/icip/AhmadGEMK24)
+- 2024: [Learning feature contexts by transformer and CNN hybrid deep network for weakly supervised person search.](https://dblp.org/rec/journals/cviu/LvXWQE24) [metadata conflict retained]
+- 2024: [MADRL-Based Rate Adaptation for 360° Video Streaming With Multiviewpoint Prediction.](https://dblp.org/rec/journals/iotj/WangLDE24)
+- 2024: [MADRL-Based Rate Adaptation for 360° Video Streaming with Multi-Viewpoint Prediction.](https://dblp.org/rec/journals/corr/abs-2405-07759)
+- 2024: [MDSN: Multi-stage Context-Aware Nuclei Detection-Segmentation Network.](https://dblp.org/rec/conf/miccai/AzzuniEYX24) [metadata conflict retained]
+- 2024: [MSER: Multimodal speech emotion recognition using cross-attention with deep fusion.](https://dblp.org/rec/journals/eswa/KhanGEK24) [metadata conflict retained]
+- 2024: [MedVLM: Medical Vision–Language Model for Consumer Devices](https://doi.org/10.1109/mce.2024.3522521) [metadata conflict retained]
+- 2024: [Meetor: A Human-Centered Automatic Video Editing System for Meeting Recordings.](https://dblp.org/rec/journals/tomccap/DuanLLEC24)
+- 2024: [Meta-Review on Brain-Computer Interface (BCI) in the Metaverse.](https://dblp.org/rec/journals/tomccap/HamlAbadiLE24)
+- 2024: [Metaverse and Extended Universe (XV): Opportunities and Challenges for Consumer Technologies.](https://dblp.org/rec/journals/cem/ElSaddikLMPTY24)
+- 2024: [Motion-Aware Self-Supervised RGBT Tracking with Multi-Modality Hierarchical Transformers.](https://dblp.org/rec/journals/tomccap/LiYZZZSE24)
+- 2024: [Multi-Modal LiDAR Point Cloud Semantic Segmentation with Salience Refinement and Boundary Perception.](https://dblp.org/rec/journals/tomccap/ZhouXZDYE24)
+- 2024: [Multi-level self attention for unsupervised learning person re-identification.](https://dblp.org/rec/journals/mta/ZhengZZLYZE24)
+- 2024: [On the Reliability of Large Language Models to Misinformed and Demographically-Informed Prompts.](https://dblp.org/rec/journals/corr/abs-2410-10850)
+- 2024: [On the Robustness and Real-time Adaptation of UAV-based Crowd Localization in Complex and High-density Scenes.](https://dblp.org/rec/conf/case/ElhagryGEMK24)
+- 2024: [Open-vocabulary object detection via debiased curriculum self-training.](https://dblp.org/rec/journals/eswa/ZhangGKEL24)
+- 2024: [Optimizing 7-DOF Robot Manipulator Path Using Deep Reinforcement Learning Techniques.](https://dblp.org/rec/conf/rose/KashkashEG24)
+- 2024: [OrientedFormer: An End-to-End Transformer-Based Oriented Object Detector in Remote Sensing Images.](https://dblp.org/rec/journals/tgrs/ZhaoDZZDYE24)
+- 2024: [OrientedFormer: An End-to-End Transformer-Based Oriented Object Detector in Remote Sensing Images.](https://dblp.org/rec/journals/corr/abs-2409-19648)
+- 2024: [Political Leanings in Web3 Betting: Decoding the Interplay of Political and Profitable Motives.](https://dblp.org/rec/journals/corr/abs-2407-14844)
+- 2024: [RQFormer: Rotated Query Transformer for end-to-end oriented object detection](https://doi.org/10.1016/j.eswa.2024.126034) [metadata conflict retained]
+- 2024: [S2Match: Self-paced sampling for data-limited semi-supervised learning](https://doi.org/10.1016/j.patcog.2024.111121) [metadata conflict retained]
+- 2024: [SSGAN: Cloud removal in satellite images using spatiospectral generative adversarial network](https://doi.org/10.1016/j.eja.2024.127333)
+- 2024: [SSIVD-Net: A Novel Salient Super Image Classification and Detection Technique for Weaponized Violence.](https://dblp.org/rec/conf/sai/AremuZAKE24)
+- 2024: [STT-Net: Simplified Temporal Transformer for Emotion Recognition.](https://dblp.org/rec/journals/access/MustaqeemEDG24)
+- 2024: [ScholarFace: Scanning Faces, Discovering Minds.](https://dblp.org/rec/conf/iccel/KangABNNE24)
+- 2024: [Self-Supervised Monocular Depth Estimation with Spectral Nonlocal Mechanism and Custormized Activation](https://doi.org/10.2139/ssrn.4768854)
+- 2024: [Self-Supervised Multi-Scale Hierarchical Refinement Method for Joint Learning of Optical Flow and Depth.](https://dblp.org/rec/conf/icassp/AbdeinXCZE24)
+- 2024: [Self-supervised monocular depth estimation with self-distillation and dense skip connection.](https://dblp.org/rec/journals/cviu/XiangLWE24)
+- 2024: [Seventeen Years of the ACM Transactions on Multimedia Computing, Communications and Applications: A Bibliometric Overview.](https://dblp.org/rec/journals/tomccap/HussainGKE24)
+- 2024: [Simple Primitives With Feasibility- and Contextuality-Dependence for Open-World Compositional Zero-Shot Learning.](https://dblp.org/rec/journals/pami/LiuLYCFWE24) [metadata conflict retained]
+- 2024: [Skin-Former: Mobile-Friendly Transformer for Skin Lesion Diagnosis.](https://dblp.org/rec/conf/iccel/KhanAEG24)
+- 2024: [Smart Contract as a Service: A Paradigm of Reusing Smart Contract in Web3 Ecosystem](https://doi.org/10.1109/mce.2024.3353178) [metadata conflict retained]
+- 2024: [Smartphone Video-Based Monocular 3D Reconstruction](https://doi.org/10.1109/mce.2024.3402848) [metadata conflict retained]
+- 2024: [SpotCrack: Leveraging a Lightweight Framework for Crack Segmentation in Infrastructure.](https://dblp.org/rec/conf/iccel/KhanKGEMK24)
+- 2024: [Suitability of SDN and MEC to facilitate digital twin communication over LTE-A.](https://dblp.org/rec/journals/dcan/AdhamiJHZZE24) [metadata conflict retained]
+- 2024: [Temporal adaptive feature pyramid network for action detection.](https://dblp.org/rec/journals/cviu/XiangYQE24)
+- 2024: [Text-to-Metaverse: Integrating Advanced Text-to-PointCloud Techniques for Enhanced 3D Scene Generation](https://doi.org/10.1109/telepresence63209.2024.10841789)
+- 2024: [TextureMeDefect: LLM-based Defect Texture Generation for Railway Components on Mobile Devices.](https://dblp.org/rec/journals/corr/abs-2410-18085)
+- 2024: [The Integration of ChatGPT With the Metaverse for Medical Consultations.](https://dblp.org/rec/journals/cem/ElSaddikG24) [metadata conflict retained]
+- 2024: [Tile-Weighted Rate-Distortion Optimized Packet Scheduling for 360° Virtual-Reality Video Streaming.](https://dblp.org/rec/journals/expert/WangDE24)
+- 2024: [Tile-Weighted Rate-Distortion Optimized Packet Scheduling for 360⃝ VR Video Streaming.](https://dblp.org/rec/journals/corr/abs-2404-14573)
+- 2024: [UltraWeak: Enhancing Breast Ultrasound Cancer Detection with Deformable DETR and Weak Supervision.](https://dblp.org/rec/conf/miccai/KhanNE24)
+- 2024: [VD-Net: An Edge Vision-Based Surveillance System for Violence Detection.](https://dblp.org/rec/journals/access/KhanEGMK24)
+- 2024: [Web3 Metaverse: State-of-the-Art and Vision.](https://dblp.org/rec/journals/tomccap/ChenDAZWEC24) [metadata conflict retained]
+- 2024: [Yield estimation and health assessment of temperate fruits: A modular framework.](https://dblp.org/rec/journals/eaai/AhmadGEMK24)
+- 2024: [eXtended meta-uni-omni-Verse (XV): Introduction, Taxonomy, and State-of-the-Art.](https://dblp.org/rec/journals/cem/MannYLETP24) [metadata conflict retained]
+- 2024: [uTalk: Bridging the Gap Between Humans and AI.](https://dblp.org/rec/conf/iccel/AzzuniJE24)
+- 2023: [3-D Markerless Tracking of Human Gait by Geometric Trilateration of Multiple Kinects.](https://dblp.org/rec/journals/corr/abs-2301-00726)
+- 2023: [3D Open-vocabulary Segmentation with Foundation Models.](https://dblp.org/rec/journals/corr/abs-2305-14093)
+- 2023: [3D Semantic Segmentation in the Wild: Learning Generalized Models for Adverse-Condition Point Clouds.](https://dblp.org/rec/conf/cvpr/Xiao0XRLGELX23) [native school attribution held]
+- 2023: [3D Semantic Segmentation in the Wild: Learning Generalized Models for Adverse-Condition Point Clouds.](https://dblp.org/rec/journals/corr/abs-2304-00690)
+- 2023: [A Dual Channel Cyber–Physical Transportation Network for Detecting Traffic Incidents and Driver Emotion](https://doi.org/10.1109/tce.2023.3325335) [metadata conflict retained] [native school attribution held]
+- 2023: [A Framework of Reconfigurable Transducer Nodes for Smart Home Environments.](https://dblp.org/rec/journals/corr/abs-2301-03413)
+- 2023: [A Hybrid Deep Learning Model for Human Activity Recognition and Fall Detection for the Elderly.](https://dblp.org/rec/conf/memea/KharratGKE23) [native school attribution held]
+- 2023: [A Multimodal Coupled Graph Attention Network for Joint Traffic Event Detection and Sentiment Classification.](https://dblp.org/rec/journals/tits/ZhangTZEH23) [metadata conflict retained]
+- 2023: [A Reusable AI-Enabled Defect Detection System for Railway Using Ensembled CNN.](https://dblp.org/rec/journals/corr/abs-2311-14824)
+- 2023: [AAD-Net: Advanced end-to-end signal processing system for human emotion detection & recognition using attention-based deep echo state network.](https://dblp.org/rec/journals/kbs/0001EAP23) [native school attribution held]
+- 2023: [ARTriViT: Automatic Face Recognition System Using ViT-Based Siamese Neural Networks with a Triplet Loss.](https://dblp.org/rec/conf/isie/KhanSEG23) [native school attribution held]
+- 2023: [Advances of machine learning in IoT-cloud for healthcare.](https://dblp.org/rec/journals/computing/HossainBTE23)
+- 2023: [An Efficient Violence Detection Approach for Smart Cities Surveillance System.](https://dblp.org/rec/conf/isc2/KhanGEMK23) [native school attribution held]
+- 2023: [Artificial intelligence models in digital twins for health and well-being](https://doi.org/10.1016/b978-0-32-399163-6.00011-1)
+- 2023: [Black-box Attack against Self-supervised Video Object Segmentation Models with Contrastive Loss](https://doi.org/10.1145/3617502) [metadata conflict retained]
+- 2023: [CEAFFOD: Cross-Ensemble Attention-based Feature Fusion Architecture Towards a Robust and Real-time UAV-based Object Detection in Complex Scenarios.](https://dblp.org/rec/conf/icra/ElhagryDEGM23) [native school attribution held]
+- 2023: [COVIDMe: a digital twin for COVID-19 self-assessment and detection](https://doi.org/10.1016/b978-0-32-399163-6.00012-3)
+- 2023: [Combating Counterfeit Products in Smart Cities with Digital Twin Technology.](https://dblp.org/rec/conf/isc2/SaadKSEG23) [native school attribution held]
+- 2023: [Content-Localization based Neural Machine Translation for Informal Dialectal Arabic: Spanish/French to Levantine/Gulf Arabic.](https://dblp.org/rec/journals/corr/abs-2312-06926) [native school attribution held]
+- 2023: [Content-Localization based System for Analyzing Sentiment and Hate Behaviors in Low-Resource Dialectal Arabic: English to Levantine and Gulf.](https://dblp.org/rec/journals/corr/abs-2312-03727) [native school attribution held]
+- 2023: [Context-aware and part alignment for visible-infrared person re-identification.](https://dblp.org/rec/journals/ivc/ZhaoWZYZE23)
+- 2023: [Cybersecurity in the Metaverse: Challenges and Approaches.](https://dblp.org/rec/conf/imeta/AljaAfrehMKE23) [native school attribution held]
+- 2023: [DC-Net: Divide-and-Conquer for Salient Object Detection.](https://dblp.org/rec/journals/corr/abs-2305-14955)
+- 2023: [DDNet: Diabetic Retinopathy Detection System Using Skip Connection-based Upgraded Feature Block.](https://dblp.org/rec/conf/memea/KhanKEG23) [native school attribution held]
+- 2023: [DTITD: An Intelligent Insider Threat Detection Framework Based on Digital Twin and Self-Attention Based Deep Learning Models.](https://dblp.org/rec/journals/access/WangE23)
+- 2023: [Dc-Net: Divide-and-Conquer for Salient Object Detection](https://doi.org/10.2139/ssrn.4602474)
+- 2023: [Deep Scene Flow Learning: From 2D Images to 3D Point Clouds](https://doi.org/10.1109/tpami.2023.3319448) [metadata conflict retained]
+- 2023: [Deformable Cross Attention for Learning Optical Flow.](https://dblp.org/rec/conf/icassp/AbdeenXLE23)
+- 2023: [Design and Development of Surface Based Air Pollution Measurement and Monitoring System for Climate Computing.](https://dblp.org/rec/conf/i2mtc/GassellerEBSKI23)
+- 2023: [Digital Twin Haptic Robotic Arms: Towards Handshakes in the Metaverse](https://doi.org/10.3390/electronics12122603) [native school attribution held]
+- 2023: [Digital Twin for Railway: A Comprehensive Survey.](https://dblp.org/rec/journals/access/GhabouraFLYE23) [native school attribution held]
+- 2023: [Digital Twin of Atmospheric Environment: Sensory Data Fusion for High-Resolution PM2.5 Estimation and Action Policies Recommendation.](https://dblp.org/rec/journals/access/AbutalipAE23) [native school attribution held]
+- 2023: [Distilled Meta-learning for Multi-Class Incremental Learning.](https://dblp.org/rec/journals/tomccap/LiuY000E23)
+- 2023: [Dual-Branch Hybrid Learning Network for Unbiased Scene Graph Generation](https://doi.org/10.1109/tcsvt.2023.3297842) [metadata conflict retained]
+- 2023: [EMHIFormer: An Enhanced Multi-Hypothesis Interaction Transformer for 3D human pose estimation in video.](https://dblp.org/rec/journals/jvcir/XiangZQE23)
+- 2023: [Exploring User Perceptions of Virtual Reality Scene Design in Metaverse Learning Environments.](https://dblp.org/rec/journals/corr/abs-2311-10256)
+- 2023: [Gaming-Based Education System for Children on Road Safety in Metaverse Towards Smart Cities.](https://dblp.org/rec/conf/isc2/SaeedKKSEG23) [native school attribution held]
+- 2023: [Generative Model-Driven Synthetic Training Image Generation: An Approach to Cognition in Rail Defect Detection](https://doi.org/10.48550/arxiv.2401.00393) [metadata conflict retained] [native school attribution held]
+- 2023: [Global-aware and local-aware enhancement network for person search.](https://dblp.org/rec/journals/cviu/LvXWQE23)
+- 2023: [Harnessing Web3 on Carbon Offset Market for Sustainability: Framework and A Case Study.](https://dblp.org/rec/journals/wc/ZhouCWSEC23) [native school attribution held]
+- 2023: [Harnessing Web3 on Carbon Offset Market for Sustainability: Framework and A Case Study.](https://dblp.org/rec/journals/corr/abs-2308-02039)
+- 2023: [Human-Centric Resource Allocation for the Metaverse With Multiaccess Edge Computing.](https://dblp.org/rec/journals/iotj/LongDE23)
+- 2023: [Human-Centric Resource Allocation for the Metaverse With Multiaccess Edge Computing.](https://dblp.org/rec/journals/corr/abs-2312-15313)
+- 2023: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training.](https://dblp.org/rec/conf/midl/AbutalipSKE23)
+- 2023: [Improving Stain Invariance of CNNs for Segmentation by Fusing Channel Attention and Domain-Adversarial Training.](https://dblp.org/rec/journals/corr/abs-2304-11445) [metadata conflict retained] [native school attribution held]
+- 2023: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/cem/AloqailyBKRE23) [metadata conflict retained]
+- 2023: [Intelligent digital twin reference architecture models for medical and healthcare industry](https://doi.org/10.1016/b978-0-32-399163-6.00010-x)
+- 2023: [Introduction](https://doi.org/10.1016/b978-0-32-399163-6.00006-8) [native school attribution held]
+- 2023: [InvFlow: Involution and multi-scale interaction for unsupervised learning of optical flow](https://doi.org/10.1016/j.patcog.2023.109918) [metadata conflict retained]
+- 2023: [Keynote Speaker: The Metaverse: AI-Powered Universe of Persistent Digital Twins.](https://dblp.org/rec/conf/mipr/ElSaddik23)
+- 2023: [Learning feature contexts by transformer and CNN hybrid deep network for weakly supervised person search](https://doi.org/10.1016/j.cviu.2023.103906) [metadata conflict retained]
+- 2023: [MSER: Multimodal speech emotion recognition using cross-attention with deep fusion](https://doi.org/10.1016/j.eswa.2023.122946) [metadata conflict retained] [native school attribution held]
+- 2023: [Metaverse Key Requirements and Platforms Survey.](https://dblp.org/rec/journals/access/AbilkaiyrkyzyELE23) [native school attribution held]
+- 2023: [Metaverse Key Technologies and Blockchains: Impacts & Considerations.](https://dblp.org/rec/conf/metacom/KhanEG23) [native school attribution held]
+- 2023: [Metaverse Services: The Way of Services Towards the Future.](https://dblp.org/rec/conf/icws/XuSBCGSS23)
+- 2023: [Metaverse through Blockchain and Intelligent Networking: A Comprehensive Survey.](https://dblp.org/rec/conf/bcca/JaafrehAOKE23) [native school attribution held]
+- 2023: [Multilevel Feature Representation for Hybrid Transformers-based Emotion Recognition](https://doi.org/10.1109/biosmart58455.2023.10162089) [native school attribution held]
+- 2023: [Noise-Tolerant Unsupervised Adapter for Vision-Language Models.](https://dblp.org/rec/journals/corr/abs-2309-14928)
+- 2023: [OSN-MDAD: Machine Translation Dataset for Arabic Multi-Dialectal Conversations on Online Social Media.](https://dblp.org/rec/journals/corr/abs-2309-12137) [native school attribution held]
+- 2023: [Pseudo-Stereo++: Cycled Generative Pseudo-Stereo for Monocular 3D Object Detection in Autonomous Driving.](https://dblp.org/rec/conf/iros/ElhagryDE23) [native school attribution held]
+- 2023: [RECOD: Resource-Efficient Camouflaged Object Detection for UAV-Based Smart Cities Applications.](https://dblp.org/rec/conf/isc2/KhanKGEMK23) [native school attribution held]
+- 2023: [SSIVD-Net: A Novel Salient Super Image Classification & Detection Technique for Weaponized Violence](https://doi.org/10.21203/rs.3.rs-3024402/v1) [native school attribution held]
+- 2023: [Simple Primitives With Feasibility- and Contextuality-Dependence for Open-World Compositional Zero-Shot Learning](https://doi.org/10.1109/tpami.2023.3323012) [metadata conflict retained] [native school attribution held]
+- 2023: [Spatial-Channel Enhanced Transformer for Visible-Infrared Person Re-Identification.](https://dblp.org/rec/journals/tmm/ZhaoWZYCE23) [metadata conflict retained]
+- 2023: [StyleRF: Zero-Shot 3D Style Transfer of Neural Radiance Fields.](https://dblp.org/rec/conf/cvpr/LiuZCZYELX23) [native school attribution held]
+- 2023: [StyleRF: Zero-shot 3D Style Transfer of Neural Radiance Fields.](https://dblp.org/rec/journals/corr/abs-2303-10598)
+- 2023: [Suitability of SDN and MEC to facilitate digital twin communication over LTE-A](https://doi.org/10.1016/j.dcan.2023.05.008) [metadata conflict retained] [native school attribution held]
+- 2023: [Text-to-Metaverse: Towards a Digital Twin-Enabled Multimodal Conditional Generative Metaverse.](https://dblp.org/rec/conf/metacom/ElhagryE23) [native school attribution held]
+- 2023: [The Integration of ChatGPT With the Metaverse for Medical Consultations](https://doi.org/10.1109/mce.2023.3324978) [metadata conflict retained] [native school attribution held]
+- 2023: [Trans-Msf: Monocular Scene Flow Estimation with Hierarchical Multi-Head](https://doi.org/10.2139/ssrn.4461830)
+- 2023: [Transformer-Based Feature Fusion Approach for Multimodal Visual Sentiment Recognition Using Tweets in the Wild.](https://dblp.org/rec/journals/access/AlZamzamiE23) [native school attribution held]
+- 2023: [Transpointflow: Learning Scene Flow from Point Clouds with Transformer.](https://dblp.org/rec/conf/icip/AbdeenXE23)
+- 2023: [Underactuated digital twin's robotic hands with tactile sensing capabilities for well-being](https://doi.org/10.1016/b978-0-32-399163-6.00007-x)
+- 2023: [Weakly Supervised 3D Open-vocabulary Segmentation](https://doi.org/10.52202/075280-2325)
+- 2023: [Weakly Supervised 3D Open-vocabulary Segmentation.](https://dblp.org/rec/conf/nips/LiuZZXYETXL23)
+- 2023: [Web3 Metaverse: State-of-the-Art and Vision](https://doi.org/10.1145/3630258) [metadata conflict retained] [native school attribution held]
+- 2023: [eXtended meta-uni-omni-Verse (XV): Introduction, Taxonomy, and State-of-the-Art](https://doi.org/10.1109/mce.2023.3283728) [metadata conflict retained]
+- 2023: [uTalk: Bridging the Gap Between Humans and AI.](https://dblp.org/rec/journals/corr/abs-2310-02739)
+- 2022: [A Combined Approach Toward Consistent Reconstructions of Indoor Spaces Based on 6D RGB-D Odometry and KinectFusion.](https://dblp.org/rec/journals/corr/abs-2212-14772)
+- 2022: [A Detailed Analysis of Qualitative and Quantitative Factors in Realization of 6G Communication.](https://dblp.org/rec/conf/iotsms/JaafrehKAE22) [native school attribution held]
+- 2022: [A Multimodal Coupled Graph Attention Network for Joint Traffic Event Detection and Sentiment Classification](https://doi.org/10.1109/tits.2022.3205477) [metadata conflict retained] [native school attribution held]
+- 2022: [AI-based Blockchain for the Metaverse: Approaches and Challenges.](https://dblp.org/rec/conf/bcca/BouachirAKE22) [native school attribution held]
+- 2022: [An Attention-Based ResNet Architecture for Acute Hemorrhage Detection and Classification: Toward a Health 4.0 Digital Twin Study.](https://dblp.org/rec/journals/access/HussainYIWAJE22)
+- 2022: [Building the Metaverse by Digital Twins at All Scales, State, Relation.](https://dblp.org/rec/journals/vrih/LvXLHE22) [metadata conflict retained]
+- 2022: [Building the metaverse using digital twins at all scales,states, and relations](https://doi.org/10.1016/j.vrih.2022.06.005) [metadata conflict retained]
+- 2022: [CLT-Det: Correlation Learning Based on Transformer for Detecting Dense Objects in Remote Sensing Images.](https://dblp.org/rec/journals/tgrs/ZhouCZYXE22)
+- 2022: [Clustering Matters: Sphere Feature for Fully Unsupervised Person Re-identification.](https://dblp.org/rec/journals/tomccap/ZhengZZCYLE22)
+- 2022: [Deep learning in multimedia healthcare applications: a review.](https://dblp.org/rec/journals/mms/TobonHMBE22) [native school attribution held]
+- 2022: [Development of a Self-Calibrated Motion Capture System by Nonlinear Trilateration of Multiple Kinects v2.](https://dblp.org/rec/journals/corr/abs-2212-14771)
+- 2022: [Development of an automatic 3D human head scanning-printing system.](https://dblp.org/rec/journals/corr/abs-2212-14773)
+- 2022: [Digital twins for well-being: an overview](https://doi.org/10.12688/digitaltwin.17475.2) [metadata conflict retained] [native school attribution held]
+- 2022: [Dual-branch Hybrid Learning Network for Unbiased Scene Graph Generation.](https://dblp.org/rec/journals/corr/abs-2207-07913)
+- 2022: [EVM-CNN: Real-Time Contactless Heart Rate Estimation from Facial Video.](https://dblp.org/rec/journals/corr/abs-2212-13843)
+- 2022: [Evaluating and Improving the Depth Accuracy of Kinect for Windows v2.](https://dblp.org/rec/journals/corr/abs-2212-13844)
+- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse](https://doi.org/10.1109/mce.2022.3212570) [metadata conflict retained] [native school attribution held]
+- 2022: [Integrating Digital Twin and Advanced Intelligent Technologies to Realize the Metaverse.](https://dblp.org/rec/journals/corr/abs-2210-04606)
+- 2022: [Interacting With New York City Data by HoloLens Through Remote Rendering.](https://dblp.org/rec/journals/cem/LongDE22) [native school attribution held]
+- 2022: [Interacting with New York City Data by HoloLens through Remote Rendering.](https://dblp.org/rec/journals/corr/abs-2212-10295)
+- 2022: [Learning to Estimate 3D Human Pose from Point Cloud.](https://dblp.org/rec/journals/corr/abs-2212-12910)
+- 2022: [Lifetime Learning-enabled Modelling Framework for Digital Twin.](https://dblp.org/rec/conf/case/YangFELLL22)
+- 2022: [MMSUM Digital Twins: A Multi-view Multi-modality Summarization Framework for Sporting Events.](https://dblp.org/rec/journals/tomccap/AloufiE22)
+- 2022: [Non-invasive Anemia Detection from Conjunctival Images.](https://dblp.org/rec/conf/icsm2/FerdousiMLEY22) [native school attribution held]
+- 2022: [RailTwin: A Digital Twin Framework For Railway.](https://dblp.org/rec/conf/case/FerdousiLYE22) [native school attribution held]
+- 2022: [Semi-Supervised Cross-Modal Salient Object Detection with U-Structure Networks.](https://dblp.org/rec/journals/corr/abs-2208-04361)
+- 2022: [Sitting Posture Recognition Using a Spiking Neural Network.](https://dblp.org/rec/journals/corr/abs-2212-12908)
+- 2022: [Spatial-Channel Enhanced Transformer for Visible-Infrared Person Re-Identification](https://doi.org/10.1109/tmm.2022.3163847) [metadata conflict retained]
+- 2022: [Technical Evaluation of HoloLens for Multimedia: A First Look.](https://dblp.org/rec/journals/corr/abs-2212-12907)
+- 2022: [Toward integrating software defined networks with the Internet of Things: a review.](https://dblp.org/rec/journals/cluster/JaafrehAAHE22) [metadata conflict retained]
+- 2022: [Towards a Machine Learning-Based Digital Twin for Non-Invasive Human Bio-Signal Fusion.](https://dblp.org/rec/journals/sensors/Al-ZyoudLMTE22) [native school attribution held]
+- 2022: [Towards a QoE Model to Evaluate Holographic Augmented Reality Devices.](https://dblp.org/rec/journals/corr/abs-2212-13842)
+- 2022: [What’s trending? An in vivo examination of smartphone usage among student-athletes](https://doi.org/10.1080/19357397.2022.2084325)
+- 2021: [A Machine Learning Approach as an Aid for Early COVID-19 Detection.](https://dblp.org/rec/journals/sensors/Martinez-Velazquez21)
+- 2021: [A comprehensive survey on multimodal medical signals fusion for smart healthcare systems.](https://dblp.org/rec/journals/inffus/MuhammadAKEAF21)
+- 2021: [An Explainable Deep Learning Ensemble Model for Robust Diagnosis of Diabetic Retinopathy Grading.](https://dblp.org/rec/journals/tomccap/ShorfuzzamanHE21)
+- 2021: [DTCoach: Your Digital Twin Coach on the Edge During COVID-19 and Beyond.](https://dblp.org/rec/journals/imm/DiazLE21)
+- 2021: [Deep Learning (DL)-Enabled System for Emotional Big Data.](https://dblp.org/rec/journals/access/WangVHE21)
+- 2021: [Deep Learning-Enabled Multitask System for Exercise Recognition and Counting.](https://dblp.org/rec/journals/mti/YuWLE21)
+- 2021: [DeepHealth: A Secure Framework to Manage Health Certificates Through Medical IoT, Blockchain and Deep Learning.](https://dblp.org/rec/conf/memea/RakibIRAHAE21)
+- 2021: [Devising Digital Twins DNA Paradigm for Modeling ISO-Based City Services.](https://dblp.org/rec/journals/sensors/BadawiLE21)
+- 2021: [Digital twins for well-being: an overview](https://doi.org/10.12688/digitaltwin.17475.2) [metadata conflict retained]
+- 2021: [Early-Stage Risk Prediction of Non-Communicable Disease Using Machine Learning in Health CPS.](https://dblp.org/rec/journals/access/FerdousiHE21)
+- 2021: [IoT-enabled model for Digital Twin Of Mental Stress (DTMS).](https://dblp.org/rec/conf/globecom/Ferdousi0E21)
+- 2021: [Message from the GPC 2021 General Chairs.](https://dblp.org/rec/conf/hpcc/DongSW21)
+- 2021: [Monitoring Cyber SentiHate Social Behavior During COVID-19 Pandemic in North America.](https://dblp.org/rec/journals/access/Al-ZamzamiE21)
+- 2021: [Post COVID-19 Intelligent Public Healthcare Management.](https://dblp.org/rec/conf/globecom/BristyFHI0E21)
+- 2021: [Prefrontal Cortex Involvement during Dual-Task Stair Climbing in Healthy Older Adults: An fNIRS Study](https://doi.org/10.3390/brainsci11010071)
+- 2021: [Security with ECG Biometrics](https://doi.org/10.1007/978-3-030-81982-8_4)
+- 2021: [Stable and Effective One-Step Method for Person Search.](https://dblp.org/rec/conf/icassp/LvXWYAE21)
+- 2021: [The Potential of Digital Twins](https://doi.org/10.1109/mim.2021.9436090)
+- 2021: [The Potential of Digital Twins.](https://dblp.org/rec/journals/imm/El-SaddikLJ21)
+- 2021: [Toward integrating software defined networks with the Internet of Things: a review](https://doi.org/10.1007/s10586-021-03402-4) [metadata conflict retained]
+- 2021: [Unsupervised cross-domain person re-identification with self-attention and joint-flexible optimization.](https://dblp.org/rec/journals/ivc/HouZZYCZE21)
+- 2021: [VitaSi: A real-time contactless vital signs estimation system.](https://dblp.org/rec/journals/cee/WangZE21)
+- 2020: [A CNNs-based method for optical flow estimation with prior constraints and stacked U-Nets.](https://dblp.org/rec/journals/nca/XiangZZQE20) [metadata conflict retained]
+- 2020: [A Multi-layered Psychological-Based Reference Model for Citizen Need Assessment Using AI-Powered Models.](https://dblp.org/rec/journals/sncs/AlharthiE20)
+- 2020: [A Novel Framework for Recommending Data Mining Algorithm in Dynamic IoT Environment.](https://dblp.org/rec/journals/access/HossainFHAE20)
+- 2020: [An ISO/IEEE 11073 Standardized Digital Twin Framework for Health and Well-Being in Smart Cities.](https://dblp.org/rec/journals/access/LaamartiBDAHE20)
+- 2020: [An Object Context Integrated Network for Joint Learning of Depth and Optical Flow.](https://dblp.org/rec/journals/tip/ZhaiXLKE20)
+- 2020: [Attention-Based Generative Adversarial Network for Semi-supervised Image Classification.](https://dblp.org/rec/journals/npl/XiangYLKE20) [metadata conflict retained]
+- 2020: [Biofeedback in Healthcare: State of the Art and Meta Review.](https://dblp.org/rec/books/sp/20/BadawiE20) [metadata conflict retained]
+- 2020: [Connected Health in Smart Cities](https://dblp.org/rec/books/sp/20/EHK2020) [metadata conflict retained]
+- 2020: [Deep Learning in Next-Frame Prediction: A Benchmark Review.](https://dblp.org/rec/journals/access/ZhouDE20)
+- 2020: [Digital Twin Coaching for Physical Activities: A Survey.](https://dblp.org/rec/journals/sensors/DiazYDLE20)
+- 2020: [Dual-Path Part-Level Method for Visible-Infrared Person Re-identification.](https://dblp.org/rec/journals/npl/XiangLZAE20)
+- 2020: [Emotional States Detection Approaches Based on Physiological Signals for Healthcare Applications: A Review.](https://dblp.org/rec/books/sp/20/VallejoE20) [metadata conflict retained]
+- 2020: [Health 4.0: Digital Twins for Health and Well-Being.](https://dblp.org/rec/books/sp/20/BagariaLBAVE20) [metadata conflict retained]
+- 2020: [IEEE Access Special Section Editorial: Mobile Multimedia for Healthcare.](https://dblp.org/rec/journals/access/HossainGXE20)
+- 2020: [Learning to Estimate 3D Human Pose From Point Cloud](https://doi.org/10.1109/jsen.2020.2999849)
+- 2020: [Light Gradient Boosting Machine for General Sentiment Classification on Short Texts: A Comparative Evaluation.](https://dblp.org/rec/journals/access/Al-ZamzamiHE20)
+- 2020: [Multi-Task Learning in Autonomous Driving Scenarios Via Adaptive Feature Refinement Networks.](https://dblp.org/rec/conf/icassp/ZhaiXLE20)
+- 2020: [Multimedia Convergence for Citizens' Well-Being.](https://dblp.org/rec/conf/snams/El-Saddik20)
+- 2020: [Multimedia and the Tactile Internet.](https://dblp.org/rec/journals/ieeemm/El-Saddik20)
+- 2020: [NeedFull - a Tweet Analysis Platform to Study Human Needs During the COVID-19 Pandemic in New York State.](https://dblp.org/rec/journals/access/LongAE20)
+- 2020: [Non-invasive Lactate Threshold Estimation Using Machine Learning](https://doi.org/10.1007/978-3-030-54407-2_9) [metadata conflict retained]
+- 2020: [Ontology Based Framework for Tactile Internet Applications](https://doi.org/10.1007/978-3-030-54407-2_7) [metadata conflict retained]
+- 2020: [Optical Flow Estimation Using Dual Self-Attention Pyramid Networks.](https://dblp.org/rec/journals/tcsv/ZhaiXZLE20) [metadata conflict retained]
+- 2020: [Pavement crack detection network based on pyramid structure and attention mechanism.](https://dblp.org/rec/journals/iet-ipr/XiangZE20)
+- 2020: [Remote Photoplethysmography (rPPG) for Contactless Heart Rate Monitoring Using a Single Monochrome and Color Camera](https://doi.org/10.1007/978-3-030-54407-2_21) [metadata conflict retained]
+- 2020: [Semi-supervised image classification via attention mechanism and generative adversarial network](https://doi.org/10.1117/12.2557747)
+- 2020: [Sitting Posture Recognition Using a Spiking Neural Network](https://doi.org/10.1109/jsen.2020.3016611)
+- 2020: [Towards a Comprehensive Study of Fatigue Deducing Techniques for Evaluating the Quality of Experience of Haptic-Visual Applications.](https://dblp.org/rec/conf/iciot3/AljaafrehAAE20)
+- 2020: [Urban Multimedia Computing: Emerging Methods in Multimedia Computing for Urban Data Analysis and Applications.](https://dblp.org/rec/journals/ieeemm/MinTHCE20)
+- 2019: [A Deep Learning System for Recognizing Facial Expression in Real-Time.](https://dblp.org/rec/journals/tomccap/MiaoDJE19)
+- 2019: [A Fuzzy Markup Language-Based Approach for a Quality of Location Inference as An Environmental Health Awareness](https://doi.org/10.4018/ijeach.2019070101)
+- 2019: [Academic Venue Recommendations Based on Similarity Learning of an Extended Nearby Citation Network.](https://dblp.org/rec/journals/access/AlshareefAE19)
+- 2019: [Ad-net: Attention Guided Network for Optical Flow Estimation Using Dilated Convolution.](https://dblp.org/rec/conf/icassp/ZhaiXZLE19)
+- 2019: [Artificial and Virtual Impedance Interaction Force Reflection-Based Bilateral Shared Control for Miniature Unmanned Aerial Vehicle.](https://dblp.org/rec/journals/tie/IslamLEADS19) [metadata conflict retained]
+- 2019: [Attention-Based Generative Adversarial Network for Semi-supervised Image Classification](https://doi.org/10.1007/s11063-019-10158-x) [metadata conflict retained]
+- 2019: [Automated Athlete Haptic Training System for Soccer Sprinting.](https://dblp.org/rec/conf/mipr/LaamartiAHE19)
+- 2019: [Biofeedback in Healthcare: State of the Art and Meta Review](https://doi.org/10.1007/978-3-030-27844-1_6) [metadata conflict retained]
+- 2019: [CASP: context-aware stress prediction system.](https://dblp.org/rec/journals/mta/AlharthiAGE19) [metadata conflict retained]
+- 2019: [Can We Deploy Tactile Internet Applications over Wi-Fi, 3G and WiMAX: a Comparative Study based on Riverbed Modeler.](https://dblp.org/rec/conf/have/AdhamiJE19)
+- 2019: [Cardio Twin: A Digital Twin of the human heart running on the edge.](https://dblp.org/rec/conf/memea/Martinez-Velazquez19)
+- 2019: [Connected Health in Smart Cities](https://doi.org/10.1007/978-3-030-27844-1) [metadata conflict retained]
+- 2019: [Cross-Modality Person Re-Identification Based on Dual-Path Multi-Branch Network](https://doi.org/10.1109/jsen.2019.2936916)
+- 2019: [Cyber-Physical System Framework for Measurement and Analysis of Physical Activities](https://doi.org/10.3390/electronics8020248)
+- 2019: [Deep Learning-Based Multimedia Analytics: A Review.](https://dblp.org/rec/journals/tomccap/ZhangYZE19a)
+- 2019: [EVM-CNN: Real-Time Contactless Heart Rate Estimation From Facial Video.](https://dblp.org/rec/journals/tmm/QiuLADE19) [metadata conflict retained]
+- 2019: [Edge Caching and Computing in 5G for Mobile AR/VR and Tactile Internet.](https://dblp.org/rec/journals/ieeemm/SukhmaniSEE19) [metadata conflict retained]
+- 2019: [Emotional States Detection Approaches Based on Physiological Signals for Healthcare Applications: A Review](https://doi.org/10.1007/978-3-030-27844-1_4) [metadata conflict retained]
+- 2019: [Enabling Networked Services and Technologies for Connected Healthcare.](https://dblp.org/rec/journals/network/BilbaoATE19)
+- 2019: [Haptic Codecs for the Tactile Internet.](https://dblp.org/rec/journals/pieee/SteinbachSELBLJ19) [metadata conflict retained]
+- 2019: [Haptics in Rehabilitation, Exergames and Health](https://doi.org/10.1007/978-3-030-34230-2_5)
+- 2019: [Health 4.0: Digital Twins for Health and Well-Being](https://doi.org/10.1007/978-3-030-27844-1_7) [metadata conflict retained]
+- 2019: [ISO/IEEE 11073 Personal Health Device (X73-PHD) Standards Compliant Systems: A Systematic Literature Review.](https://dblp.org/rec/journals/access/BadawiLE19) [metadata conflict retained]
+- 2019: [Learning Optical Flow Using Deep Dilated Residual Networks.](https://dblp.org/rec/journals/access/ZhaiXZLE19)
+- 2019: [Non-invasive Lactate Threshold Estimation Using Machine Learning.](https://dblp.org/rec/conf/icsm2/BadawiLBME19) [metadata conflict retained]
+- 2019: [Observer-based force reflecting robust coordination control for networked bilateral shared telerobotic system.](https://dblp.org/rec/journals/ijcon/IslamLE19) [metadata conflict retained]
+- 2019: [Ontology Based Framework for Tactile Internet Applications.](https://dblp.org/rec/conf/icsm2/AdhamiJE19) [metadata conflict retained]
+- 2019: [Optical Flow Estimation Using Dual Self-Attention Pyramid Networks](https://doi.org/10.1109/tcsvt.2019.2943140) [metadata conflict retained]
+- 2019: [Optical Flow Estimation Using Spatial-Channel Combinational Attention-Based Pyramid Networks.](https://dblp.org/rec/conf/icip/XiangZZLE19)
+- 2019: [Optical flow estimation using channel attention mechanism and dilated convolutional neural networks.](https://dblp.org/rec/journals/ijon/ZhaiXZLE19)
+- 2019: [Predicting Spine Surgery Complications Using Machine Learning.](https://dblp.org/rec/conf/icmcs/HodaEWP19)
+- 2019: [Remote Photoplethysmography (rPPG) for Contactless Heart Rate Monitoring Using a Single Monochrome and Color Camera.](https://dblp.org/rec/conf/icsm2/MaTE19) [metadata conflict retained]
+- 2019: [Robust Adaptive Tracking Synchronization Protocols for Leader-follower Multirotor Aerial Vehicles with Uncertainty.](https://dblp.org/rec/conf/smc/IslamES19)
+- 2019: [Robust Cooperative Load-Frequency Tracking Protocols for Leader-Follower Smart Power Grid Networks With Uncertainty.](https://dblp.org/rec/conf/smc/IslamES19a)
+- 2019: [Robust Load Frequency Control for Smart Power Grid Over Open Distributed Communication Network with Uncertainty.](https://dblp.org/rec/conf/smc/IslamES19b)
+- 2019: [SKFlow: Optical Flow Estimation Using Selective Kernel Networks.](https://dblp.org/rec/journals/access/ZhaiXLAE19)
+- 2019: [Standardizing a Shoe Insole Based on ISO/IEEE 11073 Personal Health Device (X73-PHD) Standards.](https://dblp.org/rec/conf/icits2/BadawiLAE19)
+- 2019: [Toward citation recommender systems considering the article impact in the extended nearby citation network.](https://dblp.org/rec/journals/ppna/AlshareefAE19) [metadata conflict retained]
+- 2019: [Towards a QoE Model to Evaluate Holographic Augmented Reality Devices.](https://dblp.org/rec/journals/ieeemm/ZhangDE19) [metadata conflict retained]
+- 2019: [sZoom: A Framework for Automatic Zoom into High Resolution Surveillance Videos](https://doi.org/10.48550/arxiv.1909.10164)
+- 2019: [sZoom: A Framework for Automatic Zoom into High Resolution Surveillance Videos.](https://dblp.org/rec/journals/corr/abs-1909-10164)
+- 2018: [3-D Markerless Tracking of Human Gait by Geometric Trilateration of Multiple Kinects.](https://dblp.org/rec/journals/sj/YangYDE18) [metadata conflict retained]
+- 2018: [A CNNs-based method for optical flow estimation with prior constraints and stacked U-Nets](https://doi.org/10.1007/s00521-018-3816-3) [metadata conflict retained]
+- 2018: [A unipolar pulse electromagnetic field apparatus for magnetic therapy.](https://dblp.org/rec/journals/imm/JiangDAME18)
+- 2018: [AI + Multimedia Make Better Life?](https://dblp.org/rec/conf/mm/Cheng0KEH18)
+- 2018: [Advances in Next-Generation Networking Technologies for Smart Healthcare.](https://dblp.org/rec/journals/cm/HossainXLBE18)
+- 2018: [Affectional Ontology and Multimedia Dataset for Sentiment Analysis.](https://dblp.org/rec/conf/icsm2/AbaalkhailAAAE18)
+- 2018: [Article Impact Value for Nearby Citation Network Analysis.](https://dblp.org/rec/conf/bigcomp/AlshareefAE18)
+- 2018: [Artificial and Virtual Impedance Interaction Force Reflection-Based Bilateral Shared Control for Miniature Unmanned Aerial Vehicle](https://doi.org/10.1109/tie.2018.2793178) [metadata conflict retained]
+- 2018: [Baidu Meizu Deep Learning Competition: Arithmetic Operation Recognition Using End-to-End Learning OCR Technologies.](https://dblp.org/rec/journals/access/JiangDE18)
+- 2018: [Deep Optical Flow Supervised Learning With Prior Assumptions.](https://dblp.org/rec/journals/access/XiangZZQE18)
+- 2018: [Developing and Testing an Application to Assess the Impact of Smartphone Usage on Well-Being and Performance Outcomes of Student-Athletes.](https://dblp.org/rec/conf/icits2/DesCloudsLDE18)
+- 2018: [Development of a wireless CPS for gait parameters measurement and analysis.](https://dblp.org/rec/conf/i2mtc/ArafshaLE18)
+- 2018: [Digital Twins: The Convergence of Multimedia Technologies.](https://dblp.org/rec/journals/ieeemm/El-Saddik18)
+- 2018: [ECG and fingerprint bimodal authentication](https://doi.org/10.1016/j.scs.2017.12.023)
+- 2018: [ECOPPA: Extensible Context Ontology for Persuasive Physical-Activity Applications.](https://dblp.org/rec/conf/icits2/HodaMOE18)
+- 2018: [EER Calculation and DET Approximation in a Multi-Threshold Biometric System.](https://dblp.org/rec/conf/memea/Arteaga-Falconi18)
+- 2018: [EVM-CNN: Real-Time Contactless Heart Rate Estimation From Facial Video](https://doi.org/10.1109/tmm.2018.2883866) [metadata conflict retained]
+- 2018: [Edge Caching and Computing in 5G for Mobile AR/VR and Tactile Internet](https://doi.org/10.1109/mmul.2018.2879591) [metadata conflict retained]
+- 2018: [Empirical study of noise and air quality correlation based on IoT sensory platform approach.](https://dblp.org/rec/conf/i2mtc/AlowaidiKAE18)
+- 2018: [Engineering Vehicles Detection Based on Modified Faster R-CNN for Power Grid Surveillance.](https://dblp.org/rec/journals/sensors/XiangLGWE18)
+- 2018: [Experimental QoS Optimization for Haptic Communication Over Tactile Internet.](https://dblp.org/rec/conf/have/JaafrehAE18)
+- 2018: [Haptic Codecs for the Tactile Internet](https://doi.org/10.1109/jproc.2018.2867835) [metadata conflict retained]
+- 2018: [Hyper-Parameter Optimization for Emotion Detection using Physiological Signals.](https://dblp.org/rec/conf/percom/AlbraikanTE18)
+- 2018: [IEEE Access Special Section Editorial: Advances of Multisensory Services and Technologies for Healthcare in Smart Cities.](https://dblp.org/rec/journals/access/HossainXGE18)
+- 2018: [ISO/IEEE 11073 Personal Health Device (X73-PHD) Standards Compliant Systems: A Systematic Literature Review](https://doi.org/10.1109/access.2018.2886818) [metadata conflict retained]
+- 2018: [Instrumented Wireless SmartInsole System for Mobile Gait Analysis: A Validation Pilot Study with Tekscan Strideway.](https://dblp.org/rec/journals/jsan/ArafshaHAFE18)
+- 2018: [Multimedia analysis with collective intelligence.](https://dblp.org/rec/journals/jvcir/WangTELT18)
+- 2018: [Multimedia for Social Good: Green Energy Donation for Healthier Societies.](https://dblp.org/rec/journals/access/LaamartiE18)
+- 2018: [Multimodal Systems, Experiences, and Communications: A Review Toward the Tactile Internet Vision](https://doi.org/10.1007/978-3-319-89914-5_12)
+- 2018: [Observer-Based Adaptive Output Feedback Control for Miniature Aerial Vehicle.](https://dblp.org/rec/journals/tie/IslamLE18) [metadata conflict retained]
+- 2018: [Observer-based force reflecting robust coordination control for networked bilateral shared telerobotic system](https://doi.org/10.1080/00207179.2017.1415463) [metadata conflict retained]
+- 2018: [Predicting muscle forces measurements from kinematics data using kinect in stroke rehabilitation.](https://dblp.org/rec/journals/mta/HodaHHE18) [metadata conflict retained]
+- 2018: [Recent Trends in Computer Applications: Best Studies from the 2017 International Conference on Computer and Applications, Dubai, UAE](https://doi.org/10.1007/978-3-319-89914-5)
+- 2018: [Recognizing Human Needs During Critical Events Using Machine Learning Powered Psychology-Based Framework.](https://dblp.org/rec/journals/access/AlharthiGE18)
+- 2018: [Recommending Scientific Collaboration Based on Topical, Authors and Venues Similarities.](https://dblp.org/rec/conf/iri/AlshareefAE18)
+- 2018: [Scene Flow Estimation Based on 3D Local Rigidity Assumption and Depth Map Driven Anisotropic Smoothness.](https://dblp.org/rec/journals/access/XiangZZXE18)
+- 2018: [Sentiment Identification in Football-Specific Tweets.](https://dblp.org/rec/journals/access/AloufiE18)
+- 2018: [Soccer Fans Sentiment through the Eye of Big Data: The UEFA Champions League as a Case Study](https://doi.org/10.1109/mipr.2018.00058)
+- 2018: [Soccer Fans Sentiment through the Eye of Big Data: The UEFA Champions League as a Case Study.](https://dblp.org/rec/conf/mipr/AloufiAHE18)
+- 2018: [Survey on ontologies for affective states and their influences.](https://dblp.org/rec/journals/semweb/AbaalkhailGAE18) [metadata conflict retained]
+- 2018: [Technical Evaluation of HoloLens for Multimedia: A First Look.](https://dblp.org/rec/journals/ieeemm/LiuDZE18)
+- 2018: [Toward User-Independent Emotion Recognition Using Physiological Signals](https://doi.org/10.1109/jsen.2018.2867221)
+- 2018: [Toward citation recommender systems considering the article impact in the extended nearby citation network](https://doi.org/10.1007/s12083-018-0687-4) [metadata conflict retained]
+- 2018: [Towards a QoE Model to Evaluate Holographic Augmented Reality Devices](https://doi.org/10.1109/mmul.2018.2873843) [metadata conflict retained]
+- 2018: [Vehicle Counting Based on Vehicle Detection and Tracking from Aerial Videos.](https://dblp.org/rec/journals/sensors/XiangZLE18)
+- 2018: [Visualizing Toronto City Data with HoloLens: Using Augmented Reality for a City Model.](https://dblp.org/rec/journals/cem/ZhangCDE18)
+- 2018: [iAware: A Real-Time Emotional Biofeedback System Based on Physiological Signals.](https://dblp.org/rec/journals/access/AlbraikanHE18)
+- 2017: [A Dataset for Psychological Human Needs Detection From Social Networks.](https://dblp.org/rec/journals/access/AlharthiGGE17)
+- 2017: [A Semantic Notification Approach for IoT-Based Sensory Data: Demo Abstract.](https://dblp.org/rec/conf/iotdi/AlowaidiRHE17)
+- 2017: [A candidate hardware and software reference setup for kinesthetic codec standardization](https://openalex.org/W7245947789)
+- 2017: [A candidate hardware and software reference setup for kinesthetic codec standardization.](https://dblp.org/rec/conf/have/BhardwajCSLEAEK17)
+- 2017: [A framework to analyze fatigue for haptic-based tactile internet applications.](https://dblp.org/rec/conf/have/JaafrehHE17)
+- 2017: [C2PS: A Digital Twin Architecture Reference Model for the Cloud-Based Cyber-Physical Systems.](https://dblp.org/rec/journals/access/AlamE17)
+- 2017: [CASP: context-aware stress prediction system](https://doi.org/10.1007/s11042-017-5246-0) [metadata conflict retained]
+- 2017: [City digital pulse: a cloud based heterogeneous data analysis platform.](https://dblp.org/rec/journals/mta/LiZHLE17) [metadata conflict retained]
+- 2017: [Consensus based distributed cooperative control for multiple miniature aerial vehicles with uncertainty.](https://dblp.org/rec/conf/smc/IslamLE17b)
+- 2017: [DST: days spent together using soft sensory information on OSNs - a case study on Facebook.](https://dblp.org/rec/journals/soco/Al-ZamzamiSE17) [metadata conflict retained]
+- 2017: [Demo Abstract: A Semantic Notication Approach for IoT-Based Sensory Data](https://openalex.org/W2725407719)
+- 2017: [Development of a Self-Calibrated Motion Capture System by Nonlinear Trilateration of Multiple Kinects v2](https://doi.org/10.1109/jsen.2017.2671420)
+- 2017: [Development of a handheld human head scanner based on an RGB-D sensor.](https://dblp.org/rec/conf/i2mtc/DongFE17)
+- 2017: [Development of an automatic 3D human head scanning-printing system.](https://dblp.org/rec/journals/mta/ZhangHDE17) [metadata conflict retained]
+- 2017: [Distributed robust adaptive finite-time voltage control for microgrids with uncertainty.](https://dblp.org/rec/conf/smc/IslamLE17)
+- 2017: [Haptics based bilateral shared telemanipulation of aerial vehicle over open communication network.](https://dblp.org/rec/conf/smc/IslamLE17a)
+- 2017: [Heart Rate Variability Extraction From Videos Signals: ICA vs. EVM Comparison.](https://dblp.org/rec/journals/access/AlghoulAOE17)
+- 2017: [Home automation serving a healthier lifestyle.](https://dblp.org/rec/conf/memea/LaamartiE17)
+- 2017: [Human Head Stiffness Rendering.](https://dblp.org/rec/journals/tim/WeiLDE17)
+- 2017: [Impact of Next-Generation Mobile Technologies on IoT-Cloud Convergence.](https://dblp.org/rec/journals/cm/HossainXLPBZE17)
+- 2017: [InCloud: a cloud-based middleware for vehicular infotainment systems.](https://dblp.org/rec/journals/mta/SainiAGAE17) [metadata conflict retained]
+- 2017: [Language-independent data set annotation for machine learning-based sentiment analysis.](https://dblp.org/rec/conf/smc/GuthierHE17)
+- 2017: [Mobile cloud-based physical activity advisory system using biofeedback sensors.](https://dblp.org/rec/journals/fgcs/BadawiDE17)
+- 2017: [Nonlinear robust adaptive sliding mode control design for miniature unmanned multirotor aerial vehicle](https://doi.org/10.1007/s12555-016-0013-y)
+- 2017: [Observer-Based Adaptive Output Feedback Control for Miniature Aerial Vehicle](https://doi.org/10.1109/tie.2017.2714148) [metadata conflict retained]
+- 2017: [On the Prediction of Flickr Image Popularity by Analyzing Heterogeneous Social Sensory Data.](https://dblp.org/rec/journals/sensors/AloufiZE17)
+- 2017: [Open Data-Set of Seven Canadian Cities.](https://dblp.org/rec/journals/access/DongSAE17) [metadata conflict retained]
+- 2017: [Predicting muscle forces measurements from kinematics data using kinect in stroke rehabilitation](https://doi.org/10.1007/s11042-016-4274-5) [metadata conflict retained]
+- 2017: [Real-Time Parking Occupancy Detection for Gas Stations Based on Haar-AdaBoosting and CNN](https://doi.org/10.1109/jsen.2017.2741722)
+- 2017: [SITE: The Simple Internet of Things Enabler for Smart Homes.](https://dblp.org/rec/journals/access/HafidhOADE17)
+- 2017: [Shall IoT User Interfaces Start Recommending Multimedia Devices as Well?](https://dblp.org/rec/conf/ism/SainiDE17)
+- 2017: [Survey on ontologies for affective states and their influences](https://doi.org/10.3233/sw-170270) [metadata conflict retained]
+- 2017: [The Solar System as a 3D Metaphor to Visualize User Interactions in a Social Network.](https://dblp.org/rec/conf/ism/PeiGE17)
+- 2016: [3-D Markerless Tracking of Human Gait by Geometric Trilateration of Multiple Kinects](https://doi.org/10.1109/jsyst.2016.2553518) [metadata conflict retained]
+- 2016: [A Novel Eye-Gaze-Controlled Wheelchair System for Navigating Unknown Environments: Case Study With a Person With ALS.](https://dblp.org/rec/journals/access/EidGE16)
+- 2016: [A multisensory datafusion-based 3D plank-coaching system.](https://dblp.org/rec/conf/dmiaf/ZhangDS16)
+- 2016: [City digital pulse: a cloud based heterogeneous data analysis platform](https://doi.org/10.1007/s11042-016-4038-2) [metadata conflict retained]
+- 2016: [DST: days spent together using soft sensory information on OSNs—a case study on Facebook](https://doi.org/10.1007/s00500-016-2175-1) [metadata conflict retained]
+- 2016: [Development of an automatic 3D human head scanning-printing system](https://doi.org/10.1007/s11042-016-3949-2) [metadata conflict retained]
+- 2016: [E-Tourism: Mobile Dynamic Trip Planner.](https://dblp.org/rec/conf/ism/AlghamdiZE16)
+- 2016: [ECG Authentication for Mobile Devices.](https://dblp.org/rec/journals/tim/Arteaga-Falconi16)
+- 2016: [Exploring Latent Preferences for Context-Aware Personalized Recommendation Systems.](https://dblp.org/rec/journals/thms/AlhamidRDHE16)
+- 2016: [Extreme Learning Machines for approximating nonlinear dimensionality reduction mappings: Application to Haptic handwritten signatures.](https://dblp.org/rec/conf/ijcnn/ValdesAE16)
+- 2016: [From 3D Sensing to Printing: A Survey.](https://dblp.org/rec/journals/tomccap/ZhangDE16)
+- 2016: [InCloud: a cloud-based middleware for vehicular infotainment systems](https://doi.org/10.1007/s11042-015-3158-4) [metadata conflict retained]
+- 2016: [MUDVA: A multi-sensory dataset for the vehicular CPS applications.](https://dblp.org/rec/conf/mmsp/AlamHHSS16)
+- 2016: [Magnetic Field Control for Haptic Display: System Design and Simulation.](https://dblp.org/rec/journals/access/ZhangDE16)
+- 2016: [On the learning of image social relevance from heterogeneous social network.](https://dblp.org/rec/journals/ijon/ZhuAYE16)
+- 2016: [Open Data-Set of Seven Canadian Cities](https://doi.org/10.1109/access.2016.2645658) [metadata conflict retained]
+- 2016: [Personality assessment using multiple online social networks.](https://dblp.org/rec/journals/mta/BhardwajASE16)
+- 2016: [Promoting active participation of the learners in an authoring based learning movie system.](https://dblp.org/rec/conf/aiccsa/RahmanE16)
+- 2016: [RecAm: a collaborative context-aware framework for multimedia recommendations in an ambient intelligence environment.](https://dblp.org/rec/journals/mms/AlhamidRDHAE16)
+- 2016: [Robust bilateral Shared Autonomous Systems with Constant input Interaction force with Time varying delay.](https://dblp.org/rec/journals/ijra/IslamLEDS16)
+- 2016: [See in 3D: state of the art of 3D display technologies.](https://dblp.org/rec/journals/mta/YangDAE16)
+- 2016: [Sentiment Analysis on Multi-View Social Data.](https://dblp.org/rec/conf/mmm/NiuZPE16)
+- 2016: [Session details: Demonstrations](https://openalex.org/W3136176769)
+- 2016: [Social media analytics and learning.](https://dblp.org/rec/journals/ijon/ZhaMS16)
+- 2016: [Tag-based personalized recommendation in social media services.](https://dblp.org/rec/journals/mta/RawashdehAAAE16)
+- 2016: [Towards context-aware media recommendation based on social tagging.](https://dblp.org/rec/journals/jiis/AlhamidRHAE16)
+- 2016: [Ubiquitous Biofeedback Serious Game for Stress Management.](https://dblp.org/rec/journals/access/OsmanDE16)
+- 2016: [Visualization of Handwritten Signatures Based on Haptic Information.](https://dblp.org/rec/series/sci/ValdesAE16)
