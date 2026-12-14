@@ -1,0 +1,72 @@
+import copy,hashlib,json,os
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E,role_observations as R
+repo=Path(os.environ['TASK_REPO']);out=Path(__file__).parent;report=repo/'reports/schools/stage2-following-five-20261213/sfu-r3-point-correction';report.mkdir(exist_ok=True);ind=repo/'reports/schools/stage2-following-five-20261213/sfu-r3-independent'
+rd=lambda p:json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True)
+files=['census-additions.json','cs-related-hand.json','cs-related-review.json','census-overrides-school.json','pi-basis-evidence.json'];data={}
+for name in files:
+ base=out/('base-'+name)
+ if not base.exists():base.write_bytes(P.reviewed_path(name,'sfu',code=repo).read_bytes())
+ data[name]=rd(base)
+before=copy.deepcopy(data);oldmap=rd(ind/'legacy13-source-bound-observation-exception-map.json');newmap=rd(ind/'positive-observation-point-representation-findings.json');pop=lambda d:{k:E.fingerprint(v)for k,v in E.excluded_rows(d['cs-related-review.json']['decisions']).items()};original_pop=pop(data);assert original_pop==newmap['negative_fingerprints_to_preserve']and len(original_pop)==185
+journal=[]
+kind={n:'publication'for n in ['Phil Winne','John Nesbit','David Kaufman','Fiona Brinkman','Roger Linington','Arne Mooers','Angela Brooks-Wilson']};kind.update({n:'explicit_role_start'for n in ['Yue Wang','William Hsiao','Nadine Provençal','Tania Bubela']})
+def proof(person,p):return dict(p,kind=kind.get(person,'institutional_snapshot'))
+def parent(pointer):
+ tokens=pointer.split('/');value=data[tokens[0]]
+ for token in tokens[1:-1]:value=value[int(token)]if isinstance(value,list)else value[token.replace('~1','/').replace('~0','~')]
+ last=tokens[-1];return value,int(last)if isinstance(value,list)else last.replace('~1','/').replace('~0','~')
+def replace(node,person,date_proof,path):
+ h=node.pop('historical_appointment');assert h['start']==h['end']==date_proof['date'];p=proof(person,date_proof);probe=dict(node,dated_role_observation=p,name=person);R.validate(probe);node['dated_role_observation']=p
+ journal.append(dict(person=person,path=path,operation='replace_paired_bounds_with_source_role_observation',before=h,after=p))
+ if str(node.get('kind','')).startswith('historical_appointment:'):
+  old=node['kind'];node['kind']='unit_listing:'+old.split(':',1)[1];journal.append(dict(person=person,path=path.rsplit('/',1)[0]+'/kind',operation='normalize_source_mode_for_observation',before=old,after=node['kind']))
+# Exact report-approved whole point-period removals, verified before any nested
+# field replacement can alter the immutable full preimage.
+legacy=oldmap['exceptions']+[oldmap['additional_native_hand_only_exception']]
+for case in legacy:
+ for row in sorted(case.get('approved_point_period_removals',[]),key=lambda r:r['json_pointer'],reverse=True):
+  owner,key=parent(row['json_pointer']);assert owner[key]==row['old_value'];old=owner.pop(key);journal.append(dict(person=case['name'],path=row['json_pointer'],operation='remove_artificial_point_period',before=old))
+for case in newmap['cases']:
+ name=case['name'];entry=data['census-overrides-school.json'].get(name,{})
+ assert [{k:p[k]for k in ['id','start','end','datePrecision']}for p in entry.get('periods',[])]==case['override_periods'],name
+ for old in entry.get('periods',[]):
+  assert old['start']==old['end']==case['source_role_observation_point'];journal.append(dict(person=name,path='census-overrides-school.json/'+name+'/periods',operation='remove_new_artificial_point_period',before=old))
+ entry['periods']=[]
+for case in legacy:
+ for row in case.get('approved_paired_bound_field_paths',[]):
+  owner,key=parent(row['json_pointer']);assert key=='historical_appointment'and owner[key]==row['old_value'];replace(owner,case['name'],case['dated_role_observation'],row['json_pointer'])
+newnames={c['name']for c in newmap['cases']}
+def walk(value,person,path):
+ if isinstance(value,dict):
+  if 'historical_appointment'in value:
+   h=value['historical_appointment'];assert h['start']==h['end'];replace(value,person,dict(date=h['start'],date_quote=h.get('start_quote',h['start']),precision={4:'year',7:'month',10:'day'}[len(h['start'])]),path+'/historical_appointment')
+  for k,v in list(value.items()):walk(v,person,path+'/'+k)
+ elif isinstance(value,list):
+  for i,v in enumerate(value):walk(v,person,path+'/'+str(i))
+for file in ['census-additions.json','cs-related-hand.json','pi-basis-evidence.json']:
+ for i,row in enumerate(data[file]):
+  if row.get('name',row.get('pi'))in newnames:walk(row,row.get('name',row.get('pi')),file+'/'+str(i))
+for row in data['census-additions.json'][45:]:
+ sources=[s for s in row.get('sources',[])if s.get('dated_role_observation')]
+ if sources:
+  p=copy.deepcopy(sources[0]['dated_role_observation']);basis=row['pi_basis'];R.validate(dict(basis,dated_role_observation=p,name=row['name']));basis['dated_role_observation']=p;journal.append(dict(person=row['name'],path='census-additions.json/'+str(data['census-additions.json'].index(row))+'/pi_basis/dated_role_observation',operation='preserve_positive_basis_role_date_separate_from_capture',after=p))
+for i,row in enumerate(data['cs-related-review.json']['decisions']):
+ if row['decision']!='excluded_unresolved'and(row['name']in newnames or row.get('census_name')in newnames):walk(row,row.get('census_name',row['name']),'cs-related-review.json/decisions/'+str(i))
+# Each native positive assertion is still the exact independent approval.
+assert data['census-overrides-school.json']['Stephen Robinovitch']['pi_basis']==before['census-overrides-school.json']['Stephen Robinovitch']['pi_basis']
+# The native Stephen accepted decision carries the same hand source witness.
+# His approved exception is hand/pointoverride only; leave any archival review
+# narration untouched unless separately approved, never alter a negative row.
+assert pop(data)==original_pop
+oldadd=before['census-additions.json'];newadd=data['census-additions.json'];assert len(newadd)==60
+legacy_names={c['name']for c in oldmap['exceptions']};changed_old=[]
+for i,(a,b)in enumerate(zip(oldadd[:45],newadd[:45])):
+ if a!=b:assert a['name']in legacy_names;changed_old.append(a['name'])
+assert set(changed_old)==legacy_names
+for a,b in zip(oldadd,newadd):
+ for field in ['name','aliases','collection_person_id','rank','title_as_listed','departments','years_listed','dblp','openalex','orcid','lab_units','current_qualified_observation','is_pi']:
+  assert a.get(field)==b.get(field),(a['name'],field)
+for name,value in data.items():put(P.reviewed_path(name,'sfu',code=repo),value)
+put(report/'exact-positive-point-application.json',dict(author='codex-stage2-five-20261212',status='AUTHOR_CORRECTION_REQUIRES_INDEPENDENT_BOUNDED_RECHECK',old13_explicit_exception_map=str(ind/'legacy13-source-bound-observation-exception-map.json'),old13_map_sha256=hashlib.sha256((ind/'legacy13-source-bound-observation-exception-map.json').read_bytes()).hexdigest(),native_Stephen_PI_basis_verbatim=True,old45_differences_exactly_thirteen_approved_persons=changed_old,all185_negative_fingerprints_and_original_sample_verbatim=True,negative_fingerprints=original_pop,source_mode_normalizations_explicitly_reported=True,changes=journal,employment_intervals_inferred=False))
+print('SFU_POINT_AUTHOR',len(journal),'old_person_exceptions',len(changed_old),'negative185unchanged',flush=True)
