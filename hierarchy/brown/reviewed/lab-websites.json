@@ -6833,6 +6833,18 @@
      "url": "https://alumni-friends.brown.edu/",
      "at": "2026-12-12T23:11:10+00:00",
      "result": "5 of 5 alumni sub-pages fetched"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://bcbi.brown.edu/research/clinical-informatics-innovation-implementation-lab",
+     "at": "2026-12-14T04:33:31+00:00",
+     "sha256": "ee71ff51dba7aa38e78e95bfcc40b043f547fba59eb6f0654436a75f1eb35061",
+     "name_quote": "PI: Liz Chen",
+     "tie_quote": "Brown Center for Biomedical Informatics",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Lab page on bcbi.brown.edu is the CI3 lab she leads; its 'PI: Liz Chen' link goes to the official BCBI profile of Elizabeth Chen, PhD, FACMI, which says she leads CI3. Brown bulletin also lists Elizabeth S. Chen (Associate Professor of Medical Science)."
     }
    ],
    "places_checked": [
@@ -6854,7 +6866,7 @@
    "people_page": "https://www.brown.edu/search/people",
    "alumni_page": "https://alumni-friends.brown.edu/",
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://vivo.brown.edu/display/echen13",
    "sha256": "ee71ff51dba7aa38e78e95bfcc40b043f547fba59eb6f0654436a75f1eb35061",
    "evidence": {
@@ -6865,19 +6877,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://bcbi.brown.edu/research/clinical-informatics-innovation-implementation-lab",
-     "at": "2026-12-12T23:01:12+00:00",
-     "result": "listed",
-     "anchor": "Clinical Informatics Innovation and Implementation (CI3) Laboratory",
-     "on": "https://vivo.brown.edu/display/echen13"
+     "at": "2026-12-14T04:33:31+00:00",
+     "sha256": "ee71ff51dba7aa38e78e95bfcc40b043f547fba59eb6f0654436a75f1eb35061",
+     "name_quote": "PI: Liz Chen",
+     "tie_quote": "Brown Center for Biomedical Informatics",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Lab page on bcbi.brown.edu is the CI3 lab she leads; its 'PI: Liz Chen' link goes to the official BCBI profile of Elizabeth Chen, PhD, FACMI, which says she leads CI3. Brown bulletin also lists Elizabeth S. Chen (Associate Professor of Medical Science)."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): Lab page on bcbi.brown.edu is the CI3 lab she leads; its 'PI: Liz Chen' link goes to the official BCBI profile of Elizabeth Chen, PhD, FACMI, which says she leads CI3. Brown bulletin also lists Elizabeth S. Chen (Associate Professor of Medical Science).",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://bcbi.brown.edu/research/clinical-informatics-innovation-implementation-lab",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1213",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('PI: Liz Chen') the full-name verifier cannot match; official source https://bcbi.brown.edu/people/elizabeth-s-chen-phd-facmi binds it to the registered person ('Dr. Chen leads the Clinical Informatics Innovation and Implementation (CI3) Laboratory'). Lab page on bcbi.brown.edu is the CI3 lab she leads; its 'PI: Liz Chen' link goes to the official BCBI profile of Elizabeth Chen, PhD, FACMI, which says she leads CI3. Brown bulletin also lists Elizabeth S. Chen (Associate Professor of Medical Science).",
+    "selected_url": "https://bcbi.brown.edu/research/clinical-informatics-innovation-implementation-lab",
+    "selected_sha256": "ee71ff51dba7aa38e78e95bfcc40b043f547fba59eb6f0654436a75f1eb35061",
+    "name_quote": "PI: Liz Chen",
+    "tie_quote": "Brown Center for Biomedical Informatics",
+    "binding_source": {
+     "url": "https://bcbi.brown.edu/people/elizabeth-s-chen-phd-facmi",
+     "sha256": "c8f04990bddd55e90e2f905697695ff18aab2dfce7a36b785ae6ff9927196c66",
+     "quote": "Dr. Chen leads the Clinical Informatics Innovation and Implementation (CI3) Laboratory"
+    }
+   },
+   "verification_quote": "PI: Liz Chen",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Jill Pipher",
@@ -11263,14 +11301,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://sites.google.com/a/brown.edu/bph/",
-     "at": "2026-12-13T04:13:07+00:00",
+     "at": "2026-12-14T04:33:31+00:00",
      "sha256": "ecda459887fbb8b78ef7ed9d55c7709a9d20204ea2fa2d805b9f0dc167e623f1",
-     "name_quote": "Bobby Pakzad-Hurson",
-     "tie_quote": "website. Robinson Hall 304B 64 Waterman Street Providence, RI 02912 bph[at]brown.edu (401) 863-2122 Brown University",
-     "reviewer": "claude-s3-1212",
+     "name_quote": "Bobby Pakzad-Hurson | Brown Economics",
+     "tie_quote": "Jonathan M. Nelson Associate Professor of Economics and Entrepreneurship",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "Web search \"Bobak Pakzad-Hurson Brown University economics homepage\" (2026-12-12) returned this page, a site of the person or of a group they lead."
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own brown.edu Google site prints Bobby; the Brown Bulletin faculty list gives the same unusual surname and Nelson chair, and the 2017-18 bulletin lists Bobak Pakzad-Hurson Assistant Professor of Economics (same person, name changed from Bobak to Bobby)."
     }
    ],
    "places_checked": [
@@ -11291,26 +11329,41 @@
     {
      "source": "web_search_reviewed",
      "url": "https://sites.google.com/a/brown.edu/bph/",
-     "at": "2026-12-13T04:13:07+00:00",
+     "at": "2026-12-14T04:33:31+00:00",
      "sha256": "ecda459887fbb8b78ef7ed9d55c7709a9d20204ea2fa2d805b9f0dc167e623f1",
-     "name_quote": "Bobby Pakzad-Hurson",
-     "tie_quote": "website. Robinson Hall 304B 64 Waterman Street Providence, RI 02912 bph[at]brown.edu (401) 863-2122 Brown University",
-     "reviewer": "claude-s3-1212",
+     "name_quote": "Bobby Pakzad-Hurson | Brown Economics",
+     "tie_quote": "Jonathan M. Nelson Associate Professor of Economics and Entrepreneurship",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-12",
-     "note": "Web search \"Bobak Pakzad-Hurson Brown University economics homepage\" (2026-12-12) returned this page, a site of the person or of a group they lead."
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): Own brown.edu Google site prints Bobby; the Brown Bulletin faculty list gives the same unusual surname and Nelson chair, and the 2017-18 bulletin lists Bobak Pakzad-Hurson Assistant Professor of Economics (same person, name changed from Bobak to Bobby)."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "Web search \"Bobak Pakzad-Hurson Brown University economics homepage\" (2026-12-12) returned this page, a site of the person or of a group they lead.",
+   "verification_reason": "Independent ownership review (retain): Own brown.edu Google site prints Bobby; the Brown Bulletin faculty list gives the same unusual surname and Nelson chair, and the 2017-18 bulletin lists Bobak Pakzad-Hurson Assistant Professor of Economics (same person, name changed from Bobak to Bobby).",
    "review_prior": {
-    "coverage": "reason",
-    "reason_code": "no_web_presence_found",
-    "url": null,
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.google.com/a/brown.edu/bph/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1213",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Bobby Pakzad-Hurson | Brown Economics') the full-name verifier cannot match; official source https://web.archive.org/web/20220307201755id_/https://bulletin.brown.edu/archive/2018-19/faculty/ binds it to the registered person ('Bobby Pakzad-Hurson Jonathan M. Nelson Assistant Professor of Economics and Entrepreneurship'). Own brown.edu Google site prints Bobby; the Brown Bulletin faculty list gives the same unusual surname and Nelson chair, and the 2017-18 bulletin lists Bobak Pakzad-Hurson Assistant Professor of Economics (same person, name changed from Bobak to Bobby).",
+    "selected_url": "https://sites.google.com/a/brown.edu/bph/",
+    "selected_sha256": "ecda459887fbb8b78ef7ed9d55c7709a9d20204ea2fa2d805b9f0dc167e623f1",
+    "name_quote": "Bobby Pakzad-Hurson | Brown Economics",
+    "tie_quote": "Jonathan M. Nelson Associate Professor of Economics and Entrepreneurship",
+    "binding_source": {
+     "url": "https://web.archive.org/web/20220307201755id_/https://bulletin.brown.edu/archive/2018-19/faculty/",
+     "sha256": "cd9da5594e20016dae02953a1f1d30abe10bd4656d3b63e25b169acb081ba6e4",
+     "quote": "Bobby Pakzad-Hurson Jonathan M. Nelson Assistant Professor of Economics and Entrepreneurship"
+    }
+   },
+   "verification_quote": "Bobby Pakzad-Hurson | Brown Economics",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Joseph H. Silverman",
