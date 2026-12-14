@@ -1,0 +1,69 @@
+{
+ "job": "32882165",
+ "kind": "Normal permitted public-ORCID rendering: literal same-origin configuration script and actual main-script record request only. No guessed API, no role or cluster judgment.",
+ "original_namespace_header_sha256": "5f693dd06052ef90009c066e96700042f1deb42a7dfbeb0c7c8fe9d861a14a5e",
+ "actual_main_script_sha256": "cee9d7576d4c0f7764523e1ab8b220ca5de8da4c7956f2fe0c18bfb96e5454b6",
+ "actual_profile_sha256": "629d5a2e8e0a441ff573f23c8014c8f35f569f8e0f0feddfc064e4f11c3d90c5",
+ "result": {
+  "literal_runtime_configuration_script_edge": "scripts.290ddcfa16cc0b58-en.js",
+  "resolved_script_url": "https://orcid.org/scripts.290ddcfa16cc0b58-en.js",
+  "robots_status": 200,
+  "ours_allowed": true,
+  "AI_allowed": true,
+  "script_status": 200,
+  "script_sha256": "1375f4c3248c5c8170568d014502c407307281ed5b705e79c70930fae94de774",
+  "actual_API_WEB_constants": [
+   "//<SUBDOMAIN><DOMAIN>/",
+   "//<SUBDOMAIN><DOMAIN>/",
+   "//<SUBDOMAIN><DOMAIN>/",
+   "//<SUBDOMAIN><DOMAIN>/",
+   "//<SUBDOMAIN><DOMAIN>/"
+  ],
+  "actual_application_API_WEB": "//orcid.org/",
+  "runtime_hostname": "orcid.org",
+  "runtime_subdomain": "",
+  "runtime_registered_domain": "orcid.org",
+  "actual_application_record_request": "https://orcid.org/0000-0001-7049-0592/public-record.json",
+  "endpoint_ours_allowed": true,
+  "endpoint_AI_allowed": true,
+  "record_status": 200,
+  "record_sha256": "664d0d9a12f4a4b9332981f3f0889340b39a0b078639d8df485060efa5cfb08c",
+  "actual_public_record_top_keys": [
+   "title",
+   "displayName",
+   "names",
+   "biography",
+   "otherNames",
+   "countries",
+   "keyword",
+   "emails",
+   "externalIdentifier",
+   "website",
+   "lastModifiedTime"
+  ]
+ },
+ "requests": [
+  {
+   "url": "https://orcid.org/0000-0001-7049-0592/public-record.json",
+   "stage": "actual_public_profile_public_record_request",
+   "status": 200,
+   "sha256": "664d0d9a12f4a4b9332981f3f0889340b39a0b078639d8df485060efa5cfb08c",
+   "headers": {
+    "Date": "Mon, 14 Dec 2026 04:50:08 GMT",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Cf-Apo-Via": "origin,host",
+    "Server": "cloudflare",
+    "vary": "accept-encoding",
+    "Content-Encoding": "gzip",
+    "cf-cache-status": "DYNAMIC",
+    "Set-Cookie": "AWSALB=W7iYLH1vKQiKsRQ8+ny9Goab6V7foHOILju3VKg1DaHjmQw1yGFM5chUndElnK846tdHvNe5z22x+ZHpwbIVhplwjbPJPXzZabut0UOcjTT5dMxQJs+reaObVPKP; Expires=Mon, 21 Dec 2026 04:50:08 GMT; Path=/, AWSALBCORS=W7iYLH1vKQiKsRQ8+ny9Goab6V7foHOILju3VKg1DaHjmQw1yGFM5chUndElnK846tdHvNe5z22x+ZHpwbIVhplwjbPJPXzZabut0UOcjTT5dMxQJs+reaObVPKP; Expires=Mon, 21 Dec 2026 04:50:08 GMT; Path=/; SameSite=None; Secure, __cf_bm=C_AbgxmSd2CU8S9gt_._kuM4bOel_gHqIdKTob7qhOI-1797223808.608752-1.0.1.1-g6PgQYWCAJ9Hxh4OjlvDE_DNhOT_8inTbiN7s_NhFvObsl4NROdLqqHPmhZys5xeg00ogUB2vpXvG.z1fNrIpGtQZ9vo9NS3fsQeRHTH7RADkjSbzTp8llTI_irXj3f5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=orcid.org; Expires=Mon, 14 Dec 2026 05:20:08 GMT",
+    "CF-RAY": "a69a9603cc8ef340-EWR"
+   },
+   "error": null
+  }
+ ],
+ "no_faculty_role_judgment": true,
+ "no_scientific_mutations": true
+}

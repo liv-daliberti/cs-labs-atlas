@@ -1,6 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=buffalo-r4-bounded-author-freeze
 #SBATCH --partition=all
+#SBATCH --exclude=node302,node014
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=12G
 #SBATCH --time=00:20:00

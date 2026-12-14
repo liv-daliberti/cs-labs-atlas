@@ -11,9 +11,9 @@
  },
  "units_searched": [],
  "counts": {
-  "excluded_unresolved": 185,
+  "excluded_unresolved": 184,
   "accepted": 58,
-  "census_alias": 7
+  "census_alias": 8
  },
  "decisions": [
   {
@@ -74303,15 +74303,41 @@
     "Ciprian N Ionita"
    ],
    "source": "openalex_rule",
-   "decision": "excluded_unresolved",
-   "reason": "The source-proved physical Ciprian/Chip Ionita is now separately admitted at the actual2018 BME Assistant Professor/labdirector point with personally attributed segmentation/STL software methods. This exact OAselector remains unresolved: the new physical source does not state its ORCID/provider ID, and no whole-cluster or source-local identity binding is approved.",
+   "decision": "census_alias",
+   "reason": "This is a multi-source individual bridge. The exact original OA author position names Ciprian Nicolae Ionita/Ciprian N.Ionita and explicitly carries ORCID0000-0001-7049-0592, also literally owned by the original24/6421 WWW header. Actual permitted ORCID public-record JSON expands that individual’s legal given/middle name and self-entered alias, verifies a public Buffalo email domain, and gives self-entered medical-imaging/3D-printing/endovascular research keywords and an individually entered lab route. Its actual affiliationGroups JSON independently identifies that same record holder as Buffalo Biomedical Engineering Assistant Professor in a self-entry created2018. The independently rehashed university2018 magazine separately proves Ciprian/Chip Ionita’s BME Assistant Professor role, lab directorship and personally attributed CT/MRI segmentation/STL/3D vascular-model research. Agreement in explicit identifier/name expansion, institution, specific department, role, period context and specialized research establishes this selected source facet, not a display-name-only guess. Institutional2018 source supplies eligibility; ORCID supplies identity corroboration only.",
    "cs_basis": {
-    "dblp": [],
-    "dblp_window": 0,
-    "affiliation_notes": [],
-    "evidence": []
+    "openalex": [
+     "https://openalex.org/A5088541982"
+    ],
+    "no_global_provider_anchor_adoption": true,
+    "scope": "Only the explicitly reviewed selected original author facet; no whole provider cluster or unreviewed work adoption."
    },
-   "faculty_evidence": [],
+   "faculty_evidence": [
+    {
+     "name": "Ciprian Ionita",
+     "unit": "BME",
+     "url": "https://small.buffalo.edu/data/Buffalo-Engineer-2018.pdf#page=5",
+     "sha256": "3811954aefb87af83d2adf28a36e1849d9d79b6fc7764bc99313cecb3f2d1ffd",
+     "observed": "2026-12-13T07:30:52",
+     "quote": "2018 THE GREATGROWLING ENGINE FOR CHANGE If technology is indeed the “great growling engine for change” — as futurist Alvin Toffler once described — then there’s a joyful noise resonating from the engineering labs at the University at Buffalo. UB engineers and applied scientists, joining ranks with those on the frontlines of medicine and the life sciences, are providing game-changing solutions for many of health care’s most intractable challenges. Within their labs, ideas — both big and small — are incubated, shared, supported, tested and ultimately translated into real-world applications that benefit both patient and the biomedical community alike. The retooling of 21st century medicine — with its tectonic shift to developing patient-tailored diagnostics and therapies, and its greater reliance on data sharing and interdisciplinary teamwork — is shaping the new health care landscape where the demand for simpler, better, smaller, less expensive, more convenient and more efficient technology is both unrelenting and urgent. SHOOT, EDIT, PRINT, MATERIALIZE Ciprian “Chip” Ionita, director of the Endovascular Devices and Imaging Lab at the Toshiba Stroke and Vascular Research Center, and an assistant professor in the Department of Biomedical Engineering",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "role": "Assistant Professor, Department of Biomedical Engineering; Director, Endovascular Devices and Imaging Lab",
+     "source_role_observation_point": "2018",
+     "source_publication_year": "2018",
+     "source_fetched_at": "2026-12-13T07:30:52",
+     "PDF_one_based_role_page": 22,
+     "printed_role_page": 20,
+     "reviewed_by": "codex-buffalo-r4-bounded-author-20261213",
+     "reviewed_on": "2026-12-13",
+     "interpretation_limit": "2018 ordinary role and personally attributed research only. The article separately describes a2016 trainee case; neither publication nor retrieval date establishes an employment start or current2026 role.",
+     "dated_role_observation": {
+      "date": "2018",
+      "date_quote": "2018",
+      "kind": "publication"
+     }
+    }
+   ],
    "years_listed": [],
    "units_searched": [],
    "source_id": "https://openalex.org/A5088541982",
@@ -74334,87 +74360,8 @@
      2026
     ]
    },
-   "reason_code": "provider_identity_unresolved_physical_admission_separate",
-   "sources_tried": {
-    "actual_primary_role_retrievals": [],
-    "original_owned_route_outcomes": [
-     {
-      "url": "https://orcid.org/0000-0001-7049-0592",
-      "host": "orcid.org",
-      "source_edges": [
-       {
-        "original_person_source_id": "https://dblp.org/pid/24/6421",
-        "original_XML_sha256": "5f693dd06052ef90009c066e96700042f1deb42a7dfbeb0c7c8fe9d861a14a5e",
-        "exact_literal_owned_URL": "https://orcid.org/0000-0001-7049-0592",
-        "literal_owned_ORCIDs": [
-         "0000-0001-7049-0592"
-        ],
-        "original_selected_authorship_source_ids": [
-         "https://dblp.org/pid/24/6421",
-         "https://openalex.org/A5088541982"
-        ]
-       }
-      ],
-      "source_ids": [
-       "https://dblp.org/pid/24/6421",
-       "https://openalex.org/A5088541982"
-      ],
-      "policy_hold": "bibliographic_or_social_metadata_not_faculty_primary",
-      "outcome": "bibliographic_or_social_metadata_not_faculty_primary"
-     },
-     {
-      "url": "https://www.wikidata.org/entity/Q90784510",
-      "host": "www.wikidata.org",
-      "source_edges": [
-       {
-        "original_person_source_id": "https://dblp.org/pid/24/6421",
-        "original_XML_sha256": "5f693dd06052ef90009c066e96700042f1deb42a7dfbeb0c7c8fe9d861a14a5e",
-        "exact_literal_owned_URL": "https://www.wikidata.org/entity/Q90784510",
-        "literal_owned_ORCIDs": [
-         "0000-0001-7049-0592"
-        ],
-        "original_selected_authorship_source_ids": [
-         "https://dblp.org/pid/24/6421",
-         "https://openalex.org/A5088541982"
-        ]
-       }
-      ],
-      "source_ids": [
-       "https://dblp.org/pid/24/6421",
-       "https://openalex.org/A5088541982"
-      ],
-      "policy_hold": "bibliographic_or_social_metadata_not_faculty_primary",
-      "outcome": "bibliographic_or_social_metadata_not_faculty_primary"
-     }
-    ],
-    "original_metadata_replay_packet": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-author/whole201-r3-source-matrix.json.gz",
-    "new_policy_held_literal_sources": [
-     {
-      "url": "https://www.buffalo.edu/news/faculty-experts/expertise/science-and-technology.html",
-      "status": "charter_wayback-only_saved_originals_only",
-      "sha256": null,
-      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-author/targeted-gap-primaries/bounded-originals.sqlite",
-      "policy": "wayback-only"
-     },
-     {
-      "url": "https://www.buffalo.edu/research/research-at-ub/empire-ai.html",
-      "status": "charter_wayback-only_saved_originals_only",
-      "sha256": null,
-      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-author/targeted-gap-primaries/bounded-originals.sqlite",
-      "policy": "wayback-only"
-     },
-     {
-      "url": "https://medicine.buffalo.edu/faculty/profile.html?ubit=cnionita",
-      "status": "charter_wayback-only_saved_originals_only",
-      "sha256": null,
-      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r3-author/targeted-gap-primaries/bounded-originals.sqlite",
-      "policy": "wayback-only"
-     }
-    ],
-    "scope": "Genuine originals and policy outcomes retained. No new Wayback/CDX, proxy, protocol or challenge bypass; no missing-source absence inference."
-   },
-   "reviewed_by": "codex-buffalo-r4-resume-20261213",
-   "reviewed_on": "2026-12-13",
+   "reviewed_by": "codex-buffalo-r4-bounded-author-20261213",
+   "reviewed_on": "2026-12-14",
    "whole_class_source_review": {
     "original_index": 176,
     "original_decision_sha256": "d5b9873efe9988667623cfc42515caadd5205d59de2ee682ceac37b97525d774",
@@ -74509,10 +74456,8 @@
     "all_refusals_preserved": true,
     "no_absence_claim": true
    },
-   "converted_from": "pending_source_coverage",
-   "converted_on": "2026-12-13",
    "coverage_status": "needs_followup",
-   "pi_status": "unresolved_for_this_provider_selector",
+   "pi_status": "confirmed_for_source_bound_physical_facet",
    "no_absence_claim": true,
    "prior_R3_unrepaired_fingerprint": "ab25cb67ed2240bd",
    "repair_generation": "R4_whole192",
@@ -74538,12 +74483,6 @@
       "quote": "2018 THE GREATGROWLING ENGINE FOR CHANGE If technology is indeed the “great growling engine for change” — as futurist Alvin Toffler once described — then there’s a joyful noise resonating from the engineering labs at the University at Buffalo. UB engineers and applied scientists, joining ranks with those on the frontlines of medicine and the life sciences, are providing game-changing solutions for many of health care’s most intractable challenges. Within their labs, ideas — both big and small — are incubated, shared, supported, tested and ultimately translated into real-world applications that benefit both patient and the biomedical community alike. The retooling of 21st century medicine — with its tectonic shift to developing patient-tailored diagnostics and therapies, and its greater reliance on data sharing and interdisciplinary teamwork — is shaping the new health care landscape where the demand for simpler, better, smaller, less expensive, more convenient and more efficient technology is both unrelenting and urgent. SHOOT, EDIT, PRINT, MATERIALIZE Ciprian “Chip” Ionita, director of the Endovascular Devices and Imaging Lab at the Toshiba Stroke and Vascular Research Center, and an assistant professor in the Department of Biomedical Engineering",
       "role": "Assistant Professor, Department of Biomedical Engineering; Director, Endovascular Devices and Imaging Lab",
       "source_role_observation_point": "2018",
-      "historical_appointment": {
-       "start": "2018",
-       "end": "2018",
-       "start_quote": "2018",
-       "end_quote": "2018"
-      },
       "interpretation_limit": "2018 ordinary role and personally attributed research only. The article separately describes a2016 trainee case; neither publication nor retrieval date establishes an employment start or current2026 role.",
       "computing_method_evidence": {
        "url": "https://small.buffalo.edu/data/Buffalo-Engineer-2018.pdf#page=5",
@@ -74553,7 +74492,12 @@
        "PDF_one_based_role_page": 22,
        "printed_role_page": 20
       },
-      "independent_source_approval": "reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json"
+      "independent_source_approval": "reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json",
+      "dated_role_observation": {
+       "date": "2018",
+       "date_quote": "2018",
+       "kind": "publication"
+      }
      },
      "provider_identity_remains_separate": true
     }
@@ -74612,7 +74556,146 @@
     "old_failed_class_preserved": true
    },
    "bounded_repair_generation": "R4_two_signed_findings",
-   "independent_source_approval": "reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json"
+   "independent_source_approval": "reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-selected-source-facet-identity-positive-approval-unapplied.json",
+   "census_name": "Ciprian Ionita",
+   "collection_person_id": "buffalo_fac_ciprian-ionita",
+   "source_record_identity": {
+    "kind": "independently_verified_exact_selected_author_facet",
+    "original_source_selector": "https://openalex.org/A5088541982",
+    "related_original_namespace_selector": "https://dblp.org/pid/24/6421",
+    "actual_identifier_sources": [
+     {
+      "url": "https://orcid.org/0000-0001-7049-0592/public-record.json",
+      "sha256": "664d0d9a12f4a4b9332981f3f0889340b39a0b078639d8df485060efa5cfb08c",
+      "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-negative-independent/ionita-one-orcid-originals.sqlite",
+      "table": "requests",
+      "status": 200,
+      "kind": "actual normal public-profile app response; identity only"
+     },
+     {
+      "url": "https://orcid.org/0000-0001-7049-0592/affiliationGroups.json",
+      "sha256": "849da43c7b0f8d692549bee53e5d70fada26094ede2df04060af0e6bcf961409",
+      "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-negative-independent/ionita-one-orcid-originals.sqlite",
+      "table": "requests",
+      "status": 200,
+      "kind": "actual normal public-profile app response; self-entered identity context only"
+     }
+    ],
+    "selected_original_API_author_facets": [
+     {
+      "work_id": "https://openalex.org/W1837648867",
+      "title": "Assessment of Vascular Geometry for Bilateral Carotid Artery Ligation to Induce Early Basilar Terminus Aneurysmal Remodeling in Rats",
+      "year": 2016,
+      "doi": "https://doi.org/10.2174/1567202612666151027143149",
+      "exact_original_authorship_position": 3,
+      "actual_original_authorship": {
+       "author": {
+        "display_name": "Ciprian N. Ionita",
+        "id": "https://openalex.org/A5088541982",
+        "orcid": "https://orcid.org/0000-0001-7049-0592",
+        "observed_orcids": [
+         "https://orcid.org/0000-0001-7049-0592"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [],
+       "raw_affiliation_strings": [
+        ",0"
+       ],
+       "raw_author_name": "Ciprian Nicolae Ionita",
+       "is_corresponding": false
+      },
+      "actual_original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-author/saved-originals/originals/openalex-sweep.sqlite",
+       "year": 2016,
+       "page": 0,
+       "fetched_at": "2026-12-12T05:52:40Z",
+       "stored_blob_sha256": "853b6db842cea41c24e4124ce43070c1cbf47df16e2ba940092b49903afc383e",
+       "decoded_page_sha256": "ba311f8a49a273b91ef61e1c2bef9364e412dba0a6cad2acb6c83fd20fad4028"
+      }
+     },
+     {
+      "work_id": "https://openalex.org/W2276342666",
+      "title": "Three‐dimensional printing of MRI‐visible phantoms and MR image‐guided therapy simulation",
+      "year": 2016,
+      "doi": "https://doi.org/10.1002/mrm.26136",
+      "exact_original_authorship_position": 3,
+      "actual_original_authorship": {
+       "author": {
+        "display_name": "Ciprian N. Ionita",
+        "id": "https://openalex.org/A5088541982",
+        "orcid": "https://orcid.org/0000-0001-7049-0592",
+        "observed_orcids": [
+         "https://orcid.org/0000-0001-7049-0592"
+        ]
+       },
+       "author_position": "middle",
+       "institutions": [
+        {
+         "country_code": "US",
+         "display_name": "University at Buffalo, State University of New York",
+         "id": "https://openalex.org/I63190737",
+         "lineage": [
+          "https://openalex.org/I63190737"
+         ],
+         "ror": "https://ror.org/01y64my43",
+         "type": "education"
+        }
+       ],
+       "raw_affiliation_strings": [
+        "Department of Biomedical Engineering State University of New York at Buffalo Buffalo New York USA",
+        "Department of Biomedical Engineering, State University of New York at Buffalo, Buffalo, New York, USA"
+       ],
+       "raw_author_name": "Ciprian N. Ionita",
+       "is_corresponding": false
+      },
+      "actual_original_page": {
+       "database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-author/saved-originals/originals/openalex-sweep.sqlite",
+       "year": 2016,
+       "page": 1,
+       "fetched_at": "2026-12-12T05:52:41Z",
+       "stored_blob_sha256": "31c0e441d79d77c191c0183d4155c1add7b4aa76b32efb33e484afe55dad3438",
+       "decoded_page_sha256": "d61ca6cd47a337973b96de3659d7933b3d8b580b1764252322ba5773f938eb50"
+      }
+     }
+    ],
+    "physical_role_source": {
+     "url": "https://small.buffalo.edu/data/Buffalo-Engineer-2018.pdf#page=5",
+     "sha256": "3811954aefb87af83d2adf28a36e1849d9d79b6fc7764bc99313cecb3f2d1ffd",
+     "PDF_one_based_role_page": 22,
+     "printed_role_page": 20,
+     "source_role_observation_point": "2018",
+     "role": "Assistant Professor, Biomedical Engineering; Director, Endovascular Devices and Imaging Lab",
+     "computing_method": "Personally attributed CT/MRI segmentation, software/STL conversion and3D vascular-model research"
+    },
+    "no_global_provider_binding": true,
+    "no_whole_cluster_or_bibliography_adoption": true,
+    "identity_limits": {
+     "allowed": "A case-local census_alias or equivalent existing accepted physical-facet disposition to buffalo_fac_ciprian-ionita, with this exact original source_id preserved as discovery provenance and these actual identity-source hashes. The source author chooses the existing valid representation; do not invent a validator exception.",
+     "scope": "Only the original selected-author facet. No assertion that all works or all other positions in the provider record belong to this physical person.",
+     "physical_PI_provider_arrays": "Remain empty (dblp/openalex/orcid); no global provider binding, whole-bibliography adoption, new provider arrays or renamed original selectors.",
+     "existing_native204": "Unchanged except already approved Gan three-field correction; all prior roles/periods/global IDs remain protected.",
+     "physical_role_and_temporal_scope": "Keep only independently proved2018 institutional role observation and source-publication precision. No ORCID-derived employment periods, current2026 ordinary-rank upgrade or new coverage counts.",
+     "sampling": "Retain original186/defaultfb0139c8000c/actual50 and184 unaffected fingerprints. This is correction of the second original failed row, not a redraw.",
+     "final_school_audit": "A new coherent frozen author handoff and independent final recheck are still required before either fixed flag or school pass is signed."
+    },
+    "independent_approval": "reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-selected-source-facet-identity-positive-approval-unapplied.json"
+   },
+   "computing_method_evidence": {
+    "url": "https://small.buffalo.edu/data/Buffalo-Engineer-2018.pdf#page=5",
+    "sha256": "3811954aefb87af83d2adf28a36e1849d9d79b6fc7764bc99313cecb3f2d1ffd",
+    "quote": "Ionita begins by taking radiographic images from a patient’s CT or MRI brain scans, and isolating the areas of interest in a process called segmentation. Using special software, the data is then converted to a stereolithographic (STL) file format",
+    "scope": "Personally attributed CT/MRI segmentation, software/STL conversion and computer-assisted3D vascular-model research; no novel-algorithm requirement.",
+    "PDF_one_based_role_page": 22,
+    "printed_role_page": 20
+   },
+   "computing_scope_status": "confirmed_by_independent_actual2018_institutional_source",
+   "nonoperative_prior_provider_hold": {
+    "decision": "excluded_unresolved",
+    "reason": "The source-proved physical Ciprian/Chip Ionita is now separately admitted at the actual2018 BME Assistant Professor/labdirector point with personally attributed segmentation/STL software methods. This exact OAselector remains unresolved: the new physical source does not state its ORCID/provider ID, and no whole-cluster or source-local identity binding is approved.",
+    "reason_code": "provider_identity_unresolved_physical_admission_separate",
+    "pi_status": "unresolved_for_this_provider_selector"
+   }
   },
   {
    "name": "Peter L. Elkin",
@@ -88366,17 +88449,18 @@
      "appointment_rank": "ladder",
      "role": "Assistant Professor, Department of Biomedical Engineering; Director, Endovascular Devices and Imaging Lab",
      "source_role_observation_point": "2018",
-     "historical_appointment": {
-      "start": "2018",
-      "end": "2018",
-      "start_quote": "2018",
-      "end_quote": "2018"
-     },
+     "source_publication_year": "2018",
+     "source_fetched_at": "2026-12-13T07:30:52",
      "PDF_one_based_role_page": 22,
      "printed_role_page": 20,
      "reviewed_by": "codex-buffalo-r4-bounded-author-20261213",
      "reviewed_on": "2026-12-13",
-     "interpretation_limit": "2018 ordinary role and personally attributed research only. The article separately describes a2016 trainee case; neither publication nor retrieval date establishes an employment start or current2026 role."
+     "interpretation_limit": "2018 ordinary role and personally attributed research only. The article separately describes a2016 trainee case; neither publication nor retrieval date establishes an employment start or current2026 role.",
+     "dated_role_observation": {
+      "date": "2018",
+      "date_quote": "2018",
+      "kind": "publication"
+     }
     }
    ],
    "years_listed": [

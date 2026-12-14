@@ -1,0 +1,15 @@
+import gzip,hashlib,json,os,pathlib,sqlite3,zlib
+import fitz
+B=pathlib.Path(__file__).parent;d=json.loads(gzip.decompress((B/'independently-replayed-R4-186-fifty-contexts.json.gz').read_bytes()));sha=lambda b:hashlib.sha256(b).hexdigest();db=sqlite3.connect(pathlib.Path(d['source_sealed_DB']['path']).resolve().as_uri()+'?mode=ro',uri=True);db.row_factory=sqlite3.Row;out=[]
+for hash in ['3811954aefb87af83d2adf28a36e1849d9d79b6fc7764bc99313cecb3f2d1ffd','e787bf9589b3d17ddcda4924233592bb5c9d5207ab938b40ef76df782ffa86ef','68165e7ab42417e8048da9b056346b3dd7c769de00016e55ec5e103e169e724c']:
+ s=next(s for s in d['primary_sources']if s['sha256']==hash);r=db.execute('SELECT * FROM live WHERE url=? AND sha256=?',(s['actual_stored_URL'],hash)).fetchone();assert r and r['status']==200;body=zlib.decompress(r['raw_zlib']);assert sha(body)==hash
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ doc=fitz.open(stream=body,filetype='pdf');pages=[]
+ for i,page in enumerate(doc):
+  links=page.get_links();text=page.get_text()
+  if links or 'ionita'in text.lower():pages.append(dict(PDF_page_zero=i,PDF_page_one=i+1,text=text,literal_links=[{k:(list(v)if isinstance(v,fitz.Rect)else v)for k,v in x.items()}for x in links]))
+ out.append(dict(url=s['url'],sha256=hash,pages=pages,total_pages=len(doc)))
+cache=[]
+for r in db.execute("SELECT url,sha256,status,fetched_at FROM live WHERE lower(url) LIKE '%ionita%' OR lower(url) LIKE '%endovascular%' OR lower(url) LIKE '%toshiba%' OR lower(url) LIKE '%1445934%'"):cache.append(dict(r))
+packet=dict(job=os.environ['SLURM_JOB_ID'],actual_PDFs=out,cached_possible_owned_routes=cache,network_requests=0,no_scientific_mutations=True)
+(B/'ionita-literal-PDF-owned-edges.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('PDFS',len(out),'CACHED_POSSIBLE_ROUTES',len(cache),flush=True)

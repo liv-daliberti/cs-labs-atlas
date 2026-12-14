@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --job-name=buffalo-one-ionita-primary
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node808
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=8G
+#SBATCH --time=00:10:00
+set -euo pipefail
+export TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+export SNAPSHOT_REPO=/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export TASK_REPO="$SNAPSHOT_REPO"
+export PYTHONPATH="$CS_ATLAS_TOOLS"
+cd "$TASK_REPO"
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-negative-independent/fetch_one_literal_ionita_publication.py

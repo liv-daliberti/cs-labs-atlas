@@ -1,0 +1,89 @@
+import datetime,gzip,hashlib,json,os,pathlib,sqlite3,urllib.parse,zlib
+import requests
+import school_web as W
+import atlas_paths as P
+B=pathlib.Path(__file__).parent;sha=lambda b:hashlib.sha256(b).hexdigest();lead=json.loads((B/'ionita-one-literal-publication-lead.json').read_text());public_raw=(B/'ionita-orcid-actual-public-record.bin').read_bytes();assert sha(public_raw)=='664d0d9a12f4a4b9332981f3f0889340b39a0b078639d8df485060efa5cfb08c';record=json.loads(public_raw);owned=record['website']['websites'][0];url=owned['url']['value'];assert url=='http://www.tsvrc.com'and owned['source']=='0000-0001-7049-0592';original=json.loads(gzip.decompress((B/'independently-replayed-R4-186-fifty-contexts.json.gz').read_bytes()));selected=next(c for c in original['case_originals']if c['audit_key']=='Ciprian N. Ionita');header=selected['actual_original_WWW_headers'][0];host=urllib.parse.urlsplit(url).netloc
+paths={str(P.data('school-captures.sqlite','buffalo')),'/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/sealed-primary-originals-32881029.sqlite'}
+prior=json.loads(gzip.decompress((B/'independently-replayed-R4-186-fifty-contexts.json.gz').read_bytes()));paths.add('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-author/saved-originals/originals/listings-captures.sqlite')
+checks=[];cached=None;robots_cached=None;stop=None
+for path in sorted(paths):
+ if not pathlib.Path(path).exists():continue
+ with sqlite3.connect(pathlib.Path(path).resolve().as_uri()+'?mode=ro',uri=True)as db:
+  db.row_factory=sqlite3.Row;tables={r[0]for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+  if 'live'in tables:
+   for r in db.execute('SELECT * FROM live WHERE url LIKE ? OR url LIKE ?',('https://'+host+'/%','http://'+host+'/%')):
+    r=dict(r);raw=zlib.decompress(r['raw_zlib'])if r.get('raw_zlib')else b''
+    if raw and r.get('sha256'):assert sha(raw)==r['sha256']
+    checks.append(dict(database=path,url=r['url'],status=r['status'],sha256=r.get('sha256'),raw_rehashed=bool(raw)))
+    if r['status']in(401,403,429,999)and not W.path_denial(r['status'],raw):stop='retained_host_refusal_no_retry'
+    if r['url']==url and r['status']==200:cached=(raw,r)
+  if 'blocked'in tables:
+   for r in db.execute('SELECT * FROM blocked WHERE host=?',(host,)):checks.append(dict(database=path,blocked=dict(r)));stop='retained_host_block_no_retry'
+  if 'robots'in tables:
+   for r in db.execute('SELECT * FROM robots WHERE host=?',(host,)):
+    r=dict(r);checks.append(dict(database=path,robots=r));robots_cached=r
+outdb=sqlite3.connect(B/'ionita-owned-lab-originals.sqlite');outdb.execute('CREATE TABLE IF NOT EXISTS requests(url TEXT PRIMARY KEY, stage TEXT,fetched_at TEXT,status INTEGER,sha256 TEXT,raw_zlib BLOB,headers TEXT,error TEXT)');requests_log=[]
+def get(u,stage):
+ r=outdb.execute('SELECT status,sha256,raw_zlib,headers,error FROM requests WHERE url=?',(u,)).fetchone()
+ if r:return r[0],zlib.decompress(r[2]),json.loads(r[3]),r[4],False
+ try:
+  h=urllib.parse.urlsplit(u).netloc
+  with W.shared_origin_slot(h,3.0):response=requests.get(u,headers={'User-Agent':W.UA},timeout=40,allow_redirects=False)
+  status=response.status_code;body=response.content;headers=dict(response.headers);error=None
+ except Exception as e:status=-1;body=str(e).encode();headers={};error=str(e)
+ at=datetime.datetime.now(datetime.timezone.utc).isoformat();outdb.execute('INSERT INTO requests VALUES(?,?,?,?,?,?,?,?)',(u,stage,at,status,sha(body),zlib.compress(body),json.dumps(headers),error));outdb.commit();requests_log.append(dict(url=u,stage=stage,status=status,sha256=sha(body),headers=headers,error=error));return status,body,headers,error,True
+result=None
+if cached:result=dict(outcome='cached_actual_primary',status=200,raw_sha256=sha(cached[0]));(B/'ionita-owned-lab-primary.bin').write_bytes(cached[0])
+elif stop:result=dict(outcome=stop)
+else:
+ if robots_cached:st=robots_cached['status'];body=robots_cached['body'].encode();headers={};err=None
+ else:st,body,headers,err,new=get(urllib.parse.urlsplit(url).scheme+'://'+host+'/robots.txt','actual_exact_origin_robots')
+ # Review-approved exact RFC9309 robots redirect from the retained301 response; no content redirect is followed.
+ if st==301 and (headers.get('Location')or headers.get('location'))=='https://link.springer.com/robots.txt':
+  redirected='https://link.springer.com/robots.txt';redirect_host='link.springer.com';refused=False;known_robots=None
+  for path in sorted(paths):
+   if not pathlib.Path(path).exists():continue
+   with sqlite3.connect(pathlib.Path(path).resolve().as_uri()+'?mode=ro',uri=True)as db:
+    db.row_factory=sqlite3.Row;tables={r[0]for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if 'live'in tables:
+     for row in db.execute('SELECT * FROM live WHERE url LIKE ?',('https://'+redirect_host+'/%',)):
+      row=dict(row);rbody=zlib.decompress(row['raw_zlib'])if row.get('raw_zlib')else b''
+      if row['status']in(401,403,429,999)and not W.path_denial(row['status'],rbody):refused=True;checks.append(dict(database=path,redirected_host_prior_refusal=row['url'],status=row['status']))
+    if 'blocked'in tables and db.execute('SELECT1 FROM blocked WHERE host=?'.replace('SELECT1','SELECT 1'),(redirect_host,)).fetchone():refused=True
+    if 'robots'in tables:
+     row=db.execute('SELECT * FROM robots WHERE host=?',(redirect_host,)).fetchone()
+     if row:known_robots=dict(row)
+  if refused:st=-1;body=b'retained_redirected_host_refusal_no_retry';headers={}
+  elif known_robots:st=known_robots['status'];body=known_robots['body'].encode();headers={};checks.append(dict(redirected_robots_cached=known_robots))
+  else:st,body,headers,err,new=get(redirected,'actual_robots_literal_redirect')
+ # Exact model-reviewed literal robots redirect; this remains the ORCID-owned site.
+ if st==301 and (headers.get('Location')or headers.get('location'))=='https://tsvrc.com/robots.txt':
+  rdhost='tsvrc.com';refused=False
+  for path in sorted(paths):
+   if not pathlib.Path(path).exists():continue
+   with sqlite3.connect(pathlib.Path(path).resolve().as_uri()+'?mode=ro',uri=True)as db:
+    db.row_factory=sqlite3.Row;tables={r[0]for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if 'live'in tables:
+     for row in db.execute('SELECT * FROM live WHERE url LIKE ? OR url LIKE ?',('https://'+rdhost+'/%','http://'+rdhost+'/%')):
+      row=dict(row);rb=zlib.decompress(row['raw_zlib'])if row.get('raw_zlib')else b''
+      if row['status']in(401,403,429,999)and not W.path_denial(row['status'],rb):refused=True;checks.append(dict(database=path,redirected_owned_host_refusal=row['url'],status=row['status']))
+    if 'blocked'in tables and db.execute('SELECT 1 FROM blocked WHERE host=?',(rdhost,)).fetchone():refused=True
+  if refused:st=-1;body=b'retained_owned_site_refusal_no_retry';headers={}
+  else:st,body,headers,err,new=get('https://tsvrc.com/robots.txt','actual_literal_owned_site_robots_redirect')
+ ours,ai,delay=W.robots_decision(st,body.decode('utf8','replace'),url,host)
+ result=dict(actual_robots_status=st,actual_robots_sha256=sha(body),ours_allowed=ours,AI_allowed=ai,delay=max(float(delay),3.0))
+ if not(ours and ai):result['outcome']='robots_disallowed_or_unknown_no_content_request'
+ else:
+  st,body,headers,err,new=get(url,'single_literal_publication_primary');result.update(status=st,sha256=sha(body),literal_location=(headers.get('Location')or headers.get('location')),outcome='actual_primary_response')
+  (B/'ionita-owned-lab-primary.bin').write_bytes(body)
+  # Follow only this exact model-reviewed root target when the actual response names it and its own robots permits it.
+  if st in(301,302,303,307,308)and (headers.get('Location')or headers.get('location'))=='https://tsvrc.com/':
+   target='https://tsvrc.com/';rr=outdb.execute('SELECT status,raw_zlib FROM requests WHERE url=?',('https://tsvrc.com/robots.txt',)).fetchone()
+   if rr:
+    target_ours,target_ai,_=W.robots_decision(rr[0],zlib.decompress(rr[1]).decode('utf8','replace'),target,'tsvrc.com')
+    if target_ours and target_ai:
+     st,body,headers,err,new=get(target,'actual_literal_owned_site_root_redirect');result.update(status=st,sha256=sha(body),actual_final_URL=target,literal_location=headers.get('Location')or headers.get('location'));(B/'ionita-owned-lab-primary.bin').write_bytes(body)
+  if st in(301,302,303,307,308):result['outcome']='literal_redirect_requires_exact_policy_review_no_follow'
+  elif st in(401,403,429,999)or W.CHALLENGE.search(body[:20000].decode('utf8','replace')):result['outcome']='actual_access_refusal_or_challenge_stop_no_retry'
+receipt=dict(job=os.environ['SLURM_JOB_ID'],authorized_scope='One exact self-entered lab URL from actual selected-author ORCID JSON; cache-first exact-origin robots and shared>=3seconds, no retries or automatic redirects, no guessed child pages.',literal_owned_lab_URL=url,actual_ORCID_record_sha256=sha(public_raw),literal_ORCID_website_record=owned,original_WWW_header_sha256=header['sha256'],original_namespace_selector=header['source_id'],no_faculty_role_judgment=True,exact_original_work_id=lead['exact_work_id'],raw_original_API_page=lead['actual_original_API_page'],exact_selected_author_position=lead['original_author_position'],cache_checks=checks,requests=requests_log,result=result,private_originals_database=str(B/'ionita-owned-lab-originals.sqlite'),no_scientific_mutations=True)
+(B/'ionita-literal-owned-lab-followup-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=1)+'\n');print(json.dumps(result),flush=True)
