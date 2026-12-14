@@ -88,11 +88,16 @@ assert all(row in students_now.get(pi, []) for pi, rows in students_before.items
 result = dict(private=P.overlay_main() is not None, pis=len(pis), paper_links=len(papers), unique_works=len({r.get('work') or r.get('oa') for r in papers}),
               labs_with_native_links=len({r['pi'] for r in papers}), original_rows_conserved=len(original_papers),
               website_originals_reverified=verified, website_counts=W.counts(doc), gates={str(s): evaluate('mbzuai', s) for s in [2, 3, 4, 5]})
+result['paper_population_sha256'] = hashlib.sha256('\n'.join(sorted(json.dumps(r, sort_keys=True, ensure_ascii=False) for r in papers)).encode()).hexdigest()
+if not result['private']:
+    approved_private = json.loads((out / 'coherent-trial-summary.json').read_text())
+    assert result['paper_population_sha256'] == approved_private['paper_population_sha256'], 'Canonical rebuild must conserve the complete reviewed private paper population.'
 prefix = os.environ.get('MBZUAI_RESULT_PREFIX', 'coherent-trial')
 (out / (prefix + '-summary.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'mbzuai', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
-if not result['private']:
+if not result['private'] or os.environ.get('MBZUAI_REQUIRE_TARGET_GATES') == '1':
     assert all(result['gates'][str(s)]['gate'] == 'pass' and result['gates'][str(s)]['open'] == 0 for s in [2, 3, 4])
+if not result['private']:
     acceptance_path = P.data('labpage-acceptance.json', 'mbzuai')
     acceptance = json.loads(acceptance_path.read_text()) if acceptance_path.exists() else {}
     paper_review = acceptance.get('papers') or {}
