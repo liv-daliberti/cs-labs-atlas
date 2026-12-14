@@ -1,0 +1,1309 @@
+code snapshot: commit 5c36ae52555b8be7bb7e5f940992416755045ff6 (submit) at /dev/shm/atlas-code-od2961-32885518; data stays at /n/fs/resemble/homogenizing-science/code
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -u /n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213/tools/work_queue.py land-lock acquire
+land-lock acquire: ok (codex-stage2-five-20261212); release it after the fast-forward
+Rebasing (1/59)Rebasing (2/59)Rebasing (3/59)Rebasing (4/59)Rebasing (5/59)Rebasing (6/59)Rebasing (7/59)Rebasing (8/59)Rebasing (9/59)Rebasing (10/59)Rebasing (11/59)Rebasing (12/59)Rebasing (13/59)Rebasing (14/59)Rebasing (15/59)Rebasing (16/59)Rebasing (17/59)Rebasing (18/59)Rebasing (19/59)Rebasing (20/59)Rebasing (21/59)Rebasing (22/59)Rebasing (23/59)Rebasing (24/59)Rebasing (25/59)Rebasing (26/59)Rebasing (27/59)Rebasing (28/59)Rebasing (29/59)Rebasing (30/59)Rebasing (31/59)Rebasing (32/59)Rebasing (33/59)Rebasing (34/59)Rebasing (35/59)Rebasing (36/59)Rebasing (37/59)Rebasing (38/59)Rebasing (39/59)Rebasing (40/59)Rebasing (41/59)Rebasing (42/59)Rebasing (43/59)Rebasing (44/59)Rebasing (45/59)Rebasing (46/59)Rebasing (47/59)Rebasing (48/59)Rebasing (49/59)Rebasing (50/59)Rebasing (51/59)Rebasing (52/59)Rebasing (53/59)Rebasing (54/59)Rebasing (55/59)Rebasing (56/59)Rebasing (57/59)Rebasing (58/59)Rebasing (59/59)Successfully rebased and updated refs/heads/agent/stage2-sfu-r2-ready-land-1213.
+Reversibly parked eight exact incoming preimages; all unrelated main files untouched
+Current branch agent/stage2-sfu-r2-ready-land-1213 is up to date.
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -m pytest
+........................................................................ [  0%]
+........................................................................ [  1%]
+..................sssss................................................. [  2%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+.............................................s.s........................ [ 99%]
+............................                                             [100%]
+=============================== warnings summary ===============================
+tests/test_build_report_counter.py: 3 warnings
+tests/test_paper_claim_review.py: 3 warnings
+tests/test_pi_lab_evidence_schema.py: 3 warnings
+tests/test_primary_pdf_affiliations_integration.py: 3 warnings
+tests/test_primary_pdf_footnotes.py: 3 warnings
+tests/test_reviewed_dblp_orcids.py: 6 warnings
+tests/test_reviewed_identity_holds.py: 3 warnings
+tests/test_schemas.py: 9 warnings
+tests/test_student_authorship_reviews.py: 1 warning
+tests/test_title_enrichment.py: 3 warnings
+  /n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213/tools/pihier/build.py:58: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    rep = dict(school=school, builtAt=datetime.datetime.utcnow().isoformat() + 'Z', counts=dict(n), excluded=excluded,
+
+tests/test_census_profile_links.py: 1 warning
+tests/test_census_rejected_identity.py: 2 warnings
+tests/test_cjk_member_identities.py: 1 warning
+tests/test_native_source_qualified_census.py: 1 warning
+tests/test_source_identity_groups.py: 2 warnings
+tests/test_source_role_corrections.py: 3 warnings
+  /n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213/tools/census_build.py:701: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    P.data_w('census-faculty.json', key).write_text(json.dumps(dict(school=key, built_at=datetime.datetime.utcnow().isoformat() + 'Z', rule=rule, faculty=census, source_observation_partition=source_partition),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8229 passed, 25 skipped, 47 warnings in 1001.10s (0:16:41)
+Updating files:  21% (126/580)Updating files:  22% (128/580)Updating files:  23% (134/580)Updating files:  24% (140/580)Updating files:  25% (145/580)Updating files:  26% (151/580)Updating files:  27% (157/580)Updating files:  28% (163/580)Updating files:  29% (169/580)Updating files:  30% (174/580)Updating files:  31% (180/580)Updating files:  32% (186/580)Updating files:  33% (192/580)Updating files:  34% (198/580)Updating files:  35% (203/580)Updating files:  36% (209/580)Updating files:  37% (215/580)Updating files:  38% (221/580)Updating files:  39% (227/580)Updating files:  40% (232/580)Updating files:  41% (238/580)Updating files:  42% (244/580)Updating files:  43% (250/580)Updating files:  44% (256/580)Updating files:  45% (261/580)Updating files:  46% (267/580)Updating files:  47% (273/580)Updating files:  48% (279/580)Updating files:  49% (285/580)Updating files:  50% (290/580)Updating files:  51% (296/580)Updating files:  52% (302/580)Updating files:  53% (308/580)Updating files:  54% (314/580)Updating files:  55% (319/580)Updating files:  56% (325/580)Updating files:  57% (331/580)Updating files:  58% (337/580)Updating files:  59% (343/580)Updating files:  60% (348/580)Updating files:  61% (354/580)Updating files:  62% (360/580)Updating files:  63% (366/580)Updating files:  64% (372/580)Updating files:  64% (375/580)Updating files:  65% (377/580)Updating files:  66% (383/580)Updating files:  67% (389/580)Updating files:  68% (395/580)Updating files:  69% (401/580)Updating files:  69% (402/580)Updating files:  70% (406/580)Updating files:  71% (412/580)Updating files:  72% (418/580)Updating files:  73% (424/580)Updating files:  73% (427/580)Updating files:  74% (430/580)Updating files:  75% (435/580)Updating files:  76% (441/580)Updating files:  77% (447/580)Updating files:  78% (453/580)Updating files:  79% (459/580)Updating files:  80% (464/580)Updating files:  81% (470/580)Updating files:  82% (476/580)Updating files:  83% (482/580)Updating files:  84% (488/580)Updating files:  85% (493/580)Updating files:  86% (499/580)Updating files:  87% (505/580)Updating files:  88% (511/580)Updating files:  89% (517/580)Updating files:  90% (522/580)Updating files:  91% (528/580)Updating files:  92% (534/580)Updating files:  93% (540/580)Updating files:  94% (546/580)Updating files:  95% (551/580)Updating files:  96% (557/580)Updating files:  97% (563/580)Updating files:  98% (569/580)Updating files:  99% (575/580)Updating files: 100% (580/580)Updating files: 100% (580/580), done.
+Updating 6b988770f..d2fed5106
+Fast-forward
+ hierarchy/buffalo/reviewed/census-additions.json   |   2437 +
+ .../buffalo/reviewed/census-overrides-school.json  |   1618 +
+ hierarchy/buffalo/reviewed/cs-related-hand.json    |    826 +
+ hierarchy/buffalo/reviewed/cs-related-review.json  |  88513 +++++++
+ .../reviewed/excluded-converted-ledger.json        |    746 +
+ .../reviewed/excluded-unresolved-audit.json        |    554 +
+ hierarchy/polyu/reviewed/census-additions.json     |  41760 ++++
+ .../polyu/reviewed/census-overrides-school.json    |    159 +
+ hierarchy/polyu/reviewed/cs-related-hand.json      |  36899 +++
+ hierarchy/polyu/reviewed/cs-related-review.json    | 223064 ++++++++++++++++++
+ .../polyu/reviewed/excluded-converted-ledger.json  |   3198 +
+ .../polyu/reviewed/excluded-unresolved-audit.json  |    990 +
+ hierarchy/polyu/reviewed/pi-basis-evidence.json    |    451 +
+ hierarchy/sfu/reviewed/census-additions.json       |   4395 +
+ .../sfu/reviewed/census-overrides-school.json      |   3512 +
+ hierarchy/sfu/reviewed/cs-related-hand.json        |   1939 +
+ hierarchy/sfu/reviewed/cs-related-review.json      | 117996 +++++++++
+ .../sfu/reviewed/excluded-converted-ledger.json    |    742 +
+ .../sfu/reviewed/excluded-unresolved-audit.json    |   3078 +
+ hierarchy/sfu/reviewed/pi-basis-evidence.json      |    130 +
+ hierarchy/uic/reports/STAGE-2.md                   |     13 +
+ .../stage2-all-remaining-20261213/STATUS.md        |      9 +
+ .../baseline-manifest.json                         |     24 +
+ .../stage2-all-remaining-20261213/baseline.py.txt  |     12 +
+ .../baseline.slurm.txt                             |     16 +
+ .../canonical-baseline-32880621.json               |  20576 ++
+ .../stage2-following-five-20261213/README.md       |     15 +
+ .../FINAL-LEGACY25-METADATA-HANDOFF.json           |    104 +
+ .../buffalo-legacy25-points/README.md              |      6 +
+ .../apply_approved_map.py.txt                      |     35 +
+ .../approved-map-application.json                  |   3829 +
+ .../final-promotion-guard.json                     |  25204 ++
+ .../final-promotion-guard.py.txt                   |     59 +
+ .../prepare_unapplied_proposal.py.txt              |     25 +
+ .../private-validation.json                        |    160 +
+ .../proposed-metadata-field-map-unapplied.json     |   4770 +
+ .../buffalo-legacy25-points/validate.slurm.txt     |     17 +
+ .../validate_and_freeze.py.txt                     |     47 +
+ .../buffalo-native3-independent/README.md          |      3 +
+ .../independent_native3_review.py.txt              |     15 +
+ .../three-native-exact-override-approvals.json     |    105 +
+ .../three-native-source-approvals.json             |   1253 +
+ .../buffalo-r3/author_whole201.py.txt              |     44 +
+ .../buffalo-r3/bind_owned_sources.py.txt           |     29 +
+ .../canonical-native-exact-final-guard.json        |  20520 ++
+ .../canonical-native-preimages-and-approved27.json |  38219 +++
+ .../buffalo-r3/finalize_freeze_packet.py.txt       |     25 +
+ .../buffalo-r3/fresh-review-handoff.json           |    181 +
+ .../buffalo-r3/frozen-audit.json                   |    258 +
+ .../inherited-census-additions.json-integrity.json |      6 +
+ ...ted-census-overrides-school.json-integrity.json |      6 +
+ .../inherited-cs-related-hand.json-integrity.json  |      6 +
+ ...inherited-cs-related-review.json-integrity.json |      6 +
+ .../buffalo-r3/prepare_positive_proposals.py.txt   |     61 +
+ .../buffalo-r3/prepare_r3_source_matrix.py.txt     |     54 +
+ .../buffalo-r3/prior-signed-failed201-audit.json   |    569 +
+ .../buffalo-r3/private-validation.json             |    162 +
+ .../buffalo-r3/sealed-original-locators.json       |  27092 +++
+ .../buffalo-r3/validate_and_freeze.py.txt          |     89 +
+ .../buffalo-r3/whole201-source-repair.json         |   7356 +
+ .../apply_ionita_selected_facet.py.txt             |     11 +
+ .../apply_two_source_corrections.py.txt            |     31 +
+ .../buffalo-r4-bounded/bounded-review-handoff.json |    221 +
+ .../bounded-two-source-application.json            |    320 +
+ .../canonical-native-exact-final-guard.json        |  24139 ++
+ .../ionita-selected-facet-application.json         |    415 +
+ .../original-signed-audit-unchanged.json           |    554 +
+ .../buffalo-r4-bounded/private-validation.json     |    164 +
+ .../sealed-identity-source-locators.json           |     20 +
+ .../sealed-used-original-locators.json             |    266 +
+ .../buffalo-r4-bounded/validate.slurm.txt          |     17 +
+ .../buffalo-r4-bounded/validate_bounded.py.txt     |     82 +
+ .../buffalo-r4/README.md                           |     16 +
+ .../buffalo-r4/add_samuel.py.txt                   |     20 +
+ .../buffalo-r4/author_whole192.py.txt              |     64 +
+ .../canonical-native-exact-final-guard.json        |  24116 ++
+ .../buffalo-r4/finalize_freeze_packet.py.txt       |     33 +
+ .../buffalo-r4/fresh-review-handoff.json           |    199 +
+ .../buffalo-r4/frozen-audit.json                   |    252 +
+ .../nine-additional-native-source-proposals.json   |   2106 +
+ .../buffalo-r4/prepare_r4_native_proposals.py.txt  |     42 +
+ .../buffalo-r4/prepare_two_native_proposals.py.txt |     10 +
+ .../buffalo-r4/prior-signed-failed192-audit.json   |    330 +
+ .../buffalo-r4/private-validation.json             |    164 +
+ .../samuel-abramovich-source-only-proposal.json    |     41 +
+ .../samuel-final-source-only-admission.json        |    178 +
+ .../buffalo-r4/sealed-used-original-locators.json  |    266 +
+ .../two-further-native-source-proposals.json       |    561 +
+ .../buffalo-r4/validate.slurm.txt                  |     16 +
+ .../buffalo-r4/validate_and_freeze.py.txt          |     75 +
+ .../buffalo-r4/whole192-source-repair.json         |   1362 +
+ .../whole75-native-source-adjudications.json       |  44132 ++++
+ .../buffalo/AUTHOR-HANDOFF.json                    |    109 +
+ .../buffalo/AUTHOR-HANDOFF.md                      |      9 +
+ ...final-primary-source-context-adjudications.json |   2549 +
+ ...dent-native-corrections-and-one-scope-hold.json |   1694 +
+ .../before-whole-class-census-additions.json       |      1 +
+ .../before-whole-class-reviewed-decisions.json     |  11593 +
+ .../bounded-original-publication-PDF-plan.json     |   1667 +
+ .../bounded-original-publication-PDF-receipts.json |    161 +
+ .../buffalo/bounded-owned-navigation-receipts.json |     78 +
+ ...hye-yoo-literal-owned-CV-faculty-admission.json |    129 +
+ .../expanded-primary-positive-qualified-holds.json |     32 +
+ ...expanded-primary-source-faculty-admissions.json |   1056 +
+ ...e-computing-object-method-source-proposals.json |   1224 +
+ .../buffalo/frozen-audit.json                      |    267 +
+ .../literal-owned-source-frontier-plan.json        |   8867 +
+ .../literal-owned-source-frontier-progress.json    |     12 +
+ .../literal-owned-source-frontier-receipts.json    |   9727 +
+ .../buffalo/operative-source-preimages.json        |     37 +
+ ...l-dblp-publications-and-raw-doi-matches.json.gz |    Bin 0 -> 2991651 bytes
+ ...inal-provider-authorship-and-WWW-replay.json.gz |    Bin 0 -> 1223910 bytes
+ ...iu-native-computing-object-source-proposal.json |    193 +
+ .../buffalo/private-validation.json                |    201 +
+ .../buffalo/required-primary-manifest.json         |  30561 +++
+ ...oon-primary-role-method-and-owned-identity.json |    125 +
+ ...ed-accepted-native-source-replay-proposals.json |   4831 +
+ .../buffalo/source-boundary-manifest.json          |     35 +
+ .../three-normal-literal-redirect-receipts.json    |     41 +
+ ...ctual-original-provider-to-primary-bridges.json |    500 +
+ ...two-more-native-home-role-source-proposals.json |    513 +
+ .../two-native-home-role-source-proposals.json     |    619 +
+ ...hole-class-final-original-source-packet.json.gz |    Bin 0 -> 6358872 bytes
+ .../buffalo/whole-class-source-adjudications.json  |   2794 +
+ .../buffalo/whole223-context-index.json            |   2637 +
+ .../whole223-original-source-contexts.json.gz      |    Bin 0 -> 1592658 bytes
+ .../uic-exact-source-promotion-dry-run.json        |    353 +
+ .../uic-final-canonical-promotion.json             |    501 +
+ .../uic-final-canonical-recorded-gates.jsonl       |      6 +
+ .../uic-final-mechanical-completion.json           |     48 +
+ .../uic-final-promote-32873716.log.txt             |      3 +
+ .../canonical-receipts/uic-final-promote.slurm.txt |     20 +
+ .../uic-full-suite-landing.log.txt                 |    393 +
+ .../canonical-receipts/uic-mechanical-land.sh.txt  |     13 +
+ .../uic-park-exact-preimages.py.txt                |     20 +
+ .../uic-recorded-stage-0-gate.json                 |     16 +
+ .../uic-recorded-stage-1-gate.json                 |     30 +
+ .../uic-recorded-stage-2-gate.json                 |     27 +
+ .../uic-untracked-preimages-parked-manifest.json   |     24 +
+ .../final-gates-32884523.log.txt                   |      2 +
+ .../final-gates.slurm.txt                          |     18 +
+ ...inal-independent-legacy25-review-signature.json |     44 +
+ .../final-recheck-32884467.log.txt                 |      6 +
+ .../final-recheck-32884506.log.txt                 |      2 +
+ .../final-recheck.slurm.txt                        |     18 +
+ .../independent-final-legacy25-exact-recheck.json  |    345 +
+ .../independent-final-legacy25-private-gates.json  |    166 +
+ .../private_gates_final_legacy25.py.txt            |     23 +
+ .../recheck_final_legacy25.py.txt                  |     36 +
+ ...y25-source-bound-observation-exception-map.json |   2658 +
+ .../map-replay-32883482.log.txt                    |      2 +
+ .../map-replay.slurm.txt                           |     18 +
+ .../replay_legacy25_map.py.txt                     |     53 +
+ .../twenty-one-native-source-judgments.json        |   4596 +
+ .../original192-unsigned-frozen-audit.json         |    258 +
+ .../replay_and_guard.py.txt                        |     78 +
+ .../seal_failed_review.py.txt                      |     42 +
+ .../source-replay-and-freeze-receipt.json          |     44 +
+ ...rrections-independently-approved-unapplied.json |    584 +
+ .../three-source-proven-failures-and-unjudged.json |   9305 +
+ .../all75-literal-person-role-source-index.json    |  43913 ++++
+ .../extract_whole75_facts.py.txt                   |     88 +
+ .../factual-source-integrity-receipt.json          |     14 +
+ ...whole75-factual-source-extraction-manifest.json |     27 +
+ .../independent-buffalo-r4-negative/README.md      |      3 +
+ ...ded-identity-source-policy-receipt-pending.json |    194 +
+ ...ience-independent-recheck-identity-pending.json |    260 +
+ .../fetch_literal_owned_ionita_lab.py.txt          |     89 +
+ .../fetch_one_literal_ionita_orcid.py.txt          |     68 +
+ .../fetch_one_literal_ionita_publication.py.txt    |     68 +
+ ...-independent-source-verdicts-before-repair.json |   2237 +
+ .../final-independent-review-signature.json        |     65 +
+ .../final-signed-gates.slurm.txt                   |     18 +
+ .../final_signed_gates.py.txt                      |     32 +
+ .../independent-final-bounded-recheck.json         |    690 +
+ .../independent-final-signed-gates.json            |    220 +
+ .../inspect_ionita_owned_edges.py.txt              |     15 +
+ .../inspect_orcid_literal_main_script.py.txt       |     50 +
+ .../ionita-edges.slurm.txt                         |     17 +
+ .../ionita-literal-owned-lab-followup-receipt.json |    164 +
+ .../ionita-one-orcid.slurm.txt                     |     17 +
+ .../ionita-one-publication.slurm.txt               |     17 +
+ ...ta-orcid-actual-affiliation-groups-receipt.json |     41 +
+ .../ionita-orcid-actual-public-record-receipt.json |     69 +
+ .../ionita-orcid-affiliations.slurm.txt            |     17 +
+ .../ionita-orcid-record.slurm.txt                  |     17 +
+ .../ionita-orcid-script.slurm.txt                  |     17 +
+ .../ionita-owned-lab.slurm.txt                     |     17 +
+ ...facet-identity-positive-approval-unapplied.json |    272 +
+ ...onita-stale-website-zero-weight-supplement.json |     21 +
+ ...wned-route-response-and-final-freeze-check.json |   1075 +
+ .../owned-routes.slurm.txt                         |     17 +
+ .../read_cases.py.txt                              |     23 +
+ .../read_orcid_actual_affiliation_groups.py.txt    |     42 +
+ .../read_orcid_actual_public_record.py.txt         |     51 +
+ .../recheck-bounded.slurm.txt                      |     17 +
+ .../recheck-final.slurm.txt                        |     18 +
+ .../recheck_bounded_science.py.txt                 |     27 +
+ .../recheck_final_bounded.py.txt                   |     55 +
+ .../replay.slurm.txt                               |     17 +
+ .../replay_and_guard.py.txt                        |     81 +
+ .../replay_owned_routes.py.txt                     |     17 +
+ .../seal_initial_review.py.txt                     |     28 +
+ ...ed-original186-fifty-before-bounded-repair.json |    554 +
+ .../source-replay-and-conservation-receipt.json    |     28 +
+ ...ce-positive-correction-approvals-unapplied.json |    256 +
+ .../independent-buffalo-r4-positive/README.md      |      3 +
+ .../actual-source-replay-receipt.json              |    317 +
+ ...-native-corrections-independently-reviewed.json |   2673 +
+ .../replay.slurm.txt                               |     17 +
+ .../replay_actual_sources.py.txt                   |     42 +
+ .../independent-buffalo-r4-samuel/README.md        |      1 +
+ .../actual-CV-replay-receipt.json                  |     25 +
+ .../independent-buffalo-r4-samuel/replay.slurm.txt |     17 +
+ .../replay_actual_CV.py.txt                        |     13 +
+ .../samuel-bounded-source-positive-review.json     |     59 +
+ .../four-native-home-role-corrections.json         |    290 +
+ .../independent-buffalo201/README.md               |      1 +
+ .../failed201-original-draw.json                   |    569 +
+ .../required-primary-manifest.json                 |     67 +
+ .../independent-buffalo201/sign_failed.py.txt      |     45 +
+ .../three-source-proven-failures-and-unjudged.json |   1453 +
+ .../README.md                                      |      6 +
+ ...ative2019-source-observation-exception-map.json |  31055 +++
+ .../review-32885330.log.txt                        |      2 +
+ .../review.slurm.txt                               |     16 +
+ .../review_exact41.py.txt                          |     39 +
+ .../terminal-independent-approval.json             |     21 +
+ .../independent-polyu-r2/README.md                 |      1 +
+ .../anthony-original-API-replay.json               |    150 +
+ .../factual-three-unit-source-boundary.json        |   2240 +
+ .../failed514-partial-audit.json                   |    840 +
+ .../prepare-original-contexts.py.txt               |     20 +
+ .../seal-factual-sources.py.txt                    |     21 +
+ .../independent-polyu-r2/sign-failed-review.py.txt |     24 +
+ .../six-exact-institutional-response-receipts.json |   4875 +
+ .../three-source-proven-failures-and-unjudged.json |    341 +
+ .../unsigned-frozen514-audit-preimage.json         |    580 +
+ .../independent-polyu-r3-facts/README.md           |      7 +
+ .../extract-facts.py.txt                           |     53 +
+ .../forty-five-selector-literal-primary-facts.json |  16176 ++
+ .../independent-polyu-r3-facts/seal-facts.py.txt   |     78 +
+ .../independent-polyu-r3/README.md                 |      3 +
+ .../failed582-partial-audit.json                   |    908 +
+ .../five-literal-owned-source-receipts.json        |    917 +
+ .../independent-source-replay-summary.json         |     18 +
+ .../independent-polyu-r3/replay-originals.py.txt   |     52 +
+ .../independent-polyu-r3/sign-failed-review.py.txt |     29 +
+ .../three-source-proven-failures-and-unjudged.json |    281 +
+ .../unsigned-frozen582-audit-preimage.json         |    648 +
+ .../FINAL-INDEPENDENT-BOUNDED-SIGNATURE.json       |     36 +
+ .../independent-polyu-r4-negative/README.md        |      6 +
+ .../approve_old70_period_removals.py.txt           |     18 +
+ .../bounded-independent-recheck.json               |    251 +
+ .../bounded-recheck-32884725.log.txt               |      6 +
+ .../bounded_recheck.py.txt                         |     68 +
+ .../bounded_recheck.slurm.txt                      |     17 +
+ ...rce-positive-correction-approval-unapplied.json |     75 +
+ .../fifty-case-independent-source-verdicts.json    |   2984 +
+ .../final-signed-32884893.log.txt                  |      2 +
+ .../final_signed_gates.py.txt                      |     28 +
+ .../final_signed_gates.slurm.txt                   |     18 +
+ .../independent-final-signed-gates.json            |    252 +
+ .../independent-source-replay-summary.json         |     18 +
+ .../initial-review-receipt.json                    |    135 +
+ .../name_order_contexts.py.txt                     |     20 +
+ ...ion-period-removals-independently-approved.json |   5978 +
+ .../read_cases.py.txt                              |     18 +
+ .../independent-polyu-r4-negative/replay.slurm.txt |     17 +
+ .../replay_originals.py.txt                        |     52 +
+ .../seal_final_review.py.txt                       |     12 +
+ .../seal_initial_review.py.txt                     |     76 +
+ ...ed-original572-fifty-before-bounded-repair.json |    990 +
+ .../unsigned-original572-fifty-preimage.json       |    638 +
+ .../independent-polyu/failed571-partial-audit.json |    895 +
+ .../four-profile-exact-response-receipts.json      |   1489 +
+ .../four-source-proven-failures-and-unjudged.json  |   8672 +
+ .../independent-primary-integrity-summary-v2.json  |     17 +
+ ...ent-provider-original-integrity-summary-v2.json |     15 +
+ .../two-literal-exact-response-receipts.json       |    986 +
+ .../independent-sfu-negative/README.md             |      3 +
+ .../failed196-partial-audit.json                   |    522 +
+ .../independent-original-replay-summary.json       |     12 +
+ .../replay-originals.py.txt                        |     37 +
+ .../sign-failed-review.py.txt                      |     36 +
+ .../three-source-proven-failures-and-unjudged.json |    368 +
+ .../unsigned-frozen196-audit-preimage.json         |    262 +
+ .../diagnostic-32884507.log.txt                    |      4 +
+ .../diagnostic.slurm.txt                           |     19 +
+ ...endent-sfu-positive-point-review-signature.json |     63 +
+ ...pendent-sfu-positive-point-diagnostic-HOLD.json |   1451 +
+ ...dependent-sfu-positive-point-private-gates.json |    173 +
+ .../independent-sfu-positive-point-replay.json     |   1479 +
+ .../initial-frozen-source-one-field-HOLD.json      |     30 +
+ ...ositive-alias-narration-exception-approval.json |     66 +
+ .../private-gates-32884817.log.txt                 |      2 +
+ .../private-gates.slurm.txt                        |     20 +
+ .../private_gates_positive_points.py.txt           |     23 +
+ .../replay-32884466.log.txt                        |      6 +
+ .../replay-32884738.log.txt                        |      4 +
+ .../replay.slurm.txt                               |     20 +
+ .../replay_positive_points.py.txt                  |     93 +
+ .../replay_positive_points_diagnostic.py.txt       |     83 +
+ ...-native-corrections-independently-approved.json |   4855 +
+ .../original180-unsigned-frozen-audit.json         |    246 +
+ .../seal_failed_review.py.txt                      |     60 +
+ .../source-replay-and-freeze-receipt.json          |    130 +
+ .../three-source-proven-failures-and-unjudged.json |   4548 +
+ ...rrections-independently-approved-unapplied.json |    568 +
+ .../independent-sfu-r2-positive/README.md          |      5 +
+ ...-native-corrections-independently-approved.json |    270 +
+ ...ason-clearing-representation-clarification.json |    111 +
+ .../independent-sfu-r2-positive/review-five.py.txt |     26 +
+ .../review-stephen.py.txt                          |      7 +
+ .../review-three-more.py.txt                       |     20 +
+ ...h-native-correction-independently-approved.json |     53 +
+ ...-native-corrections-independently-reviewed.json |    134 +
+ .../independent-sfu-r3-native-positive/README.md   |      1 +
+ .../actual-source-replay-receipt.json              |    157 +
+ .../replay.slurm.txt                               |     17 +
+ .../replay_actual_sources.py.txt                   |     27 +
+ .../two-native-positive-approvals.json             |    818 +
+ .../actual-source-replay-receipt.json              |   6517 +
+ .../review_qualified_proposals.py.txt              |     34 +
+ .../review_x_joan_hu.py.txt                        |     25 +
+ ...oposals-and-borwein-independently-reviewed.json |    290 +
+ ...orrection-independently-approved-unapplied.json |    382 +
+ .../independent-sfu-whole196-facts/README.md       |      5 +
+ .../asset-map-june2022-literal-row-contexts.json   |   2530 +
+ .../extract-facts.py.txt                           |     99 +
+ .../seal-facts.py.txt                              |     15 +
+ .../whole196-factual-index.json                    |  10429 +
+ .../merged-source-preflight/RESULT.md              |      1 +
+ .../actual-merged-source-results-32881501.json     |    400 +
+ .../buffalo_r4_promotion_guard.py.txt              |     36 +
+ .../merged-source-preflight/final_prepare.py.txt   |    122 +
+ .../merged-source-preflight/helper-manifest.json   |     22 +
+ .../merged-preflight-32881501.log.txt              |      4 +
+ .../merged-preflight.slurm.txt                     |     18 +
+ .../merged_source_preflight.py.txt                 |     25 +
+ .../polyu-author/AUTHOR-PREPARATION-HANDOFF.md     |      4 +
+ .../binding-omission-private-guard.json            |    416 +
+ ...ned-four-failure-partial-independent-audit.json |    895 +
+ .../polyu-author/final_validate.py                 |     43 +
+ .../polyu-author/guard_prepare.py                  |     48 +
+ .../polyu-author/private-validation.json           |    155 +
+ .../polyu-author/provider-proposal-cleanup.json    |    228 +
+ .../polyu-author/r2/CURRENT-CHECKPOINT.md          |     11 +
+ .../polyu-author/r2/FINAL-AUTHOR-HANDOFF.json      |    158 +
+ .../r2/additional-authored-candidates.json         |     74 +
+ .../additional-source-specific-decision-diff.json  |   1319 +
+ .../r2/additional-verified-source-cases.json       |    773 +
+ .../r2/author-additional-source-cases.py           |     63 +
+ .../r2/author-current-source-checkpoint.py         |    178 +
+ .../polyu-author/r2/author-dated-book-cases.py     |     41 +
+ .../r2/author-final-selector-bridges.py            |     28 +
+ .../r2/canonical-2019-legacy-source-additions.json |    535 +
+ .../r2/current-case-authored-candidates.json       |    402 +
+ ...current-case-source-specific-decision-diff.json |  11678 +
+ .../r2/current-checkpoint-private-validation.json  |    109 +
+ .../r2/dated-book-exact-selector-diff.json         |   1210 +
+ .../r2/dated-book-ordinary-faculty-cases.json      |    591 +
+ .../polyu-author/r2/final-freeze.py                |     57 +
+ .../r2/final-owned-selector-bridges.json           |   1251 +
+ .../polyu-author/r2/focused-code-validation.json   |     23 +
+ .../polyu-author/r2/frozen-audit.json              |    580 +
+ .../r2/host-policy-context-manifest.json           |    972 +
+ ...-personally-credited-original-work-matches.json |    645 +
+ .../r2/lucian-liu-source-only-card.json            |     70 +
+ ...fied-current-research-responsibility-holds.json |    726 +
+ .../polyu-author/r2/required-primary-manifest.json |  25732 ++
+ .../r2/source-selector-coverage-metadata.json      |   3228 +
+ .../r2/verified-current-case-plans.json            |   5242 +
+ .../whole-class-current-primary-originals.json.gz  |    Bin 0 -> 2157695 bytes
+ .../r2/whole-class-provider-originals.json.gz      |    Bin 0 -> 6694782 bytes
+ .../r2/whole-published-index-class-screen.json     |     74 +
+ .../whole-source-original-bibliographies.json.gz   |    Bin 0 -> 10309559 bytes
+ .../whole-source-original-bibliography-counts.json |  43518 ++++
+ .../r2/whole571-final-source-screen.json.gz        |    Bin 0 -> 103117 bytes
+ .../polyu-author/r3/FINAL-AUTHOR-HANDOFF.json      |    180 +
+ .../polyu-author/r3/README.md                      |      7 +
+ .../r3/all-original-source-replay.json             |   9285 +
+ .../polyu-author/r3/author_r3.py.txt               |     79 +
+ .../r3/complete-new-unit-profile-decisions.json    |  11796 +
+ .../polyu-author/r3/frozen-audit.json              |    648 +
+ .../r3/new-primary-source-originals-replay.json    |   2118 +
+ .../r3/original514-signed-three-failure-audit.json |    840 +
+ .../r3/physical-faculty-source-repairs.json        |   8637 +
+ .../r3/private-exact-source-imports.json           |   1730 +
+ .../r3/protected-r2-data-baseline.json.gz          |    Bin 0 -> 119686 bytes
+ .../polyu-author/r3/required-primary-manifest.json |  30712 +++
+ .../polyu-author/r3/script-archive-manifest.json   |     24 +
+ .../polyu-author/r3/seal_handoff.py.txt            |     36 +
+ .../r3/source-specific-provider-facet-repairs.json | 147334 ++++++++++++
+ .../polyu-author/r3/validate_freeze.py.txt         |     72 +
+ ...hole-class-final-original-source-packet.json.gz |    Bin 0 -> 21931595 bytes
+ .../polyu-author/r3/whole514-source-rework.json.gz |    Bin 0 -> 416920 bytes
+ .../r4-bounded/FINAL-BOUNDED-AUTHOR-HANDOFF.json   |    198 +
+ .../polyu-author/r4-bounded/README.md              |     15 +
+ .../polyu-author/r4-bounded/apply_bounded.py.txt   |     52 +
+ .../r4-bounded/apply_old70_approved.py.txt         |     17 +
+ .../r4-bounded/author-bounded-summary.json         |     69 +
+ .../bounded-source-and-new-point-field-diff.json   |  13622 ++
+ .../old-point-period-inventory-unapplied.json      |   2389 +
+ .../old70-approved-override-application.json       |   2452 +
+ .../r4-bounded/prebuild-science-conservation.json  |     13 +
+ .../r4-bounded/private-source-imports.json         |   6110 +
+ .../r4-bounded/required-primary-manifest.json      |  37692 +++
+ .../r4-bounded/seal_existing_private.py.txt        |     24 +
+ .../r4-bounded/validate_bounded.py.txt             |     81 +
+ .../polyu-author/r4/FINAL-AUTHOR-HANDOFF.json      |    184 +
+ .../polyu-author/r4/README.md                      |      9 +
+ .../r4/all-primary-raw-source-replays.json         |   4583 +
+ .../polyu-author/r4/author_r4.py.txt               |    119 +
+ .../r4/complete-held-profile-rework.json           |  11893 +
+ .../r4/complete402-table-application.json          |  10632 +
+ .../polyu-author/r4/frozen-audit.json              |    638 +
+ .../mechanical-schema-preflight-corrections.json   |  10936 +
+ .../r4/original582-signed-three-failure-audit.json |    908 +
+ .../r4/physical-faculty-source-repairs.json        |  16990 ++
+ .../polyu-author/r4/private-source-imports.json    |   6110 +
+ ...visional-default50-before-schema-preflight.json |    638 +
+ .../polyu-author/r4/required-primary-manifest.json |  38612 +++
+ .../polyu-author/r4/seal_handoff.py.txt            |     10 +
+ .../r4/source-specific-provider-facet-repairs.json |  15913 ++
+ .../polyu-author/r4/validate_freeze.py.txt         |     77 +
+ .../whole-class-r4-original-source-packet.json.gz  |    Bin 0 -> 41387370 bytes
+ .../polyu-author/r4/whole582-source-rework.json    | 181995 ++++++++++++++
+ .../polyu-author/required-primary-manifest.json    |  15898 ++
+ .../unreviewed-stage5-provenance/README.md         |      1 +
+ .../donor-census-additions-71-preimage.json        |   9946 +
+ .../inherited-identity-bindings-school.json        |   4092 +
+ .../polyu-root-pair-table-proposals/README.md      |      7 +
+ .../author_unapplied_proposals.py.txt              |     64 +
+ .../full402-with-original-alias-discovery.json     |   5832 +
+ .../literal-table-rows.json                        |   5099 +
+ .../parse_actual_tables.py.txt                     |     31 +
+ .../physical30-41-layout.txt                       |    733 +
+ .../unapplied402-table-source-proposals.json       |  10475 +
+ .../raw-primary-preflight/README.md                |     15 +
+ .../complete-primary-preflight.json                |  42493 ++++
+ .../frozen-initial-32884716.json                   |  42489 ++++
+ .../raw-primary-preflight/preflight.py.txt         |    123 +
+ .../promotion_source_locators.py.txt               |     87 +
+ .../raw-primary-preflight/summary.json             |     80 +
+ .../buffalo-final-prepare.slurm.txt                |     24 +
+ .../buffalo-final-private-gates.json               |     61 +
+ .../buffalo-final-promote.slurm.txt                |     21 +
+ .../buffalo-final-promotion-plan.json              |    342 +
+ .../buffalo-inherited-exact-source-imports.json    |      8 +
+ .../buffalo_r4_promotion_guard.py.txt              |     59 +
+ .../complete_private_sources.py.txt                |     34 +
+ .../final3-land.slurm.txt                          |     41 +
+ .../final_prepare.py.txt                           |    147 +
+ .../final_promote.py.txt                           |     89 +
+ .../helper-manifest.json                           |     38 +
+ .../incoming-input-preflight.json                  |    184 +
+ .../input_guards.py.txt                            |      6 +
+ .../landing-control-manifest.json                  |     22 +
+ .../park_final3.py.txt                             |     34 +
+ ...u-canonical-native-preparation-differences.json |  11544 +
+ .../polyu-final-prepare.slurm.txt                  |     24 +
+ .../polyu-final-private-gates.json                 |     77 +
+ .../polyu-final-promote.slurm.txt                  |     21 +
+ .../polyu-final-promotion-plan.json                |    100 +
+ .../polyu-inherited-exact-source-imports.json      |      8 +
+ .../promotion_source_locators.py.txt               |     87 +
+ .../sfu-final-prepare.slurm.txt                    |     24 +
+ .../sfu-final-private-gates.json                   |     74 +
+ .../sfu-final-promote.slurm.txt                    |     21 +
+ .../sfu-final-promotion-plan.json                  |    505 +
+ .../sfu-inherited-exact-source-imports.json        |      8 +
+ .../sfu-nine-independent/README.md                 |      9 +
+ .../independent_nine_review.py.txt                 |    103 +
+ .../nine-physical-source-independent-review.json   |    566 +
+ .../original-unapplied-nine-proposals.json         |    435 +
+ .../sfu-r2/README.md                               |     13 +
+ .../sfu-r2/author_r2.py.txt                        |    118 +
+ .../sfu-r2/five-native-source-proposals.json       |   1645 +
+ .../sfu-r2/frozen-audit.json                       |    246 +
+ .../native-object-differences-from-frozen-R1.json  |   4342 +
+ .../sfu-r2/nine-physical-source-proposals.json     |    435 +
+ .../sfu-r2/one-senate-map-native-proposal.json     |    101 +
+ .../pre-repair-R1-census-overrides-school.json     |   3296 +
+ .../sfu-r2/pre-repair-R1-cs-related-hand.json      |   1244 +
+ .../sfu-r2/pre-repair-R1-native.json               |  58510 +++++
+ .../sfu-r2/pre-repair-R1-sfu.toml                  |    353 +
+ .../sfu-r2/pre-repair196-signed-failed-audit.json  |    522 +
+ .../sfu-r2/pre-repair304-decisions.json            |  86335 +++++++
+ .../sfu-r2/pre-repair36-additions.json             |   2578 +
+ .../sfu-r2/prepare-physical-proposals.py.txt       |     28 +
+ .../sfu-r2/prepare_three_more_native.py.txt        |     19 +
+ .../sfu-r2/private-validation.json                 |    177 +
+ .../sfu-r2/seal_r2.py.txt                          |     64 +
+ .../sfu-r2/three-more-native-source-proposals.json |   1013 +
+ .../sfu-r2/whole196-R2-source-adjudications.json   |  11979 +
+ .../FINAL-INDEPENDENT-REVIEW.json                  |     27 +
+ .../sfu-r3-independent/README.md                   |      3 +
+ .../sfu-r3-independent/factual-replay-receipt.json |     18 +
+ .../independent-negative50-verdicts.json           |   2827 +
+ ...y13-source-bound-observation-exception-map.json |   1504 +
+ ...-observation-point-representation-findings.json |    518 +
+ .../sfu-r3-independent/record_review.py.txt        |     75 +
+ .../signed-independent-audit.json                  |   3078 +
+ .../FINAL-POINT-AUTHOR-HANDOFF.json                |    104 +
+ .../apply_point_corrections.py.txt                 |     88 +
+ .../exact-positive-point-application.json          |   2813 +
+ .../final-point-validation-32884033.log.txt        |      8 +
+ .../sfu-r3-point-correction/frozen-audit.json      |   3078 +
+ .../sfu-r3-point-correction/helper-manifest.json   |     17 +
+ .../initial-ledger-path-preflight-32883000.log.txt |      7 +
+ .../io-timeout-node806-32883143.log.txt            |      2 +
+ .../native-object-differences.json                 |   2843 +
+ .../private-validation.json                        |    314 +
+ .../seal_point_correction.py.txt                   |     87 +
+ .../validate-point.slurm.txt                       |     18 +
+ .../prepare_source_global_report.py.txt            |     78 +
+ ...unapplied-source-global-physical-proposals.json |   1948 +
+ .../sfu-r3/author-helper-manifest.json             |     27 +
+ .../sfu-r3/author-r3.slurm.txt                     |     18 +
+ .../sfu-r3/author_r3.py.txt                        |    138 +
+ .../sfu-r3/discover_original_titles.py.txt         |     30 +
+ .../sfu-r3/fresh-review-handoff.json               |     88 +
+ .../sfu-r3/frozen-audit.json                       |    251 +
+ .../sfu-r3/native-object-differences.json          |   2843 +
+ .../sfu-r3/pre-draw-stale-audit-32881231.log.txt   |      5 +
+ .../sfu-r3/pre-repair-R2-census-additions.json     |   3298 +
+ .../pre-repair-R2-census-overrides-school.json     |   3817 +
+ .../sfu-r3/pre-repair-R2-cs-related-hand.json      |   1577 +
+ .../sfu-r3/pre-repair-R2-cs-related-review.json    |  79396 +++++++
+ .../pre-repair-R2-excluded-unresolved-audit.json   |    318 +
+ .../sfu-r3/pre-repair-R2-pi-basis-evidence.json    |     30 +
+ .../sfu-r3/pre-repair-R2-sfu.toml                  |    374 +
+ .../pre-structural-validation-32881082.log.txt     |      5 +
+ .../pre-structural-validation-private-checks.json  |     67 +
+ .../sfu-r3/private-validation-32881275.log.txt     |      3 +
+ .../sfu-r3/private-validation.json                 |    296 +
+ .../sfu-r3/seal-r3.slurm.txt                       |     18 +
+ .../sfu-r3/seal_r3.py.txt                          |     77 +
+ ...tural-validation-excluded-converted-ledger.json |    762 +
+ ...tural-validation-excluded-unresolved-audit.json |    256 +
+ .../sfu-r3/used-actual-primary-locators.json       |    170 +
+ .../sfu-r3/whole180-R3-source-adjudications.json   |   3059 +
+ .../accepted-source-locator-preflight.json         |    586 +
+ .../sfu-root-final-preflight/charters.txt          |      2 +
+ .../complete_private_sources.py.txt                |     34 +
+ .../sfu-root-final-preflight/final_prepare.py.txt  |    109 +
+ .../sfu-root-final-preflight/final_promote.py.txt  |     89 +
+ .../helper-archive-manifest.json                   |     32 +
+ .../sfu-root-final-preflight/input_guards.py.txt   |      6 +
+ .../sfu-root-final-preflight/lint.txt              |      2 +
+ .../promotion_source_locators.py.txt               |     78 +
+ .../verified-clean-import-manifest.json            |     84 +
+ .../sfu/author-whole-class.py.txt                  |    106 +
+ .../sfu/bind-owned-bibliographies.py.txt           |     20 +
+ .../brad-mcneney-current-owned-group-bridge.json   |    184 +
+ .../sfu/fifty-six-native-source-proposals.json     |  17073 ++
+ .../sfu/frozen-audit.json                          |    262 +
+ .../sfu/original-census-faculty.json               |  58062 +++++
+ .../sfu/original-cs-related-candidates.json        |   3551 +
+ .../sfu/original-cs-related-review.json            |  14891 ++
+ .../sfu/prepare-fresh-context.py.txt               |     14 +
+ .../sfu/prepare-native-proposals.py.txt            |     32 +
+ .../sfu/prepare-source-only-admissions.py.txt      |     61 +
+ .../sfu/primary-source-receipt-manifest.json       |   5714 +
+ .../sfu/private-validation.json                    |    256 +
+ .../sfu/seal-and-validate.py.txt                   |     86 +
+ .../sfu/sealed-original-locators.json              |  52499 +++++
+ .../sfu/whole-class-source-adjudications.json      |  10015 +
+ schools/buffalo.toml                               |     56 +
+ schools/polyu.toml                                 |    121 +
+ schools/sfu.toml                                   |    119 +
+ tests/test_cs_related_school.py                    |    135 +
+ tests/test_current_project_pi.py                   |     90 +
+ tests/test_polyu_legacy_staff.py                   |     47 +
+ tests/test_role_observations.py                    |    142 +
+ tools/cs_related_school.py                         |     86 +-
+ tools/current_project_pi.py                        |    109 +
+ tools/listing_formats.py                           |     26 +-
+ tools/role_observations.py                         |     92 +
+ 580 files changed, 2347822 insertions(+), 14 deletions(-)
+ create mode 100644 hierarchy/buffalo/reviewed/census-additions.json
+ create mode 100644 hierarchy/buffalo/reviewed/census-overrides-school.json
+ create mode 100644 hierarchy/buffalo/reviewed/cs-related-hand.json
+ create mode 100644 hierarchy/buffalo/reviewed/cs-related-review.json
+ create mode 100644 hierarchy/buffalo/reviewed/excluded-converted-ledger.json
+ create mode 100644 hierarchy/buffalo/reviewed/excluded-unresolved-audit.json
+ create mode 100644 hierarchy/polyu/reviewed/census-additions.json
+ create mode 100644 hierarchy/polyu/reviewed/census-overrides-school.json
+ create mode 100644 hierarchy/polyu/reviewed/cs-related-hand.json
+ create mode 100644 hierarchy/polyu/reviewed/cs-related-review.json
+ create mode 100644 hierarchy/polyu/reviewed/excluded-converted-ledger.json
+ create mode 100644 hierarchy/polyu/reviewed/excluded-unresolved-audit.json
+ create mode 100644 hierarchy/polyu/reviewed/pi-basis-evidence.json
+ create mode 100644 hierarchy/sfu/reviewed/census-additions.json
+ create mode 100644 hierarchy/sfu/reviewed/census-overrides-school.json
+ create mode 100644 hierarchy/sfu/reviewed/cs-related-hand.json
+ create mode 100644 hierarchy/sfu/reviewed/cs-related-review.json
+ create mode 100644 hierarchy/sfu/reviewed/excluded-converted-ledger.json
+ create mode 100644 hierarchy/sfu/reviewed/excluded-unresolved-audit.json
+ create mode 100644 hierarchy/sfu/reviewed/pi-basis-evidence.json
+ create mode 100644 hierarchy/uic/reports/STAGE-2.md
+ create mode 100644 reports/schools/stage2-all-remaining-20261213/STATUS.md
+ create mode 100644 reports/schools/stage2-all-remaining-20261213/baseline-manifest.json
+ create mode 100644 reports/schools/stage2-all-remaining-20261213/baseline.py.txt
+ create mode 100644 reports/schools/stage2-all-remaining-20261213/baseline.slurm.txt
+ create mode 100644 reports/schools/stage2-all-remaining-20261213/canonical-baseline-32880621.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/FINAL-LEGACY25-METADATA-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/apply_approved_map.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/approved-map-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/final-promotion-guard.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/final-promotion-guard.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/prepare_unapplied_proposal.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/proposed-metadata-field-map-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/validate.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/validate_and_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-native3-independent/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-native3-independent/independent_native3_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-native3-independent/three-native-exact-override-approvals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-native3-independent/three-native-source-approvals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/author_whole201.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/bind_owned_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/canonical-native-exact-final-guard.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/canonical-native-preimages-and-approved27.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/finalize_freeze_packet.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/fresh-review-handoff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/inherited-census-additions.json-integrity.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/inherited-census-overrides-school.json-integrity.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/inherited-cs-related-hand.json-integrity.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/inherited-cs-related-review.json-integrity.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/prepare_positive_proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/prepare_r3_source_matrix.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/prior-signed-failed201-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/sealed-original-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/validate_and_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r3/whole201-source-repair.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/apply_ionita_selected_facet.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/apply_two_source_corrections.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-review-handoff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-two-source-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/canonical-native-exact-final-guard.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/ionita-selected-facet-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/original-signed-audit-unchanged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/sealed-identity-source-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/sealed-used-original-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/validate.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/validate_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/add_samuel.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/author_whole192.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/canonical-native-exact-final-guard.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/finalize_freeze_packet.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/fresh-review-handoff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/nine-additional-native-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/prepare_r4_native_proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/prepare_two_native_proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/prior-signed-failed192-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/samuel-abramovich-source-only-proposal.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/samuel-final-source-only-admission.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/sealed-used-original-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/two-further-native-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/validate.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/validate_and_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/whole192-source-repair.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo-r4/whole75-native-source-adjudications.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/AUTHOR-HANDOFF.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/all223-final-primary-source-context-adjudications.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/authored-twenty-independent-native-corrections-and-one-scope-hold.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/before-whole-class-census-additions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/before-whole-class-reviewed-decisions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/bounded-original-publication-PDF-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/bounded-original-publication-PDF-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/bounded-owned-navigation-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/eunhye-yoo-literal-owned-CV-faculty-admission.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/expanded-primary-positive-qualified-holds.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/expanded-primary-source-faculty-admissions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/four-further-native-computing-object-method-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/literal-owned-source-frontier-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/literal-owned-source-frontier-progress.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/literal-owned-source-frontier-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/operative-source-preimages.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/original-dblp-publications-and-raw-doi-matches.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/original-provider-authorship-and-WWW-replay.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/pao-lo-liu-native-computing-object-source-proposal.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/sarah-muldoon-primary-role-method-and-owned-identity.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/sixteen-inherited-accepted-native-source-replay-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/source-boundary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/three-normal-literal-redirect-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/two-actual-original-provider-to-primary-bridges.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/two-more-native-home-role-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/two-native-home-role-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/whole-class-final-original-source-packet.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/whole-class-source-adjudications.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/whole223-context-index.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/buffalo/whole223-original-source-contexts.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-exact-source-promotion-dry-run.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-final-canonical-promotion.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-final-canonical-recorded-gates.jsonl
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-final-mechanical-completion.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-final-promote-32873716.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-final-promote.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-full-suite-landing.log.txt
+ create mode 100755 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-mechanical-land.sh.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-park-exact-preimages.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-recorded-stage-0-gate.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-recorded-stage-1-gate.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-recorded-stage-2-gate.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/canonical-receipts/uic-untracked-preimages-parked-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-gates-32884523.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-gates.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-independent-legacy25-review-signature.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-recheck-32884467.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-recheck-32884506.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/final-recheck.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/independent-final-legacy25-exact-recheck.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/independent-final-legacy25-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/private_gates_final_legacy25.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-final-recheck/recheck_final_legacy25.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-map/legacy25-source-bound-observation-exception-map.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-map/map-replay-32883482.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-map/map-replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-legacy-point-map/replay_legacy25_map.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-native21-postech/twenty-one-native-source-judgments.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/original192-unsigned-frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/replay_and_guard.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/seal_failed_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/source-replay-and-freeze-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/three-native-corrections-independently-approved-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-negative/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-whole75-facts/all75-literal-person-role-source-index.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-whole75-facts/extract_whole75_facts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-whole75-facts/factual-source-integrity-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r3-whole75-facts/whole75-factual-source-extraction-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/bounded-identity-source-policy-receipt-pending.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/bounded-science-independent-recheck-identity-pending.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/fetch_literal_owned_ionita_lab.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/fetch_one_literal_ionita_orcid.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/fetch_one_literal_ionita_publication.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/fifty-case-independent-source-verdicts-before-repair.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/final-independent-review-signature.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/final-signed-gates.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/final_signed_gates.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/independent-final-bounded-recheck.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/independent-final-signed-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/inspect_ionita_owned_edges.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/inspect_orcid_literal_main_script.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-edges.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-literal-owned-lab-followup-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-one-orcid.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-one-publication.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-orcid-actual-affiliation-groups-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-orcid-actual-public-record-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-orcid-affiliations.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-orcid-record.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-orcid-script.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-owned-lab.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-selected-source-facet-identity-positive-approval-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-stale-website-zero-weight-supplement.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/owned-route-response-and-final-freeze-check.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/owned-routes.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/read_cases.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/read_orcid_actual_affiliation_groups.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/read_orcid_actual_public_record.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/recheck-bounded.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/recheck-final.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/recheck_bounded_science.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/recheck_final_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/replay_and_guard.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/replay_owned_routes.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/seal_initial_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/signed-original186-fifty-before-bounded-repair.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/source-replay-and-conservation-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-positive/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-positive/actual-source-replay-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-positive/eleven-native-corrections-independently-reviewed.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-positive/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-positive/replay_actual_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-samuel/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-samuel/actual-CV-replay-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-samuel/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-samuel/replay_actual_CV.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo-r4-samuel/samuel-bounded-source-positive-review.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo/four-native-home-role-corrections.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo201/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo201/failed201-original-draw.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo201/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo201/sign_failed.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-buffalo201/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/exact41-native2019-source-observation-exception-map.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/review-32885330.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/review.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/review_exact41.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/terminal-independent-approval.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/anthony-original-API-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/factual-three-unit-source-boundary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/failed514-partial-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/prepare-original-contexts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/seal-factual-sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/sign-failed-review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/six-exact-institutional-response-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r2/unsigned-frozen514-audit-preimage.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3-facts/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3-facts/extract-facts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3-facts/forty-five-selector-literal-primary-facts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3-facts/seal-facts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/failed582-partial-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/five-literal-owned-source-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/independent-source-replay-summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/replay-originals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/sign-failed-review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r3/unsigned-frozen582-audit-preimage.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/FINAL-INDEPENDENT-BOUNDED-SIGNATURE.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/approve_old70_period_removals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/bounded-independent-recheck.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/bounded-recheck-32884725.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/bounded_recheck.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/bounded_recheck.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/cao-rui-source-positive-correction-approval-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/fifty-case-independent-source-verdicts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/final-signed-32884893.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/final_signed_gates.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/final_signed_gates.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/independent-final-signed-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/independent-source-replay-summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/initial-review-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/name_order_contexts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/old70-source-observation-period-removals-independently-approved.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/read_cases.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/replay_originals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/seal_final_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/seal_initial_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/signed-original572-fifty-before-bounded-repair.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/unsigned-original572-fifty-preimage.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/failed571-partial-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/four-profile-exact-response-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/four-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/independent-primary-integrity-summary-v2.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/independent-provider-original-integrity-summary-v2.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-polyu/two-literal-exact-response-receipts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/failed196-partial-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/independent-original-replay-summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/replay-originals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/sign-failed-review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-negative/unsigned-frozen196-audit-preimage.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/diagnostic-32884507.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/diagnostic.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/final-independent-sfu-positive-point-review-signature.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/independent-sfu-positive-point-diagnostic-HOLD.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/independent-sfu-positive-point-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/independent-sfu-positive-point-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/initial-frozen-source-one-field-HOLD.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/john-c-nesbit-positive-alias-narration-exception-approval.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/private-gates-32884817.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/private-gates.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/private_gates_positive_points.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/replay-32884466.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/replay-32884738.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/replay_positive_points.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive-point-recheck/replay_positive_points_diagnostic.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-positive/fifty-six-native-corrections-independently-approved.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-negative/original180-unsigned-frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-negative/seal_failed_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-negative/source-replay-and-freeze-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-negative/three-source-proven-failures-and-unjudged.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-negative/two-native-corrections-independently-approved-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/five-native-corrections-independently-approved.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/native-reason-clearing-representation-clarification.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/review-five.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/review-stephen.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/review-three-more.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/stephen-robinovitch-native-correction-independently-approved.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r2-positive/three-more-native-corrections-independently-reviewed.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-native-positive/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-native-positive/actual-source-replay-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-native-positive/replay.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-native-positive/replay_actual_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-native-positive/two-native-positive-approvals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-qualified-positive/actual-source-replay-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-qualified-positive/review_qualified_proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-qualified-positive/review_x_joan_hu.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-qualified-positive/two-qualified-proposals-and-borwein-independently-reviewed.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-r3-qualified-positive/x-joan-hu-native-correction-independently-approved-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-whole196-facts/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-whole196-facts/asset-map-june2022-literal-row-contexts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-whole196-facts/extract-facts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-whole196-facts/seal-facts.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/independent-sfu-whole196-facts/whole196-factual-index.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/RESULT.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/actual-merged-source-results-32881501.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/buffalo_r4_promotion_guard.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/final_prepare.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/helper-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/merged-preflight-32881501.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/merged-preflight.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/merged-source-preflight/merged_source_preflight.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/AUTHOR-PREPARATION-HANDOFF.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/binding-omission-private-guard.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/failed571-history/signed-four-failure-partial-independent-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/final_validate.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/guard_prepare.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/provider-proposal-cleanup.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/CURRENT-CHECKPOINT.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/FINAL-AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/additional-authored-candidates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/additional-source-specific-decision-diff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/additional-verified-source-cases.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/author-additional-source-cases.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/author-current-source-checkpoint.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/author-dated-book-cases.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/author-final-selector-bridges.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/canonical-2019-legacy-source-additions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/current-case-authored-candidates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/current-case-source-specific-decision-diff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/current-checkpoint-private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/dated-book-exact-selector-diff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/dated-book-ordinary-faculty-cases.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/final-freeze.py
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/final-owned-selector-bridges.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/focused-code-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/host-policy-context-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/lingxiao-personally-credited-original-work-matches.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/lucian-liu-source-only-card.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/qualified-current-research-responsibility-holds.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/source-selector-coverage-metadata.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/verified-current-case-plans.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole-class-current-primary-originals.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole-class-provider-originals.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole-published-index-class-screen.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole-source-original-bibliographies.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole-source-original-bibliography-counts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r2/whole571-final-source-screen.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/FINAL-AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/all-original-source-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/author_r3.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/complete-new-unit-profile-decisions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/new-primary-source-originals-replay.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/original514-signed-three-failure-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/physical-faculty-source-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/private-exact-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/protected-r2-data-baseline.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/script-archive-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/seal_handoff.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/source-specific-provider-facet-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/validate_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/whole-class-final-original-source-packet.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r3/whole514-source-rework.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/FINAL-BOUNDED-AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/apply_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/apply_old70_approved.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/author-bounded-summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/bounded-source-and-new-point-field-diff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/old-point-period-inventory-unapplied.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/old70-approved-override-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/prebuild-science-conservation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/private-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/seal_existing_private.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/validate_bounded.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/FINAL-AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/all-primary-raw-source-replays.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/author_r4.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/complete-held-profile-rework.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/complete402-table-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/mechanical-schema-preflight-corrections.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/original582-signed-three-failure-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/physical-faculty-source-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/private-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/provisional-default50-before-schema-preflight.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/seal_handoff.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/source-specific-provider-facet-repairs.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/validate_freeze.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/whole-class-r4-original-source-packet.json.gz
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/r4/whole582-source-rework.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/required-primary-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/unreviewed-stage5-provenance/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/unreviewed-stage5-provenance/donor-census-additions-71-preimage.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-author/unreviewed-stage5-provenance/inherited-identity-bindings-school.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/author_unapplied_proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/full402-with-original-alias-discovery.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/literal-table-rows.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/parse_actual_tables.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/physical30-41-layout.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/polyu-root-pair-table-proposals/unapplied402-table-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/complete-primary-preflight.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/frozen-initial-32884716.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/preflight.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/promotion_source_locators.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/raw-primary-preflight/summary.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo-final-prepare.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo-final-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo-final-promote.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo-final-promotion-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo-inherited-exact-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/buffalo_r4_promotion_guard.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/complete_private_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/final3-land.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/final_prepare.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/final_promote.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/helper-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/incoming-input-preflight.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/input_guards.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/landing-control-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/park_final3.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-canonical-native-preparation-differences.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-final-prepare.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-final-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-final-promote.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-final-promotion-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/polyu-inherited-exact-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/promotion_source_locators.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/sfu-final-prepare.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/sfu-final-private-gates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/sfu-final-promote.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/sfu-final-promotion-plan.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/root-final-promotion-control/sfu-inherited-exact-source-imports.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-nine-independent/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-nine-independent/independent_nine_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-nine-independent/nine-physical-source-independent-review.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-nine-independent/original-unapplied-nine-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/author_r2.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/five-native-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/native-object-differences-from-frozen-R1.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/nine-physical-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/one-senate-map-native-proposal.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair-R1-census-overrides-school.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair-R1-cs-related-hand.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair-R1-native.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair-R1-sfu.toml
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair196-signed-failed-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair304-decisions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/pre-repair36-additions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/prepare-physical-proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/prepare_three_more_native.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/seal_r2.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/three-more-native-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r2/whole196-R2-source-adjudications.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/FINAL-INDEPENDENT-REVIEW.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/README.md
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/factual-replay-receipt.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/independent-negative50-verdicts.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/legacy13-source-bound-observation-exception-map.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/positive-observation-point-representation-findings.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/record_review.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-independent/signed-independent-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/FINAL-POINT-AUTHOR-HANDOFF.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/apply_point_corrections.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/exact-positive-point-application.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/final-point-validation-32884033.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/helper-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/initial-ledger-path-preflight-32883000.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/io-timeout-node806-32883143.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/native-object-differences.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/seal_point_correction.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-point-correction/validate-point.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-source-global-proposals/prepare_source_global_report.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3-source-global-proposals/unapplied-source-global-physical-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/author-helper-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/author-r3.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/author_r3.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/discover_original_titles.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/fresh-review-handoff.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/native-object-differences.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-draw-stale-audit-32881231.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-census-additions.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-census-overrides-school.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-cs-related-hand.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-cs-related-review.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-excluded-unresolved-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-pi-basis-evidence.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-repair-R2-sfu.toml
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-structural-validation-32881082.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/pre-structural-validation-private-checks.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/private-validation-32881275.log.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/seal-r3.slurm.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/seal_r3.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/unsigned-pre-structural-validation-excluded-converted-ledger.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/unsigned-pre-structural-validation-excluded-unresolved-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/used-actual-primary-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-r3/whole180-R3-source-adjudications.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/accepted-source-locator-preflight.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/charters.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/complete_private_sources.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/final_prepare.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/final_promote.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/helper-archive-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/input_guards.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/lint.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/promotion_source_locators.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu-root-final-preflight/verified-clean-import-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/author-whole-class.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/bind-owned-bibliographies.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/brad-mcneney-current-owned-group-bridge.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/fifty-six-native-source-proposals.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/frozen-audit.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/original-census-faculty.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/original-cs-related-candidates.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/original-cs-related-review.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/prepare-fresh-context.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/prepare-native-proposals.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/prepare-source-only-admissions.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/primary-source-receipt-manifest.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/private-validation.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/seal-and-validate.py.txt
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/sealed-original-locators.json
+ create mode 100644 reports/schools/stage2-following-five-20261213/sfu/whole-class-source-adjudications.json
+ create mode 100644 tests/test_current_project_pi.py
+ create mode 100644 tests/test_polyu_legacy_staff.py
+ create mode 100644 tests/test_role_observations.py
+ create mode 100644 tools/current_project_pi.py
+ create mode 100644 tools/role_observations.py
+main fast-forwarded to agent/stage2-sfu-r2-ready-land-1213 (d2fed5106)
+Final three source inputs landed after the full compute-node suite; canonical promotion follows.
++ /n/fs/resemble/homogenizing-science/env/atlas/bin/python -u /n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213/tools/work_queue.py land-lock release
+land-lock release: ok
