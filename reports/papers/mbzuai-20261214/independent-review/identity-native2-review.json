@@ -1,0 +1,90 @@
+{
+  "reviewed_by": "codex-mbzuai-identity-1214",
+  "worker": "codex-mbzuai-1214",
+  "reviewed_at": "2026-12-14T16:39:13.576985+00:00",
+  "result": "pass_actual_native_identity_population2",
+  "school": "mbzuai",
+  "stage": "5",
+  "class_name": "identity",
+  "population": {
+    "Yuanzhi Li": "abb6cb7157609fb3",
+    "Zhiqiang Xu": "add078c65f8464d6"
+  },
+  "sample": [
+    "Yuanzhi Li",
+    "Zhiqiang Xu"
+  ],
+  "sample_size": 2,
+  "population_size": 2,
+  "seed": "mbzuai-identity-20261214-r1",
+  "sample_hash": "424b699a3975f160",
+  "failures": 0,
+  "recorded_by_standard_api": "stage_audit.record",
+  "standard_api_module": "/n/fs/resemble/homogenizing-science/code/tools/stage_audit.py",
+  "standard_api_sha256": "6d5f4f1774b53d5d6bb9b7d0669f0cf8eb3c4c043c80c981cc330c0941558598",
+  "pop_identity_function_sha256": "f667d072a85903fbb8352b75839c0b576af3476b21255a1a25dc612ed30e983b",
+  "independent_private_root": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-identity-independent-20261214/native-identity-audit-private",
+  "recorded_private_audit_path": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-identity-independent-20261214/native-identity-audit-private/school-data/mbzuai/reviewed/audit-identity.json",
+  "returned_audit_file": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-identity-independent-20261214/audit-identity.json",
+  "returned_audit_sha256": "a6423fc135254ac97bea1de00e20f52f2df8e3083d9753f9836dced401920cbb",
+  "frozen_worker_draw_sha256": "f6d71a88f365552e84fa86dbf8959ebf6d3f4cad97557d65404df3375969a8b3",
+  "frozen_manifest_file": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-papers-20261214/report/identity-final-draw/MANIFEST.json",
+  "frozen_manifest_sha256": "2e43e53c8b6ef8385e469ea9395d667b337cd7054a9832ae620d9b3cfa472322",
+  "frozen_inputs": {
+    "dblp-ids.json": "46cf0c6f7d79d5d5080229e8ce92b79fae9048aa526d029e0d0438ca58e9dc3c",
+    "pi-publication-lists.json": "e3cf8ebeb592b44587fa9a11a936094e3448f5022d4f6162bb49884a9d5cd729",
+    "audit-identity.json": "f6d71a88f365552e84fa86dbf8959ebf6d3f4cad97557d65404df3375969a8b3",
+    "census-name-aliases.json": "62c3b80247fdfdd85e6a04c5dc3bd832845f8e8709e9e23ec400842aede1ef2b",
+    "lab-websites.json": "f9457aaf12fd0a7661d9cd4a0b3828b6ffc851106912ff256745ca34cf47a750",
+    "person-website-review.json": "362accc1fdf79f05305bf21d7b06136bb38ec284cc653694c2afec6f73b7af13",
+    "census-faculty.json": "46125efbc4ffc6cc490ff738243681c31577c5c756f73626e70e350934b42c54",
+    "census-overrides-school.json": "01cac03961b00df798dba2227d879068c46b585f92cbb937aef5451cba262cda",
+    "review.md": "bb765ff167ce8e21da9c84c3430fab9de8c41aa497d6ba2456c8a93ecfd5622b",
+    "pis.json": "d7de07afd76be6c49afdc96921e0c4624f536c411dd337bc9cd28087f2884166",
+    "identity-bindings-school.json": "9875f11bf12021e986bf7f79cdfc54f6c309ddd4cb7771668061540323abeebf"
+  },
+  "source_identity109_sha256": "9875f11bf12021e986bf7f79cdfc54f6c309ddd4cb7771668061540323abeebf",
+  "source13_workcredits_sha256": "e3cf8ebeb592b44587fa9a11a936094e3448f5022d4f6162bb49884a9d5cd729",
+  "prior_complete109_independent_source_review_sha256": "5c99c9fb811c9e58f7b671d2554b2f3ef495352f927aa0d0245c88e18ce48448",
+  "source_checks": [
+    {
+      "pi": "Yuanzhi Li",
+      "original_source_sha256": "017269dff1261cbf5c5bf88c95de99787ee6cb0eb22663ce618b0eb2760f3d62",
+      "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-identity-independent-20261214/originals/017269dff1261cbf5c5bf88c95de99787ee6cb0eb22663ce618b0eb2760f3d62.http-body",
+      "named_h1_verified": true,
+      "all_source_citation_excerpts_verified": 8,
+      "unsafe_global_container_correctly_dropped": "https://dblp.org/pid/73/3628"
+    },
+    {
+      "pi": "Zhiqiang Xu",
+      "original_source_sha256": "9d701e0239c5ea32de3bbbe454fdbf6533d88a80da135743f8a3fa9bcc555de5",
+      "original_source_file": "/n/fs/resemble/homogenizing-science/scratch/mbzuai-identity-independent-20261214/originals/9d701e0239c5ea32de3bbbe454fdbf6533d88a80da135743f8a3fa9bcc555de5.http-body",
+      "named_h1_verified": true,
+      "all_source_citation_excerpts_verified": 5,
+      "unsafe_global_container_correctly_dropped": "https://dblp.org/pid/72/51"
+    }
+  ],
+  "gate_findings": [],
+  "gate_counts": {
+    "audit_identity_rows": 2,
+    "audit_identity_sample": 2,
+    "audit_identity_failed": 0,
+    "audit_identity_seed": "mbzuai-identity-20261214-r1"
+  },
+  "coherent_job": {
+    "id": "32901006",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "source_and_measurement_summary_sha256": "7c01aa717a852adddbd5e7f34185251ae4a11b3153ddf522d07d1397e52166e1",
+    "schema_output_sha256": "64e10ddc214499796adbc572cb25db589bce8dc026d4e324d40e9bf470a5da0f",
+    "schema_files_checked": 16,
+    "schema_violations": 0,
+    "source_output_pis": 109,
+    "source_output_paper_links": 4406,
+    "source_output_paper_population_sha256": "c31fc815766444b0b2211e3160267d71fd0a5fcb2c519896ce810f9d9bb9f7f2"
+  },
+  "no_additional_draw": true,
+  "no_positive50_invented": true,
+  "worker_private_or_canonical_written": false,
+  "scope_limits": "Approves this actual native two-row positive owned-per-work identity audit only; not overallStage5yield, paperaccuracy, nativeeligibility orStage7acceptance. Frozenworkerinputs unchanged; only independentprivateaudit was recorded."
+}
