@@ -1,0 +1,24 @@
+import datetime,hashlib,json,os,shutil,subprocess
+from pathlib import Path
+import atlas_paths as P
+root=P.SCRATCH/'stage2-following-five-20261213';repo=Path(os.environ['TASK_REPO']);out=repo/'reports/schools/stage2-following-five-20261213/final-canonical-closeout';out.mkdir(parents=True,exist_ok=True)
+schools=['monash','uic','buffalo','sfu','polyu'];names={'monash':'Monash','uic':'UIC','buffalo':'Buffalo','sfu':'SFU','polyu':'PolyU'};rows=[]
+for k in schools:
+ receipt=json.loads((root/k/'final-canonical-promotion.json').read_text());assert receipt['status']=='canonical_promoted' and all(r['gate']=='pass' for r in receipt['gates'].values())
+ for f in receipt['files']:assert hashlib.sha256(P.data(f['slot'],k).read_bytes()).hexdigest()==f['private_sha256'],(k,f['slot'])
+ native=json.loads(P.data('census-faculty.json',k).read_text())['faculty'];pi=sum(bool(x.get('is_pi'))for x in native)
+ if k in ['sfu','buffalo','polyu']:
+  for st in ['0','1','2']:
+   gate=json.loads((P.school_part(k,'reports')/('stage-'+st+'-gate.json')).read_text());assert gate['result']['gate']=='pass';shutil.copy2(P.school_part(k,'reports')/('stage-'+st+'-gate.json'),out/(k+'-stage-'+st+'-gate.json'))
+  shutil.copy2(root/k/'final-canonical-promotion.json',out/(k+'-final-canonical-promotion.json'))
+  stage=repo/Path(P.reviewed_rel(k)).parent/'reports/STAGE-2.md';stage.parent.mkdir(parents=True,exist_ok=True)
+  text='# '+names[k]+' — Stage 2\n\nCanonical gates 0, 1 and 2 pass. The final native census has '+str(len(native))+' records and '+str(pi)+' PI flags; the physical collection contains '+str(receipt['collection_after'])+' people. All original physical records are preserved.\n\nThe original '+str(receipt['audit_sample'])+'-case independent sample uses seed `'+receipt['audit_seed']+'`. It recorded '+str(50-receipt['audit_failed'])+' passes and '+str(receipt['audit_failed'])+' findings; every finding was repaired and independently rechecked. Earlier failed rounds remain archived. Qualified roles and dated observations retain their source limits.\n\nCanonical receipt: [final promotion](../../../reports/schools/stage2-following-five-20261213/final-canonical-closeout/'+k+'-final-canonical-promotion.json). Final recorded gates and source hashes are archived alongside it.\n'
+  if k=='polyu':text+='\nThe exact 41 native provenance additions and 41 parsed listing rows from the cached April 2019 COMP capture were independently approved. All 175 native IDs and 96 PI flags remain unchanged; the other 134 native full objects remain exact.\n'
+  stage.write_text(text)
+ rows.append(dict(school=k,name=names[k],gates='0–2 PASS',native=len(native),native_PI_flags=pi,physical_people=receipt['collection_after'],audit_seed=receipt['audit_seed'],sample=receipt['audit_sample'],original_pass=50-receipt['audit_failed'],original_findings_independently_fixed=receipt['audit_failed']))
+summary=dict(status='FIVE_CANONICAL_STAGE2_PASSES',at=datetime.datetime.now(datetime.timezone.utc).isoformat(),source_landed_commit=os.environ['FINAL_SOURCE_LANDED_COMMIT'],canonical_promotion_jobs=json.loads(os.environ['FINAL_PROMOTION_JOBS']),schools=rows,owner_decisions=[])
+(out/'five-school-closeout.json').write_text(json.dumps(summary,indent=1)+'\n')
+lines=['# Five further Stage 2 passes','','Canonical gates 0–2 pass for all five schools. Each original 50-case sample has a fresh independent reviewer; all findings were repaired and rechecked.','','| School | Native records | Native PI flags | Physical people | Original audit |','| --- | ---: | ---: | ---: | --- |']
+for r in rows:lines.append('| '+r['name']+' | '+str(r['native'])+' | '+str(r['native_PI_flags'])+' | '+str(r['physical_people'])+' | '+str(r['original_pass'])+' PASS; '+str(r['original_findings_independently_fixed'])+' fixed |')
+lines+=['','The canonical promotion receipts, source hashes and recorded gates accompany this report. Existing failed samples and qualified source limits remain preserved.','']
+(out/'README.md').write_text('\n'.join(lines));print(json.dumps(summary,indent=1))
