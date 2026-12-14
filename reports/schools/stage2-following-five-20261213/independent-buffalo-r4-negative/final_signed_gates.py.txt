@@ -1,0 +1,32 @@
+import datetime,hashlib,json,os,pathlib,shutil,subprocess,sys
+B=pathlib.Path(__file__).parent;W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213');O='reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative';rd=lambda p:json.loads(pathlib.Path(p).read_text());proof=rd(B/'independent-final-bounded-recheck.json');assert proof['Gan_fixed']and proof['Ionita_exact_selected_facet_fixed'];h=rd(W/'reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-review-handoff.json');src=pathlib.Path(h['private_validation']['overlay']);dst=B/('final-signed-overlay-'+os.environ['SLURM_JOB_ID']);shutil.copytree(src,dst,symlinks=True)
+# Redirect only overlay-internal absolute symlinks; private files never write through the author's tree.
+for root,dirs,files in os.walk(dst,followlinks=False):
+ for n in dirs+files:
+  p=pathlib.Path(root)/n
+  if p.is_symlink():
+   t=os.readlink(p)
+   if t.startswith(str(src)+'/'):p.unlink();p.symlink_to(str(dst)+t[len(str(src)):])
+for n in ['tools','atlas_cli','bin','schools','tests','vendor','docs','accuracy']:
+ p=dst/n
+ if p.is_symlink():p.unlink();p.symlink_to(W/n)
+a=rd(W/O/'signed-original186-fifty-before-bounded-repair.json');assert len(a['population'])==186 and len(a['sample'])==50 and a['seed']=='fb0139c8000c';assert sum(v['verdict']=='fail'for v in a['verdicts'])==2
+for v in a['verdicts']:
+ if v['verdict']=='fail':
+  assert v['name']in ['Qiaoqiang Gan','Ciprian N. Ionita'];v['fixed']=True
+  if v['name']=='Qiaoqiang Gan':v['evidence']+=' Final independent recheck: exact three approved native PI fields applied; all other native full-object fields protected. Ordinary 2017 role observation and separately dated 2014-07 through 2016-06 computing-device grant remain distinct. Actual CV/card originals rehashed. Frozen source c463deec9, independent replay '+str(proof['job'])+'.'
+  else:v['evidence']+=' Final independent recheck: source-only buffalo_fac_ciprian-ionita admitted at the literal 2018 publication observation, with no employment interval or current 2026 rank. Original A5088541982 selected-author facet is a case-local census_alias to that physical person, supported by byte-exact ORCID public-record and affiliation JSON (664d0d9a12f4a4b9332981f3f0889340b39a0b078639d8df485060efa5cfb08c; 849da43c7b0f8d692549bee53e5d70fada26094ede2df04060af0e6bcf961409), original author-slot ORCID and independent institutional role/method source. Global provider arrays stay empty; no whole-cluster or employment-date adoption. Reassigned old website has zero evidentiary weight. Frozen source c463deec9, independent replay '+str(proof['job'])+'.'
+a['reviewer']='codex-fresh-reviewer-20261213';a['reviewed_at']=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ');ap=dst/'hierarchy/buffalo/reviewed/excluded-unresolved-audit.json';assert not ap.is_symlink();ap.write_text(json.dumps(a,ensure_ascii=False,indent=1)+'\n');(B/'final-signed-original186-audit.json').write_bytes(ap.read_bytes())
+env=dict(os.environ,CS_ATLAS_CODE=str(dst),CS_ATLAS_HIERARCHY=str(dst/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(dst/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(dst/'schools'),CS_ATLAS_DATA_LAYOUT='school',PYTHONPATH=str(W/'tools'),INDEPENDENT_FINAL_OVERLAY=str(dst),INDEPENDENT_FINAL_SCRATCH=str(B))
+code=r"""
+import hashlib,json,os,pathlib
+import atlas_paths as P,excluded_audit as E,stage_gate as G
+B=pathlib.Path(os.environ['INDEPENDENT_FINAL_SCRATCH']);dst=pathlib.Path(os.environ['INDEPENDENT_FINAL_OVERLAY']);a=json.load(open(P.data('excluded-unresolved-audit.json','buffalo')));r=json.load(open(E.review_path('buffalo')));bad,counts=E.findings('buffalo',r['decisions']);assert not bad,bad;assert counts['audit_sample']==50 and counts['audit_failed']==2 and counts['excluded_unresolved']==184
+gates={str(i):G.evaluate('buffalo',i)for i in range(3)};assert all(g['gate']=='pass'and not g['items']for g in gates.values()),gates
+h=json.load(open('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213/reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-review-handoff.json'));guards=[]
+for name,f in h['private_validation']['files'].items():
+ original=pathlib.Path(f['path']);assert hashlib.sha256(original.read_bytes()).hexdigest()==f['sha256'];p=pathlib.Path(P.data(name,'buffalo'));assert str(p).startswith(str(dst));digest=hashlib.sha256(p.read_bytes()).hexdigest();assert name=='excluded-unresolved-audit.json' or digest==f['sha256'];guards.append(dict(name=name,private_path=str(p),sha256=digest,exact_author_frozen_hash=name=='excluded-unresolved-audit.json' or digest==f['sha256']))
+result=dict(reviewer=a['reviewer'],job=os.environ['SLURM_JOB_ID'],source_freeze='47f0e98e2',source_input='c463deec9',private_overlay=str(dst),gates=gates,audit_counts=counts,original_population=186,original_seed=a['seed'],original_sample=a['sample'],PASS=48,original_FAIL=2,independently_fixed=2,audit_sha256=hashlib.sha256(pathlib.Path(P.data('excluded-unresolved-audit.json','buffalo')).read_bytes()).hexdigest(),original_frozen_author_files_rehashed=True,private_files=guards,canonical_mutations=False,network_requests=0)
+(B/'independent-final-signed-gates.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('INDEPENDENT BUFFALO FINAL SIGNED GATES 0/1/2 PASS; original 48 PASS + 2 FAIL fixed; no redraw',flush=True)
+"""
+raise SystemExit(subprocess.run([sys.executable,'-u','-c',code],env=env).returncode)

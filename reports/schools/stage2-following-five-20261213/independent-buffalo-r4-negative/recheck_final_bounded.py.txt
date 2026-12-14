@@ -1,0 +1,55 @@
+import gzip,hashlib,json,os,pathlib,sqlite3,zlib
+import excluded_audit as E
+W=pathlib.Path('/n/fs/resemble/homogenizing-science/worktrees/buffalo-r4-negative-fresh-1213');B=pathlib.Path(__file__).parent;read=lambda p:json.loads(gzip.decompress(pathlib.Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(pathlib.Path(p).read_text());sha=lambda b:hashlib.sha256(b).hexdigest();R=read(B/'independently-replayed-R4-186-fifty-contexts.json.gz');H0=read(W/'reports/schools/stage2-following-five-20261213/buffalo-r4/fresh-review-handoff.json');H1=read(W/'reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/bounded-review-handoff.json');assert H1['source_input_commit']=='c463deec9' and H1['private_validation']['job']=='32882682';approvals=read(W/'reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json');guards=[]
+for label,h in [('original',H0),('bounded',H1)]:
+ for name,f in h['private_validation']['files'].items():assert sha(pathlib.Path(f['path']).read_bytes())==f['sha256'],(label,name);guards.append(dict(scope=label,name=name,path=f['path'],sha256=f['sha256']))
+ f=h['private_validation']['sealed_originals'];assert sha(pathlib.Path(f['path']).read_bytes())==f['sha256'];assert f['sha256']==('1c83494d3f35b4425fc26fda20b7fef9c2608d854a6b5fc45d54081253f3ced6' if label=='original' else '8b6deb5e6917989a1326fcd8d270a7f47154a20b7d91211b9ab447313c354af2')
+files0=H0['private_validation']['files'];files1=H1['private_validation']['files'];old={k:read(v['path'])for k,v in files0.items()if k.endswith(('.json','.gz'))};new={k:read(v['path'])for k,v in files1.items()if k.endswith(('.json','.gz'))};a=new['excluded-unresolved-audit.json'];assert a['population']==R['audit']['population']and a['sample']==R['audit']['sample']and a['seed']=='fb0139c8000c' and len(a['sample'])==50;assert len(a['verdicts'])==50 and sum(v['verdict']=='fail'for v in a['verdicts'])==2
+oldN={n['collection_person_id']:n for n in old['census-faculty.json']['faculty']};newN={n['collection_person_id']:n for n in new['census-faculty.json']['faculty']};assert set(oldN)==set(newN)and len(newN)==204 and sum(n['is_pi']for n in newN.values())==144;ap=approvals['native_correction'];cid=ap['collection_person_id'];assert oldN[cid]==ap['frozen_native_full_preimage'];changed=[]
+for k,n in oldN.items():
+ if newN[k]!=n:
+  assert k==cid;assert all(newN[k][f]==v for f,v in ap['approved_exact_native_field_values'].items());assert {f for f in n.keys()|newN[k].keys()if n.get(f)!=newN[k].get(f)}<={'is_pi','pi_basis','not_pi_reason'};changed.append(k)
+assert changed==[cid]
+oldC=old['collection.json.gz'];newC=new['collection.json.gz'];oldpeople={n['id']:n for n in oldC['people']};newpeople={n['id']:n for n in newC['people']};assert len(oldpeople)==230 and len(newpeople)==231 and all(newpeople[k]==v for k,v in oldpeople.items());assert all(newC[k]==v for k,v in oldC.items()if k not in ['people','source'])
+oldcand=old['cs-related-candidates.json'];newcand=new['cs-related-candidates.json'];oldcand=oldcand.get('candidates',oldcand)if isinstance(oldcand,dict)else oldcand;newcand=newcand.get('candidates',newcand)if isinstance(newcand,dict)else newcand;assert len(oldcand)==249 and len(newcand)==250 and all(n in newcand for n in oldcand)
+oldadds=old['census-additions.json'];newadds=new['census-additions.json'];assert len(oldadds)==26 and len(newadds)==27 and all(n in newadds for n in oldadds);addition=next(n for n in newadds if n not in oldadds);assert addition['name']=='Ciprian Ionita' and addition['collection_person_id']=='buffalo_fac_ciprian-ionita';assert all(not addition.get(k)for k in ['dblp','orcid','openalex']);assert addition['years_listed']==[2018];assert addition['pi_basis']['source_role_observation_point']=='2018'
+def walk(obj):
+ if isinstance(obj,dict):
+  assert 'historical_appointment'not in obj
+  for v in obj.values():walk(v)
+ elif isinstance(obj,list):
+  for v in obj:walk(v)
+walk(addition);assert 'Ciprian Ionita'not in new['census-overrides-school.json'];assert old['rows.json']==new['rows.json']
+olddec=old['cs-related-review.json']['decisions'];newdec=new['cs-related-review.json']['decisions'];current=E.excluded_rows(newdec);unaffected=set(a['population'])-{'Qiaoqiang Gan','Ciprian N. Ionita'};assert len(unaffected)==184 and all(k in current and E.fingerprint(current[k])==a['population'][k]for k in unaffected);assert 'Qiaoqiang Gan'not in current and 'Ciprian N. Ionita'not in current and set(current)==unaffected
+assert all(n in newdec for n in olddec if n['name']not in ['Qiaoqiang Gan','Ciprian N. Ionita'])
+actual=read(B/'independently-replayed-R4-186-fifty-contexts.json.gz');sources={s['sha256']:s for s in actual['primary_sources']};norm=lambda s:' '.join(s.split());mag=sources['3811954aefb87af83d2adf28a36e1849d9d79b6fc7764bc99313cecb3f2d1ffd'];text=norm(mag['actual_raw_text']);assert norm(addition['pi_basis']['computing_method_evidence']['quote'])in text;assert '2018'in text;assert approvals['physical_source_only_correction']['role_quote']in text
+
+# Re-open the final sealed identity bytes and the independent collector originals.
+locs=read(W/'reports/schools/stage2-following-five-20261213/buffalo-r4-bounded/sealed-identity-source-locators.json'); identity=[]
+with sqlite3.connect(pathlib.Path(H1['private_validation']['sealed_originals']['path']).as_uri()+'?mode=ro',uri=True)as target:
+ assert target.execute('pragma integrity_check').fetchone()[0]=='ok'
+ for loc in locs:
+  row=target.execute('select raw_zlib,status from live where url=? and sha256=?',(loc['url'],loc['sha256'])).fetchone();assert row and row[1]==200
+  raw=zlib.decompress(row[0]);assert sha(raw)==loc['sha256'];json.loads(raw)
+  with sqlite3.connect(pathlib.Path(loc['source_database']).as_uri()+'?mode=ro',uri=True)as source:
+   original=source.execute('select raw_zlib from requests where url=? and sha256=? and status=200',(loc['url'],loc['sha256'])).fetchone();assert original and raw==zlib.decompress(original[0])
+  identity.append(dict(url=loc['url'],sha256=loc['sha256'],actual_original_and_sealed_bytes_equal=True))
+ # Every row of the old sealed originals remains present, byte exact.
+ with sqlite3.connect(pathlib.Path(H0['private_validation']['sealed_originals']['path']).as_uri()+'?mode=ro',uri=True)as baseline:
+  oldcounts={}
+  for table in ['live','captures']:
+   oldrows=baseline.execute('select * from '+table).fetchall();newrows=set(target.execute('select * from '+table).fetchall());assert all(r in newrows for r in oldrows),table;oldcounts[table]=len(oldrows)
+role=addition['pi_basis'];assert role['dated_role_observation']==dict(date='2018',date_quote='2018',kind='publication');assert '2018' in role['quote'];assert role['observed']=='2026-12-13T07:30:52'
+for obj in [addition,newpeople['buffalo_fac_ciprian-ionita']]:
+ assert not any(obj.get(k)for k in ['dblp','orcid','openalex']);walk(obj)
+ionita=next(n for n in newdec if n['name']=='Ciprian N. Ionita');assert ionita['decision']=='census_alias' and ionita['source_id']=='https://openalex.org/A5088541982' and ionita['collection_person_id']=='buffalo_fac_ciprian-ionita' and ionita['census_name']=='Ciprian Ionita'
+approved=read(W/'reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/ionita-selected-source-facet-identity-positive-approval-unapplied.json');ident=ionita['source_record_identity'];assert ident['actual_identifier_sources']==approved['actual_identifier_sources'];assert ident['no_global_provider_binding']and ident['no_whole_cluster_or_bibliography_adoption'];assert not ionita.get('orcid')and not ionita.get('openalex')and not ionita.get('dblp')
+assert 'tsvrc.com' not in json.dumps(ident).lower()
+# The prior source and audit failure histories are immutable tracked objects.
+import subprocess
+history=subprocess.check_output(['git','ls-tree','-r','--name-only','c7e4b3d2e','reports/schools/stage2-following-five-20261213']).decode().splitlines();kept=[]
+for p in history:
+ if any(x in p for x in ['failed201','failed192','signed-original186-fifty-before-bounded-repair']):
+  oldblob=subprocess.check_output(['git','show','c7e4b3d2e:'+p]);assert pathlib.Path(W/p).read_bytes()==oldblob;kept.append(p)
+packet=dict(job=os.environ['SLURM_JOB_ID'],reviewer='codex-fresh-reviewer-20261213',bounded_source_commit='c463deec9',bounded_freeze='47f0e98e2',guarded_files=guards,sealed_original_DB_rows_preserved=oldcounts,independently_reopened_identity_originals=identity,original186_population_seed50_sample_and_signed48PASS2FAIL_history_exact=True,other184_negative_fingerprints_exact=True,only_native_change=cid,only_three_native_PI_fields_changed=True,all_other203_native_full_objects_exact=True,native_IDs=204,native_PI=144,old230_collection_objects_and_all_relations_works_exact=True,collection_people=231,old249_candidate_full_objects_exact=True,candidate_count=250,old26_additions_exact=True,addition_count=27,raw2532rows_exact=True,ionita_addition=addition,ionita2018_typed_publication_point_only=True,no_Ionita_employment_period_or_current2026_claim=True,no_new_global_provider_arrays=True,Gan_fixed=True,Ionita_physical_source_omission_fixed=True,Ionita_exact_selected_facet_fixed=True,Ionita_selected_alias=ionita,stale_URI_identity_weight=0,previous_failure_history_paths=kept,network_requests=0)
+(B/'independent-final-bounded-recheck.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('FINAL BOUNDED SCIENCE, LOCAL IDENTITY AND CONSERVATION VERIFIED',flush=True)
