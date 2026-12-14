@@ -159,6 +159,458 @@
   "Zhicheng Jiao"
  ],
  "sample_hash": "79bfebf1700edcf3",
- "reviewer": null,
- "verdicts": []
+ "reviewer": "claude-s3-reviewer-ownership-1213",
+ "verdicts": [
+  {
+   "name": "Amy Greenwald",
+   "verdict": "fail",
+   "evidence": "FAIL: a personal site the row missed. Wayback https://web.archive.org/web/20121130012629id_/http://www.cs.brown.edu/people/amy/ (title 'Amy Greenwald - Home Page'; links to her research.html, resume.pdf, teaching_philosophy.html, mailto amy@brown.edu, Brown courses cs017/cs244) and .../people/amy/research.html: \"Research Goals In our increasingly networked world, fewer and fewer decisions can be made in isolation.\" The CV at cs.brown.edu/people/amy/resume.pdf reads 'Amy Greenwald Curriculum Vitae Box 1910 Brown University' (search snippet). Her own multi-page site under cs.brown.edu/people/amy existed and is now only a 'This Page Has Moved' forward, so the row's reason overlooked the archived copy. Correct value: url https://cs.brown.edu/people/amy/ (archived 2012 capture), status found/pi_homepage. Borderline since the captured home text is sparse, but the site is hers and Brown-hosted.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Anna Lysyanskaya",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/alysyans/ sha=799eb6dfc4aa3aa86b9e434934588a8dac9f44ad28e7863ae8be30ae53bb51d3 quote=\"Anna Lysyanskaya James A. and Julie N. Brown Professor of Computer Science Brown University Box 1910 Providence, RI 02912 (401) 863-7600 * anna at cs.brown.edu Homepage B\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Benjamin J Raphael",
+   "verdict": "pass",
+   "evidence": "http://www.cs.brown.edu/~braphael/ sha=2583a28451bbd572a36c9576e920b0c00c8f5cf9cf2c71b95a7b646a14bb7040 quote=\"Raphael Lab - Ben Raphael - Brown University Department of Computer Science - Center for Computational Molecular Biology Home Research Teaching Publications Software Peop\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Benjamin Kimia",
+   "verdict": "pass",
+   "evidence": "https://vision.lems.brown.edu/faculty/kimia sha=9ee5fa7a5515e5c0a1ef145e75490bfe5b37600cdb3a486144bbfdef9023d950 quote=\"ne: +1 401 863 1353 Phone 2: +1 401 863 2177 Benjamin_Kimia@Brown.edu http://www.lems.brown.edu/kimia.html Research Interests Professor Kimia\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Bertram F. Malle",
+   "verdict": "pass",
+   "evidence": "http://research.clps.brown.edu/SocCogSci/ sha=be52c5edc1d0cbe014b03ce6d503b954626b8ecdbf330d1d81ee41d5766ef319 quote=\"muli Social Cognitive Science Research Lab Bertram F. Malle Brown University Department of Cognitive, Linguistic, and Psychological Sciences Join Us! RA applications\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Björn Sandstede",
+   "verdict": "pass",
+   "evidence": "http://www.bjornsandstede.com sha=2d75b6f6fc5ce463508382db2bee0543c836df12ccc87c84f2bce59adcca45f1 quote=\"ssor of Applied Mathematics Division of Applied Mathematics Brown University\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Bobak Pakzad-Hurson",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/a/brown.edu/bph/ sha=ecda459887fbb8b78ef7ed9d55c7709a9d20204ea2fa2d805b9f0dc167e623f1 quote=\"ip to main content Skip to navigation Bobby Pakzad-Hurson | Brown Economics About Research Curriculum Vitae Personal Statement Bobby Pakzad-Hurson | Brown Economics About\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Brendan Keith",
+   "verdict": "pass",
+   "evidence": "https://brendankeith.github.io/ sha=092f687b38727559e4f4fe0c7624a94e581a3d63ef70df0a051e3958992a384d quote=\"plied Mathematics in the Division of Applied Mathematics at Brown University. I work on numerical methods for partial differential equations (PDEs), scientific machine le\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Caroline Klivans",
+   "verdict": "pass",
+   "evidence": "http://www.dam.brown.edu/people/cklivans/ sha=4e51cc682b02c66250038f3c593a206d6be752c7d03b6b71a966bfb877dab8c0 quote=\"-Firing Caroline J Klivans Professor of Applied Mathematics Brown University Deputy Director ICERM Office: Room 104 182 George St. Phone: (401) 863-3187 Email: klivans (a\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Carsten Eickhoff",
+   "verdict": "pass",
+   "evidence": "https://bcbi.brown.edu/research/biomedical-artificial-intelligence-lab sha=4bdf98b28a8e76ceb51eb3aedd6f33fdd8deb02ba772bd9151448efdedadfdf1 quote=\"avoid medical errors and ultimately improve patient health. PI: Carsten Eickhoff Lab Site Projects Topology of Word Embedding Spaces Generative Information Retrieval Mode\" note=Archived BCBI page of the Biomedical Artificial Intelligence Lab, 'PI: Carsten Eickhoff', members list him as Assistant Professor of Computer Science at Brown; the page links the lab site.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Christopher Rose",
+   "verdict": "pass",
+   "evidence": "https://brown.edu/worldofbits sha=2a77e635b1078957c90ae49021656f204b06cab03e9b7dbf9d940943d82c73e1 quote=\"apers & talks Teaching People CV Professor of Engineering · Brown University Christopher Rose Wireless & beyond Communication and information theory applied to just about\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Daphna Buchsbaum",
+   "verdict": "pass",
+   "evidence": "https://sites.brown.edu/cocodevlab-new/ sha=3db6b92de3b3a619bc958c6e97ff0f91bc3e51344215d7bf68749a36762ab8b1 quote=\"Cognitive Development Lab! We are a group of researchers at Brown University who are interested in understanding how children think and learn. Our lab is currently lookin\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "David Laidlaw",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/dhl/ sha=2745327f472945527367c1b3a839375498ba837ac20cfcae3d4cd7337eae4ba8 quote=\"David H. Laidlaw Professor of Computer Science , Brown University. Visualization Research Lab My lab research pages are the best source of information about the research\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Eli Upfal",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/eupfal/ sha=eab7a36edbfadaf6432910814576f7a6829ef3585c2b5fda48a921c4dcefea8b quote=\"ography Publications Research Teaching Editorial Consulting Brown University P.O. Box 1910 Providence, RI 02912 USA Voice: 401-863-7645 Fax: 401-863-7657 Mail: eli@cs.bro\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Elizabeth Chen",
+   "verdict": "pass",
+   "evidence": "https://bcbi.brown.edu/research/clinical-informatics-innovation-implementation-lab sha=ee71ff51dba7aa38e78e95bfcc40b043f547fba59eb6f0654436a75f1eb35061 quote=\"alth informatics) and child health (pediatric informatics). PI: Liz Chen Lab Members Research Focus Collection and Analysis of Social, Behavioral & Familial Factors Ident\" note=Clinical Informatics Innovation & Implementation Lab page in Brown's BCBI; names Liz Chen as PI (the lab she leads).",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Ellis Hershkowitz",
+   "verdict": "pass",
+   "evidence": "https://dhershko.github.io/ sha=ed4aa75e4d4f75c2a806f0d6a95b0e3d14df5dabc598a6ea588a3e600805b76f quote=\"ffice: CIT 507 Hi there! I am an Assistant Professor in the Brown University Computer Science Department. I’m broadly interested in theoretical computer science but I’m e\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Geoffrey A. Capraro",
+   "verdict": "pass",
+   "evidence": "Read https://www.brownedhi.org/geoff-capraro-md-mph/ and vivo.brown.edu/display/gcapraro via WebSearch results: profiles only (eDHI program is led by Megan Ranney, not him). Two searches ('Geoffrey Capraro Brown emergency medicine lab website', 'Geoffrey A. Capraro MD Brown eDHI digital health homepage') found no personal or lab site he leads. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Guosheng Fu",
+   "verdict": "pass",
+   "evidence": "https://www.dam.brown.edu/people/gfu1/ sha=c40be74feff94b737f50775ea3d8392669a28c6c3eec13b9ce3ae4454d4365a8 quote=\" Prager Assistant Professor Division of Applied Mathematics Brown University 182 George Street Providence, RI 02912, USA E-mail: guosheng_fu@brown.edu Phone: (401) 863-26\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Harini Suresh",
+   "verdict": "pass",
+   "evidence": "https://harinisuresh.com/ sha=d7177ccd0526ee37377db337e51e813e05d87716f655a2ff9308618dc1965bc6 quote=\" Harini. I am an Assistant Professor of Computer Science at Brown University, where I am also affiliated with the Department of Science, Technology & Society (STS) and a\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Jacob Rosenstein",
+   "verdict": "pass",
+   "evidence": "http://rosenstein.engin.brown.edu/ sha=ce4cce84b5230cc09e08bce791692dd014faf75627c28372c8605dc516219ddf quote=\"o content Rosenstein Laboratory for Embedded Bioelectronics Brown University School of Engineering Menu Welcome News Research People Publications Contact Welcome We are i\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Jeff Huang",
+   "verdict": "pass",
+   "evidence": "https://jeffhuang.com/ sha=92fa583261199be65fd05530af82c59627a5dba4831637bdf0496bf87544e0b6 quote=\"Jeff Huang Brown University home@jeffhuang.com Home Research Students HCI@Brown 245 CIT 115 Waterman Street Providence RI 02912 401-863-5808 home@jeffhuang.com I\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Jerome Darbon",
+   "verdict": "pass",
+   "evidence": "http://www.dam.brown.edu/people/jdarbon/ sha=0f318ad6018092e925ae14495a6f0e5fd17f36ab696ba79028114b110f7a1a50 quote=\"Jérôme Darbon Division of Applied Mathematics Brown University 182 George St Providence 02906 RI Phone : +1 401-863-5756 jerome_darbon AT brown.edu Drafts in preparation\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "John E Savage",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/jsavage/ sha=d31e43d2e83b0988b122d78b76fc40a41b7ea3331d6019bbcf7ad3885a75cad2 quote=\"John Savage An Wang Professor Emeritus of Computer Science, Brown University 401-339-0969 Send me email at: john_savage@brown.edu Biographical Sketch Professor Savage ear\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Johnny Guzmán",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/brown.edu/johnny-guzman/home sha=b2b2924f18b49cb834fc7813c7797a8d0f6ef6aa7a8d0c9390a3f8ca7c88ea4a quote=\" Home Editorial Work Recent Activities Photos Johnny Guzman Brown University Professor I am a Professor in the Division of Applied Math at Brown University. My area of re\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Joseph H. Silverman",
+   "verdict": "pass",
+   "evidence": "https://www.math.brown.edu/johsilve/ sha=adadc3018e903e991eb967df4cf4868ed097aa0841d0ae9012efdc1bc4b63a47 quote=\"@brown.edu Mailing Address: Mathematics Department Box 1917 Brown University Providence, RI 02912 USA Teaching Schedule: Academic 2027/2028 Spring - TBA Academic 2026/202\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Karianne Bergen",
+   "verdict": "pass",
+   "evidence": "https://sites.brown.edu/bergen-lab/ sha=a25e103b9c8ef2eca651a7a89bb2c19116a27dcc3bec0e0a9f9aee1f7bf6da23 quote=\"r the Scientific Machine Learning (SciML) Research Group at Brown University. We are a multidisciplinary research group affiliated with the Data Science Institute, Depart\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Larry Larson",
+   "verdict": "pass",
+   "evidence": "Two WebSearches ('Larry Larson Brown University engineering research group website', 'Lawrence Larson Brown University provost professor of engineering personal homepage') returned only engineering.brown.edu/people/larry-larson, vivo.brown.edu/display/ll7, prime.brown.edu profile, Wikipedia and news; no personal or lab site. Reason holds.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Maurice P Herlihy",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/mph/ sha=cd1ec11d0b881735fcbd87212e7d51ae4c8f6341e9c353fcba63d793ca8bf7d2 quote=\"e Maurice Herlihy An Wang Professor of Computer Science mph@cs.brown.edu CIT 341 Bio Maurice Herlihy has an A.B. in Mathematics from Harvard University, and a Ph.D. in Co\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Mehdi Saligane",
+   "verdict": "pass",
+   "evidence": "https://www.saliganelab.com/ sha=aba6d657921d3b526b4177c2390481dff2430bc82a9b997195f8fb7ba196b46b quote=\"Skip to content ReaLLMASIC LabBrown University Open main menu Research Research areas Edge AI/LLM Systems Co-DesignAI-Powered EDA & Circuit ExplorationBiomedical SensingM\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Miguel Bessa",
+   "verdict": "pass",
+   "evidence": "https://mabessa.github.io/ sha=05ad1b2e320c8af67c82782b36915e8e28ef5516703e5ea3a1b7bdcc8f2006a5 quote=\"e Research CV Outreach Contact Codes Associate Professor at Brown University Tweets by MiguelABessa Research Interests Computational mechanics and materials science Devel\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Nikos Vasilakis",
+   "verdict": "pass",
+   "evidence": "https://nikos.vasilak.is/ sha=b355650e4ff9eb2eadaaf0f75ef3d43065344c4d0a7a3bf3c224bd819b6fb5ec quote=\"asilakis I am an Assistant Professor of Computer Science at Brown University, affiliated also with the Brown Data Science Institute. I am also an Affiliated Researcher un\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Pedro Felzenszwalb",
+   "verdict": "pass",
+   "evidence": "http://cs.brown.edu/~pff/ sha=18f2089f67fc4ad16045a7c810f339717f8dfc455eada52a07dc4fecb3f0aaf2 quote=\"Pedro Felipe Felzenszwalb Professor of Engineering and Computer Science Office: Barus & Holley 355 Phone: (401) 863-1531 Email: pff (at) brown.edu Office hours: Monday 2-\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Ritambhara Singh",
+   "verdict": "pass",
+   "evidence": "https://ritambharasingh.com sha=6b31beaaac0245d345021ebc8ff7476129ce3e8ce4e5be1285726e643b4118ea quote=\"University of Illinois Urbana-Champaign (UIUC). I am also a Visiting Associate Professor of Computer Science at Brown University. My research lab develops machine learnin\" note=Her own site; it names her post at Brown (visiting associate professor) though the lab shown is at UIUC.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Roberto Serrano",
+   "verdict": "pass",
+   "evidence": "https://sites.google.com/brown.edu/robertoserrano/home sha=9369cbee3140806122075919775b388702086d152337991a31a2d1e0a6544bbf quote=\"rrano Harrison S. Kravis University Professor of Economics, Brown University Contact: Department of Economics Box B, Brown University Providence, RI 02912 Tel: (401) 863-\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Roberto Tamassia",
+   "verdict": "pass",
+   "evidence": "https://tamassia.net/ sha=b9055046934deadd943cafb8cecc8f9a9c6664d11db76d1d76855b56b244bfdb quote=\"o Tamassia Isabel Cruz Roberto Tamassia James A. & Julie N. Brown Professor of Computer Science Chair, Department of Computer Science Brown University CV Contact Faculty\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Serena Booth",
+   "verdict": "pass",
+   "evidence": "https://slbooth.com/ sha=393e4afd2ea49f8ab83d5a1f3451bf95ad0eccaab243b10a42cbc4fc1d1aadfd quote=\"ocacy Media Research About Hi! I\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Sohini Ramachandran",
+   "verdict": "pass",
+   "evidence": "http://www.brown.edu/Research/Ramachandran_Lab/ sha=852c32d6c4743a6d24b228623b3fd6b8156039ebaac5ce5a833253baf3d44c8d quote=\" theory Sam (left) and Wei (middle) receiving their PhDs at Brown University\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Sorin Istrail",
+   "verdict": "pass",
+   "evidence": "https://www.brown.edu/Research/Istrail_Lab/sorin.php sha=02803dbcdfa28569c5afb82ddfec6319472f9e69bee9dfc921f50a36f7a9edc3 quote=\" Course Offerings Letter to Students Resources Julie Nguyen Brown Professor of Computational and Mathematical Sciences, and Professor of Computer Science Department of Co\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Srinath Sridhar",
+   "verdict": "pass",
+   "evidence": "http://srinathsridhar.com/ sha=cf1e6d37dc0ff406135946d79b6ad0230338ae66c83b464e777c51e7ea2d477d quote=\" Savage Assistant Professor Department of Computer Science, Brown University [email protected] · CIT 407, 115 Waterman Street, Providence, RI 02912 Updates Please see the\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Stanley B Zdonik",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/sbz/ sha=1eb320e8f39c77957cb94bfdde7e5bbea1d46041bb63b40f6f593a3d980a5104 quote=\"7657 Mailing Address: Box 1910, Computer Science Department Brown University Providence, RI 02912 USA Research Interests: Database Systems Alternative Database Architectu\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Stefanie Tellex",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/stellex/ sha=acc7ab480b466cb06b37c78b0095bac7cd01133643fc318c7175ca7d4e70559b quote=\"n assistant professor in the Computer Science Department at Brown University. The aim of my research program is to construct robots that seamlessly use natural language t\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Steven P Reiss",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/spr/ sha=6c525c16e6275889bafeda8bece72a214ec337e4a38199f4a0945f814764b81b quote=\"n P. Reiss I am a Professor Emeritus of Computer Science at Brown University. My area, broadly, is software engineering, but I specialize in making programming easier, mo\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Suresh Venkatasubramanian",
+   "verdict": "pass",
+   "evidence": "https://users.cs.utah.edu/~suresh/ sha=d519b5437e7104f50f7bb7a301c264985b17a07472530c76d93edef858d39092 quote=\"ng Community Consortium Council. As of July 1, 2021, I\" note=His own page (Utah-hosted but still live); the text says he is at Brown as of July 2021, so it names the post here.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Thomas Serre",
+   "verdict": "pass",
+   "evidence": "https://serre-lab.clps.brown.edu/person/thomas-serre/ sha=7e5dad0ad1b5ba5be57b690cb164ef391de448a08e035c417e6817cb962743c8 quote=\"A Brown University Research Group Research Publications People Resources News Lab Members Thomas Serre Principal Investigator Dr. Serre is a Professor in Cognitive Lingui\" note=Stored page of the person's own site / group they lead; it names the school or their post here; archived copy.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Thomas W Doeppner",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/twd/ sha=d96104cd5a6f00e033f7e2bcaa42426d80a6f08364a551dde6f36d27f127bba0 quote=\"rofessor (Research) Emeritus Department of Computer Science Brown University Providence, RI 02912-1910 Research: Things I\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Tim K Kraska",
+   "verdict": "pass",
+   "evidence": "https://cs.brown.edu/people/tkraska/ sha=3a6fa4639ee7a43604bf840adce03ed376e9b464080ac8b117e555827c7de3aa quote=\"im Kraska Assistant Professor, Computer Science Department, Brown University Home Research Students Teaching Publications Awards & Grants Short Bio After several wonderfu\" note=Archived copy of his own homepage naming his Assistant Professor post at Brown.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Tim Nelson",
+   "verdict": "pass",
+   "evidence": "https://tnelson.github.io/ sha=6db4d2e04b2acd3250fe8cfbf279b8e8cbcdbbc6c6f9a0b5574860407c7e559e quote=\"Tim Nelson Associate Teaching Professor Brown Computer Science Tim_Nelson@brown.edu · CIT 355 Publications Personal Blog I\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "William H. Warren",
+   "verdict": "pass",
+   "evidence": "https://sites.brown.edu/venlab/about/ sha=d3170042ee69debda87d5c88af409102212ccc0ddb21308c9eb3cb3855e4d337 quote=\"tion Lab Department of Cognitive & Psychological Sciences | Brown University About The VENLab is a research facility designed to investigate human visual control of locom\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Wilson Truccolo",
+   "verdict": "pass",
+   "evidence": "https://www.truccololab.com/about sha=4c5b05fe37f9a165320552d76342568475db6efb803a237d42bcb53b1b8c4801 quote=\"tment of Neuroscience & Carney Institute for Brain Science, Brown University ​ Google Scholar: Wilson Truccolo ​​ Research interests: ​ Theoretical Neuroscience Collectiv\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  },
+  {
+   "name": "Zhicheng Jiao",
+   "verdict": "pass",
+   "evidence": "https://sites.brown.edu/airadiology/people/ sha=ae35f3747f44d245fa11a69783cecc140ef9594c9ef497adb838145a2e6ed91d quote=\"Research Assistant 3 Medical Students 4 Graduate Students 5 Brown PLME students 6 Collaborators 7 Undergraduate Research Assistant 8 Alumni Faculty Jiao, Zhicheng Directo\" note=Stored page of the person's own site / group they lead; it names the school or their post here; no contradicting source read.",
+   "fixed": false,
+   "reviewed_by": "claude-s3-reviewer-ownership-1213",
+   "seed": "083d00c0981e",
+   "sample_hash": "79bfebf1700edcf3"
+  }
+ ],
+ "reviewed_at": "2026-12-14T04:04:39Z"
 }
