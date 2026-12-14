@@ -575,6 +575,32 @@ def test_live_refusal_is_shared_and_blocks_later_requests(tmp_path):
     assert sent == ['https://u.edu/faculty/a']
 
 
+def test_live_first_themed_path_denial_leaves_other_profiles_open(tmp_path):
+    from types import SimpleNamespace
+    path = tmp_path / 'denials.json'
+    body = (b'<html><head><title>Access denied | Faculty</title>'
+            b'<link href="/sites/default/files/logo.png"></head><body>'
+            + b'Campus navigation ' * 600 + b'</body></html>')
+    sent = []
+    def send(request, **kw):
+        sent.append(request.url)
+        return SimpleNamespace(status_code=403 if len(sent) == 1 else 200, content=body)
+    options = {'denied': lambda host: A.live_denials(path).get(host),
+               'record_denial': lambda host, status: A.remember_live_denial(host, status, path)}
+    refused = A.live_only_send(send, set(), SimpleNamespace(url='https://u.edu/faculty/obsolete'), **options)
+    assert refused.status_code == 403 and refused.content == body
+    assert not A.live_denials(path)
+    other = A.live_only_send(send, set(), SimpleNamespace(url='https://u.edu/faculty/current'), **options)
+    assert other.status_code == 200 and len(sent) == 2
+
+
+@pytest.mark.parametrize('status,body', [(403, b'<html>Request blocked by WAF</html>'),
+                                       (403, b'<title>Access Denied</title></head><body>Reference #12</body>'),
+                                       (429, b'<html>/sites/default/files/logo.png</html>' * 600)])
+def test_live_first_real_host_refusals_still_close_host(status, body):
+    assert A.live_host_refusal(status, body)
+
+
 def test_school_web_import_ignores_legacy_page_container(tmp_path):
     import sqlite3
     from types import SimpleNamespace

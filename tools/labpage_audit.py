@@ -960,9 +960,15 @@ def live_only_send(send, deferred, request, denied=None, record_denial=None, rec
     response = send(request, **kwargs)
     if record_redirect and getattr(response, 'status_code', None) in (301, 302, 303, 307, 308):
         record_redirect(request.url, response.status_code, response.headers.get('Location'))
-    if record_denial and getattr(response, 'status_code', None) in (403, 429):
+    if record_denial and live_host_refusal(getattr(response, 'status_code', None), getattr(response, 'content', b'')):
         record_denial(host, response.status_code)
     return response
+
+
+def live_host_refusal(status, body):
+    """A themed per-path access denial does not close the rest of a host."""
+    import school_web as SW
+    return status in (403, 429) and not SW.path_denial(status, body or b'')
 
 
 def remember_live_redirect(school, url, status, location):
@@ -1026,6 +1032,7 @@ class Kit:
             from lab_websites import capture_body_view
             lpcap._atlas_original_texts = lpcap.texts
             lpcap.texts = lambda content, ctype=None: lpcap._atlas_original_texts(capture_body_view(content), ctype)
+        self.path_denials = {}
         if os.environ.get('CS_ATLAS_LABPAGE_LIVE_ONLY') == '1':
             send = lpcap._sess.send
             lpcap._sess.send = lambda request, **kw: live_only_send(
@@ -1077,8 +1084,12 @@ class Kit:
                 if not os.path.exists(source):
                     continue
                 with sqlite3.connect(f'file:{source}?mode=ro', uri=True) as db:
-                    denied_rows = db.execute('SELECT url, final_url, status FROM captures WHERE capture_url IS NULL AND status IN (403,429)').fetchall()
-                for url, final, status in denied_rows:
+                    denied_rows = db.execute(f'SELECT {lpcap.COLS} FROM captures WHERE capture_url IS NULL AND status IN (403,429)').fetchall()
+                for saved in map(lpcap._row, denied_rows):
+                    url, final, status = saved['url'], saved.get('final_url'), saved['status']
+                    if not live_host_refusal(status, saved.get('content')):
+                        self.path_denials[url] = saved
+                        continue
                     host = urlsplit(final or url).hostname or ''
                     if host and not host.endswith('archive.org'):
                         remember_live_denial(host, status)
@@ -1105,6 +1116,8 @@ class Kit:
             if use == 'none':
                 return {'url': url, 'capture_url': None, 'status': None, 'error': 'off-limits-host', 'content': b''}
             if not original and os.environ.get('CS_ATLAS_LABPAGE_LIVE_ONLY') == '1':
+                if url in self.path_denials:
+                    return self.path_denials[url]  # retain the refused path, never retry it
                 refusal = live_denials().get(urlsplit(url).hostname or '')
                 if refusal and not lpcap.cached(school_, url):
                     return {'url': url, 'capture_url': None, 'status': None, 'http_status': refusal['status'],
@@ -1112,8 +1125,11 @@ class Kit:
 
             if use == 'wayback-only' and not lpcap.WAYBACK_RX.match(url) and 'web.archive.org/cdx/' not in url:
                 return {'url': url, 'capture_url': None, 'status': None, 'error': 'wayback-only-host', 'content': b''}
-            return fetch_capture(shared_captures, lpcap, school_, url,
-                                 lambda: ofetch(school_, url, **kw), kw)
+            result = fetch_capture(shared_captures, lpcap, school_, url,
+                                   lambda: ofetch(school_, url, **kw), kw)
+            if not original and result.get('status') == 403 and not live_host_refusal(403, result.get('content')):
+                self.path_denials[url] = result
+            return result
         lpcap.fetch = fetch
         pis = read(P.data('pis.json', school))  # autom's is-a-PI flag: every PI of the school, not only the 2026-10-22 input
         autom._all_pis[school] = list(dict.fromkeys(n for p_ in pis for n in [p_['pi']] + list(p_.get('names') or [])))
