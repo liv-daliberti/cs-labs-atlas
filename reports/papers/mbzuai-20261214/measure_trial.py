@@ -66,6 +66,8 @@ for row in doc['labs']:
         assert hashlib.sha256(visible.read_bytes()).hexdigest() == team['visible_sha256']
         assert names_person(dom.read_bytes(), row['pi'], aliases)[0]
         assert 'Mohamed bin Zayed University of Artificial Intelligence' in BeautifulSoup(dom.read_bytes(), 'html.parser').get_text(' ', strip=True)
+        row.pop('reason_type', None)  # the prior pending decision remains in source history
+        row.pop('pending_url', None)
         method = 'original HTTP/resource graph plus separately hashed actual public UI'
     else:
         assert names_person(body, row['pi'], aliases)[0], (row['pi'], 'named original owner')

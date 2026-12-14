@@ -65,7 +65,8 @@ with sqlite3.connect((packet / 'captures-mbzuai.sqlite').as_uri() + '?mode=ro', 
 doc = json.loads(P.data('lab-websites.json', 'mbzuai').read_text())
 row = next(r for r in doc['labs'] if r['pi'] == 'Mohammad Yaqub')
 row.setdefault('upstream_source_history', []).append({k: v for k, v in row.items() if k != 'upstream_source_history'})
-for field in ['retained_review', 'review_note', 'unverified_reason', 'rejected_url', 'access_evidence']:
+for field in ['retained_review', 'review_note', 'unverified_reason', 'rejected_url', 'access_evidence',
+              'reason_type', 'pending_url', 'people_page', 'pubs_page', 'alumni_page']:
     row.pop(field, None)
 proof = facts['official_source_link_proof']
 official = dict(source='school_profile_link', on=proof['url'], url=selected_url,
