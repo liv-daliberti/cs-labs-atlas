@@ -1,0 +1,27 @@
+import gzip,hashlib,json,os,sqlite3,zlib
+from pathlib import Path
+import school_web as W
+root=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author');out=Path(__file__).parent
+sha=lambda b:hashlib.sha256(b).hexdigest()
+norm=lambda t:' '.join(t.split())
+proposal=root/'two-new-method-qualified-native-proposals.json';assert sha(proposal.read_bytes())=='14db4c1f7ec09265300b82ae4e0bf06cd3ba70ca9129a0ab8171c4c73f0a3f80'
+d=json.loads(proposal.read_text());native_path=root/'frozen-R2-census-faculty.json';raw=native_path.read_bytes();ns=json.loads(raw)['faculty'];native={n['collection_person_id']:n for n in ns};assert sum(n['is_pi'] for n in ns)==149
+sources={};checks=[]
+def reopen(s):
+ key=s['url'],s['sha256']
+ if key in sources:return sources[key]
+ assert s['source_table']=='live';dbp=Path(s['source_database'])
+ with sqlite3.connect(dbp.resolve().as_uri()+'?mode=ro',uri=True) as db:
+  db.row_factory=sqlite3.Row;r=db.execute('SELECT * FROM live WHERE url=? AND sha256=?',(s['url'],s['sha256'])).fetchone()
+ assert r and r['status']==200 and r['raw_zlib'];raw=zlib.decompress(r['raw_zlib']);assert sha(raw)==s['sha256'];body=raw
+ while body.startswith(b'\x1f\x8b'):body=gzip.decompress(body)
+ text=W.flat(W.extract.blocks(body,'text/html',s['url']))
+ value=dict(url=s['url'],sha256=sha(raw),decoded_sha256=sha(body),source_database=str(dbp),source_table='live',status=r['status'],observed_at=r['fetched_at'],full_actual_text=text,text_sha256=sha(text.encode()),raw_reopened_rehashed=True)
+ sources[key]=value;return value
+for p in d['proposals']:
+ n=native[p['collection_person_id']];assert n==p['original_frozen_R2_native_object'];assert sha(json.dumps(n,ensure_ascii=False,sort_keys=True).encode())==p['original_frozen_R2_object_sha256'];assert not n['is_pi']
+ role=reopen(p['role_evidence']);comp=reopen(p['computing_evidence']);assert norm(p['role_evidence']['quote']) in norm(role['full_actual_text']);comp_literal=norm(p['computing_evidence']['quote']) in norm(comp['full_actual_text'])
+ for s in p['additional_source_locators']:reopen(s)
+ checks.append(dict(name=p['name'],CID=p['collection_person_id'],native_full_preimage_exact=True,native_full_preimage_sha256=p['original_frozen_R2_object_sha256'],literal_role_quote_verified=True,literal_computing_quote_verified=comp_literal))
+packet=dict(job=os.environ['SLURM_JOB_ID'],kind='Independent source reopening; manual eligibility judgments separate',proposal_path=str(proposal),proposal_sha256=sha(proposal.read_bytes()),native_guard=dict(path=str(native_path),sha256=sha(raw),native_count=len(ns),pi_count=149),checks=checks,sources=list(sources.values()),network_requests=0,no_scientific_input_mutations=True)
+(out/'independently-replayed-actual-sources.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('REPLAY',len(sources),'sources',len(checks),'native guards',flush=True)
