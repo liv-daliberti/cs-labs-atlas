@@ -1,0 +1,400 @@
+{
+ "commit": "1815e69bc50842d8cca7ecf03a0d2f08b9b0da90",
+ "job": "32881501",
+ "schools": {
+  "sfu": {
+   "exit": 0,
+   "overlay": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu",
+   "copied": [
+    {
+     "slot": "rows.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/listings/derived/rows.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/listings/derived/rows.json"
+    },
+    {
+     "slot": "census-faculty.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/census-faculty.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/census-faculty.json"
+    },
+    {
+     "slot": "census-report.md",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/report.md",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/report.md"
+    },
+    {
+     "slot": "collection.json.gz",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/collection.json.gz",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/collection.json.gz"
+    },
+    {
+     "slot": "listings.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/listings/derived/listings.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/listings/derived/listings.json"
+    },
+    {
+     "slot": "cs-related-candidates.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/cs-related-candidates.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/cs-related-candidates.json"
+    },
+    {
+     "slot": "units-done.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/units-done.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/units-done.json"
+    },
+    {
+     "slot": "hosts.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/derived/hosts.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/derived/hosts.json"
+    },
+    {
+     "slot": "school-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/raw/school-captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/raw/school-captures.sqlite"
+    },
+    {
+     "slot": "listings-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/author-overlay-32881275/school-data/sfu/listings/raw/captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/sfu/school-data/sfu/listings/raw/captures.sqlite"
+    }
+   ],
+   "gates": {
+    "0": {
+     "stage": 0,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "hosts": 6,
+     "snapshot_works": 87954
+    },
+    "1": {
+     "stage": 1,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "departments": 4,
+     "reviewed_gap_years": 5,
+     "roster_coverage": {
+      "CS": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      },
+      "ENSC": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      },
+      "SIAT": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      },
+      "STAT": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true,
+       "profile_evidence_halves": [
+        "2019H1: partial 3 of 57 adjacent-roster people",
+        "2024H1: partial 18 of 28 adjacent-roster people"
+       ]
+      }
+     },
+     "roster_years_open": 0,
+     "roster_years_partial": 0,
+     "profile_evidence_halves": [
+      "STAT 2019H1: partial 3 of 57 adjacent-roster people",
+      "STAT 2024H1: partial 18 of 28 adjacent-roster people"
+     ]
+    },
+    "2": {
+     "stage": 2,
+     "gate": "fail",
+     "open": 1,
+     "items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "candidates": 353,
+     "accepted": 129,
+     "excluded_unresolved": 185,
+     "census_alias": 39,
+     "excluded_unresolved_by_reason": {
+      "source_scope_or_PI_basis_unresolved": 24,
+      "exact_source_person_identity_or_appointment_unresolved": 161
+     },
+     "audit_sample": 50,
+     "audit_failed": 0,
+     "audit_seed": "abbd95233ba5",
+     "unresolved_roster_source_groups": 0,
+     "unresolved_roster_source_observations": 0
+    }
+   }
+  },
+  "buffalo": {
+   "exit": 0,
+   "overlay": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo",
+   "copied": [
+    {
+     "slot": "rows.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/listings/derived/rows.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/listings/derived/rows.json"
+    },
+    {
+     "slot": "census-faculty.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/census-faculty.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/census-faculty.json"
+    },
+    {
+     "slot": "census-report.md",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/report.md",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/report.md"
+    },
+    {
+     "slot": "collection.json.gz",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/collection.json.gz",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/collection.json.gz"
+    },
+    {
+     "slot": "listings.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/listings/derived/listings.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/listings/derived/listings.json"
+    },
+    {
+     "slot": "cs-related-candidates.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/cs-related-candidates.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/cs-related-candidates.json"
+    },
+    {
+     "slot": "units-done.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/units-done.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/units-done.json"
+    },
+    {
+     "slot": "hosts.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/derived/hosts.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/derived/hosts.json"
+    },
+    {
+     "slot": "school-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/raw/school-captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/raw/school-captures.sqlite"
+    },
+    {
+     "slot": "listings-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/author-overlay-32881029/school-data/buffalo/listings/raw/captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/buffalo/school-data/buffalo/listings/raw/captures.sqlite"
+    }
+   ],
+   "gates": {
+    "0": {
+     "stage": 0,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "hosts": 6,
+     "snapshot_works": 146337
+    },
+    "1": {
+     "stage": 1,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "departments": 2,
+     "reviewed_gap_years": 0,
+     "roster_coverage": {
+      "CSE": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      },
+      "EE": {
+       "partial_or_uncovered": [
+        "2016: nocapture: no archived 200 capture of the listing URL(s) in this half-year"
+       ],
+       "has_roster_source": true
+      }
+     },
+     "roster_years_open": 1,
+     "roster_years_partial": 0
+    },
+    "2": {
+     "stage": 2,
+     "gate": "fail",
+     "open": 1,
+     "items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "candidates": 249,
+     "excluded_unresolved": 186,
+     "accepted": 56,
+     "census_alias": 7,
+     "excluded_unresolved_by_reason": {
+      "computing_scope_or_qualified_PI_basis_unresolved": 22,
+      "exact_source_person_identity_appointment_or_scope_unresolved": 151,
+      "provider_identity_unresolved_physical_admission_separate": 13
+     },
+     "audit_sample": 50,
+     "audit_failed": 0,
+     "audit_seed": "fb0139c8000c",
+     "unresolved_roster_source_groups": 0,
+     "unresolved_roster_source_observations": 0
+    }
+   }
+  },
+  "polyu": {
+   "exit": 0,
+   "overlay": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu",
+   "copied": [
+    {
+     "slot": "rows.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/listings/derived/rows.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/listings/derived/rows.json"
+    },
+    {
+     "slot": "census-faculty.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/census-faculty.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/census-faculty.json"
+    },
+    {
+     "slot": "census-report.md",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/report.md",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/report.md"
+    },
+    {
+     "slot": "collection.json.gz",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/collection.json.gz",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/collection.json.gz"
+    },
+    {
+     "slot": "listings.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/listings/derived/listings.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/listings/derived/listings.json"
+    },
+    {
+     "slot": "cs-related-candidates.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/cs-related-candidates.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/cs-related-candidates.json"
+    },
+    {
+     "slot": "units-done.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/units-done.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/units-done.json"
+    },
+    {
+     "slot": "hosts.json",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/derived/hosts.json",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/derived/hosts.json"
+    },
+    {
+     "slot": "school-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/raw/school-captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/raw/school-captures.sqlite"
+    },
+    {
+     "slot": "listings-captures.sqlite",
+     "source": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/overlay/school-data/polyu/listings/raw/captures.sqlite",
+     "private": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/merged-preflight-32881501/polyu/school-data/polyu/listings/raw/captures.sqlite"
+    }
+   ],
+   "gates": {
+    "0": {
+     "stage": 0,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "hosts": 3,
+     "snapshot_works": 155647
+    },
+    "1": {
+     "stage": 1,
+     "gate": "pass",
+     "open": 0,
+     "items": [],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [],
+     "departments": 2,
+     "reviewed_gap_years": 0,
+     "roster_coverage": {
+      "COMP": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      },
+      "DSAI": {
+       "partial_or_uncovered": [],
+       "has_roster_source": true
+      }
+     },
+     "roster_years_open": 0,
+     "roster_years_partial": 0,
+     "unit_founding_years": {
+      "DSAI": 2024
+     },
+     "pre_founding_years_not_applicable": [
+      "DSAI 2016",
+      "DSAI 2017",
+      "DSAI 2018",
+      "DSAI 2019",
+      "DSAI 2020",
+      "DSAI 2021",
+      "DSAI 2022",
+      "DSAI 2023"
+     ]
+    },
+    "2": {
+     "stage": 2,
+     "gate": "fail",
+     "open": 1,
+     "items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "waiver": null,
+     "waived_items": [],
+     "unwaived_items": [
+      "excluded_unresolved audit: no independent reviewer recorded"
+     ],
+     "candidates": 1112,
+     "excluded_unresolved": 572,
+     "census_alias": 141,
+     "research_or_other_rank": 8,
+     "accepted": 266,
+     "too_few_school_works": 110,
+     "faculty_not_computing": 15,
+     "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 428,
+      "identity_collision": 35,
+      "scope_identity_unresolved": 2,
+      "nonladder_pi_basis_unresolved": 31,
+      "new_profile_scope_or_independent_responsibility_unresolved": 76
+     },
+     "audit_sample": 50,
+     "audit_failed": 0,
+     "audit_seed": "1e72272406bc",
+     "unresolved_roster_source_groups": 0,
+     "unresolved_roster_source_observations": 0
+    }
+   }
+  }
+ },
+ "canonical_mutations": false,
+ "negative_independent_review_not_completed_by_this_preflight": true
+}
