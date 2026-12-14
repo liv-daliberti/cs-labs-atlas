@@ -128,6 +128,7 @@ for row in ordered:
     by_pi[row['pi']].append(row)
 counts = collections.Counter(row['pi'] for row in native)
 alias = {}
+assert len({slug(p['pi']) for p in original}) == len(original), 'Distinct lab pages must not overwrite one another.'
 index = ['# MBZUAI: papers by lab', '',
          '2016–2026 source bibliographies and provisional native school links. Global bibliographies do not establish MBZUAI affiliation or appointment years. Metadata variants are retained and flagged; counts are citation records.', '',
          '| Original record | Canonical PI | Source citations | Provisional native links |', '| --- | --- | ---: | ---: |']
@@ -153,6 +154,9 @@ for frame in sorted(original, key=lambda p: p['pi'].casefold()):
         lines.append('Source attribution remains open; zero records here does not establish no papers.')
     (labs / (slug(frame['pi']) + '.md')).write_text('\n'.join(lines) + '\n')
 (target / 'all-labs.md').write_text('\n'.join(index) + '\n')
+assert {(r['pi'], w) for r in ordered for w in r['native_work_ids']} == {
+    (r['pi'], r.get('work') or r.get('oa')) for r in native
+}, 'Every provisional native PI-work pair must survive the citation export.'
 summary = dict(original_frames=len(original), canonical_pis=len(pis), citation_records=len(rows),
                frames_with_source_records=sum(bool(by_pi[alias.get(p['pi'], p['pi'])]) for p in original),
                provisional_native_links=len(native), provisional_native_labs=len(counts),
