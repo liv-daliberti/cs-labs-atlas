@@ -11,6 +11,9 @@ import atlas_paths as P
 out = Path(os.environ['CISPA_REPORT'])
 private = Path(os.environ['CISPA_PRIVATE_ROOT']).resolve()
 assert P.overlay_main() is None and P.CODE.resolve() != private
+baseline = json.loads((out / 'baseline.json').read_text())
+for name, record in baseline.items():
+    assert hashlib.sha256(P.data(name, 'cispa').read_bytes()).hexdigest() == record['sha256'], (name, 'canonical baseline changed; review before adopting')
 backup = out.parent / 'canonical-before-activation'
 assert not backup.exists(), 'Never overwrite the pre-activation backup.'
 backup.mkdir()
@@ -41,11 +44,14 @@ sources = json.loads(subprocess.check_output([str(P.PY), '-c', code], env=env, t
 adopted = {}
 for name in names:
     source = Path(sources[name])
+    if name == 'labpage-captures.sqlite' and not source.exists():
+        assert not P.data(name, 'cispa').exists(), 'An existing optional store must be conserved.'
+        continue
     assert source.resolve().is_relative_to(private), source
     destination = P.data_w(name, 'cispa')
     if name.endswith('.sqlite'):
         with sqlite3.connect(source.resolve().as_uri() + '?mode=ro', uri=True) as src, sqlite3.connect(destination) as dst:
-            if name in {'labpage-captures.sqlite', 'labpage-audit-captures.sqlite'}:
+            if name in {'labpage-captures.sqlite', 'labpage-audit-captures.sqlite'} and destination.stat().st_size:
                 prior = set(dst.execute('select url,sha256 from captures'))
                 assert prior <= set(src.execute('select url,sha256 from captures')), 'Original captures must be preserved.'
             src.backup(dst)

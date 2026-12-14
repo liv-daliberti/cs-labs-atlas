@@ -39,6 +39,34 @@ school package and are explicitly labeled as bibliography candidates.
   have source bindings. Its empty draw does not replace the separate full
   81-person identity review.
 
+The first website draw (seed `cispa-websites-20261214-r1`, hash
+`b82d99f24ba01e12`) recorded 48 passes and two failures. A talk heading and an
+institution affiliation caption had incorrectly changed two personal sites to
+lab sites. The entire affected 19-page class was reworked: source-qualified
+own site titles and explicit first-person group descriptions supply the
+classifier; the full captured heading inventory remains separate. The
+[failed draw](independent-review/websites-round1.json) and
+[whole-class source review](independent-review/website-kind-class-review.json)
+are retained.
+
+The repaired R2 website audit passed **50/50**, seed
+`cispa-websites-20261214-r2`, sample hash `c279e0c7d666fbf9`; its
+[independent approval](independent-review/websites-round2.json) covers all
+sampled source outcomes and verifies the entire affected 19-page class. The
+approved native audit has SHA256
+`db69345a186b001bf9cb97017877fdd0b6c507a1ff908f38212f322da3478ae2`.
+With that exact audit installed, the private Stage 2, Stage 3 and Stage 4 gates
+each pass with zero open findings. The canonical recipe checks these again
+after landing; the per-school canonical report records the actual result.
+
+The [independent 20-paper audit](independent-review/paper-round1.md) failed
+with **6.0 weighted errors** (limit 1): four confirmed publication-date errors
+and four doubtful precision/version cases. All 20 bylines, own CISPA
+affiliations and appointment witnesses passed. The failed population and
+sample remain frozen; `labpage-acceptance.json` explicitly holds the batch.
+Whole-class metadata corrections, a rebuilt population and a fresh independent
+sample are required before acceptance.
+
 ## Reproduction
 
 Run the committed recipes through `atlas submit --from-worktree`, after
@@ -55,7 +83,7 @@ manifest-pinned inputs, rebuilds census/homes/native papers and verifies all
 selected website originals and native schemas. Set `CISPA_REUSE_DBLP_IDS=1`
 and `CISPA_FETCH_AUTHOR_WORKS=0` to replay retained metadata without repeating
 provider queries. The full recovery used job `32882791`; the corrected
-coherent verification used job `32883704` and checked 16 native files with
+coherent verifications used jobs `32883704` and `32884179` and checked 16 native files with
 zero schema violations. Sixteen optional files from other stages were absent.
 
 `freeze_audits.py` preserves the exact final populations, seeded draws and
