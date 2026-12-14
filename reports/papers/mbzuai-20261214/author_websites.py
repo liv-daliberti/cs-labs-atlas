@@ -69,22 +69,33 @@ for fact in selected:
 # A real retained homepage replaces the standalone CV. The CV remains identity
 # and appointment evidence, including its explicit Tim/Timothy full-name bridge.
 name = 'Timothy Baldwin'
-source = next(s for s in all_facts[name]['sources'] if s['url'].rstrip('/') == 'https://eltimster.github.io/www' and s['sha256'].startswith('1168e54a'))
+supplement = packet.parent / 'tim-home-supplement/source-facts.json'
+assert hashlib.sha256(supplement.read_bytes()).hexdigest() == '4c842af42388ce255e89cc2ac976ebad7e254f2be1784c72cbb6d6169cc20ce7'
+tim = json.loads(supplement.read_text())['rows'][0]
+assert tim['pi'] == name
+source = next(s for s in tim['sources'] if s['url'] == 'https://eltimster.github.io/www/')
 text = source_text(source)
 assert 'MBZUAI' in text and 'Tim Baldwin' in text
+assert tim['homepage_own_roster']['actual_named_own_members']
+assert W.site_kind(source['url'], ' | '.join(tim['qualified_own_heading_parts']), W.school_domains('mbzuai'), W.dept_hosts('mbzuai'), lists_members=True) == 'lab_site'
+kind_review = dict(sha256=source['sha256'], reviewer='codex-mbzuai-1214',
+                   note='Source-qualified own named staff/student roster; lists members: True; group heading: Tim Baldwin | Staff | Students',
+                   source_facts_sha256=hashlib.sha256(supplement.read_bytes()).hexdigest(),
+                   name_bridge=tim['name_bridge'])
 row = rows[name]
 archive_active(row)
 for field in ['people_page', 'pubs_page', 'alumni_page', 'reviewed_kind', 'access_evidence']:
     row.pop(field, None)
-row.update(url=source['url'], sha256=source['sha256'], kind='pi_homepage', coverage='website', status='found',
-           reason_code='pi_homepage_only_no_lab_site', reason='Captured actual named scholarly homepage; separate linked CV supplies the full-name bridge.',
+row.update(url=source['url'], sha256=source['sha256'], kind='lab_site', coverage='website', status='found',
+           reason_code='lab_site', reason='Captured named scholarly homepage with actual own staff/student roster; reciprocal linked CV supplies the full-name bridge.',
+           reviewed_kind=kind_review,
            evidence=dict(url=source.get('capture_url') or source['url'], sha256=source['sha256'], quote='Tim Baldwin'),
            papers_page_status='pending_review', students_page_status='pending_review', found_via='web_search_reviewed',
            checks=[dict(source='web_search_reviewed', url=source['url'], at=source['fetched_at'], result='primary_owned_page_read',
                         sha256=source['sha256'], name_quote='Tim Baldwin', tie_quote='MBZUAI', reviewer='codex-mbzuai-1214')])
 reviews.append(dict(person=name, url=source['url'], sha256=source['sha256'], decision='website_found',
                     reviewer='codex-mbzuai-1214', reviewed_on='2026-12-14', name_quote='Tim Baldwin', tie_quote='MBZUAI',
-                    kind_review=dict(sha256=source['sha256'], reviewer='codex-mbzuai-1214', note='Own scholarly homepage; group heading: Tim Baldwin')))
+                    kind_review=kind_review))
 
 # The selected Hang page describes its MBZUAI role as prior and its current
 # Wuhan role. This is a page-selection scope, never an inferred departure date.
