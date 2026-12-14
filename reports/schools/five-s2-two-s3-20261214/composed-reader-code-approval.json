@@ -1,0 +1,44 @@
+{
+  "schema": "independent-composed-reader-code-review/v1",
+  "reviewer": "codex-five-s2-two-s3-20261214",
+  "author": "codex-next-hcs-stage2-20261214",
+  "reviewed_at_utc": "2026-12-14T15:58:17.445545+00:00",
+  "commit": "aaa51cc0cbdaf24642e4335f1d1fe37827cef5e1",
+  "artifact_sha256": {
+    "tests/fixtures/tudarmstadt-qualified-professorship/academic-unit.html": "7958c07b81055ae058061c90f841751b65556b240d335810e6e4829b7e5d970a",
+    "tests/fixtures/tudarmstadt-qualified-professorship/named-profile.html": "8d1052c101718d190e7c5aa2ed4d7336c0eb7853545824e48dc700a34a6b9582",
+    "tests/fixtures/tudarmstadt-qualified-professorship/witness.json": "9de4c8509f8253aa36b8e9b33c9939bec9a43578cb4f8a5f7fcfe0143fe64b6b",
+    "tests/test_cityu_profile_format.py": "9c4df87a27b104850e7f953045ed358193aae49dd27c27cdde80dbb8feaaedd1",
+    "tests/test_qualified_professorships.py": "d9cf1b5cd0d9e18ff84853e3729590320cf990eabce052729a727a2593bddc53",
+    "tests/test_role_observations.py": "de965caee7909b1fece89481132831de59dfa61bada0328715fb5ed49d85d731",
+    "tests/test_source_identity_groups.py": "9d2f94378dce21ae5ca4fce270e80bfdacd3fb61c1e1831b6f9cb68cf2d238a8",
+    "tests/test_structured_role_observations.py": "323d1acfed1ef91608e798b40b52d801c3ab14757c34da86a6003c6bdc07ebab",
+    "tests/test_teaching_role_observations.py": "33a107c852f0d4fa2b07c8be50d1cd6d9b7fd23f1f1b371351551c023babaade",
+    "tools/cs_related_school.py": "752e4a174593d85b46eb12f50de0f33da1557922f56537a100167f7c7e0e4cb1",
+    "tools/profile_evidence.py": "80cee157034d29e6cd45b1b129adfd4beea881f832e241d9a997df75bedd9fe7",
+    "tools/profile_formats.py": "85e761cc72a4faa5c76c792d464a48b7f347d0b95f344e0b0d48e3512f42fb18",
+    "tools/qualified_professorships.py": "140be29844ad9a7ff608a78cf44de0454920205657b98167386a6fe48f9f2d1d",
+    "tools/role_observations.py": "bcee7e07b57559b9ad959b830ff3123f9e7a5d70c4c927a45f0e7b16756f95e9",
+    "tools/source_identity_groups.py": "73cc4e3731cf94a1572089c6af83b8cd2ff6ed451a79ee18ff218221ea716407",
+    "tools/structured_role_observations.py": "6fc5776778252e3a430526ce90a55bd0240346c77073928685e21636fa001482",
+    "tools/teaching_role_observations.py": "f12104c07e472d457cfb4180b7f10a90ce40a38996191ad82a6efd13e54ff3da"
+  },
+  "verdict": "approved_for_serialized_integration",
+  "basis": [
+    "Independently read the complete production diff: hand_evidence exact raw receipt/byte hash bindings; qualified nonladder role and separately matched own-group witness; structured public self-entered same-ORCID employment object; explicit null-department institution-only context; teaching responsibility point preserving rank other and no appointment interval.",
+    "Role dates retain stated month/day/year precision, reject invalid dates and clipped dotted/slash forms, keep source-local end/supervision points separate from employment bounds. Calendar validation remains native.",
+    "CityU family-first casing is format-specific opt-in, printed name is preserved and linked exact plan profile/roster identity remains separate. Lecturer title not promoted.",
+    "Single residual observation group was independently checked against actual original HTTP200 d2536dc09... own S.Xu honorary table cell, no href, unchanged explicit qualified title and 2016capture; accept evidence-container representation only, without person/name continuation or PI/bibliographic inference. Immutable exact observation/partition/person-pointer/export guards and school-wide seeded exclusion audit remain required."
+  ],
+  "validation": {
+    "job": "32900387",
+    "pinned_commit": "aaa51cc0cbdaf24642e4335f1d1fe37827cef5e1",
+    "focused_passed": 635,
+    "skipped": 2,
+    "lint": "passed"
+  },
+  "limits": [
+    "Code and exact singleton-source-case approval only. It does not approve school decisions, aftermaps, audit verdicts, canonical activation or native scientific outputs.",
+    "All school/source hashes, positive source approvals, final full negative repair and independent fixed audits must separately pass. Missing bibliography IDs alone cannot justify a Stage2 exclusion."
+  ]
+}
