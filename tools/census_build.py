@@ -546,6 +546,12 @@ def main(key):
     review = {r['name']: r for r in read(P.data('cs-related-review.json', key), {}).get('decisions', [])} \
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
+    project_leaders = [e for e in basis_ev.values() if e.get('kind') == 'academic_project_leadership']
+    if project_leaders:
+        if any(e.get('stage2_review') is not True for e in project_leaders):
+            raise ValueError('academic_project_leadership requires a source-checked stage-2 review')
+        import cs_related_school
+        cs_related_school.reviewed_pi_basis(key)
     if any(e.get('kind') == 'independent_project_pi' for e in basis_ev.values()):
         import cs_related_school
         if any(e.get('stage2_review') is not True for e in basis_ev.values() if e.get('kind') == 'independent_project_pi'):
@@ -645,6 +651,9 @@ def main(key):
             why_not = 'pending CS-related review (department coverage affiliated)' if not dec else f"CS-related review: {dec.get('decision')}"
         if basis is None and name in basis_ev:
             e = basis_ev[name]; basis = {k: e[k] for k in ('kind', 'url', 'sha256', 'quote', 'observed', 'role', 'home_unit') if k in e}
+            if e.get('kind') == 'academic_project_leadership':
+                basis.update({k: e[k] for k in ('academic_project_leadership', 'dated_role_observation',
+                                               'source_role_observation_point')})
             if e.get('kind') == 'independent_project_pi':
                 basis.update({k: e[k] for k in ('project_identifier', 'source_asserted_grant_period', 'appointment_overlap_supported_years')})
         if (corrections.get(name) or {}).get('pi_basis'):

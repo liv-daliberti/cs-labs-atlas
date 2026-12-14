@@ -1397,6 +1397,10 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         if e.get('research_group_leadership') is not None:
             from research_group_leadership import validate as research_group_leadership
             leadership = research_group_leadership(key, e, c)
+        project_leadership = None
+        if e.get('academic_project_leadership') is not None:
+            from academic_project_leadership import validate as academic_project_leadership
+            project_leadership = academic_project_leadership(key, e, c)
         teaching_point = None
         if e.get('teaching_role_observation') is not None:
             from teaching_role_observations import validate as teaching_role_observation
@@ -1434,6 +1438,9 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'dated_role_observation': role_point} if role_point else {}),
                                                                    **({'structured_role_observation': structured_point} if structured_point else {}),
                                                                    **({'research_group_leadership': leadership} if leadership else {}),
+                                                                   **({'academic_project_leadership': project_leadership} if project_leadership else {}),
+                                                                   **({k: e[k] for k in ('physical_page', 'pdf_x_bounds_points', 'pdf_y_bounds_points')}
+                                                                      if project_leadership else {}),
                                                                    **({'teaching_role_observation': teaching_point} if teaching_point else {}),
                                                                    **({'qualified_academic_professorship': qualified} if qualified else {})))
     return out
@@ -1497,14 +1504,16 @@ def current_project_basis(key, entry):
 
 
 def reviewed_pi_basis(key):
-    """Source-checked own-group/advising reviews; preserve the original appointment rank."""
+    """Source-checked research responsibility; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
-               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi') and e.get('stage2_review') is True]
+               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi', 'academic_project_leadership') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
                         or e.get('appointment_rank') == 'other' and e.get('kind') == 'own_group'
-                        and (e.get('qualified_academic_professorship') or e.get('research_group_leadership'))):
+                        and (e.get('qualified_academic_professorship') or e.get('research_group_leadership'))
+                        or e.get('appointment_rank') == 'other' and e.get('kind') == 'academic_project_leadership'
+                        and e.get('academic_project_leadership')):
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
@@ -1551,7 +1560,12 @@ def _group_role_match(faculty, basis):
                  and faculty['research_group_leadership'] == basis.get('research_group_leadership')
                  and bool(faculty.get('structured_role_observation'))
                  and all(faculty.get(k) == basis.get(k) for k in (
-                     'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))))
+                     'structured_role_observation', 'url', 'sha256', 'json_pointer', 'quote', 'observed'))
+                 or basis.get('kind') == 'academic_project_leadership'
+                 and bool(faculty.get('academic_project_leadership'))
+                 and all(faculty.get(k) == basis.get(k) for k in ('academic_project_leadership',
+                     'dated_role_observation', 'physical_page', 'pdf_x_bounds_points', 'pdf_y_bounds_points',
+                     'url', 'sha256', 'quote', 'observed'))))
 
 
 def candidate_identity(candidate):
@@ -1903,12 +1917,16 @@ def review(key):
             pi_fac = [f for f in pi_fac if all(f.get(k) == role_point.get(k) for k in ('url', 'sha256', 'quote', 'observed'))]
         using_group = not lad and bool(pi_fac)
         basis_label = 'reviewed own-group/advising evidence' if using_group else 'professor rank'
+        if using_group and group_basis['kind'] == 'academic_project_leadership':
+            basis_label = 'reviewed joint academic-project leadership'
         if using_group:
             comp['pi_basis_review'] = {k: group_basis[k] for k in ('kind', 'url', 'sha256', 'quote', 'unit', 'appointment_rank')}
             if group_basis['kind'] == 'independent_project_pi':
                 comp['pi_basis_review'].update(independent_project_basis(key, group_basis))
             elif group_basis['kind'] == 'current_project_pi':
                 comp['pi_basis_review'].update(current_project_basis(key, group_basis))
+            elif group_basis['kind'] == 'academic_project_leadership':
+                comp['pi_basis_review']['academic_project_leadership'] = group_basis['academic_project_leadership']
         sh = None
         if SH and pi_fac:
             x = census.get(c['name']) or {}
@@ -1998,6 +2016,8 @@ def review(key):
                                                        role=basis_role,
                                                        **(independent_project_basis(key, basis) if using_group and basis['kind'] == 'independent_project_pi' else {}),
                                                        **(current_project_basis(key, basis) if using_group and basis['kind'] == 'current_project_pi' else {}),
+                                                       **({'academic_project_leadership': basis['academic_project_leadership']}
+                                                          if using_group and basis['kind'] == 'academic_project_leadership' else {}),
                                                        **dated_source_fields(basis),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),
