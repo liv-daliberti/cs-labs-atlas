@@ -11,9 +11,9 @@
  },
  "units_searched": [],
  "counts": {
-  "accepted": 127,
-  "excluded_unresolved": 187,
-  "census_alias": 37
+  "accepted": 129,
+  "excluded_unresolved": 185,
+  "census_alias": 39
  },
  "decisions": [
   {
@@ -97231,7 +97231,7 @@
    "aliases": [],
    "source": "dblp_affiliation",
    "decision": "census_alias",
-   "reason": "Actual personally named SFU Professor/GraduateStudentSupervisor source proves this physical computing PI. Three distinct personally owned title/year/byline originals locally identify this exact namespace facet; preserve one source-only physical person and no global namespace binding.",
+   "reason": "Actual personally named SFU Professor/GraduateStudentSupervisor source proves this physical computing PI. Two exact title/year/byline originals in the personally owned selected bibliography locally identify this exact namespace facet; preserve one source-only physical person and no global namespace binding.",
    "cs_basis": {
     "dblp": [
      "https://dblp.org/pid/126/5607"
@@ -97349,57 +97349,6 @@
     },
     "exact_nontrivial_title_matches": [
      {
-      "title": "Modeling and Stability Analysis of Inverter-Based Microgrid Under Harmonic Conditions.",
-      "year": 2020,
-      "key": "journals/tsg/PengSLLGS20",
-      "work_id": null,
-      "doi": null,
-      "original_authorship": null,
-      "original_page": null,
-      "original_record_sha256": "7a43481d6c7c779ede67cc146f8b9d70afc2c3643e19e3a88f6ad2a8463bd84c",
-      "exact_original_namespace_edge": {
-       "key": "journals/tsg/PengSLLGS20",
-       "year": 2020,
-       "exact_original_author_position": 5,
-       "exact_original_author_XML": "<author>Zheng John Shen</author>",
-       "literal_namespace": "Zheng John Shen",
-       "namespace_header_source_id": "https://dblp.org/pid/126/5607",
-       "original_record_sha256": "7a43481d6c7c779ede67cc146f8b9d70afc2c3643e19e3a88f6ad2a8463bd84c"
-      },
-      "original_authors": [
-       {
-        "position": 0,
-        "text": "Yelun Peng",
-        "original_author_XML": "<author orcid=\"0000-0002-7011-8587\">Yelun Peng</author>"
-       },
-       {
-        "position": 1,
-        "text": "Zhikang Shuai",
-        "original_author_XML": "<author orcid=\"0000-0002-1409-2722\">Zhikang Shuai</author>"
-       },
-       {
-        "position": 2,
-        "text": "Xuan Liu 0003",
-        "original_author_XML": "<author orcid=\"0000-0003-2565-5292\">Xuan Liu 0003</author>"
-       },
-       {
-        "position": 3,
-        "text": "Zuyi Li",
-        "original_author_XML": "<author orcid=\"0000-0002-7172-487X\">Zuyi Li</author>"
-       },
-       {
-        "position": 4,
-        "text": "Josep M. Guerrero",
-        "original_author_XML": "<author orcid=\"0000-0001-5236-4592\">Josep M. Guerrero</author>"
-       },
-       {
-        "position": 5,
-        "text": "Zheng John Shen",
-        "original_author_XML": "<author>Zheng John Shen</author>"
-       }
-      ]
-     },
-     {
       "title": "Waveform Difference Feature-Based Protection Scheme for Islanded Microgrids.",
       "year": 2021,
       "key": "journals/tsg/HeSCHFS21",
@@ -97497,7 +97446,61 @@
       ]
      }
     ],
-    "no_global_provider_binding": true
+    "no_global_provider_binding": true,
+    "other_title_hit_with_year_discrepancy_retained": [
+     {
+      "title": "Modeling and Stability Analysis of Inverter-Based Microgrid Under Harmonic Conditions.",
+      "year": 2020,
+      "key": "journals/tsg/PengSLLGS20",
+      "work_id": null,
+      "doi": null,
+      "original_authorship": null,
+      "original_page": null,
+      "original_record_sha256": "7a43481d6c7c779ede67cc146f8b9d70afc2c3643e19e3a88f6ad2a8463bd84c",
+      "exact_original_namespace_edge": {
+       "key": "journals/tsg/PengSLLGS20",
+       "year": 2020,
+       "exact_original_author_position": 5,
+       "exact_original_author_XML": "<author>Zheng John Shen</author>",
+       "literal_namespace": "Zheng John Shen",
+       "namespace_header_source_id": "https://dblp.org/pid/126/5607",
+       "original_record_sha256": "7a43481d6c7c779ede67cc146f8b9d70afc2c3643e19e3a88f6ad2a8463bd84c"
+      },
+      "original_authors": [
+       {
+        "position": 0,
+        "text": "Yelun Peng",
+        "original_author_XML": "<author orcid=\"0000-0002-7011-8587\">Yelun Peng</author>"
+       },
+       {
+        "position": 1,
+        "text": "Zhikang Shuai",
+        "original_author_XML": "<author orcid=\"0000-0002-1409-2722\">Zhikang Shuai</author>"
+       },
+       {
+        "position": 2,
+        "text": "Xuan Liu 0003",
+        "original_author_XML": "<author orcid=\"0000-0003-2565-5292\">Xuan Liu 0003</author>"
+       },
+       {
+        "position": 3,
+        "text": "Zuyi Li",
+        "original_author_XML": "<author orcid=\"0000-0002-7172-487X\">Zuyi Li</author>"
+       },
+       {
+        "position": 4,
+        "text": "Josep M. Guerrero",
+        "original_author_XML": "<author orcid=\"0000-0001-5236-4592\">Josep M. Guerrero</author>"
+       },
+       {
+        "position": 5,
+        "text": "Zheng John Shen",
+        "original_author_XML": "<author>Zheng John Shen</author>"
+       }
+      ]
+     }
+    ],
+    "year_alignment_note": "Only the two2021originals supply exact title/year/byline bridges. The ModelingAndStabilityAnalysis title is DBLP2020 but selected-list2021 and is retained as a title hit, not exact-year identity proof."
    },
    "whole180_R3_source_review": {
     "prior_failed_class": 180,
@@ -97666,7 +97669,7 @@
      }
     ],
     "new_native_literal_followups_retained": true,
-    "judgment": "Actual personally named SFU Professor/GraduateStudentSupervisor source proves this physical computing PI. Three distinct personally owned title/year/byline originals locally identify this exact namespace facet; preserve one source-only physical person and no global namespace binding.",
+    "judgment": "Actual personally named SFU Professor/GraduateStudentSupervisor source proves this physical computing PI. Two exact title/year/byline originals in the personally owned selected bibliography locally identify this exact namespace facet; preserve one source-only physical person and no global namespace binding.",
     "scope_rule": "Computing research OBJECT or METHOD qualifies; no algorithm novelty or student-count threshold.",
     "old_signed_R2_review_immutable": "sfu-r3/pre-repair-R2-excluded-unresolved-audit.json"
    }
@@ -115567,21 +115570,19 @@
    "coverage_status": "needs_followup",
    "student_count": null,
    "publication_coverage": null,
-   "decision": "excluded_unresolved",
-   "reason": "Current Emerita qualified role; independent computing research responsibility not proved by policy/translation scope alone.",
-   "reason_code": "source_scope_or_PI_basis_unresolved",
-   "pi_status": "unresolved",
-   "no_absence_or_zero_roster_claim": true,
-   "converted_on": "2026-12-13",
-   "sources_tried": [
-    {
-     "url": "https://www.sfu.ca/odsi/people/affiliatedresearchers.html",
-     "sha256": "8736f5806ceaa364665825729fda54e8828f3a4eb6fdcb7e014c61b176d09a1a",
-     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author/sealed-primary-originals.sqlite",
-     "source_table": "live",
-     "literal_context": "Tania Bubela, professor and dean, Health Sciences. Areas: Knowledge translation in health, impacts of innovation, commons theory."
-    }
-   ]
+   "decision": "census_alias",
+   "census_name": "Tania Bubela",
+   "collection_person_id": "sfu_fac_tania-bubela",
+   "reason": "Literal individual full-name source form reconciles to the separately source-admitted physical PI. No provider namespace binding, new physical object, current role inference from stale directory, or home-unit/lab inference is made.",
+   "identity_review": {
+    "kind": "local_primary_directory_physical_name",
+    "no_global_provider_binding": true,
+    "limits": "Local source record only; Jack sourceform has same personally owned /jack-chen.html path, Kay sourceform is full given/surname with native middle initial retained."
+   },
+   "cs_basis": {
+    "dblp": [],
+    "no_global_provider_anchor_adoption": true
+   }
   },
   {
    "name": "Felix Breden",
@@ -115714,21 +115715,19 @@
    "coverage_status": "needs_followup",
    "student_count": null,
    "publication_coverage": null,
-   "decision": "excluded_unresolved",
-   "reason": "Actual2024 ordinary SFU kinesiology Professor role and owned-lab bioinformatics student research are positive leads; individual research ownership and source-specific PI scope attribution need precise reconciliation before physical admission. No claim of faculty absence.",
-   "reason_code": "source_scope_or_PI_basis_unresolved",
-   "pi_status": "unresolved",
-   "no_absence_or_zero_roster_claim": true,
-   "converted_on": "2026-12-13",
-   "sources_tried": [
-    {
-     "url": "https://www.sfu.ca/odsi/people/affiliatedresearchers.html",
-     "sha256": "8736f5806ceaa364665825729fda54e8828f3a4eb6fdcb7e014c61b176d09a1a",
-     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author/sealed-primary-originals.sqlite",
-     "source_table": "live",
-     "literal_context": "Angela Brooks-Wilson, professor, Biomedical Physiology and Kinesiology at SFU and distinguished scientist at the Genome Sciences Centre at BC Cancer. Areas: Identification of genetic variants that predispose to disease, or that affect resistance to disease."
-    }
-   ]
+   "decision": "census_alias",
+   "census_name": "Angela Brooks-Wilson",
+   "collection_person_id": "sfu_fac_angela-brooks-wilson",
+   "reason": "Literal individual full-name source form reconciles to the separately source-admitted physical PI. No provider namespace binding, new physical object, current role inference from stale directory, or home-unit/lab inference is made.",
+   "identity_review": {
+    "kind": "local_primary_directory_physical_name",
+    "no_global_provider_binding": true,
+    "limits": "Local source record only; Jack sourceform has same personally owned /jack-chen.html path, Kay sourceform is full given/surname with native middle initial retained."
+   },
+   "cs_basis": {
+    "dblp": [],
+    "no_global_provider_anchor_adoption": true
+   }
   },
   {
    "name": "Zabrina Brumme",
@@ -117701,6 +117700,199 @@
      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/remaining-odsi-primary-leads/bounded-originals.sqlite",
      "source_table": "live"
     }
+   },
+   "reviewed_by": "codex-stage2-five-20261212",
+   "reviewed_on": "2026-12-13",
+   "identity_review": {
+    "kind": "source_only_physical_person",
+    "no_new_global_bibliographic_anchor": true,
+    "provider_identity_remains_separate": true
+   },
+   "coverage_status": "needs_followup",
+   "student_count": null,
+   "publication_coverage": null
+  },
+  {
+   "name": "Tania Bubela",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "source_id": "source-record:822bf46ab40f15fb6a214c4d90305775094a0bb713fe94fb8e606a2d4413407b",
+   "source_record": {
+    "name": "Tania Bubela",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "FHS",
+    "source_url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+    "source_sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc"
+   },
+   "decision": "accepted",
+   "reason": "Actual ordinary faculty role or explicitly qualified independently responsible research role, with personally attributed computing research OBJECT or METHOD; source-only physical person and no provider identity adoption.",
+   "faculty_evidence": [
+    {
+     "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+     "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+     "quote": "From 2017-2024, she was Professor and Dean of the Faculty of Health Sciences, Simon Fraser University.",
+     "observed": "2026-12-13T18:07:59",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+     "source_table": "live",
+     "source_role_observation_point": "2017",
+     "historical_appointment": {
+      "start": "2017",
+      "end": "2017",
+      "start_quote": "2017",
+      "end_quote": "2017"
+     },
+     "name": "Tania Bubela",
+     "unit": "FHS",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "role": "Professor and Dean (historical2017 source point)",
+     "reviewed_by": "codex-stage2-five-20261212",
+     "reviewed_on": "2026-12-13"
+    }
+   ],
+   "years_listed": [
+    2017
+   ],
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "evidence": [
+     {
+      "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+      "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+      "quote": "My research group has developed a range of novel bibliometric and scientometric methods to address policy questions. We use these in combination with more traditional methods such as surveys, key informant interviews, social network analysis, and statistical modelling.",
+      "observed": "2026-12-13T18:07:59",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+      "source_table": "live",
+      "additional_computing_object": {
+       "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+       "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+       "quote": "Use of commons theory to analyze the institutional development and governance of bioresource and data repositories for biomedical research: This research also addresses access and benefit sharing and research partnerships between developed and developing countries.",
+       "observed": "2026-12-13T18:07:59",
+       "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+       "source_table": "live"
+      }
+     }
+    ],
+    "object_method_review": {
+     "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+     "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+     "quote": "My research group has developed a range of novel bibliometric and scientometric methods to address policy questions. We use these in combination with more traditional methods such as surveys, key informant interviews, social network analysis, and statistical modelling.",
+     "observed": "2026-12-13T18:07:59",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+     "source_table": "live",
+     "additional_computing_object": {
+      "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+      "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+      "quote": "Use of commons theory to analyze the institutional development and governance of bioresource and data repositories for biomedical research: This research also addresses access and benefit sharing and research partnerships between developed and developing countries.",
+      "observed": "2026-12-13T18:07:59",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+      "source_table": "live"
+     }
+    }
+   },
+   "computing_method_evidence": {
+    "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+    "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+    "quote": "My research group has developed a range of novel bibliometric and scientometric methods to address policy questions. We use these in combination with more traditional methods such as surveys, key informant interviews, social network analysis, and statistical modelling.",
+    "observed": "2026-12-13T18:07:59",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+    "source_table": "live",
+    "additional_computing_object": {
+     "url": "https://www.sfu.ca/fhs/about/people/profiles/tania-bubela.html",
+     "sha256": "f52724487f33fdc563a3a542894d703b4957314462417b9ea17ec1316df66afc",
+     "quote": "Use of commons theory to analyze the institutional development and governance of bioresource and data repositories for biomedical research: This research also addresses access and benefit sharing and research partnerships between developed and developing countries.",
+     "observed": "2026-12-13T18:07:59",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/sfu-r3-source-global-proposals/actual-navigation-followups/bounded-originals.sqlite",
+     "source_table": "live"
+    }
+   },
+   "reviewed_by": "codex-stage2-five-20261212",
+   "reviewed_on": "2026-12-13",
+   "identity_review": {
+    "kind": "source_only_physical_person",
+    "no_new_global_bibliographic_anchor": true,
+    "provider_identity_remains_separate": true
+   },
+   "coverage_status": "needs_followup",
+   "student_count": null,
+   "publication_coverage": null
+  },
+  {
+   "name": "Angela Brooks-Wilson",
+   "aliases": [],
+   "source": "official_profile_ladder",
+   "source_id": "source-record:1b18e52a8b33e628c1c58811f5deaa5d087aaa65562360e4842f38595dc63a79",
+   "source_record": {
+    "name": "Angela Brooks-Wilson",
+    "aliases": [],
+    "source": "official_profile_ladder",
+    "unit": "BPK",
+    "source_url": "https://www.sfu.ca/president/statements/board-reports/2024/president-s-report---september-board-meeting.html",
+    "source_sha256": "7b6e66bd582c3e59becf962b59f5b3911ddc1c52d145e320bbf0e05ff71cc5ce"
+   },
+   "decision": "accepted",
+   "reason": "Actual ordinary faculty role or explicitly qualified independently responsible research role, with personally attributed computing research OBJECT or METHOD; source-only physical person and no provider identity adoption.",
+   "faculty_evidence": [
+    {
+     "url": "https://www.sfu.ca/president/statements/board-reports/2024/president-s-report---september-board-meeting.html",
+     "sha256": "7b6e66bd582c3e59becf962b59f5b3911ddc1c52d145e320bbf0e05ff71cc5ce",
+     "quote": "October 15, 2024 This report contains general updates and a summary of the topics discussed at open session of the September 26 Board meeting. Items discussed at this meeting represent matters of importance at the highest level of the institution, and these reports will help provide context and clarity around the progression of major projects and decisions. You can read Board Chair Paula Martin’s report from the meeting here, and you can view my submitted Open Board Report here. My favourite thing about September is the hearing the buzz and chatter of students returning to our campuses. I am looking forward to another exciting year at SFU! I took time over the summer to reflect on my hopes for the year ahead. These continue to be challenging times in both the world and the post-secondary sector and we need to think carefully about where we want to invest our efforts as we enter the 2024/25 academic year. Early in the term, I released a statement to the university community about the role of universities in polarized times. In these challenging times, I believe universities need to be a place for open dialogue and difficult conversations. I also believe that academic freedom is a cornerstone of our university, and it is important that we protect and defend it at SFU while also fulfilling our legal obligations to the B.C. University Act. Given important dialogue that has taken place over the past year regarding the role of universities, I have come to the conclusion that presidential statements must be used in a very considered way, which is why we have decided that senior leaders will no longer take public positions on topics unrelated to the business of the university. I want to be clear that this does not reflect a change in SFU’s strategy or values. Our values are clearly outlined in What’s Next, and include both academic freedom and critical thinking, and equity and belonging. We have made it clear that these values are not mutually exclusive—in fact, quite the opposite. They support and hold each other up. We will continue to live by those values and advance critical equity work at SFU while creating space for open and respectful dialogue on our campuses. The School of Medicine continues to be a priority as we build a strong team and make progress towards accreditation. Government relations (GR) is another area of focus, especially in light of upcoming provincial and federal elections. We are in the process of developing a comprehensive GR strategy that advocates for SFU and the post-secondary sector at all levels of government. And finally, as with all universities in Canada, budget challenges are an area of concern. Restrictions from the federal government continue to have a chilling effect on enrollment and on the perception of Canada as a welcoming place for international students. Provost and vice-president academic Dilson Rassier and I are receiving regular updates on the budget to ensure that we are making decisions with the latest available data. There is a lot of work ahead of us—but it is good, thoughtful, important work. I look forward to collaborating with the Board and our communities as we make steady progress towards bringing our vision, values and priorities to life. Administrative updates Leadership renewal Martin Pochurko, Vice-President Finance and Administration (VPFA), has announced his decision to retire from SFU, effective February 7, 2025. We are grateful to Martin for his dedicated service to the university, including nine years as VPFA. A search for his replacement is underway, led by our partners at PFM Executive Search, and we intend to fill the role prior to Martin’s departure to ensure a careful transition. The Search Committee has been formed and has convened several times to date. We have also completed a community consultation and will share an amended position description soon. We were excited to announce the founding dean of the School of Medicine in July. Dr. David Price will fully move into the dean role in January 2025 and will continue to help guide the establishment of the School as acting dean through the fall. We are also excited to share that Gohar Ashoughian has been appointed as the Dean of Libraries and University Librarian for a five-year term beginning November 15, 2024. Unfortunately, the search committee for the Dean, Beedie School of Business search was unable to recommend a candidate. Dr. Carolyn Egri has agreed to stay on as dean pro tem while efforts recommence to recruit a dean for the longer term. In addition, there are several senior leadership searches launching this fall. Dr. Rummana Khan Hemani, Vice Provost & Associate Vice-President, Students, has confirmed that she will retire in the spring and we have launched a search for her replacement. A search will begin shortly for the Dean, Faculty of Environment with Dr. Naomi Krogman’s term coming to an end in June 2025. We will also be proceeding with the search for an Associate Vice President, Learning & Teaching, with Dr. Paul Kingsbury providing pro tem leadership to the unit in the short term. Dr. Carman Neustadter’s term as Dean, Faculty of Communication, Art and Technology, will come to an end in summer 2025; planning is underway to launch the renewal process in the coming months. Enrollments As noted in the June 2024 Board report, the Senate-approved enrollment plan for 2024/25 is for co-op and non-co-op undergraduate domestic PFTEs enrolment to be 18,335. This would be 5% above the Ministry-funded program FTE of 17,464, which includes 175 new tech seats for 2024/25. The Senate-approved international FTE target (excluding co-op) for 2024/25 is 4,000, which equates to 19% of all undergraduate FTEs (relative to our long-range target of 25%). The preliminary registration data for new domestic students intending to start in fall 2024, as well as actual data for the summer 2024 semester, indicates that we are on track to meet the domestic target. However, as signaled in our June 2024 report, we face significant challenges to achieving the 2024/25 targets for international students and now expect a significant shortfall. In summer 2024, 300 new domestic undergraduate students registered, 8.7% above the Senate target of 276. However, only 175 new international undergraduate students registered, 15.9% below the Senate target of 208. The net result was a shortfall relative to budget in summer tuition revenue of approximately $4.6M. Graduate enrollments in summer 2024 were also slightly down. The latest undergraduate enrollment data for fall indicates a continuation of this pattern. As of one week before the fall term, total AFTEs (including co-op) are 10,174.2, a decrease of 0.3% compared to the same point in the registration period last year. Funded AFTEs are 8,634.9, an increase of 2.3% from last year. Unfunded AFTEs—which include international students—are 1,539.3, a decrease of 12.7% from last year. International student permit cap There are now indications that universities across the country are confronting a structural negative shift in international undergraduate enrollment prospects. On September 18, the federal government announced a further 10% reduction of international student permits over the next two years. It was also announced that the international student cap is now inclusive of graduate and doctoral students. Provincial allocations related to the cap are still being determined, but we do know that 12% of permits will be reserved for master’s and doctoral students. Other changes include restrictions to post-graduation work permits and spousal work permits. Also, international students who are transferring between designated learning institutions from within Canada will need to apply for a new study permit and will be included in the cap. SFU and Universities Canada have been actively advocating against any further changes to the permit program, and we were disappointed to hear this news. I was in Ottawa with Dugan O’Neil, vice-president research and international, when this change was announced. We were there to meet with federal representatives and advocate for SFU and the post-secondary sector. Overall, it was a highly successful trip. Over the course of three days, we had 26 meetings with a range of Members of Parliament, political staff, and senior bureaucrats from several federal offices, agencies and Ministries. The topic of the cap came up at several of these meetings. It was clear to me that these changes are here to stay through 2026 and we must be very strategic in how we advocate as a university sector on this file. Through RUCBC and Universities Canada, we will be working with universities across the province and country on a coordinated approach in the months ahead. I continue to believe that the cap itself—the actual number of permits allocated to SFU—is not our only issue when it comes to international enrolment. We are struggling more with a growing perception that Canada is now no longer open or welcoming to international students, which is simply not the case. We will continue to advocate with government at all levels to share the impact that SFU is having and the importance of post-secondary education and research in Canada. We are also continuing to invest in initiatives to increase international student recruitment, enrollment and retention. These steps include hiring to support admissions processing, in-country representatives and staffing support for IRCC’s manual changes, recruitment trips, contracting IDP Connect as a foundational tactic for lead collection, virtual campus tours and funding and resources to support building markets and providing appropriate promotional assets. The anticipated impacts of the investments in international recruitment may not be realized for a few years as it will take time for initiatives to mature in the new markets SFU is pursuing, although these responses are already leaving us better off than most other post-secondary institutions in B.C. Labour relations Earlier this year, the BC Labour Relations Board approved an application from the SFU Faculty Association to transfer 25 APSA members into SFUFA. The university and SFUFA are in the process of collective bargaining for these new members and hope to have an agreement by the end of September. Research assistant bargaining with the TSSU is slated to begin in September, with Geoff Tierney working as our lead negotiator. Bargaining protocols have been finalized with TSSU. SFU and TSSU are also waiting decision from the BC Labour Relations Board around whether or not graduate student research assistants (whose duties are considered scholarship) should be considered employees of the university and members of TSSU. We anticipate receiving the decision in October. APSA Basic Agreement Mediation took place in April 2024. Both the Board and APSA approved recommendations made by the mediator and, following ratification from APSA membership, the new agreement is now in place. Advancing strategic priorities There is work occurring across the university to advance the What’s Next strategic priorities, with key examples included below. At this Board meeting, Dilson also presented on our progress so far in developing the Academic Plan and how it will work with What’s Next to support the academic mission and our strategic priorities. Uphold Truth and Reconciliation On September 30, SFU observed the National Day for Truth and Reconciliation, also known as Orange Shirt Day. Events and educational initiatives were held across the university in support of the day, including our annual partnership with Skookum Surrey and the Surrey Urban Indigenous Leadership Committee to host an Orange Shirt Day event in Surrey. The Indigenous Welcoming Procedure Working Group has devoted considerable time to considering the feedback and language we use to describe the procedure, as well as the language the procedure will use to communicate with applicants and those tasked with upholding it. This attention to language comes from a deep sensitivity to the complex dynamics of identity, emotion, history, truth and knowledge that considerations of Indigenous identities can bring forth. If the procedure is to be a welcoming one, we need to strive to get the language and tone to a culturally appropriate place. The Working Group (WG) is Indigenous-led, enabling the process of bringing this procedure forward to employ a more nuanced and human-centered approach. As a part of that practice, the WG is in the final stages of drafting the procedure, which should be completed in the fall/winter of 2024. In addition, the WG has been working with a business analyst to help with change management on the IT side. This implementation work is well underway and we will continue to update the Board and community as the process continues. The First Peoples Gathering House is tentatively scheduled to complete construction by March/April of 2025. A working group has been struck by the Indigenous Council Office and Office for Aboriginal Peoples to develop an operations plan and budget (governance), usage policies and guidelines and booking guidelines. The Indigenous naming process for Burnaby campus and Indigenous spaces is well underway. One of the Nations has provided draft names for consideration and discussion by the group and other Host Nations. The goal is to receive consensus around the names from the Host Nation experts. We are also working with Facilities to ensure that signage planning is underway. Once this is complete, the next phase of this work is to engage on the SFU Vancouver campus. Engage in Global Challenges From November 7 to 9, 2024, SFU is hosting the Royal Society of Canada’s Celebration of Excellence & Engagement, an opportunity to celebrate achievements, discuss global challenges and welcome distinguished scholars to Vancouver. As part of the three-day event, SFU is excited to host a symposium on community-centred climate innovation: a community first approach to developing and implementing mitigation and adaptation technologies, policies and strategies, and a strategic research priority for SFU. We are proud that SFU English professor Leith Davis, marine biologist Nicholas Dulvy and chemical biologist David Vocadlo have been named Fellows of the Royal Society of Canada—Canada’s highest academic honour—for their contributions to their fields. Congratulations also to Dean of Science and kinesiology professor Angela Brooks-Wilson for being elected as a Fellow of the Canadian Academy of Health Sciences (CAHS), one of the highest honours for Canadian health scholars.",
+     "observed": "2026-12-13T22:58:05",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/remaining-odsi-primary-leads/bounded-originals.sqlite",
+     "source_table": "live",
+     "source_role_observation_point": "2024-10-15",
+     "historical_appointment": {
+      "start": "2024-10-15",
+      "end": "2024-10-15",
+      "start_quote": "October 15, 2024",
+      "end_quote": "October 15, 2024"
+     },
+     "name": "Angela Brooks-Wilson",
+     "unit": "BPK",
+     "ladder": true,
+     "appointment_rank": "ladder",
+     "role": "Professor",
+     "reviewed_by": "codex-stage2-five-20261212",
+     "reviewed_on": "2026-12-13"
+    }
+   ],
+   "years_listed": [
+    2024
+   ],
+   "cs_basis": {
+    "dblp": [],
+    "dblp_window": 0,
+    "evidence": [
+     {
+      "url": "https://www.sfu.ca/bpk/news/bpk-insider.html",
+      "sha256": "778f8bf87c9a64d479d86a88ccef5fbfbfc77af23794d840fefc609f3196ee1b",
+      "quote": "Here at SFU, I work on disease-gene detection in lymphoid cancer families at Brooks-Wilsons lab. What I love about my research it that I work across two disciplines - (1) genetics and (2) bioinformatics approaches to understand the disease. What you do My Ph.D. work aims to identify susceptibility genes in families affected with lymphoid cancers (begins in the immune cells), including lymphoma, leukemia, and myeloma, using next generation sequencing methods. The rationale of my work comes from the fact that lymphoid cases in a family often develop different subtypes of lymphoid cancer rather than developing precisely the same disease. I analyse germline exome sequenced data generated from these families. Here, I am developing a novel method that can prioritize variants and genes by combining large and small lymphoid cancer families as pre-existing methods fail to gain insights from small families.",
+      "observed": "2026-12-13T22:58:08",
+      "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/remaining-odsi-primary-leads/bounded-originals.sqlite",
+      "source_table": "live",
+      "scope": "Personally located Brooks-Wilson research-laboratory programme uses bioinformatics and computational variant/gene prioritization; the quoted individual algorithm development is the named doctoral researcher’s, not invented authorship by the PI."
+     }
+    ],
+    "object_method_review": {
+     "url": "https://www.sfu.ca/bpk/news/bpk-insider.html",
+     "sha256": "778f8bf87c9a64d479d86a88ccef5fbfbfc77af23794d840fefc609f3196ee1b",
+     "quote": "Here at SFU, I work on disease-gene detection in lymphoid cancer families at Brooks-Wilsons lab. What I love about my research it that I work across two disciplines - (1) genetics and (2) bioinformatics approaches to understand the disease. What you do My Ph.D. work aims to identify susceptibility genes in families affected with lymphoid cancers (begins in the immune cells), including lymphoma, leukemia, and myeloma, using next generation sequencing methods. The rationale of my work comes from the fact that lymphoid cases in a family often develop different subtypes of lymphoid cancer rather than developing precisely the same disease. I analyse germline exome sequenced data generated from these families. Here, I am developing a novel method that can prioritize variants and genes by combining large and small lymphoid cancer families as pre-existing methods fail to gain insights from small families.",
+     "observed": "2026-12-13T22:58:08",
+     "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/remaining-odsi-primary-leads/bounded-originals.sqlite",
+     "source_table": "live",
+     "scope": "Personally located Brooks-Wilson research-laboratory programme uses bioinformatics and computational variant/gene prioritization; the quoted individual algorithm development is the named doctoral researcher’s, not invented authorship by the PI."
+    }
+   },
+   "computing_method_evidence": {
+    "url": "https://www.sfu.ca/bpk/news/bpk-insider.html",
+    "sha256": "778f8bf87c9a64d479d86a88ccef5fbfbfc77af23794d840fefc609f3196ee1b",
+    "quote": "Here at SFU, I work on disease-gene detection in lymphoid cancer families at Brooks-Wilsons lab. What I love about my research it that I work across two disciplines - (1) genetics and (2) bioinformatics approaches to understand the disease. What you do My Ph.D. work aims to identify susceptibility genes in families affected with lymphoid cancers (begins in the immune cells), including lymphoma, leukemia, and myeloma, using next generation sequencing methods. The rationale of my work comes from the fact that lymphoid cases in a family often develop different subtypes of lymphoid cancer rather than developing precisely the same disease. I analyse germline exome sequenced data generated from these families. Here, I am developing a novel method that can prioritize variants and genes by combining large and small lymphoid cancer families as pre-existing methods fail to gain insights from small families.",
+    "observed": "2026-12-13T22:58:08",
+    "source_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-author/remaining-odsi-primary-leads/bounded-originals.sqlite",
+    "source_table": "live",
+    "scope": "Personally located Brooks-Wilson research-laboratory programme uses bioinformatics and computational variant/gene prioritization; the quoted individual algorithm development is the named doctoral researcher’s, not invented authorship by the PI."
    },
    "reviewed_by": "codex-stage2-five-20261212",
    "reviewed_on": "2026-12-13",
