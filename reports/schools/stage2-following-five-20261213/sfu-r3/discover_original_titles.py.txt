@@ -1,0 +1,30 @@
+import json,gzip,os,re,unicodedata,hashlib,html
+from pathlib import Path
+base=Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-author');out=Path(__file__).parent;repo=Path(os.environ['TASK_REPO']);facts=json.loads(gzip.decompress((out.parents[1]/'sfu-whole196-facts/whole196-literal-personal-contexts.json.gz').read_bytes()));iv=json.loads(gzip.decompress((base/'whole-source-original-inventory.json.gz').read_bytes()));pub=json.loads(gzip.decompress((base/'whole-provider-publication-originals.json.gz').read_bytes()));review=json.loads((repo/'hierarchy/sfu/reviewed/cs-related-review.json').read_text());indices={d['source_author_baseline_index']for d in review['decisions']if d['decision']=='excluded_unresolved'and 'source_author_baseline_index'in d}
+norm=lambda t:re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().casefold())
+records={}
+for key,r in pub['original_publication_records'].items():
+ xml=r['original_XML'];assert hashlib.sha256(xml.encode()).hexdigest()==r['original_record_sha256']
+ # Exact DBLP fragments retain named entities declared by the dump DTD.
+ # Decode discovery text without a network DTD or changing original XML.
+ text=lambda x:html.unescape(re.sub(r'<[^>]+>','',x))
+ title=re.search(r'<title\b[^>]*>(.*?)</title>',xml,re.S)
+ authors=[dict(position=i,text=text(m.group(2)),original_author_XML=m.group(0))for i,m in enumerate(re.finditer(r'<author\b([^>]*)>(.*?)</author>',xml,re.S))]
+ records[key]=dict(r,title=text(title.group(1))if title else'',original_authors=authors)
+sources=[(s,norm(s['full_personal_main_text']))for s in facts['sources']if len(s['full_personal_main_text'])<150000];results=[];joined=0
+for c in facts['cases']:
+ if c['original_context_index']not in indices:continue
+ sid=c['original_selector_source_id']
+ if not sid:continue
+ if c['original_selector_source']=='openalex_rule':rs=iv['exact_selected_original_authorships'].get(sid,[])
+ else:
+  rs=[]
+  for edge in pub['exact_namespace_publications'].get(sid,[]):
+   r=records[edge['key']];assert edge['original_record_sha256']==r['original_record_sha256'];rs.append(dict(r,exact_original_namespace_edge=edge));joined+=1
+ titles=[(norm(r['title']),r)for r in rs if len(norm(r.get('title','')))>35 and len(r.get('title','').split())>=5]
+ for s,nt in sources:
+  hits=[r for title,r in titles if title in nt]
+  if len({norm(r['title'])for r in hits})<2:continue
+  results.append(dict(index=c['original_context_index'],name=c['original_selector_name'],source_id=sid,source_url=s['url'],source_sha256=s['sha256'],literal_primary_heading=s.get('literal_first_main_H1'),literal_primary_document_title=s.get('literal_document_title'),full_personal_main_text_prefix=s['full_personal_main_text'][:1000],matches=[{k:r.get(k)for k in ['title','year','key','work_id','doi','original_authorship','original_page','original_record_sha256','exact_original_namespace_edge','original_authors']}for r in hits],fact_only_no_identity_eligibility_or_provider_decision=True))
+result=dict(scope='Factual title joins only, never identity/eligibility; joins namespace EDGES to hash-verified FULL PUBLICATION ORIGINALS before reading titles. No coauthor/mixed-group ownership inference.',job=os.environ['SLURM_JOB_ID'],full_publication_XML_rehashed=len(records),namespace_edges_joined_to_full_records=joined,source_count=len(sources),results=results)
+(out/'whole180-correct-full-original-title-intersections.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('FACTUAL_SOURCE_TITLE_JOIN',len(records),joined,len(results),flush=True)

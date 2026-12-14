@@ -1,0 +1,133 @@
+import collections,copy,gzip,hashlib,json,os,re,sqlite3,subprocess,zlib
+from pathlib import Path
+import atlas_paths as P,excluded_audit as E,school_web as W
+out=Path(__file__).parent;repo=Path(os.environ['TASK_REPO']);ep=repo/'reports/schools/stage2-following-five-20261213/sfu-r3';reports=ep.parent
+rd=lambda p:json.loads(gzip.decompress(Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(Path(p).read_text())
+put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');norm=lambda t:' '.join(t.split());owner='codex-stage2-five-20261212';day='2026-12-13'
+review=rd(ep/'pre-repair-R2-cs-related-review.json');hand=rd(ep/'pre-repair-R2-cs-related-hand.json');adds=rd(ep/'pre-repair-R2-census-additions.json');over=rd(ep/'pre-repair-R2-census-overrides-school.json');pie=rd(ep/'pre-repair-R2-pi-basis-evidence.json');native=rd(out/'frozen-R2-census-faculty.json');native=native['faculty']if isinstance(native,dict)else native;nb={n['name']:n for n in native};newc=[];used={};source_index={}
+facts=rd(out.parents[1]/'sfu-whole196-facts/whole196-literal-personal-contexts.json.gz');proof=rd(out.parents[1]/'sfu-r2-negative-independent/three-failures-full-original-source-proofs.json.gz');bank=rd(out.parents[1]/'sfu-r3-source-global-proposals/rehashed-source-global-primary-bank.json.gz')
+def index(s):
+ if not s.get('url')or not s.get('sha256'):return
+ db=s.get('source_database')or s.get('raw_source_database');table=s.get('source_table')or s.get('raw_source_table')
+ if db and table:source_index[s['url'],s['sha256']]={**s,'source_database':db,'source_table':table}
+for s in facts['sources']+proof['primary_originals']+bank['sources']:index(s)
+for folder in ['remaining-native-literal-followups','remaining-native-actual-children','remaining-odsi-primary-leads']:
+ for s in rd(out/folder/'bounded-primary-receipts.json'):index(s)
+def actual(e):
+ s=source_index[e['url'],e['sha256']];db=s['source_database'];table=s['source_table'];col='url'if table=='live'else'capture_url'
+ with sqlite3.connect(Path(db).resolve().as_uri()+'?mode=ro',uri=True)as c:r=c.execute('select raw_zlib from '+table+' where '+col+'=? and sha256=?',(e['url'],e['sha256'])).fetchone()
+ assert r,(e['url'],e['sha256']);body=zlib.decompress(r[0]);assert hashlib.sha256(body).hexdigest()==e['sha256'];used[e['url'],e['sha256']]={k:s[k]for k in ['url','sha256','source_database','source_table']}
+ if body.startswith(b'%PDF-'):text=subprocess.run(['pdftotext','-raw','-','-'],input=body,capture_output=True,check=True).stdout.decode('utf-8','replace')
+ else:text=W.flat(W.extract.blocks(body,'text/html',e['url']))
+ return norm(text),s
+
+def evidence(s,quote):
+ t,s=actual(s);q=norm(quote);q=q if q in t else re.sub(r'\s+([,;:.])',r'\1',q);assert q in t,(s['url'],q[:100]);return dict(url=s['url'],sha256=s['sha256'],quote=q,observed=s.get('observed')or s.get('observed_at')or day,source_database=s['source_database'],source_table=s['source_table'])
+def excerpt(s,start,end=None):
+ t,_=actual(s);i=t.index(start);j=t.index(end,i)+len(end)if end else i+len(start);return evidence(s,t[i:j])
+def point(e,p,datequote=None):
+ e.update(source_role_observation_point=p)
+ if datequote:e['historical_appointment']=dict(start=p,end=p,start_quote=datequote,end_quote=datequote)
+ return e
+
+def period(e):
+ p=e['source_role_observation_point'];return dict(id='source_verified_appointment_point_'+p,start=p,end=p,datePrecision={4:'year',7:'month',10:'day'}[len(p)],evidence=[copy.deepcopy(e)],reviewed_by=owner,reviewed_on=day,note='One actual source-supported role point; no continuous employment inferred.')
+def add_hand(name,unit,e,rank,role,p):
+ h={**copy.deepcopy(e),'name':name,'unit':unit,'ladder':rank=='ladder','appointment_rank':rank,'role':role,'source_role_observation_point':p,'reviewed_by':owner,'reviewed_on':day};hand.append(h);return h
+
+def admit(name,unit,role,p,e,m,rank='ladder',approved_basis=None,aliases=None):
+ assert name not in nb and name not in {a['name']for a in adds},name
+ e=copy.deepcopy(e);m=copy.deepcopy(m);actual(e);actual(m);h=add_hand(name,unit,e,rank,role,p)
+ cid='sfu_fac_'+re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-');assert cid not in{a['collection_person_id']for a in adds}
+ basis=copy.deepcopy(approved_basis)if approved_basis else dict(kind='ladder_faculty',**{k:e[k]for k in ['url','sha256','quote','observed']},role=role)
+ basis.update(source_role_observation_point=p,computing_method_evidence=m)
+ candidate=dict(name=name,aliases=aliases or[],source='official_profile_ladder',unit=unit,source_url=e['url'],source_sha256=e['sha256']);newc.append(candidate);sid=E.source_selector(candidate);assert sid
+ a=dict(name=name,aliases=aliases or[],collection_person_id=cid,profile_url=e['url'],dblp=[],openalex=[],orcid=[],rank=rank,title_as_listed=role,departments=[unit],years_listed=[int(p[:4])],sources=[{**copy.deepcopy(e),'kind':('historical_appointment:'if e.get('historical_appointment')else'unit_listing:')+unit}],is_pi=True,pi_basis=basis,cs_related=dict(computing_method_evidence=m,physical_source_only=True,no_global_bibliography_anchor=True),lab_units=[],coverage_status='needs_followup',student_count=None,publication_coverage=None,reviewed_by=owner,added='whole180_R3_primary_source_repair_20261213')
+ adds.append(a);over.setdefault(name,{})['periods']=[period(h)]
+ if rank!='ladder':pie.append({**h,'pi':name,'kind':'own_group','stage2_review':True,'independent_source_review':'independent-sfu-r3-qualified-positive','independent_responsibility':basis['quote']})
+ d=dict(name=name,aliases=aliases or[],source=candidate['source'],source_id=sid,source_record=candidate,decision='accepted',reason='Actual ordinary faculty role or explicitly qualified independently responsible research role, with personally attributed computing research OBJECT or METHOD; source-only physical person and no provider identity adoption.',faculty_evidence=[h],years_listed=[int(p[:4])],cs_basis=dict(dblp=[],dblp_window=0,evidence=[m],object_method_review=m),computing_method_evidence=m,reviewed_by=owner,reviewed_on=day,identity_review=dict(kind='source_only_physical_person',no_new_global_bibliographic_anchor=True,provider_identity_remains_separate=True),coverage_status='needs_followup',student_count=None,publication_coverage=None)
+ return d
+
+# Exactly the independently approved three native fields; no native identity,
+# rank, role-period, department or relation changes are authorized.
+approvals=rd(reports/'independent-sfu-r2-negative/two-native-corrections-independently-approved-unapplied.json')['results']+rd(reports/'independent-sfu-r3-qualified-positive/x-joan-hu-native-correction-independently-approved-unapplied.json')['results']+rd(reports/'independent-sfu-r3-native-positive/two-native-positive-approvals.json')['reviews'];ap={r['name']:r for r in approvals};assert len(ap)==5
+method_by={}
+for name,r in ap.items():
+ b=copy.deepcopy(r['approved_exact_native_field_values']['pi_basis']);pre=r.get('frozen_native_full_preimage')or r.get('frozen_R2_native_full_preimage')or r.get('original_frozen_R2_native_object');assert nb[name]==pre and not pre['is_pi'];unit=pre['departments'][0];p=b.get('source_role_observation_point')or {'X. Joan Hu':'2024-02-23','Teresa Cheung':'2019'}.get(name,day)
+ # The signed native basis is preserved exactly. The separately checked hand
+ # role uses literal normalized source text, retaining original qualification.
+ if name=='Teresa Cheung':
+  s=source_index[b['url'],b['sha256']];t,_=actual(s);e=excerpt(s,'Associate Director: Teresa Cheung','Imaging Operation at SFU Surrey,');e['observed']='2019';rank='adjunct'
+  ms=next(s for s in proof['primary_originals']if'/teresa-cheung.html'in s['url']);t,_=actual(ms);i=t.lower().index('beamform');m=evidence(ms,t[max(0,i-180):i+700])
+ elif name=='Himchan Jeong':
+  e=evidence(b,b['quote']);rank='ladder';ms=next(s for s in proof['primary_originals']if'CCV-Himchan'in s['url']);t,_=actual(ms);i=t.lower().index('algorithm');m=evidence(ms,t[max(0,i-180):i+700])
+ elif name=='X. Joan Hu':
+  e=evidence(b,b['quote']);rank='ladder';ms=next(s for s in source_index.values()if s['url']=='http://www.sfu.ca/~joanh/cv2024.pdf');t,_=actual(ms);i=t.index('Software Development');m=evidence(ms,t[i:i+650])
+ else:
+  rank='adjunct'if name=='Pierre Lane'else'ladder';be=b.get('role_evidence')or b;e=evidence(be,be['quote']);m=copy.deepcopy(b['computing_method_evidence']);actual(m)
+ h=add_hand(name,unit,e,rank,b['role'],p);over.setdefault(name,{}).update(pi_basis=b,independent_source_review=dict(report='independent-sfu-r3-native-positive'if name in ['Pierre Lane','Gabriela Aceves-Sepulveda']else'independent-sfu-r2-negative'if name in ['Teresa Cheung','Himchan Jeong']else'independent-sfu-r3-qualified-positive',approved_fields_only=['is_pi','pi_basis','not_pi_reason']))
+ if rank!='ladder':pie.append({**h,'pi':name,'kind':'own_group','stage2_review':True,'independent_source_review':over[name]['independent_source_review'],'independent_responsibility':b['quote'],'historical_qualified_role_limit':'Native/current qualifications retained; source AssistantProfessor shorthand is not an ordinary-rank upgrade.'})
+ method_by[name]=(h,m)
+
+proposal=rd(reports/'sfu-r3-source-global-proposals/unapplied-source-global-physical-proposals.json');newdec=[]
+for p in proposal['ordinary_physical_proposals']+proposal['qualified_own_group_proposals_requiring_fresh_independent_positive_review']:
+ name=p['name'];e=evidence(p['role_evidence'],p['role_evidence']['quote']);pt=p['source_role_observation_point'];rank=p['pi_basis_proposal']['appointment_rank'];basis=None
+ if name in ['Fiona Brinkman','William Hsiao']:
+  datequote={'Fiona Brinkman':'July 10, 2025','William Hsiao':'September 2020'}[name];point(e,pt,datequote)
+ if rank!='ladder':
+  rr=next(r for r in rd(reports/'independent-sfu-r3-qualified-positive/two-qualified-proposals-and-borwein-independently-reviewed.json')['results']if r['name']==name);assert rr['verdict']=='pass';basis=rr['approved_pi_basis']
+ m=evidence(p['computing_object_or_method_evidence'],p['computing_object_or_method_evidence']['quote']);newdec.append(admit(name,p['proposed_home_unit'],p['title_as_listed'],pt,e,m,rank,basis))
+# Entire ODSI frontier is reconciled below, not sampled for positive names.
+s=next(s for s in source_index.values()if'nadine-provencal.html'in s['url']);e=excerpt(s,'Dr. Provencal joined','laboratory.');point(e,'2017-03','March 2017');m=excerpt(s,'Research in the lab combines multi-omic','statistics and clinical research.');newdec.append(admit('Nadine Provençal','FHS','Assistant Professor','2017-03',e,m))
+s=next(s for s in source_index.values()if'2019-news/sfu-global-collaboration'in s['url']);t,_=actual(s);a=t.index('December 05, 2019');end=t.index('global scientific community.',a)+len('global scientific community.');e=point(evidence(s,t[a:end]),'2019-12-05','December 05, 2019');m=excerpt(s,'By early 2018, Linington','filter the data from a wide array of different perspectives.');newdec.append(admit('Roger Linington','CHEM','Associate Professor','2019-12-05',e,m))
+s=next(s for s in source_index.values()if'2024-news/move-along-moose'in s['url']);t,_=actual(s);a=t.index('October 25, 2024');end=t.index('who led the research.',a)+len('who led the research.');e=point(evidence(s,t[a:end]),'2024-10-25','October 25, 2024');ms=next(s for s in source_index.values()if'Thomas_etal_MEE_13.pdf'in s['url']);t,_=actual(ms);i=t.index('PASTIS');m=evidence(ms,t[max(0,i-200):i+1400]);m['individual_byline_evidence']=evidence(ms,t[:min(1600,len(t))]);newdec.append(admit('Arne Mooers','BIO','Professor','2024-10-25',e,m))
+s=next(s for s in source_index.values()if'zjshen.html'in s['url']);e=evidence(s,'John Zheng Shen Director, Professor, Graduate Student Supervisor Mechatronic Systems Engineering');m=evidence(s,'Research Interests Power electronics Power semiconductor devices and ICs Fault protection in microgrids Renewable and alternative energy systems Intelligent systems');newdec.append(admit('John Zheng Shen','MSE','Professor',day,e,m))
+
+# Rework the full prior180 class with the original metadata/own-source evidence.
+# Full XML is joined before title matching; coauthor/mixed-lab hits never bind.
+titlepack=rd(out/'whole180-correct-full-original-title-intersections.json');titles=collections.defaultdict(list)
+for r in titlepack['results']:titles[r['index']].append(r)
+foreign={107:'Own source is LMU Professor; former SFU appointment does not establish an in-window2016–2026 ordinary/independent SFU role.',118:'Own source identifies Facebook Research Scientist, not an independently established SFU faculty role.',134:'Own source identifies UIUC Professor and earlier SFU history outside the2016–2026 window.',146:'Own source explicitly identifies HP Labs Researcher and SFU PhD education; original publications do not turn doctoral research into faculty responsibility.',149:'Own source identifies SFU student/postdoctoral research; independently responsible SFU faculty role is unproved.',151:'Own source identifies Shenzhen AssociateProfessor and prior SFU student history; preserve both rather than infer SFU faculty.',184:'Own source identifies Stanford postdoctoral research; no source-proved in-window SFU faculty role.',186:'Own source identifies Vienna Professor; no actual retained ordinary/independent SFU role point in2016–2026 is established.',190:'Own source identifies USTC Professor; earlier SFU work does not supply an in-window SFU faculty role.'}
+coauthors={101:'Lei Zhang',112:'Lei Zhang/Wei Gong',115:'Angel Chang',122:'Jiguo Cao',130:'Wei Gong',172:'Carman Neustaedter',232:'Bing Lu',253:'Andrew Blaber',254:'Teresa Cheung',260:'mixed MathematicsAndData group'}
+whole=[];byname={d['name']:d for d in newdec};decisions=[]
+for d0 in review['decisions']:
+ d=copy.deepcopy(d0)
+ if d['decision']!='excluded_unresolved':decisions.append(d);continue
+ i=d.get('source_author_baseline_index');assert i is not None
+ if d['source']=='affiliated_department'and d['name']in ap:
+  h,m=method_by[d['name']];d.update(decision='accepted',reason='Independently approved exact native PI correction: actual ordinary role or qualified independent research responsibility plus personally attributed computing OBJECT or METHOD.',faculty_evidence=[h],computing_method_evidence=m,cs_basis=dict(dblp=[],dblp_window=0,evidence=[m]),independent_source_review=over[d['name']]['independent_source_review']);d.pop('reason_code',None);d.pop('sources_tried',None)
+ elif i==218:
+  target=next(a for a in adds if a['name']=='John Zheng Shen');chosen=next(r for r in titles[i]if'zjshen.html'in r['source_url']);assert len({m['title']for m in chosen['matches']})>=3
+  d.update(decision='census_alias',census_name=target['name'],collection_person_id=target['collection_person_id'],faculty_evidence=byname[target['name']]['faculty_evidence'],reason='Actual personally named SFU Professor/GraduateStudentSupervisor source proves this physical computing PI. Three distinct personally owned title/year/byline originals locally identify this exact namespace facet; preserve one source-only physical person and no global namespace binding.',identity_review=dict(kind='case_local_personally_owned_bibliography',target_physical_name=target['name'],personally_owned_primary={k:source_index[chosen['source_url'],chosen['source_sha256']][k]for k in ['url','sha256','source_database','source_table']},exact_nontrivial_title_matches=chosen['matches'],no_global_provider_binding=True),cs_basis=dict(dblp=[chosen['source_id']],no_global_provider_anchor_adoption=True));d.pop('reason_code',None);d.pop('sources_tried',None)
+ else:
+  note=foreign.get(i)
+  if i in coauthors:note='Correct full-original XML title joins identify coauthorship on '+coauthors[i]+' bibliography, not this candidate’s personally owned source or ordinary/independently responsible SFU faculty role. Preserve existing physical admissions separately and leave exact provider facet unresolved.'
+  if note:d['reason']=note
+  d.update(pi_status='unresolved',no_absence_or_zero_roster_claim=True,converted_on=day)
+ d.update(reviewed_by=owner,reviewed_on=day,whole180_R3_source_review=dict(prior_failed_class=180,original_context_index=i,correct_full_original_title_matches=titles.get(i,[]),new_native_literal_followups_retained=True,judgment=d['reason'],scope_rule='Computing research OBJECT or METHOD qualifies; no algorithm novelty or student-count threshold.',old_signed_R2_review_immutable='sfu-r3/pre-repair-R2-excluded-unresolved-audit.json'))
+ whole.append(dict(index=i,name=d['name'],decision=d['decision'],judgment=d['reason'],correct_full_XML_source_pairs=len(titles.get(i,[]))));decisions.append(d)
+assert len(whole)==180
+# One source case for each of all31 literal ODSI names. Stale directory titles
+# are source observations, not independently dated current appointments.
+oldcol=rd(out/'frozen-R2-collection.json.gz');people=oldcol['people'];phys={a['name']:a for a in adds};nativepis={n['name']:n for n in native if n['is_pi']};roster_reconciliation=[]
+known={'Ben Adcock':'Ben Adcock','Jiguo Cao':'Jiguo Cao','Jinko Graham':'Jinko Graham','Maxwell Libbrecht':'Maxwell Libbrecht','Arrvindh Shriraman':'Arrvindh Shriraman','Tamon Stephen':'Tamon Stephen','Liangliang Wang':'Liangliang Wang','Kay Wiese':'Kay C Wiese','Jack Chen':'Jack N. Chen'}
+notes={'Steven Jones':'Current owned GSC source names UBC Professor and prior SFU MSc education. ODSI SFU Professor label lacks an actual in-window role date; computing scope is positive, faculty temporal proof remains unresolved.','Tania Bubela':'Current Emerita qualified role; independent computing research responsibility not proved by policy/translation scope alone.','Felix Breden':'Current Emeritus biology role; explicit independent computing responsibility remains unresolved.','Mark Brockman':'Ordinary faculty role positive; personally owned molecular/cellular HIV research does not yet establish computing object/method.','Angela Brooks-Wilson':'Actual2024 ordinary SFU kinesiology Professor role and owned-lab bioinformatics student research are positive leads; individual research ownership and source-specific PI scope attribution need precise reconciliation before physical admission. No claim of faculty absence.','David Clarke':'Old AssistantProfessor profile is unreadable; independent computing research scope/window not established by directory exercise physiology description.','Colin Collins':'Retained actual source establishes UBC Professor, not a source-proved in-window SFU faculty appointment.','Bernard Crespi':'Ordinary biological sciences role and phylogenetics topics remain positive; a specific personally owned computing research object/method requires substantive source attribution.','Willie Davidson':'Emeritus qualified role; dated ordinary or explicit own-group computational responsibility remains unresolved.','Faraz Hach':'Actual SFU ResearchAssociate role is positive and computing scope clear; independently responsible SFU faculty/PI basis is not established by research-associate title alone.','Frank Lee':'Ordinary FHS faculty/own laboratory role is positive; personally attributed computing research object/method remains unresolved beyond molecular neuroscience.','Jim Mattsson':'Ordinary biology role positive; retained cellular/plant biology context does not yet establish computing scope.','Jamie Scott':'Current Emerita qualified role; independent computing responsibility is unproved.','Ian Tietjen':'Actual modern source identifies DelawareValleyUniversity AssistantProfessor. Old SFU title remains a positive undated historical lead, not current SFU role proof.'}
+for row in proposal['entire_source211_roster_reconciliation']:
+ name=row['literal_name'];s=row['source_locator'];e=evidence(s,row['literal_role_and_research_context']);candidate=dict(name=name,aliases=[],source='unit_roster_discovery',unit='ODSI',source_url=e['url'],source_sha256=e['sha256']);newc.append(candidate);d=dict(name=name,aliases=[],source=candidate['source'],source_id=E.source_selector(candidate),source_record=candidate,reviewed_by=owner,reviewed_on=day,faculty_evidence=[{**e,'unit':'ODSI','unit_scope':'affiliated_source_container_not_home_department'}],source_container_only=True,unit_scope='ODSI_affiliated_directory_not_home_department_or_person_lab',source_date_qualification='Retained legacy directory titles have no independent in-window role date; current personal sources separately checked.',coverage_status='needs_followup',student_count=None,publication_coverage=None)
+ target=known.get(name,name);a=phys.get(target)or nativepis.get(target)
+ if not a:
+  for person in people:
+   if person.get('name')==target and person.get('is_pi'):a=person;break
+ if a:
+  cid=a.get('collection_person_id')or a.get('id');d.update(decision='census_alias',census_name=target,collection_person_id=cid,reason='Literal individual full-name source form reconciles to the separately source-admitted physical PI. No provider namespace binding, new physical object, current role inference from stale directory, or home-unit/lab inference is made.',identity_review=dict(kind='local_primary_directory_physical_name',no_global_provider_binding=True,limits='Local source record only; Jack sourceform has same personally owned /jack-chen.html path, Kay sourceform is full given/surname with native middle initial retained.'),cs_basis=dict(dblp=[],no_global_provider_anchor_adoption=True))
+ else:d.update(decision='excluded_unresolved',reason=notes.get(name,'Retained actual affiliated directory is a positive source lead, but no source-complete in-window ordinary or independently responsible qualified computing faculty role is yet established.'),reason_code='source_scope_or_PI_basis_unresolved',pi_status='unresolved',no_absence_or_zero_roster_claim=True,converted_on=day)
+ roster_reconciliation.append(d);decisions.append(d)
+assert len(roster_reconciliation)==31
+review.update(decisions=decisions+newdec,counts=dict(collections.Counter(d['decision']for d in decisions+newdec)),reviewed=day,reviewed_by=owner,whole_class_source_repaired=True,source_coverage_limit='Entire prior180 failed class and complete31-person ODSI frontier reconciled using actual primaries and corrected full-original title joins. Provider identity holds remain separate from admitted physical faculty. Remaining source-qualified unknowns do not assert faculty absence, zero students or complete publication coverage.',superseded_failed_audit='sfu-r3/pre-repair-R2-excluded-unresolved-audit.json')
+for name,x in [('cs-related-review.json',review),('cs-related-hand.json',hand),('census-additions.json',adds),('census-overrides-school.json',over),('pi-basis-evidence.json',pie)]:put(P.reviewed_path(name,'sfu',code=repo),x)
+put(out/'authored-source-only-candidates.json',newc);put(ep/'whole180-R3-source-adjudications.json',dict(author=owner,prior_failed_population=180,whole_class=whole,ODSI_complete31=roster_reconciliation,new_physical_people=[d['name']for d in newdec],approved_exact_native_changes=[dict(name=n,values=r['approved_exact_native_field_values'])for n,r in ap.items()],source_originals=list(used.values()),no_new_global_provider_anchors=True,independent_new_default50_required=True));put(out/'used-actual-primary-locators.json',list(used.values()))
+text=(ep/'pre-repair-R2-sfu.toml').read_text()
+for code,label,url in [('MBB','Molecular Biology and Biochemistry','https://www.sfu.ca/mbb.html'),('FHS','Faculty of Health Sciences','https://www.sfu.ca/fhs.html'),('CHEM','Department of Chemistry','https://www.sfu.ca/chemistry.html'),('BIO','Department of Biological Sciences','https://www.sfu.ca/biology.html'),('ODSI','Open Data Science Initiative affiliated-source container','https://www.sfu.ca/odsi/people/affiliatedresearchers.html')]:
+ if f'code = "{code}"'not in text:text+='\n# Individually sourced faculty or source-container cases only; no complete unit roster or person-lab asserted.\n[[affiliated_units]]\ncode = '+json.dumps(code)+'\nname = '+json.dumps(label)+'\nurl = '+json.dumps(url)+'\nlistings = []\n'
+(repo/'schools/sfu.toml').write_text(text)
+print('R3_AUTHOR',len(review['decisions']),review['counts'],'additions',len(adds),'newsourcecandidates',len(newc),'nativeapprovals',len(ap),'actualsources',len(used),flush=True)
