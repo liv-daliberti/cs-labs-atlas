@@ -1,0 +1,20 @@
+import gzip,itertools,json,re
+from pathlib import Path
+D=Path(__file__).parent;p=json.load(gzip.open(D/'independently-replayed-source-contexts.json.gz','rt'));out=[]
+for i,c in enumerate(p['case_originals']):
+ w=c.get('actual_original_WWW')or{};forms=[c['selector_name']]+w.get('names',[]);patterns={}
+ for f in forms:
+  f=re.sub(r'\s+0\d+$','',f);ts=re.findall(r'[a-zA-Z]+',f.lower())
+  if len(ts)<2 or len(ts)>5:continue
+  orders=[tuple(ts),tuple(ts[-1:]+ts[:-1])]
+  for z in orders:
+   pat=r'(?<!\w)'+r'[^\w]+'.join(map(re.escape,z))+r'(?!\w)';patterns[pat]=' '.join(z)
+ hits=[]
+ for s in p['primary_sources']:
+  txt=s['actual_personal_main_text'];matches=[]
+  for pat,z in patterns.items():
+   for m in list(re.finditer(pat,txt,re.I))[:3]:matches.append(dict(form=z,quote=txt[max(0,m.start()-200):m.end()+1000],offset=m.start()))
+  if matches:hits.append(dict(url=s['url'],sha256=s['sha256'],subject=s['literal_personal_subject_header'],role_header=s['literal_personal_role_header'],matches=matches))
+ out.append(dict(index=i,key=c['audit_key'],patterns=list(patterns.values()),actual_word_bounded_order_contexts=hits))
+(D/'all50-literal-name-order-contexts.json').write_text(json.dumps(out,ensure_ascii=False,indent=1)+'\n')
+for c in out:print(c['index'],c['key'],len(c['actual_word_bounded_order_contexts']),[(s['subject'],s['url'],[m['form']for m in s['matches']])for s in c['actual_word_bounded_order_contexts']if any(m['form']!=c['patterns'][0]for m in s['matches'])])

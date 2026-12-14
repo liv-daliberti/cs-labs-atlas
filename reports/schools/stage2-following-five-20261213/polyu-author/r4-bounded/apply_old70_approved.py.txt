@@ -1,0 +1,17 @@
+import copy,json,os
+from pathlib import Path
+import excluded_audit as E
+repo=Path(os.environ['TASK_REPO']);r=repo/'hierarchy/polyu/reviewed';ep=repo/'reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded';rd=lambda p:json.loads(Path(p).read_text());put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+approval=rd(repo/'reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/old70-source-observation-period-removals-independently-approved.json');assert approval['decision_count']==70 and approval['all70_actual_raw_source_versions_reopened_and_rehashed']
+over=rd(r/'census-overrides-school.json');before=copy.deepcopy(over);applied=[]
+for item in approval['results']:
+ key=item['override_key'];expected=item['exact_frozen_full_override_preimage'];after=item['exact_approved_full_override_after'];actual=over[key]
+ # The new R4 snapshot independently reuses Zheng-Long Xu. Its own newly
+ # introduced point period has already been removed, leaving the old section.
+ assert actual==expected,(key,'EXACT_APPROVED_PREIMAGE_MISMATCH')
+ assert {k:v for k,v in expected.items()if k!='periods'}==after
+ over[key]=copy.deepcopy(after);applied.append(dict(name=key,before=actual,after=after,independent_approval='356f41310'))
+assert len(applied)==70;put(r/'census-overrides-school.json',over);put(ep/'old70-approved-override-application.json',applied)
+review=rd(r/'cs-related-review.json');audit=rd(r/'excluded-unresolved-audit.json');pop={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert len(pop)==571 and all(audit['population'][n]==fp for n,fp in pop.items())
+pre=Path('/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/reviewed-preimages');assert rd(r/'census-additions.json')[:205]==rd(pre/'census-additions.json');assert rd(r/'cs-related-hand.json')[:1969]==rd(pre/'cs-related-hand.json')
+print('APPLIED_EXACT_APPROVED_OLD70',len(applied))

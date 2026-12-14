@@ -1,0 +1,52 @@
+import collections,copy,gzip,hashlib,json,os,sqlite3,subprocess,zlib
+from pathlib import Path
+import excluded_audit as E,role_observations as R
+repo=Path(os.environ['TASK_REPO']); ep=repo/'reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded'; rd=lambda p:json.loads(Path(p).read_text()); put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+rdir=repo/'hierarchy/polyu/reviewed'; files=['census-additions.json','cs-related-hand.json','census-overrides-school.json','pi-basis-evidence.json','cs-related-review.json','excluded-unresolved-audit.json']; before={f:rd(rdir/f)for f in files}; data=copy.deepcopy(before); changes=[]
+old=Path('/n/fs/resemble/homogenizing-science/scratch/polyu-r4-source-1213/reviewed-preimages'); oldadds=rd(old/'census-additions.json'); oldhand=rd(old/'cs-related-hand.json'); audit=before['excluded-unresolved-audit.json']; assert len(audit['population'])==572 and audit['seed']=='1e72272406bc' and len(audit['sample'])==50
+assert before['census-additions.json'][:205]==oldadds
+def correct(x,path):
+ if isinstance(x,dict):
+  b=x.get('historical_appointment')
+  if b==dict(start='2022-06-30',end='2022-06-30',start_quote='30 June 2022',end_quote='30 June 2022') and x.get('sha256')=='9ca2ff95295913f09449bc400d9d6f0546af159535fe150f3497417181dc90a5':
+   prior=copy.deepcopy(x); del x['historical_appointment']; x['dated_role_observation']=dict(date='2022-06-30',date_quote='30 June 2022',kind='institutional_snapshot',precision='day'); R.validate(x)
+   if x.get('kind')=='historical_appointment:PAIR':x['kind']='dated_role_observation:PAIR'
+   changes.append(dict(path=path,before=prior,after=copy.deepcopy(x)))
+  for k,v in x.items():correct(v,path+'/'+str(k))
+ elif isinstance(x,list):
+  for i,v in enumerate(x):correct(v,path+'/'+str(i))
+for i,a in enumerate(data['census-additions.json'][205:],205):correct(a,'census-additions.json/'+str(i))
+for i,h in enumerate(data['cs-related-hand.json'][len(oldhand):],len(oldhand)):correct(h,'cs-related-hand.json/'+str(i))
+for i,d in enumerate(data['cs-related-review.json']['decisions']):
+ if d['decision']!='excluded_unresolved':correct(d,'cs-related-review.json/decisions/'+str(i))
+for name,section in data['census-overrides-school.json'].items():
+ rows=section.get('periods',[]); keep=[]
+ for i,p in enumerate(rows):
+  if p.get('id','').startswith(('polyu_r4_source_point_','polyu_r4_dated_table_point')):
+   assert p.get('start')==p.get('end');changes.append(dict(path='census-overrides-school.json/'+name+'/periods/'+str(i),before=p,after=None))
+  else:keep.append(p)
+ if rows!=keep:
+  if keep:section['periods']=keep
+  else:section.pop('periods',None)
+approval=rd(repo/'reports/schools/stage2-following-five-20261213/independent-polyu-r4-negative/cao-rui-source-positive-correction-approval-unapplied.json'); a=approval['failure']; sid=a['source_id']; d=next(d for d in data['cs-related-review.json']['decisions']if d['source_id']==sid); assert d['decision']=='excluded_unresolved'and E.fingerprint(d)==a['frozen_negative_fingerprint']; prior=copy.deepcopy(d)
+s=a['actual_primary_source'];u=s['url'];h=s['sha256']
+with sqlite3.connect(Path(s['source_database']).as_uri()+'?mode=ro',uri=True)as c:row=c.execute('select raw_zlib,status from live where url=? and sha256=?',(u,h)).fetchone()
+assert row and row[1]==200; raw=zlib.decompress(row[0]);assert hashlib.sha256(raw).hexdigest()==h
+text=subprocess.run(['pdftotext','-raw','-','-'],input=raw,capture_output=True,check=True).stdout.decode('utf8','replace');flat=' '.join(text.split()); role=a['literal_role_quote']; scope=a['literal_computing_scope_quote']; responsibility=a['literal_independent_responsibility_quote'];assert all(t in flat for t in [role,scope,responsibility,'March 2023'])
+# Distinct actual same-PDF foreword and personal biography stay separate.
+role_start=flat.index(role);start=flat.rfind('Dr CAO Rui',0,role_start);assert start>=0;end=flat.index(responsibility,role_start)+len(responsibility);quote=flat[start:end]
+pages=text.split('\f');assert 'March 2023'in pages[4];date_context=' '.join(pages[4].split()); assert 'March 2023'in date_context
+f=dict(name='CAO Rui',unit='LSGI',url=u,sha256=h,quote=quote,observed=s['observed'],ladder=False,appointment_rank='research',role='Research Assistant Professor',source_role_observation_point='2023',dated_role_observation=dict(date='2023',date_quote='2023',kind='publication',precision='year',date_evidence_quote=date_context,date_evidence_page=5),source_original=s,role_quote=role,role_PDF_physical_page=101,role_printed_page=99,separate_exact_publication_date_proof=a['separate_exact_publication_date_proof'],interpretation_limit=a['date_limit'],reviewed_by='codex-polyu-r4-bounded-20261214',reviewed_on='2026-12-14')
+m=dict(url=u,sha256=h,quote=scope,observed=s['observed'],source_role_observation_point='2023',rule='Personally attributed GeoAI research; computing OBJECT OR METHOD.')
+p=dict(f,pi='CAO Rui',kind='own_group',stage2_review=True,responsibility_kind='explicit_independent_PI_research_grants',literal_independent_responsibility_quote=responsibility,interpretation_limit='Source expressly states led grants as PI and Co-I; no own laboratory, named advisee or employment interval inferred.')
+cid='polyu_r4_cao_rui';assert all(x['collection_person_id']!=cid for x in data['census-additions.json'])
+add=dict(name='CAO Rui',aliases=['Rui Cao'],collection_person_id=cid,dblp=[],orcid=[],openalex=[],profile_url=u,rank='research',title_as_listed='Research Assistant Professor',departments=[a['home_department']],lab_units=[],years_listed=[2023],sources=[dict(f,kind='dated_role_observation:LSGI')],is_pi=True,pi_basis=copy.deepcopy(p),cs_related=dict(physical_source_only=True,no_new_global_provider_anchors=True,computing_object_or_method=m),coverage_status='needs_followup',student_count=None,publication_coverage=None,reviewed_by=f['reviewed_by'],added='bounded_independent_source_positive_correction_20261214')
+data['census-additions.json'].append(add);data['cs-related-hand.json'].append(f);data['pi-basis-evidence.json'].append(p)
+d.update(decision='accepted',census_name='CAO Rui',collection_person_id=cid,faculty_evidence=[f],years_listed=[2023],reason='Independent review approved the exact FCE2023 source-owned Research Assistant Professor, personal GeoAI scope and explicit led research grants as PI and Co-I. Historical publication role observation only; source-only physical admission retains qualified rank and no provider identity binding.',cs_basis=dict(source_record_ids=[sid],stage2_computing_scope=m,independent_research_responsibility=p,no_global_provider_anchor=True),pi_status='confirmed',coverage_status='needs_followup',reviewed_by=f['reviewed_by'],reviewed_on=f['reviewed_on']);d.pop('reason_code',None);changes.append(dict(path='cs-related-review.json/source_id/'+sid,before=prior,after=copy.deepcopy(d)))
+data['cs-related-review.json']['counts']=dict(collections.Counter(d['decision']for d in data['cs-related-review.json']['decisions']))
+now={n:E.fingerprint(d)for n,d in E.excluded_rows(data['cs-related-review.json']['decisions']).items()};assert len(now)==571 and all(audit['population'][n]==fp for n,fp in now.items());assert 'CAO Rui'not in now
+assert data['census-additions.json'][:205]==oldadds and data['cs-related-hand.json'][:len(oldhand)]==oldhand
+assert data['excluded-unresolved-audit.json']==audit
+for name,x in data.items():put(rdir/name,x)
+put(ep/'bounded-source-and-new-point-field-diff.json',changes);put(ep/'author-bounded-summary.json',dict(original_population=572,remaining_unresolved=571,seed=audit['seed'],sample=audit['sample'],other571_fingerprints_exact=True,no_redraw=True,old205_additions_verbatim=True,old1969_hand_verbatim=True,new_addition_count=len(data['census-additions.json']),approved_Cao_CID=cid,role_quote_contiguous_source_characters=len(quote),separate_publication_and_role_locators_retained=True,changes=len(changes)))
+print('BOUNDED_SOURCE_APPLIED',len(changes),len(quote),len(now),flush=True)

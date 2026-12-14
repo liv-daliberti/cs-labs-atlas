@@ -1,0 +1,15 @@
+The independent review of the original 572-case population and default seed `1e72272406bc` recorded 49 PASS and one FAIL, CAO Rui. This bounded source repair admits that exact physical person from the FCE 2023 biography: Research Assistant Professor, personally attributed GeoAI, and explicit led research grants as PI and Co-I. All new global provider arrays remain empty. The dated publication observation remains 2023; its separate March 2023 foreword and personal biography are located in the same hash-verified PDF. Neither date is an employment boundary.
+
+The new R4 positive observations from the PAIR report retain the exact 30 June 2022 snapshot, ranks, source text, actual capture timestamps, institutional research memberships, unresolved home departments and empty lab units. Artificial same-day employment bounds are replaced by typed source observations, and the 67 new R4 point-only period overrides are removed. The complete before/after field map is `bounded-source-and-new-point-field-diff.json`.
+
+The original signed audit, population, seed and 50-case sample remain unchanged; the other 571 negative keys and fingerprints remain exact. There is no redraw or author negative judgment. All old 205 addition objects and old hand evidence remain verbatim. The 70 older capture-day period overrides are removed under the exact independent exception map `356f41310`; every old addition and hand object remains verbatim.
+
+The preliminary private job 32882827 was deliberately cancelled after 8m38s while repeatedly opening read-only SQLite sources on NFS; it produced no validation result or audit draw. The final helper reuses and explicitly closes the 15 actual source database connections.
+
+Private validation and a fresh independent bounded recheck of Cao and the positive date metadata are required before promotion. The original full primary/provider context packet remains frozen under `../r4/whole-class-r4-original-source-packet.json.gz`.
+
+Final sealing job 32883649, pinned code65440bb37 onnode915, completed0:0 in19s: gates0–2PASS, 509primary versions rehashed, 417required versions present, zero missing. Native175/96PI, old361physical objects/allrelations, old205additionfullobjects, old1969hand entries, old1050candidatefullobjects and1186rawrows are conserved. Collection423, additions268, candidates1112. Original572/default1e72272406bc/actual50 signed49PASS1FAIL audit bytes are unchanged; Cao is repaired and all other571negative keys/fingerprints are exact. All15artifact hashes were reopened and checked after the run.
+
+Private32883083 completed all scientific, conservation, gate and source-manifest assertions but failed at the final artifact lookup for an unregistered ledger filename. The helper now uses excluded_audit.ledger_path, and the final sealing job independently rechecked all conservation guards, 509rawversions and gates0–2. Pending job32883571 was cancelled before execution. No science was changed for this helper correction.
+
+Promotion remains held for the independent bounded Cao/newR4date/old70override recheck.

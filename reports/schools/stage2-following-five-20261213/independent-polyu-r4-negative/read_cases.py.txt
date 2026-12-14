@@ -1,0 +1,18 @@
+import gzip,json,re,sys
+from pathlib import Path
+D=Path(__file__).parent;p=json.load(gzip.open(D/'independently-replayed-source-contexts.json.gz','rt'));sources=p['primary_sources'];by={(x['url'],x['sha256']):x for x in sources}
+for i in map(int,sys.argv[1:]):
+ c=p['case_originals'][i];print('\nCASE',i,c['audit_key'],c['source_id']);w=c.get('actual_original_WWW');print('WWW',w['original_xml']if w else c.get('source_record'));print('PUBS',len(c['actual_original_PUB_namespace_records']),'API',len(c['actual_original_API_credits']));
+ for a in c['actual_original_API_credits'][:2]:print('RAW AUTHOR',a['title'],a['year'],a['original_authorship'])
+ refs=c['primary_context_discovery_refs'];print('PRIMARY_REFS',len(refs));owned=set()
+ for r in refs:
+  s=by[r['url'],r['sha256']];owned.add((s['url'],s['sha256']));print('SOURCE',s['url'],s['sha256'],'BASIS',r['discovery_bases'],'HEADER',s['literal_personal_subject_header'],'ROLE',s['literal_personal_role_header']);print(s['actual_personal_main_text'][:12500])
+ forms=(w or{}).get('names')or[c['selector_name']];forms=list(dict.fromkeys([re.sub(r' 0\d+$','',x)for x in forms]+[c['selector_name']]))
+ for s in sources:
+  if(s['url'],s['sha256'])in owned:continue
+  text=s['actual_personal_main_text'];hits=[]
+  for f in forms:
+   if len(f)<6:continue
+   m=re.search(re.escape(f),text,re.I)
+   if m:hits.append(text[max(0,m.start()-110):m.end()+360])
+  if hits:print('UNASSIGNED_LITERAL_BODY_CONTEXT',s['url'],s['sha256'],'SUBJECT',s['literal_personal_subject_header'],list(dict.fromkeys(hits))[:2])
