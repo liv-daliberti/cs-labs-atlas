@@ -1,0 +1,23 @@
+import gzip,json,pathlib,re,sys
+base=pathlib.Path(__file__).parent;data=json.loads(gzip.decompress((base/'independently-replayed-R4-186-fifty-contexts.json.gz').read_bytes()));packet=json.loads(gzip.decompress(pathlib.Path('/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-r4-author/fresh186-default50-original-evidence-contexts.json.gz').read_bytes()));primary={s['sha256']:s for s in data['primary_sources']}
+start,end=map(int,sys.argv[1:3]);keys=data['audit']['sample'][start:end]
+for key in keys:
+ c=next(c for c in data['case_originals']if c['audit_key']==key);orig=next(c for c in packet['selected50_original_source_contexts']if c['key']==key);print('\n###',key)
+ for h in c['actual_original_WWW_headers']:print('WWW',h['original_XML'].strip())
+ unique={}
+ for a in c['actual_original_API_authorships']:
+  au=a['actual_original_authorship'];k=au.get('raw_author_name'),tuple(au.get('raw_affiliation_strings',[])),au.get('author',{}).get('orcid');unique.setdefault(k,a)
+ for a in list(unique.values())[:2]:print('API',a['year'],a['title'],json.dumps(a['actual_original_authorship'],ensure_ascii=False))
+ print('API_ALL',len(c['actual_original_API_authorships']),'variants',len(unique),'PUB_ALL',len(c['actual_original_namespace_publications']))
+ if c['actual_original_namespace_publications']:
+  for p in c['actual_original_namespace_publications'][:2]:print('PUB',{k:p.get(k)for k in ['key','year','title','authors_literal_canonical','exact_internal_DBLP_person_ids','literal_DOIs']})
+ print('OWNED_OUTCOMES',[(r['url'],r['outcome'])for r in c['actual_policy_access_receipts']])
+ for ref in c['primary_discovery_refs']:
+  s=primary[ref['sha256']];text=s.get('actual_raw_text')or s['actual_main_text'];text=' '.join(text.split());forms=c['discovery_only_names'];hits=[]
+  for f in forms:
+   if not f:continue
+   for m in re.finditer(re.escape(f),text,re.I):
+    sub=text[max(0,m.start()-130):min(len(text),m.end()+600)]
+    if sub not in hits:hits.append(sub)
+  print('PRIMARY',s['url'],s['sha256'],'OBS',s['observed_at'],'HITS',len(hits))
+  for hit in hits[:3]:print(hit)

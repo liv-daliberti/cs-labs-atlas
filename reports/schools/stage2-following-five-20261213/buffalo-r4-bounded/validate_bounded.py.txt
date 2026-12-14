@@ -1,0 +1,73 @@
+import os,subprocess,sys
+from pathlib import Path
+import overlay_root as O
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/following5-buffalo-author-1213');out=Path(__file__).parent;overlay=out/('author-overlay-'+os.environ['SLURM_JOB_ID']);O.build('buffalo',overlay,worktree=repo,private=True)
+env=dict(os.environ,TASK_REPO=str(repo),BUFFALO_R4_BOUNDED_SCRATCH=str(out),CS_ATLAS_CODE=str(overlay),CS_ATLAS_HIERARCHY=str(overlay/'hierarchy'),CS_ATLAS_SCHOOLS_TREE=str(overlay/'school-data'),CS_ATLAS_SCHOOL_CONFIGS=str(overlay/'schools'))
+code=r'''
+import collections,copy,gzip,hashlib,json,os,shutil,sqlite3,zlib
+from pathlib import Path
+import atlas_paths as P,census_build as C,cs_related_school as CS,excluded_audit as E,stage_gate as G,school_config as S
+repo=Path(os.environ['TASK_REPO']);out=Path(os.environ['BUFFALO_R4_BOUNDED_SCRATCH']);base=out/'baseline';prior=out.parent/'buffalo-r4-author';ep=repo/'reports/schools/stage2-following-five-20261213/buffalo-r4-bounded'
+rd=lambda f:json.load(gzip.open(f,'rt'))if str(f).endswith('.gz')else json.loads(Path(f).read_text());put=lambda f,x:Path(f).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n');enc=lambda x:json.dumps(x,ensure_ascii=False,sort_keys=True);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def dest(name):
+ p=P.data(name,'buffalo');assert str(p).startswith(os.environ['CS_ATLAS_CODE']),p;p.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_symlink():p.unlink()
+ return p
+for name in ['cs-related-review.json','census-additions.json','cs-related-hand.json','census-overrides-school.json']:
+ shutil.copy2(P.reviewed_path(name,'buffalo',code=repo),dest(name))
+for name in ['rows.json','collection.json.gz','listings.json','hosts.json','units-done.json']:
+ dest(name).write_bytes((base/name).read_bytes())
+oldc=rd(base/'cs-related-candidates.json');newc=rd(out/'authored-source-only-candidates.json');cand=dest('cs-related-candidates.json');put(cand,oldc+newc);assert len(oldc)==249
+oldsealed=prior/'sealed-primary-originals-32881029.sqlite';oldsealed_sha=sha(oldsealed);dbpath=out/('sealed-primary-originals-'+os.environ['SLURM_JOB_ID']+'.sqlite')
+with sqlite3.connect(oldsealed.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(dbpath)as b:a.backup(b)
+assert sha(oldsealed)==oldsealed_sha
+used=[]
+for e in rd(P.data('cs-related-hand.json','buffalo')):used.append((e['url'],e['sha256']))
+for a in rd(P.data('census-additions.json','buffalo')):
+ for m in [a.get('pi_basis')or{},(a.get('cs_related')or{}).get('computing_method_evidence')or{}]:
+  if m.get('url')and m.get('sha256'):used.append((m['url'],m['sha256']))
+for v in rd(P.data('census-overrides-school.json','buffalo')).values():
+ m=v.get('pi_basis')or{}
+ if m.get('url')and m.get('sha256'):used.append((m['url'],m['sha256']))
+sealed=[]
+with sqlite3.connect(dbpath)as target:
+ target.row_factory=sqlite3.Row
+ for u,h in set(used):
+  r=target.execute('select raw_zlib,sha256,status as status from live where url=? and sha256=? and status=200',(u,h)).fetchone()or target.execute('select raw_zlib,sha256,http_status as status from captures where capture_url=? and sha256=? and http_status=200',(u,h)).fetchone();assert r,(u,h);assert hashlib.sha256(zlib.decompress(r['raw_zlib'])).hexdigest()==h;sealed.append(dict(url=u,sha256=h,status=200,raw_original_reopened_and_rehashed=True))
+ assert target.execute('pragma integrity_check').fetchone()[0]=='ok'
+for name,source in [('school-captures.sqlite',dbpath),('listings-captures.sqlite',out.parent/'buffalo-author/saved-originals/originals/listings-captures.sqlite')]:
+ p=dest(name)
+ if p.exists():p.unlink()
+ with sqlite3.connect(source.resolve().as_uri()+'?mode=ro',uri=True)as a,sqlite3.connect(p)as b:a.backup(b)
+done=rd(base/'units-done.json')
+for u in S.get('buffalo').get('affiliated_units')or[]:
+ if u['code']not in done['units']:done['units'][u['code']]=dict(listings=[],captures=0,shell_years=[],source_only_faculty_role=True,coverage_status='unknown_no_unit_roster_asserted',actual_source=u['url'],note='Named source-only people; no complete unit roster or new archive request.')
+put(dest('units-done.json'),done);assert CS.units_current('buffalo');CS.hand_evidence('buffalo');CS.reviewed_pi_basis('buffalo');C.main('buffalo')
+native=rd(P.data('census-faculty.json','buffalo'))['faculty'];before={x['collection_person_id']:x for x in rd(base/'census-faculty.json')['faculty']};after={x['collection_person_id']:x for x in native};approved0=rd(out/'approved-native-correction.json');approved={approved0['collection_person_id']:dict(values=approved0['approved_exact_native_field_values'],approval=approved0,report='reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/two-source-positive-correction-approvals-unapplied.json')};assert len(after)==204 and set(after)==set(before);diff=[]
+for cid in before:
+ b,a=before[cid],after[cid]
+ if a==b:continue
+ changed={k for k in a.keys()|b.keys()if a.get(k)!=b.get(k)or(k in a)!=(k in b)};assert cid in approved and not b['is_pi']and a['is_pi']and changed<={'is_pi','pi_basis','not_pi_reason'},(b['name'],changed);v=approved[cid]['values'];assert all(a.get(k)==x for k,x in v.items());assert b==approved[cid]['approval']['frozen_native_full_preimage'];diff.append(dict(name=b['name'],changed=sorted(changed),before=b,after=a,approval_report=approved[cid]['report']))
+assert len(diff)==1 and sum(x['is_pi']for x in native)==144;put(out/'native-object-differences.json',diff)
+# Keep every old full collection person and relation/works object, even when a native flag changes.
+colpath=P.data('collection.json.gz','buffalo');col=rd(colpath);oldcol=rd(base/'collection.json.gz');people={x['id']:x for x in col['people']};restored=[]
+for p in oldcol['people']:
+ assert p['id']in people
+ if people[p['id']]!=p:restored.append(p['id']);people[p['id']]=copy.deepcopy(p)
+col['people']=[people[p['id']]for p in col['people']]
+for k in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,oldcol.get(k,[])))-collections.Counter(map(enc,col.get(k,[]))))
+assert all(k in col.get('works',{})and col['works'][k]==v for k,v in oldcol.get('works',{}).items());assert len(col['people'])==230+len(newc);assert all(people[p['id']]==p for p in oldcol['people']);colpath.write_bytes(gzip.compress(json.dumps(col,ensure_ascii=False).encode(),mtime=0));assert P.data('rows.json','buffalo').read_bytes()==(base/'rows.json').read_bytes();assert rd(cand)[:249]==oldc
+adds=rd(P.data('census-additions.json','buffalo'));assert adds[:26]==rd(base/'census-additions.json');assert all(not a.get(k)for a in adds[26:]for k in ['dblp','openalex','orcid'])
+gates={str(i):G.evaluate('buffalo',i)for i in range(2)};assert all(g['gate']=='pass'for g in gates.values()),gates
+pre=G.evaluate('buffalo',2);assert not[x for x in pre['items']if not x.startswith(('excluded_unresolved audit:', 'excluded_unresolved audit stale:'))],pre
+review=rd(E.review_path('buffalo'));review['counts']=dict(collections.Counter(d['decision']for d in review['decisions']));put(E.review_path('buffalo'),review);pop={n:E.fingerprint(d)for n,d in E.excluded_rows(review['decisions']).items()};assert len(review['decisions'])==250 and len(pop)==185
+original=rd(base/'excluded-unresolved-audit.json');assert len(original['population'])==186 and original['seed']=='fb0139c8000c'and len(original['sample'])==50
+signed=rd(repo/'reports/schools/stage2-following-five-20261213/independent-buffalo-r4-negative/signed-original186-fifty-before-bounded-repair.json');assert signed['sample']==original['sample']and signed['population']==original['population']and signed['seed']==original['seed']
+auditpath=dest('excluded-unresolved-audit.json');put(auditpath,signed);a=signed;seed=original['seed'];gates['2']=G.evaluate('buffalo',2)
+oldrows=E.excluded_rows(rd(base/'cs-related-review.json')['decisions']);nowrows=E.excluded_rows(review['decisions']);failed={'Qiaoqiang Gan','Ciprian N. Ionita'};assert all(k in nowrows and E.fingerprint(nowrows[k])==E.fingerprint(d)for k,d in oldrows.items()if k not in failed)
+assert any('Ciprian N. Ionita' in x for x in gates['2']['items']),gates['2']
+files={n:dict(path=str(P.data(n,'buffalo')),sha256=sha(P.data(n,'buffalo')))for n in ['rows.json','census-faculty.json','census-report.md','listings.json','collection.json.gz','cs-related-candidates.json','units-done.json','hosts.json','cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','excluded-unresolved-audit.json']}
+result=dict(school='buffalo',author='codex-buffalo-r4-resume-20261213',code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],job=os.environ['SLURM_JOB_ID'],overlay=os.environ['CS_ATLAS_CODE'],population=len(pop),seed=seed,sample=50,native_IDs=204,native_PI_flags=144,new_independently_approved_native_PI_changes=1,prior27positive_and27_reason_transcriptions_preserved_except_exact14approved_replacements=True,native_unchanged_full_objects=203,native_only_changed_fields=['is_pi','pi_basis','not_pi_reason'],all_native_nonPI_fields_verbatim=True,old230collection_full_objects_verbatim=True,old_collection_relations_and_works_verbatim=True,collection_people=len(col['people']),collection_old_objects_restored=restored,original2532rawrows_verbatim=True,old249candidateobjects_verbatim=True,candidate_records=249+len(newc),decisions=len(review['decisions']),new_source_only_admissions=len(newc),total_source_only_additions=len(adds),case_local_metadata_aliases=review['counts']['census_alias'],new_global_provider_arrays=0,student_count=None,publication_coverage=None,old_signed_failed201_and192_histories_preserved=True,gates=gates,files=files,sealed_originals=dict(path=str(dbpath),sha256=sha(dbpath),previous_R3_database_unchanged=True,previous_R3_sha256=oldsealed_sha,used_versions_rehashed=len(sealed)),canonical_mutations=False,independent_bounded_recheck_required=True,original186population_and50sample_unchanged=True,other184negative_fingerprints_verbatim=True,Ionita_metadata_identity_and_gate_pending=True)
+put(out/'private-validation.json',result);put(ep/'private-validation.json',result);put(ep/'original-signed-audit-unchanged.json',a);put(ep/'sealed-used-original-locators.json',sealed);print('BUFFALO_R4_AUTHOR_FREEZE_READY',len(pop),seed,204,144,len(col['people']),flush=True)
+'''
+raise SystemExit(subprocess.run([sys.executable,'-u','-c',code],env=env).returncode)

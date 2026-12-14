@@ -1,0 +1,17 @@
+import gzip,hashlib,json,os,pathlib,sqlite3,zlib
+base=pathlib.Path(__file__).parent;read=lambda p:json.loads(gzip.decompress(pathlib.Path(p).read_bytes()))if str(p).endswith('.gz')else json.loads(pathlib.Path(p).read_text());sha=lambda b:hashlib.sha256(b).hexdigest()
+r=read(base/'independently-replayed-R4-186-fifty-contexts.json.gz');dbpath=r['source_sealed_DB']['path'];db=sqlite3.connect(pathlib.Path(dbpath).resolve().as_uri()+'?mode=ro',uri=True);db.row_factory=sqlite3.Row;out=[]
+for c in r['case_originals']:
+ for receipt in c['actual_policy_access_receipts']:
+  rows=[]
+  for table,uc in [('live','url'),('captures','capture_url')]:
+   for row in db.execute('SELECT * FROM '+table+' WHERE '+uc+'=?',(receipt['url'],)):
+    row=dict(row);raw=zlib.decompress(row['raw_zlib'])if row.get('raw_zlib')else b''
+    if raw and row.get('sha256'):assert sha(raw)==row['sha256']
+    rows.append(dict(source_table=table,url=row[uc],sha256=row.get('sha256'),raw_rehashed=bool(raw),status=row.get('status',row.get('http_status')),fetched_at=row.get('fetched_at',row.get('wayback_timestamp'))))
+  out.append(dict(audit_key=c['audit_key'],literal_owned_URL=receipt['url'],recorded_outcome=receipt['outcome'],raw_source_response_rows=rows,interpretation='No response row or a refused/held response remains unknown. No absence or negative faculty proof is inferred.'))
+guards=[]
+for g in r['guarded_artifacts']:
+ assert sha(pathlib.Path(g['path']).read_bytes())==g['sha256'];guards.append(dict(name=g['name'],sha256=g['sha256'],rehashed_after_reading=True))
+packet=dict(job=os.environ['SLURM_JOB_ID'],all13_artifacts_unchanged=True,guards=guards,literal_owned_route_count=len(out),actual_response_rows=sum(len(x['raw_source_response_rows'])for x in out),cases=out,network_requests=0,no_eligibility_verdicts_automated=True)
+(base/'owned-route-response-and-final-freeze-check.json').write_text(json.dumps(packet,ensure_ascii=False,indent=1)+'\n');print('CHECK',len(out),'literal routes',packet['actual_response_rows'],'response rows',flush=True)
