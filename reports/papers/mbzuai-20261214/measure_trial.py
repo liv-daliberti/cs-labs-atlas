@@ -91,4 +91,23 @@ prefix = os.environ.get('MBZUAI_RESULT_PREFIX', 'coherent-trial')
 subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'mbzuai', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
 if not result['private']:
     assert all(result['gates'][str(s)]['gate'] == 'pass' and result['gates'][str(s)]['open'] == 0 for s in [2, 3, 4])
+    acceptance_path = P.data('labpage-acceptance.json', 'mbzuai')
+    acceptance = json.loads(acceptance_path.read_text()) if acceptance_path.exists() else {}
+    paper_review = acceptance.get('papers') or {}
+    lines = ['# MBZUAI: canonical all-lab recovery', '',
+             'All 109 original PI labs have a linked source-bibliography page.', '',
+             '| Check | Canonical result |', '| --- | --- |']
+    for stage in [2, 3, 4]:
+        gate = result['gates'][str(stage)]
+        lines.append(f"| Stage {stage} | {gate['gate']}; {gate['open']} open |")
+    lines += [f'| Provisional PI–paper links | {len(papers)} |',
+              f"| Distinct works / publishing PIs | {result['unique_works']} / {result['labs_with_native_links']} |",
+              f"| Website register | {len(verified)} captured websites; {len(doc['labs']) - len(verified)} scoped reasons |", '',
+              'Native paper-batch acceptance: ' + ('accepted by recorded independent audit.' if paper_review.get('accepted') else 'held; see the independent paper audit and recorded acceptance decision.'),
+              'Global author bibliographies do not establish school affiliation or appointment years.', '',
+              'Source inventory: reports/papers/mbzuai-20261214/bibliography/all-labs.md',
+              'Source and audit receipts: reports/papers/mbzuai-20261214/README.md', '']
+    destination = P.school_part('mbzuai', 'reports') / 'ALL-LAB-PAPERS-20261214.md'
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text('\n'.join(lines))
 print(json.dumps({k: result[k] for k in ['private', 'pis', 'paper_links', 'unique_works', 'labs_with_native_links', 'website_counts']}), flush=True)
