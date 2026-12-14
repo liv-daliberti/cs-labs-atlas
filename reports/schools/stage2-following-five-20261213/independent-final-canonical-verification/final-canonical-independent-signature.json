@@ -1,0 +1,118 @@
+{
+ "status": "PASS_ALL_THREE_FINAL_CANONICAL_STAGE2_DELIVERIES",
+ "reviewer": "codex-fresh-reviewer-20261213",
+ "verification_job": "32885874 COMPLETED0:0",
+ "landed_source_commit": "d2fed51067dc9cf6f396f259dca22264dd9191fa",
+ "code_snapshot_commit": "d2fed51067dc9cf6f396f259dca22264dd9191fa",
+ "canonical_promotion_jobs": {
+  "sfu": "32885766 COMPLETED0:0",
+  "buffalo": "32885768 COMPLETED0:0",
+  "polyu": "32885770 COMPLETED0:0"
+ },
+ "schools": {
+  "sfu": {
+   "promotion_job": "32885766",
+   "promotion_receipt_sha256": "b5f5271c3ffa5594aee9639557af009c9d0046ae62430a3450e7f254b91e4718",
+   "gates_0_1_2": "PASS",
+   "promoted_file_hashes": 7,
+   "accepted_actual_raw_versions": 171,
+   "original_canonical_counts": {
+    "native": 301,
+    "PI": 85,
+    "physical": 301,
+    "candidates": 268,
+    "raw": 3918
+   },
+   "final_counts": {
+    "native": 301,
+    "PI": 154,
+    "physical": 361,
+    "candidates": 353,
+    "raw": 3918,
+    "negative_original": 185,
+    "negative_current": 185,
+    "seed": "abbd95233ba5",
+    "sample": 50,
+    "fails": 0
+   },
+   "final_independent_audit_sha256": "8d67258da14a2fec8ed832a03bd8415441c5e6c06e78b062fa552ef74a61d34d",
+   "original_seed_sample_and_population_fingerprints_preserved": true
+  },
+  "buffalo": {
+   "promotion_job": "32885768",
+   "promotion_receipt_sha256": "583c14963856b16d08a8ac3ab1b007944ff5ff56596d71a57236dcdb230b06b7",
+   "gates_0_1_2": "PASS",
+   "promoted_file_hashes": 7,
+   "accepted_actual_raw_versions": 47,
+   "original_canonical_counts": {
+    "native": 204,
+    "PI": 102,
+    "physical": 204,
+    "candidates": 223,
+    "raw": 2532
+   },
+   "final_counts": {
+    "native": 204,
+    "PI": 144,
+    "physical": 231,
+    "candidates": 250,
+    "raw": 2532,
+    "negative_original": 186,
+    "negative_current": 184,
+    "seed": "fb0139c8000c",
+    "sample": 50,
+    "fails": 2
+   },
+   "final_independent_audit_sha256": "2ec848390dc6c4b05f470d836d57df08442c4f248ef0414ac2ff1e0c9184f5fb",
+   "original_seed_sample_and_population_fingerprints_preserved": true
+  },
+  "polyu": {
+   "promotion_job": "32885770",
+   "promotion_receipt_sha256": "921e530d8a62cb9d730b9b1a693458204098cbe17fdb3093a4b1dd791b6e81b9",
+   "gates_0_1_2": "PASS",
+   "promoted_file_hashes": 7,
+   "accepted_actual_raw_versions": 251,
+   "original_canonical_counts": {
+    "native": 175,
+    "PI": 96,
+    "physical": 207,
+    "candidates": 811,
+    "raw": 1145
+   },
+   "final_counts": {
+    "native": 175,
+    "PI": 96,
+    "physical": 423,
+    "candidates": 1112,
+    "raw": 1186,
+    "negative_original": 572,
+    "negative_current": 571,
+    "seed": "1e72272406bc",
+    "sample": 50,
+    "fails": 1
+   },
+   "final_independent_audit_sha256": "68e6c59e8fa16e02914d1afabf22321ae7f1a18f5362a5943f98447f9ba43111",
+   "original_seed_sample_and_population_fingerprints_preserved": true
+  }
+ },
+ "promoted_file_hashes_verified": 21,
+ "accepted_primary_originals_reopened_and_rehashed": 469,
+ "all_original_canonical_physical_fullobjects_relations_works_and_candidate_fullobjects_preserved": true,
+ "all_native_IDs_and_protected_fields_preserved_with_only_explicit_approved_changes": true,
+ "exact_PolyU_native2019_map_sha256": "6d5eb4ec60610a37b848c39b45440887b53c4935e9880afece5b1db7cc18d8b1",
+ "PolyU_native41_exact_after_objects_and134_unchanged_verified": true,
+ "PolyU_original1145rawrows_plus41_exact_cached2019rows_verified": true,
+ "PolyU_final_independent_audit_closure": {
+  "initial_author_private_audit_sha256": "648e4a9a21cf07bd3d4545a9cd8562a70a23cdbbc86b5be16b45d02340824eac",
+  "approved_final_independent_audit_sha256": "68e6c59e8fa16e02914d1afabf22321ae7f1a18f5362a5943f98447f9ba43111",
+  "approval_commit": "94f6052ef",
+  "landed_commit": "d2fed51067dc9cf6f396f259dca22264dd9191fa",
+  "only_CAORui_original_fail_fixed_flag_and_bounded_recheck_evidence_plus_reviewed_time_changed": true,
+  "original572_population_seed_sample_reviewer_and_all_verdict_labels_unchanged": true
+ },
+ "all_canonical_file_and_reviewed_input_hash_guards_stable_through_check": true,
+ "no_canonical_mutations": true,
+ "no_source_or_audit_edits": true,
+ "no_duplicate_promotions": true,
+ "no_network_requests": true
+}

@@ -1,0 +1,93 @@
+import collections,gzip,hashlib,json,os,pathlib,sqlite3,subprocess,zlib
+B=pathlib.Path(__file__).parent;ready_path=B/'canonical-ready.json'
+# The coordinator's explicit canonical-ready message is a prerequisite. This
+# file is written only after that message; preparation never reads canonical data.
+assert ready_path.exists(),'Await coordinator canonical-ready message before any canonical artifact reads'
+ready=json.loads(ready_path.read_text());assert ready['authorized_by_root']is True and set(ready['schools'])=={'sfu','buffalo','polyu'}
+import atlas_paths as P,excluded_audit as E,stage_gate as G
+sha=lambda raw:hashlib.sha256(raw).hexdigest()
+def rd(p):
+ raw=pathlib.Path(p).read_bytes();return json.loads(gzip.decompress(raw)if raw.startswith(b'\x1f\x8b')else raw)
+F=rd(B/'frozen-canonical-expectations.json');assert sha((B/'frozen-469-locator-preflight.json').read_bytes())==F['preflight_sha256'];assert P.CODE==P.ROOT/'code';results={};all_files=[];total_raw=0
+subprocess.run(['git','merge-base','--is-ancestor',ready['landed_commit'],'HEAD'],cwd=P.CODE,check=True)
+def canonical_slot(name,k):
+ return E.ledger_path(k)if name=='excluded-converted-ledger.json'else P.data(name,k)
+def people_native(value):return value['faculty']if isinstance(value,dict)else value
+def candidate_rows(value):return value.get('candidates',value)if isinstance(value,dict)else value
+for k in ['sfu','buffalo','polyu']:
+ expected=F['schools'][k];assert sha(pathlib.Path(expected['author_validation_path']).read_bytes())==expected['author_validation_sha256'];counts=expected['counts'];control=ready['schools'][k];job=str(control['promotion_job']);states=subprocess.check_output(['sacct','-j',job,'-n','-P','-o','JobID,State,ExitCode']).decode().splitlines();base=[r.split('|')for r in states if r.split('|')[0]==job];assert len(base)==1 and base[0][1:3]==['COMPLETED','0:0'],(k,states)
+ rp=pathlib.Path(control['receipt_path']);receipt_bytes=rp.read_bytes();receipt= json.loads(receipt_bytes);assert receipt['status']=='canonical_promoted'and receipt.get('school',k)==k;assert len(receipt['files'])==7;recorded=receipt['gates'];assert set(map(str,recorded))>={'0','1','2'}and all(recorded[str(i)]['gate']=='pass'and not recorded[str(i)]['items']for i in range(3))
+ promoted=[]
+ for f in receipt['files']:
+  cp=pathlib.Path(f['canonical']);assert cp==pathlib.Path(P.data(f['slot'],k));digest=sha(cp.read_bytes());assert digest==f['private_sha256']and sha(pathlib.Path(f['private']).read_bytes())==f['private_sha256'],(k,f['slot']);promoted.append(dict(slot=f['slot'],canonical=str(cp),sha256=digest));all_files.append((cp,digest))
+ guards=receipt.get('reviewed_input_guards')or{}
+ for rel,digest in guards.items():
+  assert sha((P.CODE/rel).read_bytes())==digest,(k,'landed input',rel);all_files.append((P.CODE/rel,digest))
+ artifacts=dict(expected['private_artifacts']);closure=expected.get('final_independent_audit')
+ if closure:
+  assert sha(pathlib.Path(artifacts['excluded-unresolved-audit.json']['path']).read_bytes())==closure['initial_author_audit_sha256'];assert sha(pathlib.Path(closure['approval_terminal_path']).read_bytes())==closure['approval_terminal_sha256'];assert rd(closure['approval_terminal_path'])['negative_audit_sha256_unchanged']==closure['sha256'];assert sha(pathlib.Path(closure['path']).read_bytes())==closure['sha256'];old_audit=rd(artifacts['excluded-unresolved-audit.json']['path']);final_audit=rd(closure['path']);assert {n:v for n,v in old_audit.items()if n not in ['verdicts','reviewed_at']}=={n:v for n,v in final_audit.items()if n not in ['verdicts','reviewed_at']};ov={v['name']:v for v in old_audit['verdicts']};fv={v['name']:v for v in final_audit['verdicts']};assert set(ov)==set(fv)and [n for n in ov if ov[n]!=fv[n]]==['CAO Rui'];assert all(ov[n]['verdict']==fv[n]['verdict']for n in ov);assert ov['CAO Rui']['fixed']is False and fv['CAO Rui']['fixed']is True;assert {n:v for n,v in ov['CAO Rui'].items()if n not in ['evidence','fixed']}=={n:v for n,v in fv['CAO Rui'].items()if n not in ['evidence','fixed']};artifacts['excluded-unresolved-audit.json']=dict(path=closure['path'],sha256=closure['sha256'])
+ private={}
+ for name,f in artifacts.items():
+  if name.endswith(('.json','.gz')):
+   assert sha(pathlib.Path(f['path']).read_bytes())==f['sha256'],(k,'private artifact',name);private[name]=rd(f['path'])
+ # The canonical delivery must equal complete independently approved objects,
+ # including every role/rank/period/global array, never just ID membership.
+ native=people_native(rd(P.data('census-faculty.json',k)));native_before=people_native(private['census-faculty.json']);assert {p['collection_person_id']:p for p in native}=={p['collection_person_id']:p for p in native_before};assert len(native)==counts['native']and sum(p['is_pi']for p in native)==counts['PI']
+ collection=rd(P.data('collection.json.gz',k));approved=private['collection.json.gz'];assert len(collection['people'])==counts['physical'];assert {p['id']:p for p in collection['people']}=={p['id']:p for p in approved['people']};assert {x:v for x,v in collection.items()if x!='source'}=={x:v for x,v in approved.items()if x!='source'}
+ cand=rd(P.data('cs-related-candidates.json',k));assert cand==private['cs-related-candidates.json']and len(candidate_rows(cand))==counts['candidates'];raw=rd(P.data('rows.json',k));assert raw==private['rows.json']and len(raw)==counts['raw'];all_files.append((pathlib.Path(P.data('rows.json',k)),artifacts['rows.json']['sha256']))
+ # Reopen actual pre-promotion backups for original canonical conservation.
+ backup=pathlib.Path(control.get('backup_directory')or(rp.parent/'before-final-canonical-promotion'));assert backup.is_dir(),('canonical preimage backup missing',k,backup)
+ before_native_path=backup/'census-faculty.json.before';before_col_path=backup/'collection.json.gz.before';before_cand_path=backup/'cs-related-candidates.json.before';assert before_native_path.exists()and before_col_path.exists()and before_cand_path.exists(),(k,'required canonical preimages',backup)
+ for f in receipt['files']:
+  bp=backup/(f['slot']+'.before')
+  if f.get('canonical_sha256')is not None:assert bp.exists()and sha(bp.read_bytes())==f['canonical_sha256'],(k,'original canonical preimage',f['slot'])
+ before_native=people_native(rd(before_native_path));before_col=rd(before_col_path);before_cand=candidate_rows(rd(before_cand_path));oldnative={n['collection_person_id']:n for n in before_native};nativemap={n['collection_person_id']:n for n in native};assert set(oldnative)==set(nativemap)
+ beforepeople={p['id']:p for p in before_col['people']};afterpeople={p['id']:p for p in collection['people']};assert all(afterpeople.get(cid)==p for cid,p in beforepeople.items()),(k,'canonical full physical preimage changed')
+ enc=lambda obj:json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+ for name in ['personLinks','unitLinks','units','facultyPeriods']:assert not(collections.Counter(map(enc,before_col.get(name,[])))-collections.Counter(map(enc,collection.get(name,[])))),(k,'canonical relationship loss',name)
+ assert all(collection.get('works',{}).get(cid)==v for cid,v in before_col.get('works',{}).items()),(k,'canonical work loss');assert not(collections.Counter(map(enc,before_cand))-collections.Counter(map(enc,candidate_rows(cand)))),(k,'canonical candidate fullobject loss')
+ native2019=None
+ if k=='polyu':
+  ex=expected['exact_native2019_exception'];mp=pathlib.Path(ex['map_path']);assert sha(mp.read_bytes())==ex['map_sha256'];m=rd(mp);assert sha(before_native_path.read_bytes())==m['canonical_document_sha256'];assert len(before_native)==175 and sum(n['is_pi']for n in before_native)==96 and len(beforepeople)==207 and len(before_cand)==811
+  changed={c['collection_person_id']:c for c in m['changes']};unchanged={c['collection_person_id']:c for c in m['unaffected134_native_object_hashes']};assert len(changed)==41 and len(unchanged)==134 and set(changed)|set(unchanged)==set(nativemap)
+  for cid,c in changed.items():assert oldnative[cid]==c['exact_canonical_full_native_preimage']and nativemap[cid]==c['exact_private_full_native_after']and oldnative[cid]['is_pi']==nativemap[cid]['is_pi']
+  for cid,c in unchanged.items():assert oldnative[cid]==nativemap[cid]and sha(enc(nativemap[cid]).encode())==c['full_native_object_sha256']
+  rawex=m['raw_listing_row_exception'];assert sha(pathlib.Path(P.data('rows.json',k)).read_bytes())==rawex['private_document_sha256'];added=collections.Counter(map(enc,rawex['exact_approved_added_rows']));current=collections.Counter(map(enc,raw));assert sum(added.values())==41 and not(added-current);assert sum((current-added).values())==1145
+  original_raw=backup/'rows.json.before'
+  if original_raw.exists():assert sha(original_raw.read_bytes())==rawex['canonical_document_sha256']and collections.Counter(map(enc,rd(original_raw)))==current-added
+  capture_checks=[]
+  for origin in m['raw_original_checks']:
+   dbp=pathlib.Path(origin['database'])
+   with sqlite3.connect(dbp.resolve().as_uri()+'?mode=ro',uri=True)as d:
+    d.row_factory=sqlite3.Row;d.execute('pragma query_only=on');row=d.execute('select * from captures where capture_url=? and sha256=?',(origin['capture_url'],origin['stored_sha256'])).fetchone();assert row and row['http_status']==200 and row['wayback_timestamp']=='20190418091539';body=zlib.decompress(row['raw_zlib']);assert sha(body)==origin['stored_sha256']and len(body)==101629
+   capture_checks.append(dict(database=str(dbp),url=origin['capture_url'],sha256=origin['stored_sha256'],actual_original_reopened=True))
+  native2019=dict(exact_map_sha256=ex['map_sha256'],native_preimage_sha256=m['canonical_document_sha256'],native41_after_fullobjects_exact=True,native134_other_fullobjects_exact=True,all175PIflags_unchanged=True,raw1145_fullrows_preserved_plus_exact41_2019H1=True,actual_2019_original_checks=capture_checks)
+ else:
+  for cid,before in oldnative.items():assert {n:v for n,v in before.items()if n not in ['is_pi','pi_basis','not_pi_reason']}=={n:v for n,v in nativemap[cid].items()if n not in ['is_pi','pi_basis','not_pi_reason']},(k,cid,'canonical protected native field change')
+ original_canonical_counts=dict(native=len(before_native),PI=sum(n['is_pi']for n in before_native),physical=len(beforepeople),candidates=len(before_cand),raw=1145 if k=='polyu'else counts['raw'])
+
+ for name in ['cs-related-review.json','cs-related-hand.json','census-additions.json','census-overrides-school.json','pi-basis-evidence.json','excluded-unresolved-audit.json']:
+  if name in artifacts:
+   cp=pathlib.Path(canonical_slot(name,k));assert sha(cp.read_bytes())==artifacts[name]['sha256'],(k,'canonical reviewed source drift',name);all_files.append((cp,artifacts[name]['sha256']))
+ auditpath=pathlib.Path(E.audit_path(k));audit_bytes=auditpath.read_bytes();a=json.loads(audit_bytes);assert a==private['excluded-unresolved-audit.json'];assert len(a['population'])==counts['negative_original']and a['seed']==counts['seed']and len(a['sample'])==counts['sample'];assert sorted(a['sample'])==E.pick(a['population'],a.get('n') or 50,a['seed'],k);fails=[v for v in a['verdicts']if v['verdict']=='fail'];assert len(fails)==counts['fails'];review=rd(E.review_path(k));rows=E.excluded_rows(review['decisions']);assert len(rows)==counts['negative_current'];fps={n:E.fingerprint(d)for n,d in rows.items()};assert fps=={n:E.fingerprint(d)for n,d in E.excluded_rows(private['cs-related-review.json']['decisions']).items()};assert all(a['population'].get(n)==v for n,v in fps.items());assert set(a['population'])-set(fps)=={v['name']for v in fails};bad,audit_counts=E.findings(k,review['decisions']);assert not bad,(k,bad)
+ # Reopen every actual canonical raw source in a read-only snapshot and compare
+ # decompressed original bytes to the exact approved private version.
+ locators=expected['accepted_locators'];wanted={(r['url'],r['sha256'])for r in locators};imports=receipt['exact_primary_originals'];assert {(r['url'],r['sha256'])for r in imports}==wanted;assert len(imports)==len(wanted)
+ cp=pathlib.Path(P.data('school-captures.sqlite',k));pp=pathlib.Path(expected['private_database']);assert sha(pp.read_bytes())==expected['private_database_sha256'];source_checks=[]
+ with sqlite3.connect(cp.resolve().as_uri()+'?mode=ro',uri=True)as canonical,sqlite3.connect(pp.resolve().as_uri()+'?mode=ro',uri=True)as original:
+  canonical.row_factory=original.row_factory=sqlite3.Row;canonical.execute('pragma query_only=on');original.execute('pragma query_only=on');canonical.execute('begin');original.execute('begin')
+  for loc in locators:
+   table=loc['table'];assert table in ['live','captures','js_render'];uc,hc,bc,sc={'live':('url','sha256','raw_zlib','status'),'captures':('capture_url','sha256','raw_zlib','http_status'),'js_render':('url','dom_sha256','dom_zlib','status')}[table];params=(loc['literal_key'],loc['sha256']);a0=canonical.execute('select * from '+table+' where '+uc+'=? and '+hc+'=?',params).fetchone();b0=original.execute('select * from '+table+' where '+uc+'=? and '+hc+'=?',params).fetchone();assert a0 and b0 and a0[sc]==b0[sc]and a0[sc]in(['ok','not_settled']if table=='js_render'else[200]),(k,loc);body=zlib.decompress(a0[bc]);assert body==zlib.decompress(b0[bc])and sha(body)==loc['sha256'];assert any(r['url']==loc['url']and r['sha256']==loc['sha256']and r['table']==table for r in imports);source_checks.append(dict(url=loc['url'],sha256=loc['sha256'],table=table,status=a0[sc],canonical_and_approved_original_raw_bytes_equal=True))
+  for probe in receipt.get('retained_actual_host_probe_contexts',[]):
+   r=canonical.execute('select status,raw_zlib from live where url=? and sha256=?',(probe['url'],probe['sha256'])).fetchone();assert r and r['status']==probe['status']and sha(zlib.decompress(r['raw_zlib']))==probe['sha256']
+  canonical.rollback();original.rollback()
+ # Current independent gate readings must agree with the final recorded receipt.
+ gates={str(i):G.evaluate(k,i)for i in range(3)};assert all(g['gate']=='pass'and not g['items']for g in gates.values()),(k,gates)
+ assert rp.read_bytes()==receipt_bytes and auditpath.read_bytes()==audit_bytes
+ for cp,digest in [(pathlib.Path(f['canonical']),f['private_sha256'])for f in receipt['files']]:assert sha(cp.read_bytes())==digest
+ results[k]=dict(promotion_job=job,promotion_terminal='COMPLETED0:0',receipt_path=str(rp),receipt_sha256=sha(receipt_bytes),promoted_files=promoted,recorded_gates=recorded,independent_current_gates=gates,counts=counts,original_canonical_counts=original_canonical_counts,exact_PolyU_native2019_exception=native2019,full_native_objects_and_PI_flags_match_approved_private=True,full_physical_objects_all_relations_works_match_approved_private=True,all_candidate_fullobjects_and_rawrows_match_approved_private=True,original_audit_sha256=sha(audit_bytes),approved_final_independent_audit_closure=closure,final_independent_audit_bytes_and_original_seed_sample_verdict_labels_preserved=True,original_current_negative_fingerprints_preserved=True,audit_counts=audit_counts,actual_raw_source_versions_verified=source_checks,reviewed_input_guard_count=len(guards))
+ total_raw+=len(source_checks);print('CANONICAL INDEPENDENT VERIFIED',k,len(promoted),len(source_checks),'gates0-2PASS',flush=True)
+assert total_raw==469 and sum(len(r['promoted_files'])for r in results.values())==21
+for p,d in all_files:assert sha(p.read_bytes())==d
+result=dict(status='INDEPENDENT_FINAL_CANONICAL_VERIFICATION_PASS',reviewer='codex-fresh-reviewer-20261213',job=os.environ['SLURM_JOB_ID'],landed_commit=ready['landed_commit'],snapshot_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],ready_message_record_sha256=sha(ready_path.read_bytes()),frozen_expectations_sha256=sha((B/'frozen-canonical-expectations.json').read_bytes()),schools=results,total_promoted_file_hashes_verified=21,total_actual_accepted_raw_source_versions_verified=469,canonical_mutations=False,source_or_audit_changes=False,duplicate_promotions=False,network_requests=0)
+(B/'independent-final-canonical-verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n');print('ALL THREE FINAL CANONICAL DELIVERIES INDEPENDENTLY VERIFIED',flush=True)

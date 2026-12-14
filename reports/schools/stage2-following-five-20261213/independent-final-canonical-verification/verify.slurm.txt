@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH --job-name=following5-final-canonical-independent
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node808,node806
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=16G
+#SBATCH --time=00:15:00
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/final-canonical-independent/verify-%j.log
+set -euo pipefail
+export TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+export SNAPSHOT_REPO="$CS_ATLAS_CODE"
+export CS_ATLAS_SNAPSHOT_COMMIT=d2fed51067dc9cf6f396f259dca22264dd9191fa
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+export PYTHONPATH="$CS_ATLAS_TOOLS"
+"$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/final-canonical-independent/verify_final_canonical.py
