@@ -70,6 +70,20 @@ def test_role_point_keeps_the_original_qualified_rank():
     assert value == before
 
 
+def test_role_point_cannot_attach_an_invented_precision_label():
+    value = entry('2022', '2022')
+    value['dated_role_observation']['precision'] = 'day'
+    with pytest.raises(SystemExit, match='precision'):
+        R.validate(value)
+
+
+def test_role_point_cannot_hide_employment_bounds_in_an_unrecognized_field():
+    value = entry()
+    value['dated_role_observation']['employment_end'] = '2022-06-30'
+    with pytest.raises(SystemExit, match='one observation'):
+        R.validate(value)
+
+
 def hand_source(text):
     raw = ('<html><body><p>' + text + '</p></body></html>').encode()
     sha = hashlib.sha256(raw).hexdigest()

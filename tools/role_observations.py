@@ -37,7 +37,8 @@ def validate(entry):
     def fail(reason):
         raise SystemExit(f"{entry.get('name', 'faculty')}: dated role observation {reason}")
 
-    if (not isinstance(proof, dict) or entry.get('historical_appointment')
+    if (not isinstance(proof, dict) or set(proof) - {'date', 'date_quote', 'kind', 'precision'}
+            or entry.get('historical_appointment')
             or entry.get('dated_listing') or entry.get('dated_roster')
             or any(k in proof for k in ('start', 'end', 'start_quote', 'end_quote'))):
         fail('needs one observation, not employment bounds or another date mode')
@@ -47,6 +48,8 @@ def validate(entry):
     if (not isinstance(point, str) or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', point)
             or not isinstance(literal, str) or not literal.strip() or _literal_date(literal) != point):
         fail('needs the literal date at its stated precision')
+    if proof.get('precision', {4: 'year', 7: 'month', 10: 'day'}[len(point)]) != {4: 'year', 7: 'month', 10: 'day'}[len(point)]:
+        fail('precision does not match the literal source date')
     try:
         datetime.date.fromisoformat(point + {4: '-01-01', 7: '-01', 10: ''}[len(point)])
     except ValueError:
