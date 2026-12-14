@@ -74,8 +74,32 @@ if k=='buffalo':
  from buffalo_r4_promotion_guard import guard as buffalo_native_guard
  buffalo_guard=buffalo_native_guard(repo,source)
  assert buffalo_guard['exact_native_positives']==42 and buffalo_guard['exact_inherited_reason_only_changes']==21
-if k in ['ucl','uic','polyu']:
+if k in ['ucl','uic']:
  assert all(new_by[cid]==v for cid,v in old_by.items()),'Every original native full object must remain exact'
+if k=='polyu':
+ native_proof_path=repo/'reports/schools/stage2-following-five-20261213/independent-polyu-native2019-exception/exact41-native2019-source-observation-exception-map.json'
+ native_proof=read(native_proof_path)
+ assert sha(native_proof_path)=='6d5eb4ec60610a37b848c39b45440887b53c4935e9880afece5b1db7cc18d8b1'
+ assert native_proof['status']=='INDEPENDENT_PASS_EXACT41_NATIVE_SOURCE_OBSERVATION_EXCEPTION_MAP_ONLY'
+ assert native_proof['reviewer']=='codex-polyu-native2019-exception-review-20261214'
+ assert sha(P.data('census-faculty.json',k))==native_proof['canonical_document_sha256']
+ assert sha(sp(source,'census-faculty.json'))==native_proof['private_document_sha256']
+ assert sha(repo/native_proof['root_diagnostic_report'])==native_proof['root_diagnostic_sha256']
+ assert native_proof['all41_actual_original_DOM_name_and_role_cards_replayed'] and native_proof['no_native_source_role_or_eligibility_authorship_by_reviewer']
+ exact={r['collection_person_id']:r for r in native_proof['changes']};assert len(exact)==41
+ assert len(old)==len(new)==175 and sum(bool(v.get('is_pi'))for v in old)==sum(bool(v.get('is_pi'))for v in new)==96
+ assert set(old_by)==set(new_by) and not native_flag_changes
+ for cid,v in old_by.items():
+  if cid in exact:
+   r=exact[cid];assert v==r['exact_canonical_full_native_preimage'] and new_by[cid]==r['exact_private_full_native_after']
+   actual={f:{'old':v.get(f),'new':new_by[cid].get(f)}for f in v.keys()|new_by[cid].keys()if v.get(f)!=new_by[cid].get(f)}
+   assert set(actual)<= {'sources','pi_basis','ranks_by_year','years_listed'}
+  else:assert new_by[cid]==v
+ assert sum(v!=new_by[cid]for cid,v in old_by.items())==41
+ raw_proof=native_proof['raw_listing_row_exception']
+ assert raw_proof['old1145_fullrows_preserved'] and raw_proof['removed_or_changed_rows']==0
+ assert sha(P.data('rows.json',k))==raw_proof['canonical_document_sha256']
+ assert sha(sp(source,'rows.json'))==raw_proof['private_document_sha256']
 oldcol=read(P.data('collection.json.gz',k))['people'];newcol=read(sp(source,'collection.json.gz'))['people'];lostcol=[p for p in oldcol if p['id']not in {v['id']for v in newcol}]
 if k in ['sfu','uic','ucl','polyu','buffalo','monash']:
  newcol_by={v['id']:v for v in newcol};assert all(newcol_by.get(v['id'])==v for v in oldcol),'Every old full collection object and its relations must remain exact'
@@ -119,4 +143,5 @@ with sqlite3.connect(src.resolve().as_uri()+'?mode=ro',uri=True)as s,sqlite3.con
 env=dict(os.environ,CS_ATLAS_CODE=str(ov),CS_ATLAS_SCHOOLS_TREE=str(ov/'school-data'),CS_ATLAS_HIERARCHY=str(ov/'hierarchy'),CS_ATLAS_SCHOOL_CONFIGS=str(repo/'schools'),PYTHONPATH=str(P.TOOLS),NEXT5_REPORT=str(out/'final-private-gates.json'))
 subprocess.run([str(P.PY),'-c',"import json,os;import stage_gate as G;from pathlib import Path;r={s:G.evaluate(os.environ['NEXT5_SCHOOL'],s)for s in ['0','1','2']};Path(os.environ['NEXT5_REPORT']).write_text(json.dumps(r,ensure_ascii=False,indent=1)+'\\n');print({s:(v['gate'],v['open'],v['items'][:3])for s,v in r.items()});assert all(v['gate']=='pass'for v in r.values())"],env=env,check=True)
 plan={'school':k,'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'prepared_not_promoted','branch_commit':os.environ.get('CS_ATLAS_SNAPSHOT_COMMIT'),'files':files,'source_overlay':str(source),'native_before':len(old),'native_after':len(new),'native_ids_lost':0,'native_flag_changes':native_flag_changes,'collection_before':len(oldcol),'collection_after':len(newcol),'collection_ids_lost':len(lostcol),'source_proven_collection_id_supersessions':supersessions,'unexplained_collection_ids_lost':0,'retained_scope_excluded_person_records':lostcol,'raw_observations_before':len(oldrows),'raw_observations_after':len(newrows),'raw_observations_lost':0,'candidates_before':len(oldc),'candidates_after':len(newc),'source_selectors_lost':0,'audit_seed':a['seed'],'audit_sample':50,'audit_failed':sum(v['verdict']=='fail'for v in a['verdicts']),'audit_reviewer':a['reviewer']}
+if k=='polyu':plan['independently_approved_native_source_history_exception']={'review':str(native_proof_path.relative_to(repo)),'sha256':sha(native_proof_path),'native_fullobjects_changed':41,'native_fullobjects_wholly_unchanged':134,'native_IDs_and_PI_flags_unchanged':True,'new_actual2019H1_listing_rows':41,'old1145_raw_fullrows_preserved':True}
 (out/'final-promotion-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=1)+'\n');print(json.dumps(plan|{'files':len(files)}),flush=True)
