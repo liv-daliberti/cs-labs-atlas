@@ -1,0 +1,67 @@
+{
+  "school": "mbzuai",
+  "reviewer": "codex-mbzuai-s3-independent-1214",
+  "worker": "codex-mbzuai-1214",
+  "reviewed_at": "2026-12-14T16:34:46.687293+00:00",
+  "role": "Exact worker-frozen independent standard50 source audit, plus whole109 actual source/class implementation recheck. Worker decisions not authored or altered.",
+  "seed": "mbzuai-websites-20261214-r1",
+  "sample_hash": "cc73874ce02675af",
+  "population": 109,
+  "sample": 50,
+  "passed": 50,
+  "failed": 0,
+  "whole109": {
+    "population": 109,
+    "website": 78,
+    "reason": 31,
+    "passed": 109,
+    "failed": 0
+  },
+  "failed_names": [],
+  "worker_manifest_sha256": "9e18612cadf32f3d974191d0e854f4ff03b473d589fb4e5c3a9783bd83588f4c",
+  "worker_input_sha256": {
+    "dblp-ids.json": "46cf0c6f7d79d5d5080229e8ce92b79fae9048aa526d029e0d0438ca58e9dc3c",
+    "pi-publication-lists.json": "e3cf8ebeb592b44587fa9a11a936094e3448f5022d4f6162bb49884a9d5cd729",
+    "census-name-aliases.json": "62c3b80247fdfdd85e6a04c5dc3bd832845f8e8709e9e23ec400842aede1ef2b",
+    "lab-websites.json": "f9457aaf12fd0a7661d9cd4a0b3828b6ffc851106912ff256745ca34cf47a750",
+    "person-website-review.json": "362accc1fdf79f05305bf21d7b06136bb38ec284cc653694c2afec6f73b7af13",
+    "census-faculty.json": "46125efbc4ffc6cc490ff738243681c31577c5c756f73626e70e350934b42c54",
+    "census-overrides-school.json": "01cac03961b00df798dba2227d879068c46b585f92cbb937aef5451cba262cda",
+    "previous-audit-websites.json": "019de828f68adab2a829711b1f8c89e774a309dba1666b7e009d31e7112a7324",
+    "audit-websites.json": "ee408949b8f6b03fbfa731365ccc31d3dd9f3884a29477f2838c727feb17bdc5",
+    "review.md": "ee8377e969f4edd02ca763b334eba460dcc91408c97da2d13c07ab6bd524c150",
+    "pis.json": "d7de07afd76be6c49afdc96921e0c4624f536c411dd337bc9cd28087f2884166",
+    "identity-bindings-school.json": "9875f11bf12021e986bf7f79cdfc54f6c309ddd4cb7771668061540323abeebf"
+  },
+  "preflight_receipt_sha256": "47f6b99e9ea567831895461ab0ec857dbe96910aac71d7d639ddd7607a468d17",
+  "verdicts_sha256": "30ee6ac7358830c7fe0a26a122ccc71de6fa58687ccbb6151132ec84401aadba",
+  "recorded_audit_sha256": "4cecc779787fd1b5227fe9b670fd6979d4909a0585f731189f123322fa40fb57",
+  "native_findings": {
+    "findings": [],
+    "counts": {
+      "audit_websites_rows": 109,
+      "audit_websites_sample": 50,
+      "audit_websites_failed": 0,
+      "audit_websites_seed": "mbzuai-websites-20261214-r1"
+    }
+  },
+  "existing_homes_audit_retained": true,
+  "canonical_writes": false,
+  "network_requests": 0,
+  "whole109_row_verdicts_sha256": "42eec635621d599d2d11933683f3a476cf59ba5bebc83e903440214bcb2e19bd",
+  "prior_failed_preflight_receipt_sha256": "63241022288569870dc69d99fce4e714931dc2d76cabbfe7eb0d54a9a2d1f06c",
+  "chaoyang_exact_source_bridge_receipt_sha256": "5c59b4f77294dcded3f956ea8712f238c55399b56ed47687ab51cf07f871301a",
+  "explicit_outside_sample_reviews": [
+    "Timothy Baldwin actual homepage/own roster/reciprocal CV/full-name/official profile bridge",
+    "Mohammad Yaqub original official link,5 actual HTTP sources,3 actual derived DOM+3 visible-text hashes with distinct source type",
+    "Chaoyang Song literal family-name-first leader full-name and same owned/official ORCID"
+  ],
+  "archive_carrier_repair_verified": {
+    "Dezhen Song": "Actual selected and matching review tuple URL normalized to underlying TAMU page; pi_homepage, exact archive provenance retained. In final fixed50.",
+    "Salem Lahlou": "Actual selected and matching review tuple URL normalized to underlying own GitHub page; pi_homepage, exact archive provenance retained. In final fixed50."
+  },
+  "final_website_kinds": {
+    "lab_site": 30,
+    "pi_homepage": 48
+  }
+}
