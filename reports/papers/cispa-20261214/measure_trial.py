@@ -53,4 +53,22 @@ result = dict(private=P.overlay_main() is not None, pis=len(pis), paper_links=le
 prefix = os.environ.get('CISPA_RESULT_PREFIX', 'coherent-trial')
 (out / (prefix + '-summary.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
 subprocess.run([str(P.PY), str(P.TOOLS / 'validate.py'), 'cispa', '--reviewed', '--json', str(out / (prefix + '-schema.json'))], check=True)
+if not result['private']:
+    assert all(result['gates'][str(s)]['gate'] == 'pass' and result['gates'][str(s)]['open'] == 0 for s in [2, 3, 4])
+    lines = ['# CISPA: canonical all-lab recovery', '',
+             '81 unique PIs; all 82 original records have linked source bibliographies.', '',
+             '| Check | Canonical result |', '| --- | --- |']
+    for stage in [2, 3, 4]:
+        gate = result['gates'][str(stage)]
+        lines.append(f"| Stage {stage} | {gate['gate']}; {gate['open']} open |")
+    lines += [f'| Provisional PI–paper links | {len(papers)} |',
+              f"| Distinct works / publishing PIs | {result['unique_works']} / {result['labs_with_native_links']} |",
+              '| Website register | 51 captured pages; 30 scoped reasons |', '',
+              'Native paper-batch acceptance is held: independent20 date audit scored6.0 weighted errors (limit1).',
+              'Global bibliographies do not establish school affiliation. Stage5 retains23 zero-native-yield findings.', '',
+              'Source inventory: reports/papers/cispa-20261214/bibliography/all-labs.md',
+              'Detailed source and audit receipts: reports/papers/cispa-20261214/README.md', '']
+    destination = P.school_part('cispa', 'reports') / 'ALL-LAB-PAPERS-20261214.md'
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text('\n'.join(lines))
 print(json.dumps({k: result[k] for k in ['pis', 'paper_links', 'labs_with_native_links', 'unique_works', 'website_counts']}), flush=True)

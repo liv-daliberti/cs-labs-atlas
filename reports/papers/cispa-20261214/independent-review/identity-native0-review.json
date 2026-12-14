@@ -1,0 +1,140 @@
+{
+  "reviewed_by": "codex-cispa-identity-1214",
+  "worker": "codex-cispa-1214",
+  "reviewed_at": "2026-12-14T05:42:13.852858+00:00",
+  "result": "pass_native_empty_population",
+  "school": "cispa",
+  "stage": "5",
+  "audit_class": "identity",
+  "native_population_size": 0,
+  "sample_size": 0,
+  "seed": "cispa-identity-20261214-r1",
+  "sample_hash": "4f53cda18c2baa0c",
+  "frozen_draw_sha256": "18ddcb1f9a4a03d642be6d603d851edddcb3effa7097b845956905060e8fe1a5",
+  "frozen_manifest_sha256": "2a508e8fdc5473f505b81854273a4d3ee49224548a91477a2ad227d970da0f25",
+  "frozen_capsule": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/report/identity-final-draw",
+  "coherent_job": {
+    "id": "32883704",
+    "state": "COMPLETED",
+    "exit_code": "0:0"
+  },
+  "native_selector": {
+    "module": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/tools/stage_audit.py",
+    "module_sha256": "6d5f4f1774b53d5d6bb9b7d0669f0cf8eb3c4c043c80c981cc330c0941558598",
+    "pop_identity_source_sha256": "f667d072a85903fbb8352b75839c0b576af3476b21255a1a25dc612ed30e983b",
+    "scope": [
+      "reviewed no_identity/no_papers holds",
+      "owned_per_work cases",
+      "PKU-only medium-evidence binding rule when activated"
+    ],
+    "positive_dblp_bindings_are_not_this_native_sample": true
+  },
+  "population_checks": {
+    "pis": 81,
+    "eligible_holds": [],
+    "eligible_owned_per_work": [],
+    "pku_medium_rule_active": false
+  },
+  "frozen_inputs": [
+    {
+      "file": "dblp-ids.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/derived/dblp-ids.json",
+      "frozen_sha256": "b6cbc0ea3de9242b9e172e016c7d492bc4c634e79201ebdbd63712b91870a1de",
+      "current_sha256": "b6cbc0ea3de9242b9e172e016c7d492bc4c634e79201ebdbd63712b91870a1de",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "audit-identity.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/audit-identity.json",
+      "frozen_sha256": "18ddcb1f9a4a03d642be6d603d851edddcb3effa7097b845956905060e8fe1a5",
+      "current_sha256": "25d424713ab82bd148e5e02bc3522adbc88285be683ea28ce586469dcd60e5f3",
+      "bytes_identical": false,
+      "contents_equivalent": true
+    },
+    {
+      "file": "census-name-aliases.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/census-name-aliases.json",
+      "frozen_sha256": "e6c844013bd1bde700f03b896096c31a57f0a191b89a2d595862e5d05ac4f74d",
+      "current_sha256": "e6c844013bd1bde700f03b896096c31a57f0a191b89a2d595862e5d05ac4f74d",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "lab-websites.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/lab-websites.json",
+      "frozen_sha256": "e46304baa0d7e82a2e04445cde134bae68f7012346215a5cbedab8cf99f1a969",
+      "current_sha256": "e46304baa0d7e82a2e04445cde134bae68f7012346215a5cbedab8cf99f1a969",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "census-faculty.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/derived/census-faculty.json",
+      "frozen_sha256": "ea2fd91c724b6def133f637fff593f97cc080b2af782acd926aa287d03c7d17c",
+      "current_sha256": "ea2fd91c724b6def133f637fff593f97cc080b2af782acd926aa287d03c7d17c",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "census-overrides-school.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/census-overrides-school.json",
+      "frozen_sha256": "cef7567e3dc5736fb141840ce83686155b32e661fb4fb6f4e3e35892b762a913",
+      "current_sha256": "cef7567e3dc5736fb141840ce83686155b32e661fb4fb6f4e3e35892b762a913",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "pis.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/derived/pis.json",
+      "frozen_sha256": "a568cbeb3b1f046a8840de716c9556f09e73ef70e2fc626e8163e5843f96a51d",
+      "current_sha256": "a568cbeb3b1f046a8840de716c9556f09e73ef70e2fc626e8163e5843f96a51d",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    },
+    {
+      "file": "identity-bindings-school.json",
+      "current_path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/identity-bindings-school.json",
+      "frozen_sha256": "99c7f6dc4ae28bb112ddc18ed63571abcd861cd52fd0e8f6738cf5ef5e94017c",
+      "current_sha256": "99c7f6dc4ae28bb112ddc18ed63571abcd861cd52fd0e8f6738cf5ef5e94017c",
+      "bytes_identical": true,
+      "contents_equivalent": true
+    }
+  ],
+  "additional_selector_dependencies": {
+    "census-overrides.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/hierarchy/reviewed/census-overrides.json",
+      "exists": true,
+      "sha256": "15ab71ba2faa5505746708b3c07c4669c411ba1b289cb5f1189211cac18d54bb"
+    },
+    "home-department-decisions-school.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/home-department-decisions.json",
+      "exists": true,
+      "sha256": "e314f9c16807d842836326e77a41e3a16db3901c86a3544c3b96721b8d67943a"
+    },
+    "census-additions.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/census-additions.json",
+      "exists": true,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "pi-publication-lists.json": {
+      "path": "/n/fs/resemble/homogenizing-science/scratch/cispa-papers-20261214/private/school-data/cispa/reviewed/pi-publication-lists.json",
+      "exists": false,
+      "sha256": null
+    }
+  },
+  "separate_positive_source_review": {
+    "people": 81,
+    "selected_dblp_profiles": 82,
+    "auxiliary_orcids": 58,
+    "original_review_receipt_sha256": "166fb7a3ce2b838c181de6e6ad632132c578c5642f62724de5e2cfb1fa7fdcd2",
+    "quote_qualification_receipt_sha256": "95024b3a6cfbf7d1d363473c6d81772ac38304ced89d2ffe43382ec1b87fede3",
+    "qualified_binding_sha256": "99c7f6dc4ae28bb112ddc18ed63571abcd861cd52fd0e8f6738cf5ef5e94017c"
+  },
+  "no_additional_draw_performed": true,
+  "no_positive50_fabricated": true,
+  "no_holds_invented": true,
+  "private_or_canonical_inputs_written": false,
+  "serialization_note": "Frozen audit pretty-print differs from current audit indentation only; parsed draw documents identical. Every other frozen/current input is byte-identical.",
+  "scope_limits": "Independently verifies the single native empty identity draw and current selector inputs. Does not claim a50-row positive identity sample or publication accuracy/Stage7 acceptance."
+}

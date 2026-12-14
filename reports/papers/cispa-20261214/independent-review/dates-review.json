@@ -1,0 +1,198 @@
+{
+  "observed_branch_commit": "1bb4c48ececb68944ae9e8e7fe234c913b1d9753",
+  "candidate_bytes_match_commit": true,
+  "native_consumer_code_hashes": {
+    "pihier/periods.py": "d789883dacf40a0e7be36374280efd19e6d08e24d640c3297f9aeeea780d9fd9",
+    "pihier/common.py": "0d6004a09d7af44e7e263fc67fc1d3225206a979cc1fc3e332d98472b3445b07",
+    "period_proofs.py": "6c6bbaa859451d313a4e180348a0af1cf17870d9fb6eea65fc31d9c29b6c774a"
+  },
+  "reviewed_by": "codex-cispa-periods-1214",
+  "reviewed_on": "2026-12-14",
+  "kind": "independent_seven_record_serialization_source_and_consumer_review",
+  "verdict": "pass",
+  "candidate_state": "Frozen working-tree bytes, not a claim that these files were committed at review time.",
+  "candidate_hashes": {
+    "faculty-periods.json": "6f3e4ba5c838636cacfed00788521bc968961c64f46be822361b6f369c84899e",
+    "census-overrides-school.json": "cef7567e3dc5736fb141840ce83686155b32e661fb4fb6f4e3e35892b762a913",
+    "gap-year-evidence.json": "431ed6f14631626eb967601bc2db4b8d69304450d4dd51d6e2aa2421208c872a"
+  },
+  "frozen_candidate_directory": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/candidate-v3-frozen",
+  "independent_source_packet_hashes": {
+    "appointment-and-role-source-facts.json": "41607a2bc101a2ae1bf3f3efaa406b9401eaf6888a394b324857980dc330c46d",
+    "additional-explicit-date-source-facts-v2.json": "1dac0acd05ecb2936b74c86d0ce4b4e0cb331a5cfc566170112f362385887183",
+    "giray-explicit-appointment-source-fact.json": "0b6001637fef3944ca879aa6fff0e5afca9c2ebb9d9957fbd24c45c97e920755",
+    "additional-owned-date-context-facts-v3.json": "3a930acf2a0af7ce2529a2e35261cac41b8467f479eb622d85f1fa656c142b16",
+    "finkbeiner-predecessor-consortium-year-source-facts.json": "80fc3a61f84861a566f37e3af4850004b867fb6889c5fdc3389a72d499bafc62",
+    "zeller-predecessor-year-source-facts.json": "73eadebc4f3a2cd8714d56905cec675e5dd5a1760f97e47276d12a8eb7e4b408"
+  },
+  "source_checks": {
+    "period_records": 7,
+    "exact_source_boundary_pairs_verified": true,
+    "stable_non_null_unique_period_ids": 7,
+    "original_2016_points_and_finkbeiner_2019_listing_points_preserved": true,
+    "historical_proofs": 4,
+    "no_gap_interpolation": true,
+    "postdoctoral_roles_not_promoted": true,
+    "source_bytes_sha_verified": 14,
+    "literal_evidence_quotes_verified": 42,
+    "source_observation_and_document_date_or_semester_preserved": true,
+    "moved_end_evidence_kind_preserved": true
+  },
+  "native_consumer_checks": {
+    "census_merge_year_proofs": "pass on isolated source rows using frozen overrides",
+    "pi_listings_actual_historical_source_witnesses": [
+      {
+        "name": "Bernd Finkbeiner",
+        "year": 2017,
+        "native_listing_source_sha256": "1b00d0916b929be682da8927d84f1ab2199db95f02005dcdae55f16a7a94667f",
+        "rank": "ladder"
+      },
+      {
+        "name": "Bernd Finkbeiner",
+        "year": 2018,
+        "native_listing_source_sha256": "8cb217cc410208f7c85fe2e248eb36587795aa8c6b5055fcfa89613531ca0cbf",
+        "rank": "ladder"
+      },
+      {
+        "name": "Andreas Zeller",
+        "year": 2017,
+        "native_listing_source_sha256": "7fc5aef70e4868bde2eeaa922408bbba5e00773dfbbec4367dc951aba6d0fc06",
+        "rank": "ladder"
+      },
+      {
+        "name": "Andreas Zeller",
+        "year": 2018,
+        "native_listing_source_sha256": "4554e7bc06c2db5289b253cfc9647be9dc069deea50e6d508ef61aa1f3430710",
+        "rank": "ladder"
+      }
+    ],
+    "pi_mine_and_pi_periods_stable_ids": "pass all seven",
+    "contains": [
+      {
+        "name": "Bernd Finkbeiner",
+        "date": "2019",
+        "result": "outside"
+      },
+      {
+        "name": "Bernd Finkbeiner",
+        "date": "2021",
+        "result": "supported"
+      },
+      {
+        "name": "Andreas Zeller",
+        "date": "2018",
+        "result": "outside"
+      },
+      {
+        "name": "Andreas Zeller",
+        "date": "2020",
+        "result": "supported"
+      },
+      {
+        "name": "Franziska Boenisch",
+        "date": "2022",
+        "result": "outside"
+      },
+      {
+        "name": "Franziska Boenisch",
+        "date": "2024",
+        "result": "supported"
+      },
+      {
+        "name": "Franziska Boenisch",
+        "date": "2026-11",
+        "result": "outside"
+      },
+      {
+        "name": "Yang Zhang",
+        "date": "2018",
+        "result": "outside"
+      },
+      {
+        "name": "Yang Zhang",
+        "date": "2021",
+        "result": "supported"
+      },
+      {
+        "name": "Yang Zhang",
+        "date": "2027",
+        "result": "unresolved"
+      },
+      {
+        "name": "Cristina Garbacea",
+        "date": "2026-08",
+        "result": "outside"
+      },
+      {
+        "name": "Cristina Garbacea",
+        "date": "2026-10",
+        "result": "supported"
+      },
+      {
+        "name": "Abdullah Giray Yağlıkçı",
+        "date": "2025-09",
+        "result": "outside"
+      },
+      {
+        "name": "Abdullah Giray Yağlıkçı",
+        "date": "2025-11",
+        "result": "supported"
+      },
+      {
+        "name": "Karl Wüst",
+        "date": "2021-09",
+        "result": "outside"
+      },
+      {
+        "name": "Karl Wüst",
+        "date": "2021-11",
+        "result": "supported"
+      },
+      {
+        "name": "Karl Wüst",
+        "date": "2022",
+        "result": "boundary_unresolved"
+      },
+      {
+        "name": "Karl Wüst",
+        "date": "2023-02",
+        "result": "outside"
+      },
+      {
+        "name": "Karl Wüst",
+        "date": "2024",
+        "result": "outside"
+      }
+    ],
+    "Karl_Wuest_listings_after_move": {
+      "dropped_years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "year2021_and2022_retained": true,
+      "input_kind": "isolated synthetic year listings; actual consumer function"
+    },
+    "earlier_six_records_unchanged": true
+  },
+  "scope": "Source facts, serialization and focused native consumer behavior approved. Parent authors canonical inputs. Final rebuilt native package and Stage4 gate remain separate final validations.",
+  "original_sources": {
+    "9ddf6f7603e56109a14ce1273d5dc4965076ed8930e88e19bf06499cded4648a": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/9ddf6f7603e56109a14ce1273d5dc4965076ed8930e88e19bf06499cded4648a.http-body",
+    "8a0d73695d09ea5d34d74e271da132e32ecea40ec77f913efe869cafad2c0aea": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/8a0d73695d09ea5d34d74e271da132e32ecea40ec77f913efe869cafad2c0aea.http-body",
+    "ceb1be8e827789f163d32f70ad72d79687d94c83de40f2eb2e86f5bb682404c8": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/ceb1be8e827789f163d32f70ad72d79687d94c83de40f2eb2e86f5bb682404c8.http-body",
+    "9cdd634bb5e24042b1ecd5e402d454b60a4958819198472a1ea0583320c70fe4": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/9cdd634bb5e24042b1ecd5e402d454b60a4958819198472a1ea0583320c70fe4.http-body",
+    "bb5908179191ed4e97777e8ded08d39e8ccbac00048a45ffd123703e97a8be76": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/bb5908179191ed4e97777e8ded08d39e8ccbac00048a45ffd123703e97a8be76.http-body",
+    "2de85c5f86c8a9d8a61d1f6d618c5164d86598bda012bb33395a158608ad9786": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/2de85c5f86c8a9d8a61d1f6d618c5164d86598bda012bb33395a158608ad9786.http-body",
+    "acc665aaa8efc51af32b2c19d1d3790657791fe0783e4b6842bbd4091b508cdb": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/acc665aaa8efc51af32b2c19d1d3790657791fe0783e4b6842bbd4091b508cdb.http-body",
+    "1b00d0916b929be682da8927d84f1ab2199db95f02005dcdae55f16a7a94667f": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/1b00d0916b929be682da8927d84f1ab2199db95f02005dcdae55f16a7a94667f.http-body",
+    "37594c709e1e9243b15f9a43ffc9c39e0281db1f30493523d10d450aed24532a": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/37594c709e1e9243b15f9a43ffc9c39e0281db1f30493523d10d450aed24532a.http-body",
+    "c9ec6a983ff7b24076df1a1942d411ed31107e71bb27172befaf11a4b9f93297": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/c9ec6a983ff7b24076df1a1942d411ed31107e71bb27172befaf11a4b9f93297.http-body",
+    "8cb217cc410208f7c85fe2e248eb36587795aa8c6b5055fcfa89613531ca0cbf": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/8cb217cc410208f7c85fe2e248eb36587795aa8c6b5055fcfa89613531ca0cbf.http-body",
+    "f66d1cf90b1297fb1cffe10a8dbb4a95e51a4a1437c9076d1f9d8cabb5235e67": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/f66d1cf90b1297fb1cffe10a8dbb4a95e51a4a1437c9076d1f9d8cabb5235e67.http-body",
+    "7fc5aef70e4868bde2eeaa922408bbba5e00773dfbbec4367dc951aba6d0fc06": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/7fc5aef70e4868bde2eeaa922408bbba5e00773dfbbec4367dc951aba6d0fc06.http-body",
+    "4554e7bc06c2db5289b253cfc9647be9dc069deea50e6d508ef61aa1f3430710": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/4554e7bc06c2db5289b253cfc9647be9dc069deea50e6d508ef61aa1f3430710.http-body"
+  },
+  "prior_findings_preserved": "/n/fs/resemble/homogenizing-science/scratch/cispa-independent-dates-20261214/candidate-source-dates-review-v1.json",
+  "canonical_changes": false
+}
