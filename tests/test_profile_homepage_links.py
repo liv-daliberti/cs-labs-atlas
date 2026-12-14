@@ -77,3 +77,13 @@ def test_names_person_parenthesised_short_form_is_two_spellings():
     assert names_person(b'<h1>Thrasos Pappas</h1>', pi)[0]
     assert not names_person(b'<p>T. N. Pappas, texture similarity</p>', pi)[0]
     assert not names_person(b'<p>Thrasyvoulos Smith and Jane Pappas</p>', pi)[0]
+
+
+def test_names_person_page_parenthesised_nickname_between_name_parts():
+    # NC State 2026-12-14: own sites print 'Vincent (Vince) W. Freeh', 'Matthias F. (Matt) Stallmann', 'Kathryn (Katie) T. Stolee, PhD'
+    from person_fetch import names_person
+    assert names_person(b'<h2>About Vincent (Vince) W. Freeh</h2> Associate Professor', 'Vincent Freeh')[0]
+    assert names_person(b'<h1>Matthias F. (Matt) Stallmann</h1>', 'Matthias Stallmann')[0]
+    assert names_person(b'<p>Kathryn (Katie) T. Stolee, PhD</p>', 'Kathryn Stolee')[0]
+    assert not names_person(b'<p>Vincent (and his long-time colleague) Freeh</p>', 'Vincent Freeh')[0]
+    assert not names_person(b'<p>Vincent Smith and (see) Ann Freeh</p>', 'Vincent Freeh')[0]

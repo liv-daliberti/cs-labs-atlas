@@ -71,6 +71,11 @@ def names_person(body, person, names=None):
     # Ignore single-letter middle initials, but require a complete reviewed
     # spelling together, including the given-name parts of hyphenated names.
     page = ' '.join(w for w in t.split() if len(w) > 1)
+    # The page side of the same convention: 'Vincent (Vince) W. Freeh', 'Kathryn (Katie) T. Stolee' (NC State 2026-12-14). A short
+    # parenthesised word between name parts is dropped in a second view of the page; the full name must still be contiguous there.
+    pages = [page]
+    if isinstance(body, (bytes, bytearray)) and b'(' in body:
+        pages.append(' '.join(w for w in text_of(re.sub(rb'\(\s*[A-Za-z][A-Za-z.\'-]{0,15}\s*\)', b' ', bytes(body))).split() if len(w) > 1))
     # A registered name with a parenthesised short form ('Thrasyvoulos (Thrasos) Pappas', Northwestern 2026-12-13) is two complete
     # spellings, never the three words together: try it without the parentheses and with the short form as the given name.
     spellings = []
@@ -84,10 +89,11 @@ def names_person(body, person, names=None):
         if len(words) < 2:
             continue
         phrase = ' '.join(words)
-        hit = re.search(r'(?<!\w)' + re.escape(phrase) + r'(?!\w)', page)
-        if hit:
-            i = hit.start()
-            return True, page[max(0, i - 60):hit.end() + 80]
+        for view in pages:
+            hit = re.search(r'(?<!\w)' + re.escape(phrase) + r'(?!\w)', view)
+            if hit:
+                i = hit.start()
+                return True, view[max(0, i - 60):hit.end() + 80]
     return False, None
 
 
