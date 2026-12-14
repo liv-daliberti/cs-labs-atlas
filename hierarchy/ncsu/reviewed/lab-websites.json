@@ -1374,7 +1374,7 @@
    "pi": "Rhett Davis",
    "status": "none_found",
    "reason_code": "lab_site",
-   "reason": "stored page does not name Rhett Davis (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T04:15:39+00:00",
    "checks": [
     {
@@ -1433,6 +1433,18 @@
      "via": "school_profile_link",
      "sha256": "4acd4489d048677b4f379dba2fd750caf0e7ddd2bfd79e5101e9a83ec7c3d30c",
      "final_url": "https://eda.ncsu.edu/"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wrdavis.wordpress.ncsu.edu",
+     "at": "2026-12-14T04:19:11+00:00",
+     "sha256": "45f696fc996834840cf259c75c73e67df3fd8a26743b9315c69e599f901fa192",
+     "name_quote": "Rhett Davis",
+     "tie_quote": "Taking Oral Exams Recent Posts November 7, 2018 | NC State Welcome to my new site By Rhett Davis Welcome,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://wrdavis.wordpress.ncsu.edu, which names the person and NC State."
     }
    ],
    "places_checked": [
@@ -1445,13 +1457,46 @@
    "checked_at": "2026-12-13T04:15:39+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://wrdavis.wordpress.ncsu.edu",
+   "kind": "lab_site",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ece.ncsu.edu/people/wdavis/",
+   "sha256": "45f696fc996834840cf259c75c73e67df3fd8a26743b9315c69e599f901fa192",
+   "evidence": {
+    "url": "https://eda.ncsu.edu",
+    "sha256": "73813f268dbfc0c8685867b5fd5d4561f736c08b6a71e5bb75d20164d999c566",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://wrdavis.wordpress.ncsu.edu",
+     "at": "2026-12-14T04:19:11+00:00",
+     "sha256": "45f696fc996834840cf259c75c73e67df3fd8a26743b9315c69e599f901fa192",
+     "name_quote": "Rhett Davis",
+     "tie_quote": "Taking Oral Exams Recent Posts November 7, 2018 | NC State Welcome to my new site By Rhett Davis Welcome,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://wrdavis.wordpress.ncsu.edu, which names the person and NC State."
+    }
    ],
-   "rejected_url": "https://eda.ncsu.edu",
-   "rejected_reason": "stored page does not name Rhett Davis (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://wrdavis.wordpress.ncsu.edu, which names the person and NC State.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://wrdavis.wordpress.ncsu.edu",
+    "rejected_url": null
+   },
+   "verification_quote": "w rhett davis yet another nc state website skip to content w rhett davis toggle navigati"
   },
   {
    "pi": "Alexandra Duel-Hallen",
@@ -2559,8 +2604,8 @@
   {
    "pi": "Eric Rotenberg",
    "status": "none_found",
-   "reason_code": "host_access_blocked",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://ece.ncsu.edu/faculty/: ok; department_listing https://www.ece.ncsu.edu/faculty/: ok_wayback; school_profile https://ece.ncsu.edu/people/ericro/: ok; school_profile_link http://people.engr.ncsu.edu/ericro: listed; 1 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:32:11+00:00",
    "checks": [
     {
@@ -2617,6 +2662,18 @@
      "at": "2026-12-13T04:32:11+00:00",
      "result": "robots_unknown",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/ericro",
+     "at": "2026-12-14T04:11:57+00:00",
+     "sha256": "189edc4eaad23bcf81b88259ba5e794b6e2e5dd387654394f69d2a272b354eed",
+     "name_quote": "Eric Rotenberg",
+     "tie_quote": "Electrical and Computer Engineering Box 7911 NC State University Raleigh, NC 27695-7911 USA Office",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/ericro (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20221208005425id_/http://people.engr.ncsu.edu/ericro."
     }
    ],
    "places_checked": [
@@ -2629,11 +2686,38 @@
    "checked_at": "2026-12-13T04:32:11+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "a candidate site's host could not be read (robots.txt unknown, no connection); an access outcome, not proof that no site exists",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://people.engr.ncsu.edu/ericro",
+   "kind": "pi_homepage",
+   "sha256": "189edc4eaad23bcf81b88259ba5e794b6e2e5dd387654394f69d2a272b354eed",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/ericro",
+     "at": "2026-12-14T04:11:57+00:00",
+     "sha256": "189edc4eaad23bcf81b88259ba5e794b6e2e5dd387654394f69d2a272b354eed",
+     "name_quote": "Eric Rotenberg",
+     "tie_quote": "Electrical and Computer Engineering Box 7911 NC State University Raleigh, NC 27695-7911 USA Office",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/ericro (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20221208005425id_/http://people.engr.ncsu.edu/ericro."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://people.engr.ncsu.edu/ericro (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20221208005425id_/http://people.engr.ncsu.edu/ericro.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://people.engr.ncsu.edu/ericro",
+    "rejected_url": null
+   },
+   "verification_quote": "eric rotenberg s website home dr eric rotenberg professor address department of elect"
   },
   {
    "pi": "Mihail Sichitiu",
@@ -3531,8 +3615,8 @@
   {
    "pi": "Min Chi",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.ncsu.edu/graduate/engineering/computer-science/: ok_wayback; department_listing https://csc.ncsu.edu/directories/faculty.php: ok_wayback; school_profile https://csc.ncsu.edu/people/mchi: ok; school_profile https://csc.ncsu.edu/people/mchi/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:16:02+00:00",
    "checks": [
     {
@@ -3582,6 +3666,18 @@
      "url": null,
      "at": "2026-12-13T04:16:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/mchi/",
+     "at": "2026-12-14T04:05:56+00:00",
+     "sha256": "fc46502a8881aea8ef95007bfaaa650721e66f2cd1ba23aff4b4f0f6a98f55f3",
+     "name_quote": "Min Chi",
+     "tie_quote": "Professor in the Department of Computer Science at NC State University since 2019. She joined the department",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/mchi/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220805100106id_/http://people.engr.ncsu.edu/mchi/."
     }
    ],
    "places_checked": [
@@ -3591,11 +3687,38 @@
    "checked_at": "2026-12-13T04:16:02+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://people.engr.ncsu.edu/mchi/",
+   "kind": "pi_homepage",
+   "sha256": "fc46502a8881aea8ef95007bfaaa650721e66f2cd1ba23aff4b4f0f6a98f55f3",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/mchi/",
+     "at": "2026-12-14T04:05:56+00:00",
+     "sha256": "fc46502a8881aea8ef95007bfaaa650721e66f2cd1ba23aff4b4f0f6a98f55f3",
+     "name_quote": "Min Chi",
+     "tie_quote": "Professor in the Department of Computer Science at NC State University since 2019. She joined the department",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/mchi/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220805100106id_/http://people.engr.ncsu.edu/mchi/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://people.engr.ncsu.edu/mchi/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220805100106id_/http://people.engr.ncsu.edu/mchi/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://people.engr.ncsu.edu/mchi/",
+    "rejected_url": null
+   },
+   "verification_quote": "ncsu department of computer science min chi nc state university find people libraries news calendar mypack portal campus"
   },
   {
    "pi": "Rada Chirkova",
@@ -4248,8 +4371,8 @@
   {
    "pi": "Edward Gehringer",
    "status": "none_found",
-   "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://catalog.ncsu.edu/graduate/engineering/computer-science/: ok_wayback; department_listing https://csc.ncsu.edu/directories/faculty.php: ok_wayback; school_profile https://csc.ncsu.edu/people/efg: ok; school_profile_link http://go.ncsu.edu/efg: listed; 3 further dated checks retained.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:21:13+00:00",
    "checks": [
     {
@@ -4324,6 +4447,18 @@
      "via": "school_profile_link",
      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
      "final_url": "https://www.csc2.ncsu.edu/faculty/efg/people/www"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.engr.ncsu.edu/efg/",
+     "at": "2026-12-14T04:09:12+00:00",
+     "sha256": "8465aea6e2f323454cf3540699662e8487316fd5c60197dca549b79f3f374716",
+     "name_quote": "Edward F. Gehringer",
+     "tie_quote": "analyzing the Intel 432 architecture. Moving to NC State University in 1984 with a primary appointment",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site https://people.engr.ncsu.edu/efg/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220405155115id_/https://people.engr.ncsu.edu/efg/."
     }
    ],
    "places_checked": [
@@ -4335,11 +4470,38 @@
    "checked_at": "2026-12-13T04:21:13+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "site_unavailable",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://people.engr.ncsu.edu/efg/",
+   "kind": "pi_homepage",
+   "sha256": "8465aea6e2f323454cf3540699662e8487316fd5c60197dca549b79f3f374716",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://people.engr.ncsu.edu/efg/",
+     "at": "2026-12-14T04:09:12+00:00",
+     "sha256": "8465aea6e2f323454cf3540699662e8487316fd5c60197dca549b79f3f374716",
+     "name_quote": "Edward F. Gehringer",
+     "tie_quote": "analyzing the Intel 432 architecture. Moving to NC State University in 1984 with a primary appointment",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site https://people.engr.ncsu.edu/efg/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220405155115id_/https://people.engr.ncsu.edu/efg/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site https://people.engr.ncsu.edu/efg/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20220405155115id_/https://people.engr.ncsu.edu/efg/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://people.engr.ncsu.edu/efg/",
+    "rejected_url": null
+   },
+   "verification_quote": "ries news calendar mypack portal giving campus map edward f gehringer professor office 2296 eb ii 919 515 2066 efg at ncsu edu about me rese"
   },
   {
    "pi": "Xiaohui (Helen) Gu",
@@ -7219,8 +7381,8 @@
   {
    "pi": "Jessica Staddon",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.csc.ncsu.edu/directories/adjunct.php: ok_wayback; department_listing https://www.csc.ncsu.edu/directories/associate.php: ok_wayback; school_profile https://www.csc.ncsu.edu/people/jnstaddo: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:54:17+00:00",
    "checks": [
     {
@@ -7264,6 +7426,18 @@
      "url": null,
      "at": "2026-12-13T04:54:17+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://home.jessicastaddon.com",
+     "at": "2026-12-14T04:03:44+00:00",
+     "sha256": "cfa10f31734373696375eb86978c0c011137c1d53e63bf2ed7edec73ecd90f16",
+     "name_quote": "Jessica Staddon",
+     "tie_quote": "Associate Professor and Director of Privacy at NCSU, Area Manager at Xerox PARC, Research Scientist",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://home.jessicastaddon.com (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20230604125355id_/http://home.jessicastaddon.com."
     }
    ],
    "places_checked": [
@@ -7273,11 +7447,38 @@
    "checked_at": "2026-12-13T04:54:17+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://home.jessicastaddon.com",
+   "kind": "pi_homepage",
+   "sha256": "cfa10f31734373696375eb86978c0c011137c1d53e63bf2ed7edec73ecd90f16",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://home.jessicastaddon.com",
+     "at": "2026-12-14T04:03:44+00:00",
+     "sha256": "cfa10f31734373696375eb86978c0c011137c1d53e63bf2ed7edec73ecd90f16",
+     "name_quote": "Jessica Staddon",
+     "tie_quote": "Associate Professor and Director of Privacy at NCSU, Area Manager at Xerox PARC, Research Scientist",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://home.jessicastaddon.com (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20230604125355id_/http://home.jessicastaddon.com."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://home.jessicastaddon.com (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20230604125355id_/http://home.jessicastaddon.com.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://home.jessicastaddon.com",
+    "rejected_url": null
+   },
+   "verification_quote": "ely maintained see also linkedin and google scholar jessica staddon managing director at jp morgan chase jessica staddon at gmail dot com i "
   },
   {
    "pi": "Matthias Stallmann",
@@ -7913,8 +8114,8 @@
   {
    "pi": "Mladen A. Vouk",
    "status": "none_found",
-   "reason_code": "emeritus_or_admin_no_lab",
-   "reason": "No eligible website established for this school from the recorded checks (access_blocked): department_listing https://csc.ncsu.edu/group/faculty/: ok; department_listing https://csc.ncsu.edu/directories/faculty.php: ok_wayback; school_profile https://csc.ncsu.edu/people/vouk/: ok; school_profile_link http://davinci.csc.ncsu.edu/Faculty/Vouk/: listed; 1 further dated checks retained.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T04:15:08+00:00",
    "checks": [
     {
@@ -7971,6 +8172,18 @@
      "at": "2026-12-13T04:15:08+00:00",
      "result": "robots_disallowed",
      "via": "school_profile_link"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://davinci.csc.ncsu.edu/Faculty/Vouk/",
+     "at": "2026-12-14T04:15:57+00:00",
+     "sha256": "049518d500be7b2bf42d4b40a96c088995a610585993171f101ed11024722799",
+     "name_quote": "Mladen A. Vouk",
+     "tie_quote": "Distinguished Professor of Computer Science, N.C. State University [Biosketch] [Address] [Research and",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://davinci.csc.ncsu.edu/Faculty/Vouk/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240527064945id_/http://davinci.csc.ncsu.edu/Faculty/Vouk/."
     }
    ],
    "places_checked": [
@@ -7983,11 +8196,38 @@
    "checked_at": "2026-12-13T04:15:08+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "emeritus appointment, no lab site",
-   "reason_type": "access_blocked",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://davinci.csc.ncsu.edu/Faculty/Vouk/",
+   "kind": "lab_site",
+   "sha256": "049518d500be7b2bf42d4b40a96c088995a610585993171f101ed11024722799",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://davinci.csc.ncsu.edu/Faculty/Vouk/",
+     "at": "2026-12-14T04:15:57+00:00",
+     "sha256": "049518d500be7b2bf42d4b40a96c088995a610585993171f101ed11024722799",
+     "name_quote": "Mladen A. Vouk",
+     "tie_quote": "Distinguished Professor of Computer Science, N.C. State University [Biosketch] [Address] [Research and",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://davinci.csc.ncsu.edu/Faculty/Vouk/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240527064945id_/http://davinci.csc.ncsu.edu/Faculty/Vouk/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://davinci.csc.ncsu.edu/Faculty/Vouk/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20240527064945id_/http://davinci.csc.ncsu.edu/Faculty/Vouk/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://davinci.csc.ncsu.edu/Faculty/Vouk/",
+    "rejected_url": null
+   },
+   "verification_quote": "mladen a vouk mladen a vouk vice chancellor for research and innovation and distinguished"
   },
   {
    "pi": "Benjamin Watson",
@@ -9190,8 +9430,8 @@
   {
    "pi": "Hung-Wei Tseng",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://www.csc.ncsu.edu/directories/faculty.php: ok_wayback; department_listing https://www.csc.ncsu.edu/directories/assistant.php: ok_wayback; school_profile https://www.csc.ncsu.edu/people/htseng3: ok_wayback.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:59:15+00:00",
    "checks": [
     {
@@ -9235,6 +9475,18 @@
      "url": null,
      "at": "2026-12-13T04:59:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://intra.engr.ucr.edu/~htseng/",
+     "at": "2026-12-14T04:24:13+00:00",
+     "sha256": "8ffeaa441a6f3cf6cfd24118be2b452266ec69c3e066be2838cdf1554cb02cee",
+     "name_quote": "Hung-Wei Tseng",
+     "tie_quote": "Now a PhD student at UCR) Zecao Lu (C.S., M.S., NC State University, 2019. Now at Didi Labs) Xindi Li",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://intra.engr.ucr.edu/~htseng/, which names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250917171840id_/https://intra.engr.ucr.edu/~htseng/."
     }
    ],
    "places_checked": [
@@ -9244,11 +9496,38 @@
    "checked_at": "2026-12-13T04:59:15+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://intra.engr.ucr.edu/~htseng/",
+   "kind": "pi_homepage",
+   "sha256": "8ffeaa441a6f3cf6cfd24118be2b452266ec69c3e066be2838cdf1554cb02cee",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://intra.engr.ucr.edu/~htseng/",
+     "at": "2026-12-14T04:24:13+00:00",
+     "sha256": "8ffeaa441a6f3cf6cfd24118be2b452266ec69c3e066be2838cdf1554cb02cee",
+     "name_quote": "Hung-Wei Tseng",
+     "tie_quote": "Now a PhD student at UCR) Zecao Lu (C.S., M.S., NC State University, 2019. Now at Didi Labs) Xindi Li",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://intra.engr.ucr.edu/~htseng/, which names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250917171840id_/https://intra.engr.ucr.edu/~htseng/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://intra.engr.ucr.edu/~htseng/, which names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20250917171840id_/https://intra.engr.ucr.edu/~htseng/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://intra.engr.ucr.edu/~htseng/",
+    "rejected_url": null
+   },
+   "verification_quote": "hung wei tseng toggle navigation hung wei tseng research projects pubs student advising t"
   },
   {
    "pi": "Wenbin Lu",
@@ -9620,8 +9899,8 @@
   {
    "pi": "Julie Ivy",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Julie Ivy (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:46:49+00:00",
    "checks": [
     {
@@ -9681,6 +9960,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "a235c02637a5a12c37e847482a481ef7a9990a98f1dd25898aedeff9b24005b6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jsivy.engin.umich.edu/",
+     "at": "2026-12-14T04:22:42+00:00",
+     "sha256": "fc4af53775cdd8c5ce676faf7e806c4c734ad480bc6400030fdb6b823e072a6f",
+     "name_quote": "Julie Simmons Ivy",
+     "tie_quote": "of Engineering faculty after 16 years on the NC State faculty and several years on the faculty of the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://jsivy.engin.umich.edu/, which names the person and NC State. The live address no longer answers (status 999); read from the archived copy https://web.archive.org/web/20250708153355id_/https://jsivy.engin.umich.edu/."
     }
    ],
    "places_checked": [
@@ -9692,13 +9983,46 @@
    "checked_at": "2026-12-13T04:46:49+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://jsivy.engin.umich.edu/",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ise.ncsu.edu/people/jsivy",
+   "sha256": "fc4af53775cdd8c5ce676faf7e806c4c734ad480bc6400030fdb6b823e072a6f",
+   "evidence": {
+    "url": "https://transportation.ncsu.edu/visitor-parking/",
+    "sha256": "a235c02637a5a12c37e847482a481ef7a9990a98f1dd25898aedeff9b24005b6",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://jsivy.engin.umich.edu/",
+     "at": "2026-12-14T04:22:42+00:00",
+     "sha256": "fc4af53775cdd8c5ce676faf7e806c4c734ad480bc6400030fdb6b823e072a6f",
+     "name_quote": "Julie Simmons Ivy",
+     "tie_quote": "of Engineering faculty after 16 years on the NC State faculty and several years on the faculty of the",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://jsivy.engin.umich.edu/, which names the person and NC State. The live address no longer answers (status 999); read from the archived copy https://web.archive.org/web/20250708153355id_/https://jsivy.engin.umich.edu/."
+    }
    ],
-   "rejected_url": "https://transportation.ncsu.edu/visitor-parking/",
-   "rejected_reason": "stored page does not name Julie Ivy (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://jsivy.engin.umich.edu/, which names the person and NC State. The live address no longer answers (status 999); read from the archived copy https://web.archive.org/web/20250708153355id_/https://jsivy.engin.umich.edu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://jsivy.engin.umich.edu/",
+    "rejected_url": null
+   },
+   "verification_quote": "julie simmons ivy skip to content search home research publications home home home home julie "
   },
   {
    "pi": "Dave Kaber",
@@ -10786,8 +11110,8 @@
   {
    "pi": "Chang S. (CS) Nam",
    "status": "none_found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Chang S. (CS) Nam (no surname on the page, none in the address) and the URL is also assigned to other PIs; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T05:06:44+00:00",
    "checks": [
     {
@@ -10847,6 +11171,18 @@
      "result": "does_not_name_pi_kept_strong_source",
      "via": "school_profile_link",
      "sha256": "a235c02637a5a12c37e847482a481ef7a9990a98f1dd25898aedeff9b24005b6"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ise.ncsu.edu/bci/people/chang-nam",
+     "at": "2026-12-14T04:21:12+00:00",
+     "sha256": "c0352edf4b4ae557364e4b57d4ab24db7cd233ec9f3082ad8d482d499d901c8f",
+     "name_quote": "Chang S. Nam",
+     "tie_quote": "Brain-Computer Interface & Neuroergonomics LabNC State ISE College of Engineering Support the Program",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://ise.ncsu.edu/bci/people/chang-nam, which names the person and NC State. The live address no longer answers (status 404); read from the archived copy https://web.archive.org/web/20240731220750id_/https://ise.ncsu.edu/bci/people/chang-nam."
     }
    ],
    "places_checked": [
@@ -10858,13 +11194,46 @@
    "checked_at": "2026-12-13T05:06:44+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://ise.ncsu.edu/bci/people/chang-nam",
+   "kind": "pi_homepage",
+   "people_page": null,
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ise.ncsu.edu/people/csnam",
+   "sha256": "c0352edf4b4ae557364e4b57d4ab24db7cd233ec9f3082ad8d482d499d901c8f",
+   "evidence": {
+    "url": "https://transportation.ncsu.edu/visitor-parking/",
+    "sha256": "a235c02637a5a12c37e847482a481ef7a9990a98f1dd25898aedeff9b24005b6",
+    "quote": null
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://ise.ncsu.edu/bci/people/chang-nam",
+     "at": "2026-12-14T04:21:12+00:00",
+     "sha256": "c0352edf4b4ae557364e4b57d4ab24db7cd233ec9f3082ad8d482d499d901c8f",
+     "name_quote": "Chang S. Nam",
+     "tie_quote": "Brain-Computer Interface & Neuroergonomics LabNC State ISE College of Engineering Support the Program",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://ise.ncsu.edu/bci/people/chang-nam, which names the person and NC State. The live address no longer answers (status 404); read from the archived copy https://web.archive.org/web/20240731220750id_/https://ise.ncsu.edu/bci/people/chang-nam."
+    }
    ],
-   "rejected_url": "https://transportation.ncsu.edu/visitor-parking/",
-   "rejected_reason": "stored page does not name Chang S. (CS) Nam (no surname on the page, none in the address) and the URL is also assigned to other PIs"
+   "coverage": "website",
+   "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://ise.ncsu.edu/bci/people/chang-nam, which names the person and NC State. The live address no longer answers (status 404); read from the archived copy https://web.archive.org/web/20240731220750id_/https://ise.ncsu.edu/bci/people/chang-nam.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://ise.ncsu.edu/bci/people/chang-nam",
+    "rejected_url": null
+   },
+   "verification_quote": "chang cs nam brain computer interface lab nc state ise skip to content brain computer int"
   },
   {
    "pi": "Julie Swann",
@@ -11232,8 +11601,8 @@
   {
    "pi": "Xiaolei Fang",
    "status": "none_found",
-   "reason_code": "profile_only_no_homepage",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://catalog.ncsu.edu/graduate/engineering/industrial-engineering/: ok_wayback; department_listing https://ise.ncsu.edu/directory/: ok_wayback; school_profile https://ise.ncsu.edu/people/xfang8: ok; school_profile https://ise.ncsu.edu/people/xfang8/: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T05:06:44+00:00",
    "checks": [
     {
@@ -11283,6 +11652,18 @@
      "url": null,
      "at": "2026-12-13T05:06:44+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xfang33.github.io/main/",
+     "at": "2026-12-14T04:22:45+00:00",
+     "sha256": "8f7b3de067bba257a6f1c39c4cc586440cd4c100296292c2249263c270582083",
+     "name_quote": "Xiaolei Fang",
+     "tie_quote": "Department of Industrial and Systems Engineering North Carolina State University Address: 4177 Fitts-Woolard Hall,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://xfang33.github.io/main, which names the person and NC State."
     }
    ],
    "places_checked": [
@@ -11292,11 +11673,38 @@
    "checked_at": "2026-12-13T05:06:44+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "only the department profile exists; it links no homepage or lab site",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://xfang33.github.io/main/",
+   "kind": "pi_homepage",
+   "sha256": "8f7b3de067bba257a6f1c39c4cc586440cd4c100296292c2249263c270582083",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://xfang33.github.io/main/",
+     "at": "2026-12-14T04:22:45+00:00",
+     "sha256": "8f7b3de067bba257a6f1c39c4cc586440cd4c100296292c2249263c270582083",
+     "name_quote": "Xiaolei Fang",
+     "tie_quote": "Department of Industrial and Systems Engineering North Carolina State University Address: 4177 Fitts-Woolard Hall,",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://xfang33.github.io/main, which names the person and NC State."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://xfang33.github.io/main, which names the person and NC State.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://xfang33.github.io/main/",
+    "rejected_url": null
+   },
+   "verification_quote": "xiaolei fang xiaolei fang home publications students funding teaching xiaolei fang dr fa"
   },
   {
    "pi": "Noboru Matsuda",
@@ -13092,8 +13500,8 @@
   {
    "pi": "Yaoyao Jia",
    "status": "found",
-   "reason_code": "lab_site",
-   "reason": "stored page does not name Yaoyao Jia (no surname on the page, none in the address) and the URL is its own people page does not name the PI either; a new search is needed",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T05:23:28+00:00",
    "checks": [
     {
@@ -13170,6 +13578,18 @@
      "result": "http_404",
      "on": "https://research.ece.ncsu.edu/bioelectronics",
      "sha256": "7a80c5025a4cc494551804a1d705252968563a3a60ef124d5b975c52b025bfaa"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.utexas.edu/yjia/people/",
+     "at": "2026-12-14T04:22:42+00:00",
+     "sha256": "f268d07d0908b6466260f112c56a9675048d657b879b890fe608297988d5f55f",
+     "name_quote": "Yaoyao Jia",
+     "tie_quote": "Department of Electrical and Computer Engineering at North Carolina State University from Aug. 2019 to Aug. 2021. She received",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://sites.utexas.edu/yjia/people/, which names the person and NC State."
     }
    ],
    "places_checked": [
@@ -13184,13 +13604,47 @@
    "checked_at": "2026-12-13T05:23:27+00:00",
    "students_page_status": "no_people_section",
    "papers_page_status": "no_pubs_page",
-   "coverage": "pending",
-   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
-   "evidence_gaps": [
-    "website_rejected_page_does_not_name_pi"
+   "url": "https://sites.utexas.edu/yjia/people/",
+   "kind": "pi_homepage",
+   "people_page": "https://research.ece.ncsu.edu/bioelectronics",
+   "alumni_page": null,
+   "pubs_page": null,
+   "found_via": "web_search_reviewed",
+   "listed_on": "https://ece.ncsu.edu/people/yjia6/",
+   "sha256": "f268d07d0908b6466260f112c56a9675048d657b879b890fe608297988d5f55f",
+   "evidence": {
+    "url": "https://research.ece.ncsu.edu/bioelectronics/",
+    "sha256": "1f2d2235b071b3aa3e8791f6573fc159ac1a75c44b602f1d9d2e234f004acc46",
+    "quote": null,
+    "capture_url": "https://web.archive.org/web/20210919144311id_/https://research.ece.ncsu.edu/bioelectronics/"
+   },
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://sites.utexas.edu/yjia/people/",
+     "at": "2026-12-14T04:22:42+00:00",
+     "sha256": "f268d07d0908b6466260f112c56a9675048d657b879b890fe608297988d5f55f",
+     "name_quote": "Yaoyao Jia",
+     "tie_quote": "Department of Electrical and Computer Engineering at North Carolina State University from Aug. 2019 to Aug. 2021. She received",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "A web search for the name led to https://sites.utexas.edu/yjia/people/, which names the person and NC State."
+    }
    ],
-   "rejected_url": "https://research.ece.ncsu.edu/bioelectronics",
-   "rejected_reason": "stored page does not name Yaoyao Jia (no surname on the page, none in the address) and the URL is its own people page does not name the PI either"
+   "coverage": "website",
+   "upstream_audit_reason": "a lab or group site (its own site or page, naming a lab/group) exists and was audited",
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "A web search for the name led to https://sites.utexas.edu/yjia/people/, which names the person and NC State.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "https://sites.utexas.edu/yjia/people/",
+    "rejected_url": null
+   },
+   "verification_quote": "or department of electrical and computer engineering email yjia austin utexas edu dr yaoyao jia is currently an associate professor in the d"
   },
   {
    "pi": "Xu Liu",
@@ -20275,8 +20729,8 @@
   {
    "pi": "Yong Zhu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf: ok; dblp_person_url https://dblp.org/pid/91/5027-3: person_not_in_dump_extract.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T05:09:01+00:00",
    "checks": [
     {
@@ -20303,6 +20757,18 @@
      "url": null,
      "at": "2026-12-13T05:09:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mae.ncsu.edu/zhu/",
+     "at": "2026-12-14T03:59:09+00:00",
+     "sha256": "b3525dfecab54cfd79c2727a7ad3a899580da02d262bee29920d8f182125a6ff",
+     "name_quote": "Yong Zhu",
+     "tie_quote": "5117-5122 (2012). More Publications >> Home © 2024 NC State University. All rights reserved.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://mae.ncsu.edu/zhu/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20241201104642id_/http://mae.ncsu.edu/zhu/."
     }
    ],
    "places_checked": [
@@ -20312,17 +20778,44 @@
    "checked_at": "2026-12-13T05:09:01+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://mae.ncsu.edu/zhu/",
+   "kind": "lab_site",
+   "sha256": "b3525dfecab54cfd79c2727a7ad3a899580da02d262bee29920d8f182125a6ff",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://mae.ncsu.edu/zhu/",
+     "at": "2026-12-14T03:59:09+00:00",
+     "sha256": "b3525dfecab54cfd79c2727a7ad3a899580da02d262bee29920d8f182125a6ff",
+     "name_quote": "Yong Zhu",
+     "tie_quote": "5117-5122 (2012). More Publications >> Home © 2024 NC State University. All rights reserved.",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://mae.ncsu.edu/zhu/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20241201104642id_/http://mae.ncsu.edu/zhu/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://mae.ncsu.edu/zhu/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20241201104642id_/http://mae.ncsu.edu/zhu/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "http://mae.ncsu.edu/zhu/",
+    "rejected_url": null
+   },
+   "verification_quote": "nanomechanics and nanoengineering laboratory dr yong zhu research group skip to main content dr yong zhu research group menu close da"
   },
   {
    "pi": "Zhilin Li",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf: ok; dblp_person_url https://dblp.org/pid/56/4088-2: person_not_in_dump_extract.",
+   "reason_code": "lab_site",
+   "reason": "Captured lab/group website.",
    "audited_at": "2026-12-13T04:56:33+00:00",
    "checks": [
     {
@@ -20349,6 +20842,18 @@
      "url": null,
      "at": "2026-12-13T04:56:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhilin.math.ncsu.edu/zhilin.html",
+     "at": "2026-12-14T03:54:06+00:00",
+     "sha256": "6754fcd1adbcec7064b547f0ecc1cd9ed6aeb76937d47a30e856e2edbaf65e5f",
+     "name_quote": "Zhilin Li",
+     "tie_quote": "interface method. John Nash and me An article from NCSU OIA on international connections REU and GEARS",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site https://zhilin.math.ncsu.edu/zhilin.html (lead from a web search or an official profile link) names the person and NC State."
     }
    ],
    "places_checked": [
@@ -20358,11 +20863,38 @@
    "checked_at": "2026-12-13T04:56:33+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://zhilin.math.ncsu.edu/zhilin.html",
+   "kind": "lab_site",
+   "sha256": "6754fcd1adbcec7064b547f0ecc1cd9ed6aeb76937d47a30e856e2edbaf65e5f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://zhilin.math.ncsu.edu/zhilin.html",
+     "at": "2026-12-14T03:54:06+00:00",
+     "sha256": "6754fcd1adbcec7064b547f0ecc1cd9ed6aeb76937d47a30e856e2edbaf65e5f",
+     "name_quote": "Zhilin Li",
+     "tie_quote": "interface method. John Nash and me An article from NCSU OIA on international connections REU and GEARS",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site https://zhilin.math.ncsu.edu/zhilin.html (lead from a web search or an official profile link) names the person and NC State."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site https://zhilin.math.ncsu.edu/zhilin.html (lead from a web search or an official profile link) names the person and NC State.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://zhilin.math.ncsu.edu/zhilin.html",
+    "rejected_url": null
+   },
+   "verification_quote": "zhilin normal zhilin 3 8 2011 11 28t20 22 00z 2011 11 28t20 39 00z 1 591 3370 28 7 "
   },
   {
    "pi": "Ágnes Szántó",
@@ -20975,8 +21507,8 @@
   {
    "pi": "Hong Luo",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://grad.ncsu.edu/wp-content/uploads/2017/08/Graduate-Catalog-2016-2017.pdf: ok.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-13T04:48:42+00:00",
    "checks": [
     {
@@ -21003,6 +21535,18 @@
      "url": null,
      "at": "2026-12-13T04:48:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/hluo2/",
+     "at": "2026-12-14T04:00:38+00:00",
+     "sha256": "031621dceedb0d4b4d7a34af5b2c0d4b9f2be4384147ffef8ea79e7e1bff661f",
+     "name_quote": "Hong Luo",
+     "tie_quote": "Department of Mechanical and Aerospace Engineering North Carolina State University 911 Oval Drive - 3236EBIII Campus",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/hluo2/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20201027125414id_/http://people.engr.ncsu.edu/hluo2/."
     }
    ],
    "places_checked": [
@@ -21011,11 +21555,38 @@
    "checked_at": "2026-12-13T04:48:39+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "http://people.engr.ncsu.edu/hluo2/",
+   "kind": "pi_homepage",
+   "sha256": "031621dceedb0d4b4d7a34af5b2c0d4b9f2be4384147ffef8ea79e7e1bff661f",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "http://people.engr.ncsu.edu/hluo2/",
+     "at": "2026-12-14T04:00:38+00:00",
+     "sha256": "031621dceedb0d4b4d7a34af5b2c0d4b9f2be4384147ffef8ea79e7e1bff661f",
+     "name_quote": "Hong Luo",
+     "tie_quote": "Department of Mechanical and Aerospace Engineering North Carolina State University 911 Oval Drive - 3236EBIII Campus",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-13",
+     "note": "The site http://people.engr.ncsu.edu/hluo2/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20201027125414id_/http://people.engr.ncsu.edu/hluo2/."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "The site http://people.engr.ncsu.edu/hluo2/ (lead from a web search or an official profile link) names the person and NC State. The live address no longer answers (refused (robots, opt-out or host block)); read from the archived copy https://web.archive.org/web/20201027125414id_/http://people.engr.ncsu.edu/hluo2/.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "pi_homepage_only_no_lab_site",
+    "url": "http://people.engr.ncsu.edu/hluo2/",
+    "rejected_url": null
+   },
+   "verification_quote": "luo research group computational fluid dynamics laboratory hong luo ph d departm"
   },
   {
    "pi": "H. Sebastian Heese",
