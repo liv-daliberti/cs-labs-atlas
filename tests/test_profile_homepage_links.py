@@ -67,3 +67,13 @@ def test_an_unreadable_linked_host_is_an_access_outcome_not_no_web_presence():  
                checks=[dict(source='reviewed_absence_source', url='https://cs.pku.edu.cn/info/1071/3089.htm', at='2026-11-25T12:00:00+00:00', result='reviewed_host_access_blocked')])
     assert LW.gate(dict(school='', labs=[row]), ['李胜']) == []
     assert 'host_access_blocked' in LW.ABSENCE_REASONS
+
+
+def test_names_person_parenthesised_short_form_is_two_spellings():
+    # Northwestern 2026-12-13: the registry name 'Thrasyvoulos (Thrasos) Pappas'; his own page says 'Thrasyvoulos N. Pappas'
+    from person_fetch import names_person
+    pi = 'Thrasyvoulos (Thrasos) Pappas'
+    assert names_person(b'<h1>Thrasyvoulos N. Pappas</h1> Professor, ECE', pi)[0]
+    assert names_person(b'<h1>Thrasos Pappas</h1>', pi)[0]
+    assert not names_person(b'<p>T. N. Pappas, texture similarity</p>', pi)[0]
+    assert not names_person(b'<p>Thrasyvoulos Smith and Jane Pappas</p>', pi)[0]

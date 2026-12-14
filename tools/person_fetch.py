@@ -71,7 +71,15 @@ def names_person(body, person, names=None):
     # Ignore single-letter middle initials, but require a complete reviewed
     # spelling together, including the given-name parts of hyphenated names.
     page = ' '.join(w for w in t.split() if len(w) > 1)
+    # A registered name with a parenthesised short form ('Thrasyvoulos (Thrasos) Pappas', Northwestern 2026-12-13) is two complete
+    # spellings, never the three words together: try it without the parentheses and with the short form as the given name.
+    spellings = []
     for name in [person] + list(names or []):
+        spellings.append(name)
+        m = re.fullmatch(r'\s*(.*?)\s*\(([^()]+)\)\s*(.*?)\s*', str(name))
+        if m and m[1] and m[3]:
+            spellings += [f'{m[1]} {m[3]}', f'{m[2]} {m[3]}']
+    for name in spellings:
         words = [w for w in text_of(str(name).encode()).split() if len(w) > 1]
         if len(words) < 2:
             continue

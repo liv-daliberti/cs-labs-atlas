@@ -1585,16 +1585,16 @@
    "reason": "The official Feinberg profile links this site as 'Computational and Integrative Pathology Group', the person's group. The address is now a parked domain; read from the archived copy https://web.archive.org/web/20241214192453id_/https://www.pathdata.io/."
   },
   {
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T23:12:44+00:00",
+   "reviewer": "claude-s3-1212",
+   "reviewed_on": "2026-12-13",
+   "at": "2026-12-14T03:52:03+00:00",
    "person": "Larry Birnbaum",
    "decision": "website_found",
-   "url": "http://infolab.northwestern.edu/",
+   "url": "http://infolab.northwestern.edu/team.html",
    "sha256": "a346df9455a5bc84e57a8028b25c7725e890dab2a11ced33c4337edd9d062ae8",
    "name_quote": "Meet the Team Faculty Larry Birnbaum",
    "tie_quote": "Intelligent Information Laboratory Northwestern University",
-   "reason": "The site of the Intelligent Information Laboratory (InfoLab), which lists this person first of its three faculty; the person's own page on users.cs.northwestern.edu only says 'Under Construction'. The lab's address no longer answers; read from the archived copy https://web.archive.org/web/20210509222549id_/http://infolab.northwestern.edu/team.html."
+   "reason": "The InfoLab site, which lists this person first of its three faculty. The ownership verifier (main 2026-12-13) binds this capture (Wayback 2021-05-09) to the site's team page, not its root, so the row selects the team page, whose stored bytes carry the full name."
   },
   {
    "reviewer": "claude-cohort-stage3-1204",
@@ -1819,15 +1819,15 @@
   },
   {
    "person": "Ulas Bagci",
-   "url": "https://sites.northwestern.edu/machineandhybridintelligence/",
+   "url": "https://sites.northwestern.edu/machineandhybridintelligence/people/",
    "decision": "website_found",
-   "reviewer": "claude-cohort-stage3-1204",
-   "reviewed_on": "2026-12-06",
-   "at": "2026-12-06T22:32:20+00:00",
-   "sha256": "909b33dcd1c1755a073aba8026d14b850c1d9a7413fb8a4deb3fa23f70aa2362",
-   "name_quote": "Dr. Bagci and his lab have been focusing on two sub-fields of AI",
-   "tie_quote": "Northwestern University Parent Unit Name Machine and Hybrid Intelligence Lab",
-   "reason": "The site of the Machine and Hybrid Intelligence Lab, which this person leads; found by web search, and its home page names the person as the lab's head."
+   "reviewer": "claude-s3-1212",
+   "reviewed_on": "2026-12-13",
+   "at": "2026-12-14T03:52:03+00:00",
+   "sha256": "c0134dc1dc11f995f4e6453aab1890afe743786822266a2c46f5a8c97efbdd98",
+   "name_quote": "Principal Investigator Ulas Bagci, Ph. D.",
+   "tie_quote": "Dr Ulas Bagci is an Associate Professor (with tenure) at the Northwestern University’s Radiology and Biomedical Engineering Department",
+   "reason": "The Machine and Hybrid Intelligence Lab, which he leads. Its front page names him only as 'Dr. Bagci', so the row selects the lab's own People page, which names him as Principal Investigator with his Northwestern post (read live 2026-12-13)."
   },
   {
    "person": "Emőke-Ágnes Horvát",
@@ -2140,6 +2140,30 @@
    "reviewer": "claude-s3-1212-websites",
    "reviewed_on": "2026-12-12",
    "at": "2026-12-12T22:00:22+00:00"
+  },
+  {
+   "person": "Qi Zhu",
+   "reviewer": "claude-s3-1212",
+   "reviewed_on": "2026-12-13",
+   "at": "2026-12-14T03:52:03+00:00",
+   "decision": "website_found",
+   "url": "http://zhulab.eecs.northwestern.edu/team.html",
+   "sha256": "2eb41a1638a85e50424edeca08ce0dcbf85f4f8abcd00c739b391f928a84db24",
+   "name_quote": "THE TEAM Qi Zhu Professor Department of Electrical and Computer Engineering",
+   "tie_quote": "THE TEAM Qi Zhu Professor Department of Electrical and Computer Engineering",
+   "reason": "His lab site zhulab.eecs.northwestern.edu (on Northwestern's domain), linked by his McCormick profile. Its front page names him only as 'Prof. Zhu', so the row selects the lab's Team page (Wayback 2025-06-16), which carries his full name and title."
+  },
+  {
+   "person": "Kristian Hammond",
+   "reviewer": "claude-s3-1212",
+   "reviewed_on": "2026-12-13",
+   "at": "2026-12-14T03:52:03+00:00",
+   "decision": "website_found",
+   "url": "https://c3lab.northwestern.edu/",
+   "sha256": "15e4bb8fa89ca093878f1fa5a55f1061d1a376e359663ccb88f0719ac1987fd4",
+   "name_quote": "the C3 lab, led by Professor Kristian Hammond",
+   "tie_quote": "As part of Northwestern University’s Computer Science department",
+   "reason": "The C3 Lab, which he leads, linked by his McCormick profile. The discovered link carried a trailing space, so its capture (Wayback 2026-02-02) did not bind to the selected URL; this row records the clean URL."
   }
  ]
 }
