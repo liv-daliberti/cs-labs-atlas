@@ -5241,6 +5241,18 @@
      "result": "ok",
      "via": "school_profile_link",
      "sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://egerber.mech.northwestern.edu/research/",
+     "at": "2026-12-14T04:33:50+00:00",
+     "sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5",
+     "name_quote": "Liz Gerber, PhD Professor of Mechanical Engineering and Communication Studies at Northwestern University",
+     "tie_quote": "co-Director of the Center for Human Computer Interaction + Design",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): McCormick faculty profile of Elizabeth Gerber (same titles, CHCID co-director) links to this site and refers to her as 'Liz Gerber in the News'."
     }
    ],
    "places_checked": [
@@ -5257,7 +5269,7 @@
    "people_page": "https://egerber.mech.northwestern.edu/research/",
    "alumni_page": null,
    "pubs_page": null,
-   "found_via": "school_profile_link",
+   "found_via": "web_search_reviewed",
    "listed_on": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gerber-elizabeth.html",
    "sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5",
    "evidence": {
@@ -5268,19 +5280,45 @@
    "official_link_status": "recorded",
    "official_link_evidence": [
     {
-     "source": "school_profile_link",
+     "source": "web_search_reviewed",
      "url": "https://egerber.mech.northwestern.edu/research/",
-     "at": "2026-12-04T16:56:05+00:00",
-     "result": "listed",
-     "anchor": "Research Projects",
-     "on": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gerber-elizabeth.html"
+     "at": "2026-12-14T04:33:50+00:00",
+     "sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5",
+     "name_quote": "Liz Gerber, PhD Professor of Mechanical Engineering and Communication Studies at Northwestern University",
+     "tie_quote": "co-Director of the Center for Human Computer Interaction + Design",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): McCormick faculty profile of Elizabeth Gerber (same titles, CHCID co-director) links to this site and refers to her as 'Liz Gerber in the News'."
     }
    ],
    "coverage": "website",
    "upstream_audit_reason": "no lab site; the PI's own homepage is the lab page and was audited for students and papers",
-   "evidence_gaps": [],
-   "verified": false,
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Independent ownership review (retain): McCormick faculty profile of Elizabeth Gerber (same titles, CHCID co-director) links to this site and refers to her as 'Liz Gerber in the News'.",
+   "review_prior": {
+    "coverage": "website",
+    "reason_code": "lab_site",
+    "url": "https://egerber.mech.northwestern.edu/research/",
+    "rejected_url": null
+   },
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1213",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Liz Gerber, PhD Professor of Mechanical Engineering and Communication Studies at Northwestern University') the full-name verifier cannot match; official source https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gerber-elizabeth.html binds it to the registered person ('Elizabeth Gerber Professor of Mechanical Engineering and (by courtesy) Computer Science Professor of Communication Studies Co-Director, Center for Human Computer Interaction + Design'). McCormick faculty profile of Elizabeth Gerber (same titles, CHCID co-director) links to this site and refers to her as 'Liz Gerber in the News'.",
+    "selected_url": "https://egerber.mech.northwestern.edu/research/",
+    "selected_sha256": "c0ea38f9008872f87aededbebf1404e76efff481340e1ca397c3d78b2c2d38e5",
+    "name_quote": "Liz Gerber, PhD Professor of Mechanical Engineering and Communication Studies at Northwestern University",
+    "tie_quote": "co-Director of the Center for Human Computer Interaction + Design",
+    "binding_source": {
+     "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/gerber-elizabeth.html",
+     "sha256": "988758bca552c586df98b5085e989bd10807edf6e3ce4440d3b36c4ca603c0c1",
+     "quote": "Elizabeth Gerber Professor of Mechanical Engineering and (by courtesy) Computer Science Professor of Communication Studies Co-Director, Center for Human Computer Interaction + Design"
+    }
+   },
+   "verification_quote": "Liz Gerber, PhD Professor of Mechanical Engineering and Communication Studies at Northwestern University",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Darren Gergle",
@@ -15279,14 +15317,14 @@
     {
      "source": "web_search_reviewed",
      "url": "https://agneshorvat.soc.northwestern.edu/",
-     "at": "2026-12-06T22:32:23+00:00",
+     "at": "2026-12-14T04:33:50+00:00",
      "sha256": "af14db1fe0dcfa255eb76b5d97231bd85687980c0899093fcb7b12ccc271c073",
-     "name_quote": "Ágnes Horvát",
-     "tie_quote": "Skip to main content Northwestern University Parent Unit Name Ágnes Horvát Search",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Ágnes Horvát Search this site",
+     "tie_quote": "I am an Associate Professor of Communication and Computer Science (by courtesy) at Northwestern University, where I direct the Lab on Innovation, Networks, and Knowledge (LINK)",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The site was found by web search; the page itself names the person and the school."
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): McCormick CS faculty directory lists Ágnes Horvát (Communication Studies, CS by courtesy) and links to this site; the site's own publication list uses E-Á Horvát. Weakest bind: no stored official page prints the full Emőke-Ágnes."
     }
    ],
    "places_checked": [
@@ -15307,26 +15345,41 @@
     {
      "source": "web_search_reviewed",
      "url": "https://agneshorvat.soc.northwestern.edu/",
-     "at": "2026-12-06T22:32:23+00:00",
+     "at": "2026-12-14T04:33:50+00:00",
      "sha256": "af14db1fe0dcfa255eb76b5d97231bd85687980c0899093fcb7b12ccc271c073",
-     "name_quote": "Ágnes Horvát",
-     "tie_quote": "Skip to main content Northwestern University Parent Unit Name Ágnes Horvát Search",
-     "reviewer": "claude-cohort-stage3-1204",
+     "name_quote": "Ágnes Horvát Search this site",
+     "tie_quote": "I am an Associate Professor of Communication and Computer Science (by courtesy) at Northwestern University, where I direct the Lab on Innovation, Networks, and Knowledge (LINK)",
+     "reviewer": "claude-s3-ownership-reviewer-1213",
      "result": "primary_page_names_pi_and_uw",
-     "reviewed_on": "2026-12-06",
-     "note": "The site was found by web search; the page itself names the person and the school."
+     "reviewed_on": "2026-12-14",
+     "note": "Independent ownership review (retain): McCormick CS faculty directory lists Ágnes Horvát (Communication Studies, CS by courtesy) and links to this site; the site's own publication list uses E-Á Horvát. Weakest bind: no stored official page prints the full Emőke-Ágnes."
     }
    ],
-   "verified": false,
+   "verified": true,
    "verified_by": "hand_review",
-   "verification_reason": "The site was found by web search; the page itself names the person and the school.",
+   "verification_reason": "Independent ownership review (retain): McCormick CS faculty directory lists Ágnes Horvát (Communication Studies, CS by courtesy) and links to this site; the site's own publication list uses E-Á Horvát. Weakest bind: no stored official page prints the full Emőke-Ágnes.",
    "review_prior": {
     "coverage": "website",
     "reason_code": "lab_site",
     "url": "https://agneshorvat.soc.northwestern.edu/",
     "rejected_url": null
    },
-   "unverified_reason": "stored page does not carry the PI full name (surname present)"
+   "retained_review": {
+    "reviewer": "claude-s3-ownership-reviewer-1213",
+    "reviewed_on": "2026-12-14",
+    "why": "Owned page names the PI by a short form ('Ágnes Horvát Search this site') the full-name verifier cannot match; official source https://www.mccormick.northwestern.edu/computer-science/people/faculty/ binds it to the registered person ('Ágnes Horvát Assistant Professor in Communication Studies and (by courtesy) Computer Science Email Ágnes Horvát'). McCormick CS faculty directory lists Ágnes Horvát (Communication Studies, CS by courtesy) and links to this site; the site's own publication list uses E-Á Horvát. Weakest bind: no stored official page prints the full Emőke-Ágnes.",
+    "selected_url": "https://agneshorvat.soc.northwestern.edu/",
+    "selected_sha256": "af14db1fe0dcfa255eb76b5d97231bd85687980c0899093fcb7b12ccc271c073",
+    "name_quote": "Ágnes Horvát Search this site",
+    "tie_quote": "I am an Associate Professor of Communication and Computer Science (by courtesy) at Northwestern University, where I direct the Lab on Innovation, Networks, and Knowledge (LINK)",
+    "binding_source": {
+     "url": "https://www.mccormick.northwestern.edu/computer-science/people/faculty/",
+     "sha256": "49d349eb1c43d291edc61a4de1442436720298d760a04776338754bdc4eb0b9c",
+     "quote": "Ágnes Horvát Assistant Professor in Communication Studies and (by courtesy) Computer Science Email Ágnes Horvát"
+    }
+   },
+   "verification_quote": "Ágnes Horvát Search this site",
+   "preserved_review_on_refresh": true
   },
   {
    "pi": "Michael A. Peshkin",
