@@ -43,8 +43,10 @@ def archive_active(row):
 for fact in selected:
     name, source = fact['pi'], fact['source']
     row = rows[name]
+    carrier = None
     if row['url'] != source['url'] and 'web.archive.org/web/' in row['url']:
         archived = row['url']
+        carrier = archived
         assert W.capture_document_link(archived) == W.normalized_link(source['url'])
         archive_active(row)
         row.update(url=source['url'], source_capture_url=archived,
@@ -52,6 +54,13 @@ for fact in selected:
                    classification_scope='Underlying original site; archive wrapper is the retained source carrier, never a department short path.')
         row.setdefault('checks', []).append(dict(source='candidate_site', url=source['url'], capture_url=archived,
                                                 at=source['fetched_at'], result='ok_wayback', sha256=source['sha256']))
+        # Review lookup is keyed by (person, URL). An old positive discovery
+        # at the archive carrier would otherwise restore that outer URL and
+        # classify /web/ again. Preserve its exact prior form as history.
+        for review in reviews:
+            if review.get('person') == name and review.get('url') == archived:
+                prior = dict(review)
+                review.update(url=source['url'], source_capture_url=archived, upstream_source_review=prior)
     parts = fact['qualified_own_title_heading_parts']
     kind = W.site_kind(source['url'], ' | '.join(parts), W.school_domains('mbzuai'), W.dept_hosts('mbzuai'), lists_members=fact['lists_members'])
     assert kind == fact['actual_site_kind_classifier_output'], (name, kind, fact['actual_site_kind_classifier_output'])
@@ -62,9 +71,13 @@ for fact in selected:
     row['reviewed_kind'] = kind_review
     row.update(kind=kind, reason_code='lab_site' if kind == 'lab_site' else 'pi_homepage_only_no_lab_site',
                reason='Captured actual owned lab/group site.' if kind == 'lab_site' else 'Captured actual named personal homepage.')
-    reviews.append(dict(person=name, url=row['url'], decision='website_found', sha256=row['sha256'],
-                        reviewer='codex-mbzuai-1214', reviewed_on='2026-12-14', kind_review=kind_review,
-                        reason='Whole-source own heading/roster review; personal-path precedence retained.'))
+    review = dict(person=name, url=row['url'], decision='website_found', sha256=row['sha256'],
+                  reviewer='codex-mbzuai-1214', reviewed_on='2026-12-14', kind_review=kind_review,
+                  reason='Whole-source own heading/roster review; personal-path precedence retained.')
+    if carrier:
+        assert name in source_text(source) and 'MBZUAI' in source_text(source)
+        review.update(at=source['fetched_at'], name_quote=name, tie_quote='MBZUAI', source_capture_url=carrier)
+    reviews.append(review)
 
 # A real retained homepage replaces the standalone CV. The CV remains identity
 # and appointment evidence, including its explicit Tim/Timothy full-name bridge.
