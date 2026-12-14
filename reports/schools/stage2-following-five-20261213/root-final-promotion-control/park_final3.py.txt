@@ -1,0 +1,34 @@
+import hashlib,json,os,shutil,subprocess,sys
+from pathlib import Path
+import atlas_paths as P
+root=Path(__file__).parent.parent; main=P.CODE; repo=Path(os.environ['TASK_REPO']); receipt=root/'landing/final3-parked-incoming.json'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+def git(*args,cwd=main):return subprocess.check_output(['git',*args],cwd=cwd).decode().strip()
+if sys.argv[1]=='restore':
+ if receipt.exists():
+  for r in json.loads(receipt.read_text())['parked']:
+   p=main/r['path'];b=Path(r['parked'])
+   if not git('ls-files','--',r['path']) and not p.exists() and b.exists():
+    assert sha(b)==r['main_sha256'];p.parent.mkdir(parents=True,exist_ok=True);shutil.move(b,p)
+ raise SystemExit(0)
+old=json.loads((root/'all3-main-incoming-preimages/verified-incoming-preimage-manifest.json').read_text()); known={r['path']:r for r in old['paths']};scopes=[P.reviewed_rel(k) for k in ['sfu','buffalo','polyu']]+['schools/'+k+'.toml' for k in ['sfu','buffalo','polyu']]
+paths=git('diff','--name-only','main...HEAD','--',*scopes,cwd=repo).splitlines(); rows=[]
+for rel in paths:
+ p=main/rel; tracked=bool(git('ls-files','--',rel)); row=dict(path=rel,tracked=tracked,main_exists=p.exists(),main_sha256=sha(p),ready_sha256=sha(repo/rel))
+ if tracked:
+  assert not git('diff','HEAD','--',rel),('main school input has local modifications',rel)
+ elif p.exists():
+  assert rel in known and known[rel].get('backup'),('unexpected incoming untracked input',rel)
+  before=known[rel];assert row['main_sha256']==before['main_sha256']==sha(Path(before['backup'])),('changed incoming preimage',rel)
+  row['backup']=before['backup'];row['parked']=str(root/'landing/final3-parked'/rel);assert not Path(row['parked']).exists()
+ rows.append(row)
+parked=[r for r in rows if not r['tracked'] and r['main_exists']];assert len(parked)==8
+report=dict(main=str(main),ready_commit=git('rev-parse','HEAD',cwd=repo),paths=rows,parked=False)
+(root/'all3-main-incoming-preimages/refreshed-incoming-preimage-manifest.json').write_text(json.dumps(report,indent=1)+'\n')
+if sys.argv[1]=='check':print('Verified incoming inputs:',len(rows),'exact untracked preimages:',len(parked));raise SystemExit(0)
+assert sys.argv[1]=='park' and not receipt.exists()
+# Write recovery inventory before the first reversible move.
+receipt.write_text(json.dumps(dict(ready_commit=report['ready_commit'],parked=parked),indent=1)+'\n')
+for r in parked:
+ b=Path(r['parked']);b.parent.mkdir(parents=True,exist_ok=True);shutil.move(main/r['path'],b)
+print('Reversibly parked eight exact incoming preimages; all unrelated main files untouched',flush=True)

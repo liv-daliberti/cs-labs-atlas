@@ -1,0 +1,40 @@
+#!/bin/bash
+#SBATCH --job-name=stage2-final3-land
+#SBATCH --partition=all
+#SBATCH --exclude=node302,node014,node805,node806,node808
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --time=00:59:00
+#SBATCH --output=/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/final3-full-land-%j.log
+set -euo pipefail
+export ATLAS_SESSION=codex-stage2-five-20261212 TMPDIR=/dev/shm
+export CS_ATLAS_CODE=/n/fs/resemble/homogenizing-science/code
+. "$CS_ATLAS_CODE/paths.sh"
+export SNAPSHOT_REPO=/n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213 TASK_REPO=/n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213
+. "$CS_ATLAS_CODE/tools/job_code_snapshot.sh"
+cd "$TASK_REPO"
+test "$(git rev-parse HEAD)" = "$CS_ATLAS_SNAPSHOT_COMMIT"
+held=0
+landed=0
+finish() {
+ rc=$?
+ if [ "$held" = 1 ]; then
+  if [ "$landed" = 0 ]; then PYTHONPATH="$TASK_REPO/tools" "$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/landing/park_final3.py restore || true; fi
+  bin/atlas task land-lock release || true
+ fi
+ exit "$rc"
+}
+trap finish EXIT
+bin/atlas task land-lock acquire
+held=1
+git rebase main
+# Keep branch modules and charters pinned through the full landing suite.
+export CS_ATLAS_TOOLS="$TASK_REPO/tools" CS_ATLAS_VENDOR="$TASK_REPO/vendor" CS_ATLAS_SCHOOL_CONFIGS="$TASK_REPO/schools"
+bin/atlas lint > /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/final3-final-lint.log 2>&1
+bin/atlas charters > /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/final3-final-charters.log 2>&1
+PYTHONPATH="$TASK_REPO/tools" "$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/landing/park_final3.py park
+# This already is the healthy compute allocation; use the standard supported local mode here.
+export ATLAS_LAND_TESTS_LOCAL=1
+tools/agent_worktree.sh land stage2-sfu-r2-ready-land-1213
+landed=1
+printf 'Final three source inputs landed after the full compute-node suite; canonical promotion follows.\n'
