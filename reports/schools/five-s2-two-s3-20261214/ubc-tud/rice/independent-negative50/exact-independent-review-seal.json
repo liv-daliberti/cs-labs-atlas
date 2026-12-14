@@ -1,0 +1,42 @@
+{
+  "status": "PASS_NATIVE_EXACT_DEFAULT50_NEGATIVE_AUDIT_ONLY",
+  "reviewer": "codex-independent-stages-20261214",
+  "at": "2026-12-14T16:26:36.337056+00:00",
+  "source_commit": "96bec66c33fe9c86b9338bda723f72b6361bbd62",
+  "manifest_sha256": "03c81aa1ca106f3f9f029d5d1ac2c8819049068dd98bd1c0ebe9797401e0941c",
+  "review_sha256": "08c4f4ea51e2006d824aca9541a79b0d0957548a1f20dee87b52f06e29cf7116",
+  "unsigned_audit_sha256": "ad1276ffc8c55d5118535440785c9523af3a790c6a3f2d3a92504753e9a958e5",
+  "signed_audit_path": "/n/fs/resemble/homogenizing-science/scratch/independent-stage-reviews-20261214/rice/exact-independent-default50-audit.json",
+  "signed_audit_sha256": "2563671827b3c856c1c8e93579ff29bb48d1534d4b033820b6cec7a3b862490c",
+  "verdicts_sha256": "a0c121d18f6fed34971a0030af760aeb11d3823a240a3aa71747bae2231e7336",
+  "source_replay_receipt_sha256": "066a9b50c8d3d3dc0ff0f078b0401edc25d20037ccefe0b1c24fc311491622d2",
+  "provider_replay_receipt_sha256": "9d2524f6d17c3681ddf3ee3eaebdfcd8c84c14f3bd647aeb5477f2dd97a715d0",
+  "native_findings": [],
+  "native_counts": {
+    "excluded_unresolved": 99,
+    "excluded_unresolved_by_reason": {
+      "no_source_covers_window": 94,
+      "nonladder_pi_basis_unresolved": 3,
+      "identity_collision": 2
+    },
+    "audit_sample": 50,
+    "audit_failed": 0,
+    "audit_seed": "0fb077ddf640"
+  },
+  "passes": 50,
+  "failures": 0,
+  "source_original_versions": 158,
+  "original_PDFs": 16,
+  "artifact_hashes_replayed": 390,
+  "selected_original_OA_credits": 171,
+  "selected_original_OA_pages": 106,
+  "earlier_failed_R6_preserved": true,
+  "limits": [
+    "Exact selected negative sample; final coherent integration must preserve exact decisions/fingerprints and run native stage_audit.",
+    "No author verdicts copied, no redraw, earlier failed rounds unchanged.",
+    "Bounded unresolved never means faculty absence. Qualified research/practice/adjunct roles retain exact qualifications; no PI basis inferred from generic research/publications/unnamed students.",
+    "Catalog2015-2016edition and conflicting2014-2015runningheader preserved; no continuousperiod/fullcalendar2016/current2026employment inferred.",
+    "Case32 retains TimWarburton shortname adjunct observation, which does not establish ordinary Ricefaculty or independent PI basis.",
+    "No global namespace, bibliography, canonical source/listing/calendar/collection mutation. Native E.record writes only private audit; native E.findings is the negative audit standard, not a custom gate evaluator."
+  ]
+}
