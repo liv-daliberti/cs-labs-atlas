@@ -226,30 +226,36 @@ def test_hand_reader_binds_original_url_hash_and_same_record_without_joined_date
         C.hand_evidence('sysu', db, entries=[entry])
 
 
-def institution_example():
+def institution_example(mode="end"):
     entry, document = example()
     record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
     record['departmentName']['value'] = None
     entry.update(unit='sysu', institution_context_only=True)
     entry['structured_role_observation'].update(format='orcid_self_entered_institution_employment_end',
                                                department_name_quote=None)
+    if mode == 'start':
+        entry['structured_role_observation'].update(format='orcid_self_entered_institution_employment_start',
+            date_field='startDate', date='2017-04', precision='month',
+            date_components=dict(year='2017', month='04', day=''))
     return entry, document
 
 
-def test_explicit_institution_only_end_keeps_unknown_department_and_one_point():
-    entry, document = institution_example()
+@pytest.mark.parametrize('mode', ['start', 'end'])
+def test_explicit_institution_only_end_keeps_unknown_department_and_one_point(mode):
+    entry, document = institution_example(mode)
     before = copy.deepcopy((entry, document))
-    assert R.validate(entry, 'sysu', document=document)['date'] == '2018-02'
+    assert R.validate(entry, 'sysu', document=document)['date'] == ('2017-04' if mode == 'start' else '2018-02')
     assert (entry, document) == before
-    assert C.faculty_observed(entry) == '201802'
+    assert C.faculty_observed(entry) == ('201704' if mode == 'start' else '201802')
     assert entry['structured_role_observation']['department_name_quote'] is None
 
 
 @pytest.mark.parametrize('change', ['named_department', 'empty_department', 'missing_department',
                                   'malformed_department', 'invented_quote', 'named_unit',
                                   'missing_context_flag', 'false_context_flag'])
-def test_institution_only_format_cannot_invent_or_erase_a_unit(change):
-    entry, document = institution_example()
+@pytest.mark.parametrize('mode', ['start', 'end'])
+def test_institution_only_format_cannot_invent_or_erase_a_unit(change, mode):
+    entry, document = institution_example(mode)
     record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
     if change == 'named_department':record['departmentName']['value'] = 'Computer Science'
     elif change == 'empty_department':record['departmentName']['value'] = ''
@@ -264,8 +270,9 @@ def test_institution_only_format_cannot_invent_or_erase_a_unit(change):
 
 
 @pytest.mark.parametrize('change', ['person', 'self_source', 'school', 'role', 'date', 'visibility', 'pointer', 'endpoint'])
-def test_institution_only_format_retains_all_original_person_school_role_date_guards(change):
-    entry, document = institution_example()
+@pytest.mark.parametrize('mode', ['start', 'end'])
+def test_institution_only_format_retains_all_original_person_school_role_date_guards(change, mode):
+    entry, document = institution_example(mode)
     record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
     if change == 'person':record['sourceName'] = 'Someone Else'
     elif change == 'self_source':record['source'] = '0000-0000-0000-0000'
@@ -287,8 +294,63 @@ def test_named_unit_format_still_rejects_original_null_department():
         R.validate(entry, 'sysu', document=document)
 
 
-def test_institution_only_format_requires_an_explicit_null_value_key():
-    entry, document = institution_example()
+@pytest.mark.parametrize('mode', ['start', 'end'])
+def test_institution_only_format_requires_an_explicit_null_value_key(mode):
+    entry, document = institution_example(mode)
     del document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']['departmentName']['value']
     with pytest.raises(SystemExit, match='institution-only'):
         R.validate(entry, 'sysu', document=document)
+
+
+@pytest.mark.parametrize('components,date,precision', [
+    (dict(year='2024', month='07', day='01'), '2024-07-01', 'day'),
+    (dict(year='2024', month='07', day=''), '2024-07', 'month'),
+    (dict(year='2024', month='', day=''), '2024', 'year'),
+])
+def test_institution_start_keeps_only_original_precision_and_no_department(components, date, precision):
+    entry, document = institution_example('start')
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['startDate'] = copy.deepcopy(components)
+    record['endDate'] = dict(year='', month='', day='')
+    entry['structured_role_observation'].update(date=date, precision=precision, date_components=components)
+    before = copy.deepcopy((entry, document))
+    assert R.validate(entry, 'sysu', document=document) == entry['structured_role_observation']
+    assert (entry, document) == before and C.faculty_observed(entry) == date.replace('-', '')
+    assert set(C.dated_source_fields(entry)) == {'structured_role_observation', 'retrieved_at'}
+    assert entry['unit'] == 'sysu' and entry['structured_role_observation']['department_name_quote'] is None
+
+
+@pytest.mark.parametrize('field', ['start', 'end', 'valid_from', 'valid_to', 'periods',
+    'employment_start', 'employment_end', 'start_date', 'end_date', 'faculty_period',
+    'faculty_periods', 'appointment_start', 'appointment_end'])
+def test_institution_start_cannot_supply_even_empty_interval_fields(field):
+    entry, document = institution_example('start')
+    entry[field] = [] if field.endswith('s') else ''
+    with pytest.raises(SystemExit, match='cannot supply employment bounds'):
+        R.validate(entry, 'sysu', document=document)
+
+
+def test_institution_start_hand_reader_binds_exact_original_receipt_and_preserves_qualification():
+    entry, document = institution_example('start')
+    record = document['affiliationGroups']['EMPLOYMENT'][0]['defaultAffiliation']
+    record['roleTitle']['value'] = 'Visiting Associate Professor'
+    entry.update(role='Visiting Associate Professor', quote='Visiting Associate Professor',
+                 ladder=False, appointment_rank='visiting')
+    raw = json.dumps(document).encode()
+    entry['sha256'] = hashlib.sha256(raw).hexdigest()
+    db = sqlite3.connect(':memory:')
+    db.execute('create table captures (sha256 text,text text)')
+    db.execute('create table live (url text,status integer,sha256 text,raw_zlib blob,fetched_at text)')
+    db.execute('insert into live values(?,?,?,?,?)',
+               (entry['url'], 200, entry['sha256'], zlib.compress(raw), entry['observed']))
+    checked = C.hand_evidence('sysu', db, entries=[entry])['ming li'][0]
+    assert checked['quote'] == 'Visiting Associate Professor' and checked['appointment_rank'] == 'visiting'
+    assert C.faculty_observed(checked) == '201704' and checked['institution_context_only'] is True
+    assert checked['unit'] == 'sysu' and checked['structured_role_observation']['department_name_quote'] is None
+    db.execute('update live set fetched_at=?', ('2026-12-13T00:00:00',))
+    with pytest.raises(SystemExit, match='retrieval must match'):
+        C.hand_evidence('sysu', db, entries=[entry])
+    db.execute('update live set fetched_at=?', (entry['observed'],))
+    db.execute('update live set url=?', ('https://example.org/same-bytes',))
+    with pytest.raises(SystemExit, match='exact successful original URL/hash'):
+        C.hand_evidence('sysu', db, entries=[entry])

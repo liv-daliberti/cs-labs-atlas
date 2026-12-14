@@ -24,11 +24,13 @@ def validate(entry, school, *, document):
     if (not isinstance(proof, dict) or set(proof) != fields
             or proof.get('format') not in {'orcid_self_entered_employment_end',
                                           'orcid_self_entered_employment_start',
+                                          'orcid_self_entered_institution_employment_start',
                                           'orcid_self_entered_institution_employment_end'}
             or any(field in entry for field in ('historical_appointment', 'dated_listing',
                    'dated_roster', 'dated_role_observation'))):
         fail('needs one supported structured observation, without another date mode or bounds')
-    if proof['format'] == 'orcid_self_entered_employment_start' and any(
+    if proof['format'] in {'orcid_self_entered_employment_start',
+                           'orcid_self_entered_institution_employment_start'} and any(
             field in entry for field in ('start', 'end', 'valid_from', 'valid_to', 'periods',
                 'employment_start', 'employment_end', 'start_date', 'end_date',
                 'faculty_period', 'faculty_periods', 'appointment_start', 'appointment_end')):
@@ -78,7 +80,8 @@ def validate(entry, school, *, document):
     units = {unit['code']: unit for unit in (charter.get('departments') or []) + (charter.get('affiliated_units') or [])}
     unit = units.get(entry.get('unit'))
     normalize = lambda text: re.sub(r'\W+', '', re.sub(r'\([^)]*\)', '', text)).casefold()
-    if proof['format'] == 'orcid_self_entered_institution_employment_end':
+    if proof['format'] in {'orcid_self_entered_institution_employment_end',
+                           'orcid_self_entered_institution_employment_start'}:
         # This separate format observes only the institution. It cannot supply
         # a department, fill an absent home unit or be used for a named unit.
         original_department = record.get('departmentName')
@@ -90,7 +93,8 @@ def validate(entry, school, *, document):
     elif (not isinstance(department, str) or not department.strip() or department != value('departmentName')
           or unit is None or normalize(department) != normalize(unit.get('name') or '')):
         fail('needs the exact named charter unit in the same employment object')
-    expected_field = 'startDate' if proof['format'] == 'orcid_self_entered_employment_start' else 'endDate'
+    expected_field = ('startDate' if proof['format'] in {'orcid_self_entered_employment_start',
+        'orcid_self_entered_institution_employment_start'} else 'endDate')
     if proof.get('date_field') != expected_field:
         fail('the explicit observation format must select its same original role date field')
     components = proof.get('date_components')
