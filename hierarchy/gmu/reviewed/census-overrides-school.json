@@ -66,5 +66,108 @@
   ],
   "why_home_department": "Stored official faculty listing names the academic department; normalize the department label without treating the rank, honorary title, college, or affiliate suffix as a department.",
   "reviewed_by": "codex-gmu-20261214"
+ },
+ "Kathryn B. Laskey": {
+  "periods": [
+   {
+    "start": "1990",
+    "end": "2022-05",
+    "datePrecision": "year",
+    "endDatePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://c-rasc.gmu.edu/get-to-know-you-series-dr-kathryn-laskey/",
+      "sha256": "2dd83e5c4a14a6c8338357c3da1fc7f6fd313982b0ed4888ba97be39f17906f8",
+      "quote": "Before her retirement in May of 2022, she spent decades as a Professor of Systems Engineering and Operations Research at the Volgenau School of Engineering at George Mason University. Long before the start of her career at George Mason University in 1990,",
+      "observed": "2026-12-14",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Explicit appointment start and retirement month on the official C-RASC biography; closes the sparse catalog/news-year gap without interpolation.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Yue Cheng": {
+  "periods": [
+   {
+    "start": "2017-08",
+    "end": "2022-08",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://api.dsi.virginia.edu/sites/default/files/2022-08/YueCheng_CV.pdf",
+      "sha256": "5336018d09baaf481366f65331d2ee13f48028be95a9aeeb0c780e91194e9429",
+      "quote": "08/2022–present Assistant Professor, University of Virginia, Charlottesville, VA. School of Data Science and SEAS Department of Computer Science 08/2017–08/2022 Assistant Professor, George Mason University, Fairfax, VA.",
+      "observed": "2026-12-14",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite",
+      "kind": "faculty_end_moved"
+     }
+    ]
+   }
+  ],
+  "why_periods": "The faculty-owned CV explicitly gives the GMU appointment and immediate UVA appointment. Later affiliate listings do not extend the former GMU appointment.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "William G. Kennedy": {
+  "periods": [
+   {
+    "start": "2008",
+    "end": null,
+    "datePrecision": "year",
+    "evidence": [
+     {
+      "url": "https://science.gmu.edu/media/205",
+      "sha256": "558e9c4c408ffc38acc1a837480424d9752d71a4837abe7890231391573faec9",
+      "quote": "2018-present Associate Professor (Term Teaching) Computational and Data Sciences Department, College of Science, George Mason University 2008-2018 Research Assistant Professor, Krasnow Institute for Advanced Study, George Mason University",
+      "observed": "2026-12-14",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Official faculty-owned CV states consecutive research-faculty and teaching-faculty appointments, with the own-group PI basis retained independently.",
+  "orcid": [
+   "0000-0001-9238-1215"
+  ],
+  "orcid_evidence": [
+   {
+    "url": "https://science.gmu.edu/media/205",
+    "sha256": "558e9c4c408ffc38acc1a837480424d9752d71a4837abe7890231391573faec9",
+    "quote": "ORC ID: 0000-0001-9238-1215",
+    "observed": "2026-12-14",
+    "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite"
+   }
+  ],
+  "why_orcid": "The official faculty-owned CV prints this ORCID.",
+  "reviewed_by": "codex-gmu-20261214"
+ },
+ "Kim T. Blackwell": {
+  "periods": [
+   {
+    "start": "1996-09",
+    "end": "2023-08",
+    "datePrecision": "month",
+    "evidence": [
+     {
+      "url": "https://krasnow1.gmu.edu/CENlab/BlackwellWebBio.html",
+      "sha256": "f4b9da71d590299a91ddece9a212262b524c49a5787ca2da1f7ea0f7247bf140",
+      "quote": "Associate Professor, George Mason University, Institute for Computational Sciences and Informatics, September 1996 - June 2000; School of Computational Sciences, July 2000 - June 2006; Tenured as of September 1, 2001 Krasnow Professor of Computational Neuroscience and Neurophysiology, The Krasnow Institute for Advanced Studies, May 2000 - present",
+      "observed": "2026-12-14",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite"
+     },
+     {
+      "url": "https://engineering.uiowa.edu/iowa-engineer-2023/kim-avrama-blackwell-named-deo-roy-j-carver-department-biomedical-engineering",
+      "sha256": "99b532d2fa9c5c1a5494e3dbd8392fa17fc22e1401819bdcb0d8f160c9a73707",
+      "quote": "Kim “Avrama” Blackwell, professor of bioengineering at George Mason University, has been named the DEO of the Roy J. Carver Department of Biomedical Engineering. The appointment is effective August 16, 2023.",
+      "observed": "2026-12-14",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/gmu/raw/school-captures.sqlite",
+      "kind": "faculty_end_moved"
+     }
+    ]
+   }
+  ],
+  "why_periods": "The faculty-owned GMU bio gives the 1996 arrival and continuing professor appointment; Iowa records the 2023 move. Retain month-level uncertainty at the departure boundary rather than infer the last GMU day.",
+  "reviewed_by": "codex-gmu-20261214"
  }
 }
