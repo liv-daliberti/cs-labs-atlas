@@ -1,0 +1,80 @@
+{
+ "kind": "READ_ONLY_FINAL_RAW_PRIMARY_PREFLIGHT",
+ "job": "32884871",
+ "code_commit": "d9d8b30bbfb0d8b21870eafe84d495a14ba6dff3",
+ "root_repo": "/n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213",
+ "root_commit_at_start": "4d07c8c47795124fea2e1b00f0c580cce7d2d582",
+ "frozen_initial_preflight_job": 32884716,
+ "frozen_initial_manifest_sha256": "a323b2d3cf2b2fbf8cd2c0e863cc80d26837872e846b2dca1c0245087df1fcad",
+ "live_worktree_not_read_during_root_rebase": true,
+ "locator_scope": "Complete accepted URL/SHA set from successful32884716, checked stable against root at both ends. Root expressly confirmed no science changes during rebase; source files are frozen here to avoid transient checkout removals.",
+ "locator_helper_sha256": "2ee0e7f82da199a08c3ce1c867210a8acab00426a251ce03d8ffe1f9fd29faf8",
+ "no_canonical_private_or_reviewed_mutations": true,
+ "no_new_fetches": true,
+ "signed_review_scope_unchanged": true,
+ "root_commit_at_end": "4d07c8c47795124fea2e1b00f0c580cce7d2d582",
+ "missing_or_conflict_count": 0,
+ "schools": {
+  "sfu": {
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/sfu-r3-point-author/author-overlay-32884555/school-data/sfu/raw/school-captures.sqlite",
+   "private_database_sha256": "64b26e9471d3c38e3bf9df1791d3bc2f5af7516ad3d4524c915c38609bb80961",
+   "canonical_database": "/n/fs/resemble/homogenizing-science/schools/sfu/raw/school-captures.sqlite",
+   "accepted_locator_count": 171,
+   "accepted_locator_set_sha256": "8518e96fd09893c42a20f99ac8e54cb4c1bf8bc33452aaba8b059d18115b39d0",
+   "counts": {
+    "append_safe_missing_live_row": 133,
+    "append_safe_actual_capture_row": 36,
+    "canonical_exact_existing": 2
+   },
+   "typed_provider_reference_count": 0,
+   "accepted_URL_SHA_set_unchanged_during_preflight": true,
+   "private_missing_or_invalid": 0,
+   "canonical_missing": 169,
+   "canonical_conflicts": 0,
+   "joint_literal_version_pressure": 0,
+   "typed_DOM_references": 0
+  },
+  "buffalo": {
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/buffalo-legacy25-points/overlay-32884239/school-data/buffalo/raw/school-captures.sqlite",
+   "private_database_sha256": "f270ec1d138dd3e35c90474de20ad4f6e8e5b9669e7841f4538c4760ca2c832c",
+   "canonical_database": "/n/fs/resemble/homogenizing-science/schools/buffalo/raw/school-captures.sqlite",
+   "accepted_locator_count": 47,
+   "accepted_locator_set_sha256": "0ed793a7b467affa0a0124afaf38b09785775d9b5e28b62996e5fdcdfee312ca",
+   "counts": {
+    "append_safe_missing_live_row": 38,
+    "append_safe_actual_capture_row": 7,
+    "canonical_exact_existing": 2
+   },
+   "typed_provider_reference_count": 0,
+   "accepted_URL_SHA_set_unchanged_during_preflight": true,
+   "private_missing_or_invalid": 0,
+   "canonical_missing": 45,
+   "canonical_conflicts": 0,
+   "joint_literal_version_pressure": 0,
+   "typed_DOM_references": 0
+  },
+  "polyu": {
+   "private_database": "/n/fs/resemble/homogenizing-science/scratch/polyu-r4-bounded-1214/overlay/school-data/polyu/raw/school-captures.sqlite",
+   "private_database_sha256": "3ed9d66b3eff3c77e4ce19c20cce9c71248b9de2fc9e0d1cb1fbea38875ede13",
+   "canonical_database": "/n/fs/resemble/homogenizing-science/schools/polyu/raw/school-captures.sqlite",
+   "accepted_locator_count": 251,
+   "accepted_locator_set_sha256": "c421a1d51c2005c60475d17969feb4d6d90508f88ea447553ba07f2e198f8413",
+   "counts": {
+    "append_safe_missing_live_row": 199,
+    "canonical_exact_existing": 52
+   },
+   "typed_provider_reference_count": 0,
+   "accepted_URL_SHA_set_unchanged_during_preflight": true,
+   "private_missing_or_invalid": 0,
+   "canonical_missing": 199,
+   "canonical_conflicts": 0,
+   "joint_literal_version_pressure": 0,
+   "typed_DOM_references": 0
+  }
+ },
+ "terminal_state": "COMPLETED",
+ "exit_code": "0:0",
+ "elapsed_seconds": 16,
+ "original_live_worktree_refresh_job32884826": "FAILED solely because root rebase temporarily removed a reviewed file; final run uses exact completed32884716 locators as explicitly authorized by root, with no science change during rebase.",
+ "frozen_initial_input": "frozen-initial-32884716.json"
+}

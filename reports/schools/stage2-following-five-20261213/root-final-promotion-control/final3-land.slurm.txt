@@ -22,6 +22,7 @@ finish() {
   if [ "$landed" = 0 ]; then PYTHONPATH="$TASK_REPO/tools" "$CS_ATLAS_PY" /n/fs/resemble/homogenizing-science/scratch/stage2-following-five-20261213/root/landing/park_final3.py restore || true; fi
   bin/atlas task land-lock release || true
  fi
+ snapshot_remove || true
  exit "$rc"
 }
 trap finish EXIT

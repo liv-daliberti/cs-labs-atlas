@@ -1,0 +1,123 @@
+import collections,hashlib,json,os,sqlite3,subprocess,zlib
+from pathlib import Path
+import atlas_paths as P,overlay_root as O
+
+owner_repo=Path(os.environ['TASK_REPO'])
+repo=Path('/n/fs/resemble/homogenizing-science/worktrees/stage2-sfu-r2-ready-land-1213')
+report=owner_repo/'reports/schools/stage2-following-five-20261213/raw-primary-preflight'
+scratch=P.SCRATCH/'stage2-following-five-20261213/raw-primary-preflight'
+rd=lambda p:json.loads(Path(p).read_text())
+put=lambda p,x:Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+sha=lambda p:hashlib.file_digest(Path(p).open('rb'),'sha256').hexdigest()
+helper_path=report/'promotion_source_locators.py.txt'
+namespace={};exec(compile(helper_path.read_text(),str(helper_path),'exec'),namespace)
+collect=namespace['collect']
+metadata={
+ 'sfu':P.SCRATCH/'stage2-following-five-20261213/root/sfu-r3-point-author/private-validation.json',
+ 'buffalo':repo/'reports/schools/stage2-following-five-20261213/buffalo-legacy25-points/private-validation.json',
+ 'polyu':repo/'reports/schools/stage2-following-five-20261213/polyu-author/r4-bounded/FINAL-BOUNDED-AUTHOR-HANDOFF.json'}
+frozen_path=scratch/'completed-initial-32884716.json';frozen=rd(frozen_path);frozen_sha=sha(frozen_path)
+jobs={'sfu':'32884555','buffalo':'32884239','polyu':'32883649'}
+overlays={'sfu':P.SCRATCH/'stage2-following-five-20261213/root/sfu-r3-point-author/author-overlay-32884555','buffalo':P.SCRATCH/'stage2-following-five-20261213/buffalo-legacy25-points/overlay-32884239','polyu':P.SCRATCH/'polyu-r4-bounded-1214/overlay'}
+
+def connect(path):
+ if not path.exists():return None
+ db=sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True);db.row_factory=sqlite3.Row
+ db.execute('begin')
+ return db
+
+def tables(db):
+ if db is None:return {}
+ return {r[0]:{c[1]for c in db.execute('pragma table_info('+r[0]+')')}for r in db.execute("select name from sqlite_master where type='table'")}
+
+def rows_at(db,schema,url,digest=None):
+ result=[]
+ if db is None:return result
+ for table,keys in [('live',['url']),('captures',['capture_url','page_url','final_url'])]:
+  columns=schema.get(table,set());keys=[k for k in keys if k in columns]
+  if not keys or 'sha256'not in columns:continue
+  query='select *from '+table+' where ('+' or '.join(k+'=?'for k in keys)+')';args=[url]*len(keys)
+  if digest:query+=' and sha256=?';args.append(digest)
+  for value in db.execute(query,args):
+   row=dict(value);row['_table']=table;row['_key']=row['url']if table=='live'else row['capture_url'];result.append(row)
+ return result
+
+def checked(row):
+ payload=row.get('raw_zlib');status=row.get('status')if row['_table']=='live'else row.get('http_status')
+ value={k:v for k,v in row.items()if k!='raw_zlib'and not isinstance(v,(bytes,bytearray))and k not in ['text','body','html']}
+ value['actual_HTTP_status']=status
+ try:raw=zlib.decompress(payload);value.update(raw_bytes_sha256=hashlib.sha256(raw).hexdigest(),raw_bytes=len(raw),raw_hash_exact=hashlib.sha256(raw).hexdigest()==row['sha256'])
+ except Exception as exc:value.update(raw_hash_exact=False,raw_error=type(exc).__name__+': '+str(exc))
+ value['raw_HTTP200_valid']=status==200 and value['raw_hash_exact']
+ return value
+
+def target(db,schema,table,key):
+ if db is None or table not in schema:return None
+ field='url'if table=='live'else'capture_url'
+ r=db.execute('select *from '+table+' where '+field+'=?',(key,)).fetchone()
+ if r is None:return None
+ r=dict(r);r.update(_table=table,_key=key);return checked(r)
+
+def dom_at(db,schema,url,h):
+ if db is None or not {'url','dom_sha256','dom_zlib'}<=schema.get('js_render',set()):return []
+ out=[]
+ for r in db.execute('select url,dom_sha256,dom_zlib from js_render where url=? and dom_sha256=?',(url,h)):
+  out.append(dict(url=r[0],dom_sha256=r[1],actual_DOM_bytes_sha256=hashlib.sha256(zlib.decompress(r[2])).hexdigest(),kind='rendered_DOM_original_not_HTTP_response_bytes'))
+ return out
+
+result=dict(kind='READ_ONLY_FINAL_RAW_PRIMARY_PREFLIGHT',job=os.environ['SLURM_JOB_ID'],code_commit=os.environ['CS_ATLAS_SNAPSHOT_COMMIT'],root_repo=str(repo),root_commit_at_start=frozen['root_commit_at_start'],frozen_initial_preflight_job=32884716,frozen_initial_manifest_sha256=frozen_sha,live_worktree_not_read_during_root_rebase=True,locator_scope='Complete accepted URL/SHA set from successful32884716, checked stable against root at both ends. Root expressly confirmed no science changes during rebase; source files are frozen here to avoid transient checkout removals.',locator_helper_sha256=sha(helper_path),no_canonical_private_or_reviewed_mutations=True,no_new_fetches=True,signed_review_scope_unchanged=True,schools={})
+for school in ['sfu','buffalo','polyu']:
+ prior=frozen['schools'][school];meta={'job':prior['observed_metadata_job']};overlay=overlays[school];private_path=O.out_part(overlay,school,'raw',layout='school')/'school-captures.sqlite';canonical_path=P.data('school-captures.sqlite',school)
+ assert private_path!=canonical_path and private_path.exists()
+ primary={(v['url'],v['sha256'])for v in prior['rows']};provider=prior['typed_provider_references'];assert sha(helper_path)==frozen['locator_helper_sha256']
+ before_hash=hashlib.sha256(json.dumps(sorted(primary),ensure_ascii=False).encode()).hexdigest()
+ school_result=dict(author_validation=str(metadata[school]),author_validation_sha256=prior['author_validation_sha256'],author_validation_job=jobs[school],observed_metadata_job=str(meta['job']),source_selection_basis='Exact parent-assigned coherent capture overlay; later date-only author metadata may advance independently without changing accepted URL/SHA locators.',private_database=str(private_path),private_database_sha256=sha(private_path),canonical_database=str(canonical_path),accepted_locator_count=len(primary),accepted_locator_set_sha256=before_hash,typed_provider_references=provider,typed_provider_reference_count=len(provider),rows=[],private_missing_or_invalid=[],canonical_missing=[],canonical_conflicts=[],canonical_exact=[],append_safe=[],typed_DOM_references=[],joint_literal_version_pressure=[])
+ private=connect(private_path);canonical=connect(canonical_path);ps=tables(private);cs=tables(canonical)
+ for url,h in sorted(primary):
+  matches=rows_at(private,ps,url,h);verified=[checked(r)for r in matches];good=[r for r in verified if r['raw_HTTP200_valid']]
+  row=dict(url=url,sha256=h,private_raw_matches=verified)
+  if not good:
+   dom=dom_at(private,ps,url,h)
+   if dom:school_result['typed_DOM_references']+=dom;row['classification']='typed_DOM_reference_not_HTTP_raw_capture'
+   else:row['classification']='PRIVATE_PRIMARY_MISSING'if not matches else'PRIVATE_PRIMARY_STATUS_OR_RAW_HASH_INVALID';school_result['private_missing_or_invalid'].append(row)
+   school_result['rows'].append(row);continue
+  good.sort(key=lambda v:(v['_table']!='live',v['_key']!=url,v['_key']))
+  source=good[0];row['selected_private_source']=source
+  same=[checked(r)for r in rows_at(canonical,cs,url,h)]
+  existing=[r for r in same if r['raw_HTTP200_valid']]
+  if existing:
+   row.update(classification='canonical_exact_existing',canonical_exact_raw_matches=existing);school_result['canonical_exact'].append(row)
+  else:
+   prior=[checked(r)for r in rows_at(canonical,cs,url)]
+   row['canonical_URL_versions']=prior;school_result['canonical_missing'].append(dict(url=url,sha256=h,source_table=source['_table'],source_literal_key=source['_key']))
+   if same and any(not r['raw_HTTP200_valid']for r in same):row.update(classification='CONFLICT_CANONICAL_EXACT_HASH_STATUS_OR_RAW_BYTES_INVALID');school_result['canonical_conflicts'].append(row)
+   elif source['_table']=='captures':
+    occupied=target(canonical,cs,'captures',source['_key']);row['canonical_target_capture_slot']=occupied
+    if occupied and occupied['sha256']!=h:row['classification']='CONFLICT_CAPTURE_LITERAL_KEY_OCCUPIED';school_result['canonical_conflicts'].append(row)
+    else:row['classification']='append_safe_actual_capture_row';school_result['append_safe'].append(row)
+   else:
+    live=target(canonical,cs,'live',source['_key']);old=target(canonical,cs,'captures',source['_key']);row.update(canonical_live_literal_slot=live,canonical_retained_capture_literal_slot=old)
+    if live and old and live['sha256']!=old['sha256']:row['classification']='CONFLICT_THIRD_LITERAL_URL_VERSION';school_result['canonical_conflicts'].append(row)
+    else:row['classification']='append_safe_live_preserving_old_literal_version'if live else'append_safe_missing_live_row';school_result['append_safe'].append(row)
+  school_result['rows'].append(row)
+ # Assess the entire incoming set, not merely one pair at a time.
+ by_url=collections.defaultdict(list)
+ for row in school_result['rows']:
+  source=row.get('selected_private_source')
+  if source and source['_key']==row['url']:by_url[row['url']].append(row)
+ for url,items in by_url.items():
+  expected={x['sha256']for x in items};live=target(canonical,cs,'live',url);capture=target(canonical,cs,'captures',url);known=expected|{x['sha256']for x in [live,capture]if x}
+  if len(known)>2:school_result['joint_literal_version_pressure'].append(dict(url=url,expected_hashes=sorted(expected),canonical_live=live,canonical_literal_capture=capture,all_required_or_retained_hashes=sorted(known),classification='MULTIPLE_REQUIRED_LITERAL_VERSIONS_REQUIRE_PRESERVATION_PLAN'))
+ school_result['counts']=dict(collections.Counter(row['classification']for row in school_result['rows']))
+ school_result['canonical_snapshot_read_only_transaction']=True
+ private.close()
+ if canonical:canonical.close()
+ school_result['accepted_URL_SHA_set_unchanged_during_preflight']=sha(frozen_path)==frozen_sha
+ assert school_result['accepted_URL_SHA_set_unchanged_during_preflight'],school
+ result['schools'][school]=school_result
+ print(school,school_result['counts'],'typed_provider',len(provider),'joint_pressure',len(school_result['joint_literal_version_pressure']),flush=True)
+result['root_commit_at_end']=frozen['root_commit_at_end']
+result['missing_or_conflict_count']=sum(len(x['private_missing_or_invalid'])+len(x['canonical_conflicts'])+len(x['joint_literal_version_pressure'])for x in result['schools'].values())
+put(scratch/'complete-primary-preflight.json',result);put(report/'complete-primary-preflight.json',result)
+summary={k:v for k,v in result.items()if k!='schools'};summary['schools']={k:{field:x[field]for field in ['private_database','private_database_sha256','canonical_database','accepted_locator_count','accepted_locator_set_sha256','counts','typed_provider_reference_count','accepted_URL_SHA_set_unchanged_during_preflight']}|dict(private_missing_or_invalid=len(x['private_missing_or_invalid']),canonical_missing=len(x['canonical_missing']),canonical_conflicts=len(x['canonical_conflicts']),joint_literal_version_pressure=len(x['joint_literal_version_pressure']),typed_DOM_references=len(x['typed_DOM_references']))for k,x in result['schools'].items()};put(report/'summary.json',summary);put(scratch/'summary.json',summary)
+print('RAW_PRIMARY_PREFLIGHT_COMPLETE',result['missing_or_conflict_count'],flush=True)
