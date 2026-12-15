@@ -10,6 +10,7 @@ import shutil
 import sqlite3
 import subprocess
 import sys
+import zlib
 from pathlib import Path
 
 import atlas_paths as P
@@ -33,7 +34,7 @@ private_env = dict(os.environ, CS_ATLAS_CODE=str(private), CS_ATLAS_HIERARCHY=st
                    CS_ATLAS_SCHOOLS_TREE=str(private_tree))
 sources = json.loads(subprocess.check_output(
     [sys.executable, '-c', 'import atlas_paths as P,json,sys; print(json.dumps({n:str(P.data(n,"brown")) for n in sys.argv[1:]}))',
-     *names, *reviewed_names], env=private_env, text=True))
+     *names, *reviewed_names, 'school-captures.sqlite'], env=private_env, text=True))
 for name in reviewed_names:
     source = Path(sources[name])
     assert source.resolve().is_relative_to(private)
@@ -49,6 +50,27 @@ if receipt.exists():
     sys.exit(0)
 for name in ['pis.json', 'lab_papers.jsonl.gz', 'students.json', 'student_papers.jsonl.gz', 'census-faculty.json']:
     assert digest(P.data(name, 'brown')) == digest(out / ('before-' + name)), 'Canonical Brown package changed: ' + name
+
+# Retain the one newly captured original without replacing any existing source.
+decision = json.loads((out / 'jiao-appointment-decision.json').read_text())
+spec = decision['period']['evidence'][0]
+with sqlite3.connect(Path(sources['school-captures.sqlite']).as_uri() + '?mode=ro', uri=True) as src, \
+        sqlite3.connect(P.data('school-captures.sqlite', 'brown')) as dst:
+    row = src.execute('select * from live where url=? and sha256=? and status=200', (spec['url'], spec['sha256'])).fetchone()
+    assert row and hashlib.sha256(zlib.decompress(row[5])).hexdigest() == spec['sha256']
+    old = dst.execute('select sha256 from live where url=?', (spec['url'],)).fetchone()
+    assert old is None or old[0] == spec['sha256'], 'Never replace a different canonical source'
+    backup = out / 'canonical-captures-before-jiao.sqlite'
+    if not backup.exists():
+        with sqlite3.connect(backup) as copy:
+            dst.backup(copy)
+    dst.execute('insert or ignore into live values (?,?,?,?,?,?,?)', row)
+    robots = src.execute('select * from robots where host=?', ('events.udel.edu',)).fetchone()
+    if robots:
+        dst.execute('insert or ignore into robots values (?,?,?,?)', robots)
+    dst.commit()
+(out / 'jiao-source-retention.json').write_text(json.dumps(dict(url=spec['url'], sha256=spec['sha256'],
+                                                              already_present=old is not None), indent=2) + '\n')
 
 entries = {}
 for name in names:
