@@ -65,6 +65,16 @@ for row in native:
     add(row['pi'], row['title'], row.get('year'), doi,
         'https://doi.org/' + doi if doi else row.get('paper_url') or row.get('oa') or row.get('work'),
         'provisional_native_school_link', row.get('oa') or row.get('work'), row.get('work') or row.get('oa'))
+if os.environ.get('MBZUAI_REPAIRED_EXPORT') == '1':
+    # Keep discovery evidence visible when a school claim is withheld. These
+    # citations do not inherit a native identifier or claim accepted authorship.
+    with gzip.open(out / 'repair-r2/original-native-rows.jsonl.gz', 'rt') as stream:
+        for line in stream:
+            row = json.loads(line)
+            doi = ndoi(row.get('doi'))
+            add(row['pi'], row['title'], row.get('year'), doi,
+                'https://doi.org/' + doi if doi else row.get('paper_url') or row['oa'],
+                'retained_predecessor_citation_school_claim_requires_review', row['oa'])
 # A source-owned citation is attributable without expanding an unresolved
 # global namesake container. Preserve every independently reviewed credit.
 publication_lists = json.loads(P.data('pi-publication-lists.json', 'mbzuai').read_text())
