@@ -1401,6 +1401,10 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         if e.get('academic_project_leadership') is not None:
             from academic_project_leadership import validate as academic_project_leadership
             project_leadership = academic_project_leadership(key, e, c)
+        academic_responsibility = None
+        if e.get('academic_research_responsibility') is not None:
+            from academic_research_responsibility import validate as academic_research_responsibility
+            academic_responsibility = academic_research_responsibility(key, e, c)
         teaching_point = None
         if e.get('teaching_role_observation') is not None:
             from teaching_role_observations import validate as teaching_role_observation
@@ -1441,6 +1445,9 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'academic_project_leadership': project_leadership} if project_leadership else {}),
                                                                    **({k: e[k] for k in ('physical_page', 'pdf_x_bounds_points', 'pdf_y_bounds_points')}
                                                                       if project_leadership else {}),
+                                                                   **({'academic_research_responsibility': academic_responsibility,
+                                                                       'source_role_observation_point': e['source_role_observation_point']}
+                                                                      if academic_responsibility else {}),
                                                                    **({'teaching_role_observation': teaching_point} if teaching_point else {}),
                                                                    **({'qualified_academic_professorship': qualified} if qualified else {})))
     return out
@@ -1506,14 +1513,23 @@ def current_project_basis(key, entry):
 def reviewed_pi_basis(key):
     """Source-checked research responsibility; preserve the original appointment rank."""
     entries = [e for e in read(P.data('pi-basis-evidence.json', key), [])
-               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi', 'academic_project_leadership') and e.get('stage2_review') is True]
+               if e.get('kind') in ('own_group', 'advises_phd', 'advises_students', 'independent_project_pi', 'current_project_pi', 'academic_project_leadership',
+                                    'advises_research_theses', 'academic_research_group_leadership') and e.get('stage2_review') is True]
     student_proofs = []
     for e in entries:
+        if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
+            from academic_research_responsibility import THESIS, GROUP
+            expected_format = THESIS if e['kind'] == 'advises_research_theses' else GROUP
+            if (e.get('academic_research_responsibility') or {}).get('format') != expected_format:
+                raise SystemExit('qualified academic research responsibility needs its exact distinct source proof')
         if not e.get('pi') or not e.get('unit') or not e.get('role') or not e.get('observed') or not (e.get('appointment_rank') in NONLADDER_PI_RANKS
                         or e.get('appointment_rank') == 'other' and e.get('kind') == 'own_group'
                         and (e.get('qualified_academic_professorship') or e.get('research_group_leadership'))
                         or e.get('appointment_rank') == 'other' and e.get('kind') == 'academic_project_leadership'
-                        and e.get('academic_project_leadership')):
+                        and e.get('academic_project_leadership')
+                        or e.get('appointment_rank') == 'other'
+                        and e.get('kind') == 'academic_research_group_leadership'
+                        and e.get('academic_research_responsibility')):
             raise SystemExit('pi-basis-evidence.json: a stage-2 own-group/advising review needs pi, unit, role, observed and an original non-ladder appointment_rank')
         if e['kind'] == 'independent_project_pi':
             independent_project_basis(key, e)
@@ -1551,6 +1567,12 @@ def reviewed_pi_basis(key):
 
 
 def _group_role_match(faculty, basis):
+    if basis.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
+        return (faculty['unit'] == basis['unit'] and not faculty['ladder']
+                and faculty.get('appointment_rank') == basis['appointment_rank']
+                and bool(faculty.get('academic_research_responsibility'))
+                and all(faculty.get(k) == basis.get(k) for k in ('academic_research_responsibility',
+                    'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
     return (faculty['unit'] == basis['unit'] and not faculty['ladder']
             and faculty.get('appointment_rank') == basis['appointment_rank']
             and (basis['appointment_rank'] != 'other'
@@ -1919,6 +1941,10 @@ def review(key):
         basis_label = 'reviewed own-group/advising evidence' if using_group else 'professor rank'
         if using_group and group_basis['kind'] == 'academic_project_leadership':
             basis_label = 'reviewed joint academic-project leadership'
+        if using_group and group_basis['kind'] == 'advises_research_theses':
+            basis_label = 'reviewed qualified research-thesis advising'
+        if using_group and group_basis['kind'] == 'academic_research_group_leadership':
+            basis_label = 'reviewed qualified academic research-group leadership'
         if using_group:
             comp['pi_basis_review'] = {k: group_basis[k] for k in ('kind', 'url', 'sha256', 'quote', 'unit', 'appointment_rank')}
             if group_basis['kind'] == 'independent_project_pi':
@@ -1927,6 +1953,8 @@ def review(key):
                 comp['pi_basis_review'].update(current_project_basis(key, group_basis))
             elif group_basis['kind'] == 'academic_project_leadership':
                 comp['pi_basis_review']['academic_project_leadership'] = group_basis['academic_project_leadership']
+            elif group_basis['kind'] in ('advises_research_theses', 'academic_research_group_leadership'):
+                comp['pi_basis_review']['academic_research_responsibility'] = group_basis['academic_research_responsibility']
         sh = None
         if SH and pi_fac:
             x = census.get(c['name']) or {}
@@ -2018,6 +2046,10 @@ def review(key):
                                                        **(current_project_basis(key, basis) if using_group and basis['kind'] == 'current_project_pi' else {}),
                                                        **({'academic_project_leadership': basis['academic_project_leadership']}
                                                           if using_group and basis['kind'] == 'academic_project_leadership' else {}),
+                                                       **({'academic_research_responsibility': basis['academic_research_responsibility'],
+                                                           'source_role_observation_point': basis['source_role_observation_point']}
+                                                          if using_group and basis['kind'] in ('advises_research_theses',
+                                                              'academic_research_group_leadership') else {}),
                                                        **dated_source_fields(basis),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),

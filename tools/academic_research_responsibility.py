@@ -1,0 +1,326 @@
+"""Qualified research responsibility from an owned HTML profile or thesis list.
+
+A thesis title is a research object, never a student identity. A group role is
+research responsibility, never sole ownership of the enclosing laboratory.
+Every result is a single source point and retains the original academic rank.
+"""
+import copy
+import datetime
+import hashlib
+import json
+import re
+import zlib
+from urllib.parse import urljoin, urlsplit
+
+from bs4 import BeautifulSoup
+
+import school_config as S
+from pi_hierarchy import toks
+from research_group_leadership import INTERVAL_FIELDS
+from role_observations import _literal_date
+
+THESIS = 'owned_html_titled_research_thesis_advising_v1'
+GROUP = 'owned_html_research_group_leadership_v1'
+PROOF = 'academic_research_responsibility'
+THESIS_KIND = 'advises_research_theses'
+GROUP_KIND = 'academic_research_group_leadership'
+RESEARCH_ROLES = ('postdoctoral researcher', 'postdoctoral research associate',
+                  'research associate', 'researcher', 'research scientist', 'research fellow')
+
+
+def flat(value):
+    return ' '.join(value.split())
+
+
+def fail(reason):
+    raise SystemExit('academic research responsibility: ' + reason)
+
+
+def original(connection, receipt):
+    if (not isinstance(receipt, dict) or set(receipt) != {'url', 'sha256', 'observed'}
+            or not isinstance(receipt['url'], str)
+            or urlsplit(receipt['url']).scheme not in {'http', 'https'}
+            or not re.fullmatch(r'[0-9a-f]{64}', receipt.get('sha256', ''))):
+        fail('needs an exact original URL, hash and retrieval receipt')
+    row = connection.execute('select status,raw_zlib,fetched_at from live where url=? and sha256=?',
+                             (receipt['url'], receipt['sha256'])).fetchone()
+    if not row or row[0] != 200 or not row[1] or row[2] != receipt['observed']:
+        fail('exact successful original source receipt is absent')
+    try:
+        raw = zlib.decompress(row[1])
+    except zlib.error:
+        fail('invalid retained original bytes')
+    if hashlib.sha256(raw).hexdigest() != receipt['sha256']:
+        fail('retained source bytes have a different hash')
+    return raw
+
+
+def soup(raw):
+    document = BeautifulSoup(raw, 'html.parser')
+    for node in document(['script', 'style', 'template', 'svg']):
+        node.decompose()
+    return document
+
+
+def one(document, selector):
+    if not isinstance(selector, str) or not selector.strip():
+        fail('needs one explicit source element selector')
+    try:
+        nodes = document.select(selector)
+    except (ValueError, TypeError) as exc:
+        raise SystemExit('academic research responsibility: invalid source selector') from exc
+    if len(nodes) != 1:
+        fail('source selector must identify exactly one original element')
+    return nodes[0]
+
+
+def same_name(left, right):
+    a, b = toks(left or ''), toks(right or '')
+    return len(a) >= 2 and a == b
+
+
+def ownership(entry, connection, binding):
+    fields = {'format', 'source_orcid', 'source_name', 'public_record', 'website_index', 'links'}
+    if (not isinstance(binding, dict) or set(binding) != fields
+            or binding['format'] != 'orcid_self_public_literal_site_v1'
+            or not same_name(binding['source_name'], entry['name'])
+            or not re.fullmatch(r'\d{4}-\d{4}-\d{4}-\d{3}[\dX]', binding.get('source_orcid', ''))
+            or type(binding.get('website_index')) is not int or binding['website_index'] < 0
+            or not isinstance(binding['links'], list) or len(binding['links']) > 3):
+        fail('needs the same fully named public self-source and literal owned website')
+    oid = binding['source_orcid']
+    if binding['public_record'].get('url') != 'https://orcid.org/' + oid + '/public-record.json':
+        fail('public self-source endpoint differs')
+    try:
+        public = json.loads(original(connection, binding['public_record']))
+        website = public['website']['websites'][binding['website_index']]
+    except (ValueError, KeyError, IndexError, TypeError):
+        fail('literal public website record is absent')
+    if (not same_name(public.get('displayName'), entry['name'])
+            or website.get('source') != oid
+            or not same_name(website.get('sourceName'), entry['name'])
+            or (website.get('visibility') or {}).get('visibility') != 'PUBLIC'):
+        fail('website must be this person\'s own named PUBLIC self-assertion')
+    url = (website.get('url') or {}).get('value')
+    if not isinstance(url, str) or urlsplit(url).scheme not in {'http', 'https'}:
+        fail('literal owned website URL is missing')
+    for link in binding['links']:
+        if (not isinstance(link, dict) or set(link) != {'source', 'literal_href', 'target_url'}
+                or link['source'].get('url') != url):
+            fail('owned-page chain does not continue from its actual source')
+        document = soup(original(connection, link['source']))
+        if (not any(a.get('href') == link['literal_href'] for a in document.select('a[href]'))
+                or urljoin(url, link['literal_href']) != link['target_url']):
+            fail('child URL must be an actual literal link in the same retained source')
+        url = link['target_url']
+    if url != entry['url']:
+        fail('owned source chain must end at this exact evidence URL')
+    return oid
+
+
+def point(proof, observed, text, *, current=False):
+    if not isinstance(proof, dict) or set(proof) != {'date', 'date_quote', 'precision', 'kind'}:
+        fail('needs one qualified source observation, without interval fields')
+    value, literal = proof['date'], proof['date_quote']
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', value):
+        fail('invalid source point')
+    precision = {4: 'year', 7: 'month', 10: 'day'}[len(value)]
+    try:
+        datetime.date.fromisoformat(value + {4: '-01-01', 7: '-01', 10: ''}[len(value)])
+        observation = datetime.datetime.fromisoformat(observed.replace('Z', '+00:00'))
+    except (ValueError, TypeError, AttributeError):
+        fail('invalid source calendar/retrieval date')
+    if (proof['precision'] != precision or not 2016 <= int(value[:4]) <= 2026
+            or value.replace('-', '') > re.sub(r'\D', '', observed)[:len(value.replace('-', ''))]):
+        fail('point must preserve source precision, study window and retrieval order')
+    if current:
+        if (proof['kind'] != 'observed_current_role' or literal is not None
+                or value != str(observation.year) or precision != 'year'):
+            fail('explicit current role supplies only its actual observation year')
+    else:
+        if (proof['kind'] not in {'explicit_research_supervision_record', 'explicit_role_end', 'explicit_role_start'}
+                or not isinstance(literal, str) or not re.search(r'(?<![\w/.-])' + re.escape(literal)
+                    + r'(?![\w]|[/.-]\d)', text)):
+            fail('role/research-supervision date must be literal in its own source block')
+        normalized = _literal_date(literal, role_endpoint=proof['kind'] != 'explicit_research_supervision_record')
+        slash = re.fullmatch(r'(\d{4})/(\d{2})/(\d{2})', literal)
+        if slash:
+            normalized = '-'.join(slash.groups())
+        if normalized != value:
+            fail('source point must retain the complete printed calendar precision')
+    return copy.deepcopy(proof)
+
+
+def academic_role(key, entry, connection, role):
+    if (not isinstance(role, dict) or set(role) != {'format', 'source', 'record_pointer',
+            'role_quote', 'school_quote', 'context_selector', 'context_quote', 'qualification_start_observation',
+            'qualification_end_observation'}
+            or role['role_quote'] != entry.get('role')
+            or role['role_quote'].casefold() not in RESEARCH_ROLES):
+        fail('needs a literal qualified academic research-staff role, not a student or invented professor title')
+    if not S.aff_rx(key).search(role['school_quote']):
+        fail('academic research role must name the charter school')
+    raw = original(connection, role['source'])
+    if role['format'] == 'own_public_self_employment_qualification':
+        binding = entry[PROOF]['ownership'];oid = binding['source_orcid']
+        if (role['source']['url'] != 'https://orcid.org/' + oid + '/affiliationGroups.json'
+                or role['context_selector'] is not None or role['context_quote'] is not None):
+            fail('self employment qualification needs its exact original endpoint and pointer')
+        match = re.fullmatch(r'/affiliationGroups/EMPLOYMENT/(0|[1-9]\d*)/defaultAffiliation', role['record_pointer'] or '')
+        try:
+            record = json.loads(raw)['affiliationGroups']['EMPLOYMENT'][int(match[1])]['defaultAffiliation'] if match else None
+        except (ValueError, KeyError, IndexError, TypeError):
+            record = None
+        if (not isinstance(record, dict) or record.get('source') != oid
+                or not same_name(record.get('sourceName'), entry['name'])
+                or (record.get('visibility') or {}).get('visibility') != 'PUBLIC'
+                or (record.get('affiliationType') or {}).get('value') != 'employment'
+                or (record.get('roleTitle') or {}).get('value') != role['role_quote']
+                or (record.get('affiliationName') or {}).get('value') != role['school_quote']):
+            fail('qualification must be the same person\'s exact public self-entered school role')
+        start = record.get('startDate') or {}
+        pieces = [start.get(k, '') for k in ('year', 'month', 'day')]
+        expected_start = pieces[0] + ''.join('-' + str(int(v)).zfill(2) for v in pieces[1:] if v) if pieces[0] else None
+        if role['qualification_start_observation'] != expected_start:
+            fail('original explicit qualification start must be preserved; blank components supply no start')
+        end = record.get('endDate') or {}
+        pieces = [end.get(k, '') for k in ('year', 'month', 'day')]
+        expected_end = pieces[0] + ''.join('-' + str(int(v)).zfill(2) for v in pieces[1:] if v) if pieces[0] else None
+        if role['qualification_end_observation'] != expected_end:
+            fail('original explicit qualification end must be preserved; blank components supply no end')
+    elif role['format'] == 'same_owned_html_academic_role':
+        if role['record_pointer'] is not None or role['source']['url'] != entry['url']:
+            fail('HTML role qualification must stay on this same owned source')
+        text = flat(one(soup(raw), role['context_selector']).get_text(' ', strip=True))
+        if (not isinstance(role['context_quote'], str) or flat(role['context_quote']) not in text
+                or role['role_quote'] not in role['context_quote'] or role['school_quote'] not in role['context_quote']):
+            fail('original owned role block must contain its qualified role and school')
+        since = re.search(r'\bSince\s+([A-Za-z]+\.?\s+\d{4}),?\s+I am a\s+'
+                          + re.escape(role['role_quote']), role['context_quote'])
+        expected_start = _literal_date(since[1], role_endpoint=True) if since else None
+        if role['qualification_start_observation'] != expected_start:
+            fail('same-source explicit qualification start must remain one exact observation')
+        if role['qualification_end_observation'] is not None:
+            fail('a since statement does not provide a qualification end')
+    else:
+        fail('unsupported academic-role qualification format')
+    # Original blank employment endpoints supply no date/current status here.
+    return copy.deepcopy(role)
+
+
+def validate(key, entry, connection):
+    proof = entry.get(PROOF)
+    if proof is None:
+        return None
+    fields = {'format', 'ownership', 'point', 'context_selector', 'context_quote',
+              'heading_selector', 'heading_quote', 'academic_role', 'thesis', 'group'}
+    if (not isinstance(proof, dict) or set(proof) != fields or proof['format'] not in {THESIS, GROUP}
+            or entry.get('ladder') is not False or entry.get('unit') != key
+            or any(k in entry for k in INTERVAL_FIELDS)
+            or entry.get('source_year') is not None or entry.get('years_listed') not in (None, [])
+            or any(entry.get(k) is not None for k in ('structured_role_observation', 'dated_role_observation',
+                'qualified_academic_professorship', 'research_group_leadership', 'academic_project_leadership',
+                'teaching_role_observation', 'source_asserted_grant_period', 'current_project_evidence'))):
+        fail('needs its distinct exact owned-HTML proof and one qualified point without bounds')
+    expected = THESIS_KIND if proof['format'] == THESIS else GROUP_KIND
+    if (not isinstance(entry.get('name'), str) or len(toks(entry['name'])) < 2
+            or entry.get('pi') is not None and (entry['pi'] != entry['name']
+                or entry.get('kind') != expected or entry.get('stage2_review') is not True)):
+        fail('PI basis must bind the same full subject and exact responsibility kind')
+    ownership(entry, connection, proof['ownership'])
+    receipt = {k: entry.get(k) for k in ('url', 'sha256', 'observed')}
+    document = soup(original(connection, receipt))
+    context = one(document, proof['context_selector'])
+    text = flat(context.get_text(' ', strip=True))
+    if (not isinstance(proof['context_quote'], str) or flat(proof['context_quote']) not in text
+            or flat(entry.get('quote', '')) not in flat(proof['context_quote'])):
+        fail('same exact owned source block must contain the evidence quote')
+    if proof['format'] == THESIS:
+        if entry.get('appointment_rank') != 'research' or proof['group'] is not None:
+            fail('titled research advising retains a qualified research-staff rank')
+        qualification = academic_role(key, entry, connection, proof['academic_role'])
+        heading = one(context, proof['heading_selector'])
+        if (flat(heading.get_text(' ', strip=True)) != proof['heading_quote']
+                or not re.search(r'(?i)supervis|mentorship|advis', proof['heading_quote'])
+                or not re.search(r'(?i)thes(?:is|es)', proof['heading_quote'])):
+            fail('needs the personally owned explicit thesis-supervision heading')
+        thesis = proof['thesis']
+        if (not isinstance(thesis, dict) or set(thesis) != {'selector', 'title', 'degree_quote', 'degree_heading_selector',
+                'school_quote', 'student_institution_status'} or thesis['student_institution_status'] != 'unasserted'
+                or not isinstance(thesis['title'], str) or len(thesis['title'].strip()) < 12
+                or not re.search(r'(?i)(?:master|bachelor|[MB]\.Sc\.).*thes(?:is|es)', thesis['degree_quote'])):
+            fail('needs an actual titled research thesis; a title is never a student name')
+        item = one(context, thesis['selector']);item_text = flat(item.get_text(' ', strip=True))
+        if thesis['degree_heading_selector'] is None:
+            degree_matches = thesis['degree_quote'] in item_text
+        else:
+            degree_heading = one(context, thesis['degree_heading_selector'])
+            degree_matches = (flat(degree_heading.get_text(' ', strip=True)) == thesis['degree_quote']
+                              and item.find_previous(re.compile(r'^h[1-6]$')) is degree_heading
+                              and any(node is heading for node in degree_heading.previous_elements))
+        if (flat(thesis['title']) not in item_text or not degree_matches
+                or thesis['school_quote'] is not None and (not S.aff_rx(key).search(thesis['school_quote'])
+                    or thesis['school_quote'] not in item_text)):
+            fail('same original thesis item must supply its title, research degree and any stated school')
+        if not any(node is heading for node in item.previous_elements):
+            fail('research thesis item must follow its own supervision heading')
+        checked_point = point(proof['point'], entry['observed'], item_text)
+        minimum = qualification['qualification_start_observation']
+        maximum = qualification['qualification_end_observation']
+        if minimum is not None and (checked_point['date'] < minimum
+                or len(checked_point['date']) < len(minimum) and minimum.startswith(checked_point['date'])):
+            fail('dated research supervision cannot precede the actual explicit qualified-role start')
+        if maximum is not None and (checked_point['date'] > maximum
+                or len(checked_point['date']) < len(maximum) and maximum.startswith(checked_point['date'])):
+            fail('dated research supervision cannot follow the actual explicit qualified-role end')
+    else:
+        if (proof['thesis'] is not None or proof['academic_role'] is not None
+                or proof['heading_selector'] is not None or proof['heading_quote'] is not None
+                or entry.get('appointment_rank') not in {'other', 'research'}):
+            fail('research-group leadership retains its distinct qualified rank and proof')
+        group = proof['group']
+        if (not isinstance(group, dict) or set(group) != {'role_quote', 'group_quote', 'school_quote', 'record_heading'}
+                or not all(isinstance(group.get(k), str) and group[k].strip()
+                           for k in ('role_quote', 'group_quote', 'school_quote'))
+                or group['record_heading'] is not None and (not isinstance(group['record_heading'], str)
+                    or not group['record_heading'].strip())
+                or group['role_quote'] != entry.get('role') or group['role_quote'] not in proof['context_quote']
+                or group['group_quote'] not in proof['context_quote'] or group['school_quote'] not in proof['context_quote']
+                or not S.aff_rx(key).search(group['school_quote'])
+                or not re.search(r'(?i)research\s+group\s+leader|head of .{1,40}?group', group['role_quote'])
+                or not re.search(r'(?i)research|lab|hci|network', group['group_quote'])):
+            fail('needs the actual same-block academic research-group leadership, unit and school')
+        # A role record is bounded by its next peer heading; dates in adjacent jobs cannot qualify it.
+        if group['record_heading']:
+            headings = [n for n in context.find_all(re.compile(r'^h[1-6]$'))
+                        if flat(n.get_text(' ', strip=True)) == group['record_heading']]
+            if len(headings) != 1:
+                fail('needs one exact original named-role record heading')
+            record = [headings[0].get_text(' ', strip=True)]
+            for sibling in headings[0].next_siblings:
+                if getattr(sibling, 'name', None) == headings[0].name:
+                    break
+                record.append(sibling.get_text(' ', strip=True) if hasattr(sibling, 'get_text') else str(sibling))
+            record_text = flat(' '.join(record))
+            if flat(proof['context_quote']) not in record_text:
+                fail('role/date/unit must belong to the same bounded job record')
+            date_heading = headings[0].find_next_sibling(re.compile(r'^h[1-6]$'))
+            if date_heading is None or date_heading.name == headings[0].name:
+                fail('bounded role record has no own original date heading')
+            endpoints = re.split(r'\s+[-–—]\s+', flat(date_heading.get_text(' ', strip=True)))
+            selected_date = (endpoints[-1] if proof['point']['kind'] == 'explicit_role_end'
+                             else endpoints[0] if proof['point']['kind'] == 'explicit_role_start' else None)
+            if len(endpoints) != 2 or proof['point']['date_quote'] != selected_date:
+                fail('one selected original role endpoint must retain its complete printed precision')
+        current = proof['point']['kind'] == 'observed_current_role'
+        if current and not re.search(re.escape(entry['name']) + r'\s+is\s+a\s+research group leader\b',
+                                     proof['context_quote'], re.I):
+            fail('a current point needs this named person\'s explicit present-tense leadership statement')
+        if entry['appointment_rank'] == 'other' and not re.search(r'(?i)research\s+group\s+leader', group['role_quote']):
+            fail('other rank needs its explicit research-group-leader title, not an administrative group head')
+        if entry['appointment_rank'] == 'research' and not re.search(r'(?i)postdoctoral researcher|research scientist|research fellow', group['role_quote']):
+            fail('research rank cannot replace an unqualified group-head title')
+        checked_point = point(proof['point'], entry['observed'], proof['context_quote'], current=current)
+    if entry.get('source_role_observation_point') != checked_point['date']:
+        fail('entry and validated responsibility point differ')
+    return copy.deepcopy(proof)
