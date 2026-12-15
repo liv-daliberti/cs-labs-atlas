@@ -86,7 +86,7 @@ def test_actual_public_full_name_is_required_without_romanization(change):
 @pytest.mark.parametrize('change', ['no_connection', 'wrong_public_account', 'wrong_hash', 'wrong_observed',
     'not_success', 'corrupt_original', 'english_entry', 'partial_entry', 'wrong_self_source',
     'private_employment', 'wrong_role', 'wrong_pointer', 'borrowed_year', 'end_date', 'interval',
-    'wrong_school', 'wrong_unit', 'parent_only', 'foreign_institute', 'named_department',
+    'wrong_school', 'wrong_unit', 'parent_only', 'foreign_institute', 'erased_department',
     'missing_department', 'missing_context', 'borrowed_context', 'generic_format', 'extra_identity_field'])
 def test_no_account_scope_role_date_or_provider_identity_borrowing(change):
     entry, document, public, db = example()
@@ -112,7 +112,7 @@ def test_no_account_scope_role_date_or_provider_identity_borrowing(change):
     elif change == 'wrong_unit': entry['unit'] = 'ISCAS'
     elif change == 'parent_only': record['affiliationName']['value'] = proof['school_name_quote'] = 'Chinese Academy of Sciences'
     elif change == 'foreign_institute': record['affiliationName']['value'] = proof['school_name_quote'] = 'Shenyang Institute of Automation Chinese Academy of Sciences'
-    elif change == 'named_department': record['departmentName']['value'] = proof['department_name_quote'] = 'Computer Science'
+    elif change == 'erased_department': record['departmentName']['value'] = 'NLPR'
     elif change == 'missing_department': del record['departmentName']
     elif change == 'missing_context': del entry['complete_han_institute_context_only']
     elif change == 'borrowed_context': entry['institution_context_only'] = True
@@ -129,4 +129,25 @@ def test_census_computing_unit_context_is_checked_against_charter(monkeypatch, c
     elif change == 'not_full': next(d for d in charter['departments'] if d['code'] == 'CASIA')['coverage'] = 'affiliated'
     else: charter['departments'] = [d for d in charter['departments'] if d['code'] != 'CASIA']
     monkeypatch.setattr(S, 'get', lambda school: charter)
+    with pytest.raises(SystemExit): R.validate(entry, 'cas', document=document, connection=db)
+
+
+def test_complete_han_institute_retains_unmapped_department_without_a_home_mapping():
+    entry, document, public, db = example()
+    document['affiliationGroups']['EMPLOYMENT'][1]['defaultAffiliation']['departmentName']['value'] = 'NLPR'
+    entry['structured_role_observation']['department_name_quote'] = 'NLPR'
+    point = R.validate(entry, 'cas', document=document, connection=db)
+    assert point['department_name_quote'] == 'NLPR' and entry['unit'] == 'CASIA'
+    assert 'home_department' not in point and 'english_alias' not in point
+
+
+def test_complete_han_ict_source_preserves_its_literal_named_cas_label():
+    entry, document, public, db = example()
+    record = document['affiliationGroups']['EMPLOYMENT'][1]['defaultAffiliation']
+    entry['unit'] = 'ICT'
+    label = 'Institute of Computing Technology (ICT), CAS China'
+    record['affiliationName']['value'] = entry['structured_role_observation']['school_name_quote'] = label
+    assert R.validate(entry, 'cas', document=document, connection=db)['school_name_quote'] == label
+    wrong = 'Institute of Computing Technology (Shenyang), CAS China'
+    record['affiliationName']['value'] = entry['structured_role_observation']['school_name_quote'] = wrong
     with pytest.raises(SystemExit): R.validate(entry, 'cas', document=document, connection=db)

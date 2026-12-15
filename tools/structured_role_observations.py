@@ -111,7 +111,7 @@ def complete_han_name_owner(entry, school, connection, fail):
     proof = entry['structured_role_observation']
     identity = proof.get('complete_han_identity')
     oid = proof.get('source_orcid')
-    if (school != 'cas' or entry.get('unit') != 'CASIA' or connection is None
+    if (school != 'cas' or entry.get('unit') not in CAS_INSTITUTES or connection is None
             or not isinstance(identity, dict) or set(identity) != {'format', 'public_record'}
             or identity['format'] != 'same_account_public_complete_han_name_v1'):
         fail('complete Han name needs its exact same-account public full-name source')
@@ -240,19 +240,33 @@ def validate(entry, school, *, document, connection=None):
     normalize = lambda text: re.sub(r'\W+', '', re.sub(r'\([^)]*\)', '', text)).casefold()
     if complete_han:
         original_department = record.get('departmentName')
-        institutions = {'Institute of Automation Chinese Academy of Sciences',
-                        'Chinese Academy of Sciences Institute of Automation', '中国科学院自动化研究所'}
-        if (school != 'cas' or entry.get('unit') != 'CASIA' or unit is None
-                or unit.get('coverage') != 'full' or 'CASIA' not in S.computing(school)
-                or normalize(unit.get('name') or '') != normalize(CAS_INSTITUTES['CASIA'])
-                or normalize(institution) not in {normalize(name) for name in institutions}
-                or not isinstance(original_department, dict) or 'value' not in original_department
-                or original_department['value'] is not None or department is not None
+        expected = CAS_INSTITUTES.get(entry.get('unit'))
+        han_institutes = {'ICT': '中国科学院计算技术研究所', 'ISCAS': '中国科学院软件研究所',
+                          'CASIA': '中国科学院自动化研究所', 'IIE': '中国科学院信息工程研究所'}
+        institutions = {f'{expected} Chinese Academy of Sciences',
+                        f'Chinese Academy of Sciences {expected}', han_institutes.get(entry.get('unit'))}
+        if entry.get('unit') == 'ICT':
+            institutions.add('Institute of Computing Technology (ICT), CAS China')
+        # Preserve every qualifier in a source institution label. Only curated
+        # charter display names may shed their parenthetical Chinese spelling.
+        institution_key = lambda text: re.sub(r'\W+', '', text).casefold()
+        source_department = original_department.get('value') if isinstance(original_department, dict) else None
+        department_valid = (isinstance(original_department, dict) and 'value' in original_department
+            and department == source_department and (source_department is None
+                or isinstance(source_department, str) and bool(source_department.strip())))
+        if (school != 'cas' or expected is None or unit is None
+                or unit.get('coverage') != 'full' or entry.get('unit') not in S.computing(school)
+                or normalize(unit.get('name') or '') != normalize(expected)
+                or institution_key(institution) not in {institution_key(name) for name in institutions if name}
+                or not department_valid
+                or (isinstance(department, str) and excluded and re.search(excluded, department, re.I))
+                or any(normalize(department or '') == normalize(name) for code, name in CAS_INSTITUTES.items()
+                       if code != entry.get('unit'))
                 or entry.get('complete_han_institute_context_only') is not True
                 or any(field in entry for field in ('institution_context_only',
                     'unmapped_department_context_only', 'cas_institute_department_context_only',
                     'scoped_institute_identifier_context_only'))):
-            fail('complete Han institute point needs the literal scoped full computing institute and null department')
+            fail('complete Han institute point needs the literal scoped full computing institute and preserved source department')
     elif scoped_identifier:
         # A bare institute label is retained literally. The same original ROR
         # must identify this exact charter institute, never the CAS parent.
