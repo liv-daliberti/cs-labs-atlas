@@ -1940,7 +1940,54 @@
     "observed": "2025-02-13",
     "source": "OpenAlex sweep 2026-10-29 (hierarchy/utah/openalex-sweep.sqlite)"
    }
-  ]
+  ],
+  "periods": [
+   {
+    "id": "override_period_utah_mingyue_ji_primary",
+    "start": "2016-07-01",
+    "end": "2024-08",
+    "datePrecision": "day",
+    "endDatePrecision": "month",
+    "qualification": "Individually read retained primary originals. The department’s 5 August 2016 welcome explicitly confirms both new assistant professors arrived July 1, naming Mingyue Ji. His own announcement explicitly dates his Florida move to August 2024. These stated arrival and move endpoints establish the Utah primary faculty interval covering 2018; no degree-year or roster-gap interpolation is used. The institution separately and explicitly records a Utah adjunct associate professor appointment from 1 August 2024 to present, so the Florida move is not represented as the end of all Utah affiliation.",
+    "evidence": [
+     {
+      "url": "https://www.ece.utah.edu/2016/08/05/ece-welcomes-new-faculty-2/",
+      "sha256": "82b3ac41e33458d45d3ecc5f10aab2d61379a90058cda4da5f5249d2222b191f",
+      "quote": "The University of Utah’s Department of Electrical and Computer Engineering warmly welcomes two new faculty members who will greatly enhance our research in the areas of power systems and communications. Both arrived July 1. Assistant professor Mingyue Ji was a system design scientist at Broadcom Corp. in San Diego before coming to the U.",
+      "observed": "2016-08-05",
+      "kind": "faculty_start_arrived",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/utah/raw/labpage-audit-captures.sqlite"
+     },
+     {
+      "url": "https://my.eng.utah.edu/~u6007330/",
+      "sha256": "bdb5174b78584bcac898e79df2938b0c815008a01b6845b4e698c8a13d4128a6",
+      "quote": "Starting in August 2024, I joined the Department of Electrical and Computer Engineering at the University of Florida as an Associate Professor.",
+      "observed": "2026-12-12",
+      "kind": "faculty_end_moved",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/utah/raw/school-captures.sqlite"
+     }
+    ]
+   },
+   {
+    "id": "override_period_utah_mingyue_ji_adjunct",
+    "start": "2024-08-01",
+    "end": null,
+    "datePrecision": "day",
+    "qualification": "The institutional appointments section explicitly states Adjunct Associate Professor, Electrical & Computer Engineering, 1 Aug 2024-present. Retain this concurrent Utah affiliation after the Florida move without extending the former primary role.",
+    "evidence": [
+     {
+      "url": "https://profiles.faculty.utah.edu/u6007330",
+      "sha256": "bd154c866ec0c4a34a1d4d5ba1192e62ba4dd46ce2459c2d1673eb4f8912c8b5",
+      "quote": "INSTITUTIONAL APPOINTMENTS Adjunct Associate Professor Electrical & Computer Engineering 1 Aug 2024 - present",
+      "observed": "2026-12-15",
+      "kind": "faculty_appointment",
+      "artifact": "/n/fs/resemble/homogenizing-science/schools/utah/raw/labpage-audit-captures.sqlite"
+     }
+    ]
+   }
+  ],
+  "why_periods": "Individually read retained primary originals. The department’s 5 August 2016 welcome explicitly confirms both new assistant professors arrived July 1, naming Mingyue Ji. His own announcement explicitly dates his Florida move to August 2024. These stated arrival and move endpoints establish the Utah primary faculty interval covering 2018; no degree-year or roster-gap interpolation is used. The institution separately and explicitly records a Utah adjunct associate professor appointment from 1 August 2024 to present, so the Florida move is not represented as the end of all Utah affiliation.",
+  "periods_reviewed_by": "codex-utah-s34-papers-20261215"
  },
  "Miriah Meyer": {
   "openalex": [
