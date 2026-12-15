@@ -218,7 +218,7 @@
    "pi": "杜小勇",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杜小勇 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:03+00:00",
    "checks": [
     {
@@ -258,6 +258,14 @@
      "url": null,
      "at": "2026-12-14T23:45:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/7374b0a3f58045fc9543703ccea2eb9c.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "347dc0e736400d079d0bc633f126fca11aef8e53c00d718ce0049ab7be5950c4",
+     "quote": "学系助理教授， 1999 年回国工作。 1999-2004年 中国人民大学信息学院计算机科学与技术系教授、系主任。 2004 年为信息学院常务副"
     }
    ],
    "places_checked": [
@@ -270,7 +278,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杜小勇 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/7374b0a3f58045fc9543703ccea2eb9c.htm",
+     "sha256": "347dc0e736400d079d0bc633f126fca11aef8e53c00d718ce0049ab7be5950c4",
+     "quote": "学系助理教授， 1999 年回国工作。 1999-2004年 中国人民大学信息学院计算机科学与技术系教授、系主任。 2004 年为信息学院常务副"
+    }
+   ]
   },
   {
    "pi": "何军",
@@ -373,7 +388,7 @@
    "pi": "李翠平",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback; dblp_person_url https://dblp.org/pid/03/6827-1: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"李翠平 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -413,6 +428,14 @@
      "url": "https://openalex.org/A5100619237",
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/aebd5e3b1cfa45f185229034e905ed57.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "60bdda9e3b0e85dcc9ad14da6cb4c6992778cdcc8586bb04909c02d4d6d61613",
+     "quote": "5.12 新加坡国立大学访问学者 2008.02-2009.02 美国UIUC大学访问学者 2003.09-2006.06 中国人民大学信息学院讲师 2006.07-2011.06 中国人民大学信息学院副教"
     }
    ],
    "places_checked": [
@@ -426,13 +449,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"李翠平 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/aebd5e3b1cfa45f185229034e905ed57.htm",
+     "sha256": "60bdda9e3b0e85dcc9ad14da6cb4c6992778cdcc8586bb04909c02d4d6d61613",
+     "quote": "5.12 新加坡国立大学访问学者 2008.02-2009.02 美国UIUC大学访问学者 2003.09-2006.06 中国人民大学信息学院讲师 2006.07-2011.06 中国人民大学信息学院副教"
+    }
+   ]
   },
   {
    "pi": "李德英",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index.htm: ok; department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; dblp_person_url https://dblp.org/pid/63/1296-1: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"李德英 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:50:14+00:00",
    "checks": [
     {
@@ -471,6 +501,14 @@
      "url": "https://openalex.org/A5083038336",
      "at": "2026-12-14T23:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/c2523870862c49758d02a6705c1e1556.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "f2cb42367b38ed54efc9448e1adf8b23e546fa8838e0652af9572bd1312370b4",
+     "quote": "-2004.03 华中师范大学数学系讲师、副教授 2004.04-2006.06 中国人民大学信息学院副教授 2006.06-至今 中国人民大学信息学院教授 研究方"
     }
    ],
    "places_checked": [
@@ -485,13 +523,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"李德英 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/c2523870862c49758d02a6705c1e1556.htm",
+     "sha256": "f2cb42367b38ed54efc9448e1adf8b23e546fa8838e0652af9572bd1312370b4",
+     "quote": "-2004.03 华中师范大学数学系讲师、副教授 2004.04-2006.06 中国人民大学信息学院副教授 2006.06-至今 中国人民大学信息学院教授 研究方"
+    }
+   ]
   },
   {
    "pi": "梁循",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index.htm: ok; department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"梁循 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:03+00:00",
    "checks": [
     {
@@ -530,6 +575,14 @@
      "url": null,
      "at": "2026-12-14T23:45:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/bd0337a9f7b2450b829f07d5fa89a7d7.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "6fe0f50b76e9f7cdee1beada82f29f0b0ffa9ad43a234a92eb2f242da576188d",
+     "quote": "梁循"
     }
    ],
    "places_checked": [
@@ -543,13 +596,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"梁循 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/bd0337a9f7b2450b829f07d5fa89a7d7.htm",
+     "sha256": "6fe0f50b76e9f7cdee1beada82f29f0b0ffa9ad43a234a92eb2f242da576188d",
+     "quote": "梁循"
+    }
+   ]
   },
   {
    "pi": "林勇",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"林勇 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The search showed this person now holds a faculty card at another institution (Tsinghua), with no personal site; the Renmin listing is a 2018 archived capture.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -579,6 +639,14 @@
      "url": null,
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "林勇"
     }
    ],
    "places_checked": [
@@ -591,13 +659,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"林勇 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The search showed this person now holds a faculty card at another institution (Tsinghua), with no personal site; the Renmin listing is a 2018 archived capture.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "林勇"
+    }
+   ]
   },
   {
    "pi": "龙永红",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"龙永红 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:50:14+00:00",
    "checks": [
     {
@@ -627,6 +702,14 @@
      "url": null,
      "at": "2026-12-14T23:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "龙永红"
     }
    ],
    "places_checked": [
@@ -639,13 +722,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"龙永红 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "龙永红"
+    }
+   ]
   },
   {
    "pi": "柯媛元",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"柯媛元 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -675,6 +765,14 @@
      "url": null,
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190402143607id_/http://info.ruc.edu.cn:80/academic_faculty.php",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "70254a292a198a51fb638d7fc498ab1f075befccea6fb7415ef35adba283d813",
+     "quote": "柯媛元"
     }
    ],
    "places_checked": [
@@ -687,13 +785,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"柯媛元 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190402143607id_/http://info.ruc.edu.cn:80/academic_faculty.php",
+     "sha256": "70254a292a198a51fb638d7fc498ab1f075befccea6fb7415ef35adba283d813",
+     "quote": "柯媛元"
+    }
+   ]
   },
   {
    "pi": "楼元",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"楼元 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:50:14+00:00",
    "checks": [
     {
@@ -723,6 +828,14 @@
      "url": null,
      "at": "2026-12-14T23:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "楼元"
     }
    ],
    "places_checked": [
@@ -735,13 +848,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"楼元 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180511080002id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "sha256": "a92fdd405783bc0adf04afd75909a43e515b1bb6d2f68ccb8e8932d6a16be730",
+     "quote": "楼元"
+    }
+   ]
   },
   {
    "pi": "陆嘉恒",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"陆嘉恒 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:03+00:00",
    "checks": [
     {
@@ -771,6 +891,14 @@
      "url": null,
      "at": "2026-12-14T23:45:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20200203024321id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "77280433276252079a7df9d738db50808c52c334465ab7e641a84f2df8f5b1a9",
+     "quote": "陆嘉恒"
     }
    ],
    "places_checked": [
@@ -783,7 +911,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"陆嘉恒 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20200203024321id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2",
+     "sha256": "77280433276252079a7df9d738db50808c52c334465ab7e641a84f2df8f5b1a9",
+     "quote": "陆嘉恒"
+    }
+   ]
   },
   {
    "pi": "孟小峰",
@@ -959,7 +1094,7 @@
    "pi": "王珊",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index.htm: ok; department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=2: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王珊 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:03+00:00",
    "checks": [
     {
@@ -998,6 +1133,14 @@
      "url": null,
      "at": "2026-12-14T23:45:03+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/rtjs/eade797b206b48a58a09c13f50500f14.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "e7df4a07a38975cbd4176e8f5af99790d5a3e762c855b7b8ef71caa9bd18731b",
+     "quote": "王珊"
     }
    ],
    "places_checked": [
@@ -1011,13 +1154,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王珊 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/rtjs/eade797b206b48a58a09c13f50500f14.htm",
+     "sha256": "e7df4a07a38975cbd4176e8f5af99790d5a3e762c855b7b8ef71caa9bd18731b",
+     "quote": "王珊"
+    }
+   ]
   },
   {
    "pi": "王伟",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王伟 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -1047,6 +1197,14 @@
      "url": null,
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "王伟"
     }
    ],
    "places_checked": [
@@ -1059,7 +1217,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王伟 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "王伟"
+    }
+   ]
   },
   {
    "pi": "文继荣",
@@ -1191,7 +1356,7 @@
    "pi": "许作良",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"许作良 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -1221,6 +1386,14 @@
      "url": null,
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "许作良"
     }
    ],
    "places_checked": [
@@ -1233,13 +1406,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"许作良 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "许作良"
+    }
+   ]
   },
   {
    "pi": "杨小平",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok; department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杨小平 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:05:14+00:00",
    "checks": [
     {
@@ -1278,6 +1458,14 @@
      "url": null,
      "at": "2026-12-15T00:05:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/rtjs/40618d449bbb4a52bde6a99969cb6840.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "c9efc935a58580ca975491d2a679d1914bc448dd9f45acf11332b8941f9574e6",
+     "quote": "获奖 1994获邮电部科技进步二等奖 （第2名） 2004年获中国人民大学校级优秀教学成果一等奖（第1名） 2005年获宝钢教育基金“优秀教师奖"
     }
    ],
    "places_checked": [
@@ -1291,13 +1479,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杨小平 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/rtjs/40618d449bbb4a52bde6a99969cb6840.htm",
+     "sha256": "c9efc935a58580ca975491d2a679d1914bc448dd9f45acf11332b8941f9574e6",
+     "quote": "获奖 1994获邮电部科技进步二等奖 （第2名） 2004年获中国人民大学校级优秀教学成果一等奖（第1名） 2005年获宝钢教育基金“优秀教师奖"
+    }
+   ]
   },
   {
    "pi": "杨云雁",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杨云雁 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:50:14+00:00",
    "checks": [
     {
@@ -1327,6 +1522,14 @@
      "url": null,
      "at": "2026-12-14T23:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "杨云雁"
     }
    ],
    "places_checked": [
@@ -1339,13 +1542,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杨云雁 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "杨云雁"
+    }
+   ]
   },
   {
    "pi": "张伦传",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张伦传 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:44:51+00:00",
    "checks": [
     {
@@ -1375,6 +1585,14 @@
      "url": null,
      "at": "2026-12-14T23:44:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "张伦传"
     }
    ],
    "places_checked": [
@@ -1387,13 +1605,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张伦传 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "张伦传"
+    }
+   ]
   },
   {
    "pi": "张庆彩",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张庆彩 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:05:14+00:00",
    "checks": [
     {
@@ -1423,6 +1648,14 @@
      "url": null,
      "at": "2026-12-15T00:05:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "张庆彩"
     }
    ],
    "places_checked": [
@@ -1435,13 +1668,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张庆彩 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "张庆彩"
+    }
+   ]
   },
   {
    "pi": "朱来义",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"朱来义 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:05+00:00",
    "checks": [
     {
@@ -1471,6 +1711,14 @@
      "url": null,
      "at": "2026-12-14T23:45:05+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "朱来义"
     }
    ],
    "places_checked": [
@@ -1483,13 +1731,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"朱来义 中国人民大学 数学学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20180510124818id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "cbbf30200a775a07d1ea019e8deca19143c7e8e551d5840a28461851f9ee8e84",
+     "quote": "朱来义"
+    }
+   ]
   },
   {
    "pi": "左美云",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok; department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=4: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"左美云 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:50:14+00:00",
    "checks": [
     {
@@ -1528,6 +1783,14 @@
      "url": null,
      "at": "2026-12-14T23:50:14+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/4e6c250970404e45af4dc37e806c99e7.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "f56f9134da3e2892f62d7f868395a87eec4754b5446b3abfac35ec0f197b76c6",
+     "quote": "左美云"
     }
    ],
    "places_checked": [
@@ -1541,7 +1804,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"左美云 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/4e6c250970404e45af4dc37e806c99e7.htm",
+     "sha256": "f56f9134da3e2892f62d7f868395a87eec4754b5446b3abfac35ec0f197b76c6",
+     "quote": "左美云"
+    }
+   ]
   },
   {
    "pi": "梁彬",
@@ -1645,7 +1915,7 @@
    "pi": "OLEKSIY ZHEDANOV",
    "status": "none_found",
    "reason_code": "site_dead_no_wayback",
-   "reason": "No eligible website established for this school from the recorded checks (site_unavailable): department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback; department_listing_link http://info.ruc.edu.cn/academic_professor.php?teacher_id=168: listed; candidate_site http://info.ruc.edu.cn/academic_professor.php?teacher_id=168: http_404.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): No WebSearch was run for this row; the earlier candidate-site check of the official profile URL is the evidence (see sources). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:53:59+00:00",
    "checks": [
     {
@@ -1693,6 +1963,14 @@
      "result": "http_404",
      "via": "department_listing_link",
      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20190402143607id_/http://info.ruc.edu.cn:80/academic_faculty.php",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_site_dead_no_wayback",
+     "sha256": "70254a292a198a51fb638d7fc498ab1f075befccea6fb7415ef35adba283d813",
+     "quote": "OLEKSIY ZHEDANOV"
     }
    ],
    "places_checked": [
@@ -1705,15 +1983,22 @@
    "papers_page_status": "no_lab_page",
    "coverage": "reason",
    "upstream_audit_reason": "the known site no longer answers and Wayback holds no capture",
-   "reason_type": "site_unavailable",
+   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "No WebSearch was run for this row; the earlier candidate-site check of the official profile URL is the evidence (see sources). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20190402143607id_/http://info.ruc.edu.cn:80/academic_faculty.php",
+     "sha256": "70254a292a198a51fb638d7fc498ab1f075befccea6fb7415ef35adba283d813",
+     "quote": "OLEKSIY ZHEDANOV"
+    }
+   ]
   },
   {
    "pi": "陈跃国",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback; dblp_person_url https://dblp.org/pid/40/3980: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"陈跃国 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:45:04+00:00",
    "checks": [
     {
@@ -1753,6 +2038,14 @@
      "url": "https://openalex.org/A5057384573",
      "at": "2026-12-14T23:45:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/041edbe694e8488c8e3da4747cc2d3bc.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a82a19e0f5963f37a07dec99da44d3d44981b80a763afc8d5e2d689ce9eeeb10",
+     "quote": "2014, 2010 MSRA铸星计划访问学者 2017.7-2018.2 UIUC高级研究学者 2009至今 中国人民大学 研究方向 制造大数据的可视化分析、知识图谱、金融量化分析 讲授课程"
     }
    ],
    "places_checked": [
@@ -1766,7 +2059,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"陈跃国 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/041edbe694e8488c8e3da4747cc2d3bc.htm",
+     "sha256": "a82a19e0f5963f37a07dec99da44d3d44981b80a763afc8d5e2d689ce9eeeb10",
+     "quote": "2014, 2010 MSRA铸星计划访问学者 2017.7-2018.2 UIUC高级研究学者 2009至今 中国人民大学 研究方向 制造大数据的可视化分析、知识图谱、金融量化分析 讲授课程"
+    }
+   ]
   },
   {
    "pi": "窦志成",
@@ -2407,7 +2707,7 @@
    "pi": "张孝",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok; department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback; dblp_person_url https://dblp.org/pid/49/4478-1: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张孝 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:53:59+00:00",
    "checks": [
     {
@@ -2446,6 +2746,14 @@
      "url": null,
      "at": "2026-12-14T23:53:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/6b6da5ffdd06405f89fc1a5e8d3c2265.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "975ba353b5d29866a8a9c3f58f5f12daa0d2d8efa17b6af5b7a589c780d53a21",
+     "quote": "学院计算机应用 硕士 1991.9—1995.6 中国人民大学信息学院经济信息管理专业 学士 工作经历 2006.2—2007.1 美国印第安纳大学计算机系 访问学者 2005.7—"
     }
    ],
    "places_checked": [
@@ -2460,13 +2768,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张孝 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/6b6da5ffdd06405f89fc1a5e8d3c2265.htm",
+     "sha256": "975ba353b5d29866a8a9c3f58f5f12daa0d2d8efa17b6af5b7a589c780d53a21",
+     "quote": "学院计算机应用 硕士 1991.9—1995.6 中国人民大学信息学院经济信息管理专业 学士 工作经历 2006.2—2007.1 美国印第安纳大学计算机系 访问学者 2005.7—"
+    }
+   ]
   },
   {
    "pi": "朱青",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"朱青 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:44:51+00:00",
    "checks": [
     {
@@ -2496,6 +2811,14 @@
      "url": null,
      "at": "2026-12-14T23:44:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20200203024428id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "88f8de2fc544bea00de4876854dbaeb7eb82103a4e56df027ea8f4bb489005a4",
+     "quote": "朱青"
     }
    ],
    "places_checked": [
@@ -2508,13 +2831,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"朱青 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20200203024428id_/http://info.ruc.edu.cn:80/academic_faculty.php?teacher_dept=0&teacher_type=3&page=3",
+     "sha256": "88f8de2fc544bea00de4876854dbaeb7eb82103a4e56df027ea8f4bb489005a4",
+     "quote": "朱青"
+    }
+   ]
   },
   {
    "pi": "程絮森",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; department_listing https://info.ruc.edu.cn/academic_faculty.php: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"程絮森 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-14T23:53:59+00:00",
    "checks": [
     {
@@ -2554,6 +2884,14 @@
      "url": null,
      "at": "2026-12-14T23:53:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/aa88747c1cef4c4fb127bb2a0fbe5bca.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "29cbfe4c5b6adeb2472efa8652529372a55413f09caf4f79440fdc239ca1d78e",
+     "quote": "@ruc.edu.cn 更多 教育经历 工作经历 2025.10- 至今： 中国人民大学首都发展与战略研究院副院长 2025.5 – 至今： 中国人民大学信息"
     }
    ],
    "places_checked": [
@@ -2566,7 +2904,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"程絮森 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/aa88747c1cef4c4fb127bb2a0fbe5bca.htm",
+     "sha256": "29cbfe4c5b6adeb2472efa8652529372a55413f09caf4f79440fdc239ca1d78e",
+     "quote": "@ruc.edu.cn 更多 教育经历 工作经历 2025.10- 至今： 中国人民大学首都发展与战略研究院副院长 2025.5 – 至今： 中国人民大学信息"
+    }
+   ]
   },
   {
    "pi": "苏冰",
@@ -5296,7 +5641,7 @@
    "pi": "曹巍",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"曹巍 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:14:15+00:00",
    "checks": [
     {
@@ -5326,6 +5671,14 @@
      "url": null,
      "at": "2026-12-15T00:14:15+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/8a88810f50d54489a132689aa6e60e0c.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "fbdc95172a23f88490922187d45279ecaa824c16ec62035a710e74c29e7463c0",
+     "quote": "中国人民大学，经济信息管理系，学士 1997.9-2000.7 中国人民大学，数据与知识工程研究所，硕士 2004.9-2009.7 中国人民大学"
     }
    ],
    "places_checked": [
@@ -5338,13 +5691,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"曹巍 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/8a88810f50d54489a132689aa6e60e0c.htm",
+     "sha256": "fbdc95172a23f88490922187d45279ecaa824c16ec62035a710e74c29e7463c0",
+     "quote": "中国人民大学，经济信息管理系，学士 1997.9-2000.7 中国人民大学，数据与知识工程研究所，硕士 2004.9-2009.7 中国人民大学"
+    }
+   ]
   },
   {
    "pi": "陈晋川",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"陈晋川 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:23:56+00:00",
    "checks": [
     {
@@ -5374,6 +5734,14 @@
      "url": null,
      "at": "2026-12-15T00:23:56+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/a51f9d86827446bfbf3ec2bb530ae2e6.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "35433e4db5b8c503a4a6eb19b170a48e1bdec61e19e17feedddd54ffc6c5d038",
+     "quote": "陈晋川"
     }
    ],
    "places_checked": [
@@ -5386,13 +5754,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"陈晋川 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/a51f9d86827446bfbf3ec2bb530ae2e6.htm",
+     "sha256": "35433e4db5b8c503a4a6eb19b170a48e1bdec61e19e17feedddd54ffc6c5d038",
+     "quote": "陈晋川"
+    }
+   ]
   },
   {
    "pi": "杜玮",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杜玮 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:23:58+00:00",
    "checks": [
     {
@@ -5422,6 +5797,14 @@
      "url": null,
      "at": "2026-12-15T00:23:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/fe64172ae39e4e11bba8adf2def4246b.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "dc954a79d0ebef3ee59e03b62383584adfc4a0b8a087008ec7922cb1aae54b35",
+     "quote": "AIS 会员 社会兼职 荣誉获奖  2024年，中国人民大学教学标兵  2023年，第三届北京高校教师教学创新大赛二等奖  2022年，中国人民大学"
     }
    ],
    "places_checked": [
@@ -5434,7 +5817,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杜玮 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/fe64172ae39e4e11bba8adf2def4246b.htm",
+     "sha256": "dc954a79d0ebef3ee59e03b62383584adfc4a0b8a087008ec7922cb1aae54b35",
+     "quote": "AIS 会员 社会兼职 荣誉获奖  2024年，中国人民大学教学标兵  2023年，第三届北京高校教师教学创新大赛二等奖  2022年，中国人民大学"
+    }
+   ]
   },
   {
    "pi": "范举",
@@ -5527,7 +5917,7 @@
    "pi": "付虹蛟",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"付虹蛟 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:24:01+00:00",
    "checks": [
     {
@@ -5557,6 +5947,14 @@
      "url": null,
      "at": "2026-12-15T00:24:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/4a6f45ab1c3e4e7581d4d11d37dbc382.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "39558a15761cb23ddfa2160063f5fa1e24ebbd1d3ce02be6b61b96fdb15f4619",
+     "quote": "，1993年7月在中国人民大学获得经济学硕士学位，2004年7月在中国人民大学获得管理学博士学位。2004年受国家留学基金委资助在美国加州大学圣迭戈"
     }
    ],
    "places_checked": [
@@ -5569,7 +5967,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"付虹蛟 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/4a6f45ab1c3e4e7581d4d11d37dbc382.htm",
+     "sha256": "39558a15761cb23ddfa2160063f5fa1e24ebbd1d3ce02be6b61b96fdb15f4619",
+     "quote": "，1993年7月在中国人民大学获得经济学硕士学位，2004年7月在中国人民大学获得管理学博士学位。2004年受国家留学基金委资助在美国加州大学圣迭戈"
+    }
+   ]
   },
   {
    "pi": "何昆",
@@ -5662,7 +6067,7 @@
    "pi": "胡鹤",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"胡鹤 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:29:42+00:00",
    "checks": [
     {
@@ -5692,6 +6097,14 @@
      "url": null,
      "at": "2026-12-15T00:29:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/6d76a97d40ab412d8352a5add9bd1572.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "cc59d4be4fdaa6dcb1f71cdbef0163c0fdf312cd6b261cdb3f054acbbce188ea",
+     "quote": "胡鹤"
     }
    ],
    "places_checked": [
@@ -5704,13 +6117,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"胡鹤 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/6d76a97d40ab412d8352a5add9bd1572.htm",
+     "sha256": "cc59d4be4fdaa6dcb1f71cdbef0163c0fdf312cd6b261cdb3f054acbbce188ea",
+     "quote": "胡鹤"
+    }
+   ]
   },
   {
    "pi": "黄科满",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback; dblp_person_url https://dblp.org/pid/31/10769: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"黄科满 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:24:53+00:00",
    "checks": [
     {
@@ -5740,6 +6160,14 @@
      "url": "https://openalex.org/A5084395662",
      "at": "2026-12-15T00:24:53+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/b7e3b01865c54f28ade2c68279095d2b.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "59898df0cb57c37629e89a4118f8cf7bac1bd68b5cd0591b86e4b28039f39af6",
+     "quote": "小勇, 黄科满, 卢卫. “跨域数据治理”[M]，中国人民大学出版社, 2024. 论文发表 [2026] 何佳妮，黄科满*，刘金飞，卢卫，范举，杜小勇，机器学习模型市场的收"
     }
    ],
    "places_checked": [
@@ -5753,13 +6181,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"黄科满 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/b7e3b01865c54f28ade2c68279095d2b.htm",
+     "sha256": "59898df0cb57c37629e89a4118f8cf7bac1bd68b5cd0591b86e4b28039f39af6",
+     "quote": "小勇, 黄科满, 卢卫. “跨域数据治理”[M]，中国人民大学出版社, 2024. 论文发表 [2026] 何佳妮，黄科满*，刘金飞，卢卫，范举，杜小勇，机器学习模型市场的收"
+    }
+   ]
   },
   {
    "pi": "蒋洪迅",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"蒋洪迅 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:06:31+00:00",
    "checks": [
     {
@@ -5789,6 +6224,14 @@
      "url": null,
      "at": "2026-12-15T00:06:31+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://web.archive.org/web/20260526015228id_/http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "6812df503482906b06b34b424222718f4efd123ae819c4ce5f7b41c80771b2fc",
+     "quote": "蒋洪迅"
     }
    ],
    "places_checked": [
@@ -5801,7 +6244,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"蒋洪迅 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "https://web.archive.org/web/20260526015228id_/http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm",
+     "sha256": "6812df503482906b06b34b424222718f4efd123ae819c4ce5f7b41c80771b2fc",
+     "quote": "蒋洪迅"
+    }
+   ]
   },
   {
    "pi": "曹朝",
@@ -5903,8 +6353,8 @@
   {
    "pi": "鄂金龙",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/bx1/index.htm: ok_wayback.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"鄂金龙 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:06:33+00:00",
    "checks": [
     {
@@ -5934,6 +6384,14 @@
      "url": null,
      "at": "2026-12-15T00:06:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/24391d5ff7584c0f86b5ced04be1aa45.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "fc30add5527ec91f4cc72c0a87eb44bf991e6b9afef529b4d81984cf76ec06b2",
+     "quote": "Chair • 华为开发者布道师 荣誉获奖 • 中国人民大学玉兰青年学者（华为评选资助） 2024 • CCF高级会员 2024 • 中国人民大学“杰出学者”青年学者"
     }
    ],
    "places_checked": [
@@ -5946,7 +6404,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"鄂金龙 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/24391d5ff7584c0f86b5ced04be1aa45.htm",
+     "sha256": "fc30add5527ec91f4cc72c0a87eb44bf991e6b9afef529b4d81984cf76ec06b2",
+     "quote": "Chair • 华为开发者布道师 荣誉获奖 • 中国人民大学玉兰青年学者（华为评选资助） 2024 • CCF高级会员 2024 • 中国人民大学“杰出学者”青年学者"
+    }
+   ]
   },
   {
    "pi": "李锡荣",
@@ -6014,8 +6479,8 @@
   {
    "pi": "卢卫",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"卢卫 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:17:18+00:00",
    "checks": [
     {
@@ -6044,6 +6509,14 @@
      "url": null,
      "at": "2026-12-15T00:17:18+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/43edc05040f54656aed4869bb7969de0.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ab4ab91aa3be71343d9f225f12c8af833ec76891da7393944aaceadb4f5d06b7",
+     "quote": "u.cn 更多 教育经历 博士后 新加坡国立大学 2011.7 - 2014.8 博士 中国人民大学 2006.9 - 2011.7 硕士 中国地质大学（北京） 2003"
     }
    ],
    "places_checked": [
@@ -6056,7 +6529,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"卢卫 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/43edc05040f54656aed4869bb7969de0.htm",
+     "sha256": "ab4ab91aa3be71343d9f225f12c8af833ec76891da7393944aaceadb4f5d06b7",
+     "quote": "u.cn 更多 教育经历 博士后 新加坡国立大学 2011.7 - 2014.8 博士 中国人民大学 2006.9 - 2011.7 硕士 中国地质大学（北京） 2003"
+    }
+   ]
   },
   {
    "pi": "汪云海",
@@ -6147,8 +6627,8 @@
   {
    "pi": "余力",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"余力 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:24:04+00:00",
    "checks": [
     {
@@ -6177,6 +6657,14 @@
      "url": null,
      "at": "2026-12-15T00:24:04+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/f845c9ab3cb7419e8d7785f6771d7fbf.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "704eea56262406d3b741250a31672b6acd60b16e40b01da9669b0ecfe9da14d4",
+     "quote": "998 南昌高等专科学校 教务管理、讲师 [2] 2004-至今 中国人民大学信息学院 讲师、副教授、教授 研究方向 [1] 大数据分析与应用 [2"
     }
    ],
    "places_checked": [
@@ -6189,13 +6677,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"余力 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/f845c9ab3cb7419e8d7785f6771d7fbf.htm",
+     "sha256": "704eea56262406d3b741250a31672b6acd60b16e40b01da9669b0ecfe9da14d4",
+     "quote": "998 南昌高等专科学校 教务管理、讲师 [2] 2004-至今 中国人民大学信息学院 讲师、副教授、教授 研究方向 [1] 大数据分析与应用 [2"
+    }
+   ]
   },
   {
    "pi": "李倩",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"李倩 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:17:21+00:00",
    "checks": [
     {
@@ -6224,6 +6719,14 @@
      "url": null,
      "at": "2026-12-15T00:17:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/7d3900eee1da4ea5a3791a2efded8558.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "d2c423c0fecfdee9922de08aab18a2a4aebcbbf688670ddebc875dce6d891cec",
+     "quote": "经管学院管理科学与工程 博（硕）士毕业 工作经历 2005至今 中国人民大学信息学院 教师 研究方向 电子商务中的大数据应用、社交网络中的大数据应"
     }
    ],
    "places_checked": [
@@ -6236,7 +6739,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"李倩 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/7d3900eee1da4ea5a3791a2efded8558.htm",
+     "sha256": "d2c423c0fecfdee9922de08aab18a2a4aebcbbf688670ddebc875dce6d891cec",
+     "quote": "经管学院管理科学与工程 博（硕）士毕业 工作经历 2005至今 中国人民大学信息学院 教师 研究方向 电子商务中的大数据应用、社交网络中的大数据应"
+    }
+   ]
   },
   {
    "pi": "刘爽",
@@ -6328,8 +6838,8 @@
   {
    "pi": "刘桃",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok; dblp_person_url https://dblp.org/pid/43/656-1: person_not_in_dump_extract.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"刘桃 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:21+00:00",
    "checks": [
     {
@@ -6358,6 +6868,14 @@
      "url": null,
      "at": "2026-12-15T00:14:21+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/21f23181b89343bcb53ca48ff18056f4.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "c3331975abed8c984c048bc273e39c3f057dea38fed87e2c3ccfac1c648c54d5",
+     "quote": "： 内蒙古大学，计算机学院，本科学位。 工作经历 2016.09-现在：中国人民大学，信息学院，副教授。 2008.07-2016.08：中国人民大学，数"
     }
    ],
    "places_checked": [
@@ -6371,13 +6889,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"刘桃 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/21f23181b89343bcb53ca48ff18056f4.htm",
+     "sha256": "c3331975abed8c984c048bc273e39c3f057dea38fed87e2c3ccfac1c648c54d5",
+     "quote": "： 内蒙古大学，计算机学院，本科学位。 工作经历 2016.09-现在：中国人民大学，信息学院，副教授。 2008.07-2016.08：中国人民大学，数"
+    }
+   ]
   },
   {
    "pi": "秦波",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"秦波 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:24+00:00",
    "checks": [
     {
@@ -6406,6 +6931,14 @@
      "url": null,
      "at": "2026-12-15T00:14:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/3e3cc02fc39a4abcb0c9777658ed528e.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "3299b10fd752eaf9c19e552025f33e6c7ea973a10ee24b889b1cc44abe955024",
+     "quote": "秦波"
     }
    ],
    "places_checked": [
@@ -6418,13 +6951,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"秦波 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/3e3cc02fc39a4abcb0c9777658ed528e.htm",
+     "sha256": "3299b10fd752eaf9c19e552025f33e6c7ea973a10ee24b889b1cc44abe955024",
+     "quote": "秦波"
+    }
+   ]
   },
   {
    "pi": "苏俊",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"苏俊 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:29:46+00:00",
    "checks": [
     {
@@ -6453,6 +6993,14 @@
      "url": null,
      "at": "2026-12-15T00:29:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/2b7f47ee72fc4d99b0cc80db2ef2944a.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8efcb02996bdc6d1648f64d6678a0f640e8eb5adcfd03ae73f45488336e3ce8e",
+     "quote": "1989年在中国人民大学信息系参加工作，1998-2002年受聘为中国人民大学信息学院多媒体教研室主任。 电话：8250-0904<,p> 电子邮箱"
     }
    ],
    "places_checked": [
@@ -6465,13 +7013,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"苏俊 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/2b7f47ee72fc4d99b0cc80db2ef2944a.htm",
+     "sha256": "8efcb02996bdc6d1648f64d6678a0f640e8eb5adcfd03ae73f45488336e3ce8e",
+     "quote": "1989年在中国人民大学信息系参加工作，1998-2002年受聘为中国人民大学信息学院多媒体教研室主任。 电话：8250-0904<,p> 电子邮箱"
+    }
+   ]
   },
   {
    "pi": "孙彩虹",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"孙彩虹 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:17:24+00:00",
    "checks": [
     {
@@ -6500,6 +7055,14 @@
      "url": null,
      "at": "2026-12-15T00:17:24+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/92fffa13c87f46d88937c1ab68f3147c.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "4564b60a3675f4bb4db4ec11c3f3fa24ba930ed28874a145c155e3de635268c3",
+     "quote": "经济信息管理系 硕士 1995.7-1998.7 中国人民大学信息学院 博士 1998.7-2001.7 中国人民大学工商管理学院 工作经历 2001．7—2002．3"
     }
    ],
    "places_checked": [
@@ -6512,13 +7075,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"孙彩虹 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/92fffa13c87f46d88937c1ab68f3147c.htm",
+     "sha256": "4564b60a3675f4bb4db4ec11c3f3fa24ba930ed28874a145c155e3de635268c3",
+     "quote": "经济信息管理系 硕士 1995.7-1998.7 中国人民大学信息学院 博士 1998.7-2001.7 中国人民大学工商管理学院 工作经历 2001．7—2002．3"
+    }
+   ]
   },
   {
    "pi": "孙辉",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"孙辉 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:27+00:00",
    "checks": [
     {
@@ -6547,6 +7117,14 @@
      "url": null,
      "at": "2026-12-15T00:14:27+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/6b75cf45c2ee4187b7b5d655b7af900b.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "6e8f89f9db092fc8aac97f3aa724b85d9fb851abcbd402a88a36a76684d7d7a6",
+     "quote": "孙辉"
     }
    ],
    "places_checked": [
@@ -6559,7 +7137,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"孙辉 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/6b75cf45c2ee4187b7b5d655b7af900b.htm",
+     "sha256": "6e8f89f9db092fc8aac97f3aa724b85d9fb851abcbd402a88a36a76684d7d7a6",
+     "quote": "孙辉"
+    }
+   ]
   },
   {
    "pi": "孙亚辉",
@@ -6650,8 +7235,8 @@
   {
    "pi": "覃飙",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok; dblp_person_url https://dblp.org/pid/77/333: person_not_in_dump_extract.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"覃飙 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:03:33+00:00",
    "checks": [
     {
@@ -6680,6 +7265,14 @@
      "url": null,
      "at": "2026-12-15T00:03:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/fa082078c82443c0a9eeeb741ec4e025.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ae97db5d86dd7133c10faa973f5b1e5d29f0b30028c6df4869a6b174fc2987d3",
+     "quote": "归国人员科研启动项目：“大数据挖掘”，项目负责人，2012.10-2015.9. 10、中国人民大学明德青年学者培育项目，“不确定数据库查询处理和贝叶斯网络的关联关系研究"
     }
    ],
    "places_checked": [
@@ -6693,13 +7286,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"覃飙 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/fa082078c82443c0a9eeeb741ec4e025.htm",
+     "sha256": "ae97db5d86dd7133c10faa973f5b1e5d29f0b30028c6df4869a6b174fc2987d3",
+     "quote": "归国人员科研启动项目：“大数据挖掘”，项目负责人，2012.10-2015.9. 10、中国人民大学明德青年学者培育项目，“不确定数据库查询处理和贝叶斯网络的关联关系研究"
+    }
+   ]
   },
   {
    "pi": "覃雄派",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"覃雄派 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:06:37+00:00",
    "checks": [
     {
@@ -6728,6 +7328,14 @@
      "url": null,
      "at": "2026-12-15T00:06:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/9e02dced231345c9810c26d88419ad04.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "d18c7be565fe44fcf6659b7d1d891e547f97c836f38a68ceacf932d4ab442d4b",
+     "quote": "om<,p> 更多 教育经历 2003-2009，中国人民大学博士研究生 工作经历 2001-今，中国人民大学信息学院计算机系。 研究方向 高性能数据库、并行计算"
     }
    ],
    "places_checked": [
@@ -6740,13 +7348,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"覃雄派 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/9e02dced231345c9810c26d88419ad04.htm",
+     "sha256": "d18c7be565fe44fcf6659b7d1d891e547f97c836f38a68ceacf932d4ab442d4b",
+     "quote": "om<,p> 更多 教育经历 2003-2009，中国人民大学博士研究生 工作经历 2001-今，中国人民大学信息学院计算机系。 研究方向 高性能数据库、并行计算"
+    }
+   ]
   },
   {
    "pi": "王明明",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王明明 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:03:37+00:00",
    "checks": [
     {
@@ -6775,6 +7390,14 @@
      "url": null,
      "at": "2026-12-15T00:03:37+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/610d39d2cf8541d8812a5e205243ef4d.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "2ec015a3f7cb161100ef70910179458e6195c9d969ecc23a3414de1453b59852",
+     "quote": "王明明"
     }
    ],
    "places_checked": [
@@ -6787,13 +7410,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王明明 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/610d39d2cf8541d8812a5e205243ef4d.htm",
+     "sha256": "2ec015a3f7cb161100ef70910179458e6195c9d969ecc23a3414de1453b59852",
+     "quote": "王明明"
+    }
+   ]
   },
   {
    "pi": "王璞巍",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王璞巍 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found. A search result for the DEKE group page names http://iir.ruc.edu.cn/~pwwang/index.html as a homepage: the live fetch returned nothing readable and the Wayback CDX check for that exact URL (2008-2026, 2026-12-15) found no 200 capture.",
    "audited_at": "2026-12-15T00:14:33+00:00",
    "checks": [
     {
@@ -6822,6 +7452,14 @@
      "url": null,
      "at": "2026-12-15T00:14:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/d9bd0ea045ad41e1b7a5cab9c8c4cc9f.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "882f77deaca27274a46d470cf9edb1bb08d8a06fbc76c04c2be708c02118ac8a",
+     "quote": "最佳论文奖，国际会议DIKW 2021杰出论文奖，中国人民大学2024年度优秀科研成果特等奖，2024年数据空间大会优秀科技成果，浙江省高校"
     }
    ],
    "places_checked": [
@@ -6834,7 +7472,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王璞巍 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found. A search result for the DEKE group page names http://iir.ruc.edu.cn/~pwwang/index.html as a homepage: the live fetch returned nothing readable and the Wayback CDX check for that exact URL (2008-2026, 2026-12-15) found no 200 capture.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/d9bd0ea045ad41e1b7a5cab9c8c4cc9f.htm",
+     "sha256": "882f77deaca27274a46d470cf9edb1bb08d8a06fbc76c04c2be708c02118ac8a",
+     "quote": "最佳论文奖，国际会议DIKW 2021杰出论文奖，中国人民大学2024年度优秀科研成果特等奖，2024年数据空间大会优秀科技成果，浙江省高校"
+    }
+   ]
   },
   {
    "pi": "王秋月",
@@ -7161,8 +7806,8 @@
   {
    "pi": "王晶",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王晶 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:29:48+00:00",
    "checks": [
     {
@@ -7191,6 +7836,14 @@
      "url": null,
      "at": "2026-12-15T00:29:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/cdfcfa3437e84ebb857f865974cb31ca.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "836ef22b8c3b40cae87316d89b980fd4cb957fbaf162c714c9812de78e638441",
+     "quote": "王晶"
     }
    ],
    "places_checked": [
@@ -7203,7 +7856,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王晶 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/cdfcfa3437e84ebb857f865974cb31ca.htm",
+     "sha256": "836ef22b8c3b40cae87316d89b980fd4cb957fbaf162c714c9812de78e638441",
+     "quote": "王晶"
+    }
+   ]
   },
   {
    "pi": "赖永炫",
@@ -7516,8 +8176,8 @@
   {
    "pi": "杨波",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杨波 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:24:11+00:00",
    "checks": [
     {
@@ -7546,6 +8206,14 @@
      "url": null,
      "at": "2026-12-15T00:24:11+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/5b9c7b093f8e4b2fa236f9ae74a9c852.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "e0b51a1fea319fef91b05807fcf3fedf44826a377f0a1058863dfb9ae1729a6e",
+     "quote": "领导重要批示。走访过近百家电子商务和服务外包企业。2015-2023连续9篇案例入选《中国人民大学中国社会科学案例库》。2018年《“天生全球化的社交工具YeeCall"
     }
    ],
    "places_checked": [
@@ -7558,7 +8226,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杨波 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/js_5/5b9c7b093f8e4b2fa236f9ae74a9c852.htm",
+     "sha256": "e0b51a1fea319fef91b05807fcf3fedf44826a377f0a1058863dfb9ae1729a6e",
+     "quote": "领导重要批示。走访过近百家电子商务和服务外包企业。2015-2023连续9篇案例入选《中国人民大学中国社会科学案例库》。2018年《“天生全球化的社交工具YeeCall"
+    }
+   ]
   },
   {
    "pi": "张静",
@@ -7650,8 +8325,8 @@
   {
    "pi": "赵素云",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/js/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"赵素云 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:25:55+00:00",
    "checks": [
     {
@@ -7680,6 +8355,14 @@
      "url": null,
      "at": "2026-12-15T00:25:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/ee3b7633ab884b2596fc713137af091d.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7d0b407dbebc9c1d527ec4056f2d321a1abea81e12dd31df8fc8e1d6b216a284",
+     "quote": "uyun_new@126.com 更多 工作经历 2024年8月至今 中国人民大学信息学院 教授 2014年-2024年 中国人民大学 副教授 2014年-2015年 美国伊利诺伊大学厄巴纳-香槟分校 访"
     }
    ],
    "places_checked": [
@@ -7692,13 +8375,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"赵素云 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/ee3b7633ab884b2596fc713137af091d.htm",
+     "sha256": "7d0b407dbebc9c1d527ec4056f2d321a1abea81e12dd31df8fc8e1d6b216a284",
+     "quote": "uyun_new@126.com 更多 工作经历 2024年8月至今 中国人民大学信息学院 教授 2014年-2024年 中国人民大学 副教授 2014年-2015年 美国伊利诺伊大学厄巴纳-香槟分校 访"
+    }
+   ]
   },
   {
    "pi": "杨刚",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok; dblp_person_url https://dblp.org/pid/36/4658-1: person_not_in_dump_extract.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"杨刚 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:03:39+00:00",
    "checks": [
     {
@@ -7727,6 +8417,14 @@
      "url": null,
      "at": "2026-12-15T00:03:39+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/538a9f67dfd74d659c3b2370f8fbaf06.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "def2987cc7d2e1adc8f1da65db581671a8225992a08fc533cc6eb760ca83b4a0",
+     "quote": "中的应用, 国家自然科学基金青年基金项目,主持人，2011-2013 －－海量多媒体数据语义概念分析和结构（子项）, 中国人民大学科学研究预研委托团队基金项目, 主持人，2014-2016 －－隐私保"
     }
    ],
    "places_checked": [
@@ -7740,13 +8438,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"杨刚 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/538a9f67dfd74d659c3b2370f8fbaf06.htm",
+     "sha256": "def2987cc7d2e1adc8f1da65db581671a8225992a08fc533cc6eb760ca83b4a0",
+     "quote": "中的应用, 国家自然科学基金青年基金项目,主持人，2011-2013 －－海量多媒体数据语义概念分析和结构（子项）, 中国人民大学科学研究预研委托团队基金项目, 主持人，2014-2016 －－隐私保"
+    }
+   ]
   },
   {
    "pi": "叶向",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"叶向 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:06:46+00:00",
    "checks": [
     {
@@ -7775,6 +8480,14 @@
      "url": null,
      "at": "2026-12-15T00:06:46+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/cbac2d82eda24af6a1ccad2d72564af8.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "0ed591b44862dab81cb647daa4b253d28f45d01170c520cb9f405860855a4231",
+     "quote": "叶向"
     }
    ],
    "places_checked": [
@@ -7787,13 +8500,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"叶向 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/cbac2d82eda24af6a1ccad2d72564af8.htm",
+     "sha256": "0ed591b44862dab81cb647daa4b253d28f45d01170c520cb9f405860855a4231",
+     "quote": "叶向"
+    }
+   ]
   },
   {
    "pi": "尤晓东",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"尤晓东 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:48+00:00",
    "checks": [
     {
@@ -7822,6 +8542,14 @@
      "url": null,
      "at": "2026-12-15T00:14:48+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/4d41095c70f842f696da938a6c90a33a.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "401fb2cfd049d2870078277cf46cbde33b4133658b5e8d9b34fe83e02ddaf575",
+     "quote": "教育研究会财经管理信息专业委员会秘书长 荣誉获奖 中国人民大学2013年十大教学标兵 Copyright © 2015 School of Information, Renmin Univ"
     }
    ],
    "places_checked": [
@@ -7834,13 +8562,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"尤晓东 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/4d41095c70f842f696da938a6c90a33a.htm",
+     "sha256": "401fb2cfd049d2870078277cf46cbde33b4133658b5e8d9b34fe83e02ddaf575",
+     "quote": "教育研究会财经管理信息专业委员会秘书长 荣誉获奖 中国人民大学2013年十大教学标兵 Copyright © 2015 School of Information, Renmin Univ"
+    }
+   ]
   },
   {
    "pi": "余艳",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"余艳 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:03:42+00:00",
    "checks": [
     {
@@ -7869,6 +8604,14 @@
      "url": null,
      "at": "2026-12-15T00:03:42+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/38fe2138cfe949ce94dd5cbeefd79551.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "71a5f311509ca1ca044e570b1251da7a20617045270b7a2bb7fa038329884f6e",
+     "quote": "余艳"
     }
    ],
    "places_checked": [
@@ -7881,13 +8624,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"余艳 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/38fe2138cfe949ce94dd5cbeefd79551.htm",
+     "sha256": "71a5f311509ca1ca044e570b1251da7a20617045270b7a2bb7fa038329884f6e",
+     "quote": "余艳"
+    }
+   ]
   },
   {
    "pi": "战疆",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"战疆 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:51+00:00",
    "checks": [
     {
@@ -7916,6 +8666,14 @@
      "url": null,
      "at": "2026-12-15T00:14:51+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/1630b8e0da8b4981aeaeee40b1ab65e9.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "9a840c38c6082ff56b4a05ddb59966972b039cabd2511e8535730afec9914aa9",
+     "quote": "战疆"
     }
    ],
    "places_checked": [
@@ -7928,13 +8686,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"战疆 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/1630b8e0da8b4981aeaeee40b1ab65e9.htm",
+     "sha256": "9a840c38c6082ff56b4a05ddb59966972b039cabd2511e8535730afec9914aa9",
+     "quote": "战疆"
+    }
+   ]
   },
   {
    "pi": "张金玲",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张金玲 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:17:33+00:00",
    "checks": [
     {
@@ -7963,6 +8728,14 @@
      "url": null,
      "at": "2026-12-15T00:17:33+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/a301cab4fb5d4af0bcbf1aab93cff680.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "47a991a1e1298b752acddf6c9a647640ccf29e151d159aa56d260dbdd282e4b5",
+     "quote": "张金玲"
     }
    ],
    "places_checked": [
@@ -7975,13 +8748,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张金玲 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/xxjsjcjys1/fjs3/a301cab4fb5d4af0bcbf1aab93cff680.htm",
+     "sha256": "47a991a1e1298b752acddf6c9a647640ccf29e151d159aa56d260dbdd282e4b5",
+     "quote": "张金玲"
+    }
+   ]
   },
   {
    "pi": "张文平",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok; dblp_person_url https://dblp.org/pid/26/5398: person_not_in_dump_extract.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张文平 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:25:59+00:00",
    "checks": [
     {
@@ -8010,6 +8790,14 @@
      "url": "https://openalex.org/A5101700228",
      "at": "2026-12-15T00:25:59+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/3d71f6494d614621b3596e36905fc142.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a8d24e1940ff05e263c89752b6907c6da8f0bbe296695476bd29311503c35af4",
+     "quote": "大学，信息学院，工程学士（信息安全） 工作经历 •2021.8-今 副教授,中国人民大学，信息学院 •2016.9-2021.7 讲师,中国人民大学，信息学院"
     }
    ],
    "places_checked": [
@@ -8023,13 +8811,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张文平 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/3d71f6494d614621b3596e36905fc142.htm",
+     "sha256": "a8d24e1940ff05e263c89752b6907c6da8f0bbe296695476bd29311503c35af4",
+     "quote": "大学，信息学院，工程学士（信息安全） 工作经历 •2021.8-今 副教授,中国人民大学，信息学院 •2016.9-2021.7 讲师,中国人民大学，信息学院"
+    }
+   ]
   },
   {
    "pi": "张新勇",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张新勇 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:26:01+00:00",
    "checks": [
     {
@@ -8058,6 +8853,14 @@
      "url": null,
      "at": "2026-12-15T00:26:01+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/74f732357a39499fba70cf0d16ff1291.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "7c5f849c725fb3a6324435c3cf8e6dccf5f1973f5d8085057f608803f8679b30",
+     "quote": "张新勇"
     }
    ],
    "places_checked": [
@@ -8070,13 +8873,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张新勇 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/74f732357a39499fba70cf0d16ff1291.htm",
+     "sha256": "7c5f849c725fb3a6324435c3cf8e6dccf5f1973f5d8085057f608803f8679b30",
+     "quote": "张新勇"
+    }
+   ]
   },
   {
    "pi": "张延松",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张延松 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:09:50+00:00",
    "checks": [
     {
@@ -8105,6 +8915,14 @@
      "url": null,
      "at": "2026-12-15T00:09:50+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/72bb878a55934728a0c504a8a96cc116.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "6b3e8ee0a6052fa1fc38b244f8ea751b6b1cd231f15e77f18fbe4ef01b8e6f4d",
+     "quote": "张延松"
     }
    ],
    "places_checked": [
@@ -8117,13 +8935,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张延松 中国人民大学 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/72bb878a55934728a0c504a8a96cc116.htm",
+     "sha256": "6b3e8ee0a6052fa1fc38b244f8ea751b6b1cd231f15e77f18fbe4ef01b8e6f4d",
+     "quote": "张延松"
+    }
+   ]
   },
   {
    "pi": "周春来",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"周春来 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:24:13+00:00",
    "checks": [
     {
@@ -8152,6 +8977,14 @@
      "url": null,
      "at": "2026-12-15T00:24:13+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/cd67b464930f4c18b10d322cde45f884.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ef3ec61e24306967b5309504f89be8e80adb8fd26c99365bf7b310636e5c14e8",
+     "quote": "学者（北京市青骨项目） （2）2009年9月至今，中国人民大学信息学院计算机科学和技术系（2012年1月到悉尼科技大学量子计算中心访问一个月） （3）2008年10月-"
     }
    ],
    "places_checked": [
@@ -8164,7 +8997,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"周春来 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/cd67b464930f4c18b10d322cde45f884.htm",
+     "sha256": "ef3ec61e24306967b5309504f89be8e80adb8fd26c99365bf7b310636e5c14e8",
+     "quote": "学者（北京市青骨项目） （2）2009年9月至今，中国人民大学信息学院计算机科学和技术系（2012年1月到悉尼科技大学量子计算中心访问一个月） （3）2008年10月-"
+    }
+   ]
   },
   {
    "pi": "易鸣洋",
@@ -8351,7 +9191,7 @@
    "pi": "张琨",
    "status": "none_found",
    "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张琨 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. Profile work history starts at this school in 2026, consistent with the recent-arrival label.",
    "audited_at": "2026-12-15T00:09:55+00:00",
    "checks": [
     {
@@ -8380,6 +9220,14 @@
      "url": null,
      "at": "2026-12-15T00:09:55+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/e2b8ea18ee454ae9b4c2645124fbf7a9.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_new_arrival_no_site_yet",
+     "sha256": "9eba3bb023e69c6b792f15b32db266a74270ec81167b92ae3d76f9a6d47ae363",
+     "quote": "士 北京师范大学数学科学学院，理学学士 工作经历 2026.08-今 中国人民大学信息学院 副教授 2026.02-2026.07 中国人民大学信息学院"
     }
    ],
    "places_checked": [
@@ -8392,13 +9240,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张琨 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. Profile work history starts at this school in 2026, consistent with the recent-arrival label.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/e2b8ea18ee454ae9b4c2645124fbf7a9.htm",
+     "sha256": "9eba3bb023e69c6b792f15b32db266a74270ec81167b92ae3d76f9a6d47ae363",
+     "quote": "士 北京师范大学数学科学学院，理学学士 工作经历 2026.08-今 中国人民大学信息学院 副教授 2026.02-2026.07 中国人民大学信息学院"
+    }
+   ]
   },
   {
    "pi": "王伶俐",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"王伶俐 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:09:58+00:00",
    "checks": [
     {
@@ -8427,6 +9282,14 @@
      "url": null,
      "at": "2026-12-15T00:09:58+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/c05a8bc5536a4596be4f0b6d381931f3.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "e227e06dae732e2fd155a841cf988b9b5e959b44b5cf18a5c198abf196fb0a14",
+     "quote": "学凯瑞商学院 联合培养 工作经历 [1]2021-2023 北京邮电大学现代邮政学院 讲师 [2]2023-2025 中国人民大学信息学院 讲师 [3]2025至今 中国人民大学信息学院 副教授 研究"
     }
    ],
    "places_checked": [
@@ -8439,13 +9302,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"王伶俐 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/c05a8bc5536a4596be4f0b6d381931f3.htm",
+     "sha256": "e227e06dae732e2fd155a841cf988b9b5e959b44b5cf18a5c198abf196fb0a14",
+     "quote": "学凯瑞商学院 联合培养 工作经历 [1]2021-2023 北京邮电大学现代邮政学院 讲师 [2]2023-2025 中国人民大学信息学院 讲师 [3]2025至今 中国人民大学信息学院 副教授 研究"
+    }
+   ]
   },
   {
    "pi": "钟佳桂",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index1.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"钟佳桂 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:10:02+00:00",
    "checks": [
     {
@@ -8474,6 +9344,14 @@
      "url": null,
      "at": "2026-12-15T00:10:02+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/b006774efed04bfeae6aa7bab092bda6.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "ba12016727a9b365477c92b153a201960fffbb5643b960a2003e1b4a510fd741",
+     "quote": "民解放军国防科技大学计算机系 工学学士 1997-2000年 首都经贸大学贸易经济系 经济学硕士 2000-2003年 中国人民大学商学院 管理学博士 工作经历 2003至今 中国人民大学信息学院 副教"
     }
    ],
    "places_checked": [
@@ -8486,7 +9364,14 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"钟佳桂 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile quote shows service or dated activity at Renmin before 2025, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/b006774efed04bfeae6aa7bab092bda6.htm",
+     "sha256": "ba12016727a9b365477c92b153a201960fffbb5643b960a2003e1b4a510fd741",
+     "quote": "民解放军国防科技大学计算机系 工学学士 1997-2000年 首都经贸大学贸易经济系 经济学硕士 2000-2003年 中国人民大学商学院 管理学博士 工作经历 2003至今 中国人民大学信息学院 副教"
+    }
+   ]
   },
   {
    "pi": "黄建军",
@@ -8672,8 +9557,8 @@
   {
    "pi": "张立峰",
    "status": "none_found",
-   "reason_code": "new_arrival_no_site_yet",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/bx/fjs/index2.htm: ok.",
+   "reason_code": "no_web_presence_found",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"张立峰 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
    "audited_at": "2026-12-15T00:14:54+00:00",
    "checks": [
     {
@@ -8702,6 +9587,14 @@
      "url": null,
      "at": "2026-12-15T00:14:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/414d6691206e4e389649cc8827b8f1cf.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "f32103c4a8ebe297d2d28b9cc3532932f54388a4bfab91cd03eefc0bfb7c1427",
+     "quote": "张立峰"
     }
    ],
    "places_checked": [
@@ -8714,13 +9607,20 @@
    "upstream_audit_reason": "joined in 2026; no school lab site yet",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"张立峰 中国人民大学 信息学院 主页\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback. The profile gives no start date that supports a 2025-or-later arrival, so the recent-arrival label is withdrawn and the row is recorded as no_web_presence_found.",
+   "review_sources": [
+    {
+     "url": "https://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jjxxglx1/fjs_a/414d6691206e4e389649cc8827b8f1cf.htm",
+     "sha256": "f32103c4a8ebe297d2d28b9cc3532932f54388a4bfab91cd03eefc0bfb7c1427",
+     "quote": "张立峰"
+    }
+   ]
   },
   {
    "pi": "Jianxin Yin",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://stat.ruc.edu.cn/jszy/yjx1/index.html: ok; dblp_person_url https://dblp.org/pid/61/9381-1: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"Jianxin Yin Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:06:49+00:00",
    "checks": [
     {
@@ -8749,6 +9649,14 @@
      "url": null,
      "at": "2026-12-15T00:06:49+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/df458fa0b23e41b78380b43759dad971.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "d49e30a6f09f6315cb61126f7f39df5f1664642e86bae0ad984277dc12a943a6",
+     "quote": "Analytics Jianxin Yin 返回列表 Administrative Title: As"
     }
    ],
    "places_checked": [
@@ -8762,7 +9670,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"Jianxin Yin Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/df458fa0b23e41b78380b43759dad971.htm",
+     "sha256": "d49e30a6f09f6315cb61126f7f39df5f1664642e86bae0ad984277dc12a943a6",
+     "quote": "Analytics Jianxin Yin 返回列表 Administrative Title: As"
+    }
+   ]
   },
   {
    "pi": "Jing Xu",
@@ -8858,7 +9773,7 @@
    "pi": "Jing Zhou",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/01/2356-5: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"Jing Zhou Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:10:07+00:00",
    "checks": [
     {
@@ -8878,6 +9793,14 @@
      "url": null,
      "at": "2026-12-15T00:10:07+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Economic_and_Social_Statistics/27212ec50fd64cac9decab05e7e6e6e3.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "8b7ca62d79ec35b1ef61477a3f348ea1fb589751f7bd9adf80bd41f168d41306",
+     "quote": "Jing Zhou 返回列表 Administrative Title: No"
     }
    ],
    "places_checked": [
@@ -8890,13 +9813,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"Jing Zhou Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Economic_and_Social_Statistics/27212ec50fd64cac9decab05e7e6e6e3.htm",
+     "sha256": "8b7ca62d79ec35b1ef61477a3f348ea1fb589751f7bd9adf80bd41f168d41306",
+     "quote": "Jing Zhou 返回列表 Administrative Title: No"
+    }
+   ]
   },
   {
    "pi": "Xinyue Wang",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/29/5027-3: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"Xinyue Wang Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:29:54+00:00",
    "checks": [
     {
@@ -8916,6 +9846,14 @@
      "url": null,
      "at": "2026-12-15T00:29:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/1e9b591af493432fa174b87f81ac06ed.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "2e0b1fbeb3debe6b8f706894e1c9c7df4a2a6150c3254a96a1115af4753202ab",
+     "quote": "Analytics Xinyue Wang 返回列表 Administrative Title: Pr"
     }
    ],
    "places_checked": [
@@ -8928,13 +9866,20 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"Xinyue Wang Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Data_Science_and_Big_Data_Analytics/1e9b591af493432fa174b87f81ac06ed.htm",
+     "sha256": "2e0b1fbeb3debe6b8f706894e1c9c7df4a2a6150c3254a96a1115af4753202ab",
+     "quote": "Analytics Xinyue Wang 返回列表 Administrative Title: Pr"
+    }
+   ]
   },
   {
    "pi": "Yang Li",
    "status": "none_found",
    "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): dblp_person_url https://dblp.org/pid/37/4190-70: person_not_in_dump_extract.",
+   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): WebSearch \"Yang Li Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
    "audited_at": "2026-12-15T00:06:54+00:00",
    "checks": [
     {
@@ -8954,6 +9899,14 @@
      "url": null,
      "at": "2026-12-15T00:06:54+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "reviewed_absence_source",
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Biostatistics_and_Epidemiology/7f5b3e2ba35444689bff07c17e9fb0e7.htm",
+     "at": "2026-12-15T19:59:50+00:00",
+     "result": "reviewed_no_web_presence_found",
+     "sha256": "a3e1ae739472be3e4abb1462e2b5ef404ed80c3e0512da304a05fefb8843a689",
+     "quote": "Yang Li 返回列表 Administrative Title: De"
     }
    ],
    "places_checked": [
@@ -8966,7 +9919,14 @@
    "upstream_audit_reason": "no homepage or lab site at any source checked",
    "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "rejected_reason": "WebSearch \"Yang Li Renmin University of China statistics homepage\" run 2026-12-15: no personal homepage or lab site of this person among the results (only third-party or institutional pages, or other people). The stored official page (quote below) carries no link to a personal homepage, lab or group site; no homepage link in it exists to check in Wayback.",
+   "review_sources": [
+    {
+     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Biostatistics_and_Epidemiology/7f5b3e2ba35444689bff07c17e9fb0e7.htm",
+     "sha256": "a3e1ae739472be3e4abb1462e2b5ef404ed80c3e0512da304a05fefb8843a689",
+     "quote": "Yang Li 返回列表 Administrative Title: De"
+    }
+   ]
   },
   {
    "pi": "Yong Liu",
@@ -9081,8 +10041,8 @@
   {
    "pi": "Yutao Zhu",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "No eligible website established for this school from the recorded checks (search_no_eligible_site): department_listing https://daod.github.io/: ok; dblp_person_url https://dblp.org/pid/71/9704-1: person_not_in_dump_extract.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:29:57+00:00",
    "checks": [
     {
@@ -9111,6 +10071,18 @@
      "url": "https://openalex.org/A5007186741",
      "at": "2026-12-15T00:29:57+00:00",
      "result": "no_homepage_field_in_schema"
+    },
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daod.github.io/",
+     "at": "2026-12-15T01:22:23+00:00",
+     "sha256": "478401a38a753ea53e116d5a2dc4bb3a9b40423d265f6871e47302a1ddfe4ac9",
+     "name_quote": "Yutao Zhu",
+     "tie_quote": "Yutao Zhu 朱余韬 Tenure-track assistant professor Renmin University of China",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Found by WebSearch \"Yutao Zhu Renmin University of China homepage\" (2026-12-15); the start page of this site names the person and the school."
     }
    ],
    "places_checked": [
@@ -9120,11 +10092,38 @@
    "checked_at": "2026-12-15T00:29:57+00:00",
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "reason_type": "search_no_eligible_site",
    "reason_scope": "Recorded search/access outcome; not proof no website exists or that an archive has no capture.",
-   "evidence_gaps": []
+   "url": "https://daod.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "478401a38a753ea53e116d5a2dc4bb3a9b40423d265f6871e47302a1ddfe4ac9",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
+    {
+     "source": "web_search_reviewed",
+     "url": "https://daod.github.io/",
+     "at": "2026-12-15T01:22:23+00:00",
+     "sha256": "478401a38a753ea53e116d5a2dc4bb3a9b40423d265f6871e47302a1ddfe4ac9",
+     "name_quote": "Yutao Zhu",
+     "tie_quote": "Yutao Zhu 朱余韬 Tenure-track assistant professor Renmin University of China",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Found by WebSearch \"Yutao Zhu Renmin University of China homepage\" (2026-12-15); the start page of this site names the person and the school."
+    }
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found by WebSearch \"Yutao Zhu Renmin University of China homepage\" (2026-12-15); the start page of this site names the person and the school.",
+   "review_prior": {
+    "coverage": "reason",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": "yutao zhu yutao zhu tenure track assistant professor renmin university of china research "
   },
   {
    "pi": "Xiaoling Lu",
@@ -9479,8 +10478,8 @@
   {
    "pi": "Jingxiao Zhang",
    "status": "none_found",
-   "reason_code": "no_web_presence_found",
-   "reason": "reviewed (claude-s3-1212-websites, 2026-12-15): Read the official School of Statistics English profile of Jingxiao Zhang (text and every link): it carries no homepage, lab or group site link. No ORCID, no DBLP homepage and no OpenAlex homepage field is recorded for this person.",
+   "reason_code": "pi_homepage_only_no_lab_site",
+   "reason": "Captured PI homepage used as the lab-page fallback.",
    "audited_at": "2026-12-15T00:07:01+00:00",
    "checks": [
     {
@@ -9502,29 +10501,53 @@
      "result": "no_homepage_field_in_schema"
     },
     {
-     "source": "reviewed_absence_source",
-     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Biostatistics_and_Epidemiology/60baaa4676a94221b5e99f5d8d4ac206.htm",
-     "at": "2026-12-15T01:10:54+00:00",
-     "result": "reviewed_no_web_presence_found",
-     "sha256": "5d779881da351c9cb6200d4dbbd990c279a2138c2afd6b55d70c404c64e7e5ae",
-     "quote": "Jingxiao Zhang 返回列表"
+     "source": "web_search_reviewed",
+     "url": "https://zhjxiaoruc.github.io/",
+     "at": "2026-12-15T01:22:23+00:00",
+     "sha256": "3f5a46465228b24ab340157e5dc229f50a920cd6dc1e3cb1f0c2ec0cca2f6ecd",
+     "name_quote": "Jingxiao Zhang",
+     "tie_quote": "Jingxiao Zhang, PhD Professor of Statistics at Renmin University of China Beijing, China Github Welcome",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Found as a lead by WebSearch \"Jing Zhou Renmin University of China statistics homepage\" (which returned zhjxiaoruc.github.io/publications.html); the start page of that site, the Zhang Lab, names the person and the school."
     }
    ],
    "places_checked": [],
    "checked_at": null,
    "students_page_status": "no_lab_page",
    "papers_page_status": "no_lab_page",
-   "coverage": "reason",
+   "coverage": "website",
    "upstream_audit_reason": "no homepage or lab site at any source checked",
-   "rejected_reason": "Read the official School of Statistics English profile of Jingxiao Zhang (text and every link): it carries no homepage, lab or group site link. No ORCID, no DBLP homepage and no OpenAlex homepage field is recorded for this person.",
-   "reason_type": "search_no_eligible_site",
-   "review_sources": [
+   "url": "https://zhjxiaoruc.github.io/",
+   "kind": "pi_homepage",
+   "sha256": "3f5a46465228b24ab340157e5dc229f50a920cd6dc1e3cb1f0c2ec0cca2f6ecd",
+   "found_via": "web_search_reviewed",
+   "official_link_status": "recorded",
+   "official_link_evidence": [
     {
-     "url": "http://stat.ruc.edu.cn/EN/DepartmentFaculty/Department_of_Biostatistics_and_Epidemiology/60baaa4676a94221b5e99f5d8d4ac206.htm",
-     "sha256": "5d779881da351c9cb6200d4dbbd990c279a2138c2afd6b55d70c404c64e7e5ae",
-     "quote": "Jingxiao Zhang 返回列表"
+     "source": "web_search_reviewed",
+     "url": "https://zhjxiaoruc.github.io/",
+     "at": "2026-12-15T01:22:23+00:00",
+     "sha256": "3f5a46465228b24ab340157e5dc229f50a920cd6dc1e3cb1f0c2ec0cca2f6ecd",
+     "name_quote": "Jingxiao Zhang",
+     "tie_quote": "Jingxiao Zhang, PhD Professor of Statistics at Renmin University of China Beijing, China Github Welcome",
+     "reviewer": "claude-s3-1212",
+     "result": "primary_page_names_pi_and_uw",
+     "reviewed_on": "2026-12-14",
+     "note": "Found as a lead by WebSearch \"Jing Zhou Renmin University of China statistics homepage\" (which returned zhjxiaoruc.github.io/publications.html); the start page of that site, the Zhang Lab, names the person and the school."
     }
-   ]
+   ],
+   "verified": true,
+   "verified_by": "hand_review",
+   "verification_reason": "Found as a lead by WebSearch \"Jing Zhou Renmin University of China statistics homepage\" (which returned zhjxiaoruc.github.io/publications.html); the start page of that site, the Zhang Lab, names the person and the school.",
+   "review_prior": {
+    "coverage": "pending",
+    "reason_code": "no_web_presence_found",
+    "url": null,
+    "rejected_url": null
+   },
+   "verification_quote": " research people publication software teaching blog contact jingxiao zhang phd professor of statistics at renmin university of china beijing china twitter"
   },
   {
    "pi": "Xinyan Fan",
