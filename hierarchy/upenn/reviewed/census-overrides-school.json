@@ -2932,5 +2932,39 @@
     "round 2 step 4: statistics.wharton.upenn.edu/wp-json/ root captured 2018-01-07 only; no wp/v2 endpoint captured"
    ]
   }
+ },
+ "Z. John Zhang": {
+  "dblp_drop": [
+   "https://dblp.org/pid/43/6524-11"
+  ],
+  "orcid_drop": [
+   "0000-0003-1795-1366"
+  ],
+  "source_identity_quarantine_review": {
+   "reviewed_by": "codex-ncsu-20261214",
+   "reviewed_on": "2026-12-15",
+   "decision": "reject_namesake_identifiers",
+   "why": "The retained original DBLP person record explicitly names Zijian Zhang0011 and lists this ORCID. Penn identifies the PI as Z.John Zhang, Professor of Marketing. A shared surname and initial, and the namesake CIS affiliation, do not establish this PI identity. Drop these two identifiers only; no replacement identity or no_identity waiver is asserted.",
+   "evidence": [
+    {
+     "url": "file:///n/fs/resemble/homogenizing-science/schools/upenn/raw/dblp-dump-persons-school.json.gz",
+     "sha256": "27281417dbf3d783f21df76e71588f0e89071563ca4d73a26cf7dda5faec8e87",
+     "quote": "Zijian Zhang 0011",
+     "kind": "retained_dblp_dump_person_record",
+     "dump": "dblp-2026-09-01.xml.gz",
+     "person_key": "https://dblp.org/pid/43/6524-11",
+     "orcid": [
+      "0000-0003-1795-1366"
+     ],
+     "qualification": "SHA identifies this retained compressed school dump, not the remote HTML page; quote read from its decoded person record."
+    },
+    {
+     "url": "https://marketing.wharton.upenn.edu/profile/zjzhang/",
+     "sha256": "3e7cda3dbc51759a6807dd703c42628c54755cb494fc7581e66d423fba8820a3",
+     "quote": "Z. John Zhang Tsai Wan-Tsai Professor Professor of Marketing Founding Director, Penn Wharton China Center",
+     "capture_store": "/n/fs/resemble/homogenizing-science/schools/upenn/raw/labpage-audit-captures.sqlite"
+    }
+   ]
+  }
  }
 }
