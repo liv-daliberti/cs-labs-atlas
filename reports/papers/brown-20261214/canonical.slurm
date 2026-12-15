@@ -24,3 +24,4 @@ export BROWN_MEASUREMENT_NAME=canonical-summary.json
 export BROWN_EXPORT="$BROWN_REPORT/canonical-bibliography"
 "$CS_ATLAS_PY" -u "$recipe/export.py"
 "$CS_ATLAS_PY" -u "$CS_ATLAS_TOOLS/stage_gate.py" brown 0 1 2 3 4 --record --json
+"$CS_ATLAS_COLLECTOR_PY" -I -u "$CS_ATLAS_FULLTEXT_PUSH/add_works.py" brown --early --no-fetch
