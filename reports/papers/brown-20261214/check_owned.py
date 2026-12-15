@@ -55,7 +55,7 @@ for name, (_, _, sha) in SEEDS.items():
     owned[name] = (soup, observed)
 target_ids = {s[0] for s in SEEDS.values()}
 snapshot_records = {work['id']: work for work in works('brown')
-                    if any((a.get('author') or {}).get('id', '').rsplit('/', 1)[-1] in target_ids
+                    if any(((a.get('author') or {}).get('id') or '').rsplit('/', 1)[-1] in target_ids
                            for a in work.get('authorships') or [])}
 for name, (aid, url, sha) in SEEDS.items():
     soup, observed = owned[name]
