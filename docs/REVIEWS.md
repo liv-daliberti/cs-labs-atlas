@@ -16,7 +16,7 @@ Contents: 1 reviewed files and who reads them; 2 per-paper claim reviews; 3 DBLP
 
 ## 1. Reviewed files and who reads them
 Small, hand-curated decision files the build and the audits read. They are tracked in git (named one by one in
-`.gitignore`), copied into every release at the same paths, and each must stay under 5 MB. Generated files are not
+`.gitignore`), copied into every release at the same paths, and should normally stay under 5 MB. Complete school-wide source-identity and exclusion-class exports may exceed that limit when preserving independently sealed source observations and audit fingerprints requires it; record their exact sizes and sealed hashes in the stage report. Complete HTTP/API payloads remain private, and the public exports still require the source-payload scan. Generated files are not
 reviewed inputs, even when a reviewed verdict is folded into them.
 
 | File | Read by | What it decides |

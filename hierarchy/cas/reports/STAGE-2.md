@@ -9,3 +9,14 @@ The [independent review and final repair checks](../../../reports/schools/easy-w
 Reviewed inputs, derived data and source originals were promoted with zero conflicting source versions. The canonical package matches the frozen promotion manifest. The landing at `d14efd5470570ac7a2fa2ca887c09cfed0e36495` passed 7,023 tests (23 skipped), lint and all 61 charter checks; canonical gates were recorded after landing.
 
 Stage 2 is a bounded correctness review. Later identity, home, appointment, student and paper gates are separate work; this report grants no additional identifier or appointment period.
+
+
+## December 15, 2026 — independently repaired source class
+
+Private native gates 0–2 pass with zero open items. The first operative audit of the repaired class retained its seeded 50 rows: 49 passed and one failure, Jie An, was source-fixed and independently checked on the same draw. The older failed audit is retained separately; no redraw was used for this fix.
+
+The final source class has 2,224 candidate records, 2,019 unresolved exclusions, 110 local source-facet aliases and 95 acceptances. Native census records (1,633, including 414 PI contexts), existing scientific packages, all prior raw source versions and access-policy history are preserved. The final physical source inventory is 1,952 contexts with 406 sourced additions. These source-only observations do not assert new bibliography namespaces, appointment intervals or roster calendars; unresolved written-name groups remain unresolved.
+
+The six reviewed inputs preserve the exact independently sealed bytes. The full-class source-alias export is 8,252,239 bytes and the exclusion-review export is 21,618,828 bytes. Their source observations and complete audit provenance are kept losslessly rather than changing an audited population merely to reduce file size. Complete original HTTP/API data and private replay artifacts remain outside these public inputs; the independent public-payload scan found zero complete-payload fragments.
+
+Final independent seal: `scratch/stage23-all-20261215/cas-independent-review/INDEPENDENT-FINAL-CAS-STAGE2-SAME50-ONE-FAILURE-FIXED-SEAL.json`, SHA-256 `fa55ed86498ab510a0ade20bcb4258a6d29ef210b57318b9bd35f9357520f17a`. Exact six-file plan: `scratch/stage23-all-20261215/CAS-EXACT-REVIEWED-SOURCE-COMMIT-PLAN.json`. Canonical activation and dev publication are recorded separately after the normal integration checks.
