@@ -547,7 +547,8 @@ def main(key):
         if isinstance(read(P.data('cs-related-review.json', key), {}), dict) else {}
     basis_ev = {r['pi']: r for r in read(P.data('pi-basis-evidence.json', key), [])}
     qualified_responsibility = [e for e in basis_ev.values()
-                                if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership')]
+                                if e.get('kind') in ('advises_research_theses', 'academic_research_group_leadership')
+                                or e.get('doctoral_research_mentorship') is not None]
     if qualified_responsibility:
         if any(e.get('stage2_review') is not True for e in qualified_responsibility):
             raise ValueError('qualified academic research responsibility requires a source-checked stage-2 review')
@@ -658,6 +659,11 @@ def main(key):
             why_not = 'pending CS-related review (department coverage affiliated)' if not dec else f"CS-related review: {dec.get('decision')}"
         if basis is None and name in basis_ev:
             e = basis_ev[name]; basis = {k: e[k] for k in ('kind', 'url', 'sha256', 'quote', 'observed', 'role', 'home_unit') if k in e}
+            if e.get('doctoral_research_mentorship') is not None:
+                basis.update({k: e[k] for k in ('doctoral_research_mentorship', 'dated_role_observation',
+                                               'source_role_observation_point')})
+                basis['retrieved_at'] = e['observed']
+                basis['observed'] = e['source_role_observation_point'].replace('-', '')
             if e.get('kind') == 'academic_project_leadership':
                 basis.update({k: e[k] for k in ('academic_project_leadership', 'dated_role_observation',
                                                'source_role_observation_point')})

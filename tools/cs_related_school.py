@@ -1405,6 +1405,10 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
         if e.get('academic_research_responsibility') is not None:
             from academic_research_responsibility import validate as academic_research_responsibility
             academic_responsibility = academic_research_responsibility(key, e, c)
+        doctoral_mentorship = None
+        if e.get('doctoral_research_mentorship') is not None:
+            from korea_doctoral_mentoring import validate as doctoral_research_mentorship
+            doctoral_mentorship = doctoral_research_mentorship(key, e, c)
         teaching_point = None
         if e.get('teaching_role_observation') is not None:
             from teaching_role_observations import validate as teaching_role_observation
@@ -1450,6 +1454,9 @@ def hand_evidence(key, c=None, *, entries=None, label='cs-related-hand.json'):
                                                                    **({'academic_research_responsibility': academic_responsibility,
                                                                        'source_role_observation_point': e['source_role_observation_point']}
                                                                       if academic_responsibility else {}),
+                                                                   **({'doctoral_research_mentorship': doctoral_mentorship,
+                                                                       'source_role_observation_point': e['source_role_observation_point']}
+                                                                      if doctoral_mentorship else {}),
                                                                    **({'teaching_role_observation': teaching_point} if teaching_point else {}),
                                                                    **({'qualified_academic_professorship': qualified} if qualified else {})))
     return out
@@ -1569,6 +1576,12 @@ def reviewed_pi_basis(key):
 
 
 def _group_role_match(faculty, basis):
+    if basis.get('doctoral_research_mentorship') is not None:
+        return (basis.get('kind') == 'advises_phd' and faculty['unit'] == basis['unit']
+                and not faculty['ladder'] and faculty.get('appointment_rank') == basis['appointment_rank'] == 'teaching'
+                and bool(faculty.get('doctoral_research_mentorship'))
+                and all(faculty.get(k) == basis.get(k) for k in ('doctoral_research_mentorship',
+                    'dated_role_observation', 'source_role_observation_point', 'url', 'sha256', 'quote', 'observed')))
     if basis.get('kind') in ('advises_research_theses', 'academic_research_group_leadership'):
         return (faculty['unit'] == basis['unit'] and not faculty['ladder']
                 and faculty.get('appointment_rank') == basis['appointment_rank']
@@ -1965,6 +1978,9 @@ def review(key):
                 comp['pi_basis_review']['academic_project_leadership'] = group_basis['academic_project_leadership']
             elif group_basis['kind'] in ('advises_research_theses', 'academic_research_group_leadership'):
                 comp['pi_basis_review']['academic_research_responsibility'] = group_basis['academic_research_responsibility']
+            if group_basis.get('doctoral_research_mentorship') is not None:
+                comp['pi_basis_review']['doctoral_research_mentorship'] = group_basis['doctoral_research_mentorship']
+                comp['pi_basis_review']['source_role_observation_point'] = group_basis['source_role_observation_point']
         sh = None
         if SH and pi_fac:
             x = census.get(c['name']) or {}
@@ -2061,6 +2077,9 @@ def review(key):
                                                           if using_group and basis['kind'] in ('advises_research_theses',
                                                               'academic_research_group_leadership') else {}),
                                                        **dated_source_fields(basis),
+                                                       **({'doctoral_research_mentorship': basis['doctoral_research_mentorship'],
+                                                           'source_role_observation_point': basis['source_role_observation_point']}
+                                                          if using_group and basis.get('doctoral_research_mentorship') else {}),
                                                        **({'historical_appointment': basis['historical_appointment']} if basis.get('historical_appointment') else {}),
                                                        cs_related=dict(dblp=comp['dblp'], dblp_window=win, openalex=(comp.get('openalex_share') or {}).get('ids'),
                                                                                  share=(comp.get('openalex_share') or {}).get('share'))),
